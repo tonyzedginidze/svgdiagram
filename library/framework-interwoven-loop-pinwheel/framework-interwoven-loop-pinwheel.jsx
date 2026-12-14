@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Badge, TYPE_SCALE, TextLines, TitleBlock, badgeDimensions, evenCeil, itemColors, mixHex, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The woven loops: band is each loop's band width, gap the ground-colored clearance where one band passes over another
 // and between a hooked tip and the far band of the loop it hooks, headPad the room between a head's badge and the end

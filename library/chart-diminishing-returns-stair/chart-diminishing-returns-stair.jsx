@@ -3,7 +3,7 @@ import {
   Connector, LegendItem, Pill, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces,
   decimalIntegerGrid, evenCeil, isometricProjection, measureLegendItem, measurePill, mixHex, roundCoordinate,
   roundedPolygonPath, styleGeometry, styleText, sumAmountProducts, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The staircase: its width across in step runs, the smallest run pitch on the page, the gap a riser label keeps above
 // the step in front, the height of the tallest point, and the footing under it.

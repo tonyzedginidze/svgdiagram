@@ -3,7 +3,7 @@ import {
   DESIGN_STYLE_OPTIONS, NODE_ICON_INSTRUCTION, STABLE_RESPONSE_PROPERTIES, optionalUnit,
   presentationInstruction, presentationText, requireAllOrNone, requireKnownFields, requireList,
   requireObject, requiredIcon, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { IsometricPedestalsBody, layoutIsometricPedestals } from "./process-isometric-pedestal-columns.jsx";
 
 export const id = "process-isometric-pedestal-columns";

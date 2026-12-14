@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FoldedArchWaveArrowsBody, layoutFoldedArchWaveArrows } from "./process-folded-arch-wave-arrows.jsx";
 
 export const id = "process-folded-arch-wave-arrows";

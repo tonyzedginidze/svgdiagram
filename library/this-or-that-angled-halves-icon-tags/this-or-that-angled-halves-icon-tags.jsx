@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Pill, StyleShape, cardShadowReach, TextLines, evenCeil, flowRows, itemColors, measureBadgeLabel,
   measurePill, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Content remains clear of the seam and its centered comparison badge.
 const PANEL = Object.freeze({ minContent: 180, maxContent: 280, wordCap: 340, slant: 24, centerGap: 36 });

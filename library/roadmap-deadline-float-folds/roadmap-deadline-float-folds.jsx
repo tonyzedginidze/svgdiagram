@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, criticalPath, evenCeil, mixHex,
   readableInk, seriesColors, styleText, useTheme, valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const pad=19;
 

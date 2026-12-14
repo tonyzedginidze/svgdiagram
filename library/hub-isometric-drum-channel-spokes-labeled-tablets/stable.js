@@ -11,7 +11,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DrumHubBody, layoutDrumHub } from "./hub-isometric-drum-channel-spokes-labeled-tablets.jsx";
 
 export const id = "hub-isometric-drum-channel-spokes-labeled-tablets";

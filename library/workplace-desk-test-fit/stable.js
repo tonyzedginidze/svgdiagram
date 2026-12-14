@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, decimalIntegerGrid, requireChoice, requireKnownFields, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DESK_BANK, layoutWorkplaceDeskFit, WorkplaceDeskFitBody } from "./workplace-desk-test-fit.jsx";
 
 export const id = "workplace-desk-test-fit";

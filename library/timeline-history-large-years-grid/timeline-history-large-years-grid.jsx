@@ -3,7 +3,7 @@ import {
   Connector, Marker, StyleCard, TextLines, TitleBlock, TYPE_SCALE,
   accentPaint, evenCeil, gridCells, itemColors, markerExtent,
   styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export function layoutYearGrid(entries, measureText, options) {
   const treatment = styleGeometry(options);

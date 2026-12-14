@@ -15,7 +15,7 @@ import {
   textOn,
   useTheme,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometric constants for the four-way mirrored converging arrows and central hexagon.
 const CONVERGE = Object.freeze({

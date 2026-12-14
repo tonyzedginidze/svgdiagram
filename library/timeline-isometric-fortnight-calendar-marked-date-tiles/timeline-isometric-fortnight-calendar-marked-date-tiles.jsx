@@ -21,7 +21,7 @@ import {
   wrapLines,
   wrapTitleBlock,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Two complete Monday-first rows retain every actual date; the calendar needs no larger supporting floor.
 const DAY = Object.freeze({

@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, BULLET, BULLET_GEOMETRY, Badge, Bullet, StyleCard, Surface, TextLines, evenCeil, itemColors, measureBadgeLabel, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram/kit";
+import { BADGE_SIZES, BULLET, BULLET_GEOMETRY, Badge, Bullet, StyleCard, Surface, TextLines, evenCeil, itemColors, measureBadgeLabel, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram-ai/kit";
 
 const SWOT = Object.freeze({ pointWidth: 290, titleWidth: 200, wordCap: 440 });
 export function layoutSwot(parts, measureText, options) {

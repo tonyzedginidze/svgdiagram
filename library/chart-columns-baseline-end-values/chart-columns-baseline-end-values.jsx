@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Surface, TextLines, amountFormatter, evenCeil, roundCoordinate, styleGeometry, styleText, useTheme, valuePosition, wrapLines } from "svgdiagram/kit";
+import { Connector, Surface, TextLines, amountFormatter, evenCeil, roundCoordinate, styleGeometry, styleText, useTheme, valuePosition, wrapLines } from "svgdiagram-ai/kit";
 
 // Columns share one width and pitch; the plot height is the span from the lowest to the highest value, and labels wrap
 // under their column, widening it for one whole long word.

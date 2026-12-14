@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Icon, Pill, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TextLines, TitleBlock, contrastRatio, evenCeil, itemColors, measureLines,
   measurePill, mixHex, rampColors, roundCoordinate, scopedId, styleGeometry, styleText, textOn, useTheme, wordFitWidth, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Shared projection geometry: all layers fan from a lower-left vanishing apex at (0, stackHeight) to a single slanted
 // crease ridge x(y) = ridgeStartX + ridgeSlope * y, with uniform vertical gaps between bands.

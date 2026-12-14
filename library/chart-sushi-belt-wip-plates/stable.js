@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredNumber,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SushiBeltBody, layoutSushiBelt } from "./chart-sushi-belt-wip-plates.jsx";
 
 export const id = "chart-sushi-belt-wip-plates";

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DominoBody, layoutDominoes } from "./process-domino-chain-toppled-standing-steps.jsx";
 
 export const id = "process-domino-chain-toppled-standing-steps";

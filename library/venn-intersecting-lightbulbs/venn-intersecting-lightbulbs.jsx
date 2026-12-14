@@ -2,7 +2,7 @@ import React from "react";
 import {
   BULLET, BULLET_GEOMETRY, Bullet, Connector, Marker, Surface, TYPE_SCALE, TextFitError, TextLines, accentPaint, contrastRatio,
   evenCeil, markerExtent, mixHex, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Two symmetrically tilted pear-shaped glass lightbulbs: circular upper domes of radius R centered at (±centerRatio * R, 0),
 // tilted ±tiltDeg so their Edison screw bases angle outward and their upper domes intersect in an exact symmetric circular

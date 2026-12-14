@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireChoice, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RackElevationBody, layoutRackElevation } from "./infrastructure-rack-elevation.jsx";
 
 const RACK = { min: 8, max: 48 };

@@ -13,7 +13,7 @@ import {
   accentTint,
   textOn,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const FAN = Object.freeze({ inner: 78, outer: 230, span: 42 });
 export function layoutDiagram(p, measureText, options) {
   const g = styleGeometry(options),

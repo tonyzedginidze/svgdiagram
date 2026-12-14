@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GlobeDiscsBody, layoutGlobeDiscs } from "./layers-stacked-globe-discs.jsx";
 
 export const id = "layers-stacked-globe-discs";

@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SculptedPropellerHubBody, layoutSculptedPropellerHub } from "./cycle-sculpted-propeller-hub.jsx";
 
 export const id = "cycle-sculpted-propeller-hub";

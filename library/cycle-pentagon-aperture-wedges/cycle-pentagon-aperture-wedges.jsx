@@ -23,7 +23,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Camera-shutter aperture wheel: outer circle, inner regular N-gon, parallel gutters, and blade marks.
 const APERTURE = Object.freeze({

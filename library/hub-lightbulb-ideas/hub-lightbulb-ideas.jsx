@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Badge, BADGE_SIZES, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, mixHex, paletteColor, roundCoordinate, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The glass is a circle of radius that meets the neck at shoulder degrees below its middle; the neck narrows to neck of
 // the radius at drop radii below the center.

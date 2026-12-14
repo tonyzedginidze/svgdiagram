@@ -14,7 +14,7 @@ import {
   readableInk,
   textOn,
   Surface,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const LOOP = Object.freeze({
   margin: 18,
   gap: 22,

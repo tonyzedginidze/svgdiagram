@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, evenCeil, mixHex, roundCoordinate, roundedPolygonPath, scopedId, seriesColors, styleGeometry,
   styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The blade is height tall with one tooth of tooth depth under each segment, its flanks run segment fractions long; the
 // key is thick px deep, seen as an edge under every face; corners soften by corner px.

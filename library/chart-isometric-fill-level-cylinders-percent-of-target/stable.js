@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText } from "svgdiagram-ai/kit";
 import { FillCylindersBody, MAX_ATTAINMENT, layoutFillCylinders } from "./chart-isometric-fill-level-cylinders-percent-of-target.jsx";
 
 export const id = "chart-isometric-fill-level-cylinders-percent-of-target";

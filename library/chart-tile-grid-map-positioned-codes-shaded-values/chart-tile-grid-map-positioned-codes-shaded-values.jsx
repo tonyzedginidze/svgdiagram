@@ -1,7 +1,7 @@
 import React from "react";
 import {
   ColorScale, LegendItem, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, measureColorScale, measureLegendItem, measureLines, mixHex, roundCoordinate, styleGeometry, textOn, useTheme, valuePosition,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every place is one square tile, all the same size: the side fits the widest code and value with their inset. The
 // lowest value takes the faintest tint of the accent (FADE is its share toward the card surface), the highest the

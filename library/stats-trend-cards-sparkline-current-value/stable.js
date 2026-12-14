@@ -14,7 +14,7 @@ import {
   requiredNumber,
   requiredText,
   optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BETTER_DIRECTIONS, TrendCardsBody, layoutTrendCards } from "./stats-trend-cards-sparkline-current-value.jsx";
 
 export const id = "stats-trend-cards-sparkline-current-value";

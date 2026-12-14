@@ -13,7 +13,7 @@ import {
   readableInk,
   textOn,
   mixHex,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const STAR = Object.freeze({
   margin: 18,
   inner: 70,

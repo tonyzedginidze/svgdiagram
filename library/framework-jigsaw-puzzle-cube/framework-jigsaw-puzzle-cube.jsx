@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LegendItem, Marker, SolidShadow, StyleShape, Surface, TYPE_SCALE, TextLines, boxFaces, contactShadow, evenCeil, intersectParts, isometricProjection,
   measureLegendItem, prismFaceFills, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // True isometric view in grid pixels: the cube's edges run at 30° and its upright edges keep their length.
 const VIEW = Object.freeze({ unitX: Math.sqrt(3) / 2, unitY: 0.5, unitZ: 1 });

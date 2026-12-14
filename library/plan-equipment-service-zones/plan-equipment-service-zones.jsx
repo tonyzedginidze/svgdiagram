@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxesOverlap, evenCeil,
   measureBadgeLabel, mixHex, placePointLabels, readableInk, scopedId, segmentBoxRange, seriesColors, STATUS_TONES,
   styleText, sumAmounts, textOn, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 export function floorBounds({x,y,width,depth}) {
   return {left:x,top:y,right:sumAmounts([x,width]),bottom:sumAmounts([y,depth])};
 }

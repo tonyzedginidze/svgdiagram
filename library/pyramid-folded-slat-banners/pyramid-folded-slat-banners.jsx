@@ -18,7 +18,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Folded diagonal slat pyramid and horizontal banner dimensions.
 const PYRAMID = Object.freeze({

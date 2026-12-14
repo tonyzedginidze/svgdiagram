@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextFitError, TextLines, amountFormatter, boxFaces, contactShadow, cylinderFaces, evenCeil, floorCirclePoint,
   isometricProjection, prismFaces, ringSectorFaces, roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px per floor unit across and down the floor and per unit of height: a high three-quarter view, so the floor of
 // every compartment shows below the canopy.

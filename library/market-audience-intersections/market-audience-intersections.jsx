@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({ barHeight: 95, reachLength: 78, minColumn: 35, minRow: 25, inset: 12, dot: 5 });
 

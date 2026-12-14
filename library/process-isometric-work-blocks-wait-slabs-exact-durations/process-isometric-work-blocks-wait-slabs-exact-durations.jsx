@@ -25,7 +25,7 @@ import {
   useTheme,
   valuePosition,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Stage blocks stand corner-on in one row across the page on the floor's diagonal, so every floor point of the row sits
 // at one page height and a block's page height reads as its work time. Footprints are unit squares; only height

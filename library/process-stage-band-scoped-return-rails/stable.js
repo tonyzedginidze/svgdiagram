@@ -8,7 +8,7 @@ import {
   requireList,
   requiredText,
   requiredExactText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Body, layout } from "./process-stage-band-scoped-return-rails.jsx";
 export const id = "process-stage-band-scoped-return-rails";
 const text = (maxLength) => ({ type: "string", minLength: 1, maxLength });

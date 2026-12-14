@@ -13,7 +13,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { VenuePlanBody, layoutVenuePlan } from "./plan-isometric-cutaway-rooms-shared-wall-door-openings.jsx";
 
 export const id = "plan-isometric-cutaway-rooms-shared-wall-door-openings";

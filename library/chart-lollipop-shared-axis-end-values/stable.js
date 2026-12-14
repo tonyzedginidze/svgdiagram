@@ -8,7 +8,7 @@ import {
   requireObject,
   requiredText,
   optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LollipopBody, layoutLollipop } from "./chart-lollipop-shared-axis-end-values.jsx";
 
 export const id = "chart-lollipop-shared-axis-end-values";

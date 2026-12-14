@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, evenCeil, markerExtent, mixHex, offsetBand, roundCoordinate, seriesColors, styleGeometry, styleText, useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The road lies on a ground plane seen from a camera eyeHeight px above it and depth px behind the near edge, so a point
 // depth z away is drawn at depth / (depth + z) of its size. The trunk runs straight from z 0 to split, where every branch

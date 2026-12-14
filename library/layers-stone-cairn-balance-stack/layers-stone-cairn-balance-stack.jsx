@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, Pill, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, contactShadow, cylinderFaces, evenCeil, measurePill, mixHex,
   paletteColor, roundCoordinate, spreadLabels, styleGeometry, styleText, unionParts, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every footprint is an ellipse depth times as tall on the page as it is wide; the heaviest stone reaches maxHalfWidth
 // px from its centre to its side, and every stone is thickness px thick, its rim built from slices bands that round in by

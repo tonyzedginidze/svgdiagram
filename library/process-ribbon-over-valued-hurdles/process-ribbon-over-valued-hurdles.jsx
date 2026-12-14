@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil,
   extrusionFaces, mixHex, offsetBand, prismFaceFills, roundCoordinate, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page pixels per grid unit: u (along each hurdle) runs right and down, v (back along the path) left and down, z up.
 const VIEW = Object.freeze({ u: [0.8, 0.4], v: [-0.6, 0.45], z: 0.8 });

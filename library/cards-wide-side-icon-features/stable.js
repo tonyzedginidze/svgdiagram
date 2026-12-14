@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SideIconCardsBody, layoutSideIconCards } from "./cards-wide-side-icon-features.jsx";
 
 export const id = "cards-wide-side-icon-features";

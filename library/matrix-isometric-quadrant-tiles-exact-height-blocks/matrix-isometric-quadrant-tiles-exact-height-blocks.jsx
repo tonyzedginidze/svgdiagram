@@ -29,7 +29,7 @@ import {
   valuePosition,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Reading order of the matrix: high y is the back of the floor, high x its right; the palette follows this order.
 export const QUADRANT_POSITIONS = Object.freeze(["top-left", "top-right", "bottom-left", "bottom-right"]);

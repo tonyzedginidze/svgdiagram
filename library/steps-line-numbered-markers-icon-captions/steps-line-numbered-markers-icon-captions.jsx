@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, StyleCard, TitleBlock, evenCeil, itemColors, measureBadgeLabel,
   styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Measured captions determine equal columns; the final arrow fits inside the last column.
 const COLUMN = Object.freeze({ minWidth: 132, maxWidth: 176, wordCap: 360 });

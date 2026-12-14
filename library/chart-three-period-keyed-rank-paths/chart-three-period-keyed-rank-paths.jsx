@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Marker, Surface, TextFitError, TextLines, TYPE_SCALE, evenCeil, itemColors, markerExtent, measureLines, roundCoordinate, styleGeometry, styleText, useTheme, valuePosition, wrapLines } from "svgdiagram/kit";
+import { Connector, Marker, Surface, TextFitError, TextLines, TYPE_SCALE, evenCeil, itemColors, markerExtent, measureLines, roundCoordinate, styleGeometry, styleText, useTheme, valuePosition, wrapLines } from "svgdiagram-ai/kit";
 
 // Paired middle ports share one ordinal observation; the exact key sits in their measured, stroke-free label gap.
 const RANK = Object.freeze({ nameWidth: 124, keyGap: 8, nameGap: 5, headingGap: 24, leader: 26, span: 140, middleWidth: 92, minimumPlotHeight: 220, rowGap: 14, marker: "md", wordCap: 360 });

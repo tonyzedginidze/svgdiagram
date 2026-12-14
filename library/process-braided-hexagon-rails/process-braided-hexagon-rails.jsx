@@ -22,7 +22,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Hexagonal tile and parallel braided rail geometry.
 const HEX = Object.freeze({

@@ -1,1 +1,1 @@
-export { layoutScatter, ScatterBody } from "svgdiagram/kit";
+export { layoutScatter, ScatterBody } from "svgdiagram-ai/kit";

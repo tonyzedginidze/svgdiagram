@@ -2,7 +2,7 @@ import React from "react";
 import {
   CONNECTOR_LABEL, Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, measureLines, mixHex, prismFaceFills,
   roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view looks along the pitch from its near side, slightly from the right and above: each unit of depth (v) recedes
 // shear px right and squash px up.

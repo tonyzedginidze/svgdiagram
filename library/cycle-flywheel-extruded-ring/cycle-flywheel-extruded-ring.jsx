@@ -3,7 +3,7 @@ import {
   Callout, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TextLines, castShadow, contactShadow,
   cylinderFaces, evenCeil, floorCirclePoint, isometricProjection, measureCallout, mixHex, prismFaceFills, ringSectorPaintOrder, roundCoordinate, scopedId,
   seriesColors, spreadLabels, styleGeometry, styleText, useTheme, visibleParts, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor seen from above at a fixed tilt: one floor unit is one page pixel across, and a circle's page height is tilt
 // times its width, so the ring reads as a wheel lying flat rather than an isometric tile.

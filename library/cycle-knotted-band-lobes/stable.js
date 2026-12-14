@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { KnottedBandBody, layoutKnottedBand } from "./cycle-knotted-band-lobes.jsx";
 
 export const id = "cycle-knotted-band-lobes";

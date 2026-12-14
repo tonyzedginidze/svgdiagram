@@ -23,7 +23,7 @@ import {
   useTheme,
   wrapLines,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One hundred coplanar equal roofs are individually countable; shallow walls add no encoded amount.
 const FIELD = Object.freeze({ columns: 10, cell: 1, pitch: 1.2, height: 4, unitX: 13 });

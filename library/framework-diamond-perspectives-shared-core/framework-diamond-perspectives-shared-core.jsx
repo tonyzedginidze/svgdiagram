@@ -12,7 +12,7 @@ import {
   accentTint,
   readableInk,
   textOn,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const DIAMOND = Object.freeze({ margin: 18, minRadius: 250 });
 export function layoutDiagram(p, measureText) {
   const groups = p.groups.map((g) => ({

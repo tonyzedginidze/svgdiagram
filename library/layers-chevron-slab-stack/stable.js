@@ -12,7 +12,7 @@ import {
   requireList,
   requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ChevronSlabStackBody, layoutChevronSlabStack } from "./layers-chevron-slab-stack.jsx";
 
 export const id = "layers-chevron-slab-stack";

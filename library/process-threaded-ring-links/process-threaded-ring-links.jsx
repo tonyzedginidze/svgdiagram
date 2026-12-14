@@ -21,7 +21,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Horizontal ring chain proportions and tangent fillet geometry.
 const RING = Object.freeze({

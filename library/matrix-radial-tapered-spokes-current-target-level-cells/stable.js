@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requiredExactText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requiredExactText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { RadialLevelsBody, layoutRadialLevels } from "./matrix-radial-tapered-spokes-current-target-level-cells.jsx";
 export const id="matrix-radial-tapered-spokes-current-target-level-cells";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),record=properties=>({type:'object',additionalProperties:false,properties,required:Object.keys(properties)}),levelFields={name:text(18)},rowFields={name:text(24),currentLevel:text(18),targetLevel:text(18)};

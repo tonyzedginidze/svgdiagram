@@ -13,7 +13,7 @@ import {
   requiredText,
   sumAmounts,
   optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TreemapBody, layoutTreemap } from "./chart-treemap-grouped-squarified-tiles-values.jsx";
 
 const GROUPS = Object.freeze({ min: 2, max: 6 });

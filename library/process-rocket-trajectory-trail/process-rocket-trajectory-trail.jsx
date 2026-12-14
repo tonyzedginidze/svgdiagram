@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, anyBoxesOverlap, Surface, TYPE_SCALE, TextLines, evenCeil, extrudedWalls, measureBadgeLabel, mixHex, offsetBand, prismFaceFills, rampColors, roundCoordinate,
   scopedId, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The trajectory is a cubic curve through controls in a unit box (launch bottom left, rocket top right), drawn width by
 // height and grown by growth until every label clears the trail, the rocket and each other.

@@ -12,7 +12,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FacetedMonolithRowBody, layoutFacetedMonolithRow } from "./framework-faceted-monolith-row.jsx";
 
 export const id = "framework-faceted-monolith-row";

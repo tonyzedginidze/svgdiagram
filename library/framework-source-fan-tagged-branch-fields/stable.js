@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredIcon, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredIcon, requiredText } from "svgdiagram-ai/kit";
 import { SourceFanBody, layoutSourceFan } from "./framework-source-fan-tagged-branch-fields.jsx";
 
 export const id = "framework-source-fan-tagged-branch-fields";

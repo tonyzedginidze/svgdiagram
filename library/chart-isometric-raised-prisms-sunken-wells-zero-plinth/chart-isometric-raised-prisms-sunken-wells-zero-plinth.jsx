@@ -26,7 +26,7 @@ import {
   useTheme,
   valuePosition,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const BETTER_DIRECTIONS = Object.freeze(["higher", "lower"]);
 

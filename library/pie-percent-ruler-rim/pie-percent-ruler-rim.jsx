@@ -2,7 +2,7 @@ import React from "react";
 import {
   LegendItem, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, legendColumns, measureLegendItem, measureLines, pieSlices,
   pointOnCircle, readableInk, roundCoordinate, sectorPath, seriesColors, shareTexts, styleText, sumAmounts, textOn, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The pie and the rim around it: the pie's radius, the slice-colored band, the ruler's ticks by rank, and its numerals.
 const PIE = Object.freeze({ radius: 118, seam: 1.5, label: 0.64, labelPad: 6 });

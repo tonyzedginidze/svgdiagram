@@ -3,7 +3,7 @@ import {
   Connector, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, decimalIntegerGrid, evenCeil, flowRows,
   isometricPaintOrder, measureLines, mixHex, paletteColor, roundCoordinate, roundedPolygonPath, scopedId, seriesColors, styleGeometry, sumAmounts, textOn,
   useTheme, visibleParts, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The most bricks one column may stack, and the least the tallest column needs for the wall to read as a wall.
 export const BRICK_LIMITS = Object.freeze({ bricks: 18, tallest: 4 });

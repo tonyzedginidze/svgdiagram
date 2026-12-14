@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Pill, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, measureLines, measurePill, pointOnCircle, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Central braided ring: distance from the ring origin to each arc's center of curvature, arc half-width (full band is
 // 2 * half), target crescent peek (as a fraction of half-width) where an under-arc flanks its over-arc along each lens

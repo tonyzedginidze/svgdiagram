@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { OpposedTiersBody, layoutOpposedTiers } from "./comparison-isometric-opposed-pyramid-tiers-paired-values.jsx";
 
 export const id = "comparison-isometric-opposed-pyramid-tiers-paired-values";

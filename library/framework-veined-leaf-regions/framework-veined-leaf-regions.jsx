@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, anyBoxesOverlap, evenCeil, interiorLabelPoint, markerExtent, mixHex, roundCoordinate,
   scopedId, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The blade in px: its midrib is a cubic from the base (P0) to the upturned apex (P3); each margin stands off the midrib
 // by width * sin(pi * u^skew)^power, the power rising from basePower to tipPower so the blade swells near the base and

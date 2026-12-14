@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { InterventionSeamsBody, layoutInterventionSeams } from "./comparison-paired-states-intervention-seams.jsx";
 
 export const id = "comparison-paired-states-intervention-seams";

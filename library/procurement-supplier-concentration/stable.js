@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { measure, Body } from "./procurement-supplier-concentration.jsx";
 
 export const id = "procurement-supplier-concentration";

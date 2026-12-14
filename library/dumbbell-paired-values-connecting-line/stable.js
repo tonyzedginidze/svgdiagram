@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredText, optionalUnit } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredText, optionalUnit } from "svgdiagram-ai/kit";
 import { DumbbellBody, layoutDumbbell } from "./dumbbell-paired-values-connecting-line.jsx";
 
 export const id = "dumbbell-paired-values-connecting-line";

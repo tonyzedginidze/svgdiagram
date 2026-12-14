@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Divider, MARKER_SIZES, Marker, Pill, STATUS_TONES, StyleCard, TextLines, TitleBlock, TYPE_SCALE,
   amountFormatter, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme,
   valuePosition, wrapEyebrow, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const BETTER_DIRECTIONS = Object.freeze(["higher", "lower"]);
 const CHANGE_ICONS = Object.freeze({ up: "tabler:arrow-up-right", down: "tabler:arrow-down-right", unchanged: "tabler:minus" });

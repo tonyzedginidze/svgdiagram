@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { InterlacedChevronFramesBody, layoutInterlacedChevronFrames } from "./process-interlaced-chevron-frames.jsx";
 
 export const id = "process-interlaced-chevron-frames";

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PairedChangeBody, layoutPairedChange } from "./chart-paired-change-diamond.jsx";
 
 export const id = "chart-paired-change-diamond";

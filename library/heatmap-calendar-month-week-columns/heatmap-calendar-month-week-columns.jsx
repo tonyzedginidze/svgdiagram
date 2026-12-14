@@ -1,5 +1,5 @@
 import React from "react";
-import { Surface, TextLines, TYPE_SCALE, amountFormatter, calendarDate, calendarDay, evenCeil, mixHex, styleGeometry, styleText, textOn, useTheme, wrapLines } from "svgdiagram/kit";
+import { Surface, TextLines, TYPE_SCALE, amountFormatter, calendarDate, calendarDay, evenCeil, mixHex, styleGeometry, styleText, textOn, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const DAY=Object.freeze({width:60,height:42,gap:5,monthGap:24,labelWidth:82,headingGap:14});
 export function layoutCalendarHeatmap({start,end,weekdays,months,entries,countLabel,unknownLabel,footnote},measureText,options){

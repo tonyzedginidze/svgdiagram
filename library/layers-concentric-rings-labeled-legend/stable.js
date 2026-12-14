@@ -2,7 +2,7 @@ import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, DESIGN_STYLE_OPTIONS, requiredText,
 
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RingsBody, layoutRings } from "./layers-concentric-rings-labeled-legend.jsx";
 
 export const id = "layers-concentric-rings-labeled-legend";

@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Surface, TextFitError, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, roundCoordinate, styleGeometry, styleText, rampColors, sumAmounts, useTheme, valueScale, wrapEyebrow, wrapLines } from "svgdiagram/kit";
+import { Connector, Surface, TextFitError, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, roundCoordinate, styleGeometry, styleText, rampColors, sumAmounts, useTheme, valueScale, wrapEyebrow, wrapLines } from "svgdiagram-ai/kit";
 
 // Factor names sit in a left column; each bar's outcome and the setting that produced it sit just past its end.
 const TORNADO = Object.freeze({ labelWidth: 168, inputWidth: 120, wordCap: 400, columnGap: 20, barHeight: 22, endGap: 10, captionGap: 2, minimumPlotWidth: 360, tickGap: 18, baseGap: 10, axisGap: 8, faintest: 0.72, deepest: 0.4 });

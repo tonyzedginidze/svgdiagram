@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TimeOfUseEnergyClocksBody, layoutTimeOfUseEnergyClocks } from "./cycle-time-of-use-energy-clocks.jsx";
 
 export const id = "cycle-time-of-use-energy-clocks";

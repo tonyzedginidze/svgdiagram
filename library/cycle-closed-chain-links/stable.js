@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ChainCycleBody, layoutChainCycle } from "./cycle-closed-chain-links.jsx";
 
 export const id = "cycle-closed-chain-links";

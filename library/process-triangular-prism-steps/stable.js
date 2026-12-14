@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TriangularPrismStepsBody, layoutTriangularPrismSteps } from "./process-triangular-prism-steps.jsx";
 
 export const id = "process-triangular-prism-steps";

@@ -16,7 +16,7 @@ import {
   rampColors,
   roundCoordinate,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The plot's base width before the typography scale; periods divide it evenly from edge to edge.
 const PLOT = Object.freeze({ width: 600 });

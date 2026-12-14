@@ -3,7 +3,7 @@ import {
   Connector, Marker, Pill, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, castShadow, contactShadow, cylinderFaces, evenCeil,
   floorCirclePoint, isometricProjection, measureLines, measurePill, mixHex, prismFaceFills, ringSectorFaces, ringSectorPaintOrder, roundCoordinate, spreadLabels, styleGeometry,
   styleText, unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A raised view: floor depth recedes unitY per unit and heights rise unitZ per unit, so the water inside stays in view.
 const VIEW = Object.freeze({ unitX: 1.05, unitY: 0.4, unitZ: 1 });

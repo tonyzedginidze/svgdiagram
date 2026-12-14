@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, countShareText, evenCeil,
   mixHex, readableInk, seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const FRAME = Object.freeze({ width: 218, height: 224, pad: 15, gap: 155, row: 28 });
 

@@ -1,5 +1,5 @@
 import React from "react";
-import { Surface, TitleBlock, evenCeil, mixHex, prismFaceFills, readableInk, seriesColors, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { Surface, TitleBlock, evenCeil, mixHex, prismFaceFills, readableInk, seriesColors, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 const SHEET_PITCH = 7;
 const TRAY_WIDTH = 126;

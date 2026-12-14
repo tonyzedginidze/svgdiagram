@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireChoice, requireList, requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { EquationBody, OPERATORS, layoutEquation } from "./equation-terms-operators-result.jsx";
 
 export const id = "equation-terms-operators-result";

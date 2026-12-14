@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, measureLines, mixHex, roundCoordinate, roundedRectPath, scopedId, seriesColors, styleGeometry, styleText, textOn,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The arrow flies left to right along cy: a round shaft of radius, fletching length long at its tail, and a broadhead
 // whose tip sticks in the target's bull.

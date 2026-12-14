@@ -3,7 +3,7 @@ import {
   Connector, LegendItem, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces,
   evenCeil, measureLegendItem, mixHex, readableInk, roundCoordinate, seriesColors, styleGeometry, styleText, sumAmountProducts,
   sumAmounts, useTheme, valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const SCENE = Object.freeze({ width: 442, height: 216, depth: 40, slope: 0.36, padding: 16, gap: 26 });
 

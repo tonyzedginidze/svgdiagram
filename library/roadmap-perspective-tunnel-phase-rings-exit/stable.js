@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PerspectiveTunnelBody, layoutPerspectiveTunnel } from "./roadmap-perspective-tunnel-phase-rings-exit.jsx";
 
 export const id = "roadmap-perspective-tunnel-phase-rings-exit";

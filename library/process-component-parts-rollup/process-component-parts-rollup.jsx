@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, boxFaces, evenCeil, isometricPaintOrder, mixHex, readableInk, seriesColors, styleGeometry,
   styleText, sumAmountProducts, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const pad=18;
 const columns={left:23,right:415,width:284};

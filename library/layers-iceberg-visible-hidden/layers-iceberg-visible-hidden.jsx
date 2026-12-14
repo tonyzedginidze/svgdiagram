@@ -1,5 +1,5 @@
 import React from 'react';
-import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, cardShadowReach, StyleShape, Surface, Connector, itemColors, useTheme } from 'svgdiagram/kit';
+import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, cardShadowReach, StyleShape, Surface, Connector, itemColors, useTheme } from 'svgdiagram-ai/kit';
 
 export function layoutIceberg(parameters, measureText, options) {
   const treatment = styleGeometry(options), { padding, gap, textScale } = treatment;

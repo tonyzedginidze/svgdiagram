@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LegendItem, Surface, TYPE_SCALE, TextFitError, TextLines, amountFormatter, evenCeil, itemColors, legendColumns, measureLegendItem,
   measureLines, rampColors, roundCoordinate, shareTexts, sumAmounts, textOn, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { packCircles, smallestGap } from "./circle-packing.js";
 
 // The area every part's circle shares, in square pixels: one scale for the whole diagram.

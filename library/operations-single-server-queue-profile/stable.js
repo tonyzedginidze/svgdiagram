@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SingleServerQueueBody, layoutSingleServerQueue } from "./operations-single-server-queue-profile.jsx";
 
 export const id = "operations-single-server-queue-profile";

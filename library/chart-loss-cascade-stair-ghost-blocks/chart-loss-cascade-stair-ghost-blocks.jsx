@@ -19,7 +19,7 @@ import {
   sumAmounts,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The slabs: the starting total spans plotWidth pixels unless a level's front-face text needs a wider scale; every
 // slab recedes depth pixels up and to the right (a front-on oblique view, so front faces stay upright rectangles); a

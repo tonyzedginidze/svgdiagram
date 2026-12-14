@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, BULLET, BULLET_GEOMETRY, Bullet, Divider, Pill, StyleCard, TextLines, TitleBlock,
   evenCeil, itemColors, measurePill, styleGeometry, styleText, textOn, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Shared card content width grows for long words before text wraps.
 const CARD = Object.freeze({ minContent: 180, maxContent: 232, wordCap: 340 });

@@ -1,5 +1,5 @@
 import React from "react";
-import { styleText, StyleSolid, FlowShape, TextLines, Connector, StyleLink, measureFlowShape, measurePill, labelledLink, prismFaces, diagonalFloorPoint, isometricProjection, useTheme, styleGeometry, mixHex, evenCeil } from "svgdiagram/kit";
+import { styleText, StyleSolid, FlowShape, TextLines, Connector, StyleLink, measureFlowShape, measurePill, labelledLink, prismFaces, diagonalFloorPoint, isometricProjection, useTheme, styleGeometry, mixHex, evenCeil } from "svgdiagram-ai/kit";
 
 const FLOW=Object.freeze({questionWidth:130,terminalWidth:150,thickness:16,gap:28,margin:18,answerGap:22});
 export function layoutDecisionSpine(parameters,measureText, options = {}){

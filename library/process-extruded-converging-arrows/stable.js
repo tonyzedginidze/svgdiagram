@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ExtrudedConvergingArrowsBody, layoutExtrudedConvergingArrows } from "./process-extruded-converging-arrows.jsx";
 
 export const id = "process-extruded-converging-arrows";

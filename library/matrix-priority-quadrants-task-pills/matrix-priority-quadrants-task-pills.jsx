@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, PILL_SIZES, Badge, Pill, StyleCard, Surface, TextLines, evenCeil, flowRows, itemColors, measurePill, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram/kit";
+import { BADGE_SIZES, PILL_SIZES, Badge, Pill, StyleCard, Surface, TextLines, evenCeil, flowRows, itemColors, measurePill, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram-ai/kit";
 
 export const QUADRANT_POSITIONS = Object.freeze(["top-left", "top-right", "bottom-left", "bottom-right"]);
 const MATRIX = Object.freeze({ contentWidth: 260, headingWidth: 170, rowLabelWidth: 132, wordCap: 440, pillGap: 8 });

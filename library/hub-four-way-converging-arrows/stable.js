@@ -9,7 +9,7 @@ import {
   requireList,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Body, layout } from "./hub-four-way-converging-arrows.jsx";
 
 export const id = "hub-four-way-converging-arrows";

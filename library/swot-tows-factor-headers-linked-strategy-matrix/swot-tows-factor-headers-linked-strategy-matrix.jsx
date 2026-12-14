@@ -3,7 +3,7 @@ import {
   StyleCard, Surface, TextLines, TitleBlock, Icon, SWOT_PARTS, TYPE_SCALE,
   wrapLines, wrapTitleBlock, stackOffsets, evenCeil, useTheme,
   styleGeometry, styleText, cardShadowReach, itemColors,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const MATRIX = Object.freeze({ labelWidth: 176, cellWidth: 260, wordCap: 520, edge: 6, iconSize: 24 });
 const INTERNAL = Object.freeze(["strengths", "weaknesses"]);

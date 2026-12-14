@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredText, requiredNumber, requireDistinctText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredText, requiredNumber, requireDistinctText } from "svgdiagram-ai/kit";
 import { TaperSectionsBody, layoutTaperSections } from "./funnel-horizontal-solid-taper-count-section-datums.jsx";
 export const id = "funnel-horizontal-solid-taper-count-section-datums";
 const fields = { title: { type: "string", minLength: 1, maxLength: 22 }, value: { type: "integer", minimum: 0, maximum: 1000000 } };

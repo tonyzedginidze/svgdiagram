@@ -24,7 +24,7 @@ import {
   valuePosition,
   valueScale,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The plot field's base size before the typography scale; bar widths divide its width by the cumulative quantity.
 const PLOT = Object.freeze({ width: 600, height: 280 });

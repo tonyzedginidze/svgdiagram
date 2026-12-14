@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SCORE_MAX_LIMITS, ScorecardBody, layoutScorecard } from "./scorecard-table-rating-dots-total-chips.jsx";
 
 export const id = "scorecard-table-rating-dots-total-chips";

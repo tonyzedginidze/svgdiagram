@@ -19,7 +19,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // 3D extruded rounded arrow silhouette and radial fan angles.
 const ARROW = Object.freeze({

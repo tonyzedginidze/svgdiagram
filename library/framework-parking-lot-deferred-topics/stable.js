@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ParkingLotBody, layoutParkingLot } from "./framework-parking-lot-deferred-topics.jsx";
 
 export const id = "framework-parking-lot-deferred-topics";

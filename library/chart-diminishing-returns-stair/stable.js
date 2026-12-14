@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireKnownFields, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DiminishingStairBody, layoutDiminishingStair } from "./chart-diminishing-returns-stair.jsx";
 
 export const id = "chart-diminishing-returns-stair";

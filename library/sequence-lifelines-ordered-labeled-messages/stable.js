@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, NODE_ICON_INSTRUCTION, STABLE_RESPONSE_PROPERTIES, nodeIds, nodeSchema, presentationInstruction, presentationText, requireChoice,
   requireList, requireObject, requiredText, validNode,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MESSAGE_KINDS, SequenceBody, layoutSequence } from "./sequence-lifelines-ordered-labeled-messages.jsx";
 
 export const id = "sequence-lifelines-ordered-labeled-messages";

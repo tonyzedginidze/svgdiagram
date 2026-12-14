@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject,
   requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FlywheelBody, layoutFlywheel } from "./cycle-flywheel-center-hub-labeled-arcs.jsx";
 
 export const id = "cycle-flywheel-center-hub-labeled-arcs";

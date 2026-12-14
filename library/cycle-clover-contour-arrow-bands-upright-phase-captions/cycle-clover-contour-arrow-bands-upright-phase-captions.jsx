@@ -1,5 +1,5 @@
 import React from "react";
-import {TYPE_SCALE, styleText,TitleBlock,TextLines,StyleShape,wrapTitleBlock,wrapLines,pointOnCircle,visibleParts,intersectParts,TextFitError,styleGeometry,useTheme,mixHex,evenCeil} from "svgdiagram/kit";
+import {TYPE_SCALE, styleText,TitleBlock,TextLines,StyleShape,wrapTitleBlock,wrapLines,pointOnCircle,visibleParts,intersectParts,TextFitError,styleGeometry,useTheme,mixHex,evenCeil} from "svgdiagram-ai/kit";
 const LOOP=Object.freeze({wave:.22,inset:9,margin:18,tip:12});
 export function layoutCloverCycle(parameters,measureText, options = {}){
  const blocks=parameters.stages.map(stage=>wrapTitleBlock(stage,{maxWidth:118,wordCap:Infinity,measureText,style:{title:styleText(options).title,description:TYPE_SCALE.body,gap:7}})),center=wrapLines(parameters.center,{style:styleText(options).title,maxWidth:100,wordCap:Infinity,measureText}),centerRadius=Math.hypot(center.width/2+LOOP.inset,center.height/2+LOOP.inset),centerBox=[[-center.width/2-9,-center.height/2-9],[center.width/2+9,-center.height/2-9],[center.width/2+9,center.height/2+9],[-center.width/2-9,center.height/2+9]];

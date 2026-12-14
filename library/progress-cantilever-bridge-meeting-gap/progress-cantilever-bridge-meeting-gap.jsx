@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TYPE_SCALE, TextLines, boxFaces, evenCeil, mixHex, paletteColor, roundCoordinate, seriesColors, spreadLabels, styleGeometry, useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: page px per grid unit, turned azimuth degrees so the bridge runs across the page with the gorge wall of
 // the left bank in view, seen from elevation degrees above.

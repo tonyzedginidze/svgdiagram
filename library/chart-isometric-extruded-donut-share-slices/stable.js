@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requirePercentageTotal, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ExtrudedDonutBody, layoutExtrudedDonut } from "./chart-isometric-extruded-donut-share-slices.jsx";
 
 export const id = "chart-isometric-extruded-donut-share-slices";

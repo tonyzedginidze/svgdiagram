@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredExactText, requiredNumber,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DEVICE_KINDS, RackRowBody, layoutRackRow } from "./infrastructure-rack-row-device-fronts.jsx";
 
 export const id = "infrastructure-rack-row-device-fronts";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, SolidShadow, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, mixHex, prismFaceFills, roundCoordinate, scopedId,
   seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Tapered conical frustum: topRadius at the base of the rounded shoulder, widening to baseRadius + count * radiusPerBand
 // over count equal bands of bandHeight px. Cross-sections are ellipses tilt times as deep as wide, so every horizontal

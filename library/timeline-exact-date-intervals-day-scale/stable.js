@@ -9,7 +9,7 @@ import {
   requiredExactText,
   requireDistinctText,
   calendarDay,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   layoutDiagram,
   DiagramBody,

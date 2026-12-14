@@ -12,7 +12,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { StackedTiersBody, layoutStackedTiers } from "./chart-market-sizing-isometric-stacked-tiers-area-callouts.jsx";
 
 export const id = "chart-market-sizing-isometric-stacked-tiers-area-callouts";

@@ -29,7 +29,7 @@ import {
   useTheme,
   valuePosition,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The three classes a task element takes in an operator balance chart, bottom of the key first, each in the fixed status
 // tone its meaning carries, mixed pastel toward the surface so face text stays readable.

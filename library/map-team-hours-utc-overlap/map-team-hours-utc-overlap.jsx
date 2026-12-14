@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, TextFitError, TextLines, TitleBlock, TYPE_SCALE, evenCeil, geographicMap, markerExtent,
   mixHex, placePointLabels, readableInk, roundCoordinate, seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const DAY = 1440;
 const FRAME = Object.freeze({ mapWidth: 398, mapHeight: 232, span: 420, row: 53, gap: 25, pad: 10, bar: 16 });

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, calendarDay, requireDistinctText, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { VersionSupportBody, layoutVersionSupport } from "./roadmap-version-support-handoffs.jsx";
 
 export const id = "roadmap-version-support-handoffs";

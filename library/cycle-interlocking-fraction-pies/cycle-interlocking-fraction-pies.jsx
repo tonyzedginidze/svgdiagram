@@ -22,7 +22,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Interlocking 3/4-circle pie geometry and internal icon/label clearances.
 const PIE = Object.freeze({

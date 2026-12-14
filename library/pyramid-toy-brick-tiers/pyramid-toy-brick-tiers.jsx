@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, Pill, SolidShadow, StyleSolid, Surface, TitleBlock, contactShadow, cylinderFaces, evenCeil, isometricPaintOrder,
   isometricProjection, itemColors, measureBadgeLabel, measurePill, mixHex, rampColors, roundCoordinate, scopedId, styleGeometry, styleText, useTheme,
   boxFaces, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // True isometric corner view: the pyramid's front corner points at the viewer, its left and right faces recede at 30°.
 const VIEW = Object.freeze({ unitX: Math.sqrt(3) / 2, unitZ: 1 });

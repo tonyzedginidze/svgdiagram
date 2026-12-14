@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, StyleCard, TitleBlock, evenCeil, gridCells, itemColors,
   styleGeometry, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Small sets stack; larger sets balance across two columns without narrowing their text.
 const GRID = Object.freeze({ singleColumnMax: 3, columns: 2 });

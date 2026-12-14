@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { KeyholeLevelsBody, layoutKeyholeLevels } from "./layers-keyhole-concentric-levels.jsx";
 
 export const id = "layers-keyhole-concentric-levels";

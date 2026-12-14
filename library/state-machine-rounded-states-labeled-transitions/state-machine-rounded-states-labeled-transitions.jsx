@@ -1,5 +1,5 @@
 import React from "react";
-import { Marker, StyleCard, StyleLink, Surface, TitleBlock, cardShadowReach, evenCeil, itemColors, layoutLinkedGraph, markerExtent, styleGeometry, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { Marker, StyleCard, StyleLink, Surface, TitleBlock, cardShadowReach, evenCeil, itemColors, layoutLinkedGraph, markerExtent, styleGeometry, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 const MARKER = Object.freeze({ size: "lg", kinds: Object.freeze({ start: "solid", end: "ring" }) });
 const STATE_TEXT = Object.freeze({ minWidth: 88, maxWidth: 128, wordCap: 400 });

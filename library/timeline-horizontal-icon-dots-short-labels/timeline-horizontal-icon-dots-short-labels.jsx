@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, StyleCard, TextLines, evenCeil, itemColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Connector, StyleCard, TextLines, evenCeil, itemColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 // Shared narrow columns keep short events compact; long words may widen the whole row without overlapping neighbors.
 const COLUMN = Object.freeze({ minWidth: 64, textWidth: 112, wordCap: 240 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, markerExtent,
   mixHex, placePointLabels, roundCoordinate, seriesColors, styleText, useTheme, valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({ width: 396, height: 223, margin: 12, topGap: 43, columnGap: 48, row: 31 });
 

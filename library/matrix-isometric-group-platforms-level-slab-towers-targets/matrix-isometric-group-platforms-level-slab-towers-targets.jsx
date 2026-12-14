@@ -23,7 +23,7 @@ import {
   useTheme,
   wrapEyebrow,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // True isometric floor, one page pixel across per unit along the row, so sizes read as page sizes. Every tower stands
 // corner-on in one row across the page: "along" runs across it (u - v), "depth" down it (u + v).

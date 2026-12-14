@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, TYPE_SCALE, TextLines, TitleBlock, TextFitError, badgeDimensions, evenCeil, itemColors, mixHex, placeRadialLabel, pointOnCircle, roundCoordinate, scopedId,
   styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The three ring arrows: band is each arc band's width, ratio the ring radius per unit of center distance (fixed so the
 // six crossings keep one proportion at every size), gap the ground-colored clearance where one band passes over

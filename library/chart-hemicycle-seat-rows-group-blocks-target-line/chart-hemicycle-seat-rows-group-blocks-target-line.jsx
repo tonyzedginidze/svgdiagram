@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, itemColors, measureLines, measurePill,
   mixHex, roundCoordinate, shareTexts, styleGeometry, sumAmounts, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // dot is a seat's diameter and pitch the distance between neighboring seats, along a row and between rows; holeRatio
 // sets the empty middle as a share of the rows' depth, so the arc keeps one proportion from twenty seats to two hundred;

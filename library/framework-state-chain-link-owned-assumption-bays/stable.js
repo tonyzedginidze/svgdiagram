@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredText } from "svgdiagram-ai/kit";
 import { StateChainBody, layoutStateChain } from "./framework-state-chain-link-owned-assumption-bays.jsx";
 
 export const id = "framework-state-chain-link-owned-assumption-bays";

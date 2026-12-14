@@ -10,7 +10,7 @@ import {
   useTheme,
   itemColors,
   accentTint,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Measured dimensions for this composition.
 const LOOP = Object.freeze({

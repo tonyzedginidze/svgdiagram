@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, boxesOverlap, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { QuarterSwingClearanceBody, layoutQuarterSwingClearance } from "./plan-quarter-swing-clearance.jsx";
 
 export const id = "plan-quarter-swing-clearance";

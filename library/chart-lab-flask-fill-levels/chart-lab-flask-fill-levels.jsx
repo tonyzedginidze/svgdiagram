@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, measureLines, mixHex, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every vessel is drawn in a box width wide and height tall; columns stand gap apart with the text below.
 const VESSEL = Object.freeze({ width: 150, height: 230, gap: 56, glass: 7, rim: 9, highlight: 6, shade: 0.14, tick: 12, tickLine: 2, arcSteps: 24 });

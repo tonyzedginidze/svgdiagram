@@ -3,7 +3,7 @@ import {
   SOLID_FACE_RADIUS, SolidShadow, StableIcon, StyleShape, TYPE_SCALE, TextFitError, TextLines, accentShade, accentTint, anyBoxesOverlap, evenCeil, insidePolygon,
   intersectParts, itemColors, measureLines, mixHex, offsetBand, placeRadialLabel, prismFaceFills, roundCoordinate, styleGeometry, styleText, useTheme, visibleParts,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Plan oblique: rings and bridges keep their true plan shape on the page and their material hangs thickness px straight
 // down from each lit top face. The inner edge of every ring carries a bevel bevel px wide on the face that slopes

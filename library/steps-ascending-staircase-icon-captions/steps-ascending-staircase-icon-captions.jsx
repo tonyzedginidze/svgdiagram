@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, StyleCard, TextLines, TitleBlock, TYPE_SCALE, evenCeil, itemColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, StyleCard, TextLines, TitleBlock, TYPE_SCALE, evenCeil, itemColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 const COLUMN = Object.freeze({ minTextWidth: 132, textWidth: 164, wordCap: 300 });
 

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TYPE_SCALE, amountFormatter, evenCeil, layoutBeeswarm, mixHex, readableInk, seriesColors,
   styleText, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const CHART = Object.freeze({ span: 265, inset: 13, gap: 28, minRow: 42, dotRadius: 4, dotStroke: 0.9 });
 

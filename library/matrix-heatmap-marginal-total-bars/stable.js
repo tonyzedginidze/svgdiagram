@@ -12,7 +12,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MarginalHeatmapBody, layoutMarginalHeatmap } from "./matrix-heatmap-marginal-total-bars.jsx";
 
 export const id = "matrix-heatmap-marginal-total-bars";

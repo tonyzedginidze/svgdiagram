@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SiloBridgesBody, layoutSiloBridges } from "./chart-silo-cylinders-fill-bridged-links.jsx";
 
 export const id = "chart-silo-cylinders-fill-bridged-links";

@@ -11,7 +11,7 @@ import {
   requiredExactText,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LossCascadeBody, cascadeLevels, layoutLossCascade } from "./chart-loss-cascade-stair-ghost-blocks.jsx";
 
 export const id = "chart-loss-cascade-stair-ghost-blocks";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, TYPE_SCALE, TextLines, accentShade, badgeDimensions, contrastRatio, evenCeil,
   itemColors, measureLines, mixHex, roundCoordinate, scopedId, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Lattice bar geometry: capPad frames the circular icon badge concentrically inside each semicircular end-cap,
 // minWidth keeps crossing squares comfortable for two-digit numerals, holeRatio opens the central window of the #,

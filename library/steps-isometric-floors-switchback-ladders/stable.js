@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FloorLaddersBody, GAP_RATIO, layoutFloorLadders } from "./steps-isometric-floors-switchback-ladders.jsx";
 
 export const id = "steps-isometric-floors-switchback-ladders";

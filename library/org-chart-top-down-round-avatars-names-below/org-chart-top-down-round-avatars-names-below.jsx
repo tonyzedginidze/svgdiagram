@@ -2,7 +2,7 @@ import React from "react";
 import {
   Avatar, BADGE_SIZES, Connector, TitleBlock, buildTree, evenCeil, flattenTree, itemColors,
   measureAvatar, personAvatar, personText, spreadTree, stackOffsets, styleGeometry, styleText, topDownLinks, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const LEVEL_SIZES = Object.freeze({ md: ["md", "sm", "sm"], lg: ["lg", "md", "sm"], xl: ["xl", "lg", "md"] });
 const CAPTION = Object.freeze({ maxWidth: 132, wordCap: 440 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, NODE_ID_PROPERTIES, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireChoice,
   requireAllOrNone, requireObject, requiredIcon, requiredText, validHierarchy,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DecisionTreeBody, layoutDecisionTree } from "./decision-tree-top-down-answer-pills-outcome-cards.jsx";
 
 export const id = "decision-tree-top-down-answer-pills-outcome-cards";

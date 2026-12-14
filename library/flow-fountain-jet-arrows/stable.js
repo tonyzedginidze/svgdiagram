@@ -11,7 +11,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FountainJetArrowsBody, layoutFountainJetArrows } from "./flow-fountain-jet-arrows.jsx";
 
 export const id = "flow-fountain-jet-arrows";

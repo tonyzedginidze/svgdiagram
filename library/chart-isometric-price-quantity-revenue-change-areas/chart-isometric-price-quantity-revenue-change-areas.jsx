@@ -18,7 +18,7 @@ import {
   wrapTitleBlock,
   styleText,
   PlotAnnotation,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { calculateRevenueChange } from "./revenue-change.js";
 
 // All four front rectangles use the same quantity and price scales; only the whole body may grow for readable labels.

@@ -20,7 +20,7 @@ import {
   TextLines,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every count is that many unit cubes packed into one block: FOOTPRINT.u along the lit left face by FOOTPRINT.v deep,
 // filled layer by layer from the back row, so each full layer is ten and the partial top layer shows the ones.

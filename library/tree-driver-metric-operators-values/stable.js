@@ -3,7 +3,7 @@ import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, NODE_ID_PROPERTIES, STABLE_RESPONSE_PROPERTIES, STATUS_TONE_IDS,
   optionalText, presentationInstruction, presentationText, requireAllOrNone, requireChoice, requireKnownFields,
   requireObject, requiredText, validHierarchy,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DriverTreeBody, OPERATORS, layoutDriverTree } from "./tree-driver-metric-operators-values.jsx";
 
 export const id = "tree-driver-metric-operators-values";

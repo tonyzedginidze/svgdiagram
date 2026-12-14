@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, boxFaces, contactShadow, cylinderFaces, evenCeil, isometricProjection,
   measureBadgeLabel, mixHex, roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ unitX: 1, unitZ: 1 });
 // Every slab is thickness tall and set back ledge deep from the one below; its studs stand radius wide and height tall

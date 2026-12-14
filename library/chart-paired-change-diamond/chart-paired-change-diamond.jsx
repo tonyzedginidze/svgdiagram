@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, TextLines, TYPE_SCALE, amountFormatter, evenCeil, layoutBeeswarm, markerExtent,
   mixHex, placePointLabels, readableInk, roundCoordinate, seriesColors, styleText, sumAmountProducts, sumAmounts, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const SPACE = Object.freeze({ pad: 14, x: 51, span: 410, rise: 105, spread: 66, gutter: 38, keyRow: 25 });
 

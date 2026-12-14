@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, boxFaces, contactShadow, countShareText, evenCeil,
   isometricPaintOrder, measureLines, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A front-on oblique view: the date axis runs straight across, height straight up, and depth recedes up and right by
 // these shares of a cell per unit of depth, so every front face stays square on and a shallow top and right side show.

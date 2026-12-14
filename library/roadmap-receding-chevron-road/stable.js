@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalTimeLabel, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ChevronRoadBody, layoutChevronRoad } from "./roadmap-receding-chevron-road.jsx";
 
 export const id = "roadmap-receding-chevron-road";

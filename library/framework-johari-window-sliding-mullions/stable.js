@@ -12,7 +12,7 @@ import {
   requireList,
   requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { JohariWindowBody, QUADRANTS, layoutJohariWindow } from "./framework-johari-window-sliding-mullions.jsx";
 
 export const id = "framework-johari-window-sliding-mullions";

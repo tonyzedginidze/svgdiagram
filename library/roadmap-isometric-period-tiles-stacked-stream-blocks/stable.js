@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredExactText,
   validPeriods,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PeriodTileStacksBody, layoutPeriodTileStacks } from "./roadmap-isometric-period-tiles-stacked-stream-blocks.jsx";
 
 export const id = "roadmap-isometric-period-tiles-stacked-stream-blocks";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CantileverBridgeBody, layoutCantileverBridge } from "./progress-cantilever-bridge-meeting-gap.jsx";
 
 export const id = "progress-cantilever-bridge-meeting-gap";

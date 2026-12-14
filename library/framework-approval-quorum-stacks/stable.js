@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ApprovalQuorumBody, layoutApprovalQuorum } from "./framework-approval-quorum-stacks.jsx";
 
 export const id = "framework-approval-quorum-stacks";

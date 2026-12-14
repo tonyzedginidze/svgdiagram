@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, evenCeil, layoutVenn, mixHex, readableInk, roundedRectPath, seriesColors,
   styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const MATRIX = Object.freeze({ cell: 122, row: 96, radius: 23, gap: 8, header: 42 });
 

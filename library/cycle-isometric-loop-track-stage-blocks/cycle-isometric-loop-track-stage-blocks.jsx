@@ -21,7 +21,7 @@ import {
   isometricPaintOrder,
   uprightFaceTransform,
   flatFaceTransform,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A closed raised track on a floor: each stage owns a solid block seated on the track and the run of track that follows
 // it to the next stage, which carries the stage's description and a painted arrow toward the next block.

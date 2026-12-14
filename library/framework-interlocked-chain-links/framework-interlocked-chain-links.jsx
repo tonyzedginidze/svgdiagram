@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Pill, SOLID_FACE_RADIUS, STATUS_TONES, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, evenCeil, isometricProjection, itemColors,
   measurePill, prismFaceFills, roundCoordinate, roundedPolygonPath, scopedId, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A flattened dimetric view: the chain runs along u, about 24° below the horizontal, so three links read left to right.
 const VIEW = Object.freeze({ unitX: 0.94, unitY: 0.42, unitZ: 1 });

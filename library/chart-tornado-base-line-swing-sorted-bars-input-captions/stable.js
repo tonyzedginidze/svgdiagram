@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText } from "svgdiagram-ai/kit";
 import { TornadoBody, layoutTornado } from "./chart-tornado-base-line-swing-sorted-bars-input-captions.jsx";
 
 export const id = "chart-tornado-base-line-swing-sorted-bars-input-captions";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MIN_TIER_RATIO, ZigguratBody, layoutZiggurat } from "./pyramid-isometric-ziggurat-tiers-valued-heights.jsx";
 
 export const id = "pyramid-isometric-ziggurat-tiers-valued-heights";

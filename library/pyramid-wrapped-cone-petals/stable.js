@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { WrappedConePyramidBody, layoutWrappedConePyramid } from "./pyramid-wrapped-cone-petals.jsx";
 
 export const id = "pyramid-wrapped-cone-petals";

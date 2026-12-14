@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StyleSolid, TYPE_SCALE, TextLines, boxFaces, contactShadow, evenCeil, flatFaceTransform, isometricPaintOrder, measureLines, mixHex, roundCoordinate,
   seriesColors, styleGeometry, styleText, uprightFaceTransform, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A parallel view from above and in front: across (u, block to block) runs right and gently down, along (v, toward the
 // viewer down each runway) runs left and down, height straight up. Shallow enough that text laid along a runway reads.

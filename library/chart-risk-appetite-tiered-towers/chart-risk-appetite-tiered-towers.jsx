@@ -28,7 +28,7 @@ import {
   valuePosition,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Each risk is one tower standing corner-on along the floor's diagonal: three stacked tiers whose tops sit exactly at
 // its appetite, tolerance and capacity on one shared scale, each tier inset from the one below so every limit is a

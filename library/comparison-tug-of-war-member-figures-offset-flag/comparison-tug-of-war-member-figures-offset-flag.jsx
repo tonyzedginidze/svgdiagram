@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, DASHES, Pill, Surface, TYPE_SCALE, TextLines, TitleBlock, evenCeil, measureLines, measurePill, mixHex, roundCoordinate, seriesColors, styleGeometry,
   useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A pulling figure, drawn for the left side (leaning back to the left, both hands on the rope toward the centre) from
 // the ground point between its feet; the right side mirrors it. The front leg is braced straight ahead and the back leg

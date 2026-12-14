@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requiredNumber, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requiredNumber, requiredText } from "svgdiagram-ai/kit";
 import { HaystackNeedlesBody, layoutHaystackNeedles } from "./chart-haystack-needles-found-hidden-ratio.jsx";
 
 export const id = "chart-haystack-needles-found-hidden-ratio";

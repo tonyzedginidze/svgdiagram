@@ -1,7 +1,7 @@
 import React from "react";
 import {
   TextLines, TYPE_SCALE, amountFormatter, measureLines, mixHex, seriesColors, styleText, sumAmountProducts, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 
 function Pack({x,base,w,kind,ink,paper,dark}){

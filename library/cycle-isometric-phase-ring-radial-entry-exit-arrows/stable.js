@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireChoice, presentationInstruction, presentationText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireChoice, presentationInstruction, presentationText } from "svgdiagram-ai/kit";
 import { OpenCycleBody, layoutOpenCycle } from "./cycle-isometric-phase-ring-radial-entry-exit-arrows.jsx";
 export const id = "cycle-isometric-phase-ring-radial-entry-exit-arrows";
 const text = maxLength => ({ type: "string", minLength: 1, maxLength });

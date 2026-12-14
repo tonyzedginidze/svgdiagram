@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RatchetBody, layoutRatchet } from "./chart-ratchet-locked-gains.jsx";
 
 export const id = "chart-ratchet-locked-gains";

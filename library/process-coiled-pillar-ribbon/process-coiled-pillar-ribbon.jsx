@@ -19,7 +19,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Central pillar monolith and coiled ribbon geometry.
 const COIL = Object.freeze({

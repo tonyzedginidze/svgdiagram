@@ -1,5 +1,5 @@
 import React from "react";
-import { TextLines, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram/kit";
+import { TextLines, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 export const percentText = value => `${value}%`;
 export function layoutRings(metrics, measureText, options) {

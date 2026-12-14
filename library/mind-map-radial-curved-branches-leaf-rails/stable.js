@@ -3,7 +3,7 @@ import {
   DESIGN_STYLE_OPTIONS, TIMELINE_STYLE_OPTIONS, MIND_MAP_ICON_INSTRUCTION,
   STABLE_RESPONSE_PROPERTIES, mindMapSchema, presentationInstruction, presentationText,
   requireObject, validMindMap,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutRadialMindMap, RadialMindMapBody } from "./mind-map-radial-curved-branches-leaf-rails.jsx";
 
 export const id = "mind-map-radial-curved-branches-leaf-rails";

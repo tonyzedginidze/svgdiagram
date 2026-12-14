@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MonteCarloCubeGatesBody, layoutMonteCarloCubeGates } from "./chart-monte-carlo-unit-cube-gates.jsx";
 
 export const id = "chart-monte-carlo-unit-cube-gates";

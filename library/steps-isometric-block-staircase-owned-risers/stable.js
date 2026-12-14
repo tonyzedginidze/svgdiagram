@@ -8,7 +8,7 @@ import {
   requireList,
   requiredText,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { StaircaseBody, layoutStaircase } from "./steps-isometric-block-staircase-owned-risers.jsx";
 
 export const id = "steps-isometric-block-staircase-owned-risers";

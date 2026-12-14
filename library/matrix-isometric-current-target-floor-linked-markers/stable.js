@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, NUMERIC_AXIS_SCHEMA, validNumericAxis, requiredNumber, requiredText, requiredExactText, requireKnownFields, requireList, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, NUMERIC_AXIS_SCHEMA, validNumericAxis, requiredNumber, requiredText, requiredExactText, requireKnownFields, requireList, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { MovementFloorBody, layoutMovementFloor } from "./matrix-isometric-current-target-floor-linked-markers.jsx";
 export const id="matrix-isometric-current-target-floor-linked-markers";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),score={type:'number',minimum:0,maximum:100},record=properties=>({type:'object',additionalProperties:false,properties,required:Object.keys(properties)}),position={x:score,y:score},nodeFields={id:{...text(1),pattern:'^[A-Z]$'},label:text(26),...position,destination:record(position)},axis={...NUMERIC_AXIS_SCHEMA,additionalProperties:false};

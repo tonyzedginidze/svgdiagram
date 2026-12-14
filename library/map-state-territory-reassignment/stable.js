@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, GEOGRAPHIC_FEATURES, requireDistinctText, requireList, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TerritoryReassignmentBody, layoutTerritoryReassignment } from "./map-state-territory-reassignment.jsx";
 
 export const id = "map-state-territory-reassignment";

@@ -7,7 +7,7 @@ import {
   requireKnownFields,
   swotSchema,
   validateSwot,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SwotCradleBody, layoutSwotCradle } from "./swot-cradle-letter-medallions.jsx";
 
 export const id = "swot-cradle-letter-medallions";

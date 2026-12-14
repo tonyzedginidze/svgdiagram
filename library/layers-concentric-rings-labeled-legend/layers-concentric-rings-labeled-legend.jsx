@@ -1,5 +1,5 @@
 import React from "react";
-import { LegendItem, Pill, Surface, TextLines, evenCeil, itemColors, measureLegendItem, measurePill, stackOffsets, styleGeometry, styleShapeFills, styleText, textOn, useTheme, wrapLines } from "svgdiagram/kit";
+import { LegendItem, Pill, Surface, TextLines, evenCeil, itemColors, measureLegendItem, measurePill, stackOffsets, styleGeometry, styleShapeFills, styleText, textOn, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const RINGS = Object.freeze({ coreWidth: 120, wordCap: 360, minCoreRadius: 46, edge: 1.5 });
 const LEGEND = Object.freeze({ textWidth: 280 });

@@ -9,7 +9,7 @@ import {
   requireList,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { IcebergBody, layoutIceberg } from "./layers-iceberg-surface-subsurface.jsx";
 
 export const id = "layers-iceberg-surface-subsurface";

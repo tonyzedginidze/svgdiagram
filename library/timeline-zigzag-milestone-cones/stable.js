@@ -13,7 +13,7 @@ import {
   requiredIcon,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ZigzagMilestoneConesBody, layoutZigzagMilestoneCones } from "./timeline-zigzag-milestone-cones.jsx";
 
 export const id = "timeline-zigzag-milestone-cones";

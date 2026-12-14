@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction,
   presentationText, requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PairedPyramidBody, layoutPairedPyramid } from "./pyramid-tapered-levels-paired-callouts.jsx";
 
 export const id = "pyramid-tapered-levels-paired-callouts";

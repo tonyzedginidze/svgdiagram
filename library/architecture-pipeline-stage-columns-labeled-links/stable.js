@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject,
   requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MAX_LINKS_PER_SIDE, PipelineBody, layoutPipeline } from "./architecture-pipeline-stage-columns-labeled-links.jsx";
 
 export const id = "architecture-pipeline-stage-columns-labeled-links";

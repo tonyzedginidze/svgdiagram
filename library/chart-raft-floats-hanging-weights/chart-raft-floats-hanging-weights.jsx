@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, StyleSolid, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, evenCeil, measureLines, mixHex, paletteColor, prismFaceFills,
   roundCoordinate, scopedId, styleGeometry, sumAmounts, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A cabinet view of the raft in cross-section: the front plane is true to scale, and each unit of depth behind it shifts
 // the page dx right and dy up, so the deck's top, the water's surface and the pontoons' end caps show.

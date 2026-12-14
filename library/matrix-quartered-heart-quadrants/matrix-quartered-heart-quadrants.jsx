@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, interiorLabelPoint, markerExtent, mixHex,
   roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Sculpted heart contour in centered px around the cross-channel intersection (0, 0). Two C1-continuous cubic Beziers
 // trace the right half from the top cleft through the broad rounded lobe and sweeping lower flank to the tip; the left

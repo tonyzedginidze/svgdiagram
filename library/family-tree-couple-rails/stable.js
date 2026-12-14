@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, descendantTree, familyInstruction, familySchema, flattenTree, foundingUnion, presentationInstruction,
   presentationText, requireEveryPerson, requireObject, validFamily,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CoupleTreeBody, layoutCoupleTree } from "./family-tree-couple-rails.jsx";
 
 export const id = "family-tree-couple-rails";

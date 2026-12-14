@@ -18,7 +18,7 @@ import {
   sumAmounts,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A standing person drawn at its final size: a round head over soft shoulders, two arms hanging apart from the torso,
 // and two legs split at the crotch, every limb ending in a round cap so the silhouette stays even at slide size.

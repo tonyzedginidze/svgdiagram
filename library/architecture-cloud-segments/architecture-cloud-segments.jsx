@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, evenCeil, markerExtent, mixHex, roundCoordinate, scopedId, seriesColors,
   styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The cloud's lobes as fractions of its width: centre x, radius, and centre height above the flat base. The outer lobes
 // rest on the base; the inner ones dip below it and are cut flat. Neighbouring lobes meet in a concave fillet of fillet

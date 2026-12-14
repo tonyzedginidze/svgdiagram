@@ -22,7 +22,7 @@ import {
   useTheme,
   wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometric constants for the bottom-tangent stacked concentric circles.
 const STACK = Object.freeze({

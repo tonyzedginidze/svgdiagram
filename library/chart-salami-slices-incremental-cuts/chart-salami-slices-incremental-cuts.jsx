@@ -3,7 +3,7 @@ import {
   Bracket, SolidShadow, StyleSolid, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil, extrusionFaces,
   STATUS_TONES, measureBracket, mixHex, roundCoordinate, scopedId, seededRandom, shareTexts, shadowFootprint, styleGeometry, styleText, sumAmounts, unionParts,
   uprightFaceTransform, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page offset of one grid unit along the log's axis (u, nearly across the page) and toward the viewer (v); z is straight up.
 const VIEW = Object.freeze({ u: [1, 0.08], v: [-0.62, 0.3] });

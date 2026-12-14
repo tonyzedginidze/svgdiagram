@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, calendarDay, calendarMonths, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, calendarDay, calendarMonths, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText } from "svgdiagram-ai/kit";
 import { CalendarHeatmapBody, layoutCalendarHeatmap } from "./heatmap-calendar-month-week-columns.jsx";
 
 export const id="heatmap-calendar-month-week-columns";

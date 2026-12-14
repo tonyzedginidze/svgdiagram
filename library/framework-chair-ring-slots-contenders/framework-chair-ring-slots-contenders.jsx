@@ -2,7 +2,7 @@ import React from "react";
 import {
   DASHES, LINE_WIDTHS, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, boxesOverlap, castShadow, contactShadow, cylinderFaces, evenCeil, floorCirclePoint,
   isometricProjection, prismFaces, roundCoordinate, scopedId, styleGeometry, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ unitX: Math.SQRT1_2, unitY: Math.SQRT1_2 * 0.5, unitZ: 1 });
 // A chair: its square seat's side and thickness, the legs' height and square section inset from the seat's corners, and

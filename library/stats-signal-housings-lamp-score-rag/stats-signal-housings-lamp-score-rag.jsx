@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, evenCeil, extrusionFaces, measurePill, mixHex, roundCoordinate, scopedId, styleGeometry,
   styleText, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const LAMP_COUNT = 5;
 export const SIGNAL_TONES = Object.freeze(["positive", "warning", "negative"]);

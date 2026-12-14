@@ -21,7 +21,7 @@ import {
   useTheme,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Plates and tablets stand corner-on, so a row runs straight across the page (along) and depth runs down it; a tablet's
 // front face is upright and faces the viewer, and a dependency drops straight down the page from one tablet to the

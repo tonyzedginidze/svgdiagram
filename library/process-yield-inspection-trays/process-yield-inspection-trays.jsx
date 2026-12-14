@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LegendItem, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, boxFaces, evenCeil,
   isometricPaintOrder, isometricProjection, measureLegendItem, mixHex, scopedId, seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const TRAY = Object.freeze({ unitX: 16, unitY: 9, unitZ: 16, padding: 0.38, cell: 0.76, height: 0.52, footing: 0.54, gap: 30 });
 

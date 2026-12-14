@@ -15,7 +15,7 @@ import {
   radialBoxReach,
   rampColors,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The spiral: the radius where the first turn starts, the radius gained per turn, and the longest bar, which leaves a
 // clear lane under the next turn for the series labels.

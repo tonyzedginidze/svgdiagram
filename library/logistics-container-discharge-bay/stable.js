@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredNumber,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutContainerDischargeBay, ContainerDischargeBayBody } from "./logistics-container-discharge-bay.jsx";
 
 export const id = "logistics-container-discharge-bay";

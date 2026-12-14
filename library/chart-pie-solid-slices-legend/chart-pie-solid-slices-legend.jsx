@@ -1,5 +1,5 @@
 import React from 'react';
-import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, amountFormatter, sectorPath, sumAmounts, sharesOf, shareTexts, itemColors, useTheme } from 'svgdiagram/kit';
+import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, amountFormatter, sectorPath, sumAmounts, sharesOf, shareTexts, itemColors, useTheme } from 'svgdiagram-ai/kit';
 
 export function layoutPie(parameters, measureText, options) {
   const { padding, gap, textScale } = styleGeometry(options), style = styleText(options);

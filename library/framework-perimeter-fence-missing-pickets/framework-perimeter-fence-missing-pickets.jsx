@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, boxFaces, boxesOverlap, contactShadow, evenCeil, floorCirclePoint,
   intersectParts, isometricProjection, mixHex, paletteColor, prismFaces, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // True isometric: floor units recede unitY per unit across, heights rise unitZ per unit.
 const VIEW = Object.freeze({ unitX: 0.866, unitY: 0.5, unitZ: 1 });

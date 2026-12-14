@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { NestedArchesBody, layoutNestedArches } from "./layers-nested-open-arches-owned-scope-captions.jsx";
 export const id="layers-nested-open-arches-owned-scope-captions";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),layerFields={title:text(22),description:text(36)};

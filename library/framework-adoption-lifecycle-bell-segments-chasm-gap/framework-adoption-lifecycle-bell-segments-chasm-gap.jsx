@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Marker, Pill, StyleCard, TextFitError, TextLines, cardShadowReach, evenCeil, itemColors, markerExtent, measurePill, rampColors, roundCoordinate, styleGeometry, styleText, TYPE_SCALE, useTheme, wrapLines } from "svgdiagram/kit";
+import { Connector, Marker, Pill, StyleCard, TextFitError, TextLines, cardShadowReach, evenCeil, itemColors, markerExtent, measurePill, rampColors, roundCoordinate, styleGeometry, styleText, TYPE_SCALE, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 // Rogers' adopter categories, split at the standard-deviation boundaries of a normal adoption-time curve.
 export const ADOPTER_SEGMENTS = Object.freeze([

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, arcPath, evenCeil, readableInk, roundCoordinate, sectorPath, seriesColors,
   styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const CHART = Object.freeze({ width: 263, height: 166, inset: 13, gutter: 28, samples: 60, currentRadius: 5, proposedRadius: 3 });
 const TRACE_DASH = 4;

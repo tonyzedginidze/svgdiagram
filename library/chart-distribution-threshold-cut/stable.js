@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireKnownFields, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DistributionCutBody, layoutDistributionCut } from "./chart-distribution-threshold-cut.jsx";
 
 export const id = "chart-distribution-threshold-cut";

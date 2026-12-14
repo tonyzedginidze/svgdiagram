@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Connector, Marker, TextLines, TitleBlock, TYPE_SCALE, badgeDimensions, evenCeil, geographicMap, markerExtent, measureBadgeLabel, mixHex,
   placePointLabels, readableInk, scopedId, segmentBoxRange, seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const MAP = Object.freeze({ width: 363, height: 221, pad: 9, gap: 23, row: 29 });
 const map = geographicMap({ region: "unitedStates", width: MAP.width, height: MAP.height, padding: MAP.pad });

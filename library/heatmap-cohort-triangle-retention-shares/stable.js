@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText, validPeriods,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CohortTriangleBody, layoutCohortTriangle } from "./heatmap-cohort-triangle-retention-shares.jsx";
 
 export const id = "heatmap-cohort-triangle-retention-shares";

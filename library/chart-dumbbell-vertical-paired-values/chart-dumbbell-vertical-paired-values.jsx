@@ -1,5 +1,5 @@
 import React from 'react';
-import { layoutCategoryPlot, CategoryPlotAxes, measureChartLegend, ChartLegend, amountFormatter, Connector, TitleBlock, itemColors, useTheme } from 'svgdiagram/kit';
+import { layoutCategoryPlot, CategoryPlotAxes, measureChartLegend, ChartLegend, amountFormatter, Connector, TitleBlock, itemColors, useTheme } from 'svgdiagram-ai/kit';
 
 export function layoutVerticalDumbbell(parameters, measureText, options) {
   const values = parameters.changes.flatMap(entry => [entry.before, entry.after]);

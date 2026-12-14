@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RugLumpsBody, layoutRugLumps } from "./framework-rug-lumps-hidden-issues.jsx";
 
 export const id = "framework-rug-lumps-hidden-issues";

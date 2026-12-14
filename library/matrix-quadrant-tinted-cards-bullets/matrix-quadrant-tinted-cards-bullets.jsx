@@ -1,5 +1,5 @@
 import React from "react";
-import { Axis, BADGE_SIZES, BULLET, BULLET_GEOMETRY, Badge, Bullet, StyleCard, Surface, TextLines, TitleBlock, evenCeil, itemColors, measureMatrixAxis, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach } from "svgdiagram/kit";
+import { Axis, BADGE_SIZES, BULLET, BULLET_GEOMETRY, Badge, Bullet, StyleCard, Surface, TextLines, TitleBlock, evenCeil, itemColors, measureMatrixAxis, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
 
 export const QUADRANT_POSITIONS = Object.freeze(["top-left", "top-right", "bottom-left", "bottom-right"]);
 const CARD = Object.freeze({ textWidth: 280, wordCap: 560 });

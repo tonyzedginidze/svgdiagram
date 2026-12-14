@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { VersusBody, layoutVersus } from "./versus-top-icon-tinted-checklist.jsx";
 
 export const id = "versus-top-icon-tinted-checklist";

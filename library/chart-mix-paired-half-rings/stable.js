@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PairedMixRingsBody, layoutPairedMixRings } from "./chart-mix-paired-half-rings.jsx";
 
 export const id = "chart-mix-paired-half-rings";

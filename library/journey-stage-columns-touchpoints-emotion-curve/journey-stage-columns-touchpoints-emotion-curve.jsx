@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, FEELINGS, Pill, STATUS_TONES, StyleCard, Surface, TitleBlock, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Connector, FEELINGS, Pill, STATUS_TONES, StyleCard, Surface, TitleBlock, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
 
 // Columns grow for complete stage headers, touchpoint pills and observed-label envelopes.
 const COLUMN = Object.freeze({ textWidth: 180, wordCap: 420, chipGap: 8 });

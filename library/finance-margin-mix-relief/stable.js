@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MarginMixBody, layoutMarginMix } from "./finance-margin-mix-relief.jsx";
 
 export const id = "finance-margin-mix-relief";

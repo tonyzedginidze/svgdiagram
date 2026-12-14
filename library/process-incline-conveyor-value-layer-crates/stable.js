@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { InclineConveyorBody, layoutInclineConveyor, runningTotals } from "./process-incline-conveyor-value-layer-crates.jsx";
 
 export const id = "process-incline-conveyor-value-layer-crates";

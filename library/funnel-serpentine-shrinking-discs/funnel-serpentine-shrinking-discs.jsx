@@ -3,7 +3,7 @@ import {
   LegendItem, Pill, SolidShadow, Surface, TextFitError, TextLines, amountFormatter, boxesOverlap, countShareText, evenCeil, extrudedWalls, intersectParts,
   measureLegendItem, measureLines, measurePill, mixHex, offsetBand, prismFaceFills, rampColors, roundCoordinate, scopedId, styleGeometry, styleText, textOn,
   useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The discs, each a coin standing face-on: the first disc's radius before any value text asks for more, the most it may
 // take, the clear room around a value inside its disc, the rim around the data disc as a share of its radius (so every

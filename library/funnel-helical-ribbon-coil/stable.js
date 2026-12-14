@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CoilFunnelBody, layoutCoilFunnel } from "./funnel-helical-ribbon-coil.jsx";
 
 export const id = "funnel-helical-ribbon-coil";

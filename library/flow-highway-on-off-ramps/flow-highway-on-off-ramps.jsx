@@ -3,7 +3,7 @@ import {
   LegendItem, STATUS_TONES, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, anyBoxesOverlap, evenCeil,
   extrusionFaces, intersectParts, measureLegendItem, measureLines, mixHex, prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText, sumAmounts,
   unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The road is laid out on a floor plan: u runs along the highway in the direction of travel, v across it toward the
 // viewer. The page sees it from above and in front: v is foreshortened to squash of its length and leans shear of it to

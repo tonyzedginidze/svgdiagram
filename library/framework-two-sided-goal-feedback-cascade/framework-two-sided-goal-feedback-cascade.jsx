@@ -12,7 +12,7 @@ import {
   styleGeometry,
   useTheme,
   itemColors,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Measured dimensions for this composition.
 const CASCADE = Object.freeze({ padding: 24, copy: 170, middle: 160, gap: 32 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireKnownFields, requireList, requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AdventDoorsBody, layoutAdventDoors } from "./timeline-advent-calendar-doors-countdown.jsx";
 
 export const id = "timeline-advent-calendar-doors-countdown";

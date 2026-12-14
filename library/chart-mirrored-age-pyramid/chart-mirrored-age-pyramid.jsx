@@ -19,7 +19,7 @@ import {
   valueScale,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The panel that carries every label, so no text sits on the bare canvas.
 const PANEL = Object.freeze({ pad: 20 });

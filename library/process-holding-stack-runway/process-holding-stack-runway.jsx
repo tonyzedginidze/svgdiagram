@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Connector, badgeDimensions, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, contactShadow, cylinderFaces, evenCeil, extrusionFaces, measureBadgeLabel, mixHex,
   roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px per world px along the racetracks' long axis s (right, gently down), toward the viewer t (down and left) and
 // straight up z.

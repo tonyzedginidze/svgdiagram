@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, contrastRatio, evenCeil, mixHex, pointOnCircle, readableInk, seriesColors,
   styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const WHEEL = Object.freeze({ inner: 63, step: 25, rim: 22, padding: 29, ruler: 4, gap: 36, peakOpacity: 0.085 });
 const angle = (tick, horizon) => 360 * tick / horizon;

@@ -9,7 +9,7 @@ import {
   styleText,
   styleGeometry,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GROWTH_ROLES } from "./roles.js";
 
 const CELL_WIDTH = 278;

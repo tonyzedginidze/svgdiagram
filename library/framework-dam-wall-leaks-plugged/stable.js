@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DamLeaksBody, jetWidths, layoutDamLeaks, minimumJetWidth } from "./framework-dam-wall-leaks-plugged.jsx";
 
 export const id = "framework-dam-wall-leaks-plugged";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   LegendItem, SolidShadow, StyleSolid, Surface, TitleBlock, accentShade, anyBoxesOverlap, castShadow, cylinderFaces, evenCeil, floorCirclePoint, isometricProjection,
   measureLegendItem, mixHex, placeRadialLabel, ringSectorFaces, roundCoordinate, seriesColors, styleGeometry, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A gently tilted view: a floor circle of radius R spans R page px either side and SQUASH × R above and below.
 const SQUASH = 0.6;

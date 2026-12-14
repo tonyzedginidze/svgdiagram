@@ -13,7 +13,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ConservedPoolBody, layoutConservedPool } from "./chart-conserved-pool-merged-sources-split-uses.jsx";
 
 export const id = "chart-conserved-pool-merged-sources-split-uses";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, cylinderFaces, decimalIntegerGrid, evenCeil, extrusionFaces,
   floorCirclePoint, isometricProjection, markerExtent, measureLines, mixHex, rampColors, ringSectorFaces, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: page pixels per floor unit down the page (across is one per unit) and per unit of height.
 const VIEW = Object.freeze({ unitY: 0.55, unitZ: 1 });

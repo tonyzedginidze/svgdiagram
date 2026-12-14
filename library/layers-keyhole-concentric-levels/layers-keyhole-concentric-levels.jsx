@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Callout, SolidShadow, StyleSolid, contactShadow, cylinderFaces, evenCeil, floorCirclePoint, isometricProjection, measureCallout,
   readableInk, ringSectorFaces, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, unionParts, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page pixels per grid unit: a floor radius of one unit spans one pixel across the page, and heights are in pixels.
 const UNIT = Object.freeze({ unitX: Math.SQRT1_2, unitZ: 1 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Connector, Marker, StyleCard, StyleNodeCard, Surface, TextLines, TitleBlock, TYPE_SCALE,
   cardShadowReach, evenCeil, itemColors, markerExtent, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const LANE = Object.freeze({ minWidth: 96, maxWidth: 160, wordCap: 360 });
 const PERIOD = Object.freeze({ minWidth: 140, maxWidth: 180, wordCap: 300 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, arcPath, evenCeil, mixHex,
   roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Five-fold radial blossom geometry around (0, 0). Five equal curved petals fan out at 72-degree intervals with exact
 // parallel inter-petal channels (2 * halfGap wide from inner rim to outer arc), each cradled by a sculpted accent calyx

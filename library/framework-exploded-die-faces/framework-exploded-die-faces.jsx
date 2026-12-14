@@ -3,7 +3,7 @@ import {
   Badge, BADGE_SIZES, Connector, Icon, LINE_WIDTHS, Marker, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, boxFaces, castShadow, contactShadow,
   evenCeil, flatFaceTransform, isometricProjection, markerExtent, measureBadgeLabel, mixHex, prismFaceFills, roundCoordinate, seriesColors, spreadLabels,
   styleGeometry, styleText, textOn, uprightFaceTransform, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // True isometric view: one grid unit runs unitX across the page per unit of u or v, and one unit of height unitZ up.
 const VIEW = Object.freeze({ unitX: Math.sqrt(3) / 2, unitZ: 1 });

@@ -20,7 +20,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Helical ribbon turn dimensions, 45-degree tilt, and final ascending arrowhead.
 const HELIX = Object.freeze({

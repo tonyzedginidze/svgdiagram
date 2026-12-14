@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CapacityPipeBody, layoutCapacityPipe } from "./process-capacity-pipe-constraint-core.jsx";
 
 export const id = "process-capacity-pipe-constraint-core";

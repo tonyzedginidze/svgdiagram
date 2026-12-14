@@ -10,7 +10,7 @@ import {
   seriesSchema,
   sumAmounts,
   validSeries,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { StackedRoseBody, layoutStackedRose } from "./chart-rose-stacked-equal-angle-wedges-area-bands-side-key.jsx";
 
 export const id = "chart-rose-stacked-equal-angle-wedges-area-bands-side-key";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GrowingPiesBody, layoutGrowingPies } from "./chart-isometric-growing-pies-lifted-share-wedge.jsx";
 
 export const id = "chart-isometric-growing-pies-lifted-share-wedge";

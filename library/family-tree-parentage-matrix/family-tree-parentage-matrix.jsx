@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Connector, Marker, Surface, TitleBlock, accentShade, descendantTree, flattenTree, foundingUnion, lifespanText, markerExtent, mixHex, readableInk, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export function measure(family, measureText, options, limits) {
   const entries = flattenTree(descendantTree(family, foundingUnion(family))).sort((a, b) => a.depth - b.depth);

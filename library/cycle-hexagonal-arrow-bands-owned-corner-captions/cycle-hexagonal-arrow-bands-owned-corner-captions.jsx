@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, TitleBlock, TextLines, StyleSolid, wrapTitleBlock, wrapLines, visibleParts, intersectParts, TextFitError, prismFaces, diagonalFloorPoint, isometricProjection, styleGeometry, useTheme, itemColors, mixHex, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, TitleBlock, TextLines, StyleSolid, wrapTitleBlock, wrapLines, visibleParts, intersectParts, TextFitError, prismFaces, diagonalFloorPoint, isometricProjection, styleGeometry, useTheme, itemColors, mixHex, evenCeil } from "svgdiagram-ai/kit";
 const LOOP=Object.freeze({margin:18,depth:10,gap:4,inset:9,textWidth:106});
 const add=(a,b,k=1)=>a.map((value,i)=>value+b[i]*k);
 const mid=(a,b)=>a.map((value,i)=>(value+b[i])/2);

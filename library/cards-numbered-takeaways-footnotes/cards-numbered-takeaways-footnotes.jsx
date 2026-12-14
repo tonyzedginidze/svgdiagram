@@ -1,5 +1,5 @@
 import React from "react";
-import { Pill, StyleCard, Surface, TextLines, TYPE_SCALE, evenCeil, gridCells, itemColors, measureLines, measurePill, stackOffsets, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram/kit";
+import { Pill, StyleCard, Surface, TextLines, TYPE_SCALE, evenCeil, gridCells, itemColors, measureLines, measurePill, stackOffsets, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram-ai/kit";
 
 export function layoutTakeawayCards(takeaways, measureText, options) {
   const treatment = styleGeometry(options), text = styleText(options), shadow = cardShadowReach(options);

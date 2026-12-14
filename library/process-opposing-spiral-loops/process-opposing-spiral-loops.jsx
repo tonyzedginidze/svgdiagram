@@ -2,7 +2,7 @@ import React from "react";
 import {
   Surface, TYPE_SCALE, TextLines, evenCeil, measureLines, rampColors, roundCoordinate,
   seriesColors, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Concentric spiral core and ring geometry.
 const RING = Object.freeze({

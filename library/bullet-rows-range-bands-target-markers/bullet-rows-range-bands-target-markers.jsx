@@ -13,7 +13,7 @@ import {
   mixHex,
   useTheme,
   evenCeil,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const PLOT = Object.freeze({ labelWidth: 180, wordCap: 440, height: 24 });
 export function layoutBullet({ axis, bands, bars }, measureText, options) {
   const treatment = styleGeometry(options),

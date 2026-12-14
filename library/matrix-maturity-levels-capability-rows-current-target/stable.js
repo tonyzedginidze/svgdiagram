@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone,
   requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MaturityGridBody, layoutMaturityGrid } from "./matrix-maturity-levels-capability-rows-current-target.jsx";
 
 export const id = "matrix-maturity-levels-capability-rows-current-target";

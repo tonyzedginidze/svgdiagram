@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, PERSON_INSTRUCTION, PERSON_SCHEMA, PERSON_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject,
   requiredIcon, requiredText, settlePeople, validPerson,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DepartmentsBody, layoutDepartments } from "./org-chart-leader-department-panels-member-rows.jsx";
 
 export const id = "org-chart-leader-department-panels-member-rows";

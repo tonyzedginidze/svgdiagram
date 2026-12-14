@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SpiralHexagonHubBody, layoutSpiralHexagonHub } from "./hub-spiral-hexagon-arms.jsx";
 
 export const id = "hub-spiral-hexagon-arms";

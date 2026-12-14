@@ -10,7 +10,7 @@ import {
   requireList,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ArchPathBody, DURATION_RATIO, layoutArchPath } from "./process-receding-arch-shells.jsx";
 
 export const id = "process-receding-arch-shells";

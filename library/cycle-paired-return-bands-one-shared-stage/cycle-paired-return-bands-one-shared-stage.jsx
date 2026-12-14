@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, StyleShape, TitleBlock, TextLines, Connector, wrapTitleBlock, wrapLines, styleGeometry, itemColors, mixHex, useTheme, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, StyleShape, TitleBlock, TextLines, Connector, wrapTitleBlock, wrapLines, styleGeometry, itemColors, mixHex, useTheme, evenCeil } from "svgdiagram-ai/kit";
 const LOOPS = Object.freeze({ textWidth: 148, centerWidth: 130, inset: 16, arrowReserve: 34, margin: 16, textGap: 6 });
 export function layoutSharedStageLoops(parameters, measureText, options = {}) {
  const wrap = (record, width) => wrapTitleBlock(record, { maxWidth: width, wordCap: Infinity, measureText, style: { title: styleText(options).title, description: TYPE_SCALE.body, gap: LOOPS.textGap } });

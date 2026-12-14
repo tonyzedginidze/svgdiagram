@@ -23,7 +23,7 @@ import {
   textOn,
   roundCoordinate,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The plot field's base size before the typography scale; columns divide its width by their share of the grand total.
 const PLOT = Object.freeze({ width: 600, height: 300 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleShape, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, itemColors, mixHex, prismFaceFills, roundCoordinate, styleGeometry, styleText,
   sumAmounts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page pixels per unit of depth toward the viewer: how wide a cross-section's ellipse is drawn beside its height.
 const VIEW = Object.freeze({ depth: 0.28 });

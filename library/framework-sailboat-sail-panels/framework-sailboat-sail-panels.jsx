@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Pill, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, measurePill, mixHex, roundCoordinate, roundedPolygonPath,
   scopedId, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The rig in px, with the mast foot at the origin on deck and up negative. The mast rises mast px; the mainsail's head sits
 // mainHead below its top, its foot rides boomHeight above deck along a boom boomLength long, and its leech bows out by

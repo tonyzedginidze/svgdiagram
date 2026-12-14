@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { StaircaseRibbonBody, layoutStaircaseRibbon } from "./process-staircase-ribbon-steps.jsx";
 
 export const id = "process-staircase-ribbon-steps";

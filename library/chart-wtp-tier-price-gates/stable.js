@@ -13,7 +13,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TierGatesBody, layoutTierGates } from "./chart-wtp-tier-price-gates.jsx";
 
 export const id = "chart-wtp-tier-price-gates";

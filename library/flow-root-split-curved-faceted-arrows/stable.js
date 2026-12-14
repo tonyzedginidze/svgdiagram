@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, equalAmountSums, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RootSplitArrowsBody, layoutRootSplitArrows } from "./flow-root-split-curved-faceted-arrows.jsx";
 
 export const id = "flow-root-split-curved-faceted-arrows";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GardenHoseKinksBody, MINIMUM_REMAINING_SHARE, layoutGardenHoseKinks, remainingShares } from "./flow-garden-hose-kinks-throughput.jsx";
 
 export const id = "flow-garden-hose-kinks-throughput";

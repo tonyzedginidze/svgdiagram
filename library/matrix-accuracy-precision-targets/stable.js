@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AccuracyTargetsBody, clusterSummary, layoutAccuracyTargets, quadrantOf } from "./matrix-accuracy-precision-targets.jsx";
 
 export const id = "matrix-accuracy-precision-targets";

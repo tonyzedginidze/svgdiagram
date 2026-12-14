@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, Pill, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, measurePill, mixHex, offsetBand, roundCoordinate, seriesColors, styleGeometry, styleText,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The road is width wide; each turn is a half circle of radius at least minRadius, widened so neighbouring labels on one
 // side clear by textGap. The start stem and the end stem run stem px, the end into an arrowhead.

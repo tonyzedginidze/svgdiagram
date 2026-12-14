@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LOCATED_VALUE_PROPERTIES, STABLE_RESPONSE_PROPERTIES, locatedNodesInstruction, locatedNodesSchema, presentationInstruction, presentationText,
   requireKnownFields, validLocatedNodes, validLocatedValueLabels,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SpikeGlobeBody, layoutSpikeGlobe } from "./map-globe-value-spikes.jsx";
 
 export const id = "map-globe-value-spikes";

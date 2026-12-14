@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, boxFaces, contactShadow, diagonalFloor, diagonalFloorPoint, evenCeil, isometricProjection,
   mixHex, prismFaceFills, prismFaces, roundCoordinate, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ unitX: 1, unitZ: 1 });
 const TOWER = Object.freeze({

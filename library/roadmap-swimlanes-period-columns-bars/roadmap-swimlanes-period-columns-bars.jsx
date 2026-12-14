@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, StyleCard, Surface, TextLines, TYPE_SCALE, accentTint, assignTracks,
   evenCeil, itemColors, periodSpan, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const LANE = Object.freeze({ maxText: 160, wordCap: 420 });
 const COLUMN = Object.freeze({ minWidth: 140, maxHeader: 140 });

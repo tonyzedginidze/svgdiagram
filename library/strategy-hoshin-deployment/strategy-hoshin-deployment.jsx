@@ -1,7 +1,7 @@
 import React from "react";
 import {
   useTheme, TextLines, TYPE_SCALE, measureLines, mixHex, textOn,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 
 export function measure(P, measureText, options) {

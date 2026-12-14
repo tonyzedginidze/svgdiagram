@@ -10,7 +10,7 @@ import {
   presentationText,
   presentationInstruction,
   optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   RadarBody,
   layoutRadar,

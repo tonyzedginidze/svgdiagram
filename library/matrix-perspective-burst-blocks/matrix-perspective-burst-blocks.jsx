@@ -24,7 +24,7 @@ import {
   textOn,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // 1-point perspective 3D frustum burst geometry centered on vanishing point (cx, cy).
 const BURST = Object.freeze({

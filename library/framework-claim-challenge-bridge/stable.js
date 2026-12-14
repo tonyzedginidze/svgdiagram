@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireKnownFields, requireList, requireDistinctText, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ClaimChallengeBridgeBody, layoutClaimChallengeBridge } from "./framework-claim-challenge-bridge.jsx";
 
 export const id = "framework-claim-challenge-bridge";

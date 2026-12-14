@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, visibleParts, TextFitError, StyleShape, TextLines, TYPE_SCALE, styleText, pointOnCircle, rampColors, styleGeometry, useTheme, wrapLines } from "svgdiagram/kit";
+import { Connector, visibleParts, TextFitError, StyleShape, TextLines, TYPE_SCALE, styleText, pointOnCircle, rampColors, styleGeometry, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const RINGS = Object.freeze({ inset: 12, gap: 9, minBand: 60, textInset: 12, textWidth: 164, centerWidth: 126, openStart: 270, openEnd: 450, segments: 64 });
 const TREATMENT = styleGeometry({ cardFill: "solid", borderWeight: "none", shadow: "none", spacing: "compact", typography: "balanced" });

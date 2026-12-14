@@ -3,7 +3,7 @@ import {
   Bracket, Connector, Marker, SolidShadow, StyleShape, StyleSolid, SOLID_FACE_RADIUS, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, intersectParts,
   measureBracket, measureLines, mixHex, monotoneTangents, prismFaceFills, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, unionParts, useTheme, valueScale,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A cabinet view of the cut: the section plane is drawn true to scale, and each unit of depth behind it shifts the page
 // dx right and dy up, so the tub's floor and back wall show behind the cut.

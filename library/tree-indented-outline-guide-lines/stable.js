@@ -3,7 +3,7 @@ import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, NODE_ID_PROPERTIES, STABLE_RESPONSE_PROPERTIES,
   optionalText, presentationInstruction, presentationText, requireObject, requiredText,
   validHierarchy,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TreeOutlineBody, layoutTreeOutline } from "./tree-indented-outline-guide-lines.jsx";
 
 export const id = "tree-indented-outline-guide-lines";

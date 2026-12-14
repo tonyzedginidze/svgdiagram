@@ -3,7 +3,7 @@ import {
   Bracket, Connector, calendarDay, sumAmounts, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, calendarDate, contactShadow, cylinderFaces,
   decimalIntegerGrid, evenCeil, extrusionFaces, measureBracket, mixHex, prismFaceFills, roundCoordinate, styleGeometry, styleText, useTheme, valueScale,
   wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page shift of one unit of depth (away from the viewer): right and up, so the view looks from the front, the right and above.
 const VIEW = Object.freeze({ dx: 0.42, dy: 0.26 });

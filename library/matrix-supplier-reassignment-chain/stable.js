@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SupplierReassignmentChainBody, layoutSupplierReassignmentChain } from "./matrix-supplier-reassignment-chain.jsx";
 
 export const id = "matrix-supplier-reassignment-chain";

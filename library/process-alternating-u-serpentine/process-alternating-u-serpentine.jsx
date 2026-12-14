@@ -22,7 +22,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Serpentine ribbon dimensions, corner rounding, cradle padding, and numbered clasp geometry.
 const RIBBON = Object.freeze({

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Callout, Connector, Surface, TextLines, TYPE_SCALE, evenCeil, measureCallout, mixHex, rampColors, roundCoordinate, scopedId, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const DEGREES = Math.PI / 180;
 // One orthographic view for every curve: the camera sits inside the removed eighth, turned azimuth from the x axis and

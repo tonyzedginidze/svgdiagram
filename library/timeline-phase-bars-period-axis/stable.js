@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requirePeriodSpan,
   requiredText, validPeriods,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PhaseBarsBody, layoutPhaseBars } from "./timeline-phase-bars-period-axis.jsx";
 
 export const id = "timeline-phase-bars-period-axis";

@@ -5,7 +5,7 @@ import {
   contactShadow, evenCeil, flatFaceTransform, isometricProjection, itemColors, measureAmountLabel,
   mixHex, rampColors, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wordFitWidth, wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Isometric pedestal block footprint, height scale, and column pitch.
 const PEDESTAL = Object.freeze({

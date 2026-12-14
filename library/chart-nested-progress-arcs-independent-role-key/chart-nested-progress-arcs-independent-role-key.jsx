@@ -11,7 +11,7 @@ import {
   styleText,
   useTheme,
   itemColors,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Measured dimensions for this composition.
 const ARC = Object.freeze({

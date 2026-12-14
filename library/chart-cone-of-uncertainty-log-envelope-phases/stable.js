@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ConeOfUncertaintyBody, layoutConeOfUncertainty } from "./chart-cone-of-uncertainty-log-envelope-phases.jsx";
 
 export const id = "chart-cone-of-uncertainty-log-envelope-phases";

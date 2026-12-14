@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Divider, StyleCard, StyleShape, Surface, TextLines, TYPE_SCALE,
   cardShadowReach, evenCeil, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A branch enclosure keeps each opportunity's solutions and their exact assumption tests together.
 const TREE = Object.freeze({ goalWidth: 142, opportunityWidth: 162, solutionWidth: 168, testWidth: 192, padding: 18, gap: 24 });

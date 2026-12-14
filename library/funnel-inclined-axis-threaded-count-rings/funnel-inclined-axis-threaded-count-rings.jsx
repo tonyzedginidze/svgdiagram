@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, countShareText, cylinderFaces, evenCeil, extrusionFaces, intersectParts, isometricProjection,
   measureLines, rampColors, roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The solid is drawn standing upright (axis along z, mouth on top) and the whole group turns by turn degrees so the
 // axis rises to the upper left; rings seen at this view show their faces at ellipse ratio unitY / unitX.

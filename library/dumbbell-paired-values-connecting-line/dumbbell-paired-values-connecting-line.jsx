@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LINE_WIDTHS, LegendItem, Marker, Surface, TextLines, amountFormatter, evenCeil, markerExtent, measureLegendItem, measureLines, roundCoordinate, styleGeometry,
   styleText, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Row labels share one column; the shared scale has about ticks round marks, at least their widest label and a gap apart,
 // and the room beside the plot holds the widest value label on each side, since the lower value of a row is labeled to

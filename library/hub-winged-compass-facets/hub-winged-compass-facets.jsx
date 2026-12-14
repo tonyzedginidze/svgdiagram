@@ -3,7 +3,7 @@ import {
   Icon, StyleShape, Surface, TYPE_SCALE, TextFitError, TextLines, evenCeil, itemColors,
   measureLines, mixHex, pointOnCircle, rampColors, roundCoordinate, roundedPolygonPath, scopedId, styleGeometry,
   styleText, textOn, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Central circular compass hub: icon, title, optional description, concentric bezel ring, and radial compass ticks.
 const HUB = Object.freeze({

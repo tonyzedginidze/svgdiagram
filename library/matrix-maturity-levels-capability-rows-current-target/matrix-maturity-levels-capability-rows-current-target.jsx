@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, Divider, Marker, Pill, StyleCard, Surface, TYPE_SCALE, TextLines, TitleBlock,
   accentShade, evenCeil, markerExtent, measureBadgeLabel, measurePill, rampColors, styleGeometry, styleText, useTheme,
   wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Level cells: one equal step per level, separated by a gutter so ordered levels never read as one continuous bar.
 const CELL = Object.freeze({ minWidth: 88, height: 22, gutter: 6, radius: 4 });

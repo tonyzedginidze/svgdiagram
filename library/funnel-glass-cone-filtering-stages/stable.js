@@ -9,7 +9,7 @@ import {
   requireList,
   requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GlassConeFunnelBody, layoutGlassConeFunnel } from "./funnel-glass-cone-filtering-stages.jsx";
 
 export const id = "funnel-glass-cone-filtering-stages";

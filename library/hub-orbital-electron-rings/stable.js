@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { OrbitalElectronRingsBody, layoutOrbitalElectronRings } from "./hub-orbital-electron-rings.jsx";
 
 export const id = "hub-orbital-electron-rings";

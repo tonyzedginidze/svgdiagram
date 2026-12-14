@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, Surface, TextLines, Connector, wrapLines, itemColors, mixHex, useTheme, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, Surface, TextLines, Connector, wrapLines, itemColors, mixHex, useTheme, evenCeil } from "svgdiagram-ai/kit";
 const AGENDA = Object.freeze({ column: 218, inset: 14, headerGap: 16, gutter: 8, rowGap: 5, margin: 16, minimumScale: 1.7 });
 const clock = (minute) => `${String(Math.floor(minute / 60)).padStart(2, "0")}:${String(minute % 60).padStart(2, "0")}`;
 export function layoutTrackAgenda(parameters, measureText, options = {}) {

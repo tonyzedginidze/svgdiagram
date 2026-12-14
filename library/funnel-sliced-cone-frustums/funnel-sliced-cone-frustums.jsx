@@ -3,7 +3,7 @@ import {
   Connector, Marker, Pill, SOLID_FACE_RADIUS, StyleShape, Surface, TYPE_SCALE, TextLines, amountFormatter, countShareText, evenCeil, intersectParts,
   isometricProjection, itemColors, markerExtent, measurePill, mixHex, prismFaceFills, rampColors, roundCoordinate, scopedId, styleGeometry, styleText,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor seen slightly from above: one floor unit is one page pixel across, and a circle's page height is TILT times
 // its width, so every rim of the cone is an ellipse at the same shallow tilt.

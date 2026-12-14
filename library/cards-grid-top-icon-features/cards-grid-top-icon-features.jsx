@@ -1,7 +1,7 @@
 import React from "react";
 import {
   BADGE_SIZES, styleGeometry, styleText, StyleCard, Badge, TitleBlock, evenCeil, gridCells, itemColors, stackOffsets, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 
 function cardTreatment(options) {

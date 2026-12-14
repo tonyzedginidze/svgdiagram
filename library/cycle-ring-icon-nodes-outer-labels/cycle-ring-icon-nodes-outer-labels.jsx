@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Pill, StyleCard, TitleBlock, anyBoxesOverlap, evenAngles, evenCeil, itemColors,
   measurePill, placeRadialLabel, pointOnCircle, radialBounds, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Labels remain outside the node ring; equal spacing expresses recurrence rather than time.
 const LABEL = Object.freeze({ minWidth: 160, width: 208, wordCap: 340 });

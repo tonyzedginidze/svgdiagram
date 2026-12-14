@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, intersectParts, mixHex, prismFaceFills, roundCoordinate,
   styleGeometry, styleText, textOn, useTheme, visibleParts, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view looks down on the tool lying on its side: each unit of height lifts a point rise px and shifts it lean px,
 // so the body shows its front and right walls while the floor keeps its true shape and every opening angle stays exact.

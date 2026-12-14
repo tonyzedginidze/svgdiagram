@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LegendItem, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, countShareText, evenCeil, legendColumns, measureLegendItem,
   mixHex, rampColors, roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, sumAmountProducts, uprightFaceTransform, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const SECTION_KINDS = Object.freeze(["stalls", "balcony"]);
 

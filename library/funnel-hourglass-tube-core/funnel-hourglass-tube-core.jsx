@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, StyleShape, Surface, TextFitError, TextLines, TitleBlock, evenCeil, mixHex, rampColors, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapEyebrow, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, StyleShape, Surface, TextFitError, TextLines, TitleBlock, evenCeil, mixHex, rampColors, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapEyebrow, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // The tube lies along the page's horizontal axis, turned toward the viewer's left so the inputs' mouth opens to view.
 const VIEW = Object.freeze({ turn: (18 * Math.PI) / 180, samples: 32, arcSamples: 40 });

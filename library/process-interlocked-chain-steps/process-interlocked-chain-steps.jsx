@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent,
   measureBadgeLabel, mixHex, rampColors, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Taut horizontal interlocking chain geometry around y = 0. Odd steps (index 0, 2, 4, 6) are compact horizontal
 // stadium links; even steps (index 1, 3, 5) are tall open-face stadium links holding centered numbered badges inside

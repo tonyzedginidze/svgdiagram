@@ -1,5 +1,5 @@
 import React from "react";
-import { Pill, Surface, TextLines, TitleBlock, evenCeil, itemColors, measurePill, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { Pill, Surface, TextLines, TitleBlock, evenCeil, itemColors, measurePill, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 export const OVERLAP_KEYS = Object.freeze(["ab", "bc", "ac"]);
 export const MEMBERSHIP = Object.freeze({ a: [true, false, false], b: [false, true, false], c: [false, false, true], ab: [true, true, false], bc: [false, true, true], ac: [true, false, true], center: [true, true, true] });
 const CENTERS = [[-0.51, -0.51 / Math.sqrt(3)], [0.51, -0.51 / Math.sqrt(3)], [0, 1.02 / Math.sqrt(3)]];

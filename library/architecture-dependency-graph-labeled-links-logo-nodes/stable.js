@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, NODE_ICON_INSTRUCTION, STABLE_RESPONSE_PROPERTIES, edgeSchema, graphDepth, nodeIds, nodeSchema,
   presentationInstruction, presentationText, requireAllOrNone, requireList, requireObject, validEdges, validNode,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DependencyGraphBody, layoutDependencyGraph } from "./architecture-dependency-graph-labeled-links-logo-nodes.jsx";
 
 export const id = "architecture-dependency-graph-labeled-links-logo-nodes";

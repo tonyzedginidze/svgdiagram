@@ -11,7 +11,7 @@ import {
   seriesSchema,
   validSeries,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutShareArea, ShareAreaBody } from "./chart-stacked-shares-hundred-percent-area-end-labels.jsx";
 
 export const id = "chart-stacked-shares-hundred-percent-area-end-labels";

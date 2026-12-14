@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BrickWallLadderBody, layoutBrickWallLadder } from "./process-brick-wall-ladder-rung-steps.jsx";
 
 export const id = "process-brick-wall-ladder-rung-steps";

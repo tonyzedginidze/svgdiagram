@@ -10,7 +10,7 @@ import {
   requireList,
   requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CONFUSION, CYNEFIN_KINDS } from "./domains.js";
 import { DiagramBody, layoutCynefin } from "./framework-cynefin-curved-domains-confusion-center-cliff-fold.jsx";
 

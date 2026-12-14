@@ -9,7 +9,7 @@ import {
   requireList,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FoldedSpineBody, layoutFoldedSpine } from "./process-folded-chevron-spine.jsx";
 
 export const id = "process-folded-chevron-spine";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, boxFaces, calendarDate, calendarDay, evenCeil, mixHex,
   roundedRectPath, seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const GRID=Object.freeze({width:81, height:65, row:80, fold:9, pad:12, depth:5});
 const DAYS=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];

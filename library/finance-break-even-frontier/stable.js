@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requiredNumber, requiredText, sumAmountProducts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BreakEvenFrontierBody, layoutBreakEvenFrontier } from "./finance-break-even-frontier.jsx";
 
 export const id = "finance-break-even-frontier";

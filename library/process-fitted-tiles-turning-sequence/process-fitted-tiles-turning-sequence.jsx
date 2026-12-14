@@ -12,7 +12,7 @@ import {
   accentTint,
   readableInk,
   textOn,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const TILE = Object.freeze({
   margin: 18,
   inset: 26,

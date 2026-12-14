@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalTimeLabel, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ExtrudedRoadBody, layoutExtrudedRoad } from "./timeline-extruded-road-valued-landings.jsx";
 
 export const id = "timeline-extruded-road-valued-landings";

@@ -9,7 +9,7 @@ import {
   styleText,
   styleGeometry,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 // Fitted inner corners reserve the central classification core.
 const FIELD = Object.freeze({
   width: 280,

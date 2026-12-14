@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, layoutBeeswarm, mixHex,
   readableInk, sampleQuantile, seriesColors, styleText, sumAmountProducts, useTheme, valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ width: 492, gutter: 34, box: 22, point: 3.3, inset: 12 });
 const MARK_CONTRAST = 3;

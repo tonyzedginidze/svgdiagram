@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, boxFaces, evenCeil, isometricProjection, mixHex, readableInk,
   seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const GRID = Object.freeze({ step:53, gap:30, depth:7, tile:6, gutter:40 });
 const CLIENTS = "ABC", ADAPTERS = "123";

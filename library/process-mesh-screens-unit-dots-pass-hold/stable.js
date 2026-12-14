@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MeshScreensBody, layoutMeshScreens } from "./process-mesh-screens-unit-dots-pass-hold.jsx";
 
 export const id = "process-mesh-screens-unit-dots-pass-hold";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, Surface, TextFitError, TitleBlock, evenCeil, geographicMap, markerExtent,
   mixHex, readableInk, seriesColors, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const ATLAS = { size: 202, gap: 12, padding: 12 };
 const END_KINDS = ["hollow", "solid"];

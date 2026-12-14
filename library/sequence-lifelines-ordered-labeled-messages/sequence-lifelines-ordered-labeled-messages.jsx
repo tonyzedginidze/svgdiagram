@@ -1,5 +1,5 @@
 import React from "react";
-import { CONNECTOR_HEAD, Connector, LABEL_GAP, StyleLink, StyleNodeCard, Surface, cardShadowReach, itemColors, labelledLink, measureNodeCards, measurePill, roundCoordinate, styleGeometry, useTheme } from "svgdiagram/kit";
+import { CONNECTOR_HEAD, Connector, LABEL_GAP, StyleLink, StyleNodeCard, Surface, cardShadowReach, itemColors, labelledLink, measureNodeCards, measurePill, roundCoordinate, styleGeometry, useTheme } from "svgdiagram-ai/kit";
 
 export const MESSAGE_KINDS = Object.freeze(["call", "reply"]);
 const NODE_TEXT = Object.freeze({ minWidth: 96, maxWidth: 144, wordCap: 400 });

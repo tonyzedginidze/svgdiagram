@@ -14,7 +14,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TreemapPlatformsBody, layoutTreemapPlatforms } from "./chart-isometric-treemap-group-platforms-area-exact-tiles.jsx";
 
 const GROUPS = Object.freeze({ min: 2, max: 5 });

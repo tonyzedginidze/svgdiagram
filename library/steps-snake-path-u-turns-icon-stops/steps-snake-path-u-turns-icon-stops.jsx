@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, StyleCard, TextLines, TitleBlock, TYPE_SCALE, evenCeil,
   itemColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const COLUMN = Object.freeze({ minWidth: 144, textWidth: 176, wordCap: 360 });
 const PATH = Object.freeze({ gutter: 28, clearance: 4, radius: 20 });

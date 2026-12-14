@@ -3,7 +3,7 @@ import {
   LegendItem, Surface, TYPE_SCALE, TextFitError, TextLines, amountFormatter, evenCeil, itemColors, legendColumns, measureLegendItem,
   measureLines, rampColors, roundCoordinate, sharesOf, shareTexts, squarify, stripRows, styleGeometry, styleText, sumAmounts, textOn, useTheme, wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The plot's width and the area its tiles share, before gutters and group bands; both scale with the typography.
 const PLOT = Object.freeze({ width: 680, tileArea: 680 * 340, gutter: 4 });

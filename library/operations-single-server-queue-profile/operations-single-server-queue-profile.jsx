@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, mixHex,
   readableInk, roundCoordinate, scopedId, seriesColors, styleText, useTheme, valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const QUEUE = Object.freeze({ span: 521, lane: 29, parcel: 12, lip: 4, top: 44, inset: 10, waitingStep: 21, gap: 28 });
 

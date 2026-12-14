@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, mixHex, readableInk, roundCoordinate, scopedId, seriesColors,
   styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Each faceted 3D ice floe spans width px across its overhanging snow deck, rises from baseCliff px up by maxRise px
 // across the sequence, and extends keelBase..keelBase+keelRise px below the waterline. The badge perches on the snowy

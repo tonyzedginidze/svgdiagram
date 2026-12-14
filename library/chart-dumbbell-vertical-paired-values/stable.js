@@ -1,4 +1,4 @@
-import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requireList, requiredText, requiredNumber, requireDistinctText, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram/kit';
+import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requireList, requiredText, requiredNumber, requireDistinctText, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram-ai/kit';
 import { renderBody } from './chart-dumbbell-vertical-paired-values.jsx';
 export const id = 'chart-dumbbell-vertical-paired-values';
 export const systemInstruction = "Compare 2\u20138 paired signed finite before and after amounts as linked vertical points on one common axis. Changes contain distinct aspect labels up to 28 characters and before/after amounts. Required distinct beforeLabel and afterLabel up to 16 characters identify the two states. Preserve equality and direction without inferring improvement. Optional prefix up to 3 characters and suffix up to 12 preserve supplied units; omit unknown units. All numeric values and targets must come from the request. " + presentationInstruction("that names the subject");

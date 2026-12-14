@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SUPPORT_STATUSES, SuspendedSlabBody, layoutSuspendedSlab } from "./framework-suspended-slab-thread-dependency.jsx";
 
 export const id = "framework-suspended-slab-thread-dependency";

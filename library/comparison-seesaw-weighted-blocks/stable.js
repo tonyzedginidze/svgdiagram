@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SeesawBody, SEESAW_LIMITS, layoutSeesaw } from "./comparison-seesaw-weighted-blocks.jsx";
 
 export const id = "comparison-seesaw-weighted-blocks";

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BookStaircaseBody, layoutBookStaircase } from "./steps-book-stack-staircase.jsx";
 
 export const id = "steps-book-stack-staircase";

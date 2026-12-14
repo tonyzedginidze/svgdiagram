@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ThreadedRingFunnelBody, layoutThreadedRingFunnel } from "./funnel-inclined-axis-threaded-count-rings.jsx";
 
 export const id = "funnel-inclined-axis-threaded-count-rings";

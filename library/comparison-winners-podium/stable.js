@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PODIUM_MIN_SHARE, WinnersPodiumBody, layoutWinnersPodium } from "./comparison-winners-podium.jsx";
 
 export const id = "comparison-winners-podium";

@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, LegendItem, Marker, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, boxFaces, contactShadow, evenCeil, flatFaceTransform,
   intersectParts, isometricPaintOrder, itemColors, measureLegendItem, mixHex, roundCoordinate, spreadLabels, styleGeometry, styleText, uprightFaceTransform, useTheme,
   measureBadgeLabel, visibleParts, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Corners of each layer's square, in the order its nodes are given: back, right, front, left, in frame-edge units.
 const RING = Object.freeze([[0, 0], [1, 0], [1, 1], [0, 1]]);

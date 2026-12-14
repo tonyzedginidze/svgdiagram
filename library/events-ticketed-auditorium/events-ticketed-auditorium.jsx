@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, readableInk, roundCoordinate, scopedId,
   seriesColors, styleText, sumAmountProducts, textOn, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const SEAT = { step: 10, aisle: 13, width: 7.2, centerHeight: 6, radius: 1.5, back: "M-4 -2v3q0 2 2 2h4q2 0 2-2v-3" };
 const ROW_PITCH = 17;

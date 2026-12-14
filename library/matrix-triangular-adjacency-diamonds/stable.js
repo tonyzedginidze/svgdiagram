@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, STATUS_TONE_IDS, presentationInstruction, presentationText, requireAllOrNone, requireChoice,
   requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TriangularAdjacencyBody, layoutTriangularAdjacency } from "./matrix-triangular-adjacency-diamonds.jsx";
 
 export const id = "matrix-triangular-adjacency-diamonds";

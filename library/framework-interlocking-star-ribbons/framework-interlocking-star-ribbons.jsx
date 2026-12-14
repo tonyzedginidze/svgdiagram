@@ -2,7 +2,7 @@ import React from "react";
 import {
   Callout, TYPE_SCALE, TextLines, interiorLabelPoint, markerExtent, measureCallout, mixHex, roundCoordinate, roundedPolygonPath, seriesColors,
   styleGeometry, styleText, useTheme, visibleParts, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The star is the regular polygon of the pillar count with every side extended to a point. Each ribbon hugs one extended
 // side: minBand is its least width as a share of the polygon's apothem (the rest is the open center; wider when the two

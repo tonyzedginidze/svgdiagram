@@ -10,7 +10,7 @@ import {
   PLOT_STYLE_OPTIONS,
   optionalText,
   calendarDay,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   layoutDateTimeline,
   DateTimelineBody,

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Connector, Surface, TextLines, TYPE_SCALE, evenCeil, mixHex, roundCoordinate, scopedId, textOn, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The shared strength scale: pixels per unit of strength and its highest score.
 const SCALE = Object.freeze({ unit: 50, max: 5 });

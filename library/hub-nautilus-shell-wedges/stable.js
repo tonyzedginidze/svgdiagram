@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { NautilusShellWedgesBody, layoutNautilusShellWedges } from "./hub-nautilus-shell-wedges.jsx";
 
 export const id = "hub-nautilus-shell-wedges";

@@ -17,7 +17,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometry of the continuous sinusoidal serpentine arches (pitch = outerR + innerR ensures exact edge-to-edge continuity).
 const ARCH = Object.freeze({

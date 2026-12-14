@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText,
   requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { VennTwoBody, layoutVennTwo } from "./venn-two-circles-exclusive-shared-lists.jsx";
 
 export const id = "venn-two-circles-exclusive-shared-lists";

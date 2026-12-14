@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, decimalIntegerGrid, evenCeil, isometricProjection,
   mixHex, readableInk, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, sumAmountProducts, useTheme, valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PAD = 18;
 const MIN_ROW = 126;

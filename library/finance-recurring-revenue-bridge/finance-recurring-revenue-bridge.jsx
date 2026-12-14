@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, readableInk, styleText, sumAmounts, useTheme, valuePosition, wrapLines } from "svgdiagram/kit";
+import { Connector, Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, readableInk, styleText, sumAmounts, useTheme, valuePosition, wrapLines } from "svgdiagram-ai/kit";
 
 export function recurringRevenueBalances(start, rows) {
   const deltas = rows.map(({delta})=>delta);

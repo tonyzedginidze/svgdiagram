@@ -30,7 +30,7 @@ import {
   visibleParts,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // True isometric floor: u runs right and down, v left and down, z straight up, one page pixel per unit.
 const UNIT = Object.freeze({ unitX: 1, unitY: 1 / Math.sqrt(3), unitZ: 1 });

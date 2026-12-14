@@ -1,5 +1,5 @@
 import React from "react";
-import { Pill, TextLines, accentTint, evenAngles, evenCeil, itemColors, measurePill, pointOnCircle, roundCoordinate, sectorPath, styleGeometry, styleText, textOn, useTheme, wrapLines } from "svgdiagram/kit";
+import { Pill, TextLines, accentTint, evenAngles, evenCeil, itemColors, measurePill, pointOnCircle, roundCoordinate, sectorPath, styleGeometry, styleText, textOn, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const WHEEL = Object.freeze({ labelWidth: 112, wordCap: 380, minInner: 44, gapAngle: 3 });
 

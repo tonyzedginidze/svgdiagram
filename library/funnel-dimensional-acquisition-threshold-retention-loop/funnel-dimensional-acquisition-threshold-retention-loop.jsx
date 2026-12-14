@@ -19,7 +19,7 @@ import {
   visibleParts,
   wrapLines,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const FORM = Object.freeze({ inner: 60, outer: 132, step: 6, maximum: 300, depth: 18, minimumStage: 100, margin: 16 });
 const LABEL = Object.freeze({ inset: 10, titleWidth: 140, wordCap: 280, arrowGap: 12 });

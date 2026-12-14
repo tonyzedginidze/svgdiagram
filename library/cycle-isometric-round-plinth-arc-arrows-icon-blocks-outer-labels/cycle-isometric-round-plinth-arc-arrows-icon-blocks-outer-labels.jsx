@@ -31,7 +31,7 @@ import {
   visibleParts,
   wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Equal stage blocks stand evenly around a round plinth, the first at the back, in clockwise cycle order; a raised
 // arc channel runs from each block to the next and carries a painted head pointing on, so the floor itself reads the

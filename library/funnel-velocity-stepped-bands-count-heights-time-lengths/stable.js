@@ -11,7 +11,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { VelocityFunnelBody, layoutVelocityFunnel } from "./funnel-velocity-stepped-bands-count-heights-time-lengths.jsx";
 
 export const id = "funnel-velocity-stepped-bands-count-heights-time-lengths";

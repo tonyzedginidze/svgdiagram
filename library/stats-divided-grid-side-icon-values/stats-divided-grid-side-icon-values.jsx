@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, StyleCard, Surface, TextLines, TYPE_SCALE, evenCeil, itemColors, measureLines, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Connector, StyleCard, Surface, TextLines, TYPE_SCALE, evenCeil, itemColors, measureLines, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram-ai/kit";
 
 const LABEL = Object.freeze({ width: 180, wordCap: 420 });
 export function layoutStatGrid(stats, measureText, options) {

@@ -22,7 +22,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Oblique 3D triangular prism basis vectors and diagonal staircase step offsets.
 const PRISM = Object.freeze({

@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextFitError, TextLines, amountFormatter, calendarDay, contactShadow, evenCeil, measureLines, mixHex, roundCoordinate,
   scopedId, seriesColors, styleGeometry, sumAmounts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The time axis: its preferred and widest length in pixels; months share it by their number of days.
 const AXIS = Object.freeze({ length: 700, maxLength: 1800 });

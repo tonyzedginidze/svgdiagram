@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LINE_WIDTHS, Pill, SolidShadow, TYPE_SCALE, TextLines, accentShade, amountFormatter, contrastRatio, evenCeil, intersectParts, measurePill, mixHex, offsetBand, prismFaceFills,
   roundCoordinate, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px one unit of floor depth climbs: the floor is seen from above and in front, so a round loop reads as an ellipse.
 const VIEW = Object.freeze({ squash: 0.58 });

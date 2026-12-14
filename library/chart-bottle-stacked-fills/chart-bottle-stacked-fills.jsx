@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LegendItem, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, legendColumns, measureLegendItem, measureLines, mixHex, roundCoordinate, scopedId, seriesColors,
   styleGeometry, styleText, sumAmounts, textOn, useTheme, valuePosition, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The cylindrical body every bottle shares: width across, height from zero to the maximum, the glass wall around it, and
 // tilt, the depth of every ellipse as a share of its half-width, so the view looks slightly down onto each level.

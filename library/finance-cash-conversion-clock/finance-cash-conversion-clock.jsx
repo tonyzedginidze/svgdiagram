@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TYPE_SCALE, amountFormatter, arcPath, decimalIntegerGrid, evenCeil, measureLines, pointOnCircle,
   sectorPath, styleText, sumAmounts, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const CLOCK = Object.freeze({ radius: 94, start: -145, span: 290, trackGap: 15 });
 

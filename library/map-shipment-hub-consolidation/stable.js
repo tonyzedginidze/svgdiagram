@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ShipmentHubConsolidationBody, layoutShipmentHubConsolidation, projectShipmentSite } from "./map-shipment-hub-consolidation.jsx";
 
 export const id = "map-shipment-hub-consolidation";

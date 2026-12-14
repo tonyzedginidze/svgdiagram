@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RunwayBody, layoutRunway } from "./gauge-isometric-runway-months-remaining.jsx";
 
 export const id = "gauge-isometric-runway-months-remaining";

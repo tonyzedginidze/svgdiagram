@@ -15,7 +15,7 @@ import {
   useTheme,
   wrapLines,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Lane rows stay conventional; shallow projected roofs provide depth without changing the workflow's reading order.
 const LANE = Object.freeze({

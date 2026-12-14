@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, SEGMENT_LIMITS, STABLE_RESPONSE_PROPERTIES, decimalIntegerGrid, presentationInstruction, presentationText, requireKnownFields, requiredText,
   segmentsInstruction, segmentsSchema, validSegments,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LAYER_PERCENT, SlicedDomeBody, layoutSlicedDome } from "./layers-sliced-dome.jsx";
 
 export const id = "layers-sliced-dome";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Divider, Icon, Pill, StyleCard, TextLines, TitleBlock, evenCeil,
   measurePill, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Text determines each equal option column; single long words may widen every column.
 const COLUMN = Object.freeze({ minWidth: 90, maxWidth: 156, wordCap: 260 });

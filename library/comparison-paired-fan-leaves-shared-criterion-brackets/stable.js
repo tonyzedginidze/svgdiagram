@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { PairedFanBody, layoutPairedFan } from "./comparison-paired-fan-leaves-shared-criterion-brackets.jsx";
 export const id="comparison-paired-fan-leaves-shared-criterion-brackets";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),changeFields={aspect:text(20),before:text(24),after:text(24)};

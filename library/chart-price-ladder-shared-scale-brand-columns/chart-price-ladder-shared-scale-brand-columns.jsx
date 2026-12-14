@@ -22,7 +22,7 @@ import {
   useTheme,
   evenCeil,
   roundCoordinate,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The plot: its shortest height, the tick count, and the gap between tick labels and the plot.
 const PLOT = Object.freeze({ minHeight: 360, ticks: 6, tickGap: 10 });

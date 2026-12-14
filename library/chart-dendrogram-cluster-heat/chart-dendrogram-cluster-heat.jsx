@@ -2,7 +2,7 @@ import React from "react";
 import {
   Bracket, Connector, Marker, Pill, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, evenCeil, markerExtent, measureBracket, measureLines, measurePill, mixHex,
   roundCoordinate, seriesColors, styleGeometry, styleText, textOn, useTheme, valuePosition, valueScale, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The tree grows left from the leaves: TREE.length is the shortest distance axis, LINK the stroke of group and upper
 // links and the radius of their bracket turns, MARK the join and leaf markers.

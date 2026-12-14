@@ -12,7 +12,7 @@ import {
   requiredNumber,
   requiredText,
   validNumericAxis,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   BubbleFloorBody,
   layoutBubbleFloor,

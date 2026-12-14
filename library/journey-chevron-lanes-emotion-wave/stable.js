@@ -14,7 +14,7 @@ import {
   requiredExactText,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { JourneyChevronWaveBody, layoutJourneyChevronWave } from "./journey-chevron-lanes-emotion-wave.jsx";
 
 export const id = "journey-chevron-lanes-emotion-wave";

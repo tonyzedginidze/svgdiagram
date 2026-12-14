@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireObject, requiredNumber, requiredText, seriesSchema,
   sumAmounts, validSeries,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BottleFillsBody, layoutBottleFills } from "./chart-bottle-stacked-fills.jsx";
 
 export const id = "chart-bottle-stacked-fills";

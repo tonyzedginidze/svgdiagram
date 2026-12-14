@@ -9,7 +9,7 @@ import {
   requireList,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Body, layout } from "./cycle-four-step-infinity-loop.jsx";
 
 export const id = "cycle-four-step-infinity-loop";

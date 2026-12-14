@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, boxFaces, castShadow, contactShadow, countShareText, decimalIntegerGrid, evenCeil, mixHex,
   paletteColor, roundCoordinate, scopedId, styleGeometry, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: page px per grid unit, and how far one unit of depth toward the reader moves a point left and down the page,
 // so every row stays level and the panels show their glass, front edge and right end.

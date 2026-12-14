@@ -20,7 +20,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Sculpted origami-wrapped cone geometry: height, base half-width, base curve dip, and icon size.
 const CONE = Object.freeze({

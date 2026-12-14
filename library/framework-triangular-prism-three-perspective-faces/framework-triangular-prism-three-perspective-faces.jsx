@@ -16,7 +16,7 @@ import {
   mixHex,
   styleGeometry,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PRISM = Object.freeze({
   // Clearance between a text block and the edges of the face it sits on.

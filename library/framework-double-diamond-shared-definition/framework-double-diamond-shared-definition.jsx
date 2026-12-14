@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Divider, Marker, StyleShape, Surface, TextLines, TYPE_SCALE, TitleBlock, evenCeil, markerExtent, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, Divider, Marker, StyleShape, Surface, TextLines, TYPE_SCALE, TitleBlock, evenCeil, markerExtent, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 // Half-diamond envelopes reserve complete measured text, rather than placing copy on a fixed illustrative shape.
 const DIAMOND = Object.freeze({ textWidth: 106, anchorWidth: 180, inset: 12, halfWidthRatio: 1.9, heightRatio: 3.3 });
 export function layoutDoubleDiamond(parameters, measureText, options) {

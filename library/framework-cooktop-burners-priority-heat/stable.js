@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CooktopBody, layoutCooktop } from "./framework-cooktop-burners-priority-heat.jsx";
 
 export const id = "framework-cooktop-burners-priority-heat";

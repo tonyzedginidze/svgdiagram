@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CheeseBody, layoutCheese } from "./framework-swiss-cheese-defence-slices-aligned-path.jsx";
 
 export const id = "framework-swiss-cheese-defence-slices-aligned-path";

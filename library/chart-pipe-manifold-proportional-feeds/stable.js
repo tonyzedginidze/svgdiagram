@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PipeManifoldBody, layoutPipeManifold } from "./chart-pipe-manifold-proportional-feeds.jsx";
 
 export const id = "chart-pipe-manifold-proportional-feeds";

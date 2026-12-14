@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LegendItem, StyleSolid, Surface, TYPE_SCALE, TextLines, TitleBlock, amountFormatter, boxFaces, evenCeil, legendColumns, measureLegendItem, mixHex,
   roundCoordinate, shareTexts, styleGeometry, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The oblique view: page x moved left and page y moved down per unit of depth toward the viewer; the dam runs level.
 const VIEW = Object.freeze({ slant: 0.42, rise: 0.36 });

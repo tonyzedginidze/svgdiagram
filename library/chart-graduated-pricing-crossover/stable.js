@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GraduatedPricingCrossoverBody, layoutGraduatedPricingCrossover } from "./chart-graduated-pricing-crossover.jsx";
 
 export const id = "chart-graduated-pricing-crossover";

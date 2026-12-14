@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Connector, MARKER_SIZES, Marker, TextFitError, TextLines, TYPE_SCALE, evenCeil, mixHex, prismFaceFills, roundCoordinate, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The ring of stones: a semicircle of this inner radius and thickness, its curves sampled every few degrees.
 const ARCH = Object.freeze({ innerRadius: 172, thickness: 104, sampleDegrees: 3 });

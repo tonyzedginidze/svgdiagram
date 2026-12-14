@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, anyBoxesOverlap, badgeDimensions, evenCeil, itemColors,
   mixHex, roundCoordinate, scopedId, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Each sprocket joint holds a circular link head around a recessed disc and circular icon badge.
 const SPROCKET = Object.freeze({

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, DASHES, Surface, TYPE_SCALE, TextLines, evenCeil, layoutLinkedGraph, measureLines, mixHex, offsetBand, pathLength, pointAlongPath, rampColors,
   roundCoordinate, smoothPath, styleGeometry, styleText, textOn, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A concept capsule: how wide its label may run before wrapping, how far one long word may widen it, the room around the
 // label, the narrowest capsule, and its largest corner radius.

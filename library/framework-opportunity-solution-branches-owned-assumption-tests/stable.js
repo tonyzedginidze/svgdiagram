@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { OpportunityTestsBody, layoutOpportunityTests } from "./framework-opportunity-solution-branches-owned-assumption-tests.jsx";
 
 export const id = "framework-opportunity-solution-branches-owned-assumption-tests";

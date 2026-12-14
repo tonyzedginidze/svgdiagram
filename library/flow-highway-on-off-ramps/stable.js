@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HighwayBody, MIN_SHARE, layoutHighway } from "./flow-highway-on-off-ramps.jsx";
 
 export const id = "flow-highway-on-off-ramps";

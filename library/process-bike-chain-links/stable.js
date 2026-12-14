@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, NODE_ICON_INSTRUCTION, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText,
   requireAllOrNone, requireDistinctText, requireKnownFields, requireList, requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BikeChainBody, layoutBikeChain } from "./process-bike-chain-links.jsx";
 
 export const id = "process-bike-chain-links";

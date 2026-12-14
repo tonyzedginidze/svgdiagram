@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, NODE_ID_PROPERTIES, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireObject, requiredText,
   validHierarchy,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TaxonomyBody, layoutTaxonomy } from "./tree-left-right-curved-links-leaf-pills.jsx";
 
 export const id = "tree-left-right-curved-links-leaf-pills";

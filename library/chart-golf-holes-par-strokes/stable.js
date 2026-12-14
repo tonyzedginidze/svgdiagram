@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GolfCourseBody, holeScale, layoutGolfCourse } from "./chart-golf-holes-par-strokes.jsx";
 
 export const id = "chart-golf-holes-par-strokes";

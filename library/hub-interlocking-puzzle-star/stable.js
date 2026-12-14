@@ -11,7 +11,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PuzzleStarBody, layoutPuzzleStar } from "./hub-interlocking-puzzle-star.jsx";
 
 export const id = "hub-interlocking-puzzle-star";

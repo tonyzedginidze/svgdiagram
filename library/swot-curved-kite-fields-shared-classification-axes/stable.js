@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, SWOT_PARTS, swotSchema, validateSwot, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, SWOT_PARTS, swotSchema, validateSwot, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { KiteSwotBody, layoutKiteSwot } from "./swot-curved-kite-fields-shared-classification-axes.jsx";
 export const id="swot-curved-kite-fields-shared-classification-axes";
 const limits={pointMax:26,pointCount:{min:2,max:2}},fields=swotSchema(limits),labels={type:'array',minItems:2,maxItems:2,items:{type:'string',minLength:1,maxLength:18}};for(const field of Object.values(fields)){field.additionalProperties=false;field.required=['label','points'];}

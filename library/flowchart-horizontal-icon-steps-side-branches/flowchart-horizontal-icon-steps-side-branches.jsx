@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, CONNECTOR_HEAD, Connector, FlowShape, Pill, StyleCard, Surface, TextLines, branchingFlow, evenCeil, itemColors, measureFlowShape, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, withTheme, wrapLines, cardShadowReach } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, CONNECTOR_HEAD, Connector, FlowShape, Pill, StyleCard, Surface, TextLines, branchingFlow, evenCeil, itemColors, measureFlowShape, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, withTheme, wrapLines, cardShadowReach } from "svgdiagram-ai/kit";
 
 export const FLOW_LIMITS = Object.freeze({ decisions: [1, 2], maxBranchSteps: 2 });
 const LABEL = Object.freeze({ maxWidth: 140, wordCap: 340 });

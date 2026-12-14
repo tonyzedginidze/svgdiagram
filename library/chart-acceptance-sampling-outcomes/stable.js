@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requiredNumber,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AcceptanceSamplingBody, layoutAcceptanceSampling } from "./chart-acceptance-sampling-outcomes.jsx";
 
 export const id = "chart-acceptance-sampling-outcomes";

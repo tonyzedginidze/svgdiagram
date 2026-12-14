@@ -3,7 +3,7 @@ import {
   Connector, Marker, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextLines, TitleBlock, accentShade,
   accentTint, evenCeil, itemColors, markerExtent, measureMarkerLabel, mixHex, pointOnCircle,
   roundCoordinate, styleGeometry, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Ring radii, chevron notch angle, and outer callout column geometry.
 const RING = Object.freeze({

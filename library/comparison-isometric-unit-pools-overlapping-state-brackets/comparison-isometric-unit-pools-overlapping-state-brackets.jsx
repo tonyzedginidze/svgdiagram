@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, StyleSolid, TextLines, Marker, Bracket, boxFaces, isometricProjection, isometricPaintOrder, wrapLines, measureBracket, useTheme, itemColors, mixHex, evenCeil, roundCoordinate, styleGeometry, scopedId } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, StyleSolid, TextLines, Marker, Bracket, boxFaces, isometricProjection, isometricPaintOrder, wrapLines, measureBracket, useTheme, itemColors, mixHex, evenCeil, roundCoordinate, styleGeometry, scopedId } from "svgdiagram-ai/kit";
 
 const POOL=Object.freeze({cube:30,pitch:32,columns:4,gap:28,padding:16,labelWidth:140,margin:18,bracketGap:18,keyGap:24});
 const CUBE_FACES=boxFaces(isometricProjection({x:0,y:0,unitX:1,unitZ:1}),[0,0,0],[POOL.cube,POOL.cube,POOL.cube]);

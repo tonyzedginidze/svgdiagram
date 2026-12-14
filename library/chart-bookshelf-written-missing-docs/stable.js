@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BookshelfBody, layoutBookshelf } from "./chart-bookshelf-written-missing-docs.jsx";
 
 export const id = "chart-bookshelf-written-missing-docs";

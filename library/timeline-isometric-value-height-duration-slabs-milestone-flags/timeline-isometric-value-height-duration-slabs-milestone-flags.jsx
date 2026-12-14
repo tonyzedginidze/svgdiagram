@@ -25,7 +25,7 @@ import {
   valuePosition,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The slabs run along u, one page pixel across per u unit, receding gently down the page (recede is the page drop per
 // pixel across, flatter than isometric so a rising row reads level). A phase's length is its duration times the page

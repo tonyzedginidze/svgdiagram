@@ -2,7 +2,7 @@ import React from "react";
 import {
   STATUS_TONES, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, boxFaces, evenCeil, measureLines, mixHex, paletteColor, roundCoordinate, scopedId,
   styleGeometry, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The largest ball's radius, for the largest supplied size; every other ball's area scales from it. The gap keeps
 // neighbouring slots apart, so one slot along an arc is the largest diameter plus the gap.

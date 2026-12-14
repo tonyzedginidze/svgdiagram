@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GearTrainBody, layoutGearTrain } from "./process-gear-train-broken-stage-fragments.jsx";
 
 export const id = "process-gear-train-broken-stage-fragments";

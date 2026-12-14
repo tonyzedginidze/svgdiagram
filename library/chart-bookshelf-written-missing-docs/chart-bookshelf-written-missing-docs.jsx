@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, boxFaces, countShareText, evenCeil, extrusionFaces, isometricPaintOrder, itemColors, mixHex,
   roundCoordinate, scopedId, seededRandom, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Depth (v, toward the viewer) moves page px left and down per unit, so fronts stay true rectangles and the case is
 // seen from the right, front and above.

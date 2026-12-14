@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, mixHex, roundCoordinate, scopedId, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The largest ball's radius; every other radius follows from its value's share of the largest area.
 const BALL = Object.freeze({ radius: 74, minimumRadius: 3, gap: 30 });

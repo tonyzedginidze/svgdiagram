@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, SOLID_FACE_RADIUS, SolidShadow, StyleShape, Surface, TYPE_SCALE, TextFitError, TextLines, amountFormatter, anyBoxesOverlap, badgeDimensions, evenCeil,
   extrudedWalls, insidePolygon, itemColors, measureLines, prismFaceFills, rampColors, roundCoordinate, segmentBoxRange, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The innermost band's inner edge is a polyline of three runs bent round two corner centers: a lower leg leaning left
 // (lean px left per px up) from the shared baseline to the left corner, an upper leg climbing right (climb px right per px

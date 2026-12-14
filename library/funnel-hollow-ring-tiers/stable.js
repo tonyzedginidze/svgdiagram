@@ -9,7 +9,7 @@ import {
   requireList,
   requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HollowRingFunnelBody, layoutHollowRingFunnel } from "./funnel-hollow-ring-tiers.jsx";
 
 export const id = "funnel-hollow-ring-tiers";

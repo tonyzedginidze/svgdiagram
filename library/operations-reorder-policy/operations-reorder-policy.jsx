@@ -2,7 +2,7 @@ import React from "react";
 import {
   TitleBlock, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, readableInk, styleText,
   sumAmountProducts, sumAmounts, useTheme, valuePosition, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 
 export function layoutReorderPolicy(P, measureText, options) {

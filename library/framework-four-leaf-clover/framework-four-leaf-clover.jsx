@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, mixHex, offsetBand, paletteColor, roundCoordinate,
   scopedId, seriesColors, smoothPath, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Four heart-shaped leaflets radiate diagonally from the central calyx, clockwise from top-left (degrees clockwise from
 // 12 o'clock). Each leaflet starts at length px and grows by grow px if a wide optional center capsule needs more room.

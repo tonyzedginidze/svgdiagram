@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, styleGeometry, styleText, StyleCard, BULLET, BULLET_GEOMETRY, Badge, Bullet, Pill, TYPE_SCALE, TextLines, evenCeil, flowRows, measureBadgeLabel, measurePill,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const TRAITS = Object.freeze({ size: "sm", gap: 6, gapAbove: 8 });
 const POINTS = Object.freeze({ style: TYPE_SCALE.body, gapAbove: 16, gap: 10, indent: BULLET_GEOMETRY.check.width + BULLET.gap });

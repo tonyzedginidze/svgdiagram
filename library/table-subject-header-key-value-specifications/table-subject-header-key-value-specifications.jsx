@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Divider, KEY_VALUE, KEY_VALUE_STYLE, KeyValue, StyleCard, TextLines, TitleBlock,
   cardShadowReach, evenCeil, measureKeyValue, styleGeometry, styleText, wrapEyebrow, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const HEADER = Object.freeze({ maxWidth: 460, wordCap: 620 });
 const TABLE = Object.freeze({ minWidth: 360, maxWidth: 580 });

@@ -12,7 +12,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BETTER_DIRECTIONS, SignedPrismsBody, layoutSignedPrisms } from "./chart-isometric-raised-prisms-sunken-wells-zero-plinth.jsx";
 
 export const id = "chart-isometric-raised-prisms-sunken-wells-zero-plinth";

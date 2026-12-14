@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, evenCeil, extrusionFaces, mixHex, roundCoordinate, styleGeometry, styleText, wordFitWidth, useTheme, valuePosition,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The wheel's quarters in the order the wheel turns as it rolls uphill: top left, top right, bottom right, bottom left.
 export const PDCA_QUARTERS = Object.freeze(["Plan", "Do", "Check", "Act"]);

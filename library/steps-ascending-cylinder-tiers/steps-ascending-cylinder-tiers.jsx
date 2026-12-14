@@ -23,7 +23,7 @@ import {
   textOn,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometry of each ascending 3D cylindrical tier: elliptical top deck, curved wall, diagonal step offset, and shadows.
 export const TIER = Object.freeze({

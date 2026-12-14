@@ -1,5 +1,5 @@
 import React from "react";
-import { amountFormatter, countShareText, evenCeil, measureLines, rampColors, roundCoordinate, styleGeometry, styleText, Surface, TextLines, TYPE_SCALE, useTheme, wrapLines } from "svgdiagram/kit";
+import { amountFormatter, countShareText, evenCeil, measureLines, rampColors, roundCoordinate, styleGeometry, styleText, Surface, TextLines, TYPE_SCALE, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 // Two funnels share one count scale and meet at a spine of stage names; each band's count and kept share sit past its end.
 const FUNNEL = Object.freeze({

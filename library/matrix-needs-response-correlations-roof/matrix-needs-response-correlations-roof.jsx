@@ -7,7 +7,7 @@ import {
   itemColors,
   accentTint,
   Surface,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const GRID = Object.freeze({ margin: 18, pad: 14, cellMin: 104, rowMin: 58 });
 export function layoutDiagram(p, measureText) {
   const rows = p.rows.map((r) => ({

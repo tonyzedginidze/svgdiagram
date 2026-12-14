@@ -3,7 +3,7 @@ import {
   Connector, StableIcon, LINE_WIDTHS, Marker, Surface, TYPE_SCALE, TextLines, TitleBlock, accentShade,
   accentTint, evenCeil, itemColors, markerExtent, mixHex, pointOnCircle, rampColors,
   roundCoordinate, scopedId, styleText, textOn, useTheme, wordFitWidth, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Folded windmill wheel radii, blade geometry, and hub proportions.
 const WHEEL = Object.freeze({

@@ -3,7 +3,7 @@ import {
   Connector, StableIcon, LINE_WIDTHS, Marker, Surface, TYPE_SCALE, TextLines, accentShade, accentTint,
   evenCeil, itemColors, markerExtent, mixHex, rampColors, roundCoordinate, scopedId, styleText,
   textOn, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Oblique 3D triangular prism basis vectors (U = base edge, V = left-to-apex edge, D = back-left extrusion).
 const PRISM = Object.freeze({

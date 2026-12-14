@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ScaffoldTowersBody, layoutScaffoldTowers } from "./progress-isometric-towers-built-floors-scaffold.jsx";
 
 export const id = "progress-isometric-towers-built-floors-scaffold";

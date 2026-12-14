@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requiredNumber, requiredText, requirePercentageTotal,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ValueChainBody, layoutValueChain } from "./framework-value-chain-extruded-chevron-margin.jsx";
 
 export const id = "framework-value-chain-extruded-chevron-margin";

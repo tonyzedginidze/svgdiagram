@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, Pill, STATUS_TONES, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, evenCeil, measurePill, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Connector, Pill, STATUS_TONES, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, evenCeil, measurePill, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
 
 export const COMPLETION_ICONS = Object.freeze({ confirmed: "tabler:check", pending: "tabler:circle" });
 const TEXT_WIDTH = 400;

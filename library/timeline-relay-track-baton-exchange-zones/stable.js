@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, calendarDay, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RelayTrackBody, layoutRelayTrack } from "./timeline-relay-track-baton-exchange-zones.jsx";
 
 export const id = "timeline-relay-track-baton-exchange-zones";

@@ -32,7 +32,7 @@ import {
   useTheme,
   wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The landform: the tallest total's height, the narrowest terrace, and how far the extrusion runs back.
 const PLOT = Object.freeze({ height: 230, minimumPitch: 74, depth: 42 });

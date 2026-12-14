@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredIcon, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PinwheelCrossBody, layoutPinwheelCross } from "./framework-pinwheel-cross-solid.jsx";
 
 export const id = "framework-pinwheel-cross-solid";

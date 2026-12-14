@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList,
   requireObject, requirePeriodSpan, requiredExactText, requiredNumber, requiredText, sumAmounts, validPeriods,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GanttLoadBody, layoutGanttLoad, periodShares } from "./roadmap-gantt-shared-axis-load-histogram.jsx";
 
 export const id = "roadmap-gantt-shared-axis-load-histogram";

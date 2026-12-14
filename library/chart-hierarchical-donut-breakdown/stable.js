@@ -13,7 +13,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HierarchicalDonutBreakdownBody, layoutHierarchicalDonutBreakdown } from "./chart-hierarchical-donut-breakdown.jsx";
 
 export const id = "chart-hierarchical-donut-breakdown";

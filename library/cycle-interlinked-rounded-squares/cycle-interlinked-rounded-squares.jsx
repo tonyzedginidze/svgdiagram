@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Pill, Surface, TYPE_SCALE, TextLines, accentShade, badgeDimensions, evenCeil, measureLines,
   measurePill, roundCoordinate, roundedRectPath, scopedId, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Ring geometry per stage count: orbit radius (R), outer square half-size (H), frame band thickness (T), outer corner
 // radius (rOut), radial outward nudge (contentShift) keeping each square's upright badge and numeral centered in its

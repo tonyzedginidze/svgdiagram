@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BLOCK, PodiumBody, blockHeights, layoutPodium } from "./comparison-podium-ranked-blocks-value-heights.jsx";
 
 export const id = "comparison-podium-ranked-blocks-value-heights";

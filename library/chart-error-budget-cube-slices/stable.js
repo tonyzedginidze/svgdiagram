@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ErrorBudgetSlicesBody, budgetLedger, layoutErrorBudgetSlices } from "./chart-error-budget-cube-slices.jsx";
 
 export const id = "chart-error-budget-cube-slices";

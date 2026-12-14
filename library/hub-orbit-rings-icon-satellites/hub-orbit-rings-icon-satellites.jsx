@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, Pill, TextLines, anyBoxesOverlap, itemColors, measurePill, placeRadialLabel, pointOnCircle, radialBounds, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Connector, Pill, TextLines, anyBoxesOverlap, itemColors, measurePill, placeRadialLabel, pointOnCircle, radialBounds, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const LABEL = Object.freeze({ width: 128, wordCap: 440 });
 const ORBIT = Object.freeze({ clearance: 8, step: 6, attempts: 500 });

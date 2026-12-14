@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, matrixAxisSchema, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText, validateMatrixAxis,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PendulumBody, layoutPendulum } from "./framework-pendulum-arc-position-history.jsx";
 
 export const id = "framework-pendulum-arc-position-history";

@@ -17,7 +17,7 @@ import {
   styleText,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The year axis widths tried: the one whose cards need the fewest rows wins, the narrowest among equals.
 const AXIS = Object.freeze({ widths: [640, 760, 880, 1000, 1120] });

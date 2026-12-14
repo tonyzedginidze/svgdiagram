@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { VerticalOrigamiRibbonBody, layoutVerticalOrigamiRibbon } from "./steps-vertical-origami-ribbon.jsx";
 
 export const id = "steps-vertical-origami-ribbon";

@@ -26,7 +26,7 @@ import {
   useTheme,
   visibleParts,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor is seen corner-on: along runs straight across the page and depth straight down it, so a face that faces
 // the viewer squarely carries upright, unslanted text. A depth unit spans SLOPE page pixels.

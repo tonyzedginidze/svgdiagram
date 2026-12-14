@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GaltonBoardBody, layoutGaltonBoard } from "./chart-galton-board-outcome-distribution.jsx";
 
 export const id = "chart-galton-board-outcome-distribution";

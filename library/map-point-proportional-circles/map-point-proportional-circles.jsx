@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, PlotAnnotation, Surface, TYPE_SCALE, TextLines, TitleBlock, amountFormatter, evenCeil, featureBounds, geographicMap, measureLines, mixHex,
   placePointLabels, plotAnnotationCorners, roundCoordinate, scopedId, styleGeometry, useTheme, wrapEyebrow, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The map: its projected width, the feature left out of a business map (Antarctica), and how far land and borders are
 // mixed toward the surface.

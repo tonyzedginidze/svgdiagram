@@ -1,4 +1,4 @@
-import { decimalIntegerGrid, equalAmountSums, sumAmountProducts, sumAmounts } from "svgdiagram/kit";
+import { decimalIntegerGrid, equalAmountSums, sumAmountProducts, sumAmounts } from "svgdiagram-ai/kit";
 
 export function calculateRevenueChange(before, after) {
   const quantityChange = after.quantity - before.quantity;

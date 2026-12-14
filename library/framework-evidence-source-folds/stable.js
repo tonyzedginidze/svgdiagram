@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { EvidenceSourceFoldsBody, layoutEvidenceSourceFolds } from "./framework-evidence-source-folds.jsx";
 
 export const id = "framework-evidence-source-folds";

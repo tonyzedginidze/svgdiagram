@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AcronymLettersBody, layoutAcronymLetters } from "./framework-acronym-extruded-letters.jsx";
 
 export const id = "framework-acronym-extruded-letters";

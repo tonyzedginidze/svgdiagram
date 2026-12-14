@@ -22,7 +22,7 @@ import {
   scopedId,
   useTheme,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Sinusoidal ribbon geometry, extrusion depth, and arrowhead dimensions.
 const WAVE = Object.freeze({

@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Pill, StyleCard, StyleShape, TitleBlock, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram/kit";
+import { Connector, Pill, StyleCard, StyleShape, TitleBlock, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
 
 // One measured pitch holds the label, value and transition chip; taper is illustrative only.
 const SEGMENT = Object.freeze({ minTextWidth: 112, maxTextWidth: 156, wordCap: 300, taper: 76 });

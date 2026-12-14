@@ -17,7 +17,7 @@ import {
   scopedId,
   useTheme,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Iceberg proportions, ocean field framing, and bilateral callout card geometry.
 const ICEBERG = Object.freeze({

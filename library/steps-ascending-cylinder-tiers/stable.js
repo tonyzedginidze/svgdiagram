@@ -13,7 +13,7 @@ import {
   requiredIcon,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TIER, AscendingCylinderTiersBody, layoutAscendingCylinderTiers } from "./steps-ascending-cylinder-tiers.jsx";
 
 export const id = "steps-ascending-cylinder-tiers";

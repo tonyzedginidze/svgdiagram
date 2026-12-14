@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, STATUS_TONES, StyleSolid, TYPE_SCALE, TextLines, cylinderFaces, evenCeil, extrusionFaces, intersectParts, isometricProjection, measureBadgeLabel, mixHex,
   roundCoordinate, styleGeometry, styleText, unionParts, useTheme, visibleParts, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor is seen from straight ahead and above: a floor circle draws as an ellipse 0.6 as tall as wide, and height
 // shortens to 0.8, a true orthographic view tilted about 37 degrees down.

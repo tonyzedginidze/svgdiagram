@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, arcPath, boxFaces, boxesOverlap, evenCeil, measurePill, mixHex, roundCoordinate, scopedId, styleGeometry,
   styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The bob's center swings rod px from the pivot; a position of ±scale turns it maxAngle degrees from straight down.
 const SWING = Object.freeze({ rod: 280, maxAngle: 60, scale: 100 });

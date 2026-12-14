@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalTimeLabel, presentationInstruction, presentationText, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ThreadedPillarBody, layoutThreadedPillar } from "./timeline-threaded-pillar-sleeves.jsx";
 
 export const id = "timeline-threaded-pillar-sleeves";

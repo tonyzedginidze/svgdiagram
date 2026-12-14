@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ThreadedRingLinksBody, layoutThreadedRingLinks } from "./process-threaded-ring-links.jsx";
 
 export const id = "process-threaded-ring-links";

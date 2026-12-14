@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Connector, StylePersonCard, Surface, buildTree,
   evenCeil, itemColors, measureAvatar, personAvatar, personText, styleGeometry, styleText,
   useTheme, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const TEXT = Object.freeze({ minWidth: 124, maxWidth: 184, wordCap: 460 });
 const LINKS = Object.freeze({ clearance: 8, levelGap: 64, reportReach: 24 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, floorCirclePoint, interiorLabelPoint,
   isometricProjection, measureBadgeLabel, mixHex, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, textOn, useTheme, visibleParts, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A steep view, so the inner turns show above the taller outer wall in front of them.
 const VIEW = Object.freeze({ unitX: Math.SQRT1_2, unitY: Math.SQRT1_2 * 0.56, unitZ: 0.88 });

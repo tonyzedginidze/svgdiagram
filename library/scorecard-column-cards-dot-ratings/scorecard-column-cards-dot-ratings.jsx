@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Divider, Rating, StyleCard, TextLines,
   evenCeil, itemColors, ratingDimensions, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const MAX_RATING = 5;
 // Column widths follow their widest label, with room for real compound words.

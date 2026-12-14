@@ -2,7 +2,7 @@ import React from "react";
 import {
   TYPE_SCALE, Connector, Pill, StyleCard, Surface, TextLines,
   cardShadowReach, evenCeil, measurePill, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Choice cells carry repeated combination keys, while paths cross only the reserved between-column corridors.
 const MORPH = Object.freeze({ column: 166, padding: 18, gap: 52, rowGap: 16, keyGap: 6 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ReleaseBurndownBody, layoutReleaseBurndown } from "./chart-release-burndown-hanging-scope-blocks.jsx";
 
 export const id = "chart-release-burndown-hanging-scope-blocks";

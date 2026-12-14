@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LegendItem, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TextLines, TitleBlock, amountFormatter, evenCeil, itemColors, legendColumns, measureLegendItem,
   pointOnCircle, rampColors, roundCoordinate, sectorPath, sharesOf, shareTexts, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, wrapEyebrow, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The ring and the hole around its optional total; the broken-out slice slides out by explode along its middle.
 const RING = Object.freeze({ thickness: 40, emptyInner: 52, maxInner: 112, centerWidth: 140, centerWordCap: 180, separator: 2, explode: 14, rampFaintest: 0.78, rampDeepest: 0.3 });

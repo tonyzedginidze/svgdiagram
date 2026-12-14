@@ -8,7 +8,7 @@ import {
   styleText,
   useTheme,
   itemColors,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Measured dimensions for this composition.
 const BRAID = Object.freeze({ padding: 24, spine: 128, copy: 160, gap: 26 });

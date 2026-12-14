@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, calendarDay, requireDistinctText, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FifoCutawayBody, layoutFifoCutaway } from "./inventory-fifo-lot-cutaway.jsx";
 
 export const id = "inventory-fifo-lot-cutaway";

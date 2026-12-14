@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, geographicMap, mixHex, placePointLabels,
   readableInk, seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ mapWidth: 513, mapHeight: 323, pad: 28, gap: 29, radius: 25 });
 

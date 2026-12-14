@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, mixHex, paletteColor, roundCoordinate, scopedId, seriesColors, smoothPath,
   styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The envelope: a dome of the starting radius over a taper taper radii tall that pulls in to a mouth of mouth radii, bent
 // by taperBend; the radius grows by growth until every badge fits its gore. Seams are meridians foreshortened by sweep

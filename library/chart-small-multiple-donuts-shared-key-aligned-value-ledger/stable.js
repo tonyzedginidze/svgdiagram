@@ -14,7 +14,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SmallMultipleDonutsBody, layoutSmallMultipleDonuts } from "./chart-small-multiple-donuts-shared-key-aligned-value-ledger.jsx";
 
 export const id = "chart-small-multiple-donuts-shared-key-aligned-value-ledger";

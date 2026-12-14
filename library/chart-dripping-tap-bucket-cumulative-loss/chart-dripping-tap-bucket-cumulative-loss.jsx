@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, STATUS_TONES, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, evenCeil, extrusionFaces,
   measureLines, mixHex, prismFaceFills, rampColors, roundCoordinate, spreadLabels, styleGeometry, sumAmounts, useTheme, valuePosition, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view looks down at the section from the front: each grid unit toward the viewer (+v) drops squash px and moves
 // shear px left, so the bucket's back half recedes up and to the right.

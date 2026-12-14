@@ -2,7 +2,7 @@ import React from "react";
 import {
   TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, readableInk, roundCoordinate, roundedRectPath,
   scopedId, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The smallest value a link may have as a share of the largest: below it the wire is too thin to read to scale.
 export const THINNEST_SHARE = 0.125;

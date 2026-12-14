@@ -13,7 +13,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Concentric radii, wing angles, constant-width gutters, and outer-wing corner rounding.
 const BOWTIE = Object.freeze({

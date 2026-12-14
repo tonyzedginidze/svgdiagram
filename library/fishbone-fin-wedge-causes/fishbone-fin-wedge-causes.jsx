@@ -18,7 +18,7 @@ import {
   wordFitWidth,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Sculpted central spine, tail fin, and rounded triangular effect head.
 const SPINE = Object.freeze({

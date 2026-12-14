@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TeamHoursMapBody, layoutTeamHoursMap } from "./map-team-hours-utc-overlap.jsx";
 
 export const id = "map-team-hours-utc-overlap";

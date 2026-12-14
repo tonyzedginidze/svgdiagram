@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, mixHex,
   roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Sculpted 2x2 interlocking puzzle geometry in centered px around the four-way seam intersection (0, 0). Each quadrant
 // is an exact 90-degree rotation of one canonical tile with one tab and one socket built from tangent circular arcs, so

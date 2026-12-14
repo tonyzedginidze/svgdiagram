@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, StyleCard, TitleBlock, buildTree, cardShadowReach, evenCeil, flattenTree,
   itemColors, markerExtent, styleGeometry, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const OUTLINE = Object.freeze({ minWidth: 260, maxWidth: 540, wordCap: 640, indent: 28 });
 

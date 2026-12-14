@@ -3,7 +3,7 @@ import {
   Bracket, Connector, Marker, SolidShadow, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, contactShadow, evenCeil, floorCirclePoint,
   isometricProjection, markerExtent, measureBracket, measureLines, rampColors, readableInk, ringSectorFaces, roundCoordinate, shareTexts, spreadLabels,
   styleGeometry, styleText, sumAmounts, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The thinnest wall the cylinder draws, as a share of the total: thinner and its section cannot hold its leader's marker.
 export const MIN_LAYER_SHARE = 0.07;

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requiredNumber,
   requiredText, sumAmountProducts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ReorderPolicyBody, layoutReorderPolicy } from "./operations-reorder-policy.jsx";
 
 export const id = "operations-reorder-policy";

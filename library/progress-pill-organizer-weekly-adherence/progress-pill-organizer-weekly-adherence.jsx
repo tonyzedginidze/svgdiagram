@@ -3,7 +3,7 @@ import {
   LegendItem, STATUS_TONES, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, boxFaces, contactShadow, countShareText, evenCeil,
   extrusionFaces, flatFaceTransform, intersectParts, measureLegendItem, measureLines, mixHex, paletteColor, prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText,
   uprightFaceTransform, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const DOSE_KINDS = Object.freeze(["done", "missed", "upcoming"]);
 

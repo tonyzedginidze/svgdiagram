@@ -2,7 +2,7 @@ import React from "react";
 import {
   Divider, Icon, LegendItem, Pill, StyleCard, Surface, TYPE_SCALE, TextFitError, TextLines, cardShadowReach, evenCeil, measureLegendItem, measurePill,
   rampColors, styleGeometry, styleText, textOn, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A capability tile: its name wraps to textWidth (widened to wordCap for one long word), inset padX and padY, at least
 // minHeight tall, gap between neighboring tiles; a flagged tile's mark is flagSize square, flagGap from the name.

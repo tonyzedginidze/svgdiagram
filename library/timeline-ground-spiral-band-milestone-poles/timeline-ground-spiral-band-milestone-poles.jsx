@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, calendarDay, contactShadow, contrastRatio, evenCeil, extrusionFaces, itemColors, measureBadgeLabel,
   mixHex, offsetBand, prismFaceFills, roundCoordinate, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px one unit of floor depth climbs: the floor is seen from above and in front, so the spiral reads as ellipses.
 const VIEW = Object.freeze({ squash: 0.5 });

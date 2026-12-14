@@ -2,7 +2,7 @@ import React from "react";
 import {
   LegendItem, Surface, TITLE_BLOCK_STYLE, TextLines, TitleBlock, TextFitError, amountFormatter, evenCeil, itemColors, legendColumns, measureLegendItem, rampColors,
   sharesOf, shareTexts, sectorPath, sumAmounts, styleGeometry, styleText, useTheme, wrapEyebrow, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The ring's thickness and the hole around an empty center. A total in the hole widens it up to maxInner, past which the
 // total is too wide to draw. Legend labels wrap to labelWidth, widening for one whole long word.

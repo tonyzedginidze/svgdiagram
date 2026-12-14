@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { StationTravelerRoutesBody, layoutStationTravelerRoutes } from "./process-station-traveler-routes.jsx";
 
 export const id = "process-station-traveler-routes";

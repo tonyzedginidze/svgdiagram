@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText, requirePercentageTotal, sumAmounts } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText, requirePercentageTotal, sumAmounts } from "svgdiagram-ai/kit";
 import { DonutBody, layoutDonut } from "./chart-donut-center-total-side-legend.jsx";
 
 export const id = "chart-donut-center-total-side-legend";

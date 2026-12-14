@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, Pill, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, measurePill, mixHex, offsetBand, roundCoordinate, scopedId, seriesColors, styleGeometry,
   styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The ribbon's centerline is x = pitch / PI * t + sweep * sin 2t, y = -rise * sin t: one loop per half turn of t, so one
 // per step, alternately above and below the line. samples is the number of centerline points per loop.

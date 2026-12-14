@@ -24,7 +24,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Interlocking 2x2 clover geometry: exact tangency holds when offset = (outerR + innerR) / 2.
 const CLOVER = Object.freeze({

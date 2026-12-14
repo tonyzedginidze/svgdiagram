@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requiredExactText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requiredExactText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { CrossingMatrixBody, layoutCrossingMatrix } from "./matrix-crossing-category-ribbons-owned-intersection-fields.jsx";
 export const id="matrix-crossing-category-ribbons-owned-intersection-fields";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),axisFields={id:text(18),name:text(22)},cellFields={row:text(18),column:text(18),label:text(38)},records=(fields,count)=>({type:'array',minItems:count,maxItems:count,items:{type:'object',additionalProperties:false,properties:fields,required:Object.keys(fields)}});

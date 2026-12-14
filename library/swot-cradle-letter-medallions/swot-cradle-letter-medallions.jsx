@@ -20,7 +20,7 @@ import {
   scopedId,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometry of the central SWOT hub, concave quadrant cradles, and outer corner letter medallions.
 const SWOT = Object.freeze({

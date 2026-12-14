@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, equalAmountSums, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { measure, Body } from "./strategy-investment-rollback.jsx";
 
 export const id = "strategy-investment-rollback";

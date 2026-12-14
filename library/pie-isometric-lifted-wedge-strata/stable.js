@@ -3,7 +3,7 @@ import {
   DESIGN_STYLE_OPTIONS, SEGMENT_LIMITS, STABLE_RESPONSE_PROPERTIES, equalAmountSums, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText, segmentsInstruction, segmentsSchema,
   sumAmounts, validSegments,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FOCUS_SHARE, LiftedWedgeBody, layoutLiftedWedge } from "./pie-isometric-lifted-wedge-strata.jsx";
 
 export const id = "pie-isometric-lifted-wedge-strata";

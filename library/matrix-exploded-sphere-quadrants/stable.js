@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ExplodedSphereMatrixBody, layoutExplodedSphereMatrix } from "./matrix-exploded-sphere-quadrants.jsx";
 
 export const id = "matrix-exploded-sphere-quadrants";

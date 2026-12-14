@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, PERSON_STYLE_OPTIONS, requiredIcon, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone,
   requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { NineBoxBody, layoutNineBox } from "./matrix-nine-box-graded-cells-placed-entries.jsx";
 
 export const id = "matrix-nine-box-graded-cells-placed-entries";

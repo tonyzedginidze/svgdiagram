@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { WorkWaitBlocksBody, layoutWorkWaitBlocks, processTotals } from "./process-isometric-work-blocks-wait-slabs-exact-durations.jsx";
 
 export const id = "process-isometric-work-blocks-wait-slabs-exact-durations";

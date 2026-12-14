@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, decimalIntegerGrid, presentationInstruction, presentationText, requireKnownFields, segmentsInstruction, segmentsSchema, validSegments,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LAYER_PERCENT, LatteGlassBody, layoutLatteGlass } from "./layers-latte-glass-strata.jsx";
 
 export const id = "layers-latte-glass-strata";

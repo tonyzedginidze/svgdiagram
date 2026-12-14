@@ -9,7 +9,7 @@ import {
   requireObject,
   requiredText,
   validCategorizedCauses,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FinWedgeFishboneBody, layoutFinWedgeFishbone } from "./fishbone-fin-wedge-causes.jsx";
 
 export const id = "fishbone-fin-wedge-causes";

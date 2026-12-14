@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireAllOrNone, requireChoice, requireDistinctText, requireKnownFields, requireList,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SignpostBody, layoutSignpost } from "./decision-signpost-arrow-boards.jsx";
 
 export const id = "decision-signpost-arrow-boards";

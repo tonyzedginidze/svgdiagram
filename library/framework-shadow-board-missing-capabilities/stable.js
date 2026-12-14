@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ShadowBoardBody, layoutShadowBoard } from "./framework-shadow-board-missing-capabilities.jsx";
 
 export const id = "framework-shadow-board-missing-capabilities";

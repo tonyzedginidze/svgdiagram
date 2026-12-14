@@ -2,7 +2,7 @@ import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireList, requireObject, requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CarrotStickBody, KINDS, layoutCarrotStick } from "./chart-carrot-stick-levers.jsx";
 
 export const id = "chart-carrot-stick-levers";

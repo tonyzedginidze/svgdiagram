@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText,
   requireAllOrNone, requireDistinctText, requireKnownFields, requireList, requireObject, requiredIcon, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ShoppingCartBarsBody, layoutShoppingCartBars } from "./chart-shopping-cart-bars.jsx";
 
 export const id = "chart-shopping-cart-bars";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   LegendItem, Pill, STATUS_TONES, StyleCard, StyleSolid, TYPE_SCALE, TextFitError, TextLines, anyBoxesOverlap, boxesOverlap, evenCeil, extrusionFaces, measureLegendItem,
   measurePill, mixHex, rampColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view looks down at the table, squashing depth by squash and leaning each unit of depth shear px to the left.
 const VIEW = Object.freeze({ squash: 0.56, shear: 0.18 });

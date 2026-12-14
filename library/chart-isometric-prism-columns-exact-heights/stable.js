@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireAllOrNone, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireAllOrNone, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { PrismColumnsBody, groupRuns, layoutPrismColumns } from "./chart-isometric-prism-columns-exact-heights.jsx";
 
 export const id = "chart-isometric-prism-columns-exact-heights";

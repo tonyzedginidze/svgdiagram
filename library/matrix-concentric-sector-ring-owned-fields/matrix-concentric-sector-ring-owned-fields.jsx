@@ -14,7 +14,7 @@ import {
   radialBoxReach,
   evenCeil,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const GRID = Object.freeze({ inner: 48, band: 42, labelWidth: 96, margin: 32 });
 export function layoutDiagram(p, measureText, options) {
   const s = styleText(options);

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ConveyorBody, layoutConveyor } from "./process-conveyor-belt-stage-signs-unit-boxes.jsx";
 
 export const id = "process-conveyor-belt-stage-signs-unit-boxes";

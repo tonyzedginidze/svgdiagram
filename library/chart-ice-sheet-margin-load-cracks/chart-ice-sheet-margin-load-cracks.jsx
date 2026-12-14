@@ -3,7 +3,7 @@ import {
   Connector, LegendItem, PILL, Pill, STATUS_TONES, SolidShadow, StyleShape, StyleSolid, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow,
   evenCeil, extrusionFaces, legendColumns, measureLegendItem, measureLines, measurePill, mixHex, prismFaceFills, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme,
   valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A near-frontal view: the cut face of the lake faces the page and the sheet recedes up and to the right, depthX and
 // depthY page px per grid unit of depth.

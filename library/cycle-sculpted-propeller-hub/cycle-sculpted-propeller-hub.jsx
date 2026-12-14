@@ -23,7 +23,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Sculpted propeller rotor and central hub medallion dimensions.
 const ROTOR = Object.freeze({

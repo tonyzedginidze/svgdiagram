@@ -16,7 +16,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Stacked band dimensions, central cubic-Bezier scissor twist geometry, and shoulder icon offsets.
 const BAND = Object.freeze({

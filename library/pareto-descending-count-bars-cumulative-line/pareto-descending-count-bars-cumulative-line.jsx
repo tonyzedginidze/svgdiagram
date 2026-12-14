@@ -13,7 +13,7 @@ import {
   valueScale,
   evenCeil,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const PLOT = Object.freeze({
   height: 240,
   labelWidth: 130,

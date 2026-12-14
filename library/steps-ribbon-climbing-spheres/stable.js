@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredIcon, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RibbonClimbingSpheresBody, layoutRibbonClimbingSpheres } from "./steps-ribbon-climbing-spheres.jsx";
 
 export const id = "steps-ribbon-climbing-spheres";

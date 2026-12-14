@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredText, validHierarchy,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SettingInheritanceTracesBody, layoutSettingInheritanceTraces } from "./framework-setting-inheritance-traces.jsx";
 
 export const id = "framework-setting-inheritance-traces";

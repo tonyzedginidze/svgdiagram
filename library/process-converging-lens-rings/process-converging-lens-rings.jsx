@@ -21,7 +21,7 @@ import {
   textOn,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Optical ring and biconvex lens proportions along the horizontal axis.
 const OPTICS = Object.freeze({

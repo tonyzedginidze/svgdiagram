@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SheetLiveAreaBody, layoutSheetLiveArea } from "./plan-sheet-live-area.jsx";
 
 export const id = "plan-sheet-live-area";

@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireList, requireObject, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { ChecklistBody, layoutChecklist } from "./checklist-card-completion-markers-titled-tasks.jsx";
 export const id = "checklist-card-completion-markers-titled-tasks";
 const LIMITS = Object.freeze({ title: 48, description: 100, section: 28 });

@@ -25,7 +25,7 @@ import {
   TYPE_SCALE,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Discs stand side by side along the floor's diagonal with their front edges on one line, so each top's area, and
 // nothing else, carries its amount. The largest disc spans up to maxHalfWidth pixels from center to side, less (down to

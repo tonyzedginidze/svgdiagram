@@ -1,5 +1,5 @@
 import React from "react";
-import { Badge, Bullet, BULLET, BULLET_GEOMETRY, STATUS_TONES, StyleCard, TextLines, badgeDimensions, evenCeil, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram/kit";
+import { Badge, Bullet, BULLET, BULLET_GEOMETRY, STATUS_TONES, StyleCard, TextLines, badgeDimensions, evenCeil, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram-ai/kit";
 const CARD = Object.freeze({ minWidth: 220, textWidth: 280, wordCap: 520, pointGap: 12 });
 const SIDE_COLORS = Object.freeze([STATUS_TONES.positive, STATUS_TONES.negative]);
 const POINT_INDENT = BULLET_GEOMETRY.icon.width + BULLET.gap;

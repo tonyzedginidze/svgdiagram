@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SteppedCloverLoopsBody, layoutSteppedCloverLoops } from "./process-stepped-clover-loops.jsx";
 
 export const id = "process-stepped-clover-loops";

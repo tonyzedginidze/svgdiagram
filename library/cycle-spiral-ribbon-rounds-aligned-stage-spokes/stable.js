@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SpiralBody, layoutSpiral } from "./cycle-spiral-ribbon-rounds-aligned-stage-spokes.jsx";
 
 export const id = "cycle-spiral-ribbon-rounds-aligned-stage-spokes";

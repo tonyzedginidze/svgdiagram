@@ -2,7 +2,7 @@ import React from "react";
 import {
   LegendItem, STATUS_TONES, StyleShape, StyleSolid, TextLines, accentShade, boxFaces, cylinderFaces, evenCeil, measureLegendItem, mixHex, paletteColor, roundCoordinate, scopedId,
   styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view looks down on the string from the front: depth (v) squashes by squash and slides shear px left per unit.
 const VIEW = Object.freeze({ squash: 0.34, shear: 0.22 });

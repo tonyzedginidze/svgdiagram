@@ -14,7 +14,7 @@ import {
   optionalText,
   optionalUnit,
   requiredNumber,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   layoutPriceLadder,
   PriceLadderBody,

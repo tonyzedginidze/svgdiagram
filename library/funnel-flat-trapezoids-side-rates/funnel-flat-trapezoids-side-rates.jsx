@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Pill, StyleShape, TextLines, evenCeil, itemColors, measurePill, roundCoordinate, trapezoidPoints, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram/kit";
+import { Connector, Pill, StyleShape, TextLines, evenCeil, itemColors, measurePill, roundCoordinate, trapezoidPoints, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram-ai/kit";
 
 // All names fit the narrowest band; taper expresses order, never a quantitative scale.
 const FUNNEL = Object.freeze({ textWidth: 224, minTextWidth: 180, wordCap: 340, taper: 24 });

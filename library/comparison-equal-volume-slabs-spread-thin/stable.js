@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, equalAmountSums, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SpreadThinSlabsBody, layoutSpreadThinSlabs } from "./comparison-equal-volume-slabs-spread-thin.jsx";
 
 export const id = "comparison-equal-volume-slabs-spread-thin";

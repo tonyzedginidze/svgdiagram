@@ -9,7 +9,7 @@ import {
   requireList,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Body, layout } from "./cycle-triangular-synergy-loop.jsx";
 
 export const id = "cycle-triangular-synergy-loop";

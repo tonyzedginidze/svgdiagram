@@ -3,7 +3,7 @@ import {
   Icon, LINE_WIDTHS, TYPE_SCALE, TextLines, TitleBlock, evenCeil, itemColors,
   mixHex, rampColors, roundCoordinate, scopedId, styleText, textOn, useTheme,
   wrapEyebrow, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Fish silhouette proportions, accordion panel widths, recessed return pleat spacing, and tail/head anchors.
 const FISH = Object.freeze({

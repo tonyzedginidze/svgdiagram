@@ -9,7 +9,7 @@ import {
   Surface,
   Connector,
   Marker,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const CORRIDOR = Object.freeze({ margin: 18, gap: 34, inset: 16 });
 export function layoutDiagram(p, measureText) {
   const stages = p.stages.map((s, index) => ({

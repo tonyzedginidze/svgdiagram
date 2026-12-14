@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { IceSheetBody, layoutIceSheet } from "./chart-ice-sheet-margin-load-cracks.jsx";
 
 export const id = "chart-ice-sheet-margin-load-cracks";

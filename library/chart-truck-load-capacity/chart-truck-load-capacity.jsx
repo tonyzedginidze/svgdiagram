@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TITLE_BLOCK_STYLE, TYPE_SCALE, TextLines, TitleBlock, accentShade, amountFormatter, countShareText, evenCeil, itemColors, measureLines, mixHex, roundCoordinate, roundedPolygonPath,
   roundedRectPath, scopedId, styleGeometry, styleText, useTheme, valueScale, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The cargo hold: the largest capacity's inside length, the most cells it may be divided into, the hold's height, the rib
 // between cells, headroom above the cargo, the pallet under each crate, and the smallest capacity as a share of the largest.

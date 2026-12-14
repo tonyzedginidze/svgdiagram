@@ -2,7 +2,7 @@ import React from "react";
 import {
   StyleShape, SOLID_FACE_RADIUS, Surface, TYPE_SCALE, TextFitError, TextLines, evenCeil, extrudedWalls, intersectParts, itemColors, measureLines, prismFaceFills,
   rampColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every loop is a racetrack centred on one spine running from the left turn's center (0, 0) to the right turn's center
 // (straight, 0): its centerline lies radius px from the spine, so all loops are exact offsets of one another with

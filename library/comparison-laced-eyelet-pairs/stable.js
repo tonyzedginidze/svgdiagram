@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LacedEyeletPairsBody, layoutLacedEyeletPairs } from "./comparison-laced-eyelet-pairs.jsx";
 
 export const id = "comparison-laced-eyelet-pairs";

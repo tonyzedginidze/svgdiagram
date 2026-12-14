@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, STATUS_TONES, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil,
   isometricPaintOrder, roundCoordinate, scopedId, shadowFootprint, styleGeometry, styleText, unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px per cell along the flow (right and slightly up), the depth toward the viewer (down and right) and height.
 const VIEW = Object.freeze({ s: [24, 6], t: [10, 12], z: 24 });

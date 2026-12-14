@@ -3,7 +3,7 @@ import {
   Connector, SOLID_FACE_RADIUS, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces,
   contrastRatio, evenCeil, isometricProjection, mixHex, prismFaceFills, readableInk, roundedPolygonPath,
   styleGeometry, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const STAIR = Object.freeze({ height: 152, depth: 0.44, frontSlope: 16, footing: 9, inset: 12 });
 const LABEL = Object.freeze({ width: 132, maximum: 175, gap: 4, drop: 24, stop: 10 });

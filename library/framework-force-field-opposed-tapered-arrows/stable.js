@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ForceFieldBody, layoutForceField } from "./framework-force-field-opposed-tapered-arrows.jsx";
 
 export const id = "framework-force-field-opposed-tapered-arrows";

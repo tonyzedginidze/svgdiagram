@@ -8,7 +8,7 @@ import {
   requireList,
   requiredText,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Body, layoutDiagram } from "./framework-opposed-fans-shared-core.jsx";
 export const id = "framework-opposed-fans-shared-core";
 export const systemInstruction =

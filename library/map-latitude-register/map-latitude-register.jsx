@@ -3,7 +3,7 @@ import {
   Badge, Connector, Marker, Surface, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, badgeDimensions,
   evenCeil, geographicMap, markerExtent, measureBadgeLabel, measureLines, mixHex, readableInk, roundCoordinate, seriesColors,
   styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const map = geographicMap({ width: 480, height: 256, padding: 24 });
 const PIN_REACH = markerExtent("sm");

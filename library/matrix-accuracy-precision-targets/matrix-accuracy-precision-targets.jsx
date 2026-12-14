@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, roundCoordinate, seededRandom, styleText,
   sumAmounts, useTheme, valueScale, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One target per quadrant: its outer ring's radius, the inset of the target in its card, the gap from the target to the
 // method's name, and the gap between cards.

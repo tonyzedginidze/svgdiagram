@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FramedIsometricCubeBody, layoutFramedIsometricCube } from "./framework-framed-isometric-cube.jsx";
 
 export const id = "framework-framed-isometric-cube";

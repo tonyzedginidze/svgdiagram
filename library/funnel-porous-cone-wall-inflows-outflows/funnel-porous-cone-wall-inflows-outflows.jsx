@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SOLID_FACE_RADIUS, StyleShape, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrudedWalls, measureLines, mixHex, offsetBand,
   prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText, unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The cone lies along u (left to right); the view looks at it from the front, above and the mouth's side: a unit of
 // depth v moves alongX right and drop down the page, a unit of height z moves rise up, and drop² + rise² = 1 so a

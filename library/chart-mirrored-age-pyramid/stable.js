@@ -9,7 +9,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MirroredAgePyramidBody, layoutMirroredAgePyramid } from "./chart-mirrored-age-pyramid.jsx";
 
 export const id = "chart-mirrored-age-pyramid";

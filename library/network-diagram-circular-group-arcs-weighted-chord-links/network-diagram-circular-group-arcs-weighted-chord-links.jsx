@@ -16,7 +16,7 @@ import {
   styleText,
   textOn,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The circle the nodes sit on, before the typography scale, and the least arc length between neighbouring node centers.
 const RING = Object.freeze({ radius: 150, pitch: 62 });

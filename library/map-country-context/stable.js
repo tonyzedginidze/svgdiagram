@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields,
   GEOGRAPHIC_FEATURES, optionalText, requireChoice, requireList,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CountryContextBody, layoutCountryContext } from "./map-country-context.jsx";
 
 export const id = "map-country-context";

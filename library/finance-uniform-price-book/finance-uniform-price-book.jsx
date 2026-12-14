@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, styleText,
   readableInk, useTheme, valuePosition,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export function layoutUniformPriceBook({ unit, quantity, bids: original }, measureText, options) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([text], { measureText, style });

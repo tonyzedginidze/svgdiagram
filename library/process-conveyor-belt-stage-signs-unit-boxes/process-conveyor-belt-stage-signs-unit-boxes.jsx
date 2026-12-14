@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Connector, Surface, TextLines, TYPE_SCALE, evenCeil, mixHex, roundCoordinate, scopedId, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A carton: its front square, the gap to its neighbor, how far it recedes, and how many stand in one row.
 const BOX = Object.freeze({ size: 24, gap: 4, depthX: 15, depthY: -10, perRow: 6, rows: 3, tape: 5 });

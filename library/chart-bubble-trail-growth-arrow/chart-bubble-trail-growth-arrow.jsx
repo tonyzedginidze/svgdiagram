@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Connector, LINE_WIDTHS, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, arcPath, badgeDimensions, boxesOverlap,
   evenCeil, measureBadgeLabel, measureLines, mixHex, rampColors, roundCoordinate, roundedPolygonPath, scopedId, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The trail's centerline: a cubic curve in unit space that leaves the lower left almost level and bends up into a steep
 // climb at the upper right; samples is how finely it is cut into the polyline the discs are packed along.

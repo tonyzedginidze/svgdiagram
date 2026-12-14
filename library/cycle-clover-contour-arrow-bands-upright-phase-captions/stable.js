@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredText, requireDistinctText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredText, requireDistinctText } from "svgdiagram-ai/kit";
 import { CloverCycleBody, layoutCloverCycle } from "./cycle-clover-contour-arrow-bands-upright-phase-captions.jsx";
 
 export const id = "cycle-clover-contour-arrow-bands-upright-phase-captions";

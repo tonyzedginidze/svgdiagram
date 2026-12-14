@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requirePercentageTotal, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ExplodedStackBody, layoutExplodedStack } from "./chart-isometric-exploded-stack-ordered-share-segments.jsx";
 
 export const id = "chart-isometric-exploded-stack-ordered-share-segments";

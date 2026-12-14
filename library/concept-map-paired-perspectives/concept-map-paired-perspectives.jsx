@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Surface, TextLines, TYPE_SCALE, accentShade, itemColors, mixHex, styleText, textOn, useTheme, wrapLines } from "svgdiagram/kit";
+import { Connector, Surface, TextLines, TYPE_SCALE, accentShade, itemColors, mixHex, styleText, textOn, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 export function measure({ nodes, edges }, measureText, options) {
   const noun = label => wrapLines(label, { measureText, style: styleText(options).title, maxWidth: 140, wordCap: 600 });

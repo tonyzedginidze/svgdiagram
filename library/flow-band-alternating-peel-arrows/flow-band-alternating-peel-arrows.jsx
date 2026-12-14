@@ -3,7 +3,7 @@ import {
   LegendItem, SOLID_FACE_RADIUS, STATUS_TONES, SolidShadow, StyleShape, Surface, TYPE_SCALE, TextFitError, TextLines, TwistShade, amountFormatter, anyBoxesOverlap,
   evenCeil, extrudedWalls, measureLegendItem, measureLines, mixHex, prismFaceFills, rampColors, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The band starts height px tall for the total; every stream and the remainder are drawn on that one scale.
 const BAND = Object.freeze({ height: 240 });

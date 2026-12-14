@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredExactText, requiredText, requireChoice, nodeIds, edgeSchema, validEdges, presentationInstruction, presentationText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredExactText, requiredText, requireChoice, nodeIds, edgeSchema, validEdges, presentationInstruction, presentationText } from "svgdiagram-ai/kit";
 import { DecisionSpineBody, layoutDecisionSpine } from "./flowchart-solid-decision-spine-shared-stop-bus.jsx";
 export const id="flowchart-solid-decision-spine-shared-stop-bus";
 const text=maxLength=>({type:"string",minLength:1,maxLength}),fields={id:text(24),kind:{type:"string",enum:["decision","complete","halt"]},title:text(28)},edge=edgeSchema({id:24,edgeLabel:18},{labelled:true});edge.additionalProperties=false;edge.required=["from","to","label"];

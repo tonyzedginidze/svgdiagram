@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject,
   requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { InfinityBody, layoutInfinity } from "./cycle-infinity-two-loops-icon-stages.jsx";
 
 export const id = "cycle-infinity-two-loops-icon-stages";

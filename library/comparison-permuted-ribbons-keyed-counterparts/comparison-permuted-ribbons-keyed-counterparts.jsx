@@ -10,7 +10,7 @@ import {
   useTheme,
   itemColors,
   accentTint,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Measured dimensions for this composition.
 const MAP = Object.freeze({ padding: 24, copy: 160, gap: 220, pitch: 90 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireConnectedGraph, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredText, validEdges,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CORNERS, CubeLatticeBody, layoutCubeLattice, latticeNeighbours } from "./framework-cube-lattice-nodes.jsx";
 
 export const id = "framework-cube-lattice-nodes";

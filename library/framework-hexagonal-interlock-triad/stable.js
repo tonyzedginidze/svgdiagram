@@ -9,7 +9,7 @@ import {
   requireList,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Body, layout } from "./framework-hexagonal-interlock-triad.jsx";
 
 export const id = "framework-hexagonal-interlock-triad";

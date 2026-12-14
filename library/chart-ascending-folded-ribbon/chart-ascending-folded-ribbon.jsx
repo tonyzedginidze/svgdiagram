@@ -19,7 +19,7 @@ import {
   styleText,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Continuous folded-paper growth ribbon proportions.
 const CHART = Object.freeze({

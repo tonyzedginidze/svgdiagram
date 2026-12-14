@@ -2,7 +2,7 @@ import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BubbleTrailBody, layoutBubbleTrail, minimumTrailRadius, trailRadii } from "./chart-bubble-trail-growth-arrow.jsx";
 
 export const id = "chart-bubble-trail-growth-arrow";

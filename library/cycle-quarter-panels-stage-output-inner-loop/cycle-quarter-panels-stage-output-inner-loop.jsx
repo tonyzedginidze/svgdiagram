@@ -1,5 +1,5 @@
 import React from "react";
-import { Badge, Connector, Marker, StyleShape, Surface, TextLines, TYPE_SCALE, badgeDimensions, cardShadowReach, evenCeil, pointOnCircle, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines } from "svgdiagram/kit";
+import { Badge, Connector, Marker, StyleShape, Surface, TextLines, TYPE_SCALE, badgeDimensions, cardShadowReach, evenCeil, pointOnCircle, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines } from "svgdiagram-ai/kit";
 
 // Padding grows by SPACING_STEP per spacing step beyond compact.
 const SPACING_STEP = 4;

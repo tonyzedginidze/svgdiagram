@@ -15,7 +15,7 @@ import {
   itemColors,
   valuePosition,
   calendarDay,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const DAY_MS = 86400000;
 const PLOT = Object.freeze({ length: 380, labelWidth: 200, wordCap: 480 });
 export function layoutDateTimeline({ milestones }, measureText, options) {

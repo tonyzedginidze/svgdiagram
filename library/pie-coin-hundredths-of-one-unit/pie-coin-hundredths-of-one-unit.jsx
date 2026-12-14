@@ -2,7 +2,7 @@ import React from "react";
 import {
   TextLines, TitleBlock, TYPE_SCALE, amountFormatter, arcPath, evenCeil, measureLines, mixHex, pieCallouts, pieSlices,
   pointOnCircle, rampColors, readableInk, roundCoordinate, sectorPath, styleText, textOn, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The coin from its edge inward: the outer radius, the reeded edge and its ridges, the raised rim, the field the slices
 // divide, the hub that carries the face value, and how far its underside shows below and right of it.

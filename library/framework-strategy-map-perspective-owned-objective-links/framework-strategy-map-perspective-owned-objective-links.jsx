@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, StyleCard, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, layoutColumns, measureLines, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, StyleCard, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, layoutColumns, measureLines, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export const STRATEGY_PERSPECTIVES = Object.freeze([
   { kind: "learning-growth", label: "Learning and growth" },

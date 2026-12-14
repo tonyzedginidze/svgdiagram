@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SpiralWallBody, layoutSpiralWall } from "./process-isometric-spiral-wall-rising-segments.jsx";
 
 export const id = "process-isometric-spiral-wall-rising-segments";

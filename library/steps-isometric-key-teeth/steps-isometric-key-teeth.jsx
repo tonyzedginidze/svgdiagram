@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Callout, MARKER_SIZES, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, boxesOverlap, castShadow, contactShadow, evenCeil,
   flatFaceTransform, floorCirclePoint, isometricProjection, measureCallout, mixHex, prismFaceFills, prismFaces, ringSectorFaces,
   roundCoordinate, seriesColors, styleGeometry, styleText, textOn, uprightFaceTransform, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One grid unit spans one page pixel across and one up, in true isometric.
 const VIEW = Object.freeze({ unitX: 1, unitZ: 1 });

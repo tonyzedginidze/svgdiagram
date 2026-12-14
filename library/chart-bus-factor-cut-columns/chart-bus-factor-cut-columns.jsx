@@ -32,7 +32,7 @@ import {
   valuePosition,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every prism is one whole, plotHeight tall, its front face turned to the viewer and depthRatio of its width deep;
 // holders stack largest first and those above the majority cut lift cutGap away from those below it. A prism is at

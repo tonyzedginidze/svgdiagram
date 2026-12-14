@@ -23,7 +23,7 @@ import {
   textOn,
   useTheme,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Tapered 3D starburst cones radiating evenly from a single central vanishing apex clockwise from 12 o'clock.
 // Each cone meets its flat circular front cap at exact geometric tangencies and carries a two-digit step index

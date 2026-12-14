@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields, requireList,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { WheelRingCellsBody, layoutWheelRingCells } from "./chart-wheel-sector-ring-cells-scores-targets.jsx";
 
 export const id = "chart-wheel-sector-ring-cells-scores-targets";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { InterlockingStarBody, layoutInterlockingStar } from "./framework-interlocking-star-ribbons.jsx";
 
 export const id = "framework-interlocking-star-ribbons";

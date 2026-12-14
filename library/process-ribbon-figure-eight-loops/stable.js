@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FigureEightLoopsBody, layoutFigureEightLoops } from "./process-ribbon-figure-eight-loops.jsx";
 
 export const id = "process-ribbon-figure-eight-loops";

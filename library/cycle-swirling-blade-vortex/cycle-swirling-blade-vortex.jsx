@@ -22,7 +22,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Parametric swirling comma-blade pinwheel vortex geometry.
 const VORTEX = Object.freeze({

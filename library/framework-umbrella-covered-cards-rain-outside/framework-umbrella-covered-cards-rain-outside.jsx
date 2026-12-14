@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Surface, TextFitError, TextLines, TitleBlock, evenCeil, mixHex, roundCoordinate, seededRandom, styleGeometry, styleText, useTheme, wrapEyebrow,
   wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A card under or beside the umbrella: how wide its text may run, how far one long word may widen it, its padding, its
 // narrowest width, the room between two cards, and its corner radius.

@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PerspectiveBeamPanelsBody, layoutPerspectiveBeamPanels } from "./hub-perspective-beam-panels.jsx";
 
 export const id = "hub-perspective-beam-panels";

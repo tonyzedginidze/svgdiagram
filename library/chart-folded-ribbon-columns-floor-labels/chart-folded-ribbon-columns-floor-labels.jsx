@@ -19,7 +19,7 @@ import {
   useTheme,
   valuePosition,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor is seen corner-on, so a row runs straight across the page and every front face stands square to the viewer.
 // Floor points are [station, back]: station runs across the page in px, back recedes along the floor's -v axis (up and

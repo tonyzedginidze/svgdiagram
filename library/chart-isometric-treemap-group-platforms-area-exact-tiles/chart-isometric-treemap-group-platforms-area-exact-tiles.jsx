@@ -31,7 +31,7 @@ import {
   useTheme,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor every tile shares, in floor units (one page pixel along the projection's horizontal) at balanced type:
 // groups are bands across its length, each as long as its share of the whole and the full depth deep, so a band's top

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SuitcaseBody, layoutSuitcase } from "./comparison-suitcase-packed-overflow-scope.jsx";
 
 export const id = "comparison-suitcase-packed-overflow-scope";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, countShareText, evenCeil, itemColors, measureLines, mixHex, paletteColor,
   rampColors, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The run is seen square to its board: u runs right, z up, v out of the board toward the viewer, drawn down and left
 // these shares of a unit, so the tops and right ends of the tracks show.

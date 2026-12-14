@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FourLinkCloverLoopBody, layoutFourLinkCloverLoop } from "./cycle-four-link-clover-loop.jsx";
 
 export const id = "cycle-four-link-clover-loop";

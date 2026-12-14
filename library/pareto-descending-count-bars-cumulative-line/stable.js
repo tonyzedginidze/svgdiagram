@@ -11,7 +11,7 @@ import {
   requiredNumber,
   sumAmounts,
   optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   layoutPareto,
   ParetoBody,

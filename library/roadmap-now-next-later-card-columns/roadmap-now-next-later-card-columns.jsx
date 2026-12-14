@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Pill, STATUS_TONES, StyleCard, TitleBlock, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Pill, STATUS_TONES, StyleCard, TitleBlock, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export const HORIZONS = Object.freeze([
   Object.freeze({ id: "now", label: "Now", icon: "tabler:bolt" }),

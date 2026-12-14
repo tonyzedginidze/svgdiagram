@@ -13,7 +13,7 @@ import {
   requiredText,
   sumAmounts,
   optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CirclePackingBody, layoutCirclePacking } from "./circle-packing-nested-group-rings.jsx";
 
 const GROUPS = Object.freeze({ min: 2, max: 6 });

@@ -3,7 +3,7 @@ import {
   BULLET, BULLET_GEOMETRY, Bullet, Connector, Marker, Pill, StyleCard, Surface, TYPE_SCALE, TextLines,
   cardShadowReach, evenCeil, itemColors, markerExtent, measureLines, measurePill, placePointLabels, rampColors,
   roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // An arch rising at rise's width and falling at fall's, peaking at 1 where u is at.
 const arch = (u, at, rise, fall) => Math.exp(-(((u - at) / (u < at ? rise : fall)) ** 2));

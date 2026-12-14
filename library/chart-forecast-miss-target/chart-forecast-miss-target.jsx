@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Divider, Surface, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxesOverlap, evenCeil, measureLines, mixHex, rampColors,
   roundCoordinate, styleText, sumAmounts, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // How far past the outer ring a dart may land and still be drawn, as a multiple of that ring: the board's backing.
 export const BOARD_REACH = 1.4;

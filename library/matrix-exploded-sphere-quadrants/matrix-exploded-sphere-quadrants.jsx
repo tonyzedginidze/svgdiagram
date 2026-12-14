@@ -22,7 +22,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Exploded 3D quarter-sphere dome geometry and cross-gap dimensions.
 const SPHERE = Object.freeze({

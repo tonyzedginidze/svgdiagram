@@ -13,7 +13,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { NPS_CLASSES, NetPromoterBody, layoutNetPromoter } from "./chart-net-promoter-score-columns-class-bands-headline-scale.jsx";
 
 export const id = "chart-net-promoter-score-columns-class-bands-headline-scale";

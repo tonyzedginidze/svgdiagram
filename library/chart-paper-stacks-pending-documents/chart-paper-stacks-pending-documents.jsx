@@ -3,7 +3,7 @@ import {
   Connector, Pill, STATUS_TONES, SolidShadow, StableIcon, StyleSolid, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, boxFaces, castShadow,
   contactShadow, evenCeil, extrusionFaces, measureLines, measurePill, mixHex, prismFaceFills, roundCoordinate, scopedId, seededRandom, shadowFootprint,
   styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The desk is seen from its front, above: depth (v, toward the viewer) squashes by squash and each unit of depth toward
 // the back moves shear px right, so the desk's front edge runs straight across the page and its right end shows.

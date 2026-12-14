@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredIcon, requiredNumber, requiredText, sharesOf,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FoldedSliceRowsBody, layoutFoldedSliceRows } from "./pyramid-diagonal-slices-rows.jsx";
 
 export const id = "pyramid-diagonal-slices-rows";

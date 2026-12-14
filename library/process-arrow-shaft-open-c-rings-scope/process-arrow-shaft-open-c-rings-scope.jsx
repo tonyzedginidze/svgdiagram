@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, cylinderFaces, evenCeil, floorCirclePoint, isometricProjection, itemColors, measureLines,
   ringSectorFaces, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The arrow is drawn standing upright (its axis along z, tip at the bottom) and the whole group turns a quarter turn
 // so the axis runs left to right; a ring's outer radius on the floor is its page radius, its face an ellipse squashed

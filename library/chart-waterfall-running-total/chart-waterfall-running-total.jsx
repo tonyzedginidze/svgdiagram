@@ -1,5 +1,5 @@
 import React from 'react';
-import { layoutCategoryPlot, CategoryPlotAxes, amountFormatter, sumAmounts, Connector, TitleBlock, useTheme } from 'svgdiagram/kit';
+import { layoutCategoryPlot, CategoryPlotAxes, amountFormatter, sumAmounts, Connector, TitleBlock, useTheme } from 'svgdiagram-ai/kit';
 
 export function layoutWaterfall(parameters, measureText, options) {
   const running = parameters.changes.map((_, i) => sumAmounts([parameters.value, ...parameters.changes.slice(0, i + 1).map(entry => entry.value)]));

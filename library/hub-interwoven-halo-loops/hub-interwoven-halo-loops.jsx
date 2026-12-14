@@ -23,7 +23,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Elliptical halo loop dimensions, offsets, and central medallion geometry.
 const HALO = Object.freeze({

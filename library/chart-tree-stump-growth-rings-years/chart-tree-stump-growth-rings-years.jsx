@@ -3,7 +3,7 @@ import {
   Connector, Marker, Pill, SolidShadow, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, accentShade, amountFormatter, contactShadow, evenCeil, extrusionFaces,
   floorCirclePoint, isometricProjection, markerExtent, measureLines, measurePill, mixHex, paletteColor, readableInk, roundCoordinate, seededRandom, styleGeometry,
   styleText, sumAmounts, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The thinnest ring the stump draws, as a share of the total growth: thinner and its latewood lines merge.
 export const MIN_RING_SHARE = 0.03;

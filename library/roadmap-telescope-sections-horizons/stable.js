@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TelescopeHorizonsBody, layoutTelescopeHorizons } from "./roadmap-telescope-sections-horizons.jsx";
 
 export const id = "roadmap-telescope-sections-horizons";

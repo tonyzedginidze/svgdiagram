@@ -17,7 +17,7 @@ import {
   uprightFaceTransform,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every slab has the same depth and thickness, so its front width and its footprint are both exactly proportional to
 // its count. Each slab sits one step forward of the slab above it, exposing a strip of its top that carries the

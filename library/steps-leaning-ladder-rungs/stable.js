@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LeaningLadderBody, layoutLeaningLadder } from "./steps-leaning-ladder-rungs.jsx";
 
 export const id = "steps-leaning-ladder-rungs";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields,
   LOCATED_VALUE_PROPERTIES, locatedNodesInstruction, locatedNodesSchema, validLocatedNodes, validLocatedValueLabels,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LatitudeRegisterBody, layoutLatitudeRegister } from "./map-latitude-register.jsx";
 
 export const id = "map-latitude-register";

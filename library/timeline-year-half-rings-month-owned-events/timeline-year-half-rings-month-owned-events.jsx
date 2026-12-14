@@ -15,7 +15,7 @@ import {
   useTheme,
   anyBoxesOverlap,
   radialBoxReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const CALENDAR = Object.freeze({ inner: 110, band: 38, gap: 12 });
 export function layoutDiagram(p, measureText, options) {
   const s = styleText(options),

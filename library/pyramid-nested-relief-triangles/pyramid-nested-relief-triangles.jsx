@@ -22,7 +22,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Concentric nested relief triangle geometry.
 const PYRAMID = Object.freeze({

@@ -25,7 +25,7 @@ import {
   valueScale,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Concentric radii of the watch dial: hubRadius is the exact zero datum, scaleMaxRadius is the maximum value ring,
 // innerDotRadius and outerDotRadius hold the 5-dot color-coded sector rings, and bezel/outerRing frame the watch case.

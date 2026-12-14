@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RibbonLoopTrackBody, layoutRibbonLoopTrack } from "./process-ribbon-loop-track.jsx";
 
 export const id = "process-ribbon-loop-track";

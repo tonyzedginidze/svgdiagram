@@ -3,7 +3,7 @@ import {
   Connector, SolidShadow, StyleCard, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, castShadow, cardShadowReach, contactShadow,
   countShareText, diagonalFloorPoint, evenCeil, isometricProjection, mixHex, paletteColor, prismFaceFills, prismFaces,
   roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The tray projection: page pixels per floor unit across (unitX) and down (unitY), per unit of height (unitZ), and how far
 // each tray is turned on the floor so its front and right end both face the viewer.

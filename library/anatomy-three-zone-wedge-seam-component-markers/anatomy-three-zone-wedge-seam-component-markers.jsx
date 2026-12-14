@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, Marker, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, markerExtent, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Connector, Marker, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, markerExtent, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // Adjacent zones partition one subject; the spanning zone meets both left zones along the wedge seam, it does not enclose them.
 const ZONE = Object.freeze({ gap: 12, titleInner: 176, componentInner: 142, spanningInner: 158, wordCap: 340, badgeGap: 10, marker: "sm", markerGap: 12, componentGap: 12, seam: 24, minRow: 130 });

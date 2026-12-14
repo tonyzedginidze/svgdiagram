@@ -13,7 +13,7 @@ import {
   itemColors,
   useTheme,
   accentTint,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const RISE = Object.freeze({ pitch: 178, rise: 70, band: 42 });
 export function layoutDiagram(p, measureText, options) {
   const s = styleText(options),

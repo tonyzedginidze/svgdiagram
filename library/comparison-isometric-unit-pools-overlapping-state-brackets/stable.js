@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requiredNumber, requireChoice, presentationInstruction, presentationText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requiredNumber, requireChoice, presentationInstruction, presentationText } from "svgdiagram-ai/kit";
 import { UnitPoolsBody, layoutUnitPools } from "./comparison-isometric-unit-pools-overlapping-state-brackets.jsx";
 export const id="comparison-isometric-unit-pools-overlapping-state-brackets";
 const text=maxLength=>({type:"string",minLength:1,maxLength}),fields={kind:{type:"string",enum:["removed","retained","added"]},name:text(22),value:{type:"integer",minimum:0,maximum:24}};

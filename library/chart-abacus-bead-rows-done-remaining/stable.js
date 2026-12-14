@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AbacusBody, layoutAbacus } from "./chart-abacus-bead-rows-done-remaining.jsx";
 
 export const id = "chart-abacus-bead-rows-done-remaining";

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireChoice, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ServiceRouteEffortProfilesBody, layoutServiceRouteEffortProfiles } from "./journey-service-route-effort-profiles.jsx";
 
 export const id = "journey-service-route-effort-profiles";

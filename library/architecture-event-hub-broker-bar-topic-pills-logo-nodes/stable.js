@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, NODE_ICON_INSTRUCTION, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText,
   requireList, requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { EventHubBody, layoutEventHub } from "./architecture-event-hub-broker-bar-topic-pills-logo-nodes.jsx";
 
 export const id = "architecture-event-hub-broker-bar-topic-pills-logo-nodes";

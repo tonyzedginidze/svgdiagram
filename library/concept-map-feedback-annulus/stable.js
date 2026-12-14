@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, conceptMapInstruction, conceptMapSchema,
   presentationInstruction, presentationText, requireKnownFields, validConceptMap,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { measure, Body } from "./concept-map-feedback-annulus.jsx";
 
 export const id = "concept-map-feedback-annulus";

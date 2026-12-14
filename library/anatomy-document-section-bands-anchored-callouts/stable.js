@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText,
   presentationInstruction, presentationText, requireObject, requireList, requiredText, requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutDocumentAnatomy, DocumentAnatomyBody } from "./anatomy-document-section-bands-anchored-callouts.jsx";
 
 export const id = "anatomy-document-section-bands-anchored-callouts";

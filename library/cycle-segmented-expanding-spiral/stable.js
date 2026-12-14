@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SegmentedSpiralBody, layoutSegmentedSpiral } from "./cycle-segmented-expanding-spiral.jsx";
 
 export const id = "cycle-segmented-expanding-spiral";

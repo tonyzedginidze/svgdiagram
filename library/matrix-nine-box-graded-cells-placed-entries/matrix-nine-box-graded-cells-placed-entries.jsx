@@ -2,7 +2,7 @@ import React from "react";
 import {
   Avatar, BADGE_SIZES, Connector, LegendItem, Pill, StyleCard, Surface, TextLines, TYPE_SCALE, cardShadowReach, evenCeil, measureAvatar, measureLegendItem, measurePill,
   mixHex, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Cell sizing: the narrowest cell's content width, the widest an entry's or cell name's text may wrap to, and the space
 // between the three columns and rows of cells (a card shadow's reach is added to it).

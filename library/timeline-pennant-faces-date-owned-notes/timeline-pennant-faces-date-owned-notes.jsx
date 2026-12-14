@@ -10,7 +10,7 @@ import {
   accentTint,
   useTheme,
   textOn,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const PENNANT = Object.freeze({ faceHeight: 74, minPitch: 154 });
 export function layoutDiagram(p, measureText, options) {
   const s = styleText(options),

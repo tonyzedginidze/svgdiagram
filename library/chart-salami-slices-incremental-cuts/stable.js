@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SalamiSlicesBody, layoutSalamiSlices } from "./chart-salami-slices-incremental-cuts.jsx";
 
 export const id = "chart-salami-slices-incremental-cuts";

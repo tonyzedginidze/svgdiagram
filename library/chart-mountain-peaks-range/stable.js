@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MountainRangeBody, layoutMountainRange } from "./chart-mountain-peaks-range.jsx";
 
 export const id = "chart-mountain-peaks-range";

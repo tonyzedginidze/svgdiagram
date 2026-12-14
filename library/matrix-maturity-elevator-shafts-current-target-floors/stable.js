@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ElevatorBody, layoutElevators } from "./matrix-maturity-elevator-shafts-current-target-floors.jsx";
 
 export const id = "matrix-maturity-elevator-shafts-current-target-floors";

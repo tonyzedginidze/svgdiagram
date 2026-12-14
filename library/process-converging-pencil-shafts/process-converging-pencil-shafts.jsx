@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Pill, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, measurePill, mixHex, paletteColor, roundCoordinate,
   scopedId, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Converging faceted pencil geometry centered at x = 0 with y = 0 at the top of the fanning upper shafts.
 // Upper shafts span shaftWidth each separated by upperGap, then fold inward over foldHeight into count contiguous

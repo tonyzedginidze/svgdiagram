@@ -8,7 +8,7 @@ import {
   requireKnownFields,
   seriesSchema,
   validSeries,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { StackedAreaBody, layoutStackedArea } from "./chart-isometric-stacked-area-joined-component-bands.jsx";
 
 export const id = "chart-isometric-stacked-area-joined-component-bands";

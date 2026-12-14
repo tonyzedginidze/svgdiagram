@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList, requiredExactText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { measure, Body } from "./people-succession-cover.jsx";
 
 export const id = "people-succession-cover";

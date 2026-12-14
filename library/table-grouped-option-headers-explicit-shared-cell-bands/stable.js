@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredExactText, requiredText, presentationInstruction, presentationText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredExactText, requiredText, presentationInstruction, presentationText } from "svgdiagram-ai/kit";
 import { SharedCellsBody, layoutSharedCells } from "./table-grouped-option-headers-explicit-shared-cell-bands.jsx";
 export const id="table-grouped-option-headers-explicit-shared-cell-bands";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),groupFields={id:text(24),name:text(24)},columnFields={id:text(24),group:text(24),label:text(20)},rowFields={id:text(24),label:text(24)},cellFields={row:text(24),columns:{type:'array',minItems:1,maxItems:4,uniqueItems:true,items:text(24)},value:text(44)};

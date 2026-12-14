@@ -1,4 +1,4 @@
-import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requiredText, requiredNumber, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram/kit';
+import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requiredText, requiredNumber, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram-ai/kit';
 import { renderBody } from './chart-gauge-arc-target.jsx';
 export const id = 'chart-gauge-arc-target';
 export const systemInstruction = "Show a supplied finite value on an explicitly bounded semicircular scale. Finite start must be less than finite end, and value must lie within those bounds. Label up to 28 characters names the measure. An optional finite target within the same bounds adds a tick and a labeled target; give targetLabel up to 16 characters exactly when target is given, naming it in the request's own terms and language, such as Target or Goal. Never invent bounds or a target. Optional prefix up to 3 characters and suffix up to 12 preserve supplied units; omit unknown units. All numeric values and targets must come from the request. " + presentationInstruction("that names the subject");

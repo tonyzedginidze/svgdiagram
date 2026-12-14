@@ -25,7 +25,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Concentric semicircular dome geometry and outer structural marker rail.
 const ARC = Object.freeze({

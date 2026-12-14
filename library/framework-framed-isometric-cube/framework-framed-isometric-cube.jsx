@@ -25,7 +25,7 @@ import {
   uprightFaceTransform,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // True 30-degree isometric cube geometry: separated Y-miter panels, extruded frame thickness, and recessed coffer depth.
 const CUBE = Object.freeze({

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, badgeDimensions, evenCeil, markerExtent, measureLines,
   roundCoordinate, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Each slot holds one entrant in one round: its name wrapped to name px in bodyStrong at the outer edge, its score in that
 // round's match in smallStrong at the inner edge (toward the final), scoreGap px apart, inside padX and padY.

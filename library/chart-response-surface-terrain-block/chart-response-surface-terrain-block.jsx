@@ -28,7 +28,7 @@ import {
   valuePosition,
   valueScale,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const SQRT3 = Math.sqrt(3);
 // The floor each input axis spans (px along u or v), widened up to maxSpan when close samples need room for their tick

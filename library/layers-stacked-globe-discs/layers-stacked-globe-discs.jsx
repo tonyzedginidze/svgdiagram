@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, SolidShadow, measureBadgeLabel, StyleSolid, Surface, TYPE_SCALE, TextLines, contactShadow, cylinderFaces, evenCeil, isometricProjection, mixHex, roundCoordinate, seriesColors,
   styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: one grid unit is unitX across and unitY deep on the page, so a disc's top reads as a flat ellipse.
 const VIEW = Object.freeze({ unitX: Math.SQRT1_2, unitY: Math.SQRT1_2 * 0.3, unitZ: 1 });

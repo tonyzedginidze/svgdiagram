@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Surface, TYPE_SCALE, TextLines, accentTint, amountFormatter, measureLines, roundCoordinate, styleGeometry,
   styleText, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The group name column before the typography scale, widened by wordCap for one long word.
 const NAME = Object.freeze({ width: 160, wordCap: 280 });

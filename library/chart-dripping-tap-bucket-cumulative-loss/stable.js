@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DrippingBucketBody, layoutDrippingBucket } from "./chart-dripping-tap-bucket-cumulative-loss.jsx";
 
 export const id = "chart-dripping-tap-bucket-cumulative-loss";

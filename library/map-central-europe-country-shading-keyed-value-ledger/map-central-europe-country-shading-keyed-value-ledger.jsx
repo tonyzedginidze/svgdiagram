@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, Marker, TextLines, TitleBlock, ColorScale, wrapLines, wrapTitleBlock, measureMarkerLabel, measureColorScale, amountFormatter, useTheme, mixHex, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, Marker, TextLines, TitleBlock, ColorScale, wrapLines, wrapTitleBlock, measureMarkerLabel, measureColorScale, amountFormatter, useTheme, mixHex, evenCeil } from "svgdiagram-ai/kit";
 import { COUNTRIES, MAP_SIZE } from "./geography.js";
 
 const MAP=Object.freeze({margin:18,ledgerGap:30,keyGap:12,rowGap:14,headingGap:22,scaleGap:20});

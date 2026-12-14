@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DOOR_KINDS, StairDoorsBody, layoutStairDoors } from "./steps-isometric-stair-doors-open-status.jsx";
 
 export const id = "steps-isometric-stair-doors-open-status";

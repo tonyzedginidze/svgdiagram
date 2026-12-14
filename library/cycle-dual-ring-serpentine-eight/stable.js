@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DualRingSerpentineBody, layoutDualRingSerpentine } from "./cycle-dual-ring-serpentine-eight.jsx";
 
 export const id = "cycle-dual-ring-serpentine-eight";

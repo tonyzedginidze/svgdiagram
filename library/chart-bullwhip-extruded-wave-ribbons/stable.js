@@ -8,7 +8,7 @@ import {
   optionalUnit,
   seriesSchema,
   validSeries,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutWaveRibbons, WaveRibbonsBody, RANGE_SPREAD } from "./chart-bullwhip-extruded-wave-ribbons.jsx";
 
 export const id = "chart-bullwhip-extruded-wave-ribbons";

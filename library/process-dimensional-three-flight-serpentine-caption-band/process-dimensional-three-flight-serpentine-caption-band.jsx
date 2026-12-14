@@ -16,7 +16,7 @@ import {
   visibleParts,
   wrapTitleBlock,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const BAND = Object.freeze({
   captionWidth: 224,

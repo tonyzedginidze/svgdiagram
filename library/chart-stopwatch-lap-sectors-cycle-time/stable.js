@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber,
   requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { StopwatchLapsBody, layoutStopwatchLaps } from "./chart-stopwatch-lap-sectors-cycle-time.jsx";
 
 export const id = "chart-stopwatch-lap-sectors-cycle-time";

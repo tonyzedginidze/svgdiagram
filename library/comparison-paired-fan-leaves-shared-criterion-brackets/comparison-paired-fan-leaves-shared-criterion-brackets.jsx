@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, seriesColors, styleText, TextLines, StyleShape, StyleSolid, prismFaces, diagonalFloorPoint, isometricProjection, unionParts, wrapLines, pointOnCircle, radialBoxReach, sectorPath, visibleParts, intersectParts, TextFitError, styleGeometry, useTheme, mixHex, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, seriesColors, styleText, TextLines, StyleShape, StyleSolid, prismFaces, diagonalFloorPoint, isometricProjection, unionParts, wrapLines, pointOnCircle, radialBoxReach, sectorPath, visibleParts, intersectParts, TextFitError, styleGeometry, useTheme, mixHex, evenCeil } from "svgdiagram-ai/kit";
 const DEPTH=12;
 function solidFaces(points){const faces=prismFaces(isometricProjection({x:0,y:DEPTH,unitX:1,unitZ:1}),points.map(([x,y])=>diagonalFloorPoint([x,y*Math.sqrt(3)])),0,DEPTH);return{top:faces.top,sides:unionParts(faces.sides.map(face=>face.points)).map(part=>{if(part.length!==1)throw new TextFitError('Curved exterior walls must have no interior holes');return{facing:'round',points:part[0]};})};}
 

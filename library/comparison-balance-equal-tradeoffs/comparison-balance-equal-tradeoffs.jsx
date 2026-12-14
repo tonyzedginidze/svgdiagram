@@ -1,5 +1,5 @@
 import React from 'react';
-import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, cardShadowReach, StyleCard, StyleShape, Connector, itemColors, useTheme } from 'svgdiagram/kit';
+import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, cardShadowReach, StyleCard, StyleShape, Connector, itemColors, useTheme } from 'svgdiagram-ai/kit';
 
 const PAN_HALF_WIDTH = 62;
 

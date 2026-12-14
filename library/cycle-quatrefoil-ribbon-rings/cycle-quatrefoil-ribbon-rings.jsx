@@ -3,7 +3,7 @@ import {
   Connector, StableIcon, LINE_WIDTHS, Marker, Surface, TYPE_SCALE, TextLines, accentShade, accentTint,
   evenCeil, itemColors, markerExtent, mixHex, rampColors, roundCoordinate, scopedId, styleText,
   textOn, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Quatrefoil 2x2 C1-tangent ribbon knot dimensions.
 const KNOT = Object.freeze({

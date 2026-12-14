@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TYPE_SCALE, amountFormatter, decimalIntegerGrid, evenCeil, measureLines, mixHex, rationalNumber, readableInk,
   styleText, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export function observedClaimsRows(cohorts, observations) {
   return cohorts.map(({ label }) => ({

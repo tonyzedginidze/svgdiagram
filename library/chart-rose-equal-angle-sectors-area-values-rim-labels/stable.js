@@ -9,7 +9,7 @@ import {
   requireKnownFields,
   requireList,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RoseBody, layoutRose } from "./chart-rose-equal-angle-sectors-area-values-rim-labels.jsx";
 
 export const id = "chart-rose-equal-angle-sectors-area-values-rim-labels";

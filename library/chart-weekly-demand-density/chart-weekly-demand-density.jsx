@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, densityContours, evenCeil,
   mixHex, readableInk, roundCoordinate, scopedId, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const FIELD = Object.freeze({ width: 510, pitch: 35, hours: 24, band: 4, hist: 54, margin: 12, gap: 18 });
 const DAY = 1440;

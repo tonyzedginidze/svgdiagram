@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireObject, seriesSchema, validSeries } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireObject, seriesSchema, validSeries } from "svgdiagram-ai/kit";
 import { StackedPrismColumnsBody, layoutStackedPrismColumns } from "./chart-isometric-stacked-prism-columns-segment-values.jsx";
 
 export const id = "chart-isometric-stacked-prism-columns-segment-values";

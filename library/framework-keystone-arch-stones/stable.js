@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { KeystoneArchBody, layoutKeystoneArch } from "./framework-keystone-arch-stones.jsx";
 
 export const id = "framework-keystone-arch-stones";

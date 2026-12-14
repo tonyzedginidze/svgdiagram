@@ -2,7 +2,7 @@ import React from "react";
 import {
   Callout, SolidShadow, StyleShape, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TitleBlock, contactShadow, evenCeil, measureCallout, mixHex, roundCoordinate,
   seriesColors, spreadLabels, styleGeometry, styleText, useTheme, visibleParts, wordFitWidth, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A round brilliant cut in Tolkowsky's proportions, in girdle radii: the table's corner radius, how far the star points
 // reach from the table's edge toward the girdle, the crown and pavilion angles in degrees, the girdle's thickness, and how

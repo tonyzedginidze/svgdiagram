@@ -3,7 +3,7 @@ import {
   Connector, LegendItem, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil,
   isometricPaintOrder, isometricProjection, measureLegendItem, mixHex, scopedId, styleGeometry,
   styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const CASE = Object.freeze({ u: 22, v: 12, z: 24, pad: 0.19, height: 0.66, cut: 0.24, floor: 0.15, foot: 9, gap: 32 });
 const SLOT = Object.freeze({ pitch: 0.87, side: 0.66, height: 0.76, seam: 0.09 });

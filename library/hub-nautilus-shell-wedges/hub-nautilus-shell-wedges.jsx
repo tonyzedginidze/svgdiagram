@@ -22,7 +22,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Nautilus shell radial wedge geometry.
 const SHELL = Object.freeze({

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ScenarioRegretReliefBody, layoutScenarioRegretRelief } from "./matrix-scenario-regret-relief.jsx";
 
 export const id = "matrix-scenario-regret-relief";

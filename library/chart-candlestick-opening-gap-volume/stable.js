@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, calendarDay, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CandlestickOpeningGapVolumeBody, layoutCandlestickOpeningGapVolume } from "./chart-candlestick-opening-gap-volume.jsx";
 
 export const id = "chart-candlestick-opening-gap-volume";

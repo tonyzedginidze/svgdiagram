@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, NODE_ICON_INSTRUCTION, STABLE_RESPONSE_PROPERTIES, edgeSchema, nodeIds, nodeSchema, optionalText, orderColumns,
   presentationInstruction, presentationText, requireList, requireObject, requiredText, validEdges, validNode,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GroupsBody, layoutGroups } from "./architecture-grouped-panels-region-boundary-logo-nodes.jsx";
 
 export const id = "architecture-grouped-panels-region-boundary-logo-nodes";

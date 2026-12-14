@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DetourSpliceDistanceBody, layoutDetourSpliceDistance, sharedEnds } from "./map-detour-splice-distance.jsx";
 
 export const id = "map-detour-splice-distance";

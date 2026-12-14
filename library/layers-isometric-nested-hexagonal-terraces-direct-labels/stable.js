@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredText, requireDistinctText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredText, requireDistinctText } from "svgdiagram-ai/kit";
 import { HexTerracesBody, layoutHexTerraces } from "./layers-isometric-nested-hexagonal-terraces-direct-labels.jsx";
 
 export const id = "layers-isometric-nested-hexagonal-terraces-direct-labels";

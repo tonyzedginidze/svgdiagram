@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, evenCeil, extrusionFaces, mixHex, roundCoordinate, scopedId, styleGeometry,
   styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The oblique view: flow runs straight right along -v, and one unit of depth (u, toward the viewer) moves depthX right
 // and depthY down, so the viewer stands above the near upstream corner and sees each screen's upstream face.

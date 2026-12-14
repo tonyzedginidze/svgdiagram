@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ZipperBody, layoutZipper } from "./comparison-zipper-joined-open-pairs.jsx";
 
 export const id = "comparison-zipper-joined-open-pairs";

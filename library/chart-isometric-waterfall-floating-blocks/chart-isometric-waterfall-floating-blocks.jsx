@@ -21,7 +21,7 @@ import {
   useTheme,
   valuePosition,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Blocks stand corner-on in one row across the page on the floor's diagonal, so every floor point sits at one page
 // height and a block's page height reads as its amount. Footprints are unit squares; only height encodes amounts.

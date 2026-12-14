@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requiredExactText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FreightResponsibilityBody, layoutFreightResponsibility } from "./logistics-freight-responsibility.jsx";
 
 export const id = "logistics-freight-responsibility";

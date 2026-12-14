@@ -2,7 +2,7 @@ import React from "react";
 import {
   SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, TitleBlock, boxFaces, centeredBaseline, contactShadow, evenCeil,
   measureLines, mixHex, roundCoordinate, scopedId, seriesColors, styleGeometry, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // World coordinates are [across, forward, height]: across runs right on the page, forward toward the viewer, height up.
 // Front faces stand parallel to the page; one unit of depth recedes `recede` page px up and to the right at `angle`

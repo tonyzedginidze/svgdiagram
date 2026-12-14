@@ -11,7 +11,7 @@ import {
   requiredExactText,
   requiredNumber,
   validNumericAxis,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MarginalScatterBody, layoutMarginalScatter } from "./chart-scatter-marginal-distributions-shared-scales.jsx";
 
 export const id = "chart-scatter-marginal-distributions-shared-scales";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, Pill, SOLID_FACE_RADIUS, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, evenCeil, extrusionFaces, markerExtent,
   measureLines, measurePill, mixHex, monotoneTangents, offsetBand, prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The track is seen from the front, slightly above and to the left: each px of depth recedes shear px right and
 // squash px up.

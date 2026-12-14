@@ -1,7 +1,7 @@
 import React from "react";
 import {
   TextLines, TYPE_SCALE, evenCeil, itemColors, mixHex, roundCoordinate, scopedId, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The fold: how far a far crease sits above a near one, which sets the slant of every panel.
 const FOLD = Object.freeze({ rise: 30 });

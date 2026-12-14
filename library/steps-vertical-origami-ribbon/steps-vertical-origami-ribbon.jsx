@@ -21,7 +21,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Continuous vertical accordion-folded origami ribbon proportions.
 const RIBBON = Object.freeze({

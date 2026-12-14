@@ -4,7 +4,7 @@ import {
   floorCirclePoint, isometricProjection, mixHex, prismFaces, ringSectorFaces,
   styleGeometry, useTheme, wrapTitleBlock,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 // Roof captions fit inside the true annular body of each arrow, away from its notch and its directional tip.
 const RING = Object.freeze({ margin: 18, radius: 160, step: 8, maximum: 480, innerShare: 0.35, gap: 3, tip: 14, height: 20, plinth: 10, padding: 10 });
 const TREATMENT = Object.freeze({ cardFill: "solid", borderWeight: "none", shadow: "none", spacing: "compact", cardShape: "square" });

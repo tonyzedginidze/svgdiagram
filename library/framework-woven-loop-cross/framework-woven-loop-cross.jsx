@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, TYPE_SCALE, TitleBlock, badgeDimensions, evenCeil, itemColors, mixHex, roundCoordinate, scopedId, styleGeometry, styleText, useTheme,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The four hairpin loops, described for the top loop and turned a quarter clockwise for each next one. width is every
 // band's width; frame the offset of each loop's long leg from the center, so the four long legs frame the central

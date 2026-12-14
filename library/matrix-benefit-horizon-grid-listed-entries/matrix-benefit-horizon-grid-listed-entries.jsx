@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, BULLET, BULLET_GEOMETRY, Badge, Bullet, Rating, StyleCard, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, cardShadowReach, evenCeil,
   ratingDimensions, roundedPolygonPath, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Cells: the narrowest content width, the width an entry name wraps to and may widen to for one long word (in body
 // text; a larger header style widens it in proportion), the inset

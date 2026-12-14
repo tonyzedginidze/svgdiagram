@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PuzzleCycleBody, layoutPuzzleCycle } from "./cycle-puzzle-ring-stages.jsx";
 
 export const id = "cycle-puzzle-ring-stages";

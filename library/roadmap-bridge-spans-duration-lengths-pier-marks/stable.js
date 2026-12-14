@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BridgeBody, SPAN, layoutBridge, spanLengths } from "./roadmap-bridge-spans-duration-lengths-pier-marks.jsx";
 
 export const id = "roadmap-bridge-spans-duration-lengths-pier-marks";

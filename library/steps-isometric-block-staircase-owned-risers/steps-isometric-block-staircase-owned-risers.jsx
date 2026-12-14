@@ -16,7 +16,7 @@ import {
   isometricProjection,
   isometricPaintOrder,
   uprightFaceTransform,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Screen drop per unit of horizontal run along a block edge: true isometric 30° edges.
 const SLOPE = 1 / Math.sqrt(3);

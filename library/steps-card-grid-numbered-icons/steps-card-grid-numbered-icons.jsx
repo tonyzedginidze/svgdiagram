@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, StyleCard, TextLines, TitleBlock, TYPE_SCALE, evenCeil, gridCells, itemColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, StyleCard, TextLines, TitleBlock, TYPE_SCALE, evenCeil, gridCells, itemColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // Cards reserve a separate icon-and-number header; long title words can grow the shared text width.
 const CARD = Object.freeze({ minTextWidth: 180, textWidth: 224, wordCap: 360 });

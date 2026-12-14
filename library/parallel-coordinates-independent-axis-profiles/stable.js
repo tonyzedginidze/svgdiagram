@@ -10,7 +10,7 @@ import {
   PLOT_STYLE_OPTIONS,
   requiredNumber,
   optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   layoutParallelCoordinates,
   ParallelCoordinatesBody,

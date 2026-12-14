@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText,
   requireList, requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PillarsBody, layoutPillars } from "./framework-pillars-roof-foundation-icon-points.jsx";
 
 export const id = "framework-pillars-roof-foundation-icon-points";

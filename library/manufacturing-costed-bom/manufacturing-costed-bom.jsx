@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Connector, TextLines, TYPE_SCALE, amountFormatter, badgeDimensions, evenCeil, measureBadgeLabel, measureLines,
   mixHex, pointOnCircle, sectorPath, seriesColors, styleText, sumAmountProducts, sumAmounts, textOn, useTheme, valuePosition, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const RINGS = { minHole: 46, groupWidth: 25, gap: 2, partWidth: 35 };
 const PAD = 8;

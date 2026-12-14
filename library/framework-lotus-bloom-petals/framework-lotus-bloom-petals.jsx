@@ -23,7 +23,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Lotus bloom geometry (relative to stem origin 0, 0).
 const LOTUS = Object.freeze({

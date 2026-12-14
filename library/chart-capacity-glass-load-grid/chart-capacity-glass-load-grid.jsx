@@ -21,7 +21,7 @@ import {
   sumAmounts,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One capacity box per crossing: its width across the page, its shallow depth, and how far the booked column inside
 // stands in from the glass on every side, so it reads as held inside the box.

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, StyleShape, StyleSolid, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, boxFaces, evenCeil, extrusionFaces, markerExtent,
   mixHex, paletteColor, roundCoordinate, styleGeometry, styleText, useTheme, valueScale, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: an oblique projection that keeps the paper's plane (v = 0) undistorted, with depth (v, toward the viewer)
 // running left by skewX and down by skewY page pixels per unit, so the drum's top and right sides show.

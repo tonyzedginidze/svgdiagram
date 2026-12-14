@@ -14,7 +14,7 @@ import {
   spreadLabels,
   markerExtent,
   LINE_WIDTHS,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Factor columns: factor labels keep to two lines while the columns fit within the plot budget and narrow to three lines
 // when they do not; labels that cannot fit the budget even in three lines alternate between two rows, so each may span

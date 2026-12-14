@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText,
   requireAllOrNone, requireChoice, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ALIGNMENT_KINDS, ALIGNMENT_KIND_IDS, BLOCKS, BLOCK_IDS, GROUP_FIELDS, SevenSBody, layoutSevenS } from "./framework-seven-s-hard-soft-linked-nodes.jsx";
 
 export const id = "framework-seven-s-hard-soft-linked-nodes";

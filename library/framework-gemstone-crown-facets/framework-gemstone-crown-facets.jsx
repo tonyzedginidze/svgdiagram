@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, LINE_WIDTHS, Marker, Surface, TYPE_SCALE, TextLines, evenCeil, markerExtent, measureBadgeLabel, mixHex, roundCoordinate,
   seriesColors, spreadLabels, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A brilliant cut with twice as many sides as pillars, as fractions of the girdle radius: the table's radius, the crown's
 // height above the girdle, the girdle band's thickness and the pavilion's depth below it to the culet. Star facets reach

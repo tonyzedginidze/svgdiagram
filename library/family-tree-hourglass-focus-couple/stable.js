@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, ancestorTree, descendantTree, familyInstruction, familySchema, flattenTree, presentationInstruction,
   presentationText, requireEveryPerson, requireObject, validFamily,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HourglassBody, layoutHourglass } from "./family-tree-hourglass-focus-couple.jsx";
 
 export const id = "family-tree-hourglass-focus-couple";

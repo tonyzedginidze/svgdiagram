@@ -13,7 +13,7 @@ import {
   requireObject,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ConeRingBody, layoutConeRing } from "./hub-cone-core-sector-ring.jsx";
 
 export const id = "hub-cone-core-sector-ring";

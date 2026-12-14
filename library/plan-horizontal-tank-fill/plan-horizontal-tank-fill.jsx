@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, arcPath, evenCeil, mixHex, pointOnCircle, scopedId,
   seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const pad=19, frontRadius=90, span=356;
 const extrusion={x:64,y:-18};

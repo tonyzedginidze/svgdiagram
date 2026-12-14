@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredExactText, requiredIcon, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredExactText, requiredIcon, requiredText } from "svgdiagram-ai/kit";
 import { ConvergingTracksBody, layoutConvergingTracks } from "./process-parallel-track-ribbons-shared-convergence.jsx";
 
 export const id = "process-parallel-track-ribbons-shared-convergence";

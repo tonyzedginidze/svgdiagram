@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, measureLines, mixHex, placePointLabels, roundCoordinate, sectorPath,
   seriesColors, styleGeometry, styleText, useTheme, valueScale, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The plot's smallest width and height before tick labels or bin counts widen it; tickGap separates tick labels from
 // the axis; axis names wrap at nameWidth (the y name, set left of its ticks and centered on the plot, at yNameWidth),

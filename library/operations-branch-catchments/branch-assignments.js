@@ -1,4 +1,4 @@
-import { decimalIntegerGrid } from "svgdiagram/kit";
+import { decimalIntegerGrid } from "svgdiagram-ai/kit";
 
 export function assignBranchIndexes(branches, locations) {
   const { values } = decimalIntegerGrid([...branches, ...locations].flatMap(({ x, y }) => [x, y]));

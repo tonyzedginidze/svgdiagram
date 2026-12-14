@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, StyleCard, Surface, TextLines, evenCeil, itemColors,
   markerExtent, stackOffsets, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const TEXT = Object.freeze({ topic: 176, branch: 152, item: 196, wordCap: 460 });
 const LINK = Object.freeze({ topicGap: 60, itemGap: 44, clearance: 6 });

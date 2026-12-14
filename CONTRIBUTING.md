@@ -21,7 +21,7 @@ Every template lives in its own folder under `library/<id>/`:
 ```text
 library/<id>/
   design.json        # metadata: id, title, description, usageNote, categories, sourceFile
-  <id>.jsx           # React SVG layout component importing from "svgdiagram/kit"
+  <id>.jsx           # React SVG layout component importing from "svgdiagram-ai/kit"
   stable.js          # responseSchema, validate(), systemInstruction, options, render()
   fixtures/
     canonical.json   # primary working example shown by `svgdiagram design <id>`
@@ -34,9 +34,9 @@ library/<id>/
 
 ### Rules every template must pass
 
-1. **Import only from `"react"`, `"svgdiagram/kit"`, and sibling files.** Never import internal `src/` paths or network modules.
+1. **Import only from `"react"`, `"svgdiagram-ai/kit"`, and sibling files.** Never import internal `src/` paths or network modules.
 2. **Use shared field and option names from [docs/vocabulary.md](docs/vocabulary.md).**
-3. **Keep text measurable and collision-free.** Measure labels with `measureText` / `wrapLines` from `svgdiagram/kit` instead of guessing box widths.
+3. **Keep text measurable and collision-free.** Measure labels with `measureText` / `wrapLines` from `svgdiagram-ai/kit` instead of guessing box widths.
 4. **Support light and dark themes + all 4 bundled fonts.** Read colors from `useTheme()` rather than hardcoding light-only hex values.
 5. **Reject invalid inputs strictly.** Anything forbidden by `responseSchema` (`maxLength`, `minItems`, `maxItems`, `required`, `enum`, numeric bounds) must throw in `validate()`.
 

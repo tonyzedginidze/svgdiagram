@@ -2,7 +2,7 @@ import React from "react";
 import {
   TITLE_BLOCK_STYLE, TYPE_SCALE, TextLines, TitleBlock, accentShade, amountFormatter, evenCeil, measureLines, mixHex, roundCoordinate, roundedRectPath, scopedId, seriesColors, styleGeometry, styleText, useTheme,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Ten cells of ten percent each, width by height, gap apart and gap in from the well's edge.
 const CELL = Object.freeze({ count: 10, width: 26, height: 50, gap: 5, radius: 4, front: 1.5 });

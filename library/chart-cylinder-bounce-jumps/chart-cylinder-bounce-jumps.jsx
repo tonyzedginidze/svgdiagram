@@ -33,7 +33,7 @@ import {
   useTheme,
   valuePosition,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Cylinders stand along the floor's diagonal, a pitch apart in floor units, each a radius wide, so a jump has room to
 // rise between neighbours. The tallest stands plotHeight pixels; every other height is exactly proportional on one zero

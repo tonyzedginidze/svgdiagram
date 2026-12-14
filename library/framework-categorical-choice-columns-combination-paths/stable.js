@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CombinationPathsBody, layoutCombinationPaths } from "./framework-categorical-choice-columns-combination-paths.jsx";
 
 export const id = "framework-categorical-choice-columns-combination-paths";

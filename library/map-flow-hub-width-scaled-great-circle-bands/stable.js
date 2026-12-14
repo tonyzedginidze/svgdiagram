@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LOCATED_NODE_TEXT, LOCATED_VALUE_PROPERTIES, STABLE_RESPONSE_PROPERTIES, locatedNodesInstruction, locatedNodesSchema, presentationInstruction,
   presentationText, requireDistinctText, requireKnownFields, requiredNumber, requiredText, validLocatedNodes, validLocatedValueLabels,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FlowMapBody, layoutFlowMap } from "./map-flow-hub-width-scaled-great-circle-bands.jsx";
 
 export const id = "map-flow-hub-width-scaled-great-circle-bands";

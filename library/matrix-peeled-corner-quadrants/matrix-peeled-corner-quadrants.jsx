@@ -22,7 +22,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometry of each peeled-corner quadrant tile in local [0, size] x [0, size] space (top-left peeled, mirrored 4 ways).
 const TILE = Object.freeze({

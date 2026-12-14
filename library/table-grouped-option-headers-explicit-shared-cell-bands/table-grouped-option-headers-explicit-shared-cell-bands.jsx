@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, Surface, TextLines, Connector, wrapLines, useTheme, itemColors, mixHex, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, Surface, TextLines, Connector, wrapLines, useTheme, itemColors, mixHex, evenCeil } from "svgdiagram-ai/kit";
 
 const TABLE=Object.freeze({column:116,rowWidth:126,inset:14,gutter:4,headerGap:8,rowGap:8,margin:16});
 export function layoutSharedCells(parameters,measureText, options = {}){

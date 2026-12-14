@@ -10,7 +10,7 @@ import {
   validSeries,
   sumAmounts,
   optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutMarimekko, MarimekkoBody } from "./chart-marimekko-variable-width-columns-stacked-shares.jsx";
 
 export const id = "chart-marimekko-variable-width-columns-stacked-shares";

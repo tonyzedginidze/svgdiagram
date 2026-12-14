@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { ADOPTER_SEGMENTS, AdoptionCurveBody, layoutAdoptionCurve } from "./framework-adoption-lifecycle-bell-segments-chasm-gap.jsx";
 
 export const id = "framework-adoption-lifecycle-bell-segments-chasm-gap";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, SOLID_FACE_RADIUS, SolidShadow, StyleShape, Surface, TYPE_SCALE, TextLines, badgeDimensions, evenCeil, extrudedWalls, measureLines, mixHex,
   offsetBand, pointOnCircle, prismFaceFills, rampColors, roundCoordinate, styleGeometry, styleText, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every band is a strip of material lying on the floor: width is its narrowest across (grown to hold the title line with
 // textPad above and below), gap the floor left between neighbours, depth the thickness its down-facing edges show

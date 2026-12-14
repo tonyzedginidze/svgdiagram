@@ -1,4 +1,4 @@
-import { PanelColumnsBody, layoutPanelColumns, mixHex, readableInk } from "svgdiagram/kit";
+import { PanelColumnsBody, layoutPanelColumns, mixHex, readableInk } from "svgdiagram-ai/kit";
 
 export { PanelColumnsBody as ZonesBody };
 

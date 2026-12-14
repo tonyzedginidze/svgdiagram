@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, mixHex, readableInk, roundCoordinate, seriesColors, styleText,
   sumAmounts, useTheme, valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 export function sharedEnds(reference,alternate) {
   let prefix=0,suffix=0;
   const limit=Math.min(reference.length,alternate.length);

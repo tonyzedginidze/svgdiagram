@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, StyleSolid, TextLines, TitleBlock, Marker, Connector, TextFitError, wrapLines, wrapTitleBlock, ringSectorFaces, ringSectorPaintOrder, isometricProjection, sharesOf, shareTexts, sumAmounts, amountFormatter, useTheme, seriesColors, mixHex, styleGeometry, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, StyleSolid, TextLines, TitleBlock, Marker, Connector, TextFitError, wrapLines, wrapTitleBlock, ringSectorFaces, ringSectorPaintOrder, isometricProjection, sharesOf, shareTexts, sumAmounts, amountFormatter, useTheme, seriesColors, mixHex, styleGeometry, evenCeil } from "svgdiagram-ai/kit";
 const DONUT=Object.freeze({thickness:18,band:54,gap:54,padding:10,margin:18,rowGap:16});
 export function layoutTwinDonuts(parameters,measureText,options={}){
  const wrap=(text,style,width)=>wrapLines(text,{style,maxWidth:width,wordCap:Infinity,measureText}),format=amountFormatter(parameters.series.flatMap(series=>series.values)),label=wrap(parameters.label,styleText(options).title,170),unit=wrap(parameters.unit,TYPE_SCALE.body,170),categories=parameters.categories.map(name=>wrap(name,styleText(options).title,170));

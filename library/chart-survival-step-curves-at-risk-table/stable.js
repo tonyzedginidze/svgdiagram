@@ -10,7 +10,7 @@ import {
   requiredExactText,
   requiredNumber,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutSurvival, SurvivalBody } from "./chart-survival-step-curves-at-risk-table.jsx";
 
 export const id = "chart-survival-step-curves-at-risk-table";

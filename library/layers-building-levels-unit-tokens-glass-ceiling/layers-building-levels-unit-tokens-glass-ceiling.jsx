@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, countShareText, cylinderFaces, evenCeil,
   isometricPaintOrder, isometricProjection, roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px per grid unit across and down the floor: a slightly lower eye than isometric, so a storey shows its back row
 // under less headroom; a unit of height spans as many page px as an isometric floor edge.

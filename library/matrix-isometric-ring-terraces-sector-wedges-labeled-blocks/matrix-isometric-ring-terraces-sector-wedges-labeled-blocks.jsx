@@ -30,7 +30,7 @@ import {
   visibleParts,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // True isometric floor, one page pixel across per grid unit, so terrace sizes read as page sizes.
 const UNIT = Object.freeze({ unitX: 1, unitY: 1 / Math.sqrt(3), unitZ: 1 });

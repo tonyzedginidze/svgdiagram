@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, Pill, STATUS_TONES, StyleCard, Surface, TYPE_SCALE, TextLines, accentTint, anyBoxesOverlap, cardShadowReach,
   evenCeil, markerDimensions, measurePill, pointOnCircle, roundCoordinate, segmentBoxRange, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The seven fixed elements in their fixed places: Shared values at the center, the hard elements on the upper arc and
 // the soft elements on the lower arc, clockwise from the upper left (clock degrees, 0 at the top).

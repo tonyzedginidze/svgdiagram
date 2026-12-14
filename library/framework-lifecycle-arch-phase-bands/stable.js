@@ -8,7 +8,7 @@ import {
   requireList,
   requiredText,
   requiredExactText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Body, layout } from "./framework-lifecycle-arch-phase-bands.jsx";
 export const id = "framework-lifecycle-arch-phase-bands";
 const text = (maxLength) => ({ type: "string", minLength: 1, maxLength });

@@ -1,5 +1,5 @@
 import React from "react";
-import { visibleParts, TextFitError, StyleShape, TextLines, TYPE_SCALE, styleText, rampColors, styleGeometry, useTheme, wrapLines } from "svgdiagram/kit";
+import { visibleParts, TextFitError, StyleShape, TextLines, TYPE_SCALE, styleText, rampColors, styleGeometry, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const RIBBON = Object.freeze({ width: 452, top: 14, inset: 14, taper: 54, minFace: 74, returnHeight: 28, textWidth: 174, padding: 18 });
 const TREATMENT = styleGeometry({ cardFill: "solid", borderWeight: "none", shadow: "none", spacing: "compact", typography: "balanced" });

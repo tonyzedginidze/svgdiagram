@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject,
   requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RadialCardsBody, layoutRadialCards } from "./hub-center-disc-radial-icon-cards.jsx";
 
 export const id = "hub-center-disc-radial-icon-cards";

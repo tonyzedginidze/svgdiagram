@@ -21,7 +21,7 @@ import {
   useTheme,
   valuePosition,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometry before text scaling.
 const ARC = Object.freeze({

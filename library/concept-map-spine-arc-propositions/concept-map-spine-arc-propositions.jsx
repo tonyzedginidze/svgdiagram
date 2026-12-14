@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, DASHES, Surface, TYPE_SCALE, TextLines, conceptLevels, evenCeil, measureLines, rampColors, roundCoordinate, styleGeometry, styleText, textOn,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A concept on the spine: how wide its label may run before wrapping, how far one long word may widen it, the room
 // around the label, the narrowest capsule, its largest corner radius, and the room between neighbors.

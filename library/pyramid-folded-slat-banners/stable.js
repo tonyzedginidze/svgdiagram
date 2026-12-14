@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FoldedSlatBannersBody, layoutFoldedSlatBanners } from "./pyramid-folded-slat-banners.jsx";
 
 export const id = "pyramid-folded-slat-banners";

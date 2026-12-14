@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, MARKER_SIZES, Marker, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, boxFaces, contactShadow, evenCeil,
   roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The ziggurat is seen front-on from above and to the right: one grid unit across or up spans unit page px, and one
 // unit of depth toward the viewer moves depthX px left and depthY px down, so fronts stay square and tops recede.

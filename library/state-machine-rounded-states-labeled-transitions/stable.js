@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, graphDepth, nodeIds, optionalText, presentationInstruction, presentationText,
   requireAllOrNone, requireChoice, requireList, requireObject, requiredText, validEdges,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { StateMachineBody, layoutStateMachine } from "./state-machine-rounded-states-labeled-transitions.jsx";
 
 export const id = "state-machine-rounded-states-labeled-transitions";

@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Pill, StyleCard, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Pill, StyleCard, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // Narrow attachments open into measured branch/detail reading fields without crossing branches.
 const FAN = Object.freeze({ throat: 90, nameInner: 138, detailInner: 310, rootHeight: 12, rootGap: 4, tagGap: 8, headerGap: 10, wordCap: 420 });

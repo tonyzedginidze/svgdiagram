@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, Surface, TYPE_SCALE, TextFitError, TextLines, connectorLabelDimensions, evenCeil, measurePill, mixHex, roundCoordinate, seriesColors,
   styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A concept bubble: how wide its label may run before wrapping, how far one long word may widen it, the room between the
 // label's corners and the rim, the smallest bubble, and the rim's width.

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalTimeLabel, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SegmentedGearBody, layoutSegmentedGear } from "./cycle-segmented-gear-ring.jsx";
 
 export const id = "cycle-segmented-gear-ring";

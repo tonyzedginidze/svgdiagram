@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredText } from "svgdiagram-ai/kit";
 import { SetMembershipBody, layoutSetMembership } from "./venn-three-sets-lettered-membership-legend.jsx";
 
 export const id = "venn-three-sets-lettered-membership-legend";

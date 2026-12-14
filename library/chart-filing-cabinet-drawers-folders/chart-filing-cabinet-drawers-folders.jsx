@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil, mixHex, paletteColor, prismFaceFills,
   roundCoordinate, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: page px per grid unit, turned azimuth degrees so the cabinet's front faces the reader with its right side
 // in view, seen from elevation degrees above the floor.

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HotAirBalloonBody, layoutHotAirBalloon } from "./hub-hot-air-balloon-gores.jsx";
 
 export const id = "hub-hot-air-balloon-gores";

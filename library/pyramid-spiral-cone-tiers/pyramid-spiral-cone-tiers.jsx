@@ -3,7 +3,7 @@ import {
   Connector, Marker, Pill, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, TitleBlock, contactShadow, evenCeil,
   isometricProjection, itemColors, markerExtent, measureLines, measurePill, mixHex, rampColors, roundCoordinate, spreadLabels, styleGeometry,
   styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The camera looks down on the cone's axis from elevation asin(sine): a horizontal circle of radius r projects to an
 // ellipse r wide and r * sine deep, heights shrink by the elevation's cosine.

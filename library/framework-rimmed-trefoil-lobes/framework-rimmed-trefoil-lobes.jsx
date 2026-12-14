@@ -3,7 +3,7 @@ import {
   Badge, Connector, LINE_WIDTHS, Marker, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextFitError, TextLines, badgeDimensions,
   boxesOverlap, castShadow, contactShadow, cylinderFaces, evenCeil, insidePolygon, interiorLabelPoint, intersectParts, isometricProjection, markerExtent, mixHex,
   prismFaceFills, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, useTheme, visibleParts, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor seen from above at a fixed tilt, page-aligned: one floor unit is one page pixel across, and a floor depth of
 // one unit is TILT pixels down the page, so the solid reads as a slab lying flat rather than an isometric tile.

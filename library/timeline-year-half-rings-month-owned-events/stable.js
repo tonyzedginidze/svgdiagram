@@ -1,5 +1,5 @@
 import React from "react";
-import { requiredExactText } from "svgdiagram/kit";
+import { requiredExactText } from "svgdiagram-ai/kit";
 import {
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES,
@@ -9,7 +9,7 @@ import {
   requireList,
   requiredText,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   Body,
   layoutDiagram,

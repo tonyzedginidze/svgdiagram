@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Connector, Pill, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, TitleBlock, badgeDimensions, boxesOverlap, evenCeil, intersectParts, itemColors,
   measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The road lies on the ground (y = 0) along +s, its width across t, seen by a pinhole camera standing in front of the road's
 // near end and to its left, above it, aimed at a point down the road: eye and target are world [s, y, t] points and focal is

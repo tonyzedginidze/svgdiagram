@@ -11,7 +11,7 @@ import {
   accentTint,
   textOn,
   readableInk,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const LOBE = Object.freeze({ margin: 18, core: 76 });
 export function layoutDiagram(p, measureText) {
   const branches = p.branches.map((b) => ({

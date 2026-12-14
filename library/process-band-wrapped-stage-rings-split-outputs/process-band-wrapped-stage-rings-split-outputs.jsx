@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleShape, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrudedWalls, itemColors, measureLines, mixHex, offsetBand, prismFaceFills, rampColors,
   roundCoordinate, roundedPolygonPath, scopedId, shareTexts, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Depth runs away from the viewer and shows on the page kx right and ky up per unit, so the band's top wall is in view.
 const VIEW = Object.freeze({ kx: 0.55, ky: 0.42 });

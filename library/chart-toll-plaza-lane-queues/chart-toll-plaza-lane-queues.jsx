@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StableIcon, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil, mixHex, paletteColor, prismFaceFills, roundCoordinate,
   scopedId, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const TIME_UNITS = Object.freeze(["minute", "hour", "day"]);
 // The wait a queue implies is painted in this unit: how many of it one timeUnit holds, and its short name.

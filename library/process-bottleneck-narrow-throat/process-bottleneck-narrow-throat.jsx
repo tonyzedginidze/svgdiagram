@@ -1,5 +1,5 @@
 import React from 'react';
-import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, cardShadowReach, StyleShape, Connector, useTheme } from 'svgdiagram/kit';
+import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, cardShadowReach, StyleShape, Connector, useTheme } from 'svgdiagram-ai/kit';
 
 export function layoutBottleneck(parameters, measureText, options) {
   const treatment = styleGeometry(options), { padding, gap } = treatment;

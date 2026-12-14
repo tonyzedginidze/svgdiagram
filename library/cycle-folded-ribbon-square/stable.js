@@ -10,7 +10,7 @@ import {
   requireList,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FoldedRibbonCycleBody, layoutFoldedRibbonCycle } from "./cycle-folded-ribbon-square.jsx";
 
 export const id = "cycle-folded-ribbon-square";

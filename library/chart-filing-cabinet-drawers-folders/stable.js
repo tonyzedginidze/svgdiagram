@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FilingCabinetBody, layoutFilingCabinet } from "./chart-filing-cabinet-drawers-folders.jsx";
 
 export const id = "chart-filing-cabinet-drawers-folders";

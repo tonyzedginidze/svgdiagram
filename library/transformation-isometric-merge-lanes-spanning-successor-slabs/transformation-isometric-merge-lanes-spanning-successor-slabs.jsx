@@ -25,7 +25,7 @@ import {
   useTheme,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor plane: u runs right and down along both rows, v left and down from the successor row at the back to the
 // current row in front, so every lane runs up and to the right into the visible front face of its successor slab.

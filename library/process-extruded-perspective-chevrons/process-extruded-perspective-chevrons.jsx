@@ -24,7 +24,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // 3D extruded perspective chevron geometry and progressive height scale.
 const CHEVRON = Object.freeze({

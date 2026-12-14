@@ -20,7 +20,7 @@ import {
   valueScale,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Folded mountain ribbon geometry and shared zero-baseline plot proportions.
 const MOUNTAIN = Object.freeze({

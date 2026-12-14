@@ -9,7 +9,7 @@ import {
   styleText,
   styleGeometry,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 // Curved rims separate qualitative stages without implying cohort amounts.
 const CONE = Object.freeze({
   top: 330,

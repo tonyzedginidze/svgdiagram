@@ -1,6 +1,6 @@
 import {
   LABEL_GAP, PanelColumnsBody, cardShadowReach, labelledLink, measureNodeCards, measurePill, styleGeometry, styleText, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const NODE_TEXT = Object.freeze({ minWidth: 96, maxWidth: 144, wordCap: 400 });
 const HEADER = Object.freeze({ wordCap: 420 });

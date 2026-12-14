@@ -11,7 +11,7 @@ import {
   requireObject,
   requiredExactText,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PairwiseCorrelationRoofBody, layoutPairwiseCorrelationRoof } from "./matrix-pairwise-correlation-roof.jsx";
 
 export const id = "matrix-pairwise-correlation-roof";

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { JigsawPyramidBody, layoutJigsawPyramid } from "./pyramid-jigsaw-tiers-pending-pieces-lifted.jsx";
 
 export const id = "pyramid-jigsaw-tiers-pending-pieces-lifted";

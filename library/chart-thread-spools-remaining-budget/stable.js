@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MIN_WOUND, ThreadSpoolsBody, layoutThreadSpools, threadRadius } from "./chart-thread-spools-remaining-budget.jsx";
 
 export const id = "chart-thread-spools-remaining-budget";

@@ -4,7 +4,7 @@ import {
   TYPE_SCALE, TitleBlock, castShadow, contactShadow, evenCeil, isometricProjection, itemColors,
   markerExtent, measureBracket, measureMarkerLabel, mixHex, prismFaceFills, roundCoordinate,
   styleGeometry, useTheme, wrapEyebrow, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Isometric grid scale and depth of the continuous faceted story ridge.
 const RIDGE = Object.freeze({

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields,
   requireList, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FundCashRealizationBody, layoutFundCashRealization } from "./finance-fund-cash-realization.jsx";
 
 export const id = "finance-fund-cash-realization";

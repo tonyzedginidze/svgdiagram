@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, ancestorTree, familyInstruction, familySchema, presentationInstruction, presentationText,
   requireEveryPerson, requireObject, validFamily,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AncestorFanBody, layoutAncestorFan } from "./family-tree-ancestor-fan.jsx";
 
 export const id = "family-tree-ancestor-fan";

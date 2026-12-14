@@ -20,7 +20,7 @@ import {
   valuePosition,
   visibleParts,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor is seen corner-on, so the period axis runs straight across the page and a rising value always rises on the
 // page. Floor points are [station, back]: station runs across the page in px, back recedes along the floor's -v axis

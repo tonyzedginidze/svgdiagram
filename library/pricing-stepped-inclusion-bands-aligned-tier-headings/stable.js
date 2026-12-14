@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { InclusionBandsBody, layoutInclusionBands } from "./pricing-stepped-inclusion-bands-aligned-tier-headings.jsx";
 export const id="pricing-stepped-inclusion-bands-aligned-tier-headings";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),tierFields={name:text(20),price:text(24),title:text(24),description:text(38)};

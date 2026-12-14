@@ -1,7 +1,7 @@
 import React from "react";
 import {
   BADGE_SIZES, BULLET, BULLET_GEOMETRY, Badge, Bullet, StyleCard, Surface, TextLines, cardShadowReach, evenCeil, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A card's text is as wide as its widest wrapped line, between minWidth and what maxWidth allows; wordCap widens it for one whole long word.
 const CARD = Object.freeze({ minWidth: 220, maxWidth: 300, wordCap: 400, pointGap: 8, pointsGapAbove: 14 });

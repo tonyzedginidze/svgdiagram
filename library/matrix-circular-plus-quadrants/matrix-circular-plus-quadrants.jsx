@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, mixHex,
   roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Sculpted circular-plus geometry in centered px around the central cross (0, 0). Four rotationally symmetric circular
 // quadrant brackets wrap a crisp negative-space plus cavity with an inlaid plus hub holding the shared outcome label.

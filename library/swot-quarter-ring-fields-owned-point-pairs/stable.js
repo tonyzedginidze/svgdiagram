@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, SWOT_PARTS, swotSchema, validateSwot, requireKnownFields, requiredText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, SWOT_PARTS, swotSchema, validateSwot, requireKnownFields, requiredText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { QuarterSwotBody, layoutQuarterSwot } from "./swot-quarter-ring-fields-owned-point-pairs.jsx";
 export const id="swot-quarter-ring-fields-owned-point-pairs";
 const limits={pointMax:30,pointCount:{min:2,max:2}},fields=swotSchema(limits);for(const part of Object.values(fields)){part.additionalProperties=false;part.required=['label','points'];}

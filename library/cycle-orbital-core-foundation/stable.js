@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { OrbitalCoreBody, layoutOrbitalCore } from "./cycle-orbital-core-foundation.jsx";
 
 export const id = "cycle-orbital-core-foundation";

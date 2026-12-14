@@ -17,7 +17,7 @@ import {
   styleText,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Cylindrical 3D battery cell geometry: outer shell, metallic end caps, terminal nub, and inner charge chamber.
 const CELL = Object.freeze({

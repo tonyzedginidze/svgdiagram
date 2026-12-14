@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PerspectiveHexagonCarouselBody, layoutPerspectiveHexagonCarousel } from "./comparison-perspective-hexagon-carousel.jsx";
 
 export const id = "comparison-perspective-hexagon-carousel";

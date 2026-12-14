@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, StyleCard, TitleBlock, evenCeil, itemColors, measureBadgeLabel,
   roundedPolygonPath, styleGeometry, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Shared caption width sets the pitch; a long word widens every segment without colliding with its neighbor.
 const CAPTION = Object.freeze({ minWidth: 136, maxWidth: 180, wordCap: 460 });

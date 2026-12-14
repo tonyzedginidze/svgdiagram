@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, criticalPath, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DeadlineFloatFoldsBody, layoutDeadlineFloatFolds } from "./roadmap-deadline-float-folds.jsx";
 
 export const id = "roadmap-deadline-float-folds";

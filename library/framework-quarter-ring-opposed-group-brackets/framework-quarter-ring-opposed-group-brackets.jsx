@@ -16,7 +16,7 @@ import {
   readableInk,
   textOn,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 // Two opposed brackets identify the two groups across their owned quarter-ring fields.
 export function layoutDiagram(p, measureText, options) {
   const geometry = styleGeometry(options),

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, LINE_WIDTHS, Surface, TYPE_SCALE, TextLines, evenCeil, interiorLabelPoint, measureBadgeLabel, mixHex, roundCoordinate,
   scopedId, seriesColors, spreadLabels, styleGeometry, styleText, unionParts, useTheme, visibleParts, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The folded paper boat in boat space (x toward the stern, y up from the keel, z toward the viewer): the gunwale tips stand
 // tipX either side at gunwaleY, the keel runs keelX either side at the bottom, and the hull opens beam to the front and back

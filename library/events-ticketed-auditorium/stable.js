@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutTicketedAuditorium, TicketedAuditoriumBody } from "./events-ticketed-auditorium.jsx";
 
 export const id = "events-ticketed-auditorium";

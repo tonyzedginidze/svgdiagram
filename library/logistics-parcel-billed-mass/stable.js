@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ParcelBilledMassBody, layoutParcelBilledMass } from "./logistics-parcel-billed-mass.jsx";
 
 export const id = "logistics-parcel-billed-mass";

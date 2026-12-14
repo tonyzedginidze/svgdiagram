@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, mixHex, roundCoordinate, seriesColors,
   measureLines, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The front plane holds u (right) and w (up); every solid is depth deep, receding shearX right and shearY up per unit.
 const VIEW = Object.freeze({ depth: 64, shearX: 0.55, shearY: 0.42 });

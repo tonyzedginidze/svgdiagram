@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields,
   requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RecurringRevenueBridgeBody, layoutRecurringRevenueBridge, recurringRevenueBalances } from "./finance-recurring-revenue-bridge.jsx";
 
 export const id = "finance-recurring-revenue-bridge";

@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requiredExactText, presentationInstruction, presentationText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requiredExactText, presentationInstruction, presentationText } from "svgdiagram-ai/kit";
 import { PairedHubsBody, layoutPairedHubs } from "./hub-paired-orbits-shared-member-bridge.jsx";
 export const id = "hub-paired-orbits-shared-member-bridge";
 const text = maxLength => ({ type: "string", minLength: 1, maxLength });

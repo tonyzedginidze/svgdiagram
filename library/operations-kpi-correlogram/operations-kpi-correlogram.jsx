@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TYPE_SCALE, decimalIntegerGrid, evenCeil, measureLines, mixHex, readableInk, roundCoordinate,
   seriesColors, styleText, useTheme, valuePosition,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const ROW_HEIGHT = 45;
 const PAD = 8;

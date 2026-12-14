@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, StyleCard, TextLines, TitleBlock, TYPE_SCALE,
   evenCeil, itemColors, markerExtent, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const CARD = Object.freeze({ minWidth: 220, maxTextWidth: 220, wordCap: 380 });
 const DATE = Object.freeze({ maxWidth: 124, wordCap: 180 });

@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { QuadrantTrumpetBody, layoutQuadrantTrumpet } from "./matrix-quadrant-trumpet-petals.jsx";
 
 export const id = "matrix-quadrant-trumpet-petals";

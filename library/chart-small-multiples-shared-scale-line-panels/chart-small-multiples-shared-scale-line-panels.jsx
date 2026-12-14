@@ -17,7 +17,7 @@ import {
   evenCeil,
   roundCoordinate,
   flowRows,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One panel: its plot width and least plot height, the inner padding around its header and plot, and the gap between them.
 const PANEL = Object.freeze({ plotWidth: 184, plotHeight: 104, pad: 12, headerGap: 8 });

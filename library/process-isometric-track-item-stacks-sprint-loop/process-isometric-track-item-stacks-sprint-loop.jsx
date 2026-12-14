@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, evenCeil,
   extrusionFaces, prismFaceFills, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px per px of world length along the track (right and slightly up), across it toward the viewer (down and
 // right) and straight up.

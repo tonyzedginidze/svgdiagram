@@ -12,7 +12,7 @@ import {
   useTheme,
   itemColors,
   accentTint,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Measured dimensions for this composition.
 const LIFE = Object.freeze({ padding: 24, cell: 160, plot: 180, gap: 24 });

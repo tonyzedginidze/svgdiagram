@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, markerExtent, measureLines, measureMarkerLabel, mixHex, offsetBand, roundCoordinate,
   roundedPolygonPath, seriesColors, styleGeometry, styleText, textOn, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A lane: half the ribbon's width, the distance between neighboring ranks, the panel-colored gap edge drawn along both
 // sides, and how far a ribbon's shadow falls below it.

@@ -9,7 +9,7 @@ import {
   styleText,
   styleGeometry,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Measured dimensions for this composition.
 const V = Object.freeze({

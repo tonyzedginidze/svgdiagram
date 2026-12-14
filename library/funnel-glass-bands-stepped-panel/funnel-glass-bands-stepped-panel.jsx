@@ -2,7 +2,7 @@ import React from "react";
 import {
   Pill, Surface, TYPE_SCALE, TextLines, accentTint, amountFormatter, countShareText, evenCeil, itemColors, measurePill, mixHex, prismFaceFills,
   rampColors, roundCoordinate, scopedId, styleGeometry, styleText, textOn, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every rim is seen slightly from above: an ellipse whose height is TILT times its width.
 const TILT = 0.2;

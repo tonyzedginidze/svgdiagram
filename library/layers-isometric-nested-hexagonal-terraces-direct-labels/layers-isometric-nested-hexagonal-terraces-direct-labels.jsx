@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, TitleBlock, StyleSolid, prismFaces, diagonalFloorPoint, isometricProjection, wrapTitleBlock, styleGeometry, useTheme, rampColors, mixHex, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, TitleBlock, StyleSolid, prismFaces, diagonalFloorPoint, isometricProjection, wrapTitleBlock, styleGeometry, useTheme, rampColors, mixHex, evenCeil } from "svgdiagram-ai/kit";
 
 const TERRACE = Object.freeze({ innerRadius: 100, inset: 14, margin: 10, textWidth: 176 });
 const hexagon = (radius) => [[-radius / 2, -radius / 2], [radius / 2, -radius / 2], [radius, 0], [radius / 2, radius / 2], [-radius / 2, radius / 2], [-radius, 0]];

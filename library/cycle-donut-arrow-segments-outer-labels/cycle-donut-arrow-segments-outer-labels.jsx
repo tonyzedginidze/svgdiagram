@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Pill, StyleCard, TitleBlock, anyBoxesOverlap, evenAngles, evenCeil, itemColors, measurePill, placeRadialLabel, pointOnCircle, radialBounds, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Pill, StyleCard, TitleBlock, anyBoxesOverlap, evenAngles, evenCeil, itemColors, measurePill, placeRadialLabel, pointOnCircle, radialBounds, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
 
 // Equal arrow bands encode recurrence; label cards grow independently of stage meaning.
 const BAND = Object.freeze({ gap: 10, tip: 18, minOuterRadius: 144, step: 4 });

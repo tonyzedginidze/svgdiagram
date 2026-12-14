@@ -3,7 +3,7 @@ import {
   Connector, LegendItem, PlotAnnotation, StyleSolid, Surface, TYPE_SCALE, TextLines, evenCeil, extrusionFaces, measureLegendItem, measureLines,
   mixHex, plotAnnotationCorners, prismFaceFills, roundCoordinate, shareTexts, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The square plot's least side; the columns' depth receding up and left, and how much of it the lens stands on at the back.
 const PLOT = Object.freeze({ minimum: 300, depth: 24, lensDepth: 10, rise: 1 / Math.sqrt(3), tick: 5, tickGap: 6, margin: 14 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, optionalUnit, requireDistinctText, requireKnownFields,
   requireList, requirePercentageTotal, requiredNumber, requiredText, sharesOf, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CylinderCutawayBody, MIN_LAYER_SHARE, layoutCylinderCutaway } from "./layers-cylinder-wedge-cutaway-valued-walls.jsx";
 
 export const id = "layers-cylinder-wedge-cutaway-valued-walls";

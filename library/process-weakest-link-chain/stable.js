@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText,
   requireKnownFields, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { THINNEST_SHARE, WeakestLinkBody, layoutWeakestLink } from "./process-weakest-link-chain.jsx";
 
 export const id = "process-weakest-link-chain";

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MixerBody, SCALE, layoutMixer } from "./spectrum-mixer-faders-value-target-gap.jsx";
 
 export const id = "spectrum-mixer-faders-value-target-gap";

@@ -3,7 +3,7 @@ import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, SWOT_LABEL_MAX, SWOT_PARTS,
   presentationInstruction, presentationText, requireObject, requireList,
   requiredText, requireDistinctText, requireChoice,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutTowsMatrix, TowsMatrixBody } from "./swot-tows-factor-headers-linked-strategy-matrix.jsx";
 
 export const id = "swot-tows-factor-headers-linked-strategy-matrix";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   StableIcon, TYPE_SCALE, TitleBlock, accentShade, evenCeil, itemColors, mixHex, pointOnCircle,
   rampColors, roundCoordinate, scopedId, styleText, textOn, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Bundled input stripe, concentric two-tone radial fan, and horizontal output track proportions.
 const FAN = Object.freeze({

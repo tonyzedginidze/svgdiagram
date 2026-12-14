@@ -1,7 +1,7 @@
 import React from "react";
 import {
   LegendItem, Surface, TextLines, TYPE_SCALE, evenCeil, measureLegendItem, mixHex, roundCoordinate, roundedPolygonPath, scopedId, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const BEAD = Object.freeze({ width: 20, height: 38, endHeight: 14, ridge: 4, radius: 3, pitch: 21, group: 5 });
 const ROD = Object.freeze({ thickness: 4, pitch: 48, minGapBeads: 3 });

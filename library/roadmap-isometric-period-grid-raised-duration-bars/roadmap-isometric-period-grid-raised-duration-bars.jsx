@@ -23,7 +23,7 @@ import {
   wrapLines,
   wrapTitleBlock,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Periods read horizontally; task lanes recede up and right on the same projected floor.
 const SCHEDULE = Object.freeze({

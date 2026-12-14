@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { NestedReturnChannelsBody, layoutNestedReturnChannels } from "./cycle-platform-nested-return-channels.jsx";
 
 export const id = "cycle-platform-nested-return-channels";

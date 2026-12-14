@@ -2,7 +2,7 @@ import React from "react";
 import {
   LINE_WIDTHS, Connector, Pill, SOLID_FACE_RADIUS, STATUS_TONES, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, cylinderFaces, evenCeil,
   extrusionFaces, measurePill, mixHex, prismFaceFills, roundCoordinate, shareTexts, styleGeometry, styleText, sumAmounts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const SUPPORT_STATUSES = Object.freeze(["held", "at risk", "lost"]);
 const STATUS = Object.freeze({ held: { label: "Held", tone: "neutral" }, "at risk": { label: "At risk", tone: "warning" }, lost: { label: "Lost", tone: "negative" } });

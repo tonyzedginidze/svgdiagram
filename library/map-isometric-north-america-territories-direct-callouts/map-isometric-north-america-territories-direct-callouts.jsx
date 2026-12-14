@@ -23,7 +23,7 @@ import {
   useTheme,
   wordFitWidth,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MAP_COUNTRIES } from "./geography.js";
 
 // The licensed low-resolution geography is fixed; one continuous material per country/facing avoids edge-quad seams.

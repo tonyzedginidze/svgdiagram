@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, Pill, STATUS_TONES, StyleCard, Surface, TYPE_SCALE, TextLines, buildTree,
   cardShadowReach, evenCeil, flattenTree, measurePill, spreadTree, stackOffsets, styleGeometry, styleText, useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const OPERATORS = Object.freeze(["times", "plus", "minus", "divide", "none"]);
 const OPERATOR_ICONS = Object.freeze({ times: "tabler:x", plus: "tabler:plus", minus: "tabler:minus", divide: "tabler:divide" });

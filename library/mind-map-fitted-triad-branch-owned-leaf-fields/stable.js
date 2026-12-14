@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { FittedTriadBody, layoutFittedTriad } from "./mind-map-fitted-triad-branch-owned-leaf-fields.jsx";
 export const id="mind-map-fitted-triad-branch-owned-leaf-fields";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),branchFields={title:text(22),points:{type:'array',minItems:2,maxItems:2,items:text(24)}};

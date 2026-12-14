@@ -3,7 +3,7 @@ import {
   Connector, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, boxFaces, castShadow, contactShadow, countShareText, evenCeil,
   extrusionFaces, isometricProjection, mixHex, paletteColor, prismFaceFills, roundCoordinate, seededRandom, styleGeometry, styleText, unionParts, useTheme, wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px per grid unit across the floor; a unit of height spans as many page px as a floor edge.
 const GRID = Object.freeze({ unitX: 13 });

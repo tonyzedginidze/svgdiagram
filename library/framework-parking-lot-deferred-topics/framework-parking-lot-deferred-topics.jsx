@@ -3,7 +3,7 @@ import {
   Badge, BADGE_SIZES, Connector, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, boxFaces, castShadow, contactShadow, evenCeil,
   isometricPaintOrder, measureBadgeLabel, mixHex, prismFaceFills, rampColors, roundCoordinate, shadowFootprint, spreadLabels, styleGeometry, styleText, textOn,
   unionParts, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px one grid unit moves along a row (u, right and a little down), toward the viewer (v, left and down) and up (z).
 const VIEW = Object.freeze({ u: [0.9, 0.28], v: [-0.48, 0.42], z: 0.86 });

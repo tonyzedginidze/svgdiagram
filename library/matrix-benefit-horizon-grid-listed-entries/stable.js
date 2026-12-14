@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredExactText, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BenefitHorizonBody, layoutBenefitHorizon } from "./matrix-benefit-horizon-grid-listed-entries.jsx";
 
 export const id = "matrix-benefit-horizon-grid-listed-entries";

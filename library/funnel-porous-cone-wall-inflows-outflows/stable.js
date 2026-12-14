@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PorousConeFunnelBody, layoutPorousConeFunnel } from "./funnel-porous-cone-wall-inflows-outflows.jsx";
 
 export const id = "funnel-porous-cone-wall-inflows-outflows";

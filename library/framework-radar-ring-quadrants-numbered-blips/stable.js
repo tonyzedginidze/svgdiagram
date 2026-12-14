@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireIndex,
   requireKnownFields, requireList, requireObject, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CHANGE_KINDS, KEY_KINDS, RadarBody, layoutRadar } from "./framework-radar-ring-quadrants-numbered-blips.jsx";
 
 export const id = "framework-radar-ring-quadrants-numbered-blips";

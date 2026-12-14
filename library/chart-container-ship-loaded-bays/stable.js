@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BAY_SLOTS, ContainerShipBody, layoutContainerShip } from "./chart-container-ship-loaded-bays.jsx";
 
 export const id = "chart-container-ship-loaded-bays";

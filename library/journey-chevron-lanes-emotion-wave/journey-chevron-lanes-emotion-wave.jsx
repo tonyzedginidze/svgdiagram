@@ -23,7 +23,7 @@ import {
   textOn,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Header chevron banner, step number badge, and column geometry.
 const HEADER = Object.freeze({

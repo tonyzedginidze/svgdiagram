@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, evenCeil, mixHex, readableInk, roundedPolygonPath, seriesColors, styleText,
   useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const REG = Object.freeze({ row: 60, depth: 17, pad: 11, gap: 48, minWidth: 142, radius: 3 });
 

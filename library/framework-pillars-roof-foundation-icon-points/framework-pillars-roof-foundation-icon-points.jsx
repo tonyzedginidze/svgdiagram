@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, BULLET, BULLET_GEOMETRY, Badge, Bullet, StyleCard, StyleShape, Surface, TextLines, TitleBlock,
   evenCeil, itemColors, stackOffsets, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PILLAR = Object.freeze({ minInner: 148, maxInner: 208, wordCap: 520 });
 const ROOF = Object.freeze({ minPeak: 28, maxPeak: 60, slope: 0.1 });

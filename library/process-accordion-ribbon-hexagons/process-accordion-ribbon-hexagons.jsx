@@ -22,7 +22,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Folded accordion ribbon panel, back fold-back strap, and hexagon medallion geometry.
 const RIBBON = Object.freeze({

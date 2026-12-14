@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, StyleSolid, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil, markerExtent, mixHex, placePointLabels,
   readableInk, roundCoordinate, seriesColors, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({ curve: 358, maxCurve: 920, height: 179, gap: 39, pad: 15, depth: 18, plinth: 6, block: 42, minimumPitch: 59 });
 const CHART_MARKER = "sm";

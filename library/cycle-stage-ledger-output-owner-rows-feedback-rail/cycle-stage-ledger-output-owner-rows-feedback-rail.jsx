@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, Marker, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, accentTint, cardShadowReach, evenCeil, markerExtent, measureBadgeLabel, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Connector, Marker, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, accentTint, cardShadowReach, evenCeil, markerExtent, measureBadgeLabel, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // One editorial ledger aligns each stage's activity, produced work and accountability across the loop.
 // Padding grows by SPACING_STEP per spacing step beyond compact.

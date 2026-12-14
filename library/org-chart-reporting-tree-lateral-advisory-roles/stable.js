@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, PERSON_SCHEMA, PERSON_INSTRUCTION, validPerson, settlePeople, validHierarchy, requireKnownFields, requireList, requiredExactText, requiredText, presentationInstruction, presentationText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, PERSON_SCHEMA, PERSON_INSTRUCTION, validPerson, settlePeople, validHierarchy, requireKnownFields, requireList, requiredExactText, requiredText, presentationInstruction, presentationText } from "svgdiagram-ai/kit";
 import { AdvisoryOrgBody, layoutAdvisoryOrg } from "./org-chart-reporting-tree-lateral-advisory-roles.jsx";
 export const id = "org-chart-reporting-tree-lateral-advisory-roles";
 const text = maxLength => ({ type: "string", minLength: 1, maxLength });

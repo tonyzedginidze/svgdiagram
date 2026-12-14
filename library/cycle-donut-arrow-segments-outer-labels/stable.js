@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, requireAllOrNone, presentationInstruction, presentationText, requireList, requireObject,
   requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DonutBody, layoutDonut } from "./cycle-donut-arrow-segments-outer-labels.jsx";
 
 export const id = "cycle-donut-arrow-segments-outer-labels";

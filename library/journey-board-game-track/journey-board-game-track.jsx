@@ -3,7 +3,7 @@ import {
   Pill, SOLID_FACE_RADIUS, SolidShadow, StableIcon, StyleShape, StyleSolid, TextFitError, TextLines, contactShadow, cylinderFaces, evenCeil, isometricProjection,
   itemColors, measurePill, prismFaces, rampColors, ringSectorFaces, accentShade, roundCoordinate, styleGeometry, styleText, useTheme, visibleParts, wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The board seen from the front and above at a fixed tilt: one floor unit is one page pixel across, and a floor length
 // running away from the viewer shows TILT of its length, so rows recede up the page and every tile shows its top and

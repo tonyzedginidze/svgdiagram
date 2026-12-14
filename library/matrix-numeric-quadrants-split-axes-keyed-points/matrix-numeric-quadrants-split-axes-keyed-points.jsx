@@ -9,7 +9,7 @@ import {
   amountFormatter,
   evenCeil,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 export function quadrantIndex(node, xSplit, ySplit) {
   return (node.y >= ySplit ? 0 : 2) + (node.x >= xSplit ? 1 : 0);
 }

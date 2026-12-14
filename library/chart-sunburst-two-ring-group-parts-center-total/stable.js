@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireList,
   requireObject, requiredExactText, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SunburstBody, layoutSunburst } from "./chart-sunburst-two-ring-group-parts-center-total.jsx";
 
 const GROUPS = Object.freeze({ min: 2, max: 6 });

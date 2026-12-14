@@ -3,7 +3,7 @@ import {
   DESIGN_STYLE_OPTIONS,
   NUMERIC_AXIS_SCHEMA, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText, validNumericAxis,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DumbbellRailsBody, layoutDumbbellRails } from "./chart-isometric-dumbbell-rails-paired-marker-blocks.jsx";
 
 export const id = "chart-isometric-dumbbell-rails-paired-marker-blocks";

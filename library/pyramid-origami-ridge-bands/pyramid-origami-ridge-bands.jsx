@@ -2,7 +2,7 @@ import React from "react";
 import {
   StableIcon, TYPE_SCALE, TextLines, evenCeil, itemColors, mixHex, rampColors, roundCoordinate,
   scopedId, styleText, textOn, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Continuous folded origami band proportions and central pyramid ridge lift.
 const ORIGAMI = Object.freeze({

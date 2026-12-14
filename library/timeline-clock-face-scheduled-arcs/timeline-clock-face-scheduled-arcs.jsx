@@ -11,7 +11,7 @@ import {
   useTheme,
   itemColors,
   evenCeil,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const CLOCK = Object.freeze({
   margin: 18,
   outer: 154,

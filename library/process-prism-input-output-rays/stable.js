@@ -1,4 +1,4 @@
-import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requireList, requiredText, requireDistinctText, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram/kit';
+import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requireList, requiredText, requireDistinctText, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram-ai/kit';
 import { renderBody } from './process-prism-input-output-rays.jsx';
 export const id = 'process-prism-input-output-rays';
 export const systemInstruction = "Decompose one supplied input into 2\u20135 distinct output perspectives through a triangular prism. Inputs contains exactly one label up to 28 characters. Outputs have distinct labels up to 28 and independently optional specific descriptions up to 80. Rays express conceptual decomposition, not optical measurements or quantitative shares. " + presentationInstruction("that names the subject");

@@ -3,7 +3,7 @@ import {
   Connector, StyleSolid, TextLines, TYPE_SCALE, amountFormatter, decimalIntegerGrid, evenCeil, floorCirclePoint,
   isometricProjection, mixHex, prismFaceFills, ringSectorFaces, ringSectorPaintOrder,
   rationalNumber, readableInk, seriesColors, shareTexts, styleGeometry, styleText, sumAmounts, textOn, useTheme, visibleParts, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const RING = Object.freeze({ outer: 137, inner: 83, height: 15, unitX: 0.9, unitY: 0.75, gap: 8, inset: 17 });
 const KEY = Object.freeze({ leftGap: 28, pad: 18, lineGap: 6, minName: 98, quantityGap: 22 });

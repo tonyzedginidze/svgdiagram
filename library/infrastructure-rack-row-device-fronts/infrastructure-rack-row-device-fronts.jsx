@@ -3,7 +3,7 @@ import {
   Connector, LegendItem, STATUS_TONES, SolidShadow, StyleSolid, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TextLines, amountFormatter,
   boxFaces, contactShadow, evenCeil, measureLegendItem, measureLines, wrapLines, mixHex, paletteColor, readableInk, roundCoordinate, scopedId, seriesColors,
   styleGeometry, styleText, sumAmounts, useTheme, valuePosition,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const DEVICE_KINDS = Object.freeze(["server", "storage", "switch", "patch-panel", "pdu"]);
 // Active equipment takes the theme's palette in this order; passive patch panels stay neutral steel.

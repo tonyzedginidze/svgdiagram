@@ -9,7 +9,7 @@ import {
   requireObject,
   requireDistinctText,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ARRIVAL_SPACING, WindowSlotLanesBody, clockMinute, clockSpan, layoutWindowSlotLanes } from "./chart-window-slot-parcel-lanes.jsx";
 
 export const id = "chart-window-slot-parcel-lanes";

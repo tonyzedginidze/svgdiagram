@@ -9,7 +9,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { InventorySawtoothBody, layoutInventorySawtooth } from "./chart-inventory-sawtooth-solid.jsx";
 
 export const id = "chart-inventory-sawtooth-solid";

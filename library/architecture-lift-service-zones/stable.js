@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LiftServiceZonesBody, layoutLiftServiceZones } from "./architecture-lift-service-zones.jsx";
 
 const LEVEL_COUNT = { min: 2, max: 8, noun: "levels" };

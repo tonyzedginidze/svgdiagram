@@ -25,7 +25,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Inverted 3D cone geometry, elliptical lid, and zigzag baseline sockets.
 const CONE = Object.freeze({

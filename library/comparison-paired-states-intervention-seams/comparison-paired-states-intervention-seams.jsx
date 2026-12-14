@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, StyleCard, StyleShape, Surface, TextLines, TYPE_SCALE, cardShadowReach, evenCeil, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines } from "svgdiagram/kit";
+import { Connector, StyleCard, StyleShape, Surface, TextLines, TYPE_SCALE, cardShadowReach, evenCeil, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines } from "svgdiagram-ai/kit";
 
 // Column widths are minimums; padding and gaps grow by SPACING_STEP per spacing step beyond compact.
 const SEAM = Object.freeze({ padding: 16, gap: 14, aspectWidth: 102, stateWidth: 180, changeWidth: 166, point: 18, headingGap: 12, wordCap: 320 });

@@ -26,7 +26,7 @@ import {
   sumAmounts,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Counts are read on the front plane from one zero edge; depth carries no amount.
 const PLOT = Object.freeze({ height: 210, minimumBin: 66, depth: 44, tick: 5, axisGap: 12 });

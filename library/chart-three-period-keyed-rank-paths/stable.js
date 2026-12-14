@@ -1,5 +1,5 @@
 import React from "react";
-import { PLOT_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText } from "svgdiagram/kit";
+import { PLOT_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredNumber, requiredText } from "svgdiagram-ai/kit";
 import { RankPathsBody, layoutRankPaths } from "./chart-three-period-keyed-rank-paths.jsx";
 
 export const id = "chart-three-period-keyed-rank-paths";

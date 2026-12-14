@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, segmentsInstruction,
   segmentsSchema, validSegments,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LENS_LIMITS, LensPieBody, layoutLensPie, smallRun } from "./pie-small-slices-magnifier-lens.jsx";
 
 export const id = "pie-small-slices-magnifier-lens";

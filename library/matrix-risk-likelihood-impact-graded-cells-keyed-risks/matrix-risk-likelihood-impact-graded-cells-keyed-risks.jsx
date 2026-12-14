@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, LegendItem, Pill, STATUS_TONES, Surface, TYPE_SCALE, TextFitError, TextLines, evenCeil, measureBadgeLabel, measureLegendItem,
   measurePill, mixHex, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ROUTE, arrangeCell, routeMoves, slotBlockSize } from "./move-routes.js";
 
 // Ratings are supplied from least to most severe, so their tones run from the positive to the negative status tone,

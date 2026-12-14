@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, Bullet, BULLET, BULLET_GEOMETRY, SWOT_PARTS, StyleSolid, prismFaces, diagonalFloorPoint, isometricProjection, unionParts, TextLines, TextFitError, wrapLines, visibleParts, useTheme, itemColors, mixHex, styleGeometry, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, Bullet, BULLET, BULLET_GEOMETRY, SWOT_PARTS, StyleSolid, prismFaces, diagonalFloorPoint, isometricProjection, unionParts, TextLines, TextFitError, wrapLines, visibleParts, useTheme, itemColors, mixHex, styleGeometry, evenCeil } from "svgdiagram-ai/kit";
 const SWOT=Object.freeze({textWidth:132,padding:9,inner:72,initialRadius:216,maximumRadius:1200,step:8,margin:18,headingGap:12,pointGap:8,seam:2});
 export function layoutQuarterSwot(parameters,measureText, options = {}){
  const bulletReach=BULLET_GEOMETRY.dot.width+BULLET.gap;

@@ -10,7 +10,7 @@ import {
   useTheme,
   itemColors,
   cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const RETURN_CLEARANCE = 16;
 const ATTACHMENT_INSET = 10;

@@ -20,7 +20,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Central dark hexagon hub and 6-fold logarithmic spiral hexagon arms.
 const HEX = Object.freeze({

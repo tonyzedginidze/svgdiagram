@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { BigNumbersBody, layoutBigNumbers } from "./stats-divided-row-big-numbers.jsx";
 export const id = "stats-divided-row-big-numbers";
 export const systemInstruction = `Show two to four supplied standout figures in a divided row. Each metric has a distinct title of 1–32 characters and a supplied display value of 1–10 characters containing a digit, such as 4M, 120+, 99.99%, #1 or $2.1B. Preserve values exactly, including punctuation, units, currency and qualifiers. Never invent numbers, infer units, convert, round or calculate new figures. Optional descriptions of 1–80 characters contain supplied context. Omit unavailable descriptions. These are individual text callouts, not a chart of a trend, a calculated breakdown or a process. ${presentationInstruction("that names the figures")}`;

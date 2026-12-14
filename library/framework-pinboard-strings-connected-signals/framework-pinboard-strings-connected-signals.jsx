@@ -3,7 +3,7 @@ import {
   Badge, BADGE_SIZES, Connector, LegendItem, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, castShadow, contactShadow, evenCeil,
   extrusionFaces, insidePolygon, measureBadgeLabel, measureLegendItem, mixHex, roundCoordinate, scopedId, segmentBoxRange, spreadLabels, styleGeometry, styleText, useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The board is seen from above and in front: each unit of depth (v, toward the viewer) drops squash px and shifts shear
 // px left, so the board's front and right edges show.

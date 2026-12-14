@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
   valueScale,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ClotheslineBody, DAY_TICKS, layoutClothesline } from "./timeline-clothesline-items-waiting-age.jsx";
 
 export const id = "timeline-clothesline-items-waiting-age";

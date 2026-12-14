@@ -9,7 +9,7 @@ import {
   requireList,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   ConcentricProgressBody,
   layoutConcentricProgress,

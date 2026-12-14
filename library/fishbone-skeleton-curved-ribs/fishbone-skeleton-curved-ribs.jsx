@@ -2,7 +2,7 @@ import React from "react";
 import {
   Surface, TextLines, TitleBlock, accentTint, evenCeil, mixHex, offsetBand, roundCoordinate, roundedPolygonPath, styleGeometry, styleText, useTheme, wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const TEXT = Object.freeze({ cause: 150, category: 160, effect: 140, wordCap: 260 });
 // A rib leaves the spine at its column and sweeps back toward the tail by sweep of its height. lead is the bare root

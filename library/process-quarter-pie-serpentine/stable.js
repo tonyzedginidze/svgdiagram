@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { QuarterPieSerpentineBody, layoutQuarterPieSerpentine } from "./process-quarter-pie-serpentine.jsx";
 
 export const id = "process-quarter-pie-serpentine";

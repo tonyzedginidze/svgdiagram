@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, boxFaces, contactShadow, evenCeil, isometricPaintOrder, isometricProjection, mixHex,
   prismFaceFills, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, textOn, unionParts, uprightFaceTransform, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ unitX: Math.sqrt(3) / 2, unitZ: 1 });
 // Both flights are width across; every step is run deep along its climb, and the shortest rise (the flight with more

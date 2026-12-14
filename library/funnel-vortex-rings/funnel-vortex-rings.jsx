@@ -3,7 +3,7 @@ import {
   AmountLabel, Connector, LINE_WIDTHS, Marker, Pill, Surface, TYPE_SCALE, TextFitError, TextLines,
   accentShade, accentTint, amountFormatter, evenCeil, itemColors, markerExtent, measureAmountLabel, measurePill,
   mixHex, rampColors, roundCoordinate, scopedId, styleText, textOn, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Flared 3D vortex cup proportions: elliptical foreshortening, rim-to-bowl ratios, and tier heights.
 const VORTEX = Object.freeze({

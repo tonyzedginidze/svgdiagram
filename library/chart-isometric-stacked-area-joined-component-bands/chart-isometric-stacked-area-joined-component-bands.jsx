@@ -28,7 +28,7 @@ import {
   useTheme,
   wrapLines,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({ height: 220, minimumPitch: 120, depth: 24, slopeShare: 0.8 });
 const LABEL = Object.freeze({ gap: 10, clearance: 6, endGap: 24, maximumWidth: 280 });

@@ -23,7 +23,7 @@ import {
   useTheme,
   valuePosition,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A silo is halfWidth pixels from its axis to its side, its body bodyHeight tall under a conical roof roofHeight tall
 // that overhangs the body by roofOverhang and narrows to a vent (ventRadius floor units, ventHeight tall); corrugation

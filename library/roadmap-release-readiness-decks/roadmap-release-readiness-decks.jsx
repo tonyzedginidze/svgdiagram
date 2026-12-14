@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TextLines, TitleBlock, STATUS_TONES, TYPE_SCALE, boxFaces, evenCeil, mixHex, prismFaceFills, readableInk, scopedId, seriesColors,
   styleGeometry, styleText, textOn, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const pad=19,minimumPanel=113,panelGap=18,span=51;
 const points=(coords)=>coords.map(([x,y])=>x+","+y).join(" ");

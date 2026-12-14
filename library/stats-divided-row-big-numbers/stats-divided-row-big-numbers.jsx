@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, TYPE_SCALE, TextLines, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram/kit";
+import { Connector, TYPE_SCALE, TextLines, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 export function layoutBigNumbers(metrics, measureText, options) {
   const treatment = styleGeometry(options), text = styleText(options);

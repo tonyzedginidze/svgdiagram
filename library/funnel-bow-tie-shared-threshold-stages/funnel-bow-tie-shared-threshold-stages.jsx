@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, StyleCard, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Connector, StyleCard, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 const BAND = Object.freeze({ innerWidth: 114, wordCap: 300, seam: 5, outerHeight: 228, middleHeight: 176, neckHeight: 124, directionRun: 30, directionGap: 12 });
 const THRESHOLD = Object.freeze({ innerWidth: 124, wordCap: 300, gap: 10 });

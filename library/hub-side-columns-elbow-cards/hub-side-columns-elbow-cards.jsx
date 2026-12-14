@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, StyleCard, Surface, TitleBlock, evenCeil, itemColors, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Connector, StyleCard, Surface, TitleBlock, evenCeil, itemColors, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
 
 // Hub and satellite cards share measured icon/text drawing; satellites share their width and pitch.
 const CARD = Object.freeze({ minTextWidth: 112, maxTextWidth: 200, wordCap: 480 });

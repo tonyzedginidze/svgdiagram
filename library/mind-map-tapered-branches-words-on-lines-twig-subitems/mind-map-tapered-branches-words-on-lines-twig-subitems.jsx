@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, StyleCard, Surface, TYPE_SCALE, TextLines, cardShadowReach, evenCeil, itemColors, mixHex,
   roundCoordinate, stackOffsets, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Text columns: the topic pill, a branch label riding its line, and a sub-item riding its twig.
 const TEXT = Object.freeze({ topic: 180, branch: 170, point: 190, wordCap: 420 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList,
   requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BowlingAlleyBody, PIN_KINDS, layoutBowlingAlley } from "./framework-bowling-alley-segment-pins.jsx";
 
 export const id = "framework-bowling-alley-segment-pins";

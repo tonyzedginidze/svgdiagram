@@ -1,5 +1,5 @@
 import React from "react";
-import { Surface, TitleBlock, layoutSankey, mixHex, readableInk, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { Surface, TitleBlock, layoutSankey, mixHex, readableInk, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export function measure({ label, rows, unit }, measureText, options) {
   const groups = [...new Set(rows.map(r => r.group))], total = rows.reduce((sum, r) => sum + r.value, 0);

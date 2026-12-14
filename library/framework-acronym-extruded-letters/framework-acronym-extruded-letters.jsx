@@ -1,7 +1,7 @@
 import React from "react";
 import {
   FONT_WEIGHTS, StyleSolid, TYPE_SCALE, TextLines, accentShade, evenCeil, extrusionFaces, mixHex, roundCoordinate, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Each term owns a slot this wide, slots gap apart; its letter fills at most fill of the slot.
 const SLOT = Object.freeze({ width: 152, gap: 18, fill: 0.84 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, mixHex, prismFaceFills, roundCoordinate,
   scopedId, seriesColors, shareTexts, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Depth recedes up and to the right: one unit of depth moves a point x px right and y px up the page.
 const VIEW = Object.freeze({ x: 0.5, y: 0.3 });

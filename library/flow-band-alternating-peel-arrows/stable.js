@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireChoice, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MIN_SHARE, PeelBandBody, layoutPeelBand } from "./flow-band-alternating-peel-arrows.jsx";
 
 export const id = "flow-band-alternating-peel-arrows";

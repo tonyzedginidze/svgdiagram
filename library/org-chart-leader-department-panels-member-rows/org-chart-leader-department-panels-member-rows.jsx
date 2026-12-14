@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, StylePersonCard, Surface, TextLines,
   evenCeil, itemColors, measureAvatar, personAvatar, personText, styleGeometry, styleText,
   useTheme, wrapLines, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const TEXT = Object.freeze({ minWidth: 124, maxWidth: 184, wordCap: 460 });
 const HEADER = Object.freeze({ maxWidth: 216, wordCap: 480 });

@@ -3,7 +3,7 @@ import {
   AmountLabel, BADGE_SIZES, Badge, Connector, Pill, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, boxFaces,
   contactShadow, diagonalFloorPoint, evenCeil, extrusionFaces, isometricProjection, measureAmountLabel, measureBadgeLabel, measurePill, mixHex, prismFaceFills,
   roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Floors stand corner-on, so their front faces run straight across the page (along) and face the viewer, and depth
 // runs up the page behind them; one height unit is one page pixel.

@@ -17,7 +17,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Expanding Archimedean spiral ribbon geometry and uniform gutters.
 const SPIRAL = Object.freeze({

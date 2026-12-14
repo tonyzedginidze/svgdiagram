@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, STATUS_TONE_IDS, optionalText, optionalTimeLabel, presentationInstruction, presentationText, requireChoice, requireList,
   requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HORIZON_IDS, NowNextLaterBody, layoutNowNextLater } from "./roadmap-now-next-later-card-columns.jsx";
 
 export const id = "roadmap-now-next-later-card-columns";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, boxesOverlap,
   requireChoice, requireDistinctText, requireList, requiredNumber, requiredText, sumAmountProducts, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CHAIR, MeetingRoomPairBody, layoutMeetingRoomPair } from "./plan-partitioned-meeting-room-pair.jsx";
 
 export const id = "plan-partitioned-meeting-room-pair";

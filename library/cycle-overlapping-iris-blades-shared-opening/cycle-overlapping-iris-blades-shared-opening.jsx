@@ -12,7 +12,7 @@ import {
   accentTint,
   textOn,
   readableInk,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Measured dimensions for this composition.
 const IRIS = Object.freeze({ padding: 24, copy: 84, twist: 56, overlap: 8 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList,
   requireObject, requirePeriodSpan, requiredExactText, requiredNumber, requiredText, validPeriods,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GanttPhasesBody, layoutGanttPhases, taskPhases } from "./gantt-phase-summary-bars-task-progress-fills-current-period.jsx";
 
 export const id = "gantt-phase-summary-bars-task-progress-fills-current-period";

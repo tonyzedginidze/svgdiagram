@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, TextLines, TitleBlock, wrapLines, wrapTitleBlock, useTheme, mixHex, textOn, readableInk, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, TextLines, TitleBlock, wrapLines, wrapTitleBlock, useTheme, mixHex, textOn, readableInk, evenCeil } from "svgdiagram-ai/kit";
 const HELIX=Object.freeze({margin:24,textWidth:150,inset:24,numberGap:18,tilt:28,growth:44,returnGap:26});
 export function layoutHelixBands(parameters,measureText, options = {}){
  const stages=parameters.stages.map((stage,i)=>({block:wrapTitleBlock(stage,{maxWidth:HELIX.textWidth,wordCap:Infinity,measureText,style:{title:styleText(options).title,description:TYPE_SCALE.body,gap:7}}),number:wrapLines(String(i+1).padStart(2,'0'),{maxWidth:60,wordCap:60,measureText,style:TYPE_SCALE.display})}));

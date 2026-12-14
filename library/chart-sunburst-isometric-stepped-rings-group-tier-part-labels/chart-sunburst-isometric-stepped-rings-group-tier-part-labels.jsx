@@ -24,7 +24,7 @@ import {
   sumAmounts,
   useTheme,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Two ring tiers on a round plinth: the group ring's width and height, the part ring's width and height, the seam
 // between neighbouring sectors in degrees, the smallest hole, and how far the rings grow per try when labels touch.

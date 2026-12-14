@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireList,
   requiredNumber, requiredText, sharesOf, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GrowthRingsBody, MIN_RING_SHARE, layoutGrowthRings } from "./chart-tree-stump-growth-rings-years.jsx";
 
 export const id = "chart-tree-stump-growth-rings-years";

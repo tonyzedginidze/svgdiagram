@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, CONNECTOR_HEAD, Connector, STATUS_TONES, StyleCard, Surface, TitleBlock, evenCeil, itemColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, CONNECTOR_HEAD, Connector, STATUS_TONES, StyleCard, Surface, TitleBlock, evenCeil, itemColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
 
 export const NOTE_TONES = Object.freeze({
   info: Object.freeze({ label: "Info", icon: "tabler:info-circle", color: STATUS_TONES.neutral }),

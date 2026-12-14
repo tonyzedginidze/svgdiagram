@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, MIND_MAP_ICON_INSTRUCTION, STABLE_RESPONSE_PROPERTIES, mindMapSchema, presentationInstruction,
   presentationText, requireKnownFields, requireObject, validMindMap,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TaperedMindMapBody, layoutTaperedMindMap } from "./mind-map-tapered-branches-words-on-lines-twig-subitems.jsx";
 
 export const id = "mind-map-tapered-branches-words-on-lines-twig-subitems";

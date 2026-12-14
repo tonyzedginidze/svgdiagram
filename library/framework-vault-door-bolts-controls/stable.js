@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { VaultDoorBody, layoutVaultDoor } from "./framework-vault-door-bolts-controls.jsx";
 
 export const id = "framework-vault-door-bolts-controls";

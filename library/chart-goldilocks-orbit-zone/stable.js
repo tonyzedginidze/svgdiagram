@@ -2,7 +2,7 @@ import React from "react";
 import {
   NUMERIC_AXIS_SCHEMA, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText, validNumericAxis,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GoldilocksBody, layoutGoldilocks, minimumPlanetRadius, planetRadii } from "./chart-goldilocks-orbit-zone.jsx";
 
 export const id = "chart-goldilocks-orbit-zone";

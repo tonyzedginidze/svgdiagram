@@ -1,4 +1,4 @@
-import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requireList, requiredText, requireDistinctText, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram/kit';
+import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requireList, requiredText, requireDistinctText, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram-ai/kit';
 import { renderBody } from './layers-iceberg-visible-hidden.jsx';
 export const id = 'layers-iceberg-visible-hidden';
 export const systemInstruction = "Show 3\u20136 ordered layers of an iceberg: the first visible layer above a waterline and the remaining hidden layers below it. Each distinct label is up to 28 characters with independently optional specific description up to 80. Preserve the supplied order and whether hidden layers are proposed or established. Areas are schematic, not numeric quantities. " + presentationInstruction("that names the subject");

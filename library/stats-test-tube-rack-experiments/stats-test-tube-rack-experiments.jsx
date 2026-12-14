@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, STATUS_TONES, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, contactShadow, cylinderFaces, evenCeil, extrusionFaces,
   isometricProjection, measureLines, mixHex, paletteColor, prismFaceFills, prismFaces, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: how flat a horizontal circle looks (its depth over its width), seen a little from above.
 const TILT = 0.26;

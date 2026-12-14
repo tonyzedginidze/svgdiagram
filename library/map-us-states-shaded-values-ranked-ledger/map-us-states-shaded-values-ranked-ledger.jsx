@@ -2,7 +2,7 @@ import React from "react";
 import {
   ColorScale, LegendItem, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, geographicMap, legendColumns, measureColorScale, measureLegendItem,
   measureLines, mixHex, roundCoordinate, styleGeometry, textOn, useTheme, valuePosition, wrapEyebrow,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The map: its projected width, how far the lowest shade and the unvalued fill are mixed toward the surface, the
 // borders' width, and the least clear room a state needs around its anchor to carry its code.

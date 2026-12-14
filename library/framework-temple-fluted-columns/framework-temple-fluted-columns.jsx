@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, contactShadow, cylinderFaces, diagonalFloorPoint, evenCeil,
   isometricProjection, mixHex, prismFaceFills, prismFaces, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: the temple faces the page straight on, seen a little from above, so one depth unit rises depth px up the page
 // and a round column's top reads as an ellipse depth times as tall as it is wide. Along and depth units are page pixels.

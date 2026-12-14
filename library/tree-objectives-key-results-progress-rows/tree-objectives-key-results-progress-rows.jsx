@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, PROGRESS_BAR_SIZES, Pill, ProgressBar, STATUS_TONES, StyleCard, Surface, TYPE_SCALE, TextLines,
   TitleBlock, amountFormatter, cardShadowReach, evenCeil, itemColors, measureBadgeLabel, measureLines, measurePill, measureProgressLabel,
   styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The goal card spans the indented objective column; a rail drops from it to every objective.
 const GOAL = Object.freeze({ maxTextWidth: 300, wordCap: 400, railIndent: 32, icon: "tabler:target-arrow", badge: "md" });

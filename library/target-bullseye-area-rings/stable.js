@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BULLSEYE_MIN_BAND_SHARE, BullseyeBody, layoutBullseye } from "./target-bullseye-area-rings.jsx";
 
 export const id = "target-bullseye-area-rings";

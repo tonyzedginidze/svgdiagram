@@ -24,7 +24,7 @@ import {
   wrapTitleBlock,
   styleText,
   PlotAnnotation,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Vertical front thickness alone encodes amount; the common depth is material, never an extra quantity.
 const BODY = Object.freeze({ height: 264, mouth: 136, bend: 126, center: 168, depth: 18,

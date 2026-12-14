@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields,
   requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { UmbrellaBody, layoutUmbrella } from "./framework-umbrella-covered-cards-rain-outside.jsx";
 
 export const id = "framework-umbrella-covered-cards-rain-outside";

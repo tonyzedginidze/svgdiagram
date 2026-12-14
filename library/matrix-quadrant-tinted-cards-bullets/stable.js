@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, matrixAxisSchema, validateMatrixAxis, optionalText, presentationInstruction, presentationText, requireChoice, requireList, requireObject,
   requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { QUADRANT_POSITIONS, QuadrantMatrixBody, layoutQuadrantMatrix } from "./matrix-quadrant-tinted-cards-bullets.jsx";
 
 export const id = "matrix-quadrant-tinted-cards-bullets";

@@ -17,7 +17,7 @@ import {
   textOn,
   useTheme,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Central backing plate and ribbon fold arch dimensions around the diagram center.
 const PLATE = Object.freeze({

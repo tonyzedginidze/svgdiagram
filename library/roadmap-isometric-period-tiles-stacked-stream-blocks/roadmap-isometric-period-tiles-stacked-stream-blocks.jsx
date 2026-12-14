@@ -22,7 +22,7 @@ import {
   TYPE_SCALE,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every initiative is one equal block: side grid units square, at least a true cube tall and tall enough for its title
 // beside it, unitX page pixels per grid unit; blocks stand on their period's tile in supplied order, first at the bottom.

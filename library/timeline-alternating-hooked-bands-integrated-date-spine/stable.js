@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requiredExactText, calendarDay, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requiredExactText, calendarDay, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { HookedTimelineBody, layoutHookedTimeline } from "./timeline-alternating-hooked-bands-integrated-date-spine.jsx";
 export const id="timeline-alternating-hooked-bands-integrated-date-spine";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),fields={date:{type:'string',minLength:10,maxLength:10},title:text(24),description:text(44)};

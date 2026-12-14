@@ -16,7 +16,7 @@ import {
   contactShadow,
   isometricProjection,
   uprightFaceTransform,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Each slab is a solid plate: its end cap carries the layer label, its front face is split into one block per component.
 const SLAB = Object.freeze({

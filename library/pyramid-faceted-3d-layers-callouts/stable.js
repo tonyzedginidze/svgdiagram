@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FacetedPyramidBody, layoutFacetedPyramid } from "./pyramid-faceted-3d-layers-callouts.jsx";
 
 export const id = "pyramid-faceted-3d-layers-callouts";

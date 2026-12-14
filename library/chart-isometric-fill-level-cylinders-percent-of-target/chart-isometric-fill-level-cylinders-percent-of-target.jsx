@@ -22,7 +22,7 @@ import {
   TYPE_SCALE,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The most a value may reach as a multiple of its target: the excess rises above the full cylinder to scale.
 export const MAX_ATTAINMENT = 2;

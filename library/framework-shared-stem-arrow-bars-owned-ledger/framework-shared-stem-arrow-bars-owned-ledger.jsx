@@ -11,7 +11,7 @@ import {
   accentTint,
   useTheme,
   textOn,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const FAN = Object.freeze({ fanWidth: 100, tip: 18 });
 export function layoutDiagram(p, measureText, options) {
   const s = styleText(options),

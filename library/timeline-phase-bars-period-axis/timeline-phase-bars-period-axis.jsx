@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, evenCeil, itemColors, periodSpan,
   styleGeometry, styleText, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const LABEL = Object.freeze({ maxWidth: 220, wordCap: 500 });
 const COLUMN = Object.freeze({ minWidth: 64, maxText: 110, minGridWidth: 360 });

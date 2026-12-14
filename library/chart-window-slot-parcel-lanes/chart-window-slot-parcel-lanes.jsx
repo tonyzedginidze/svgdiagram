@@ -19,7 +19,7 @@ import {
   styleText,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Lanes are seen front-on from slightly right and above: one clock minute runs SCALE.minute pixels to the right, a
 // depth unit recedes RECEDE.x pixels right and RECEDE.y pixels up, and height rises straight up the page, so every

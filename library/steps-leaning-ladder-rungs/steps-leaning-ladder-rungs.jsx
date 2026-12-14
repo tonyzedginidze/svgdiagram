@@ -3,7 +3,7 @@ import {
   Badge, Connector, LINE_WIDTHS, Pill, SOLID_FACE_RADIUS, SolidShadow, StyleShape, TYPE_SCALE, TextLines, accentTint, badgeDimensions, contactShadow,
   evenCeil, intersectParts, itemColors, measureBadgeLabel, measurePill, mixHex, roundCoordinate, scopedId, styleGeometry, styleText, unionParts, useTheme,
   visibleParts, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // An oblique view from the front, a little left and above: u runs straight right and z straight up, so rungs stay level
 // and the wall stays square, while each unit toward the viewer (+v, away from the wall) moves a point depthX right and

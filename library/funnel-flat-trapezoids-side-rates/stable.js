@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalPercentage, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireList,
   requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TrapezoidFunnelBody, layoutTrapezoidFunnel } from "./funnel-flat-trapezoids-side-rates.jsx";
 
 export const id = "funnel-flat-trapezoids-side-rates";

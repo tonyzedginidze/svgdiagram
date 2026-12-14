@@ -23,7 +23,7 @@ import {
   useTheme,
   wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Outer canvas inset and pinwheel hub/blade proportions.
 const WHEEL = Object.freeze({

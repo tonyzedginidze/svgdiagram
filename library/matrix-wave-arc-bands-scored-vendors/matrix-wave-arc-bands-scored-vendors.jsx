@@ -28,7 +28,7 @@ import {
   valuePosition,
   valueScale,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The square score field; it grows when tick labels need more room, and by the growth steps in turn when a band name or
 // an entry label has no clear place. Both axes share it, so equal scores sit at equal distances.

@@ -11,7 +11,7 @@ import {
   accentTint,
   useTheme,
   textOn,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const PYRAMID = Object.freeze({ topWidth: 360, growth: 80, gap: 6 });
 export function layoutDiagram(p, measureText, options) {
   const g = styleGeometry(options),

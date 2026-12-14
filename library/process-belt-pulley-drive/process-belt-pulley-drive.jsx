@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, badgeDimensions, evenCeil, itemColors, mixHex, roundCoordinate, sectorPath,
   styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A compound pulley seen along its axle: the rim the incoming belt rides on, and a smaller spoked front step that drives
 // the outgoing belt, its lightening windows showing the rear disc, and the stage's icon in its hub.

@@ -16,7 +16,7 @@ import {
   requiredNumber,
   requiredText,
   optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { OkrTreeBody, layoutOkrTree } from "./tree-objectives-key-results-progress-rows.jsx";
 
 export const id = "tree-objectives-key-results-progress-rows";

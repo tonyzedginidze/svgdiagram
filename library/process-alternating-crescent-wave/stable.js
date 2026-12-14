@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AlternatingCrescentWaveBody, layoutAlternatingCrescentWave } from "./process-alternating-crescent-wave.jsx";
 
 export const id = "process-alternating-crescent-wave";

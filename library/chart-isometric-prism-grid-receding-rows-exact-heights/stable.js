@@ -11,7 +11,7 @@ import {
   requireList,
   requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PrismGridBody, layoutPrismGrid } from "./chart-isometric-prism-grid-receding-rows-exact-heights.jsx";
 
 export const id = "chart-isometric-prism-grid-receding-rows-exact-heights";

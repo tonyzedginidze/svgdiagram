@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalPresentationText, presentationInstruction, presentationText, requireList, requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RailStepsBody, layoutRailSteps } from "./steps-left-rail-numbered-icon-cards.jsx";
 
 export const id = "steps-left-rail-numbered-icon-cards";

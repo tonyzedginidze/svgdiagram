@@ -14,7 +14,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ValueStemsBody, layoutValueStems } from "./timeline-dated-value-stems-proportional-axis-label-cards.jsx";
 
 export const id = "timeline-dated-value-stems-proportional-axis-label-cards";

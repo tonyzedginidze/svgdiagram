@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { NestedReliefPyramidBody, layoutNestedReliefPyramid } from "./pyramid-nested-relief-triangles.jsx";
 
 export const id = "pyramid-nested-relief-triangles";

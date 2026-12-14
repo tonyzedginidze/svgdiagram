@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { InterwovenHaloBody, layoutInterwovenHalo } from "./hub-interwoven-halo-loops.jsx";
 
 export const id = "hub-interwoven-halo-loops";

@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { MutualRingsBody, layoutMutualRings } from "./framework-triangular-interlinked-rings-mutual-associations.jsx";
 export const id="framework-triangular-interlinked-rings-mutual-associations";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),nodeFields={title:text(22),description:text(36)};

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Connector, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, readableInk, styleText, sumAmountProducts, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 
 export function measure(P, measureText, options) {

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LegendItem, Pill, StyleSolid, TextLines, evenCeil, extrusionFaces, measureLegendItem, measurePill, mixHex, prismFaceFills, roundCoordinate, scopedId, styleGeometry,
   styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The wheel stands face-on in the page plane (a right, b up); depth d comes toward the viewer, down and left on the
 // page, so every solid shows its front, its upper walls and its right walls.

@@ -18,7 +18,7 @@ import {
   uprightFaceTransform,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The heavier side drops by a fixed angle per point of total weight difference, capped so a lopsided case still reads
 // as a balance; equal totals keep the beam level.

@@ -10,7 +10,7 @@ import {
   requiredNumber,
   seriesSchema,
   validSeries,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   HundredPercentBarsBody,
   layoutHundredPercentBars,

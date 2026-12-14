@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextFitError, TextLines, TYPE_SCALE, measureLines, mixHex, placePointLabels, readableInk,
   segmentBoxRange, styleText, useTheme, valuePosition,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 
 export function measure(parameters, measureText, options) {

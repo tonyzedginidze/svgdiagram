@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, decimalIntegerGrid, presentationInstruction, presentationText,
   requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { InvestmentPortfolioBody, layoutInvestmentPortfolio } from "./chart-investment-voronoi-portfolio.jsx";
 
 export const id = "chart-investment-voronoi-portfolio";

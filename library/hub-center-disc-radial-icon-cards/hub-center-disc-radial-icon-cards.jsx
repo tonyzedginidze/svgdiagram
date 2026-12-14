@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, StyleCard, Surface, TextLines, TitleBlock, anyBoxesOverlap, evenAngles,
   evenCeil, itemColors, pointOnCircle, radialBounds, roundCoordinate, styleGeometry, styleText, useTheme,
   withTheme, wrapLines, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const TEXT = Object.freeze({ hub: 152, satellite: 192, minSatellite: 120, wordCap: 460 });
 const ORBIT = Object.freeze({ aspect: 1.25, step: 4, minSpoke: 44, clearance: 8 });

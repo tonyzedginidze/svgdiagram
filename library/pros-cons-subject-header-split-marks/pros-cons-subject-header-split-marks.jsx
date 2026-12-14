@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, BULLET, BULLET_GEOMETRY, Badge, Bullet, Divider, STATUS_TONES, StyleCard, Surface, TextLines, TitleBlock,
   accentPaint, evenCeil, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Shared column width and point pitch retain the split without implying matched pairs.
 const COLUMN = Object.freeze({ minWidth: 180, maxWidth: 260, wordCap: 390 });

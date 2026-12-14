@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireAllOrNone, requireChoice, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredText, optionalText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LAMP_COUNT, SIGNAL_TONES, SignalHousingsBody, layoutSignalHousings } from "./stats-signal-housings-lamp-score-rag.jsx";
 
 export const id = "stats-signal-housings-lamp-score-rag";

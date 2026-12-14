@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireList,
   requireObject, requiredExactText, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LandscapeBody, layoutLandscape } from "./cards-landscape-category-panels-logo-tiles.jsx";
 
 export const id = "cards-landscape-category-panels-logo-tiles";

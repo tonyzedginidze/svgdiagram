@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RecurringWorkRendezvousBody, layoutRecurringWorkRendezvous } from "./cycle-recurring-work-rendezvous.jsx";
 
 export const id = "cycle-recurring-work-rendezvous";

@@ -33,7 +33,7 @@ import {
   visibleParts,
   wrapTitleBlock,
   TYPE_SCALE,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One core and its components as one solid: a ring with real height split by thin seams into a sector block per
 // component, the first at the back and the rest clockwise, and a cone rising from the ring's hole above every sector.

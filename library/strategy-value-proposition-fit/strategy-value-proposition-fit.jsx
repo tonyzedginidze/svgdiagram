@@ -1,7 +1,7 @@
 import React from "react";
 import {
   TitleBlock, TextLines, TYPE_SCALE, measureLines, mixHex, readableInk, sectorPath, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const INSET = 6;
 const SECTIONS = [

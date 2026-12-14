@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, segmentsInstruction,
   segmentsSchema, validSegments,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RulerPieBody, layoutRulerPie } from "./pie-percent-ruler-rim.jsx";
 
 export const id = "pie-percent-ruler-rim";

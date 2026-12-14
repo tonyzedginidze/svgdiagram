@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, mixHex, rampColors, roundCoordinate, scopedId, textOn, useTheme, valuePosition, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A podium block: the height of first place, the lowest block that still holds a numeral, its least width, and how far
 // it recedes up and to the right.

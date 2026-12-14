@@ -3,7 +3,7 @@ import {
   Connector, Marker, PlotAnnotation, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil,
   markerExtent, measureLines, mixHex, plotAnnotationCorners, readableInk, roundCoordinate, scopedId, seriesColors,
   styleGeometry, styleText, useTheme, valuePosition, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Plot frame and elevation axis geometry: vertical scale height, ticks, horizontal gridlines, and baseline stroke.
 const PLOT = Object.freeze({

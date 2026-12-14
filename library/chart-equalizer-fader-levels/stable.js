@@ -13,7 +13,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FaderLevelsBody, layoutFaderLevels } from "./chart-equalizer-fader-levels.jsx";
 
 export const id = "chart-equalizer-fader-levels";

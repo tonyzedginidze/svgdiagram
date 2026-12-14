@@ -1,5 +1,5 @@
 import React from 'react';
-import { layoutCategoryPlot, CategoryPlotAxes, measureChartLegend, ChartLegend, amountFormatter, Surface, Connector, TitleBlock, useTheme } from 'svgdiagram/kit';
+import { layoutCategoryPlot, CategoryPlotAxes, measureChartLegend, ChartLegend, amountFormatter, Surface, Connector, TitleBlock, useTheme } from 'svgdiagram-ai/kit';
 
 export function layoutPerformance(parameters, measureText, options) {
   const values = parameters.metrics.flatMap(entry => [entry.value, entry.target]);

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, TIMELINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalPresentationText, optionalTimeLabel, presentationInstruction, presentationText, requireAllOrNone, requireList,
   requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TimelineBody, layoutTimeline } from "./timeline-zigzag-icon-cards.jsx";
 
 export const id = "timeline-zigzag-icon-cards";

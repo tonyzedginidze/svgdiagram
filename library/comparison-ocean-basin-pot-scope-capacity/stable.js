@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, decimalIntegerGrid, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { OceanBasinBody, layoutOceanBasin } from "./comparison-ocean-basin-pot-scope-capacity.jsx";
 
 export const id = "comparison-ocean-basin-pot-scope-capacity";

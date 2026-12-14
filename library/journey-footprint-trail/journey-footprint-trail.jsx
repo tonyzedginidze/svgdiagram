@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, Surface, TYPE_SCALE, TextLines, anyBoxesOverlap, evenCeil, measureBadgeLabel, pointAlongPath, rampColors, roundCoordinate,
   styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The trail follows a rising S-curve, a cubic through controls in a unit box (start bottom left, goal top right), drawn
 // perStep px wide and tall for every step and grown by growth until every label clears the prints, badges and each other.

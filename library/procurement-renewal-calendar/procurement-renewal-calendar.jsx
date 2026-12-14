@@ -1,7 +1,7 @@
 import React from "react";
 import {
   TextLines, TYPE_SCALE, arcPath, calendarDate, calendarDay, measureLines, pointOnCircle, readableInk, seriesColors, styleText, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 
 export function measure({year,contracts}, measureText, options) {

@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredText, requiredExactText, requireIndex, requireDistinctText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredText, requiredExactText, requireIndex, requireDistinctText } from "svgdiagram-ai/kit";
 import { SharedHistoryBody, layoutSharedHistory } from "./timeline-paired-rails-shared-milestone-bridges.jsx";
 
 export const id = "timeline-paired-rails-shared-milestone-bridges";

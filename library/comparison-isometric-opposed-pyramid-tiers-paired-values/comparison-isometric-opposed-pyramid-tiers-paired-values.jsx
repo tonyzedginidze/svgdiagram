@@ -4,7 +4,7 @@ import {
   castShadow, diagonalFloor, evenCeil, isometricProjection, measurePill, mixHex, prismFaces,
   roundCoordinate, seriesColors, shadowFootprint, styleGeometry, uprightFaceTransform, useTheme, wrapLines,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Constant-depth trapezoid-profile solids expose one broad, readable upright face per paired tier.
 const TIER = Object.freeze({ minimumWidth: 132, textWidth: 144, widthStep: 26, depth: 36, minimumHeight: 58, inset: 12, centerGap: 30 });

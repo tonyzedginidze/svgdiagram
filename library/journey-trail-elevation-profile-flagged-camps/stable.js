@@ -12,7 +12,7 @@ import {
   requiredNumber,
   requireDistinctText,
   requireKnownFields,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutTrailProfile, TrailProfileBody } from "./journey-trail-elevation-profile-flagged-camps.jsx";
 
 export const id = "journey-trail-elevation-profile-flagged-camps";

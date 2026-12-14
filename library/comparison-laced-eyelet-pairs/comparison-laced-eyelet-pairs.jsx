@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StyleShape, StyleSolid, TitleBlock, TextLines, contactShadow, evenCeil, extrusionFaces, intersectParts, mixHex, prismFaceFills, roundCoordinate, styleGeometry,
   scopedId, styleText, unionParts, useTheme, visibleParts, wrapEyebrow, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The board lies in the page (u right, v down); height z rises toward the viewer and shows as this page offset per
 // unit, up and to the left, so raised parts show their lower right walls.

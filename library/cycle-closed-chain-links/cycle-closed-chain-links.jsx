@@ -1,7 +1,7 @@
 import React from "react";
 import {
   BADGE_SIZES, Badge, Callout, evenCeil, itemColors, measureBadgeLabel, measureCallout, mixHex, roundCoordinate, scopedId, spreadLabels, styleText, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The chain links: band is each link's wire width, gap the ground-colored clearance where one wire passes over another,
 // numberSize and numberPad the stage number badge in each opening and its room from every wire, minAngle the shallowest

@@ -3,7 +3,7 @@ import {
   Badge, SOLID_FACE_RADIUS, SolidShadow, StyleShape, Surface, TYPE_SCALE, TextFitError, TextLines, amountFormatter, anyBoxesOverlap, badgeDimensions, evenCeil,
   insidePolygon, itemColors, measureLines, offsetBand, rampColors, roundCoordinate, scopedId, segmentBoxRange, shareTexts, sharesOf, styleGeometry, styleText,
   sumAmounts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every branch needs at least this share of the total, or its stem leaves the source too thin to read.
 export const MIN_SHARE = 0.04;

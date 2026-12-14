@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Surface, TYPE_SCALE, TextLines, amountFormatter, centeredBaseline, evenCeil, measureLines, mixHex, paletteColor, roundCoordinate, scopedId, seededRandom,
   seriesColors, shareTexts, styleGeometry, styleText, sumAmounts, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The glass globe: its outer radius, glass thickness, the floor the balls rest on as a share of the radius below the
 // center, and how high the packing aims to reach as a share of the inner radius above the center.

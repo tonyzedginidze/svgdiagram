@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, StyleShape, itemColors, mixHex, Marker, TextLines, wrapLines, markerExtent, styleGeometry, useTheme, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, StyleShape, itemColors, mixHex, Marker, TextLines, wrapLines, markerExtent, styleGeometry, useTheme, evenCeil } from "svgdiagram-ai/kit";
 
 const HISTORY = Object.freeze({ captionWidth: 126, inset: 16, margin: 18, railGap: 124, captionGap: 24, periodGap: 24, neck: 9, shoulder: 30 });
 

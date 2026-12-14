@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Surface, TYPE_SCALE, TextFitError, TextLines, contrastRatio, evenCeil, mixHex, rampColors,
   roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Zigzag interlocking diamond chain geometry. Each regular step occupies a 45-degree rotated square of side `side`
 // separated from its neighbors by an exact uniform diagonal channel (2 * halfGap) with a C1-continuous tangent-arc

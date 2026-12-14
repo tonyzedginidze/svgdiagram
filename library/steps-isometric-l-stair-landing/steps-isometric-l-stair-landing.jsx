@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, boxFaces, contactShadow, evenCeil, flatFaceTransform, isometricPaintOrder,
   isometricProjection, mixHex, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, textOn, unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ unitX: Math.sqrt(3) / 2, unitZ: 1 });
 // Every step is a solid block from the floor up to its tread: width across the stair, run deep along the climb, one rise

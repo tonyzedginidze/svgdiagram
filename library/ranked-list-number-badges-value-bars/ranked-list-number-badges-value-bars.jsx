@@ -1,5 +1,5 @@
 import React from "react";
-import { Badge, Connector, Surface, TextLines, amountFormatter, badgeDimensions, evenCeil, itemColors, measureBadgeLabel, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram/kit";
+import { Badge, Connector, Surface, TextLines, amountFormatter, badgeDimensions, evenCeil, itemColors, measureBadgeLabel, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 const ROW = Object.freeze({ rankSize: "lg", barHeight: 16, plotWidth: 300, labelWidth: 240, wordCap: 560, valueGap: 10 });
 export function layoutRankedList({ entries, prefix, suffix }, measureText, options) {
   const treatment = styleGeometry(options), style = styleText(options), hasValues = entries[0].value !== undefined, hasIcons = entries[0].icon !== undefined;

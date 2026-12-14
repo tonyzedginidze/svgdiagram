@@ -1,4 +1,4 @@
-import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requireList, requiredText, requireDistinctText, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram/kit';
+import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requireList, requiredText, requireDistinctText, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram-ai/kit';
 import { renderBody } from './process-bottleneck-narrow-throat.jsx';
 export const id = 'process-bottleneck-narrow-throat';
 export const systemInstruction = "Show exactly three ordered conceptual stages: incoming work, the constraining stage, and outgoing work. Each has a distinct label up to 28 characters and independently optional specific description up to 80. The middle stage occupies the narrow throat. Widths are schematic, not supplied throughput amounts; do not infer numeric capacity. " + presentationInstruction("that names the subject");

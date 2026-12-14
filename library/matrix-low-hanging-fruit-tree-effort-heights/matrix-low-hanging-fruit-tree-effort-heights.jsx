@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, DASHES, PlotAnnotation, Surface, TYPE_SCALE, TextLines, TitleBlock, amountFormatter, evenCeil, measureLines, mixHex,
   placePointLabels, plotAnnotationCorners, roundCoordinate, seededRandom, styleGeometry, useTheme, valueScale, wrapEyebrow, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The effort scale: its length on the page, how high above the ground its zero hangs, its tick count and tick length,
 // and the room between the tree and the axis.

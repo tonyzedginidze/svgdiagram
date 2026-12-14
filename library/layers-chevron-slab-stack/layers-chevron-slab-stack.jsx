@@ -24,7 +24,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Central chevron slab geometry: upward-looking 3D ridge where each slab joins a mid-lit left front face and a
 // brighter right front face at x = 0 over a deep shaded diamond underside visible between stacked tiers.

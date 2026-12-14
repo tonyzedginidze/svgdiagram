@@ -3,7 +3,7 @@ import {
   Callout, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, contactShadow, cylinderFaces, evenAngles, evenCeil, floorCirclePoint,
   isometricProjection, measureCallout, mixHex, roundCoordinate, seriesColors, shareTexts, sharesOf, spreadLabels, styleGeometry, styleText,
   sumAmounts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every layer is at least this share of the whole, so it stays a visible band where the glass is widest.
 export const LAYER_PERCENT = Object.freeze({ min: 4 });

@@ -21,7 +21,7 @@ import {
   evenCeil,
   roundCoordinate,
   TextFitError,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Plot area: the smallest drawn height, the narrowest column per period, and the wrap width of a period label.
 const PLOT = Object.freeze({ minHeight: 230, minPitch: 52, periodWidth: 64 });

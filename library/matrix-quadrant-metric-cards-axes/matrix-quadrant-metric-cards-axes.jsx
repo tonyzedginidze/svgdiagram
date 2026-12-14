@@ -24,7 +24,7 @@ import {
   useTheme,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Quadrant panel dimensions, left accent rail, header band, mini-locator, and metric strip geometry.
 const QUAD = Object.freeze({

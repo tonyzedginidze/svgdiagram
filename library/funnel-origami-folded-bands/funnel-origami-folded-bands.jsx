@@ -2,7 +2,7 @@ import React from "react";
 import {
   SOLID_FACE_RADIUS, StableIcon, StyleShape, Surface, TYPE_SCALE, TextLines, amountFormatter, countShareText, evenCeil, interiorLabelPoint, itemColors,
   mixHex, rampColors, roundCoordinate, styleGeometry, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Each band is a paper strip lying on a floor seen from above and the front: its depth recedes up and to the left, lean
 // px left for every px up, so every crease runs from the front edge up-left to the back edge. thickness is the paper's

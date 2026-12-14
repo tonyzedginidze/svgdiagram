@@ -3,7 +3,7 @@ import {
   Connector, Icon, LINE_WIDTHS, Marker, TYPE_SCALE, TextLines, TitleBlock, evenCeil, itemColors,
   markerExtent, mixHex, rampColors, roundCoordinate, scopedId, styleText, textOn,
   useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Chevron banner proportions, rolled left spine, origami under-fold pennant tail, and 3D right bevel.
 const BANNER = Object.freeze({

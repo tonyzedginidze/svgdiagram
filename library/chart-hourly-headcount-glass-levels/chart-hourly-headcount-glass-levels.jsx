@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextFitError, TextLines, boxFaces, contactShadow, evenCeil, measureLines, measurePill, mixHex,
   roundCoordinate, scopedId, styleGeometry, sumAmounts, textOn, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A front-on oblique view: hours run straight across, headcount straight up, and depth recedes up and right by these
 // shares of itself, so every front face stays square on and each column's right side and top show their thickness.

@@ -1,5 +1,5 @@
 import React from "react";
-import { Surface, TitleBlock, layoutSankey, mixHex, readableInk, seriesColors, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { Surface, TitleBlock, layoutSankey, mixHex, readableInk, seriesColors, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export function measure({ stages, count, remainingLabel, unit }, measureText, options) {
   const nodes = [{ id: "input" }], links = [];

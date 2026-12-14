@@ -15,7 +15,7 @@ import {
   contactShadow,
   isometricPaintOrder,
   isometricProjection,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const ASSEMBLY = Object.freeze({ margin: 18, cellX: 130, cellY: 75 });
 // How far the contact band under the assembly reaches past its footprint, in cells.
 const CONTACT_SPREAD = 0.02;

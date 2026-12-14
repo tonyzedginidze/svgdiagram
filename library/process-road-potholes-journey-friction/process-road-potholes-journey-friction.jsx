@@ -2,7 +2,7 @@ import React from "react";
 import {
   Pill, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, contactShadow, evenCeil, extrusionFaces, intersectParts, measurePill, mixHex, offsetBand, paletteColor,
   prismFaceFills, roundCoordinate, seededRandom, styleGeometry, textOn, contrastRatio, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px one unit of floor depth climbs: the floor is seen from above and in front.
 const VIEW = Object.freeze({ squash: 0.55 });

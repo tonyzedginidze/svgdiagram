@@ -11,7 +11,7 @@ import {
   requireKnownFields,
   requireList,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BMC_BLOCK_IDS, Body, layout } from "./framework-business-model-canvas.jsx";
 
 export const id = "framework-business-model-canvas";

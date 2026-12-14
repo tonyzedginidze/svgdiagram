@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, DASHES, LINE_WIDTHS, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, contactShadow, evenCeil, floorCirclePoint, insidePolygon, isometricProjection,
   prismFaceFills, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ unitX: Math.SQRT1_2, unitY: Math.SQRT1_2 * 0.5, unitZ: 1 });
 // The seat: its radius on the floor plan, the thickness of its rim, how far outside it the dashed level ring runs, and

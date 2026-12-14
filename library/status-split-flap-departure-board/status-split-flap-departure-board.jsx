@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, STATUS_TONES, StyleSolid, TextLines, boxFaces, contrastRatio, cylinderFaces, evenCeil, measurePill, mixHex, paletteColor, pointOnCircle, roundCoordinate,
   scopedId, styleGeometry, styleText, textOn, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const DEPARTURE_STATUSES = Object.freeze(["onTime", "boarding", "departed", "delayed", "cancelled"]);
 const STATUS_WORDS = Object.freeze({ onTime: "On time", boarding: "Boarding", departed: "Departed", delayed: "Delayed", cancelled: "Cancelled" });

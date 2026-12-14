@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, StyleCard, TextLines, TitleBlock, TYPE_SCALE,
   accentPaint, evenCeil, itemColors, markerExtent, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export function layoutMinimalTimeline(milestones, measureText, options) {
   const treatment = styleGeometry(options);

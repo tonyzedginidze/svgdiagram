@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, TitleBlock, StyleSolid, wrapTitleBlock, visibleParts, intersectParts, TextFitError, prismFaces, diagonalFloorPoint, isometricProjection, unionParts, styleGeometry, useTheme, itemColors, mixHex, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, TitleBlock, StyleSolid, wrapTitleBlock, visibleParts, intersectParts, TextFitError, prismFaces, diagonalFloorPoint, isometricProjection, unionParts, styleGeometry, useTheme, itemColors, mixHex, evenCeil } from "svgdiagram-ai/kit";
 const CURVE=Object.freeze({textWidth:108,inset:9,margin:18,depth:8,gap:4,tip:24});
 export function layoutSCurve(parameters,measureText, options = {}){
  const blocks=parameters.stages.map(stage=>wrapTitleBlock(stage,{maxWidth:CURVE.textWidth,wordCap:Infinity,measureText,style:{title:styleText(options).title,description:TYPE_SCALE.body,gap:6}}));

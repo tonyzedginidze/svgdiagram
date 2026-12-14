@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalTimeLabel, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields, requireList,
   requiredIcon, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SummitMountainBody, layoutSummitMountain } from "./roadmap-summit-mountain.jsx";
 
 export const id = "roadmap-summit-mountain";

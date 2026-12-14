@@ -2,7 +2,7 @@ import React from "react";
 import {
   StyleSolid, Surface, TYPE_SCALE, TextLines, TitleBlock, evenCeil, mixHex, offsetBand, paletteColor, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The hose's outer half width, its wall thickness (the water channel is the rest), and the centerline sample spacing.
 const HOSE = Object.freeze({ half: 18, wall: 4, step: 4 });

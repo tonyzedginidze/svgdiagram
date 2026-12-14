@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, decimalIntegerGrid, presentationInstruction, presentationText, requireKnownFields, segmentsInstruction, segmentsSchema, sharesOf, validSegments,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ExplodedSphereBody, WEDGE_PERCENT, layoutExplodedSphere } from "./pie-exploded-sphere-wedges.jsx";
 
 export const id = "pie-exploded-sphere-wedges";

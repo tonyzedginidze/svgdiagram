@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HourglassBody, hourglassSandGeometry, layoutHourglass, minimumRemainingLevel, minimumSandBand } from "./chart-hourglass-remaining-spent-strata.jsx";
 
 export const id = "chart-hourglass-remaining-spent-strata";

@@ -21,7 +21,7 @@ import {
   useTheme,
   wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Radial geometry constants for the central hub and orbiting swirl medallions.
 const SWIRL = Object.freeze({

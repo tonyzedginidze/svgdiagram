@@ -2,7 +2,7 @@ import React from "react";
 import {
   Bracket, Connector, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, decimalIntegerGrid, evenCeil, extrudedWalls,
   extrusionFaces, measureBracket, mixHex, offsetBand, roundCoordinate, scopedId, styleGeometry, styleText, sumAmounts, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page shift of one unit of depth (away from the viewer): right and up, so the view looks from the front, the right and above.
 const VIEW = Object.freeze({ dx: 0.42, dy: 0.56 });

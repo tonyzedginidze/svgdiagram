@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, Connector, StyleShape, TitleBlock, TextLines, wrapTitleBlock, wrapLines, styleGeometry, useTheme, itemColors, mixHex, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, Connector, StyleShape, TitleBlock, TextLines, wrapTitleBlock, wrapLines, styleGeometry, useTheme, itemColors, mixHex, evenCeil } from "svgdiagram-ai/kit";
 
 const TRUNK = Object.freeze({ stageWidth: 106, inset: 16, band: 22, bandGap: 3, fan: 112, outputWidth: 150, outputGap: 14, tip: 20, margin: 18, labelGap: 12 });
 

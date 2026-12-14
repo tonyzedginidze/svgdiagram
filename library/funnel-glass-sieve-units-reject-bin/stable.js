@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GlassSieveFunnelBody, layoutGlassSieveFunnel } from "./funnel-glass-sieve-units-reject-bin.jsx";
 
 export const id = "funnel-glass-sieve-units-reject-bin";

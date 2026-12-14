@@ -12,7 +12,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HemicycleBody, layoutHemicycle } from "./chart-hemicycle-seat-rows-group-blocks-target-line.jsx";
 
 export const id = "chart-hemicycle-seat-rows-group-blocks-target-line";

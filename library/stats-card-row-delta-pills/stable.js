@@ -11,7 +11,7 @@ import {
   requiredIcon,
   requiredText,
   optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DELTA_DIRECTIONS, DELTA_TONES, KpiCardsBody, layoutKpiCards } from "./stats-card-row-delta-pills.jsx";
 
 export const id = "stats-card-row-delta-pills";

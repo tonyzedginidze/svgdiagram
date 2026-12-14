@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireKnownFields, requireList, requiredExactText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RuntimeCompatibilityLayersBody, layoutRuntimeCompatibilityLayers } from "./architecture-runtime-compatibility-layers.jsx";
 
 const VERSION_MAX = 3;

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalTimeLabel, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DEPARTURE_STATUSES, DepartureBoardBody, layoutDepartureBoard } from "./status-split-flap-departure-board.jsx";
 
 export const id = "status-split-flap-departure-board";

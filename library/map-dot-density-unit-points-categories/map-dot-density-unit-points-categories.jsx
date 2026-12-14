@@ -2,7 +2,7 @@ import React from "react";
 import {
   KEY_VALUE, KEY_VALUE_STYLE, KeyValue, LegendItem, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, geographicMap, insidePolygon, legendColumns, measureKeyValue, measureLegendItem,
   measureLines, mixHex, roundCoordinate, seededRandom, seriesColors, styleGeometry, sumAmounts, useTheme, wordFitWidth, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The map: its projected width, the borders' width, and how far the unvalued fill is mixed toward the surface.
 const MAP = Object.freeze({ width: 720, borderWidth: 0.8, unvalued: 0.86 });

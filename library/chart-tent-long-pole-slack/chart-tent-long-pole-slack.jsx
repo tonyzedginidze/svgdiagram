@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, evenCeil, extrusionFaces, mixHex, paletteColor, prismFaceFills,
   roundCoordinate, spreadLabels, styleGeometry, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: page px per grid unit, turned azimuth degrees so the tent's open side faces the reader with its front end
 // in view, seen from elevation degrees above the ground.

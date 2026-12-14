@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, LINE_WIDTHS, Marker, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, boxFaces, contactShadow, evenCeil,
   markerExtent, measureBadgeLabel, mixHex, prismFaceFills, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, textOn,
   uprightFaceTransform, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A front-on oblique view: length runs straight across, height straight up, and depth recedes up and right by these
 // shares of itself, so spines face the viewer square on while the stack climbs to the right.

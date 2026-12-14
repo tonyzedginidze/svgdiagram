@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StableIcon, StyleShape, TYPE_SCALE, TextLines, TitleBlock, evenCeil, measureLines, mixHex, offsetBand, roundCoordinate, scopedId, seriesColors,
   styleGeometry, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: an oblique projection, so front-facing planes keep their true shape and every panel's text stays upright and
 // undistorted, while a unit of depth recedes DEPTH.x page pixels to the right and DEPTH.y up.

@@ -10,7 +10,7 @@ import {
   requireList,
   requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { EraBandsBody, layoutEraBands } from "./timeline-era-bands-header-strip-alternating-event-cards.jsx";
 
 export const id = "timeline-era-bands-header-strip-alternating-event-cards";

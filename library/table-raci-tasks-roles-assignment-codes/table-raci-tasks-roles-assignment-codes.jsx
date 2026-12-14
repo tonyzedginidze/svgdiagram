@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Avatar, Badge, measureBadgeLabel, Divider, Icon, StyleCard, Surface, TYPE_SCALE, TextLines, cardShadowReach, evenCeil,
   measureAvatar, flowRows, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every role column shares one width, from its widest wrapped name, widened evenly when the key needs a wider frame to
 // stay on two rows.

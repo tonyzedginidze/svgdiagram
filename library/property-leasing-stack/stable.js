@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requiredExactText,
   requireKnownFields, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PropertyLeasingStackBody, floorAvailableArea, layoutPropertyLeasingStack } from "./property-leasing-stack.jsx";
 
 export const id = "property-leasing-stack";

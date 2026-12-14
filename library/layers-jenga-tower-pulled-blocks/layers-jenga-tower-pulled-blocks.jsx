@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, boxFaces, castShadow, contactShadow, evenCeil, extrusionFaces, isometricProjection, mixHex,
   paletteColor, roundCoordinate, seededRandom, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px per grid unit across the floor, seen from elevation degrees above the floor (lower than isometric, so the
 // tower's height reads over its top).

@@ -2,7 +2,7 @@ import React from "react";
 import {
   SOLID_FACE_RADIUS, StyleShape, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxesOverlap, evenCeil, extrudedWalls, mixHex, offsetBand,
   prismFaceFills, roundCoordinate, seriesColors, shareTexts, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Shaft widths: the parts' widths at the heads add up to whole px; at the root each is root of its head width, packed
 // with gap px between neighbours; each centerline is sampled samples times.

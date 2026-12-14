@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, SolidShadow, StyleCard, StyleSolid, TYPE_SCALE, TextLines, boxFaces, cardShadowReach, contactShadow, evenCeil, measureBadgeLabel, mixHex,
   roundCoordinate, roundedRectPath, seriesColors, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Cabinet view: fronts face the viewer square on, and each unit of depth recedes this far right and up.
 const VIEW = Object.freeze({ depthX: 0.5, depthY: 0.35 });

@@ -18,7 +18,7 @@ import {
   useTheme,
   wrapEyebrow,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Grid dimensions, axis rail sizing, signal-bar geometry, and cell padding.
 const GRID = Object.freeze({

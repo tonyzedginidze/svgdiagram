@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, decimalIntegerGrid, evenCeil, measureLines, mixHex, roundCoordinate, scopedId, seededRandom,
   seriesColors, smoothPath, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A nonzero layer thinner than this share of the capacity is too thin to hold a row of stones or grains.
 export const MINIMUM_SHARE = 0.05;

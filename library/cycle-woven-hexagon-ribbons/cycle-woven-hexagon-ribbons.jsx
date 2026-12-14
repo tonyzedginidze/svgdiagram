@@ -2,7 +2,7 @@ import React from "react";
 import {
   Pill, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, measurePill, mixHex, roundCoordinate, seriesColors, styleGeometry, styleText,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Hexagonal three-band ribbon weave: inner open hexagon apothem, per-strip width, uniform gap between parallel strips
 // and at every over/under tuck junction, center of curvature (arcCenterX, bendY) for the smooth counter-clockwise bend

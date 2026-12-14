@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields,
   decimalIntegerGrid, requiredNumber, requiredText, requireList,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ItineraryAtlasBody, layoutItineraryAtlas } from "./map-itinerary-atlas.jsx";
 
 export const id = "map-itinerary-atlas";

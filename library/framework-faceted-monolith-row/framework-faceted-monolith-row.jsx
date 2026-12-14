@@ -26,7 +26,7 @@ import {
   styleText,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // 3D folded perspective monolith geometry along the central horizontal vanishing line.
 const MONOLITH = Object.freeze({

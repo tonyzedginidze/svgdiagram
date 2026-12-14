@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, StyleShape, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, measureBadgeLabel, styleGeometry, styleText, useTheme, wrapEyebrow, wrapTitleBlock } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Connector, StyleShape, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, measureBadgeLabel, styleGeometry, styleText, useTheme, wrapEyebrow, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // Three tapered bands share one axis; each reason owns one column through the middle and base bands.
 const BAND = Object.freeze({ textWidth: 166, claimWidth: 254, wordCap: 320, claimWordCap: 420, slope: 32, badge: "sm", badgeGap: 8, headerGap: 10, supportGap: 12 });

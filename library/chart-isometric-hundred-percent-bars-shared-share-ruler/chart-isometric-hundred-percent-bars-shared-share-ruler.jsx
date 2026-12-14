@@ -31,7 +31,7 @@ import {
   valuePosition,
   wrapLines,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // All bars share a length, depth and thickness. Only exact cumulative share boundaries move.
 const BAR = Object.freeze({ length: 390, depth: 34, height: 24, lane: 110, inset: 6 });

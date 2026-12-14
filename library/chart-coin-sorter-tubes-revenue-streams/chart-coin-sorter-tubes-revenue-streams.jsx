@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, evenCeil, extrusionFaces, measureLines, mixHex, paletteColor,
   prismFaceFills, roundCoordinate, scopedId, shareTexts, styleGeometry, sumAmounts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The sorter is seen from its front, above: depth (v, toward the viewer) squashes by squash and each unit of depth
 // toward the back moves shear px right, so the base's front runs straight across the page and its right end shows.

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, evenCeil, extrusionFaces, isometricProjection,
   mixHex, prismFaceFills, roundCoordinate, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor recedes unitX px across and unitY px down per grid unit; a lump rises unitZ px per unit of height.
 const VIEW = Object.freeze({ unitX: 0.78, unitY: 0.39, unitZ: 1 });

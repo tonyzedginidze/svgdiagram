@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, Surface, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, measureLines,
   mixHex, readableInk, styleText, sumAmountProducts, sumAmounts, useTheme, valuePosition, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export function layoutBreakEvenFrontier({ unit, fixedCost, variableCost, price, quantity }, measureText, options) {
   const margin = sumAmounts([price, -variableCost]);

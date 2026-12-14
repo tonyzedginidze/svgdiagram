@@ -22,7 +22,7 @@ import {
   visibleParts,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One ribbon coils down a vertical axis, one turn per stage. A turn's front half keeps one radius, exactly proportional to
 // its stage's count, so its band's page width is to scale; the turn's back half eases that radius into the next stage's.

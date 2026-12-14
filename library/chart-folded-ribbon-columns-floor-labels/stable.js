@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { FoldedRibbonsBody, layoutFoldedRibbons } from "./chart-folded-ribbon-columns-floor-labels.jsx";
 
 export const id = "chart-folded-ribbon-columns-floor-labels";

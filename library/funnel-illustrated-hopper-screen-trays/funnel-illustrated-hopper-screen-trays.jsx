@@ -1,5 +1,5 @@
 import React from "react";
-import { visibleParts, TextFitError, StyleShape, TextLines, TYPE_SCALE, styleText, rampColors, scopedId, styleGeometry, useTheme, mixHex, textOn, wrapLines } from "svgdiagram/kit";
+import { visibleParts, TextFitError, StyleShape, TextLines, TYPE_SCALE, styleText, rampColors, scopedId, styleGeometry, useTheme, mixHex, textOn, wrapLines } from "svgdiagram-ai/kit";
 
 const HOPPER = Object.freeze({ width: 456, center: 228, top: 32, radius: 210, minPitch: 84, textWidth: 170, trayTop: 58 });
 const TREATMENT = styleGeometry({ cardFill: "solid", borderWeight: "none", shadow: "none", spacing: "compact", typography: "balanced" });

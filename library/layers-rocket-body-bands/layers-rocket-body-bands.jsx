@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, measureMarkerLabel, mixHex, paletteColor, roundCoordinate, scopedId,
   seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The hull is a solid of revolution radius px at its widest, where the nose meets the cabin. The nose is nose radii tall,
 // its half-width growing as 1 - (1 - share)^noseBend; its dark cap ends cap of the way down. The cabin is cabin radii

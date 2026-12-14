@@ -9,7 +9,7 @@ import {
   requireList,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DiagonalSplitBody, layoutDiagonalSplit } from "./comparison-diagonal-split-frame.jsx";
 
 export const id = "comparison-diagonal-split-frame";

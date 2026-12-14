@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PANEL, SolarArrayBody, layoutSolarArray, panelCounts } from "./stats-solar-array-rows-capacity.jsx";
 
 export const id = "stats-solar-array-rows-capacity";

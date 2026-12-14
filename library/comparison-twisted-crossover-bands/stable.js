@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TwistedCrossoverBandsBody, layoutTwistedCrossoverBands } from "./comparison-twisted-crossover-bands.jsx";
 
 export const id = "comparison-twisted-crossover-bands";

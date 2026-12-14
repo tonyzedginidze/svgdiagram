@@ -1,5 +1,5 @@
 import React from 'react';
-import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, cardShadowReach, StyleCard, Connector, sectorPath, pointOnCircle, placeRadialLabel, radialBounds, anyBoxesOverlap, itemColors, styleShapeFills, useTheme } from 'svgdiagram/kit';
+import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, cardShadowReach, StyleCard, Connector, sectorPath, pointOnCircle, placeRadialLabel, radialBounds, anyBoxesOverlap, itemColors, styleShapeFills, useTheme } from 'svgdiagram-ai/kit';
 
 export function layoutPillars(parameters, measureText, options) {
   const treatment = styleGeometry(options), { padding, gap, textScale } = treatment;

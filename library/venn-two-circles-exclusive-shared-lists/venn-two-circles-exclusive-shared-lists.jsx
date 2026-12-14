@@ -2,7 +2,7 @@ import React from "react";
 import {
   BULLET, BULLET_GEOMETRY, Bullet, Pill, Surface, TextLines, TitleBlock, TYPE_SCALE,
   evenCeil, itemColors, measurePill, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Equal circles and a fixed center separation retain two exclusive regions and one shared lens.
 const CIRCLE = Object.freeze({ minRadius: 116, borderWidth: 1.5, fillOpacity: 0.13 });

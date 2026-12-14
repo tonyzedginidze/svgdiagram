@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, evenCeil, mixHex, roundCoordinate, seriesColors, styleGeometry,
   styleText, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view looks at the box from the front and above: each unit of depth toward the viewer lowers a point rise px and
 // moves it lean px left, so the box shows its floor, its right walls and the round fronts of the crayons.

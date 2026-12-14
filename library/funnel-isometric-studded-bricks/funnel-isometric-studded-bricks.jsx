@@ -32,7 +32,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Isometric brick grid geometry (in stud-pitch units; each brick is 2x2 studs).
 const BRICK = Object.freeze({

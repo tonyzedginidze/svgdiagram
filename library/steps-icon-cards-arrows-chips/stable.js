@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireList, requireObject,
   requireChoice, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ArrowCardsBody, layoutArrowCards } from "./steps-icon-cards-arrows-chips.jsx";
 
 export const id = "steps-icon-cards-arrows-chips";

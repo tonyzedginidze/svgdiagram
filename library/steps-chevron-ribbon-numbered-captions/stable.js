@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireList, requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ChevronRibbonBody, layoutChevrons } from "./steps-chevron-ribbon-numbered-captions.jsx";
 
 export const id = "steps-chevron-ribbon-numbered-captions";

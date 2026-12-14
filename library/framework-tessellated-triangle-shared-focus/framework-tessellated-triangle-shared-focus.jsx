@@ -10,7 +10,7 @@ import {
   styleGeometry,
   itemColors,
   cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const TRIANGLE = Object.freeze({ minWidth: 480, minHeight: 360 });
 
 function contentScale(points, [x, y], { width, height }, padding) {

@@ -3,7 +3,7 @@ import {
   ColorScale, DASHES, LegendItem, STATUS_TONES, SolidShadow, StyleSolid, TITLE_BLOCK_STYLE, TYPE_SCALE, TextLines, contactShadow, evenCeil, extrusionFaces,
   measureColorScale, measureLegendItem, measureLines, mixHex, paletteColor, prismFaceFills, roundCoordinate, scopedId, styleGeometry, sumAmounts, textOn,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The counter is seen from the front and above: one grid unit toward the viewer (v) moves depth px down the page, one
 // unit up (z) moves rise px up it, and u runs straight across.

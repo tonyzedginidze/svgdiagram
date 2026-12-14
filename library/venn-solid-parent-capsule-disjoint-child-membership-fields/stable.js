@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, validHierarchy, requireKnownFields, requireList, requiredText, requiredExactText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, validHierarchy, requireKnownFields, requireList, requiredText, requiredExactText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { ParentCapsuleBody, layoutParentCapsule } from "./venn-solid-parent-capsule-disjoint-child-membership-fields.jsx";
 export const id="venn-solid-parent-capsule-disjoint-child-membership-fields";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),setFields={id:text(16),name:text(24),parent:text(16)},elementFields={title:text(24),sets:{type:'array',minItems:1,maxItems:2,items:text(16)}};

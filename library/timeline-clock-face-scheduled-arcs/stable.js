@@ -7,7 +7,7 @@ import {
   requireList,
   requiredText,
   requiredExactText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   layoutDiagram,
   DiagramBody,

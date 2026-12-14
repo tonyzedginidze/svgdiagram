@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, measureLines, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, measureLines, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // Padding and gaps grow by SPACING_STEP per spacing step beyond compact.
 const PAIRS = Object.freeze({ padding: 18, fieldInner: 272, principleInner: 128, seam: 44, rowGap: 14, minimumRow: 72, headerGap: 14, notch: 10, notchHalf: 14, linkGap: 6, wordCap: 300 });

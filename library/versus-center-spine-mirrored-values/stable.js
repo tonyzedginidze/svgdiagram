@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MirroredSpineBody, layoutMirroredSpine } from "./versus-center-spine-mirrored-values.jsx";
 
 export const id = "versus-center-spine-mirrored-values";

@@ -18,7 +18,7 @@ import {
   useTheme,
   valueScale,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The plot field's base size before the typography scale; each period owns one equal slot of its width.
 const PLOT = Object.freeze({ width: 560, height: 300 });

@@ -1,1 +1,1 @@
-export { PanelColumnsBody as GroupsBody, layoutPanelColumns as layoutGroups } from "svgdiagram/kit";
+export { PanelColumnsBody as GroupsBody, layoutPanelColumns as layoutGroups } from "svgdiagram-ai/kit";

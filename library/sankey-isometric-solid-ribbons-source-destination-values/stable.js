@@ -13,7 +13,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SolidSankeyBody, layoutSolidSankey } from "./sankey-isometric-solid-ribbons-source-destination-values.jsx";
 
 export const id = "sankey-isometric-solid-ribbons-source-destination-values";

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Divider, StyleCard, Surface, TYPE_SCALE, TextLines, cardShadowReach, evenCeil, layoutHeaderGrid, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every column is as wide as the widest event label wraps (between minWidth and maxWidth; wordCap lets one long word
 // widen it), and every slot reserves its label and a proportional share of each event label, so a spanning event always

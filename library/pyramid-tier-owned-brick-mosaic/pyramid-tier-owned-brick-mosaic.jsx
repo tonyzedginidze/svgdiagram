@@ -12,7 +12,7 @@ import {
   mixHex,
   textOn,
   readableInk,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const MOSAIC = Object.freeze({ margin: 18, gap: 5, padding: 16 });
 export function layoutDiagram(p, measureText) {
   const levels = p.levels.map((l) => ({

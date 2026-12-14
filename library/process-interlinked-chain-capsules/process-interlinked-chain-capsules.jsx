@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Surface, TitleBlock, accentTint, badgeDimensions, evenCeil, measureBadgeLabel, mixHex, roundCoordinate, scopedId, seriesColors, styleGeometry,
   styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Each link is a stadium band of one width around a centerline of radius R with a vertical straight run between its two
 // semicircles. band is that width; lens the clear gap, inside an overlap, between a link's leg and its neighbour's leg;

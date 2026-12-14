@@ -3,7 +3,7 @@ import {
   LegendItem, PlotAnnotation, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextFitError, TextLines, contactShadow, countShareText,
   evenCeil, isometricProjection, measureLegendItem, mixHex, paletteColor, prismFaces, roundCoordinate, scopedId, styleGeometry, styleText,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Along the track one counted unit is UNIT.length pixels on every lane; a period is at least UNIT.period wide and holds
 // its cars UNIT.gap apart, UNIT.inset in from its boundary ties.

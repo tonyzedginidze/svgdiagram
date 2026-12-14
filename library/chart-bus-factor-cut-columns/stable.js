@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BusFactorCutColumnsBody, layoutBusFactorCutColumns } from "./chart-bus-factor-cut-columns.jsx";
 
 export const id = "chart-bus-factor-cut-columns";

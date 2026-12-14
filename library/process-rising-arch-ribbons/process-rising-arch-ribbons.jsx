@@ -2,7 +2,7 @@ import React from "react";
 import {
   Icon, LINE_WIDTHS, TYPE_SCALE, TextLines, TitleBlock, evenCeil, itemColors, mixHex, rampColors,
   roundCoordinate, scopedId, styleGeometry, styleText, textOn, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // 3D ribbon arch proportions: constant horizontal strip width W, rise height H, diagonal step pitch.
 const ARCH = Object.freeze({

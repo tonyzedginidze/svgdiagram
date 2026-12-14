@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, Marker, Pill, StyleCard, TitleBlock, cardShadowReach, evenCeil, itemColors, markerExtent, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Connector, Marker, Pill, StyleCard, TitleBlock, cardShadowReach, evenCeil, itemColors, markerExtent, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 const CARD = Object.freeze({ width: 210, minWidth: 150, wordCap: 420 });
 const TRIANGLE = Object.freeze({ minHalfBase: 112, minHeight: 128, markerSize: "sm" });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   CALLOUT, Callout, SolidShadow, StyleShape, StyleSolid, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextLines, contactShadow, cylinderFaces, evenCeil, isometricProjection, measureCallout, mixHex,
   prismFaceFills, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view from slightly above: a floor circle of radius r reads as an ellipse r wide and r * tilt deep on the page.
 const VIEW = Object.freeze({ tilt: 0.36 });

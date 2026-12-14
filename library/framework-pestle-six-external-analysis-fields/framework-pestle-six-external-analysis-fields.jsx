@@ -11,7 +11,7 @@ import {
   styleGeometry,
   useTheme,
   itemColors,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Text envelopes determine radial clearances inside six fitted frame fields.
 const ROLES = Object.freeze([

@@ -1,5 +1,5 @@
 import React from "react";
-import { accentShade, amountFormatter, Bracket, Connector, countShareText, evenCeil, measureBracket, measureLines, rampColors, roundCoordinate, styleGeometry, styleText, sumAmounts, Surface, TextFitError, TextLines, TYPE_SCALE, useTheme, wrapLines } from "svgdiagram/kit";
+import { accentShade, amountFormatter, Bracket, Connector, countShareText, evenCeil, measureBracket, measureLines, rampColors, roundCoordinate, styleGeometry, styleText, sumAmounts, Surface, TextFitError, TextLines, TYPE_SCALE, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 // The bands: the first stage's height (every other height is its count at the same scale), and the shortest and longest
 // the whole run of stages is drawn.

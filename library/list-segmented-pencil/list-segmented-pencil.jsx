@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Badge, BADGE_SIZES, Surface, measureBadgeLabel, TYPE_SCALE, TextLines, evenCeil, mixHex, offsetBand, paletteColor, roundCoordinate, seriesColors, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Each facet is width wide, gap from the next; the innermost turns on radius innerRadius and every outer facet on one
 // pitch more, so all turns share one center and the bars stack one pitch apart.

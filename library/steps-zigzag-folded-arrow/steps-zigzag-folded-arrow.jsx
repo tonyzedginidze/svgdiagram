@@ -2,7 +2,7 @@ import React from "react";
 import {
   SOLID_FACE_RADIUS, StyleShape, TYPE_SCALE, TextFitError, TextLines, TitleBlock, accentShade, boxesOverlap, evenCeil, itemColors, measureLines, mixHex,
   rampColors, roundCoordinate, roundedPolygonPath, scopedId, styleGeometry, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One paper strip of width px folded along level creases into a zigzag: every rising panel climbs at angle degrees from
 // level for rise px, folds back over a mountain crease and drops fall px at the same angle (a fold mirrors the strip

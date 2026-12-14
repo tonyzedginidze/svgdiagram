@@ -9,7 +9,7 @@ import {
   styleText,
   styleGeometry,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 // The categorical board is tilted, while all text stays upright.
 const BOARD = Object.freeze({ left: 130, top: 96, skew: 70 });
 export function layoutDiagram(p, measureText, options) {

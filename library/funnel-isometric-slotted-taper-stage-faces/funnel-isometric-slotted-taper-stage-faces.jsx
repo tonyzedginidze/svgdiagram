@@ -1,5 +1,5 @@
 import React from "react";
-import { visibleParts, TextFitError, StyleShape, StyleSolid, TextLines, TYPE_SCALE, styleText, frontFacingFootprint, isometricProjection, mixHex, rampColors, roundedPolygonPath, styleGeometry, useTheme, wrapLines } from "svgdiagram/kit";
+import { visibleParts, TextFitError, StyleShape, StyleSolid, TextLines, TYPE_SCALE, styleText, frontFacingFootprint, isometricProjection, mixHex, rampColors, roundedPolygonPath, styleGeometry, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const TAPER = Object.freeze({ inset: 16, textWidth: 176, narrowWidth: 262, widthStep: 46, topDepth: 48, depthStep: 6, minPitch: 82 });
 const TREATMENT = styleGeometry({ cardFill: "solid", borderWeight: "none", shadow: "none", spacing: "compact", typography: "balanced" });

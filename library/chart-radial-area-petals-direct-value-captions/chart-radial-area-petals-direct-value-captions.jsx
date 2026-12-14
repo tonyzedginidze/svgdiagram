@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, TextLines, wrapLines, useTheme, itemColors, mixHex, textOn, amountFormatter, sectorPath, pointOnCircle, intersectParts, visibleParts, TextFitError, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, TextLines, wrapLines, useTheme, itemColors, mixHex, textOn, amountFormatter, sectorPath, pointOnCircle, intersectParts, visibleParts, TextFitError, evenCeil } from "svgdiagram-ai/kit";
 const PETALS=Object.freeze({inner:44,outer:142,halfAngle:34,gap:18,margin:18});
 export function layoutAreaPetals(parameters,measureText,options={}){
  const wrap=(text,style,width)=>wrapLines(text,{style,maxWidth:width,wordCap:Infinity,measureText});

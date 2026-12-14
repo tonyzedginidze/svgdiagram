@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, Pill, StyleCard, Surface, TYPE_SCALE, TextLines, cardShadowReach, evenCeil, itemColors, markerExtent, measureLines,
   measureMarkerLabel, measurePill, pointOnCircle, roundCoordinate, styleGeometry, styleShapeFills, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Each entry is an lg marker holding its number. A moved entry adds an arrow pointing along its radius, toward the center
 // when it moved in and away from it when it moved out: it starts gap past the marker and runs length, ending in head.

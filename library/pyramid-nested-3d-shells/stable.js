@@ -12,7 +12,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Nested3DShellsBody, layoutNested3DShells } from "./pyramid-nested-3d-shells.jsx";
 
 export const id = "pyramid-nested-3d-shells";

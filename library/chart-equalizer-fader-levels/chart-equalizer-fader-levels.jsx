@@ -22,7 +22,7 @@ import {
   useTheme,
   valueScale,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A front-on oblique view: width runs straight across, height straight up, and depth recedes up and right by these
 // shares of itself, so the faceplate stays square on and every level reads against one horizontal scale.

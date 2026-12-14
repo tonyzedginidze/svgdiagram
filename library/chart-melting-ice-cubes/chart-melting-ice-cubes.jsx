@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, castShadow, contactShadow, diagonalFloor, diagonalFloorPoint, evenCeil, extrusionFaces,
   isometricProjection, mixHex, paletteColor, prismFaces, roundCoordinate, shadowFootprint, styleGeometry, styleText, sumAmounts, unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One grid unit's projected half-width; a true cube rises 2 / sqrt(3) of it, so equal edges look equal.
 const VIEW = Object.freeze({ unitX: 10 });

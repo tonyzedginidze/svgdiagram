@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RadialChevronStarBody, layoutRadialChevronStar } from "./hub-radial-chevron-star.jsx";
 
 export const id = "hub-radial-chevron-star";

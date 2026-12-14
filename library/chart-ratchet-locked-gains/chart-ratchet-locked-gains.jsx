@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TYPE_SCALE, TextFitError, TextLines, amountFormatter, anyBoxesOverlap, evenCeil, measureLines, mixHex, placeRadialLabel, pointOnCircle, roundCoordinate, styleGeometry,
   styleText, sumAmounts, useTheme, valuePosition, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The wheel's root circle is at least minRoot px; each tooth rises tooth px from the root to its tip along a straight
 // back, sampled every step degrees, and drops at its locking face, which leans back undercut px at the root so the pawl

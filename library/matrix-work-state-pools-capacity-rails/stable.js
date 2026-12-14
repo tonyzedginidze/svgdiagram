@@ -9,7 +9,7 @@ import {
   requiredExactText,
   requireDistinctText,
   requiredNumber,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   layoutDiagram,
   DiagramBody,

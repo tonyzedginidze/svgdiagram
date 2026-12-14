@@ -2,7 +2,7 @@ import React from "react";
 import {
   StyleSolid, TYPE_SCALE, TextLines, evenCeil, extrusionFaces, mixHex, paletteColor, prismFaceFills, readableInk, roundCoordinate, scopedId, styleGeometry, styleText, unionParts,
   useTheme, visibleParts, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The board is seen almost face on, from above and to the left: each px of depth out of the board recedes this far
 // right and down on the page, so tools and pegs show their upper and left walls and the board its upper and left edges.

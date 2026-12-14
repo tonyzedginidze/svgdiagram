@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, STATUS_TONES, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextFitError, TextLines, evenCeil, extrusionFaces, mixHex, prismFaceFills,
   roundCoordinate, spreadLabels, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The door faces the viewer; each unit of depth toward the viewer moves a point x and y px on the page, so the walls
 // facing up and right show.

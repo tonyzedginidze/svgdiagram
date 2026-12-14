@@ -12,7 +12,7 @@ import {
   accentShade,
   STATUS_TONES,
   Connector,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const POOL = Object.freeze({ margin: 18, gap: 12, padding: 14, cardGap: 8 });
 export function layoutDiagram(p, measureText) {
   const groups = p.groups.map((g) => {

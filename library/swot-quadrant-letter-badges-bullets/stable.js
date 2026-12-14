@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, SWOT_PARTS, presentationInstruction, presentationText, requireObject, swotSchema, validateSwot } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, SWOT_PARTS, presentationInstruction, presentationText, requireObject, swotSchema, validateSwot } from "svgdiagram-ai/kit";
 import { SwotBody, layoutSwot } from "./swot-quadrant-letter-badges-bullets.jsx";
 
 export const id = "swot-quadrant-letter-badges-bullets";

@@ -3,7 +3,7 @@ import {
   Bracket, Callout, SolidShadow, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, contactShadow, evenCeil, floorCirclePoint,
   isometricProjection, measureBracket, measureCallout, measureLines, readableInk, ringSectorFaces, roundCoordinate, seriesColors, shareTexts,
   spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The thinnest layer the slice draws, as a share of the whole: thinner and its band cannot hold its leader's marker.
 export const MIN_LAYER_SHARE = 0.045;

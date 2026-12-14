@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, Surface, TextLines, TitleBlock, Connector, Marker, wrapLines, wrapTitleBlock, measureMarkerLabel, calendarDay, calendarDate, useTheme, itemColors, mixHex, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, Surface, TextLines, TitleBlock, Connector, Marker, wrapLines, wrapTitleBlock, measureMarkerLabel, calendarDay, calendarDate, useTheme, itemColors, mixHex, evenCeil } from "svgdiagram-ai/kit";
 const CALENDAR=Object.freeze({cellWidth:32,rowHeight:34,gap:30,margin:18,captionGap:18});
 export function layoutQuarterCalendar(parameters,measureText, options = {}){
  const wrap=(text,style,width)=>wrapLines(text,{style,maxWidth:width,wordCap:width,measureText}),weekdays=parameters.weekdays.map(text=>wrap(text,TYPE_SCALE.smallStrong,64)),cellWidth=evenCeil(Math.max(CALENDAR.cellWidth,...weekdays.map(day=>day.width+8))),panelWidth=cellWidth*7,headings=parameters.months.map(month=>wrapTitleBlock({eyebrow:month.start.slice(0,7),title:month.title},{maxWidth:panelWidth-24,wordCap:panelWidth-24,measureText,style:{eyebrow:TYPE_SCALE.small,title:styleText(options).title,eyebrowGap:6}})),weekdayY=CALENDAR.margin+Math.max(...headings.map(heading=>heading.height))+24,gridY=weekdayY+Math.max(...weekdays.map(day=>day.height))+14,captionY=gridY+CALENDAR.rowHeight*6+24;

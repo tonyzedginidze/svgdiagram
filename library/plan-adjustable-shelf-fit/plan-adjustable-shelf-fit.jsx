@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, accentShade, amountFormatter, boxFaces, evenCeil, mixHex,
   scopedId, seriesColors, styleGeometry, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const drawing = {width: 137, depth: 40, edge: 8, pane: 333, left: 18};
 

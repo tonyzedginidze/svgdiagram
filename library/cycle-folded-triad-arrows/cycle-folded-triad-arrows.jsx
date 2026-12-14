@@ -21,7 +21,7 @@ import {
   scopedId,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const SQRT3 = Math.sqrt(3);
 

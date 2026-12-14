@@ -24,7 +24,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Rounded diamond geometry: four corner arcs of radius R with centers at distance D from (cx, cy).
 const DIAMOND = Object.freeze({

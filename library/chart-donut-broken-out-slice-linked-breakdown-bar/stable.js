@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, equalAmountSums, optionalText, optionalUnit, requireKnownFields, presentationInstruction, presentationText, requireList, requireObject, requiredExactText,
   requirePercentageTotal, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BarOfPieBody, layoutBarOfPie } from "./chart-donut-broken-out-slice-linked-breakdown-bar.jsx";
 
 export const id = "chart-donut-broken-out-slice-linked-breakdown-bar";

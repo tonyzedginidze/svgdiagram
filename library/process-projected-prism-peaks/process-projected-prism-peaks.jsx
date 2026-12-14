@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Surface, TYPE_SCALE, TextLines, evenCeil, mixHex, rampColors, roundCoordinate,
   scopedId, seriesColors, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Sculpted 3D faceted prism geometry along the shared horizontal baseline.
 const PRISM = Object.freeze({

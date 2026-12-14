@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Icon, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, roundCoordinate, scopedId, sectorPath, seriesColors, smoothPath,
   spreadLabels, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The head in side view, facing left, in skull radii around the skull's center: from the front of the neck, under the
 // chin, up the lips, nose and brow, over the crown and down the back of the head to the back of the neck. The neck is

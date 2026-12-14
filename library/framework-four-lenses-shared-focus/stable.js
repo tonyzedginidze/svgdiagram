@@ -8,7 +8,7 @@ import {
   requireList,
   requiredText,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Body, layoutDiagram } from "./framework-four-lenses-shared-focus.jsx";
 export const id = "framework-four-lenses-shared-focus";
 export const systemInstruction =

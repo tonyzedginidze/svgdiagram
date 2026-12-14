@@ -13,7 +13,7 @@ import {
   arcPath,
   rampColors,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The trunk: the radius drawn for the last total, and the quarter cut away, in degrees clockwise from 12 o'clock.
 const TRUNK = Object.freeze({ radius: 230, cutStart: 90, cutEnd: 180 });

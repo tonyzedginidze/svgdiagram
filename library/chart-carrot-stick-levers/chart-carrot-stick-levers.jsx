@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LINE_WIDTHS, STATUS_TONES, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, mixHex, paletteColor, roundCoordinate, scopedId, seededRandom, useTheme,
   valueScale, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const KINDS = Object.freeze(["stick", "carrot"]);
 

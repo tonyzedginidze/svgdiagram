@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, itemColors, styleText, TitleBlock, wrapTitleBlock, useTheme, mixHex, sectorPath, scopedId, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, itemColors, styleText, TitleBlock, wrapTitleBlock, useTheme, mixHex, sectorPath, scopedId, evenCeil } from "svgdiagram-ai/kit";
 const RINGS=Object.freeze({margin:16,depth:12,band:44,overlap:18,inset:10});
 export function layoutLinkedRings(parameters,measureText, options = {}){
  const blocks=parameters.nodes.map(node=>wrapTitleBlock(node,{maxWidth:120,wordCap:Infinity,measureText,style:{title:styleText(options).title,description:TYPE_SCALE.body,gap:8}})),inner=evenCeil(Math.max(88,...blocks.map(block=>Math.max(block.width/2+RINGS.overlap+RINGS.band+RINGS.inset,Math.hypot(block.width/2+RINGS.inset,block.height/2+RINGS.inset))))),outer=inner+RINGS.band,pitch=inner*2-RINGS.overlap,cy=outer+RINGS.margin;

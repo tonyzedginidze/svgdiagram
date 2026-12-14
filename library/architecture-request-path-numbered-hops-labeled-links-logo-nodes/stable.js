@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, NODE_ICON_INSTRUCTION, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText,
   requireList, requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RequestPathBody, layoutRequestPath } from "./architecture-request-path-numbered-hops-labeled-links-logo-nodes.jsx";
 
 export const id = "architecture-request-path-numbered-hops-labeled-links-logo-nodes";

@@ -19,7 +19,7 @@ import {
   useTheme,
   evenCeil,
   roundCoordinate,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Plot area: the smallest drawn height and the narrowest column pitch for one period.
 const PLOT = Object.freeze({ minHeight: 250, minPitch: 64, periodWidth: 88 });

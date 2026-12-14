@@ -3,7 +3,7 @@ import {
   Connector, Marker, PlotAnnotation, SolidShadow, StyleSolid, TYPE_SCALE, TextFitError, TextLines, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil,
   itemColors, markerExtent, measureLines, mixHex, placePointLabels, plotAnnotationCorners, roundCoordinate, styleGeometry, sumAmountProducts, sumAmounts, useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The plate is seen from its front, above: depth (v, toward the viewer) squashes by squash and each unit of depth
 // toward the viewer moves shear px left, so the x axis runs straight across the page and the plate's right end shows.

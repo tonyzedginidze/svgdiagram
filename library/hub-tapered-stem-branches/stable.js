@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, NODE_ICON_INSTRUCTION, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireAllOrNone,
   requireDistinctText, requireKnownFields, requireList, requireObject, requiredIcon, requiredNumber, requiredText, sharesOf,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MIN_SHARE, TaperedStemBranchesBody, layoutTaperedStemBranches } from "./hub-tapered-stem-branches.jsx";
 
 export const id = "hub-tapered-stem-branches";

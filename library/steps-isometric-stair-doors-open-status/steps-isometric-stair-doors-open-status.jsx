@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, Pill, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, boxFaces, contactShadow, evenCeil,
   isometricProjection, measureBadgeLabel, measurePill, mixHex, prismFaces, roundCoordinate, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const DOOR_KINDS = Object.freeze(["closed", "ajar", "open"]);
 

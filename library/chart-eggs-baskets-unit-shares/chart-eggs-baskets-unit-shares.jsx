@@ -2,7 +2,7 @@ import React from "react";
 import {
   TextLines, TitleBlock, TYPE_SCALE, countShareText, evenCeil, measureLines, mixHex, readableInk, roundCoordinate, scopedId, styleText,
   useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One egg and its place in the pile: half its width and height, the step between neighbours in a row, and the rise from
 // one row to the next, a little under the egg's height so each row nests into the one below.

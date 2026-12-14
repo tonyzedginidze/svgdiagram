@@ -13,7 +13,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HairpinArcBarsBody, layoutHairpinArcBars } from "./chart-hairpin-arc-bars.jsx";
 
 export const id = "chart-hairpin-arc-bars";

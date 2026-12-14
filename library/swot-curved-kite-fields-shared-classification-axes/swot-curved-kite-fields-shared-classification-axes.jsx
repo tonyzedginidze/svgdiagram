@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, itemColors, styleText, Bullet, BULLET, BULLET_GEOMETRY, SWOT_PARTS, TextLines, StyleSolid, wrapLines, prismFaces, isometricProjection, unionParts, visibleParts, TextFitError, styleGeometry, useTheme, mixHex, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, itemColors, styleText, Bullet, BULLET, BULLET_GEOMETRY, SWOT_PARTS, TextLines, StyleSolid, wrapLines, prismFaces, isometricProjection, unionParts, visibleParts, TextFitError, styleGeometry, useTheme, mixHex, evenCeil } from "svgdiagram-ai/kit";
 const KITE=Object.freeze({margin:18,gap:4,depth:16,captionRatio:.32,power:1.6});
 export function layoutKiteSwot(parameters,measureText, options = {}){
  const bulletReach=BULLET_GEOMETRY.dot.width+BULLET.gap;

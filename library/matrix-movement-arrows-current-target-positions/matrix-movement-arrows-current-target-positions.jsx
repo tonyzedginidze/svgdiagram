@@ -19,7 +19,7 @@ import {
   TextFitError,
   mixHex,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The data area inside the frame; it widens for tick labels that need more room.
 const PLOT = Object.freeze({ width: 460, height: 320, maxScale: 2 });

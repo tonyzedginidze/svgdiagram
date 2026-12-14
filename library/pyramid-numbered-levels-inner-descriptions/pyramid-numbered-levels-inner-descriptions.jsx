@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Pill, StyleShape, TitleBlock, evenCeil, itemColors, measureBadgeLabel, measurePill, roundCoordinate, trapezoidPoints, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Pill, StyleShape, TitleBlock, evenCeil, itemColors, measureBadgeLabel, measurePill, roundCoordinate, trapezoidPoints, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
 
 const PYRAMID = Object.freeze({ slope: 0.42, minHeight: 64, apexTextWidth: 220, baseTextWidth: 300, wordCap: 440, badgeGap: 8, badgeSize: "md" });
 

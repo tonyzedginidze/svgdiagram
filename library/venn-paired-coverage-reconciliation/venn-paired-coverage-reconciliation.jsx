@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, countShareText, evenCeil,
   layoutVenn, mixHex, prismFaceFills, roundCoordinate, seriesColors, styleText, textOn, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const FRAME = Object.freeze({ measured: 258, width: 271, area: 33200, slope: 0.72, thickness: 13, pad: 12, gap: 32, inset: 10, row: 28 });
 const MEMBERSHIPS = ["firstOnly", "both", "secondOnly", "neither"];

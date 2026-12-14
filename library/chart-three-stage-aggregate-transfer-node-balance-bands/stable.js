@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, nodeIds, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requireObject, requiredExactText, requiredNumber, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, nodeIds, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requireObject, requiredExactText, requiredNumber, requiredText } from "svgdiagram-ai/kit";
 import { aggregateCounts } from "./counts.js";
 import { AggregateTransferBody, layoutAggregateTransfers } from "./chart-three-stage-aggregate-transfer-node-balance-bands.jsx";
 

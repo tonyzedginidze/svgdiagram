@@ -9,7 +9,7 @@ import {
   requiredText,
   optionalText,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GROWTH_ROLES } from "./roles.js";
 import {
   layoutDiagram,

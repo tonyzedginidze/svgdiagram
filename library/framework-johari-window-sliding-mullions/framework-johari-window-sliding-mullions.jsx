@@ -23,7 +23,7 @@ import {
   useTheme,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The four Johari panes in reading order, each with its fixed name and grid cell: column 0 is known to self, row 0 known
 // to others (Luft and Ingham), so Open sits top-left, Blind top-right, Hidden bottom-left and Unknown bottom-right.

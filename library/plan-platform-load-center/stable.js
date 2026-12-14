@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, anyBoxesOverlap, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PlatformLoadCenterBody, layoutPlatformLoadCenter } from "./plan-platform-load-center.jsx";
 
 export const id = "plan-platform-load-center";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, SOLID_FACE_RADIUS, StyleShape, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, markerExtent,
   mixHex, monotoneTangents, prismFaceFills, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One doubling of the multiple is octave px tall; the slab recedes dx right and dy up behind its front face.
 const PLOT = Object.freeze({ octave: 46, dx: 10, dy: 14, samples: 24 });

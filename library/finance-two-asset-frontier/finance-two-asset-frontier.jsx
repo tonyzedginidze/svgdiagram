@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TitleBlock, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines,
   segmentBoxRange, styleText, sumAmountProducts, useTheme, valuePosition, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({ top: 46, bottom: 211, labelClearance: 2 });
 

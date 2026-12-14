@@ -11,7 +11,7 @@ import {
   requiredExactText,
   requiredNumber,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutNetwork, NetworkBody } from "./network-diagram-circular-group-arcs-weighted-chord-links.jsx";
 
 export const id = "network-diagram-circular-group-arcs-weighted-chord-links";

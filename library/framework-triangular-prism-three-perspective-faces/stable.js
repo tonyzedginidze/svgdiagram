@@ -7,7 +7,7 @@ import {
   requireList,
   requiredText,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutPrism, PrismBody } from "./framework-triangular-prism-three-perspective-faces.jsx";
 
 export const id = "framework-triangular-prism-three-perspective-faces";

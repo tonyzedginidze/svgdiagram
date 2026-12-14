@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, BULLET, BULLET_GEOMETRY, Badge, Bullet, Connector, StyleCard, Surface, TextLines, TitleBlock, evenCeil, itemColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach } from "svgdiagram/kit";
+import { BADGE_SIZES, BULLET, BULLET_GEOMETRY, Badge, Bullet, Connector, StyleCard, Surface, TextLines, TitleBlock, evenCeil, itemColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
 const CONTENT = Object.freeze({ width: 240, textWidth: 210, wordCap: 480 });
 export function layoutServiceCards(services, measureText, options) {
   const treatment = styleGeometry(options);

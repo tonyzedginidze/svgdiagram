@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Pill, StyleCard, Surface, TextLines, TitleBlock, evenCeil,
   itemColors, measureBadgeLabel, measurePill, spreadPorts, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const MAX_LINKS_PER_SIDE = 3;
 // Tiles share measured dimensions; port pitch reserves one separate label run per outgoing flow.

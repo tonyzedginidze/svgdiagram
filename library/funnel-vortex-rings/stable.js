@@ -3,7 +3,7 @@ import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction,
   presentationText, requireAllOrNone, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FunnelVortexBody, layoutFunnelVortex } from "./funnel-vortex-rings.jsx";
 
 export const id = "funnel-vortex-rings";

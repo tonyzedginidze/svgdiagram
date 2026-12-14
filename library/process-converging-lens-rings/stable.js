@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ConvergingLensRingsBody, layoutConvergingLensRings } from "./process-converging-lens-rings.jsx";
 
 export const id = "process-converging-lens-rings";

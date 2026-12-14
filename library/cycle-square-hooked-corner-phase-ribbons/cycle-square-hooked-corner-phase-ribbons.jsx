@@ -13,7 +13,7 @@ import {
   accentTint,
   readableInk,
   textOn,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const CORNER = Object.freeze({ margin: 18, inner: 68, gap: 4 });
 export function layoutDiagram(p, measureText) {
   const stages = p.stages.map((s) => ({

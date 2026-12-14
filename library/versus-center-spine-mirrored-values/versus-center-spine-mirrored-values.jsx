@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, StyleCard, Surface, TextLines, evenCeil, itemColors,
   measureBadgeLabel, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Shared column widths keep the attribute spine at the body's center.
 const COLUMN = Object.freeze({ labelMin: 80, labelMax: 132, labelWordCap: 300, valueMin: 150, valueMax: 220, valueWordCap: 380 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   TextLines, TitleBlock, evenCeil, mixHex, roundCoordinate, roundedPolygonPath, roundedRectPath, scopedId, styleGeometry, styleText, useTheme, wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const TEXT = Object.freeze({ label: 150, minLabel: 96, wordCap: 200 });
 const ROW_PITCH = 44;

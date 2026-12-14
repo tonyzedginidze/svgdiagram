@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, contrastRatio, evenCeil, insidePolygon, itemColors, mixHex, offsetBand, rampColors, spreadLabels,
   roundCoordinate, scopedId, smoothPath, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The blade: length px from base to tip (grown by growth until every segment holds its number and badge), half as wide
 // as width of the length at its widest. Its half width follows t^base (1 - t)^tip, rounded at the stem and pointed at

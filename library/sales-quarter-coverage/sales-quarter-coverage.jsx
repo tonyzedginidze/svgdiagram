@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Surface, TitleBlock, TextLines, TYPE_SCALE, amountFormatter, evenCeil, mixHex, readableInk, scopedId, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, Surface, TitleBlock, TextLines, TYPE_SCALE, amountFormatter, evenCeil, mixHex, readableInk, scopedId, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export function measure({ rows, unit }, measureText, options) {
   const amount = amountFormatter(rows.flatMap(({ booked, committed, target }) => [booked, committed, target]));

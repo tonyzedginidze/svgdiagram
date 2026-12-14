@@ -11,7 +11,7 @@ import {
   requireList,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RoundPlinthBody, layoutRoundPlinth } from "./cycle-isometric-round-plinth-arc-arrows-icon-blocks-outer-labels.jsx";
 
 export const id = "cycle-isometric-round-plinth-arc-arrows-icon-blocks-outer-labels";

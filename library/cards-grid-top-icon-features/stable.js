@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, GRID_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FeatureGridBody, layoutFeatureGrid } from "./cards-grid-top-icon-features.jsx";
 
 export const id = "cards-grid-top-icon-features";

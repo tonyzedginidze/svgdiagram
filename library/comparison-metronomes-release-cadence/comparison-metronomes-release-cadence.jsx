@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, evenCeil, measurePill, mixHex, paletteColor,
   readableInk, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The oblique view: a step toward the viewer (+v) moves the page point slantX left and slantY down, so the front, the
 // right side and the top of every metronome show.

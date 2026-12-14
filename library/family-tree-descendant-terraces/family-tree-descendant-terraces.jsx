@@ -1,7 +1,7 @@
 import React from "react";
 import {
   TitleBlock, descendantTree, flattenTree, foundingUnion, lifespanText, mixHex, prismFaceFills, styleText, textOn, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export function measure(family, measureText, options, limits) {
   const root = descendantTree(family, foundingUnion(family));

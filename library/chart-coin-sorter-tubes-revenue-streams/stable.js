@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, decimalIntegerGrid, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CoinSorterBody, layoutCoinSorter } from "./chart-coin-sorter-tubes-revenue-streams.jsx";
 
 export const id = "chart-coin-sorter-tubes-revenue-streams";

@@ -16,7 +16,7 @@ import {
   useTheme,
   valueScale,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({
   width: 320,

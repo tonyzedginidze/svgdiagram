@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, mixHex, paletteColor, roundCoordinate, scopedId,
   seriesColors, smoothPath, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The canopy: a spherical cap seen slightly from above. Its rim has the radius (grown by growth until every badge fits its
 // panel) and hangs rise radii below the apex; meridians run arc radians down the sphere, the visible panels span sweep

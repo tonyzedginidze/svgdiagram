@@ -9,7 +9,7 @@ import {
   requireList,
   requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BALANCE_TILT, BalanceBody, layoutBalance } from "./comparison-isometric-balance-beam-weighted-blocks.jsx";
 
 export const id = "comparison-isometric-balance-beam-weighted-blocks";

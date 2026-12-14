@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { UnitBacklogBottleneckBody, layoutUnitBacklogBottleneck } from "./process-isometric-unit-backlog-bottleneck.jsx";
 
 export const id = "process-isometric-unit-backlog-bottleneck";

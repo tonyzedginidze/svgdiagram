@@ -8,7 +8,7 @@ import {
   optionalUnit,
   seriesSchema,
   validSeries,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutStreamGraph, StreamGraphBody } from "./chart-stream-graph-centered-bands-in-band-names-end-amounts.jsx";
 
 export const id = "chart-stream-graph-centered-bands-in-band-names-end-amounts";

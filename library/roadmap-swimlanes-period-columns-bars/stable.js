@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requirePeriodSpan,
   requiredIcon, requiredText, validPeriods,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SwimlanesBody, layoutSwimlanes } from "./roadmap-swimlanes-period-columns-bars.jsx";
 
 export const id = "roadmap-swimlanes-period-columns-bars";

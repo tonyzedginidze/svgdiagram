@@ -26,7 +26,7 @@ import {
   textOn,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // 3D nested chevron-arch shell projection vectors and dimensions.
 const SHELL = Object.freeze({

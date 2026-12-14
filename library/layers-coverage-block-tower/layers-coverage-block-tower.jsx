@@ -3,7 +3,7 @@ import {
   Connector, SolidShadow, StyleSolid, TextFitError, TextLines, TitleBlock, TYPE_SCALE, boxFaces, contactShadow, evenCeil,
   isometricProjection, measureLines, mixHex, roundCoordinate, styleGeometry, styleText, uprightFaceTransform, useTheme,
   wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One block: how many page pixels a grid unit spans across and down the page, how far a layer rises, and how many blocks
 // lie side by side. The slope is flatter than true isometric so the top of the tower stays a narrow diamond.

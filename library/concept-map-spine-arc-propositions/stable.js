@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, conceptMapInstruction, conceptMapSchema, presentationInstruction, presentationText,
   requireKnownFields, validConceptMap,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ArcConceptMapBody, layoutArcConceptMap } from "./concept-map-spine-arc-propositions.jsx";
 
 export const id = "concept-map-spine-arc-propositions";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Surface, TYPE_SCALE, TextFitError, TextLines, amountFormatter, centeredBaseline, evenCeil, measureLines, mixHex, roundCoordinate, scopedId, styleGeometry, styleText, sumAmounts,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A ball's diameter, the most rows a bin stacks, and how many balls a bin holds side by side.
 const BALL = Object.freeze({ diameter: 20, rows: 14, across: [1, 2, 3] });

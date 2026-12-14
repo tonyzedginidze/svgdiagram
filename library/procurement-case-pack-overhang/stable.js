@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CasePackOverhangBody, layoutCasePackOverhang } from "./procurement-case-pack-overhang.jsx";
 
 export const id = "procurement-case-pack-overhang";

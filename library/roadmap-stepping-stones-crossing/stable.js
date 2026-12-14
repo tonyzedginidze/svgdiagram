@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SteppingStonesBody, layoutSteppingStones, stoneRadii } from "./roadmap-stepping-stones-crossing.jsx";
 
 export const id = "roadmap-stepping-stones-crossing";

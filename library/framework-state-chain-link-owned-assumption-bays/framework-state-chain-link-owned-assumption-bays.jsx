@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, accentTint, cardShadowReach, evenCeil, layoutColumns, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, accentTint, cardShadowReach, evenCeil, layoutColumns, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // One continuous band keeps the proposed states ordered; exact routes belong to the shared column-layout engine.
 const CHAIN = Object.freeze({ inner: 168, minimumHeight: 84, minimumGap: 60, headingGap: 10, wordCap: 360 });

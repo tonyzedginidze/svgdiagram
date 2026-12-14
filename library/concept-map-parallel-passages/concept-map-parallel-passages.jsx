@@ -1,5 +1,5 @@
 import React from "react";
-import { Surface, TextLines, TYPE_SCALE, mixHex, readableInk, styleText, useTheme, wrapLines } from "svgdiagram/kit";
+import { Surface, TextLines, TYPE_SCALE, mixHex, readableInk, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 export function measure({ nodes, edges }, measureText, options) {
   const block = (label, style) => wrapLines(label, { measureText, style, maxWidth: 120, wordCap: 600 });

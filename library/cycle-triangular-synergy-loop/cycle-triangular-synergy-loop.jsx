@@ -19,7 +19,7 @@ import {
   styleText,
   useTheme,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometric constants for the 3-fold rotationally symmetric interlocking triangular loop.
 const TRIAD = Object.freeze({

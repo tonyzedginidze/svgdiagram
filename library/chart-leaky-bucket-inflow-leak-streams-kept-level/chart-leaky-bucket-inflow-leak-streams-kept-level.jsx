@@ -2,7 +2,7 @@ import React from "react";
 import {
   Callout, Connector, Surface, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, measureCallout, mixHex, roundCoordinate, scopedId, shareTexts, sumAmounts,
   useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The stream scale: the width of the whole inflow, which every leak's width is a share of.
 const STREAM = Object.freeze({ inflow: 72 });

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ThermometerBody, layoutThermometer, thermometerScale } from "./gauge-thermometer-goal-level-milestone-callouts.jsx";
 
 export const id = "gauge-thermometer-goal-level-milestone-callouts";

@@ -12,7 +12,7 @@ import {
   requiredIcon,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AscendingFoldedRibbonBody, layoutAscendingFoldedRibbon } from "./chart-ascending-folded-ribbon.jsx";
 
 export const id = "chart-ascending-folded-ribbon";

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Connector, TextLines, TYPE_SCALE, evenCeil, measureLines, mixHex, readableInk, seriesColors, styleText, textOn, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const LEFT = 24;
 const CELL_HEIGHT = 22;

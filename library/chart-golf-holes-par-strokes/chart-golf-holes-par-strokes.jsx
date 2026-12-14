@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Connector, Pill, Surface, TYPE_SCALE, TextLines, accentShade, badgeDimensions, evenCeil, measureBadgeLabel, measureLines, measurePill, mixHex, roundCoordinate, roundedRectPath,
   scopedId, smoothPath, styleGeometry, styleText, sumAmounts, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Each planned unit is unit px of fairway, raised so every shot spans at least minShot px; the longest hole may reach
 // maxLength px. The fairway's centerline bends sideways by swing px over its length, alternating direction per hole.

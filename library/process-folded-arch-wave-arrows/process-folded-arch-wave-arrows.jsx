@@ -21,7 +21,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // 3D folded arched ribbon-arrow sine wave dimensions.
 const WAVE = Object.freeze({

@@ -3,7 +3,7 @@ import {
   DESIGN_STYLE_OPTIONS, NODE_ICON_INSTRUCTION, STABLE_RESPONSE_PROPERTIES, presentationInstruction,
   presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BoomerangRingBody, layoutBoomerangRing } from "./cycle-boomerang-ring.jsx";
 
 export const id = "cycle-boomerang-ring";

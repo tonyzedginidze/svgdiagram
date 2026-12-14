@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, DASHES, LegendItem, Marker, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, evenCeil,
   extrusionFaces, markerExtent, measureLegendItem, measureLines, mixHex, prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view looks along the row of stands from its near side, slightly from the right and above: each unit of depth (v)
 // recedes shear px right and squash px up, so the crossbars run straight across the page.

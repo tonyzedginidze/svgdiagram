@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, StyleCard, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Connector, StyleCard, StyleShape, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // Each track is one continuous ribbon whose point feeds a routed channel into the shared convergence card.
 const WORK = Object.freeze({ stepWidth: 164, wordCap: 280, headingWidth: 360, channelWidth: 122, targetWidth: 176, point: 28, rowGap: 42, divider: 3, entryShares: [0.25, 0.75] });

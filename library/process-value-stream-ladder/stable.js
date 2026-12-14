@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ValueStreamLadderBody, layoutValueStreamLadder, streamTotals } from "./process-value-stream-ladder.jsx";
 
 export const id = "process-value-stream-ladder";

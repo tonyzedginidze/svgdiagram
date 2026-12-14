@@ -12,7 +12,7 @@ import {
   requiredIcon,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { StageCurveBody, layoutStageCurve } from "./chart-stage-panels-continuous-curve.jsx";
 
 export const id = "chart-stage-panels-continuous-curve";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, mixHex, readableInk, roundCoordinate, scopedId,
   seriesColors, styleText, sumAmounts, useTheme, valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({ minStep: 53, priceHeight: 217, volumeHeight: 76, volumeGap: 56, candle: 15, inset: 8 });
 const GAP_OPACITY = 0.065;

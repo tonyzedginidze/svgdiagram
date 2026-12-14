@@ -3,7 +3,7 @@ import {
   SolidShadow, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, floorCirclePoint, isometricProjection, measureLines,
   pieSlices, rampColors, readableInk, ringSectorFaces, ringSectorPaintOrder, roundCoordinate, seriesColors, shareTexts, spreadLabels,
   styleGeometry, styleText, sumAmounts, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The share of the whole the drawn-out wedge may take: narrower and its wall cannot show the layers, wider and it hides
 // the disc behind it.

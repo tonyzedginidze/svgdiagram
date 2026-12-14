@@ -30,7 +30,7 @@ import {
   valuePosition,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor plane: v runs left and down from one stage's row to the next, toward the viewer; u runs right and down along
 // the stations of one row. A station is a slim bar whose front (+v) face carries its name and total and is at least as

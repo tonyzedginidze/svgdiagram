@@ -12,7 +12,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PullTabFunnelBody, layoutPullTabFunnel } from "./funnel-pull-tab-tiers.jsx";
 
 export const id = "funnel-pull-tab-tiers";

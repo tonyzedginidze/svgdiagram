@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, TYPE_SCALE, TextLines, badgeDimensions, evenCeil, offsetBand, roundCoordinate,
   scopedId, styleText, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Braided ribbon band dimensions, weave seams, and curve sampling density.
 const RIBBON = Object.freeze({

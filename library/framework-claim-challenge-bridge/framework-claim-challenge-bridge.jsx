@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, boxFaces, evenCeil, mixHex, readableInk, roundedPolygonPath,
   seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const BRIDGE = Object.freeze({ lane: 218, gap: 26, inset: 13, deckDepth: 18, pad: 18, base: 8 });
 

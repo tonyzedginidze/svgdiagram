@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Surface, TYPE_SCALE, TextLines, evenCeil, measureBadgeLabel, mixHex, offsetBand, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, textOn,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The glass is a circle of radius (at least minRadius) that leaves its arc shoulder degrees below its middle and runs down
 // a waisted neck, tangent at both ends, to a flat bottom neck of the radius either side of the axis and drop radii below

@@ -17,7 +17,7 @@ import {
   wrapLines,
   wrapTitleBlock,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The supports share one measured pitch and physically meet both the roof and the common base.
 const HOUSE = Object.freeze({ pillarInner: 128, pillarGap: 24, inset: 16, depth: 54, overhang: 18, margin: 8 });

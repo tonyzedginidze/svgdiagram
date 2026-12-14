@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { ValueSlabsBody, layoutValueSlabs } from "./timeline-isometric-value-height-duration-slabs-milestone-flags.jsx";
 
 export const id = "timeline-isometric-value-height-duration-slabs-milestone-flags";

@@ -8,7 +8,7 @@ import {
   requireList,
   requireDistinctText,
   TABLE_STYLE_OPTIONS,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   layoutDependencyMatrix,
   DependencyMatrixBody,

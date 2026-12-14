@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Surface, TextFitError, TextLines, TitleBlock, TYPE_SCALE, evenCeil, featureBounds, geographicMap,
   measureLines, mixHex, readableInk, roundCoordinate, seriesColors, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const FOLIO = { width: 202, atlasHeight: 160, gap: 10, padding: 12 };
 const ATLAS = { width: 840, height: 440 };

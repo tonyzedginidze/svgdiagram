@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, optionalText, optionalTimeLabel, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SnowballBody, layoutSnowball, minimumSnowballRadius, snowballRadii } from "./chart-snowball-slope-growing-area-values.jsx";
 
 export const id = "chart-snowball-slope-growing-area-values";

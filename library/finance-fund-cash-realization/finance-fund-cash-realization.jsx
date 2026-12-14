@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, readableInk,
   styleText, sumAmounts, useTheme, valuePosition, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export function layoutFundCashRealization({ unit, periods }, measureText, options) {
   const title = (label, description, eyebrow) => wrapTitleBlock({ title: label, description, eyebrow }, {

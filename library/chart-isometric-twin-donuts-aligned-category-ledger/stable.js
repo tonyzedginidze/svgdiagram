@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, seriesSchema, validSeries, requiredText, requiredNumber, requireKnownFields, presentationInstruction, presentationText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, seriesSchema, validSeries, requiredText, requiredNumber, requireKnownFields, presentationInstruction, presentationText } from "svgdiagram-ai/kit";
 import { TwinDonutsBody, layoutTwinDonuts } from "./chart-isometric-twin-donuts-aligned-category-ledger.jsx";
 export const id="chart-isometric-twin-donuts-aligned-category-ledger";
 const limits={categories:[2,6],series:[2,2],nonnegative:true},fields=seriesSchema(limits);fields.series.items.additionalProperties=false;fields.series.items.properties.values.items={type:'integer',minimum:0,maximum:1000000};const text=maxLength=>({type:'string',minLength:1,maxLength});

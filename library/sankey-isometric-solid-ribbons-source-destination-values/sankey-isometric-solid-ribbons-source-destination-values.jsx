@@ -18,7 +18,7 @@ import {
   wrapLines,
   wrapTitleBlock,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One upright measurement plane; only vertical front thickness represents the reported amount.
 const FLOW = Object.freeze({ height: 240, length: 356, depth: 12, gap: 48, samples: 48, endpointWidth: 142, labelGap: 20, headingGap: 28, margin: 16 });

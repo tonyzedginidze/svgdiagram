@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, NUMERIC_AXIS_SCHEMA, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requiredNumber, requiredText, validNumericAxis,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FruitTreeBody, layoutFruitTree } from "./matrix-low-hanging-fruit-tree-effort-heights.jsx";
 
 export const id = "matrix-low-hanging-fruit-tree-effort-heights";

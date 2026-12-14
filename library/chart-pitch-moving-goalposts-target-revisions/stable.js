@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalTimeLabel, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GoalpostPitchBody, layoutGoalpostPitch, pitchScale } from "./chart-pitch-moving-goalposts-target-revisions.jsx";
 
 export const id = "chart-pitch-moving-goalposts-target-revisions";

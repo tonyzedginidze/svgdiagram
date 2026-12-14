@@ -3,7 +3,7 @@ import {
   Badge, Connector, Icon, LINE_WIDTHS, TYPE_SCALE, TextFitError, TextLines, badgeDimensions,
   evenCeil, interiorLabelPoint, mixHex, rampColors, roundCoordinate, scopedId, seriesColors,
   styleText, textOn, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Circular twisted-petal aperture geometry: inner/outer radii, S-curve twist, outer lobe bulge, and uniform seam channel.
 const RING = Object.freeze({

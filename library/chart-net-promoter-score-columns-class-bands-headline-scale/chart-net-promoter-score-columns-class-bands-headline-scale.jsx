@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, STATUS_TONES, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, evenCeil, markerExtent,
   measureLines, mixHex, roundCoordinate, shareTexts, styleGeometry, styleText, sumAmounts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The three classes of Reichheld's Net Promoter Score, fixed by score: their names, the field that translates each, the
 // scores each spans and the status tone that carries its fixed role.

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ThisOrThatBody, layoutThisOrThat } from "./this-or-that-angled-halves-icon-tags.jsx";
 
 export const id = "this-or-that-angled-halves-icon-tags";

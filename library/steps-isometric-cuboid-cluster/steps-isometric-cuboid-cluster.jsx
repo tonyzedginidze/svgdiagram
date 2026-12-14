@@ -3,7 +3,7 @@ import {
   Connector, Marker, Pill, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, boxFaces, contactShadow, evenCeil, flatFaceTransform, intersectParts,
   isometricPaintOrder, isometricProjection, markerExtent, measurePill, mixHex, prismFaceFills, rampColors, roundCoordinate, seriesColors, spreadLabels,
   styleGeometry, styleText, textOn, unionParts, useTheme, visibleParts, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // True isometric 30-degree projection: u runs right-down, v left-down, z straight up.
 const VIEW = Object.freeze({ unitX: Math.sqrt(3) / 2, unitZ: 1 });

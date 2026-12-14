@@ -15,7 +15,7 @@ import {
   styleGeometry,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The hex grid in doubled columns: a row's tiles sit two columns apart and the next row's tiles one column to either
 // side, so (row + column) is always even. The hub stands at the grid's center.

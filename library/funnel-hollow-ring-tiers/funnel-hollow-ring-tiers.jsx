@@ -26,7 +26,7 @@ import {
   wordFitWidth,
   wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Orthographic view from slightly above: a horizontal circle of radius r projects to an ellipse r wide and r * tilt tall.
 const VIEW = Object.freeze({ tilt: 0.22, segments: 44, wallSegments: 28 });

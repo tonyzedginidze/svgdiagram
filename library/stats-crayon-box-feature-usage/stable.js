@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CrayonBoxBody, layoutCrayonBox } from "./stats-crayon-box-feature-usage.jsx";
 
 export const id = "stats-crayon-box-feature-usage";

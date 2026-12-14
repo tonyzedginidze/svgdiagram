@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CubePyramidsBody, layoutCubePyramids } from "./framework-cube-core-face-pyramids.jsx";
 
 export const id = "framework-cube-core-face-pyramids";

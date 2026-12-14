@@ -3,7 +3,7 @@ import {
   Connector, Marker, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil, flowRows,
   isometricPaintOrder, isometricProjection, mixHex, roundCoordinate, seriesColors, styleGeometry, styleText,
   sumAmountProducts, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ scene: 398, plot: 266, depth: 218, pad: 10, gutter: 55, badgeRadius: 8 });
 const codes = "ABCDE";

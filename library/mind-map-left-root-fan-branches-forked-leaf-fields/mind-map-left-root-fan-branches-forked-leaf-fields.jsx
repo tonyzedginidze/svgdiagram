@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, StyleShape, Badge, BADGE_SIZES, TextLines, wrapLines, itemColors, mixHex, styleGeometry, useTheme, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, StyleShape, Badge, BADGE_SIZES, TextLines, wrapLines, itemColors, mixHex, styleGeometry, useTheme, evenCeil } from "svgdiagram-ai/kit";
 const BRANCH = Object.freeze({ labelWidth: 112, leafWidth: 148, inset: 16, prongGap: 12, rowGap: 18, band: 12, fan: 90, labelGap: 8, margin: 16 });
 const ROOT = Object.freeze({ width: 122, inset: 16 });
 export function layoutBranchProngs(parameters, measureText, options = {}) {

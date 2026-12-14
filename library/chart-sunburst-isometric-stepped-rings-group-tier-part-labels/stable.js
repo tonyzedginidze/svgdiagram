@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireList,
   requireObject, requiredExactText, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SteppedSunburstBody, layoutSteppedSunburst } from "./chart-sunburst-isometric-stepped-rings-group-tier-part-labels.jsx";
 
 const GROUPS = Object.freeze({ min: 2, max: 6 });

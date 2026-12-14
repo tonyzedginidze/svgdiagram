@@ -12,7 +12,7 @@ import {
   requireDistinctText,
   validNumericAxis,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutCostCurve, CostCurveBody } from "./chart-cost-curve-variable-width-ascending-bars.jsx";
 
 export const id = "chart-cost-curve-variable-width-ascending-bars";

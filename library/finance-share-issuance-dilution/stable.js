@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ShareIssuanceDilutionBody, layoutShareIssuanceDilution } from "./finance-share-issuance-dilution.jsx";
 
 export const id = "finance-share-issuance-dilution";

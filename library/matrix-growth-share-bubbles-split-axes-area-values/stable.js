@@ -12,7 +12,7 @@ import {
   validNumericAxis,
   requiredNumber,
   optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   layoutGrowthShareBubbles,
   GrowthShareBubblesBody,

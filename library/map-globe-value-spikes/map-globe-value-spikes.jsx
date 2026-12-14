@@ -2,7 +2,7 @@ import React from "react";
 import {
   PlotAnnotation, Surface, TYPE_SCALE, TextFitError, TextLines, TitleBlock, amountFormatter, evenCeil, geographicMap, measureLines, mixHex, placePointLabels,
   plotAnnotationCorners, roundCoordinate, scopedId, styleGeometry, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The globe: its radius, how far the ocean and the graticule are mixed from the accent toward the surface, how far the
 // land is mixed from the surface toward the accent, and the strength of the shaded limb.

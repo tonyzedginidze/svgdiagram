@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RocketTrajectoryBody, layoutRocketTrajectory } from "./process-rocket-trajectory-trail.jsx";
 
 export const id = "process-rocket-trajectory-trail";

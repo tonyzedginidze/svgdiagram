@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, mixHex, roundCoordinate, scopedId,
   readableInk, seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PLAN = Object.freeze({ maxWidth: 315, maxHeight: 233, pad: 19, separation: 48, wall: 7 });
 const LETTERS = "ABC";

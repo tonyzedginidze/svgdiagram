@@ -1,5 +1,5 @@
 import React from "react";
-import { CONNECTOR_HEAD, Connector, Marker, StyleCard, Surface, TextFitError, TextLines, TYPE_SCALE, anyBoxesOverlap, cardShadowReach, styleGeometry, styleText, evenAngles, evenCeil, markerExtent, measureLines, placeRadialLabel, pointOnCircle, quotedText, radialBounds, useTheme, wrapLines } from "svgdiagram/kit";
+import { CONNECTOR_HEAD, Connector, Marker, StyleCard, Surface, TextFitError, TextLines, TYPE_SCALE, anyBoxesOverlap, cardShadowReach, styleGeometry, styleText, evenAngles, evenCeil, markerExtent, measureLines, placeRadialLabel, pointOnCircle, quotedText, radialBounds, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 // Padding grows by SPACING_STEP per spacing step beyond compact.
 const SPACING_STEP = 4;

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, contactShadow, cylinderFaces, diagonalFloorPoint, evenCeil, isometricProjection,
   mixHex, prismFaceFills, prismFaces, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: straight on from a little above, so one depth unit rises depth px up the page and a round column's top reads
 // as an ellipse depth times as tall as it is wide. Along and depth units are page pixels.

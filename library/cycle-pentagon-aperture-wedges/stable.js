@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PentagonApertureBody, layoutPentagonAperture } from "./cycle-pentagon-aperture-wedges.jsx";
 
 export const id = "cycle-pentagon-aperture-wedges";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, TIMELINE_STYLE_OPTIONS, optionalText,
   presentationInstruction, presentationText, requireList, requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AnatomyBody, layoutAnatomy } from "./anatomy-center-subject-side-callouts-markers.jsx";
 
 export const id = "anatomy-center-subject-side-callouts-markers";

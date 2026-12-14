@@ -17,7 +17,7 @@ import {
   styleText,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // 10×10 waffle tile grid, recessed tray, card framing, and footer key geometry.
 const GRID = Object.freeze({

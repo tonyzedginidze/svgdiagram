@@ -11,7 +11,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   LotusBloomPetalsBody,
   layoutLotusBloomPetals,

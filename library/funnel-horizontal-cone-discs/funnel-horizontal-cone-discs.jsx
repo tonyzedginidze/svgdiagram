@@ -23,7 +23,7 @@ import {
   styleText,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // 3D perspective cone and elliptical disc proportions.
 const CONE = Object.freeze({

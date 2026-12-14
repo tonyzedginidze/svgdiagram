@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, evenCeil, isometricProjection, itemColors,
   markerExtent, rampColors, readableInk, roundCoordinate, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The smallest value a level may have, as a share of the largest, so its tier stays a visible slab.
 export const MIN_TIER_RATIO = 0.1;

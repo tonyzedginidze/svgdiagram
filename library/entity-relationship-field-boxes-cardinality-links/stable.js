@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, graphDepth, nodeIds, optionalText, presentationInstruction, presentationText,
   requireAllOrNone, requireChoice, requireList, requireObject, requiredText, validEdges,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CARDINALITIES, EntityRelationshipBody, FIELD_KINDS, layoutEntityRelationship } from "./entity-relationship-field-boxes-cardinality-links.jsx";
 
 export const id = "entity-relationship-field-boxes-cardinality-links";

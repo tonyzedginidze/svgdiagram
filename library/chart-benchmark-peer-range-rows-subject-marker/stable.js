@@ -13,7 +13,7 @@ import {
   requiredNumber,
   requiredText,
   optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BenchmarkBody, layoutBenchmark } from "./chart-benchmark-peer-range-rows-subject-marker.jsx";
 
 export const id = "chart-benchmark-peer-range-rows-subject-marker";

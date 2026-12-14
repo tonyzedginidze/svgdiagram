@@ -1,4 +1,4 @@
-import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requireList, requiredText, requireDistinctText, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram/kit';
+import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requireList, requiredText, requireDistinctText, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram-ai/kit';
 import { renderBody } from './framework-pillars-segmented-semicircle.jsx';
 export const id = 'framework-pillars-segmented-semicircle';
 export const systemInstruction = "Show 2\u20135 distinct peer pillars as equal segments of a semicircle around one shared foundation. Pillars and foundation have labels up to 28 characters and independently optional specific descriptions up to 80. Preserve pillar order. Equal segment area expresses peer concepts, not numerical proportions or rank. " + presentationInstruction("that names the subject");

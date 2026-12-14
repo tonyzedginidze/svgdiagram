@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredExactText,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BathtubSectionBody, layoutBathtubSection } from "./chart-bathtub-section-hazard-regimes.jsx";
 
 export const id = "chart-bathtub-section-hazard-regimes";

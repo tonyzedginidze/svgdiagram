@@ -24,7 +24,7 @@ import {
   useTheme,
   valuePosition,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One square footprint for every prism: at least minSide, and wide enough that the widest value stands upright inside
 // its roof's diamond with inset to spare. Prisms stand gap apart, so each roof shows past its front neighbours.

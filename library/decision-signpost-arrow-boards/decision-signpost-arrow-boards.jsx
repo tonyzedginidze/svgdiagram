@@ -2,7 +2,7 @@ import React from "react";
 import {
   Pill, SOLID_FACE_RADIUS, SolidShadow, StyleShape, Surface, TYPE_SCALE, TextLines, evenCeil, measurePill, mixHex, prismFaceFills, prismFaces, roundCoordinate, scopedId,
   seriesColors, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A front-on oblique view of [u, h, c]: u runs across, h straight up, and c comes toward the viewer; every unit of depth
 // behind the boards' front moves recede px right and recede px up, so fronts stay square on and the thickness shows on

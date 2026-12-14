@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StyleSolid, TYPE_SCALE, TextLines, boxFaces, castShadow, contactShadow, evenCeil, measureLines, mixHex, paletteColor, prismFaceFills,
   roundCoordinate, scopedId, styleGeometry, styleText, sumAmounts, textOn, uprightFaceTransform, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: page px per grid unit (one cell across), turned azimuth degrees so the frames face the reader with their
 // right ends in view, seen from elevation degrees above the floor.

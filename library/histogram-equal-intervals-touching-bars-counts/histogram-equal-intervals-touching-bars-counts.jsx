@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Surface, TextLines, TitleBlock, amountFormatter, evenCeil, measureLines, styleGeometry, styleText, useTheme, valuePosition, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, Surface, TextLines, TitleBlock, amountFormatter, evenCeil, measureLines, styleGeometry, styleText, useTheme, valuePosition, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({ height: 200, binWidth: 64, boundaryWidth: 96, wordCap: 280, tick: 5, labelGap: 8 });
 

@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, mindMapSchema, validMindMap, MIND_MAP_ICON_INSTRUCTION, requireKnownFields, requireList, requireDistinctText, presentationInstruction, presentationText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, mindMapSchema, validMindMap, MIND_MAP_ICON_INSTRUCTION, requireKnownFields, requireList, requireDistinctText, presentationInstruction, presentationText } from "svgdiagram-ai/kit";
 import { BranchProngsBody, layoutBranchProngs } from "./mind-map-left-root-fan-branches-forked-leaf-fields.jsx";
 export const id = "mind-map-left-root-fan-branches-forked-leaf-fields";
 const properties = mindMapSchema({ branches: [3, 3], points: 2 });

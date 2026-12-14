@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, TYPE_SCALE, TextFitError, TextLines, TitleBlock, evenCeil, itemColors, mixHex, pointOnCircle, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every gear shares one module (pitch diameter per tooth, px) so any pair meshes. Teeth are involute at a 20 degree
 // pressure angle with a standard addendum and dedendum (in modules); thickness is the share of the pitch a tooth takes

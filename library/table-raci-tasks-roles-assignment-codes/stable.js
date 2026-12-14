@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, PERSON_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireAllOrNone, requireChoice,
   requireDistinctText, requireKnownFields, requireList, requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CODE_IDS, RaciBody, layoutRaci } from "./table-raci-tasks-roles-assignment-codes.jsx";
 
 export const id = "table-raci-tasks-roles-assignment-codes";

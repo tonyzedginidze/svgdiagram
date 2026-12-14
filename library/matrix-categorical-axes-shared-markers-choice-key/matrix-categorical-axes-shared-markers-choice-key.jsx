@@ -1,5 +1,5 @@
 import React from "react";
-import { Axis, Connector, Marker, Surface, TextLines, TYPE_SCALE, evenCeil, markerExtent, measureAxis, measureLines, measureMatrixAxis, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram/kit";
+import { Axis, Connector, Marker, Surface, TextLines, TYPE_SCALE, evenCeil, markerExtent, measureAxis, measureLines, measureMatrixAxis, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 // Low, balanced and high are equally spaced categorical slots; the key beside the plot keeps every supplied choice.
 const MAP = Object.freeze({ axisMinimum: 248, keyInner: 224, keyGap: 32, pointGap: 6, prefixGap: 6, nameGap: 6, categoryGap: 3, wordCap: 320, marker: "sm" });
 export function layoutCategoricalMap({ options, criteria, nodes }, measureText, styleOptions) {

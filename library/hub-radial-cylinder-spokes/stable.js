@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RadialCylinderHubBody, layoutRadialCylinderHub } from "./hub-radial-cylinder-spokes.jsx";
 
 export const id = "hub-radial-cylinder-spokes";

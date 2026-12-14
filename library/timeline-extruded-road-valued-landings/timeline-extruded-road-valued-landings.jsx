@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, SOLID_FACE_RADIUS, StyleShape, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, markerExtent, measureLines, mixHex, prismFaceFills, roundCoordinate,
   styleGeometry, styleText, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view looks at the road's front from slightly above and to the right: each px of depth recedes shear px right and
 // squash px up. Ramps stay shallower than squash / shear, or their surface would turn away from the viewer.

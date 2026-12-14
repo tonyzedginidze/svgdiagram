@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, LABEL_GAP, StyleLink, StyleNodeCard, cardShadowReach, evenCeil, itemColors, labelledLink, measureBadgeLabel, measureNodeCards, measurePill,
   styleGeometry, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const NODE_TEXT = Object.freeze({ minWidth: 96, maxWidth: 144, wordCap: 400 });
 // perRow: the most hops in one row. gap: the least space between two cards in a row, and rowGap between two rows; clearance:

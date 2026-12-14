@@ -14,7 +14,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RadialClockBody, layoutRadialClock } from "./chart-radial-clock-hands.jsx";
 
 export const id = "chart-radial-clock-hands";

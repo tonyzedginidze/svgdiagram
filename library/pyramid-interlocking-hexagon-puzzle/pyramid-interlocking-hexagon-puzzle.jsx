@@ -23,7 +23,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Pointy-top hexagon lattice and concentric circular-bulb jigsaw tab/socket geometry.
 const HEX = Object.freeze({

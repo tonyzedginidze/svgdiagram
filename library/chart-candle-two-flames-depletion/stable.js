@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, calendarDay, optionalText, presentationInstruction, presentationText, requireChoice, requireDistinctText,
   requireKnownFields, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CandleBody, TIME_UNITS, checkCandleProportions, layoutCandle } from "./chart-candle-two-flames-depletion.jsx";
 
 export const id = "chart-candle-two-flames-depletion";

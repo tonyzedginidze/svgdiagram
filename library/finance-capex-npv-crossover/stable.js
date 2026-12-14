@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields,
   requireList, requiredExactText, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CapexNpvCrossoverBody, annualCashSchedule, discountedCash, incrementalCash, layoutCapexNpvCrossover } from "./finance-capex-npv-crossover.jsx";
 
 export const id = "finance-capex-npv-crossover";

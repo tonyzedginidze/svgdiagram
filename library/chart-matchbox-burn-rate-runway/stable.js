@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredNumber, requiredText, validPeriods,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MATCH_COUNT, MatchboxBody, TIME_UNITS, checkMatchCounts, layoutMatchbox } from "./chart-matchbox-burn-rate-runway.jsx";
 
 export const id = "chart-matchbox-burn-rate-runway";

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { WovenHexagonBody, layoutWovenHexagon } from "./cycle-woven-hexagon-ribbons.jsx";
 
 export const id = "cycle-woven-hexagon-ribbons";

@@ -11,7 +11,7 @@ import {
   requireList,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { WaveTimelineBody, layoutWaveTimeline } from "./timeline-wave-milestone-ribbon.jsx";
 
 export const id = "timeline-wave-milestone-ribbon";

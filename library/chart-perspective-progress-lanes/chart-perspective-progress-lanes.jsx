@@ -3,7 +3,7 @@ import {
   Badge, LINE_WIDTHS, TYPE_SCALE, TextLines, badgeDimensions, evenCeil, itemColors, mixHex,
   rampColors, roundCoordinate, scopedId, seriesColors, styleText, textOn, useTheme,
   wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // 1-point perspective track parameters, foreground starting-block cards, and beacon proportions.
 const TRACK = Object.freeze({

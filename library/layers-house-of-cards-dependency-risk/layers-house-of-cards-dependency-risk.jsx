@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, LegendItem, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, contactShadow, evenCeil, extrusionFaces, intersectParts,
   legendColumns, measureBadgeLabel, measureLegendItem, mixHex, roundCoordinate, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The oblique view: u runs right, z up, and depth v toward the viewer, so a card's far end shows up and to the right
 // by recede.x and recede.y page px per unit of depth.

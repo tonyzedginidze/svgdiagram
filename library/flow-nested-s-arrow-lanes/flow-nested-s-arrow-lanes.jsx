@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, SOLID_FACE_RADIUS, StyleShape, Surface, TYPE_SCALE, TextFitError, TextLines, anyBoxesOverlap, badgeDimensions, evenCeil, extrudedWalls, insidePolygon,
   measureBadgeLabel, measureLines, prismFaceFills, rampColors, roundCoordinate, scopedId, segmentBoxRange, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every lane is width px across; neighboring lanes of one flow sit gap px apart, so their centerlines step by one pitch
 // round the shared center and every turn is exactly concentric with the others.

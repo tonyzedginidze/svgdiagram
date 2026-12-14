@@ -20,7 +20,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // 4x4 quarter-circle origami blossom geometry: cell radius S, icon size, crease shadow width.
 const BLOSSOM = Object.freeze({

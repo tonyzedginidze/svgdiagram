@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireChoice, requireList, requireObject,
   requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ChainBody, NOTE_TONE_IDS, layoutChain } from "./flowchart-vertical-chain-side-notes.jsx";
 
 export const id = "flowchart-vertical-chain-side-notes";

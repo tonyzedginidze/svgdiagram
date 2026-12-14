@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Badge, BADGE_SIZES, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, evenCeil, measureBadgeLabel, mixHex, paletteColor, placeRadialLabel, prismFaceFills, roundCoordinate, roundedPolygonPath, seriesColors, styleGeometry, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One pencil, drawn along its own axis from the eraser end: an eraser, a ridged ferrule, a hexagonal barrel of width
 // across its corners whose facets show in the projected shares of a hexagon (a quarter, a half, a quarter), and a wooden

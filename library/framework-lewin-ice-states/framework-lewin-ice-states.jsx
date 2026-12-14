@@ -2,7 +2,7 @@ import React from "react";
 import {
   BULLET, BULLET_GEOMETRY, Bullet, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, diagonalFloor, diagonalFloorPoint, evenCeil, extrusionFaces, floorCirclePoint,
   isometricProjection, measureBulletNumber, mixHex, paletteColor, prismFaces, roundCoordinate, shadowFootprint, styleGeometry, styleText, unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const LEWIN_STAGES = Object.freeze(["Unfreeze", "Change", "Refreeze"]);
 

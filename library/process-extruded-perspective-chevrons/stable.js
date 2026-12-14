@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ExtrudedPerspectiveChevronsBody, layoutExtrudedPerspectiveChevrons } from "./process-extruded-perspective-chevrons.jsx";
 
 export const id = "process-extruded-perspective-chevrons";

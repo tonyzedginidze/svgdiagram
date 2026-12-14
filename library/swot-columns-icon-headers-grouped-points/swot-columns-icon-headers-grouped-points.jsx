@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, BULLET, BULLET_GEOMETRY, Badge, Bracket, Bullet, StyleCard, Surface, TextLines, TitleBlock,
   evenCeil, itemColors, measureBracket, stackOffsets, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const COLUMN = Object.freeze({ minInner: 160, maxInner: 208, wordCap: 520 });
 const indent = BULLET_GEOMETRY.dot.width + BULLET.gap;

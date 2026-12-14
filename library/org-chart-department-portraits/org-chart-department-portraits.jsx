@@ -22,7 +22,7 @@ import {
   useTheme,
   wrapEyebrow,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Card widths, banner crest geometry, avatar sizes, and internal padding for each tier.
 const CARD = Object.freeze({

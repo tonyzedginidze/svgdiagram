@@ -12,7 +12,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CubeFunnelBody, STAGE_COUNT, layoutCubeFunnel } from "./funnel-isometric-cube-stack.jsx";
 
 export const id = "funnel-isometric-cube-stack";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, SOLID_FACE_RADIUS, StyleShape, TYPE_SCALE, TextFitError, TextLines, badgeDimensions, evenCeil, extrudedWalls, insidePolygon, itemColors, measureLines,
   prismFaceFills, rampColors, roundCoordinate, scopedId, styleGeometry, styleText, unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Each step is an upright capsule width px wide, rounded fully at both ends; neighboring capsules stand gap px apart and
 // every second one hangs lower by drop of the capsule's height, so the bands weave between them.

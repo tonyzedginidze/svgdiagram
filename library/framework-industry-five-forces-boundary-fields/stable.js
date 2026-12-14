@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requiredExactText, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requiredExactText, requiredText } from "svgdiagram-ai/kit";
 import { INDUSTRY_KINDS, IndustryForcesBody, layoutIndustryForces } from "./framework-industry-five-forces-boundary-fields.jsx";
 
 export const id = "framework-industry-five-forces-boundary-fields";

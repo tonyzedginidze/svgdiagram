@@ -12,7 +12,7 @@ import {
   segmentBoxRange,
   useTheme,
   itemColors,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const PEER = Object.freeze({
   margin: 18,
   ring: 170,

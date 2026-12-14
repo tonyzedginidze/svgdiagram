@@ -1,5 +1,5 @@
 import React from 'react';
-import { layoutCategoryPlot, CategoryPlotAxes, amountFormatter, TitleBlock, useTheme } from 'svgdiagram/kit';
+import { layoutCategoryPlot, CategoryPlotAxes, amountFormatter, TitleBlock, useTheme } from 'svgdiagram-ai/kit';
 
 export function layoutTrend(parameters, measureText, options) {
   const values = parameters.entries.map(entry => entry.value);

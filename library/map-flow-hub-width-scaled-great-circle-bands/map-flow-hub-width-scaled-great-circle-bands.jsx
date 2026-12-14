@@ -2,7 +2,7 @@ import React from "react";
 import {
   Marker, PlotAnnotation, Surface, TYPE_SCALE, TextFitError, TextLines, TitleBlock, amountFormatter, evenCeil, featureBounds, geographicMap, markerExtent,
   measureLines, mixHex, offsetBand, placePointLabels, plotAnnotationCorners, roundCoordinate, styleGeometry, useTheme, wrapEyebrow, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The map: its projected width, the feature left out of a business map (Antarctica), how far land is mixed toward the
 // surface, and the centers tried, in degrees of longitude, for a map no route wraps around.

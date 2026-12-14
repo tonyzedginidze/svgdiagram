@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ArrowPennantsBody, layoutArrowPennants } from "./process-arrow-shaft-pennants.jsx";
 
 export const id = "process-arrow-shaft-pennants";

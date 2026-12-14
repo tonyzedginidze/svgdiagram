@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, SOLID_FACE_RADIUS, SolidShadow, StyleShape, Surface, TYPE_SCALE, TextFitError, TextLines, TitleBlock, boxesOverlap, evenCeil, insidePolygon,
   intersectParts, measurePill, mixHex, prismFaceFills, roundCoordinate, seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The road lies on the ground (y = 0) of a world whose x runs right and z runs toward the viewer, one unit being the
 // road's width. It is a slab thickness units high whose centerline runs right along z = 0 for top units, turns toward the

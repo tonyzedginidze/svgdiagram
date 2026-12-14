@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, FLOW_NODE_KINDS, validFlowEdge, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireList, requireObject,
   requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SwimlanesBody, layoutSwimlanes, swimlaneRoutes } from "./flowchart-swimlanes-actor-rows-step-cards.jsx";
 
 export const id = "flowchart-swimlanes-actor-rows-step-cards";

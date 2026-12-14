@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredExactText,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ControlChartBody, layoutControlChart } from "./chart-control-limit-shelves-ribbon.jsx";
 
 export const id = "chart-control-limit-shelves-ribbon";

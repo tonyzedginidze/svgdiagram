@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, styleGeometry, styleText, StyleCard, Badge, Connector, TitleBlock, measureBadgeLabel, wrapTitleBlock, itemColors } from "svgdiagram/kit";
+import { BADGE_SIZES, styleGeometry, styleText, StyleCard, Badge, Connector, TitleBlock, measureBadgeLabel, wrapTitleBlock, itemColors } from "svgdiagram-ai/kit";
 
 const TEXT = Object.freeze({ minTextWidth: 140, maxTextWidth: 340, wordCap: 360 });
 

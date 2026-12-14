@@ -13,7 +13,7 @@ import {
   requireList,
   requireObject,
   requiredExactText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TileMapBody, layoutTileMap } from "./chart-tile-grid-map-positioned-codes-shaded-values.jsx";
 
 export const id = "chart-tile-grid-map-positioned-codes-shaded-values";

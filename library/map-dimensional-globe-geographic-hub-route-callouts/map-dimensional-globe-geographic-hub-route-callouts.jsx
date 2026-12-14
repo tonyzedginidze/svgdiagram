@@ -15,7 +15,7 @@ import {
   wrapTitleBlock,
   styleText,
   PlotAnnotation,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LAND_RINGS, PLACES, projectPlace } from "./geography.js";
 
 const GLOBE = Object.freeze({ radius: 224, margin: 16, labelGap: 12 });

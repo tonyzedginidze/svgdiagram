@@ -1,4 +1,4 @@
-import { CONNECTOR_HEAD, roundCoordinate, segmentBoxRange } from "svgdiagram/kit";
+import { CONNECTOR_HEAD, roundCoordinate, segmentBoxRange } from "svgdiagram-ai/kit";
 
 // A move runs straight from its assessed marker to its residual marker when nothing is in the way, otherwise along the
 // gentlest clear arc. Bows are shares of the cell size, tried on the side facing the grid's center first and never past

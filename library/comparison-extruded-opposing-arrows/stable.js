@@ -11,7 +11,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ExtrudedOpposingArrowsBody, layoutExtrudedOpposingArrows } from "./comparison-extruded-opposing-arrows.jsx";
 
 export const id = "comparison-extruded-opposing-arrows";

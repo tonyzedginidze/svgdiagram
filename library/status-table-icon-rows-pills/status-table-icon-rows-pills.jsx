@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Divider, Pill, ProgressBar, PROGRESS_BAR_SIZES, STATUS_TONES, StyleCard, TextLines, TitleBlock,
   TYPE_SCALE, evenCeil, itemColors, measurePill, measureProgressLabel, styleGeometry, styleText,
   useTheme, wrapEyebrow, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { progressShare } from "./values.js";
 
 // Columns widen for whole words and share the largest measured cell in each column.

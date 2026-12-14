@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredText, optionalUnit } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredText, optionalUnit } from "svgdiagram-ai/kit";
 import { ColumnChartBody, layoutColumnChart } from "./chart-columns-baseline-end-values.jsx";
 
 export const id = "chart-columns-baseline-end-values";

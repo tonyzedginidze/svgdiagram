@@ -13,7 +13,7 @@ import {
   requiredIcon,
   requiredText,
   validateMatrixAxis,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { QuadrantMetricMatrixBody, layoutQuadrantMetricMatrix } from "./matrix-quadrant-metric-cards-axes.jsx";
 
 export const id = "matrix-quadrant-metric-cards-axes";

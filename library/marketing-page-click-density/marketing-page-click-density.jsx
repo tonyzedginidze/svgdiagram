@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, ColorScale, Connector, Surface, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxesOverlap,
   countShareText, decimalIntegerGrid, densityContours, evenCeil, measureBadgeLabel, measureColorScale, mixHex,
   placePointLabels, readableInk, scopedId, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ x: 15, y: 31, width: 312, height: 208, toolbar: 18, gutter: 37, pad: 12 });
 const KEY_SIZE = "xs";

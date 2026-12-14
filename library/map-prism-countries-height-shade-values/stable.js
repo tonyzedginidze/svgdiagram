@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, GEOGRAPHIC_FEATURES, LOCATED_VALUE_PROPERTIES, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields,
   requireList, requiredExactText, requiredNumber, validLocatedValueLabels,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PrismMapBody, layoutPrismMap } from "./map-prism-countries-height-shade-values.jsx";
 
 export const id = "map-prism-countries-height-shade-values";

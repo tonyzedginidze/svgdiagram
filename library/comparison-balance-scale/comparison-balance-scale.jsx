@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, Pill, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, measureLines, measurePill, mixHex, offsetBand, roundCoordinate,
   roundedPolygonPath, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The beam reaches half px either side of the pivot and tilts at most maxTilt degrees, when one side weighs nothing;
 // otherwise by maxTilt times the difference as a share of the heavier side.

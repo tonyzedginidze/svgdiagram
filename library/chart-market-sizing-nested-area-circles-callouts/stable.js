@@ -11,7 +11,7 @@ import {
   optionalUnit,
   requiredNumber,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutMarketSizing, MarketSizingBody } from "./chart-market-sizing-nested-area-circles-callouts.jsx";
 
 export const id = "chart-market-sizing-nested-area-circles-callouts";

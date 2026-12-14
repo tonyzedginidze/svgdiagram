@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, boxFaces, castShadow, contactShadow, evenCeil, mixHex, prismFaceFills,
   prismFaces, roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, unionParts, useTheme, visibleParts, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px one grid unit moves along a deck (u, right and a little down), toward the viewer (v, left and down) and up (z).
 const VIEW = Object.freeze({ u: [0.9, 0.28], v: [-0.48, 0.42], z: 0.86 });

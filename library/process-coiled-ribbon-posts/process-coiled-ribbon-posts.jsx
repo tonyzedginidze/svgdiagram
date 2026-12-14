@@ -2,7 +2,7 @@ import React from "react";
 import {
   Pill, SOLID_FACE_RADIUS, StyleShape, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TextLines, TitleBlock, amountFormatter, evenCeil, intersectParts,
   measurePill, mixHex, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, useTheme, visibleParts, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // World axes: x runs along the rod to the right, y up, z toward the viewer. The view is orthographic, turned yaw degrees
 // toward the rod's left end and pitched degrees above it, then rolled so the rod's axis runs level across the page.

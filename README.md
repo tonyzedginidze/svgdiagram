@@ -123,7 +123,7 @@ Add the local stdio MCP server to **Claude Code**, **Antigravity**, **Codex**, *
 **Claude Code:**
 
 ```bash
-claude mcp add svgdiagram -- npx -y svgdiagram mcp
+claude mcp add svgdiagram -- npx -y svgdiagram-ai mcp
 ```
 
 **Antigravity (`~/.gemini/config/mcp_config.json`):**
@@ -133,7 +133,7 @@ claude mcp add svgdiagram -- npx -y svgdiagram mcp
   "mcpServers": {
     "svgdiagram": {
       "command": "npx",
-      "args": ["-y", "svgdiagram", "mcp"]
+      "args": ["-y", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -144,7 +144,7 @@ claude mcp add svgdiagram -- npx -y svgdiagram mcp
 ```toml
 [mcp_servers.svgdiagram]
 command = "npx"
-args = ["-y", "svgdiagram", "mcp"]
+args = ["-y", "svgdiagram-ai", "mcp"]
 ```
 
 **VS Code (`.vscode/mcp.json`):**
@@ -155,7 +155,7 @@ args = ["-y", "svgdiagram", "mcp"]
     "svgdiagram": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "svgdiagram", "mcp"]
+      "args": ["-y", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -199,17 +199,17 @@ Then ask your agent in plain English:
 
 ```bash
 # 1. Search by content shape or category
-npx svgdiagram search architecture layers
-npx svgdiagram search --category timeline
+npx svgdiagram-ai search architecture layers
+npx svgdiagram-ai search --category timeline
 
 # 2. Inspect exact schema, options, and example JSON
-npx svgdiagram design architecture-layered-bands-logo-service-cards
+npx svgdiagram-ai design architecture-layered-bands-logo-service-cards
 
 # 3. Look up UI icons and brand logos
-npx svgdiagram icons postgresql
+npx svgdiagram-ai icons postgresql
 
 # 4. Render locally to SVG (or pipe JSON via --parameters -)
-npx svgdiagram render architecture-layered-bands-logo-service-cards \
+npx svgdiagram-ai render architecture-layered-bands-logo-service-cards \
   --parameters content.json \
   --style clean \
   --appearance dark \
@@ -224,7 +224,7 @@ Use `svgdiagram` directly in docs pipelines (VitePress, Docusaurus, Astro, Next.
 
 ```js
 import { writeFile } from "node:fs/promises";
-import { getDesign, listDesigns, renderDiagram } from "svgdiagram";
+import { getDesign, listDesigns, renderDiagram } from "svgdiagram-ai";
 
 const { designs } = await listDesigns({ query: "layered architecture" });
 const { example } = await getDesign(designs[0].id);
@@ -246,7 +246,7 @@ console.log(`Rendered ${width} x ${height}`);
 
 ## Contributing
 
-Pull requests for new templates and layout primitives are welcome. Templates are plain React SVG components built on `svgdiagram/kit` with strict JSON schemas and deterministic fixtures.
+Pull requests for new templates and layout primitives are welcome. Templates are plain React SVG components built on `svgdiagram-ai/kit` with strict JSON schemas and deterministic fixtures.
 
 ```bash
 npm install

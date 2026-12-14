@@ -11,7 +11,7 @@ import {
   requireDistinctText,
   presentationText,
   presentationInstruction,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   BulletBody,
   layoutBullet,

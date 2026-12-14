@@ -1,7 +1,7 @@
 import React from "react";
 import {
   LegendItem, Surface, TextLines, TYPE_SCALE, evenCeil, measureLegendItem, mixHex, roundCoordinate, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A domino seen edge-on: its height and thickness, the screen offset its broad face recedes by, and the pitch of the row.
 const DOMINO = Object.freeze({ height: 150, thickness: 20, depthX: 46, depthY: -27, pitch: 112, pip: 3.4, maxLean: (85 * Math.PI) / 180 });

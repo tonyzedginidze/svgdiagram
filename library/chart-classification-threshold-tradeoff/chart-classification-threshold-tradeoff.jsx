@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, readableInk, seriesColors, styleText,
   useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ left: 39, size: 267, gap: 83, distribution: 327, lane: 78, pad: 18, dotRadius: 3, dotGap: 2 });
 const points = (list) => list.map((point) => point.join(",")).join(" ");

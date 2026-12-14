@@ -12,7 +12,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BubbleGridBody, layoutBubbleGrid } from "./chart-bubble-grid-area-values-row-column-totals.jsx";
 
 export const id = "chart-bubble-grid-area-values-row-column-totals";

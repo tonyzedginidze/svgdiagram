@@ -10,7 +10,7 @@ import {
   presentationText,
   presentationInstruction,
   requirePercentageTotal,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   TernaryBody,
   layoutTernary,

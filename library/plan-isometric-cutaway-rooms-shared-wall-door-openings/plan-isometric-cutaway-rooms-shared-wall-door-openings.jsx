@@ -22,7 +22,7 @@ import {
   wrapLines,
   styleText,
   PlotAnnotation,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PLAN = Object.freeze({ floorHeight: 4, wallHeight: 18, wallRatio: 0.016, preferredSpan: 620, labelInset: 10, margin: 24, leaderWidth: 1.25 });
 const TREATMENT = Object.freeze({ cardFill: "solid", borderWeight: "none", shadow: "none", spacing: "compact", cardShape: "square" });

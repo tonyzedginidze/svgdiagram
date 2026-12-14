@@ -1,5 +1,5 @@
 import React from "react";
-import { visibleParts, TextFitError, StyleShape, TextLines, TYPE_SCALE, styleText, mixHex, rampColors, scopedId, styleGeometry, useTheme, wrapLines } from "svgdiagram/kit";
+import { visibleParts, TextFitError, StyleShape, TextLines, TYPE_SCALE, styleText, mixHex, rampColors, scopedId, styleGeometry, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const SHELL = Object.freeze({ width: 460, center: 230, top: 28, radius: 212, taper: 26, minFace: 76, gap: 40, textWidth: 174 });
 const TREATMENT = styleGeometry({ cardFill: "solid", borderWeight: "none", shadow: "none", spacing: "compact", typography: "balanced" });

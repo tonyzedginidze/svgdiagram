@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredNumber, requiredText, optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BoxPlotBody, layoutBoxPlot } from "./box-plot-horizontal-rows-shared-scale-labelled-key-row.jsx";
 
 export const id = "box-plot-horizontal-rows-shared-scale-labelled-key-row";

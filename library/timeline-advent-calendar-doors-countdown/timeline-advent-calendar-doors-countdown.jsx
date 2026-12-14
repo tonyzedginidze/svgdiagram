@@ -3,7 +3,7 @@ import {
   Badge, BADGE_SIZES, Connector, Pill, STATUS_TONES, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, accentTint, boxFaces,
   evenCeil, extrusionFaces, measureBadgeLabel, measureLines, measurePill, mixHex, prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText,
   textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px per unit of depth toward the viewer: depth runs left (slant) and down (rise), so the box front stays square-on.
 const VIEW = Object.freeze({ slant: 0.42, rise: 0.3 });

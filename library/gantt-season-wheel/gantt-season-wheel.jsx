@@ -1,5 +1,5 @@
 import React from "react";
-import { Surface, TextLines, TitleBlock, TYPE_SCALE, accentShade, measureLines, mixHex, pointOnCircle, readableInk, sectorPath, seriesColors, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { Surface, TextLines, TitleBlock, TYPE_SCALE, accentShade, measureLines, mixHex, pointOnCircle, readableInk, sectorPath, seriesColors, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 export function measure({ tasks }, measureText, options) {

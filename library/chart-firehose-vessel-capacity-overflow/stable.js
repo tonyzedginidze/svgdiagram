@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber,
   requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FirehoseVesselBody, layoutFirehoseVessels } from "./chart-firehose-vessel-capacity-overflow.jsx";
 
 export const id = "chart-firehose-vessel-capacity-overflow";

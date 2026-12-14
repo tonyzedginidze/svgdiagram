@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil,
   mixHex, roundCoordinate, seriesColors, styleGeometry, styleText, sumAmountProducts, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const BEAM = Object.freeze({ span: 612, maxSpan: 900, depth: 25, deck: 12, loadHeight: 111, loadWidth: 51, pad: 18, reaction: 62 });
 

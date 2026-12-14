@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, STATUS_TONES, Surface, TextLines, TitleBlock, TYPE_SCALE, accentShade, measureLines, mixHex, roundCoordinate, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, STATUS_TONES, Surface, TextLines, TitleBlock, TYPE_SCALE, accentShade, measureLines, mixHex, roundCoordinate, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export function measure({ tasks }, measureText, options) {
   const style = styleText(options);

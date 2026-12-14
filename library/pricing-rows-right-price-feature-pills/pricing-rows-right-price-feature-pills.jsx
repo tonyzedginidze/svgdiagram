@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Pill, StyleCard, TextLines, TitleBlock, evenCeil, flowRows, itemColors, measurePill,
   roundCoordinate, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Shared columns grow for long words and retain room between the independent plan, feature, and price blocks.
 const COLUMNS = Object.freeze({ planWidth: 200, planWordCap: 380, featureWidth: 300, priceWidth: 140, priceWordCap: 240, gap: 24 });

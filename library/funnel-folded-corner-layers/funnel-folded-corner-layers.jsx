@@ -4,7 +4,7 @@ import {
   evenCeil, interiorLabelPoint, itemColors, measurePill, mixHex, rampColors, roundCoordinate,
   roundedPolygonPath, scopedId, styleGeometry, styleText, textOn, trapezoidPoints, useTheme,
   wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Vertical rhythm, taper geometry, and corner rounding for each funnel layer.
 const LAYER = Object.freeze({ minHeight: 78, padY: 12, gap: 12, radius: 16, slope: 0.40, shadowDrop: 3, shadowInset: 10 });

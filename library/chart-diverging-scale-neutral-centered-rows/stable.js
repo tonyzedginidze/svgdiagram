@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requiredNumber, requiredText, seriesSchema, sumAmounts, validSeries } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requiredNumber, requiredText, seriesSchema, sumAmounts, validSeries } from "svgdiagram-ai/kit";
 import { DivergingScaleBody, layoutDivergingScale } from "./chart-diverging-scale-neutral-centered-rows.jsx";
 
 export const id = "chart-diverging-scale-neutral-centered-rows";

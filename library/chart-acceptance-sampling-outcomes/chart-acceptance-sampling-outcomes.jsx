@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LegendItem, Marker, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil,
   markerExtent, measureLegendItem, mixHex, roundCoordinate, styleText, useTheme, valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({ width: 328, maxWidth: 768, height: 245, inset: 13, railGap: 37, bin: 25, lanesGap: 15, lane: 53, laneTop: 45 });
 const MARKER_SIZE = "sm";

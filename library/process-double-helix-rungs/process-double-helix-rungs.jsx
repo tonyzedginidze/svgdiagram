@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, Pill, Surface, TYPE_SCALE, TextLines, TwistShade, evenCeil, measurePill, mixHex, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Two ribbons, ribbon px wide and thickness px thick, wind around a vertical axis at radius. Each step's rung sits a
 // quarter turn below the last, at least minPitch px apart, so the strands cross between pairs of rungs and turn edge-on

@@ -3,7 +3,7 @@ import {
   Surface, StyleCard, Divider, TextLines, TitleBlock, Callout, measureCallout, TYPE_SCALE,
   wrapLines, wrapTitleBlock, stackOffsets, evenCeil, useTheme, styleText, styleGeometry,
   itemColors, cardShadowReach, styleCardFill,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Document columns, leader corridor and example-point spacing.
 const SHEET = Object.freeze({ width: 248, leader: 72, calloutWidth: 242, wordCap: 480, pointGap: 6 });

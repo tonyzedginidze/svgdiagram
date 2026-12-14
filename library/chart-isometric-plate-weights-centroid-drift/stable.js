@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, MATRIX_AXIS_TEXT, STABLE_RESPONSE_PROPERTIES, matrixAxisSchema, optionalUnit, presentationInstruction, presentationText, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredNumber, requiredText, validateMatrixAxis,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PlateWeightsBody, layoutPlateWeights } from "./chart-isometric-plate-weights-centroid-drift.jsx";
 
 export const id = "chart-isometric-plate-weights-centroid-drift";

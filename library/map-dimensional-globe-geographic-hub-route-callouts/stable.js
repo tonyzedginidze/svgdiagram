@@ -9,7 +9,7 @@ import {
   requireList,
   requiredExactText,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PLACES } from "./geography.js";
 import { GlobeBody, layoutGlobe } from "./map-dimensional-globe-geographic-hub-route-callouts.jsx";
 

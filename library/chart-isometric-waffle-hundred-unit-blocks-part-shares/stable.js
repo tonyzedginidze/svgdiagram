@@ -10,7 +10,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   WaffleBlocksBody,
   layoutWaffleBlocks,

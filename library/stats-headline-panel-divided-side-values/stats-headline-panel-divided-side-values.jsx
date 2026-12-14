@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, StyleCard, Surface, TextLines, TYPE_SCALE, evenCeil, itemColors, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram/kit";
+import { Connector, StyleCard, Surface, TextLines, TYPE_SCALE, evenCeil, itemColors, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram-ai/kit";
 
 const WIDTH = Object.freeze({ headline: 300, support: 250 });
 function measuredText(text, style, width, measureText) {

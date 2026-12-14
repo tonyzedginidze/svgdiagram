@@ -3,7 +3,7 @@ import {
   CALLOUT, Callout, Connector, DESIGN_STYLE_OPTIONS, SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, TitleBlock, accentShade, boxFaces,
   contactShadow, countShareText, cylinderFaces, evenCeil, extrusionFaces, isometricPaintOrder, isometricProjection, measureCallout, mixHex, prismFaceFills,
   roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, sumAmounts, unionParts, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One stud pitch is one grid unit, projected in true isometric (every axis equally foreshortened). A plate is a thin
 // slab; a brick stands brick units tall, the toy's own height-to-pitch ratio; studs are short round posts centered on

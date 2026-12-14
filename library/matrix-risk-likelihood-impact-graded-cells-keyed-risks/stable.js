@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RiskMatrixBody, layoutRiskMatrix } from "./matrix-risk-likelihood-impact-graded-cells-keyed-risks.jsx";
 
 export const id = "matrix-risk-likelihood-impact-graded-cells-keyed-risks";

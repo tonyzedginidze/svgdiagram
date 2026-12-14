@@ -10,7 +10,7 @@ import {
   requireList,
   requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SkylineBody, layoutSkyline } from "./heatmap-isometric-skyline.jsx";
 
 export const id = "heatmap-isometric-skyline";

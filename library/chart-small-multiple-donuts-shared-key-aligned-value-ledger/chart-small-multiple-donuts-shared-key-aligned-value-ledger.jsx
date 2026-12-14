@@ -3,7 +3,7 @@ import {
   Divider, LegendItem, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TextLines, accentTint, amountFormatter, evenCeil, itemColors, legendColumns,
   measureLegendItem, measureLines, mixHex, rampColors, roundCoordinate, sectorPath, sharesOf, shareTexts, styleGeometry, styleText, sumAmounts,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every donut shares one size: the hole fits the widest centre text and the ring is thickness wide.
 // Slices are parted by a separator in the panel colour.

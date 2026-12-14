@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, Surface, TextLines, TYPE_SCALE, accentTint, amountFormatter, evenCeil, measureLines, measurePill,
   rampColors, roundCoordinate, seriesColors, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Inner margin of the frame surface.
 const FRAME = Object.freeze({ padding: 20 });

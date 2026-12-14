@@ -23,7 +23,7 @@ import {
   textOn,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Spiral fan hub and area-proportional curved teardrop petal geometry.
 const FAN = Object.freeze({

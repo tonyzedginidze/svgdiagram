@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Pill, STATUS_TONES, StyleShape, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, measureBadgeLabel, measurePill,
   mixHex, prismFaceFills, rampColors, roundCoordinate, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The cone lies on its side, its tip at now and its mouth at the horizon length px to the right; the outer mouth is
 // radius px high either side of the axis, and a circle at the mouth shows depth of its height across, as an ellipse.

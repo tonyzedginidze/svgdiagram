@@ -9,7 +9,7 @@ import {
   requireList,
   requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   layoutStrategyHouse,
   StrategyHouseBody,

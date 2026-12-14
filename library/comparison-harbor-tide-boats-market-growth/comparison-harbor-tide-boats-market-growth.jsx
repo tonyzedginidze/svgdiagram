@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, intersectParts, measureLines, mixHex, paletteColor,
   prismFaceFills, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A cabinet view: the front plane of the harbor is drawn true to scale, and each unit of depth behind it shifts the page
 // dx right and dy up, so the water's surface, the decks and the quay show behind the front.

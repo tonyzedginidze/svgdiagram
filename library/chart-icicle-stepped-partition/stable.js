@@ -14,7 +14,7 @@ import {
   requiredText,
   sumAmounts,
   validHierarchy,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SteppedIcicleBody, layoutSteppedIcicle } from "./chart-icicle-stepped-partition.jsx";
 
 const GROUPS = Object.freeze({ min: 2, max: 6 });

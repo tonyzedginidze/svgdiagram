@@ -2,7 +2,7 @@ import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
   DESIGN_STYLE_OPTIONS, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LorenzStepsBody, layoutLorenzSteps } from "./chart-lorenz-steps-gini-lens.jsx";
 
 export const id = "chart-lorenz-steps-gini-lens";

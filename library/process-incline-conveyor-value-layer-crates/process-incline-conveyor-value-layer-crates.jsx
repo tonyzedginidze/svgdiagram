@@ -3,7 +3,7 @@ import {
   Connector, LegendItem, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, evenCeil,
   extrusionFaces, intersectParts, isometricProjection, legendColumns, measureLegendItem, measureLines, mixHex, roundCoordinate, styleGeometry, styleText,
   sumAmounts, useTheme, valuePosition, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A dimetric view, flatter than isometric, so a long climbing belt stays compact on the page.
 const VIEW = Object.freeze({ unitX: 1, unitY: 0.5, unitZ: 1 });

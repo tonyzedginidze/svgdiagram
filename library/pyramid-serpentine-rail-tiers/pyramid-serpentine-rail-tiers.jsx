@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, evenCeil, markerExtent,
   mixHex, rampColors, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Serpentine pyramid geometry centered on x = 0 with tier 0 (widest base) at y = 0 and ascending upward (-y).
 // Every hairpin U-turn of the switchback rail shares its exact center with that tier's semicircular capsule end,

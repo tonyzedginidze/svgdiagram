@@ -16,7 +16,7 @@ import {
   boxFaces,
   contactShadow,
   isometricProjection,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const CUBE = Object.freeze({ minHalf: 30, ledgerGap: 48 });
 // How far the contact band under a bottom cube reaches past its footprint, in cube widths.
 const CONTACT_SPREAD = 0.06;

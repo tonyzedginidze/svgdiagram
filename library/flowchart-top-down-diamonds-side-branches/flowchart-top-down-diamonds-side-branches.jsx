@@ -2,7 +2,7 @@ import React from "react";
 import {
   CONNECTOR_HEAD, Connector, FLOW_NODE_KINDS, FlowShape, Pill, StyleCard, Surface, TextLines, branchingFlow,
   evenCeil, itemColors, measureFlowShape, measurePill, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const FLOW_LIMITS = Object.freeze({ decisions: [1, 3], maxBranchSteps: 3 });
 // Nodes use measured labels; process widths align within their column, while semantic shapes retain fitted geometry.

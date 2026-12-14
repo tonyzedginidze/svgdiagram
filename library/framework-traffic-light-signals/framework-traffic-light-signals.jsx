@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STATUS_TONES, Surface, TYPE_SCALE, TextLines, contrastRatio, evenCeil, measureLines, mixHex, readableInk, roundCoordinate, roundedRectPath, scopedId, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Three fixed semantic signal levels, strictly ordered top to bottom: stop/red, caution/amber, go/green.
 const SIGNAL_TONES = Object.freeze([STATUS_TONES.negative, STATUS_TONES.warning, STATUS_TONES.positive]);

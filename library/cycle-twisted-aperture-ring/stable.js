@@ -9,7 +9,7 @@ import {
   requireList,
   requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TwistedApertureRingBody, layoutTwistedApertureRing } from "./cycle-twisted-aperture-ring.jsx";
 
 export const id = "cycle-twisted-aperture-ring";

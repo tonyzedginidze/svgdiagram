@@ -15,7 +15,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { StationFlowsBody, layoutStationFlows } from "./chart-isometric-station-platforms-floor-volume-ribbons.jsx";
 
 export const id = "chart-isometric-station-platforms-floor-volume-ribbons";

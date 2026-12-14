@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Marker, Surface, TextLines, TitleBlock, markerExtent, measureLines, mixHex, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, Marker, Surface, TextLines, TitleBlock, markerExtent, measureLines, mixHex, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export function measure({ stages }, measureText, options) {
   const groups = [...new Set(stages.map(stage => stage.group))];

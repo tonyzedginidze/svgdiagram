@@ -10,7 +10,7 @@ import {
   PLOT_STYLE_OPTIONS,
   validNumericAxis,
   requiredNumber,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   layoutNumericQuadrants,
   NumericQuadrantsBody,

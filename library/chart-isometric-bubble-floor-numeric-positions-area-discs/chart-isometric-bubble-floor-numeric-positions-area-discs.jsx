@@ -36,7 +36,7 @@ import {
   useTheme,
   wrapLines,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page-aligned floor diagonals preserve familiar numeric-axis reading; source coordinates never move.
 const PLOT = Object.freeze({ width: 420, height: 240, maximumWidth: 700, maximumHeight: 400 });

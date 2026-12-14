@@ -28,7 +28,7 @@ import {
   useTheme,
   wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A path runs away from the viewer along -v, up and to the right on the page, and every stage is a half-annulus shell
 // standing astride it: the arch's axis lies along the path, its front cut face carries the stage number, its outer roof

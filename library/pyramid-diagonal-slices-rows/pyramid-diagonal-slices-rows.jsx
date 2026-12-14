@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Pill, StyleShape, TYPE_SCALE, TextFitError, TextLines, amountFormatter, badgeDimensions, evenCeil, insidePolygon, itemColors, measureLines, measurePill,
   mixHex, rampColors, roundCoordinate, scopedId, sharesOf, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The pyramid is an equilateral triangle, so a strip cut parallel to its right edge and folded over its left edge turns
 // exactly horizontal and keeps its width: a strip cut from base span X to X + w meets the left edge between heights

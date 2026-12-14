@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Connector, Surface, TYPE_SCALE, TextLines, accentTint, badgeDimensions, evenCeil, itemColors, measureBadgeLabel, mixHex, roundCoordinate, scopedId,
   styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The pipe seen from the side: its diameter, the inlet run before the first valve, the shortest straight run after the
 // last one, the centerline radius of the outlet elbow, and the open inlet end's rim and bore.

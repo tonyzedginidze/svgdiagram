@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireList, requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AttributeBarsBody, layoutAttributeBars } from "./attribute-bars-grouped-rows-legend.jsx";
 
 export const id = "attribute-bars-grouped-rows-legend";

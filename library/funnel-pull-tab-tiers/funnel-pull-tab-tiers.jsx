@@ -21,7 +21,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Pull-tab funnel tier geometry: uniform taper slope, C1 tab-to-body fillets, and eyelet rings.
 const FUNNEL = Object.freeze({

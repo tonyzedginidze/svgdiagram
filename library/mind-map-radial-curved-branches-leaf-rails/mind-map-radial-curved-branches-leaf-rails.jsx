@@ -4,7 +4,7 @@ import {
   stackOffsets, pointOnCircle, evenAngles, evenCeil, roundCoordinate,
   placeRadialLabel, radialBounds, styleGeometry, styleText, markerExtent,
   itemColors, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The radial field reserves a circular topic and outward-facing branch rails.
 const RADIAL = Object.freeze({ margin: 24, hub: 150, textWidth: 174, topicWidth: 120, leafGap: 8, rail: 18, branchGap: 34, clearance: 6, wordCap: 480 });

@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Surface, TextLines, TYPE_SCALE, TitleBlock, accentTint, textOn, evenCeil, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, Surface, TextLines, TYPE_SCALE, TitleBlock, accentTint, textOn, evenCeil, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 // Distinct side ports retain every threat/consequence path; controls occupy only their declared path.
 const BOW = Object.freeze({ pathWidth: 120, controlWidth: 116, focalWidth: 142, inset: 10, routeGap: 32 });
 export function layoutRiskBowTie(parameters, measureText, options) {

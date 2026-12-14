@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields,
   requireList, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TugOfWarBody, layoutTugOfWar } from "./comparison-tug-of-war-member-figures-offset-flag.jsx";
 
 export const id = "comparison-tug-of-war-member-figures-offset-flag";

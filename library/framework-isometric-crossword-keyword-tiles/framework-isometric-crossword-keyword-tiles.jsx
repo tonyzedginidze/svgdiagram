@@ -2,7 +2,7 @@ import React from "react";
 import {
   BULLET, BULLET_GEOMETRY, Bullet, FONT_WEIGHTS, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, boxFaces, castShadow, contactShadow, evenCeil, flatFaceTransform, isometricPaintOrder,
   isometricProjection, measureBulletNumber, measureLines, mixHex, prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { crosswordGrid } from "./crossword-grid.js";
 
 // The hub runs across along -v, up and to the right on the page, and each satellite down along +u, so every word reads

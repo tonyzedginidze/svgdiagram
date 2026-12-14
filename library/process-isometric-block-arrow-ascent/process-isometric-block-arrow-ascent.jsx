@@ -20,7 +20,7 @@ import {
   styleGeometry,
   styleText,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The icon badge on each stage's exposed tread, and the clearance kept between it and the tread's edges.
 const BADGE = Object.freeze({ size: "md", pad: 11 });

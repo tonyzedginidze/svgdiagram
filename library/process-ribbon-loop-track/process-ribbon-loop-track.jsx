@@ -20,7 +20,7 @@ import {
   scopedId,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometry of the continuous horizontal ribbon track and its circular tangent loop-de-loops.
 const LOOP = Object.freeze({

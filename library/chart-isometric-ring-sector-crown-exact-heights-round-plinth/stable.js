@@ -9,7 +9,7 @@ import {
   requireKnownFields,
   requireList,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RingCrownBody, layoutRingCrown } from "./chart-isometric-ring-sector-crown-exact-heights-round-plinth.jsx";
 
 export const id = "chart-isometric-ring-sector-crown-exact-heights-round-plinth";

@@ -18,7 +18,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Horizontal factor lanes and 45-degree triangular roof matrix geometry.
 const MATRIX = Object.freeze({

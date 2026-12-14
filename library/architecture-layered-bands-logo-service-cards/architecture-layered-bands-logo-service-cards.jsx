@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, StyleCard, Surface, TextLines, TitleBlock, evenCeil,
   itemColors, spreadPorts, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Service cards share measured dimensions; ordering sweeps shorten crossings without changing edge direction.
 const NODE = Object.freeze({ minTextWidth: 112, maxTextWidth: 152, wordCap: 420 });

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   TitleBlock, descendantTree, flattenTree, foundingUnion, lifespanText, mixHex, prismFaceFills, readableInk, styleText, textOn, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const EDGE_STROKE_WIDTH = 3;
 

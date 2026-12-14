@@ -2,7 +2,7 @@ import React from "react";
 import {
   BULLET, BULLET_GEOMETRY, Bullet, Divider, Pill, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE,
   evenCeil, itemColors, measureLines, measurePill, stackOffsets, styleGeometry, styleText, textOn, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const CARD = Object.freeze({ minInner: 168, maxInner: 212, wordCap: 340, overhang: 14 });
 const INDENT = BULLET_GEOMETRY.check.width + BULLET.gap;

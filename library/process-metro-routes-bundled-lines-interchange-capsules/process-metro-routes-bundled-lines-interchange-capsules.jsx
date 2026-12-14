@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, Surface, TitleBlock, TextFitError,
   boxesOverlap, evenCeil, markerExtent, roundCoordinate, segmentBoxRange, seriesColors, styleGeometry, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // width is a route's stroke; spacing the distance between neighboring routes that run together; run the straight length a
 // route keeps beside a station before it bends 45° toward the next one.

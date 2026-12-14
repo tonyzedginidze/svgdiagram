@@ -1,5 +1,5 @@
 import React from "react";
-import { StyleLink, StyleNodeCard, cardShadowReach, itemColors, layoutLinkedGraph, measureNodeCards, styleGeometry, useTheme } from "svgdiagram/kit";
+import { StyleLink, StyleNodeCard, cardShadowReach, itemColors, layoutLinkedGraph, measureNodeCards, styleGeometry, useTheme } from "svgdiagram-ai/kit";
 
 const NODE_TEXT = Object.freeze({ minWidth: 96, maxWidth: 144, wordCap: 400 });
 

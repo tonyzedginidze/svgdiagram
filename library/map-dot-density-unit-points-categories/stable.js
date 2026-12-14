@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, GEOGRAPHIC_FEATURES, LOCATED_NODE_TEXT, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DotDensityBody, dotCapacity, layoutDotDensity } from "./map-dot-density-unit-points-categories.jsx";
 
 export const id = "map-dot-density-unit-points-categories";

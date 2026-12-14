@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LINE_WIDTHS, Marker, SolidShadow, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, evenCeil, extrudedWalls, extrusionFaces, markerExtent, mixHex,
   offsetBand, prismFaceFills, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page pixels one unit of ribbon width moves: across to the left and up, so the ribbon's far edge recedes up and left.
 const VIEW = Object.freeze({ across: 0.56, up: 0.44 });

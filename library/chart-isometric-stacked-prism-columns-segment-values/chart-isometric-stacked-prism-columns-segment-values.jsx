@@ -32,7 +32,7 @@ import {
   useTheme,
   valuePosition,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Prisms stand corner-on along the floor's diagonal with one footprint each, so no column covers another and only the
 // segment heights encode values: the tallest total rises plotHeight, every segment on that one scale. The total sits

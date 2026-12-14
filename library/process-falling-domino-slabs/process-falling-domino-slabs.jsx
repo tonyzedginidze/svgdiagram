@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Surface, TYPE_SCALE, TextLines, accentShade, contrastRatio, evenCeil, mixHex, roundCoordinate, scopedId,
   seriesColors, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Solid 3D domino slab dimensions, parallel extrusion depth vector (up-right so both the lit top bevel and shaded right
 // flank stay cleanly visible from 0 to 35 deg), clockwise tilt ceiling, and interior badge/divider/number placement.

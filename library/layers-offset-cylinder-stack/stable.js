@@ -13,7 +13,7 @@ import {
   requiredIcon,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CAN, OffsetCylinderStackBody, layoutOffsetCylinderStack } from "./layers-offset-cylinder-stack.jsx";
 
 export const id = "layers-offset-cylinder-stack";

@@ -19,7 +19,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // 3D orthographic projection of the tilted mechanical gear and its extruded tooth/bore geometry.
 const GEAR = Object.freeze({

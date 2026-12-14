@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Surface, TextLines, TYPE_SCALE, evenCeil, mixHex, roundCoordinate, roundedPolygonPath, scopedId, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const SCALE = Object.freeze({ min: 0, max: 10, majorEvery: 5 });
 

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HandoffSeamsBody, layoutHandoffSeams } from "./process-handoff-seams-falling-unit-cubes.jsx";
 
 export const id = "process-handoff-seams-falling-unit-cubes";

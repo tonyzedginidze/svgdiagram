@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, evenCeil, measureBadgeLabel, measureLines,
   mixHex, roundCoordinate, seriesColors, styleGeometry, styleText, uprightFaceTransform, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A front-on oblique view: length runs straight across, height straight up, and depth recedes up and right by these
 // shares of itself, so every front face stays square on and the right faces show where a block rises above its

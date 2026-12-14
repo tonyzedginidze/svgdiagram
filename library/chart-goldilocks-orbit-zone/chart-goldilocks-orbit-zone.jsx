@@ -2,7 +2,7 @@ import React from "react";
 import {
   Bracket, Connector, STATUS_TONES, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, evenCeil, itemColors, measureBracket,
   mixHex, paletteColor, placePointLabels, pointOnCircle, roundCoordinate, scopedId, sectorPath, spreadLabels, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The source at the center of the system, drawn as the upper half of a lit sphere resting on the horizon.
 const SUN = Object.freeze({ radius: 44 });

@@ -13,7 +13,7 @@ import {
   evenCeil,
   useTheme,
   itemColors,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const PLOT = Object.freeze({ height: 260, axisWidth: 150, wordCap: 480 });
 const DASHES = Object.freeze([undefined, "7 4", "2 4"]);
 export function layoutParallelCoordinates(

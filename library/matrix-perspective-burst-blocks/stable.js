@@ -13,7 +13,7 @@ import {
   requiredIcon,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PerspectiveBurstBlocksBody, layoutPerspectiveBurstBlocks } from "./matrix-perspective-burst-blocks.jsx";
 
 export const id = "matrix-perspective-burst-blocks";

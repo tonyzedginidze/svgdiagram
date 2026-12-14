@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields,
   LOCATED_VALUE_PROPERTIES, locatedNodesInstruction, locatedNodesSchema, validLocatedNodes, validLocatedValueLabels,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HemispherePairBody, layoutHemispherePair } from "./map-hemisphere-pair.jsx";
 
 export const id = "map-hemisphere-pair";

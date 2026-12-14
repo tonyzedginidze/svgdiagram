@@ -24,7 +24,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Master and child donut ring proportions and tree-rail spacing.
 const DONUT = Object.freeze({

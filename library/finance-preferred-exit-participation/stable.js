@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requiredNumber,
   requiredText, sumAmountProducts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PreferredExitParticipationBody, layoutPreferredExitParticipation } from "./finance-preferred-exit-participation.jsx";
 
 export const id = "finance-preferred-exit-participation";

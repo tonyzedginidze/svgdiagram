@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Connector, Surface, TextFitError, TitleBlock, evenCeil, geographicMap, mixHex, readableInk, roundCoordinate, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const DETAIL = { width: 332, height: 245, padding: 34 };
 const LOCATOR = { width: 212, height: 125, padding: 10, scale: 3, x: 342, y: 6 };

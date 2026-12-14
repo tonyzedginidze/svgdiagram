@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, StyleSolid, TYPE_SCALE, TextLines, accentShade, evenCeil, extrusionFaces, isometricProjection, measureBadgeLabel, mixHex,
   roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ unitX: Math.SQRT1_2, unitY: Math.SQRT1_2 * 0.55, unitZ: 1 });
 // Every slab is length long, thick and deep along the hinge; slabs turn from first (lying flat) to last degrees

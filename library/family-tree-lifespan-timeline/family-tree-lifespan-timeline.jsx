@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, TYPE_SCALE, TextLines, accentTint, descendantTree, evenCeil, flattenTree, foundingUnion, itemColors, lifespanText, markerDimensions, measureLines,
   roundCoordinate, scopedId, styleGeometry, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One row per person: the lifespan bar's thickness and the pitch between rows; households are set apart by gap.
 const ROW = Object.freeze({ bar: 14, pitch: 30, householdGap: 8 });

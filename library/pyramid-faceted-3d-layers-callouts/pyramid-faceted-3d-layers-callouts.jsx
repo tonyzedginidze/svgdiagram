@@ -23,7 +23,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // 3D faceted pyramid proportions, extrusion vector, and face-content geometry.
 const PYRAMID = Object.freeze({

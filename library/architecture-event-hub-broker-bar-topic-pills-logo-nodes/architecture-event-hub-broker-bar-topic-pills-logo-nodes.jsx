@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, LABEL_GAP, StyleLink, StyleNodeCard, Surface, TitleBlock, accentTint, cardShadowReach, evenCeil, itemColors, labelledLink, measureNodeCards, measurePill,
   styleGeometry, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The producer and consumer cards: the width of their text, and the longest it may wrap to before a long word widens it.
 const CARD_TEXT = Object.freeze({ minWidth: 96, maxWidth: 144, wordCap: 400 });

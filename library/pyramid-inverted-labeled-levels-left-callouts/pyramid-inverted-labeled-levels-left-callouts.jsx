@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Pill, StyleShape, TextLines, evenCeil, itemColors, measurePill, roundCoordinate, trapezoidPoints, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram/kit";
+import { Connector, Pill, StyleShape, TextLines, evenCeil, itemColors, measurePill, roundCoordinate, trapezoidPoints, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach } from "svgdiagram-ai/kit";
 
 const PYRAMID = Object.freeze({ slope: 0.42, minHeight: 64, titleWidth: 220, descriptionWidth: 280, wordCap: 440, leaderLength: 40, leaderGap: 8 });
 

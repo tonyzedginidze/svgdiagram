@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CylindricalBatteryBody, layoutCylindricalBattery } from "./chart-cylindrical-battery-levels.jsx";
 
 export const id = "chart-cylindrical-battery-levels";

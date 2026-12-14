@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, PILL, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RollercoasterBody, layoutRollercoaster } from "./journey-rollercoaster-track-truss-beats.jsx";
 
 export const id = "journey-rollercoaster-track-truss-beats";

@@ -12,7 +12,7 @@ import {
   requireAllOrNone,
   requireDistinctText,
   requireKnownFields,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   HYPE_STAGES,
   PLATEAU_TIMES,

@@ -21,7 +21,7 @@ import {
   textOn,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Central origami aperture proportions (4-fold rotational symmetry).
 const APERTURE = Object.freeze({

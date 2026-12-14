@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalTimeLabel, presentationInstruction, presentationText, requireAllOrNone, requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AccordionBody, layoutAccordion } from "./timeline-accordion-fold-phase-panels.jsx";
 
 export const id = "timeline-accordion-fold-phase-panels";

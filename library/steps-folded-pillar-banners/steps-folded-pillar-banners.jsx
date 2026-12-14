@@ -2,7 +2,7 @@ import React from "react";
 import {
   StableIcon, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, evenCeil, itemColors, mixHex,
   rampColors, roundCoordinate, scopedId, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Stepped vertical pillar and 90-degree folded perspective pentagon banner geometry.
 const PILLAR = Object.freeze({

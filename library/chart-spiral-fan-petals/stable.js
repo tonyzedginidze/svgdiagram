@@ -12,7 +12,7 @@ import {
   requiredIcon,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SpiralFanPetalsBody, layoutSpiralFanPetals } from "./chart-spiral-fan-petals.jsx";
 
 export const id = "chart-spiral-fan-petals";

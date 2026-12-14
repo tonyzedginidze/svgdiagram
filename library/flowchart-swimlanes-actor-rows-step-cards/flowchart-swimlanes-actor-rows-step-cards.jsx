@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, CONNECTOR_HEAD, Connector, FlowShape, Pill, StyleCard, Surface, TextLines, assignTracks, evenCeil, itemColors, measureFlowShape, measurePill, roundCoordinate, spreadPorts, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, CONNECTOR_HEAD, Connector, FlowShape, Pill, StyleCard, Surface, TextLines, assignTracks, evenCeil, itemColors, measureFlowShape, measurePill, roundCoordinate, spreadPorts, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const OUT_DEGREE = Object.freeze({ start: 1, process: 1, decision: 2, end: 0 });
 const NODE = Object.freeze({ maxWidth: 160, wordCap: 400, minWidth: 100 });

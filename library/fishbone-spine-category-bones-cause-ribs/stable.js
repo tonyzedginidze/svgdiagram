@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, FISHBONE_LIMITS, STABLE_RESPONSE_PROPERTIES, fishboneInstruction, fishboneSchema, presentationInstruction, validFishbone,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FishboneBody, layoutFishbone } from "./fishbone-spine-category-bones-cause-ribs.jsx";
 
 export const id = "fishbone-spine-category-bones-cause-ribs";

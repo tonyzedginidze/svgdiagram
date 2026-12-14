@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PencilPolygonBody, layoutPencilPolygon } from "./cycle-pencil-polygon-tips.jsx";
 
 export const id = "cycle-pencil-polygon-tips";

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SitePlanVarianceDiscsBody, layoutSitePlanVarianceDiscs, projectVarianceSite } from "./map-site-plan-variance-discs.jsx";
 
 export const id = "map-site-plan-variance-discs";

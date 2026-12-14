@@ -2,7 +2,7 @@ import React from "react";
 import {
   BULLET, BULLET_GEOMETRY, Bullet, Connector, StyleSolid, TYPE_SCALE, TextLines, accentShade, evenCeil, extrusionFaces, mixHex, rampColors, roundCoordinate, spreadLabels,
   styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The viewer stands right of, in front of and a little above the spyglass: yaw and elevation in degrees. The axis is
 // kept level on the page, so section lengths read straight along it.

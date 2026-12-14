@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Pill, StyleCard, TitleBlock, evenCeil, itemColors,
   measurePill, styleGeometry, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every card shares the measured width and height; optional metadata lines up below the tallest text block.
 const CARD = Object.freeze({ minTextWidth: 136, maxTextWidth: 180, wordCap: 460 });

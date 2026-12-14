@@ -8,7 +8,7 @@ import {
   requireKnownFields,
   requireList,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AcquisitionLoopBody, layoutAcquisitionLoop } from "./funnel-dimensional-acquisition-threshold-retention-loop.jsx";
 
 export const id = "funnel-dimensional-acquisition-threshold-retention-loop";

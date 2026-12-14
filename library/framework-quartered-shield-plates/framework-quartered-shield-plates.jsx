@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Callout, Pill, SolidShadow, StyleShape, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, evenCeil,
   interiorLabelPoint, intersectParts, measureCallout, measurePill, mixHex, roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText, unionParts,
   useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The shield faces the page, halfWidth either side of its axis and height tall. Its top edge dips dip px at the axis and
 // rises to pointed shoulders; its flanks fall from the shoulders, swelling out to belly of the height before curving in

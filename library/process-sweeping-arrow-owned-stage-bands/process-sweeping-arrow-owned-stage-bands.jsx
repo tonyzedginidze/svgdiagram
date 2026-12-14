@@ -11,7 +11,7 @@ import {
   styleText,
   styleGeometry,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 // Dense measured polygons carry a smooth, continuous schematic sweep.
 const SWEEP = Object.freeze({ pitch: 190, rise: 68, band: 56, head: 28 });
 export function layoutDiagram(p, measureText, options) {

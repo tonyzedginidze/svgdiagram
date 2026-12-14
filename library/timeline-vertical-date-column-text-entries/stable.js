@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, TIMELINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalTimeLabel, presentationInstruction, presentationText, requireAllOrNone, requireList,
   requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DateColumnTimelineBody, layoutDateColumnTimeline } from "./timeline-vertical-date-column-text-entries.jsx";
 
 export const id = "timeline-vertical-date-column-text-entries";

@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FoldedApertureSquareBody, layoutFoldedApertureSquare } from "./cycle-folded-aperture-square.jsx";
 
 export const id = "cycle-folded-aperture-square";

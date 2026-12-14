@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredText, requiredNumber, requireDistinctText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredText, requiredNumber, requireDistinctText } from "svgdiagram-ai/kit";
 import { TrackAgendaBody, layoutTrackAgenda } from "./timeline-two-track-agenda-shared-session-bridges.jsx";
 export const id = "timeline-two-track-agenda-shared-session-bridges";
 const text = (maxLength) => ({ type: "string", minLength: 1, maxLength }), minute = { type: "integer", minimum: 0, maximum: 1440 };

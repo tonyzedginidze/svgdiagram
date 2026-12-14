@@ -12,7 +12,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ArrowPlinthStepsBody, layoutArrowPlinthSteps } from "./process-arrow-plinth-step-slabs.jsx";
 
 export const id = "process-arrow-plinth-step-slabs";

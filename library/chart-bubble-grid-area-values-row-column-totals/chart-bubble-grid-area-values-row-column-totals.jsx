@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Divider, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, measureLines, mixHex, roundCoordinate, styleGeometry,
   styleText, sumAmounts, textOn, useTheme, valuePosition, valueScale, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The largest value draws a circle of maxRadius; every other circle's area is its share of that one. A crossing is
 // at least minSize square, and gap keeps neighboring circles and labels apart.

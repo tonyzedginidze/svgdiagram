@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, Marker, Pill, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, measurePill, mixHex, roundCoordinate, scopedId, seededRandom,
   seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The berg is halfWidth either side of its axis at its widest; the tip rises tipHeight above the waterline, each submerged
 // layer takes bandHeight of the depth and the keel keelDepth more. Seams between submerged layers open seam px of water.

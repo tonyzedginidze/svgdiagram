@@ -9,7 +9,7 @@ import {
   accentTint,
   textOn,
   pointOnCircle,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const LENS = Object.freeze({ offset: 74, minRadius: 142 });
 export function layoutDiagram(p, measureText, options) {
   const s = styleText(options),

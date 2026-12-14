@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, StyleSolid, TextLines, TitleBlock, Connector, TextFitError, wrapLines, wrapTitleBlock, ringSectorFaces, ringSectorPaintOrder, floorCirclePoint, prismFaces, isometricProjection, visibleParts, useTheme, itemColors, styleGeometry, mixHex, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, StyleSolid, TextLines, TitleBlock, Connector, TextFitError, wrapLines, wrapTitleBlock, ringSectorFaces, ringSectorPaintOrder, floorCirclePoint, prismFaces, isometricProjection, visibleParts, useTheme, itemColors, styleGeometry, mixHex, evenCeil } from "svgdiagram-ai/kit";
 
 const LOOP = Object.freeze({ phaseWidth: 106, fieldWidth: 142, margin: 18, innerShare: .36, initialRadius: 160, maximumRadius: 1600, radiusStep: 8, thickness: 24, portLength: 82, shaftWidth: 28, arrowHead: 30, captionGap: 18, padding: 8 });
 export function layoutOpenCycle(parameters, measureText, options = {}) {

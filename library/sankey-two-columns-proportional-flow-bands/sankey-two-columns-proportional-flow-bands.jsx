@@ -13,7 +13,7 @@ import {
   evenCeil,
   sumAmounts,
   ribbonPath,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const FLOW = Object.freeze({
   height: 240,
   length: 260,

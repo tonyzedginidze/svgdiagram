@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, matrixAxisSchema, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText, validateMatrixAxis,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SpectrumBody, layoutSpectrum } from "./spectrum-pole-labels-positioned-markers.jsx";
 
 export const id = "spectrum-pole-labels-positioned-markers";

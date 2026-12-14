@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Connector, Marker, Pill, Surface, TYPE_SCALE, TextFitError, TextLines, badgeDimensions, boxesOverlap, evenCeil, markerExtent, measureMarkerLabel, measurePill,
   mixHex, placeRadialLabel, pointOnCircle, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The ribbon widens and deepens from its first point to its last: band runs from start to end width, tint from the
 // faintest mix with the surface to the deepest, sampled every sampleStep degrees. pitch is the radial gap between turns,

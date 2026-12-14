@@ -16,7 +16,7 @@ import {
   optionalText,
   optionalUnit,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BETTER_DIRECTIONS, SparklineTableBody, layoutSparklineTable } from "./stats-sparkline-table-row-scaled-trends-derived-change.jsx";
 
 export const id = "stats-sparkline-table-row-scaled-trends-derived-change";

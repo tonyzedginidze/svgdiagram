@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, descendantTree, flattenTree, foundingUnion, familyInstruction, familySchema,
   presentationInstruction, presentationText, requireEveryPerson, requireKnownFields, validFamily,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Body, measure } from "./family-tree-descendant-terraces.jsx";
 
 export const id = "family-tree-descendant-terraces";

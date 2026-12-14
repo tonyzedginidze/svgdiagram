@@ -29,7 +29,7 @@ import {
   useTheme,
   valuePosition,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The crown's travel up the bore: STROKE.height pixels from 0% to STROKE.maximum % of target.
 export const STROKE = Object.freeze({ height: 150, maximum: 120 });

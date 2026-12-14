@@ -1,5 +1,5 @@
 import React from "react";
-import { Surface, TitleBlock, mixHex, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { Surface, TitleBlock, mixHex, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export function measure({ stages, groups },measureText,options) {
   const text=(content,maxWidth)=>wrapTitleBlock(content,{measureText,style:styleText(options),maxWidth,wordCap:490});

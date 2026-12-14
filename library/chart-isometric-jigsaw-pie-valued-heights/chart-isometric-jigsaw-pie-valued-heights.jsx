@@ -3,7 +3,7 @@ import {
   Connector, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, contactShadow, evenCeil, extrusionFaces,
   floorCirclePoint, interiorLabelPoint, isometricProjection, mixHex, prismFaceFills, prismFaces, roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText,
   sumAmounts, useTheme, visibleParts, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ unitX: Math.SQRT1_2, unitY: Math.SQRT1_2 * 0.62, unitZ: 1 });
 // The pie's floor radius, the height of the largest second value, the rim sampled every step degrees, the contact

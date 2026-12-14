@@ -9,7 +9,7 @@ import {
   requireList,
   requiredExactText,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { InfinityProcessBody, layoutInfinityProcess } from "./cycle-dimensional-infinity-single-overpass-owned-phases.jsx";
 
 export const id = "cycle-dimensional-infinity-single-overpass-owned-phases";

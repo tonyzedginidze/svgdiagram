@@ -2,7 +2,7 @@ import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TASK_KINDS, YamazumiBody, layoutYamazumi } from "./chart-yamazumi-takt-plane.jsx";
 
 export const id = "chart-yamazumi-takt-plane";

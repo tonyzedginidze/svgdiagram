@@ -13,7 +13,7 @@ import {
   requiredNumber,
   requiredText,
   validNumericAxis,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ResponseSurfaceBody, layoutResponseSurface } from "./chart-response-surface-terrain-block.jsx";
 
 export const id = "chart-response-surface-terrain-block";

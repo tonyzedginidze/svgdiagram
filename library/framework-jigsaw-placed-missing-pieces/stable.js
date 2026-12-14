@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { JIGSAW_COUNTS, JigsawBody, layoutJigsaw } from "./framework-jigsaw-placed-missing-pieces.jsx";
 
 export const id = "framework-jigsaw-placed-missing-pieces";

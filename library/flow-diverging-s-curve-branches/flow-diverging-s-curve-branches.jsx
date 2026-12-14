@@ -15,7 +15,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Central S-curve spine and diverging ribbon arrow geometry (relative to center 0,0).
 const RIBBON = Object.freeze({

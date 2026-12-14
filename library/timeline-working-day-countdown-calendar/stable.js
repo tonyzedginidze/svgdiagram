@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, calendarDay, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { WorkingDayCountdownCalendarBody, countWorkdays, layoutWorkingDayCountdownCalendar, workingWeekday } from "./timeline-working-day-countdown-calendar.jsx";
 
 export const id = "timeline-working-day-countdown-calendar";

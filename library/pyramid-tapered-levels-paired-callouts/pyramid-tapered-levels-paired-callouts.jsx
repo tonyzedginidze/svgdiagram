@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, StyleCard, StyleShape, TextLines, cardShadowReach, evenCeil, itemColors,
   measurePill, roundCoordinate, styleGeometry, styleText, trapezoidPoints, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PYRAMID = Object.freeze({ taper: 64, labelWidth: 168, wordCap: 380, minHeight: 64 });
 const CALLOUT = Object.freeze({ width: 220, wordCap: 420, minWidth: 96, leaderGap: 40, clearance: 6 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields,
   requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { EggBasketsBody, layoutEggBaskets } from "./chart-eggs-baskets-unit-shares.jsx";
 
 export const id = "chart-eggs-baskets-unit-shares";

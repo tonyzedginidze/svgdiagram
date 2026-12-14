@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Pill, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, calendarDay, contactShadow, evenCeil, extrusionFaces, isometricProjection,
   measureBadgeLabel, measurePill, mixHex, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, valuePosition, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor is seen from above at unitY / unitX; the lane runs turn degrees from the floor's u axis, so it recedes
 // gently from back left to front right.

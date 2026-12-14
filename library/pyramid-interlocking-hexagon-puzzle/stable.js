@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HexagonPuzzlePyramidBody, layoutHexagonPuzzlePyramid } from "./pyramid-interlocking-hexagon-puzzle.jsx";
 
 export const id = "pyramid-interlocking-hexagon-puzzle";

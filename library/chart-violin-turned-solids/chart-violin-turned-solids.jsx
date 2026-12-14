@@ -18,7 +18,7 @@ import {
   valueScale,
   wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The value axis length before the typography scale.
 const PLOT = Object.freeze({ height: 300 });

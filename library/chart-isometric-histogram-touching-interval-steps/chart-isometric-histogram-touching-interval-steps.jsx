@@ -23,7 +23,7 @@ import {
   useTheme,
   wrapLines,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The common zero edge and every count-height datum are on the front plane; depth adds no amount.
 const PLOT = Object.freeze({ height: 220, minimumBin: 92, depth: 24, tick: 5, axisGap: 12 });

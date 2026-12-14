@@ -17,7 +17,7 @@ import {
   useTheme,
   wrapTitleBlock,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One continuous taper remains compact; measured note height determines the tier pitch.
 const PYRAMID = Object.freeze({

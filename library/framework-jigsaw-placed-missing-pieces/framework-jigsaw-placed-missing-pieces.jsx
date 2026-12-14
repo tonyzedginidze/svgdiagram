@@ -1,7 +1,7 @@
 import React from "react";
 import {
   LegendItem, Surface, TextLines, TYPE_SCALE, evenCeil, measureLegendItem, mixHex, roundCoordinate, scopedId, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Piece counts that fill a rectangle, with the columns each one takes.
 const COLUMNS = Object.freeze({ 6: 3, 8: 4, 9: 3, 10: 5, 12: 4 });

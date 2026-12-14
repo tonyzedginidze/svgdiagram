@@ -3,7 +3,7 @@ import {
   Connector, LINE_WIDTHS, Marker, PlotAnnotation, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, boxFaces, contactShadow, evenCeil,
   isometricProjection, itemColors, markerExtent, measureLines, mixHex, plotAnnotationCorners, rampColors, roundCoordinate, styleGeometry,
   uprightFaceTransform, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The page projection: u runs right and down, v left and down at a 2:1 slope, z straight up, one page px per unit; pad px
 // of clear canvas around everything painted.

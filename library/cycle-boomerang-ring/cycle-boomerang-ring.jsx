@@ -3,7 +3,7 @@ import {
   Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentPaint, badgeDimensions,
   evenAngles, evenCeil, markerExtent, measureLines, mixHex, pointOnCircle, rampColors, roundCoordinate,
   seriesColors, styleText, textOn, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Central hub medallion and quiet clockwise orbital flow ring.
 const HUB = Object.freeze({

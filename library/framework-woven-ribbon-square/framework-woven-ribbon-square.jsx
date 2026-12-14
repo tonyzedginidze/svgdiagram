@@ -20,7 +20,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const SQRT2 = Math.SQRT2;
 

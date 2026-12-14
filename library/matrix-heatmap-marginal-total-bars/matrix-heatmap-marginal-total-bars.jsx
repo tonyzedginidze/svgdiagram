@@ -2,7 +2,7 @@ import React from "react";
 import {
   ColorScale, LegendItem, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, layoutHeaderGrid, measureColorScale, measureLegendItem, measureLines, mixHex, roundCoordinate, styleGeometry,
   styleText, sumAmounts, textOn, useTheme, valuePosition, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Cells grow to hold their value with labelInset around it; gap separates cells and also the total bars from the grid,
 // so each bar reads as one more cell of its own column or row.

@@ -2,7 +2,7 @@ import React from "react";
 import {
   TextLines, TYPE_SCALE, amountFormatter, layoutVoronoiTreemap, measureLines,
   mixHex, readableInk, seriesColors, styleText, sumAmounts, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 
 export function measure(P, measureText, options) {

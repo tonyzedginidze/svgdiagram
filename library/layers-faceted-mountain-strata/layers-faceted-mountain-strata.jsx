@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, mixHex, roundCoordinate, roundedPolygonPath, scopedId, seededRandom,
   spreadLabels, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The massif is halfWidth either side of center at its foot; each level takes stratum px of altitude. The summit stands
 // apexShift of halfWidth left of center.

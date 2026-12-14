@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, FlowShape, Pill, StyleCard, Surface, TitleBlock,
   buildTree, evenCeil, flattenTree, itemColors, measureFlowShape, measurePill,
   spreadTree, stackOffsets, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const TEXT = Object.freeze({ minWidth: 160, maxWidth: 208, wordCap: 560 });
 const QUESTION = Object.freeze({ maxWidth: 260, wordCap: 600 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Icon, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, mixHex, roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry,
   styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The shield is halfWidth either side of its axis. Its top arches arch px down to rounded shoulders of corner px; its
 // sides fall straight to shoulder of its height, then swell (belly) and narrow toward the point, passing toe of the half

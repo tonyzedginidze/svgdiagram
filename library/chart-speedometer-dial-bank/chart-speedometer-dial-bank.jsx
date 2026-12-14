@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Surface, TYPE_SCALE, TextLines, TitleBlock, amountFormatter, decimalIntegerGrid, evenCeil, itemColors, mixHex, pointOnCircle, roundCoordinate,
   scopedId, sectorPath, styleGeometry, styleText, useTheme, valuePosition, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The scale sweeps 270° clockwise from the lower left (225°, clock angles) over the top to the lower right, leaving the
 // bottom quarter of the face open for the readout.

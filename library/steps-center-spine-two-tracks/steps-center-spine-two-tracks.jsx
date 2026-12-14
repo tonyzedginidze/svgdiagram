@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, StyleCard, TextLines, TitleBlock, TYPE_SCALE, accentPaint, evenCeil, itemColors,
   measureBadgeLabel, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const TEXT = Object.freeze({ minWidth: 130, maxWidth: 220, wordCap: 360 });
 const NUMBER_SIZE = "md";

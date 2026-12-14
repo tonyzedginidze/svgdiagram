@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, countShareText, evenCeil, mixHex,
   roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The building is drawn in a cabinet view: u runs right, z up, and v from the back wall (0) to the cut front (depth);
 // a point depth units back shifts shiftX right and shiftY up, so every slab and wall shows its top, front and right face.

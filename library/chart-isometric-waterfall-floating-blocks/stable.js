@@ -11,7 +11,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FloatingWaterfallBody, layoutFloatingWaterfall, runningLevels } from "./chart-isometric-waterfall-floating-blocks.jsx";
 
 export const id = "chart-isometric-waterfall-floating-blocks";

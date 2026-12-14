@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, LINE_WIDTHS, Marker, SOLID_FACE_RADIUS, SolidShadow, StyleShape, TYPE_SCALE, TextLines, contactShadow, evenCeil, markerExtent,
   measureBadgeLabel, mixHex, prismFaceFills, roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: the sphere turns turn° about its vertical axis and tilts tilt° toward the viewer, so the removed octant
 // (x, y, z all positive) opens toward the front and its three cut faces all show.

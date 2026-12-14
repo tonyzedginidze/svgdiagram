@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { LinkedRingsBody, layoutLinkedRings } from "./framework-interlocked-rings-owned-role-captions.jsx";
 export const id="framework-interlocked-rings-owned-role-captions";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),nodeFields={title:text(22),description:text(36)};

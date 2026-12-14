@@ -2,7 +2,7 @@ import React from "react";
 import {
   DASHES, LINE_WIDTHS, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, contactShadow, evenCeil, extrusionFaces, itemColors, offsetBand,
   roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A front view from slightly above: depth (v, toward the viewer) drops by depth px per unit and shifts left by shear,
 // so the right ends of the feet show; height (z) rises one px per unit.

@@ -10,7 +10,7 @@ import {
   requiredExactText,
   requireDistinctText,
   requireKnownFields,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutValueCurves, ValueCurvesBody } from "./chart-value-curves-factor-axis-ordinal-offers.jsx";
 
 export const id = "chart-value-curves-factor-axis-ordinal-offers";

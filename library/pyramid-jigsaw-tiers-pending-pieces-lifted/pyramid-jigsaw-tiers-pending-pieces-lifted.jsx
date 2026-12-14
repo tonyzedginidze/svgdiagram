@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, DASHES, LegendItem, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, evenCeil, extrusionFaces, interiorLabelPoint, intersectParts,
   measureBadgeLabel, measureLegendItem, mixHex, prismFaceFills, roundCoordinate, spreadLabels, styleGeometry, styleText, unionParts, useTheme, visibleParts, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every tier is rowHeight tall; the base is spread times the pyramid's height wide. Cut lines run reach past it.
 const PYRAMID = Object.freeze({ rowHeight: 104, spread: 1.5, reach: 4000 });

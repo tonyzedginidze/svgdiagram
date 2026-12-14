@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Icon, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, mixHex, roundCoordinate, seriesColors, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Hollow four-ribbon cross geometry: half-width of the central cross channel, ribbon band width, outer cap depth,
 // outer arm corner radius, inner hollow corner bend radius, uniform perpendicular seam gap, and half-span reach.

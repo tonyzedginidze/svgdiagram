@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, STATUS_TONES, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, measureLines, mixHex,
   prismFaceFills, roundCoordinate, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view looks down at the section from the front: each grid unit toward the viewer (+v) drops squash px and moves
 // shear px left, so the ground and the shaft's back wall recede up and to the right and the block shows its right side.

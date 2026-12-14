@@ -12,7 +12,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ConcentricRainbowArcBody, layoutConcentricRainbowArc } from "./layers-concentric-rainbow-arc.jsx";
 
 export const id = "layers-concentric-rainbow-arc";

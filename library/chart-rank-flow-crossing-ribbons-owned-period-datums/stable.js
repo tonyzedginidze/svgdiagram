@@ -10,7 +10,7 @@ import {
   requiredExactText,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RankRibbonsBody, layoutRankRibbons } from "./chart-rank-flow-crossing-ribbons-owned-period-datums.jsx";
 
 export const id = "chart-rank-flow-crossing-ribbons-owned-period-datums";

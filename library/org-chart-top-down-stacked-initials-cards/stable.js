@@ -3,7 +3,7 @@ import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, NODE_ID_PROPERTIES, PERSON_INSTRUCTION, PERSON_SCHEMA, PERSON_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireObject,
   settlePeople, validHierarchy, validPerson,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { OrgChartBody, layoutOrgChart } from "./org-chart-top-down-stacked-initials-cards.jsx";
 
 export const id = "org-chart-top-down-stacked-initials-cards";

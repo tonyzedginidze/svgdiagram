@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { SCurveBody, layoutSCurve } from "./process-s-curve-arrow-band-four-owned-phase-fields.jsx";
 export const id="process-s-curve-arrow-band-four-owned-phase-fields";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),stageFields={title:text(22),description:text(36)};

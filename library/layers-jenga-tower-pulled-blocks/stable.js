@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { JengaTowerBody, layoutJengaTower } from "./layers-jenga-tower-pulled-blocks.jsx";
 
 export const id = "layers-jenga-tower-pulled-blocks";

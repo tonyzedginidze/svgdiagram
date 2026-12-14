@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, diagonalFloorPoint, evenCeil, floorCirclePoint, isometricProjection,
   measurePill, mixHex, ringSectorFaces, roundCoordinate, styleGeometry, styleText, sumAmountProducts, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ unitX: Math.SQRT1_2, unitY: Math.SQRT1_2 * 0.55, unitZ: 1 });
 // The largest whole's floor radius, every pie's thickness, the floor angle the part's wedge is centred on (front right),

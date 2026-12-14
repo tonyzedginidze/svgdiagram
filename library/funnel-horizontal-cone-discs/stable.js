@@ -13,7 +13,7 @@ import {
   requiredIcon,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HorizontalConeDiscsBody, layoutHorizontalConeDiscs } from "./funnel-horizontal-cone-discs.jsx";
 
 export const id = "funnel-horizontal-cone-discs";

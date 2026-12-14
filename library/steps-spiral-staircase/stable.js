@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SpiralStaircaseBody, layoutSpiralStaircase } from "./steps-spiral-staircase.jsx";
 
 export const id = "steps-spiral-staircase";

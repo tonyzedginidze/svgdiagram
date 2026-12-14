@@ -18,7 +18,7 @@ import {
   rampColors,
   scopedId,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { mixtureDensity, marginalDensity, densityGrid, enclosingLevels, traceContours } from "./contour-density.js";
 
 const PLOT = Object.freeze({ width: 480, height: 340, cell: 4, spreads: 3, ticks: 5 });

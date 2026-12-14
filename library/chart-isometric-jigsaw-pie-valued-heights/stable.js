@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requirePercentageTotal, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { JigsawPieBody, layoutJigsawPie } from "./chart-isometric-jigsaw-pie-valued-heights.jsx";
 
 export const id = "chart-isometric-jigsaw-pie-valued-heights";

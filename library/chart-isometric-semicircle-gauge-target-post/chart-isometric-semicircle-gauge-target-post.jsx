@@ -5,7 +5,7 @@ import {
   mixHex, plotAnnotationCorners, pointOnCircle, ringSectorFaces, ringSectorPaintOrder, roundCoordinate,
   shadowFootprint, styleGeometry, useTheme, valuePosition, wrapLines,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A continuous half-ring uses the same supplied bounds for its colored arc and its independent target post.
 const RING = Object.freeze({ inner: 108, band: 38, height: 22, baseHeight: 14, start: 270, sweep: 180 });

@@ -14,7 +14,7 @@ import {
   optionalUnit,
   validPeriods,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutLayerCake, LayerCakeBody } from "./chart-cohort-layer-cake-staggered-stacked-areas-end-labels.jsx";
 
 export const id = "chart-cohort-layer-cake-staggered-stacked-areas-end-labels";

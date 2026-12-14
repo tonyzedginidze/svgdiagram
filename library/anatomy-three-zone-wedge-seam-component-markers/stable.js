@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredIcon, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredIcon, requiredText } from "svgdiagram-ai/kit";
 import { ZonedAnatomyBody, layoutZonedAnatomy } from "./anatomy-three-zone-wedge-seam-component-markers.jsx";
 
 export const id = "anatomy-three-zone-wedge-seam-component-markers";

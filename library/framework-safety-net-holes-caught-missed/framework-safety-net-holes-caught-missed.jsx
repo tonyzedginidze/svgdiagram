@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, STATUS_TONES, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, centeredBaseline, countShareText, evenCeil, extrusionFaces,
   measureLines, mixHex, roundCoordinate, scopedId, seededRandom, styleGeometry, sumAmounts, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view looks down at the floor from the front: each unit of depth rises squash px up the page and shifts shear px
 // left, so posts show their right walls; heights are page px.

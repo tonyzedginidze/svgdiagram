@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, boxFaces, contactShadow, evenCeil, measureBadgeLabel,
   mixHex, prismFaceFills, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, textOn, uprightFaceTransform, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A front-on oblique view: length runs straight across, height straight up, and depth recedes up and right by these
 // shares of itself, so front faces stay square on and the staircase climbs to the right.

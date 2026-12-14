@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, contrastRatio, countShareText, evenCeil,
   layoutBeeswarm, markerExtent, mixHex, readableInk, roundCoordinate, sampleQuantile, seriesColors, styleText, useTheme, valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const GRAPHIC_CONTRAST = 3;
 const AXIS = Object.freeze({ span: 518, inset: 16, laneMin: 116, bracket: 22, margin: 13, gap: 16 });

@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PeeledCornerMatrixBody, layoutPeeledCornerMatrix } from "./matrix-peeled-corner-quadrants.jsx";
 
 export const id = "matrix-peeled-corner-quadrants";

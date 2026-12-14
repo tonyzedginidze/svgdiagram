@@ -1,4 +1,4 @@
-import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requireList, requiredText, requiredNumber, requireDistinctText, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram/kit';
+import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requireList, requiredText, requiredNumber, requireDistinctText, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram-ai/kit';
 import { renderBody } from './chart-trend-directional-slope.jsx';
 export const id = 'chart-trend-directional-slope';
 export const systemInstruction = "Show one supplied measure over 3\u201310 equally spaced ordered observations. Entries contain distinct labels up to 24 characters and finite signed values, with exact value labels. Preserve order; straight segments connect observations without predicting future values. Optional prefix up to 3 characters and suffix up to 12 preserve supplied units; omit unknown units. All numeric values and targets must come from the request. " + presentationInstruction("that names the subject");

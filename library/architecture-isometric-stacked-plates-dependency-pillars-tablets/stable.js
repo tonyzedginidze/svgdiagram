@@ -16,7 +16,7 @@ import {
   requiredText,
   validEdges,
   validNode,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MAX_DEPENDENCIES, PlateStackBody, arrangeComponents, layoutPlateStack, spanLimit } from "./architecture-isometric-stacked-plates-dependency-pillars-tablets.jsx";
 
 export const id = "architecture-isometric-stacked-plates-dependency-pillars-tablets";

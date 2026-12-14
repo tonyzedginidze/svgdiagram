@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, boxFaces, castShadow, contactShadow, contrastRatio, evenCeil, flatFaceTransform,
   isometricProjection, measureLines, measurePill, mixHex, prismFaceFills, roundCoordinate, styleGeometry, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One floor unit is one pixel of a marking painted on the runway, so the projection's horizontal step is cos 30 degrees.
 const UNIT = Object.freeze({ x: 0.866, z: 1 });

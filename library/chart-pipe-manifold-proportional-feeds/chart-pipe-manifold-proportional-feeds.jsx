@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, cylinderFaces, evenCeil, extrusionFaces, isometricProjection, itemColors,
   mixHex, roundCoordinate, shareTexts, styleGeometry, styleText, sumAmounts, unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page units per grid unit, and how far the header's axis turns from the floor's u axis toward the page's horizontal.
 const VIEW = Object.freeze({ unitX: 0.82, unitY: 0.34, unitZ: 1, turn: Math.PI / 6 });

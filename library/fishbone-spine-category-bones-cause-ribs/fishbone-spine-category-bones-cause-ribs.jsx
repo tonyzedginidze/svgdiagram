@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LINE_WIDTHS, StyleCard, Surface, TextLines, TitleBlock, cardShadowReach, evenCeil, itemColors, roundCoordinate, styleGeometry, styleText, useTheme,
   wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A cause or a category name is as wide as its widest wrapped line, up to maxWidth; wordCap widens it for one whole long word.
 const TEXT = Object.freeze({ cause: 148, category: 148, effect: 190, wordCap: 300, effectMinWidth: 132 });

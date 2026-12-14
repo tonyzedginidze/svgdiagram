@@ -2,7 +2,7 @@ import React from "react";
 import {
   Pill, StyleShape, Surface, TYPE_SCALE, TextFitError, TextLines, evenCeil, itemColors, measureLines, measurePill, mixHex, rampColors, roundCoordinate,
   roundedPolygonPath, scopedId, styleGeometry, styleText, trapezoidPoints, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One shared pyramid slope (half-width gained per unit of downward travel from the sharp apex at y = 0) governs the front
 // trapezoid bands, the diagonal back-folds, the apex fold cap, the left heading staircase, and the right banner bevels.

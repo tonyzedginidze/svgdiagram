@@ -3,7 +3,7 @@ import {
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText,
   requireAllOrNone, requireKnownFields, requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ConicalFunnelBody, layoutConicalFunnel } from "./funnel-isometric-conical-frustum-tiers-stage-callouts.jsx";
 
 export const id = "funnel-isometric-conical-frustum-tiers-stage-callouts";

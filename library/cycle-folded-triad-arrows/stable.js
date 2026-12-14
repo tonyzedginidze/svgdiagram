@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FoldedTriadArrowsBody, layoutFoldedTriadArrows } from "./cycle-folded-triad-arrows.jsx";
 
 export const id = "cycle-folded-triad-arrows";

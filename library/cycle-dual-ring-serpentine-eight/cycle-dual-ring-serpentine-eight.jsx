@@ -24,7 +24,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Twin tangent donut ring geometry: center-to-center distance = outerRadius + innerRadius = 2 * meanRadius
 // so the left upper 180-degree arc flows flush into the right lower 180-degree arc at the shared center.

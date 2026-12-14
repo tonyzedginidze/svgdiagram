@@ -18,7 +18,7 @@ import {
   useTheme,
   accentTint,
   TYPE_SCALE,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The fixed framework stages, left to right, each owning a share of the schematic time axis.
 export const HYPE_STAGES = Object.freeze([

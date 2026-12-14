@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, TitleBlock, TextLines, Connector, wrapTitleBlock, wrapLines, useTheme, mixHex, textOn, readableInk, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, TitleBlock, TextLines, Connector, wrapTitleBlock, wrapLines, useTheme, mixHex, textOn, readableInk, evenCeil } from "svgdiagram-ai/kit";
 const BAND=Object.freeze({margin:18,bodyWidth:180,padding:24,rowGap:8});
 export function layoutHookedTimeline(parameters,measureText, options = {}){
  const dateLabel=new Intl.DateTimeFormat('en',{month:'short',day:'numeric',timeZone:'UTC'});

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Bracket, Connector, Marker, Pill, STATUS_TONES, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces, intersectParts, markerExtent,
   measureBracket, measureLines, measurePill, mixHex, roundCoordinate, styleGeometry, sumAmounts, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A cabinet view: the front plane is drawn true to scale, so values read off its face, and each unit of depth behind it
 // shifts the page dx right and dy up.

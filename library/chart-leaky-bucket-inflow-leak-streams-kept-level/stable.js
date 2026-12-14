@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BucketBody, bucketWaterDepth, layoutBucket, leakWidths, minimumLeakWidth, minimumWaterDepth } from "./chart-leaky-bucket-inflow-leak-streams-kept-level.jsx";
 
 export const id = "chart-leaky-bucket-inflow-leak-streams-kept-level";

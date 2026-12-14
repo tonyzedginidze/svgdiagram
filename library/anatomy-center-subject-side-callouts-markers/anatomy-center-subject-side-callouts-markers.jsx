@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, CALLOUT, Badge, Callout, StyleCard, Surface, TitleBlock, evenCeil, itemColors,
   markerExtent, measureCallout, pointOnCircle, roundCoordinate, stackOffsets, styleCardFill, styleGeometry, styleText, useTheme, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Labels have their own shared annotation surface; the centered subject stays between its marker columns.
 const SUBJECT = Object.freeze({ minTextWidth: 112, maxTextWidth: 192, wordCap: 480 });

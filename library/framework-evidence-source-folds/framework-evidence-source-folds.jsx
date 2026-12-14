@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, evenCeil, mixHex, readableInk, roundedPolygonPath, seriesColors, styleText,
   useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const SHEET = Object.freeze({ inset: 13, fold: 14, top: 13, bottom: 12, minWidth: 140, gutter: 67, groupGap: 24, rowGap: 12, layerStep: 3.2 });
 

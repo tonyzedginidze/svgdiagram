@@ -2,7 +2,7 @@ import React from "react";
 import {
   ColorScale, LegendItem, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, layoutHeaderGrid, measureColorScale, measureLegendItem, measureLines, mixHex, roundCoordinate, styleGeometry, styleText, textOn, useTheme,
   valuePosition, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Cells are small rounded tiles that grow to hold their value; the lowest value takes the faintest tint of the accent
 // (FADE is its share toward the card surface) and the highest the accent itself. The scale under the grid names the

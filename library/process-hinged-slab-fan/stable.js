@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HingedSlabFanBody, layoutHingedSlabFan } from "./process-hinged-slab-fan.jsx";
 
 export const id = "process-hinged-slab-fan";

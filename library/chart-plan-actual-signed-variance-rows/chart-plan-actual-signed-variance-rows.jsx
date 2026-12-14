@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Marker, Surface, TextFitError, TextLines, TYPE_SCALE, accentTint, amountFormatter, evenCeil, markerExtent, measureLines, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapEyebrow, wrapLines } from "svgdiagram/kit";
+import { Connector, Marker, Surface, TextFitError, TextLines, TYPE_SCALE, accentTint, amountFormatter, evenCeil, markerExtent, measureLines, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapEyebrow, wrapLines } from "svgdiagram-ai/kit";
 
 // The source ledger stays beside one common signed-difference plot; a measured end label remains outside each bar.
 const VARIANCE = Object.freeze({ labelWidth: 144, amountWidth: 120, columnGap: 22, plotGap: 32, minimumPlotWidth: 320, rowHeight: 64, headerGap: 18, tickGap: 18, endpointGap: 10, barHeight: 12, marker: "sm", wordCap: 400 });

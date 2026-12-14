@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { WovenRibbonSquareBody, layoutWovenRibbonSquare } from "./framework-woven-ribbon-square.jsx";
 
 export const id = "framework-woven-ribbon-square";

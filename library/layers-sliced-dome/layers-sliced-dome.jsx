@@ -3,7 +3,7 @@ import {
   LINE_WIDTHS, SOLID_FACE_RADIUS, SolidShadow, StyleShape, TYPE_SCALE, TextFitError, TextLines, TitleBlock, accentShade, amountFormatter, contactShadow,
   evenCeil, measureLines, prismFaceFills, rampColors, readableInk, roundCoordinate, scopedId, shareTexts, spreadLabels, styleGeometry, styleText,
   sumAmounts, useTheme, visibleParts, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The thinnest layer, as a percentage of the whole: its band on the cut stays tall enough to point a leader into.
 export const LAYER_PERCENT = Object.freeze({ min: 6 });

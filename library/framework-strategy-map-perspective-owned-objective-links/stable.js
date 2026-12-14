@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, nodeIds, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, nodeIds, presentationInstruction, presentationText, requireChoice, requireKnownFields, requireList, requireObject, requiredExactText, requiredText } from "svgdiagram-ai/kit";
 import { STRATEGY_PERSPECTIVES, StrategyMapBody, layoutStrategyMap } from "./framework-strategy-map-perspective-owned-objective-links.jsx";
 
 export const id = "framework-strategy-map-perspective-owned-objective-links";

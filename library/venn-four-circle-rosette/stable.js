@@ -10,7 +10,7 @@ import {
   requireList,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Body, layout } from "./venn-four-circle-rosette.jsx";
 
 export const id = "venn-four-circle-rosette";

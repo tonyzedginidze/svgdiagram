@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, StyleSolid, prismFaces, diagonalFloorPoint, isometricProjection, unionParts, TitleBlock, wrapTitleBlock, visibleParts, TextFitError, useTheme, itemColors, mixHex, styleGeometry, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, StyleSolid, prismFaces, diagonalFloorPoint, isometricProjection, unionParts, TitleBlock, wrapTitleBlock, visibleParts, TextFitError, useTheme, itemColors, mixHex, styleGeometry, evenCeil } from "svgdiagram-ai/kit";
 const ARCH=Object.freeze({margin:18,gap:12,leg:32,inset:12,samples:80});
 export function layoutNestedArches(parameters,measureText, options = {}){
  const blocks=parameters.layers.map(layer=>wrapTitleBlock(layer,{maxWidth:180,wordCap:Infinity,measureText,style:{title:styleText(options).title,description:TYPE_SCALE.body,gap:6}}));

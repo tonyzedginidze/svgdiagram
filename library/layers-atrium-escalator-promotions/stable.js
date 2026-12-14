@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AtriumEscalatorBody, layoutAtriumEscalators } from "./layers-atrium-escalator-promotions.jsx";
 
 export const id = "layers-atrium-escalator-promotions";

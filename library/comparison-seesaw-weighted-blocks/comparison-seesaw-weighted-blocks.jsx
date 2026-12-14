@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, arcPath, boxFaces, contactShadow, evenCeil, measureLines, measurePill,
   mixHex, prismFaceFills, roundCoordinate, scopedId, sectorPath, seriesColors, styleGeometry, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A front-on oblique view: length runs straight across, height straight up, and depth recedes up and right by these
 // shares of itself, so the plank's front face stays square on and its right end and top show.

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CutawaySphereBody, layoutCutawaySphere } from "./layers-sphere-cutaway-shells.jsx";
 
 export const id = "layers-sphere-cutaway-shells";

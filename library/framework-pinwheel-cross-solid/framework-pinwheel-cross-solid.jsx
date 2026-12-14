@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, Marker, Pill, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, contactShadow, evenCeil, flatFaceTransform,
   intersectParts, isometricPaintOrder, isometricProjection, measurePill, prismFaces, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, unionParts, useTheme,
   valuePosition, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Isometric view in grid pixels with the cross turned turn degrees on its floor, so its arms read as a plus (left, up,
 // right, down) while every piece still shows its top and two lit sides; upright edges keep their length. Within 45° the

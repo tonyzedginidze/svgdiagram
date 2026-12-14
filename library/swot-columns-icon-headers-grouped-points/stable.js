@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, SWOT_LABEL_MAX, SWOT_PARTS, presentationInstruction, presentationText,
   requireList, requireObject, requiredText, swotSchema, validateSwot,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SwotColumnsBody, layoutSwotColumns } from "./swot-columns-icon-headers-grouped-points.jsx";
 
 export const id = "swot-columns-icon-headers-grouped-points";

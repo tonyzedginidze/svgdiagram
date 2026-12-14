@@ -13,7 +13,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { WrappedArrowBody, layoutWrappedArrow } from "./chart-ribbon-wrapped-arrow-growth.jsx";
 
 export const id = "chart-ribbon-wrapped-arrow-growth";

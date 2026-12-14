@@ -10,7 +10,7 @@ import {
   requiredNumber,
   requireDistinctText,
   optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutSpiralPlot, SpiralPlotBody } from "./spiral-plot-seasonal-turns.jsx";
 
 export const id = "spiral-plot-seasonal-turns";

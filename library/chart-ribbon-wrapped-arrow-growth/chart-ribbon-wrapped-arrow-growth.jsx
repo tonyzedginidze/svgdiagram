@@ -20,7 +20,7 @@ import {
   valuePosition,
   visibleParts,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The arrow's shaft lies along y = 0 seen square from the side. A ribbon winds around it as a helix, one turn per
 // milestone: a turn's front half climbs from its bottom tip to its top tip over the shaft at one radius, exactly its

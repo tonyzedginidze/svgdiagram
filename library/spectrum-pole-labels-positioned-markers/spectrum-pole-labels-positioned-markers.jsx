@@ -2,7 +2,7 @@ import React from "react";
 import {
   AXIS, Axis, Marker, StyleCard, Surface, TextLines, TitleBlock, cardShadowReach, evenCeil, itemColors, measureMatrixAxis, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A card's text is as wide as its widest wrapped line, between minWidth and what maxWidth allows; wordCap widens it for one
 // whole long word. Level names wrap to nameWidth.

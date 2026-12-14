@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, STATUS_TONES, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentTint, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil,
   measurePill, mixHex, paletteColor, prismFaceFills, roundCoordinate, styleGeometry, textOn, uprightFaceTransform, useTheme, wordFitWidth, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: page px per grid unit, turned azimuth degrees so the panel's open front faces the reader with its right side
 // in view, seen from elevation degrees above the floor.

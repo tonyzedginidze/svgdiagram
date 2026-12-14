@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LegendItem, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, castShadow, contactShadow, evenCeil, isometricProjection, measureLegendItem,
   mixHex, prismFaces, roundCoordinate, spreadLabels, styleGeometry, styleText, unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const PIN_KINDS = Object.freeze(["won", "targeted", "later"]);
 

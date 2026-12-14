@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, Surface, StyleShape, Connector, TextLines, TitleBlock, wrapTitleBlock, wrapLines, styleGeometry, useTheme, itemColors, mixHex, evenCeil, measurePill, Pill } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, Surface, StyleShape, Connector, TextLines, TitleBlock, wrapTitleBlock, wrapLines, styleGeometry, useTheme, itemColors, mixHex, evenCeil, measurePill, Pill } from "svgdiagram-ai/kit";
 
 const BAY = Object.freeze({ textWidth: 144, inset: 18, gap: 18, margin: 16, connection: 34, shoulder: 12 });
 

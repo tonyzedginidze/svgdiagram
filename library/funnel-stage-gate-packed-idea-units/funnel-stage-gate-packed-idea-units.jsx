@@ -2,7 +2,7 @@ import React from "react";
 import {
   LegendItem, StyleSolid, TYPE_SCALE, TextLines, accentTint, boxFaces, countShareText, evenCeil, extrusionFaces, measureLegendItem, mixHex, monotoneTangents,
   roundCoordinate, seededRandom, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every unit is a circle of radius r; neighbours sit pitch apart center to center, rows of a column pitch apart and
 // alternate columns a hexagonal step apart; circles keep inset from the channel wall and clear from a gate post.

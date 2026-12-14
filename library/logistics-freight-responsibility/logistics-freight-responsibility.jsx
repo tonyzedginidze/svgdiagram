@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Connector, Marker, TextLines, TYPE_SCALE, evenCeil, markerExtent, mixHex, seriesColors, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 
 function Vehicle({kind,x,y,colors}){

@@ -2,7 +2,7 @@ import React from "react";
 import {
   LABEL_GAP, StyleLink, Surface, StyleNodeCard, TitleBlock, itemColors, labelledLink, layoutGraph, measureNodeCards, measurePill, mixHex,
   cardShadowReach, styleGeometry, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const MAX_LEVELS = 3;
 

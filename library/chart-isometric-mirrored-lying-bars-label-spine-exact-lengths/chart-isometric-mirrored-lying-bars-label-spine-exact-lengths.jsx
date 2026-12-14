@@ -23,7 +23,7 @@ import {
   useTheme,
   valuePosition,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const SQRT3 = Math.sqrt(3);
 // One grid unit of u or v moves one page pixel across, so lengths along v read in pixels on one scale for both sides.

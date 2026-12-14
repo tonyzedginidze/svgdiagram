@@ -26,7 +26,7 @@ import {
   useTheme,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The whole's length along u and each row's depth along v, in grid units (one page pixel along u) at balanced type.
 // Rows stand back to front: the whole, its groups, their parts.

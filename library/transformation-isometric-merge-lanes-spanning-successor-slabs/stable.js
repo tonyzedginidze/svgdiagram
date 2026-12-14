@@ -12,7 +12,7 @@ import {
   requiredExactText,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MergeLanesBody, layoutMergeLanes } from "./transformation-isometric-merge-lanes-spanning-successor-slabs.jsx";
 
 export const id = "transformation-isometric-merge-lanes-spanning-successor-slabs";

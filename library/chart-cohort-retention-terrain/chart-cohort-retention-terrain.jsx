@@ -2,7 +2,7 @@ import React from "react";
 import {
   StyleSolid, TYPE_SCALE, TextFitError, TextLines, TitleBlock, amountFormatter, boxFaces, evenCeil, extrusionFaces, intersectParts, isometricPaintOrder, measureLines, mixHex,
   prismFaceFills, readableInk, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, visibleParts, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The terrain's oblique view: periods run straight across the page `period` px apart (widened to the widest period
 // label plus labelPad), each cohort further back sits depthX px right and depthY px up, and 100% retained stands

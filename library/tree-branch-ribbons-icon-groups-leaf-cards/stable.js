@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredIcon, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredIcon, requiredText } from "svgdiagram-ai/kit";
 import { RibbonTreeBody, layoutRibbonTree } from "./tree-branch-ribbons-icon-groups-leaf-cards.jsx";
 
 export const id = "tree-branch-ribbons-icon-groups-leaf-cards";

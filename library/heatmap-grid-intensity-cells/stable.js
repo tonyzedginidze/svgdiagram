@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredText,
   optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HeatmapBody, layoutHeatmap } from "./heatmap-grid-intensity-cells.jsx";
 
 export const id = "heatmap-grid-intensity-cells";

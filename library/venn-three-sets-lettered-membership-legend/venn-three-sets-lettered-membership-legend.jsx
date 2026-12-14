@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, Marker, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, markerExtent, measureBadgeLabel, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Connector, Marker, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, markerExtent, measureBadgeLabel, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // One exact anchor belongs to every binary membership region; uniform circles and points encode classification only.
 const CIRCLES = Object.freeze({ radius: 115, centers: [[140, 134], [300, 134], [220, 260]], width: 440, nameWidth: 164, nameWordCap: 240, captionWidth: 154, legendInner: 202, wordCap: 320, keySize: "sm", keyGap: 10, marker: "sm", captionGap: 12, nameGap: 14, nameCircleGap: 4, fillOpacity: 0.09, edge: 1.5 });

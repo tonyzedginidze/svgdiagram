@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MetroBody, drawableTopology, layoutMetro, metroTopology } from "./process-metro-routes-bundled-lines-interchange-capsules.jsx";
 
 export const id = "process-metro-routes-bundled-lines-interchange-capsules";

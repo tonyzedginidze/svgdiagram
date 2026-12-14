@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LegendItem, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, directedChordPath, evenCeil,
   measureLegendItem, mixHex, placePointLabels, pointOnCircle, readableInk, sectorPath, seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const RING = Object.freeze({ minRadius: 128, maxRadius: 242, rail: 13, gap: 6, split: 2.6, margin: 44, headLength: 10, minRibbonWidth: 2, row: 29 });
 const LEGEND_GAP = 17;

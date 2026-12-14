@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, contrastRatio, evenCeil, mixHex, readableInk, scopedId, seriesColors,
   styleText, sumAmountProducts, useTheme, valuePosition, valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const pad=20;
 const positions=(points)=>points.map(([x,y])=>x+" "+y).join("L");

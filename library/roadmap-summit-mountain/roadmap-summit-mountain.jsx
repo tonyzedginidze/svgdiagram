@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, Pill, ProgressBar, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, measurePill, measureProgressLabel, mixHex, roundCoordinate, seriesColors,
   spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The mountain is width wide at its foot and height tall; its ridge runs from the apex to ridgeFoot of the width right of
 // center. Milestones below the summit sit from lowest to highest of the height, alternately right and left of the ridge

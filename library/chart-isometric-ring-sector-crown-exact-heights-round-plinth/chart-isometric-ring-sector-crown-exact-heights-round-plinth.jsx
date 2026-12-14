@@ -24,7 +24,7 @@ import {
   valuePosition,
   visibleParts,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One continuous crown on a round plinth: every category is an equal-angle annular sector, the first at the back and the
 // rest clockwise in supplied order, each standing exactly its value tall from the plinth's shared zero, so the cycle's

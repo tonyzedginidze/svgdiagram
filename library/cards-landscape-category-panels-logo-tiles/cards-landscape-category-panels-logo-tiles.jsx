@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Divider, Pill, StyleCard, TYPE_SCALE, TextFitError, TextLines, cardShadowReach, evenCeil, itemColors, measurePill, styleGeometry, styleText,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A member tile: its badge over its name, the name wrapped to nameWidth (widened to nameWordCap for one long word), at
 // least minWidth wide, nameGap below the badge, and gapX and gapY between neighboring tiles.

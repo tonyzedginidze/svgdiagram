@@ -3,7 +3,7 @@ import {
   SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, cylinderFaces, diagonalFloorPoint, evenCeil, 
   isometricProjection, measureLines, mixHex, offsetBand, prismFaces, roundCoordinate, styleGeometry, styleText, sumAmounts, unionParts, useTheme, visibleParts,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: floor depth recedes unitY page pixels per unit; along and height are one pixel per unit.
 const VIEW = Object.freeze({ unitY: 0.6 });

@@ -11,7 +11,7 @@ import {
   requireList,
   requiredExactText,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   FortnightBody,
   layoutFortnight,

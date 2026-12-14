@@ -1,4 +1,4 @@
-import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requiredText, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram/kit';
+import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requiredText, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram-ai/kit';
 import { renderBody } from './comparison-balance-equal-tradeoffs.jsx';
 export const id = 'comparison-balance-equal-tradeoffs';
 export const systemInstruction = "Show exactly two competing considerations on a level balance scale. Left and right each have a distinct label up to 28 characters and an independently optional specific description up to 80. The balance is an illustrative trade-off; it does not imply measured equality, weights, or an objectively preferred side. " + presentationInstruction("that names the subject");

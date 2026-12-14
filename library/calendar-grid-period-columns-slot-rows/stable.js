@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireIndex, requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CalendarBody, layoutCalendar } from "./calendar-grid-period-columns-slot-rows.jsx";
 
 export const id = "calendar-grid-period-columns-slot-rows";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, NODE_ICON_INSTRUCTION, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { InterlinkedSquaresBody, layoutInterlinkedSquares } from "./cycle-interlinked-rounded-squares.jsx";
 
 export const id = "cycle-interlinked-rounded-squares";

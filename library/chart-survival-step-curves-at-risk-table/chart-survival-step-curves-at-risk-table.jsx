@@ -19,7 +19,7 @@ import {
   useTheme,
   evenCeil,
   roundCoordinate,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Plot area: its drawn height and the narrowest and widest time axis the checkpoint labels may ask for.
 const PLOT = Object.freeze({ height: 260, minWidth: 520, maxWidth: 980 });

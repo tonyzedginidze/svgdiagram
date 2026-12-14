@@ -9,7 +9,7 @@ import {
   roundedPolygonPath,
   Surface,
   Connector,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const FLAG = Object.freeze({ margin: 18, gap: 12, inset: 22, tip: 18 });
 export function layoutDiagram(p, measureText) {
   const wrap = (text, maxWidth, style = TYPE_SCALE.body) =>

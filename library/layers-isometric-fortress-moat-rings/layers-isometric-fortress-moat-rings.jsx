@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, contactShadow, cylinderFaces, evenCeil, insidePolygon,
   isometricProjection, mixHex, prismFaces, roundCoordinate, spreadLabels, styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A raised view: floor depth recedes unitY per unit, heights rise unitZ per unit, so the channels stay open to the eye.
 const VIEW = Object.freeze({ unitX: 0.62, unitY: 0.45, unitZ: 0.55 });

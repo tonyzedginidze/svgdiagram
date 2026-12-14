@@ -1,5 +1,5 @@
 import React from "react";
-import {TYPE_SCALE, itemColors, styleText,TitleBlock,StyleShape,wrapTitleBlock,visibleParts,TextFitError,styleGeometry,useTheme,mixHex,evenCeil} from "svgdiagram/kit";
+import {TYPE_SCALE, itemColors, styleText,TitleBlock,StyleShape,wrapTitleBlock,visibleParts,TextFitError,styleGeometry,useTheme,mixHex,evenCeil} from "svgdiagram-ai/kit";
 const CONE=Object.freeze({inset:18,margin:18,depth:.25});
 export function layoutInvertedCone(parameters,measureText, options = {}){
  const blocks=parameters.levels.map(level=>wrapTitleBlock(level,{maxWidth:190,wordCap:Infinity,measureText,style:{title:styleText(options).title,description:TYPE_SCALE.body,gap:7}}));

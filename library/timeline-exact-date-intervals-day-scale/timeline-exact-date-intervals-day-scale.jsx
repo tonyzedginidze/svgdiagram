@@ -9,7 +9,7 @@ import {
   useTheme,
   itemColors,
   accentTint,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const DAYS = Object.freeze({ margin: 18, plot: 600, gap: 24, bar: 22 });
 export function layoutDiagram(p, measureText) {
   const day = (s) => Date.parse(s + "T00:00:00.000Z") / 86400000,

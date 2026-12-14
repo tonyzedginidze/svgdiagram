@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Surface, TextLines, amountFormatter, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram/kit";
+import { Connector, Surface, TextLines, amountFormatter, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 const BAR = Object.freeze({ height: 18, plotWidth: 360, labelWidth: 220, wordCap: 480, valueGap: 10 });
 export function layoutBarChart({ bars, prefix, suffix }, measureText, options) {
   const treatment = styleGeometry(options), style = styleText(options);

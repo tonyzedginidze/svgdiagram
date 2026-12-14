@@ -2,7 +2,7 @@ import React from "react";
 import {
   Surface, TYPE_SCALE, TextLines, amountFormatter, centeredBaseline, evenCeil, measureLines, mixHex, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, sumAmounts,
   useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Marbles pack in staggered rows a row pitch of a diameter apart, columns per row chosen so the packed body comes
 // closest to aspect (height over width), preferring full rows; the diameter spreads a row over span px, within min and max.

@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, boxFaces, contactShadow, evenCeil, measureLines, mixHex, roundCoordinate, scopedId, seriesColors,
   styleGeometry, styleText, textOn, unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A front-on oblique view: length runs straight across, height straight up, and depth recedes up and right by these
 // shares of itself, so every front face stays square on and a column's right side and top show their thickness.

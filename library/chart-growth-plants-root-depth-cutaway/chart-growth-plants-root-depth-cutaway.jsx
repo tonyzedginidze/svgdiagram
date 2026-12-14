@@ -2,7 +2,7 @@ import React from "react";
 import {
   AmountLabel, Connector, LegendItem, Pill, SOLID_FACE_RADIUS, StyleCard, StyleShape, TYPE_SCALE, TextLines, accentShade, amountFormatter, cardShadowReach, evenCeil,
   measureAmountLabel, measureLegendItem, measureLines, measurePill, mixHex, offsetBand, prismFaceFills, roundCoordinate, styleGeometry, styleText, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The key row names both measures; its items sit gap apart, each at most maxWidth wide, below px above the plots.
 const KEY = Object.freeze({ gap: 24, maxWidth: 260, below: 16 });

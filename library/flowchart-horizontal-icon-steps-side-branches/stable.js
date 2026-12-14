@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, FLOW_NODE_KINDS, STABLE_RESPONSE_PROPERTIES, branchingFlow, presentationInstruction, presentationText, requireChoice, requireList, requireObject,
   requiredIcon, requiredText, validFlowEdge,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FLOW_LIMITS, FlowchartBody, layoutFlowchart } from "./flowchart-horizontal-icon-steps-side-branches.jsx";
 
 export const id = "flowchart-horizontal-icon-steps-side-branches";

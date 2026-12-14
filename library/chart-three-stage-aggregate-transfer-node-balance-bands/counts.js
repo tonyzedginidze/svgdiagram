@@ -1,4 +1,4 @@
-import { equalAmountSums, sumAmounts } from "svgdiagram/kit";
+import { equalAmountSums, sumAmounts } from "svgdiagram-ai/kit";
 
 export function aggregateCounts(stages,nodes,edges){
   const stageOf=new Map(nodes.map(node=>[node.id,stages.findIndex(stage=>stage.id===node.stage)])),bays=[edges.filter(edge=>stageOf.get(edge.from)===0),edges.filter(edge=>stageOf.get(edge.from)===1)],total=sumAmounts(bays[0].map(edge=>edge.value));

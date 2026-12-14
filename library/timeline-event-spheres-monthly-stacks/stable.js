@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, calendarDay, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { EventSpheresBody, layoutEventSpheres, minimumSphereRadius, sphereRadii } from "./timeline-event-spheres-monthly-stacks.jsx";
 
 export const id = "timeline-event-spheres-monthly-stacks";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireObject, requiredNumber,
   requiredText, seriesSchema, validSeries,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BRICK_LIMITS, MaturityWallBody, brickCounts, layoutMaturityWall } from "./chart-maturity-wall-bricks.jsx";
 
 export const id = "chart-maturity-wall-bricks";

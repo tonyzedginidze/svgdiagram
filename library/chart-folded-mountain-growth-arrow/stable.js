@@ -13,7 +13,7 @@ import {
   requiredIcon,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   FoldedMountainGrowthArrowBody,
   layoutFoldedMountainGrowthArrow,

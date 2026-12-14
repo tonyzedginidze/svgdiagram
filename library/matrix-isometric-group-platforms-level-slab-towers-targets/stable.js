@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LevelTowersBody, layoutLevelTowers } from "./matrix-isometric-group-platforms-level-slab-towers-targets.jsx";
 
 export const id = "matrix-isometric-group-platforms-level-slab-towers-targets";

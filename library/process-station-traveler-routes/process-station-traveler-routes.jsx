@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, evenCeil, mixHex, readableInk, seriesColors, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const step = 53;
 const stationGap = 56;

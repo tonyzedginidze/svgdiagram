@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, arcPath, evenCeil, markerExtent,
   mixHex, pointOnCircle, rampColors, roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Right-facing semicircular fan geometry centered on (0, 0). N equal annular wedges sweep across [startDeg, endDeg]
 // clockwise from 12 o'clock with exact parallel inter-wedge channels, recessed shaded inner collars, directional

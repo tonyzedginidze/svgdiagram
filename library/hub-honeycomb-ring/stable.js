@@ -9,7 +9,7 @@ import {
   requireList,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HoneycombHubBody, layoutHoneycombHub } from "./hub-honeycomb-ring.jsx";
 
 export const id = "hub-honeycomb-ring";

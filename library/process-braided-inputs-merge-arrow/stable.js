@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredIcon, requiredNumber, requiredText, sharesOf,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BraidedInputsBody, layoutBraidedInputs } from "./process-braided-inputs-merge-arrow.jsx";
 
 export const id = "process-braided-inputs-merge-arrow";

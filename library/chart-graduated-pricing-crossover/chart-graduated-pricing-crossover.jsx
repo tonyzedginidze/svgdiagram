@@ -3,7 +3,7 @@ import {
   Connector, DASHES, LegendItem, Marker, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil,
   intersectAmountLines, markerExtent, measureLegendItem, mixHex, readableInk, roundCoordinate, seriesColors, styleText, useTheme,
   valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ width: 590, maxWidth: 1060, height: 231, inset: 14, legendGap: 17, ledgerGap: 25, markerSize: "sm" });
 const LINE_STYLES = [undefined, "dashed", "dotted"];

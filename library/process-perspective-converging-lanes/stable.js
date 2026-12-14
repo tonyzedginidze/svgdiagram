@@ -14,7 +14,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PerspectiveConvergingLanesBody, layoutPerspectiveConvergingLanes } from "./process-perspective-converging-lanes.jsx";
 
 export const id = "process-perspective-converging-lanes";

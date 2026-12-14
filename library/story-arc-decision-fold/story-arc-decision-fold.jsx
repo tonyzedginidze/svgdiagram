@@ -1,5 +1,5 @@
 import React from "react";
-import { TitleBlock, mixHex, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { TitleBlock, mixHex, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export function measure({ stages }, measureText, options) {
   const roles = ["Before", "Decision", "After"];

@@ -3,7 +3,7 @@ import {
   BRACKET, Bracket, Connector, SOLID_FACE_RADIUS, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces,
   intersectParts, isometricProjection, measureBracket, measureLines, prismFaceFills, rampColors, roundCoordinate, scopedId, shareTexts, styleGeometry, styleText, sumAmounts, useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The bar is modelled standing on its axis (z up) and the drawing turns a quarter clockwise, plus the tilt that rests
 // both ends on the floor, so z runs to the right; plate faces show at ellipse ratio unitY / unitX; the tilt stays

@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Marker, StyleCard, Surface, TextLines, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, layoutColumns, markerExtent, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram/kit";
+import { Connector, Marker, StyleCard, Surface, TextLines, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, layoutColumns, markerExtent, measureLines, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 // Each phase column holds its own work cards; supplied prerequisites route between cards in adjacent columns.
 const PHASE = Object.freeze({ inner: 142, keyGap: 5, ownerGap: 8, headingGap: 18, layerGap: 48, edgeNode: 14, link: 16, minimumHeight: 90, marker: "sm", wordCap: 340 });

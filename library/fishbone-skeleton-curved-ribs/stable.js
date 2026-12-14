@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, FISHBONE_LIMITS, STABLE_RESPONSE_PROPERTIES, fishboneInstruction, fishboneSchema, presentationInstruction, validFishbone,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SkeletonBody, layoutSkeleton } from "./fishbone-skeleton-curved-ribs.jsx";
 
 export const id = "fishbone-skeleton-curved-ribs";

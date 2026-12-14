@@ -25,7 +25,7 @@ import {
   sumAmounts,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The strip is drawn in an oblique view: time runs straight across the page, so every front face sits on one shared
 // time axis, and depth recedes up and to the right by dx and dy page pixels per depth unit, showing tops and right sides.

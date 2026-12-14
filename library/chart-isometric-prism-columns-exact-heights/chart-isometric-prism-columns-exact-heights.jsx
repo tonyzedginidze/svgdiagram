@@ -21,7 +21,7 @@ import {
   valuePosition,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Prisms stand corner-on along the floor's diagonal, so neighbours touch at one vertical edge and never cover each
 // other: every top face and value stays visible. One footprint for every prism; only height encodes the value.

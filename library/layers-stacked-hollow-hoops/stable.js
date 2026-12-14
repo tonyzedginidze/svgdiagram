@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { StackedHoopsBody, layoutStackedHoops } from "./layers-stacked-hollow-hoops.jsx";
 
 export const id = "layers-stacked-hollow-hoops";

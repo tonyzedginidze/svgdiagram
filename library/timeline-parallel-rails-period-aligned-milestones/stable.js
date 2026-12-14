@@ -12,7 +12,7 @@ import {
   requiredIcon,
   requiredText,
   validPeriods,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   ParallelRailsBody,
   layoutTimelineParallelRails,

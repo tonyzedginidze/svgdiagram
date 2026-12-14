@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SolidShadow, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, evenCeil, extrusionFaces, insidePolygon, isometricProjection,
   itemColors, mixHex, prismFaceFills, roundCoordinate, spreadLabels, styleGeometry, styleText, unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A raised view of the floor: a circle reads as an ellipse unitY / unitX tall, heights rise unitZ per unit.
 const VIEW = Object.freeze({ unitX: Math.SQRT1_2, unitY: Math.SQRT1_2 * 0.6, unitZ: 0.85 });

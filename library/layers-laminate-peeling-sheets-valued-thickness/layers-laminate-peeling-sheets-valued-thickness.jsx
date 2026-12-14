@@ -3,7 +3,7 @@ import {
   Bracket, Connector, Marker, SolidShadow, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, contactShadow, evenCeil, isometricProjection,
   itemColors, markerExtent, measureBracket, measureLines, rampColors, readableInk, roundCoordinate, shareTexts, spreadLabels, styleGeometry, styleText,
   sumAmounts, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The thinnest sheet the laminate draws, as a share of the total: thinner and its front edge cannot hold its marker.
 export const MIN_LAYER_SHARE = 0.07;

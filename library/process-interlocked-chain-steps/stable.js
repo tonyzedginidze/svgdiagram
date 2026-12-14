@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { InterlockedChainBody, layoutInterlockedChain } from "./process-interlocked-chain-steps.jsx";
 
 export const id = "process-interlocked-chain-steps";

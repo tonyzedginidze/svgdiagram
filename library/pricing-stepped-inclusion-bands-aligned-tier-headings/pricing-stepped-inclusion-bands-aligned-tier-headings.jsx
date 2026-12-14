@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, TitleBlock, TextLines, StyleSolid, wrapLines, wrapTitleBlock, prismFaces, frontFacingFootprint, isometricProjection, styleGeometry, useTheme, mixHex, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, TitleBlock, TextLines, StyleSolid, wrapLines, wrapTitleBlock, prismFaces, frontFacingFootprint, isometricProjection, styleGeometry, useTheme, mixHex, evenCeil } from "svgdiagram-ai/kit";
 
 const BANDS = Object.freeze({ margin: 18, inset: 18, depth: 28, headerGap: 16 });
 export function layoutInclusionBands(parameters, measureText, options = {}) {

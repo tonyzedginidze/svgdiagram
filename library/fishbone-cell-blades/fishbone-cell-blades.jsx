@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Surface, TYPE_SCALE, TextLines, TitleBlock, accentShade, accentTint, amountFormatter, evenCeil, layoutVoronoiTreemap, measureLines, mixHex, offsetBand,
   roundCoordinate, roundedPolygonPath, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Wrap widths of cause labels, category names and the effect, and the widest a long word may push one.
 const TEXT = Object.freeze({ label: 140, name: 140, effect: 150, wordCap: 375 });

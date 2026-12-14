@@ -3,7 +3,7 @@ import {
   Connector, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, contrastRatio, evenCeil, layoutVoronoiTreemap,
   mixHex, pointOnCircle, readableInk, roundCoordinate, roundedPolygonPath, seriesColors, shareTexts, styleText, sumAmounts,
   textOn, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const FIELD = Object.freeze({ radius: 188, maxRadius: 272, edge: 14, separation: 35, faces: 6, labelPadding: 3 });
 const GRAPHIC_CONTRAST = 3;

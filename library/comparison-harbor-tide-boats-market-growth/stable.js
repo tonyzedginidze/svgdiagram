@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HarborTideBody, layoutHarborTide } from "./comparison-harbor-tide-boats-market-growth.jsx";
 
 export const id = "comparison-harbor-tide-boats-market-growth";

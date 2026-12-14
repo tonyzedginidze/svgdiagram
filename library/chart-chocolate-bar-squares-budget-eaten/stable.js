@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, decimalIntegerGrid, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BAR, ChocolateBarBody, barRows, layoutChocolateBar } from "./chart-chocolate-bar-squares-budget-eaten.jsx";
 
 export const id = "chart-chocolate-bar-squares-budget-eaten";

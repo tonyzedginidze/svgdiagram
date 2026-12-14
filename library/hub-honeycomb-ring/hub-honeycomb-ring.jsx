@@ -23,7 +23,7 @@ import {
   useTheme,
   wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const APOTHEM = Math.sqrt(3) / 2;
 

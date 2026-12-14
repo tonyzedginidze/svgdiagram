@@ -1,4 +1,4 @@
-import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requiredText, seriesSchema, validSeries, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram/kit';
+import { STABLE_RESPONSE_PROPERTIES, presentationText, requireObject, requiredText, seriesSchema, validSeries, DESIGN_STYLE_OPTIONS, presentationInstruction } from 'svgdiagram-ai/kit';
 import { renderBody } from './chart-line-points-common-axis.jsx';
 export const id = 'chart-line-points-common-axis';
 const LIMITS = Object.freeze({

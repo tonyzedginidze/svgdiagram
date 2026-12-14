@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Pill, STATUS_TONES, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE,
   amountFormatter, evenCeil, itemColors, measurePill, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const DELTA_DIRECTIONS = Object.freeze(["up", "down", "unchanged"]);
 export const DELTA_TONES = Object.freeze(["positive", "negative", "neutral"]);

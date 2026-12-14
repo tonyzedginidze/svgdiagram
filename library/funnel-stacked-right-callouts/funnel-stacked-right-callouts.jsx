@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, accentTint,
   evenCeil, itemColors, roundCoordinate, styleGeometry, styleText, textOn, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Shared row pitch clears callout cards and curved rims; widths express schematic stage order only.
 const FUNNEL = Object.freeze({ topRadius: 148, extraRadius: 16, bottomRadius: 56, taper: 64, ellipseRatio: 0.16, bandGap: 16, minPitch: 92 });

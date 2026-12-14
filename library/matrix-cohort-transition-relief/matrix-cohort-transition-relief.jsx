@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, countShareText, evenCeil,
   isometricPaintOrder, isometricProjection, mixHex, readableInk, seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const GRID = Object.freeze({ ux: 58, uy: 39, uz: 41, base: 0.16, gap: 24, inset: 11, size: 0.46 });
 const TABLE = Object.freeze({ margin: 18, gap: 15, row: 32 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, Surface, TextFitError, TitleBlock, amountFormatter, evenCeil, geographicMap, markerExtent,
   measureMarkerLabel, mixHex, placePointLabels, readableInk, segmentBoxRange, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const SIZE = 262;
 const MAP_PADDING = 39;

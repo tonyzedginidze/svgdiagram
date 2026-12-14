@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TwistedHelixArrowBody, layoutTwistedHelixArrow } from "./process-twisted-helix-arrow.jsx";
 
 export const id = "process-twisted-helix-arrow";

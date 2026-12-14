@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HeroThresholdRingBody, layoutHeroThresholdRing } from "./story-arc-heros-journey-threshold-ring.jsx";
 
 export const id = "story-arc-heros-journey-threshold-ring";

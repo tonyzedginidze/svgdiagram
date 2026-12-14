@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TiltedRingSequenceBody, layoutTiltedRingSequence } from "./process-tilted-ring-sequence.jsx";
 
 export const id = "process-tilted-ring-sequence";

@@ -12,7 +12,7 @@ import {
   seriesSchema,
   validSeries,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutGrowthColumns, GrowthColumnsBody } from "./chart-stacked-columns-totals-growth-rate-bracket.jsx";
 
 export const id = "chart-stacked-columns-totals-growth-rate-bracket";

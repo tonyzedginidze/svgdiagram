@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, calendarDay, requireList,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ForecastWindowTighteningBody, layoutForecastWindowTightening } from "./roadmap-forecast-window-tightening.jsx";
 
 export const id = "roadmap-forecast-window-tightening";

@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, STATUS_TONES, Surface, TitleBlock, TextLines, TYPE_SCALE, measureLines, mixHex, readableInk, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, STATUS_TONES, Surface, TitleBlock, TextLines, TYPE_SCALE, measureLines, mixHex, readableInk, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export function measure({ rows, target }, measureText, options) {
   const entries = rows.map(row => ({ ...row, block: wrapTitleBlock({ title: row.label, description: `${row.value}% charged` },

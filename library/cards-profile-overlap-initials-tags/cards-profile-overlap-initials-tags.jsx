@@ -1,5 +1,5 @@
 import React from "react";
-import { Avatar, BADGE_SIZES, Pill, StyleCard, Surface, TextLines, TitleBlock, evenCeil, flowRows, gridCells, itemColors, measureAvatar, measurePill, personAvatar, personText, roundCoordinate, stackOffsets, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach } from "svgdiagram/kit";
+import { Avatar, BADGE_SIZES, Pill, StyleCard, Surface, TextLines, TitleBlock, evenCeil, flowRows, gridCells, itemColors, measureAvatar, measurePill, personAvatar, personText, roundCoordinate, stackOffsets, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
 const CONTENT = Object.freeze({ width: 210, wordCap: 440, pillGap: 6 });
 export function layoutProfileCards(people, measureText, options) {
   const treatment = styleGeometry(options);

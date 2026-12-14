@@ -10,7 +10,7 @@ import {
   requireList,
   requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LoadGridBody, layoutLoadGrid } from "./chart-capacity-glass-load-grid.jsx";
 
 export const id = "chart-capacity-glass-load-grid";

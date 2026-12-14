@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireList, requireObject,
   requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PlanRowsBody, layoutPlanRows } from "./pricing-rows-right-price-feature-pills.jsx";
 
 export const id = "pricing-rows-right-price-feature-pills";

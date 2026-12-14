@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, STATUS_TONES, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, boxFaces, countShareText, evenCeil, isometricPaintOrder, mixHex, paletteColor,
   roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Depth (v, toward the viewer) moves page px left and down per unit, so bay fronts stay true rectangles and the run is
 // seen from the front, right and above.

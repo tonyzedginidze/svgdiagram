@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Surface, TitleBlock, amountFormatter, mixHex, pointOnCircle, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, Surface, TitleBlock, amountFormatter, mixHex, pointOnCircle, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export function layoutFastenerCircle({ radius, pitchRadius, holeRadius, count, rotation, unit }, measureText, options) {
   const amount = amountFormatter([radius, pitchRadius, holeRadius]);

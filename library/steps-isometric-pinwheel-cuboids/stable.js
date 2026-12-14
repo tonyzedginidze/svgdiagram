@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PinwheelCuboidsBody, layoutPinwheelCuboids } from "./steps-isometric-pinwheel-cuboids.jsx";
 
 export const id = "steps-isometric-pinwheel-cuboids";

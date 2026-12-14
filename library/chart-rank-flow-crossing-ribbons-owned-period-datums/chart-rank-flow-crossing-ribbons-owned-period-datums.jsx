@@ -11,7 +11,7 @@ import {
   wrapLines,
   styleText,
   PlotAnnotation,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Front-center station positions are the observations; constant separate material planes resolve the crossings.
 const RIBBON = Object.freeze({ thickness: 44, pitch: 112, interval: 236, plateau: 26, lead: 160, tail: 40, nameWidth: 140, padding: 14, samples: 64, layer: 20, headingGap: 18, stationGap: 24, margin: 16 });

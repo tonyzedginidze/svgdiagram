@@ -11,7 +11,7 @@ import {
   requiredExactText,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   CoiledPillarRibbonBody,
   layoutCoiledPillarRibbon,

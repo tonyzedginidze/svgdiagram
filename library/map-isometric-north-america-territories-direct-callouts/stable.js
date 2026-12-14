@@ -9,7 +9,7 @@ import {
   requireList,
   requiredExactText,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MAP_COUNTRIES } from "./geography.js";
 import { TerritoryMapBody, layoutTerritoryMap } from "./map-isometric-north-america-territories-direct-callouts.jsx";
 

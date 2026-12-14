@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DualWingBowtieBody, layoutDualWingBowtie } from "./framework-dual-wing-bowtie.jsx";
 
 export const id = "framework-dual-wing-bowtie";

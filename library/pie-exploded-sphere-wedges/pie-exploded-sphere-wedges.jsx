@@ -3,7 +3,7 @@ import {
   Callout, SOLID_FACE_RADIUS, SolidShadow, StyleShape, TYPE_SCALE, TextLines, amountFormatter, contactShadow, evenCeil, floorCirclePoint, interiorLabelPoint,
   isometricProjection, markerExtent, measureCallout, measureLines, pieSlices, prismFaceFills, roundCoordinate, roundedPolygonPath, scopedId, seriesColors,
   shareTexts, spreadLabels, styleGeometry, styleText, sumAmounts, useTheme, visibleParts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The percentage of the whole one wedge may take: below min its cut faces close into a sliver, above max the wedge is no
 // longer convex and cannot be pulled apart cleanly.

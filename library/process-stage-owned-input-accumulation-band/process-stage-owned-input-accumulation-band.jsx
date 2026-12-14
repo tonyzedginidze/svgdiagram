@@ -10,7 +10,7 @@ import {
   accentTint,
   readableInk,
   textOn,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const JOIN = Object.freeze({
   margin: 18,
   padding: 20,

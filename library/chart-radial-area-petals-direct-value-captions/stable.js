@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requiredNumber, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requiredNumber, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { AreaPetalsBody, layoutAreaPetals } from "./chart-radial-area-petals-direct-value-captions.jsx";
 export const id="chart-radial-area-petals-direct-value-captions";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),nodeFields={label:text(24),value:{type:'number',multipleOf:1,minimum:0,maximum:1000000}};

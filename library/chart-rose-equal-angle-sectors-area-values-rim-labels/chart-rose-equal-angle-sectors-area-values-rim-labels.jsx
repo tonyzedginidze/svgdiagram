@@ -23,7 +23,7 @@ import {
   useTheme,
   valueScale,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Plot geometry before text scaling.
 const ROSE = Object.freeze({

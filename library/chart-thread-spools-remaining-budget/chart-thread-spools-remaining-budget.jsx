@@ -3,7 +3,7 @@ import {
   DASHES, LegendItem, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, contactShadow, cylinderFaces, evenCeil, floorCirclePoint,
   isometricProjection, itemColors, legendColumns, measureLegendItem, mixHex, paletteColor, prismFaceFills, readableInk, roundCoordinate, scopedId, smoothPath,
   styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: how flat a floor circle looks (its depth over its width), seen a little from above.
 const TILT = 0.34;

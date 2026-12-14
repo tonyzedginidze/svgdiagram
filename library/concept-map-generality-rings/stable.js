@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, conceptMapInstruction, conceptMapSchema, presentationInstruction, presentationText,
   requireKnownFields, validConceptMap,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RingConceptMapBody, conceptRings, layoutRingConceptMap } from "./concept-map-generality-rings.jsx";
 
 export const id = "concept-map-generality-rings";

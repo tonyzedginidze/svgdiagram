@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, STATUS_TONE_IDS, optionalText, presentationInstruction, presentationText, requireChoice, requireList,
   requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { COLUMN_KINDS, progressShare } from "./values.js";
 import { StatusTableBody, layoutStatusTable } from "./status-table-icon-rows-pills.jsx";
 

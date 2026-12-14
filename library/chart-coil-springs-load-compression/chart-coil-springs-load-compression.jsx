@@ -2,7 +2,7 @@ import React from "react";
 import {
   STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, contactShadow, evenCeil, extrusionFaces, isometricProjection, mixHex, paletteColor,
   roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px per grid unit across the floor, seen from elevation degrees above it, low enough that heights read.
 const GRID = Object.freeze({ unitX: 22, elevation: 20 });

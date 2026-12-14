@@ -14,7 +14,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BudgetTreeBody, layoutBudgetTree } from "./chart-dimensional-total-branch-selected-subdivision.jsx";
 
 export const id = "chart-dimensional-total-branch-selected-subdivision";

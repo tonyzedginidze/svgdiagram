@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, accentPaint, styleGeometry, styleText, StyleCard, Badge, Connector, Marker, Pill, TitleBlock, evenCeil, itemColors, markerExtent, measurePill, useTheme,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const DATE_SIZE = "sm";
 const LINE = Object.freeze({ overhang: 24, arrowReach: 38 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil, mixHex, readableInk, scopedId,
   seriesColors, styleGeometry, styleText, sumAmounts, useTheme, valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW=Object.freeze({length:497,width:25,row:171,plotLeft:23,ledge:37,sideGap:36,sideWidth:239});
 const ids="ABCDE";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, readableInk,
   styleText, sumAmountProducts, sumAmounts, useTheme, valuePosition, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export function layoutPreferredExitParticipation({ unit, preference, ownershipPercent, maximum, value }, measureText, options) {
   const title = (label, description, eyebrow) => wrapTitleBlock({ title: label, description, eyebrow }, {

@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SlabFunnelBody, layoutSlabFunnel } from "./funnel-isometric-stacked-slabs-proportional-widths.jsx";
 
 export const id = "funnel-isometric-stacked-slabs-proportional-widths";

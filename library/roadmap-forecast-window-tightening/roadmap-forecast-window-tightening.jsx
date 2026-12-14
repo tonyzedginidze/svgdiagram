@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, TextFitError, TextLines, TitleBlock, TYPE_SCALE, calendarDate, calendarDay, evenCeil, mixHex, readableInk,
   roundCoordinate, scopedId, seriesColors, styleText, useTheme, valuePosition, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({ width: 540, height: 214, ledger: 195, gate: 8 });
 const SHORT_MONTH = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];

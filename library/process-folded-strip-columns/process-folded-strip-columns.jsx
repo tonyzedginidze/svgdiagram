@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StableIcon, StyleSolid, TYPE_SCALE, TextFitError, TextLines, accentShade, evenCeil, isometricProjection, itemColors, measureLines, prismFaces,
   rampColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: the floor seen from the front at a fixed tilt (a floor unit of depth rises TILT page pixels) with the screen
 // turned TURN degrees about the vertical, so its right end stands farther back and the panels that face left, toward the

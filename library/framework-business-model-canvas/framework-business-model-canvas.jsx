@@ -23,7 +23,7 @@ import {
   textOn,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Canonical Osterwalder Business Model Canvas blocks in fixed structural roles.
 export const BMC_BLOCKS = Object.freeze([

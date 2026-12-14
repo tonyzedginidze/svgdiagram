@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Surface, TextLines, TitleBlock, TYPE_SCALE, accentPaint, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, Surface, TextLines, TitleBlock, TYPE_SCALE, accentPaint, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 const TEXT_WIDTH = 380;
 export function layoutNumberedList(points, measureText, options) {
   const treatment = styleGeometry(options), style = styleText(options);

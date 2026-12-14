@@ -16,7 +16,7 @@ import {
   itemColors,
   useTheme,
   evenCeil,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const PLOT = Object.freeze({
   radius: 140,
   labelWidth: 150,

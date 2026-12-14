@@ -8,7 +8,7 @@ import {
   requireList,
   requiredText,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SlabStackBody, layoutSlabStack } from "./layers-solid-slab-stack-owned-top-faces.jsx";
 
 export const id = "layers-solid-slab-stack-owned-top-faces";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, measureBadgeLabel, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, measureLines, mixHex, roundCoordinate, seriesColors, styleGeometry, styleText,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The outermost ring's radius; every inner radius follows from its value, so ring areas are to scale.
 const TARGET = Object.freeze({ radius: 160, rimX: 7, rimY: 9, separator: 3, rimShade: 0.28 });

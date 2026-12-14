@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, LINE_WIDTHS, Marker, SolidShadow, StableIcon, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, intersectParts,
   markerExtent, measureLines, mixHex, offsetBand, pathLength, pointAlongPath, readableInk, roundCoordinate, scopedId, seriesColors, smoothPath, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every sphere is radius px; its outline is sampled at samples points for clearance checks. The icon (icon px square)
 // sits lift px above the sphere's center, clear of the ribbon wrapped round its lower front.

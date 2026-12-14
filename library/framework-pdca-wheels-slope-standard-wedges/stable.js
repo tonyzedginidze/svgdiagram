@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PDCA_QUARTERS, PdcaSlopeBody, layoutPdcaSlope } from "./framework-pdca-wheels-slope-standard-wedges.jsx";
 
 export const id = "framework-pdca-wheels-slope-standard-wedges";

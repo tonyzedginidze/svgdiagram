@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LAYER_SIZE, UnitCubeStacksBody, layoutUnitCubeStacks } from "./chart-isometric-unit-cube-stacks-exact-counts.jsx";
 
 export const id = "chart-isometric-unit-cube-stacks-exact-counts";

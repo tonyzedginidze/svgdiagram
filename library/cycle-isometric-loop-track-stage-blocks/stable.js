@@ -9,7 +9,7 @@ import {
   requireList,
   requiredText,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LoopTrackBody, layoutLoopTrack } from "./cycle-isometric-loop-track-stage-blocks.jsx";
 
 export const id = "cycle-isometric-loop-track-stage-blocks";

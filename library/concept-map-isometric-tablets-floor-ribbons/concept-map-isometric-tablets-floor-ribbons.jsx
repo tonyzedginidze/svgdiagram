@@ -3,7 +3,7 @@ import {
   Connector, Pill, offsetBand, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextFitError, TextLines, boxFaces, castShadow, conceptLevels, contactShadow, evenCeil,
   flatFaceTransform, insidePolygon, isometricPaintOrder, isometricProjection, measureLines, measurePill, mixHex, rampColors, roundCoordinate, styleGeometry, styleText, useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One floor unit is one pixel of a label lying on a tablet, so the projection's horizontal step is cos 30 degrees.
 const UNIT = Object.freeze({ x: 0.866, z: 1 });

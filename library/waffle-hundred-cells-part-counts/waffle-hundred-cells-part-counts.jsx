@@ -12,7 +12,7 @@ import {
   accentTint,
   useTheme,
   evenCeil,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const PLOT = Object.freeze({
   keyWidth: 220,
   wordCap: 440,

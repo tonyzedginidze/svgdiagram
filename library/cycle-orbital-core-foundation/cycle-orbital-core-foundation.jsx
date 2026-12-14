@@ -24,7 +24,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Core medallion, orbital track, and stage node medallion geometry.
 const ORBIT = Object.freeze({

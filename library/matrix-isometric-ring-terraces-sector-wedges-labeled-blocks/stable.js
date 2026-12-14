@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireIndex, requireKnownFields, requireList,
   requireObject, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RingTerracesBody, layoutRingTerraces } from "./matrix-isometric-ring-terraces-sector-wedges-labeled-blocks.jsx";
 
 export const id = "matrix-isometric-ring-terraces-sector-wedges-labeled-blocks";

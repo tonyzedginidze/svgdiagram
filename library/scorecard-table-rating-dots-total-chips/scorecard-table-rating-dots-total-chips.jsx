@@ -2,7 +2,7 @@ import React from "react";
 import {
   Divider, Pill, Rating, StyleCard, TextLines, TitleBlock, accentPaint, evenCeil, measurePill,
   ratingDimensions, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const SCORE_MAX_LIMITS = Object.freeze({ min: 3, max: 5 });
 // Candidate names and descriptions share a measured column that can widen for compound words.

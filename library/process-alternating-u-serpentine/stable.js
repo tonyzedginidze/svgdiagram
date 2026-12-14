@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AlternatingUProcessBody, layoutAlternatingUProcess } from "./process-alternating-u-serpentine.jsx";
 
 export const id = "process-alternating-u-serpentine";

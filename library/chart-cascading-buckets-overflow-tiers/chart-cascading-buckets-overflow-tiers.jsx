@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StyleShape, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, contactShadow, cylinderFaces, diagonalFloorPoint, evenCeil, extrusionFaces,
   floorCirclePoint, isometricProjection, measureLines, mixHex, offsetBand, prismFaceFills, prismFaces, roundCoordinate, styleGeometry, styleText, sumAmounts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: floor depth recedes unitY per unit and heights rise unitZ per unit, so every opening stays in view.
 const VIEW = Object.freeze({ unitX: 1, unitY: 0.55, unitZ: 1 });

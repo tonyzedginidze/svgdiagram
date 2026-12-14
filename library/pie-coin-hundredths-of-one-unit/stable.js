@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requirePercentageTotal,
   requiredText, segmentsSchema, validSegments,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CoinPieBody, layoutCoinPie } from "./pie-coin-hundredths-of-one-unit.jsx";
 
 export const id = "pie-coin-hundredths-of-one-unit";

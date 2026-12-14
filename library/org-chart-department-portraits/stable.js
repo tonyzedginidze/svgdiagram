@@ -13,7 +13,7 @@ import {
   requiredText,
   settlePeople,
   validPerson,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { DepartmentPortraitsBody, layoutDepartmentPortraits } from "./org-chart-department-portraits.jsx";
 
 export const id = "org-chart-department-portraits";

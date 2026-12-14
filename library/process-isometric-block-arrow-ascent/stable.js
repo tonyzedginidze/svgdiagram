@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BlockArrowBody, layoutBlockArrow } from "./process-isometric-block-arrow-ascent.jsx";
 
 export const id = "process-isometric-block-arrow-ascent";

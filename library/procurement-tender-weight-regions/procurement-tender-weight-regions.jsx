@@ -1,7 +1,7 @@
 import React from "react";
 import {
   TextLines, TYPE_SCALE, amountFormatter, decimalIntegerGrid, interiorLabelPoint, measureLines, mixHex, rationalNumber, readableInk, styleText, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 
 function dot(a,b){return a.reduce((s,v,i)=>s+v*b[i],0);}

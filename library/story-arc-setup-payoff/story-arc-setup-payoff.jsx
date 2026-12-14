@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Marker, Surface, TitleBlock, accentShade, mixHex, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, Marker, Surface, TitleBlock, accentShade, mixHex, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export function measure({ rows }, measureText, options) {
   const block = (title, eyebrow) => wrapTitleBlock({ title, eyebrow }, { measureText, style: styleText(options), maxWidth: 108, wordCap: 500 });

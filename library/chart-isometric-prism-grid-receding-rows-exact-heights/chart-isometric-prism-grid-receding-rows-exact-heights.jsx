@@ -25,7 +25,7 @@ import {
   TYPE_SCALE,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every crossing stands in a band of its own across the page: a column's prisms climb one band left and one row back
 // per row, so no prism, top or value ever overlaps another, whatever the heights. A band is at least minWidth, as wide

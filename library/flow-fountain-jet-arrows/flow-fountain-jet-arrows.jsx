@@ -19,7 +19,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Four-jet fountain geometry: shared vertical trunk, quarter-circle arches, and sculpted arrowheads.
 const JET = Object.freeze({

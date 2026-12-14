@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, Pill, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, boxFaces, evenCeil, extrudedWalls, markerExtent, measureLines, measurePill, prismFaceFills,
   roundCoordinate, segmentBoxRange, seriesColors, spreadLabels, styleGeometry, styleText, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The plot: the width the clock window spans and the height the route spans when no station gap needs more.
 const PLOT = Object.freeze({ width: 700, height: 380 });

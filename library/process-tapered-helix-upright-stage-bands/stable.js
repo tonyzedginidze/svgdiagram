@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { HelixBandsBody, layoutHelixBands } from "./process-tapered-helix-upright-stage-bands.jsx";
 export const id="process-tapered-helix-upright-stage-bands";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),stageFields={title:text(22),description:text(36)};

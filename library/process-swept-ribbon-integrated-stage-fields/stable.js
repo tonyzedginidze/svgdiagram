@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { SweptRibbonBody, layoutSweptRibbon } from "./process-swept-ribbon-integrated-stage-fields.jsx";
 export const id="process-swept-ribbon-integrated-stage-fields";
 const stageFields={title:{type:'string',minLength:1,maxLength:22},description:{type:'string',minLength:1,maxLength:40}};

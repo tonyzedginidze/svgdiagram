@@ -10,7 +10,7 @@ import {
   optionalUnit,
   requiredNumber,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutForecast, ForecastBody } from "./chart-forecast-history-line-scenario-range-bands.jsx";
 
 export const id = "chart-forecast-history-line-scenario-range-bands";

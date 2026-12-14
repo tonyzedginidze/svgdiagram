@@ -14,7 +14,7 @@ import {
   requiredNumber,
   requiredText,
   validNumericAxis,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RevenueAreasBody, layoutRevenueAreas } from "./chart-isometric-price-quantity-revenue-change-areas.jsx";
 import { calculateRevenueChange } from "./revenue-change.js";
 

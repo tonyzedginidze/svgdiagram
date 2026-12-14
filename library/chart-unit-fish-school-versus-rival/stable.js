@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FishSchoolBody, layoutFishSchool } from "./chart-unit-fish-school-versus-rival.jsx";
 
 export const id = "chart-unit-fish-school-versus-rival";

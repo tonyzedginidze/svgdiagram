@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, Connector, StyleCard, TextLines, TitleBlock, anyBoxesOverlap, evenAngles, evenCeil, itemColors, placeRadialLabel, pointOnCircle, radialBounds, roundCoordinate, styleGeometry, styleText, useTheme, withTheme, wrapLines, wrapTitleBlock, cardShadowReach } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, Connector, StyleCard, TextLines, TitleBlock, anyBoxesOverlap, evenAngles, evenCeil, itemColors, placeRadialLabel, pointOnCircle, radialBounds, roundCoordinate, styleGeometry, styleText, useTheme, withTheme, wrapLines, wrapTitleBlock, cardShadowReach } from "svgdiagram-ai/kit";
 
 // The hub encloses the measured icon and outcome; radial spokes leave its circular edge.
 const HUB = Object.freeze({ maxWidth: 140, wordCap: 320, minRadius: 68 });

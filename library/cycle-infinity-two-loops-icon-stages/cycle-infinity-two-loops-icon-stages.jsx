@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, StyleCard, Surface, TextLines, TitleBlock, anyBoxesOverlap,
   evenCeil, itemColors, placeRadialLabel, pointOnCircle, radialBounds, roundCoordinate,
   styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Tangent circles form one figure-eight route; the crossing gap distinguishes an overpass from a branch.
 const LOOP = Object.freeze({ spread: 1.3, minRadius: 104, step: 4, crossingGap: 10, edgeGap: 8, stageMargin: 24 });

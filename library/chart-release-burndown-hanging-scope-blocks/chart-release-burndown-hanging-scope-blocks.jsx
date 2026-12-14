@@ -33,7 +33,7 @@ import {
   TYPE_SCALE,
   useTheme,
   valueScale,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Columns stand corner-on along the page's diagonal, halfWidth page pixels from center to side corner, at least gap apart.
 // The span from the lowest hanging bottom (or trend end) to the highest top rises plotHeight; seams cut every column

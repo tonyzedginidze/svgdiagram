@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BraidedHexagonRailsBody, layoutBraidedHexagonRails } from "./process-braided-hexagon-rails.jsx";
 
 export const id = "process-braided-hexagon-rails";

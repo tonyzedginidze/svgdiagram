@@ -8,7 +8,7 @@ import {
   requireList,
   requiredText,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Body, layoutDiagram } from "./steps-rising-ribbon-inner-stops.jsx";
 export const id = "steps-rising-ribbon-inner-stops";
 export const systemInstruction =

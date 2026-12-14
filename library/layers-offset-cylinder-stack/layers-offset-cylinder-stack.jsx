@@ -22,7 +22,7 @@ import {
   scopedId,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometry of each stacked 3D cylindrical disc, its double-rimmed metallic top lid, bottom flange, and alternating offset.
 export const CAN = Object.freeze({

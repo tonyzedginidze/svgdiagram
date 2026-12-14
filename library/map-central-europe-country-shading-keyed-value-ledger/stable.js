@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredExactText, requiredText, requiredNumber, presentationInstruction, presentationText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredExactText, requiredText, requiredNumber, presentationInstruction, presentationText } from "svgdiagram-ai/kit";
 import { CountryValuesBody, layoutCountryValues } from "./map-central-europe-country-shading-keyed-value-ledger.jsx";
 import { COUNTRIES } from "./geography.js";
 export const id="map-central-europe-country-shading-keyed-value-ledger";

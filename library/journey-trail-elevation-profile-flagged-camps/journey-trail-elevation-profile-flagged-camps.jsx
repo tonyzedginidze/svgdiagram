@@ -21,7 +21,7 @@ import {
   evenCeil,
   roundCoordinate,
   TYPE_SCALE,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The terrain plot: the height of its value scale and its narrowest overall width.
 const PLOT = Object.freeze({ height: 220, minWidth: 660 });

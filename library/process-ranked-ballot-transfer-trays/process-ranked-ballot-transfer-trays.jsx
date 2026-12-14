@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, boxFaces, evenCeil, isometricProjection,
   mixHex, roundedRectPath, scopedId, seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const TRAY = Object.freeze({ columns: 9, step: 14, token: 10, height: 4, pad: 12 });
 const TRAY_PROJECTION = Object.freeze({ unitX: 1, unitY: 0.25, unitZ: 1 });

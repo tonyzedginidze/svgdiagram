@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredText, requireDistinctText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredText, requireDistinctText } from "svgdiagram-ai/kit";
 import { SharedStageLoopsBody, layoutSharedStageLoops } from "./cycle-paired-return-bands-one-shared-stage.jsx";
 export const id = "cycle-paired-return-bands-one-shared-stage";
 const text = maxLength => ({ type: "string", minLength: 1, maxLength }), stageFields = { loop: text(16), title: text(22), description: text(36) }, loopFields = { id: text(16), label: text(24) };

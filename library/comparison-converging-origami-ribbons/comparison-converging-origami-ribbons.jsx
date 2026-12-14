@@ -2,7 +2,7 @@ import React from "react";
 import {
   Icon, StyleShape, Surface, TYPE_SCALE, TextFitError, TextLines, accentShade, contrastRatio, evenCeil, mixHex, roundCoordinate, roundedPolygonPath, scopedId,
   styleGeometry, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Shared diagonal slant (dx / dy) uniting the central parallelogram and every front origami ribbon panel.
 const SLANT = Object.freeze({ slope: 0.34 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireKnownFields, requireList, requiredIcon, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PerspectiveLanesBody, layoutPerspectiveLanes } from "./chart-perspective-progress-lanes.jsx";
 
 export const id = "chart-perspective-progress-lanes";

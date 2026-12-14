@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, TIMELINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalTimeLabel, presentationInstruction, presentationText, requireAllOrNone, requireList,
   requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MinimalTimelineBody, layoutMinimalTimeline } from "./timeline-horizontal-minimal-markers-text-labels.jsx";
 
 export const id = "timeline-horizontal-minimal-markers-text-labels";

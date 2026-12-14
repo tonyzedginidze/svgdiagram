@@ -19,7 +19,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Serpentine quarter-pie geometry: 4 hubs spaced by R along y = cy.
 const WAVE = Object.freeze({

@@ -12,7 +12,7 @@ import {
   accentTint,
   textOn,
   pointOnCircle,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const PETAL = Object.freeze({ labelWidth: 112 });
 export function layoutDiagram(p, measureText, options) {
   const s = styleText(options),

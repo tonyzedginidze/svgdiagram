@@ -19,7 +19,7 @@ import {
   visibleParts,
   wrapLines,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const ROUTE = Object.freeze({ xRadius: 220, yRadius: 84, width: 64, thickness: 16,
   underpass: 42, flatAngle: 14, rampAngle: 36, sampleAngle: 3, attempts: 15, margin: 16 });

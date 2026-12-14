@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Surface, TYPE_SCALE, TextLines, amountFormatter, countShareText, evenCeil, itemColors, measureLines, mixHex, rampColors, roundCoordinate, scopedId,
   spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One dot per mark: its diameter and the least gap between a dot and the glass.
 const DOT = Object.freeze({ diameter: 13, inset: 2 });

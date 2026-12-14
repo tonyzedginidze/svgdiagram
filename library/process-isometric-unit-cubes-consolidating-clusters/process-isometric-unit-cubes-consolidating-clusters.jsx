@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil, isometricPaintOrder,
   isometricProjection, roundCoordinate, scopedId, styleGeometry, styleText, unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px per grid unit across the floor; a unit of height spans as many page px as a floor edge, so cubes are cubes.
 const VIEW = Object.freeze({ unitX: 12 });

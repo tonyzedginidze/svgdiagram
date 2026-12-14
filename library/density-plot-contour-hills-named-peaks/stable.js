@@ -11,7 +11,7 @@ import {
   requiredText,
   requiredNumber,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutContourDensity, ContourDensityBody } from "./density-plot-contour-hills-named-peaks.jsx";
 
 export const id = "density-plot-contour-hills-named-peaks";

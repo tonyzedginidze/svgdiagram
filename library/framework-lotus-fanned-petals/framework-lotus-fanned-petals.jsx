@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, evenCeil, markerExtent, mixHex, paletteColor, roundCoordinate,
   scopedId, seriesColors, smoothPath, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A petal is a pointed blade of length px, sampled samples times along a centerline whose heading starts at bendBase of
 // its angle from vertical and curls bendRange of it back toward vertical by the tip. Its half-width follows

@@ -15,7 +15,7 @@ import {
   validEdges,
   validNode,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ArcDiagramBody, layoutArcDiagram } from "./chart-arc-diagram-baseline-total-bars-width-scaled-links.jsx";
 
 export const id = "chart-arc-diagram-baseline-total-bars-width-scaled-links";

@@ -35,7 +35,7 @@ import {
   valueScale,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Panel sizing, padding, header height, and notch geometry for aligned stage columns.
 const PANEL = Object.freeze({

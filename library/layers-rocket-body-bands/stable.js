@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RocketBodyBandsBody, layoutRocketBodyBands } from "./layers-rocket-body-bands.jsx";
 
 export const id = "layers-rocket-body-bands";

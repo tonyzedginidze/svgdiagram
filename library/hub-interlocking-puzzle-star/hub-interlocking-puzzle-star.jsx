@@ -19,7 +19,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Regular 5-point interlocking jigsaw star geometry.
 const STAR = Object.freeze({

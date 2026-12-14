@@ -23,7 +23,7 @@ import {
   styleText,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The fixed Kano classes in key order. Each curve gives satisfaction s (-1 dissatisfied to 1 delighted) for an
 // implementation u (-1 absent to 1 fully implemented): must-be rises out of the floor toward neutral, attractive leaves

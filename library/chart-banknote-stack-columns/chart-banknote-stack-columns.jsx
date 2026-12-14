@@ -2,7 +2,7 @@ import React from "react";
 import {
   Pill, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, amountFormatter, boxFaces, contactShadow, evenCeil, flatFaceTransform, isometricProjection, measureLines,
   measurePill, mixHex, prismFaceFills, roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One grid unit per pixel across the page and up; the stacks stand corner-on so both a long and a short side show.
 const VIEW = Object.freeze({ unitX: 1, unitZ: 1 });

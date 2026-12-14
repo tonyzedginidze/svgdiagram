@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MembershipLensesBody, layoutMembershipLenses } from "./matrix-pairwise-membership-lenses.jsx";
 
 export const id = "matrix-pairwise-membership-lenses";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList,
   requiredIcon, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TIME_UNITS, TollPlazaBody, layoutTollPlaza } from "./chart-toll-plaza-lane-queues.jsx";
 
 export const id = "chart-toll-plaza-lane-queues";

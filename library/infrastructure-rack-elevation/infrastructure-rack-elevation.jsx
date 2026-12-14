@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Connector, STATUS_TONES, TextLines, TYPE_SCALE, amountFormatter, badgeDimensions, evenCeil,
   measureBadgeLabel, measureLines, mixHex, readableInk, seriesColors, styleText, sumAmounts, useTheme, valuePosition,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const RACK_WIDTH = 161;
 const RACK_TOP = 18;

@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, DASHES, LegendItem, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, evenCeil, extrusionFaces, interiorLabelPoint,
   intersectParts, measureLegendItem, mixHex, prismFaceFills, roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry, styleText, unionParts, useTheme, visibleParts,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view looks down on the floor from the front, squashing depth (v) by squash and sliding it shear px left per unit,
 // so pieces show their front and right walls under a lit top.

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, GEOGRAPHIC_FEATURES, LOCATED_VALUE_PROPERTIES, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields,
   requireList, requiredExactText, requiredNumber, validLocatedValueLabels,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { StateValuesBody, layoutStateValues } from "./map-us-states-shaded-values-ranked-ledger.jsx";
 
 export const id = "map-us-states-shaded-values-ranked-ledger";

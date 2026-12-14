@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, readableInk, styleText, sumAmounts,
   useTheme, valuePosition,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export function layoutRecoveryObjectives({ checkpoints, steps, recoveryPointTarget, recoveryTimeTarget }, measureText, options) {
   const line = (text, style = TYPE_SCALE.smallStrong) => measureLines([text], { measureText, style });

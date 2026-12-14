@@ -18,7 +18,7 @@ import {
   requiredText,
   validEdges,
   validNode,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { NODE_KINDS, ZonePlatformsBody, layoutZonePlatforms } from "./architecture-isometric-zone-platforms-service-blocks.jsx";
 
 export const id = "architecture-isometric-zone-platforms-service-blocks";

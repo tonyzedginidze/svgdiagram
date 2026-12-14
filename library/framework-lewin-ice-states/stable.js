@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { LEWIN_STAGES, LewinIceBody, layoutLewinIce } from "./framework-lewin-ice-states.jsx";
 
 export const id = "framework-lewin-ice-states";

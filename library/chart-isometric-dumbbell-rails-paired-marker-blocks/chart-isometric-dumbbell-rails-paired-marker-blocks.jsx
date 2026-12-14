@@ -22,7 +22,7 @@ import {
   wrapLines,
   styleText,
   PlotAnnotation,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const MARK = Object.freeze({ minimumWidth: 40, depth: 12, height: 44, gap: 8, inset: 8 });
 const RAIL = Object.freeze({ length: 420, maximumLength: 700, depth: 8, height: 14, pitch: 76 });

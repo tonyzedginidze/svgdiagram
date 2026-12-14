@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, Surface, StylePersonCard, Connector, TextLines, wrapTitleBlock, wrapLines, measureAvatar, personAvatar, personText, styleGeometry, useTheme, itemColors, mixHex, evenCeil, BADGE_SIZES } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, Surface, StylePersonCard, Connector, TextLines, wrapTitleBlock, wrapLines, measureAvatar, personAvatar, personText, styleGeometry, useTheme, itemColors, mixHex, evenCeil, BADGE_SIZES } from "svgdiagram-ai/kit";
 
 const FIELD = Object.freeze({ textWidth: 136, inset: 16, gap: 14, margin: 16, headingGap: 24, neck: 24 });
 

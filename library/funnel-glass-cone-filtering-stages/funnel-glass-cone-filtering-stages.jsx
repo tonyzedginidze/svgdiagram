@@ -20,7 +20,7 @@ import {
   wordFitWidth,
   wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Curved trumpet-wall funnel housing and nested bowl-tier proportions.
 const FUNNEL = Object.freeze({

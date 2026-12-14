@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText, sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AdjustableShelfFitBody, layoutAdjustableShelfFit } from "./plan-adjustable-shelf-fit.jsx";
 
 export const id = "plan-adjustable-shelf-fit";

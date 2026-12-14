@@ -27,7 +27,7 @@ import {
   useTheme,
   wrapLines,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Every independent track shares one exact zero angle and a 270-degree full sweep.
 const TRACK = Object.freeze({ inner: 44, band: 24, gap: 18, height: 8, start: 135, sweep: 270 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, PILL, Pill, Surface, TYPE_SCALE, TextFitError, TextLines, amountFormatter, evenCeil, flowRows, markerExtent,
   measureLines, measurePill, roundCoordinate, spreadLabels, styleGeometry, styleText, useTheme, valuePosition, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The metric name column at balanced typography, scaled with it: wrapped up to width, widened by wordCap for one long word.
 const LABEL = Object.freeze({ width: 200, wordCap: 320 });

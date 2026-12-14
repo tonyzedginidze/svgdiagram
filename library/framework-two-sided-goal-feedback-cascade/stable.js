@@ -8,7 +8,7 @@ import {
   requireList,
   requiredText,
   requiredExactText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Body, layout } from "./framework-two-sided-goal-feedback-cascade.jsx";
 export const id = "framework-two-sided-goal-feedback-cascade";
 const text = (maxLength) => ({ type: "string", minLength: 1, maxLength });

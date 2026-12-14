@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, Surface, StylePersonCard, TextLines, Connector, wrapTitleBlock, wrapLines, personText, personAvatar, measureAvatar, BADGE_SIZES, styleGeometry, useTheme, itemColors, mixHex, evenCeil, buildTree, flattenTree, spreadTree, topDownLinks } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, Surface, StylePersonCard, TextLines, Connector, wrapTitleBlock, wrapLines, personText, personAvatar, measureAvatar, BADGE_SIZES, styleGeometry, useTheme, itemColors, mixHex, evenCeil, buildTree, flattenTree, spreadTree, topDownLinks } from "svgdiagram-ai/kit";
 
 const ORG = Object.freeze({ textWidth:124, gap:14, groupGap:30, staffGap:32, rootGap:66, childGap:46, margin:16, panelInset:10, legendGap:22 });
 export function layoutAdvisoryOrg(parameters,measureText, options = {}){

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, contactShadow, cylinderFaces, evenCeil, extrusionFaces, isometricProjection, measureLines,
   mixHex, prismFaces, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The cooktop's width runs turn degrees clockwise from the projection's u axis, so its front and right end both show.
 const VIEW = Object.freeze({ unitX: 0.8, unitY: 0.5, unitZ: 0.85, turn: 30 });

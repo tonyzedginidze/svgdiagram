@@ -2,7 +2,7 @@ import React from "react";
 import {
   SolidShadow, StyleSolid, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, boxFaces, contactShadow, evenCeil, isometricPaintOrder, itemColors, mixHex,
   paletteColor, roundCoordinate, styleGeometry, sumAmounts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px per unit cell along a shelf (u), per shelf height (z), and the page offset of one cell of depth (v, receding
 // up and right), so the front of every block is an upright rectangle and the top and right side show its volume.

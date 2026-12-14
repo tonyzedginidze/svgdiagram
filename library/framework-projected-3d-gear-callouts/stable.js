@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ProjectedGearCalloutsBody, layoutProjectedGearCallouts } from "./framework-projected-3d-gear-callouts.jsx";
 
 export const id = "framework-projected-3d-gear-callouts";

@@ -10,7 +10,7 @@ import {
   seriesSchema,
   sumAmounts,
   validSeries,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CliffStrataBody, layoutCliffStrata } from "./chart-cliff-escarpment-strata.jsx";
 
 export const id = "chart-cliff-escarpment-strata";

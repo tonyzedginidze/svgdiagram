@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requiredExactText, requiredNumber,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { KpiCorrelogramBody, layoutKpiCorrelogram } from "./operations-kpi-correlogram.jsx";
 
 export const id = "operations-kpi-correlogram";

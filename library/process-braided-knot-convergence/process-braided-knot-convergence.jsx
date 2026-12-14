@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Surface, TYPE_SCALE, TextLines, badgeDimensions, evenCeil, mixHex, roundCoordinate, scopedId,
   seriesColors, styleText, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Panel padding around the six-arm convergence body.
 const PANEL = Object.freeze({ padding: 20 });

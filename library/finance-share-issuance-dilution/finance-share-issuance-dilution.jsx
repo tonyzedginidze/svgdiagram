@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, countShareText, evenCeil, floorCirclePoint, isometricProjection,
   readableInk, ringSectorFaces, ringSectorPaintOrder, seriesColors, styleGeometry, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const pad=18, radius=136, depth=26, centers=[169,520];
 

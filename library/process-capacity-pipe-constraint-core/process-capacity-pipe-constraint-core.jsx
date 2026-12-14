@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Connector, LegendItem, Pill, Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLegendItem, measurePill, mixHex, roundCoordinate, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PIPE = Object.freeze({ maxDiameter: 168, ellipseRatio: 0.2, minStage: 92, reducer: 44, wall: 5, bands: 42 });
 const COLLAR = Object.freeze({ inset: 5, width: 8, rise: 4, bands: 14 });

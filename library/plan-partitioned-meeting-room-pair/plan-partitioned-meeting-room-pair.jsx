@@ -3,7 +3,7 @@ import {
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces,
   evenCeil, isometricPaintOrder, isometricProjection, mixHex, scopedId, styleGeometry, styleText, useTheme,
   wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const CHAIR = Object.freeze({ width: 0.43, depth: 0.45, pitch: 0.56, reach: 0.57, wall: 0.12, seat: 0.37, back: 0.77, rim: 0.095 });
 const ROOM = Object.freeze({ unitX: 20, unitY: 12, unitZ: 24, floor: 0.26, cut: 0.49, table: 0.64, gap: 43, inset: 14 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, PILL_SIZES, Pill, SolidShadow, StyleCard, StyleShape, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, cardShadowReach, contactShadow, evenCeil, extrusionFaces, measurePill,
   mixHex, paletteColor, roundCoordinate, roundedPolygonPath, spreadLabels, styleGeometry, textOn, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // How many ticks the day axis aims for.
 export const DAY_TICKS = 6;

@@ -14,7 +14,7 @@ import {
   accentTint,
   useTheme,
   textOn,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const ARCH = Object.freeze({ minInner: 100, margin: 94 });
 export function layoutDiagram(p, measureText, options) {
   const s = styleText(options),

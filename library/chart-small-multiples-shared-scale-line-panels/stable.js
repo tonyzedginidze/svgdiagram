@@ -13,7 +13,7 @@ import {
   requireList,
   seriesSchema,
   validSeries,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutSmallMultiples, SmallMultiplesBody } from "./chart-small-multiples-shared-scale-line-panels.jsx";
 
 export const id = "chart-small-multiples-shared-scale-line-panels";

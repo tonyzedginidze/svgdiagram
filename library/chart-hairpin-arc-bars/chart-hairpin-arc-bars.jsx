@@ -19,7 +19,7 @@ import {
   wordFitWidth,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Concentric 180-degree hairpin conduit and horizontal bar track geometry.
 const HAIRPIN = Object.freeze({

@@ -8,7 +8,7 @@ import {
   styleGeometry,
   useTheme,
   itemColors,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Measured dimensions for this composition.
 const FRAME = Object.freeze({

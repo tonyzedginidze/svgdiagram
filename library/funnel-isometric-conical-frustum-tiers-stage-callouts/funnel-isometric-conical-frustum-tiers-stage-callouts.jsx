@@ -4,7 +4,7 @@ import {
   castShadow, cylinderFaces, evenAngles, evenCeil, isometricProjection, measureCallout, pointOnCircle, rampColors,
   roundCoordinate, styleGeometry, useTheme, wordFitWidth, wrapLines,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Touching circular frusta share one linear profile; only the tier's order determines its radius.
 const CONE = Object.freeze({ minimumRadius: 52, radiusStep: 24, minimumHeight: 76, inset: 10, valueGap: 4, baseHeight: 12 });

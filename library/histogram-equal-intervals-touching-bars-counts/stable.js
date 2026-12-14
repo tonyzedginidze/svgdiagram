@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, equalAmountSums, presentationInstruction, presentationText, requireList, requireObject, requiredText, sumAmounts, optionalUnit } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, equalAmountSums, presentationInstruction, presentationText, requireList, requireObject, requiredText, sumAmounts, optionalUnit } from "svgdiagram-ai/kit";
 import { HistogramBody, layoutHistogram } from "./histogram-equal-intervals-touching-bars-counts.jsx";
 
 export const id = "histogram-equal-intervals-touching-bars-counts";

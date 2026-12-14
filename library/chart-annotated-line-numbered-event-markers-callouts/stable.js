@@ -13,7 +13,7 @@ import {
   requiredNumber,
   requireDistinctText,
   requireKnownFields,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutAnnotatedLine, AnnotatedLineBody } from "./chart-annotated-line-numbered-event-markers-callouts.jsx";
 
 export const id = "chart-annotated-line-numbered-event-markers-callouts";

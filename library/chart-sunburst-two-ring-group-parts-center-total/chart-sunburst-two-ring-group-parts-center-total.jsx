@@ -3,7 +3,7 @@ import {
   Connector, LegendItem, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TextLines, TitleBlock, amountFormatter, evenCeil, legendColumns,
   measureLegendItem, measureLines, mixHex, roundCoordinate, sectorPath, seriesColors, sharesOf, shareTexts, spreadLabels, styleGeometry,
   styleText, sumAmounts, textOn, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The hole around an empty center, and the widest hole a total may open before it is too wide to draw; the inner
 // (group) and outer (segment) rings' thicknesses, the gap between them, and the separator stroke between sectors.

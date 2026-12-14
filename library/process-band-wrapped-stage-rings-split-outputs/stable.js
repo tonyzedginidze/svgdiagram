@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, equalAmountSums, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { WrappedBandSplitBody, layoutWrappedBandSplit } from "./process-band-wrapped-stage-rings-split-outputs.jsx";
 
 export const id = "process-band-wrapped-stage-rings-split-outputs";

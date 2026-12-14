@@ -14,7 +14,7 @@ import {
   useTheme,
   evenCeil,
   spreadLabels,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const PLOT = Object.freeze({
   width: 280,
   height: 300,

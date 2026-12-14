@@ -2,7 +2,7 @@ import React from "react";
 import {
   Avatar, BADGE_SIZES, DASHES, TitleBlock, accentTint, ancestorTree, contrastRatio, evenCeil, itemColors, lifespanText, measureAvatar, roundCoordinate,
   sectorPath, styleGeometry, styleShapeFills, styleText, textOn, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The fan opens from the left of the base line, over the top, to the right: angles clockwise from 12 o'clock.
 const FAN = Object.freeze({ start: 270, sweep: 180 });

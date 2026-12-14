@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BorromeanRingsBody, layoutBorromeanRings } from "./cycle-borromean-arrow-rings.jsx";
 
 export const id = "cycle-borromean-arrow-rings";

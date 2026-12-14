@@ -1,5 +1,5 @@
 import React from "react";
-import { Surface, TextFitError, TextLines, TYPE_SCALE, accentTint, amountFormatter, evenCeil, measureLines, rationalNumber, ribbonPath, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram/kit";
+import { Surface, TextFitError, TextLines, TYPE_SCALE, accentTint, amountFormatter, evenCeil, measureLines, rationalNumber, ribbonPath, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 import { aggregateCounts } from "./counts.js";
 
 const FLOW=Object.freeze({columnMinimum:148,inner:12,bayMinimum:150,massHeight:100,railWidth:12,leadWidth:26,labelGap:5,headingGap:12,ledgerGap:16,rowGap:4,footerGap:12,wordCap:260,keyClearance:2});

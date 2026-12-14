@@ -23,7 +23,7 @@ import {
   styleText,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor is seen from a little higher than true isometric (depth page pixels per floor unit down the page against
 // one across it), so every chord of a ring stays apart from its neighbours.

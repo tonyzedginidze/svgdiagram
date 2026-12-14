@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, LABEL_GAP, StyleCard, StyleLink, StyleNodeCard, TitleBlock, cardShadowReach, evenCeil, itemColors, labelledLink, measureNodeCards, measurePill,
   roundCoordinate, styleGeometry, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The system sits in a bar as wide as the wider of its two rows; each actor or external stands on one vertical link at
 // its own center x, with its relation on a pill centered on that link.

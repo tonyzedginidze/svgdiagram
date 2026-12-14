@@ -14,7 +14,7 @@ import {
   requiredNumber,
   requiredText,
   validateMatrixAxis,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { QUADRANT_POSITIONS, QuadrantBlocksBody, layoutQuadrantBlocks } from "./matrix-isometric-quadrant-tiles-exact-height-blocks.jsx";
 
 export const id = "matrix-isometric-quadrant-tiles-exact-height-blocks";

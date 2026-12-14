@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireKnownFields, requireObject, seriesSchema, validSeries,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { AreaRibbonsBody, layoutAreaRibbons } from "./chart-isometric-area-ribbons-depth-lanes-end-values.jsx";
 
 export const id = "chart-isometric-area-ribbons-depth-lanes-end-values";

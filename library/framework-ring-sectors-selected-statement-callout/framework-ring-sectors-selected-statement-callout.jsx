@@ -1,5 +1,5 @@
 import React from "react";
-import { Callout, Surface, TextLines, TYPE_SCALE, accentTint, evenAngles, evenCeil, measureCallout, pointOnCircle, roundCoordinate, sectorPath, styleGeometry, styleText, textOn, useTheme, withTheme, wrapLines } from "svgdiagram/kit";
+import { Callout, Surface, TextLines, TYPE_SCALE, accentTint, evenAngles, evenCeil, measureCallout, pointOnCircle, roundCoordinate, sectorPath, styleGeometry, styleText, textOn, useTheme, withTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const RING = Object.freeze({ labelInner: 80, coreInner: 88, calloutInner: 222, wordCap: 280, gapAngle: 3, labelGap: 10, calloutGap: 34, calloutInset: 12 });
 

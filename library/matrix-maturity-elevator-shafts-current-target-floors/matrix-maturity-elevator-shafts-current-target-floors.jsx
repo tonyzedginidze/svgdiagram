@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Connector, Surface, TextLines, TYPE_SCALE, accentTint, evenCeil, mixHex, roundCoordinate, scopedId, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One storey: its clear height and the slab under it.
 const FLOOR = Object.freeze({ height: 62, slab: 6 });

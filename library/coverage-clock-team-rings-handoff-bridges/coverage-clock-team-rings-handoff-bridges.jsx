@@ -20,7 +20,7 @@ import {
   sectorPath,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const DAY_MINUTES = 1440;
 const MINUTES_PER_DEGREE = DAY_MINUTES / 360;

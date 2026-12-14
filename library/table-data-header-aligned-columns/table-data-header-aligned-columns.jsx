@@ -1,5 +1,5 @@
 import React from "react";
-import { Divider, StyleCard, TYPE_SCALE, TextLines, cardShadowReach, evenCeil, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram/kit";
+import { Divider, StyleCard, TYPE_SCALE, TextLines, cardShadowReach, evenCeil, styleGeometry, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 // Columns share their widest measured cell; a long word widens a column up to wordCap before the wrap throws.
 const COLUMN = Object.freeze({ maxWidth: 220, wordCap: 480 });

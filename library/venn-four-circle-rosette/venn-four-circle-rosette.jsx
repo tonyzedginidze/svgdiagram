@@ -24,7 +24,7 @@ import {
   useTheme,
   wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometric constants for the four-circle symmetric Venn rosette.
 const VENN = Object.freeze({

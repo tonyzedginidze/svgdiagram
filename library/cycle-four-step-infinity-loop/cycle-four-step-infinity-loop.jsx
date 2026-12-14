@@ -22,7 +22,7 @@ import {
   useTheme,
   wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Parametric lemniscate geometry and ribbon dimensions for the four-step infinity loop.
 const LOOP = Object.freeze({

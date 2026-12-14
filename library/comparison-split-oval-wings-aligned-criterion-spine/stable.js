@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { OvalComparisonBody, layoutOvalComparison } from "./comparison-split-oval-wings-aligned-criterion-spine.jsx";
 export const id="comparison-split-oval-wings-aligned-criterion-spine";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),changeFields={aspect:text(22),before:text(36),after:text(36)};

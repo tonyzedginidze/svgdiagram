@@ -14,7 +14,7 @@ import {
   requireAllOrNone,
   validNumericAxis,
   requiredNumber,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutWaveBands, WaveBandsBody } from "./matrix-wave-arc-bands-scored-vendors.jsx";
 
 export const id = "matrix-wave-arc-bands-scored-vendors";

@@ -22,7 +22,7 @@ import {
   useTheme,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The outermost circle's radius before the typography scale; inner radii follow from the square root of their amounts.
 const CIRCLE = Object.freeze({ radius: 150 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, PERSON_INSTRUCTION, PERSON_SCHEMA, PERSON_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredText, settlePeople, validPerson,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RadialOrgBody, layoutRadialOrg } from "./org-chart-radial-department-arcs-member-ring.jsx";
 
 export const id = "org-chart-radial-department-arcs-member-ring";

@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requiredText, requiredExactText, validHierarchy, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requiredText, requiredExactText, validHierarchy, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { NestedArchesBody, layoutNestedArches } from "./org-chart-nested-arched-scopes-owned-role-rows.jsx";
 export const id="org-chart-nested-arched-scopes-owned-role-rows";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),nodeFields={id:text(16),parent:text(16),title:text(24),description:text(32)};

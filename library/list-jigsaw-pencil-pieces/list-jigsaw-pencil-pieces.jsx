@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Callout, Surface, evenCeil, measureCallout, mixHex, paletteColor, roundCoordinate, roundedPolygonPath, roundedRectPath, scopedId, seriesColors, styleGeometry, styleText,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The painted body: its width, the height of one piece, and the share of the width each side facet of the hexagonal
 // pencil takes, lit on the left and shaded on the right.

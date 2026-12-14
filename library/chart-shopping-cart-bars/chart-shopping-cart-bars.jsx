@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, evenCeil, measureLines, mixHex,
   roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, useTheme, valueScale, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Shared zero-based vertical elevation plot: bars rise from the basket interior deck (y = 0) up to scale.max at -height.
 const PLOT = Object.freeze({

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, castShadow, contactShadow, evenCeil, measureLines, mixHex,
   prismFaceFills, roundCoordinate, roundedPolygonPath, scopedId, shadowFootprint, shareTexts, styleGeometry, styleText, sumAmounts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The table is seen from its front, above: depth (v, toward the viewer) squashes by squash and each unit of depth
 // toward the back moves shear px right, so the front edge runs straight across the page and the right end shows.

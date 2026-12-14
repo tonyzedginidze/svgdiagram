@@ -3,7 +3,7 @@ import {
   Avatar, BADGE_SIZES, Connector, StyleCard, Surface, TitleBlock, buildTree, evenCeil, flattenTree,
   itemColors, measureAvatar, personAvatar, personText, spreadTree, stackOffsets, styleGeometry, styleText,
   useTheme, wrapTitleBlock, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Each level shares its widest measured row; all people retain a horizontal avatar/text arrangement.
 const ROW = Object.freeze({ minTextWidth: 112, maxTextWidth: 184, wordCap: 440 });

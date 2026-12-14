@@ -21,7 +21,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Parametric N-fold twisted ribbon aperture ring geometry.
 const RING = Object.freeze({

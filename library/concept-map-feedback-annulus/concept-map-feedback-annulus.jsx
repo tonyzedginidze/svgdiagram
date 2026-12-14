@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, TextLines, TYPE_SCALE, accentShade, itemColors, mixHex, pointOnCircle, sectorPath, styleText, useTheme, wrapLines } from "svgdiagram/kit";
+import { Connector, TextLines, TYPE_SCALE, accentShade, itemColors, mixHex, pointOnCircle, sectorPath, styleText, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 export function measure({ nodes, edges }, measureText, options) {
   const stations = [];

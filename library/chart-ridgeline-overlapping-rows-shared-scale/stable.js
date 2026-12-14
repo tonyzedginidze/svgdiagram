@@ -8,7 +8,7 @@ import {
   optionalUnit,
   seriesSchema,
   validSeries,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutRidgeline, RidgelineBody } from "./chart-ridgeline-overlapping-rows-shared-scale.jsx";
 
 export const id = "chart-ridgeline-overlapping-rows-shared-scale";

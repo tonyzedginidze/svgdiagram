@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, Pill, StyleCard, Surface, TextLines, cardShadowReach, evenCeil, itemColors, layoutLinkedGraph, measureLines, measurePill, styleGeometry, styleText,
   useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const CARDINALITIES = Object.freeze(["one", "zero-or-one", "one-or-many", "zero-or-many"]);
 export const FIELD_KINDS = Object.freeze(["primary", "foreign"]);

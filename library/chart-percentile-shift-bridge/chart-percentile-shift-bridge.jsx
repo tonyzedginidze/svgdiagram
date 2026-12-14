@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, DASHES, LegendItem, Marker, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, markerExtent,
   measureLegendItem, mixHex, readableInk, roundCoordinate, sampleQuantile, seriesColors, styleText, sumAmounts, useTheme, valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const VIEW = Object.freeze({ width: 452, height: 245, gap: 49, strip: 157, pad: 15, legendGap: 17 });
 const RANKS = [10, 25, 50, 75, 90];

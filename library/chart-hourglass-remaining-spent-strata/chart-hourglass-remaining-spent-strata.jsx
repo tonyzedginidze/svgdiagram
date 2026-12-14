@@ -2,7 +2,7 @@ import React from "react";
 import {
   CALLOUT, Callout, Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, itemColors, measureCallout, mixHex, rampColors, roundCoordinate, scopedId, shareTexts,
   sumAmounts, useTheme, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The glass: each bulb's half-width at its plate and at the neck, its height, the radius rounding it into the plate,
 // the wall between the outline and the sand, and how sharply the waist flares.

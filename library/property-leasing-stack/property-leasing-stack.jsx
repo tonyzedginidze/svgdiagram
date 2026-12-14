@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, mixHex, seriesColors,
   styleText, sumAmounts, useTheme, valuePosition,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const FLOOR = Object.freeze({ pitch: 39, depth: 9, face: 228, height: 31 });
 

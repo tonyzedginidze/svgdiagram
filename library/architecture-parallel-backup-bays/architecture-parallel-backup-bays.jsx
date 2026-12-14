@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, StyleSolid, Surface, TextLines, TitleBlock, TYPE_SCALE, amountFormatter,
   decimalIntegerGrid, evenCeil, markerExtent, mixHex, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const BAY = Object.freeze({ inner: 111, branch: 37, gap: 22, end: 16, pad: 8, rise: 69, depth: 12, thickness: 5 });
 

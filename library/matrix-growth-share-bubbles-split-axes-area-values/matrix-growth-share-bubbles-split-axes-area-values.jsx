@@ -19,7 +19,7 @@ import {
   mixHex,
   readableInk,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The data area inside the frame at the balanced type size; it grows with larger type and widens for tick labels that need more room.
 const PLOT = Object.freeze({ width: 440, height: 320 });

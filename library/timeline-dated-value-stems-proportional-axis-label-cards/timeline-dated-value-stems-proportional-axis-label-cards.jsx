@@ -25,7 +25,7 @@ import {
   valuePosition,
   valueScale,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The value plot: the height of its tallest stem, the widths tried until every card is placed, and its value ticks.
 const PLOT = Object.freeze({ height: 200, minWidth: 560, widthChoices: 4, ticks: 4, tickGap: 8, yearGap: 6 });

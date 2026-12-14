@@ -21,7 +21,7 @@ import {
   visibleParts,
   wrapLines,
   styleText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const BODY = Object.freeze({ height: 320, root: 146, bend: 132, plate: 190, gap: 36,
   childBend: 126, childPlate: 154, childGap: 26, depth: 18, steps: 24, margin: 16 });

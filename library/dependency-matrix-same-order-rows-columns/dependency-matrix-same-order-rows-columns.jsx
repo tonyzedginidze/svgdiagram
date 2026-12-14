@@ -1,5 +1,5 @@
 import React from "react";
-import { layoutTextTable, TextTable } from "svgdiagram/kit";
+import { layoutTextTable, TextTable } from "svgdiagram-ai/kit";
 export function layoutDependencyMatrix({ nodes, edges }, measureText, options) {
   return layoutTextTable(
     {

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { InviteTerracesBody, layoutInviteTerraces } from "./chart-viral-invite-terraces.jsx";
 
 export const id = "chart-viral-invite-terraces";

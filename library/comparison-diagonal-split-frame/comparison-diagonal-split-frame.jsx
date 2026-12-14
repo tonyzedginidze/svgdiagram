@@ -25,7 +25,7 @@ import {
   useTheme,
   wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometry of the diagonal-split dual L-brackets, recessed bevel collar, central hub, and side cards.
 const FRAME = Object.freeze({

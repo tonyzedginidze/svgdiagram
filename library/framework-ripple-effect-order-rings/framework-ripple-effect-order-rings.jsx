@@ -2,7 +2,7 @@ import React from "react";
 import {
   Marker, Pill, Surface, TYPE_SCALE, TextLines, evenCeil, markerExtent, measurePill, mixHex, placePointLabels,
   roundCoordinate, styleGeometry, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The water: how far the surface is tilted away (a ripple's depth as a share of its width), the first ripple's half
 // width, the step to each next ripple, how far the water runs past the last one, and the tints of the water and of the

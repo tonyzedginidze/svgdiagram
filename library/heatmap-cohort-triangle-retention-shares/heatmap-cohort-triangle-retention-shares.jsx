@@ -2,7 +2,7 @@ import React from "react";
 import {
   ColorScale, LegendItem, Surface, TYPE_SCALE, TextLines, amountFormatter, evenCeil, layoutHeaderGrid, measureColorScale, measureLegendItem, measureLines, mixHex, roundCoordinate, styleGeometry,
   styleText, textOn, useTheme, valuePosition, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Cells share one pitch, sized from the widest share label. Period headings stay on one line when every one fits that
 // width, or headWidth when wider, less headInset on each side (the cells widen to hold them); otherwise every heading wraps at the widest word's width, so they all break alike

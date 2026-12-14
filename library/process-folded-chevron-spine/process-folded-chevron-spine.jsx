@@ -17,7 +17,7 @@ import {
   textOn,
   useTheme,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometry of each folded chevron wing: horizontal panel, angled rising fold, central spine cleft, and shadow.
 const WING = Object.freeze({

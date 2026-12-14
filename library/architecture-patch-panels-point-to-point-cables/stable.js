@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PatchPanelsBody, layoutPatchPanels } from "./architecture-patch-panels-point-to-point-cables.jsx";
 
 export const id = "architecture-patch-panels-point-to-point-cables";

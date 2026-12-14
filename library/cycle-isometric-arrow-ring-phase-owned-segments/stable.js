@@ -1,6 +1,6 @@
 import React from "react";
 import {
-  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram/kit";
+  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireKnownFields, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { ArrowRingBody, layoutArrowRing } from "./cycle-isometric-arrow-ring-phase-owned-segments.jsx";
 export const id = "cycle-isometric-arrow-ring-phase-owned-segments";
 const text = (maxLength) => ({ type: "string", minLength: 1, maxLength });

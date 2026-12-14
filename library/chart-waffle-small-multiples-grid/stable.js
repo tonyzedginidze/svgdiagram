@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { WaffleSmallMultiplesBody, layoutWaffleSmallMultiples } from "./chart-waffle-small-multiples-grid.jsx";
 
 export const id = "chart-waffle-small-multiples-grid";

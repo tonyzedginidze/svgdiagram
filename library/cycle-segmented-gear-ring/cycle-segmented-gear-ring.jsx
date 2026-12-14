@@ -3,7 +3,7 @@ import {
   SOLID_FACE_RADIUS, SolidShadow, StableIcon, StyleShape, StyleSolid, TYPE_SCALE, TextFitError, TextLines, accentShade, anyBoxesOverlap, castShadow, contactShadow,
   cylinderFaces, evenCeil, floorCirclePoint, intersectParts, isometricProjection, itemColors, measureLines, mixHex, prismFaceFills, ringSectorPaintOrder, roundCoordinate, styleGeometry,
   styleText, textOn, unionParts, useTheme, visibleParts, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The gear lies on the floor seen from well above: one floor unit is one page pixel across and a circle's page height is
 // TILT times its width, so the face reads nearly round while the front walls and tooth flanks still show.

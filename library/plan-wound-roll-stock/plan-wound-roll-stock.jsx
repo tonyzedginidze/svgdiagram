@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, arcPath, evenCeil, mixHex, pointOnCircle,
   scopedId, sectorPath, seriesColors, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const view={radius:105,left:19,spacing:343,depth:24,lift:13};
 const pos=([x,y])=>x+" "+y;

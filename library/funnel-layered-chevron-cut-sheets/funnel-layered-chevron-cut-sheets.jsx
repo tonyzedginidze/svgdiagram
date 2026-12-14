@@ -1,5 +1,5 @@
 import React from "react";
-import { visibleParts, TextFitError, StyleSolid, TextLines, TYPE_SCALE, styleText, rampColors, styleGeometry, useTheme, wrapLines } from "svgdiagram/kit";
+import { visibleParts, TextFitError, StyleSolid, TextLines, TYPE_SCALE, styleText, rampColors, styleGeometry, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const SHEET = Object.freeze({ width: 452, inset: 12, top: 10, taper: 25, minPitch: 84, textWidth: 180, valley: 23, thickness: 5 });
 const TREATMENT = styleGeometry({ cardFill: "solid", borderWeight: "none", shadow: "none", spacing: "compact", typography: "balanced" });

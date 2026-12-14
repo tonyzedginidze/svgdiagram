@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MultitoolBody, layoutMultitool } from "./framework-multitool-blades-adoption-angles.jsx";
 
 export const id = "framework-multitool-blades-adoption-angles";

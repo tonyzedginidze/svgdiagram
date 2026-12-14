@@ -28,7 +28,7 @@ import {
   useTheme,
   wordFitWidth,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Five unit isometric cubes arranged in a 2-2-1 V-shaped funnel: top tier (01, 02) frames an open mouth, middle tier
 // (03, 04) nests directly below and inward, and bottom apex (05) converges at [0, 0, 0].

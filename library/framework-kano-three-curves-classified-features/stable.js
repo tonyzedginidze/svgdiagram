@@ -12,7 +12,7 @@ import {
   requireObject,
   requiredText,
   validateMatrixAxis,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { KANO_KIND_IDS, KanoBody, layoutKano } from "./framework-kano-three-curves-classified-features.jsx";
 
 export const id = "framework-kano-three-curves-classified-features";

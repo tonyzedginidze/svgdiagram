@@ -28,7 +28,7 @@ import {
   useTheme,
   valueScale,
   visibleParts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The stock solid: the value axis height, the narrowest period, and how far the solid runs back into the page.
 const PLOT = Object.freeze({ height: 230, minimumPitch: 50, depth: 44 });

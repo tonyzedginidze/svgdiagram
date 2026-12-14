@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { HourglassRowBody, hourglassSand, layoutHourglassRow, minimumSand } from "./chart-hourglass-row-remaining-volume-compare.jsx";
 
 export const id = "chart-hourglass-row-remaining-volume-compare";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields,
   requireList, requireObject, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SeismographBody, layoutSeismograph } from "./chart-seismograph-drum-shock-trace.jsx";
 
 export const id = "chart-seismograph-drum-shock-trace";

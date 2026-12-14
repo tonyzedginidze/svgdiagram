@@ -9,7 +9,7 @@ import {
   useTheme,
   itemColors,
   Connector,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const UNITS = Object.freeze({
   margin: 18,
   size: 22,

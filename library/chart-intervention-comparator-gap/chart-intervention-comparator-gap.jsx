@@ -3,7 +3,7 @@ import {
   Connector, LegendItem, Marker, TextFitError, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, calendarDay, contrastRatio, decimalIntegerGrid, evenCeil,
   measureLegendItem, mixHex, rationalNumber, readableInk, roundCoordinate, seriesColors, styleText,
   useTheme, valuePosition, valueScale, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const PLOT = Object.freeze({ width: 543, maximum: 1060, height: 171, strip: 39, pad: 14, legendGap: 18 });
 const GAP_DIGITS = 8;

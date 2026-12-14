@@ -3,7 +3,7 @@ import {
   LegendItem, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, arcPath, decimalIntegerGrid, evenCeil, legendColumns, measureLegendItem, measureLines,
   mixHex, pieSlices, pointOnCircle, readableInk, roundCoordinate, scopedId, sectorPath, segmentBoxRange, seriesColors, shareTexts, spreadLabels,
   styleText, sumAmounts, textOn, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Which parts the lens enlarges: every part under `small` of the whole, at least two, adjacent, and together no more
 // than `together`, the most the lens can hold at its least magnification.

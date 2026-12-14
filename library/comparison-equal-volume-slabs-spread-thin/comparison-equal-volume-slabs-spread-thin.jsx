@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, PlotAnnotation, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, boxFaces, castShadow, contactShadow, equalAmountSums, evenCeil,
   isometricPaintOrder, measureLines, mixHex, plotAnnotationCorners, roundCoordinate, roundedPolygonPath, shadowFootprint, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor is seen from its front, above: depth (v, toward the viewer) squashes by squash and each unit of depth toward
 // the back moves shear px right, so the plinth's front edge runs straight across the page and its right end shows.

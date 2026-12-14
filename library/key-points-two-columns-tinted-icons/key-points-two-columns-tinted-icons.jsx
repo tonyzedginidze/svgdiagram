@@ -1,5 +1,5 @@
 import React from "react";
-import { Badge, Divider, Surface, TitleBlock, badgeDimensions, evenCeil, itemColors, styleGeometry, styleText, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { Badge, Divider, Surface, TitleBlock, badgeDimensions, evenCeil, itemColors, styleGeometry, styleText, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 const COLUMN = Object.freeze({ textWidth: 260, wordCap: 560 });
 export function layoutKeyPoints(points, measureText, options) {
   const treatment = styleGeometry(options), style = styleText(options), iconSize = badgeDimensions(treatment.icon).badgeSize;

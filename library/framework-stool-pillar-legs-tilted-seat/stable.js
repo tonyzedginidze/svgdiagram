@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject, requiredNumber,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { StoolBody, layoutStool } from "./framework-stool-pillar-legs-tilted-seat.jsx";
 
 export const id = "framework-stool-pillar-legs-tilted-seat";

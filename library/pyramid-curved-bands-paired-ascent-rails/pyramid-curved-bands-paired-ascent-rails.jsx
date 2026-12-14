@@ -12,7 +12,7 @@ import {
   styleShapeFills,
   useTheme,
   textOn,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const PYRAMID = Object.freeze({
   topWidth: 174,
   growth: 90,

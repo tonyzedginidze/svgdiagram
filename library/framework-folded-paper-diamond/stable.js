@@ -11,7 +11,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FoldedPaperDiamondBody, layoutFoldedPaperDiamond } from "./framework-folded-paper-diamond.jsx";
 
 export const id = "framework-folded-paper-diamond";

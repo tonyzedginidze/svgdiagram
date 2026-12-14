@@ -13,7 +13,7 @@ import {
   requiredNumber,
   requiredText,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { PersonFieldBody, layoutPersonField } from "./chart-round-person-unit-field.jsx";
 
 export const id = "chart-round-person-unit-field";

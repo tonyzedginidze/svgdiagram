@@ -23,7 +23,7 @@ import {
   textOn,
   useTheme,
   wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Left input panels, perspective fold zone, and unified multi-stripe arrow shaft.
 const LANE = Object.freeze({

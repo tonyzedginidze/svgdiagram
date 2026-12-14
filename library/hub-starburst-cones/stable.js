@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { StarburstConesBody, layoutStarburstCones } from "./hub-starburst-cones.jsx";
 
 export const id = "hub-starburst-cones";

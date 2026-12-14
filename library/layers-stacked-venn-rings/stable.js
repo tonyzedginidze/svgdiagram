@@ -7,7 +7,7 @@ import {
   requireKnownFields,
   requireList,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Body, layout } from "./layers-stacked-venn-rings.jsx";
 
 export const id = "layers-stacked-venn-rings";

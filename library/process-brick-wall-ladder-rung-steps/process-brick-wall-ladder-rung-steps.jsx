@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, boxFaces, castShadow, contactShadow, evenCeil, measureBadgeLabel,
   roundCoordinate, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A parallel view of [u, v, z] that looks at the wall's long front almost straight on: u runs right and slightly down,
 // v (the wall's thickness, toward the viewer) left and down, z straight up.

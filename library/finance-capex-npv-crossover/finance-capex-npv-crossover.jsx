@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, DASHES, Marker, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureLines, roundCoordinate, seriesColors,
   styleText, sumAmountProducts, sumAmounts, useTheme, valuePosition,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export function annualCashSchedule(projects, cashFlows) {
   return projects.map(({ label, investment }) => {

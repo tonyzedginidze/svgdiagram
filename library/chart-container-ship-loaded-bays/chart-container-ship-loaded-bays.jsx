@@ -2,7 +2,7 @@ import React from "react";
 import {
   StyleShape, StyleSolid, TYPE_SCALE, TextLines, boxFaces, cylinderFaces, evenCeil, extrusionFaces, flowRows, isometricPaintOrder, mixHex, paletteColor, prismFaceFills,
   roundCoordinate, scopedId, seriesColors, styleGeometry, styleText, sumAmounts, useTheme, wrapLines, SOLID_FACE_RADIUS,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: page px per grid unit, turned azimuth degrees from the ship's length, seen from elevation degrees above.
 const VIEW = Object.freeze({ scale: 30, azimuth: 20, elevation: 30 });

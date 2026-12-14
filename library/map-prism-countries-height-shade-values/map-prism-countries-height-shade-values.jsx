@@ -2,7 +2,7 @@ import React from "react";
 import {
   ColorScale, PlotAnnotation, Surface, TYPE_SCALE, TextLines, TitleBlock, amountFormatter, evenCeil, extrudedWalls, geographicMap, measureColorScale,
   measureLines, mixHex, placePointLabels, plotAnnotationCorners, roundCoordinate, styleGeometry, useTheme, valuePosition, wrapEyebrow, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The map: its projected width, the room it keeps around the framed countries, how far the ground is tilted away (the
 // share of its depth that stays on the page), the tallest solid, and the smallest island that is raised with its country.

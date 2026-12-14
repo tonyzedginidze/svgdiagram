@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, Pill, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, measurePill, mixHex, offsetBand, roundCoordinate, scopedId, seriesColors, spreadLabels,
   styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The band's centerline, in units of the knot's mean radius: r = 1 + depth cos nt at the clockwise angle
 // PI / n + t - sweep / n sin nt from 12 o'clock. Wherever sweep cos nt > 1 the band runs backwards, so each period swings

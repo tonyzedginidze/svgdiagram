@@ -23,7 +23,7 @@ import {
   useTheme,
   wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The widest range may be at most this many times the narrowest, so the narrowest still spans a readable bracket.
 export const RANGE_SPREAD = 10;

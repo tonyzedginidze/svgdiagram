@@ -2,7 +2,7 @@ import React from "react";
 import {
   Avatar, BADGE_SIZES, accentTint, Badge, Connector, Marker, Surface, TitleBlock, descendantTree, evenCeil, flattenTree, foundingUnion, itemColors, lifespanText,
   markerDimensions, measureAvatar, measureBadgeLabel, spreadTree, stackOffsets, styleGeometry, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A person's caption under their avatar: the name over the lifespan, widening for one long word.
 const CAPTION = Object.freeze({ maxWidth: 112, wordCap: 360 });

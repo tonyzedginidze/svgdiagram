@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, SolidShadow, StyleShape, StyleSolid, TYPE_SCALE, TextLines, amountFormatter, contactShadow, cylinderFaces, diagonalFloorPoint, evenCeil, extrusionFaces,
   floorCirclePoint, isometricProjection, measurePill, mixHex, paletteColor, prismFaceFills, unionParts, SOLID_FACE_RADIUS, ringSectorFaces, ringSectorPaintOrder, roundCoordinate, scopedId, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor recedes unitX px across and unitY px down per grid unit; a tower rises unitZ px per unit of height.
 const VIEW = Object.freeze({ unitX: 0.8, unitY: 0.4, unitZ: 1 });

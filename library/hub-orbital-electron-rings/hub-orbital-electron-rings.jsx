@@ -19,7 +19,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Four-axis orbital rings, central nucleus medallion, and dimensional satellite spheres.
 const ORBIT = Object.freeze({

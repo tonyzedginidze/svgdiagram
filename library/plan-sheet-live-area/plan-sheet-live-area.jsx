@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Surface, TitleBlock, amountFormatter, mixHex, readableInk, styleText, sumAmounts, useTheme, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, Surface, TitleBlock, amountFormatter, mixHex, readableInk, styleText, sumAmounts, useTheme, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 export function layoutSheetLiveArea({ width: w, height: h, bleed, inset, unit }, measureText, options) {
   const amount = amountFormatter([w, h, bleed, inset]);

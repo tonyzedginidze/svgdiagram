@@ -2,7 +2,7 @@ import React from "react";
 import {
   Callout, Connector, SolidShadow, StyleShape, StyleSolid, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TextLines, amountFormatter, boxFaces, contactShadow, evenCeil, extrusionFaces,
   itemColors, measureCallout, mixHex, paletteColor, roundCoordinate, spreadLabels, styleGeometry, styleText, sumAmounts, uprightFaceTransform, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view: page px per grid unit, turned azimuth degrees from the case's length, seen from elevation degrees above.
 const VIEW = Object.freeze({ scale: 34, azimuth: 16, elevation: 32 });

@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredText, requiredIcon, optionalText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredText, requiredIcon, optionalText } from "svgdiagram-ai/kit";
 import { TriangleBody, layoutTriangle } from "./framework-triangle-corner-cards-center-label.jsx";
 
 export const id = "framework-triangle-corner-cards-center-label";

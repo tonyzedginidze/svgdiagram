@@ -13,7 +13,7 @@ import {
   styleText,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CONFUSION, CYNEFIN_DOMAINS } from "./domains.js";
 
 // The domain field: its inset in the panel, how far each boundary's S-curve bows (bend is the Bézier control offset,

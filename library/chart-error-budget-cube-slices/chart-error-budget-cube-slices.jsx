@@ -3,7 +3,7 @@ import {
   Connector, Pill, STATUS_TONES, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, accentTint, amountFormatter, boxFaces, castShadow, contactShadow,
   decimalIntegerGrid, evenCeil, isometricPaintOrder, measurePill, rationalNumber, roundCoordinate, scopedId, shadowFootprint, styleGeometry, styleText, sumAmountProducts,
   sumAmounts, unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px per window day along the time axis (right and slightly down), per cube of depth (toward the viewer, down and
 // left) and per cube of height.

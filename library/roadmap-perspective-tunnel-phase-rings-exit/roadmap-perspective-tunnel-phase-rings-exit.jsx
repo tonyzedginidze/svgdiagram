@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Badge, Connector, Marker, Pill, SOLID_FACE_RADIUS, StyleShape, TYPE_SCALE, TextFitError, TextLines, countShareText, evenCeil, markerExtent, measureBadgeLabel,
   measurePill, mixHex, prismFaceFills, roundCoordinate, scopedId, spreadLabels, styleGeometry, styleText, sumAmounts, textOn, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Pixels per world unit at the mouth (depth 1), where the eye stands across and up from the tunnel's axis, and how large
 // the exit appears beside the mouth, which sets the tunnel's total depth.

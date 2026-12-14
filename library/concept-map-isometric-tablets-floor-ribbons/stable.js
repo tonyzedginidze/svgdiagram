@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, conceptLevels, conceptMapInstruction, conceptMapSchema, presentationInstruction, presentationText,
   requireKnownFields, validConceptMap,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { IsometricConceptMapBody, layoutIsometricConceptMap } from "./concept-map-isometric-tablets-floor-ribbons.jsx";
 
 export const id = "concept-map-isometric-tablets-floor-ribbons";

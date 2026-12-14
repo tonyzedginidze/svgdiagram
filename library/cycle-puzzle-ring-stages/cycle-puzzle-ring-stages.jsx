@@ -3,7 +3,7 @@ import {
   BADGE_SIZES, Badge, Connector, Marker, Surface, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent,
   measureBadgeLabel, mixHex, pointOnCircle, rampColors, roundCoordinate, scopedId, seriesColors, spreadLabels, styleGeometry,
   styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Sculpted annular jigsaw ring geometry around (0, 0). Each of the N stages occupies a 360/N-degree curved annular
 // sector with an exact C1-continuous tangent-arc tab protruding clockwise into the next stage's matching socket,

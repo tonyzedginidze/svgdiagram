@@ -2,7 +2,7 @@ import React from "react";
 import {
   TYPE_SCALE, TextLines, amountFormatter, accentTint, evenCeil, insidePolygon, mixHex, prismFaceFills, roundCoordinate, roundedPolygonPath, scopedId, seriesColors,
   styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // One school fish facing right, centered on its cell: a folded diamond body over a notched tail, a dot for its eye, and
 // how far it reaches either side of its center and above or below it.

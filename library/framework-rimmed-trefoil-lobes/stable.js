@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RimmedTrefoilBody, layoutRimmedTrefoil } from "./framework-rimmed-trefoil-lobes.jsx";
 
 export const id = "framework-rimmed-trefoil-lobes";

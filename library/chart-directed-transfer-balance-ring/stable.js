@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { TransferBalanceRingBody, layoutTransferBalanceRing } from "./chart-directed-transfer-balance-ring.jsx";
 
 export const id = "chart-directed-transfer-balance-ring";

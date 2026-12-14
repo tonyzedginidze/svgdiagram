@@ -3,7 +3,7 @@ import {
   Badge, CALLOUT_MARKER, Callout, SolidShadow, StyleSolid, Surface, TITLE_BLOCK_STYLE, TYPE_SCALE, TextFitError, TextLines, accentTint, badgeDimensions,
   castShadow, contactShadow, cylinderFaces, evenCeil, floorCirclePoint, intersectParts, isometricProjection, markerExtent, measureCallout, measureLines, rampColors,
   ringSectorFaces, roundCoordinate, styleGeometry, styleText, unionParts, useTheme, visibleParts, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The floor seen from above at a fixed tilt: a floor circle of radius r shows r across and TILT times r tall on the page,
 // so the S keeps its true curvature while the band's walls and the hubs' rims show their thickness.

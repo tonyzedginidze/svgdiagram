@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SerpentineArchPinsBody, layoutSerpentineArchPins } from "./process-serpentine-arch-pins.jsx";
 
 export const id = "process-serpentine-arch-pins";

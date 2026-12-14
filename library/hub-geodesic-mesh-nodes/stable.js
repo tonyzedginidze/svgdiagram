@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { GeodesicMeshNodesBody, layoutGeodesicMeshNodes } from "./hub-geodesic-mesh-nodes.jsx";
 
 export const id = "hub-geodesic-mesh-nodes";

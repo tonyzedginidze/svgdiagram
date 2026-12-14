@@ -17,7 +17,7 @@ import {
   useTheme,
   textOn,
   evenCeil,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const SYNC = {
   labelWidth: 104,
   inner: 70,

@@ -11,7 +11,7 @@ import {
   presentationInstruction,
   sumAmounts,
   optionalUnit,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   WaffleBody,
   layoutWaffle,

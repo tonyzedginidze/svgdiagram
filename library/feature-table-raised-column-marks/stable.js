@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText,
   requireAllOrNone, requireChoice, requireList, requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FeatureTableBody, layoutFeatureTable } from "./feature-table-raised-column-marks.jsx";
 
 export const id = "feature-table-raised-column-marks";

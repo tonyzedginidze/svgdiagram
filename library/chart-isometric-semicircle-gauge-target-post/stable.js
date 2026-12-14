@@ -3,7 +3,7 @@ import {
   DESIGN_STYLE_OPTIONS,
   STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText,
   requireKnownFields, requireObject, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SemicircleGaugeBody, layoutSemicircleGauge } from "./chart-isometric-semicircle-gauge-target-post.jsx";
 
 export const id = "chart-isometric-semicircle-gauge-target-post";

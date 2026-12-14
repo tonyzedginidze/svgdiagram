@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Marker, SOLID_FACE_RADIUS, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentShade, evenCeil, markerExtent, measureLines, mixHex, monotoneTangents,
   prismFaceFills, roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wordFitWidth, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Each px of depth recedes shear px right and squash px up; a rise steeper than squash / shear turns its slope away.
 const VIEW = Object.freeze({ shear: 0.34, squash: 0.42 });

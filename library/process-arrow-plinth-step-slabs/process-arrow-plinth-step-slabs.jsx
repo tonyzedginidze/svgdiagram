@@ -25,7 +25,7 @@ import {
   useTheme,
   wrapEyebrow,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Upright step monolith geometry: front face width bounds, horizontal text padding, vertical clearances around the top
 // number badge and bottom icon badge, extruded slab depth, and spacing between adjacent slabs.

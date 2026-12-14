@@ -2,7 +2,7 @@ import React from "react";
 import {
   Divider, LegendItem, PROGRESS_BAR_SIZES, ProgressBar, StyleCard, TextLines, accentPaint,
   evenCeil, flowRows, measureLegendItem, measureProgressLabel, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Attribute labels grow for whole words without reducing the shared bar scale.
 const ATTRIBUTE = Object.freeze({ minWidth: 96, maxWidth: 160, wordCap: 360 });

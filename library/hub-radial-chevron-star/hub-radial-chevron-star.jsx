@@ -24,7 +24,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Faceted radial star-chevron wheel, central hub medallion, and outer V-notch icon cradles.
 const STAR = Object.freeze({

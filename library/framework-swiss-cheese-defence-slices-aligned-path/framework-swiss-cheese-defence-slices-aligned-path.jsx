@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Connector, Surface, TextLines, TYPE_SCALE, evenCeil, mixHex, roundCoordinate, useTheme, wrapLines, wrapTitleBlock, TitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A slice standing across the hazard's path: the width and rise of its slanted face, its height, its thickness along
 // the path, and the pitch from one slice to the next.

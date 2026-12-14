@@ -10,7 +10,7 @@ import {
   requiredExactText,
   requiredNumber,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CoverageClockBody, DAY_MINUTES, coverageOf, layoutCoverageClock } from "./coverage-clock-team-rings-handoff-bridges.jsx";
 
 export const id = "coverage-clock-team-rings-handoff-bridges";

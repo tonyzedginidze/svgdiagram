@@ -7,7 +7,7 @@ import {
   requireList,
   requiredText,
   requireDistinctText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutDiagram, DiagramBody } from "./cycle-entry-rail-phase-ring.jsx";
 export const id = "cycle-entry-rail-phase-ring";
 const text = (maxLength) => ({ type: "string", minLength: 1, maxLength });

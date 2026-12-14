@@ -7,7 +7,7 @@ import {
   itemColors,
   amountFormatter,
   Connector,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const BAR = Object.freeze({
   margin: 18,
   wing: 236,

@@ -1,5 +1,5 @@
 import React from "react";
-import {TYPE_SCALE, itemColors, styleText,TitleBlock,wrapTitleBlock,sectorPath,scopedId,useTheme,mixHex,evenCeil} from "svgdiagram/kit";
+import {TYPE_SCALE, itemColors, styleText,TitleBlock,wrapTitleBlock,sectorPath,scopedId,useTheme,mixHex,evenCeil} from "svgdiagram-ai/kit";
 const RING=Object.freeze({band:30,overlap:18,inset:12,margin:18});
 export function layoutMutualRings(parameters,measureText, options = {}){
  const blocks=parameters.nodes.map(node=>wrapTitleBlock(node,{maxWidth:130,wordCap:Infinity,measureText,style:{title:styleText(options).title,description:TYPE_SCALE.small,gap:7}}));

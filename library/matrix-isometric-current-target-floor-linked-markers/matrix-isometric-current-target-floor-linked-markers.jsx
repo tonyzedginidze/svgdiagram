@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, StyleSolid, StyleShape, TextLines, TitleBlock, Connector, Marker, TextFitError, wrapLines, wrapTitleBlock, measureMarkerLabel, markerExtent, isometricProjection, prismFaces, segmentBoxRange, intersectParts, useTheme, itemColors, mixHex, styleGeometry, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, StyleSolid, StyleShape, TextLines, TitleBlock, Connector, Marker, TextFitError, wrapLines, wrapTitleBlock, measureMarkerLabel, markerExtent, isometricProjection, prismFaces, segmentBoxRange, intersectParts, useTheme, itemColors, mixHex, styleGeometry, evenCeil } from "svgdiagram-ai/kit";
 const FLOOR=Object.freeze({size:220,thickness:18,margin:22,ledgerGap:38,ledgerWidth:205,markerGap:5});
 export function layoutMovementFloor(parameters,measureText, options = {}){
  const wrap=(text,style,width)=>wrapLines(text,{style,maxWidth:width,wordCap:Infinity,measureText}),project=isometricProjection({x:0,y:0,unitX:1,unitZ:1}),at=(x,y)=>project([FLOOR.size*x/100,FLOOR.size*(1-y/100),0]),s=FLOOR.size,h=s/Math.sqrt(3),face=prismFaces(project,[[0,0],[s,0],[s,s],[0,s]],-FLOOR.thickness,FLOOR.thickness),names=parameters.quadrants.map(text=>wrap(text,styleText(options).title,128)),captions=[];

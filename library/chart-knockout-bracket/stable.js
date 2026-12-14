@@ -9,7 +9,7 @@ import {
   requireObject,
   requiredExactText,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { KnockoutBracketBody, bracketRounds, layoutKnockoutBracket } from "./chart-knockout-bracket.jsx";
 
 export const id = "chart-knockout-bracket";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil,
   mixHex, prismFaceFills, readableInk, roundCoordinate, seriesColors, styleGeometry, styleText, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const STOCK = Object.freeze({ span: 432, depth: 32, slope: 0.47, tray: 6, block: 36, gutter: 16, swatchArea: 14, tableau: 28 });
 

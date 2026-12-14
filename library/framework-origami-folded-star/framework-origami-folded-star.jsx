@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, BADGE_SIZES, Connector, LINE_WIDTHS, Marker, SolidShadow, Surface, TYPE_SCALE, TextLines, evenCeil, markerExtent, measureMarkerLabel, mixHex, pointOnCircle,
   roundCoordinate, seriesColors, spreadLabels, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The shared score scale: a point's length beyond the star's body (the valley circle) is its score times STAR.step.
 export const SCORE = Object.freeze({ min: 1, max: 5 });

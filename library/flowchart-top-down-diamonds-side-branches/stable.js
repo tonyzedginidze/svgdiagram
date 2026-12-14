@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, FLOW_NODE_KINDS, STABLE_RESPONSE_PROPERTIES, branchingFlow, presentationInstruction, presentationText, requireChoice, requireList, requireObject,
   requiredText, validFlowEdge,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FLOW_LIMITS, FlowchartBody, layoutFlowchart } from "./flowchart-top-down-diamonds-side-branches.jsx";
 
 export const id = "flowchart-top-down-diamonds-side-branches";

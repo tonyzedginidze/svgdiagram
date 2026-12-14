@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { FACES, PIECES_PER_FACE, PuzzleCubeBody, layoutPuzzleCube } from "./framework-jigsaw-puzzle-cube.jsx";
 
 export const id = "framework-jigsaw-puzzle-cube";

@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Marker, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, markerExtent, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, Marker, StyleCard, Surface, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, markerExtent, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // Fixed categorical anchors preserve each supplied choice between its own human descriptor pair.
 const PROFILE = Object.freeze({ contextWidth: 188, descriptorWidth: 172, laneLength: 180, headerWidth: 78, labelGap: 8, captionGap: 8, wordCap: 340 });

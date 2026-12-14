@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, sumAmounts, countedFishboneInstruction, countedFishboneSchema, presentationInstruction, validCountedFishbone,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CellBladesBody, layoutCellBlades } from "./fishbone-cell-blades.jsx";
 
 export const id = "fishbone-cell-blades";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText,
   requireDistinctText, requireKnownFields, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ClassificationThresholdTradeoffBody, layoutClassificationThresholdTradeoff } from "./chart-classification-threshold-tradeoff.jsx";
 
 export const id = "chart-classification-threshold-tradeoff";

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { CapsuleWrappingArrowsBody, layoutCapsuleWrappingArrows } from "./process-capsule-wrapping-arrows.jsx";
 
 export const id = "process-capsule-wrapping-arrows";

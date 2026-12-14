@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, PERSON_SCHEMA, PERSON_INSTRUCTION, validPerson, settlePeople, requireKnownFields, requireList, requiredExactText, requiredText, presentationInstruction, presentationText, requireDistinctText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, PERSON_SCHEMA, PERSON_INSTRUCTION, validPerson, settlePeople, requireKnownFields, requireList, requiredExactText, requiredText, presentationInstruction, presentationText, requireDistinctText } from "svgdiagram-ai/kit";
 import { DualLeadsBody, layoutDualLeads } from "./org-chart-dual-leads-overlapping-report-fields.jsx";
 
 export const id = "org-chart-dual-leads-overlapping-report-fields";

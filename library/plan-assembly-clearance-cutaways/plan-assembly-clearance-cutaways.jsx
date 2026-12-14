@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, StyleSolid, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, boxFaces, evenCeil,
   mixHex, readableInk, roundCoordinate, seriesColors, styleGeometry, styleText, sumAmounts, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const SLOT = Object.freeze({ width: 416, depth: 28, slope: 0.48, lip: 5, piece: 23, wall: 8, row: 98, pad: 13, gap: 35 });
 

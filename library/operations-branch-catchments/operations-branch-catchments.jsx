@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Connector, Marker, TextLines, TYPE_SCALE, amountFormatter, badgeDimensions, evenCeil, markerExtent, measureBadgeLabel,
   measureLines, mixHex, placePointLabels, roundCoordinate, seriesColors, styleText, useTheme, valuePosition, voronoiCells,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { assignBranchIndexes } from "./branch-assignments.js";
 
 const VIEW = { left: 13, top: 11, size: 239, ledger: 278 };

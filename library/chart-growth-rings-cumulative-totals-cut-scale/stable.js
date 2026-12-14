@@ -11,7 +11,7 @@ import {
   requireDistinctText,
   optionalUnit,
   sumAmounts,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { layoutGrowthRings, GrowthRingsBody } from "./chart-growth-rings-cumulative-totals-cut-scale.jsx";
 
 export const id = "chart-growth-rings-cumulative-totals-cut-scale";

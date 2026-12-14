@@ -2,7 +2,7 @@ import React from "react";
 import {
   STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, castShadow, contactShadow, countShareText, evenCeil,
   extrusionFaces, mixHex, paletteColor, roundCoordinate, scopedId, seededRandom, styleGeometry, styleText, sumAmounts, unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // How many squares a bar may hold, the row counts it may break into (in order of preference) and its column range.
 export const BAR = Object.freeze({ squares: { min: 12, max: 40 }, rows: [4, 3, 5], columns: { min: 3, max: 10 } });

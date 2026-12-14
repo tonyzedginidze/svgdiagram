@@ -1,5 +1,5 @@
 import React from "react";
-import { StyleCard, StyleShape, TextLines, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines } from "svgdiagram/kit";
+import { StyleCard, StyleShape, TextLines, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, measureLines, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines } from "svgdiagram-ai/kit";
 
 export const INDUSTRY_KINDS = Object.freeze(["entrants", "suppliers", "buyers", "substitutes", "rivalry"]);
 const ROLES = Object.freeze({ entrants: "Threat of new entrants", suppliers: "Bargaining power of suppliers", buyers: "Bargaining power of buyers", substitutes: "Threat of substitutes", rivalry: "Rivalry among existing competitors" });

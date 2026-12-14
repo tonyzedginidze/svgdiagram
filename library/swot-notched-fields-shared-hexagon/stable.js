@@ -7,7 +7,7 @@ import {
   requireKnownFields,
   SWOT_PARTS,
   validateSwot,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   layoutDiagram,
   DiagramBody,

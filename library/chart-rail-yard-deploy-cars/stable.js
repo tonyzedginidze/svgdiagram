@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireChoice, requireDistinctText,
   requireKnownFields, requireList, requireObject, requiredExactText, requiredNumber, requiredText, validPeriods,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RailYardBody, layoutRailYard } from "./chart-rail-yard-deploy-cars.jsx";
 
 export const id = "chart-rail-yard-deploy-cars";

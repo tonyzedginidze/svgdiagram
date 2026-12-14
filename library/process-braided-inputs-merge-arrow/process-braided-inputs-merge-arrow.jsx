@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Surface, TYPE_SCALE, TextLines, amountFormatter, badgeDimensions, evenCeil, measureLines, mixHex, offsetBand, roundCoordinate, roundedPolygonPath, roundedRectPath,
   scopedId, seriesColors, shareTexts, sharesOf, styleText, sumAmounts, textOn, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The panel the strands braid on: its inset around everything drawn. Crossing gaps are painted in its color.
 const PANEL = Object.freeze({ padding: 20 });

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalTimeLabel, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList,
   requireObject, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ZSwitchbackBandBody, layoutZSwitchbackBand } from "./roadmap-z-switchback-band.jsx";
 
 export const id = "roadmap-z-switchback-band";

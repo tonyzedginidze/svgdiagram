@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, TitleBlock, TextLines, wrapTitleBlock, wrapLines, useTheme, itemColors, mixHex, textOn, readableInk, evenCeil } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, TitleBlock, TextLines, wrapTitleBlock, wrapLines, useTheme, itemColors, mixHex, textOn, readableInk, evenCeil } from "svgdiagram-ai/kit";
 const RIBBON=Object.freeze({margin:18,padding:26,preferredWidth:132,seam:36,rise:28,numberGap:14});
 export function layoutSweptRibbon(parameters,measureText, options = {}){
  const stages=parameters.stages.map((stage,i)=>({block:wrapTitleBlock(stage,{maxWidth:RIBBON.preferredWidth,wordCap:Infinity,measureText,style:{title:styleText(options).title,description:TYPE_SCALE.body,gap:8}}),number:wrapLines(String(i+1).padStart(2,'0'),{maxWidth:54,wordCap:54,style:TYPE_SCALE.display,measureText})}));

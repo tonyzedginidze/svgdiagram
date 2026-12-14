@@ -12,7 +12,7 @@ import {
   requireDistinctText,
   validNumericAxis,
   requiredNumber,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import {
   layoutMovementMatrix,
   MovementMatrixBody,

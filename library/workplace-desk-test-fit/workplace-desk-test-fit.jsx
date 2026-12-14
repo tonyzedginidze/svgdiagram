@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Connector, TextLines, TYPE_SCALE, amountFormatter, badgeDimensions, boxesOverlap, evenCeil,
   measureBadgeLabel, measureLines, roundCoordinate, scopedId, seriesColors, styleText, useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 export const DESK_BANK = { bayWidth: 1.4, depth: 2.4 };
 const BADGE_SIZE = badgeDimensions("xs").badgeSize;

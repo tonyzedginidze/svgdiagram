@@ -2,7 +2,7 @@ import React from "react";
 import {
   Surface, TYPE_SCALE, TextLines, accentPaint, evenCeil, measureLines, rampColors, roundCoordinate,
   scopedId, seriesColors, styleText, textOn, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Chevron arch silhouette geometry.
 const ARCH = Object.freeze({

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Pill, STATUS_TONES, SolidShadow, StyleSolid, Surface, TYPE_SCALE, TextLines, accentShade, amountFormatter, boxFaces, evenCeil, isometricPaintOrder, measurePill,
   roundCoordinate, scopedId, styleGeometry, styleText, unionParts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Page px per grid cell along a terrace (right and slightly down), toward the viewer (left and down) and up.
 const VIEW = Object.freeze({ u: [21, 6], v: [-13, 10], z: 19 });

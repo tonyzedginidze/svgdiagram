@@ -8,7 +8,7 @@ import {
   requireList,
   requireObject,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Body, layoutPinwheel } from "./cycle-pinwheel-folded-blades.jsx";
 
 export const id = "cycle-pinwheel-folded-blades";

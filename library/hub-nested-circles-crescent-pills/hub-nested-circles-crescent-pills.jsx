@@ -1,5 +1,5 @@
 import React from "react";
-import { Badge, Pill, Surface, TextLines, badgeDimensions, evenCeil, flowRows, itemColors, measurePill, styleGeometry, styleShapeFills, styleText, textOn, useTheme, wrapLines } from "svgdiagram/kit";
+import { Badge, Pill, Surface, TextLines, badgeDimensions, evenCeil, flowRows, itemColors, measurePill, styleGeometry, styleShapeFills, styleText, textOn, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const HUB = Object.freeze({ maxWidth: 140, wordCap: 360, minRadius: 60 });
 const CRESCENT = Object.freeze({ labelWidth: 220, wordCap: 440, boundaryGap: 14, edge: 1.5 });

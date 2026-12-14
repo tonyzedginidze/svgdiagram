@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, GRID_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, GRID_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireList, requireObject, requiredText } from "svgdiagram-ai/kit";
 import { TakeawayCardsBody, layoutTakeawayCards } from "./cards-numbered-takeaways-footnotes.jsx";
 export const id = "cards-numbered-takeaways-footnotes";
 export const systemInstruction = `Show three to six parallel takeaways or principles, each with a distinct title of 1–36 characters and an explanation of 1–120 characters. Preserve supplied order. The renderer adds structural labels 01 through the count to identify reading position, not quantity, rank, priority or process dependencies. Use supplied facts and established qualitative knowledge for explanations; never invent numbers, dates, people or source claims. Each takeaway may independently include a supplied footnote of 1–20 characters as a short contextual label. Preserve supplied footnotes exactly; omit absent ones. Do not infer durations, owners, categories or citations to fill missing notes. ${presentationInstruction("that names the takeaways")}`;

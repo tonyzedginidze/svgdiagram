@@ -2,7 +2,7 @@ import React from "react";
 import {
   BADGE_SIZES, Connector, Pill, StyleCard, StyleNodeCard, Surface, TitleBlock,
   cardShadowReach, evenCeil, itemColors, measurePill, styleGeometry, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const CARD = Object.freeze({ minWidth: 140, maxWidth: 220, wordCap: 380 });
 const PROCESS = Object.freeze({ minWidth: 180, maxWidth: 270, wordCap: 440 });

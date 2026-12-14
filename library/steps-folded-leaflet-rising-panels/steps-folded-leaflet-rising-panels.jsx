@@ -2,7 +2,7 @@ import React from "react";
 import {
   SOLID_FACE_RADIUS, SolidShadow, StableIcon, StyleShape, StyleSolid, TYPE_SCALE, TextLines, accentTint, evenCeil, isometricProjection, mixHex, prismFaceFills, roundCoordinate,
   seriesColors, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The view looks at the panels straight on from above: a unit along the sheet is a page pixel across, a unit of depth
 // toward the viewer depth px down the page.

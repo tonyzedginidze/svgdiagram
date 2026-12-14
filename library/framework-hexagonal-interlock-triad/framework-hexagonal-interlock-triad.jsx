@@ -18,7 +18,7 @@ import {
   styleText,
   useTheme,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometric constants for the 3-fold rotationally symmetric interlocking hexagonal triad.
 const HEX = Object.freeze({

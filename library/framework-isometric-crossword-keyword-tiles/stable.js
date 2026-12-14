@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { crosswordGrid } from "./crossword-grid.js";
 import { CrosswordTilesBody, layoutCrosswordTiles } from "./framework-isometric-crossword-keyword-tiles.jsx";
 

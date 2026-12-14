@@ -1,5 +1,5 @@
 import React from "react";
-import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList, requiredText } from "svgdiagram/kit";
+import { DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, presentationInstruction, presentationText, requireChoice, requireDistinctText, requireKnownFields, requireList, requiredText } from "svgdiagram-ai/kit";
 import { DoubleDiamondBody, layoutDoubleDiamond } from "./framework-double-diamond-shared-definition.jsx";
 export const id = "framework-double-diamond-shared-definition";
 const STAGES = Object.freeze(["discover", "define", "develop", "deliver"]), MILESTONES = Object.freeze(["challenge", "definition", "outcome"]);

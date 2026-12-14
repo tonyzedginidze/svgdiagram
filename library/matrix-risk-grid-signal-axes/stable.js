@@ -9,7 +9,7 @@ import {
   requireObject,
   requiredExactText,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { RiskRubricBody, layoutRiskRubric } from "./matrix-risk-grid-signal-axes.jsx";
 
 export const id = "matrix-risk-grid-signal-axes";

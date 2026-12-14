@@ -3,7 +3,7 @@ import {
   Icon, Pill, TYPE_SCALE, TitleBlock, accentPaint, evenCeil, itemColors, measurePill, mixHex,
   offsetBand, rampColors, roundCoordinate, scopedId, styleGeometry, styleText, useTheme,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Radii, band half-widths, and spacing for the three braided circular loops.
 const LOOP = Object.freeze({

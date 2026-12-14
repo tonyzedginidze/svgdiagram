@@ -1,5 +1,5 @@
 import React from "react";
-import { TYPE_SCALE, styleText, StyleSolid, TextLines, Connector, wrapLines, amountFormatter, itemColors, mixHex, styleGeometry, useTheme, evenCeil, roundCoordinate, TextFitError } from "svgdiagram/kit";
+import { TYPE_SCALE, styleText, StyleSolid, TextLines, Connector, wrapLines, amountFormatter, itemColors, mixHex, styleGeometry, useTheme, evenCeil, roundCoordinate, TextFitError } from "svgdiagram-ai/kit";
 const TAPER = Object.freeze({ maximumHeight: 220, minimumPitch: 156, depthX: 32, depthY: -19, headingGap: 8, datumGap: 18, margin: 16 });
 export function layoutTaperSections(parameters, measureText, options = {}) {
  const format = amountFormatter(parameters.stages.map(({ value }) => value));

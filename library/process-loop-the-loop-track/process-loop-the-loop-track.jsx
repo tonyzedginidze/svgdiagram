@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, Marker, SOLID_FACE_RADIUS, SolidShadow, StyleShape, Surface, TYPE_SCALE, TextLines, accentTint, badgeDimensions, evenCeil, extrudedWalls, itemColors,
   markerExtent, mixHex, offsetBand, prismFaceFills, roundCoordinate, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The track is a band of one width standing upright in the page, its thickness receding along wall (a page vector, up
 // and right under the shared light): lit top walls show along its upward edges, shaded side walls along edges facing

@@ -3,7 +3,7 @@ import {
   Avatar, BADGE_SIZES, Surface, TextLines, TitleBlock, TYPE_SCALE,
   accentShade, anyBoxesOverlap, evenCeil, itemColors, measureAvatar, personAvatar, personText, placeRadialLabel, pointOnCircle,
   radialBounds, rampColors, roundCoordinate, sectorPath, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Member and leader text widths, widened up to wordCap for one long word.
 const LABEL = Object.freeze({ maxWidth: 112, wordCap: 300 });

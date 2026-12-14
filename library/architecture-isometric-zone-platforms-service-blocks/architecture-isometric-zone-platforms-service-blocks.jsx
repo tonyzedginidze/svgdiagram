@@ -27,7 +27,7 @@ import {
   wrapEyebrow,
   wrapLines,
   flatFaceTransform,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // A service draws as a solid block; a store (a database, cache or index that keeps data) as a cylinder, by convention.
 export const NODE_KINDS = Object.freeze(["service", "store"]);

@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalText, optionalTimeLabel, presentationInstruction, presentationText, requireAllOrNone, requireList, requireObject,
   requiredIcon, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { IconDotTimelineBody, layoutIconDotTimeline } from "./timeline-horizontal-icon-dots-short-labels.jsx";
 
 export const id = "timeline-horizontal-icon-dots-short-labels";

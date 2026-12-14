@@ -1,5 +1,5 @@
 import React from "react";
-import { BADGE_SIZES, Badge, StyleCard, StyleShape, TextLines, TitleBlock, TYPE_SCALE, buildTree, cardShadowReach, evenCeil, flattenTree, itemColors, spreadTree, styleGeometry, styleText, topDownLinks, useTheme, wrapEyebrow, wrapTitleBlock } from "svgdiagram/kit";
+import { BADGE_SIZES, Badge, StyleCard, StyleShape, TextLines, TitleBlock, TYPE_SCALE, buildTree, cardShadowReach, evenCeil, flattenTree, itemColors, spreadTree, styleGeometry, styleText, topDownLinks, useTheme, wrapEyebrow, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // Shared tidy-tree placement and routing preserve exact ownership; equal ribbon widths express membership only.
 const TREE = Object.freeze({ subjectInner: 258, groupInner: 170, leafInner: 112, wordCap: 300, subjectWordCap: 320, ribbon: 8, subjectGap: 54, leafLevelGap: 42, iconGap: 10, headingGap: 8 });

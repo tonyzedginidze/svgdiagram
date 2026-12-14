@@ -2,7 +2,7 @@ import React from "react";
 import {
   Avatar, BADGE_SIZES, Connector, Marker, Surface, TitleBlock, accentTint, ancestorTree, descendantTree, evenCeil, flattenTree, lifespanText, markerDimensions,
   measureAvatar, spreadTree, stackOffsets, styleGeometry, styleText, useTheme, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Avatars shrink with distance from the focus couple: the couple, their parents and children, then the generation
 // beyond.

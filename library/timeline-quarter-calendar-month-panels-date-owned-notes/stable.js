@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, calendarDay, requiredExactText, requiredText, requireKnownFields, requireList, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, calendarDay, requiredExactText, requiredText, requireKnownFields, requireList, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram-ai/kit";
 import { QuarterCalendarBody, layoutQuarterCalendar } from "./timeline-quarter-calendar-month-panels-date-owned-notes.jsx";
 export const id="timeline-quarter-calendar-month-panels-date-owned-notes";
 const text=maxLength=>({type:'string',minLength:1,maxLength}),date={type:'string',minLength:10,maxLength:10,pattern:'^(?!0000)\\d{4}-\\d{2}-\\d{2}$'},record=properties=>({type:'object',additionalProperties:false,properties,required:Object.keys(properties)}),monthFields={start:date,title:text(24)},eventFields={date,title:text(26)};

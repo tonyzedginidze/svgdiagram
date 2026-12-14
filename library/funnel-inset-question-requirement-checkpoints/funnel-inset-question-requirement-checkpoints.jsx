@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, Marker, StyleCard, StyleShape, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram/kit";
+import { Connector, Marker, StyleCard, StyleShape, TextLines, TitleBlock, TYPE_SCALE, cardShadowReach, evenCeil, itemColors, roundCoordinate, styleGeometry, styleText, useTheme, wrapEyebrow, wrapLines, wrapTitleBlock } from "svgdiagram-ai/kit";
 
 // The taper expresses qualitative stage order; inset seams occupy the exact adjacent boundaries.
 const FUNNEL = Object.freeze({ axis: 170, topRadius: 154, bottomRadius: 116, labelWidth: 202, objectiveX: 384, objectiveWidth: 278, stageHeight: 74, seamX: 36, questionWidth: 254, requirementGap: 66, leaderGap: 10, arrowStart: 52, arrowEnd: 16, objectiveClearance: 42, noteWidth: 620 });

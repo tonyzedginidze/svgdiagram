@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, TextLines, TitleBlock, TYPE_SCALE, amountFormatter, evenCeil, mixHex, pointOnCircle, readableInk, sectorPath,
   seriesColors, styleText, sumAmountProducts, useTheme, wrapLines, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const CLOCK = Object.freeze({inner:73, range:42, tariff:15, max:139, pad:18, pairGap:63, row:26, ledgerGap:16});
 const hh=(hour)=>String(hour).padStart(2,"0")+":00";

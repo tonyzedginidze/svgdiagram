@@ -1,5 +1,5 @@
 {
-  "name": "svgdiagram",
+  "name": "svgdiagram-ai",
   "version": "0.1.0",
   "description": "1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio MCP server, Agent Skill, and JS SDK.",
   "license": "AGPL-3.0-only",
@@ -32,7 +32,8 @@
     "node": ">=20.6.0"
   },
   "bin": {
-    "svgdiagram": "./bin/svgdiagram.js"
+    "svgdiagram-ai": "bin/svgdiagram.js",
+    "svgdiagram": "bin/svgdiagram.js"
   },
   "exports": {
     ".": "./dist/sdk.js",

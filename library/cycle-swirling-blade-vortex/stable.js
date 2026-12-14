@@ -10,7 +10,7 @@ import {
   requireObject,
   requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { SwirlingBladeVortexBody, layoutSwirlingBladeVortex } from "./cycle-swirling-blade-vortex.jsx";
 
 export const id = "cycle-swirling-blade-vortex";

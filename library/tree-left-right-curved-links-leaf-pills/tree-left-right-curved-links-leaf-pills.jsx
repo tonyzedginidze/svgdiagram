@@ -2,7 +2,7 @@ import React from "react";
 import {
   Connector, Pill, StyleCard, Surface, TextLines, buildTree, evenCeil, flattenTree,
   itemColors, measurePill, spreadTree, stackOffsets, styleGeometry, styleText, useTheme, wrapLines, cardShadowReach,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const CARD = Object.freeze({ minWidth: 116, maxWidth: 184, wordCap: 440 });
 const LINKS = Object.freeze({ clearance: 8, columnGap: 64 });

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredExactText, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { BoxWhiskerSampleCombsBody, layoutBoxWhiskerSampleCombs } from "./chart-box-whisker-sample-combs.jsx";
 
 export const id = "chart-box-whisker-sample-combs";

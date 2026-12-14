@@ -22,7 +22,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geodesic wireframe sphere, concentric lattice tiers, central hub, and outer numbered medallions.
 const MESH = Object.freeze({

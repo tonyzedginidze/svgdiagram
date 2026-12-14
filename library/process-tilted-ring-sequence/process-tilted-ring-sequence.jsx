@@ -3,7 +3,7 @@ import {
   Connector, Marker, SOLID_FACE_RADIUS, StyleShape, Surface, TYPE_SCALE, TextFitError, TextLines, TitleBlock, anyBoxesOverlap, centeredBaseline, evenCeil,
   intersectParts, isometricProjection, itemColors, markerExtent, measureLines, mixHex, rampColors, roundCoordinate, scopedId, styleGeometry, useTheme,
   visibleParts, wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // World coordinates are [across, depth, height]: across runs right on the page, depth toward the viewer, height up. The
 // viewer looks down at tilt (page pixels of depth per unit), the kit's projection with its floor turned to face the page.

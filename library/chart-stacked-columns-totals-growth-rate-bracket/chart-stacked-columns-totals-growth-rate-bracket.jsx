@@ -23,7 +23,7 @@ import {
   roundCoordinate,
   TextFitError,
   useTheme,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Column width as a share of the period pitch, capped so few periods do not draw slabs.
 const COLUMN = Object.freeze({ share: 0.6, maxWidth: 64 });

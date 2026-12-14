@@ -8,7 +8,7 @@ import {
   requireList,
   requiredText,
   requiredExactText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { Body, layout } from "./process-paired-v-descending-return-bands.jsx";
 export const id = "process-paired-v-descending-return-bands";
 const text = (maxLength) => ({ type: "string", minLength: 1, maxLength });

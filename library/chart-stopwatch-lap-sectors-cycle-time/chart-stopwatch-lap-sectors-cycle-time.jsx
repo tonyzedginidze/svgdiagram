@@ -3,7 +3,7 @@ import {
   Connector, LegendItem, STATUS_TONES, SolidShadow, StyleSolid, TYPE_SCALE, TextFitError, TextLines, accentShade, amountFormatter, evenCeil, extrusionFaces,
   measureLegendItem, mixHex, paletteColor, pieCallouts, prismFaceFills, roundCoordinate, styleGeometry, styleText, sumAmounts, textOn, useTheme, valueScale,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The watch lies face up and is seen from above and a little to its lower right: every unit of height lifts a point
 // one px up the page and shear px to the left, so the case wall shows below and right of the face.

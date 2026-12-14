@@ -1,5 +1,5 @@
 import React from 'react';
-import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, amountFormatter, sectorPath, pointOnCircle, valuePosition, Connector, useTheme } from 'svgdiagram/kit';
+import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, amountFormatter, sectorPath, pointOnCircle, valuePosition, Connector, useTheme } from 'svgdiagram-ai/kit';
 
 export function layoutGauge(parameters, measureText, options) {
   const { padding, gap, textScale } = styleGeometry(options), style = styleText(options);

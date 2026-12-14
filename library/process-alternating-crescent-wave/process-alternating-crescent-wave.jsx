@@ -21,7 +21,7 @@ import {
   scopedId,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometry of each eccentric crescent-lune stage and its tangent sinusoidal wave pitch.
 const WAVE = Object.freeze({

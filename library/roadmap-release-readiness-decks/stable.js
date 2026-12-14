@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireChoice, requireDistinctText, requireList, requiredExactText, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ReleaseReadinessDecksBody, layoutReleaseReadinessDecks } from "./roadmap-release-readiness-decks.jsx";
 
 export const id = "roadmap-release-readiness-decks";

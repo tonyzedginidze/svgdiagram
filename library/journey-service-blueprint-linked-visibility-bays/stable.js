@@ -1,5 +1,5 @@
 import React from "react";
-import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredText, requireChoice, requireDistinctText } from "svgdiagram/kit";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredText, requireChoice, requireDistinctText } from "svgdiagram-ai/kit";
 import { BlueprintBody, layoutBlueprint } from "./journey-service-blueprint-linked-visibility-bays.jsx";
 
 export const id = "journey-service-blueprint-linked-visibility-bays";

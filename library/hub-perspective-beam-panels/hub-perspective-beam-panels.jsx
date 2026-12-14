@@ -18,7 +18,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometry of the central octagonal hub, perspective trapezoid beams, and stacked horizontal panels.
 const HUB = Object.freeze({

@@ -13,7 +13,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Base flat-top rounded hexagon proportions for the front hero plate (scale = 1.0).
 const HEX = Object.freeze({

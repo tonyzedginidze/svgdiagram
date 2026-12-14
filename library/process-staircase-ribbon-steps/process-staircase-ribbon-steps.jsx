@@ -3,7 +3,7 @@ import {
   Connector, LINE_WIDTHS, TYPE_SCALE, TextLines, TitleBlock, evenCeil, itemColors, mixHex,
   rampColors, roundCoordinate, scopedId, styleGeometry, styleText, textOn, useTheme, wrapLines,
   wrapTitleBlock,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Bar height, switchback bend radius (= bar height), fold pocket depth, and diagonal step shift.
 const RIBBON = Object.freeze({

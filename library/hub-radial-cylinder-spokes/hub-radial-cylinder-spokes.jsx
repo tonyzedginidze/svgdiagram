@@ -19,7 +19,7 @@ import {
   textOn,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Central circular hub, recessed socket collars, and 3D foreshortened radial cylinders.
 const HUB = Object.freeze({

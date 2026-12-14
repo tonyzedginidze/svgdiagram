@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireList, requireObject, requiredIcon,
   requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { MAX_RATING, ScorecardBody, layoutScorecard } from "./scorecard-column-cards-dot-ratings.jsx";
 
 export const id = "scorecard-column-cards-dot-ratings";

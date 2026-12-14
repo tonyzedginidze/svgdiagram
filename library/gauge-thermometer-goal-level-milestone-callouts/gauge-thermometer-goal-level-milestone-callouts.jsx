@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Callout, Connector, Surface, TextLines, TYPE_SCALE, amountFormatter, evenCeil, measureCallout, mixHex, roundCoordinate, scopedId, useTheme, valueScale, wrapEyebrow, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The glass: the tube's outer and inner widths and its scaled length, and the bulb's outer and inner radii.
 const TUBE = Object.freeze({ width: 36, inner: 20, length: 270, maxLength: 900, markGap: 5, cap: 14 });

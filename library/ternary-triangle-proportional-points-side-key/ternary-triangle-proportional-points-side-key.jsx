@@ -13,7 +13,7 @@ import {
   useTheme,
   itemColors,
   amountFormatter,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 const PLOT = Object.freeze({
   side: 380,
   labelWidth: 200,

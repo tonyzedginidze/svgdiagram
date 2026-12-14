@@ -2,7 +2,7 @@ import React from "react";
 import {
   TextLines, TYPE_SCALE, amountFormatter, decimalIntegerGrid, measureLines, mixHex, rationalNumber, readableInk,
   styleText, useTheme, valuePosition,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 const fields = ({ netIncome, revenue, averageAssets, averageEquity }) => [netIncome, revenue, averageAssets, averageEquity];
 

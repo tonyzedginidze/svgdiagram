@@ -2,7 +2,7 @@ import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalUnit, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requireObject,
   requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { WellCutawayBody, layoutWellCutaway } from "./chart-well-cutaway-water-marks-drawdown.jsx";
 
 export const id = "chart-well-cutaway-water-marks-drawdown";

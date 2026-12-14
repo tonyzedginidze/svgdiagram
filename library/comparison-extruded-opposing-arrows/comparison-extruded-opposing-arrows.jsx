@@ -23,7 +23,7 @@ import {
   scopedId,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometry of the 3D-extruded curved arrow solid (canonical top arrow pointing up-right, mirrored 180° for bottom).
 const ARROW = Object.freeze({

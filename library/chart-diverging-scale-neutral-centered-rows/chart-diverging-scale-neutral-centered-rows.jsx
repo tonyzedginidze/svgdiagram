@@ -1,5 +1,5 @@
 import React from "react";
-import { Connector, NumericAxis, Surface, TextFitError, TextLines, TYPE_SCALE, amountFormatter, evenCeil, itemColors, measureLines, measureNumericAxis, rampColors, rationalNumber, roundCoordinate, styleGeometry, styleText, sumAmounts, textOn, useTheme, wrapLines } from "svgdiagram/kit";
+import { Connector, NumericAxis, Surface, TextFitError, TextLines, TYPE_SCALE, amountFormatter, evenCeil, itemColors, measureLines, measureNumericAxis, rampColors, rationalNumber, roundCoordinate, styleGeometry, styleText, sumAmounts, textOn, useTheme, wrapLines } from "svgdiagram-ai/kit";
 
 const SCALE = Object.freeze({ nameWidth: 104, gap: 18, plotWidth: 500, totalWidth: 50, legendGap: 18, legendKeyGap: 6, legendGlyph: 10, glyphGap: 4, legendItemGap: 12, roleGap: 16, barHeight: 34, ledgerGap: 14, axisGap: 20, footerGap: 12, wordCap: 230 });
 

@@ -1,7 +1,7 @@
 import React from "react";
 import {
   DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireKnownFields, requireDistinctText, requireList, requiredNumber, requiredText,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 import { ProjectBufferBody, layoutProjectBuffer } from "./roadmap-project-buffer-escalation.jsx";
 
 export const id = "roadmap-project-buffer-escalation";

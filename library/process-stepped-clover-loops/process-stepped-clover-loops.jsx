@@ -21,7 +21,7 @@ import {
   scopedId,
   useTheme,
   wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // Geometry of each double-looped clover ribbon unit on an exact orthogonal diagonal grid.
 const CLOVER = Object.freeze({

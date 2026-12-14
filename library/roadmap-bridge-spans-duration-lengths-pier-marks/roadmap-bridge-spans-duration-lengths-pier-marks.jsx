@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Connector, Surface, TextLines, TYPE_SCALE, accentTint, amountFormatter, evenCeil, mixHex, rampColors, roundCoordinate, sumAmounts, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The bridge's length between its bank faces, shared out by duration, and the narrowest span drawn.
 export const SPAN = Object.freeze({ total: 760, minLength: 64 });

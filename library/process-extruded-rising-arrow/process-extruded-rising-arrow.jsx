@@ -2,7 +2,7 @@ import React from "react";
 import {
   Badge, SOLID_FACE_RADIUS, StyleShape, Surface, TYPE_SCALE, TextLines, anyBoxesOverlap, badgeDimensions, evenCeil, insidePolygon, interiorLabelPoint,
   measureLines, mixHex, offsetBand, prismFaceFills, rampColors, roundCoordinate, segmentBoxRange, styleGeometry, styleText, useTheme, wordFitWidth, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The ribbon's front edge is a smooth curve y(x) over one column per step: a cubic Hermite leaving at slope start, sagging
 // into a smile and rising at slope end, its far end rise times the span above its start. It is sampled every step px.

@@ -2,7 +2,7 @@ import React from "react";
 import {
   Divider, LegendItem, STATUS_TONES, StyleShape, Surface, TYPE_SCALE, TextLines, accentTint, evenCeil, legendColumns, measureLegendItem,
   mixHex, roundCoordinate, roundedPolygonPath, scopedId, seriesColors, styleGeometry, styleText, useTheme, wrapLines,
-} from "svgdiagram/kit";
+} from "svgdiagram-ai/kit";
 
 // The diamond lattice: one row pitch sets every cell, since a cell spans half a pitch each way from the point exactly
 // between its two rows; gap is the clear channel between neighbouring tiles and tabs.
