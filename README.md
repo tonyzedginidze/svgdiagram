@@ -118,7 +118,7 @@ Browse every template interactively in your browser at [svgdiagram.ai/templates]
 
 ### MCP Setup
 
-Add the local stdio MCP server to **Claude Code**, **Cursor**, **Codex**, or any MCP-compatible agent. No account, no API key, and no external requests.
+Add the local stdio MCP server to **Claude Code**, **Antigravity**, **Codex**, **VS Code**, or any MCP-compatible agent. No account, no API key, and no external requests.
 
 **Claude Code:**
 
@@ -126,12 +126,34 @@ Add the local stdio MCP server to **Claude Code**, **Cursor**, **Codex**, or any
 claude mcp add svgdiagram -- npx -y svgdiagram mcp
 ```
 
-**Cursor / Windsurf / Claude Desktop (`mcp.json`):**
+**Antigravity (`~/.gemini/config/mcp_config.json`):**
 
 ```json
 {
   "mcpServers": {
     "svgdiagram": {
+      "command": "npx",
+      "args": ["-y", "svgdiagram", "mcp"]
+    }
+  }
+}
+```
+
+**Codex (`~/.codex/config.toml`):**
+
+```toml
+[mcp_servers.svgdiagram]
+command = "npx"
+args = ["-y", "svgdiagram", "mcp"]
+```
+
+**VS Code (`.vscode/mcp.json`):**
+
+```json
+{
+  "servers": {
+    "svgdiagram": {
+      "type": "stdio",
       "command": "npx",
       "args": ["-y", "svgdiagram", "mcp"]
     }
