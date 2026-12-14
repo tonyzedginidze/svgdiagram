@@ -55,7 +55,7 @@ export function graphDepth(edges) {
     depth.set(id, deepest + 1);
     return deepest + 1;
   };
-  return Math.max(...new Set(edges.flatMap(({ from, to }) => [from, to])).values().map(depthOf));
+  return Math.max(...[...new Set(edges.flatMap(({ from, to }) => [from, to]))].map(depthOf));
 }
 
 // Lays out boxes joined by directed links, rightward or downward with cycles allowed, and routes every link clear of the boxes
