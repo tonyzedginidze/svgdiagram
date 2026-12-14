@@ -1,0 +1,73 @@
+{
+  "title": "Which skills each support role needs",
+  "subtext": "Illustrative skills review · supplied role memberships",
+  "itemLabel": "Skills reviewed across roles",
+  "sets": [
+    {
+      "id": "front-line-support-1",
+      "name": "Front-line support agent"
+    },
+    {
+      "id": "technical-specialist",
+      "name": "Technical support expert"
+    },
+    {
+      "id": "customer-success-mgr",
+      "name": "Customer success manager"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "A",
+      "title": "Clear written replies by email",
+      "description": "Answers questions in plain language within one day",
+      "sets": [
+        "front-line-support-1"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Reading logs and error reports",
+      "description": "Finds the cause of a fault from system diagnostics",
+      "sets": [
+        "technical-specialist"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Planning yearly client reviews",
+      "description": "Prepares agendas that track the client's own goals",
+      "sets": [
+        "customer-success-mgr"
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Calm handling of urgent issues",
+      "description": "Keeps callers informed while a fix is under review",
+      "sets": [
+        "front-line-support-1",
+        "technical-specialist"
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Explaining new product changes",
+      "description": "Translates release notes into steps clients follow",
+      "sets": [
+        "technical-specialist",
+        "customer-success-mgr"
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Knowing the full product range",
+      "description": "Understands every plan, add-on and its typical use",
+      "sets": [
+        "front-line-support-1",
+        "technical-specialist",
+        "customer-success-mgr"
+      ]
+    }
+  ]
+}

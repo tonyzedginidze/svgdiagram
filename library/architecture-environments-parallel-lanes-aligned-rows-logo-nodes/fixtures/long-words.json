@@ -1,0 +1,104 @@
+{
+  "title": "Containerisierungsplattform",
+  "lanes": [
+    {
+      "name": "Entwicklungsumgebung",
+      "description": "Feature-branch/preview"
+    },
+    {
+      "name": "Abnahmeumgebung",
+      "description": "Release-candidate/qa"
+    },
+    {
+      "name": "Produktionsumgebung",
+      "description": "Hochverfügbarkeitscluster"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "dev-ingress",
+      "label": "Ingress-controller",
+      "description": "Lastverteilungsdienst",
+      "icon": "thesvg-color:kubernetes",
+      "lane": "Entwicklungsumgebung",
+      "row": 0
+    },
+    {
+      "id": "abn-ingress",
+      "label": "Ingress-controller",
+      "description": "Lastverteilungsdienst",
+      "icon": "thesvg-color:kubernetes",
+      "lane": "Abnahmeumgebung",
+      "row": 0
+    },
+    {
+      "id": "prod-ingress",
+      "label": "Ingress-controller",
+      "description": "Lastverteilungsdienst",
+      "icon": "thesvg-color:kubernetes",
+      "lane": "Produktionsumgebung",
+      "row": 0
+    },
+    {
+      "id": "dev-containerisierung",
+      "label": "Containerisierungsdienst",
+      "description": "infrastructure-as-code/helm",
+      "icon": "thesvg-color:docker",
+      "lane": "Entwicklungsumgebung",
+      "row": 1
+    },
+    {
+      "id": "abn-containerisierung",
+      "label": "Containerisierungsdienst",
+      "description": "infrastructure-as-code/helm",
+      "icon": "thesvg-color:docker",
+      "lane": "Abnahmeumgebung",
+      "row": 1
+    },
+    {
+      "id": "prod-containerisierung",
+      "label": "Containerisierungsdienst",
+      "description": "infrastructure-as-code/helm",
+      "icon": "thesvg-color:docker",
+      "lane": "Produktionsumgebung",
+      "row": 1
+    },
+    {
+      "id": "dev-datenbank",
+      "label": "Datenbankverwaltung",
+      "description": "Konsistenzprüfungsprotokolle",
+      "icon": "tabler:database",
+      "lane": "Entwicklungsumgebung",
+      "row": 2
+    }
+  ],
+  "edges": [
+    {
+      "from": "dev-ingress",
+      "to": "abn-ingress",
+      "label": "Freigabeprozess"
+    },
+    {
+      "from": "abn-ingress",
+      "to": "prod-ingress",
+      "label": "Freigabeprozess"
+    },
+    {
+      "from": "dev-containerisierung",
+      "to": "abn-containerisierung",
+      "label": "Containerimages"
+    },
+    {
+      "from": "abn-containerisierung",
+      "to": "prod-containerisierung"
+    },
+    {
+      "from": "dev-ingress",
+      "to": "dev-containerisierung"
+    },
+    {
+      "from": "dev-containerisierung",
+      "to": "dev-datenbank"
+    }
+  ]
+}

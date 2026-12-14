@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:building"
+    }
+  ]
+}

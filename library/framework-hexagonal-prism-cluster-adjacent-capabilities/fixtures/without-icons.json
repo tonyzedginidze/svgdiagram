@@ -1,0 +1,48 @@
+{
+  "title": "Customer data capabilities",
+  "hub": {
+    "label": "Customer data"
+  },
+  "cells": [
+    {
+      "row": 0,
+      "column": 4,
+      "label": "Data quality"
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "label": "Segmentation"
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "label": "Identity resolution"
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "label": "Analytics"
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "label": "Personalization"
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "label": "Consent & privacy"
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "label": "Campaigns"
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "label": "Lifecycle email"
+    }
+  ]
+}

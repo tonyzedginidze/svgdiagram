@@ -1,0 +1,18 @@
+{
+  "title": "Verantwortungsverteilung bei der Produktionsfreigabe",
+  "subtext": "Berechtigungsverwaltung, Datenschutzfolgenabschätzung und Wiederanlaufüberprüfung begleiten den Freigabeprozess.",
+  "levels": [
+    {
+      "title": "Datenschutzfreigabesperre",
+      "description": "Sperren bei Lücken in der Authentifizierungsinfrastruktur und Nutzungsrechteverwaltung"
+    },
+    {
+      "title": "Risikofolgenabschätzung",
+      "description": "Vor Freigabe die Datenschutzfolgenabschätzung mit dem Risikoteam abstimmen"
+    },
+    {
+      "title": "Produktionsfreigabetermin",
+      "description": "Nach bestandener Wiederherstellbarkeitsprüfung den Produktionszugang freigeben"
+    }
+  ]
+}

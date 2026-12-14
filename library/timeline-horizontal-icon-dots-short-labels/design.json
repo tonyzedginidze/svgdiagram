@@ -1,0 +1,16 @@
+{
+  "id": "timeline-horizontal-icon-dots-short-labels",
+  "title": "Timeline · horizontal icon nodes · short labels · optional dates",
+  "description": "A compact horizontal timeline of equal event columns joined along their icon centers. Each surface holds a short label below its icon and an optional readable date above it, fitting three to ten events in one row.",
+  "usageNote": "Use for three to ten events in time order that each need only a few words, such as a release train, a trip itinerary, a customer's first week, an incident log, or a year of launches, with or without dates. Not for events that need descriptions, comparisons, hierarchies, or cycles that repeat.",
+  "categories": [
+    "timeline"
+  ],
+  "sourceFile": "timeline-horizontal-icon-dots-short-labels.jsx",
+  "publication": {
+    "runId": "20261005T155444174Z-86b768b0407e",
+    "reviewId": "20261005T184554853Z-72699f964c96",
+    "draftSha256": "c7c86fa908185d38de79b8c3fef8d8fdfcb35a8349dda5758322d00226598e22",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Illustrative regional rollout assessment for a fictional weekly delivery network",
+  "subtext": "The fictional weekly team records regional rollout results across the region before handing ownership to the local team.",
+  "subject": {
+    "title": "Weekly scope measurement",
+    "description": "Define the current service records with the team before handing ownership to the local team."
+  },
+  "outcome": {
+    "title": "Weekly scope measurement",
+    "description": "Define the current service records with the team before handing ownership to the local team."
+  },
+  "steps": [
+    {
+      "title": "Weekly scope measurement",
+      "description": "Define regional delivery requirements with the team.",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "title": "Weekly design benchmarks",
+      "description": "Plan handoff risks with the team before each launch.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Weekly prepare reporting",
+      "description": "Test operating rules with the team before the trial.",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Monthly pilot benchmarks",
+      "description": "Measure the pilot with the regional operations team.",
+      "icon": "tabler:calculator"
+    },
+    {
+      "title": "Weekly validate forecast",
+      "description": "Launch support responsibilities with the pilot team.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "Monthly launch procedure",
+      "description": "Assess the service checklist with the project leads.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

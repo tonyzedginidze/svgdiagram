@@ -1,0 +1,52 @@
+{
+  "title": "Kubernetes or serverless for the new API",
+  "options": [
+    "Kubernetes",
+    "Serverless functions"
+  ],
+  "scale": "levels",
+  "attributes": [
+    {
+      "name": "Operational effort",
+      "values": [
+        "high",
+        "low"
+      ]
+    },
+    {
+      "name": "Cold-start latency",
+      "values": [
+        "low",
+        "medium"
+      ]
+    },
+    {
+      "name": "Cost at low traffic",
+      "values": [
+        "high",
+        "low"
+      ]
+    },
+    {
+      "name": "Cost at steady high traffic",
+      "values": [
+        "low",
+        "high"
+      ]
+    },
+    {
+      "name": "Portability",
+      "values": [
+        "high",
+        "low"
+      ]
+    },
+    {
+      "name": "Local development",
+      "values": [
+        "medium",
+        "medium"
+      ]
+    }
+  ]
+}

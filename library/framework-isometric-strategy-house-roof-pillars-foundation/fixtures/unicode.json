@@ -1,0 +1,24 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "roof": {
+    "title": "İzmir Dependable public service"
+  },
+  "pillars": [
+    {
+      "title": "Málaga Clear access",
+      "description": "Genève Simple routes to the right help"
+    },
+    {
+      "title": "Örebro Capable teams",
+      "description": "Zürich Skills and support at the front line"
+    },
+    {
+      "title": "Łódź Reliable delivery",
+      "description": "İzmir Consistent service across channels"
+    }
+  ],
+  "foundation": {
+    "title": "Málaga Trust, fairness and shared accountability"
+  }
+}

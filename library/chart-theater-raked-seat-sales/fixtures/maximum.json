@@ -1,0 +1,137 @@
+{
+  "title": "Opening night ticket sales by section",
+  "subtext": "Seats sold per row at face value; sold seats fill from the center, positions are schematic",
+  "unit": "Main uSD",
+  "sections": [
+    {
+      "name": "Orchestra stalls",
+      "kind": "stalls"
+    },
+    {
+      "name": "Rear floor seats",
+      "kind": "stalls"
+    },
+    {
+      "name": "Upper mezzanine",
+      "kind": "balcony"
+    }
+  ],
+  "classes": [
+    {
+      "label": "Premium access",
+      "price": 100000
+    },
+    {
+      "label": "Preferred rows",
+      "price": 75000
+    },
+    {
+      "label": "Standard seats",
+      "price": 50000
+    },
+    {
+      "label": "Restricted row",
+      "price": 25000
+    }
+  ],
+  "rows": [
+    {
+      "section": "Orchestra stalls",
+      "group": "Premium access",
+      "sideSeats": 5,
+      "centerSeats": 14,
+      "activeCount": 24
+    },
+    {
+      "section": "Orchestra stalls",
+      "group": "Preferred rows",
+      "sideSeats": 3,
+      "centerSeats": 12,
+      "activeCount": 18
+    },
+    {
+      "section": "Orchestra stalls",
+      "group": "Standard seats",
+      "sideSeats": 3,
+      "centerSeats": 12,
+      "activeCount": 17
+    },
+    {
+      "section": "Orchestra stalls",
+      "group": "Restricted row",
+      "sideSeats": 3,
+      "centerSeats": 12,
+      "activeCount": 16
+    },
+    {
+      "section": "Orchestra stalls",
+      "group": "Premium access",
+      "sideSeats": 3,
+      "centerSeats": 12,
+      "activeCount": 15
+    },
+    {
+      "section": "Rear floor seats",
+      "group": "Preferred rows",
+      "sideSeats": 3,
+      "centerSeats": 12,
+      "activeCount": 14
+    },
+    {
+      "section": "Rear floor seats",
+      "group": "Standard seats",
+      "sideSeats": 3,
+      "centerSeats": 12,
+      "activeCount": 13
+    },
+    {
+      "section": "Rear floor seats",
+      "group": "Restricted row",
+      "sideSeats": 3,
+      "centerSeats": 12,
+      "activeCount": 12
+    },
+    {
+      "section": "Rear floor seats",
+      "group": "Premium access",
+      "sideSeats": 3,
+      "centerSeats": 12,
+      "activeCount": 11
+    },
+    {
+      "section": "Rear floor seats",
+      "group": "Preferred rows",
+      "sideSeats": 3,
+      "centerSeats": 12,
+      "activeCount": 10
+    },
+    {
+      "section": "Upper mezzanine",
+      "group": "Standard seats",
+      "sideSeats": 3,
+      "centerSeats": 12,
+      "activeCount": 9
+    },
+    {
+      "section": "Upper mezzanine",
+      "group": "Restricted row",
+      "sideSeats": 3,
+      "centerSeats": 12,
+      "activeCount": 8
+    },
+    {
+      "section": "Upper mezzanine",
+      "group": "Premium access",
+      "sideSeats": 3,
+      "centerSeats": 12,
+      "activeCount": 7
+    },
+    {
+      "section": "Upper mezzanine",
+      "group": "Preferred rows",
+      "sideSeats": 3,
+      "centerSeats": 12,
+      "activeCount": 6
+    }
+  ]
+}

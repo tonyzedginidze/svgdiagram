@@ -1,0 +1,18 @@
+{
+  "valueLabel": "Value",
+  "unit": "units",
+  "nodes": [
+    {
+      "id": "CA",
+      "value": 352
+    },
+    {
+      "id": "TX",
+      "value": 268
+    },
+    {
+      "id": "FL",
+      "value": 201
+    }
+  ]
+}

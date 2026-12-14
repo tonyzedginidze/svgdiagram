@@ -1,0 +1,28 @@
+{
+  "title": "Where the 2026 marketing budget goes",
+  "subtext": "Illustrative plan · US dollars, thousands",
+  "prefix": "$",
+  "suffix": "k",
+  "segments": [
+    {
+      "label": "Paid search",
+      "value": 420
+    },
+    {
+      "label": "Content and SEO",
+      "value": 310
+    },
+    {
+      "label": "Events",
+      "value": 260
+    },
+    {
+      "label": "Email",
+      "value": 150
+    },
+    {
+      "label": "Partnerships",
+      "value": 90
+    }
+  ]
+}

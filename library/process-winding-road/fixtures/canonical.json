@@ -1,0 +1,12 @@
+{
+  "title": "Rolling out the new billing platform",
+  "subtext": "Six phases from discovery to full launch",
+  "steps": [
+    { "title": "Discovery", "description": "Map current invoicing flows and the pain points of finance and sales", "icon": "tabler:bulb" },
+    { "title": "Requirements", "description": "Agree tax, currency and approval rules with every region", "icon": "tabler:clipboard-list" },
+    { "title": "Configuration", "description": "Set up plans, price books and dunning in the new platform", "icon": "tabler:settings" },
+    { "title": "Data migration", "description": "Move active subscriptions and open invoices, then reconcile totals", "icon": "tabler:database" },
+    { "title": "Pilot", "description": "Bill one region on the new platform while the old one runs alongside", "icon": "tabler:chart-bar" },
+    { "title": "Full launch", "description": "Switch every region over and retire the legacy billing system", "icon": "tabler:flag" }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Age of open tickets on the platform engineering board",
+  "subtext": "Illustrative platform team board, Thursday morning",
+  "capacity": 20,
+  "threshold": 365,
+  "ages": [
+    999,
+    947,
+    895,
+    843,
+    791,
+    739,
+    687,
+    635,
+    583,
+    531,
+    479,
+    427,
+    375,
+    323,
+    271,
+    219,
+    167,
+    115,
+    63,
+    11
+  ],
+  "completed": 24
+}

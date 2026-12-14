@@ -1,0 +1,21 @@
+{
+  "title": "Fortschritt · Zürich, Łódź und İzmir",
+  "subtext": "Stand: Août 2026 · équipe Opérations",
+  "metrics": [
+    {
+      "value": 76,
+      "description": "Büros und Lager fertig",
+      "title": "Zürich: Umzug"
+    },
+    {
+      "value": 58,
+      "description": "Połowa zespołów przeszkolona",
+      "title": "Łódź: szkolenia"
+    },
+    {
+      "value": 33,
+      "description": "Mağaza düzeni sürüyor",
+      "title": "İzmir: açılış"
+    }
+  ]
+}

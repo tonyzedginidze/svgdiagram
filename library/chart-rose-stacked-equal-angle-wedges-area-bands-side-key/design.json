@@ -1,0 +1,16 @@
+{
+  "id": "chart-rose-stacked-equal-angle-wedges-area-bands-side-key",
+  "title": "Chart · stacked rose · equal-angle wedges · area-proportional bands from the centre · reference rings · side key",
+  "description": "Six to twelve equal-angle wedges run clockwise from the top in supplied order; each wedge stacks two to four bands outward from a shared zero at the centre, every band's area exactly proportional to its value. Quiet reference rings carry their values on the clearest seam, each wedge's label and exact total sit outside the rim, band values sit inside bands that hold them, and a side key names each part with its exact total and rounded share.",
+  "usageNote": "Use when a total and its make-up both change around a cycle: incidents by cause per month, support tickets by channel per month, energy use by source per month, visitors by type per weekday. Parts share one unit and add up to a meaningful total; values may be zero. Not for negative values, a single measure (use a plain rose), more than four parts, non-cyclic categories, or precise comparison of the outer bands, whose areas are harder to judge than the inner ones.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-rose-stacked-equal-angle-wedges-area-bands-side-key.jsx",
+  "publication": {
+    "runId": "20261017T233711151Z-0a6383d4dd77",
+    "reviewId": "20261017T235401679Z-04dc95057ce0",
+    "draftSha256": "aec6f328cfb70ccb3155963feb7929c5858ec7cd7dc23fd74d097f5701c256c6",
+    "fontId": "inter"
+  }
+}

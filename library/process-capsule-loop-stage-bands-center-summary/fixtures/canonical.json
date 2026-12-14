@@ -1,0 +1,44 @@
+{
+  "title": "Keep course material useful after every cohort",
+  "subtext": "Illustrative repeated workflow \u00b7 sequence is schematic",
+  "tracks": [
+    {
+      "id": "prepare",
+      "title": "Prepare"
+    },
+    {
+      "id": "learn",
+      "title": "Learn"
+    }
+  ],
+  "steps": [
+    {
+      "group": "prepare",
+      "title": "Choose outcomes"
+    },
+    {
+      "group": "prepare",
+      "title": "Build activities"
+    },
+    {
+      "group": "prepare",
+      "title": "Run the course"
+    },
+    {
+      "group": "learn",
+      "title": "Gather feedback"
+    },
+    {
+      "group": "learn",
+      "title": "Review evidence"
+    },
+    {
+      "group": "learn",
+      "title": "Improve material"
+    }
+  ],
+  "subject": {
+    "title": "A more useful next cohort",
+    "description": "Use observed feedback to guide the next revision"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Operating activity and margin as shares of annual revenue at an e-bike maker",
+  "subtext": "Costs are allocated to six production and sales activities and four support groups. The remaining share is the margin.",
+  "primaryActivities": [
+    {
+      "title": "Inbound parts logistics",
+      "sharePercent": 8
+    },
+    {
+      "title": "Frame and battery assembly",
+      "sharePercent": 14
+    },
+    {
+      "title": "Outbound product logistics",
+      "sharePercent": 9
+    },
+    {
+      "title": "Wholesale and retail sales",
+      "sharePercent": 10
+    },
+    {
+      "title": "Warranty and repairs",
+      "sharePercent": 7
+    },
+    {
+      "title": "Dealer network fulfilment",
+      "sharePercent": 5
+    }
+  ],
+  "supportActivities": [
+    {
+      "title": "Company infrastructure",
+      "sharePercent": 8
+    },
+    {
+      "title": "Talent and staff operations",
+      "sharePercent": 7
+    },
+    {
+      "title": "Product design and testing",
+      "sharePercent": 9
+    },
+    {
+      "title": "Supplier sourcing and terms",
+      "sharePercent": 7
+    }
+  ],
+  "marginPercent": 16,
+  "primaryLabel": "Activités de production",
+  "supportLabel": "Activités auxiliaires",
+  "marginLabel": "Marge d’exploitation"
+}

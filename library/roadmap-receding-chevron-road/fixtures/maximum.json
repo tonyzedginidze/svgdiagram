@@ -1,0 +1,38 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Illustrative product roadmap for 2027",
+  "goal": "Review results with the team",
+  "icon": "tabler:rocket",
+  "milestones": [
+    {
+      "date": "September 15, 27",
+      "title": "Review results before launch",
+      "description": "Record the decisions and evidence needed to make the next review productive with the team."
+    },
+    {
+      "date": "September 15, 27",
+      "title": "Review operating costs today",
+      "description": "Record the decisions and evidence needed to make the next review productive before launch."
+    },
+    {
+      "date": "September 15, 27",
+      "title": "Review quarterly projections",
+      "description": "Ask delivery teams to share recent examples and explain what made them work with the team."
+    },
+    {
+      "date": "September 15, 27",
+      "title": "Track goals during the trial",
+      "description": "Ask delivery teams to share recent examples and explain what made them work before launch."
+    },
+    {
+      "date": "September 15, 27",
+      "title": "Track risks during the trial",
+      "description": "Show which activities contributed to the result and which still need review with the team."
+    },
+    {
+      "date": "September 15, 27",
+      "title": "Track outcomes with the team",
+      "description": "Show which activities contributed to the result and which still need review before launch."
+    }
+  ]
+}

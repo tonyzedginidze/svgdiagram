@@ -1,0 +1,36 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Illustrative quarter for one platform team",
+  "stages": [
+    {
+      "title": "Review results by region",
+      "count": 1000000,
+      "description": "Review team capacity for the next funding review"
+    },
+    {
+      "title": "Review partner readiness",
+      "count": 100000,
+      "description": "Review partner readiness after the first release"
+    },
+    {
+      "title": "Review decision criteria",
+      "count": 10000,
+      "description": "Review decision criteria after the first release"
+    },
+    {
+      "title": "Track outcomes by region",
+      "count": 1000,
+      "description": "Review operating costs against the original plan"
+    },
+    {
+      "title": "Track the plan by region",
+      "count": 100,
+      "description": "Review quarterly projections with delivery leads"
+    },
+    {
+      "title": "Track milestone evidence",
+      "count": 10,
+      "description": "Track next steps with the customer research team"
+    }
+  ]
+}

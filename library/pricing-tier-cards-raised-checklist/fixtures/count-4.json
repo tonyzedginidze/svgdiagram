@@ -1,0 +1,54 @@
+{
+  "title": "Cloud hosting plans",
+  "tiers": [
+    {
+      "name": "Hobby",
+      "price": "Free",
+      "features": [
+        "1 app",
+        "Shared CPU",
+        "Community help"
+      ],
+      "cta": "Deploy now"
+    },
+    {
+      "name": "Starter",
+      "price": "$7",
+      "period": "/ month",
+      "features": [
+        "3 apps",
+        "512 MB RAM",
+        "Custom domains"
+      ],
+      "cta": "Choose Starter"
+    },
+    {
+      "name": "Pro",
+      "price": "$25",
+      "period": "/ month",
+      "features": [
+        "Unlimited apps",
+        "2 GB RAM",
+        "Autoscaling",
+        "Preview deploys"
+      ],
+      "cta": "Choose Pro"
+    },
+    {
+      "name": "Team",
+      "price": "$85",
+      "period": "/ month",
+      "features": [
+        "Everything in Pro",
+        "Team roles",
+        "Audit log",
+        "SLA"
+      ],
+      "cta": "Talk to us"
+    }
+  ],
+  "highlight": {
+    "tier": 2,
+    "label": "Best value"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Illustrative headcount for a 1,800-person logistics company",
+  "leftLabel": "Review results by region",
+  "rightLabel": "Review partner readiness",
+  "beforeLabel": "Customer-journey",
+  "afterLabel": "Cross-functional",
+  "unit": "employees",
+  "levels": [
+    {
+      "label": "Infrastructure",
+      "left": {
+        "before": 64,
+        "after": 98
+      },
+      "right": {
+        "before": 41,
+        "after": 72
+      }
+    },
+    {
+      "label": "Prioritization",
+      "left": {
+        "before": 88,
+        "after": 112
+      },
+      "right": {
+        "before": 63,
+        "after": 84
+      }
+    },
+    {
+      "label": "Customer Build",
+      "left": {
+        "before": 116,
+        "after": 128
+      },
+      "right": {
+        "before": 92,
+        "after": 101
+      }
+    },
+    {
+      "label": "Customer Pilot",
+      "left": {
+        "before": 142,
+        "after": 139
+      },
+      "right": {
+        "before": 118,
+        "after": 126
+      }
+    },
+    {
+      "label": "Customer Renew",
+      "left": {
+        "before": 168,
+        "after": 151
+      },
+      "right": {
+        "before": 146,
+        "after": 139
+      }
+    },
+    {
+      "label": "Customer Scale",
+      "left": {
+        "before": 181,
+        "after": 164
+      },
+      "right": {
+        "before": 162,
+        "after": 148
+      }
+    },
+    {
+      "label": "Customer Align",
+      "left": {
+        "before": 159,
+        "after": 127
+      },
+      "right": {
+        "before": 141,
+        "after": 118
+      }
+    },
+    {
+      "label": "Customer Adapt",
+      "left": {
+        "before": 94,
+        "after": 61
+      },
+      "right": {
+        "before": 86,
+        "after": 57
+      }
+    },
+    {
+      "label": "Customer Track",
+      "left": {
+        "before": 64,
+        "after": 98
+      },
+      "right": {
+        "before": 41,
+        "after": 72
+      }
+    },
+    {
+      "label": "Customer Guide",
+      "left": {
+        "before": 88,
+        "after": 112
+      },
+      "right": {
+        "before": 63,
+        "after": 84
+      }
+    },
+    {
+      "label": "Customer Close",
+      "left": {
+        "before": 116,
+        "after": 128
+      },
+      "right": {
+        "before": 92,
+        "after": 101
+      }
+    },
+    {
+      "label": "Customer Audit",
+      "left": {
+        "before": 142,
+        "after": 139
+      },
+      "right": {
+        "before": 118,
+        "after": 126
+      }
+    }
+  ]
+}

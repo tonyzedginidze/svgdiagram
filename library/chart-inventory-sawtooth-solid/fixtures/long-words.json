@@ -1,0 +1,71 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "unit": "Zeitverlauf",
+  "durationUnit": "Sollwert",
+  "openingStock": 400,
+  "reorderPoint": 220,
+  "safetyStock": 100,
+  "periods": [
+    {
+      "label": "Abstand",
+      "demand": 70
+    },
+    {
+      "label": "Stütze",
+      "demand": 80
+    },
+    {
+      "label": "markt",
+      "demand": 75
+    },
+    {
+      "label": "Zeit",
+      "demand": 90
+    },
+    {
+      "label": "Kurs",
+      "demand": 80
+    },
+    {
+      "label": "Ziel",
+      "demand": 110
+    },
+    {
+      "label": "Prüf",
+      "demand": 120
+    },
+    {
+      "label": "Bau",
+      "demand": 95
+    },
+    {
+      "label": "Tag",
+      "demand": 80
+    },
+    {
+      "label": "Maß",
+      "demand": 70
+    },
+    {
+      "label": "Öl",
+      "demand": 85
+    },
+    {
+      "label": "Sollwert",
+      "demand": 90
+    }
+  ],
+  "orders": [
+    {
+      "start": 3,
+      "end": 5,
+      "receiptQuantity": 350
+    },
+    {
+      "start": 7,
+      "end": 10,
+      "receiptQuantity": 380
+    }
+  ]
+}

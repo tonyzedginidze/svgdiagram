@@ -1,0 +1,29 @@
+{
+  "center": "Wissensmanagement",
+  "stages": [
+    {
+      "title": "Wissensmanagement",
+      "description": "Weiterbildungsorganisation"
+    },
+    {
+      "title": "Fortbildungsplanung",
+      "description": "Weiterbildungsorganisation"
+    },
+    {
+      "title": "Unterrichtsmaterial",
+      "description": "Weiterbildungsorganisation"
+    },
+    {
+      "title": "Prüfungsvorbereitung",
+      "description": "Weiterbildungsorganisation"
+    },
+    {
+      "title": "Gruppenbesprechungen",
+      "description": "Weiterbildungsorganisation"
+    },
+    {
+      "title": "Projektentwicklung",
+      "description": "Weiterbildungsorganisation"
+    }
+  ]
+}

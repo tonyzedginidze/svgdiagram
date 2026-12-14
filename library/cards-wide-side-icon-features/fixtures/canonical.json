@@ -1,0 +1,36 @@
+{
+  "title": "What the managed service handles for you",
+  "subtext": "So your team can spend its time on the product, not the database",
+  "cards": [
+    {
+      "title": "Automated backups",
+      "description": "Continuous snapshots let you restore any cluster to a chosen second after a bad deploy.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Read replicas",
+      "description": "Add replicas near your users and keep the primary free for writes.",
+      "icon": "tabler:world"
+    },
+    {
+      "title": "Zero-downtime upgrades",
+      "description": "Rolling switchovers move clusters to new versions while apps keep running.",
+      "icon": "tabler:refresh"
+    },
+    {
+      "title": "Encryption everywhere",
+      "description": "Data is encrypted on disk with rotating keys, and every connection uses TLS.",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "Query insights",
+      "description": "Slow queries are ranked by total time, with a suggested index for each.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Expert support",
+      "description": "A named team joins incident calls within minutes and helps plan capacity.",
+      "icon": "tabler:headset"
+    }
+  ]
+}

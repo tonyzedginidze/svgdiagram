@@ -1,0 +1,31 @@
+{
+  "title": "Deployments by team, week of 10 November",
+  "subtext": "Illustrative release log",
+  "periods": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+  "lanes": ["Checkout", "Payments", "Platform", "Search", "Mobile app"],
+  "positiveLabel": "Succeeded",
+  "negativeLabel": "Rolled back",
+  "countLabel": "Changes per deploy",
+  "totalLabel": "Deploys",
+  "events": [
+    { "lane": "Checkout", "period": "Mon", "count": 3, "kind": "positive" },
+    { "lane": "Checkout", "period": "Tue", "count": 2, "kind": "positive" },
+    { "lane": "Checkout", "period": "Tue", "count": 1, "kind": "positive" },
+    { "lane": "Checkout", "period": "Wed", "count": 4, "kind": "negative" },
+    { "lane": "Checkout", "period": "Thu", "count": 2, "kind": "positive" },
+    { "lane": "Checkout", "period": "Fri", "count": 1, "kind": "positive" },
+    { "lane": "Payments", "period": "Mon", "count": 2, "kind": "positive" },
+    { "lane": "Payments", "period": "Mon", "count": 1, "kind": "positive" },
+    { "lane": "Payments", "period": "Tue", "count": 2, "kind": "positive" },
+    { "lane": "Payments", "period": "Wed", "count": 1, "kind": "positive" },
+    { "lane": "Payments", "period": "Wed", "count": 2, "kind": "negative" },
+    { "lane": "Payments", "period": "Thu", "count": 1, "kind": "positive" },
+    { "lane": "Payments", "period": "Fri", "count": 2, "kind": "positive" },
+    { "lane": "Platform", "period": "Mon", "count": 4, "kind": "positive" },
+    { "lane": "Platform", "period": "Wed", "count": 5, "kind": "negative" },
+    { "lane": "Platform", "period": "Thu", "count": 3, "kind": "positive" },
+    { "lane": "Search", "period": "Tue", "count": 8, "kind": "negative" },
+    { "lane": "Search", "period": "Fri", "count": 6, "kind": "positive" },
+    { "lane": "Mobile app", "period": "Thu", "count": 8, "kind": "positive" }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Top regions by new annual revenue",
+  "subtext": "Fiscal year 2026, closed-won contracts",
+  "unit": "million USD",
+  "entries": [
+    { "name": "North America", "value": 48.6, "description": "Two enterprise renewals expanded into the analytics suite" },
+    { "name": "Western Europe", "value": 37.2, "description": "Public sector framework deals signed in Germany and France" },
+    { "name": "Asia Pacific", "value": 29.5, "description": "Partner-led growth in Japan and Australia after the reseller launch" },
+    { "name": "Latin America", "value": 17.8, "description": "First local data center unlocked regulated banking accounts" },
+    { "name": "Middle East", "value": 15.1, "description": "Telecom pilots in the Gulf converted into multi-year contracts" }
+  ]
+}

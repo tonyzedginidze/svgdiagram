@@ -1,0 +1,36 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "entries": [
+    {
+      "title": "Launch enterprise tier",
+      "description": "Make audit trails and single sign-on available to branch managers from trial to activation",
+      "position": "left"
+    },
+    {
+      "title": "Simplify self-checkout",
+      "description": "Redesign checkout so small teams can complete it without a sales call for active customers",
+      "position": "left"
+    },
+    {
+      "title": "Train agency resellers",
+      "description": "Train agency partners to manage billing, data migration and the customer's annual renewal.",
+      "position": "left"
+    },
+    {
+      "title": "Open the European desk",
+      "description": "Open a data region in Frankfurt and staff a support desk for clients in Germany and France",
+      "position": "left"
+    },
+    {
+      "title": "Add managed onboarding",
+      "description": "Pair each new team with an implementation specialist during setup from trial to activation",
+      "position": "right"
+    },
+    {
+      "title": "Serve regulated buyers",
+      "description": "Explain where backups reside and provide a record of access changes for teams in the pilot",
+      "position": "right"
+    }
+  ]
+}

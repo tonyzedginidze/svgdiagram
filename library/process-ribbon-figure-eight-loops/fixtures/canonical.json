@@ -1,0 +1,11 @@
+{
+  "title": "From signed contract to live customer",
+  "subtext": "Five handovers that keep a new account moving",
+  "steps": [
+    { "title": "Sales handover", "description": "Account executive briefs the onboarding lead on goals, scope and contacts", "icon": "tabler:users" },
+    { "title": "Kickoff", "description": "Agree success criteria, timeline and owners with the customer team", "icon": "tabler:flag" },
+    { "title": "Setup", "description": "Connect single sign-on, import user lists and configure workspaces", "icon": "tabler:tool" },
+    { "title": "Training", "description": "Run role-based sessions for admins and everyday users", "icon": "tabler:school" },
+    { "title": "Go-live review", "description": "Check adoption against the criteria and hand over to account management", "icon": "tabler:checklist" }
+  ]
+}

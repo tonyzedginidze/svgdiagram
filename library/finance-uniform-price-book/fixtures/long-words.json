@@ -1,0 +1,23 @@
+{
+  "title": "Placement for a telecommunications infrastructure expansion",
+  "subtext": "Illustrative auction with one marginal bid partially filled",
+  "unit": "US dollars",
+  "quantity": 671,
+  "bids": [
+    {
+      "label": "Telecommunications",
+      "price": 101.0371875,
+      "quantity": 430
+    },
+    {
+      "label": "Electromechanical",
+      "price": 109.0123456789,
+      "quantity": 480
+    },
+    {
+      "label": "Counterparty C",
+      "price": 104.98712345,
+      "quantity": 260
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Quarterly operating rhythm of the executive team, from strategy to the next plan",
+  "subtext": "How the leadership team sets goals, reviews progress, and adjusts the plan every quarter, with one owner for every step.",
+  "center": "Quarterly operating rhythm of executives",
+  "stages": [
+    {
+      "title": "Strategy offsite with the executives",
+      "description": "Leaders agree on three priorities for the quarter and the risks that could derail any one.",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Goal setting by each department lead",
+      "description": "Each department turns the priorities into measurable goals, with one named owner per goal.",
+      "icon": "tabler:flag"
+    },
+    {
+      "title": "Budget allocation for approved goals",
+      "description": "Finance moves headcount and spending to the goals that were approved and freezes the rest.",
+      "icon": "tabler:coin"
+    },
+    {
+      "title": "Weekly metrics check with each owner",
+      "description": "Owners report progress on a shared dashboard and flag any goal at risk of slipping behind.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Monthly business update to the board",
+      "description": "The executive team shares its results, lessons, and asks with the board in a written memo.",
+      "icon": "tabler:presentation"
+    },
+    {
+      "title": "Mid-quarter review of the priorities",
+      "description": "Leaders decide which goals to cut, keep, or add, based on what the first weeks have shown.",
+      "icon": "tabler:adjustments"
+    },
+    {
+      "title": "Customer and employee feedback round",
+      "description": "Survey results and customer interviews show where the plan doesn't match what people want.",
+      "icon": "tabler:message-circle"
+    },
+    {
+      "title": "Retrospective and next-quarter plans",
+      "description": "The team reviews what worked, writes down lessons, and drafts a plan for the next quarter.",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

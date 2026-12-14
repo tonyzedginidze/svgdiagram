@@ -1,0 +1,18 @@
+{
+  "title": "Review limits the whole pipeline",
+  "subtext": "Illustrative throughput constraint",
+  "stages": [
+    {
+      "label": "Incoming work",
+      "description": "Ready for review"
+    },
+    {
+      "label": "Review capacity",
+      "description": "One overloaded queue"
+    },
+    {
+      "label": "Released work",
+      "description": "Waiting on approval"
+    }
+  ]
+}

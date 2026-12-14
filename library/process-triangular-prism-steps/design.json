@@ -1,0 +1,17 @@
+{
+  "id": "process-triangular-prism-steps",
+  "title": "Process · ascending 3D triangular prisms · bevel numerals · split linked cards",
+  "description": "An ascending diagonal staircase of 3–5 projected 3D triangular prisms stepping upward-left in depth, each with a shaded left bevel face carrying a tilted step numeral, a lit front triangle carrying an upright icon, inter-prism clipped cast shadows, and balanced left/right detail cards linked by horizontal leaders.",
+  "usageNote": "Suits 3–5 sequential stages, milestones, or maturity steps that build upward toward a summit or final outcome: product launch workflows, implementation phases, onboarding stages, maturity progressions, and project delivery lifecycles. Not for branching flows, cyclical loops, or quantitative data comparisons.",
+  "categories": [
+    "process",
+    "timeline"
+  ],
+  "sourceFile": "process-triangular-prism-steps.jsx",
+  "publication": {
+    "runId": "20261201T220931116Z-fb2aeaadd6f8",
+    "reviewId": "20261201T221547208Z-9d290a2d720d",
+    "draftSha256": "bdfa41a3b4be493dc629137b9abf4664d0f4f4c48f3da3a8a1d61becaa53cbe5",
+    "fontId": "inter"
+  }
+}

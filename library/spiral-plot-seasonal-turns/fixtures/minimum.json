@@ -1,0 +1,29 @@
+{
+  "valueLabel": "A",
+  "categories": [
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "series": [
+    {
+      "label": "F",
+      "values": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "G",
+      "values": [
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

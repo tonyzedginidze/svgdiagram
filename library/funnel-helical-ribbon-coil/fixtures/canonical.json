@@ -1,0 +1,12 @@
+{
+  "title": "Self-serve trial funnel",
+  "subtext": "Illustrative accounts in one quarter",
+  "unit": "accounts",
+  "stages": [
+    { "title": "Trial sign-ups", "count": 24800 },
+    { "title": "Activated workspace", "count": 18600 },
+    { "title": "Invited a teammate", "count": 12900 },
+    { "title": "Reached usage limit", "count": 8400 },
+    { "title": "Paid subscribers", "count": 5560 }
+  ]
+}

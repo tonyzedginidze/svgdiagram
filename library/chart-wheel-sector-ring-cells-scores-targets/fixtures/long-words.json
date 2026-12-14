@@ -1,0 +1,49 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "scoreMax": 10,
+  "segments": [
+    {
+      "label": "Qualitätssicherung",
+      "value": 7,
+      "target": 8
+    },
+    {
+      "label": "Rückverfolgbarkeit",
+      "value": 5,
+      "target": 7
+    },
+    {
+      "label": "Prozessoptimierung",
+      "value": 4,
+      "target": 7
+    },
+    {
+      "label": "Marktanalyse",
+      "value": 6,
+      "target": 8
+    },
+    {
+      "label": "Kundenbetreuung",
+      "value": 3,
+      "target": 6
+    },
+    {
+      "label": "Rechnungsdaten",
+      "value": 8,
+      "target": 8
+    },
+    {
+      "label": "Nutzungsanalyse",
+      "value": 7,
+      "target": 8
+    },
+    {
+      "label": "Lagerverwaltung",
+      "value": 5,
+      "target": 7
+    }
+  ],
+  "currentLabel": "Lagerverwaltung",
+  "targetLabel": "Rollenverteilung"
+}

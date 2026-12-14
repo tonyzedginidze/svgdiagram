@@ -1,0 +1,21 @@
+{
+  "title": "Supplied priorities for the support team",
+  "subtext": "Explicit ranking order; no numeric measures were supplied.",
+  "entries": [
+    {
+      "rank": 1,
+      "label": "Improve response quality",
+      "icon": "tabler:message-circle"
+    },
+    {
+      "rank": 2,
+      "label": "Update the help center",
+      "icon": "tabler:book"
+    },
+    {
+      "rank": 3,
+      "label": "Review customer feedback",
+      "icon": "tabler:mail"
+    }
+  ]
+}

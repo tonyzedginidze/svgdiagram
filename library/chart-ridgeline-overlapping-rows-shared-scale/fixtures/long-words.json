@@ -1,0 +1,68 @@
+{
+  "title": "Illustrative example",
+  "categories": [
+    "Preproduction",
+    "Industrialization",
+    "Electromechanical",
+    "Hyperlocalization",
+    "Telecommunications",
+    "Commercialization"
+  ],
+  "series": [
+    {
+      "name": "Telecommunications equipment",
+      "values": [
+        9,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Electromechanical assemblies",
+      "values": [
+        9,
+        14,
+        9,
+        6,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "Interdepartmental supplies",
+      "values": [
+        2,
+        8,
+        14,
+        16,
+        18,
+        16
+      ]
+    },
+    {
+      "name": "Industrial instrumentation",
+      "values": [
+        4,
+        9,
+        14,
+        25,
+        30,
+        26
+      ]
+    },
+    {
+      "name": "Configuration-management",
+      "values": [
+        2,
+        4,
+        8,
+        16,
+        26,
+        22
+      ]
+    }
+  ]
+}

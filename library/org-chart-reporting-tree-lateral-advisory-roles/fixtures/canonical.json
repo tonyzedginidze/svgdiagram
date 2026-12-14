@@ -1,0 +1,63 @@
+{
+  "title": "Separate reporting authority from staff advice",
+  "subtext": "Illustrative organization \u00b7 reporting and advisory relationships",
+  "label": "Advises",
+  "valueLabel": "Reports to",
+  "leader": {
+    "id": "director",
+    "role": "Service director",
+    "icon": "tabler:briefcase"
+  },
+  "people": [
+    {
+      "id": "legal",
+      "parent": "director",
+      "role": "Legal advisor",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "id": "finance",
+      "parent": "director",
+      "role": "Finance advisor",
+      "icon": "tabler:coin"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "customer",
+      "parent": "director",
+      "role": "Customer lead",
+      "icon": "tabler:headset"
+    },
+    {
+      "id": "delivery",
+      "parent": "director",
+      "role": "Delivery lead",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "support",
+      "parent": "customer",
+      "role": "Support specialist",
+      "icon": "tabler:headset"
+    },
+    {
+      "id": "success",
+      "parent": "customer",
+      "role": "Success specialist",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "engineering",
+      "parent": "delivery",
+      "role": "Engineer",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "design",
+      "parent": "delivery",
+      "role": "Designer",
+      "icon": "tabler:palette"
+    }
+  ]
+}

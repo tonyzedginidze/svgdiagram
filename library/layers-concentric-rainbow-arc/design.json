@@ -1,0 +1,17 @@
+{
+  "id": "layers-concentric-rainbow-arc",
+  "title": "Layers · concentric semicircular arch bands · outer marker rail · radial detail cards",
+  "description": "Three to five nested concentric semicircular arch bands rising from a shared baseline, framed by an outer concentric structural rail carrying color-coded anchor markers linked to surrounding detail cards. When numeric values are supplied, each band's 2D area scales strictly proportionally to its value.",
+  "usageNote": "Suits 3–5 nested scopes, concentric market tiers (TAM/SAM/SOM), defense-in-depth security layers, rings of influence, or cumulative expansion horizons rising from a core to an outer boundary. Supports optional all-or-none numeric values for area-proportional bands, or schematic equal-width bands when omitted. Not for linear timelines, branching flows, or multi-series trend charts.",
+  "categories": [
+    "layers",
+    "framework"
+  ],
+  "sourceFile": "layers-concentric-rainbow-arc.jsx",
+  "publication": {
+    "runId": "20261201T204509019Z-7cd796404aa7",
+    "reviewId": "20261201T205045506Z-26aaf9c10aba",
+    "draftSha256": "4193d8fb7f753e7dda55c8eda5cdb33dc531a63f36794db0a760d4f7f7e545fd",
+    "fontId": "inter"
+  }
+}

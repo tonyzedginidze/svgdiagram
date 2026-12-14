@@ -1,0 +1,32 @@
+{
+  "title": "Five dimensions of product readiness",
+  "subtext": "Core launch criteria evaluated before general availability",
+  "center": "Launch readiness",
+  "segments": [
+    {
+      "title": "Core reliability",
+      "description": "Error budgets and failover drills meet production SLAs",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "User onboarding",
+      "description": "Guided setup gets new accounts to first value in minutes",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "Billing & limits",
+      "description": "Plan quotas, metering, and invoices pass end-to-end checks",
+      "icon": "tabler:receipt"
+    },
+    {
+      "title": "Support playbooks",
+      "description": "Runbooks and escalation paths cover top customer workflows",
+      "icon": "tabler:lifebuoy"
+    },
+    {
+      "title": "Security review",
+      "description": "Access controls, audit logs, and pen tests are signed off",
+      "icon": "tabler:lock"
+    }
+  ]
+}

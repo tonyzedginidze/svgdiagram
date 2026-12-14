@@ -1,0 +1,16 @@
+{
+  "id": "box-plot-horizontal-rows-shared-scale-labelled-key-row",
+  "title": "Box plot · horizontal rows · one shared scale · labelled key row · median values",
+  "description": "Three to seven named groups as horizontal rows on one shared numeric scale. Each row draws a whisker from its lowest to its highest value, a tinted box over its middle half and a strong mark at its median, with the median printed beside the row; a key row above labels the five parts in plain words.",
+  "usageNote": "Suits comparing how values spread across groups when five summary numbers are known for each: delivery times by region, salaries by level, deal sizes by segment, response times by team, test scores by class. Needs lowest, lower quartile, median, upper quartile and highest per group in one unit. Not for single values per group (use bars) or for one subject against peers on different metrics (use benchmark rows).",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "box-plot-horizontal-rows-shared-scale-labelled-key-row.jsx",
+  "publication": {
+    "runId": "20261114T191128442Z-c3776c7a0841",
+    "reviewId": "20261114T193415991Z-96027ff5ceb7",
+    "draftSha256": "6aef85b3962b4c695605f0df13080eebcd58c34c46455b585f73942628eb9e1d",
+    "fontId": "inter"
+  }
+}

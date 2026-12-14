@@ -1,0 +1,23 @@
+{
+  "title": "Innovation pipeline this year",
+  "subtext": "Illustrative R&D portfolio · one circle per idea",
+  "unit": "ideas",
+  "series": [
+    { "name": "Product", "values": [24, 13, 7, 4, 2] },
+    { "name": "Process", "values": [14, 8, 4, 2, 1] },
+    { "name": "Business model", "values": [10, 5, 3, 1, 1] }
+  ],
+  "stages": [
+    { "title": "Ideation" },
+    { "title": "Concept" },
+    { "title": "Feasibility" },
+    { "title": "Development" },
+    { "title": "Launch" }
+  ],
+  "gates": [
+    { "title": "Idea screen" },
+    { "title": "Business case" },
+    { "title": "Technical review" },
+    { "title": "Launch decision" }
+  ]
+}

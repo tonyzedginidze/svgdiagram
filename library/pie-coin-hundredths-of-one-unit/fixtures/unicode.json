@@ -1,0 +1,20 @@
+{
+  "title": "Relevés d’activité à Zürich, Łódź et İzmir",
+  "subtext": "Données fictives, vérifiées à Québec et à Göteborg.",
+  "center": "€1",
+  "unit": "centésimos",
+  "segments": [
+    {
+      "label": "Produção",
+      "value": 28.5
+    },
+    {
+      "label": "Distribuição",
+      "value": 41.5
+    },
+    {
+      "label": "Gestão",
+      "value": 30
+    }
+  ]
+}

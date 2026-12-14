@@ -1,0 +1,279 @@
+{
+  "title": "Monthly profit by list price and promo discount à Zürich",
+  "subtext": "Illustrative demand model, contribution in USD thousands à Łódź",
+  "xAxis": {
+    "label": "List price à İzmir",
+    "unit": "USD à Québec"
+  },
+  "yAxis": {
+    "label": "Discount à Genève",
+    "unit": "% à Liège"
+  },
+  "columns": [
+    19,
+    29,
+    39,
+    49,
+    59,
+    69,
+    79
+  ],
+  "rows": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "valueLabel": "Monthly profit à Malmö",
+  "unit": "Bogotá",
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 65
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 115
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 123
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "value": 112
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "value": 94
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "value": 76
+    },
+    {
+      "row": 0,
+      "column": 6,
+      "value": 59
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 68
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 132
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "value": 147
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "value": 138
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "value": 119
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "value": 98
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "value": 78
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "value": 63
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "value": 139
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "value": 161
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "value": 156
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "value": 138
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "value": 116
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "value": 94
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "value": 52
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "value": 136
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "value": 165
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "value": 168
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "value": 150
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "value": 129
+    },
+    {
+      "row": 3,
+      "column": 6,
+      "value": 108
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "value": 38
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "value": 125
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "value": 160
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "value": 165
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "value": 154
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "value": 136
+    },
+    {
+      "row": 4,
+      "column": 6,
+      "value": 116
+    },
+    {
+      "row": 5,
+      "column": 0,
+      "value": 21
+    },
+    {
+      "row": 5,
+      "column": 1,
+      "value": 106
+    },
+    {
+      "row": 5,
+      "column": 2,
+      "value": 144
+    },
+    {
+      "row": 5,
+      "column": 3,
+      "value": 154
+    },
+    {
+      "row": 5,
+      "column": 4,
+      "value": 148
+    },
+    {
+      "row": 5,
+      "column": 5,
+      "value": 135
+    },
+    {
+      "row": 5,
+      "column": 6,
+      "value": 118
+    },
+    {
+      "row": 6,
+      "column": 0,
+      "value": 5
+    },
+    {
+      "row": 6,
+      "column": 1,
+      "value": 82
+    },
+    {
+      "row": 6,
+      "column": 2,
+      "value": 120
+    },
+    {
+      "row": 6,
+      "column": 3,
+      "value": 133
+    },
+    {
+      "row": 6,
+      "column": 4,
+      "value": 132
+    },
+    {
+      "row": 6,
+      "column": 5,
+      "value": 123
+    },
+    {
+      "row": 6,
+      "column": 6,
+      "value": 110
+    }
+  ]
+}

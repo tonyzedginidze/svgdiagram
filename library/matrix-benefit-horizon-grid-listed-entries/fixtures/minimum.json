@@ -1,0 +1,35 @@
+{
+  "yAxis": {
+    "label": "Value",
+    "levelNames": [
+      "Low",
+      "Mid",
+      "High"
+    ]
+  },
+  "xAxis": {
+    "label": "Timing",
+    "levelNames": [
+      "Now",
+      "Next",
+      "Later"
+    ]
+  },
+  "entries": [
+    {
+      "name": "SSO",
+      "x": "Now",
+      "y": "High"
+    },
+    {
+      "name": "Wiki",
+      "x": "Next",
+      "y": "Mid"
+    },
+    {
+      "name": "Chat",
+      "x": "Later",
+      "y": "Low"
+    }
+  ]
+}

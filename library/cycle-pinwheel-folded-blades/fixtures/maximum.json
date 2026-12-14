@@ -1,0 +1,31 @@
+{
+  "title": "How successive delivery stages turn customer feedback into measured improvements",
+  "subtext": "Illustrative packaging channel with five liner blocks in order. The tight and loose views combine the supplied extremes.",
+  "center": "Teams sales enablement",
+  "stages": [
+    {
+      "title": "How we protect customer data",
+      "description": "Contextual prompts and templates turn first-time signups into recurring weekly users every week."
+    },
+    {
+      "title": "Strengthen new opportunities",
+      "description": "Resolve recurring blockers before they stall daily work and confirm the answer with the customer"
+    },
+    {
+      "title": "Plan customer needs together",
+      "description": "Confirm the revised plan with the delivery managers before they start work on the next milestone"
+    },
+    {
+      "title": "Choose how you want to learn",
+      "description": "Open with a customer’s explanation of the blockage and examine how it delayed the task that day."
+    },
+    {
+      "title": "Measure the delivery results",
+      "description": "The team approves the next region after the risk signoff is filed and before pilot access opens."
+    },
+    {
+      "title": "Customer loyalty and rewards",
+      "description": "Show a short example next to the older process the product replaces throughout the current cycle"
+    }
+  ]
+}

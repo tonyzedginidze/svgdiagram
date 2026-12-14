@@ -1,0 +1,44 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "members": [
+    {
+      "name": "Qualitätssicherung",
+      "kind": "available"
+    },
+    {
+      "name": "Rückverfolgbarkeit",
+      "kind": "available"
+    },
+    {
+      "name": "Prozessoptimierung",
+      "kind": "away"
+    },
+    {
+      "name": "Marktanalyse",
+      "kind": "available"
+    },
+    {
+      "name": "Kundenbetreuung",
+      "kind": "available"
+    },
+    {
+      "name": "Rechnungsdaten",
+      "kind": "available"
+    },
+    {
+      "name": "Nutzungsanalyse",
+      "kind": "away"
+    },
+    {
+      "name": "Lagerverwaltung",
+      "kind": "available"
+    }
+  ],
+  "currentMember": "Marktanalyse",
+  "duration": 1,
+  "durationUnit": "Warenlager",
+  "currentLabel": "Lastverteilung",
+  "availableLabel": "Regionalplanung",
+  "awayLabel": "Lieferzeit"
+}

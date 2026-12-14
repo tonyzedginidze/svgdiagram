@@ -1,0 +1,11 @@
+{
+  "title": "Operations scorecard",
+  "subtext": "Third quarter results against targets",
+  "metrics": [
+    { "label": "Customer satisfaction", "description": "Net promoter score from 1,240 post-delivery surveys", "value": 42, "start": -100, "end": 100, "target": 50 },
+    { "label": "On-time delivery", "description": "Orders delivered inside the promised window", "value": 87.4, "start": 0, "end": 100, "target": 95, "suffix": "%" },
+    { "label": "Fleet utilization", "description": "Share of available truck hours spent on routes", "value": 71, "start": 0, "end": 100, "target": 80, "suffix": "%" }
+  ],
+  "focus": "On-time delivery",
+  "targetLabel": "Target"
+}

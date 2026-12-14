@@ -1,0 +1,17 @@
+{
+  "id": "architecture-series-light-string-single-failure",
+  "title": "Architecture · series light string of solid glass bulbs on a sagging wire from a plug · lit until the first failure, cracked failure, dark after it · names under bulbs · derived state key",
+  "description": "A plug feeds a wire that hangs in catenary swags between four to eight screw sockets, each holding a glass bulb in the chain's call order. Bulbs up to the first part that is down are lit, the part that is down hangs cracked with a snapped filament, and every bulb after it is dark. Each bulb carries its name below; a key names the three states with their derived counts.",
+  "usageNote": "Use for a serial chain where each part depends on the one before: a request path through services, a sequential approval chain, a supply chain, a data pipeline, showing how one failure leaves everything after it unreached. Needs four to eight parts in order with a supplied up or down status. Equal spacing shows order only, never latency or volume. Not for parallel or redundant paths, graded health, amounts or branching dependencies; use a dependency map or a status board for those.",
+  "categories": [
+    "architecture",
+    "process"
+  ],
+  "sourceFile": "architecture-series-light-string-single-failure.jsx",
+  "publication": {
+    "runId": "20261210T202323290Z-fda64253f845",
+    "reviewId": "20261210T202606244Z-51c171c69eb0",
+    "draftSha256": "bc2847421e019a7b89f1b2480e58ea102a4c4007b687eb9729e63e8f65a8cab6",
+    "fontId": "inter"
+  }
+}

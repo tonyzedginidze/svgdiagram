@@ -1,0 +1,46 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "steps": [
+    {
+      "title": "Équipe de Zürich",
+      "icon": "tabler:flame",
+      "group": "Équipe de Zürich"
+    },
+    {
+      "title": "Équipe de Łódź",
+      "icon": "tabler:users-group",
+      "group": "Équipe de Zürich"
+    },
+    {
+      "title": "Équipe de İzmir",
+      "icon": "tabler:eye",
+      "group": "Équipe de Zürich"
+    },
+    {
+      "title": "Équipe de Montréal",
+      "icon": "tabler:speakerphone",
+      "group": "Équipe de Łódź"
+    },
+    {
+      "title": "Équipe de Gdańsk",
+      "icon": "tabler:lock-open",
+      "group": "Équipe de Łódź"
+    },
+    {
+      "title": "Équipe de München",
+      "icon": "tabler:trophy",
+      "group": "Équipe de Łódź"
+    },
+    {
+      "title": "Équipe de Düsseldorf",
+      "icon": "tabler:chevrons-right",
+      "group": "Équipe de İzmir"
+    },
+    {
+      "title": "Équipe de São Paulo",
+      "icon": "tabler:dna",
+      "group": "Équipe de İzmir"
+    }
+  ]
+}

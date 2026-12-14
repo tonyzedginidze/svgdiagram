@@ -1,0 +1,25 @@
+{
+  "unit": "A",
+  "timeUnit": "hour",
+  "markValue": 1,
+  "lanes": [
+    {
+      "name": "A",
+      "icon": "tabler:phone",
+      "queue": 0,
+      "capacity": 0.01
+    },
+    {
+      "name": "B",
+      "icon": "tabler:message-circle",
+      "queue": 0,
+      "capacity": 0.01
+    },
+    {
+      "name": "C",
+      "icon": "tabler:mail",
+      "queue": 0,
+      "capacity": 0.01
+    }
+  ]
+}

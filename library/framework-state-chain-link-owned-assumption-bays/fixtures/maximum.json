@@ -1,0 +1,43 @@
+{
+  "title": "How a community vaccination outreach plan is expected to lead to higher coverage",
+  "subtext": "Proposed theory of change for a district health team; each link names the assumption that must hold, not a proven effect",
+  "nodes": [
+    {
+      "id": "trusted-messengers-1",
+      "title": "Local leaders give clear information",
+      "description": "Faith and youth leaders explain each vaccine in plain words at a mosque."
+    },
+    {
+      "id": "informed-households2",
+      "title": "Families understand benefit and risk",
+      "description": "Parents know where, when and why to bring each child for a routine dose."
+    },
+    {
+      "id": "clinic-visits-booked",
+      "title": "More families now book a clinic slot",
+      "description": "Families book the nearest weekend pop-up clinic online or by text reply."
+    },
+    {
+      "id": "higher-coverage-rate",
+      "title": "Coverage rises across the whole area",
+      "description": "More children complete all of their scheduled doses within a school year"
+    }
+  ],
+  "edges": [
+    {
+      "from": "trusted-messengers-1",
+      "to": "informed-households2",
+      "label": "Residents trust local leaders more than leaflets when weighing a new vaccine"
+    },
+    {
+      "from": "informed-households2",
+      "to": "clinic-visits-booked",
+      "label": "Knowing the benefits is enough to overcome travel and time barriers for most"
+    },
+    {
+      "from": "clinic-visits-booked",
+      "to": "higher-coverage-rate",
+      "label": "Weekend pop-up clinics hold enough doses and staff to serve each new booking"
+    }
+  ]
+}

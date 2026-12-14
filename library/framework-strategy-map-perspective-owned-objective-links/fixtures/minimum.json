@@ -1,0 +1,22 @@
+{
+  "title": "Strategy map",
+  "subtext": "Proposal",
+  "nodes": [
+    {
+      "id": "A",
+      "kind": "learning-growth",
+      "title": "Skills"
+    },
+    {
+      "id": "B",
+      "kind": "customer",
+      "title": "Trust"
+    },
+    {
+      "id": "C",
+      "kind": "financial",
+      "title": "Income"
+    }
+  ],
+  "edges": []
+}

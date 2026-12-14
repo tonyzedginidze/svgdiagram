@@ -1,0 +1,17 @@
+{
+  "id": "roadmap-swimlanes-period-columns-bars",
+  "title": "Roadmap · swimlanes by team or theme · period columns · labeled bars spanning periods",
+  "description": "A swimlane roadmap with measured lane icons and names, equal-width period columns, and labeled initiative bars spanning inclusive start and end periods exactly. Touching or overlapping initiatives stack into separate tracks within their lane.",
+  "usageNote": "Use for two to four teams, products or workstreams with two to sixteen scheduled initiatives across two to six supplied periods. Every lane has one to six initiatives. This shows period membership, not partial-period dates or exact elapsed-day durations. Undated work belongs in a different planning layout.",
+  "categories": [
+    "roadmap",
+    "timeline"
+  ],
+  "sourceFile": "roadmap-swimlanes-period-columns-bars.jsx",
+  "publication": {
+    "runId": "20261005T151141569Z-0d355c166eac",
+    "reviewId": "20261005T185148957Z-eeb5692f45b2",
+    "draftSha256": "cb33c44528eef4ac52a2eef8bd32770cb5fa7a29122d7f26860e26cb1f79646b",
+    "fontId": "inter"
+  }
+}

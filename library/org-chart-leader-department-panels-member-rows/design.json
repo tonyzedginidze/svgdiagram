@@ -1,0 +1,16 @@
+{
+  "id": "org-chart-leader-department-panels-member-rows",
+  "title": "Org chart · leader card over department panels · elbow links · initials member rows",
+  "description": "One measured leader card connects through a shared hierarchy rail to two to five department panels. Each panel has a measured icon header and ordered member cards, with initials for supplied names and role icons for unnamed people. Member ordering shows membership rather than additional reporting lines.",
+  "usageNote": "Use for people grouped into two to five teams under one leader, with one to six members per team and up to twenty total. Names may be supplied independently; unnamed people use role icons. Use a reporting-tree design for deep individual reporting chains.",
+  "categories": [
+    "org-chart"
+  ],
+  "sourceFile": "org-chart-leader-department-panels-member-rows.jsx",
+  "publication": {
+    "runId": "20261005T144353451Z-1f3e03d3032b",
+    "reviewId": "20261005T185139843Z-bb24509bd124",
+    "draftSha256": "dcb4d34740c9a92c0118dae654cd35dbae26997cdceb0cf4c6f1b456129285e5",
+    "fontId": "inter"
+  }
+}

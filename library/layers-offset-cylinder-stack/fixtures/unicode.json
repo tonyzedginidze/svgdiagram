@@ -1,0 +1,43 @@
+{
+  "title": "Storage à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "unit": "réservations",
+  "layers": [
+    {
+      "label": "Storage à Zürich",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Łódź.",
+      "icon": "tabler:world",
+      "value": 240
+    },
+    {
+      "label": "Network à Łódź",
+      "description": "Le scénario fictif prévoit une phase de contrôle à İzmir.",
+      "icon": "tabler:shield-lock",
+      "value": 264
+    },
+    {
+      "label": "Access à İzmir",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Malmö.",
+      "icon": "tabler:cpu",
+      "value": 288
+    },
+    {
+      "label": "Services à Malmö",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Gdańsk.",
+      "icon": "tabler:database",
+      "value": 312
+    },
+    {
+      "label": "Governance à Gdańsk",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Québec.",
+      "icon": "tabler:shield-check",
+      "value": 336
+    },
+    {
+      "label": "Monitoring à Québec",
+      "description": "Le scénario fictif prévoit une phase de contrôle à São Paulo.",
+      "icon": "tabler:users",
+      "value": 360
+    }
+  ]
+}

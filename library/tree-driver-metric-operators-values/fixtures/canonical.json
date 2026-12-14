@@ -1,0 +1,102 @@
+{
+  "title": "What drives operating profit",
+  "subtext": "Illustrative FY2026 figures for a fictional home goods retailer",
+  "nodes": [
+    {
+      "id": "profit",
+      "label": "Operating profit",
+      "value": "$4.2M",
+      "change": "+$0.6M",
+      "tone": "positive",
+      "operator": "minus"
+    },
+    {
+      "id": "revenue",
+      "parent": "profit",
+      "label": "Revenue",
+      "value": "$38.0M",
+      "change": "+5%",
+      "tone": "positive",
+      "operator": "times"
+    },
+    {
+      "id": "traffic",
+      "parent": "revenue",
+      "label": "Visits",
+      "value": "6.1M",
+      "change": "+2%",
+      "tone": "positive",
+      "operator": "plus"
+    },
+    {
+      "id": "stores",
+      "parent": "traffic",
+      "label": "Store visits",
+      "value": "4.3M",
+      "change": "-1%",
+      "tone": "negative",
+      "operator": "none"
+    },
+    {
+      "id": "online",
+      "parent": "traffic",
+      "label": "Online sessions",
+      "value": "1.8M",
+      "change": "+9%",
+      "tone": "positive",
+      "operator": "none"
+    },
+    {
+      "id": "conversion",
+      "parent": "revenue",
+      "label": "Conversion rate",
+      "value": "24.5%",
+      "change": "+0.4 pts",
+      "tone": "positive",
+      "operator": "none"
+    },
+    {
+      "id": "basket",
+      "parent": "revenue",
+      "label": "Average basket",
+      "value": "$25.40",
+      "operator": "none"
+    },
+    {
+      "id": "costs",
+      "parent": "profit",
+      "label": "Operating costs",
+      "value": "$33.8M",
+      "change": "+4%",
+      "tone": "negative",
+      "operator": "plus"
+    },
+    {
+      "id": "goods",
+      "parent": "costs",
+      "label": "Cost of goods",
+      "value": "$22.1M",
+      "change": "+3%",
+      "tone": "negative",
+      "operator": "none"
+    },
+    {
+      "id": "labor",
+      "parent": "costs",
+      "label": "Store labor",
+      "value": "$7.4M",
+      "change": "+6%",
+      "tone": "negative",
+      "operator": "none"
+    },
+    {
+      "id": "occupancy",
+      "parent": "costs",
+      "label": "Occupancy",
+      "value": "$4.3M",
+      "change": "0%",
+      "tone": "neutral",
+      "operator": "none"
+    }
+  ]
+}

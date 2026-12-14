@@ -1,0 +1,45 @@
+{
+  "title": "Verantwortungsübergabe",
+  "subtext": "Verantwortungsübergabe",
+  "footnote": "Paare: Sender / Empfänger; Kreuzungen sind keine zusätzlichen Knoten.",
+  "nodes": [
+    {
+      "id": "Verantwortungsübergabe",
+      "name": "Interoperability"
+    },
+    {
+      "id": "Organisationsentwicklung",
+      "name": "Internationalization"
+    },
+    {
+      "id": "Interoperability",
+      "name": "Cross-functional"
+    },
+    {
+      "id": "Internationalization",
+      "name": "Customer-support"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Verantwortungsübergabe",
+      "to": "Organisationsentwicklung",
+      "label": "Verantwortungsübergabe"
+    },
+    {
+      "from": "Organisationsentwicklung",
+      "to": "Interoperability",
+      "label": "Kundenservice-Verantwortung"
+    },
+    {
+      "from": "Interoperability",
+      "to": "Internationalization",
+      "label": "Organisationsentwicklung"
+    },
+    {
+      "from": "Internationalization",
+      "to": "Verantwortungsübergabe",
+      "label": "Interoperability"
+    }
+  ]
+}

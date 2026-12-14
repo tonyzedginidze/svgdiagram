@@ -1,0 +1,10 @@
+{
+  "title": "Three loops that compound into growth",
+  "subtext": "Illustrative product growth model",
+  "hub": { "title": "Sustainable growth", "icon": "tabler:trending-up" },
+  "drivers": [
+    { "title": "Acquisition", "description": "Satisfied users refer peers, lowering the cost of acquisition.", "icon": "tabler:user-plus" },
+    { "title": "Engagement", "description": "Each habit formed makes the next session easier to start", "icon": "tabler:bolt" },
+    { "title": "Retention", "description": "Users who stay build history that makes leaving costly", "icon": "tabler:repeat" }
+  ]
+}

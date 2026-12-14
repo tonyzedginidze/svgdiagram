@@ -1,0 +1,17 @@
+{
+  "id": "chart-directed-transfer-balance-ring",
+  "title": "Directed transfers · sending and receiving ring · net ledger",
+  "description": "The ring gives every participant separate sending and receiving sectors. Headed bands preserve every directed pair, and the ledger reconciles the net change by participant.",
+  "usageNote": "Use for inter-warehouse shipment, regional work transfers, or member-to-member resource exchanges where every source and destination is in the supplied set.",
+  "categories": [
+    "chart",
+    "process"
+  ],
+  "sourceFile": "chart-directed-transfer-balance-ring.jsx",
+  "publication": {
+    "runId": "20261127T203533412Z-2eb7a99c4d79",
+    "reviewId": "20261127T203845344Z-5042577ba956",
+    "draftSha256": "59be9bb7a6653f0752e518ca8780f3d96c113878091b176de75960d3bd86f326",
+    "fontId": "inter"
+  }
+}

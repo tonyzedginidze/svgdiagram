@@ -1,0 +1,38 @@
+{
+  "title": "Łódź Shared development",
+  "subtext": "Łódź Shared improvement",
+  "rowAxis": "Märkte · Zürich",
+  "columnAxis": "Produkte in Łódź",
+  "beforeLabel": "Bestehend",
+  "afterLabel": "Neu",
+  "unknownLabel": "Ungeklärt",
+  "entries": [
+    {
+      "kind": "market-penetration",
+      "label": "Marktdurchdringung Zürich",
+      "points": [
+        "Łódź Practical practice",
+        "Łódź Practical learning"
+      ]
+    },
+    {
+      "kind": "product-development",
+      "label": "Produktentwicklung Zürich",
+      "points": [
+        "Łódź Practical feedback"
+      ]
+    },
+    {
+      "kind": "market-development",
+      "label": "Marktentwicklung Zürich",
+      "points": [
+        "Łódź Practical capacity"
+      ]
+    },
+    {
+      "kind": "diversification",
+      "label": "Diversifikation Zürich",
+      "points": []
+    }
+  ]
+}

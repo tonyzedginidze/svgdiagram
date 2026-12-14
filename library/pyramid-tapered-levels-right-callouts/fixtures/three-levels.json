@@ -1,0 +1,18 @@
+{
+  "title": "Testing scope pyramid",
+  "subtext": "Supplied levels show increasingly broad test scope; widths do not encode test counts",
+  "levels": [
+    {
+      "title": "Unit tests",
+      "description": "Exercise a function or component in isolation."
+    },
+    {
+      "title": "Integration tests",
+      "description": "Check that collaborating components work together."
+    },
+    {
+      "title": "End-to-end tests",
+      "description": "Exercise complete user journeys through the system."
+    }
+  ]
+}

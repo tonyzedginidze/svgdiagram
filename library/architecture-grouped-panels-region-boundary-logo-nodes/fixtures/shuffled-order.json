@@ -1,0 +1,115 @@
+{
+  "title": "Web app on AWS, listed out of order",
+  "boundary": {
+    "name": "AWS us-east-1",
+    "description": "Production account"
+  },
+  "groups": [
+    {
+      "name": "Users",
+      "outside": true
+    },
+    {
+      "name": "Public subnet",
+      "description": "10.0.1.0/24"
+    },
+    {
+      "name": "Private subnet",
+      "description": "10.0.2.0/24"
+    },
+    {
+      "name": "Data subnet",
+      "description": "10.0.3.0/24"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "redis",
+      "label": "ElastiCache",
+      "description": "Redis sessions",
+      "icon": "thesvg-color:redis",
+      "group": "Data subnet"
+    },
+    {
+      "id": "rds",
+      "label": "RDS Postgres",
+      "description": "Multi-AZ primary",
+      "icon": "thesvg-color:postgresql",
+      "group": "Data subnet"
+    },
+    {
+      "id": "worker",
+      "label": "Workers",
+      "description": "Background jobs",
+      "icon": "tabler:server-cog",
+      "group": "Private subnet"
+    },
+    {
+      "id": "api",
+      "label": "API service",
+      "description": "ECS Fargate",
+      "icon": "thesvg-color:docker",
+      "group": "Private subnet"
+    },
+    {
+      "id": "nat",
+      "label": "NAT gateway",
+      "description": "Outbound traffic",
+      "icon": "tabler:router",
+      "group": "Public subnet"
+    },
+    {
+      "id": "alb",
+      "label": "Load balancer",
+      "description": "Application LB",
+      "icon": "tabler:arrows-split",
+      "group": "Public subnet"
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile app",
+      "icon": "tabler:device-mobile",
+      "group": "Users"
+    },
+    {
+      "id": "browser",
+      "label": "Web browser",
+      "icon": "tabler:world",
+      "group": "Users"
+    }
+  ],
+  "edges": [
+    {
+      "from": "worker",
+      "to": "nat"
+    },
+    {
+      "from": "worker",
+      "to": "rds"
+    },
+    {
+      "from": "api",
+      "to": "redis"
+    },
+    {
+      "from": "api",
+      "to": "rds"
+    },
+    {
+      "from": "api",
+      "to": "worker"
+    },
+    {
+      "from": "alb",
+      "to": "api"
+    },
+    {
+      "from": "mobile",
+      "to": "alb"
+    },
+    {
+      "from": "browser",
+      "to": "alb"
+    }
+  ]
+}

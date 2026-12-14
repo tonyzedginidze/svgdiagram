@@ -1,0 +1,93 @@
+{
+  "title": "Kundenbetreuungsstrategie",
+  "subtext": "Kundenbetreuungsstrategie",
+  "phases": [
+    {
+      "title": "Infrastrukturplanung",
+      "start": "1967",
+      "end": "1978"
+    },
+    {
+      "title": "Global research planning",
+      "start": "1979",
+      "end": "1990"
+    },
+    {
+      "title": "Global research services",
+      "start": "1991",
+      "end": "2002"
+    },
+    {
+      "title": "Global research programs",
+      "start": "2003",
+      "end": "2014"
+    },
+    {
+      "title": "Global research networks",
+      "start": "2015",
+      "end": "2026"
+    }
+  ],
+  "events": [
+    {
+      "title": "Kundenbetreuungsstrategie",
+      "year": "1967",
+      "description": "Kundenbetreuungsstrategie"
+    },
+    {
+      "title": "Global onboarding transformation",
+      "year": "1972",
+      "description": "Kundenbetreuungsstrategie"
+    },
+    {
+      "title": "Global infrastructure operations",
+      "year": "1977",
+      "description": "Kundenbetreuungsstrategie"
+    },
+    {
+      "title": "Global infrastructure management",
+      "year": "1982",
+      "description": "Kundenbetreuungsstrategie"
+    },
+    {
+      "title": "Regional research transformation",
+      "year": "1987",
+      "description": "Kundenbetreuungsstrategie"
+    },
+    {
+      "title": "Regional customer transformation",
+      "year": "1992",
+      "description": "Kundenbetreuungsstrategie"
+    },
+    {
+      "title": "Regional supplier transformation",
+      "year": "1997",
+      "description": "Kundenbetreuungsstrategie"
+    },
+    {
+      "title": "Regional platform transformation",
+      "year": "2002",
+      "description": "Kundenbetreuungsstrategie"
+    },
+    {
+      "title": "Regional delivery transformation",
+      "year": "2007",
+      "description": "Kundenbetreuungsstrategie"
+    },
+    {
+      "title": "Regional security transformation",
+      "year": "2012",
+      "description": "Kundenbetreuungsstrategie"
+    },
+    {
+      "title": "International market development",
+      "year": "2017",
+      "description": "Kundenbetreuungsstrategie"
+    },
+    {
+      "title": "Regional infrastructure planning",
+      "year": "2022",
+      "description": "Kundenbetreuungsstrategie"
+    }
+  ]
+}

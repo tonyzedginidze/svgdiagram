@@ -1,0 +1,48 @@
+{
+  "title": "Illustrative dispatch improvements for a test across a regional delivery network",
+  "subtext": "The fictional distribution team moves from documenting existing routes to checking the first month of its new schedules.",
+  "leftLabel": "Dispatch supervisors",
+  "rightLabel": "Depot operation crew",
+  "steps": [
+    {
+      "title": "Map the existing terminals",
+      "description": "Record all pickup points and loading bays on the route maps for the regional depots.",
+      "icon": "tabler:map-pin"
+    },
+    {
+      "title": "Interview lead dispatchers",
+      "description": "Ask dispatch leads which handover causes delays to the first deliveries of each day.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Design a route for testing",
+      "description": "Choose a depot and map a delivery route with room to run the scheduled morning test.",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "Approve the dispatch sheet",
+      "description": "Confirm the drivers and depot supervisors available for each day of the trial route.",
+      "icon": "tabler:checklist"
+    },
+    {
+      "title": "Release the revised roster",
+      "description": "Give the test team access to the route plans and explain the full dispatch sequence.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Train the late shift crews",
+      "description": "Rehearse dispatch and escalation steps with every driver on the draft test schedule.",
+      "icon": "tabler:school"
+    },
+    {
+      "title": "Expand the delivery routes",
+      "description": "Add the other local routes once the pilot meets the agreed delivery service targets.",
+      "icon": "tabler:truck"
+    },
+    {
+      "title": "Audit the first month logs",
+      "description": "Compare wait times at each depot from arrival and departure logs for the last month.",
+      "icon": "tabler:report-analytics"
+    }
+  ]
+}

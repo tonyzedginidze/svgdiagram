@@ -1,0 +1,37 @@
+{
+  "title": "The overall rates stay close even though traffic mixes differ by flow and source",
+  "subtext": "A fictional policy moves from team to team; the first four have completed handovers and four still await their briefing.",
+  "subject": {
+    "label": "Capacity integration"
+  },
+  "outcome": {
+    "label": "Quarterly monitoring"
+  },
+  "stages": [
+    {
+      "title": "Cloud Infrastructure",
+      "description": "One-page checkout with wallets first and address autocomplete.",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "title": "Activated workspaces",
+      "description": "Trace the biggest delays and defects back to their root causes",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Initial design issue",
+      "description": "Targeted campaigns and partner launches that open new segments",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Review the direction",
+      "description": "Target accounts contacted via campaigns and partner referrals.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Clarify the feedback",
+      "description": "Record service results and flag any changes that need approval",
+      "icon": "tabler:package"
+    }
+  ]
+}

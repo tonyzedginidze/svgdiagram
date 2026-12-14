@@ -1,0 +1,9 @@
+{
+  "title": "Pilot results from the new onboarding flow",
+  "subtext": "Share of 1,200 trial accounts reaching each milestone in week one",
+  "metrics": [
+    { "title": "Completed setup", "description": "Connected a data source and invited at least one teammate", "value": 90 },
+    { "title": "Built a dashboard", "description": "Saved a dashboard with three or more charts", "value": 62 },
+    { "title": "Shared a report", "description": "Sent a scheduled report to someone outside the team", "value": 35 }
+  ]
+}

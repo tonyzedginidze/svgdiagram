@@ -1,0 +1,13 @@
+{
+  "title": "Payroll platform rollout",
+  "subtext": "Five waves, each sized by the employees it moves onto the new platform",
+  "valueLabel": "employees in scope",
+  "unit": "employees",
+  "stages": [
+    { "title": "Pilot", "value": 1400, "description": "Two finance teams in Leeds run payroll in parallel for two cycles" },
+    { "title": "UK wave", "value": 2900, "description": "All UK entities switch after the April tax year opens" },
+    { "title": "EU wave", "value": 4200, "description": "Seven EU entities move with local works council sign-off" },
+    { "title": "Americas wave", "value": 3100, "description": "US and Canada cut over together on one shared calendar" },
+    { "title": "Asia-Pacific wave", "value": 1800, "description": "Singapore and Sydney close the rollout and retire the old system" }
+  ]
+}

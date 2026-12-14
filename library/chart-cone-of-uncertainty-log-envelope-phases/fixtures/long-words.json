@@ -1,0 +1,50 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "valueLabel": "Projektfortschrittsüberprüfung/Kapazitätsbedarfsberechnung",
+  "milestones": [
+    {
+      "label": "Kapazitätsbedarfsberechnung",
+      "upperMultiple": 4,
+      "lowerMultiple": 0.25,
+      "estimateMultiple": 0.6
+    },
+    {
+      "label": "Datenschnittstellenprüfung",
+      "upperMultiple": 2,
+      "lowerMultiple": 0.5,
+      "estimateMultiple": 0.7
+    },
+    {
+      "label": "Produktentwicklungsplanung",
+      "upperMultiple": 1.5,
+      "lowerMultiple": 0.67,
+      "estimateMultiple": 1.3
+    },
+    {
+      "label": "Wiederherstellungsprüfung",
+      "upperMultiple": 1.25,
+      "lowerMultiple": 0.8,
+      "estimateMultiple": 1.15
+    },
+    {
+      "label": "Verantwortungsübertragung",
+      "upperMultiple": 1.1,
+      "lowerMultiple": 0.9,
+      "estimateMultiple": 0.95
+    },
+    {
+      "label": "Betriebskapazitätsplanung",
+      "upperMultiple": 1,
+      "lowerMultiple": 1,
+      "estimateMultiple": 1
+    }
+  ],
+  "phases": [
+    "Kundenbestandsverwaltung",
+    "Deckungsbeitragsrechnung",
+    "Längsschnittuntersuchung",
+    "Nutzungsdatenauswertung",
+    "Jahresabschlussprüfung"
+  ]
+}

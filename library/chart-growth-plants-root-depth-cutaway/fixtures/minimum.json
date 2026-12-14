@@ -1,0 +1,27 @@
+{
+  "stages": [
+    {
+      "label": "A",
+      "title": "B",
+      "description": "C",
+      "value": 0,
+      "rootValue": 0
+    },
+    {
+      "label": "D",
+      "title": "E",
+      "description": "F",
+      "value": 0,
+      "rootValue": 0
+    },
+    {
+      "label": "G",
+      "title": "H",
+      "description": "I",
+      "value": 0,
+      "rootValue": 0
+    }
+  ],
+  "valueLabel": "J",
+  "rootLabel": "K"
+}

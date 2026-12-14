@@ -1,0 +1,17 @@
+{
+  "id": "process-rocket-trajectory-trail",
+  "title": "Process · rocket on a rising curved trajectory · tapered exhaust trail split into numbered chevron segments · labels on alternate sides of the curve",
+  "description": "A rocket at the top of a rising curve whose exhaust trail runs back to the launch point, widening as it goes. The trail is a ribbon with visible thickness, cut by chevron joints into one numbered segment per step, shaded from faint at launch to the full accent at the rocket. A leader runs from each segment to the step's title and description, alternately inside and outside the curve.",
+  "usageNote": "Use for three to six ordered steps that build toward a launch or take-off: product launch plans, go-to-market steps, startup growth stages, fundraising rounds, campaign rollouts, programme ramp-ups. Equal segments show order only, never duration, effort or growth figures. Not for cycles, branching processes, dated timelines that need a time scale, or quantitative growth curves.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "process-rocket-trajectory-trail.jsx",
+  "publication": {
+    "runId": "20261128T160940742Z-51c4add964e7",
+    "reviewId": "20261128T163415100Z-f68bbba28484",
+    "draftSha256": "e52ee596b2fea1c6ab2d8e817d453381f157cbf79c79f9f1f096ef24fbb9c476",
+    "fontId": "inter"
+  }
+}

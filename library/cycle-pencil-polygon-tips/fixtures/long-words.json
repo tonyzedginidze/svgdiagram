@@ -1,0 +1,31 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "stages": [
+    {
+      "title": "Redaktionsbesprechung",
+      "description": "Redaktionsbesprechung und Qualitätskontrollverfahren bei der Umsetzung"
+    },
+    {
+      "title": "Quellenverzeichnis",
+      "description": "Quellenverzeichnis und Qualitätskontrollverfahren bei der Umsetzung"
+    },
+    {
+      "title": "Argumentationsstruktur",
+      "description": "Argumentationsstruktur und Qualitätskontrollverfahren bei der Umsetzung"
+    },
+    {
+      "title": "Rohfassungskommentar",
+      "description": "Rohfassungskommentar und Qualitätskontrollverfahren bei der Umsetzung"
+    },
+    {
+      "title": "Tatsachenüberprüfung",
+      "description": "Tatsachenüberprüfung und Qualitätskontrollverfahren bei der Umsetzung"
+    },
+    {
+      "title": "Leserbefragung",
+      "description": "Leserbefragung und Qualitätskontrollverfahren bei der Umsetzung"
+    }
+  ],
+  "center": "Redaktionsplanung"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "stats-divided-row-big-numbers",
+  "title": "Divided row of supplied figures",
+  "description": "Two to four supplied numeric display strings with measured titles and optional context, separated by structural vertical rules.",
+  "usageNote": "Use for individual supplied figures, preserving their currency, units, ranking and qualifiers exactly. No values are calculated or inferred.",
+  "categories": [
+    "stats"
+  ],
+  "sourceFile": "stats-divided-row-big-numbers.jsx",
+  "publication": {
+    "runId": "20261005T152521257Z-b2ee2c118a2e",
+    "reviewId": "20261005T184509587Z-abdbe6dd54d2",
+    "draftSha256": "ca8823dd89286a9f0ce60596142bec7a46b0394da71bdfb21910f161b0862f49",
+    "fontId": "inter"
+  }
+}

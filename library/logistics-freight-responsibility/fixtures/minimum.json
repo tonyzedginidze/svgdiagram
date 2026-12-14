@@ -1,0 +1,11 @@
+{
+  "legs": [
+    {
+      "from": "A",
+      "to": "B",
+      "kind": "road",
+      "payer": "S",
+      "riskHolder": "S"
+    }
+  ]
+}

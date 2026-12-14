@@ -1,0 +1,20 @@
+{
+  "title": "Launch an online store",
+  "steps": [
+    {
+      "title": "Build the storefront",
+      "description": "Pick a theme on Shopify and add your products with photos and prices.",
+      "icon": "thesvg-color:shopify"
+    },
+    {
+      "title": "Take payments",
+      "description": "Connect Stripe to accept cards and wallets from the first order.",
+      "icon": "thesvg-color:stripe"
+    },
+    {
+      "title": "Send the newsletter",
+      "description": "Announce the launch to your list with a first-order discount.",
+      "icon": "thesvg-color:mailchimp"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "How one account data platform powers the tools that serve customer account teams",
+  "subtext": "An illustrative data platform with profiles, consent and customer activity supplied to each tool from one unified source",
+  "hub": {
+    "title": "Shared account data platform",
+    "description": "It supplies current customer profiles, consent settings and live activity to every product",
+    "icon": "tabler:database"
+  },
+  "components": [
+    {
+      "title": "Customer communication tools",
+      "description": "Records each interaction and sends messages triggered by key changes in customer profiles.",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Customer analytics reporting",
+      "description": "Reports customer signups, conversions and renewals from verified account and activity data",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Individual product discovery",
+      "description": "Ranks product suggestions using consented activity and what the customer previously bought",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Marketing audience targeting",
+      "description": "Builds audiences from consented customer data and sends them to trusted marketing channels",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Customer helpdesk operations",
+      "description": "Gives support agents a history of messages, account changes and outstanding help requests.",
+      "icon": "tabler:users"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "pillars": [
+    {
+      "label": "A",
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "B",
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "C",
+      "title": "D",
+      "description": "E",
+      "icon": "tabler:clock-hour-4"
+    },
+    {
+      "label": "D",
+      "title": "E",
+      "description": "F",
+      "icon": "tabler:settings"
+    }
+  ]
+}

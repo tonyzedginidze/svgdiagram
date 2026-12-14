@@ -1,0 +1,16 @@
+{
+  "id": "cycle-closed-chain-links",
+  "title": "Cycle · closed ring of interlocked oval chain links · alternating over and under at every junction · number in each opening · captions in two columns with leaders",
+  "description": "Four to seven stadium-shaped chain links of real wire width sit across the radii of a regular polygon, each link's ends reaching into its two neighbours' openings. Every neighbouring pair crosses twice, one link over at the inner crossing and under at the outer, with a thin ground-colored gap at each crossing, so the ring reads as a true closed chain. Each wire carries a quiet round-wire shading, each opening holds its stage number, and captions stand upright in two columns, each with a leader to its link, reading clockwise from the top.",
+  "usageNote": "Use for a loop of stages where each depends on the next and the last feeds the first: a continuous improvement loop, a closed supply chain, a customer retention cycle, a learning cycle, a revenue flywheel. The chain is a motif for dependence around the loop; link size and overlap encode no quantities. Not for one-way processes with an end, timelines, hierarchies or comparisons.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-closed-chain-links.jsx",
+  "publication": {
+    "runId": "20261128T211311010Z-7299080f66ef",
+    "reviewId": "20261128T212210865Z-f3c33be16be5",
+    "draftSha256": "5e3fd095c3070e3ccd8565fdcedcc67269ffe0ff9bd521068c8572c2abb96eb0",
+    "fontId": "inter"
+  }
+}

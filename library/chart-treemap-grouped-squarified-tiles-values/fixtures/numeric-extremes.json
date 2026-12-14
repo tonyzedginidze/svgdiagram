@@ -1,0 +1,12 @@
+{
+  "title": "Positive amounts at numeric limits",
+  "groups": [
+    { "name": "Large" },
+    { "name": "Subnormal" }
+  ],
+  "tiles": [
+    { "label": "Largest", "group": "Large", "value": 1e+308 },
+    { "label": "Smallest in large", "group": "Large", "value": 5e-324 },
+    { "label": "Smallest", "group": "Subnormal", "value": 5e-324 }
+  ]
+}

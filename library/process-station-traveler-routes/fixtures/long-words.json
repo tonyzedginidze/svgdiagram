@@ -1,0 +1,34 @@
+{
+  "title": "Illustrative process records",
+  "subtext": "The names and quantities are supplied as a fictional example.",
+  "stations": [
+    "Prüfstandsbelegung",
+    "Reinigeraufbereitung",
+    "Sicherheitsfreigabe",
+    "Werkstückaufbereitung"
+  ],
+  "routes": [
+    {
+      "name": "Antriebskomponenten",
+      "stops": [
+        "Prüfstandsbelegung",
+        "Reinigeraufbereitung",
+        "Reinigeraufbereitung",
+        "Sicherheitsfreigabe",
+        "Werkstückaufbereitung",
+        "Sicherheitsfreigabe"
+      ]
+    },
+    {
+      "name": "Montageverantwortung",
+      "stops": [
+        "Prüfstandsbelegung",
+        "Reinigeraufbereitung",
+        "Werkstückaufbereitung",
+        "Werkstückaufbereitung",
+        "Sicherheitsfreigabe",
+        "Prüfstandsbelegung"
+      ]
+    }
+  ]
+}

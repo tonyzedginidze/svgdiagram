@@ -1,0 +1,26 @@
+{
+  "title": "Weg zur Brücke in Zürich, Łódź und İzmir",
+  "subtext": "Feuille de route · été 2026 · Ingénierie",
+  "milestones": [
+    {
+      "title": "Prüfung in Zürich",
+      "description": "Gutachten von Ingenieurin Müller",
+      "date": "März 2026"
+    },
+    {
+      "title": "Stahl aus Łódź",
+      "description": "Träger aus Kraków und Gdańsk",
+      "date": "Mai 2026"
+    },
+    {
+      "title": "Kabel für İzmir",
+      "description": "Câbles étudiés à Genève",
+      "date": "Été 2026"
+    },
+    {
+      "title": "Réouverture",
+      "description": "Façades révisées, fête à Zürich",
+      "date": "Août 2026"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "title": "Progress at its boundaries",
+  "subtext": "Falling targets, regressions, overshoots and untouched baselines",
+  "objectives": [
+    {
+      "title": "Reduce costs"
+    },
+    {
+      "title": "Recover margin"
+    },
+    {
+      "title": "Launch the new plan"
+    }
+  ],
+  "keyResults": [
+    {
+      "group": "Reduce costs",
+      "label": "Lower cloud spend per customer",
+      "start": 42,
+      "value": 36,
+      "target": 30,
+      "prefix": "$",
+      "status": "On track",
+      "tone": "positive"
+    },
+    {
+      "group": "Reduce costs",
+      "label": "Cut vendor count",
+      "start": 120,
+      "value": 128,
+      "target": 80,
+      "status": "Off track",
+      "tone": "negative"
+    },
+    {
+      "group": "Reduce costs",
+      "label": "Close unused offices",
+      "start": 6,
+      "value": 6,
+      "target": 4
+    },
+    {
+      "group": "Recover margin",
+      "label": "Move operating margin from loss to profit",
+      "start": -8,
+      "value": 1.5,
+      "target": 4,
+      "suffix": "%",
+      "status": "Ahead",
+      "tone": "positive"
+    },
+    {
+      "group": "Recover margin",
+      "label": "Raise average order value",
+      "start": 50,
+      "value": 50.1,
+      "target": 80,
+      "prefix": "$"
+    },
+    {
+      "group": "Launch the new plan",
+      "label": "Sign pilot customers",
+      "start": 0,
+      "value": 13,
+      "target": 10,
+      "status": "Done",
+      "tone": "positive"
+    },
+    {
+      "group": "Launch the new plan",
+      "label": "Migrate accounts to the new plan",
+      "start": 0,
+      "value": 9996,
+      "target": 10000,
+      "status": "Almost done",
+      "tone": "neutral"
+    }
+  ]
+}

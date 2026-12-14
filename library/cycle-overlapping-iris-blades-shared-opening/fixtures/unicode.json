@@ -1,0 +1,28 @@
+{
+  "title": "Zürich",
+  "subtext": "Zürich",
+  "stages": [
+    {
+      "title": "Zürich"
+    },
+    {
+      "title": "Łódź"
+    },
+    {
+      "title": "İzmir"
+    },
+    {
+      "title": "Málaga"
+    },
+    {
+      "title": "Genève"
+    },
+    {
+      "title": "Tromsø"
+    }
+  ],
+  "subject": {
+    "title": "Zürich"
+  },
+  "relation": "Zürich"
+}

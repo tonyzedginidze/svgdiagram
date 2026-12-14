@@ -1,0 +1,23 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "groups": [
+    {
+      "name": "C"
+    }
+  ],
+  "nodes": [
+    {
+      "label": "D",
+      "group": "C"
+    },
+    {
+      "label": "E",
+      "group": "C"
+    },
+    {
+      "label": "F",
+      "group": "C"
+    }
+  ]
+}

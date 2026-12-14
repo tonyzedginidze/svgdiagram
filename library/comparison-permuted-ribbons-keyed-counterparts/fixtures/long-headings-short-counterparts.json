@@ -1,0 +1,20 @@
+{
+  "beforeLabel": "Internationalization",
+  "afterLabel": "Counterintelligence",
+  "relation": "Exact counterparts across two project teams.",
+  "rows": [
+    {
+      "label": "A",
+      "before": "Plan",
+      "after": "Plan",
+      "column": 1
+    },
+    {
+      "label": "B",
+      "before": "Review",
+      "after": "Review",
+      "column": 0
+    }
+  ],
+  "subtext": "Illustrative project-team counterpart mapping."
+}

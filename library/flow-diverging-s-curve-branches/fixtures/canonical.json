@@ -1,0 +1,56 @@
+{
+  "title": "Omnichannel growth pathways (illustrative)",
+  "subtext": "Ten diverging execution streams linking shared platform foundations with market reach",
+  "groups": [
+    {
+      "title": "Core Platform Engine",
+      "description": "Shared data, automation, and reliability foundations that power every outward product and engineering stream."
+    },
+    {
+      "title": "Market Reach & Scale",
+      "description": "Coordinated acquisition, partner operations, and retention channels turning capability into lasting growth."
+    }
+  ],
+  "branches": [
+    {
+      "label": "Product Discovery",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Goal Alignment",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Cycle Velocity",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "label": "User Insights",
+      "icon": "tabler:brain"
+    },
+    {
+      "label": "Core Automation",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Demand Sensing",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Revenue Growth",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Brand Visibility",
+      "icon": "tabler:eye"
+    },
+    {
+      "label": "Partner Ops",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "label": "Retention Loops",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

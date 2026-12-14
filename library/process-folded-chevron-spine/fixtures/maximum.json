@@ -1,0 +1,46 @@
+{
+  "title": "Enterprise pipeline for the fiscal year, from marketing leads to signed contract",
+  "subtext": "A hypothetical roadmap describes these planned phases, from initial discovery through delivery and operational handover.",
+  "steps": [
+    {
+      "title": "Scope the first experiment",
+      "description": "Store transactions and hold a regional read replica for recovery and reporting before going live",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Expand product access plan",
+      "description": "Quote a client who has approved publication and explain what the shared workflow helped them do.",
+      "icon": "tabler:sitemap"
+    },
+    {
+      "title": "Core platform capabilities",
+      "description": "Open with a customer’s explanation of the blockage and examine how it delayed the task that day.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Prototype readiness review",
+      "description": "Authorize each client, validate the inbound payload and enforce its rate quota before going live",
+      "icon": "tabler:checklist"
+    },
+    {
+      "title": "Enterprise rollout roadmap",
+      "description": "Keep the local team informed of changes while reviewing the current reports for the next release",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Audit account setup effort",
+      "description": "Assigns the stated follow-up actions and describes what evidence could change the next decision.",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Enterprise launch workflow",
+      "description": "Verify partner costs before confirming the next set of decisions with regional delivery managers",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Run paid enterprise pilots",
+      "description": "Examine market costs before confirming the next set of decisions with regional delivery managers",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

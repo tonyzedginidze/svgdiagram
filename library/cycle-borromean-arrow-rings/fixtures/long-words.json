@@ -1,0 +1,25 @@
+{
+  "title": "Kundenwachstumsmechanismen",
+  "subtext": "Empfehlungsmarketing/Kundenbindungsstrategie",
+  "hub": {
+    "title": "Kundenbindungspotenzial",
+    "icon": "tabler:target"
+  },
+  "drivers": [
+    {
+      "title": "Unternehmensberatung",
+      "description": "Kapazitätsüberwachung/Wirkungsgradüberwachung",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Versorgungsnetz",
+      "description": "Datenqualitätsbericht/Wirkungsgradüberwachung",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Kundenrückgewinnung",
+      "description": "Auftragsverfolgung/Wirkungsgradüberwachung",
+      "icon": "tabler:settings"
+    }
+  ]
+}

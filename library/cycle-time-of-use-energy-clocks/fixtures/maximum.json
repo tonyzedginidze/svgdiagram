@@ -1,0 +1,108 @@
+{
+  "title": "Two illustrative daily plans use the same full-day tariff schedule for reference",
+  "subtext": "Only energy and variable charges are compared. Each clock uses the same set of supplied hour boundaries and price rates.",
+  "beforeLabel": "Original evening load",
+  "afterLabel": "Revised overnight run",
+  "priceUnit": "charge unit",
+  "tariffPeriods": [
+    {
+      "start": 0,
+      "end": 4,
+      "unitPrice": 0
+    },
+    {
+      "start": 4,
+      "end": 8,
+      "unitPrice": 0.25
+    },
+    {
+      "start": 8,
+      "end": 12,
+      "unitPrice": 1000
+    },
+    {
+      "start": 12,
+      "end": 16,
+      "unitPrice": 6.5
+    },
+    {
+      "start": 16,
+      "end": 24,
+      "unitPrice": 10
+    }
+  ],
+  "loadIntervals": [
+    {
+      "group": "Original evening load",
+      "start": 0,
+      "end": 2,
+      "power": 5
+    },
+    {
+      "group": "Original evening load",
+      "start": 4,
+      "end": 5,
+      "power": 10
+    },
+    {
+      "group": "Original evening load",
+      "start": 7,
+      "end": 8,
+      "power": 6
+    },
+    {
+      "group": "Original evening load",
+      "start": 12,
+      "end": 14,
+      "power": 4
+    },
+    {
+      "group": "Original evening load",
+      "start": 19,
+      "end": 21,
+      "power": 10000
+    },
+    {
+      "group": "Original evening load",
+      "start": 23,
+      "end": 24,
+      "power": 2
+    },
+    {
+      "group": "Revised overnight run",
+      "start": 1,
+      "end": 2,
+      "power": 5
+    },
+    {
+      "group": "Revised overnight run",
+      "start": 3,
+      "end": 4,
+      "power": 10
+    },
+    {
+      "group": "Revised overnight run",
+      "start": 6,
+      "end": 7,
+      "power": 6
+    },
+    {
+      "group": "Revised overnight run",
+      "start": 10,
+      "end": 12,
+      "power": 4
+    },
+    {
+      "group": "Revised overnight run",
+      "start": 15,
+      "end": 17,
+      "power": 10000
+    },
+    {
+      "group": "Revised overnight run",
+      "start": 21,
+      "end": 22,
+      "power": 2
+    }
+  ]
+}

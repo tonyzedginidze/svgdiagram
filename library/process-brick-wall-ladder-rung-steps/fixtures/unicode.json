@@ -1,0 +1,41 @@
+{
+  "title": "Getting over the EU market entry wall à Liège",
+  "subtext": "Four blockers stand between our device and its first EU sale à São Paulo",
+  "blockersLabel": "EU market entry à Tromsø",
+  "blockers": [
+    {
+      "label": "Düsseldorf"
+    },
+    {
+      "label": "Wrocław"
+    },
+    {
+      "label": "São Paulo"
+    },
+    {
+      "label": "Córdoba"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Map the rules à São Paulo",
+      "description": "List every directive and standard that applies to the device class à Łódź"
+    },
+    {
+      "title": "Certify à Córdoba",
+      "description": "Run conformity tests with a notified body and file the CE technical file à İzmir"
+    },
+    {
+      "title": "Localize à Montréal",
+      "description": "Translate labels and manuals into German, French and Italian à Québec"
+    },
+    {
+      "title": "Sign a distributor à Zürich",
+      "description": "Agree terms with one importer covering the DACH region à Liège"
+    },
+    {
+      "title": "Win reference sites à Łódź",
+      "description": "Place pilot units in three clinics that buyers already trust à Malmö"
+    }
+  ]
+}

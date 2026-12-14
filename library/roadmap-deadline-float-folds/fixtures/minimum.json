@@ -1,0 +1,45 @@
+{
+  "timeUnit": "h",
+  "deadline": 2,
+  "nodes": [
+    {
+      "id": "a"
+    },
+    {
+      "id": "b"
+    },
+    {
+      "id": "c"
+    }
+  ],
+  "edges": [
+    {
+      "id": "a",
+      "label": "A",
+      "from": "a",
+      "to": "b",
+      "duration": 1
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "from": "a",
+      "to": "b",
+      "duration": 1
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "from": "b",
+      "to": "c",
+      "duration": 1
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "from": "a",
+      "to": "c",
+      "duration": 1
+    }
+  ]
+}

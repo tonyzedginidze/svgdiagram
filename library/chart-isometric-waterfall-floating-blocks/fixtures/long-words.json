@@ -1,0 +1,35 @@
+{
+  "title": "Cross-functional/operations/A",
+  "subtext": "Cross-functional/operations/B",
+  "value": 100,
+  "beforeLabel": "Reorganization/C",
+  "afterLabel": "Reorganization/D",
+  "prefix": "CHF",
+  "suffix": "Workforce/E",
+  "changes": [
+    {
+      "label": "Reorganization/F",
+      "value": 15
+    },
+    {
+      "label": "Reorganization/G",
+      "value": -10
+    },
+    {
+      "label": "Reorganization/H",
+      "value": 15
+    },
+    {
+      "label": "Reorganization/I",
+      "value": -10
+    },
+    {
+      "label": "Reorganization/J",
+      "value": 15
+    },
+    {
+      "label": "Reorganization/K",
+      "value": -10
+    }
+  ]
+}

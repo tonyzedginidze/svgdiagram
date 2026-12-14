@@ -1,0 +1,53 @@
+{
+  "title": "Wie jede Führung im Museum in Łódź die nächste verbessert",
+  "subtext": "Illustrative Routine für Führungen mit Gästen aus Zürich und İzmir",
+  "center": "Jede Führung verständlich für alle Gäste",
+  "centerLabel": "Gemeinsames Ziel des Teams",
+  "stages": [
+    {
+      "id": "vorbereiten",
+      "title": "Vorbereiten",
+      "description": "Route und Fragen für die Gruppe festlegen",
+      "owner": "Kuratorin Ewa Kowalczyk"
+    },
+    {
+      "id": "führen",
+      "title": "Führen",
+      "description": "Führung mit Gästen durchführen",
+      "owner": "Guide Søren Ødegård"
+    },
+    {
+      "id": "auswerten",
+      "title": "Auswerten",
+      "description": "Rückfragen und Unklarheiten sammeln",
+      "owner": "Teamleitung Bildung"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "routenplan",
+      "stage": "vorbereiten",
+      "title": "Routenplan",
+      "description": "Stationen, Zeiten und Leitfragen"
+    },
+    {
+      "id": "gästenotizen",
+      "stage": "führen",
+      "title": "Notizen zu Gästen",
+      "description": "Fragen und Reaktionen während der Führung"
+    },
+    {
+      "id": "änderungsliste",
+      "stage": "auswerten",
+      "title": "Änderungsliste",
+      "description": "Stationen, die nächstes Mal anders laufen"
+    }
+  ],
+  "edges": [
+    {
+      "from": "änderungsliste",
+      "to": "vorbereiten",
+      "label": "Änderungen fließen in die nächste Vorbereitung ein"
+    }
+  ]
+}

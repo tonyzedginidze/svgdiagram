@@ -1,0 +1,75 @@
+{
+  "title": "Refinancing wall peaks in 2028",
+  "subtext": "Illustrative debt maturities by year",
+  "prefix": "USD",
+  "suffix": "millions",
+  "unitValue": 1000000000000,
+  "categories": [
+    "Fiscal period ending 26",
+    "Fiscal period ending 27",
+    "Fiscal period ending 28",
+    "Fiscal period ending 29",
+    "Fiscal period ending 30",
+    "Fiscal period ending 31",
+    "Fiscal period ending 32",
+    "Fiscal period ending 33"
+  ],
+  "series": [
+    {
+      "name": "Term loan principal payments",
+      "values": [
+        1000000000000,
+        2000000000000,
+        4000000000000,
+        1000000000000,
+        2000000000000,
+        3000000000000,
+        1000000000000,
+        2000000000000
+      ]
+    },
+    {
+      "name": "Senior secured notes payable",
+      "values": [
+        2000000000000,
+        3000000000000,
+        4000000000000,
+        2000000000000,
+        3000000000000,
+        1000000000000,
+        2000000000000,
+        3000000000000
+      ]
+    },
+    {
+      "name": "Revolving credit obligations",
+      "values": [
+        3000000000000,
+        1000000000000,
+        4000000000000,
+        3000000000000,
+        1000000000000,
+        2000000000000,
+        3000000000000,
+        1000000000000
+      ]
+    },
+    {
+      "name": "Subordinated bond maturities",
+      "values": [
+        1000000000000,
+        2000000000000,
+        4000000000000,
+        1000000000000,
+        2000000000000,
+        3000000000000,
+        1000000000000,
+        2000000000000
+      ]
+    }
+  ],
+  "referenceLine": {
+    "value": 10000000000000,
+    "label": "Cash and liquid reserves"
+  }
+}

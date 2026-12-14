@@ -1,0 +1,13 @@
+{
+  "startCount": 6,
+  "stages": [
+    {
+      "label": "A",
+      "rejectedCount": 0
+    },
+    {
+      "label": "B",
+      "rejectedCount": 0
+    }
+  ]
+}

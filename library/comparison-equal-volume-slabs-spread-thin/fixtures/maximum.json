@@ -1,0 +1,66 @@
+{
+  "title": "Three ways to distribute the annual growth budget across the same programmes",
+  "subtext": "All proposals spend the same total, while the reference marks the minimum required for a programme to meet its goals.",
+  "prefix": "US$",
+  "suffix": "millions",
+  "budget": 48,
+  "referenceLine": {
+    "value": 4,
+    "label": "Regional minimum effective spend",
+    "belowLabel": "Quarterly too thin",
+    "aboveLabel": "Regional effective"
+  },
+  "options": [
+    {
+      "name": "Global focus integration",
+      "values": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "Local balanced portfolio",
+      "values": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "Local spread integration",
+      "values": [
+        10,
+        10,
+        10,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  ]
+}

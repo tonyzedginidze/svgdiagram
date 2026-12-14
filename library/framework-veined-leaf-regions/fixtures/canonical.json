@@ -1,0 +1,31 @@
+{
+  "title": "Core pillars of product-led growth",
+  "subtext": "Five interdependent capabilities sustaining self-serve revenue",
+  "parts": [
+    {
+      "title": "Frictionless signup",
+      "description": "Fast self-serve access that lets new users test core workflows immediately",
+      "icon": "tabler:bolt"
+    },
+    {
+      "title": "Guided activation",
+      "description": "Contextual onboarding cues that bring teams to first value in minutes",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "Viral sharing",
+      "description": "Built-in collaboration loops that pull teammates into active workspaces",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Habitual retention",
+      "description": "Recurring workflows and alerts that anchor daily product usage",
+      "icon": "tabler:repeat"
+    },
+    {
+      "title": "Usage expansion",
+      "description": "Clear upgrade signals when growing teams hit capacity or security needs",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

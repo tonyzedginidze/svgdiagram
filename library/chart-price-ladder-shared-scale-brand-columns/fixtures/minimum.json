@@ -1,0 +1,10 @@
+{
+  "valueLabel": "P",
+  "groups": [{ "name": "A" }, { "name": "B" }],
+  "entries": [
+    { "name": "C", "group": "A", "price": 5 },
+    { "name": "D", "group": "A", "price": 9 },
+    { "name": "E", "group": "B", "price": 7 },
+    { "name": "F", "group": "B", "price": 12 }
+  ]
+}

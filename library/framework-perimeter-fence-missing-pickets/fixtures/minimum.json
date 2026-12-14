@@ -1,0 +1,25 @@
+{
+  "sections": [
+    {
+      "label": "A",
+      "plannedCount": 3,
+      "actualCount": 0
+    },
+    {
+      "label": "B",
+      "plannedCount": 3,
+      "actualCount": 0
+    },
+    {
+      "label": "C",
+      "plannedCount": 3,
+      "actualCount": 0
+    },
+    {
+      "label": "D",
+      "plannedCount": 3,
+      "actualCount": 0
+    }
+  ],
+  "valueLabel": "A"
+}

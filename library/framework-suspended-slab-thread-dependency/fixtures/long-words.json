@@ -1,0 +1,42 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "subject": {
+    "title": "Datenschnittstellendokumentation"
+  },
+  "supports": [
+    {
+      "label": "Auftragsbearbeitungszeit",
+      "value": 4.2,
+      "status": "held"
+    },
+    {
+      "label": "Geschäftsleitungssitzung",
+      "value": 1.6,
+      "status": "held"
+    },
+    {
+      "label": "Anwendungsbereitstellung",
+      "value": 1.3,
+      "status": "at risk"
+    },
+    {
+      "label": "Rückmeldungsverarbeitung",
+      "value": 0.9,
+      "status": "held"
+    },
+    {
+      "label": "Bestandskundenbetreuung",
+      "value": 1.9,
+      "status": "lost"
+    },
+    {
+      "label": "Wiederanlaufüberprüfung",
+      "value": 0.5,
+      "status": "lost"
+    }
+  ],
+  "valueLabel": "Geschäftsleitungssitzung",
+  "prefix": "$",
+  "suffix": "Millionen"
+}

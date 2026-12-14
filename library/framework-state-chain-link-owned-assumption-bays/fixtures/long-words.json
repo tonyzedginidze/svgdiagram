@@ -1,0 +1,33 @@
+{
+  "title": "Assumptions behind the Barrierefreiheitsprüfung rollout",
+  "subtext": "Illustrative proposed chain",
+  "nodes": [
+    {
+      "id": "audit",
+      "title": "Barrierefreiheitsprüfung completed",
+      "description": "Accessibility-conformance review of /checkout/payment"
+    },
+    {
+      "id": "fixes",
+      "title": "Tastaturnavigationsfehler resolved",
+      "description": "Screen-reader-compatible focus-management everywhere"
+    },
+    {
+      "id": "usage",
+      "title": "Kundenzufriedenheitsanstieg",
+      "description": "More assistive-technology users complete purchases"
+    }
+  ],
+  "edges": [
+    {
+      "from": "audit",
+      "to": "fixes",
+      "label": "Entwicklungsteams prioritise remediation-tickets over feature-requests"
+    },
+    {
+      "from": "fixes",
+      "to": "usage",
+      "label": "Assistive-technology users notice the improvements in self-service checkout"
+    }
+  ]
+}

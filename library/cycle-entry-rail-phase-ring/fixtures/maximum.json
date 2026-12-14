@@ -1,0 +1,41 @@
+{
+  "title": "Map the work with the team. Review the requirements before choosing a direction.",
+  "subtext": "Review the shared context before choosing a direction. Document the practical requirements using the available evidence.",
+  "center": "Review the shared priorities",
+  "steps": [
+    {
+      "title": "Review the constraints",
+      "description": "Review the shared context before choosing a direction."
+    },
+    {
+      "title": "Review the assumptions",
+      "description": "Review the shared options before choosing a direction."
+    },
+    {
+      "title": "Review the shared work",
+      "description": "Review the shared requirements before the next review."
+    }
+  ],
+  "stages": [
+    {
+      "title": "Review the constraints",
+      "description": "Review the shared context before choosing a direction."
+    },
+    {
+      "title": "Review the assumptions",
+      "description": "Review the shared options before choosing a direction."
+    },
+    {
+      "title": "Review the shared work",
+      "description": "Review the shared requirements before the next review."
+    },
+    {
+      "title": "Review the local needs",
+      "description": "Review the shared requirements with the service owner."
+    },
+    {
+      "title": "Review the local plans",
+      "description": "Review the shared requirements to guide the next step."
+    }
+  ]
+}

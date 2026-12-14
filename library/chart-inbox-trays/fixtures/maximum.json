@@ -1,0 +1,27 @@
+{
+  "title": "Where every request waits across five receiving queues at the daily count cutoff",
+  "subtext": "Illustrative count of five receiving desks under a common cutoff. One sheet is drawn for each item waiting at each desk.",
+  "unit": "application proofs",
+  "rows": [
+    {
+      "label": "Escalated service desk backlog",
+      "count": 12
+    },
+    {
+      "label": "Unassigned production requests",
+      "count": 12
+    },
+    {
+      "label": "Content agreement confirmation",
+      "count": 12
+    },
+    {
+      "label": "Awaiting portfolio endorsement",
+      "count": 12
+    },
+    {
+      "label": "Quarterly print proof requests",
+      "count": 12
+    }
+  ]
+}

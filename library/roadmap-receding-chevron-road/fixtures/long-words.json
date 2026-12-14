@@ -1,0 +1,33 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "goal": "Platform-modernization",
+  "icon": "tabler:rocket",
+  "milestones": [
+    {
+      "date": "January",
+      "title": "Sicherheitsüberprüfung",
+      "description": "Platform-modernization"
+    },
+    {
+      "date": "February",
+      "title": "Arbeitsplatzgestaltung",
+      "description": "Sicherheitsüberprüfung"
+    },
+    {
+      "date": "September",
+      "title": "Service-level/targets",
+      "description": "Arbeitsplatzgestaltung"
+    },
+    {
+      "date": "November",
+      "title": "Zuständigkeitsbereich",
+      "description": "Service-level/targets"
+    },
+    {
+      "date": "January",
+      "title": "Under-representation",
+      "description": "Zuständigkeitsbereich"
+    }
+  ]
+}

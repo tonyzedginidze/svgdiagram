@@ -1,0 +1,34 @@
+{
+  "title": "Partner distribution network (illustrative)",
+  "subtext": "Six interdependent go-to-market channels connected through one central partner hub",
+  "hub": {
+    "label": "Partner Hub",
+    "icon": "tabler:network"
+  },
+  "nodes": [
+    {
+      "title": "Cloud Marketplaces",
+      "description": "Co-sell listings with committed spend drawdown and unified billing."
+    },
+    {
+      "title": "Systems Integrators",
+      "description": "Regional delivery partners leading enterprise migrations and rollouts."
+    },
+    {
+      "title": "Reseller Channel",
+      "description": "Authorized local distributors covering regulated public-sector accounts."
+    },
+    {
+      "title": "Technology Alliances",
+      "description": "Native product integrations driving shared pipeline and joint solutions."
+    },
+    {
+      "title": "Agency Ecosystem",
+      "description": "Certified implementation boutiques onboarding mid-market customers."
+    },
+    {
+      "title": "Developer Community",
+      "description": "Open-source contributors and advocates seeding bottom-up adoption."
+    }
+  ]
+}

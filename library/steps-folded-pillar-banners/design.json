@@ -1,0 +1,17 @@
+{
+  "id": "steps-folded-pillar-banners",
+  "title": "Process · stepped vertical pillars · 90-degree folded pentagon banners · staggered titles",
+  "description": "Three to five stepped vertical ribbon pillars rising from a shared baseline and creasing sharply at 90 degrees into perspective-sheared pentagon arrow banners, each carrying an icon and baseline index on its vertical column, a concise description on its lit folded banner, and a staggered title badge beside its arrow tip.",
+  "usageNote": "Use for a three-to-five step cascading process, execution playbook, or phased rollout where stages step progressively downward from left to right. Not for branching workflows, cycles, or quantitative charts.",
+  "categories": [
+    "process",
+    "timeline"
+  ],
+  "sourceFile": "steps-folded-pillar-banners.jsx",
+  "publication": {
+    "runId": "20261201T224155735Z-262ec7860206",
+    "reviewId": "20261201T230008927Z-9b2bf021f58d",
+    "draftSha256": "0be000a6462888118474f69018ae274a7b3455d90e7b95618ca74731c856fbf6",
+    "fontId": "inter"
+  }
+}

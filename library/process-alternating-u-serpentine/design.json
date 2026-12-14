@@ -1,0 +1,16 @@
+{
+  "id": "process-alternating-u-serpentine",
+  "title": "Serpentine process · alternating U-shaped cradles · numbered clasps · shared vertical joints",
+  "description": "Ordered process steps arranged along a single horizontal reading band inside alternating upward- and downward-open U-shaped ribbon cradles. Adjacent steps share vertical legs joined by directional chevron transitions at the midline, with numbered clasps centered on each arch crest or trough and outer circular icon badges linked by short stems.",
+  "usageNote": "Suits sequential multi-step workflows of 4–6 stages where each step needs a title, concise explanation, and icon along one compact horizontal sweep: product launch workflows, software delivery pipelines, consulting engagements, customer onboarding, and research methodologies. Not for branching decisions, parallel tracks, loops back to earlier stages, or quantitative charts.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-alternating-u-serpentine.jsx",
+  "publication": {
+    "runId": "20261129T195513727Z-37a6fb356586",
+    "reviewId": "20261129T200351484Z-112bcdc1edf0",
+    "draftSha256": "6c7b32a9375f0fa0cd671d786e652cb1fd0afd6e7816b91a0c71fe34e9316bb0",
+    "fontId": "inter"
+  }
+}

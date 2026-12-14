@@ -1,0 +1,17 @@
+{
+  "id": "chart-bottle-stacked-fills",
+  "title": "Stacked column chart · glass bottles on one shared scale · liquid layers drawn to exact height · values in or beside each layer · series key",
+  "description": "Three to six identical glass bottles stand on one shared value axis, each a category. The cylindrical body runs from zero at its base to the stated maximum where the shoulder begins; inside it, colored liquid layers stack in series order, each layer exactly as tall as its supplied value, with curved front seams, a lit liquid surface on top, glass highlights, a neck and a ridged cap. Scale lines cross every bottle, each layer carries its value inside or on a leader beside the bottle, the category and its derived total stand below, and a key names the series from the top layer down.",
+  "usageNote": "Use to compare how a few totals are made up when the parts share one unit and one upper limit: revenue mix by region, time spent by activity per team, budget by cost type per department, headcount by level per office, ticket volume by channel per quarter. Fill heights are exact on one shared scale whose full body is the supplied maximum, so every total must fit under it. Not for percentages that must each total 100 (use a hundred percent bar), negative amounts, more than six categories or five series, or trends over many periods.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-bottle-stacked-fills.jsx",
+  "publication": {
+    "runId": "20261128T160323268Z-7a515975bb6d",
+    "reviewId": "20261128T163252446Z-6daffe53c239",
+    "draftSha256": "81306b8ac94c861b5ec4d6f623b9cb840765321f3220be66d1b3b323e3719c45",
+    "fontId": "inter"
+  }
+}

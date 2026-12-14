@@ -1,0 +1,60 @@
+{
+  "title": "Help desk shortlist",
+  "subtext": "Ratings from our support team's two-week trial, 1 to 5.",
+  "options": [
+    {
+      "name": "Zendesk",
+      "icon": "thesvg-color:zendesk"
+    },
+    {
+      "name": "Intercom",
+      "icon": "thesvg-color:intercom"
+    },
+    {
+      "name": "HubSpot Service",
+      "icon": "thesvg-color:hubspot"
+    }
+  ],
+  "criteria": [
+    {
+      "name": "Ease of setup",
+      "ratings": [
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "name": "Ticket workflows",
+      "ratings": [
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Live chat",
+      "ratings": [
+        3,
+        5,
+        3
+      ]
+    },
+    {
+      "name": "Reporting",
+      "ratings": [
+        5,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "Price for 20 agents",
+      "ratings": [
+        2,
+        2,
+        5
+      ]
+    }
+  ]
+}

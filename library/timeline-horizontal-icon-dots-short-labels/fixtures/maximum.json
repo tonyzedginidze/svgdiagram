@@ -1,0 +1,56 @@
+{
+  "title": "Field app program for fiscal 2026, from the first discovery interviews to retros",
+  "subtext": "Ten events for the offline field app, across product, design, engineering, security, and customer support teams in 2026.",
+  "events": [
+    {
+      "label": "Discovery interview week",
+      "icon": "tabler:search",
+      "date": "Jan 5 – 16th"
+    },
+    {
+      "label": "Design sprint and review",
+      "icon": "tabler:pencil",
+      "date": "Feb 2 – 13th"
+    },
+    {
+      "label": "Sync architecture review",
+      "icon": "tabler:code",
+      "date": "Mar 2 – 13th"
+    },
+    {
+      "label": "Private beta for testers",
+      "icon": "tabler:test-pipe",
+      "date": "Mar 9 – 27th"
+    },
+    {
+      "label": "Security audit and fixes",
+      "icon": "tabler:shield-check",
+      "date": "May 4 – 15th"
+    },
+    {
+      "label": "Store submission reviews",
+      "icon": "tabler:clipboard-check",
+      "date": "May 6 – 22nd"
+    },
+    {
+      "label": "Public launch on Android",
+      "icon": "tabler:rocket",
+      "date": "June 1 – 3rd"
+    },
+    {
+      "label": "Launch emails to clients",
+      "icon": "tabler:mail",
+      "date": "June 4 – 5th"
+    },
+    {
+      "label": "Support ticket follow-up",
+      "icon": "tabler:headset",
+      "date": "Jun 8 – 19th"
+    },
+    {
+      "label": "Retrospective and review",
+      "icon": "tabler:chart-line",
+      "date": "Jul 6 – 10th"
+    }
+  ]
+}

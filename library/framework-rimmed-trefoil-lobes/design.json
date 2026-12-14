@@ -1,0 +1,16 @@
+{
+  "id": "framework-rimmed-trefoil-lobes",
+  "title": "Framework · rounded-triangle solid · bevelled rim · three lobes split by pinwheel seams · icon and name on each lobe · optional hub label · side notes with leaders",
+  "description": "A thick rounded triangle lying on the floor, seen from above: a bevelled rim band runs round its outline, and inside it three raised lobes, one per side, are separated by curved seams that sweep from a central hub out to the three corners as clean grooves down to the tray floor. Each lobe carries its icon badge and name on its top face, the hub can carry the framework's name, and each lobe's note sits on a card beside the solid on a leader from a marker on that lobe.",
+  "usageNote": "Use for a framework of exactly three equal pillars that together make one whole: people, process and technology; desirability, feasibility and viability; environmental, social and governance; three strategic priorities or brand values. The equal lobes and the seams show belonging and balance only, never order, share, weight or sequence. Not for two or four or more parts, ordered steps, cycles where one stage feeds the next, or quantities.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-rimmed-trefoil-lobes.jsx",
+  "publication": {
+    "runId": "20261205T165104760Z-04727e46b8b7",
+    "reviewId": "20261205T173304758Z-2515f86b91af",
+    "draftSha256": "c5dacd166ea3ed60398a97fc93e76fab302c06df3a9fe05acd60a7acc89623d2",
+    "fontId": "inter"
+  }
+}

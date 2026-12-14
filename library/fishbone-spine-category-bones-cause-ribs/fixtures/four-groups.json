@@ -1,0 +1,40 @@
+{
+  "title": "Why the support queue keeps growing",
+  "effect": {
+    "label": "Growing support backlog"
+  },
+  "groups": [
+    {
+      "name": "Volume",
+      "causes": [
+        "Release bugs",
+        "Unclear billing emails",
+        "Missing help articles",
+        "Seasonal peaks"
+      ]
+    },
+    {
+      "name": "Staffing",
+      "causes": [
+        "Long hiring cycles",
+        "High turnover"
+      ]
+    },
+    {
+      "name": "Tooling",
+      "causes": [
+        "No ticket routing",
+        "Slow search",
+        "Manual tagging"
+      ]
+    },
+    {
+      "name": "Knowledge",
+      "causes": [
+        "Outdated macros",
+        "Little product training"
+      ]
+    }
+  ],
+  "subtext": "Illustrative possible causes for discussion, not verified findings"
+}

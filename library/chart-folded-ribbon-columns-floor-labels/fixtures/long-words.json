@@ -1,0 +1,22 @@
+{
+  "title": "Unternehmensfinanzierungsbericht",
+  "subtext": "Produktumsatz/Vertriebscontrolling",
+  "bars": [
+    {
+      "label": "Produktcontrolling",
+      "value": 4
+    },
+    {
+      "label": "Kundenüberwachung",
+      "value": 2
+    },
+    {
+      "label": "Vertragsverwaltung",
+      "value": 3
+    },
+    {
+      "label": "Umsatzentwicklung",
+      "value": 8
+    }
+  ]
+}

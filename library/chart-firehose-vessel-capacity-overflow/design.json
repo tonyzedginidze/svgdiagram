@@ -1,0 +1,17 @@
+{
+  "id": "chart-firehose-vessel-capacity-overflow",
+  "title": "Capacity overflow chart · projected nozzle per period · stream as wide as the inflow · glass as tall as the capacity, filled to what it absorbs · overflow pool sized by the excess",
+  "description": "One to four periods side by side, each on its own projected tile. A mounted nozzle, sized to its stream, arcs a stream as wide as the period's supplied inflow into a clear projected glass whose height is the period's supplied capacity on one shared scale. The glass fills to the lesser of inflow and capacity; whatever exceeds the capacity spills over the rim as a sheet as wide as the excess, on the stream's scale, into a floor pool whose area is the excess. Each tile front names the period with its inflow, capacity and derived overflow, and a key states the three scales.",
+  "usageNote": "Use when more arrives per period than can be absorbed, and the gap shrinks or grows over time: material delivered against what a new hire absorbs per onboarding week, tickets received against agent capacity, data ingested against processing throughput, leads against sales follow-up, requests against review bandwidth. Inflow and capacity share one unit per period. Not for a single amount split into parts, for strictly ordered priority tiers (use a cascading overflow), or for losses that leak out of a kept amount (use a leaky bucket).",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-firehose-vessel-capacity-overflow.jsx",
+  "publication": {
+    "runId": "20261210T202523960Z-c71212806c2d",
+    "reviewId": "20261210T202824896Z-088fe89df166",
+    "draftSha256": "b947ce0f3a99419d741062f25d2d27deec2b2f749ff14a0100e4f18aad6eb538",
+    "fontId": "inter"
+  }
+}

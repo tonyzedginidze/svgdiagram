@@ -1,0 +1,104 @@
+{
+  "title": "Three-tier web app in one VPC",
+  "groups": [
+    {
+      "id": "account",
+      "name": "AWS account",
+      "description": "Production"
+    },
+    {
+      "id": "vpc",
+      "name": "Application VPC",
+      "description": "10.0.0.0/16",
+      "parent": "account"
+    },
+    {
+      "id": "public",
+      "name": "Public subnet",
+      "description": "10.0.1.0/24",
+      "parent": "vpc"
+    },
+    {
+      "id": "private",
+      "name": "Private subnet",
+      "description": "10.0.2.0/24",
+      "parent": "vpc"
+    },
+    {
+      "id": "data",
+      "name": "Data subnet",
+      "description": "10.0.3.0/24",
+      "parent": "vpc"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "alb",
+      "label": "Load balancer",
+      "description": "Application LB",
+      "icon": "tabler:arrows-split",
+      "group": "public"
+    },
+    {
+      "id": "waf",
+      "label": "Web firewall",
+      "description": "Managed rules",
+      "icon": "tabler:shield",
+      "group": "public"
+    },
+    {
+      "id": "api",
+      "label": "API service",
+      "description": "ECS Fargate",
+      "icon": "thesvg-color:docker",
+      "group": "private"
+    },
+    {
+      "id": "worker",
+      "label": "Workers",
+      "description": "Background jobs",
+      "icon": "tabler:server-cog",
+      "group": "private"
+    },
+    {
+      "id": "rds",
+      "label": "RDS Postgres",
+      "description": "Multi-AZ primary",
+      "icon": "thesvg-color:postgresql",
+      "group": "data"
+    },
+    {
+      "id": "redis",
+      "label": "ElastiCache",
+      "description": "Redis sessions",
+      "icon": "thesvg-color:redis",
+      "group": "data"
+    }
+  ],
+  "edges": [
+    {
+      "from": "waf",
+      "to": "alb"
+    },
+    {
+      "from": "alb",
+      "to": "api"
+    },
+    {
+      "from": "api",
+      "to": "worker"
+    },
+    {
+      "from": "api",
+      "to": "rds"
+    },
+    {
+      "from": "api",
+      "to": "redis"
+    },
+    {
+      "from": "worker",
+      "to": "rds"
+    }
+  ]
+}

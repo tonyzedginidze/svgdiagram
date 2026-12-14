@@ -1,0 +1,35 @@
+{
+  "title": "Illustrative incomplete family records",
+  "people": [
+    {
+      "id": "a",
+      "name": "Alice",
+      "start": 1940,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "b",
+      "name": "Bruno",
+      "start": 1941,
+      "end": 2000
+    },
+    {
+      "id": "c",
+      "name": "Clara",
+      "start": 1970,
+      "aliveThrough": 2026,
+      "vitalStatus": "living"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a",
+        "b"
+      ],
+      "children": [
+        "c"
+      ]
+    }
+  ]
+}

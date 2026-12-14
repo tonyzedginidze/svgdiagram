@@ -1,0 +1,217 @@
+{
+  "title": "A video streaming platform from viewer apps to storage, with every internal call",
+  "subtext": "How the Northlight streaming stack serves 4 million monthly viewers across the web, mobile, and TV apps in three regions",
+  "layers": [
+    {
+      "name": "Viewer apps and TV boxes"
+    },
+    {
+      "name": "Edge, CDN, and API layer"
+    },
+    {
+      "name": "Core services and search"
+    },
+    {
+      "name": "Streaming event backbone"
+    },
+    {
+      "name": "Storage and data systems"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "web-player-react-clients",
+      "label": "Web player for a browser",
+      "description": "React app in the web browser",
+      "icon": "thesvg-color:react-light",
+      "layer": "Viewer apps and TV boxes"
+    },
+    {
+      "id": "ios-and-ipad-native-apps",
+      "label": "iOS and iPad native apps",
+      "description": "Swift with offline downloads",
+      "icon": "thesvg-color:swift",
+      "layer": "Viewer apps and TV boxes"
+    },
+    {
+      "id": "android-tv-and-phone-app",
+      "label": "Android phone and TV app",
+      "description": "Kotlin for phones and for TV",
+      "icon": "thesvg-color:android",
+      "layer": "Viewer apps and TV boxes"
+    },
+    {
+      "id": "cloudflare-edge-platform",
+      "label": "Cloudflare edge platform",
+      "description": "WAF, TLS, and bot protection",
+      "icon": "thesvg-color:cloudflare",
+      "layer": "Edge, CDN, and API layer"
+    },
+    {
+      "id": "fastly-video-segment-cdn",
+      "label": "Fastly video segment CDN",
+      "description": "Caches the HLS video segment",
+      "icon": "thesvg-color:fastly",
+      "layer": "Edge, CDN, and API layer"
+    },
+    {
+      "id": "graphql-api-gateway-node",
+      "label": "GraphQL gateway for apps",
+      "description": "Stitches schemas for clients",
+      "icon": "thesvg-color:graphql",
+      "layer": "Edge, CDN, and API layer"
+    },
+    {
+      "id": "auth0-identity-and-login",
+      "label": "Auth0 identity and login",
+      "description": "Login, SSO, and device codes",
+      "icon": "thesvg-color:auth0",
+      "layer": "Core services and search"
+    },
+    {
+      "id": "catalog-metadata-service",
+      "label": "Catalog metadata service",
+      "description": "Titles, seasons, and artwork",
+      "icon": "thesvg-color:go-light",
+      "layer": "Core services and search"
+    },
+    {
+      "id": "playback-session-service",
+      "label": "Playback session service",
+      "description": "DRM licenses and resume data",
+      "icon": "tabler:player-play",
+      "layer": "Core services and search"
+    },
+    {
+      "id": "recommendation-model-api",
+      "label": "Recommendation model API",
+      "description": "Ranks the rows for a profile",
+      "icon": "thesvg-color:python",
+      "layer": "Core services and search"
+    },
+    {
+      "id": "title-search-service-api",
+      "label": "Title search service API",
+      "description": "Fuzzy search over the titles",
+      "icon": "thesvg-color:elasticsearch",
+      "layer": "Core services and search"
+    },
+    {
+      "id": "kafka-event-stream-topic",
+      "label": "Kafka event bus clusters",
+      "description": "Play, pause, and seek events",
+      "icon": "thesvg-color:kafka",
+      "layer": "Streaming event backbone"
+    },
+    {
+      "id": "spark-streaming-analysis",
+      "label": "Spark streaming analysis",
+      "description": "Sums up the viewing sessions",
+      "icon": "thesvg-color:apache-spark",
+      "layer": "Streaming event backbone"
+    },
+    {
+      "id": "rabbitmq-transcode-queue",
+      "label": "RabbitMQ transcode queue",
+      "description": "Queues new uploads to encode",
+      "icon": "thesvg-color:rabbitmq",
+      "layer": "Streaming event backbone"
+    },
+    {
+      "id": "postgres-primary-cluster",
+      "label": "Postgres primary cluster",
+      "description": "User accounts, subscriptions",
+      "icon": "thesvg-color:postgresql",
+      "layer": "Storage and data systems"
+    },
+    {
+      "id": "snowflake-data-warehouse",
+      "label": "Snowflake data warehouse",
+      "description": "Viewing history for analysts",
+      "icon": "thesvg-color:snowflake",
+      "layer": "Storage and data systems"
+    }
+  ],
+  "edges": [
+    {
+      "from": "web-player-react-clients",
+      "to": "cloudflare-edge-platform"
+    },
+    {
+      "from": "ios-and-ipad-native-apps",
+      "to": "cloudflare-edge-platform"
+    },
+    {
+      "from": "android-tv-and-phone-app",
+      "to": "cloudflare-edge-platform"
+    },
+    {
+      "from": "web-player-react-clients",
+      "to": "fastly-video-segment-cdn"
+    },
+    {
+      "from": "ios-and-ipad-native-apps",
+      "to": "fastly-video-segment-cdn"
+    },
+    {
+      "from": "android-tv-and-phone-app",
+      "to": "fastly-video-segment-cdn"
+    },
+    {
+      "from": "graphql-api-gateway-node",
+      "to": "auth0-identity-and-login"
+    },
+    {
+      "from": "graphql-api-gateway-node",
+      "to": "catalog-metadata-service"
+    },
+    {
+      "from": "graphql-api-gateway-node",
+      "to": "playback-session-service"
+    },
+    {
+      "from": "graphql-api-gateway-node",
+      "to": "recommendation-model-api"
+    },
+    {
+      "from": "graphql-api-gateway-node",
+      "to": "title-search-service-api"
+    },
+    {
+      "from": "cloudflare-edge-platform",
+      "to": "auth0-identity-and-login"
+    },
+    {
+      "from": "playback-session-service",
+      "to": "kafka-event-stream-topic"
+    },
+    {
+      "from": "catalog-metadata-service",
+      "to": "rabbitmq-transcode-queue"
+    },
+    {
+      "from": "kafka-event-stream-topic",
+      "to": "recommendation-model-api"
+    },
+    {
+      "from": "spark-streaming-analysis",
+      "to": "snowflake-data-warehouse"
+    },
+    {
+      "from": "rabbitmq-transcode-queue",
+      "to": "postgres-primary-cluster"
+    },
+    {
+      "from": "spark-streaming-analysis",
+      "to": "recommendation-model-api"
+    },
+    {
+      "from": "kafka-event-stream-topic",
+      "to": "snowflake-data-warehouse"
+    },
+    {
+      "from": "catalog-metadata-service",
+      "to": "kafka-event-stream-topic"
+    }
+  ]
+}

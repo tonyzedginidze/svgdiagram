@@ -1,0 +1,9 @@
+{
+  "title": "Build or buy the analytics module?",
+  "subtext": "Weighted evaluation scores from the architecture review",
+  "unit": "points",
+  "options": [
+    { "name": "Build in-house", "description": "Full control of the data model and no licence fees, but a two-quarter delay", "value": 62, "icon": "tabler:code" },
+    { "name": "Buy a platform", "description": "Live in six weeks with proven dashboards and vendor support included", "value": 81, "icon": "tabler:shopping-cart" }
+  ]
+}

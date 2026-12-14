@@ -1,0 +1,17 @@
+{
+  "id": "matrix-exploded-sphere-quadrants",
+  "title": "Matrix · exploded 3D sphere quadrants · sliced inner faces · corner cards",
+  "description": "An exploded four-quadrant 3D spherical dome matrix separated by a crisp central cross-gap, where each quarter-sphere wedge renders a radial-shaded convex outer dome carrying an icon and short label alongside two mitered, deeply shaded inner cut-plane faces, paired with four rim-linked corner detail cards.",
+  "usageNote": "Suits four-pillar frameworks, 2x2 capability matrices, strategic models, or balanced four-part systems where four distinct dimensions compose one unified whole, such as platform pillars, balanced scorecards, growth levers, or organizational capabilities. Fixed at four quadrants; not for quantitative scatter plots or sequential timelines.",
+  "categories": [
+    "matrix",
+    "framework"
+  ],
+  "sourceFile": "matrix-exploded-sphere-quadrants.jsx",
+  "publication": {
+    "runId": "20261201T205141604Z-4c8125ac4269",
+    "reviewId": "20261201T205714187Z-81318c1d44b5",
+    "draftSha256": "76cf0355200c5074ee9823840a999a61cf9048a487b9d398bafd122412aa4302",
+    "fontId": "inter"
+  }
+}

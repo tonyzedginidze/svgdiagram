@@ -1,0 +1,17 @@
+{
+  "id": "framework-ansoff-product-market-strategy-fields",
+  "title": "Ansoff matrix · fixed product and market alternatives · owned initiatives",
+  "description": "A shared product/market board fixes each of Ansoff’s four growth alternatives at its exact existing/new intersection and keeps unspecified initiatives visible.",
+  "usageNote": "For a product, service or retail offer’s proposed growth choices using explicitly classified initiatives. Market penetration, product development, market development and diversification retain their fixed identities. This adds a named business framework to the generic matrix family; it does not infer classifications, choose a strategy, score risk, forecast revenue or imply completed growth.",
+  "categories": [
+    "framework",
+    "matrix"
+  ],
+  "sourceFile": "framework-ansoff-product-market-strategy-fields.jsx",
+  "publication": {
+    "runId": "20261015T201523178Z-d418ea522961",
+    "reviewId": "20261015T213801924Z-385c7c8a2116",
+    "draftSha256": "a95434df0a02fc92bc344c57a04806a7100af8d2417be71d39f528c2d54486e6",
+    "fontId": "inter"
+  }
+}

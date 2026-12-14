@@ -1,0 +1,30 @@
+{
+  "title": "Self-serve sales funnel",
+  "subtext": "Last quarter, all channels",
+  "stages": [
+    {
+      "title": "Site visitors",
+      "description": "People who reached any page from search, ads, or referrals.",
+      "icon": "tabler:eye",
+      "value": "48,200"
+    },
+    {
+      "title": "Trial sign-ups",
+      "description": "Created a workspace and confirmed their email.",
+      "icon": "tabler:user-plus",
+      "value": "3,860"
+    },
+    {
+      "title": "Activated teams",
+      "description": "Invited a teammate and finished the first project.",
+      "icon": "tabler:users",
+      "value": "1,240"
+    },
+    {
+      "title": "Paying customers",
+      "description": "Moved to a paid plan before the trial ended.",
+      "icon": "tabler:credit-card",
+      "value": "412"
+    }
+  ]
+}

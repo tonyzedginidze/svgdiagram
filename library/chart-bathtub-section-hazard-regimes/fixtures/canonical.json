@@ -1,0 +1,25 @@
+{
+  "title": "Pump failures follow the bathtub curve",
+  "subtext": "Field failures per 1,000 installed pumps per year, 2014 to 2025 fleet",
+  "periodLabel": "Years in service",
+  "valueLabel": "Failures per 1,000",
+  "periods": [
+    { "label": "1", "value": 42 },
+    { "label": "2", "value": 21 },
+    { "label": "3", "value": 11 },
+    { "label": "4", "value": 7 },
+    { "label": "5", "value": 6 },
+    { "label": "6", "value": 6 },
+    { "label": "7", "value": 5 },
+    { "label": "8", "value": 6 },
+    { "label": "9", "value": 8 },
+    { "label": "10", "value": 13 },
+    { "label": "11", "value": 22 },
+    { "label": "12", "value": 36 }
+  ],
+  "phases": [
+    { "label": "Early failures", "description": "Assembly and installation defects surface", "start": "1" },
+    { "label": "Useful life", "description": "Random failures at a low, steady rate", "start": "4" },
+    { "label": "Wear-out", "description": "Bearing and seal wear drives failures up", "start": "10" }
+  ]
+}

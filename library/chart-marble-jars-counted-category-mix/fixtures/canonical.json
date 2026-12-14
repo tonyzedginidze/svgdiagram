@@ -1,0 +1,18 @@
+{
+  "title": "Design-partner seats filled by region",
+  "subtext": "Illustrative pilot cohort with 40 seats per region, by company size",
+  "unit": "seats",
+  "capacity": 40,
+  "markValue": 1,
+  "series": [
+    { "name": "Enterprise" },
+    { "name": "Mid-market" },
+    { "name": "Startup" }
+  ],
+  "groups": [
+    { "name": "North America", "values": [14, 12, 8], "description": "Strongest enterprise pull; waitlist opened in March" },
+    { "name": "Europe", "values": [9, 11, 7], "description": "Data-residency review held back two enterprise sign-ups" },
+    { "name": "Asia Pacific", "values": [5, 8, 6], "description": "Japan and Australia only until the Singapore launch" },
+    { "name": "Latin America", "values": [2, 4, 5], "description": "Startup-led; enterprise pipeline still forming" }
+  ]
+}

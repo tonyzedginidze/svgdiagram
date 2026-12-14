@@ -1,0 +1,17 @@
+{
+  "title": "Each release reaches further",
+  "subtext": "How the scheduling app grew from one clinic to a national rollout",
+  "center": "Release loop",
+  "stages": [
+    { "title": "Listen", "icon": "tabler:message-circle" },
+    { "title": "Build", "icon": "tabler:hammer" },
+    { "title": "Ship", "icon": "tabler:rocket" },
+    { "title": "Measure", "icon": "tabler:chart-line" }
+  ],
+  "rounds": [
+    { "title": "Pilot with one clinic", "description": "Twelve staff test booking and reminders by hand" },
+    { "title": "Regional beta", "description": "Eight clinics add waitlists and self-service rescheduling" },
+    { "title": "National rollout", "description": "All sites move over with integrations and support" }
+  ],
+  "outcome": { "title": "One system for every site" }
+}

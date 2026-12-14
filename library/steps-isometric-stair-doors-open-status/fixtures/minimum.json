@@ -1,0 +1,22 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "status": "A",
+      "kind": "open",
+      "description": "A"
+    },
+    {
+      "title": "B",
+      "status": "B",
+      "kind": "open",
+      "description": "B"
+    },
+    {
+      "title": "C",
+      "status": "C",
+      "kind": "ajar",
+      "description": "C"
+    }
+  ]
+}

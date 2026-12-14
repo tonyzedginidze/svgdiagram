@@ -1,0 +1,100 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "layers": [
+    {
+      "label": "Projektplanungsgrundlage"
+    },
+    {
+      "label": "Auftragsbearbeitungszeit"
+    },
+    {
+      "label": "Geschäftsleitungssitzung"
+    },
+    {
+      "label": "Anwendungsbereitstellung"
+    },
+    {
+      "label": "Rückmeldungsverarbeitung"
+    }
+  ],
+  "blocks": [
+    {
+      "label": "Verantwortungsübergabe",
+      "layer": "Projektplanungsgrundlage",
+      "kind": "kept"
+    },
+    {
+      "label": "Datenmodellvalidierung",
+      "layer": "Projektplanungsgrundlage",
+      "kind": "kept"
+    },
+    {
+      "label": "Haushaltsmittelplanung",
+      "layer": "Projektplanungsgrundlage",
+      "kind": "removed"
+    },
+    {
+      "label": "Voreinstellungsauswahl",
+      "layer": "Auftragsbearbeitungszeit",
+      "kind": "kept"
+    },
+    {
+      "label": "Einführungsbegleitung",
+      "layer": "Auftragsbearbeitungszeit",
+      "kind": "kept"
+    },
+    {
+      "label": "Kundennachweisführung",
+      "layer": "Auftragsbearbeitungszeit",
+      "kind": "kept"
+    },
+    {
+      "label": "Servicebereitstellung",
+      "layer": "Geschäftsleitungssitzung",
+      "kind": "removed"
+    },
+    {
+      "label": "Lagerbestandsführung",
+      "layer": "Geschäftsleitungssitzung",
+      "kind": "kept"
+    },
+    {
+      "label": "Anforderungsanalyse",
+      "layer": "Geschäftsleitungssitzung",
+      "kind": "atRisk"
+    },
+    {
+      "label": "Kundenserviceportal",
+      "layer": "Anwendungsbereitstellung",
+      "kind": "kept"
+    },
+    {
+      "label": "Fachverantwortliche",
+      "layer": "Anwendungsbereitstellung",
+      "kind": "kept"
+    },
+    {
+      "label": "Einstellungsanfrage",
+      "layer": "Anwendungsbereitstellung",
+      "kind": "removed"
+    },
+    {
+      "label": "Auftragsverwaltung",
+      "layer": "Rückmeldungsverarbeitung",
+      "kind": "atRisk"
+    },
+    {
+      "label": "Kundendatenanalyse",
+      "layer": "Rückmeldungsverarbeitung",
+      "kind": "kept"
+    },
+    {
+      "label": "Abschlusskontrolle",
+      "layer": "Rückmeldungsverarbeitung",
+      "kind": "kept"
+    }
+  ],
+  "removedLabel": "Projektplanungsgrundlage",
+  "atRiskLabel": "Auftragsbearbeitungszeit"
+}

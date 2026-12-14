@@ -1,0 +1,36 @@
+{
+  "title": "Product discovery to staged launch (illustrative)",
+  "subtext": "Five sequential delivery stages woven along alternating braided milestone rails",
+  "steps": [
+    {
+      "label": "Discover",
+      "title": "Customer Research",
+      "description": "Synthesize user interviews, support tickets, and funnel drop-offs.",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Architect",
+      "title": "Technical Spec",
+      "description": "Define API contracts, data models, and rollout milestones.",
+      "icon": "tabler:sitemap"
+    },
+    {
+      "label": "Build",
+      "title": "Core Delivery",
+      "description": "Implement features in small pull requests with automated telemetry.",
+      "icon": "tabler:code"
+    },
+    {
+      "label": "Validate",
+      "title": "QA & Load Test",
+      "description": "Verify edge cases, latency budgets, and security controls.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Launch",
+      "title": "Staged Rollout",
+      "description": "Expand feature flags from beta cohorts to general availability.",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

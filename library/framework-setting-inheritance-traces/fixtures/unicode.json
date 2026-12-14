@@ -1,0 +1,54 @@
+{
+  "title": "Exemple de règles à Łódź",
+  "subtext": "Les valeurs locales sont fictives.",
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Équipe centrale"
+    },
+    {
+      "id": "b",
+      "label": "Région de Zürich",
+      "parent": "a"
+    },
+    {
+      "id": "c",
+      "label": "Bureau de Łódź",
+      "parent": "a"
+    },
+    {
+      "id": "d",
+      "label": "Équipe de Genève",
+      "parent": "b"
+    }
+  ],
+  "settings": [
+    {
+      "id": "x",
+      "label": "Délai de réponse",
+      "value": "Lundi à 18 h"
+    },
+    {
+      "id": "y",
+      "label": "Procédure de contrôle",
+      "value": "Vérification à Zürich"
+    },
+    {
+      "id": "z",
+      "label": "Équipe référente",
+      "value": "Bureau de Łódź"
+    }
+  ],
+  "overrides": [
+    {
+      "scopeId": "b",
+      "settingId": "x",
+      "value": "Vendredi à 16 h"
+    },
+    {
+      "scopeId": "d",
+      "settingId": "z",
+      "value": "Équipe de Genève"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "valueLabel": "International communications development",
+  "unit": "hours worked",
+  "stages": [
+    {
+      "name": "Incoming materials"
+    },
+    {
+      "name": "Factory processing"
+    },
+    {
+      "name": "Regional logistics"
+    },
+    {
+      "name": "Customer locations"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "station-1-reference-0001",
+      "label": "Regional suppliers",
+      "stage": "Incoming materials"
+    },
+    {
+      "id": "station-2-reference-0001",
+      "label": "Factory operations",
+      "stage": "Factory processing"
+    },
+    {
+      "id": "station-2-reference-0002",
+      "label": "Packaging services",
+      "stage": "Factory processing"
+    },
+    {
+      "id": "station-2-reference-0003",
+      "label": "Production support",
+      "stage": "Factory processing"
+    },
+    {
+      "id": "station-3-reference-0001",
+      "label": "Northern logistics",
+      "stage": "Regional logistics"
+    },
+    {
+      "id": "station-3-reference-0002",
+      "label": "Southern logistics",
+      "stage": "Regional logistics"
+    },
+    {
+      "id": "station-3-reference-0003",
+      "label": "Eastern operations",
+      "stage": "Regional logistics"
+    },
+    {
+      "id": "station-4-reference-0001",
+      "label": "Customer locations",
+      "stage": "Customer locations"
+    },
+    {
+      "id": "station-4-reference-0002",
+      "label": "Community services",
+      "stage": "Customer locations"
+    }
+  ],
+  "edges": [
+    {
+      "from": "station-1-reference-0001",
+      "to": "station-2-reference-0001",
+      "value": 40
+    },
+    {
+      "from": "station-1-reference-0001",
+      "to": "station-2-reference-0002",
+      "value": 40
+    },
+    {
+      "from": "station-1-reference-0001",
+      "to": "station-2-reference-0003",
+      "value": 40
+    },
+    {
+      "from": "station-2-reference-0001",
+      "to": "station-3-reference-0001",
+      "value": 40
+    },
+    {
+      "from": "station-2-reference-0002",
+      "to": "station-3-reference-0001",
+      "value": 10
+    },
+    {
+      "from": "station-2-reference-0002",
+      "to": "station-3-reference-0002",
+      "value": 30
+    },
+    {
+      "from": "station-2-reference-0003",
+      "to": "station-3-reference-0002",
+      "value": 10
+    },
+    {
+      "from": "station-2-reference-0003",
+      "to": "station-3-reference-0003",
+      "value": 30
+    },
+    {
+      "from": "station-3-reference-0001",
+      "to": "station-4-reference-0001",
+      "value": 50
+    },
+    {
+      "from": "station-3-reference-0002",
+      "to": "station-4-reference-0001",
+      "value": 10
+    },
+    {
+      "from": "station-3-reference-0002",
+      "to": "station-4-reference-0002",
+      "value": 30
+    },
+    {
+      "from": "station-3-reference-0003",
+      "to": "station-4-reference-0002",
+      "value": 30
+    }
+  ]
+}

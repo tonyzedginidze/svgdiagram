@@ -1,0 +1,17 @@
+{
+  "id": "flow-root-split-curved-faceted-arrows",
+  "title": "Flow · one root splitting into curved arrows fanning upward · shaft widths to scale with each share · faceted solid arrowheads · labels at each head",
+  "description": "Three to six solid curved arrows rise side by side from a named root plinth and bend apart into an upward fan, in the supplied order from left to right. Each shaft is as wide as its value's share of the whole, flaring from a narrow bundle at the root to its full width at the head, and ends in a faceted arrowhead with a lit and a shaded face. Each head carries its label, value, share and description.",
+  "usageNote": "Use for one whole split into three to six parts that add up to it exactly: a budget into allocations, web traffic by source, revenue by product line, a headcount by team, survey responses by theme. Fan angles show order only; the taper is schematic and widths are compared at the heads. Not for flows that lose or gain along the way, multistage flows, change over time or parts below 5% of the whole.",
+  "categories": [
+    "chart",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "flow-root-split-curved-faceted-arrows.jsx",
+  "publication": {
+    "runId": "20261210T204132260Z-bae0d3dc5923",
+    "reviewId": "20261210T204545338Z-4758b659fdeb",
+    "draftSha256": "62324a8bbeca1750e1e35b01b371bb3b60c894c6e90baa3e85c99e0e5f0888de",
+    "fontId": "inter"
+  }
+}

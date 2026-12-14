@@ -1,0 +1,26 @@
+{
+  "title": "Circles of influence for the clinic software launch, from our team to the market",
+  "subtext": "Who we work with directly, whom we reach through partners, and who only hears about the product from the press or online",
+  "layers": [
+    {
+      "title": "Product and design squad",
+      "description": "The twelve people who decide what ships and speak to pilot clinics every week about what is missing."
+    },
+    {
+      "title": "Pilot clinics and allies",
+      "description": "Six clinics in Munich and Vienna try every release first and give feedback before it reaches anyone."
+    },
+    {
+      "title": "Regional health agencies",
+      "description": "Authorities set the data privacy rules, approve integrations, and must sign off on every new region."
+    },
+    {
+      "title": "Insurers, billing agents",
+      "description": "Insurers take electronic claims from the app, so their formats and deadlines shape the billing form."
+    },
+    {
+      "title": "Patients, general public",
+      "description": "Patients book and pay in the app and only see the product through the clinics that decide to use it."
+    }
+  ]
+}

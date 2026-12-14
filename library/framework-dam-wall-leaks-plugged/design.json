@@ -1,0 +1,17 @@
+{
+  "id": "framework-dam-wall-leaks-plugged",
+  "title": "Leaks in a dam · solid gravity dam holding a reservoir · one crack per leak · open leaks as water jets as wide as their loss · plugged leaks patched · leaking and plugged totals",
+  "description": "A solid concrete gravity dam, cut away at one end to show its section against the reservoir it holds. Three to eight named leaks sit as cracks along its downstream face in the supplied order; each open leak shoots a water jet as wide as its supplied loss, and each plugged leak carries a bolted patch as wide as the loss it stopped, with no jet. A ledger derives the total still leaking and the total plugged with their shares, and each leak is named below its jet or patch with its amount and share.",
+  "usageNote": "Suits showing where something valuable escapes and which losses have already been stopped: revenue leakage by cause, customer churn reasons being fixed, budget waste found in an audit, energy or water losses, security exposures closed and still open. Needs three to eight losses in one common unit, each marked plugged or still open, with the smallest large enough beside the largest to draw visibly. Not for flows between stages, change over time, or losses measured in different units: use a funnel, a leaky bucket or a line chart.",
+  "categories": [
+    "framework",
+    "chart"
+  ],
+  "sourceFile": "framework-dam-wall-leaks-plugged.jsx",
+  "publication": {
+    "runId": "20261210T204708955Z-a88982f8718f",
+    "reviewId": "20261210T204912595Z-3d2ee8f1fb1f",
+    "draftSha256": "81996703c2e72e07cf1f868b92abbf3fbff8278e275e49dfeadddc87d333ae24",
+    "fontId": "inter"
+  }
+}

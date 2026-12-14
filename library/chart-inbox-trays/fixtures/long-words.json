@@ -1,0 +1,19 @@
+{
+  "title": "Druckfreigabebestätigungen vor der Veröffentlichung",
+  "subtext": "Illustrative waits in the Produktionsfreigabeprozess",
+  "unit": "Freigabeunterlagen",
+  "rows": [
+    {
+      "label": "Druckfreigabebestätigungen",
+      "count": 1
+    },
+    {
+      "label": "Veröffentlichungsfreigaben",
+      "count": 9
+    },
+    {
+      "label": "Nachbearbeitungsanfragen",
+      "count": 0
+    }
+  ]
+}

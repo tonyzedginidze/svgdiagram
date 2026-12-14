@@ -1,0 +1,22 @@
+{
+  "title": "Contributions that make one useful service",
+  "center": "A useful service",
+  "groups": [
+    {
+      "name": "Clarity",
+      "description": "Simple choices at each touchpoint"
+    },
+    {
+      "name": "Care",
+      "description": "Useful help close to the customer"
+    },
+    {
+      "name": "Reliability",
+      "description": "Dependable everyday routines"
+    },
+    {
+      "name": "Learning",
+      "description": "Feedback that improves the work"
+    }
+  ]
+}

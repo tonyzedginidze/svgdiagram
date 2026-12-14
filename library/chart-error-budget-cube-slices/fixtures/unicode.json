@@ -1,0 +1,30 @@
+{
+  "title": "Checkout API has spent 62.5% of its error budget à Zürich",
+  "subtext": "99.9% availability objective, 30-day window, day 18 à Łódź",
+  "target": 99.9,
+  "horizonLength": 30,
+  "elapsed": 18,
+  "markValue": 5,
+  "events": [
+    {
+      "label": "Équipe à İzmir",
+      "start": 3,
+      "value": 4
+    },
+    {
+      "label": "Équipe à Québec",
+      "start": 8,
+      "value": 11.5
+    },
+    {
+      "label": "Équipe à Genève",
+      "start": 12,
+      "value": 3
+    },
+    {
+      "label": "Équipe à Liège",
+      "start": 16,
+      "value": 8.5
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Launch readiness: two pieces still to place implementation and verify the result",
+  "subtext": "Illustrative readiness review six weeks before go-live implementation before presenting the result to the steering group",
+  "placedLabel": "Organization-wide in",
+  "missingLabel": "Pending requirements",
+  "components": [
+    {
+      "row": 0,
+      "title": "Production public launch",
+      "description": "Go live in all twelve markets on the announced date requirements",
+      "placed": false
+    },
+    {
+      "row": 1,
+      "title": "Revised sales enablement",
+      "description": "Regional pitch deck, demo script and objection handling for reps",
+      "placed": true
+    },
+    {
+      "row": 1,
+      "title": "Local partner onboarding",
+      "description": "International resellers trained and listed in the partner portal",
+      "placed": true
+    },
+    {
+      "row": 2,
+      "title": "Annual pricing and plans",
+      "description": "Three rollout before presenting the result to the steering group",
+      "placed": true
+    },
+    {
+      "row": 2,
+      "title": "Annual support playbooks",
+      "description": "International runbooks and macros for the top forty ticket types",
+      "placed": true
+    },
+    {
+      "row": 2,
+      "title": "Regional launch campaign",
+      "description": "Paid, email and press plan booked for launch week implementation",
+      "placed": false
+    },
+    {
+      "row": 3,
+      "title": "Production core platform",
+      "description": "International release candidate passing load tests at twice peak",
+      "placed": true
+    },
+    {
+      "row": 3,
+      "title": "Regional security review",
+      "description": "Penetration requirements and share the results with stakeholders",
+      "placed": true
+    },
+    {
+      "row": 3,
+      "title": "Scheduled billing system",
+      "description": "Invoices, implementation and share the results with stakeholders",
+      "placed": true
+    },
+    {
+      "row": 3,
+      "title": "Scheduled data migration",
+      "description": "Customer plan before presenting the result to the steering group",
+      "placed": false
+    }
+  ]
+}

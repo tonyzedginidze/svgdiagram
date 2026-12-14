@@ -1,0 +1,165 @@
+{
+  "title": "Harbor Mutual capability map",
+  "subtext": "Illustrative maturity assessment for a fictional insurer",
+  "levelLabel": "Maturity",
+  "levelNames": [
+    "Initial",
+    "Developing",
+    "Established",
+    "Leading"
+  ],
+  "groups": [
+    {
+      "name": "Customers and channels"
+    },
+    {
+      "name": "Underwriting"
+    },
+    {
+      "name": "Policy servicing"
+    },
+    {
+      "name": "Claims"
+    },
+    {
+      "name": "Finance and risk"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Broker management",
+      "group": "Customers and channels",
+      "level": "Established"
+    },
+    {
+      "name": "Digital self-service",
+      "group": "Customers and channels",
+      "level": "Initial"
+    },
+    {
+      "name": "Customer insight",
+      "group": "Customers and channels",
+      "level": "Developing"
+    },
+    {
+      "name": "Campaign management",
+      "group": "Customers and channels",
+      "level": "Developing"
+    },
+    {
+      "name": "Contact center",
+      "group": "Customers and channels",
+      "level": "Established"
+    },
+    {
+      "name": "Partner onboarding",
+      "group": "Customers and channels",
+      "level": "Initial"
+    },
+    {
+      "name": "Product design",
+      "group": "Underwriting",
+      "level": "Established"
+    },
+    {
+      "name": "Pricing and rating",
+      "group": "Underwriting",
+      "level": "Leading"
+    },
+    {
+      "name": "Risk selection",
+      "group": "Underwriting",
+      "level": "Established"
+    },
+    {
+      "name": "Automated underwriting",
+      "group": "Underwriting",
+      "level": "Developing"
+    },
+    {
+      "name": "Reinsurance placement",
+      "group": "Underwriting",
+      "level": "Established"
+    },
+    {
+      "name": "Quote and bind",
+      "group": "Policy servicing",
+      "level": "Established"
+    },
+    {
+      "name": "Endorsements",
+      "group": "Policy servicing",
+      "level": "Developing"
+    },
+    {
+      "name": "Renewals",
+      "group": "Policy servicing",
+      "level": "Established"
+    },
+    {
+      "name": "Billing and collections",
+      "group": "Policy servicing",
+      "level": "Leading"
+    },
+    {
+      "name": "Document generation",
+      "group": "Policy servicing",
+      "level": "Initial"
+    },
+    {
+      "name": "First notice of loss",
+      "group": "Claims",
+      "level": "Developing"
+    },
+    {
+      "name": "Triage and assignment",
+      "group": "Claims",
+      "level": "Initial"
+    },
+    {
+      "name": "Fraud detection",
+      "group": "Claims",
+      "level": "Developing"
+    },
+    {
+      "name": "Loss adjustment",
+      "group": "Claims",
+      "level": "Established"
+    },
+    {
+      "name": "Claims payment",
+      "group": "Claims",
+      "level": "Leading"
+    },
+    {
+      "name": "Subrogation",
+      "group": "Claims",
+      "level": "Initial"
+    },
+    {
+      "name": "Actuarial reserving",
+      "group": "Finance and risk",
+      "level": "Leading"
+    },
+    {
+      "name": "Regulatory reporting",
+      "group": "Finance and risk",
+      "level": "Established"
+    },
+    {
+      "name": "Capital management",
+      "group": "Finance and risk",
+      "level": "Established"
+    },
+    {
+      "name": "Enterprise risk",
+      "group": "Finance and risk",
+      "level": "Developing"
+    },
+    {
+      "name": "Financial planning",
+      "group": "Finance and risk",
+      "level": "Developing"
+    }
+  ]
+}

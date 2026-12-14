@@ -1,0 +1,40 @@
+{
+  "title": "Plattformmigration und Produktverantwortung",
+  "subtext": "Ein Beispiel für Schnittstellenkompatibilität und organisationsübergreifende Verantwortlichkeiten",
+  "steps": [
+    {
+      "leftLabel": "Auftragsbestätigung",
+      "rightLabel": "Rückerstattungsprüfung"
+    },
+    {
+      "leftLabel": "Datenschutzanforderungen",
+      "rightLabel": "Bestandsdatenabgleich"
+    },
+    {
+      "leftLabel": "Datenbankwiederherstellung",
+      "rightLabel": "Wiederherstellungsdauer"
+    },
+    {
+      "leftLabel": "Systemvorausstattung",
+      "rightLabel": "Logistikdienstleistung"
+    },
+    {
+      "leftLabel": "Freigabeentscheidung",
+      "rightLabel": "Schnittstellenfreigabe"
+    },
+    {
+      "leftLabel": "Betriebsverantwortung",
+      "rightLabel": "Vertragsverlängerung"
+    }
+  ],
+  "notes": {
+    "left": {
+      "title": "Anwendungsmodernisierung",
+      "description": "Verantwortlichkeiten und Berechtigungsanforderungen werden vor dem nächsten Schritt geprüft."
+    },
+    "right": {
+      "title": "Datenbankwiederherstellung",
+      "description": "Schnittstellenkompatibilität und Wiederherstellungsanforderungen bestimmen die Freigabe."
+    }
+  }
+}

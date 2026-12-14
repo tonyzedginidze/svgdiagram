@@ -1,0 +1,31 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "steps": [
+    {
+      "label": "Proof-of-concept",
+      "description": "Proof-of-concept",
+      "icon": "tabler:clipboard-text"
+    },
+    {
+      "label": "Customer-feedback",
+      "description": "Data-governance",
+      "icon": "tabler:pencil"
+    },
+    {
+      "label": "Data-governance",
+      "description": "Platform-release",
+      "icon": "tabler:checklist"
+    },
+    {
+      "label": "Platform-release",
+      "description": "Quality-checklist",
+      "icon": "tabler:palette"
+    },
+    {
+      "label": "Quality-assurance",
+      "description": "Knowledge-transfer",
+      "icon": "tabler:send"
+    }
+  ]
+}

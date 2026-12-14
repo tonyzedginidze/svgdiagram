@@ -1,0 +1,46 @@
+{
+  "title": "Zürich 1",
+  "subtext": "Łódź 1",
+  "left": {
+    "name": "İzmir 1",
+    "traits": [
+      {
+        "label": "Málaga 1",
+        "value": 5
+      },
+      {
+        "label": "Bogotá 1",
+        "value": 5
+      },
+      {
+        "label": "São Paulo 2",
+        "value": 5
+      },
+      {
+        "label": "Zürich 2",
+        "value": 5
+      }
+    ]
+  },
+  "right": {
+    "name": "Łódź 2",
+    "traits": [
+      {
+        "label": "İzmir 2",
+        "value": 5
+      },
+      {
+        "label": "Málaga 2",
+        "value": 5
+      },
+      {
+        "label": "Bogotá 2",
+        "value": 5
+      },
+      {
+        "label": "São Paulo 3",
+        "value": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "xAxis": {
+    "label": "Kundenkommunikation",
+    "unit": "USD"
+  },
+  "yAxis": {
+    "label": "Unternehmensplanung",
+    "unit": "%"
+  },
+  "valueLabel": "Geschäftsentwicklung",
+  "prefix": "$",
+  "suffix": "k",
+  "nodes": [
+    {
+      "label": "Zusammenarbeit",
+      "x": 22,
+      "y": 3,
+      "value": 30
+    },
+    {
+      "label": "Kundenservice",
+      "x": 42,
+      "y": 6,
+      "value": 80
+    },
+    {
+      "label": "Koordination",
+      "x": 65,
+      "y": 8,
+      "value": 50
+    }
+  ]
+}

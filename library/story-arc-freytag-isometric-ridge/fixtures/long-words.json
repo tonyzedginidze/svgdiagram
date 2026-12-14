@@ -1,0 +1,26 @@
+{
+  "title": "Telekommunikationsnetz",
+  "subtext": "Telekommunikationsnetz",
+  "stages": [
+    {
+      "label": "Qualitätsmanagement",
+      "description": "Telekommunikationsnetz"
+    },
+    {
+      "label": "Infrastrukturplanung",
+      "description": "Qualitätsmanagement"
+    },
+    {
+      "label": "Informationssystem",
+      "description": "Genehmigungsverfahren"
+    },
+    {
+      "label": "Genehmigungsverfahren",
+      "description": "Infrastrukturplanung"
+    },
+    {
+      "label": "Zuständigkeitsbereich",
+      "description": "Informationssystem"
+    }
+  ]
+}

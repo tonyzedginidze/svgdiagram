@@ -1,0 +1,16 @@
+{
+  "id": "chart-control-limit-shelves-ribbon",
+  "title": "Control chart · extruded process ribbon on an exact sample axis · glass shelves at the derived limits and center line · zone bands on the back wall · rule signals as beads with bracketed labels",
+  "description": "An individuals control chart in a shallow front-on projection. The process measure runs as an extruded ribbon through every sample in order on a value scale read at its front face. Three translucent shelves stand out from a back wall at the derived center line and upper and lower control limits, and the ribbon passes through them with true occlusion. The wall is banded into zones A, B and C at one, two and three sigma either side of the mean. Points that make a Western Electric signal carry beads, grouped by a bracket and a short rule label above or below the chart.",
+  "usageNote": "Use for a process measure sampled in time order where the question is whether it is stable: call handle time per day, fill weight per batch, order cycle time per week, defect rate per shift, server latency per hour. Limits and zones are derived from the data with the moving-range estimate, and signals follow the four Western Electric rules. Needs 16 to 30 samples of one measure. Not for several series, specification limits or targets, counts that need p or c charts, or data without a time order.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-control-limit-shelves-ribbon.jsx",
+  "publication": {
+    "runId": "20261212T101016069Z-edaabcd124d9",
+    "reviewId": "20261212T101154558Z-af9b994c7dca",
+    "draftSha256": "fba932a386a832aa95f56c089aca65d63e0a223c85ffe245700c1c583d6c1cae",
+    "fontId": "inter"
+  }
+}

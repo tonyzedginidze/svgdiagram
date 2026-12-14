@@ -1,0 +1,58 @@
+{
+  "title": "Donaudampfschifffahrtsgesellschaft",
+  "itemLabel": "Interoperability",
+  "valueLabel": "Interoperability",
+  "unit": "person-days",
+  "capacity": 7,
+  "capacityLabel": "Reorganization",
+  "aboveLabel": "Multidisciplinary",
+  "periods": [
+    "Week 1",
+    "Week 2",
+    "Week 3",
+    "Week 4",
+    "Week 5",
+    "Week 6"
+  ],
+  "tasks": [
+    {
+      "label": "Multidisciplinary",
+      "start": "Week 1",
+      "end": "Week 2",
+      "values": [
+        3,
+        2
+      ]
+    },
+    {
+      "label": "Commercialization",
+      "start": "Week 2",
+      "end": "Week 4",
+      "values": [
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "label": "Cross-functional-review",
+      "start": "Week 3",
+      "end": "Week 5",
+      "values": [
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "label": "Reorganization",
+      "start": "Week 4",
+      "end": "Week 6",
+      "values": [
+        3,
+        4,
+        2
+      ]
+    }
+  ]
+}

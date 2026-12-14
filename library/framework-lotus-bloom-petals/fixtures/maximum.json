@@ -1,0 +1,37 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Six interlocking capabilities blooming from one shared service foundation",
+  "center": "Review results by region",
+  "pillars": [
+    {
+      "title": "Review partner readiness",
+      "description": "Identify where clear ownership would help teams complete the work on time with project sponsors.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Review decision criteria",
+      "description": "Identify where clear ownership would help teams complete the work on time using recent examples.",
+      "icon": "tabler:messages"
+    },
+    {
+      "title": "Track outcomes by region",
+      "description": "Record the decisions and evidence needed to make the next review productive with delivery leads.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Track the plan by region",
+      "description": "Ask delivery teams to share recent examples and explain what made them work with delivery leads.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Track milestone evidence",
+      "description": "Show which activities contributed to the result and which still need review with delivery leads.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Track service experience",
+      "description": "List the evidence required before the team commits additional resources after the first release.",
+      "icon": "tabler:puzzle"
+    }
+  ]
+}

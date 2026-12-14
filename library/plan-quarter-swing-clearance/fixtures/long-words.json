@@ -1,0 +1,50 @@
+{
+  "title": "Repositioning the electromechanical bench",
+  "subtext": "Illustrative telecommunications/spectrophotometer test bay",
+  "unit": "centimeter",
+  "roomWidth": 205,
+  "roomDepth": 180,
+  "swingLength": 115,
+  "beforeLabel": "Telecommunications",
+  "afterLabel": "Electromechanical",
+  "obstacles": [
+    {
+      "id": "spectrophotometer",
+      "label": "Spectrophotometer",
+      "width": 43,
+      "depth": 31
+    },
+    {
+      "id": "counterbalance",
+      "label": "Counterbalance table",
+      "width": 58,
+      "depth": 55
+    }
+  ],
+  "placements": [
+    {
+      "obstacleId": "spectrophotometer",
+      "layout": "Telecommunications",
+      "x": 50,
+      "y": 68
+    },
+    {
+      "obstacleId": "counterbalance",
+      "layout": "Telecommunications",
+      "x": 144,
+      "y": 89
+    },
+    {
+      "obstacleId": "spectrophotometer",
+      "layout": "Electromechanical",
+      "x": 80,
+      "y": 125
+    },
+    {
+      "obstacleId": "counterbalance",
+      "layout": "Electromechanical",
+      "x": 144,
+      "y": 89
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Famille fictive à Zürich",
+  "people": [
+    {
+      "id": "a",
+      "name": "Zoë Łuczak",
+      "start": 1950,
+      "end": 2020
+    },
+    {
+      "id": "b",
+      "name": "Émile Müller",
+      "start": 1952,
+      "aliveThrough": 2022
+    },
+    {
+      "id": "c",
+      "name": "İpek Özdemir",
+      "start": 1980
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a",
+        "b"
+      ],
+      "children": [
+        "c"
+      ]
+    }
+  ]
+}

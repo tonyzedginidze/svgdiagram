@@ -1,0 +1,24 @@
+{
+  "title": "Instandhaltungsbudget gegen Ausgaben",
+  "itemLabel": "Kostenstelle",
+  "targetLabel": "Budgetansatz",
+  "valueLabel": "Istausgaben",
+  "unit": "EUR",
+  "metrics": [
+    {
+      "label": "Gebäudeinstandhaltungskosten",
+      "target": 12000,
+      "value": 13250
+    },
+    {
+      "label": "Lizenz-Verlängerungsgebühren",
+      "target": 8000,
+      "value": 7400
+    },
+    {
+      "label": "ops/infrastructure/hosting",
+      "target": 5000,
+      "value": 5000
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Zürich and Łódź: Our operating model for product-led growth",
+  "subtext": "Teams in İzmir and Malmö review the plan with partners in Bogotá and Québec",
+  "pillars": [
+    {
+      "title": "Zürich Acquisition",
+      "description": "Zürich teams review zürich acquisition every Friday.",
+      "icon": "tabler:magnet"
+    },
+    {
+      "title": "Łódź Activation",
+      "description": "Łódź teams review łódź activation every Friday.",
+      "icon": "tabler:bolt"
+    },
+    {
+      "title": "İzmir Retention",
+      "description": "İzmir teams review izmir retention every Friday.",
+      "icon": "tabler:repeat"
+    },
+    {
+      "title": "České Budějovice",
+      "description": "České Budějovice teams review české budějovice every Friday.",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

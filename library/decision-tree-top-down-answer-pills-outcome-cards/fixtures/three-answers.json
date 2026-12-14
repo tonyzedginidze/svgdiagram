@@ -1,0 +1,53 @@
+{
+  "title": "Triage an incoming support ticket",
+  "nodes": [
+    {
+      "id": "q1",
+      "kind": "question",
+      "title": "How many customers are affected?"
+    },
+    {
+      "id": "p1",
+      "parent": "q1",
+      "answer": "Many",
+      "kind": "outcome",
+      "title": "Page on-call",
+      "description": "Open an incident and page the on-call engineer.",
+      "icon": "tabler:alarm"
+    },
+    {
+      "id": "q2",
+      "parent": "q1",
+      "answer": "A few",
+      "kind": "question",
+      "title": "Is there a workaround?"
+    },
+    {
+      "id": "p2",
+      "parent": "q2",
+      "answer": "Yes",
+      "kind": "outcome",
+      "title": "Queue as P3",
+      "description": "Share the workaround and fix it in the next sprint.",
+      "icon": "tabler:clock"
+    },
+    {
+      "id": "p3",
+      "parent": "q2",
+      "answer": "No",
+      "kind": "outcome",
+      "title": "Escalate as P2",
+      "description": "Assign to the owning team within one business day.",
+      "icon": "tabler:arrow-up-right"
+    },
+    {
+      "id": "p4",
+      "parent": "q1",
+      "answer": "One",
+      "kind": "outcome",
+      "title": "Reply directly",
+      "description": "Answer the customer from the support queue.",
+      "icon": "tabler:mail"
+    }
+  ]
+}

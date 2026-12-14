@@ -1,0 +1,30 @@
+{
+  "unit": "new customer",
+  "bars": [
+    {
+      "label": "Count 0",
+      "value": 0
+    },
+    {
+      "label": "Count 1",
+      "value": 1
+    },
+    {
+      "label": "Count 9",
+      "value": 9
+    },
+    {
+      "label": "Count 10",
+      "value": 10
+    },
+    {
+      "label": "Count 11",
+      "value": 11
+    },
+    {
+      "label": "Count 99",
+      "value": 99
+    }
+  ],
+  "subtext": "Illustrative boundary observations; preserve the supplied values."
+}

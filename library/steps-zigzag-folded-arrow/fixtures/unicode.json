@@ -1,0 +1,31 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "steps": [
+    {
+      "label": "Zürich",
+      "description": "Review work in Zürich.",
+      "date": "Mär 27"
+    },
+    {
+      "label": "Łódź",
+      "description": "Review work in Łódź.",
+      "date": "Mär 27"
+    },
+    {
+      "label": "İzmir",
+      "description": "Review work in İzmir.",
+      "date": "Mär 27"
+    },
+    {
+      "label": "Malmö",
+      "description": "Review work in Malmö.",
+      "date": "Mär 27"
+    },
+    {
+      "label": "Genève",
+      "description": "Review work in Genève.",
+      "date": "Mär 27"
+    }
+  ]
+}

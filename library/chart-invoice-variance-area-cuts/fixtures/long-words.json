@@ -1,0 +1,22 @@
+{
+  "title": "Genauigkeitsmessungen in der Kostenverrechnung",
+  "subtext": "Illustrative Inbetriebnahmeprüfung · values on a single invoice basis",
+  "unit": "Abnahmestunden",
+  "priceUnit": "EUR",
+  "lineItems": [
+    {
+      "label": "Genauigkeitsmessungen",
+      "quotedQuantity": 100,
+      "quotedUnitPrice": 4.123456789012345,
+      "billedQuantity": 80,
+      "billedUnitPrice": 5.123456789012345
+    },
+    {
+      "label": "Inbetriebnahmeprüfung",
+      "quotedQuantity": 46,
+      "quotedUnitPrice": 17.123456789012344,
+      "billedQuantity": 46,
+      "billedUnitPrice": 17.123456789012348
+    }
+  ]
+}

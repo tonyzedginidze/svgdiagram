@@ -1,0 +1,79 @@
+{
+  "title": "Compare milestones across the same months",
+  "rings": [
+    {
+      "year": "2026"
+    },
+    {
+      "year": "2027"
+    }
+  ],
+  "months": [
+    {
+      "id": "01",
+      "name": "Jan"
+    },
+    {
+      "id": "02",
+      "name": "Feb"
+    },
+    {
+      "id": "03",
+      "name": "Mar"
+    },
+    {
+      "id": "04",
+      "name": "Apr"
+    },
+    {
+      "id": "05",
+      "name": "May"
+    },
+    {
+      "id": "06",
+      "name": "Jun"
+    },
+    {
+      "id": "07",
+      "name": "Jul"
+    },
+    {
+      "id": "08",
+      "name": "Aug"
+    },
+    {
+      "id": "09",
+      "name": "Sep"
+    },
+    {
+      "id": "10",
+      "name": "Oct"
+    },
+    {
+      "id": "11",
+      "name": "Nov"
+    },
+    {
+      "id": "12",
+      "name": "Dec"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-03",
+      "label": "Start pilot"
+    },
+    {
+      "date": "2026-09",
+      "label": "Extend support"
+    },
+    {
+      "date": "2027-03",
+      "label": "Review practice"
+    },
+    {
+      "date": "2027-09",
+      "label": "Refresh the plan"
+    }
+  ]
+}

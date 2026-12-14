@@ -1,0 +1,44 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "valueLabel": "Projektfortschrittsüberprüfung",
+  "targetLabel": "Kontenabstimmung",
+  "referenceLine": {
+    "value": 80,
+    "label": "Kontenabstimmung",
+    "belowLabel": "Kundenbestandsverwaltung",
+    "aboveLabel": "Kundenbestandsverwaltung"
+  },
+  "bars": [
+    {
+      "label": "Kontenabstimmung",
+      "value": 112,
+      "description": "Projektfortschrittsüberprüfung"
+    },
+    {
+      "label": "Vorhersagemodell",
+      "value": 96,
+      "description": "Zugangsberechtigungsverwaltung"
+    },
+    {
+      "label": "Vertriebsgebiet",
+      "value": 104,
+      "description": "Kapazitätsbedarfsberechnung"
+    },
+    {
+      "label": "Laufzeitprüfung",
+      "value": 71,
+      "description": "Datenschnittstellenprüfung"
+    },
+    {
+      "label": "Standortplanung",
+      "value": 88,
+      "description": "Produktentwicklungsplanung"
+    },
+    {
+      "label": "Zusammenarbeit",
+      "value": 58,
+      "description": "Wiederherstellungsprüfung"
+    }
+  ]
+}

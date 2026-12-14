@@ -1,0 +1,19 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "relation": "A",
+  "rows": [
+    {
+      "label": "A",
+      "before": "A",
+      "after": "B",
+      "column": 1
+    },
+    {
+      "label": "B",
+      "before": "C",
+      "after": "D",
+      "column": 0
+    }
+  ]
+}

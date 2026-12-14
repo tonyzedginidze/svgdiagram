@@ -1,0 +1,17 @@
+{
+  "id": "plan-horizontal-tank-fill",
+  "title": "Horizontal tank · paired level cutaways · true volume",
+  "description": "Two transparent sections show the same cylindrical tank at two measured liquid heights. The circular segment makes the difference between height fraction and volume fraction visible.",
+  "usageNote": "Use for illustrative water, liquid ingredient, or generic process tank inventory in a level, flat-ended horizontal cylinder.",
+  "categories": [
+    "comparison",
+    "anatomy"
+  ],
+  "sourceFile": "plan-horizontal-tank-fill.jsx",
+  "publication": {
+    "runId": "20261127T224358596Z-21a942a7c8da",
+    "reviewId": "20261127T231741976Z-8350850c7079",
+    "draftSha256": "c545c8109cace854c79098f7554fb3307399ccf663771b7e791e7aee4d72fdcb",
+    "fontId": "inter"
+  }
+}

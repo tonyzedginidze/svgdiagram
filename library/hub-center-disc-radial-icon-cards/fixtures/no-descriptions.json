@@ -1,0 +1,20 @@
+{
+  "hub": {
+    "title": "Brand",
+    "icon": "tabler:star"
+  },
+  "satellites": [
+    {
+      "title": "Voice",
+      "icon": "tabler:message"
+    },
+    {
+      "title": "Visuals",
+      "icon": "tabler:palette"
+    },
+    {
+      "title": "Values",
+      "icon": "tabler:heart"
+    }
+  ]
+}

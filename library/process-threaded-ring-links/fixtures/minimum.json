@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:flag"
+    },
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:settings"
+    }
+  ]
+}

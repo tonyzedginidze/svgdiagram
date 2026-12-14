@@ -1,0 +1,49 @@
+{
+  "title": "How far the platform teams depend on service partners as their layers rise",
+  "subtext": "The footprint shows engineering effort per layer. Its tilt records reliance on in-house staff or third-party",
+  "valueLabel": "Annual engineering load",
+  "suffix": "staff",
+  "leftLabel": "Internal engineering",
+  "rightLabel": "External contractors",
+  "layers": [
+    {
+      "label": "Cloud computing and",
+      "value": 8
+    },
+    {
+      "label": "Customer data platform",
+      "value": 7,
+      "leanPercentage": 100
+    },
+    {
+      "label": "Shared product services",
+      "value": 6,
+      "leanPercentage": -100
+    },
+    {
+      "label": "Payment and invoicing API",
+      "value": 5,
+      "leanPercentage": 100
+    },
+    {
+      "label": "Partner systems",
+      "value": 4,
+      "leanPercentage": -100
+    },
+    {
+      "label": "Native mobile applications",
+      "value": 3,
+      "leanPercentage": 100
+    },
+    {
+      "label": "Billing compliance reviews",
+      "value": 2,
+      "leanPercentage": -100
+    },
+    {
+      "label": "Release engineering tools",
+      "value": 1,
+      "leanPercentage": 100
+    }
+  ]
+}

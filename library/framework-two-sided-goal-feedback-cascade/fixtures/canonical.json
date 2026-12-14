@@ -1,0 +1,24 @@
+{
+  "title": "Keep direction and evidence moving through the same levels",
+  "subtext": "Illustrative communication hierarchy \u00b7 both channels stay explicit",
+  "beforeLabel": "Direction flows down",
+  "afterLabel": "Evidence flows up",
+  "rows": [
+    {
+      "title": "Leadership",
+      "before": "Set the shared service intent",
+      "after": "Review service-wide evidence"
+    },
+    {
+      "title": "Regional teams",
+      "before": "Translate priorities into plans",
+      "after": "Compare local experience"
+    },
+    {
+      "title": "Frontline teams",
+      "before": "Apply the agreed essentials",
+      "after": "Surface friction and exceptions"
+    }
+  ],
+  "relation": "The hierarchy is supplied; arrows show communication direction only."
+}

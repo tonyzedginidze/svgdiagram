@@ -1,0 +1,17 @@
+{
+  "id": "framework-approval-quorum-stacks",
+  "title": "Approval quorum · minimal coalitions · weighted vote stacks",
+  "description": "Each projected stack contains exactly one minimally sufficient approval combination. A shared threshold shows which combinations clear the stated requirement.",
+  "usageNote": "Use for a steering committee, partnership decision, or authorized approval panel with positive whole voting weights and one inclusive threshold.",
+  "categories": [
+    "framework",
+    "comparison"
+  ],
+  "sourceFile": "framework-approval-quorum-stacks.jsx",
+  "publication": {
+    "runId": "20261127T213944923Z-f7e6c91ac280",
+    "reviewId": "20261127T214451614Z-1f1a230aa97d",
+    "draftSha256": "f19debb73e81f2a4a844cdf67989f651958486dfe76789bc6ff3d6ed2418d9db",
+    "fontId": "inter"
+  }
+}

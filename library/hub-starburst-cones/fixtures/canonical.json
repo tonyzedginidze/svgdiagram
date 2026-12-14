@@ -1,0 +1,46 @@
+{
+  "title": "Product launch readiness pillars",
+  "subtext": "Eight coordinated workstreams before general availability",
+  "satellites": [
+    {
+      "title": "Market research",
+      "description": "Validate buyer pain points, urgency, and willingness to pay.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Core positioning",
+      "description": "Sharpen the value story and proof points for target teams.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Release engineering",
+      "description": "Verify rollout flags, load limits, and automated rollback.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Data migration",
+      "description": "Backfill schemas and test zero-downtime tenant upgrades.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Security review",
+      "description": "Close threat-model findings and sign off audit controls.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Revenue targets",
+      "description": "Align packaging tiers, billing rules, and pipeline goals.",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Support readiness",
+      "description": "Publish runbooks, escalation paths, and SLA response targets.",
+      "icon": "tabler:clock"
+    },
+    {
+      "title": "Launch telemetry",
+      "description": "Track activation, error rates, and funnel conversion live.",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hub-perspective-beam-panels",
+  "title": "Hub & spoke · central octagonal hub · 3D perspective trapezoid beams · hexagonal badge panels",
+  "description": "A central dark octagonal hub projecting six or eight shaded 3D perspective trapezoid beams outward to left and right columns, folding seamlessly into stacked horizontal text panels anchored by white-shelled hexagonal icon badges along the outer edges.",
+  "usageNote": "Use for six or eight balanced capabilities, functional domains, or architectural pillars radiating symmetrically (3+3 or 4+4) from one unifying platform, strategy, or central team. Works across platform governance models, enterprise ecosystems, product capability maps, and operating frameworks. Not for odd item counts, linear sequential timelines, or quantitative comparisons.",
+  "categories": [
+    "hub-and-spoke",
+    "framework"
+  ],
+  "sourceFile": "hub-perspective-beam-panels.jsx",
+  "publication": {
+    "runId": "20261201T202809151Z-a31b9f56a76a",
+    "reviewId": "20261201T203103441Z-c37742b7a0ac",
+    "draftSha256": "9044d711cdf4ced6fbc7672e724269fa5a926b7f1acf8a21919131a6af370837",
+    "fontId": "inter"
+  }
+}

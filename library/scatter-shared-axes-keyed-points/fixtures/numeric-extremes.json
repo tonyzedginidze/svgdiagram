@@ -1,0 +1,25 @@
+{
+  "xAxis": {
+    "label": "X"
+  },
+  "yAxis": {
+    "label": "Y"
+  },
+  "nodes": [
+    {
+      "label": "Low",
+      "x": -1e+308,
+      "y": 1e+308
+    },
+    {
+      "label": "Zero",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "label": "High",
+      "x": 1e+308,
+      "y": -1e+308
+    }
+  ]
+}

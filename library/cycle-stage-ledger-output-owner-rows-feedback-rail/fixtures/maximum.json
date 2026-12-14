@@ -1,0 +1,77 @@
+{
+  "title": "A lesson study loop in which each observed science lesson reshapes the next plan",
+  "subtext": "Illustrative routine for one secondary school's science department; owners and outputs are planned, not observed results",
+  "center": "Help each pupil explain results in their own words",
+  "centerLabel": "The department's shared goal",
+  "stages": [
+    {
+      "id": "plan-shared-lesson-1",
+      "title": "Plan a shared new lesson",
+      "description": "Draft one practical lesson together around one misconception",
+      "owner": "Year seven science team lead"
+    },
+    {
+      "id": "teach-observed-class",
+      "title": "Teach while others watch",
+      "description": "Teach the planned lesson while colleagues watch pupils react",
+      "owner": "Teacher who leads the lesson"
+    },
+    {
+      "id": "discuss-observations",
+      "title": "Discuss the observations",
+      "description": "Compare notes on where pupils hesitated, guessed or did well",
+      "owner": "Observing teachers and coach"
+    },
+    {
+      "id": "revise-lesson-design",
+      "title": "Revise the lesson design",
+      "description": "Change any task or question that did not show pupil thinking",
+      "owner": "Lesson planning group member"
+    },
+    {
+      "id": "share-with-colleague",
+      "title": "Share with all the staff",
+      "description": "Present the revised plan and open questions to all the staff",
+      "owner": "Deputy head for all teaching"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "shared-lesson-plan-1",
+      "stage": "plan-shared-lesson-1",
+      "title": "Annotated plan for each lesson",
+      "description": "Timings, tasks, key questions and some likely misconceptions"
+    },
+    {
+      "id": "observation-notes-01",
+      "stage": "teach-observed-class",
+      "title": "Pupil observation record sheet",
+      "description": "Quotes and actions noted for six focus pupils in this lesson"
+    },
+    {
+      "id": "discussion-summaries",
+      "stage": "discuss-observations",
+      "title": "Summary of discussion by theme",
+      "description": "Agreed moments where pupil thinking became visible or hidden"
+    },
+    {
+      "id": "revised-lesson-plans",
+      "stage": "revise-lesson-design",
+      "title": "Revised plans with new prompts",
+      "description": "Rewritten tasks, new prompts and the reasons for each change"
+    },
+    {
+      "id": "open-staff-handout-1",
+      "stage": "share-with-colleague",
+      "title": "Handout listing open questions",
+      "description": "Questions the group could not answer yet, for the next cycle"
+    }
+  ],
+  "edges": [
+    {
+      "from": "open-staff-handout-1",
+      "to": "plan-shared-lesson-1",
+      "label": "Open questions decide what the next shared lesson focuses on"
+    }
+  ]
+}

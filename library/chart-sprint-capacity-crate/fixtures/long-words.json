@@ -1,0 +1,99 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "unit": "Zeitverlauf",
+  "capacity": 10,
+  "members": [
+    {
+      "name": "Kontenabstimmung",
+      "unavailable": 0
+    },
+    {
+      "name": "Vorhersagemodell",
+      "unavailable": 2
+    },
+    {
+      "name": "Vertriebsgebiet",
+      "unavailable": 0
+    },
+    {
+      "name": "Laufzeitprüfung",
+      "unavailable": 1
+    },
+    {
+      "name": "Standortplanung",
+      "unavailable": 3
+    }
+  ],
+  "commitments": [
+    {
+      "label": "Kunden-Serviceportal",
+      "owner": "Kontenabstimmung",
+      "value": 4
+    },
+    {
+      "label": "Auftrags-Abwicklung",
+      "owner": "Kontenabstimmung",
+      "value": 3
+    },
+    {
+      "label": "Vertrags-Verwaltung",
+      "owner": "Vertriebsgebiet",
+      "value": 5
+    },
+    {
+      "label": "Lieferanten-Portal",
+      "owner": "Vorhersagemodell",
+      "value": 3
+    },
+    {
+      "label": "Planungs-Dashboard",
+      "owner": "Laufzeitprüfung",
+      "value": 2
+    },
+    {
+      "label": "Verkaufs-Abteilung",
+      "owner": "Vertriebsgebiet",
+      "value": 3
+    },
+    {
+      "label": "Support-Netzwerk",
+      "owner": "Laufzeitprüfung",
+      "value": 4
+    },
+    {
+      "label": "Partner-Verträge",
+      "owner": "Standortplanung",
+      "value": 4
+    },
+    {
+      "label": "Projekt-Bewertung",
+      "owner": "Vorhersagemodell",
+      "value": 4
+    },
+    {
+      "label": "Prozess-Umstellung",
+      "owner": "Kontenabstimmung",
+      "value": 2
+    },
+    {
+      "label": "Leistungs-Katalog",
+      "owner": "Standortplanung",
+      "value": 3
+    },
+    {
+      "label": "Geschäfts-Bericht",
+      "owner": "Vorhersagemodell",
+      "value": 3
+    },
+    {
+      "label": "Bestands-Kontrolle",
+      "owner": "Vertriebsgebiet",
+      "value": 3
+    }
+  ],
+  "capacityLabel": "Kundenbedarfsanalyse",
+  "unavailableLabel": "Leistungsbeurteilung",
+  "remainingLabel": "Geschäftsentwicklung",
+  "missedLabel": "Bestandsüberwachung"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "How the new assortment fits on shelf",
+  "subtext": "Illustrative beverage reset · front elevation · widths to scale",
+  "width": 90,
+  "shelves": [
+    {
+      "label": "Upper shelf"
+    },
+    {
+      "label": "Lower shelf"
+    }
+  ],
+  "products": [
+    {
+      "label": "Still water",
+      "shelf": "Upper shelf",
+      "facings": 6,
+      "width": 7,
+      "kind": "bottle"
+    },
+    {
+      "label": "Sparkling water",
+      "shelf": "Upper shelf",
+      "facings": 5,
+      "width": 8,
+      "kind": "bottle"
+    },
+    {
+      "label": "Oat original",
+      "shelf": "Lower shelf",
+      "facings": 4,
+      "width": 8,
+      "kind": "carton"
+    },
+    {
+      "label": "Oat barista",
+      "shelf": "Lower shelf",
+      "facings": 3,
+      "width": 8,
+      "kind": "carton"
+    },
+    {
+      "label": "Cold brew",
+      "shelf": "Lower shelf",
+      "facings": 4,
+      "width": 7,
+      "kind": "can"
+    }
+  ]
+}

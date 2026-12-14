@@ -1,0 +1,25 @@
+{
+  "title": "Illustrative closely spaced milestones",
+  "valueLabel": "Collected",
+  "value": 51,
+  "targetLabel": "Goal",
+  "target": 100,
+  "milestones": [
+    {
+      "label": "First threshold",
+      "value": 49
+    },
+    {
+      "label": "Second threshold",
+      "value": 50
+    },
+    {
+      "label": "Third threshold",
+      "value": 51
+    },
+    {
+      "label": "Fourth threshold",
+      "value": 52
+    }
+  ]
+}

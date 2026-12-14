@@ -1,0 +1,29 @@
+{
+  "title": "Opening night ticket sales by section",
+  "subtext": "Seats sold per row at face value; sold seats fill from the center, positions are schematic",
+  "unit": "USD",
+  "sections": [
+    { "name": "Front stalls", "kind": "stalls" },
+    { "name": "Rear stalls", "kind": "stalls" },
+    { "name": "Balcony", "kind": "balcony" }
+  ],
+  "classes": [
+    { "label": "Premium", "price": 95 },
+    { "label": "Standard", "price": 68 },
+    { "label": "Value", "price": 42 }
+  ],
+  "rows": [
+    { "section": "Front stalls", "group": "Premium", "sideSeats": 3, "centerSeats": 8, "activeCount": 14 },
+    { "section": "Front stalls", "group": "Premium", "sideSeats": 3, "centerSeats": 9, "activeCount": 15 },
+    { "section": "Front stalls", "group": "Premium", "sideSeats": 3, "centerSeats": 10, "activeCount": 15 },
+    { "section": "Front stalls", "group": "Standard", "sideSeats": 4, "centerSeats": 10, "activeCount": 16 },
+    { "section": "Front stalls", "group": "Standard", "sideSeats": 4, "centerSeats": 11, "activeCount": 14 },
+    { "section": "Rear stalls", "group": "Standard", "sideSeats": 4, "centerSeats": 11, "activeCount": 15 },
+    { "section": "Rear stalls", "group": "Standard", "sideSeats": 4, "centerSeats": 12, "activeCount": 13 },
+    { "section": "Rear stalls", "group": "Value", "sideSeats": 5, "centerSeats": 12, "activeCount": 10 },
+    { "section": "Rear stalls", "group": "Value", "sideSeats": 5, "centerSeats": 12, "activeCount": 6 },
+    { "section": "Balcony", "group": "Standard", "sideSeats": 5, "centerSeats": 12, "activeCount": 17 },
+    { "section": "Balcony", "group": "Value", "sideSeats": 5, "centerSeats": 13, "activeCount": 12 },
+    { "section": "Balcony", "group": "Value", "sideSeats": 5, "centerSeats": 13, "activeCount": 7 }
+  ]
+}

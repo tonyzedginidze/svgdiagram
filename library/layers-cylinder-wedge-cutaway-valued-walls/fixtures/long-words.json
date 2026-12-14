@@ -1,0 +1,34 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "layers": [
+    {
+      "label": "Wiederherstellungsstrategie",
+      "value": 0.8,
+      "description": "Wiederherstellungsstrategie/Fachprüfung"
+    },
+    {
+      "label": "Arbeitsablaufdokumentation",
+      "value": 0.9,
+      "description": "Arbeitsablaufdokumentation/Fachprüfung"
+    },
+    {
+      "label": "Vertragsfreigabeverfahren",
+      "value": 0.6,
+      "description": "Vertragsfreigabeverfahren/Fachprüfung"
+    },
+    {
+      "label": "Lieferantenqualifizierung",
+      "value": 1.1,
+      "description": "Lieferantenqualifizierung/Fachprüfung"
+    },
+    {
+      "label": "Projektplanungsgrundlage",
+      "value": 0.6,
+      "description": "Projektplanungsgrundlage/Fachprüfung"
+    }
+  ],
+  "prefix": "$",
+  "suffix": "Millionen",
+  "totalLabel": "Geschäftsleitungssitzung"
+}

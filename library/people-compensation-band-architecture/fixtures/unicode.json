@@ -1,0 +1,51 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les rôles et mesures sont donnés à titre d’exemple.",
+  "unit": "coût €",
+  "grades": [
+    {
+      "label": "Échelon Zürich",
+      "minimum": 39000,
+      "midpoint": 45000,
+      "maximum": 51000
+    },
+    {
+      "label": "Échelon Łódź",
+      "minimum": 50000,
+      "midpoint": 58000,
+      "maximum": 67000
+    }
+  ],
+  "observations": [
+    {
+      "id": "p00",
+      "grade": "Échelon Zürich",
+      "value": 36999.75
+    },
+    {
+      "id": "p01",
+      "grade": "Échelon Zürich",
+      "value": 45000
+    },
+    {
+      "id": "p02",
+      "grade": "Échelon Zürich",
+      "value": 46000
+    },
+    {
+      "id": "p10",
+      "grade": "Échelon Łódź",
+      "value": 51000
+    },
+    {
+      "id": "p11",
+      "grade": "Échelon Łódź",
+      "value": 62000
+    },
+    {
+      "id": "p12",
+      "grade": "Échelon Łódź",
+      "value": 67200
+    }
+  ]
+}

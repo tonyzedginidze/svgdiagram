@@ -1,0 +1,16 @@
+{
+  "id": "hub-center-disc-radial-icon-cards",
+  "title": "Hub & spoke · center disc · radial icon cards · straight associations",
+  "description": "A measured circular hub with an icon and title connects to three to eight radial icon cards, each with a title and independently optional description. Clear straight spokes express direct association without direction, sequence or quantitative scale.",
+  "usageNote": "Use for one center with three to eight parts that each tie directly to it, such as platform modules, strategy pillars, supporting teams, marketing channels, or product benefits. Not for ordered steps, timelines, loops, comparisons, multi-level hierarchies, or funnels.",
+  "categories": [
+    "hub-and-spoke"
+  ],
+  "sourceFile": "hub-center-disc-radial-icon-cards.jsx",
+  "publication": {
+    "runId": "20261005T135846037Z-45f823353843",
+    "reviewId": "20261005T183602776Z-9982ceb1513b",
+    "draftSha256": "731a1d7a289d3382e4f6e705f5e16750f5eca59be4fdaa46c17a7e313d7e4442",
+    "fontId": "inter"
+  }
+}

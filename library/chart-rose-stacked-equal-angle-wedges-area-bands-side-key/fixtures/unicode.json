@@ -1,0 +1,72 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "valueLabel": "İzmir Tickets opened",
+  "categories": [
+    "Janvier 2027",
+    "Février 2027",
+    "Mars 2027",
+    "Avril 2027",
+    "Mai 2027",
+    "Juin 2027",
+    "Juillet 2027",
+    "Août 2027",
+    "Septembre 2027",
+    "Octobre 2027",
+    "Novembre 2027",
+    "Décembre 2027"
+  ],
+  "series": [
+    {
+      "name": "Málaga Phone",
+      "values": [
+        310,
+        280,
+        260,
+        240,
+        220,
+        210,
+        200,
+        210,
+        230,
+        260,
+        380,
+        460
+      ]
+    },
+    {
+      "name": "Genève Email",
+      "values": [
+        420,
+        390,
+        360,
+        330,
+        310,
+        300,
+        290,
+        300,
+        330,
+        380,
+        560,
+        690
+      ]
+    },
+    {
+      "name": "Örebro Chat",
+      "values": [
+        520,
+        500,
+        480,
+        470,
+        450,
+        440,
+        430,
+        450,
+        500,
+        600,
+        940,
+        1180
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "beforeLabel": "Ateliers à Zürich",
+  "afterLabel": "Études à Łódź",
+  "changes": [
+    {
+      "aspect": "Réunions",
+      "before": "Chaque été",
+      "after": "À volonté"
+    },
+    {
+      "aspect": "Échanges",
+      "before": "En équipe",
+      "after": "En différé"
+    },
+    {
+      "aspect": "Rythme",
+      "before": "À plusieurs",
+      "after": "À son rythme"
+    }
+  ]
+}

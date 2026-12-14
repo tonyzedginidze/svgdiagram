@@ -1,0 +1,17 @@
+{
+  "id": "plan-partitioned-meeting-room-pair",
+  "title": "Meeting space · partitioned and open cutaways · seating count",
+  "description": "Matched isometric floor plates compare the same room with a partition and with the full width open. Each seat corresponds to a drawn chair.",
+  "usageNote": "Use for a meeting room, training space, or event setup with two provided furniture plans. Both plans share an exact footprint. Seat totals describe the drawn furniture arrangement.",
+  "categories": [
+    "architecture",
+    "comparison"
+  ],
+  "sourceFile": "plan-partitioned-meeting-room-pair.jsx",
+  "publication": {
+    "runId": "20261127T224456332Z-0a3019ea7d95",
+    "reviewId": "20261127T231801989Z-0495a50ab61c",
+    "draftSha256": "610a0f1e0aea5aa48b9bb9013ce342d687bf30a8996120ecfea7ffc65e6600a1",
+    "fontId": "inter"
+  }
+}

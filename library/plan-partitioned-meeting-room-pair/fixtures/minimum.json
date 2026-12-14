@@ -1,0 +1,25 @@
+{
+  "width": 6,
+  "depth": 4,
+  "partitionX": 2,
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "tables": [
+    {
+      "layout": "before",
+      "x": 0.4,
+      "y": 1,
+      "width": 0.65,
+      "depth": 0.65,
+      "seats": 2
+    },
+    {
+      "layout": "after",
+      "x": 4.2,
+      "y": 2.6,
+      "width": 0.65,
+      "depth": 0.65,
+      "seats": 2
+    }
+  ]
+}

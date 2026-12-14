@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative skills pathway for staff improving nationwide delivery data quality",
+  "subtext": "Each fictional stage builds on the previous one until the team can publish a weekly report and audit every source entry.",
+  "steps": [
+    {
+      "title": "Read the intake report",
+      "description": "Read the first dispatch report and find the orders missing an estimated pickup date.",
+      "icon": "tabler:clipboard-list"
+    },
+    {
+      "title": "Map request exceptions",
+      "description": "Trace canceled orders to the moment when a controller rejects the pickup assignment.",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "Clean the orders table",
+      "description": "Standardize order dates and preserve the former date with every approved correction.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Reconcile the invoices",
+      "description": "Check unpaid invoices against the matching orders from the same warehouse and shift.",
+      "icon": "tabler:file-invoice"
+    },
+    {
+      "title": "Write the review query",
+      "description": "Write a report comparing planned and actual dispatch dates by warehouses and shifts.",
+      "icon": "tabler:code"
+    }
+  ]
+}

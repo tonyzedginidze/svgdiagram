@@ -1,0 +1,16 @@
+{
+  "id": "process-tilted-ring-sequence",
+  "title": "Process · row of tilted hollow rings · overlapping projected cylinders · numbered faces · text alternating below and above",
+  "description": "Three to six equal thick hollow rings in a row, each a projected cylinder turned toward the right of the viewer and turning less as the row goes on: its outer wall shaded round its curve, its face carrying the step number, and its bore seen through the opening, with the lens straight through both openings left open so the next ring shows behind. Each ring stands wholly in front of the next, so its face covers the next ring's outer wall. Each step's title and description sit alternately below and above its ring on a short leader.",
+  "usageNote": "Use for three to six steps that follow one another in order: onboarding journeys, implementation phases, sales or hiring processes, product launch plans, service delivery. Equal rings show order only, never duration, size or effort. Not for cycles, branching flows, dated timelines or quantities.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-tilted-ring-sequence.jsx",
+  "publication": {
+    "runId": "20261205T170325549Z-a66f60304c2a",
+    "reviewId": "20261205T173400698Z-408149af388b",
+    "draftSha256": "97e03af6b7dadf399df83dd9bfc9fcc1705fe4ef484a1d8c54391a5d856f957a",
+    "fontId": "inter"
+  }
+}

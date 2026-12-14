@@ -1,0 +1,88 @@
+{
+  "title": "Ten desk banks share a large workplace floor",
+  "subtext": "Illustrative test fit with 200 desk positions and several banks placed exactly on room or bank boundaries",
+  "width": 100,
+  "height": 100,
+  "groups": [
+    {
+      "label": "Customer onboarding hub",
+      "x": 0,
+      "y": 0,
+      "bays": 10,
+      "assignedSeats": 20,
+      "orientation": "horizontal"
+    },
+    {
+      "label": "Customer lifecycle team",
+      "x": 14,
+      "y": 0,
+      "bays": 10,
+      "assignedSeats": 19,
+      "orientation": "horizontal"
+    },
+    {
+      "label": "Commercial account team",
+      "x": 30,
+      "y": 0,
+      "bays": 10,
+      "assignedSeats": 20,
+      "orientation": "horizontal"
+    },
+    {
+      "label": "Accounts receivable ops",
+      "x": 44,
+      "y": 0,
+      "bays": 10,
+      "assignedSeats": 18,
+      "orientation": "horizontal"
+    },
+    {
+      "label": "Enterprise support desk",
+      "x": 3,
+      "y": 5,
+      "bays": 10,
+      "assignedSeats": 15,
+      "orientation": "vertical"
+    },
+    {
+      "label": "Product operations team",
+      "x": 8,
+      "y": 5,
+      "bays": 10,
+      "assignedSeats": 17,
+      "orientation": "vertical"
+    },
+    {
+      "label": "Customer insights group",
+      "x": 21,
+      "y": 5,
+      "bays": 10,
+      "assignedSeats": 9,
+      "orientation": "horizontal"
+    },
+    {
+      "label": "Warehouse planning team",
+      "x": 86,
+      "y": 97.6,
+      "bays": 10,
+      "assignedSeats": 14,
+      "orientation": "horizontal"
+    },
+    {
+      "label": "Logistics dispatch team",
+      "x": 97.6,
+      "y": 83.6,
+      "bays": 10,
+      "assignedSeats": 11,
+      "orientation": "vertical"
+    },
+    {
+      "label": "Field services helpdesk",
+      "x": 54,
+      "y": 5,
+      "bays": 10,
+      "assignedSeats": 0,
+      "orientation": "horizontal"
+    }
+  ]
+}

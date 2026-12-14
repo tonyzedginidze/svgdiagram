@@ -1,0 +1,51 @@
+{
+  "title": "Blood pressure medication, week 12 review with the team responsible for delivery",
+  "subtext": "Doses taken so far this week, Monday to Sunday / Łódź",
+  "periods": [
+    "Mon.",
+    "Tue.",
+    "Wed.",
+    "Thu.",
+    "Fri.",
+    "Sat.",
+    "Sun."
+  ],
+  "slots": [
+    {
+      "label": "Annual morning",
+      "values": [
+        "done",
+        "done",
+        "done",
+        "missed",
+        "done",
+        "done",
+        "upcoming"
+      ]
+    },
+    {
+      "label": "Revised midday",
+      "values": [
+        "done",
+        "done",
+        "missed",
+        "done",
+        "done",
+        "done",
+        "upcoming"
+      ]
+    },
+    {
+      "label": "Annual evening",
+      "values": [
+        "done",
+        "missed",
+        "done",
+        "done",
+        "done",
+        "missed",
+        "upcoming"
+      ]
+    }
+  ]
+}

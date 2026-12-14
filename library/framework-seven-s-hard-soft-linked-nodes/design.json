@@ -1,0 +1,16 @@
+{
+  "id": "framework-seven-s-hard-soft-linked-nodes",
+  "title": "7S model · shared-values core · hard and soft element panels · interlinked nodes · finding captions · optional alignment key",
+  "description": "The McKinsey 7S model: Shared values in a central disc, with the hard elements (strategy, structure, systems) on the upper arc and the soft elements (style, staff, skills) on the lower arc, each arc on its own headed panel, every element linked to every other. Each element carries a short finding in a caption beside it, with an optional aligned, partly aligned or unaligned mark and its key. Group headings and key names are given in the request's language, and element names can be translated.",
+  "usageNote": "For reviewing an organization against the seven fixed 7S elements with one finding each: post-merger integration, transformation readiness, operating-model diagnostics, change-program assessments, or a team health check. The links show the model's interdependence, not supplied causes. Not for other frameworks, more or fewer elements, numeric scores, or sequences.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-seven-s-hard-soft-linked-nodes.jsx",
+  "publication": {
+    "runId": "20261014T111250124Z-603f7b986047",
+    "reviewId": "20261014T111443339Z-6a8af2a6a12c",
+    "draftSha256": "7e5780b994455c537119f5c259559766f36204c2e4ce7f78313b6baab6742369",
+    "fontId": "inter"
+  }
+}

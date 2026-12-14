@@ -1,0 +1,16 @@
+{
+  "id": "chart-response-surface-terrain-block",
+  "title": "Chart · 3D response surface · lit mesh over two numeric inputs on a projected terrain block · banded value strata on the front walls · peak traced to its input ticks on the base plate · stepped band key",
+  "description": "A grid of five to eight by five to eight values over two numeric inputs drawn as an isometric mesh surface: every grid point stands exactly as high as its value on a shared scale, positions along both floor axes are proportional to the inputs' sample values, and each triangular facet is shaded by its slope under the shared light and banded by the value scale's ticks. The surface caps a solid terrain block whose two front walls show the front row's and last column's profiles in the same bands. The highest point carries a marker and a callout with its value and both inputs; its grid lines are traced to the front walls and dropped to the matching tick pills on a base plate whose strips hold every sample value, and a stepped key reads the bands.",
+  "usageNote": "Use to show how one outcome responds to two numeric inputs and where it peaks, such as profit by price and discount, process yield by temperature and pressure, conversion by price and trial length, campaign return by budget and frequency or energy use by speed and load. Needs a value at every crossing of the sampled inputs and one highest value. Not for categorical rows or columns (use a heatmap), sparse grids, or more than eight samples per input.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-response-surface-terrain-block.jsx",
+  "publication": {
+    "runId": "20261212T100422470Z-52c2b32148a2",
+    "reviewId": "20261212T100602349Z-7e4716a3561a",
+    "draftSha256": "af5caaeab88a9ec5713bdd879791d04e3417515fe6889dbe5c897a86468a1237",
+    "fontId": "inter"
+  }
+}

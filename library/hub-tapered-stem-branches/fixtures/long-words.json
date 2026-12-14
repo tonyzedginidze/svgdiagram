@@ -1,0 +1,42 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "hub": {
+    "title": "Platform-modernization",
+    "icon": "tabler:coins"
+  },
+  "prefix": "$",
+  "unit": "M",
+  "branches": [
+    {
+      "title": "Platform-modernization",
+      "description": "Platform-modernization",
+      "icon": "tabler:search",
+      "value": 1.25
+    },
+    {
+      "title": "Sicherheitsüberprüfung",
+      "description": "Sicherheitsüberprüfung",
+      "icon": "tabler:brand-linkedin",
+      "value": 0.9
+    },
+    {
+      "title": "Arbeitsplatzgestaltung",
+      "description": "Arbeitsplatzgestaltung",
+      "icon": "tabler:calendar-event",
+      "value": 0.7
+    },
+    {
+      "title": "Service-level/targets",
+      "description": "Service-level/targets",
+      "icon": "tabler:heart-handshake",
+      "value": 0.6
+    },
+    {
+      "title": "Zuständigkeitsbereich",
+      "description": "Zuständigkeitsbereich",
+      "icon": "tabler:article",
+      "value": 0.6
+    }
+  ]
+}

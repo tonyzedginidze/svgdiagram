@@ -1,0 +1,39 @@
+{
+  "title": "Plan the next season of the community hub",
+  "columns": [
+    "Helpful",
+    "Harmful"
+  ],
+  "rows": [
+    "Internal",
+    "External"
+  ],
+  "strengths": {
+    "label": "Strengths",
+    "points": [
+      "Trusted local team",
+      "Accessible venue"
+    ]
+  },
+  "weaknesses": {
+    "label": "Weaknesses",
+    "points": [
+      "Small volunteer pool",
+      "Limited opening hours"
+    ]
+  },
+  "opportunities": {
+    "label": "Opportunities",
+    "points": [
+      "School partnerships",
+      "New transport links"
+    ]
+  },
+  "threats": {
+    "label": "Threats",
+    "points": [
+      "Rising rental costs",
+      "Competing events"
+    ]
+  }
+}

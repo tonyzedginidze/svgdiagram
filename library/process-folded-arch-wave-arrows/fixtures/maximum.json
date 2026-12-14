@@ -1,0 +1,34 @@
+{
+  "title": "Illustrative regional rollout assessment for a fictional weekly delivery network",
+  "subtext": "The fictional weekly team records regional rollout results across the region before handing ownership to the local team.",
+  "left": {
+    "title": "Weekly scope measurement",
+    "description": "Define staff coverage with the team before the group confirms responsibilities for the regional rollout."
+  },
+  "right": {
+    "title": "Weekly scope measurement",
+    "description": "Define staff coverage with the team before the group confirms responsibilities for the regional rollout."
+  },
+  "steps": [
+    {
+      "label": "Weekly scope signoff",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Weekly design checks",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "label": "Prepare coordination",
+      "icon": "tabler:users-group"
+    },
+    {
+      "label": "Monthly pilot review",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Local validate board",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

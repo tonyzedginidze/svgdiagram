@@ -1,0 +1,32 @@
+{
+  "title": "Map the work with the team. Review the requirements before choosing a direction.",
+  "subtext": "Review the shared context before choosing a direction. Document the practical requirements using the available evidence.",
+  "beforeLabel": "Planned service approach",
+  "afterLabel": "Intended learning checks",
+  "rows": [
+    {
+      "label": "Review the customer work",
+      "before": "Review the needs for the next phase.",
+      "after": "Review the needs for the next phase."
+    },
+    {
+      "label": "Review the service needs",
+      "before": "Review the direction with customers.",
+      "after": "Review the direction with customers."
+    },
+    {
+      "label": "Review the service plans",
+      "before": "Review the priorities with the team.",
+      "after": "Review the priorities with the team."
+    },
+    {
+      "label": "Review the proposed work",
+      "before": "Review the activities with the team.",
+      "after": "Review the activities with the team."
+    }
+  ],
+  "subject": {
+    "title": "Review the customer requirements",
+    "description": "Clarify the practical requirements using the available evidence."
+  }
+}

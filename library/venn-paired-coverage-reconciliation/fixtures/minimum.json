@@ -1,0 +1,26 @@
+{
+  "sets": [
+    {
+      "label": "A"
+    },
+    {
+      "label": "B"
+    }
+  ],
+  "periods": [
+    {
+      "label": "P",
+      "firstOnly": 1,
+      "both": 1,
+      "secondOnly": 1,
+      "neither": 0
+    },
+    {
+      "label": "Q",
+      "firstOnly": 1,
+      "both": 1,
+      "secondOnly": 1,
+      "neither": 0
+    }
+  ]
+}

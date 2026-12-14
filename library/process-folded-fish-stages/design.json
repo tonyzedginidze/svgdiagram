@@ -1,0 +1,17 @@
+{
+  "id": "process-folded-fish-stages",
+  "title": "Process · accordion-folded fish silhouette · tail trigger · stage panels · head outcome",
+  "description": "A curved tail fin naming the starting subject, three to five accordion-folded body panels with recessed return pleats, step numbers, descriptions, and icons, and a rounded fish head naming the culminating outcome.",
+  "usageNote": "Use for a three-to-five stage directional progression or cause-to-outcome flow from a starting trigger or subject through sequential work stages to a single culminating outcome. Not for branching flows, cycles, or quantitative charts.",
+  "categories": [
+    "process",
+    "framework"
+  ],
+  "sourceFile": "process-folded-fish-stages.jsx",
+  "publication": {
+    "runId": "20261129T195408701Z-cd6c8c53000b",
+    "reviewId": "20261129T200352382Z-fdcf9b7214d5",
+    "draftSha256": "06a778859776009d623fdd924a1f528c5e073f7c8ffd1912667e09fab47e05a2",
+    "fontId": "inter"
+  }
+}

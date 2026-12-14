@@ -1,0 +1,68 @@
+{
+  "title": "Moving the three fixed obstacles clears the quarter-turn sweep in the next plan.",
+  "subtext": "Illustrative studio layout. The two views use the same room, hinge, and panel reach, and show the three fixed obstacles.",
+  "unit": "millimeter",
+  "roomWidth": 2500,
+  "roomDepth": 2500,
+  "swingLength": 2000,
+  "beforeLabel": "Existing studio plan",
+  "afterLabel": "Revised workroom map",
+  "obstacles": [
+    {
+      "id": "equipment-cabinet",
+      "label": "Equipment cabinet C1",
+      "width": 400,
+      "depth": 270
+    },
+    {
+      "id": "showroom-platform",
+      "label": "Showroom platform P2",
+      "width": 500,
+      "depth": 330
+    },
+    {
+      "id": "broadcast-counter",
+      "label": "Broadcast counter B3",
+      "width": 370,
+      "depth": 250
+    }
+  ],
+  "placements": [
+    {
+      "obstacleId": "equipment-cabinet",
+      "layout": "Existing studio plan",
+      "x": 300,
+      "y": 300
+    },
+    {
+      "obstacleId": "showroom-platform",
+      "layout": "Existing studio plan",
+      "x": 1200,
+      "y": 1600
+    },
+    {
+      "obstacleId": "broadcast-counter",
+      "layout": "Existing studio plan",
+      "x": 2100,
+      "y": 350
+    },
+    {
+      "obstacleId": "equipment-cabinet",
+      "layout": "Revised workroom map",
+      "x": 0,
+      "y": 2110
+    },
+    {
+      "obstacleId": "showroom-platform",
+      "layout": "Revised workroom map",
+      "x": 1500,
+      "y": 1700
+    },
+    {
+      "obstacleId": "broadcast-counter",
+      "layout": "Revised workroom map",
+      "x": 2080,
+      "y": 325
+    }
+  ]
+}

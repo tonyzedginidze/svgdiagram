@@ -1,0 +1,42 @@
+{
+  "title": "Événements de réservation à Zürich",
+  "subtext": "Łódź, İzmir et São Paulo",
+  "hub": {
+    "label": "Bus d’événements",
+    "description": "Réplication à Łódź",
+    "icon": "tabler:topology-star"
+  },
+  "producers": [
+    {
+      "label": "Réservations Zürich",
+      "description": "Système à São Paulo",
+      "icon": "tabler:calendar-event",
+      "topic": "réservations.créées"
+    },
+    {
+      "label": "Paiements İzmir",
+      "description": "Passerelle sécurisée",
+      "icon": "tabler:credit-card",
+      "topic": "paiements.réglés"
+    }
+  ],
+  "consumers": [
+    {
+      "label": "Notifications Kraków",
+      "description": "Courriel et SMS",
+      "icon": "tabler:bell",
+      "topic": "réservations.créées"
+    },
+    {
+      "label": "Facturation Málaga",
+      "description": "Factures à l’unité",
+      "icon": "tabler:receipt",
+      "topic": "paiements.réglés"
+    },
+    {
+      "label": "Entrepôt Århus",
+      "description": "Rapports quotidiens",
+      "icon": "tabler:database"
+    }
+  ]
+}

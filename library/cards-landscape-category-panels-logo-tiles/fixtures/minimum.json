@@ -1,0 +1,39 @@
+{
+  "groups": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    },
+    {
+      "name": "C"
+    }
+  ],
+  "entries": [
+    {
+      "name": "A",
+      "group": "A"
+    },
+    {
+      "name": "B",
+      "group": "B"
+    },
+    {
+      "name": "C",
+      "group": "C"
+    },
+    {
+      "name": "D",
+      "group": "A"
+    },
+    {
+      "name": "E",
+      "group": "B"
+    },
+    {
+      "name": "F",
+      "group": "C"
+    }
+  ]
+}

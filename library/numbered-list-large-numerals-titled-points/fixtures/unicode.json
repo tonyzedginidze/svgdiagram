@@ -1,0 +1,20 @@
+{
+  "id": "unicode",
+  "parameters": {
+    "title": "Principes à Montréal",
+    "subtext": "Explications à Zürich et Łódź",
+    "points": [
+      {
+        "title": "Conserver les notes à Zürich",
+        "description": "Préserver les détails à Québec."
+      },
+      {
+        "title": "Relire les accès à Łódź"
+      },
+      {
+        "title": "Garder les réponses à Bogotá",
+        "description": "Préserver les explications à Ålesund."
+      }
+    ]
+  }
+}

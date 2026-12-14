@@ -1,0 +1,16 @@
+{
+  "id": "process-projected-prism-peaks",
+  "title": "Process · projected 3D faceted prism peaks · icon front faces · aligned stage blocks",
+  "description": "Three to five sculpted 3D faceted wedge peaks stand in a horizontal row on one shared baseline, forming a seamless sawtooth ridge. Each peak comprises a bright lit top roof trapezoid, a mid-lit vertical front trapezoid carrying the stage's icon badge, and a dark shaded two-facet right-hand tail tapering cleanly to the baseline where the next peak rises. Directly beneath each peak sits its left-aligned numbered heading and concise description.",
+  "usageNote": "Use for a three-to-five-stage sequential process where each step builds cleanly into the next: product launch rollouts, customer onboarding milestones, compliance audit phases, or manufacturing stages. Peak widths and heights are equal and schematic; not for measured durations, quantitative charts, timelines with uneven dates, or branching flows.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-projected-prism-peaks.jsx",
+  "publication": {
+    "runId": "20261128T210433698Z-29aac47ebd23",
+    "reviewId": "20261128T212221967Z-3d4af85904a5",
+    "draftSha256": "acf48d55d8160be453230bb74f9963a3e09621746d3ab7547761da120d3ac0ed",
+    "fontId": "inter"
+  }
+}

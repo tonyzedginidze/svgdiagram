@@ -1,0 +1,45 @@
+{
+  "title": "Revenue grows on the roots we invest à Zürich",
+  "subtext": "Illustrative product line: annual revenue against capital invested to date à Łódź",
+  "stages": [
+    {
+      "label": "Year 1 à İzmir",
+      "title": "Prototype à Québec",
+      "description": "Two pilot customers test the beta while the core team builds à Genève",
+      "value": 0.6,
+      "rootValue": 2.5
+    },
+    {
+      "label": "Year 2 à Liège",
+      "title": "First customers à Malmö",
+      "description": "Paid launch with 40 accounts and a two-person sales team à Bogotá",
+      "value": 2.4,
+      "rootValue": 5.5
+    },
+    {
+      "label": "Year 3 à Kraków",
+      "title": "Équipe à São Paulo",
+      "description": "Renewals pass 90% and referrals bring a third of new deals à Tromsø",
+      "value": 6.8,
+      "rootValue": 9
+    },
+    {
+      "label": "Montréal",
+      "title": "Scale sales à València",
+      "description": "Regional teams open in Europe and the partner channel launches à Córdoba",
+      "value": 12.5,
+      "rootValue": 12
+    },
+    {
+      "label": "Düsseldorf",
+      "title": "Équipe à München",
+      "description": "A second product line sells into the installed base à Zamość",
+      "value": 19,
+      "rootValue": 14
+    }
+  ],
+  "valueLabel": "Annual revenue à Évora",
+  "rootLabel": "Capital invested to date à Nîmes",
+  "prefix": "€",
+  "suffix": "millón"
+}

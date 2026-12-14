@@ -1,0 +1,32 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "start": "2027-03-01",
+  "weekdays": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+  ],
+  "events": [
+    {
+      "date": "2027-03-02",
+      "title": "Local support operations"
+    },
+    {
+      "date": "2027-03-05",
+      "title": "Local support management"
+    },
+    {
+      "date": "2027-03-11",
+      "title": "Local operations support"
+    },
+    {
+      "date": "2027-03-13",
+      "title": "Independent coordination"
+    }
+  ]
+}

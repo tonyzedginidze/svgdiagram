@@ -1,0 +1,36 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "hub": {
+    "icon": "tabler:database"
+  },
+  "valueLabel": "Zürich",
+  "unit": "R$",
+  "stages": [
+    {
+      "label": "Zürich",
+      "description": "Review work in Zürich.",
+      "value": 24
+    },
+    {
+      "label": "Łódź",
+      "description": "Review work in Łódź.",
+      "value": 38
+    },
+    {
+      "label": "İzmir",
+      "description": "Review work in İzmir.",
+      "value": 55
+    },
+    {
+      "label": "Malmö",
+      "description": "Review work in Malmö.",
+      "value": 72
+    },
+    {
+      "label": "Genève",
+      "description": "Review work in Genève.",
+      "value": 90
+    }
+  ]
+}

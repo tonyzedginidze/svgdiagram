@@ -1,0 +1,44 @@
+{
+  "subject": {
+    "title": "A",
+    "description": "B"
+  },
+  "outcome": {
+    "title": "C",
+    "description": "D"
+  },
+  "steps": [
+    {
+      "label": "E",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "F",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "G",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "H",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "I",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "J",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "K",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "L",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

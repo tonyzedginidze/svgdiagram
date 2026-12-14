@@ -1,0 +1,17 @@
+{
+  "id": "operations-reorder-policy",
+  "title": "Inventory policy · order trigger and supplier lead time",
+  "description": "Align the on-hand inventory profile with outstanding purchase orders and the delivery events that replenish stock. The order threshold includes lead-time demand and safety stock.",
+  "usageNote": "Use a continuous-review model with constant demand, instantaneous replenishment in fixed quantities and a lead time shorter than one order cycle. All time values are in days.",
+  "categories": [
+    "chart",
+    "process"
+  ],
+  "sourceFile": "operations-reorder-policy.jsx",
+  "publication": {
+    "runId": "20261127T225106267Z-418adcfcbd98",
+    "reviewId": "20261127T231846397Z-6bf9f9e45914",
+    "draftSha256": "8aa7f65c1664f6723c3f567f18bc30da72a073780fcef9de37211ffd8c766d99",
+    "fontId": "inter"
+  }
+}

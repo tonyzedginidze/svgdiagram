@@ -1,0 +1,9 @@
+{
+  "title": "The supplier lead time determines when to reorder before the reserve is reached.",
+  "subtext": "Illustrative inventory policy with fixed demand, fixed lot size, and instant replenishment when supplier lead time ends.",
+  "unit": "filter packs",
+  "demandRate": 666.25,
+  "quantity": 230000,
+  "leadTime": 95.625,
+  "safetyStock": 32000
+}

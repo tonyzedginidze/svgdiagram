@@ -1,0 +1,17 @@
+{
+  "title": "Platform team capability check",
+  "subtext": "Self-assessed scores out of 10, with the targets agreed for next quarter",
+  "scoreMax": 10,
+  "currentLabel": "Self-rated",
+  "targetLabel": "Target",
+  "segments": [
+    { "label": "Testing", "value": 7, "target": 8 },
+    { "label": "Deployment", "value": 5, "target": 7 },
+    { "label": "Monitoring", "value": 4, "target": 7 },
+    { "label": "Security", "value": 6, "target": 8 },
+    { "label": "Documentation", "value": 3, "target": 6 },
+    { "label": "On-call", "value": 8, "target": 8 },
+    { "label": "Code review", "value": 7, "target": 8 },
+    { "label": "Onboarding", "value": 5, "target": 7 }
+  ]
+}

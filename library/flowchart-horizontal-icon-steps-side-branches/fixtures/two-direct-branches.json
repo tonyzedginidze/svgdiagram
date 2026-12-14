@@ -1,0 +1,73 @@
+{
+  "title": "Optional checks before release",
+  "nodes": [
+    {
+      "id": "start",
+      "label": "Release requested",
+      "kind": "start",
+      "icon": "tabler:player-play"
+    },
+    {
+      "id": "cached",
+      "label": "Cache valid?",
+      "kind": "decision"
+    },
+    {
+      "id": "build",
+      "label": "Build package",
+      "kind": "process",
+      "icon": "tabler:package"
+    },
+    {
+      "id": "tested",
+      "label": "Tests required?",
+      "kind": "decision"
+    },
+    {
+      "id": "test",
+      "label": "Run tests",
+      "kind": "process",
+      "icon": "tabler:test-pipe"
+    },
+    {
+      "id": "end",
+      "label": "Release ready",
+      "kind": "end",
+      "icon": "tabler:flag"
+    }
+  ],
+  "edges": [
+    {
+      "from": "start",
+      "to": "cached"
+    },
+    {
+      "from": "cached",
+      "to": "build",
+      "label": "No"
+    },
+    {
+      "from": "cached",
+      "to": "test",
+      "label": "Yes"
+    },
+    {
+      "from": "build",
+      "to": "tested"
+    },
+    {
+      "from": "tested",
+      "to": "test",
+      "label": "Yes"
+    },
+    {
+      "from": "tested",
+      "to": "end",
+      "label": "No"
+    },
+    {
+      "from": "test",
+      "to": "end"
+    }
+  ]
+}

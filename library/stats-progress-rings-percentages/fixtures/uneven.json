@@ -1,0 +1,19 @@
+{
+  "title": "Release readiness",
+  "metrics": [
+    {
+      "value": 0,
+      "title": "Translation review",
+      "description": "Review has not started"
+    },
+    {
+      "value": 100,
+      "title": "Packaging"
+    },
+    {
+      "value": 50,
+      "title": "Accessibility verification",
+      "description": "Keyboard and screen reader checks reported separately"
+    }
+  ]
+}

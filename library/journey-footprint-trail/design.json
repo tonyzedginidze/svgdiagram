@@ -1,0 +1,17 @@
+{
+  "id": "journey-footprint-trail",
+  "title": "Journey · footprint pairs walking a rising S-curve · one numbered pair per step, shaded from faint to full accent · labels on alternate sides of the trail",
+  "description": "A trail of drawn footprints walking a rising S-curve from the bottom left to the top right. Each step is one pair of left and right prints, each with sole, arch, heel and toe pads, turned along the direction of travel and shaded from faint at the start to the full accent at the goal. A numbered badge beside each pair leads to the step's title and description, alternately above and below the trail.",
+  "usageNote": "Use for four to six ordered steps that someone walks toward a goal: customer onboarding journeys, change programmes, career or learning paths, product adoption stages, recovery or wellness plans. Equal strides show order only, never duration, effort or progress figures. Not for cycles, branching journeys, dated timelines that need a time scale, or journeys with emotions or touchpoints per stage.",
+  "categories": [
+    "journey",
+    "process"
+  ],
+  "sourceFile": "journey-footprint-trail.jsx",
+  "publication": {
+    "runId": "20261128T205927436Z-60c865955836",
+    "reviewId": "20261128T212217979Z-a165f54d08f1",
+    "draftSha256": "49214ee9de5d6204ed635ff5b8ea371b2f973f074477c327e34c539c80d10372",
+    "fontId": "inter"
+  }
+}

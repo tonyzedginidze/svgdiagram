@@ -1,0 +1,31 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "unit": "Rückverfolgbarkeit",
+  "markValue": 1,
+  "inLabel": "Lagerverwaltung",
+  "outLabel": "Rollenverteilung",
+  "totalLabel": "Qualitätssicherung",
+  "periods": [
+    {
+      "label": "Marktanalyse",
+      "inCount": 9,
+      "outCount": 4
+    },
+    {
+      "label": "Lieferzeit",
+      "inCount": 12,
+      "outCount": 5
+    },
+    {
+      "label": "Datenzugriff",
+      "inCount": 6,
+      "outCount": 10
+    },
+    {
+      "label": "Auswertung",
+      "inCount": 4,
+      "outCount": 7
+    }
+  ]
+}

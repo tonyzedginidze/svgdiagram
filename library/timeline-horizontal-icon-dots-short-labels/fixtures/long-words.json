@@ -1,0 +1,21 @@
+{
+  "title": "Internationalization-localization-milestones",
+  "subtext": "packages/authentication-authorization-middleware",
+  "events": [
+    {
+      "label": "Internationalization",
+      "icon": "tabler:flag",
+      "date": "2026-09/10"
+    },
+    {
+      "label": "Workspace/authorization",
+      "icon": "tabler:rocket",
+      "date": "2026-10/11"
+    },
+    {
+      "label": "https://example.com/path",
+      "icon": "tabler:chart-line",
+      "date": "2026-11/12"
+    }
+  ]
+}

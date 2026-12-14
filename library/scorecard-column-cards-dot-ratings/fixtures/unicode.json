@@ -1,0 +1,52 @@
+{
+  "title": "Bewerbungen für die Stelle in Zürich",
+  "subtext": "Bewertung des Gremiums nach den Gesprächen – Skala 1 bis 5.",
+  "options": [
+    {
+      "name": "Zoë Łukasiewicz",
+      "icon": "tabler:user"
+    },
+    {
+      "name": "Jürgen Ødegård",
+      "icon": "tabler:user"
+    },
+    {
+      "name": "Ayşe Yılmaz",
+      "icon": "tabler:user"
+    }
+  ],
+  "criteria": [
+    {
+      "name": "Fachwissen",
+      "ratings": [
+        4,
+        5,
+        4
+      ]
+    },
+    {
+      "name": "Führungserfahrung",
+      "ratings": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "Sprachkenntnisse",
+      "ratings": [
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Passung zum Team",
+      "ratings": [
+        4,
+        3,
+        5
+      ]
+    }
+  ]
+}

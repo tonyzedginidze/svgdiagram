@@ -1,0 +1,11 @@
+{
+  "title": "Rolling out the new CRM",
+  "subtext": "Five steps from today's spreadsheets to one shared pipeline",
+  "steps": [
+    { "title": "Discover", "description": "Interview sales leads and map how deals move today" },
+    { "title": "Configure", "description": "Set up pipelines, fields and permissions to match the map" },
+    { "title": "Migrate", "description": "Import accounts and open deals, then check the totals match" },
+    { "title": "Train", "description": "Run role-based sessions and pair each rep with a champion" },
+    { "title": "Launch", "description": "Retire the old tool and review adoption every week" }
+  ]
+}

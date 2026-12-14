@@ -1,0 +1,17 @@
+{
+  "id": "matrix-circular-plus-quadrants",
+  "title": "Matrix · sculpted circular plus quadrants · beveled 3D arc brackets · inlaid central plus hub · centered circular icon badges · flanking callouts",
+  "description": "Four peer quadrants forming a sculpted dimensional circle whose stepped inner cutouts carve a central negative-space plus sign around an inlaid central hub carrying the shared outcome label. Each quadrant arc is drawn with an extruded 3D thickness skirt along its downward-facing arcs and stepped walls, a directional chamfered bevel rim, a pillowed face, lit crest highlights, and a centered circular icon badge over a flat grounded contact shadow. Right-aligned left callouts and left-aligned right callouts anchor to the exact outer circle with markers and leaders.",
+  "usageNote": "Use for four mutually reinforcing pillars, capabilities, or dimensions that combine to create one shared outcome or core value named in the center: platform resilience, product value, workplace effectiveness, or operational excellence. Section areas are schematic and carry no numeric weight, sequence, or axis coordinates. Not for quantitative shares, 2×2 axis-plotted scores, ordered steps, hierarchies, or models with more or fewer than four parts.",
+  "categories": [
+    "matrix",
+    "framework"
+  ],
+  "sourceFile": "matrix-circular-plus-quadrants.jsx",
+  "publication": {
+    "runId": "20261129T195550589Z-7b64fb5fb777",
+    "reviewId": "20261129T200350039Z-43c2872414fb",
+    "draftSha256": "2cde857687e19f0be321d0e961145b5d7d3cc4c1d0dee08277220ce6d1167e20",
+    "fontId": "inter"
+  }
+}

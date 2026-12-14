@@ -1,0 +1,19 @@
+{
+  "terms": [
+    {
+      "label": "A",
+      "icon": "tabler:square"
+    },
+    {
+      "label": "B",
+      "icon": "tabler:square"
+    }
+  ],
+  "operators": [
+    "plus"
+  ],
+  "result": {
+    "label": "C",
+    "icon": "tabler:square"
+  }
+}

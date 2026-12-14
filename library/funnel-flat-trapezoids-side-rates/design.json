@@ -1,0 +1,16 @@
+{
+  "id": "funnel-flat-trapezoids-side-rates",
+  "title": "Funnel · flat trapezoid bands · stage labels · side values and rates",
+  "description": "Three to six narrowing trapezoid bands hold stage labels, with optional supplied values and previous-stage rates aligned on the right. A visible note identifies the schematic shape.",
+  "usageNote": "Use for a sales, conversion, hiring, or filtering funnel with three to six stages. Values and rates are optional supplied labels; widths are schematic and do not encode quantities. Not for accurate quantitative width comparison, parallel tracks, cycles, or hierarchies.",
+  "categories": [
+    "funnel"
+  ],
+  "sourceFile": "funnel-flat-trapezoids-side-rates.jsx",
+  "publication": {
+    "runId": "20261005T164808088Z-c4528b6465cb",
+    "reviewId": "20261005T184403621Z-1e2e91da692e",
+    "draftSha256": "fa50be43bf0ec2fc3ad6cf73e6ebc8dd0db06fb302c93d0ba2ae73953eab4641",
+    "fontId": "inter"
+  }
+}

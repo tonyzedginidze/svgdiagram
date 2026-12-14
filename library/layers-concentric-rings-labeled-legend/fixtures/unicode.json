@@ -1,0 +1,22 @@
+{
+  "title": "Einflusskreise · Cercles d'influence",
+  "subtext": "Équipe à Zürich, Łódź und İzmir",
+  "layers": [
+    {
+      "title": "Kernteam",
+      "description": "Acht Personen, die entscheiden, was ausgeliefert wird."
+    },
+    {
+      "title": "Partenaires",
+      "description": "Cliniques pilotes à Genève et à Kraków – retours chaque semaine."
+    },
+    {
+      "title": "Behörden",
+      "description": "Datenschutzregeln und Zulassung für jede neue Region."
+    },
+    {
+      "title": "Öffentlichkeit",
+      "description": "Patients et grand public, « à travers les cliniques »."
+    }
+  ]
+}

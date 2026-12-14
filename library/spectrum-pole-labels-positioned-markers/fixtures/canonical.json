@@ -1,0 +1,51 @@
+{
+  "title": "Illustrative placements on a practice maturity scale",
+  "subtext": "Example classifications for one workshop; positions are supplied, not inferred from practice names",
+  "axis": {
+    "label": "Team maturity",
+    "low": "Ad hoc",
+    "high": "Optimized"
+  },
+  "levelNames": [
+    "Initial",
+    "Repeatable",
+    "Defined",
+    "Managed",
+    "Optimizing"
+  ],
+  "entries": [
+    {
+      "title": "Shared onboarding checklists",
+      "description": "Every new hire follows the same written steps",
+      "position": "Initial"
+    },
+    {
+      "title": "Automated regression testing",
+      "description": "A suite replays key user journeys before release",
+      "position": "Repeatable"
+    },
+    {
+      "title": "Static analysis in the build",
+      "position": "Repeatable"
+    },
+    {
+      "title": "Decision records for changes",
+      "description": "Design decisions are written down with reasons",
+      "position": "Defined"
+    },
+    {
+      "title": "Continuous delivery pipeline",
+      "description": "Every merge goes through one pipeline to staging",
+      "position": "Managed"
+    },
+    {
+      "title": "Dashboards for every service",
+      "position": "Managed"
+    },
+    {
+      "title": "Automated dependency updates",
+      "description": "Library updates arrive as pull requests that tests check",
+      "position": "Optimizing"
+    }
+  ]
+}

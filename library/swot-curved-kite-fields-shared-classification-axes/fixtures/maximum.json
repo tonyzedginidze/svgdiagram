@@ -1,0 +1,40 @@
+{
+  "title": "A complete view of the activities and relationships that guide our next decision",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "strengths": {
+    "label": "Operational benefits",
+    "points": [
+      "Trusted local support team",
+      "Accessible training spaces"
+    ]
+  },
+  "weaknesses": {
+    "label": "Operational problems",
+    "points": [
+      "Fewer volunteer assistants",
+      "Limited weekday access now"
+    ]
+  },
+  "opportunities": {
+    "label": "Market opportunities",
+    "points": [
+      "New community partnerships",
+      "Demand for guided learning"
+    ]
+  },
+  "threats": {
+    "label": "Competitive concerns",
+    "points": [
+      "Increased venue rent costs",
+      "Strong competing providers"
+    ]
+  },
+  "rows": [
+    "Internal resources",
+    "External pressures"
+  ],
+  "columns": [
+    "Helpful influences",
+    "Harmful influences"
+  ]
+}

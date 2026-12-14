@@ -1,0 +1,24 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "left": {
+    "title": "Core frontline discovery",
+    "points": [
+      "Observe customers completing real casework, for active customers",
+      "Measure waiting time between each workflow step, at each renewal",
+      "Track repeated issues through support desk logs, at each renewal"
+    ]
+  },
+  "right": {
+    "title": "New engineering leverage",
+    "points": [
+      "Index records without copying each account dataset for each team",
+      "Connect existing billing and customer data, for active customers",
+      "Provide reusable steps for common requests across service teams."
+    ]
+  },
+  "overlap": {
+    "title": "Current durable workflow",
+    "description": "Reduce resolution time by keeping the relevant data in a single customer record."
+  }
+}

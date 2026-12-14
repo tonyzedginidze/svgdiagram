@@ -1,0 +1,22 @@
+{
+  "stages": [
+    {
+      "label": "A"
+    },
+    {
+      "label": "B"
+    }
+  ],
+  "routes": [
+    {
+      "label": "A",
+      "stage": "A",
+      "probability": 100
+    },
+    {
+      "label": "B",
+      "stage": "B",
+      "probability": 0
+    }
+  ]
+}

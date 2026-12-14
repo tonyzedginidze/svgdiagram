@@ -1,0 +1,32 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Accounts that reached each stage of the trial-to-renewal journey",
+  "valueLabel": "Review goals with delivery leads",
+  "dropLabel": "Review risks with delivery leads",
+  "stages": [
+    {
+      "label": "Review results by region",
+      "value": 1000
+    },
+    {
+      "label": "Review partner readiness",
+      "value": 700
+    },
+    {
+      "label": "Review decision criteria",
+      "value": 400
+    },
+    {
+      "label": "Track outcomes by region",
+      "value": 200
+    },
+    {
+      "label": "Track the plan by region",
+      "value": 120
+    },
+    {
+      "label": "Track milestone evidence",
+      "value": 40
+    }
+  ]
+}

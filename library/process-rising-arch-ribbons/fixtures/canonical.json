@@ -1,0 +1,31 @@
+{
+  "title": "Customer value expansion path",
+  "subtext": "Illustrative five-stage progression from initial trust to compounded revenue",
+  "steps": [
+    {
+      "title": "Build trust",
+      "description": "Prove security posture and reliability during first evaluation.",
+      "icon": "tabler:shield"
+    },
+    {
+      "title": "Drive adoption",
+      "description": "Deliver fast first value so core teams build daily habits.",
+      "icon": "tabler:heart"
+    },
+    {
+      "title": "Deepen partnership",
+      "description": "Align executive sponsors around shared quarterly outcomes.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Connect workflows",
+      "description": "Embed integrations across adjacent departments and systems.",
+      "icon": "tabler:link"
+    },
+    {
+      "title": "Expand revenue",
+      "description": "Grow multi-year seat volume and enterprise tier upgrades.",
+      "icon": "tabler:currency-dollar"
+    }
+  ]
+}

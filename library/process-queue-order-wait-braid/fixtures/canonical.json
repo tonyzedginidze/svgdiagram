@@ -1,0 +1,27 @@
+{
+  "title": "Changing the job order cuts average wait",
+  "subtext": "Illustrative print batch · all five jobs are ready when the press becomes free",
+  "timeUnit": "min",
+  "jobs": [
+    {
+      "name": "Catalog covers",
+      "duration": 19
+    },
+    {
+      "name": "Shelf labels",
+      "duration": 5
+    },
+    {
+      "name": "Cart inserts",
+      "duration": 13
+    },
+    {
+      "name": "Event badges",
+      "duration": 8
+    },
+    {
+      "name": "Order slips",
+      "duration": 4
+    }
+  ]
+}

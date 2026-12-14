@@ -1,0 +1,98 @@
+{
+  "title": "Illustrative example",
+  "groups": [
+    {
+      "name": "European distribution HQ"
+    },
+    {
+      "name": "Pacific Coast operations"
+    },
+    {
+      "name": "North American logistics"
+    },
+    {
+      "name": "South American logistics"
+    },
+    {
+      "name": "Asian distribution teams"
+    },
+    {
+      "name": "Regional carrier support"
+    }
+  ],
+  "segments": [
+    {
+      "label": "Domestic courier service",
+      "value": 32,
+      "group": "European distribution HQ"
+    },
+    {
+      "label": "Regional freight network",
+      "value": 33,
+      "group": "European distribution HQ"
+    },
+    {
+      "label": "Automated label printing",
+      "value": 6,
+      "group": "European distribution HQ"
+    },
+    {
+      "label": "Terminal network support",
+      "value": 22,
+      "group": "Pacific Coast operations"
+    },
+    {
+      "label": "Scheduled carrier routes",
+      "value": 15,
+      "group": "Pacific Coast operations"
+    },
+    {
+      "label": "Overnight delivery lanes",
+      "value": 8,
+      "group": "Pacific Coast operations"
+    },
+    {
+      "label": "Northern regional depots",
+      "value": 31,
+      "group": "North American logistics"
+    },
+    {
+      "label": "Cold chain transport ops",
+      "value": 19,
+      "group": "North American logistics"
+    },
+    {
+      "label": "Regional delivery routes",
+      "value": 22,
+      "group": "South American logistics"
+    },
+    {
+      "label": "Weather risk assessments",
+      "value": 12,
+      "group": "South American logistics"
+    },
+    {
+      "label": "Evening route scheduling",
+      "value": 22,
+      "group": "Asian distribution teams"
+    },
+    {
+      "label": "Weekend depot operations",
+      "value": 8,
+      "group": "Asian distribution teams"
+    },
+    {
+      "label": "Replacement vehicle pool",
+      "value": 13,
+      "group": "Regional carrier support"
+    },
+    {
+      "label": "Emergency courier shifts",
+      "value": 7,
+      "group": "Regional carrier support"
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "in thousands",
+  "totalLabel": "Total investment"
+}

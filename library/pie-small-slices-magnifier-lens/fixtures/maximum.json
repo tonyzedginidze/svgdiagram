@@ -1,0 +1,48 @@
+{
+  "title": "Illustrative technology receipts across ten services with seven smaller segments",
+  "subtext": "This illustrative mix uses one whole to show the main sources of sales and a lens to enlarge the seven smaller services.",
+  "prefix": "USD",
+  "suffix": "net receipts",
+  "segments": [
+    {
+      "label": "Managed application services",
+      "value": 37
+    },
+    {
+      "label": "Government platform licences",
+      "value": 30
+    },
+    {
+      "label": "Enterprise security upgrades",
+      "value": 17
+    },
+    {
+      "label": "Regional field support teams",
+      "value": 5
+    },
+    {
+      "label": "Technical planning contracts",
+      "value": 3
+    },
+    {
+      "label": "Partner enablement workshops",
+      "value": 2
+    },
+    {
+      "label": "Remote infrastructure audits",
+      "value": 2
+    },
+    {
+      "label": "Staging and migration grants",
+      "value": 1.5
+    },
+    {
+      "label": "Nonprofit delivery contracts",
+      "value": 1.5
+    },
+    {
+      "label": "Application validation plans",
+      "value": 1
+    }
+  ]
+}

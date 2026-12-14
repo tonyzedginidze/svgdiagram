@@ -1,0 +1,33 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "levels": [
+    {
+      "title": "WeltweiterSoftwarebedarf",
+      "description": "WeltweiterSoftwarebedarf / Qualitätsprüfung",
+      "value": 920
+    },
+    {
+      "title": "Prozessüberwachung",
+      "description": "BedienbaresMarktpotenzial / Qualitätsprüfung",
+      "value": 510
+    },
+    {
+      "title": "Schichtplanungsbetriebe",
+      "description": "Schichtplanungsbetriebe / Qualitätsprüfung",
+      "value": 360
+    },
+    {
+      "title": "Lohnabrechnungssysteme",
+      "description": "Lohnabrechnungssysteme / Qualitätsprüfung",
+      "value": 120
+    },
+    {
+      "title": "Jahresumsatzprognose",
+      "description": "Jahresumsatzprognose / Qualitätsprüfung",
+      "value": 45
+    }
+  ],
+  "prefix": "EUR",
+  "suffix": "million"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Rückverfolgbarkeitsanforderungen",
+  "metrics": [
+    {
+      "label": "Lieferantenkommunikation",
+      "description": "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur",
+      "count": 20
+    },
+    {
+      "label": "Unternehmensentwicklung",
+      "description": "Kundenbindungswahrscheinlichkeit/Geschäftsprozessmodellierung",
+      "count": 67
+    },
+    {
+      "label": "Geschäftsanforderungen",
+      "description": "Telekommunikationsinfrastruktur/Rückverfolgbarkeitsanforderungen",
+      "count": 77
+    },
+    {
+      "label": "Wettbewerbsbeobachtung",
+      "description": "Geschäftsprozessmodellierung/Kundenbindungswahrscheinlichkeit",
+      "count": 54
+    }
+  ]
+}

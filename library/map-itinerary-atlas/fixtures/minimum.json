@@ -1,0 +1,14 @@
+{
+  "nodes": [
+    {
+      "label": "A",
+      "latitude": -90,
+      "longitude": -180
+    },
+    {
+      "label": "B",
+      "latitude": -30,
+      "longitude": 180
+    }
+  ]
+}

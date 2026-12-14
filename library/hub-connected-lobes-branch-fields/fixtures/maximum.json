@@ -1,0 +1,31 @@
+{
+  "title": "Review customer service across all teams during rollout, using the supplied plan",
+  "subtext": "Illustrative planning example: preserve each supplied role, relationship and amount without implying a completed outcome",
+  "center": "Customer portfolio opportunities",
+  "branches": [
+    {
+      "name": "Customer service renewal",
+      "description": "Review customer service with shared standards each quarter"
+    },
+    {
+      "name": "Customer support renewal",
+      "description": "Review regional operations across all teams during rollout"
+    },
+    {
+      "name": "Customer account renewal",
+      "description": "Review regional operations with clear owners before launch"
+    },
+    {
+      "name": "Customer delivery review",
+      "description": "Review regional operations for new customers before launch"
+    },
+    {
+      "name": "Customer process renewal",
+      "description": "Review regional operations with local teams during rollout"
+    },
+    {
+      "name": "Customer channel renewal",
+      "description": "Review product delivery with shared standards each quarter"
+    }
+  ]
+}

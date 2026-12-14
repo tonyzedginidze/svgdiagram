@@ -1,0 +1,30 @@
+{
+  "xAxis": {
+    "label": "A"
+  },
+  "valueLabel": "B",
+  "zone": {
+    "label": "C",
+    "start": 30,
+    "end": 60
+  },
+  "belowLabel": "D",
+  "aboveLabel": "E",
+  "options": [
+    {
+      "name": "F",
+      "x": 15,
+      "value": 1
+    },
+    {
+      "name": "G",
+      "x": 30,
+      "value": 1
+    },
+    {
+      "name": "H",
+      "x": 45,
+      "value": 1
+    }
+  ]
+}

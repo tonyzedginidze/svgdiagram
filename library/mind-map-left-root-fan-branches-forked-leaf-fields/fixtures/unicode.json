@@ -1,0 +1,29 @@
+{
+  "topic": "Recherche auprès des adhérents",
+  "branches": [
+    {
+      "label": "Étudier",
+      "icon": "tabler:target",
+      "points": [
+        "Échanges entre équipes",
+        "Idées des adhérents"
+      ]
+    },
+    {
+      "label": "Préparer",
+      "icon": "tabler:clipboard-list",
+      "points": [
+        "Ressources partagées",
+        "Créativité collective"
+      ]
+    },
+    {
+      "label": "Évaluer",
+      "icon": "tabler:chart-line",
+      "points": [
+        "Résultats observés",
+        "Révisions proposées"
+      ]
+    }
+  ]
+}

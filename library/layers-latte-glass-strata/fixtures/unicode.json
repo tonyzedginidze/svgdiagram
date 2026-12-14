@@ -1,0 +1,28 @@
+{
+  "title": "Déploiement contrôlé du service à Montréal et à Łódź",
+  "subtext": "L’équipe vérifie l’accès, le délai de reprise et l’assistance à Zürich, à İzmir et à Montréal.",
+  "segments": [
+    {
+      "label": "Accès à Łódź",
+      "value": 10
+    },
+    {
+      "label": "Confidentialité",
+      "value": 11
+    },
+    {
+      "label": "Reprise à Zürich",
+      "value": 12
+    },
+    {
+      "label": "Vigilance à İzmir",
+      "value": 13
+    },
+    {
+      "label": "Équipe d’assistance",
+      "value": 14
+    }
+  ],
+  "prefix": "€",
+  "suffix": "milliers"
+}

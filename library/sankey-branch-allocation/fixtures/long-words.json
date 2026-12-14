@@ -1,0 +1,28 @@
+{
+  "title": "Illustrative planning record",
+  "subtext": "The labels and values are fictional.",
+  "unit": "Stück",
+  "label": "Standardbestandsführung",
+  "rows": [
+    {
+      "label": "Instandsetzungsmaterial",
+      "group": "Bestandsüberprüfung",
+      "value": 7
+    },
+    {
+      "label": "Qualitätssicherungsware",
+      "group": "Bestandsüberprüfung",
+      "value": 9
+    },
+    {
+      "label": "Werkstattkomponenten",
+      "group": "Nachbestellprozess",
+      "value": 8
+    },
+    {
+      "label": "Lagerbestandskontrolle",
+      "group": "Nachbestellprozess",
+      "value": 4
+    }
+  ]
+}

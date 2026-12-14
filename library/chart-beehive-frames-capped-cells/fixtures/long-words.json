@@ -1,0 +1,27 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "averageLabel": "Kundenbestandsverwaltung",
+  "frames": [
+    {
+      "label": "Kundenbestandsverwaltung",
+      "loadPercent": 92
+    },
+    {
+      "label": "Deckungsbeitragsrechnung",
+      "loadPercent": 74
+    },
+    {
+      "label": "Längsschnittuntersuchung",
+      "loadPercent": 58
+    },
+    {
+      "label": "Nutzungsdatenauswertung",
+      "loadPercent": 37
+    },
+    {
+      "label": "Jahresabschlussprüfung",
+      "loadPercent": 81
+    }
+  ]
+}

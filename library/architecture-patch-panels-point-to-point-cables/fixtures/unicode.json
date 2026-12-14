@@ -1,0 +1,79 @@
+{
+  "title": "Point-to-point integrations in the order stack à Zürich",
+  "subtext": "Every customer channel is wired straight into the back office à Łódź",
+  "left": {
+    "name": "Équipe à İzmir",
+    "nodes": [
+      "Web store à Québec",
+      "Mobile app à Genève",
+      "Call center à Liège",
+      "Partner portal à Malmö",
+      "Équipe à Bogotá"
+    ]
+  },
+  "right": {
+    "name": "Équipe à Kraków",
+    "nodes": [
+      "ERP à São Paulo",
+      "CRM à Tromsø",
+      "Billing à Montréal",
+      "Warehouse à València",
+      "Loyalty à Córdoba",
+      "Équipe à Düsseldorf"
+    ]
+  },
+  "edges": [
+    {
+      "from": "Web store à Québec",
+      "to": "Warehouse à València"
+    },
+    {
+      "from": "Web store à Québec",
+      "to": "Billing à Montréal"
+    },
+    {
+      "from": "Web store à Québec",
+      "to": "Équipe à Düsseldorf"
+    },
+    {
+      "from": "Mobile app à Genève",
+      "to": "Loyalty à Córdoba"
+    },
+    {
+      "from": "Mobile app à Genève",
+      "to": "CRM à Tromsø"
+    },
+    {
+      "from": "Call center à Liège",
+      "to": "CRM à Tromsø"
+    },
+    {
+      "from": "Call center à Liège",
+      "to": "ERP à São Paulo"
+    },
+    {
+      "from": "Call center à Liège",
+      "to": "Équipe à Düsseldorf"
+    },
+    {
+      "from": "Partner portal à Malmö",
+      "to": "ERP à São Paulo"
+    },
+    {
+      "from": "Partner portal à Malmö",
+      "to": "Billing à Montréal"
+    },
+    {
+      "from": "Équipe à Bogotá",
+      "to": "ERP à São Paulo"
+    },
+    {
+      "from": "Équipe à Bogotá",
+      "to": "Warehouse à València"
+    },
+    {
+      "from": "Équipe à Bogotá",
+      "to": "CRM à Tromsø"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Four pillars of our 2027 growth strategy",
+  "subtext": "What holds up the plan, and the culture beneath it",
+  "roof": { "title": "Profitable growth in three new markets" },
+  "pillars": [
+    { "title": "Customer focus", "description": "Every roadmap decision starts from interviews and usage data", "icon": "tabler:users" },
+    { "title": "Operational excellence", "description": "Automated fulfilment cuts delivery time to two days", "icon": "tabler:settings-automation" },
+    { "title": "Product innovation", "description": "Two major releases a year, shaped by early access customers", "icon": "tabler:bulb" },
+    { "title": "Talent and teams", "description": "Local hiring and mentoring in every new market", "icon": "tabler:heart-handshake" }
+  ],
+  "foundation": { "title": "Shared values: integrity, curiosity and ownership" }
+}

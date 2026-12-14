@@ -1,0 +1,48 @@
+{
+  "levels": [
+    {
+      "id": "A",
+      "name": "A"
+    },
+    {
+      "id": "B",
+      "name": "B"
+    },
+    {
+      "id": "C",
+      "name": "C"
+    }
+  ],
+  "entries": [
+    {
+      "group": "A",
+      "label": "A",
+      "description": "A"
+    },
+    {
+      "group": "B",
+      "label": "A",
+      "description": "A"
+    },
+    {
+      "group": "B",
+      "label": "B",
+      "description": "A"
+    },
+    {
+      "group": "C",
+      "label": "A",
+      "description": "A"
+    },
+    {
+      "group": "C",
+      "label": "B",
+      "description": "A"
+    },
+    {
+      "group": "C",
+      "label": "C",
+      "description": "A"
+    }
+  ]
+}

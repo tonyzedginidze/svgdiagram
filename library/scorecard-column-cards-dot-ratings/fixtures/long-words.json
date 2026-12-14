@@ -1,0 +1,37 @@
+{
+  "title": "Observability-platform-evaluation for the Kubernetes-infrastructure",
+  "subtext": "OpenTelemetry-compatibility/vendor-neutral-instrumentation weighted equally",
+  "options": [
+    {
+      "name": "Datenschutzbeauftragter",
+      "icon": "tabler:server"
+    },
+    {
+      "name": "Managed-observability",
+      "icon": "tabler:cloud"
+    }
+  ],
+  "criteria": [
+    {
+      "name": "Datenschutzfolgenabschätzung",
+      "ratings": [
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Cardinality-management",
+      "ratings": [
+        2,
+        4
+      ]
+    },
+    {
+      "name": "Cost-predictability/budgets",
+      "ratings": [
+        5,
+        2
+      ]
+    }
+  ]
+}

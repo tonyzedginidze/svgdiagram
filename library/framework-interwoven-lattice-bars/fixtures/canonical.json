@@ -1,0 +1,26 @@
+{
+  "title": "Product-led growth pillars",
+  "subtext": "Illustrative SaaS growth model · four interdependent capabilities",
+  "pillars": [
+    {
+      "label": "Self-serve onboarding",
+      "description": "Guided workspaces help new teams reach first value in minutes without a sales call.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "In-product activation",
+      "description": "Contextual prompts and templates turn first-time signups into recurring weekly users.",
+      "icon": "tabler:sparkles"
+    },
+    {
+      "label": "Usage-based expansion",
+      "description": "Seat sharing and transparent tier limits convert active teams into multi-team accounts.",
+      "icon": "tabler:trending-up"
+    },
+    {
+      "label": "Lifecycle telemetry",
+      "description": "Product signals surface friction early and route high-intent accounts to customer success.",
+      "icon": "tabler:chart-dots-3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hub-paired-orbits-shared-member-bridge",
+  "title": "Hub · paired orbits · shared member bridge",
+  "description": "Two named hubs each own three broad, labeled orbit segments. An integrated undirected band between the hub centers owns the single member shared by both.",
+  "usageNote": "Two departments sharing a capability, partner ecosystems sharing a provider, or two regional networks sharing a facility. Private members belong to exactly one hub and the single bridge belongs to both. Not measured affinity, reporting lines or a directed process.",
+  "categories": [
+    "hub-and-spoke"
+  ],
+  "sourceFile": "hub-paired-orbits-shared-member-bridge.jsx",
+  "publication": {
+    "runId": "20261101T110256559Z-8f69e3eae7cb",
+    "reviewId": "20261101T110938916Z-21b0298e3564",
+    "draftSha256": "8dd132e35bad54922bea0b6f4d9fc6261994a580062054ccfc78c2a56cf446c6",
+    "fontId": "inter"
+  }
+}

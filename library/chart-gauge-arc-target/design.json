@@ -1,0 +1,17 @@
+{
+  "id": "chart-gauge-arc-target",
+  "title": "Gauge · bounded arc and target",
+  "description": "Show a supplied finite value on an explicitly bounded semicircular scale. Finite start must be less than finite end, and value must lie within those bounds. Label up to 28 characters names the measure. An optional finite target within the same bounds adds a tick and target label; optional targetLabel up to 16 characters requires target. Never invent bounds or a target.",
+  "usageNote": "Show a supplied finite value on an explicitly bounded semicircular scale. Finite start must be less than finite end, and value must lie within those bounds. Label up to 28 characters names the measure. An optional finite target within the same bounds adds a tick and target label; optional targetLabel up to 16 characters requires target. Never invent bounds or a target.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-gauge-arc-target.jsx",
+  "publication": {
+    "runId": "20261011T091116758Z-07d10f6f4eb3",
+    "reviewId": "20261011T172532041Z-f30f3f96574e",
+    "draftSha256": "26aa2f384ad4a9c21909551c67af89d2b5e69d722873637567383dc99320e908",
+    "fontId": "inter"
+  }
+}

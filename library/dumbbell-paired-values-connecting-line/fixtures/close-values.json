@@ -1,0 +1,22 @@
+{
+  "title": "Close values",
+  "beforeLabel": "Plan",
+  "afterLabel": "Actual",
+  "changes": [
+    {
+      "aspect": "Alpha",
+      "before": 100,
+      "after": 100.4
+    },
+    {
+      "aspect": "Beta",
+      "before": 100,
+      "after": 101
+    },
+    {
+      "aspect": "Gamma",
+      "before": 100,
+      "after": 103
+    }
+  ]
+}

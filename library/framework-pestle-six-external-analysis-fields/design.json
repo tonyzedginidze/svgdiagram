@@ -1,0 +1,16 @@
+{
+  "id": "framework-pestle-six-external-analysis-fields",
+  "title": "Framework · PESTLE · six external analysis fields",
+  "description": "Six fixed external-analysis domains form one fitted hexagonal frame around a shared subject; each domain keeps its supplied findings or explicit unknown state.",
+  "usageNote": "Market entry, workforce planning and community programme context. PESTLE external analysis only; domain geometry conveys neither strength nor proof of influence.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-pestle-six-external-analysis-fields.jsx",
+  "publication": {
+    "runId": "20261015T202155753Z-28b2615c746c",
+    "reviewId": "20261015T213944368Z-cfef1d6a9609",
+    "draftSha256": "2001623c038cc4a9912a720f756b73ddf50d508b59f9cc796b0de72b9c0dc7d0",
+    "fontId": "inter"
+  }
+}

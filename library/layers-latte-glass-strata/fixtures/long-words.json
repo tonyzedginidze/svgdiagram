@@ -1,0 +1,28 @@
+{
+  "title": "Verantwortungsverteilung bei der Produktionsfreigabe",
+  "subtext": "Berechtigungsverwaltung, Datenschutzfolgenabschätzung und Wiederanlaufüberprüfung begleiten den Freigabeprozess.",
+  "segments": [
+    {
+      "label": "Berechtigungsverwaltung",
+      "value": 10
+    },
+    {
+      "label": "Informationssicherheit",
+      "value": 11
+    },
+    {
+      "label": "Wiederanlaufüberprüfung",
+      "value": 12
+    },
+    {
+      "label": "Verfügbarkeitsprüfung",
+      "value": 13
+    },
+    {
+      "label": "Kundenbetreuungsübergabe",
+      "value": 14
+    }
+  ],
+  "prefix": "CA$",
+  "suffix": "thousand"
+}

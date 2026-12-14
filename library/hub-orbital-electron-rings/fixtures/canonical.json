@@ -1,0 +1,40 @@
+{
+  "title": "Cloud platform core (illustrative)",
+  "subtext": "Six interdependent platform capabilities orbiting a shared control plane",
+  "hub": {
+    "label": "Core Platform",
+    "icon": "tabler:cpu"
+  },
+  "satellites": [
+    {
+      "title": "Identity & Access",
+      "description": "Centralized SSO, RBAC policies, and short-lived workload credentials.",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "title": "Data Fabric",
+      "description": "Unified event streaming, governed lakehouse tables, and lineage.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Developer Portal",
+      "description": "Self-serve service templates, golden paths, and API catalogs.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Observability",
+      "description": "Distributed traces, structured logs, and SLO burn-rate alerts.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Edge Delivery",
+      "description": "Global routing, caching, and low-latency regional failover.",
+      "icon": "tabler:world"
+    },
+    {
+      "title": "Cost Governance",
+      "description": "Real-time unit economics, budgets, and automated right-sizing.",
+      "icon": "tabler:chart-pie"
+    }
+  ]
+}

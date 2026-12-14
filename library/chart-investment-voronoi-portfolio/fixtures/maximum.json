@@ -1,0 +1,71 @@
+{
+  "title": "Diverse investment routes across four programs share one funding pool this cycle",
+  "subtext": "Illustrative allocations on one funding basis. All ten projects appear once, with their full values retained in the key.",
+  "unit": "Swiss francs",
+  "groups": [
+    {
+      "label": "Infrastructure refresh"
+    },
+    {
+      "label": "Operational continuity"
+    },
+    {
+      "label": "Customer-facing system"
+    },
+    {
+      "label": "Partner capacity plans"
+    }
+  ],
+  "allocations": [
+    {
+      "group": "Infrastructure refresh",
+      "label": "Digital invoice exchange",
+      "value": 1000000000
+    },
+    {
+      "group": "Infrastructure refresh",
+      "label": "Next-generation products",
+      "value": 800000000
+    },
+    {
+      "group": "Infrastructure refresh",
+      "label": "Network capacity upgrade",
+      "value": 700000000
+    },
+    {
+      "group": "Operational continuity",
+      "label": "Long-term recovery plans",
+      "value": 550000000
+    },
+    {
+      "group": "Operational continuity",
+      "label": "Compliance control tests",
+      "value": 500000000
+    },
+    {
+      "group": "Operational continuity",
+      "label": "Regional audit readiness",
+      "value": 400000000
+    },
+    {
+      "group": "Customer-facing system",
+      "label": "International onboarding",
+      "value": 350000000
+    },
+    {
+      "group": "Customer-facing system",
+      "label": "Updated contract tooling",
+      "value": 250000000
+    },
+    {
+      "group": "Partner capacity plans",
+      "label": "Partner support services",
+      "value": 250000000
+    },
+    {
+      "group": "Partner capacity plans",
+      "label": "Extended support network",
+      "value": 200000000
+    }
+  ]
+}

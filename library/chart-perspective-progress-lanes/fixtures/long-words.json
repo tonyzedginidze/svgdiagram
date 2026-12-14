@@ -1,0 +1,43 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur",
+  "goal": "Rückverfolgbarkeitsanforderungen",
+  "tracks": [
+    {
+      "name": "Vertragsverwaltung",
+      "description": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+      "icon": "tabler:search",
+      "progress": 82
+    },
+    {
+      "name": "Produktentwicklung",
+      "description": "Kundenbindungswahrscheinlichkeit/Rückverfolgbarkeitsanforderungen",
+      "icon": "tabler:bulb",
+      "progress": 64
+    },
+    {
+      "name": "Zielgruppenanalyse",
+      "description": "Telekommunikationsinfrastruktur/Kundenbindungswahrscheinlichkeit",
+      "icon": "tabler:tool",
+      "progress": 48
+    },
+    {
+      "name": "Auftragsabwicklung",
+      "description": "Geschäftsprozessmodellierung/Telekommunikationsinfrastruktur",
+      "icon": "tabler:settings",
+      "progress": 74
+    },
+    {
+      "name": "Datenmodellierung",
+      "description": "Schnittstellenkoordination/Geschäftsprozessmodellierung",
+      "icon": "tabler:chart-bar",
+      "progress": 56
+    },
+    {
+      "name": "Ressourcenplanung",
+      "description": "Verfügbarkeitsüberwachung/Rückverfolgbarkeitsanforderungen",
+      "icon": "tabler:trophy",
+      "progress": 91
+    }
+  ]
+}

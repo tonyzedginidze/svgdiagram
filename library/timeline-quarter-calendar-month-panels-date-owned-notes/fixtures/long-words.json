@@ -1,0 +1,51 @@
+{
+  "months": [
+    {
+      "start": "2027-01-01",
+      "title": "Januarfortbildung"
+    },
+    {
+      "start": "2027-02-01",
+      "title": "Februarfortbildung"
+    },
+    {
+      "start": "2027-03-01",
+      "title": "Märzfortbildung"
+    }
+  ],
+  "weekdays": [
+    "Montag",
+    "Dienstag",
+    "Mittwoch",
+    "Donnerst.",
+    "Freitag",
+    "Samstag",
+    "Sonntag"
+  ],
+  "events": [
+    {
+      "date": "2027-01-12",
+      "title": "Weiterbildungsorganisation"
+    },
+    {
+      "date": "2027-01-28",
+      "title": "Weiterbildungsorganisation"
+    },
+    {
+      "date": "2027-02-12",
+      "title": "Weiterbildungsorganisation"
+    },
+    {
+      "date": "2027-02-25",
+      "title": "Weiterbildungsorganisation"
+    },
+    {
+      "date": "2027-03-12",
+      "title": "Weiterbildungsorganisation"
+    },
+    {
+      "date": "2027-03-26",
+      "title": "Weiterbildungsorganisation"
+    }
+  ]
+}

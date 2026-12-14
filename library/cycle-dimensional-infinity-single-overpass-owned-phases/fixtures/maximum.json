@@ -1,0 +1,26 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "loops": [
+    "Local support team",
+    "Local coordination"
+  ],
+  "stages": [
+    {
+      "loop": "Local support team",
+      "title": "Local partnerships"
+    },
+    {
+      "loop": "Local support team",
+      "title": "Local distribution"
+    },
+    {
+      "loop": "Local coordination",
+      "title": "Local team support"
+    },
+    {
+      "loop": "Local coordination",
+      "title": "Local team network"
+    }
+  ]
+}

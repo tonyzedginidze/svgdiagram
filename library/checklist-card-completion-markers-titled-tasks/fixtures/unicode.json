@@ -1,0 +1,24 @@
+{
+  "title": "Préparation à Montréal",
+  "subtext": "Confirmations à Zürich et Łódź",
+  "tasks": [
+    {
+      "title": "Vérifier les données à Zürich",
+      "checked": true,
+      "description": "Conserver les détails à Québec.",
+      "section": "Préparation à Montréal"
+    },
+    {
+      "title": "Relire les accès à Łódź",
+      "checked": false,
+      "description": "Vérifier les autorisations à İzmir.",
+      "section": "Préparation à Montréal"
+    },
+    {
+      "title": "Confirmer les notes à Bogotá",
+      "checked": false,
+      "description": "Préserver les réponses à Ålesund.",
+      "section": "Diffusion à São Paulo"
+    }
+  ]
+}

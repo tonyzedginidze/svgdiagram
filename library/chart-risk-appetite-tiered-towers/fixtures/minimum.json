@@ -1,0 +1,26 @@
+{
+  "exposureLabel": "A",
+  "risks": [
+    {
+      "label": "B",
+      "appetite": 0,
+      "tolerance": 1,
+      "capacity": 2,
+      "exposure": 0
+    },
+    {
+      "label": "C",
+      "appetite": 0,
+      "tolerance": 1,
+      "capacity": 2,
+      "exposure": 1
+    },
+    {
+      "label": "D",
+      "appetite": 0,
+      "tolerance": 1,
+      "capacity": 2,
+      "exposure": 2
+    }
+  ]
+}

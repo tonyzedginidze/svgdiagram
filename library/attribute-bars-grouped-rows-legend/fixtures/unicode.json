@@ -1,0 +1,49 @@
+{
+  "title": "Wohnorte rund um Zürich im Vergleich",
+  "subtext": "Für eine Familie, die aus Łódź umzieht – Einschätzung unseres Maklers.",
+  "options": [
+    "Zürich Kreis 7",
+    "Küsnacht",
+    "Winterthur"
+  ],
+  "scale": "levels",
+  "levelNames": [
+    "Niedrig",
+    "Mittel",
+    "Hoch"
+  ],
+  "attributes": [
+    {
+      "name": "Mietpreise",
+      "values": [
+        "high",
+        "high",
+        "medium"
+      ]
+    },
+    {
+      "name": "Pendelzeit ins Büro",
+      "values": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "name": "Grünflächen & Seezugang",
+      "values": [
+        "medium",
+        "high",
+        "medium"
+      ]
+    },
+    {
+      "name": "Schulen für Kinder",
+      "values": [
+        "high",
+        "high",
+        "medium"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "left": {
+    "name": "A",
+    "icon": "tabler:cup",
+    "tags": [
+      "X",
+      "Y"
+    ]
+  },
+  "right": {
+    "name": "B",
+    "icon": "tabler:coffee",
+    "tags": [
+      "X",
+      "Y"
+    ]
+  }
+}

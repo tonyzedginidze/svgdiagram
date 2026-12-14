@@ -1,0 +1,24 @@
+{
+  "title": "An illustrative proposal for shaping how teams prepare access for new colleagues",
+  "subtext": "Current arrangements and proposed changes retain human review; the example describes a plan, not actual results or gains",
+  "before": {
+    "title": "Before the new onboarding launch",
+    "icon": "tabler:clipboard",
+    "points": [
+      "Each team keeps its own access checklist, with the local manager responsible for updates",
+      "Requests arrive in separate inboxes, where the team checks what accounts are appropriate",
+      "Managers explain account setup in person and refer unusual requests to the security team",
+      "An administrator moves approved account requests into a central record for future review"
+    ]
+  },
+  "after": {
+    "title": "With the new onboarding proposal",
+    "icon": "tabler:list-check",
+    "points": [
+      "One shared checklist would show the requested access, while teams retain approval duties",
+      "Requests would enter a shared queue so the team can inspect the account details together",
+      "Managers would link to setup guidance and still discuss unusual requests with every hire",
+      "An administrator would inspect approved requests before recording the accounts to set up"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Allocation of the marketing budget across the teams delivering the annual plan",
+  "subtext": "The arrow width displays each programme’s share of the total funding committed to the marketing department this year.",
+  "sourceLabel": "Central marketing budget",
+  "total": 1000000000000,
+  "unit": "thousand dollars",
+  "parts": [
+    {
+      "label": "Global events implementation",
+      "value": 166666666666,
+      "description": "Two flagship trade shows and a spring customer summit after each review."
+    },
+    {
+      "label": "Local content implementation",
+      "value": 166666666666,
+      "description": "Guides, case studies and a monthly webinar series in the quarterly plan."
+    },
+    {
+      "label": "Paid search programme update",
+      "value": 166666666666,
+      "description": "Always-on campaigns on the highest-intent keywords in the quarterly plan"
+    },
+    {
+      "label": "Independent partner programs",
+      "value": 166666666666,
+      "description": "Co-marketing funds for the top reseller partners before the next release"
+    },
+    {
+      "label": "Local social ads integration",
+      "value": 166666666666,
+      "description": "Retargeting and launch pushes on LinkedIn and YouTube after each review."
+    },
+    {
+      "label": "Customer research programme.",
+      "value": 166666666670,
+      "description": "Customer interviews and usage analysis guide improvements to the product"
+    }
+  ]
+}

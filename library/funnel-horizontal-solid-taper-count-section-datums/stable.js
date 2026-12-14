@@ -1,0 +1,16 @@
+import React from "react";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, presentationInstruction, presentationText, requireKnownFields, requireList, requiredText, requiredNumber, requireDistinctText } from "svgdiagram/kit";
+import { TaperSectionsBody, layoutTaperSections } from "./funnel-horizontal-solid-taper-count-section-datums.jsx";
+export const id = "funnel-horizontal-solid-taper-count-section-datums";
+const fields = { title: { type: "string", minLength: 1, maxLength: 22 }, value: { type: "integer", minimum: 0, maximum: 1000000 } };
+export const responseSchema = { type: "object", additionalProperties: false, properties: { ...STABLE_RESPONSE_PROPERTIES, unit: { type: "string", minLength: 1, maxLength: 16 }, stages: { type: "array", minItems: 3, maxItems: 4, items: { type: "object", additionalProperties: false, properties: fields, required: Object.keys(fields) } } }, required: ["unit", "stages"] };
+export const systemInstruction = "Show three to four supplied non-increasing safe-integer cohort counts as successive front sections of one continuous horizontal solid funnel. Useful for checkout, recruitment or user activation. Every stage has distinct title up to 22 and value from 0 through one million; unit up to 16 names the common counted entity. Preserve one cohort and source order; never mix denominators, add new cohorts or invent counts, rates or intermediate observations. The full front-section height is proportional to its exact count on the first stage's scale. Straight edges visually join stage sections, without asserting observations between them. Colors distinguish transitions, not quantitative shares. Horizontal spacing, depth and volume are schematic and never mean duration or count. Equal counts remain equal sections; zero sections collapse exactly, and an all-zero cohort remains an empty baseline. Never raise a small positive count to a decorative minimum. " + presentationInstruction("that names the cohort funnel");
+export function validate(value) {
+ requireKnownFields(value, "parameters", responseSchema.properties);
+ const stages = requireList(value.stages, "stages", { min: 3, max: 4 }).map((stage, i) => { const field = `stages[${i}]`; requireKnownFields(stage, field, fields); return { title: requiredText(stage.title, `${field}.title`, { max: 22 }), value: requiredNumber(stage.value, `${field}.value`, { min: 0, max: 1000000, integer: true }) }; });
+ requireDistinctText(stages.map(({ title }) => title), "Stage titles"); for (let i = 1; i < stages.length; i++) if (stages[i].value > stages[i - 1].value) throw new TypeError("Cohort counts must not increase; preserve supplied values");
+ return { ...presentationText(value), unit: requiredText(value.unit, "unit", { max: 16 }), stages };
+}
+export const options = { typography: DESIGN_STYLE_OPTIONS.typography };
+export function render(parameters, { measureText, options }) { const layout = layoutTaperSections(parameters, measureText, options); return { body: React.createElement(TaperSectionsBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) }; }
+export default { id, systemInstruction, responseSchema, options, validate, render };

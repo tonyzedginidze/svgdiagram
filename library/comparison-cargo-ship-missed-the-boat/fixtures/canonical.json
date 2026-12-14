@@ -1,0 +1,12 @@
+{
+  "title": "What made the 4.0 release",
+  "subtext": "Features by team at the code freeze on 3 December",
+  "shippedLabel": "In the release",
+  "missedLabel": "Missed the boat",
+  "groups": [
+    { "label": "Payments", "shipped": 6, "missed": 1 },
+    { "label": "Search", "shipped": 4, "missed": 3 },
+    { "label": "Mobile", "shipped": 5, "missed": 0 },
+    { "label": "Admin tools", "shipped": 2, "missed": 2 }
+  ]
+}

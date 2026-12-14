@@ -1,0 +1,96 @@
+{
+  "title": "Primary and disaster recovery regions",
+  "lanes": [
+    {
+      "name": "Primary",
+      "description": "Active region"
+    },
+    {
+      "name": "Recovery",
+      "description": "Passive region"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pri-edge",
+      "label": "Edge network",
+      "description": "Anycast routing",
+      "icon": "thesvg-color:cloudflare",
+      "lane": "Primary",
+      "row": 0
+    },
+    {
+      "id": "rec-edge",
+      "label": "Edge network",
+      "description": "Failover routing",
+      "icon": "thesvg-color:cloudflare",
+      "lane": "Recovery",
+      "row": 0
+    },
+    {
+      "id": "pri-app",
+      "label": "Application",
+      "description": "Kubernetes workloads",
+      "icon": "thesvg-color:kubernetes",
+      "lane": "Primary",
+      "row": 1
+    },
+    {
+      "id": "rec-app",
+      "label": "Application",
+      "description": "Kubernetes workloads",
+      "icon": "thesvg-color:kubernetes",
+      "lane": "Recovery",
+      "row": 1
+    },
+    {
+      "id": "pri-db",
+      "label": "Database",
+      "description": "Primary instance",
+      "icon": "thesvg-color:postgresql",
+      "lane": "Primary",
+      "row": 2
+    },
+    {
+      "id": "rec-db",
+      "label": "Database",
+      "description": "Replica instance",
+      "icon": "thesvg-color:postgresql",
+      "lane": "Recovery",
+      "row": 2
+    }
+  ],
+  "edges": [
+    {
+      "from": "pri-edge",
+      "to": "rec-edge",
+      "label": "Fail over"
+    },
+    {
+      "from": "pri-app",
+      "to": "rec-app",
+      "label": "Replicate"
+    },
+    {
+      "from": "pri-db",
+      "to": "rec-db",
+      "label": "Replicate"
+    },
+    {
+      "from": "pri-edge",
+      "to": "pri-app"
+    },
+    {
+      "from": "pri-app",
+      "to": "pri-db"
+    },
+    {
+      "from": "rec-edge",
+      "to": "rec-app"
+    },
+    {
+      "from": "rec-app",
+      "to": "rec-db"
+    }
+  ]
+}

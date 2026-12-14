@@ -1,0 +1,14 @@
+{
+  "title": "Platform is nearly done, Search has barely started",
+  "subtext": "Illustrative stories completed against each team's Q3 commitment",
+  "unit": "stories",
+  "valueLabel": "Done",
+  "remainingLabel": "Remaining",
+  "rows": [
+    { "label": "Platform", "value": 18, "denominator": 20 },
+    { "label": "Payments", "value": 13, "denominator": 18 },
+    { "label": "Mobile", "value": 9, "denominator": 16 },
+    { "label": "Data", "value": 11, "denominator": 14 },
+    { "label": "Search", "value": 3, "denominator": 12 }
+  ]
+}

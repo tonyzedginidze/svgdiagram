@@ -1,0 +1,30 @@
+{
+  "title": "B2B product-led qualification funnel (illustrative)",
+  "subtext": "Four progressive stages from self-serve signups through annual enterprise contracts",
+  "stages": [
+    {
+      "label": "Inbound Signups",
+      "description": "Capture organic trial accounts from product docs, templates, and developer referrals.",
+      "icon": "tabler:rocket",
+      "value": "14,200 / qtr"
+    },
+    {
+      "label": "Activated Teams",
+      "description": "Verify workspace setup, first shared project, and at least three active collaborators.",
+      "icon": "tabler:users",
+      "value": "4,680 / qtr"
+    },
+    {
+      "label": "Qualified Pipeline",
+      "description": "Match usage thresholds with security, SSO, and volume needs for sales outreach.",
+      "icon": "tabler:puzzle",
+      "value": "910 / qtr"
+    },
+    {
+      "label": "Closed Won",
+      "description": "Finalize annual multi-seat agreements with dedicated onboarding and SLA terms.",
+      "icon": "tabler:bulb",
+      "value": "245 / qtr"
+    }
+  ]
+}

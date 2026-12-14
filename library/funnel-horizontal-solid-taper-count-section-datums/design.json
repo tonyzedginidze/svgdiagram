@@ -1,0 +1,16 @@
+{
+  "id": "funnel-horizontal-solid-taper-count-section-datums",
+  "title": "Funnel · horizontal solid taper · exact count sections",
+  "description": "A continuous extruded taper joins successive cohort section heights on one common count scale. Stage captions and exact counts attach to the visible section datums above the solid.",
+  "usageNote": "A checkout, recruitment or activation cohort with supplied non-increasing counts. Full front-section height encodes count; horizontal spacing, depth and volume do not. Zero sections stay at zero.",
+  "categories": [
+    "funnel"
+  ],
+  "sourceFile": "funnel-horizontal-solid-taper-count-section-datums.jsx",
+  "publication": {
+    "runId": "20261101T104228875Z-2d299715776d",
+    "reviewId": "20261101T104748152Z-d2996c6c66dd",
+    "draftSha256": "3a8a48c542dbcff2e5d519014663f0aed730cfa10a86ebdc7cfaea4ed637aef5",
+    "fontId": "inter"
+  }
+}

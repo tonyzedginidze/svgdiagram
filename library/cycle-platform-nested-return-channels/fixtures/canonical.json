@@ -1,0 +1,13 @@
+{
+  "title": "Material loops in a circular electronics business",
+  "subtext": "Illustrative annual flows, thousand tonnes",
+  "suffix": "kt",
+  "inlet": { "label": "Take and make", "value": 64, "description": "Virgin metals and plastics mined, refined and built into devices" },
+  "loops": [
+    { "label": "Share", "value": 14, "description": "Pooled and leased devices serve more users before they return" },
+    { "label": "Repair", "value": 22, "description": "Screens, batteries and ports fixed so devices stay in use" },
+    { "label": "Refurbish", "value": 18, "description": "Returned units graded, restored and resold with a warranty" },
+    { "label": "Recycle", "value": 30, "description": "Shredded and sorted into metals and plastics for new parts" }
+  ],
+  "outlet": { "label": "Dispose", "value": 26, "description": "Landfill and incineration of what no loop recovers" }
+}

@@ -1,0 +1,16 @@
+{
+  "hub": {
+    "title": "P",
+    "icon": "tabler:stack-2"
+  },
+  "satellites": [
+    {
+      "title": "A",
+      "icon": "tabler:box"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:database"
+    }
+  ]
+}

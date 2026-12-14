@@ -1,0 +1,10 @@
+{
+  "title": "A practical improvement cycle",
+  "subtext": "Illustrative routine · equal schematic phases",
+  "stages": [
+    { "title": "Plan", "description": "Choose a focused change" },
+    { "title": "Do", "description": "Run a small trial" },
+    { "title": "Check", "description": "Review the evidence" },
+    { "title": "Act", "description": "Adjust the approach" }
+  ]
+}

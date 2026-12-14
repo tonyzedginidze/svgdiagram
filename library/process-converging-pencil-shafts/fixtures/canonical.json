@@ -1,0 +1,27 @@
+{
+  "title": "Four workstreams converging on a product launch",
+  "subtext": "Parallel disciplines aligned to deliver one focused release",
+  "goal": "Focused market release",
+  "parts": [
+    {
+      "title": "Customer discovery",
+      "description": "Validate core pain points, buying triggers, and pricing sensitivity",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Product positioning",
+      "description": "Distill value proposition, proof points, and competitive edge",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Channel readiness",
+      "description": "Equip sales, partners, and docs with launch messaging and demos",
+      "icon": "tabler:chart-pie"
+    },
+    {
+      "title": "Release telemetry",
+      "description": "Track activation funnels, adoption health, and early retention",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Core platform capabilities",
+  "subtext": "Six operational pillars integrated around the shared customer data hub",
+  "hub": {
+    "label": "Customer Hub",
+    "icon": "tabler:database"
+  },
+  "satellites": [
+    {
+      "title": "Identity Resolution",
+      "description": "Unifies web, mobile, and CRM records into one customer profile.",
+      "icon": "tabler:fingerprint"
+    },
+    {
+      "title": "Consent Governance",
+      "description": "Enforces regional privacy preferences and audit trails across channels.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Event Ingestion",
+      "description": "Captures real-time product clicks, purchases, and support signals.",
+      "icon": "tabler:bolt"
+    },
+    {
+      "title": "Audience Segments",
+      "description": "Builds live behavioral cohorts from purchase history and intent.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "Lifecycle Messaging",
+      "description": "Triggers timely onboarding, renewal, and win-back campaigns.",
+      "icon": "tabler:send"
+    },
+    {
+      "title": "Revenue Attribution",
+      "description": "Connects campaign touchpoints to pipeline and closed-won revenue.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

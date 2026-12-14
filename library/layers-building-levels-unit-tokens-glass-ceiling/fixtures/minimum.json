@@ -1,0 +1,28 @@
+{
+  "unit": "A",
+  "markValue": 1,
+  "trackedLabel": "A",
+  "otherLabel": "B",
+  "levels": [
+    {
+      "label": "A",
+      "trackedCount": 1,
+      "otherCount": 0
+    },
+    {
+      "label": "B",
+      "trackedCount": 0,
+      "otherCount": 1
+    },
+    {
+      "label": "C",
+      "trackedCount": 0,
+      "otherCount": 1
+    },
+    {
+      "label": "D",
+      "trackedCount": 0,
+      "otherCount": 1
+    }
+  ]
+}

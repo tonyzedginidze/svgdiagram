@@ -1,0 +1,17 @@
+{
+  "id": "chart-paper-stacks-pending-documents",
+  "title": "Chart · projected desk · one stack of paper per category, one banded bundle per stated unit with a loose top bundle for the remainder · count note on each stack · limit line with over-limit notes keyed",
+  "description": "A projected desk with three to six named stacks of paper standing along it. Each stack is built from banded paper bundles, one per stated unit of its count, with a thinner loose bundle on top for any remainder, so stack height is the count to scale; bundles sit slightly turned and shifted so each stack reads as a hand-made pile. A note stuck to the top of each stack gives the exact count, a dashed line at the supplied limit height runs across the stacks, and notes on stacks above the limit turn to the over-limit colour with a warning mark, keyed above the desk.",
+  "usageNote": "Use to show a pile-up of countable work waiting in a few named places against a stated limit: documents pending approval by department, open tickets by support team, unprocessed invoices by region, applications waiting by programme, unread reports by desk. Every count must be a whole number of items with one stated bundle size. Not for amounts that are not counts, more than twelve bundles in one stack, negative or zero counts, or time series.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-paper-stacks-pending-documents.jsx",
+  "publication": {
+    "runId": "20261210T202732004Z-e7156af1aabb",
+    "reviewId": "20261210T203125848Z-815f98b49b61",
+    "draftSha256": "51db81394a7d9b945178fc5463b9dcb9ea34f8968dda99950fda5cae1c543b6f",
+    "fontId": "inter"
+  }
+}

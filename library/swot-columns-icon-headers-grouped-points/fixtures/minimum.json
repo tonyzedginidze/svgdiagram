@@ -1,0 +1,26 @@
+{
+  "strengths": {
+    "points": [
+      "A",
+      "B"
+    ]
+  },
+  "weaknesses": {
+    "points": [
+      "C",
+      "D"
+    ]
+  },
+  "opportunities": {
+    "points": [
+      "E",
+      "F"
+    ]
+  },
+  "threats": {
+    "points": [
+      "G",
+      "H"
+    ]
+  }
+}

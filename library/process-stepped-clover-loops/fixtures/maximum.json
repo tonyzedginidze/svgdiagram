@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative regional rollout assessment for a fictional weekly delivery network",
+  "subtext": "The fictional weekly team records regional rollout results across the region before handing ownership to the local team.",
+  "stages": [
+    {
+      "label": "Weekly scope measurement",
+      "description": "Define existing handoff records with the team to identify adjustments for the next regional service rollout.",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "Weekly design benchmarks",
+      "description": "Plan existing handoff records with team leads to identify adjustments for the next regional service rollout.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "label": "Weekly prepare reporting",
+      "description": "Test the operating plan with team leads before the group confirms responsibilities for the regional rollout.",
+      "icon": "tabler:activity"
+    },
+    {
+      "label": "Monthly pilot benchmarks",
+      "description": "Measure operating rules with team leads before the group confirms responsibilities for the regional rollout.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Weekly validate forecast",
+      "description": "Launch readiness checks with team leads before the group confirms responsibilities for the regional rollout.",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

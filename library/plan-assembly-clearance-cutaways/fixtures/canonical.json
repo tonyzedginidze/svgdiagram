@@ -1,0 +1,30 @@
+{
+  "title": "The insert fits at nominal size but can bind at the tight limit",
+  "subtext": "Illustrative fit check · one linear stack across the enclosure opening",
+  "unit": "mm",
+  "opening": {
+    "minimum": 107,
+    "nominal": 110,
+    "maximum": 113
+  },
+  "parts": [
+    {
+      "label": "Spacer",
+      "minimum": 16,
+      "nominal": 18,
+      "maximum": 20
+    },
+    {
+      "label": "Main insert",
+      "minimum": 46,
+      "nominal": 48,
+      "maximum": 50
+    },
+    {
+      "label": "Retainer",
+      "minimum": 38,
+      "nominal": 40,
+      "maximum": 42
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Aisle C pallet positions in use à Zürich",
+  "subtext": "Loaded positions against each zone's capacity at Monday's stock count à Łódź",
+  "unit": "Équipe à İzmir",
+  "valueLabel": "Loaded à Québec",
+  "remainingLabel": "Free à Genève",
+  "resources": [
+    {
+      "label": "Ambient grocery à Liège",
+      "capacity": 10,
+      "value": 9
+    },
+    {
+      "label": "Household goods à Malmö",
+      "capacity": 8,
+      "value": 5
+    },
+    {
+      "label": "Seasonal stock à Bogotá",
+      "capacity": 6,
+      "value": 2
+    },
+    {
+      "label": "Returns hold à Kraków",
+      "capacity": 4,
+      "value": 4
+    }
+  ]
+}

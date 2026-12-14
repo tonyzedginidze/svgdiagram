@@ -1,0 +1,34 @@
+{
+  "title": "Illustrative regional service network plan for a fictional team delivery network",
+  "subtext": "The fictional weekly team records regional service network results across the region before updating the operating plan.",
+  "hub": {
+    "label": "Weekly access review",
+    "icon": "tabler:layers-linked"
+  },
+  "rings": [
+    {
+      "label": "Weekly access plan",
+      "title": "Service readiness assessment",
+      "description": "Improve regional delivery requirements with the team before handing ownership to the local team.",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "Service benchmarks",
+      "title": "Monthly support coordination",
+      "description": "Support the pilot with team leads to identify adjustments for the next regional service rollout.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Support priorities",
+      "title": "Monthly delivery preparation",
+      "description": "Plan readiness checks with team leads before confirming launch readiness with the site managers.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "label": "Delivery readiness",
+      "title": "Quarterly training procedure",
+      "description": "Monitor service priorities with team leads before the team reports results to the project board.",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "title": "Informationssicherheitsmanagement",
+  "subtext": "Informationssicherheitsmanagement",
+  "tracks": [
+    {
+      "id": "interoperability",
+      "title": "Qualitätsverbesserung"
+    },
+    {
+      "id": "institutionalization",
+      "title": "Veränderungsmanagement"
+    }
+  ],
+  "stages": [
+    {
+      "id": "interoperability",
+      "title": "Qualitätsverbesserung"
+    },
+    {
+      "id": "institutionalization",
+      "title": "Veränderungsmanagement"
+    },
+    {
+      "id": "internationalization",
+      "title": "Kundenrückgewinnung"
+    },
+    {
+      "id": "counterinterpretatio",
+      "title": "Wissensmanagement"
+    },
+    {
+      "id": "cross-functional",
+      "title": "Interoperability"
+    }
+  ],
+  "tasks": [
+    {
+      "group": "interoperability",
+      "stage": "interoperability",
+      "title": "Informationssicherheitsmanagement"
+    },
+    {
+      "group": "institutionalization",
+      "stage": "interoperability",
+      "title": "Verantwortungsübertragung"
+    },
+    {
+      "group": "interoperability",
+      "stage": "institutionalization",
+      "title": "Qualitätsverbesserung"
+    },
+    {
+      "group": "institutionalization",
+      "stage": "institutionalization",
+      "title": "Veränderungsmanagement"
+    },
+    {
+      "group": "interoperability",
+      "stage": "internationalization",
+      "title": "Kundenrückgewinnung"
+    },
+    {
+      "group": "institutionalization",
+      "stage": "internationalization",
+      "title": "Wissensmanagement"
+    },
+    {
+      "group": "interoperability",
+      "stage": "counterinterpretatio",
+      "title": "Interoperability"
+    },
+    {
+      "group": "institutionalization",
+      "stage": "counterinterpretatio",
+      "title": "Institutionalization"
+    },
+    {
+      "group": "interoperability",
+      "stage": "cross-functional",
+      "title": "Internationalization"
+    },
+    {
+      "group": "institutionalization",
+      "stage": "cross-functional",
+      "title": "Counterinterpretation"
+    }
+  ]
+}

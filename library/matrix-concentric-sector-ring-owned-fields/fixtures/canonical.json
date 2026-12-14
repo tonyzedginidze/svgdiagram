@@ -1,0 +1,73 @@
+{
+  "title": "One service, three offers",
+  "center": "Care model",
+  "rows": [
+    {
+      "name": "Access"
+    },
+    {
+      "name": "Response"
+    },
+    {
+      "name": "Guidance"
+    }
+  ],
+  "columns": [
+    {
+      "name": "Essential"
+    },
+    {
+      "name": "Plus"
+    },
+    {
+      "name": "Partner"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "label": "Guides"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "label": "Chat"
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "label": "Advisor"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "label": "Weekdays"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "label": "Priority"
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "label": "Direct"
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "label": "Self-service"
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "label": "Workshops"
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "label": "Coaching"
+    }
+  ]
+}

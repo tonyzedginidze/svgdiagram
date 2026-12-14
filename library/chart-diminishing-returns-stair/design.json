@@ -1,0 +1,17 @@
+{
+  "id": "chart-diminishing-returns-stair",
+  "title": "Chart · projected staircase climbing away · equal spend runs · each rise a slab as tall as that step's gain · dashed hurdle rise per step · ghost shortfall above steps below the return hurdle · stop post on the spend floor",
+  "description": "One solid staircase climbs into the depth from front left to back right. Every step has the same run, one equal spend increment, and a cap slab as tall as the outcome that increment added, so the caps visibly thin as returns diminish; the pale body under each cap carries the earlier gains. A dashed rim marks the rise each step needs to meet the supplied minimum return; steps that fall short show the missing volume as a dashed ghost and a neutral cap. Each riser carries its gain and derived return, the right floor edge carries cumulative spend, and a post stands at the derived stop point after the last step that meets the minimum.",
+  "usageNote": "Use for equal increments of money spent and the cumulative outcome they bought, in the same monetary unit: added media spend against incremental revenue, sales hires against gross margin, rounds of discounting against profit, capacity added against contribution. The outcome starts at zero before the first increment and never falls. Not for unequal increments, outcomes in a different unit from the spend, or series that decline.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-diminishing-returns-stair.jsx",
+  "publication": {
+    "runId": "20261212T101154481Z-c8572753b3ca",
+    "reviewId": "20261212T101349347Z-b835a4ba689a",
+    "draftSha256": "b2cf411bfe8d783681b584564035735d5b3be4515c30da7d34f839e2c5530f79",
+    "fontId": "inter"
+  }
+}

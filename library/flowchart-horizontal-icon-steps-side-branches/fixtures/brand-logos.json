@@ -1,0 +1,84 @@
+{
+  "title": "Release pipeline",
+  "nodes": [
+    {
+      "id": "push",
+      "label": "Push to main",
+      "kind": "start",
+      "icon": "thesvg-color:github-light"
+    },
+    {
+      "id": "tests",
+      "label": "Run the test suite",
+      "kind": "process",
+      "icon": "tabler:test-pipe"
+    },
+    {
+      "id": "green",
+      "label": "Tests green?",
+      "kind": "decision"
+    },
+    {
+      "id": "slack",
+      "label": "Alert the author in Slack",
+      "kind": "process",
+      "icon": "thesvg-color:slack"
+    },
+    {
+      "id": "blocked",
+      "label": "Release blocked",
+      "kind": "end",
+      "icon": "tabler:ban"
+    },
+    {
+      "id": "image",
+      "label": "Build the Docker image",
+      "kind": "process",
+      "icon": "thesvg-color:docker"
+    },
+    {
+      "id": "deploy",
+      "label": "Deploy on Vercel",
+      "kind": "process",
+      "icon": "thesvg-color:vercel-light"
+    },
+    {
+      "id": "live",
+      "label": "Live in production",
+      "kind": "end",
+      "icon": "tabler:rocket"
+    }
+  ],
+  "edges": [
+    {
+      "from": "push",
+      "to": "tests"
+    },
+    {
+      "from": "tests",
+      "to": "green"
+    },
+    {
+      "from": "green",
+      "to": "image",
+      "label": "Pass"
+    },
+    {
+      "from": "green",
+      "to": "slack",
+      "label": "Fail"
+    },
+    {
+      "from": "slack",
+      "to": "blocked"
+    },
+    {
+      "from": "image",
+      "to": "deploy"
+    },
+    {
+      "from": "deploy",
+      "to": "live"
+    }
+  ]
+}

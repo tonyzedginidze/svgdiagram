@@ -1,0 +1,17 @@
+{
+  "id": "roadmap-winding-path-alternating-labels",
+  "title": "Roadmap · winding road · milestone markers · labels alternating above and below · optional dates",
+  "description": "A pale winding road with a dashed center line that curves up and down from left to right, with a marker at each milestone; each milestone's optional date, bold title, and short description sit above the road for upper milestones and below it for lower ones.",
+  "usageNote": "Use for three to seven milestones on the way to a goal, such as a product's path to launch, a growth plan, a learning path, or a customer's journey to adoption, with or without dates. Not for dense schedules, comparisons, hierarchies, or cycles that repeat.",
+  "categories": [
+    "roadmap",
+    "timeline"
+  ],
+  "sourceFile": "roadmap-winding-path-alternating-labels.jsx",
+  "publication": {
+    "runId": "20261005T151409600Z-a53c3f344e9a",
+    "reviewId": "20261005T184458635Z-562a3effa3da",
+    "draftSha256": "bb7921f2686f350601a2b9d787b341ae7e05be68e92a3db45fe78fa96cee2f1f",
+    "fontId": "inter"
+  }
+}

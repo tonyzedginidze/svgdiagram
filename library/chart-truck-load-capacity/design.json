@@ -1,0 +1,17 @@
+{
+  "id": "chart-truck-load-capacity",
+  "title": "Chart · trucks on one shared scale · trailer length drawn to capacity · cargo cells loaded to the exact amount · utilisation beside",
+  "description": "Three to five side-view trucks start their cargo holds on one line, each a cab with window, mirror, bumper and wheel arch, a chassis rail, fuel tank, wheels with rims and hubs, and a box body whose hold is exactly as long as its capacity on a shared scale. Ribs divide the hold into equal cargo cells; crates on pallets fill the cells from the cab end to exactly the supplied load, a partly used cell filled for its share. Each row names the item on the left and gives the derived utilisation and the load against capacity in one aligned column on the right, with a key for the cell size.",
+  "usageNote": "Use to compare how full several resources are when each has its own capacity in one counted unit: pallets per route or vehicle, story points committed per team against capacity, seats sold per flight or bus, beds occupied per ward, parcels per depot. Hold lengths compare capacities and filled cells compare loads, so a big half-empty truck and a small full one read at a glance. Utilisation is derived from load and capacity. Not for loads above capacity, non-integer amounts, capacities under fifteen percent of the largest, more than five items, or trends over time.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-truck-load-capacity.jsx",
+  "publication": {
+    "runId": "20261128T211236758Z-1b56c14eebc5",
+    "reviewId": "20261128T212058522Z-a2f29d0a2164",
+    "draftSha256": "911c675c9c75393d3e61d3924798e568c0074a4d3e8a93435de66e70ead4b3d9",
+    "fontId": "inter"
+  }
+}

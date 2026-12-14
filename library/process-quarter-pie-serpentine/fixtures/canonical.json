@@ -1,0 +1,46 @@
+{
+  "title": "Product go-to-market cycle (illustrative)",
+  "subtext": "Eight paired execution steps across four serpentine milestones from launch trigger to sustained growth",
+  "subject": {
+    "title": "Market Trigger",
+    "description": "Customer demand signals and competitive gaps initiate a structured four-phase launch sequence."
+  },
+  "outcome": {
+    "title": "Sustained Growth",
+    "description": "Repeatable acquisition, retention telemetry, and expansion playbooks compound quarterly revenue."
+  },
+  "steps": [
+    {
+      "label": "Market Research",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Offer Scope",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Core Build",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "Pilot QA",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Go Live",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Sales Enable",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Track KPIs",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Scale Up",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

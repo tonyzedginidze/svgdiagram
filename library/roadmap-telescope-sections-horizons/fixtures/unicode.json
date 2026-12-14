@@ -1,0 +1,41 @@
+{
+  "title": "Analytics platform roadmap · Zürich",
+  "subtext": "Horizons drawn to scale from today · Łódź",
+  "durationUnit": "months",
+  "horizons": [
+    {
+      "name": "Now · Zürich",
+      "duration": 3,
+      "points": [
+        "Self-serve dashboards · Zürich",
+        "Warehouse cost alerts · Łódź",
+        "SSO for all workspaces · İzmir"
+      ]
+    },
+    {
+      "name": "Next · Łódź",
+      "duration": 6,
+      "points": [
+        "Semantic metrics layer · Zürich",
+        "Embedded reports · Łódź",
+        "Row-level permissions · İzmir"
+      ]
+    },
+    {
+      "name": "Later · İzmir",
+      "duration": 9,
+      "points": [
+        "Natural-language queries · Zürich",
+        "Forecasting models · Łódź"
+      ]
+    },
+    {
+      "name": "Vision · Québec",
+      "duration": 18,
+      "points": [
+        "Real-time event streams · Zürich",
+        "Partner data marketplace · Łódź"
+      ]
+    }
+  ]
+}

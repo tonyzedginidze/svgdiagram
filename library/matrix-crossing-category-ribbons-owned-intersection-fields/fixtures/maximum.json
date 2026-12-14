@@ -1,0 +1,46 @@
+{
+  "title": "Illustrative example of our activities and relationship supporting key decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "rows": [
+    {
+      "id": "record-00000000001",
+      "name": "Customer communication"
+    },
+    {
+      "id": "record-00000000002",
+      "name": "Operational scheduling"
+    }
+  ],
+  "columns": [
+    {
+      "id": "record-00000000003",
+      "name": "Customer communication"
+    },
+    {
+      "id": "record-00000000004",
+      "name": "Operational scheduling"
+    }
+  ],
+  "cells": [
+    {
+      "row": "record-00000000001",
+      "column": "record-00000000003",
+      "label": "Gather feedback from service customers"
+    },
+    {
+      "row": "record-00000000001",
+      "column": "record-00000000004",
+      "label": "Build and operate the proposed service"
+    },
+    {
+      "row": "record-00000000002",
+      "column": "record-00000000003",
+      "label": "Gather feedback from service customers"
+    },
+    {
+      "row": "record-00000000002",
+      "column": "record-00000000004",
+      "label": "Build and operate the proposed service"
+    }
+  ]
+}

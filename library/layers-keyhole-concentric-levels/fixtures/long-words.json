@@ -1,0 +1,31 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "hub": {
+    "label": "Platform-modernization",
+    "description": "Platform-modernization",
+    "icon": "tabler:database"
+  },
+  "rings": [
+    {
+      "label": "Sicherheitsüberprüfung",
+      "description": "Sicherheitsüberprüfung"
+    },
+    {
+      "label": "Arbeitsplatzgestaltung",
+      "description": "Arbeitsplatzgestaltung"
+    },
+    {
+      "label": "Service-level/targets",
+      "description": "Service-level/targets"
+    },
+    {
+      "label": "Zuständigkeitsbereich",
+      "description": "Zuständigkeitsbereich"
+    },
+    {
+      "label": "Under-representation",
+      "description": "Under-representation"
+    }
+  ]
+}

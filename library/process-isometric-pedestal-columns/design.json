@@ -1,0 +1,16 @@
+{
+  "id": "process-isometric-pedestal-columns",
+  "title": "Process · isometric 3D pedestal columns · projected top numerals · tinted light risers",
+  "description": "Three to five true 30-degree isometric 3D square pedestal blocks aligned in a horizontal row, each with three lit faces, floor cast and contact shadows, an isometric-projected step numeral on its diamond top face, and a vertical tinted gradient light column rising above it to frame an icon badge, title, and concise description.",
+  "usageNote": "Use for a three-to-five step sequential process, blueprint, or phased rollout where each stage stands on its own architectural milestone pedestal (optionally scaling pedestal heights proportionally to numeric values). Not for branching workflows, cycles, or dense text tables.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-isometric-pedestal-columns.jsx",
+  "publication": {
+    "runId": "20261201T213146399Z-e2f3aed75734",
+    "reviewId": "20261201T213829318Z-15ffb06757d3",
+    "draftSha256": "08ad5cc2e01c87726eaa93222015f5b90bb4c4994807ee8f254000621e78f39f",
+    "fontId": "inter"
+  }
+}

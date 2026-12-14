@@ -1,0 +1,24 @@
+{
+  "title": "Example workshop: developer journey",
+  "subtext": "Illustrative observations supplied for this exercise",
+  "stages": [
+    {
+      "title": "Search with Google",
+      "icon": "thesvg-color:google",
+      "action": "Searches for a sample project.",
+      "thought": "Which example fits this task?"
+    },
+    {
+      "title": "Explore GitHub",
+      "icon": "thesvg-color:github-light",
+      "action": "Opens a repository and reads its setup notes.",
+      "thought": "I want to try the example locally."
+    },
+    {
+      "title": "Ask in Discord",
+      "icon": "thesvg-color:discord",
+      "action": "Posts a question in the project community.",
+      "opportunity": "Link the question to the relevant setup notes."
+    }
+  ]
+}

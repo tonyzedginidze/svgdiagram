@@ -1,0 +1,30 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "From signed contract to a team that runs on its own",
+  "steps": [
+    {
+      "title": "Review results with the team",
+      "description": "Record the decisions and evidence needed to make the next review productive with the team."
+    },
+    {
+      "title": "Review results before launch",
+      "description": "Record the decisions and evidence needed to make the next review productive before launch."
+    },
+    {
+      "title": "Review operating costs today",
+      "description": "Ask delivery teams to share recent examples and explain what made them work with the team."
+    },
+    {
+      "title": "Review quarterly projections",
+      "description": "Ask delivery teams to share recent examples and explain what made them work before launch."
+    },
+    {
+      "title": "Track goals during the trial",
+      "description": "Show which activities contributed to the result and which still need review with the team."
+    },
+    {
+      "title": "Track risks during the trial",
+      "description": "Show which activities contributed to the result and which still need review before launch."
+    }
+  ]
+}

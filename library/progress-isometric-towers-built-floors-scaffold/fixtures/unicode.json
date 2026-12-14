@@ -1,0 +1,31 @@
+{
+  "title": "Platform build-out by team · Zürich",
+  "subtext": "Features shipped against the plan for this year · Łódź",
+  "unit": "features",
+  "towers": [
+    {
+      "name": "Payments · Zürich",
+      "actualCount": 18,
+      "plannedCount": 24,
+      "description": "Refunds and payouts ship next · Zürich"
+    },
+    {
+      "name": "Search · Łódź",
+      "actualCount": 6,
+      "plannedCount": 20,
+      "description": "Index rebuild held up two releases · Łódź"
+    },
+    {
+      "name": "Mobile app · İzmir",
+      "actualCount": 14,
+      "plannedCount": 16,
+      "description": "Offline mode is in beta · İzmir"
+    },
+    {
+      "name": "Analytics · Québec",
+      "actualCount": 9,
+      "plannedCount": 12,
+      "description": "Dashboards due in the next sprint · Québec"
+    }
+  ]
+}

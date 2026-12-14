@@ -1,0 +1,26 @@
+{
+  "title": "Customer value maturity hierarchy (illustrative)",
+  "subtext": "Four nested capability layers narrowing from broad market reach to enduring advocacy",
+  "levels": [
+    {
+      "label": "Awareness",
+      "title": "Market Reach",
+      "description": "Build category visibility through targeted content, partner ecosystems, and referrals."
+    },
+    {
+      "label": "Activation",
+      "title": "First Value",
+      "description": "Guide new teams to a measurable workflow win within their first week of setup."
+    },
+    {
+      "label": "Retention",
+      "title": "Habitual Usage",
+      "description": "Embed automated daily workflows and executive reporting across core departments."
+    },
+    {
+      "label": "Advocacy",
+      "title": "Organic Growth",
+      "description": "Turn champion accounts into case studies, community references, and expansion seats."
+    }
+  ]
+}

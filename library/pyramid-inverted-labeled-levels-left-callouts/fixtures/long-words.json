@@ -1,0 +1,17 @@
+{
+  "title": "Informationssicherheit im Unternehmen",
+  "levels": [
+    {
+      "title": "Sicherheitsverantwortung",
+      "description": "Informationssicherheitsregeln bestimmen die übergeordneten Ziele des Unternehmens."
+    },
+    {
+      "title": "Datensicherungsverfahren",
+      "description": "Wiederherstellungsverfahren beschreiben den Schutz gespeicherter Informationen."
+    },
+    {
+      "title": "Benutzerverwaltung",
+      "description": "Zugriffsberechtigungen regeln den Zugang zu einzelnen Anwendungen."
+    }
+  ]
+}

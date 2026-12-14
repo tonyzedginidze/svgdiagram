@@ -1,0 +1,40 @@
+{
+  "title": "Illustrative project records",
+  "subtext": "The labels and timing are fictional.",
+  "receivedDate": "2028-02-24",
+  "workingDaysDue": 6,
+  "calendars": [
+    {
+      "name": "Bereitschaftsplanung",
+      "workingWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "Ressourcenverwaltung",
+      "workingWeekdays": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "closures": [
+    {
+      "group": "Bereitschaftsplanung",
+      "date": "2028-02-29",
+      "label": "Wartungsvorbereitung"
+    },
+    {
+      "group": "Ressourcenverwaltung",
+      "date": "2028-03-04",
+      "label": "Dienstbesprechung"
+    }
+  ]
+}

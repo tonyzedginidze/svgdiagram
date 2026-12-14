@@ -1,0 +1,17 @@
+{
+  "id": "chart-bump-race-braided-lanes",
+  "title": "Chart · bump race · braided ribbon lanes · climbers cross in front · rank and value markers · finish standing and places moved",
+  "description": "Three to six named lanes run left to right across three to six periods as thick ribbons on one race panel. Each lane's height at a period is its rank derived from the supplied values (rank 1 on top); between periods the ribbons braid, and where two swap the climbing lane passes in front with a panel-colored gap edge and a soft shadow on the lane beneath. Every period carries a rank marker with the supplied value beside it; names sit at the start line behind subtle chevrons, a checkered finish line closes the race, and each lane ends in its final rank and the places it gained or lost since the first period.",
+  "usageNote": "Use for how the order of three to six named competitors changes over three to six periods when one value per period decides the rank: sales regions by bookings, products by downloads, brands by market share, teams by points, funds by return, candidates by poll share. Ranks are derived from the values and the direction stated as better, so ties are rejected rather than broken. Lane height shows order only, not the size of the gaps between values. Not for exact value trends on a scale, more than six competitors or periods, or data with tied or missing values.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-bump-race-braided-lanes.jsx",
+  "publication": {
+    "runId": "20261128T160412143Z-93482a2c5693",
+    "reviewId": "20261128T163319761Z-0f2025dab407",
+    "draftSha256": "95b80686649dcea9296a246feab2e086987d274309548a3fae5608b6cad9219f",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-diagonal-slices-rows",
+  "title": "Pyramid · diagonal paper slices folded into rows · crease lips · index end blocks · optional value-scaled widths · base icons",
+  "description": "An equilateral triangle cut into four to seven parallel diagonal strips, each rising from the base parallel to the right edge. At the left edge every strip folds over a rolled crease and turns exactly horizontal, keeping its width: its folded flap lies over its own slice, tucks under the next slice, and leaves the triangle's right edge as a row carrying the level's title, description, optional value and a large index number on a darker end block. Optional icons sit in badges at the slice bases. With values, each strip's width along the base and as its row is to scale.",
+  "usageNote": "Use for four to seven levels that build on each other from a foundation to an apex, read as a pyramid and as a list at once: a data or technology capability stack, a strategy from foundations to decisions, a maturity or skills hierarchy, a needs hierarchy, or budget, effort or headcount split across dependent layers. Supplied positive values (for every level or none, each at least 10% of the total) set strip widths to scale; without them strips are equal and show order only. Not for cycles, branching hierarchies, independent categories, more than seven levels or values below a tenth of the total.",
+  "categories": [
+    "pyramid",
+    "layers"
+  ],
+  "sourceFile": "pyramid-diagonal-slices-rows.jsx",
+  "publication": {
+    "runId": "20261205T170403860Z-3a03c424e850",
+    "reviewId": "20261205T173404937Z-5a3309b24aaa",
+    "draftSha256": "45aa40510d45f6f7ce203abc0c5b53f5fce8a7096d38082b8408da6f71570b43",
+    "fontId": "inter"
+  }
+}

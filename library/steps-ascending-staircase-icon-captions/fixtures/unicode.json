@@ -1,0 +1,26 @@
+{
+  "title": "Karrierestufen in Zürich, Łódź und İzmir",
+  "subtext": "Parcours des ingénieurs · été 2026",
+  "steps": [
+    {
+      "title": "Einstieg in Zürich",
+      "description": "Erste Projekte mit Mentorin Müller, Fokus auf Qualität.",
+      "icon": "tabler:school"
+    },
+    {
+      "title": "Specjalista w Łodzi",
+      "description": "Verantwortung für Module, Austausch mit Kraków.",
+      "icon": "tabler:tools"
+    },
+    {
+      "title": "Architecte à İzmir",
+      "description": "Conçoit les systèmes pour toute la région Égée.",
+      "icon": "tabler:building"
+    },
+    {
+      "title": "Direktorin",
+      "description": "Führt die Teams in Zürich, Gdańsk und Genève.",
+      "icon": "tabler:crown"
+    }
+  ]
+}

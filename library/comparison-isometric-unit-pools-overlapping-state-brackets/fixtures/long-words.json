@@ -1,0 +1,22 @@
+{
+  "beforeLabel": "Mitarbeiterentwicklung",
+  "afterLabel": "Unternehmensentwicklung",
+  "unit": "Geschäftspartner",
+  "groups": [
+    {
+      "kind": "removed",
+      "name": "Bestandsveränderungen",
+      "value": 3
+    },
+    {
+      "kind": "retained",
+      "name": "Weiterbildungsangebote",
+      "value": 12
+    },
+    {
+      "kind": "added",
+      "name": "Kooperationsnetzwerke",
+      "value": 4
+    }
+  ]
+}

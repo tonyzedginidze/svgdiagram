@@ -1,0 +1,25 @@
+{
+  "title": "Smaller share of a bigger market with results measured against the approved goal",
+  "subtext": "Global workflow-automation software spend and Northwind's share to inform the next review before the start of the pilot.",
+  "valueLabel": "Key market operation",
+  "partLabel": "Key northwind review",
+  "prefix": "USD",
+  "unit": "Shared b",
+  "periods": [
+    {
+      "label": "Key 2023 release",
+      "value": 10000,
+      "sharePercent": 60
+    },
+    {
+      "label": "Key 2025 release",
+      "value": 20000,
+      "sharePercent": 45
+    },
+    {
+      "label": "Key 2027 release",
+      "value": 30000,
+      "sharePercent": 30
+    }
+  ]
+}

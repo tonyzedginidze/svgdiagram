@@ -1,0 +1,26 @@
+{
+  "title": "Our operating model for product-led growth for growth teams in our latest review",
+  "subtext": "Acquisition, activation, retention and expansion depend on work across the whole product team at the end of the quarter.",
+  "pillars": [
+    {
+      "title": "Acquisition coordination",
+      "description": "Portfolio leads set priorities for acquisition coordination for the next planning cycle.",
+      "icon": "tabler:magnet"
+    },
+    {
+      "title": "Regional activation team",
+      "description": "Guide new workspaces to their first shared outcome within minutes of signup every month.",
+      "icon": "tabler:bolt"
+    },
+    {
+      "title": "Regional retention model",
+      "description": "Portfolio leads set priorities for regional retention model for the next planning cycle.",
+      "icon": "tabler:repeat"
+    },
+    {
+      "title": "Regional expansion model",
+      "description": "Portfolio leads set priorities for regional expansion model for the next planning cycle.",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

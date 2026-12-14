@@ -1,0 +1,17 @@
+{
+  "id": "ternary-triangle-proportional-points-side-key",
+  "title": "Ternary · proportional triangle · numbered compositions · percentage key",
+  "description": "Three-component percentage observations at exact barycentric positions inside an equilateral triangle, with a numbered side key.",
+  "usageNote": "Use for supplied three-part percentages totaling 100, including pure components and coincident compositions. Framework triangle cards show three concepts without quantities; this is a quantitative triangle variation. Donuts compare parts of one composition; this compares several compositions. Not for incomplete shares, raw unconstrained amounts, a hierarchy or inferred trade-offs.",
+  "categories": [
+    "chart",
+    "framework"
+  ],
+  "sourceFile": "ternary-triangle-proportional-points-side-key.jsx",
+  "publication": {
+    "runId": "20261011T063152556Z-a570f5beacb1",
+    "reviewId": "20261011T073242240Z-cf2a7a4a6c70",
+    "draftSha256": "49cff3bc9bff6998d1042d3814a80973aa89b1d8cae5a6c8ff5733cca0e2c90a",
+    "fontId": "inter"
+  }
+}

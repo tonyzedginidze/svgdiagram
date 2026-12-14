@@ -1,0 +1,39 @@
+{
+  "title": "Supplied conference profiles",
+  "people": [
+    {
+      "name": "Ines Duarte",
+      "role": "Keynote speaker",
+      "description": "Presents the supplied research workshop.",
+      "tags": [
+        "Design systems",
+        "Accessibility",
+        "Tokens"
+      ]
+    },
+    {
+      "name": "Kwame Mensah",
+      "role": "Engineering director",
+      "tags": []
+    },
+    {
+      "name": "Yuki Tanaka",
+      "role": "Researcher",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "name": "Anna Weber",
+      "role": "Professor",
+      "description": "Leads the supplied teaching session."
+    },
+    {
+      "name": "Omar Haddad",
+      "role": "Founder",
+      "tags": [
+        "Startups"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Illustrative service investment areas plan for a fictional team delivery network",
+  "subtext": "The fictional weekly team records service investment areas results across the region before updating the operating plan.",
+  "quadrants": [
+    {
+      "title": "Weekly support procedure",
+      "description": "Review customer feedback with the team before committing to the revised launch plan.",
+      "icon": "tabler:cpu",
+      "value": 240
+    },
+    {
+      "title": "Weekly platform briefing",
+      "description": "Improve service priorities with the team before handing ownership to the local team.",
+      "icon": "tabler:sparkles",
+      "value": 264
+    },
+    {
+      "title": "Weekly training handover",
+      "description": "Support the service checklist with the team before confirming the next rollout date.",
+      "icon": "tabler:shield-lock",
+      "value": 288
+    },
+    {
+      "title": "Weekly network readiness",
+      "description": "Plan customer feedback with team leads before committing to the revised launch plan.",
+      "icon": "tabler:plug-connected",
+      "value": 312
+    }
+  ],
+  "prefix": "Budget US$",
+  "suffix": "each year."
+}

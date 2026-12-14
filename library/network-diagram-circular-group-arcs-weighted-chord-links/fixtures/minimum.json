@@ -1,0 +1,62 @@
+{
+  "valueLabel": "A",
+  "nodes": [
+    {
+      "id": "C",
+      "name": "C",
+      "group": "B"
+    },
+    {
+      "id": "D",
+      "name": "D",
+      "group": "B"
+    },
+    {
+      "id": "E",
+      "name": "E",
+      "group": "B"
+    },
+    {
+      "id": "G",
+      "name": "G",
+      "group": "F"
+    },
+    {
+      "id": "H",
+      "name": "H",
+      "group": "F"
+    },
+    {
+      "id": "I",
+      "name": "I",
+      "group": "F"
+    }
+  ],
+  "edges": [
+    {
+      "from": "C",
+      "to": "D",
+      "value": 1
+    },
+    {
+      "from": "D",
+      "to": "E",
+      "value": 1
+    },
+    {
+      "from": "E",
+      "to": "G",
+      "value": 1
+    },
+    {
+      "from": "G",
+      "to": "H",
+      "value": 1
+    },
+    {
+      "from": "H",
+      "to": "I",
+      "value": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "name": "A",
+      "kind": "available"
+    },
+    {
+      "name": "B",
+      "kind": "available"
+    },
+    {
+      "name": "C",
+      "kind": "away"
+    },
+    {
+      "name": "D",
+      "kind": "available"
+    },
+    {
+      "name": "E",
+      "kind": "available"
+    },
+    {
+      "name": "F",
+      "kind": "available"
+    }
+  ],
+  "currentMember": "A",
+  "duration": 1,
+  "durationUnit": "D",
+  "currentLabel": "E",
+  "availableLabel": "F",
+  "awayLabel": "G"
+}

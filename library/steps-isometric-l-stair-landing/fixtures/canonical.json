@@ -1,0 +1,14 @@
+{
+  "title": "From pilot to platform",
+  "subtext": "Two phases, with a pivot after the pilot review",
+  "steps": [
+    { "title": "Discovery", "description": "Interview twelve finance teams about month-end close pain" },
+    { "title": "Prototype", "description": "Clickable reconciliation flow tested with three customers" },
+    { "title": "Pilot", "description": "Run the close with two design partners for one quarter" },
+    { "title": "Pilot review", "description": "Pivot from a point tool to a shared close platform" },
+    { "title": "Platform core", "description": "Shared ledger sync, approvals and audit trail" },
+    { "title": "Integrations", "description": "Connectors for the four most used ERP systems" },
+    { "title": "General release", "description": "Self-serve onboarding and pricing for mid-market teams" }
+  ],
+  "highlight": { "title": "Pilot review" }
+}

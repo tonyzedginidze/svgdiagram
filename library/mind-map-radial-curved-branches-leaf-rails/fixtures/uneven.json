@@ -1,0 +1,39 @@
+{
+  "title": "Map product research topics without filling unknown branches",
+  "topic": "Product research",
+  "branches": [
+    {
+      "label": "Questions",
+      "icon": "tabler:help",
+      "points": [
+        "Adoption barriers"
+      ]
+    },
+    {
+      "label": "Participants",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Methods",
+      "icon": "tabler:search",
+      "points": [
+        "Interviews",
+        "Observed tasks",
+        "Support review"
+      ]
+    },
+    {
+      "label": "Evidence",
+      "icon": "tabler:clipboard",
+      "points": []
+    },
+    {
+      "label": "Decisions",
+      "icon": "tabler:target",
+      "points": [
+        "Adoption barriers",
+        "Open design choices"
+      ]
+    }
+  ]
+}

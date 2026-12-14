@@ -1,0 +1,26 @@
+{
+  "title": "Freytag's narrative arc",
+  "subtext": "Illustrative product turnaround story across five dramatic beats",
+  "stages": [
+    {
+      "label": "Exposition",
+      "description": "Steady niche tool with loyal early teams and slowing growth."
+    },
+    {
+      "label": "Rising action",
+      "description": "Rivals undercut pricing and two flagship accounts threaten churn."
+    },
+    {
+      "label": "Climax",
+      "description": "Founders bet the quarter on a live rebuild before renewal day."
+    },
+    {
+      "label": "Falling action",
+      "description": "Both accounts renew and refer three regional peers into pilot."
+    },
+    {
+      "label": "Resolution",
+      "description": "New platform tier becomes the core engine for steady growth."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Keep the quarter\u2019s decisions on their actual dates",
+  "subtext": "Illustrative product quarter \u00b7 all dates shown, Monday first",
+  "months": [
+    {
+      "start": "2027-01-01",
+      "title": "January"
+    },
+    {
+      "start": "2027-02-01",
+      "title": "February"
+    },
+    {
+      "start": "2027-03-01",
+      "title": "March"
+    }
+  ],
+  "weekdays": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "events": [
+    {
+      "date": "2027-01-12",
+      "title": "Discovery review"
+    },
+    {
+      "date": "2027-01-28",
+      "title": "Scope lock"
+    },
+    {
+      "date": "2027-02-12",
+      "title": "Prototype review"
+    },
+    {
+      "date": "2027-02-25",
+      "title": "User review"
+    },
+    {
+      "date": "2027-03-12",
+      "title": "Pilot starts"
+    },
+    {
+      "date": "2027-03-26",
+      "title": "Launch decision"
+    }
+  ]
+}

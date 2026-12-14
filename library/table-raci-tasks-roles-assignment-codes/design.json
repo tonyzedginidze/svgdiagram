@@ -1,0 +1,17 @@
+{
+  "id": "table-raci-tasks-roles-assignment-codes",
+  "title": "RACI matrix · task rows by role columns · coded assignment marks · per-role totals",
+  "description": "A responsibility matrix of two to twelve tasks, optionally in consecutive groups, against three to eight role columns headed by icons or initials. Each cell carries one code mark: solid accountable, solid inside an accent ring for responsible and accountable, tinted responsible, neutral consulted, an outlined letter for informed and a dash for not involved. Per-role accountable and responsible totals and a letter key close the card.",
+  "usageNote": "Use to show who does, owns, advises on and hears about each piece of work: product or campaign launches, process ownership, governance and approvals, onboarding plans, procurement or incident response. Every task has exactly one accountable role. Not for task schedules or dependencies, reporting lines, or rating options against criteria.",
+  "categories": [
+    "table",
+    "matrix"
+  ],
+  "sourceFile": "table-raci-tasks-roles-assignment-codes.jsx",
+  "publication": {
+    "runId": "20261014T105310547Z-30c7d9d8b59a",
+    "reviewId": "20261014T105420532Z-cbe2e2758761",
+    "draftSha256": "f6fbd148fa34d42d6d72789ce955f71fd95a4525723e1dea015ee4211e228eaf",
+    "fontId": "inter"
+  }
+}

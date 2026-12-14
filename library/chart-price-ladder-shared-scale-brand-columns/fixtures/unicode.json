@@ -1,0 +1,28 @@
+{
+  "title": "Forfaits fibre européens : Łódź, İzmir, Zürich et Brno",
+  "subtext": "Tarifs illustratifs d'opérateurs fictifs, prix mensuels affichés",
+  "valueLabel": "Prix mensuel affiché",
+  "prefix": "€",
+  "groups": [
+    { "name": "Łódzka Sieć Światłowód" },
+    { "name": "İzmir Ağ Hizmetleri" },
+    { "name": "Zürcher Glasfasernetz" },
+    { "name": "Česká Síť Brno" }
+  ],
+  "entries": [
+    { "name": "Pakiet Łącze Domowe", "group": "Łódzka Sieć Światłowód", "price": 19, "tierName": "Podstawowy" },
+    { "name": "Pakiet Szybki Ślimak", "group": "Łódzka Sieć Światłowód", "price": 34, "tierName": "Średni" },
+    { "name": "Sınırsız Başlangıç", "group": "İzmir Ağ Hizmetleri", "price": 15, "tierName": "Ekonomik" },
+    { "name": "Sınırsız Üst Düzey", "group": "İzmir Ağ Hizmetleri", "price": 42, "tierName": "Üstün" },
+    { "name": "Grundangebot Seeblick", "group": "Zürcher Glasfasernetz", "price": 49, "tierName": "Grundstufe" },
+    { "name": "Glasfaser Höchstleistung", "group": "Zürcher Glasfasernetz", "price": 79, "tierName": "Spitzenklasse" },
+    { "name": "Tarif Základní", "group": "Česká Síť Brno", "price": 22, "tierName": "Základní" },
+    { "name": "Tarif Rychlý Plus", "group": "Česká Síť Brno", "price": 38, "tierName": "Rozšířený" }
+  ],
+  "zones": [
+    { "name": "Économique", "start": 10, "end": 30 },
+    { "name": "Intermédiaire", "start": 30, "end": 50 },
+    { "name": "Supérieur", "start": 50, "end": 80 }
+  ],
+  "highlight": { "name": "Zürcher Glasfasernetz" }
+}

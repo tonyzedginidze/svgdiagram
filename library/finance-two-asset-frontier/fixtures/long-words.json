@@ -1,0 +1,17 @@
+{
+  "title": "Portfolio blends across telecommunications and electromechanical sectors",
+  "subtext": "Illustrative expected returns, volatilities and correlation on the same horizon",
+  "assets": [
+    {
+      "label": "Telecommunications debt",
+      "expectedReturn": 2.142857,
+      "volatility": 14.333333
+    },
+    {
+      "label": "Electromechanical stock",
+      "expectedReturn": 7.281251,
+      "volatility": 23.333333
+    }
+  ],
+  "correlation": 0.120987654
+}

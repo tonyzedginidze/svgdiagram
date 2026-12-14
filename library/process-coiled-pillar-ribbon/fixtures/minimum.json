@@ -1,0 +1,54 @@
+{
+  "stages": [
+    {
+      "name": "A",
+      "description": "B"
+    },
+    {
+      "name": "C",
+      "description": "D"
+    },
+    {
+      "name": "E",
+      "description": "F"
+    }
+  ],
+  "steps": [
+    {
+      "stage": "A",
+      "label": "G",
+      "description": "H",
+      "icon": "tabler:bulb"
+    },
+    {
+      "stage": "A",
+      "label": "I",
+      "description": "J",
+      "icon": "tabler:database"
+    },
+    {
+      "stage": "C",
+      "label": "K",
+      "description": "L",
+      "icon": "tabler:target"
+    },
+    {
+      "stage": "C",
+      "label": "M",
+      "description": "N",
+      "icon": "tabler:settings"
+    },
+    {
+      "stage": "E",
+      "label": "O",
+      "description": "P",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "stage": "E",
+      "label": "Q",
+      "description": "R",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:radar-2"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:search"
+    }
+  ]
+}

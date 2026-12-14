@@ -1,0 +1,30 @@
+{
+  "title": "Compatibilité de l’intégration d’İzmir",
+  "subtext": "Exemple fictif pour le réseau de Zürich et l’édition de Łódź",
+  "runtimeVersions": [
+    "Édition de Łódź",
+    "Réseau à Zürich"
+  ],
+  "clientVersions": [
+    "Client d’İzmir",
+    "Bureau d’Évry"
+  ],
+  "adapterVersions": [
+    "Dépôt d’Évry",
+    "Connecteur n°1"
+  ],
+  "supportedCombinations": [
+    {
+      "runtimeVersion": "Édition de Łódź",
+      "clientVersion": "Client d’İzmir",
+      "adapterVersion": "Dépôt d’Évry"
+    },
+    {
+      "runtimeVersion": "Réseau à Zürich",
+      "clientVersion": "Bureau d’Évry",
+      "adapterVersion": "Connecteur n°1"
+    }
+  ],
+  "selectedClient": "Client d’İzmir",
+  "selectedAdapter": "Dépôt d’Évry"
+}

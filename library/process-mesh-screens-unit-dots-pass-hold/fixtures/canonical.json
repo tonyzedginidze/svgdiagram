@@ -1,0 +1,13 @@
+{
+  "title": "Hiring screens for a senior data engineer",
+  "subtext": "Illustrative pipeline · one role, spring hiring round",
+  "unit": "candidates",
+  "markValue": 5,
+  "startCount": 150,
+  "outcomeLabel": "Offers extended",
+  "stages": [
+    { "title": "Résumé screen", "value": 90 },
+    { "title": "Take-home exercise", "value": 45 },
+    { "title": "Panel interview", "value": 15 }
+  ]
+}

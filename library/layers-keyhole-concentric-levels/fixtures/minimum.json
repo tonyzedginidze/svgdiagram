@@ -1,0 +1,20 @@
+{
+  "hub": {
+    "label": "A",
+    "icon": "tabler:database"
+  },
+  "rings": [
+    {
+      "label": "B",
+      "description": "C"
+    },
+    {
+      "label": "D",
+      "description": "E"
+    },
+    {
+      "label": "F",
+      "description": "G"
+    }
+  ]
+}

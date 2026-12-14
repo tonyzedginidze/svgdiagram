@@ -1,0 +1,18 @@
+{
+  "periods": [
+    "A",
+    "B"
+  ],
+  "slots": [
+    "X",
+    "Y"
+  ],
+  "events": [
+    {
+      "label": "Z",
+      "column": 1,
+      "start": 1,
+      "end": 1
+    }
+  ]
+}

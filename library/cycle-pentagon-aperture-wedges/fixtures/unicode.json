@@ -1,0 +1,35 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "hub": {
+    "label": "Zürich",
+    "icon": "tabler:trophy"
+  },
+  "stages": [
+    {
+      "label": "Zürich",
+      "description": "Review work in Zürich.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Łódź",
+      "description": "Review work in Łódź.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "İzmir",
+      "description": "Review work in İzmir.",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "label": "Malmö",
+      "description": "Review work in Malmö.",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Genève",
+      "description": "Review work in Genève.",
+      "icon": "tabler:settings"
+    }
+  ]
+}

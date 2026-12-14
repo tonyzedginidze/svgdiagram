@@ -1,0 +1,50 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "prefix": "Mét",
+  "suffix": "Débit",
+  "budget": 12,
+  "referenceLine": {
+    "value": 1,
+    "label": "Soutien à Liège",
+    "belowLabel": "Comptes à Montréal",
+    "aboveLabel": "Contrôle à Nîmes"
+  },
+  "options": [
+    {
+      "name": "Équipe de Zürich",
+      "values": [
+        7,
+        5
+      ]
+    },
+    {
+      "name": "Dépôt à Łódź",
+      "values": [
+        4,
+        3,
+        2,
+        1.5,
+        1,
+        0.5
+      ]
+    },
+    {
+      "name": "Relève à İzmir",
+      "values": [
+        2,
+        1.5,
+        1.5,
+        1,
+        1,
+        1,
+        0.75,
+        0.75,
+        0.75,
+        0.75,
+        0.5,
+        0.5
+      ]
+    }
+  ]
+}

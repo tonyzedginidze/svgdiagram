@@ -1,0 +1,33 @@
+{
+  "title": "Materialkosten der Spannvorrichtung",
+  "subtext": "Fiktive Stückliste für einen Schlitten",
+  "unit": "EUR",
+  "groups": [
+    {
+      "label": "Spannvorrichtung",
+      "quantity": 3
+    }
+  ],
+  "components": [
+    {
+      "label": "Führungsschienenhalter",
+      "price": 45.125
+    },
+    {
+      "label": "Druckentlastungsventil",
+      "price": 0.0001
+    }
+  ],
+  "allocations": [
+    {
+      "from": "Spannvorrichtung",
+      "to": "Führungsschienenhalter",
+      "quantity": 4
+    },
+    {
+      "from": "Spannvorrichtung",
+      "to": "Druckentlastungsventil",
+      "quantity": 1
+    }
+  ]
+}

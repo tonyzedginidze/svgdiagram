@@ -1,0 +1,52 @@
+{
+  "title": "Intake à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "subject": {
+    "title": "Intake à Zürich",
+    "description": "Le scénario fictif prévoit une phase de contrôle à Łódź."
+  },
+  "outcome": {
+    "title": "Intake à Zürich",
+    "description": "Le scénario fictif prévoit une phase de contrôle à Łódź."
+  },
+  "stages": [
+    {
+      "title": "Intake à Zürich",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Łódź.",
+      "icon": "tabler:seedling",
+      "value": 240
+    },
+    {
+      "title": "Screening à Łódź",
+      "description": "Le scénario fictif prévoit une phase de contrôle à İzmir.",
+      "icon": "tabler:rocket",
+      "value": 264
+    },
+    {
+      "title": "Discovery à İzmir",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Malmö.",
+      "icon": "tabler:users",
+      "value": 288
+    },
+    {
+      "title": "Review à Malmö",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Gdańsk.",
+      "icon": "tabler:briefcase",
+      "value": 312
+    },
+    {
+      "title": "Proposal à Gdańsk",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Québec.",
+      "icon": "tabler:building",
+      "value": 336
+    },
+    {
+      "title": "Approval à Québec",
+      "description": "Le scénario fictif prévoit une phase de contrôle à São Paulo.",
+      "icon": "tabler:world",
+      "value": 360
+    }
+  ],
+  "prefix": "Crédit",
+  "suffix": "à Łódź"
+}

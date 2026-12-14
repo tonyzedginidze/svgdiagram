@@ -1,0 +1,44 @@
+{
+  "stages": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "E",
+      "description": "F",
+      "icon": "tabler:eye"
+    },
+    {
+      "label": "G",
+      "description": "H",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "I",
+      "description": "J",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "K",
+      "description": "L",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "label": "M",
+      "description": "N",
+      "icon": "tabler:filter"
+    },
+    {
+      "label": "O",
+      "description": "P",
+      "icon": "tabler:settings"
+    }
+  ]
+}

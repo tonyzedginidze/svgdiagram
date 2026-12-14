@@ -1,0 +1,41 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "milestones": [
+    {
+      "title": "Markteinführungsphase",
+      "description": "Markteinführungsphase und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:tent",
+      "date": "1 January 2027",
+      "progress": 100
+    },
+    {
+      "title": "Vertriebspartneraufbau",
+      "description": "Vertriebspartneraufbau und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:building-store",
+      "date": "25 August 2027",
+      "progress": 100
+    },
+    {
+      "title": "Großkundeneinführung",
+      "description": "Großkundeneinführung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:binoculars",
+      "date": "2 October 2027",
+      "progress": 63
+    },
+    {
+      "title": "Standorterweiterung",
+      "description": "Standorterweiterung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:mountain",
+      "date": "27 August 2028",
+      "progress": 21
+    },
+    {
+      "title": "Prozessüberwachung",
+      "description": "Abonnentenzielerreichung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:tent",
+      "date": "8 October 2028",
+      "progress": 0
+    }
+  ]
+}

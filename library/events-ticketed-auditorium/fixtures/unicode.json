@@ -1,0 +1,39 @@
+{
+  "title": "Tarifs pour la première à Zürich",
+  "subtext": "Exemple fictif de places numérotées au théâtre",
+  "unit": "CHF",
+  "classes": [
+    {
+      "label": "Carré d’honneur",
+      "price": 90.1
+    },
+    {
+      "label": "Invités de Łódź",
+      "price": 0
+    },
+    {
+      "label": "Balcon d’Évry",
+      "price": 37.25
+    }
+  ],
+  "rows": [
+    {
+      "label": "ÉtageA",
+      "group": "Carré d’honneur",
+      "sideSeats": 3,
+      "centerSeats": 6
+    },
+    {
+      "label": "Entrée",
+      "group": "Invités de Łódź",
+      "sideSeats": 3,
+      "centerSeats": 6
+    },
+    {
+      "label": "ÉtageB",
+      "group": "Balcon d’Évry",
+      "sideSeats": 5,
+      "centerSeats": 8
+    }
+  ]
+}

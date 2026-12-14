@@ -1,0 +1,17 @@
+{
+  "id": "flow-nested-s-arrow-lanes",
+  "title": "Flow · two opposing flows wound into an S round a shared hub · nested concentric arrow lanes with thickness · tails tucked under the other flow · numbered turns · icon badges at the heads · side text columns",
+  "description": "Two flows of one to three constant-width arrow lanes each, wound in an S round a hub badge in a central hole. One flow rises up the left of the hole, turns over the top and runs right; the other drops down the right, turns under the bottom and runs left. Within each flow the lanes are nested: every turn is an exact concentric arc about the shared center, one pitch from its neighbour, and the arrowheads step out one pitch per lane. Each lane's straight tail slips under the other flow's innermost lane, with a quiet contact shade, so the two flows interlock. The lanes are plates with lit tops and shaded sides; each carries its label along its run, an icon badge by its head and its number on its turn. Each flow's name and numbered descriptions sit in a text column in the free corner beside its heads.",
+  "usageNote": "Use for two opposing or reciprocal flows exchanged through one shared center, each with one to three parallel lanes: the supply and demand sides of a marketplace, inbound and outbound logistics, what a team gives and takes, data ingested and served by a platform, requests and responses, sales and service motions. Lane order carries no rank. Not for sequences of steps, a single one-directional flow, more than two parties, or quantities to scale.",
+  "categories": [
+    "comparison",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "flow-nested-s-arrow-lanes.jsx",
+  "publication": {
+    "runId": "20261205T164844273Z-16b8b6649a67",
+    "reviewId": "20261205T173247397Z-2b9441176612",
+    "draftSha256": "e6aaca6b3b8d72c19d70127fed168a95be790b328c89c78fbe3ac8259551ea6a",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Pipeline from sales universe to committed deals",
+  "subtext": "Fictional Q3 enterprise pipeline",
+  "valueLabel": "Accounts",
+  "layers": [
+    { "label": "Sales universe", "value": 1200, "description": "Enterprise accounts in the assigned territory" },
+    { "label": "Qualified", "value": 85, "description": "Accounts with a confirmed budget and buyer" },
+    { "label": "Committed", "value": 0, "description": "No contract signed yet this quarter" }
+  ]
+}

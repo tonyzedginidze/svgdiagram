@@ -1,0 +1,24 @@
+{
+  "title": "Lost accounts carried a smaller share of starting ARR",
+  "subtext": "Illustrative renewals · outcomes classify the opening customer cohort",
+  "countLabel": "Opening accounts",
+  "valueLabel": "Opening ARR",
+  "unit": "USD M",
+  "segments": [
+    {
+      "label": "Renewed intact",
+      "count": 64,
+      "value": 71
+    },
+    {
+      "label": "Downshifted",
+      "count": 18,
+      "value": 20
+    },
+    {
+      "label": "Lost",
+      "count": 18,
+      "value": 9
+    }
+  ]
+}

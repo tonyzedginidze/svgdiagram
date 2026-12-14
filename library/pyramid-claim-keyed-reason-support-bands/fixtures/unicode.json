@@ -1,0 +1,39 @@
+{
+  "title": "Pourquoi ouvrir une antenne à Zürich",
+  "subtext": "Proposition illustrative · raisons et éléments fournis",
+  "subject": {
+    "title": "Une antenne à Zürich rapprocherait l’équipe de ses clients"
+  },
+  "groups": [
+    {
+      "id": "proximité",
+      "title": "Proximité des clients",
+      "description": "Réunions plus fréquentes à Zürich et Genève"
+    },
+    {
+      "id": "recrutement",
+      "title": "Recrutement élargi",
+      "description": "Accès aux talents de Łódź, İzmir et Brno"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "étude",
+      "group": "proximité",
+      "title": "Étude des déplacements",
+      "description": "Résume les trajets prévus vers Zürich"
+    },
+    {
+      "id": "liste",
+      "group": "recrutement",
+      "title": "Liste des écoles partenaires",
+      "description": "Cite les écoles d’ingénieurs à Łódź et İzmir"
+    },
+    {
+      "id": "coûts",
+      "group": "recrutement",
+      "title": "Note sur les coûts d’accueil",
+      "description": "Compare l’accueil des nouveaux employés"
+    }
+  ]
+}

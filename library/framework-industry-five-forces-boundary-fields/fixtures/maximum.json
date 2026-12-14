@@ -1,0 +1,49 @@
+{
+  "title": "Which competitive pressures shape regional craft brewing over the next few years",
+  "subtext": "Fictional discussion hypotheses for a planning workshop: supplied Five Forces roles, without strength scores or a winner",
+  "subject": {
+    "title": "Regional craft beer industry"
+  },
+  "nodes": [
+    {
+      "id": "EN1",
+      "kind": "entrants",
+      "title": "Brewpubs can open using second-hand brewing kits"
+    },
+    {
+      "id": "EN2",
+      "kind": "entrants",
+      "title": "Large brewers launch their own craft-style label"
+    },
+    {
+      "id": "SU1",
+      "kind": "suppliers",
+      "title": "Hop farms sell their best varieties on contracts"
+    },
+    {
+      "id": "SU2",
+      "kind": "suppliers",
+      "title": "Only two can makers supply small brewers locally"
+    },
+    {
+      "id": "BU1",
+      "kind": "buyers",
+      "title": "Supermarkets want deep discounts for shelf space"
+    },
+    {
+      "id": "BU2",
+      "kind": "buyers",
+      "title": "Pubs tied to big groups limit guest beer listing"
+    },
+    {
+      "id": "SU3",
+      "kind": "substitutes",
+      "title": "Low-alcohol drinks and seltzers win young buyers"
+    },
+    {
+      "id": "RI1",
+      "kind": "rivalry",
+      "title": "Many breweries now chase the same taproom guests"
+    }
+  ]
+}

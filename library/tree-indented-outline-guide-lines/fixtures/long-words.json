@@ -1,0 +1,28 @@
+{
+  "title": "Beispiel einer Dokumentationsstruktur",
+  "nodes": [
+    {
+      "id": "handbuch",
+      "label": "Anwendungshandbuch",
+      "description": "Dokumentation einer beispielhaften Fachanwendung"
+    },
+    {
+      "id": "verwaltung",
+      "parent": "handbuch",
+      "label": "Berechtigungsverwaltung",
+      "description": "Zugriffsberechtigungen und Benutzerkonten verwalten"
+    },
+    {
+      "id": "wiederherstellung",
+      "parent": "verwaltung",
+      "label": "Kontowiederherstellung",
+      "description": "Wiederherstellungsverfahren für vorhandene Benutzerkonten"
+    },
+    {
+      "id": "datenbank",
+      "parent": "handbuch",
+      "label": "Datenbankdokumentation",
+      "description": "Datenbanksynchronisation und Datensicherung beschreiben"
+    }
+  ]
+}

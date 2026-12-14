@@ -1,0 +1,136 @@
+{
+  "title": "Vacant space remains across eight floors after every current lease is allocated.",
+  "subtext": "Illustrative building section and rent roll. Each lease is a named suite with a stated floor, rentable area, and expiry.",
+  "floors": [
+    {
+      "label": "Floor level 1",
+      "area": 1400
+    },
+    {
+      "label": "Floor level 2",
+      "area": 1280
+    },
+    {
+      "label": "Floor level 3",
+      "area": 1200
+    },
+    {
+      "label": "Floor level 4",
+      "area": 1160
+    },
+    {
+      "label": "Floor level 5",
+      "area": 1120
+    },
+    {
+      "label": "Floor level 6",
+      "area": 1080
+    },
+    {
+      "label": "Floor level 7",
+      "area": 1040
+    },
+    {
+      "label": "Floor level 8",
+      "area": 1020
+    }
+  ],
+  "leases": [
+    {
+      "label": "Engineering Suite 1010",
+      "floor": "Floor level 1",
+      "area": 500,
+      "expiryYear": 2028
+    },
+    {
+      "label": "Engineering Suite 1011",
+      "floor": "Floor level 1",
+      "area": 410,
+      "expiryYear": 2029
+    },
+    {
+      "label": "Engineering Suite 1020",
+      "floor": "Floor level 2",
+      "area": 505,
+      "expiryYear": 2029
+    },
+    {
+      "label": "Engineering Suite 1021",
+      "floor": "Floor level 2",
+      "area": 415,
+      "expiryYear": 2030
+    },
+    {
+      "label": "Engineering Suite 1030",
+      "floor": "Floor level 3",
+      "area": 510,
+      "expiryYear": 2030
+    },
+    {
+      "label": "Engineering Suite 1031",
+      "floor": "Floor level 3",
+      "area": 420,
+      "expiryYear": 2031
+    },
+    {
+      "label": "Engineering Suite 1040",
+      "floor": "Floor level 4",
+      "area": 515,
+      "expiryYear": 2031
+    },
+    {
+      "label": "Engineering Suite 1041",
+      "floor": "Floor level 4",
+      "area": 425,
+      "expiryYear": 2032
+    },
+    {
+      "label": "Engineering Suite 1050",
+      "floor": "Floor level 5",
+      "area": 520,
+      "expiryYear": 2032
+    },
+    {
+      "label": "Engineering Suite 1051",
+      "floor": "Floor level 5",
+      "area": 430,
+      "expiryYear": 2033
+    },
+    {
+      "label": "Engineering Suite 1060",
+      "floor": "Floor level 6",
+      "area": 525,
+      "expiryYear": 2033
+    },
+    {
+      "label": "Engineering Suite 1061",
+      "floor": "Floor level 6",
+      "area": 435,
+      "expiryYear": 2034
+    },
+    {
+      "label": "Engineering Suite 1070",
+      "floor": "Floor level 7",
+      "area": 530,
+      "expiryYear": 2034
+    },
+    {
+      "label": "Engineering Suite 1071",
+      "floor": "Floor level 7",
+      "area": 440,
+      "expiryYear": 2035
+    },
+    {
+      "label": "Engineering Suite 1080",
+      "floor": "Floor level 8",
+      "area": 535,
+      "expiryYear": 2035
+    },
+    {
+      "label": "Engineering Suite 1081",
+      "floor": "Floor level 8",
+      "area": 445,
+      "expiryYear": 2036
+    }
+  ]
+}

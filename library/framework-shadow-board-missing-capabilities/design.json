@@ -1,0 +1,17 @@
+{
+  "id": "framework-shadow-board-missing-capabilities",
+  "title": "Framework · 5S shadow board · painted tool silhouettes in group zones · solid tools hung where in place · bare outlines where missing · derived zone counts",
+  "description": "A pegboard seen almost face on, divided into painted zones, one per group. Every expected item has a painted tool silhouette under a peg: an item in place hangs there as a solid tool with real thickness, a missing item leaves only the painted outline and an empty peg. Each zone names its group with the derived count of items in place, each slot carries its item's label, and a key names the two states.",
+  "usageNote": "Suits showing which expected items are on hand and which are missing, grouped by area: team capabilities by practice, readiness checklists by workstream, controls or certifications by domain, equipment or licences by site, platform features by module. Needs 2 to 4 groups and 4 to 10 items, each in place or missing. The tool drawn in a slot is only a picture and carries no meaning; slot order is display order only. Not for graded levels, amounts, progress percentages or ordered steps.",
+  "categories": [
+    "framework",
+    "list"
+  ],
+  "sourceFile": "framework-shadow-board-missing-capabilities.jsx",
+  "publication": {
+    "runId": "20261210T203507045Z-482820de6ccb",
+    "reviewId": "20261210T203906203Z-e535de8ddc5a",
+    "draftSha256": "a693c264eb5539e8e040e443c91cbd971c1c643a1169a4645064819e35bf1908",
+    "fontId": "inter"
+  }
+}

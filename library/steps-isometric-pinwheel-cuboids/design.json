@@ -1,0 +1,17 @@
+{
+  "id": "steps-isometric-pinwheel-cuboids",
+  "title": "Steps · isometric 2×2 pinwheel cuboid tower · ascending numbered blocks on neutral pedestals · side callouts with leaders",
+  "description": "Four solid isometric cuboid steps arranged in a compact 2×2 pinwheel grid, climbing counter-clockwise from front (01) to left (02), right (03), and back (04). Each colored block shares one slab thickness and rises one uniform step above the last over a quiet neutral architectural pedestal and a shared floor contact shadow. Zero-padded numerals lie flat on each top diamond face, and left and right callout columns pair a numbered pill, title, and description with horizontal leaders anchored by markers to each step's outer edge.",
+  "usageNote": "Use for exactly four progressive stages, maturity levels, or ordered phases that build upward: an enterprise AI or cloud rollout, a four-level security maturity model, a four-stage customer onboarding flow, or a four-tier capability progression. Equal step rises show order only, never duration, effort, or quantities. Not for fewer or more than four steps, cycles, branching paths, parallel tracks, or quantitative comparisons.",
+  "categories": [
+    "process",
+    "pyramid"
+  ],
+  "sourceFile": "steps-isometric-pinwheel-cuboids.jsx",
+  "publication": {
+    "runId": "20261128T161648445Z-36d75b825424",
+    "reviewId": "20261128T163411963Z-91750c6083cb",
+    "draftSha256": "03e3eb0eb5cfb63636ed559413f4f548792754fe5e493129444f056a7e7e8fdd",
+    "fontId": "inter"
+  }
+}

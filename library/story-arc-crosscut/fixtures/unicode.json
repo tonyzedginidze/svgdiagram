@@ -1,0 +1,26 @@
+{
+  "title": "Scènes fictives à Łódź",
+  "subtext": "Les scènes sont proposées à titre d’exemple.",
+  "stages": [
+    {
+      "label": "L’arrêt est annoncé",
+      "description": "Émile écoute l’annonce à Zürich.",
+      "group": "Équipe de Łódź"
+    },
+    {
+      "label": "La salle se vide",
+      "description": "Núria ferme la porte à Genève.",
+      "group": "Régie régionale"
+    },
+    {
+      "label": "Le plan est transmis",
+      "description": "Zoë reçoit une nouvelle consigne.",
+      "group": "Équipe de Łódź"
+    },
+    {
+      "label": "L’accès est rétabli",
+      "description": "La déléguée ouvre à São Paulo.",
+      "group": "Régie régionale"
+    }
+  ]
+}

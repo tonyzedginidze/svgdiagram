@@ -1,0 +1,16 @@
+{
+  "id": "cycle-woven-hexagon-ribbons",
+  "title": "Cycle · woven three-band hexagon ribbons · central core label and flanking stage callouts",
+  "description": "Six three-band tonal ribbon groups weave in exact 60-degree rotational symmetry around an open hexagonal core holding the central label. Each side splits into outer light tint, middle base accent and inner deep shade strips separated by uniform gaps, curving around the outer hexagon vertices and tucking cleanly behind the next stage's band. Flanking left and right columns align three color-matched numbered callout blocks per side directly opposite their hexagonal ribbon groups.",
+  "usageNote": "Use for a six-stage recurring cycle anchored around one shared core: a continuous product delivery loop, a strategic planning rhythm, a customer lifecycle, a quality management loop or an annual operating cadence. Equal ribbon bands show cyclic sequence and continuity only, never duration, weight or volume. Not for fewer or more than six stages, one-way linear timelines, branching workflows or quantitative comparisons.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-woven-hexagon-ribbons.jsx",
+  "publication": {
+    "runId": "20261128T211041953Z-6c096386502d",
+    "reviewId": "20261128T212211798Z-fc70aeb6c324",
+    "draftSha256": "57969728d14357ad6e5aa284f0275d43cadfe3a2bfc784b1960529208d442a58",
+    "fontId": "inter"
+  }
+}

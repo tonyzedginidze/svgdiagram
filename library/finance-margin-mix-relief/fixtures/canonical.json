@@ -1,0 +1,27 @@
+{
+  "title": "Services offset the hardware margin loss",
+  "subtext": "Illustrative business-line mix · contribution after variable costs",
+  "unit": "USD M",
+  "segments": [
+    {
+      "label": "Subscriptions",
+      "revenue": 28,
+      "contribution": 11.2
+    },
+    {
+      "label": "Services",
+      "revenue": 18,
+      "contribution": 5.4
+    },
+    {
+      "label": "Hardware",
+      "revenue": 22,
+      "contribution": -4.4
+    },
+    {
+      "label": "Support",
+      "revenue": 12,
+      "contribution": 3.6
+    }
+  ]
+}

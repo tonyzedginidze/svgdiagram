@@ -1,0 +1,27 @@
+{
+  "title": "Settlement of a telecommunications/spectrophotometer invoice",
+  "subtext": "Illustrative sensitivity to four spot rates on the same conversion basis",
+  "foreignUnit": "JP yen ¥",
+  "settlementUnit": "US cents",
+  "foreignAmount": 100000,
+  "hedgedAmount": 41001,
+  "forwardRate": 0.73201234,
+  "scenarios": [
+    {
+      "name": "Counterfactual low",
+      "spotRate": 0.6120123
+    },
+    {
+      "name": "Recalibration rate",
+      "spotRate": 0.725312345678
+    },
+    {
+      "name": "Electromechanical",
+      "spotRate": 0.743918875
+    },
+    {
+      "name": "Counterparty quote",
+      "spotRate": 0.81942456
+    }
+  ]
+}

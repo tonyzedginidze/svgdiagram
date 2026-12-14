@@ -1,0 +1,17 @@
+{
+  "id": "process-incline-conveyor-value-layer-crates",
+  "title": "Process · inclined conveyor in projection · one crate per stage · crate height as running total · one layer per stage's addition · stage cards with leaders",
+  "description": "Three to six stages in order along one conveyor belt that climbs to the upper right in projection, with its drums, roller hubs, side rail and legs. Each stage has one crate on the belt, built of one layer per stage so far: earlier stages' layers carried in a pale tint and the stage's own addition on top in the accent, every layer's thickness on one exact scale, so the crates grow as value accumulates. A card on a leader above each crate gives the stage name, the amount it adds and the running total; a key names the two layer kinds.",
+  "usageNote": "Suits an amount built up step by step through an ordered process, where each step only adds: a product's cost or price build-up from materials to shelf, landed cost of an import, cost to serve an order, value added along a supply chain, effort accumulated through delivery phases. Needs three to six stages with an amount of zero or more each, in one common unit, and a positive total. Not for decreases, signed bridges or counts of items in progress: use a waterfall or a work-in-progress conveyor.",
+  "categories": [
+    "process",
+    "chart"
+  ],
+  "sourceFile": "process-incline-conveyor-value-layer-crates.jsx",
+  "publication": {
+    "runId": "20261212T101016060Z-071d336b3e32",
+    "reviewId": "20261212T101209035Z-81d5ba081341",
+    "draftSha256": "d47aec1c7b6dbe1e0a11c88018c2c19fefd2413e773a644b680fb4f7e2c429a7",
+    "fontId": "inter"
+  }
+}

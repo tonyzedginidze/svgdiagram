@@ -1,0 +1,24 @@
+{
+  "branches": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "D",
+      "description": "E",
+      "icon": "tabler:message"
+    }
+  ]
+}

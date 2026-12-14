@@ -1,0 +1,53 @@
+{
+  "capacityLabel": "Task slots",
+  "groups": [
+    {
+      "id": "a",
+      "name": "Queued",
+      "capacity": 1
+    },
+    {
+      "id": "b",
+      "name": "Active",
+      "capacity": 3
+    },
+    {
+      "id": "c",
+      "name": "Review",
+      "capacity": 2
+    }
+  ],
+  "cards": [
+    {
+      "group": "a",
+      "title": "Task 1",
+      "description": "Supplied work awaiting assignment."
+    },
+    {
+      "group": "a",
+      "title": "Task 2",
+      "description": "Supplied work awaiting assignment."
+    },
+    {
+      "group": "a",
+      "title": "Task 3",
+      "description": "Supplied work awaiting assignment."
+    },
+    {
+      "group": "a",
+      "title": "Task 4",
+      "description": "Supplied work awaiting assignment."
+    },
+    {
+      "group": "a",
+      "title": "Task 5",
+      "description": "Supplied work awaiting assignment."
+    },
+    {
+      "group": "a",
+      "title": "Task 6",
+      "description": "Supplied work awaiting assignment."
+    }
+  ],
+  "subtext": "Illustrative boundary observations; preserve the supplied values."
+}

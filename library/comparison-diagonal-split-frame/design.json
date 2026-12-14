@@ -1,0 +1,17 @@
+{
+  "id": "comparison-diagonal-split-frame",
+  "title": "Comparison · diagonal split frame · recessed center hub · paired bullet cards",
+  "description": "Two 180-degree symmetric diagonal-split L-brackets with stepped inner bevel collars frame a shared central hub, linked by horizontal leaders to two structured comparison cards on the left and right.",
+  "usageNote": "Use for contrasting two complementary approaches, strategic modes, or paired options united by one shared goal, platform, or core theme (such as self-serve vs enterprise sales, build vs buy, or offensive vs defensive priorities). Each side holds a title, short summary, icon, and two to four neutral bullet points. Not for more than two options, timelines, or quantitative comparisons.",
+  "categories": [
+    "comparison",
+    "framework"
+  ],
+  "sourceFile": "comparison-diagonal-split-frame.jsx",
+  "publication": {
+    "runId": "20261129T195155635Z-bff208cc6983",
+    "reviewId": "20261129T200342937Z-3f44d2e01239",
+    "draftSha256": "10ee828a27b8a78ba092d29476fcff42722f50744c5f18687c032cdb3e70770b",
+    "fontId": "inter"
+  }
+}

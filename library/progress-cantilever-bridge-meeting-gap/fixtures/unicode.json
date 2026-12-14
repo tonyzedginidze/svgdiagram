@@ -1,0 +1,43 @@
+{
+  "title": "Two teams building toward the March integration · Zürich",
+  "subtext": "Milestones delivered by each side of the new partner API · Łódź",
+  "leftLabel": "Platform team · İzmir",
+  "rightLabel": "Partner team · Québec",
+  "milestones": [
+    {
+      "label": "Zürich",
+      "side": "left",
+      "kind": "done"
+    },
+    {
+      "label": "Rate limits · Łódź",
+      "side": "left",
+      "kind": "done"
+    },
+    {
+      "label": "Webhooks · İzmir",
+      "side": "left",
+      "kind": "done"
+    },
+    {
+      "label": "Sandbox · Québec",
+      "side": "left",
+      "kind": "planned"
+    },
+    {
+      "label": "SDK client · Malmö",
+      "side": "right",
+      "kind": "done"
+    },
+    {
+      "label": "Order sync · Liège",
+      "side": "right",
+      "kind": "done"
+    },
+    {
+      "label": "Nîmes",
+      "side": "right",
+      "kind": "planned"
+    }
+  ]
+}

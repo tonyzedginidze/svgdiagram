@@ -1,0 +1,20 @@
+{
+  "title": "Communication paths grow faster than the team à Zürich",
+  "subtext": "Every pair of members is one channel to keep in sync à Łódź",
+  "countLabel": "Members à İzmir",
+  "edgeLabel": "Équipe à Québec",
+  "groups": [
+    {
+      "name": "Founding team à Genève",
+      "count": 3
+    },
+    {
+      "name": "Product squad à Liège",
+      "count": 6
+    },
+    {
+      "name": "Product group à Malmö",
+      "count": 12
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Illustrative editorial sequence",
+  "subtext": "The scene and viewpoint names are fictional.",
+  "stages": [
+    {
+      "label": "Verantwortungsübergabe",
+      "description": "The supervisor updates the Stationskoordinationsplan.",
+      "group": "Routenverantwortung"
+    },
+    {
+      "label": "Inbetriebnahmeprüfung",
+      "description": "An Abweichungsprotokoll reaches the local team.",
+      "group": "Werkstattverwaltung"
+    },
+    {
+      "label": "Störungsdokumentation",
+      "description": "The work group changes the Verfahrensdokumentation.",
+      "group": "Routenverantwortung"
+    },
+    {
+      "label": "Qualitätssicherungsnachweis",
+      "description": "The team closes the Instandhaltungsprotokoll.",
+      "group": "Werkstattverwaltung"
+    }
+  ]
+}

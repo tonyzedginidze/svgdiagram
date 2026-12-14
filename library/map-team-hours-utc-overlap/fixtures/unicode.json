@@ -1,0 +1,30 @@
+{
+  "title": "Présence commune à Łódź et Zürich",
+  "subtext": "Horaires de permanence fictifs avec décalages fournis",
+  "sites": [
+    {
+      "label": "Équipe de Łódź",
+      "latitude": 51.7592,
+      "longitude": 19.456,
+      "offsetMinutes": 60,
+      "startMinute": 540,
+      "endMinute": 1020
+    },
+    {
+      "label": "Atelier de Zürich",
+      "latitude": 47.3769,
+      "longitude": 8.5417,
+      "offsetMinutes": 60,
+      "startMinute": 600,
+      "endMinute": 1080
+    },
+    {
+      "label": "Équipe d’İzmir",
+      "latitude": 38.4237,
+      "longitude": 27.1428,
+      "offsetMinutes": 180,
+      "startMinute": 780,
+      "endMinute": 990
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Mobile app launch",
+  "subtext": "From research to the first public release",
+  "milestones": [
+    {
+      "title": "User research",
+      "description": "Twenty interviews with field teams about offline work.",
+      "icon": "tabler:search",
+      "date": "Jan 2026"
+    },
+    {
+      "title": "Design sprint",
+      "description": "Prototype of offline sync tested with five customers.",
+      "icon": "tabler:pencil",
+      "date": "Feb 2026"
+    },
+    {
+      "title": "Private beta",
+      "description": "300 users on iOS and Android with crash reporting on.",
+      "icon": "tabler:test-pipe",
+      "date": "Apr 2026"
+    },
+    {
+      "title": "Security review",
+      "description": "External pen test and fixes before the store review.",
+      "icon": "tabler:shield-check",
+      "date": "May 2026"
+    },
+    {
+      "title": "Public launch",
+      "description": "Released in both stores with a launch email to customers.",
+      "icon": "tabler:rocket",
+      "date": "Jun 2026"
+    },
+    {
+      "title": "First retrospective",
+      "description": "Adoption, ratings, and support tickets from the first month.",
+      "icon": "tabler:chart-line",
+      "date": "Jul 2026"
+    }
+  ]
+}

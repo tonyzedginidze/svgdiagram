@@ -1,0 +1,65 @@
+{
+  "title": "Whéré éáçh régíöñ's léáds çömé fröm",
+  "subtext": "Fíçtíöñál qüálífíéd léáds, fírst hálf öf 2026",
+  "focus": "Pártñérs",
+  "totalLabel": "Tötál léáds",
+  "segments": [
+    {
+      "label": "Örgáñíç séárçh"
+    },
+    {
+      "label": "Páíd séárçh"
+    },
+    {
+      "label": "Pártñérs"
+    },
+    {
+      "label": "Évéñts"
+    },
+    {
+      "label": "Référráls"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Ñörth Áméríçá",
+      "values": [
+        1240,
+        860,
+        410,
+        380,
+        290
+      ]
+    },
+    {
+      "name": "Éüröpé",
+      "values": [
+        780,
+        420,
+        690,
+        310,
+        220
+      ]
+    },
+    {
+      "name": "Ásíá Páçífíç",
+      "values": [
+        520,
+        610,
+        940,
+        160,
+        130
+      ]
+    },
+    {
+      "name": "Látíñ Áméríçá",
+      "values": [
+        310,
+        180,
+        120,
+        240,
+        150
+      ]
+    }
+  ]
+}

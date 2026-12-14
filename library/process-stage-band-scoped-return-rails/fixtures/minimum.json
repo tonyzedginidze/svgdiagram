@@ -1,0 +1,26 @@
+{
+  "stages": [
+    {
+      "id": "A",
+      "title": "A",
+      "description": "A"
+    },
+    {
+      "id": "B",
+      "title": "B",
+      "description": "B"
+    },
+    {
+      "id": "C",
+      "title": "C",
+      "description": "C"
+    }
+  ],
+  "edges": [
+    {
+      "from": "C",
+      "to": "A",
+      "label": "A"
+    }
+  ]
+}

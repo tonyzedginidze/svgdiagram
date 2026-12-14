@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "scope",
+      "kind": "decision",
+      "title": "Verantwortungsbereich"
+    },
+    {
+      "id": "brief",
+      "kind": "decision",
+      "title": "Anforderungsdokumentation"
+    },
+    {
+      "id": "owner",
+      "kind": "decision",
+      "title": "Projektverantwortlichkeit"
+    },
+    {
+      "id": "ready",
+      "kind": "complete",
+      "title": "Dienstleistungsentwicklung"
+    },
+    {
+      "id": "hold",
+      "kind": "halt",
+      "title": "Qualifikationsüberprüfung"
+    }
+  ],
+  "edges": [
+    {
+      "from": "scope",
+      "to": "brief",
+      "label": "Genehmigungsfähig"
+    },
+    {
+      "from": "scope",
+      "to": "hold",
+      "label": "Prüfungsbedürftig"
+    },
+    {
+      "from": "brief",
+      "to": "owner",
+      "label": "Genehmigungsfähig"
+    },
+    {
+      "from": "brief",
+      "to": "hold",
+      "label": "Prüfungsbedürftig"
+    },
+    {
+      "from": "owner",
+      "to": "ready",
+      "label": "Genehmigungsfähig"
+    },
+    {
+      "from": "owner",
+      "to": "hold",
+      "label": "Prüfungsbedürftig"
+    }
+  ]
+}

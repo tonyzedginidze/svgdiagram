@@ -1,0 +1,25 @@
+{
+  "title": "Where replenishment differed from plan",
+  "subtext": "Illustrative retail receipt review",
+  "itemLabel": "Range",
+  "targetLabel": "Ordered",
+  "valueLabel": "Received",
+  "unit": "units",
+  "metrics": [
+    {
+      "label": "Everyday basics",
+      "target": 240,
+      "value": 258
+    },
+    {
+      "label": "Weekend range",
+      "target": 160,
+      "value": 142
+    },
+    {
+      "label": "Seasonal edit",
+      "target": 120,
+      "value": 120
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "title": "The work that stands between a medical device and its European market debut",
+  "subtext": "The wall lists six launch blockers. The seven steps show what the team plans to complete before making its first EU",
+  "blockersLabel": "European market entry risks",
+  "blockers": [
+    {
+      "label": "No distributor in the region"
+    },
+    {
+      "label": "European conformity still open"
+    },
+    {
+      "label": "Instructions only in English"
+    },
+    {
+      "label": "Buyers do not recognize our"
+    },
+    {
+      "label": "No service team in the region"
+    },
+    {
+      "label": "Replacement parts not stocked"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Map certification rules",
+      "description": "List every directive and standard that applies to the device class with approval"
+    },
+    {
+      "title": "Finish conformity testing",
+      "description": "Managed run conformity tests with a notified body and file the CE technical file"
+    },
+    {
+      "title": "Translate labels and manuals",
+      "description": "Translate labels and manuals into German, French and Italian with signed records"
+    },
+    {
+      "title": "Appoint a lead distributor",
+      "description": "Agree terms with one importer covering the DACH region for the invited customers"
+    },
+    {
+      "title": "Place devices at pilot sites",
+      "description": "Place pilot units in three clinics that buyers already trust with signed records"
+    },
+    {
+      "title": "Open regional service desks",
+      "description": "List every directive and standard that applies to the device class with approval"
+    },
+    {
+      "title": "Stock local replacement",
+      "description": "Managed run conformity tests with a notified body and file the CE technical file"
+    }
+  ]
+}

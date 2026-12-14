@@ -1,0 +1,26 @@
+{
+  "title": "Outils reliés à un même référentiel",
+  "subtext": "Équipes à Zürich, Łódź et İzmir",
+  "hub": {
+    "title": "Référentiel des abonnés",
+    "description": "L’équipe de Genève gère les préférences et l’activité des clients.",
+    "icon": "tabler:database"
+  },
+  "components": [
+    {
+      "title": "Étudier à Zürich",
+      "description": "L’équipe de Zürich présente le résultat à l’étape suivante.",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Évaluer à Łódź",
+      "description": "L’équipe de Łódź présente le résultat à l’étape suivante.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Préparer à İzmir",
+      "description": "L’équipe de İzmir présente le résultat à l’étape suivante.",
+      "icon": "tabler:settings"
+    }
+  ]
+}

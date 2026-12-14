@@ -1,0 +1,32 @@
+{
+  "title": "Par for the course: 2026 product projects à Zürich",
+  "subtext": "Planned sprints per project against sprints actually used à Łódź",
+  "holes": [
+    {
+      "name": "Billing migration à İzmir",
+      "plannedCount": 4,
+      "actualCount": 5
+    },
+    {
+      "name": "Mobile checkout à Québec",
+      "plannedCount": 6,
+      "actualCount": 8
+    },
+    {
+      "name": "SSO for enterprise à Genève",
+      "plannedCount": 3,
+      "actualCount": 3
+    },
+    {
+      "name": "Search relevance à Liège",
+      "plannedCount": 5,
+      "actualCount": 4
+    },
+    {
+      "name": "Admin audit log à Malmö",
+      "plannedCount": 4,
+      "actualCount": 2
+    }
+  ],
+  "unit": "sprints à Bogotá"
+}

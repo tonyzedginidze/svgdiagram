@@ -1,0 +1,17 @@
+{
+  "id": "chart-isometric-growing-pies-lifted-share-wedge",
+  "title": "Pie chart · isometric pies per period · top area exactly the whole · pulled-out share wedge · derived part amount · change arrows",
+  "description": "Two or three projected solid pies side by side, one per period in time order, standing on a shared front line. Each pie's top area is exactly proportional to its supplied whole, so the radius scales with the square root. The singled-out part is a wedge pulled out toward the viewer in the accent color, its angle exactly the supplied percentage share; the rest of the pie stays neutral. Under each pie sit the period, the whole and the part's share with its derived absolute amount, and an arrow between neighbouring periods carries the derived change in that amount.",
+  "usageNote": "Use when a part's share of a growing or shrinking whole needs to be read as an absolute amount: market share against market size, a region's slice of a growing tax base, a partner's revenue split as the program grows, a product's slice of a category over years. Every whole shares one unit and the smallest is at least 15% of the largest; shares run from 1% to 60%. Not for more than three periods, several parts per period, or wholes in different units.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-isometric-growing-pies-lifted-share-wedge.jsx",
+  "publication": {
+    "runId": "20261210T202627574Z-93e3321653fd",
+    "reviewId": "20261210T202937845Z-adfe4e927bdf",
+    "draftSha256": "5c7ad1265ffa9557b7de821416efac1550442363d0f3b3f47dd9ab5e6367b7d0",
+    "fontId": "inter"
+  }
+}

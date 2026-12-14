@@ -1,0 +1,45 @@
+{
+  "title": "Illustrative operations model",
+  "subtext": "The values and names are fictional.",
+  "unit": "h",
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Betriebsmittelverwaltung",
+      "duration": 1.1
+    },
+    {
+      "id": "b",
+      "label": "Werkstattinbetriebnahme",
+      "duration": 2.01
+    },
+    {
+      "id": "c",
+      "label": "Ressourcenbereitstellung",
+      "duration": 2.31
+    },
+    {
+      "id": "d",
+      "label": "Übergabedokumentation",
+      "duration": 1.99
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b"
+    },
+    {
+      "from": "a",
+      "to": "c"
+    },
+    {
+      "from": "b",
+      "to": "d"
+    },
+    {
+      "from": "c",
+      "to": "d"
+    }
+  ]
+}

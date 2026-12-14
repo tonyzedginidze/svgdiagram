@@ -1,0 +1,23 @@
+{
+  "title": "Build capability on dependable foundations",
+  "left": {
+    "name": "Greater autonomy"
+  },
+  "right": {
+    "name": "Broader judgment"
+  },
+  "levels": [
+    {
+      "label": "Lead",
+      "description": "Help others improve the work"
+    },
+    {
+      "label": "Apply",
+      "description": "Handle varied real situations"
+    },
+    {
+      "label": "Understand",
+      "description": "Learn useful shared foundations"
+    }
+  ]
+}

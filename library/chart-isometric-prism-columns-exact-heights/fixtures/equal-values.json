@@ -1,0 +1,17 @@
+{
+  "bars": [
+    {
+      "label": "Region 1",
+      "value": 0.1
+    },
+    {
+      "label": "Region 2",
+      "value": 0.1
+    },
+    {
+      "label": "Region 3",
+      "value": 0.1
+    }
+  ],
+  "subtext": "Illustrative boundary observations; preserve the supplied values."
+}

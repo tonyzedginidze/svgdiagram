@@ -1,0 +1,54 @@
+{
+  "title": "Current à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "left": {
+    "label": "Current à Zürich",
+    "entries": [
+      {
+        "title": "Proposed à Łódź",
+        "description": "Le scénario fictif prévoit une phase de contrôle à İzmir.",
+        "icon": "tabler:database"
+      },
+      {
+        "title": "Manual à İzmir",
+        "description": "Le scénario fictif prévoit une phase de contrôle à Malmö.",
+        "icon": "tabler:mail"
+      },
+      {
+        "title": "Automated à Malmö",
+        "description": "Le scénario fictif prévoit une phase de contrôle à Gdańsk.",
+        "icon": "tabler:server"
+      },
+      {
+        "title": "Shared à Gdańsk",
+        "description": "Le scénario fictif prévoit une phase de contrôle à Québec.",
+        "icon": "tabler:alert-triangle"
+      }
+    ]
+  },
+  "right": {
+    "label": "Current à Zürich",
+    "entries": [
+      {
+        "title": "Proposed à Łódź",
+        "description": "Le scénario fictif prévoit une phase de contrôle à İzmir.",
+        "icon": "tabler:chart-bar"
+      },
+      {
+        "title": "Manual à İzmir",
+        "description": "Le scénario fictif prévoit une phase de contrôle à Malmö.",
+        "icon": "tabler:lock"
+      },
+      {
+        "title": "Automated à Malmö",
+        "description": "Le scénario fictif prévoit une phase de contrôle à Gdańsk.",
+        "icon": "tabler:bolt"
+      },
+      {
+        "title": "Shared à Gdańsk",
+        "description": "Le scénario fictif prévoit une phase de contrôle à Québec.",
+        "icon": "tabler:rocket"
+      }
+    ]
+  }
+}

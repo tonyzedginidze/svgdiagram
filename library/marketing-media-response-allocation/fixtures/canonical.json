@@ -1,0 +1,26 @@
+{
+  "title": "Where would the same media budget buy more response?",
+  "subtext": "Illustrative fitted channel curves · conversions versus spend in USD thousands",
+  "unit": "$k",
+  "outcomeLabel": "Conversions",
+  "channels": [
+    {
+      "label": "Search",
+      "spend": 80,
+      "ceiling": 750,
+      "responseScale": 50
+    },
+    {
+      "label": "Social",
+      "spend": 50,
+      "ceiling": 600,
+      "responseScale": 85
+    },
+    {
+      "label": "Partners",
+      "spend": 20,
+      "ceiling": 500,
+      "responseScale": 60
+    }
+  ]
+}

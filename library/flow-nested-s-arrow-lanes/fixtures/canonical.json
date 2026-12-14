@@ -1,0 +1,19 @@
+{
+  "title": "How a two-sided marketplace exchanges",
+  "subtext": "Illustrative example of buyer and seller flows through one platform",
+  "hub": { "icon": "tabler:building-store" },
+  "left": {
+    "name": "Buyers",
+    "lanes": [
+      { "label": "Discover products", "description": "Search, filters and recommendations surface listings that match each buyer", "icon": "tabler:search" },
+      { "label": "Pay and receive", "description": "Escrowed checkout releases payment only after tracked delivery", "icon": "tabler:truck-delivery" }
+    ]
+  },
+  "right": {
+    "name": "Sellers",
+    "lanes": [
+      { "label": "List inventory", "description": "Bulk uploads and price suggestions get stock live within an hour", "icon": "tabler:package" },
+      { "label": "Get paid weekly", "description": "Payouts net of fees land every Friday with a clear statement", "icon": "tabler:cash" }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "target-bullseye-area-rings",
+  "title": "Target bullseye · nested rings with areas to scale · dart in the core · numbered level rows with values",
+  "description": "A target seen as a thick disc: two to five nested rings, each ring's area proportional to its level's value, with a dart striking the core. A leader runs from each ring to a numbered row with the level's title, description and value.",
+  "usageNote": "Use for measured levels where each is contained in the one before: TAM, SAM and SOM, a population narrowing to buyers, total tickets narrowing to the ones that breach a deadline. Values never increase inward and the core is at least a thirtieth of the outermost. Not for stages of a process, unrelated categories, or shares that do not nest.",
+  "categories": [
+    "funnel",
+    "chart"
+  ],
+  "sourceFile": "target-bullseye-area-rings.jsx",
+  "publication": {
+    "runId": "20261128T162121480Z-f134ee7e4c59",
+    "reviewId": "20261128T163411027Z-0ad51caa17d7",
+    "draftSha256": "fb5ccde94b66c410f7d17e256149a2788b5c17315e2f23ce99329d565c39c198",
+    "fontId": "inter"
+  }
+}

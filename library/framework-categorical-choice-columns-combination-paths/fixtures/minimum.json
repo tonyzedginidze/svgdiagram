@@ -1,0 +1,44 @@
+{
+  "dimensions": [
+    {
+      "id": "A",
+      "name": "B"
+    },
+    {
+      "id": "C",
+      "name": "D"
+    }
+  ],
+  "choices": [
+    {
+      "id": "U",
+      "group": "A",
+      "title": "V"
+    },
+    {
+      "id": "W",
+      "group": "A",
+      "title": "X"
+    },
+    {
+      "id": "Y",
+      "group": "C",
+      "title": "Z"
+    },
+    {
+      "id": "[",
+      "group": "C",
+      "title": "\\"
+    }
+  ],
+  "combinations": [
+    {
+      "id": "A",
+      "name": "R",
+      "values": [
+        "U",
+        "Y"
+      ]
+    }
+  ]
+}

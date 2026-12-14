@@ -1,0 +1,23 @@
+{
+  "title": "Annual business metrics",
+  "subtext": "Supplied headline and supporting figures",
+  "headline": {
+    "label": "Annual revenue",
+    "value": "$12.4M",
+    "description": "Reported for the latest financial year"
+  },
+  "stats": [
+    {
+      "label": "Gross margin",
+      "value": "68.2%"
+    },
+    {
+      "label": "Customers",
+      "value": "24,800"
+    },
+    {
+      "label": "Employees",
+      "value": "320"
+    }
+  ]
+}

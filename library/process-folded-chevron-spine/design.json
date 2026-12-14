@@ -1,0 +1,17 @@
+{
+  "id": "process-folded-chevron-spine",
+  "title": "Process · folded chevron spine · paired icon-badge wings",
+  "description": "Four to eight numbered process steps arranged in two symmetrical columns of horizontal icon-and-text panels whose inner ends fold upward at an angle toward a central vertical spine.",
+  "usageNote": "Use for an even-numbered sequence of four, six, or eight phases, pillars, or workflow stages that benefit from a compact two-column symmetrical layout anchored on a central rising spine. Steps read top to bottom down the left column, then top to bottom down the right column, indexed by bold numerals on the folded chevron wings. Not for odd step counts, branching decisions, or quantitative comparisons.",
+  "categories": [
+    "process",
+    "framework"
+  ],
+  "sourceFile": "process-folded-chevron-spine.jsx",
+  "publication": {
+    "runId": "20261129T194735070Z-668a4f826745",
+    "reviewId": "20261129T200352109Z-1a67f265db19",
+    "draftSha256": "3aee23247440d24f7eca38b27a80441ce00b872a95abe4f81139ff3e9c781316",
+    "fontId": "inter"
+  }
+}

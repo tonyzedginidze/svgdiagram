@@ -1,0 +1,320 @@
+{
+  "title": "Cross-functional/operations/A",
+  "subtext": "Cross-functional/operations/B",
+  "xAxis": {
+    "label": "Internationalization/C",
+    "unit": "Workforce/D"
+  },
+  "yAxis": {
+    "label": "Internationalization/E",
+    "unit": "Workforce/F"
+  },
+  "groups": [
+    "Interoperability/G",
+    "Interoperability/H",
+    "Interoperability/I",
+    "Interoperability/J"
+  ],
+  "nodes": [
+    {
+      "x": 0,
+      "y": 0,
+      "group": "Interoperability/G"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "group": "Interoperability/H"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "group": "Interoperability/I"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "group": "Interoperability/J"
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "group": "Interoperability/G"
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "group": "Interoperability/H"
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "group": "Interoperability/I"
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "group": "Interoperability/J"
+    },
+    {
+      "x": 8,
+      "y": 2,
+      "group": "Interoperability/G"
+    },
+    {
+      "x": 9,
+      "y": 0,
+      "group": "Interoperability/H"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "group": "Interoperability/I"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "group": "Interoperability/J"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "group": "Interoperability/G"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "group": "Interoperability/H"
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "group": "Interoperability/I"
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "group": "Interoperability/J"
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "group": "Interoperability/G"
+    },
+    {
+      "x": 7,
+      "y": 5,
+      "group": "Interoperability/H"
+    },
+    {
+      "x": 8,
+      "y": 3,
+      "group": "Interoperability/I"
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "group": "Interoperability/J"
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "group": "Interoperability/G"
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "group": "Interoperability/H"
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "group": "Interoperability/I"
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "group": "Interoperability/J"
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "group": "Interoperability/G"
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "group": "Interoperability/H"
+    },
+    {
+      "x": 6,
+      "y": 8,
+      "group": "Interoperability/I"
+    },
+    {
+      "x": 7,
+      "y": 6,
+      "group": "Interoperability/J"
+    },
+    {
+      "x": 8,
+      "y": 7,
+      "group": "Interoperability/G"
+    },
+    {
+      "x": 9,
+      "y": 8,
+      "group": "Interoperability/H"
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "group": "Interoperability/I"
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "group": "Interoperability/J"
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "group": "Interoperability/G"
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "group": "Interoperability/H"
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "group": "Interoperability/I"
+    },
+    {
+      "x": 5,
+      "y": 11,
+      "group": "Interoperability/J"
+    },
+    {
+      "x": 6,
+      "y": 9,
+      "group": "Interoperability/G"
+    },
+    {
+      "x": 7,
+      "y": 10,
+      "group": "Interoperability/H"
+    },
+    {
+      "x": 8,
+      "y": 11,
+      "group": "Interoperability/I"
+    },
+    {
+      "x": 9,
+      "y": 9,
+      "group": "Interoperability/J"
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "group": "Interoperability/G"
+    },
+    {
+      "x": 1,
+      "y": 14,
+      "group": "Interoperability/H"
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "group": "Interoperability/I"
+    },
+    {
+      "x": 3,
+      "y": 13,
+      "group": "Interoperability/J"
+    },
+    {
+      "x": 4,
+      "y": 14,
+      "group": "Interoperability/G"
+    },
+    {
+      "x": 5,
+      "y": 12,
+      "group": "Interoperability/H"
+    },
+    {
+      "x": 6,
+      "y": 13,
+      "group": "Interoperability/I"
+    },
+    {
+      "x": 7,
+      "y": 14,
+      "group": "Interoperability/J"
+    },
+    {
+      "x": 8,
+      "y": 12,
+      "group": "Interoperability/G"
+    },
+    {
+      "x": 9,
+      "y": 13,
+      "group": "Interoperability/H"
+    },
+    {
+      "x": 0,
+      "y": 17,
+      "group": "Interoperability/I"
+    },
+    {
+      "x": 1,
+      "y": 15,
+      "group": "Interoperability/J"
+    },
+    {
+      "x": 2,
+      "y": 16,
+      "group": "Interoperability/G"
+    },
+    {
+      "x": 3,
+      "y": 17,
+      "group": "Interoperability/H"
+    },
+    {
+      "x": 4,
+      "y": 15,
+      "group": "Interoperability/I"
+    },
+    {
+      "x": 5,
+      "y": 16,
+      "group": "Interoperability/J"
+    },
+    {
+      "x": 6,
+      "y": 17,
+      "group": "Interoperability/G"
+    },
+    {
+      "x": 7,
+      "y": 15,
+      "group": "Interoperability/H"
+    },
+    {
+      "x": 8,
+      "y": 16,
+      "group": "Interoperability/I"
+    },
+    {
+      "x": 9,
+      "y": 17,
+      "group": "Interoperability/J"
+    }
+  ]
+}

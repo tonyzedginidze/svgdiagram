@@ -1,0 +1,36 @@
+{
+  "title": "How enterprise teams progress from a qualified inquiry to a signed annual order.",
+  "subtext": "Follow each stage as the sales team validates the use case, prepares a proposal and opens the approved customer account.",
+  "center": "New enterprise buying groups",
+  "outcome": {
+    "title": "Annual licensing agreement",
+    "description": "Create the workspace and hand the account to the onboarding manager."
+  },
+  "stages": [
+    {
+      "title": "Capture qualified requests",
+      "description": "Capture qualified requests from new customers and partner referrals.",
+      "icon": "tabler:magnet"
+    },
+    {
+      "title": "Client needs qualification",
+      "description": "Confirm the customer has a funded initiative and an accountable lead",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Assess technical use cases",
+      "description": "Reproduce the customer's target workflow during the demo each month.",
+      "icon": "tabler:presentation"
+    },
+    {
+      "title": "Commercial proposal review",
+      "description": "Review updated pricing with business owners and procurement leaders.",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Director contract approval",
+      "description": "Collect signatures from the customer and countersign the order form.",
+      "icon": "tabler:signature"
+    }
+  ]
+}

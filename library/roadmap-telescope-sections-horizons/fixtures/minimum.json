@@ -1,0 +1,19 @@
+{
+  "durationUnit": "months",
+  "horizons": [
+    {
+      "name": "A",
+      "duration": 1,
+      "points": [
+        "A"
+      ]
+    },
+    {
+      "name": "B",
+      "duration": 1,
+      "points": [
+        "A"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "title": "Cloud spend by team and quarter",
+  "subtext": "Fiscal 2026",
+  "prefix": "$",
+  "suffix": "k",
+  "rows": [
+    "Platform",
+    "Data",
+    "Web app"
+  ],
+  "columns": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 128
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 141
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 152
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "value": 167
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 86
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 97
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "value": 104
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "value": 121
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "value": 54
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "value": 51
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "value": 63
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "value": 72
+    }
+  ]
+}

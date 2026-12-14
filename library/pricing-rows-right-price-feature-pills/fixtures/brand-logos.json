@@ -1,0 +1,41 @@
+{
+  "title": "Where to host your newsletter",
+  "plans": [
+    {
+      "name": "Substack",
+      "audience": "For writers starting a paid list",
+      "icon": "thesvg-color:substack",
+      "price": "10%",
+      "period": "of paid revenue",
+      "features": [
+        "Free to start",
+        "Built-in payments"
+      ]
+    },
+    {
+      "name": "Ghost Pro",
+      "audience": "For publishers who want their own site",
+      "icon": "thesvg-color:ghost",
+      "price": "$9",
+      "period": "per month",
+      "features": [
+        "Custom domain",
+        "Themes",
+        "Memberships"
+      ]
+    },
+    {
+      "name": "Mailchimp",
+      "audience": "For businesses mixing news and marketing",
+      "icon": "thesvg-color:mailchimp",
+      "price": "$13",
+      "period": "per month",
+      "features": [
+        "Automations",
+        "Templates",
+        "Audience tags"
+      ]
+    }
+  ],
+  "subtext": "Illustrative prices supplied for this layout example."
+}

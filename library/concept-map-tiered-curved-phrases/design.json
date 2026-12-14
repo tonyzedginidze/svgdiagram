@@ -1,0 +1,17 @@
+{
+  "id": "concept-map-tiered-curved-phrases",
+  "title": "Concept map · general-to-specific tiers · linking phrases set in the links · dashed cross-links",
+  "description": "Concept capsules placed in tiers from the most general at the top to the most specific at the bottom, each tier on its own band and shaded deeper the more general it is. Every link is a rounded route with its linking phrase set in a gap of the line, so concept, phrase and concept read as one statement; a link that does not step down exactly one tier is drawn dashed in the accent as a cross-link.",
+  "usageNote": "Use for four to twelve concepts joined by labeled relationships with no single centre: a study topic (what plants need, how a bill becomes law), how the parts of a product, market or policy relate, or onboarding material that explains a domain. Not for a central topic with branches and no linking words (use a mind map), ordered process steps, org charts, or system architecture.",
+  "categories": [
+    "mind-map",
+    "framework"
+  ],
+  "sourceFile": "concept-map-tiered-curved-phrases.jsx",
+  "publication": {
+    "runId": "20261123T174109797Z-d495c93a59c3",
+    "reviewId": "20261123T175540430Z-deea7c639b63",
+    "draftSha256": "958d42cfa8670bdcada9a7aabecc06e971ad684623e5aeebe350ee5d909b2985",
+    "fontId": "inter"
+  }
+}

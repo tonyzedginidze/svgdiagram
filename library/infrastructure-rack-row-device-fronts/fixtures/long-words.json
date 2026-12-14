@@ -1,0 +1,310 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "racks": [
+    {
+      "name": "Nachweis",
+      "capacity": 42,
+      "powerBudget": 6000
+    },
+    {
+      "name": "Vertrieb",
+      "capacity": 42,
+      "powerBudget": 8000
+    },
+    {
+      "name": "Pilotbetrieb",
+      "capacity": 42,
+      "powerBudget": 8000
+    }
+  ],
+  "devices": [
+    {
+      "group": "Nachweis",
+      "kind": "patch-panel",
+      "start": 42,
+      "quantity": 1,
+      "watts": 0
+    },
+    {
+      "group": "Nachweis",
+      "kind": "switch",
+      "start": 41,
+      "quantity": 1,
+      "watts": 180
+    },
+    {
+      "group": "Nachweis",
+      "kind": "switch",
+      "start": 40,
+      "quantity": 1,
+      "watts": 180
+    },
+    {
+      "group": "Nachweis",
+      "kind": "server",
+      "start": 37,
+      "quantity": 2,
+      "watts": 620
+    },
+    {
+      "group": "Nachweis",
+      "kind": "server",
+      "start": 35,
+      "quantity": 2,
+      "watts": 620
+    },
+    {
+      "group": "Nachweis",
+      "kind": "server",
+      "start": 33,
+      "quantity": 2,
+      "watts": 620
+    },
+    {
+      "group": "Nachweis",
+      "kind": "server",
+      "start": 30,
+      "quantity": 2,
+      "watts": 620
+    },
+    {
+      "group": "Nachweis",
+      "kind": "server",
+      "start": 28,
+      "quantity": 2,
+      "watts": 620
+    },
+    {
+      "group": "Nachweis",
+      "kind": "storage",
+      "start": 22,
+      "quantity": 4,
+      "watts": 780
+    },
+    {
+      "group": "Nachweis",
+      "kind": "storage",
+      "start": 18,
+      "quantity": 4,
+      "watts": 780
+    },
+    {
+      "group": "Nachweis",
+      "kind": "server",
+      "start": 12,
+      "quantity": 2,
+      "watts": 520
+    },
+    {
+      "group": "Nachweis",
+      "kind": "server",
+      "start": 10,
+      "quantity": 2,
+      "watts": 520
+    },
+    {
+      "group": "Nachweis",
+      "kind": "pdu",
+      "start": 1,
+      "quantity": 1,
+      "watts": 0
+    },
+    {
+      "group": "Vertrieb",
+      "kind": "patch-panel",
+      "start": 42,
+      "quantity": 1,
+      "watts": 0
+    },
+    {
+      "group": "Vertrieb",
+      "kind": "switch",
+      "start": 41,
+      "quantity": 1,
+      "watts": 160
+    },
+    {
+      "group": "Vertrieb",
+      "kind": "switch",
+      "start": 40,
+      "quantity": 1,
+      "watts": 160
+    },
+    {
+      "group": "Vertrieb",
+      "kind": "server",
+      "start": 37,
+      "quantity": 1,
+      "watts": 350
+    },
+    {
+      "group": "Vertrieb",
+      "kind": "server",
+      "start": 35,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "Vertrieb",
+      "kind": "server",
+      "start": 32,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "Vertrieb",
+      "kind": "server",
+      "start": 30,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "Vertrieb",
+      "kind": "server",
+      "start": 25,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "Vertrieb",
+      "kind": "server",
+      "start": 23,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "Vertrieb",
+      "kind": "server",
+      "start": 20,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "Vertrieb",
+      "kind": "storage",
+      "start": 16,
+      "quantity": 4,
+      "watts": 760
+    },
+    {
+      "group": "Vertrieb",
+      "kind": "server",
+      "start": 12,
+      "quantity": 1,
+      "watts": 350
+    },
+    {
+      "group": "Vertrieb",
+      "kind": "server",
+      "start": 10,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "Vertrieb",
+      "kind": "storage",
+      "start": 4,
+      "quantity": 4,
+      "watts": 760
+    },
+    {
+      "group": "Vertrieb",
+      "kind": "pdu",
+      "start": 1,
+      "quantity": 1,
+      "watts": 0
+    },
+    {
+      "group": "Pilotbetrieb",
+      "kind": "patch-panel",
+      "start": 42,
+      "quantity": 1,
+      "watts": 0
+    },
+    {
+      "group": "Pilotbetrieb",
+      "kind": "switch",
+      "start": 41,
+      "quantity": 1,
+      "watts": 160
+    },
+    {
+      "group": "Pilotbetrieb",
+      "kind": "switch",
+      "start": 40,
+      "quantity": 1,
+      "watts": 160
+    },
+    {
+      "group": "Pilotbetrieb",
+      "kind": "server",
+      "start": 36,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "Pilotbetrieb",
+      "kind": "server",
+      "start": 34,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "Pilotbetrieb",
+      "kind": "server",
+      "start": 30,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "Pilotbetrieb",
+      "kind": "storage",
+      "start": 26,
+      "quantity": 4,
+      "watts": 760
+    },
+    {
+      "group": "Pilotbetrieb",
+      "kind": "server",
+      "start": 20,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "Pilotbetrieb",
+      "kind": "server",
+      "start": 18,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "Pilotbetrieb",
+      "kind": "server",
+      "start": 8,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "Pilotbetrieb",
+      "kind": "server",
+      "start": 6,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "Pilotbetrieb",
+      "kind": "storage",
+      "start": 2,
+      "quantity": 4,
+      "watts": 760
+    },
+    {
+      "group": "Pilotbetrieb",
+      "kind": "pdu",
+      "start": 1,
+      "quantity": 1,
+      "watts": 0
+    }
+  ]
+}

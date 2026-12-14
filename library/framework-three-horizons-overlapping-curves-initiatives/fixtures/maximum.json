@@ -1,0 +1,37 @@
+{
+  "horizons": [
+    {
+      "name": "Customer service",
+      "description": "Customer service development",
+      "points": [
+        "Review regional operations with clear owners",
+        "Review regional operations for new customers",
+        "Review partner support with shared standards",
+        "Review sales processes with shared standards",
+        "Improve regional operations across all teams"
+      ]
+    },
+    {
+      "name": "Customer support",
+      "description": "Customer support development",
+      "points": [
+        "Improve regional operations with local teams",
+        "Develop regional operations across all teams",
+        "Develop regional operations with local teams",
+        "Assess regional operations with clear owners",
+        "Assess regional operations for new customers"
+      ]
+    },
+    {
+      "name": "Customer account",
+      "description": "Customer account development",
+      "points": [
+        "Assess partner support with shared standards",
+        "Assess sales processes with shared standards",
+        "Coordinate customer service across all teams",
+        "Coordinate customer service with local teams",
+        "Coordinate product delivery across all teams"
+      ]
+    }
+  ]
+}

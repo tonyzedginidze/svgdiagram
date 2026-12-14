@@ -1,0 +1,74 @@
+{
+  "title": "Product portfolio repositioning, 2026 to 2029",
+  "subtext": "Illustrative plan for a fictional software company",
+  "xAxis": {
+    "label": "Valeur clientèle",
+    "unit": "indice"
+  },
+  "yAxis": {
+    "label": "Marge régionale",
+    "unit": "%"
+  },
+  "xSplit": 5,
+  "ySplit": 10,
+  "quadrants": [
+    "Harvest",
+    "Core winners",
+    "Fix or exit",
+    "Invest to monetize"
+  ],
+  "currentLabel": "État actuel",
+  "targetLabel": "Cible prévue",
+  "nodes": [
+    {
+      "label": "Équipe Zürich 1",
+      "x": 3,
+      "y": 22,
+      "destination": {
+        "x": 6,
+        "y": 24
+      }
+    },
+    {
+      "label": "Équipe Zürich 2",
+      "x": 7,
+      "y": 2,
+      "destination": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "label": "Équipe Zürich 3",
+      "x": 5.5,
+      "y": -4,
+      "destination": {
+        "x": 6.2,
+        "y": 7
+      }
+    },
+    {
+      "label": "Équipe Zürich 4",
+      "x": 1.5,
+      "y": -6
+    },
+    {
+      "label": "Équipe Zürich 5",
+      "x": 8.5,
+      "y": 19,
+      "destination": {
+        "x": 9,
+        "y": 27
+      }
+    },
+    {
+      "label": "Équipe Zürich 6",
+      "x": 2.5,
+      "y": 5,
+      "destination": {
+        "x": 3.5,
+        "y": 15
+      }
+    }
+  ]
+}

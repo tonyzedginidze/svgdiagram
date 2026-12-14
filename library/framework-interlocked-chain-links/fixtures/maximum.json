@@ -1,0 +1,25 @@
+{
+  "title": "How our fulfilment chain keeps orders moving for growth teams in the annual plan",
+  "subtext": "Three order fulfilment links keep orders moving from suppliers to customers. Leads set the next actions for the handoff.",
+  "components": [
+    {
+      "title": "Cross-team supplier sourcing",
+      "description": "Two vetted suppliers for every key part keep stock flowing when one ships late every week.",
+      "icon": "tabler:building-factory-2"
+    },
+    {
+      "title": "Central warehouse operations",
+      "description": "Portfolio leads set priorities for central warehouse operations at the end of the quarter.",
+      "icon": "tabler:building-warehouse"
+    },
+    {
+      "title": "Quarterly last-mile delivery",
+      "description": "One regional courier carries 80% of orders, with no backup carrier with the customer team.",
+      "icon": "tabler:truck-delivery"
+    }
+  ],
+  "highlight": {
+    "title": "Quarterly last-mile delivery",
+    "label": "New weakest link"
+  }
+}

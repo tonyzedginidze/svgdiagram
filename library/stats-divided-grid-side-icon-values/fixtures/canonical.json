@@ -1,0 +1,36 @@
+{
+  "title": "Acme Cloud at a glance",
+  "subtext": "Platform figures for September",
+  "stats": [
+    {
+      "icon": "tabler:users",
+      "value": "48,200",
+      "label": "Active teams"
+    },
+    {
+      "icon": "tabler:world",
+      "value": "31",
+      "label": "Regions worldwide"
+    },
+    {
+      "icon": "tabler:bolt",
+      "value": "38 ms",
+      "label": "Median response time"
+    },
+    {
+      "icon": "tabler:shield-check",
+      "value": "99.99%",
+      "label": "Uptime this year"
+    },
+    {
+      "icon": "tabler:download",
+      "value": "2.4M",
+      "label": "Monthly deploys"
+    },
+    {
+      "icon": "tabler:headset",
+      "value": "24/7",
+      "label": "Human support"
+    }
+  ]
+}

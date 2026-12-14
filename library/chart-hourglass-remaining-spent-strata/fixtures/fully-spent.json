@@ -1,0 +1,17 @@
+{
+  "title": "Illustrative allowance fully used",
+  "capacityLabel": "Allowance",
+  "capacity": 100,
+  "valueLabel": "Used",
+  "remainingLabel": "Remaining",
+  "segments": [
+    {
+      "label": "Operations",
+      "value": 60
+    },
+    {
+      "label": "Research",
+      "value": 40
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "framework-johari-window-sliding-mullions",
+  "title": "Framework · Johari window as a projected four-pane window · mullion and transom set by the counts · tinted glass panes listing traits · earlier split marked on the frame",
+  "description": "A Johari window drawn as a real window in front-oblique projection: a frame with depth, a sill, and a mullion and transom that split the glass into Open, Blind, Hidden and Unknown panes. The panes' widths are the shares of traits known and not known to self, their heights the shares known and not known to others, so Open grows with feedback and disclosure. Each glass pane carries its name, its count and its traits; brackets above and to the left name the four sides with their counts. Optionally, triangles on the head and jamb mark where the splits stood at an earlier assessment, with arrows to where they stand now.",
+  "usageNote": "Use for self-awareness and feedback exercises: a person's adjective exercise, a leader's 360 review before and after, a team's working-style discovery, a brand's perception audit comparing what the company and customers know. Not for other two-by-two matrices (the pane names are fixed), numeric scores, or more than six traits in one pane.",
+  "categories": [
+    "framework",
+    "matrix"
+  ],
+  "sourceFile": "framework-johari-window-sliding-mullions.jsx",
+  "publication": {
+    "runId": "20261212T100656680Z-246d2f05e98a",
+    "reviewId": "20261212T100932995Z-4bb3c3e4f206",
+    "draftSha256": "150ab75808d4a773188e12bee983a50bd6c3492f856ce06b2c51cf72be6a271d",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Répartitions illustratives",
+  "poles": [
+    "Création",
+    "Évaluation",
+    "Déploiement"
+  ],
+  "nodes": [
+    {
+      "label": "Zürich",
+      "values": [
+        40,
+        30,
+        30
+      ]
+    },
+    {
+      "label": "Łódź",
+      "values": [
+        20,
+        35,
+        45
+      ]
+    }
+  ],
+  "subtext": "Données fictives; conserver les libellés, valeurs et règles fournis"
+}

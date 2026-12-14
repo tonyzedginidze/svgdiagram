@@ -1,0 +1,26 @@
+{
+  "title": "Was Café Zürich für Ihr Büro übernimmt – von Łódź bis São Paulo",
+  "subtext": "Röstung, Lieferung und Service für Teams in Ærøskøbing, Kraków und İzmir",
+  "cards": [
+    {
+      "title": "Frische Röstung jede Woche",
+      "description": "Geröstet bei Dvořák & Søn in Brno, in kleinen Chargen à 12 kg und innerhalb von 48 Stunden verschickt.",
+      "icon": "tabler:coffee"
+    },
+    {
+      "title": "Fairer Handel ohne Umwege",
+      "description": "Direkt von Kooperativen in Äthiopien und Perú – mit Prämien, die über dem Fairtrade-Mindestpreis liegen.",
+      "icon": "tabler:heart-handshake"
+    },
+    {
+      "title": "Wartung der Maschinen",
+      "description": "Techniker aus Göteborg und Kraków kommen vor Ort, entkalken und tauschen Dichtungen – ohne Aufpreis.",
+      "icon": "tabler:tool"
+    },
+    {
+      "title": "Barista-Schulung",
+      "description": "Kurse für Espresso, Crème und Latte Art – auf Deutsch, Français, Español oder Türkçe.",
+      "icon": "tabler:school"
+    }
+  ]
+}

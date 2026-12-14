@@ -1,0 +1,37 @@
+{
+  "title": "Trial user journey map",
+  "stages": [
+    {
+      "title": "Sign up",
+      "icon": "tabler:user-plus",
+      "action": "Creates an account from the pricing page.",
+      "thought": "I hope this doesn't take long.",
+      "painPoint": "Too many fields before seeing the product.",
+      "opportunity": "Ask only for email, then the rest later."
+    },
+    {
+      "title": "Set up",
+      "icon": "tabler:settings",
+      "action": "Connects a data source and invites a teammate.",
+      "thought": "Which integration should I start with?",
+      "painPoint": "The setup guide assumes admin access.",
+      "opportunity": "Offer a sample workspace to explore first."
+    },
+    {
+      "title": "First value",
+      "icon": "tabler:chart-bar",
+      "action": "Builds a first dashboard from a template.",
+      "thought": "Now I can see why the team wanted this.",
+      "painPoint": "Templates use terms the team doesn't know.",
+      "opportunity": "Rename templates by the question they answer."
+    },
+    {
+      "title": "Decide",
+      "icon": "tabler:credit-card",
+      "action": "Compares plans before the trial ends.",
+      "thought": "Is the Team plan worth it for five people?",
+      "painPoint": "Plan limits are hard to find.",
+      "opportunity": "Show usage against each plan's limits."
+    }
+  ]
+}

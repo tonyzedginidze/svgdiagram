@@ -1,0 +1,21 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "levels": [
+    {
+      "label": "C",
+      "before": "D",
+      "after": "E"
+    },
+    {
+      "label": "F",
+      "before": "G",
+      "after": "H"
+    },
+    {
+      "label": "I",
+      "before": "J",
+      "after": "K"
+    }
+  ]
+}

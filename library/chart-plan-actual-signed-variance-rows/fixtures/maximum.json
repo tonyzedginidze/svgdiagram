@@ -1,0 +1,35 @@
+{
+  "title": "Study hours planned against hours logged this term",
+  "subtext": "Illustrative student study plan",
+  "itemLabel": "Course module (term)",
+  "targetLabel": "Planned in diary",
+  "valueLabel": "Logged in record",
+  "unit": "hours (term)",
+  "metrics": [
+    {
+      "label": "Organic chemistry lab report",
+      "target": 42.5,
+      "value": 38
+    },
+    {
+      "label": "Statistics weekly problemset",
+      "target": 30,
+      "value": 36.5
+    },
+    {
+      "label": "European history core reader",
+      "target": 24,
+      "value": 24
+    },
+    {
+      "label": "Spanish conversation classes",
+      "target": 18,
+      "value": 11
+    },
+    {
+      "label": "Thesis literature review set",
+      "target": 40,
+      "value": 52.25
+    }
+  ]
+}

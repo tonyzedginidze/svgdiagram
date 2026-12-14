@@ -1,0 +1,47 @@
+{
+  "title": "Team confidence through the billing platform rollout, outage and recovery",
+  "subtext": "The weekly internal survey used a 1,000-point scale. Confidence fell during the outage and rose after rollout resumed.",
+  "stages": [
+    {
+      "title": "Project scope agreed",
+      "description": "Managed scope agreed and a pilot group of 40 customers signed up",
+      "value": 540
+    },
+    {
+      "title": "Early pilot success",
+      "description": "Managed pilot invoices go out on time; support tickets fall by a",
+      "value": 910
+    },
+    {
+      "title": "Tax calculation outage",
+      "description": "Managed rollout paused for two weeks while VAT rounding is fixed",
+      "value": 60
+    },
+    {
+      "title": "Operations fully resume",
+      "description": "Core fix verified with finance; the pilot resumes at full volume",
+      "value": 370
+    },
+    {
+      "title": "Second migration wave",
+      "description": "Half of all accounts move over with no failed payments each week",
+      "value": 850
+    },
+    {
+      "title": "Legacy shutdown planned",
+      "description": "Core plan: switch off the old system once the last accounts move",
+      "value": 405
+    },
+    {
+      "title": "All accounts migrated",
+      "description": "Managed scope agreed and a pilot group of 40 customers signed up",
+      "value": 1000
+    }
+  ],
+  "scoreMax": 1000,
+  "valueLabel": "Billing rollout confidence",
+  "currentMarker": {
+    "currentStage": "All accounts migrated",
+    "currentLabel": "Current stage of the migration"
+  }
+}

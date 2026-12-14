@@ -1,0 +1,138 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "periods": [
+    "Grenzwert",
+    "Kapazität",
+    "Messpunkt",
+    "Sollwert",
+    "Abstand"
+  ],
+  "lanes": [
+    "Kunden-Serviceportal",
+    "Auftrags-Abwicklung",
+    "Vertrags-Verwaltung",
+    "Lieferanten-Portal",
+    "Planungs-Dashboard"
+  ],
+  "positiveLabel": "Kontenabstimmung",
+  "negativeLabel": "Roll-back",
+  "countLabel": "Kundenbestandsverwaltung",
+  "totalLabel": "Gesamt-Zahl",
+  "events": [
+    {
+      "lane": "Kunden-Serviceportal",
+      "period": "Grenzwert",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Kunden-Serviceportal",
+      "period": "Kapazität",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Kunden-Serviceportal",
+      "period": "Kapazität",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Kunden-Serviceportal",
+      "period": "Messpunkt",
+      "count": 2,
+      "kind": "negative"
+    },
+    {
+      "lane": "Kunden-Serviceportal",
+      "period": "Sollwert",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Kunden-Serviceportal",
+      "period": "Abstand",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Auftrags-Abwicklung",
+      "period": "Grenzwert",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Auftrags-Abwicklung",
+      "period": "Grenzwert",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Auftrags-Abwicklung",
+      "period": "Kapazität",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Auftrags-Abwicklung",
+      "period": "Messpunkt",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Auftrags-Abwicklung",
+      "period": "Messpunkt",
+      "count": 2,
+      "kind": "negative"
+    },
+    {
+      "lane": "Auftrags-Abwicklung",
+      "period": "Sollwert",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Auftrags-Abwicklung",
+      "period": "Abstand",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Vertrags-Verwaltung",
+      "period": "Grenzwert",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Vertrags-Verwaltung",
+      "period": "Messpunkt",
+      "count": 2,
+      "kind": "negative"
+    },
+    {
+      "lane": "Vertrags-Verwaltung",
+      "period": "Sollwert",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Lieferanten-Portal",
+      "period": "Kapazität",
+      "count": 2,
+      "kind": "negative"
+    },
+    {
+      "lane": "Lieferanten-Portal",
+      "period": "Abstand",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Planungs-Dashboard",
+      "period": "Sollwert",
+      "count": 2,
+      "kind": "positive"
+    }
+  ]
+}

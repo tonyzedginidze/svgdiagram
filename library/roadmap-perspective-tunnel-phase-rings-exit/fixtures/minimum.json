@@ -1,0 +1,19 @@
+{
+  "goal": "C",
+  "durationUnit": "months",
+  "elapsed": 0,
+  "phases": [
+    {
+      "title": "A",
+      "duration": 1
+    },
+    {
+      "title": "B",
+      "duration": 1
+    },
+    {
+      "title": "C",
+      "duration": 1
+    }
+  ]
+}

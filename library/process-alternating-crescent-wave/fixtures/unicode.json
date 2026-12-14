@@ -1,0 +1,21 @@
+{
+  "title": "Évaluation du parcours à Zürich, Łódź et İzmir",
+  "subtext": "Scénario fictif de renouvellement d’abonnements auprès d’équipes régionales.",
+  "steps": [
+    {
+      "label": "Écouter à Zürich",
+      "description": "Relever les difficultés de renouvellement auprès de l’équipe à Zürich.",
+      "icon": "tabler:ear"
+    },
+    {
+      "label": "Préparer à Łódź",
+      "description": "Vérifier à Łódź que chaque client a reçu les nouvelles échéances.",
+      "icon": "tabler:calendar"
+    },
+    {
+      "label": "Déployer à İzmir",
+      "description": "Présenter à İzmir le processus révisé et recueillir l’avis de l’équipe.",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

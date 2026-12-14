@@ -1,0 +1,19 @@
+{
+  "title": "Bug reports take a quarter of support time",
+  "subtext": "Illustrative support hours last quarter, with bug reports by product area",
+  "suffix": "hours",
+  "segments": [
+    { "label": "Product questions", "value": 420 },
+    { "label": "Billing", "value": 260 },
+    { "label": "Bug reports", "value": 310 },
+    { "label": "Onboarding", "value": 190 },
+    { "label": "Account access", "value": 120 }
+  ],
+  "breakdownOf": "Bug reports",
+  "breakdown": [
+    { "label": "Mobile app", "value": 140 },
+    { "label": "Web app", "value": 95 },
+    { "label": "Integrations", "value": 50 },
+    { "label": "Reports", "value": 25 }
+  ]
+}

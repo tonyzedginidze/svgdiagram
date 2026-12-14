@@ -1,0 +1,16 @@
+{
+  "id": "chart-goldilocks-orbit-zone",
+  "title": "Chart · half solar system · orbits on an exact value scale · shaded Goldilocks band between too-low and too-high ranges · lit planets sized by a second amount",
+  "description": "A half solar system on a horizon: a lit sun at the center and dotted orbits at the ticks of one numeric scale, so distance from the sun is a value. A shaded band between two supplied bounds marks the right range, with a warm range inside it and a cool range outside it. Three to seven options are lit spheres at the exact distance of their value, spread over the arc in supplied order, each planet's area proportional to a second amount, with a label card naming the option, its value and its amount. Orbit values and the axis name run under the right half of the horizon; brackets under the left half name the low range, the zone with its bounds, and the high range.",
+  "usageNote": "Suits a measure that should be neither too low nor too high, compared across a few options: prices against a margin band, inventory cover against a healthy range, team sizes, cash runway in months, utilization or workload. Needs a numeric value per option, one supplied zone with both bounds, names for the ranges below and above it, and a positive second amount per option for planet size. Not for many options, for values that need a time axis, or for precise comparison of close values: use a dot plot or bullet chart.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-goldilocks-orbit-zone.jsx",
+  "publication": {
+    "runId": "20261212T100903437Z-6cc964f39a6a",
+    "reviewId": "20261212T101001015Z-10ccb13f41e3",
+    "draftSha256": "c0d90f18b0a6d3534689f379af983888a65f8e93268d0183b7d289630f2e7499",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Informationssicherheitsmanagement",
+  "subtext": "Informationssicherheitsmanagement",
+  "center": "Qualitätsverbesserung",
+  "tracks": [
+    {
+      "name": "Qualitätsverbesserung"
+    },
+    {
+      "name": "Veränderungsmanagement"
+    }
+  ],
+  "phases": [
+    {
+      "name": "Wissensmanagement"
+    },
+    {
+      "name": "Interoperability"
+    },
+    {
+      "name": "Cross-functional"
+    },
+    {
+      "name": "Customer-service"
+    },
+    {
+      "name": "Knowledge-sharing"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "label": "Qualitätsverbesserung"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "label": "Veränderungsmanagement"
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "label": "Kundenrückgewinnung"
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "label": "Wissensmanagement"
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "label": "Interoperability"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "label": "Institutionalization"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "label": "Internationalization"
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "label": "Counterinterpretation"
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "label": "Cross-functional"
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "label": "Customer-service"
+    }
+  ]
+}

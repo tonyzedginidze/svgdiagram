@@ -1,0 +1,26 @@
+{
+  "beforeLabel": "Before",
+  "afterLabel": "After",
+  "relation": "Exact counterparts in unchanged order.",
+  "rows": [
+    {
+      "label": "A",
+      "before": "Source 1",
+      "after": "Target 1",
+      "column": 0
+    },
+    {
+      "label": "B",
+      "before": "Source 2",
+      "after": "Target 2",
+      "column": 1
+    },
+    {
+      "label": "C",
+      "before": "Source 3",
+      "after": "Target 3",
+      "column": 2
+    }
+  ],
+  "subtext": "Illustrative boundary observations; preserve the supplied values."
+}

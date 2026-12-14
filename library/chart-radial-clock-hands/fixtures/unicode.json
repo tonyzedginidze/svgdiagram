@@ -1,0 +1,23 @@
+{
+  "title": "Ventes régionales comparées",
+  "subtext": "Résultats des équipes de Zürich, Łódź et İzmir",
+  "unit": "réunions",
+  "maximum": 100,
+  "metrics": [
+    {
+      "label": "Zürich",
+      "value": 32,
+      "description": "L’équipe basée à Zürich a confirmé les résultats."
+    },
+    {
+      "label": "Łódź",
+      "value": 50,
+      "description": "L’équipe basée à Łódź a confirmé les résultats."
+    },
+    {
+      "label": "İzmir",
+      "value": 92,
+      "description": "L’équipe basée à İzmir a confirmé les résultats."
+    }
+  ]
+}

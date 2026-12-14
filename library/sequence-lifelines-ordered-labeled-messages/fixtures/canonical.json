@@ -1,0 +1,64 @@
+{
+  "title": "Checkout payment flow",
+  "participants": [
+    {
+      "id": "browser",
+      "label": "Web app",
+      "description": "Customer checkout",
+      "icon": "tabler:browser"
+    },
+    {
+      "id": "api",
+      "label": "Orders API",
+      "description": "Creates orders",
+      "icon": "tabler:api"
+    },
+    {
+      "id": "payments",
+      "label": "Payments",
+      "description": "Card processor",
+      "icon": "tabler:credit-card"
+    },
+    {
+      "id": "bank",
+      "label": "Card network",
+      "description": "Authorizes funds",
+      "icon": "tabler:building-bank"
+    }
+  ],
+  "messages": [
+    {
+      "from": "browser",
+      "to": "api",
+      "label": "POST /orders"
+    },
+    {
+      "from": "api",
+      "to": "payments",
+      "label": "Charge card"
+    },
+    {
+      "from": "payments",
+      "to": "bank",
+      "label": "Authorize"
+    },
+    {
+      "from": "bank",
+      "to": "payments",
+      "label": "Approved",
+      "kind": "reply"
+    },
+    {
+      "from": "payments",
+      "to": "api",
+      "label": "Payment confirmed",
+      "kind": "reply"
+    },
+    {
+      "from": "api",
+      "to": "browser",
+      "label": "Order created",
+      "kind": "reply"
+    }
+  ]
+}

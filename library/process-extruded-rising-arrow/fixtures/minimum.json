@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:signature"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "E",
+      "description": "F",
+      "icon": "tabler:database-import"
+    }
+  ]
+}

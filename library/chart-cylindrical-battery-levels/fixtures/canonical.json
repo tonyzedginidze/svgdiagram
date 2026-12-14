@@ -1,0 +1,21 @@
+{
+  "title": "Fleet electrification readiness (illustrative)",
+  "subtext": "Charge-infrastructure readiness across three regional delivery depots on a 0–100% scale",
+  "bars": [
+    {
+      "label": "Northern Depot",
+      "description": "Grid assessment complete; charger trenching and transformer upgrades scheduled next quarter.",
+      "progressPercent": 20
+    },
+    {
+      "label": "Central Hub",
+      "description": "Half of loading bays electrified with DC fast chargers; depot storage under commissioning.",
+      "progressPercent": 50
+    },
+    {
+      "label": "Coastal Logistics",
+      "description": "Primary delivery fleet transitioned to electric vans with overnight load balancing active.",
+      "progressPercent": 80
+    }
+  ]
+}

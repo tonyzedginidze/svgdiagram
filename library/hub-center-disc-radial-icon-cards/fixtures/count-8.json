@@ -1,0 +1,49 @@
+{
+  "title": "Employee experience",
+  "hub": {
+    "title": "Employee",
+    "icon": "tabler:user"
+  },
+  "satellites": [
+    {
+      "title": "Onboarding",
+      "description": "A buddy and a clear first-month plan.",
+      "icon": "tabler:door-enter"
+    },
+    {
+      "title": "Tools",
+      "description": "Laptop and accounts ready on day one.",
+      "icon": "tabler:device-laptop"
+    },
+    {
+      "title": "Growth",
+      "description": "A learning budget and career paths.",
+      "icon": "tabler:trending-up"
+    },
+    {
+      "title": "Recognition",
+      "description": "Peer shout-outs and yearly awards.",
+      "icon": "tabler:award"
+    },
+    {
+      "title": "Wellbeing",
+      "description": "Flexible hours and mental health days.",
+      "icon": "tabler:heart"
+    },
+    {
+      "title": "Pay",
+      "description": "Salary bands reviewed every year.",
+      "icon": "tabler:coin"
+    },
+    {
+      "title": "Feedback",
+      "description": "Quarterly check-ins with the manager.",
+      "icon": "tabler:message-circle"
+    },
+    {
+      "title": "Community",
+      "description": "Interest groups and team offsites.",
+      "icon": "tabler:users"
+    }
+  ]
+}

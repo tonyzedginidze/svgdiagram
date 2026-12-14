@@ -1,0 +1,21 @@
+{
+  "title": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "subtext": "Ersatzteilbeschaffungsverfahren und Netzbetreiber/Betriebsführung",
+  "metrics": [
+    {
+      "title": "Arbeitsunfähigkeitsmeldungen",
+      "value": 92.125,
+      "description": "Lieferkettenplanung und Vorratsdatenauswertung"
+    },
+    {
+      "title": "Datenschutzfolgenabschätzung",
+      "value": 77.5,
+      "description": "Qualitätssicherung / Stichprobenkontrolle"
+    },
+    {
+      "title": "Betriebssicherheitsprüfung",
+      "value": 25,
+      "description": "Versorgungssicherheit und Ersatzteilbeschaffung"
+    }
+  ]
+}

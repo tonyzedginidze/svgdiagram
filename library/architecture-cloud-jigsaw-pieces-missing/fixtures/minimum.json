@@ -1,0 +1,24 @@
+{
+  "placedLabel": "A",
+  "missingLabel": "B",
+  "components": [
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:lock",
+      "placed": true
+    },
+    {
+      "title": "F",
+      "description": "G",
+      "icon": "tabler:network",
+      "placed": true
+    },
+    {
+      "title": "I",
+      "description": "J",
+      "icon": "tabler:receipt",
+      "placed": true
+    }
+  ]
+}

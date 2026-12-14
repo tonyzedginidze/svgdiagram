@@ -1,0 +1,22 @@
+{
+  "title": "Practical guidance for useful code review comments across the full delivery team",
+  "subtext": "Use these review habits to keep feedback specific, respectful, and actionable while preserving the scope of each change.",
+  "doLabel": "Helpful review practices",
+  "dontLabel": "Unhelpful review actions",
+  "dos": [
+    "Describe the problem in plain language so the author can understand its effect on clients.",
+    "Link the relevant team guidance when a review comment asks the author to follow a standard",
+    "Suggest a focused change that resolves the issue without expanding the agreed review scope",
+    "Ask a brief query when the intent of a change is unclear rather than guessing its purpose.",
+    "Recognize a tradeoff explicitly when both viable approaches have clear practical benefits.",
+    "Explain which comments are required for approval and which suggestions can wait for later."
+  ],
+  "donts": [
+    "Use personal criticism when a review should discuss the behavior and merit of the changes.",
+    "Present a personal preference as a fixed team rule without an agreed source to support it.",
+    "Demand unrelated refactoring that hides the given change and delays a focused review task.",
+    "Assume that missing context means the author ignored a notable requirement or likely risk.",
+    "Leave a vague rejection that gives the author no clear way to understand or fix the issue.",
+    "Repeat a resolved objection without reading the explanation or checking the newer changes."
+  ]
+}

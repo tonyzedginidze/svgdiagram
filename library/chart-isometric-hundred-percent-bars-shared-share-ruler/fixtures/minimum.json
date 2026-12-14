@@ -1,0 +1,22 @@
+{
+  "categories": [
+    "A",
+    "B"
+  ],
+  "series": [
+    {
+      "name": "C",
+      "values": [
+        0,
+        100
+      ]
+    },
+    {
+      "name": "D",
+      "values": [
+        100,
+        0
+      ]
+    }
+  ]
+}

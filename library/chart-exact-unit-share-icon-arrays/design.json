@@ -1,0 +1,17 @@
+{
+  "id": "chart-exact-unit-share-icon-arrays",
+  "title": "Chart · exact unit shares · consistent icon arrays",
+  "description": "Known numerator and denominator counts retain one verified glyph per supplied unit, with explicit zero, full and unknown states.",
+  "usageNote": "For program attendance, licensed accounts or project staffing expressed as small exact counts. No percentage conversion, invented population or identified-person membership is inferred; unknown total draws no fabricated glyph count.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-exact-unit-share-icon-arrays.jsx",
+  "publication": {
+    "runId": "20261015T200113159Z-25323fbf2d47",
+    "reviewId": "20261015T213519634Z-f93f8dc92102",
+    "draftSha256": "a2a894f026ab539a5043144cb68229911e40bd59848d88d32ec11103ddc362d9",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Newer signup cohorts hold on to more users",
+  "subtext": "Illustrative weekly-active users by signup month",
+  "periods": ["Month 0", "Month 1", "Month 2", "Month 3", "Month 4", "Month 5", "Month 6"],
+  "countLabel": "Signups",
+  "focus": "Month 3",
+  "cohorts": [
+    { "name": "Jan 2026", "count": 1240, "values": [1240, 744, 595, 521, 471, 446, 434] },
+    { "name": "Feb 2026", "count": 1385, "values": [1385, 859, 706, 623, 568, 540] },
+    { "name": "Mar 2026", "count": 1512, "values": [1512, 968, 801, 711, 650] },
+    { "name": "Apr 2026", "count": 1468, "values": [1468, 969, 822, 734] },
+    { "name": "May 2026", "count": 1630, "values": [1630, 1108, 945] },
+    { "name": "Jun 2026", "count": 1702, "values": [1702, 1191] },
+    { "name": "Jul 2026", "count": 1815, "values": [1815] }
+  ]
+}

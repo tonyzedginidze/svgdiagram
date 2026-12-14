@@ -1,0 +1,28 @@
+{
+  "title": "Illustrative family ancestry",
+  "people": [
+    {
+      "id": "p",
+      "name": "Alexandria-Christopherson"
+    },
+    {
+      "id": "a",
+      "name": "Maximilian-Willoughby"
+    },
+    {
+      "id": "b",
+      "name": "Evangeline-Montgomery"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a",
+        "b"
+      ],
+      "children": [
+        "p"
+      ]
+    }
+  ]
+}

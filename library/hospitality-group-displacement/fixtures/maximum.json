@@ -1,0 +1,57 @@
+{
+  "title": "The group block takes spare rooms first and displaces expected transient demand.",
+  "subtext": "Illustrative displacement model with seven nights. Each night has the same sellable capacity and net contribution rates.",
+  "unit": "CAD (CA$)",
+  "capacity": 80,
+  "rows": [
+    {
+      "label": "Night of 12 June",
+      "demand": 53,
+      "quantity": 20,
+      "transientRate": 190,
+      "groupRate": 151
+    },
+    {
+      "label": "Night of 13 June",
+      "demand": 110,
+      "quantity": 40,
+      "transientRate": 205,
+      "groupRate": 151
+    },
+    {
+      "label": "Night of 14 June",
+      "demand": 96,
+      "quantity": 62,
+      "transientRate": 220,
+      "groupRate": 150
+    },
+    {
+      "label": "Night of 15 June",
+      "demand": 200,
+      "quantity": 80,
+      "transientRate": 237,
+      "groupRate": 151
+    },
+    {
+      "label": "Night of 16 June",
+      "demand": 59,
+      "quantity": 25,
+      "transientRate": 204,
+      "groupRate": 149
+    },
+    {
+      "label": "Night of 17 June",
+      "demand": 48,
+      "quantity": 12,
+      "transientRate": 193,
+      "groupRate": 161
+    },
+    {
+      "label": "Night of 18 June",
+      "demand": 30,
+      "quantity": 0,
+      "transientRate": 178,
+      "groupRate": 165
+    }
+  ]
+}

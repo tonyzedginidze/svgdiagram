@@ -1,0 +1,28 @@
+{
+  "title": "Föür-dáy wéék stáff bállöt",
+  "subtext": "Fíçtíöñál çömpáñy vöté; thé çháñgé ñééds twö thírds öf élígíblé stáff",
+  "totalLabel": "Élígíblé stáff",
+  "unit": "stáff",
+  "segments": [
+    {
+      "label": "Íñ fávöür",
+      "count": 78
+    },
+    {
+      "label": "Ágáíñst",
+      "count": 41
+    },
+    {
+      "label": "Ábstáíñéd",
+      "count": 13
+    },
+    {
+      "label": "Díd ñöt vöté",
+      "count": 8
+    }
+  ],
+  "referenceLine": {
+    "value": 94,
+    "label": "Twö thírds ñéédéd"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "title": "A fictional rule comparison locates three overlapping ranges on the same inputs.",
+  "subtext": "Ranges include their lower bounds and exclude upper bounds. Shading describes plot area rather than the number of cases.",
+  "xAxis": {
+    "label": "Measured change in units",
+    "minimum": -100000,
+    "maximum": 100000
+  },
+  "yAxis": {
+    "label": "Observed deviation units",
+    "minimum": -100000,
+    "maximum": 100000
+  },
+  "ruleRegions": [
+    {
+      "label": "Internal review window",
+      "xLower": -100000,
+      "xUpper": 40000,
+      "yLower": -100000,
+      "yUpper": 70000
+    },
+    {
+      "label": "Regional review window",
+      "xLower": -20000,
+      "xUpper": 100000,
+      "yLower": -40000,
+      "yUpper": 100000
+    },
+    {
+      "label": "Priority review window",
+      "xLower": -60000,
+      "xUpper": 60000,
+      "yLower": -30000,
+      "yUpper": 30000
+    }
+  ]
+}

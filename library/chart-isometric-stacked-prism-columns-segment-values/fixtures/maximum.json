@@ -1,0 +1,70 @@
+{
+  "title": "Comparison of annual investment across customer and regional business operations",
+  "subtext": "Supplied annual planning amounts for customer programmes and regional operations, shown per original reporting sequences",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "categories": [
+    "Customer success leaders",
+    "Enterprise account teams",
+    "Regional sales directors",
+    "Product research leaders",
+    "Customer insight reports",
+    "Strategic partner groups",
+    "Quarterly demand reviews",
+    "Marketing support groups"
+  ],
+  "series": [
+    {
+      "name": "Customer service improvement",
+      "values": [
+        80,
+        72,
+        64,
+        56,
+        48,
+        40,
+        32,
+        24
+      ]
+    },
+    {
+      "name": "Enterprise account expansion",
+      "values": [
+        77,
+        69,
+        61,
+        53,
+        45,
+        37,
+        29,
+        21
+      ]
+    },
+    {
+      "name": "Strategic partner activation",
+      "values": [
+        74,
+        66,
+        58,
+        50,
+        42,
+        34,
+        26,
+        18
+      ]
+    },
+    {
+      "name": "Regional business operations",
+      "values": [
+        71,
+        63,
+        55,
+        47,
+        39,
+        31,
+        23,
+        15
+      ]
+    }
+  ]
+}

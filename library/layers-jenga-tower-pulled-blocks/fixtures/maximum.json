@@ -1,0 +1,118 @@
+{
+  "title": "Safeguards removed or under review across the six levels of release operations",
+  "subtext": "The remaining controls show what each level relies on now. Removed safeguards are displayed beside the release stack.",
+  "layers": [
+    {
+      "label": "Infrastructure support"
+    },
+    {
+      "label": "Code quality management"
+    },
+    {
+      "label": "Pre-release testing"
+    },
+    {
+      "label": "Deployment coordination"
+    },
+    {
+      "label": "Operational continuity"
+    },
+    {
+      "label": "Customer support desk"
+    }
+  ],
+  "blocks": [
+    {
+      "label": "Staging compute",
+      "layer": "Infrastructure support",
+      "kind": "removed"
+    },
+    {
+      "label": "Backup restore checks",
+      "layer": "Infrastructure support",
+      "kind": "kept"
+    },
+    {
+      "label": "Load testing hardware",
+      "layer": "Infrastructure support",
+      "kind": "atRisk"
+    },
+    {
+      "label": "Peer code reviews",
+      "layer": "Code quality management",
+      "kind": "removed"
+    },
+    {
+      "label": "Static analysis checks",
+      "layer": "Code quality management",
+      "kind": "kept"
+    },
+    {
+      "label": "Test coverage",
+      "layer": "Code quality management",
+      "kind": "atRisk"
+    },
+    {
+      "label": "Manual QA review team",
+      "layer": "Pre-release testing",
+      "kind": "removed"
+    },
+    {
+      "label": "Integration test suite",
+      "layer": "Pre-release testing",
+      "kind": "kept"
+    },
+    {
+      "label": "Mobile device lab",
+      "layer": "Pre-release testing",
+      "kind": "atRisk"
+    },
+    {
+      "label": "Release change board",
+      "layer": "Deployment coordination",
+      "kind": "removed"
+    },
+    {
+      "label": "Canary rollout plan",
+      "layer": "Deployment coordination",
+      "kind": "kept"
+    },
+    {
+      "label": "Release coordinator",
+      "layer": "Deployment coordination",
+      "kind": "atRisk"
+    },
+    {
+      "label": "On-call support rota",
+      "layer": "Operational continuity",
+      "kind": "kept"
+    },
+    {
+      "label": "Incident response docs",
+      "layer": "Operational continuity",
+      "kind": "kept"
+    },
+    {
+      "label": "Public status",
+      "layer": "Operational continuity",
+      "kind": "atRisk"
+    },
+    {
+      "label": "Ticket response rota",
+      "layer": "Customer support desk",
+      "kind": "kept"
+    },
+    {
+      "label": "Prior incident notes",
+      "layer": "Customer support desk",
+      "kind": "kept"
+    },
+    {
+      "label": "Customer support desk",
+      "layer": "Customer support desk",
+      "kind": "atRisk"
+    }
+  ],
+  "removedLabel": "Removed under budget",
+  "atRiskLabel": "Safeguard under review"
+}

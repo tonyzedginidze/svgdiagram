@@ -1,0 +1,16 @@
+{
+  "id": "chart-area-zero-baseline",
+  "title": "Area chart · filled series from zero",
+  "description": "Compare 1–4 complete nonnegative series over 3–10 supplied equally spaced ordered categories as overlapping filled areas from zero, with point and line boundaries. Areas overlap; they are not stacked totals. Each distinct series name is up to 28 characters, every category up to 24, with exactly one finite nonnegative value per category.",
+  "usageNote": "Compare 1–4 complete nonnegative series over 3–10 supplied equally spaced ordered categories as overlapping filled areas from zero, with point and line boundaries. Areas overlap; they are not stacked totals. Each distinct series name is up to 28 characters, every category up to 24, with exactly one finite nonnegative value per category.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-area-zero-baseline.jsx",
+  "publication": {
+    "runId": "20261011T091116758Z-3d71e74c37e1",
+    "reviewId": "20261011T172510749Z-986b69379d7f",
+    "draftSha256": "3cdad0c80c005ef0715823d50231aa7132e92296b4f0272f1e04582bac899175",
+    "fontId": "inter"
+  }
+}

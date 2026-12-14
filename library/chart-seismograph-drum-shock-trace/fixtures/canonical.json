@@ -1,0 +1,12 @@
+{
+  "title": "Incident severity across 2026",
+  "subtext": "Weekly peak severity score for the payments platform",
+  "categories": ["W1", "W2", "W3", "W4", "W5", "W6", "W7", "W8", "W9", "W10", "W11", "W12", "W13", "W14", "W15", "W16", "W17", "W18", "W19", "W20", "W21", "W22", "W23", "W24", "W25", "W26"],
+  "values": [1.2, 0.8, 1.5, 1, 2.1, 1.4, 7.8, 3.2, 1.6, 1.1, 0.9, 1.3, 2.4, 1.8, 1.2, 9.4, 4.1, 2, 1.5, 1.1, 1.7, 5.6, 2.3, 1.4, 1, 1.2],
+  "valueLabel": "Peak severity score",
+  "events": [
+    { "position": "W7", "label": "Card processor outage", "description": "Four hours of failed payments" },
+    { "position": "W16", "label": "Database failover", "description": "Primary region lost for 40 minutes" },
+    { "position": "W22", "label": "Fraud rule misfire", "description": "Valid orders blocked at checkout" }
+  ]
+}

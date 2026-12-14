@@ -1,0 +1,83 @@
+{
+  "title": "The selected pair works on two runtimes",
+  "subtext": "Illustrative release matrix · each layer uses the same version axes",
+  "runtimeVersions": [
+    "Runtime 1",
+    "Runtime 2",
+    "Runtime 3"
+  ],
+  "clientVersions": [
+    "Client 2",
+    "Client 3",
+    "Client 4"
+  ],
+  "adapterVersions": [
+    "Adapter A",
+    "Adapter B",
+    "Adapter C"
+  ],
+  "selectedClient": "Client 4",
+  "selectedAdapter": "Adapter B",
+  "supportedCombinations": [
+    {
+      "runtimeVersion": "Runtime 1",
+      "clientVersion": "Client 2",
+      "adapterVersion": "Adapter A"
+    },
+    {
+      "runtimeVersion": "Runtime 1",
+      "clientVersion": "Client 2",
+      "adapterVersion": "Adapter B"
+    },
+    {
+      "runtimeVersion": "Runtime 1",
+      "clientVersion": "Client 3",
+      "adapterVersion": "Adapter A"
+    },
+    {
+      "runtimeVersion": "Runtime 2",
+      "clientVersion": "Client 2",
+      "adapterVersion": "Adapter A"
+    },
+    {
+      "runtimeVersion": "Runtime 2",
+      "clientVersion": "Client 3",
+      "adapterVersion": "Adapter A"
+    },
+    {
+      "runtimeVersion": "Runtime 2",
+      "clientVersion": "Client 3",
+      "adapterVersion": "Adapter B"
+    },
+    {
+      "runtimeVersion": "Runtime 2",
+      "clientVersion": "Client 4",
+      "adapterVersion": "Adapter B"
+    },
+    {
+      "runtimeVersion": "Runtime 2",
+      "clientVersion": "Client 4",
+      "adapterVersion": "Adapter C"
+    },
+    {
+      "runtimeVersion": "Runtime 3",
+      "clientVersion": "Client 3",
+      "adapterVersion": "Adapter B"
+    },
+    {
+      "runtimeVersion": "Runtime 3",
+      "clientVersion": "Client 3",
+      "adapterVersion": "Adapter C"
+    },
+    {
+      "runtimeVersion": "Runtime 3",
+      "clientVersion": "Client 4",
+      "adapterVersion": "Adapter B"
+    },
+    {
+      "runtimeVersion": "Runtime 3",
+      "clientVersion": "Client 4",
+      "adapterVersion": "Adapter C"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Illustrative regional rollout assessment for a fictional weekly delivery network",
+  "subtext": "The fictional weekly team records regional rollout results across the region before handing ownership to the local team.",
+  "unit": "thousand credits",
+  "milestones": [
+    {
+      "label": "Weekly scope procedure",
+      "description": "Define readiness checks with the team before confirming the next rollout date.",
+      "icon": "tabler:bulb",
+      "value": 240
+    },
+    {
+      "label": "Weekly design briefing",
+      "description": "Plan operating rules with the team before handing ownership to the local team.",
+      "icon": "tabler:device-mobile",
+      "value": 264
+    },
+    {
+      "label": "Weekly prepare roadmap",
+      "description": "Test service priorities with the team before confirming the next rollout date.",
+      "icon": "tabler:shield-check",
+      "value": 288
+    },
+    {
+      "label": "Weekly pilot readiness",
+      "description": "Measure the service checklist with team leads before approving the next phase.",
+      "icon": "tabler:rocket",
+      "value": 312
+    },
+    {
+      "label": "Monthly validate board",
+      "description": "Launch support responsibilities with the team before approving the next phase.",
+      "icon": "tabler:chart-bar",
+      "value": 336
+    },
+    {
+      "label": "Weekly launch baseline",
+      "description": "Assess the pilot with team leads before committing to the revised launch plan.",
+      "icon": "tabler:users",
+      "value": 360
+    }
+  ]
+}

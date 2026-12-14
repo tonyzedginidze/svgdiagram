@@ -1,0 +1,45 @@
+{
+  "title": "Illustrative example",
+  "itemLabel": "Éléments",
+  "valueLabel": "Réalisé",
+  "periods": [
+    "Févr.",
+    "Mars",
+    "Août",
+    "Déc."
+  ],
+  "tasks": [
+    {
+      "group": "Équipe Zürich",
+      "label": "Réunir les pièces",
+      "start": "Févr.",
+      "end": "Févr.",
+      "value": 100
+    },
+    {
+      "group": "Équipe Zürich",
+      "label": "Approuver le périmètre",
+      "start": "Mars",
+      "end": "Mars",
+      "value": 50
+    },
+    {
+      "group": "Dépôt Łódź",
+      "label": "Réserver un créneau",
+      "start": "Mars",
+      "end": "Août",
+      "value": 15
+    },
+    {
+      "group": "Dépôt Łódź",
+      "label": "Déployer à İzmir",
+      "start": "Août",
+      "end": "Déc.",
+      "value": 0
+    }
+  ],
+  "highlight": {
+    "position": "Févr.",
+    "label": "Mois à l’étude"
+  }
+}

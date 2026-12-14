@@ -1,0 +1,220 @@
+{
+  "title": "The Harbor Retail data platform, from its store systems to dashboards and models",
+  "subtext": "How sales, inventory, and web events reach the analysts and the demand forecast model, every morning before stores open.",
+  "stages": [
+    {
+      "name": "Operational data sources"
+    },
+    {
+      "name": "Streaming and batch load"
+    },
+    {
+      "name": "Processing and transform"
+    },
+    {
+      "name": "Lakehouse and warehouses"
+    },
+    {
+      "name": "Analytics and activation"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pos-sales-postgres-db-01",
+      "label": "Point-of-sale PostgreSQL",
+      "description": "Sales from 212 retail stores",
+      "icon": "thesvg-color:postgresql",
+      "stage": "Operational data sources"
+    },
+    {
+      "id": "shopify-online-store-api",
+      "label": "Shopify online store API",
+      "description": "Web orders and their refunds",
+      "icon": "thesvg-color:shopify",
+      "stage": "Operational data sources"
+    },
+    {
+      "id": "warehouse-inventory-mysq",
+      "label": "Inventory system (MySQL)",
+      "description": "Stock counts in 4 warehouses",
+      "icon": "thesvg-color:mysql-light",
+      "stage": "Operational data sources"
+    },
+    {
+      "id": "web-clickstream-segment1",
+      "label": "Web clickstream tracking",
+      "description": "Page views and cart activity",
+      "icon": "tabler:click",
+      "stage": "Operational data sources"
+    },
+    {
+      "id": "kafka-ingest-event-topic",
+      "label": "Kafka ingestion clusters",
+      "description": "A topic for every source app",
+      "icon": "thesvg-color:kafka",
+      "stage": "Streaming and batch load"
+    },
+    {
+      "id": "airbyte-batch-connectors",
+      "label": "Airbyte batch connectors",
+      "description": "Nightly loads of slow tables",
+      "icon": "thesvg-color:airbyte",
+      "stage": "Streaming and batch load"
+    },
+    {
+      "id": "s3-landing-zone-raw-data",
+      "label": "S3 raw data landing zone",
+      "description": "Raw JSON is kept for 30 days",
+      "icon": "thesvg-color:aws",
+      "stage": "Streaming and batch load"
+    },
+    {
+      "id": "flink-stream-enrichment1",
+      "label": "Flink stream enrichments",
+      "description": "Joins the events with stores",
+      "icon": "thesvg-color:apache-flink",
+      "stage": "Processing and transform"
+    },
+    {
+      "id": "spark-batch-transform-01",
+      "label": "Spark batch transformers",
+      "description": "Daily rollups per store, SKU",
+      "icon": "thesvg-color:apache-spark",
+      "stage": "Processing and transform"
+    },
+    {
+      "id": "airflow-orchestration-01",
+      "label": "Airflow job orchestrator",
+      "description": "Schedules and reruns the job",
+      "icon": "thesvg-color:apache-airflow",
+      "stage": "Processing and transform"
+    },
+    {
+      "id": "databricks-lakehouse-001",
+      "label": "Databricks lakehouse SQL",
+      "description": "Delta tables for the ML team",
+      "icon": "thesvg-color:databricks",
+      "stage": "Lakehouse and warehouses"
+    },
+    {
+      "id": "snowflake-warehouse-0001",
+      "label": "Snowflake data warehouse",
+      "description": "Modeled tables for analytics",
+      "icon": "thesvg-color:snowflake",
+      "stage": "Lakehouse and warehouses"
+    },
+    {
+      "id": "clickhouse-realtime-olap",
+      "label": "ClickHouse realtime OLAP",
+      "description": "Live sales totals per minute",
+      "icon": "thesvg-color:clickhouse",
+      "stage": "Lakehouse and warehouses"
+    },
+    {
+      "id": "tableau-sales-dashboards",
+      "label": "Tableau sales dashboards",
+      "description": "Sales by store and by region",
+      "icon": "thesvg-color:tableau",
+      "stage": "Analytics and activation"
+    },
+    {
+      "id": "demand-forecast-ml-model",
+      "label": "Demand forecast ML model",
+      "description": "Predicts stock for each shop",
+      "icon": "tabler:brain",
+      "stage": "Analytics and activation"
+    }
+  ],
+  "edges": [
+    {
+      "from": "pos-sales-postgres-db-01",
+      "to": "kafka-ingest-event-topic",
+      "label": "Postgres CDC log"
+    },
+    {
+      "from": "shopify-online-store-api",
+      "to": "kafka-ingest-event-topic",
+      "label": "Shopify webhooks"
+    },
+    {
+      "from": "web-clickstream-segment1",
+      "to": "kafka-ingest-event-topic",
+      "label": "Web event stream"
+    },
+    {
+      "from": "shopify-online-store-api",
+      "to": "airbyte-batch-connectors",
+      "label": "Nightly API dump"
+    },
+    {
+      "from": "warehouse-inventory-mysq",
+      "to": "airbyte-batch-connectors",
+      "label": "Nightly row sync"
+    },
+    {
+      "from": "web-clickstream-segment1",
+      "to": "s3-landing-zone-raw-data",
+      "label": "Raw JSON archive"
+    },
+    {
+      "from": "kafka-ingest-event-topic",
+      "to": "flink-stream-enrichment1",
+      "label": "Enriched records"
+    },
+    {
+      "from": "airbyte-batch-connectors",
+      "to": "spark-batch-transform-01",
+      "label": "Staged row batch"
+    },
+    {
+      "from": "s3-landing-zone-raw-data",
+      "to": "spark-batch-transform-01",
+      "label": "Parquet datasets"
+    },
+    {
+      "from": "airbyte-batch-connectors",
+      "to": "airflow-orchestration-01",
+      "label": "Load done signal"
+    },
+    {
+      "from": "flink-stream-enrichment1",
+      "to": "clickhouse-realtime-olap",
+      "label": "Live row inserts"
+    },
+    {
+      "from": "spark-batch-transform-01",
+      "to": "snowflake-warehouse-0001",
+      "label": "Fact table loads"
+    },
+    {
+      "from": "spark-batch-transform-01",
+      "to": "databricks-lakehouse-001",
+      "label": "Delta merge jobs"
+    },
+    {
+      "from": "airflow-orchestration-01",
+      "to": "snowflake-warehouse-0001",
+      "label": "DAG run triggers"
+    },
+    {
+      "from": "flink-stream-enrichment1",
+      "to": "databricks-lakehouse-001",
+      "label": "Live features in"
+    },
+    {
+      "from": "snowflake-warehouse-0001",
+      "to": "tableau-sales-dashboards",
+      "label": "Hourly SQL pulls"
+    },
+    {
+      "from": "databricks-lakehouse-001",
+      "to": "demand-forecast-ml-model",
+      "label": "ML feature reads"
+    },
+    {
+      "from": "clickhouse-realtime-olap",
+      "to": "tableau-sales-dashboards",
+      "label": "Live SQL queries"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "title": "What still holds up our release process",
+  "subtext": "Safeguards per layer after this year's budget cuts",
+  "removedLabel": "Cut this year",
+  "atRiskLabel": "Under review",
+  "layers": [
+    {
+      "label": "Infrastructure"
+    },
+    {
+      "label": "Code quality"
+    },
+    {
+      "label": "Testing"
+    },
+    {
+      "label": "Release"
+    },
+    {
+      "label": "Operations"
+    }
+  ],
+  "blocks": [
+    {
+      "label": "Staging cluster",
+      "layer": "Infrastructure",
+      "kind": "kept"
+    },
+    {
+      "label": "Backup restore tests",
+      "layer": "Infrastructure",
+      "kind": "kept"
+    },
+    {
+      "label": "Load testing rig",
+      "layer": "Infrastructure",
+      "kind": "removed"
+    },
+    {
+      "label": "Peer review",
+      "layer": "Code quality",
+      "kind": "kept"
+    },
+    {
+      "label": "Static analysis",
+      "layer": "Code quality",
+      "kind": "kept"
+    },
+    {
+      "label": "Test coverage gate",
+      "layer": "Code quality",
+      "kind": "kept"
+    },
+    {
+      "label": "Manual QA team",
+      "layer": "Testing",
+      "kind": "removed"
+    },
+    {
+      "label": "Integration suite",
+      "layer": "Testing",
+      "kind": "kept"
+    },
+    {
+      "label": "Device lab",
+      "layer": "Testing",
+      "kind": "atRisk"
+    },
+    {
+      "label": "Change board",
+      "layer": "Release",
+      "kind": "kept"
+    },
+    {
+      "label": "Canary rollout",
+      "layer": "Release",
+      "kind": "kept"
+    },
+    {
+      "label": "Release manager",
+      "layer": "Release",
+      "kind": "removed"
+    },
+    {
+      "label": "On-call rota",
+      "layer": "Operations",
+      "kind": "atRisk"
+    },
+    {
+      "label": "Runbooks",
+      "layer": "Operations",
+      "kind": "kept"
+    },
+    {
+      "label": "Status page",
+      "layer": "Operations",
+      "kind": "kept"
+    }
+  ]
+}

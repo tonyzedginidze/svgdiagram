@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Wassereinzugsgebiet"
+    },
+    {
+      "id": "b",
+      "label": "Vegetationsstreifen"
+    },
+    {
+      "id": "c",
+      "label": "Rückhaltebecken"
+    },
+    {
+      "id": "d",
+      "label": "Sedimentkonzentration"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b",
+      "label": "enthält"
+    },
+    {
+      "from": "a",
+      "to": "c",
+      "label": "enthält"
+    },
+    {
+      "from": "b",
+      "to": "d",
+      "label": "verringert die"
+    },
+    {
+      "from": "c",
+      "to": "d",
+      "label": "reduziert die"
+    }
+  ]
+}

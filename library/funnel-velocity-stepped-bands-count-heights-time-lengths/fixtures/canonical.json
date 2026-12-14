@@ -1,0 +1,16 @@
+{
+  "title": "Where deals slow down and drop out",
+  "subtext": "Fictional B2B pipeline, deals that entered each stage in Q3",
+  "stages": [
+    { "title": "Lead", "count": 1200, "duration": 6 },
+    { "title": "Qualified", "count": 480, "duration": 9 },
+    { "title": "Demo held", "count": 260, "duration": 14 },
+    { "title": "Proposal sent", "count": 140, "duration": 21 },
+    { "title": "Closed won", "count": 52, "duration": 12 }
+  ],
+  "unit": "days",
+  "countLabel": "Deals entering each stage",
+  "durationLabel": "Average days in stage",
+  "rateLabel": "Kept from the previous stage, rounded",
+  "totalLabel": "Lead to close"
+}

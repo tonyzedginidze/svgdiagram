@@ -1,0 +1,17 @@
+{
+  "title": "The choice that turns the story",
+  "stages": [
+    {
+      "label": "A sealed letter",
+      "description": "Lea promises to deliver it unopened."
+    },
+    {
+      "label": "Break the seal",
+      "description": "A familiar signature makes her read the letter."
+    },
+    {
+      "label": "Change of course",
+      "description": "She heads for the harbor instead of the courthouse."
+    }
+  ]
+}

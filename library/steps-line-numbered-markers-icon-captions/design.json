@@ -1,0 +1,16 @@
+{
+  "id": "steps-line-numbered-markers-icon-captions",
+  "title": "Steps · horizontal arrow line · numbered markers · icon tile captions below",
+  "description": "A single horizontal line ending in an arrow, with a numbered marker for every step on it, and under each marker a tinted icon tile, a title, and a description.",
+  "usageNote": "Use for three to six steps of one process that read left to right, such as how a product works, a checkout flow, or a support procedure, where each step has its own icon. Not for dated milestones, steps in two parallel tracks, cycles that repeat, or items with no order.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "steps-line-numbered-markers-icon-captions.jsx",
+  "publication": {
+    "runId": "20261005T154139493Z-bd39131fec1d",
+    "reviewId": "20261005T184539459Z-4060707e350e",
+    "draftSha256": "94f2b3b9b2f4f70ecb0d336e0ead1cbd4d288acea6f9e10dd5a88db7988aa5bb",
+    "fontId": "inter"
+  }
+}

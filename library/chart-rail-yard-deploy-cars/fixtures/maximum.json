@@ -1,0 +1,267 @@
+{
+  "title": "Deployments by team, week of 10 November",
+  "subtext": "Illustrative release log",
+  "periods": [
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16"
+  ],
+  "lanes": [
+    "Web shop and billing",
+    "Bank and card checks",
+    "Live site and cloud",
+    "Site search and tags",
+    "iOS and web app team",
+    "Identity and privacy"
+  ],
+  "positiveLabel": "Successful build",
+  "negativeLabel": "Failed",
+  "countLabel": "Changes per deployment",
+  "totalLabel": "Runs",
+  "events": [
+    {
+      "lane": "Web shop and billing",
+      "period": "2026-11-10",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Bank and card checks",
+      "period": "2026-11-10",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Live site and cloud",
+      "period": "2026-11-10",
+      "count": 3,
+      "kind": "positive"
+    },
+    {
+      "lane": "Site search and tags",
+      "period": "2026-11-10",
+      "count": 4,
+      "kind": "negative"
+    },
+    {
+      "lane": "iOS and web app team",
+      "period": "2026-11-10",
+      "count": 5,
+      "kind": "positive"
+    },
+    {
+      "lane": "Identity and privacy",
+      "period": "2026-11-10",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Web shop and billing",
+      "period": "2026-11-11",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Bank and card checks",
+      "period": "2026-11-11",
+      "count": 3,
+      "kind": "positive"
+    },
+    {
+      "lane": "Live site and cloud",
+      "period": "2026-11-11",
+      "count": 4,
+      "kind": "positive"
+    },
+    {
+      "lane": "Site search and tags",
+      "period": "2026-11-11",
+      "count": 5,
+      "kind": "positive"
+    },
+    {
+      "lane": "iOS and web app team",
+      "period": "2026-11-11",
+      "count": 1,
+      "kind": "negative"
+    },
+    {
+      "lane": "Identity and privacy",
+      "period": "2026-11-11",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Web shop and billing",
+      "period": "2026-11-12",
+      "count": 3,
+      "kind": "positive"
+    },
+    {
+      "lane": "Bank and card checks",
+      "period": "2026-11-12",
+      "count": 4,
+      "kind": "positive"
+    },
+    {
+      "lane": "Live site and cloud",
+      "period": "2026-11-12",
+      "count": 5,
+      "kind": "negative"
+    },
+    {
+      "lane": "Site search and tags",
+      "period": "2026-11-12",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "iOS and web app team",
+      "period": "2026-11-12",
+      "count": 2,
+      "kind": "negative"
+    },
+    {
+      "lane": "Identity and privacy",
+      "period": "2026-11-12",
+      "count": 3,
+      "kind": "positive"
+    },
+    {
+      "lane": "Web shop and billing",
+      "period": "2026-11-13",
+      "count": 4,
+      "kind": "positive"
+    },
+    {
+      "lane": "Bank and card checks",
+      "period": "2026-11-13",
+      "count": 5,
+      "kind": "positive"
+    },
+    {
+      "lane": "Live site and cloud",
+      "period": "2026-11-13",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Site search and tags",
+      "period": "2026-11-13",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "iOS and web app team",
+      "period": "2026-11-13",
+      "count": 3,
+      "kind": "positive"
+    },
+    {
+      "lane": "Identity and privacy",
+      "period": "2026-11-13",
+      "count": 4,
+      "kind": "positive"
+    },
+    {
+      "lane": "Web shop and billing",
+      "period": "2026-11-14",
+      "count": 5,
+      "kind": "positive"
+    },
+    {
+      "lane": "Bank and card checks",
+      "period": "2026-11-14",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Live site and cloud",
+      "period": "2026-11-14",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Site search and tags",
+      "period": "2026-11-14",
+      "count": 3,
+      "kind": "positive"
+    },
+    {
+      "lane": "iOS and web app team",
+      "period": "2026-11-14",
+      "count": 4,
+      "kind": "positive"
+    },
+    {
+      "lane": "Identity and privacy",
+      "period": "2026-11-14",
+      "count": 5,
+      "kind": "positive"
+    },
+    {
+      "lane": "Web shop and billing",
+      "period": "2026-11-15",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Bank and card checks",
+      "period": "2026-11-15",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Live site and cloud",
+      "period": "2026-11-15",
+      "count": 3,
+      "kind": "positive"
+    },
+    {
+      "lane": "Site search and tags",
+      "period": "2026-11-15",
+      "count": 4,
+      "kind": "positive"
+    },
+    {
+      "lane": "iOS and web app team",
+      "period": "2026-11-15",
+      "count": 5,
+      "kind": "positive"
+    },
+    {
+      "lane": "Identity and privacy",
+      "period": "2026-11-15",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Web shop and billing",
+      "period": "2026-11-16",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Bank and card checks",
+      "period": "2026-11-16",
+      "count": 3,
+      "kind": "positive"
+    },
+    {
+      "lane": "Live site and cloud",
+      "period": "2026-11-16",
+      "count": 4,
+      "kind": "positive"
+    },
+    {
+      "lane": "Site search and tags",
+      "period": "2026-11-16",
+      "count": 5,
+      "kind": "positive"
+    }
+  ]
+}

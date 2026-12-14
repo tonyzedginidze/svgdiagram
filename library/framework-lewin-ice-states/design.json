@@ -1,0 +1,17 @@
+{
+  "id": "framework-lewin-ice-states",
+  "title": "Framework · Lewin unfreeze, change, refreeze · three projected ice solids on one floor · old block, slumped melt in a pool, refrozen new shape · numbered phase columns on the floor's front face",
+  "description": "Kurt Lewin's three-stage change model as three translucent projected ice solids standing corner-on along one floor: an L-shaped block beginning to drip into a small puddle (Unfreeze), the same block slumped low and rounded in a wide flat pool with floating chips (Change), and a crisp plus-shaped block refrozen from the same volume of ice, the old footprint dashed around it (Refreeze). Flat arrows on the floor lead from phase to phase. Each phase's number, name, one-line goal and two or three key actions sit on the floor's front face directly below its solid, with a schematic-shapes note.",
+  "usageNote": "Suits any change that loosens an established way of working, moves it, then fixes the new way in place: an operating-model redesign, a reorganisation, a system or tool migration, a culture or behaviour change, a new sales process or a policy rollout. Needs exactly the three Lewin phases, each with a short goal and two or three actions or measures. Not for more than three stages, for cyclical or continuous improvement, or for numeric progress: the shapes are schematic.",
+  "categories": [
+    "framework",
+    "process"
+  ],
+  "sourceFile": "framework-lewin-ice-states.jsx",
+  "publication": {
+    "runId": "20261212T100656660Z-0d2a9030adba",
+    "reviewId": "20261212T100939880Z-589917e826c0",
+    "draftSha256": "28e703cea3b8a1ee0f21f84e736fc6216fb6fe58f2fb17af59f4e05773e280f7",
+    "fontId": "inter"
+  }
+}

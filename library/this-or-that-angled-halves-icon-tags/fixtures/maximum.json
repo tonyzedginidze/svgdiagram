@@ -1,0 +1,22 @@
+{
+  "title": "Should our next team offsite be held in the mountains or somewhere on the coast?",
+  "subtext": "A quick vote among the planning committee, before we ask the venues to quote on a three-day retreat for all forty of us.",
+  "left": {
+    "name": "A lodge in the mountains",
+    "icon": "tabler:mountain",
+    "tags": [
+      "Hiking after talks",
+      "Peaceful and quiet",
+      "Cosy fireside chat"
+    ]
+  },
+  "right": {
+    "name": "A hotel on the coastline",
+    "icon": "tabler:beach",
+    "tags": [
+      "Close to a station",
+      "Fresh fish dinners",
+      "Swims before talks"
+    ]
+  }
+}

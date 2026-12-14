@@ -1,0 +1,26 @@
+{
+  "title": "Betriebskennzahlen",
+  "subtext": "Übermittelte Zahlen aus der Verwaltung",
+  "stats": [
+    {
+      "icon": "tabler:chart-bar",
+      "value": "12,400",
+      "label": "Versicherungsnachweise"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "value": "98.6%",
+      "label": "Kundenzufriedenheitsbefragungen"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "value": "38 ms",
+      "label": "Dokumentenverarbeitung"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "value": "24/7",
+      "label": "Bereitschaftsdienstorganisation"
+    }
+  ]
+}

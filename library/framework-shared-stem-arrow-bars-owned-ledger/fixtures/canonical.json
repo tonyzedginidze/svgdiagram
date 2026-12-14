@@ -1,0 +1,22 @@
+{
+  "title": "One platform, several useful routes",
+  "center": "Shared foundation",
+  "branches": [
+    {
+      "label": "Self-service",
+      "description": "Find clear answers when needed"
+    },
+    {
+      "label": "Advisory",
+      "description": "Get focused help with useful choices"
+    },
+    {
+      "label": "Partner delivery",
+      "description": "Bring specialist support closer to the work"
+    },
+    {
+      "label": "Training",
+      "description": "Build practical skill across the team"
+    }
+  ]
+}

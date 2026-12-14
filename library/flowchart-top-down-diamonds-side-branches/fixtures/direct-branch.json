@@ -1,0 +1,74 @@
+{
+  "title": "Checkout with an optional coupon",
+  "nodes": [
+    {
+      "id": "cart",
+      "label": "Customer opens the cart",
+      "kind": "start"
+    },
+    {
+      "id": "has-coupon",
+      "label": "Has a coupon code?",
+      "kind": "decision"
+    },
+    {
+      "id": "apply-coupon",
+      "label": "Apply the discount",
+      "kind": "process"
+    },
+    {
+      "id": "pay",
+      "label": "Collect payment",
+      "kind": "process"
+    },
+    {
+      "id": "fraud",
+      "label": "Flagged by fraud check?",
+      "kind": "decision"
+    },
+    {
+      "id": "review",
+      "label": "Hold for manual review",
+      "kind": "end"
+    },
+    {
+      "id": "confirm",
+      "label": "Order confirmed",
+      "kind": "end"
+    }
+  ],
+  "edges": [
+    {
+      "from": "cart",
+      "to": "has-coupon"
+    },
+    {
+      "from": "has-coupon",
+      "to": "apply-coupon",
+      "label": "Yes"
+    },
+    {
+      "from": "has-coupon",
+      "to": "pay",
+      "label": "No"
+    },
+    {
+      "from": "apply-coupon",
+      "to": "pay"
+    },
+    {
+      "from": "pay",
+      "to": "fraud"
+    },
+    {
+      "from": "fraud",
+      "to": "confirm",
+      "label": "No"
+    },
+    {
+      "from": "fraud",
+      "to": "review",
+      "label": "Yes"
+    }
+  ]
+}

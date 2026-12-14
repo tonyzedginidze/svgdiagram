@@ -1,0 +1,17 @@
+{
+  "id": "layers-laminate-peeling-sheets-valued-thickness",
+  "title": "Layers · one projected laminate of solid sheets · top sheets peeling up on fanned curls · sheet thickness as each layer's value · leader labels from each sheet's front edge · height bracket for the total",
+  "description": "Three to eight layers of one composite drawn as solid sheets with real thickness, stacked in a three-quarter view from the base up. Each sheet is exactly as thick as its value's share of the stack. The lower sheets lie flat and bonded; the upper half peel up from the far end on smooth curls that start earlier and turn further toward the top, so every sheet shows its own surface and edge. A leader runs from a marker on each sheet's front edge to its name, value, share and description, and a bracket beside the bonded end carries the derived total.",
+  "usageNote": "Use for three to eight positive parts in one unit that build one whole from a base upward: product layers from the interface over services down to data, a security stack from the user edge down to the infrastructure, a cost build-up from materials to margin, a brand architecture from campaign down to the master brand. Only sheet thickness carries data; the curls, their order and angles are schematic. Not for unordered parts, several wholes, trends, negative or zero amounts, or layers below 7% of the total.",
+  "categories": [
+    "layers",
+    "chart"
+  ],
+  "sourceFile": "layers-laminate-peeling-sheets-valued-thickness.jsx",
+  "publication": {
+    "runId": "20261210T204252094Z-b3795fafe62f",
+    "reviewId": "20261210T204643736Z-29b4d8831dd5",
+    "draftSha256": "be5679dc0fb381e3a59bb88f2ea47ffb4999e198879e7a0f97e46f71f712bcae",
+    "fontId": "inter"
+  }
+}

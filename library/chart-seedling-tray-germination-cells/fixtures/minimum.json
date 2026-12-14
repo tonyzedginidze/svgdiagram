@@ -1,0 +1,22 @@
+{
+  "positiveLabel": "A",
+  "negativeLabel": "B",
+  "unit": "C",
+  "groups": [
+    {
+      "name": "D",
+      "count": 6,
+      "positiveCount": 0
+    },
+    {
+      "name": "E",
+      "count": 6,
+      "positiveCount": 0
+    },
+    {
+      "name": "F",
+      "count": 6,
+      "positiveCount": 0
+    }
+  ]
+}

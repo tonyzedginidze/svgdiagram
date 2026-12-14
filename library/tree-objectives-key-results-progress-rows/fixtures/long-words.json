@@ -1,0 +1,55 @@
+{
+  "title": "Bereichsziele der Versicherungskundenbetreuung · Geschäftsjahr 2026",
+  "subtext": "Fiktives Versicherungsunternehmen, Halbjahresüberprüfung der Kundenservice-/Schadenbearbeitungsabteilung",
+  "goal": "Versicherungskundenzufriedenheitsführerschaft bei Privatkunden",
+  "objectives": [
+    {
+      "title": "Kundenzufriedenheitsverbesserungsprogramm"
+    },
+    {
+      "title": "Digitalisierungs-/Automatisierungsoffensive"
+    }
+  ],
+  "keyResults": [
+    {
+      "group": "Kundenzufriedenheitsverbesserungsprogramm",
+      "label": "Weiterempfehlungsbereitschaft der Bestandskunden",
+      "start": 18,
+      "value": 24,
+      "target": 35,
+      "suffix": "NPS-Punkte",
+      "status": "Planmäßig",
+      "tone": "positive"
+    },
+    {
+      "group": "Kundenzufriedenheitsverbesserungsprogramm",
+      "label": "Durchschnittliche Schadenbearbeitungsdauer",
+      "start": 21,
+      "value": 16,
+      "target": 10,
+      "suffix": "Arbeitstage",
+      "status": "Termingefährdet",
+      "tone": "warning"
+    },
+    {
+      "group": "Digitalisierungs-/Automatisierungsoffensive",
+      "label": "Antragsdigitalisierungsquote/Onlineabschlüsse",
+      "start": 12,
+      "value": 31,
+      "target": 60,
+      "suffix": "%",
+      "status": "Verzögert",
+      "tone": "negative"
+    },
+    {
+      "group": "Digitalisierungs-/Automatisierungsoffensive",
+      "label": "Dunkelverarbeitungsquote in der Leistungsprüfung",
+      "start": 8,
+      "value": 9,
+      "target": 25,
+      "suffix": "%",
+      "status": "Nicht begonnen",
+      "tone": "neutral"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "swot-notched-fields-shared-hexagon",
+  "title": "SWOT · notched fields · shared hexagon",
+  "description": "Four SWOT fields form one fitted composition around a shared hexagonal classification core, with readable owned points.",
+  "usageNote": "Service positioning; Product launch assessment; Partnership planning. Fixed SWOT roles, not arbitrary four-way classification.",
+  "categories": [
+    "swot",
+    "framework"
+  ],
+  "sourceFile": "swot-notched-fields-shared-hexagon.jsx",
+  "publication": {
+    "runId": "20261015T210738173Z-605ed10e6fd6",
+    "reviewId": "20261015T214558170Z-09f6433a7745",
+    "draftSha256": "5aa56fa7b5e93ebafba3f1323e64fd29cb0aa992edbec3f9ad075d24a214d074",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-tree-stump-growth-rings-years",
+  "title": "Chart · projected sawn stump · one growth ring per consecutive year · ring width to scale of that year's growth · leader labels for marked years · year axis from pith to bark",
+  "description": "One sawn tree stump drawn as a true projected solid with a bark wall, its cut face showing one slightly irregular growth ring per consecutive year from the pith outward. Every ring's width is exactly that year's share of the total growth, measured along any radius, so lean years show as thin rings. A year axis runs across the cut face from the pith to the bark with a tick on every ring, and each marked year gets a deeper ring, a marker and a leader to its year, value and note.",
+  "usageNote": "Use for four to twelve consecutive years of positive growth in one unit, where the story is how the whole was built year by year and which years were lean: customers added per year, revenue added per year, new hires per year, funds raised per year, trees planted per season. Only ring width carries data; the irregular outline is shared by every ring. Not for declines, zero or negative years, unordered categories, gaps between years, or years below 3% of the total.",
+  "categories": [
+    "chart",
+    "timeline"
+  ],
+  "sourceFile": "chart-tree-stump-growth-rings-years.jsx",
+  "publication": {
+    "runId": "20261210T203019937Z-5db33174c99d",
+    "reviewId": "20261210T203232733Z-e5438fcb4610",
+    "draftSha256": "3672e2f9c10a2d872f229d4a23a4330dcc38d4630a8af1f4e0de9b1bb71c5340",
+    "fontId": "inter"
+  }
+}

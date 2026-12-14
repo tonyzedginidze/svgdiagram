@@ -1,0 +1,22 @@
+{
+  "title": "Donaudampfschifffahrtsgesellschaft",
+  "center": "Internationalization",
+  "branches": [
+    {
+      "name": "Interoperability",
+      "description": "Interoperability"
+    },
+    {
+      "name": "Implementation",
+      "description": "Implementation"
+    },
+    {
+      "name": "Commercialization",
+      "description": "Commercialization"
+    },
+    {
+      "name": "Reorganization",
+      "description": "Reorganization"
+    }
+  ]
+}

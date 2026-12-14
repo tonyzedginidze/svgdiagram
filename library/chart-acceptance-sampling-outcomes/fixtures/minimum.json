@@ -1,0 +1,9 @@
+{
+  "sampleSize": 10,
+  "acceptanceNumber": 0,
+  "defectPercentages": [
+    0.0001,
+    0.0002,
+    0.00035
+  ]
+}

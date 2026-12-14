@@ -1,0 +1,30 @@
+{
+  "title": "An illustrative order shows the last carton for four parts bought in whole cases",
+  "subtext": "The filled slots count toward each order. Any highlighted surplus comes from buying the last whole carton for that part.",
+  "products": [
+    {
+      "label": "Factory clamp inserts",
+      "quantity": 5000,
+      "packRows": 3,
+      "packColumns": 5
+    },
+    {
+      "label": "Steel mounting plates",
+      "quantity": 4996,
+      "packRows": 3,
+      "packColumns": 5
+    },
+    {
+      "label": "Precision guide rails",
+      "quantity": 4981,
+      "packRows": 3,
+      "packColumns": 5
+    },
+    {
+      "label": "Warehouse bin handles",
+      "quantity": 4950,
+      "packRows": 3,
+      "packColumns": 5
+    }
+  ]
+}

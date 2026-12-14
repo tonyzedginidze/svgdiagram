@@ -1,0 +1,17 @@
+{
+  "title": "Enterprise technology hype cycle",
+  "subtext": "Illustrative 2026 assessment for an IT leadership review",
+  "entries": [
+    { "label": "Quantum-safe encryption", "stage": "trigger", "timeToPlateau": "5-10" },
+    { "label": "Spatial computing", "stage": "trigger", "timeToPlateau": "over-10" },
+    { "label": "AI agents", "stage": "peak", "timeToPlateau": "2-5" },
+    { "label": "Humanoid robots", "stage": "peak", "timeToPlateau": "over-10" },
+    { "label": "AI code assistants", "stage": "peak", "timeToPlateau": "under-2" },
+    { "label": "Digital twins", "stage": "trough", "timeToPlateau": "5-10" },
+    { "label": "Metaverse workplaces", "stage": "trough", "timeToPlateau": "over-10" },
+    { "label": "Edge AI", "stage": "slope", "timeToPlateau": "2-5" },
+    { "label": "Passkeys", "stage": "slope", "timeToPlateau": "under-2" },
+    { "label": "Cloud data platforms", "stage": "plateau", "timeToPlateau": "under-2" },
+    { "label": "Process automation", "stage": "plateau", "timeToPlateau": "under-2" }
+  ]
+}

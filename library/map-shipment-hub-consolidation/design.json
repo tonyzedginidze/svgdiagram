@@ -1,0 +1,17 @@
+{
+  "id": "map-shipment-hub-consolidation",
+  "title": "Shipment consolidation · paired route maps · distance ledger",
+  "description": "Matched maps compare direct shipping with a shared hub. Line widths follow shipment counts, and a ledger compares the total distance weighted by those counts.",
+  "usageNote": "Use for two to four origin sites, one transfer hub and one shared receiving site in the contiguous U.S. map frame. Supply distances for the routes being compared.",
+  "categories": [
+    "map",
+    "comparison"
+  ],
+  "sourceFile": "map-shipment-hub-consolidation.jsx",
+  "publication": {
+    "runId": "20261127T222130808Z-ee13483671b9",
+    "reviewId": "20261127T225008612Z-6c7f62647ba4",
+    "draftSha256": "39b6d86579625f6edb9b6218949ee90af5f491002949d0efdad9d770359a611f",
+    "fontId": "inter"
+  }
+}

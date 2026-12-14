@@ -1,0 +1,84 @@
+{
+  "title": "Two illustrative service calendars reach the same count with recorded exceptions",
+  "subtext": "Every counted day falls after receipt. Each calendar labels all supplied closures, including those after both due dates.",
+  "receivedDate": "2028-12-28",
+  "workingDaysDue": 8,
+  "calendars": [
+    {
+      "name": "Central response desk",
+      "workingWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "name": "Western response desk",
+      "workingWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "closures": [
+    {
+      "group": "Central response desk",
+      "date": "2028-12-29",
+      "label": "Quarterly staff review"
+    },
+    {
+      "group": "Central response desk",
+      "date": "2029-01-02",
+      "label": "Regional service drill"
+    },
+    {
+      "group": "Central response desk",
+      "date": "2029-01-04",
+      "label": "Facilities maintenance"
+    },
+    {
+      "group": "Central response desk",
+      "date": "2029-01-16",
+      "label": "Central intake cleanup"
+    },
+    {
+      "group": "Central response desk",
+      "date": "2029-01-21",
+      "label": "Records archive freeze"
+    },
+    {
+      "group": "Western response desk",
+      "date": "2028-12-30",
+      "label": "Support desk inventory"
+    },
+    {
+      "group": "Western response desk",
+      "date": "2029-01-06",
+      "label": "Systems review meeting"
+    },
+    {
+      "group": "Western response desk",
+      "date": "2029-01-07",
+      "label": "Dedicated service test"
+    },
+    {
+      "group": "Western response desk",
+      "date": "2029-01-25",
+      "label": "Planned archive review"
+    },
+    {
+      "group": "Western response desk",
+      "date": "2029-01-28",
+      "label": "Regional staff retreat"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Whát thë Aürórá Hëálth bránd cóvërs",
+  "subtext": "Illüstrátïvë bránd árchïtëctürë",
+  "name": "Aürórá Hëálth",
+  "branches": [
+    {
+      "label": "Aürórá Clïnïcs",
+      "description": "Wálk-ïn ánd fámïly cárë"
+    },
+    {
+      "label": "Aürórá Phármácy",
+      "description": "Prëscrïptïóns ánd ádvïcë"
+    },
+    {
+      "label": "Aürórá Onlïnë",
+      "description": "Vïdëó vïsïts, dáy ór nïght"
+    },
+    {
+      "label": "Aürórá Lábs",
+      "description": "Tësts wïth sámë-dáy rësülts"
+    },
+    {
+      "label": "Aürórá Cóvër",
+      "description": "Hëálth pláns fór mëmbërs"
+    }
+  ],
+  "externals": [
+    {
+      "label": "BrïghtSmïlë Dëntál"
+    },
+    {
+      "label": "Fócüs Vïsïón"
+    }
+  ],
+  "missingLabel": "Këpt ás sëpárátë bránds"
+}

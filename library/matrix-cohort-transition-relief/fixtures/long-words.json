@@ -1,0 +1,67 @@
+{
+  "title": "Illustrative model",
+  "subtext": "The inputs and labels are fictional.",
+  "beforeLabel": "Erstklassifizierung",
+  "afterLabel": "Wiederholungsprüfung",
+  "states": [
+    {
+      "id": "a",
+      "label": "Antragsprüfung"
+    },
+    {
+      "id": "b",
+      "label": "Rechnungsprüfung"
+    },
+    {
+      "id": "c",
+      "label": "Nachforderung"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "a",
+      "to": "a",
+      "count": 8
+    },
+    {
+      "from": "a",
+      "to": "b",
+      "count": 1
+    },
+    {
+      "from": "a",
+      "to": "c",
+      "count": 1
+    },
+    {
+      "from": "b",
+      "to": "a",
+      "count": 1
+    },
+    {
+      "from": "b",
+      "to": "b",
+      "count": 6
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "count": 2
+    },
+    {
+      "from": "c",
+      "to": "a",
+      "count": 0
+    },
+    {
+      "from": "c",
+      "to": "b",
+      "count": 2
+    },
+    {
+      "from": "c",
+      "to": "c",
+      "count": 9
+    }
+  ]
+}

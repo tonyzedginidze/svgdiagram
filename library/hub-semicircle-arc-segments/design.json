@@ -1,0 +1,17 @@
+{
+  "id": "hub-semicircle-arc-segments",
+  "title": "Hub & spoke · sculpted semicircular arc fan · beveled 3D wedges with recessed inner collars · central hub medallion · arc-staggered callouts",
+  "description": "Three to six peer capabilities fanning across a sculpted 3D semicircular arch around one left-side hub medallion and description block. Each annular wedge carries a recessed shaded inner collar band, directional chamfered outer bevel, pillowed face, extruded downward thickness skirt, lit crest highlights, and a centered circular icon badge, linked across a segmented orbital arc to the central hub and out to arc-staggered right-side callouts via contour-anchored markers and horizontal leaders.",
+  "usageNote": "Use for 3–6 peer capabilities, pillars, service domains, or functional areas that radiate from one central hub or operating core: revenue operations, platform services, customer experience pillars, or portfolio capabilities. Segment areas are schematic and carry no numeric weight or sequence. Not for quantitative shares, ordered timelines, hierarchies, or models with fewer than three or more than six parts.",
+  "categories": [
+    "hub-and-spoke",
+    "framework"
+  ],
+  "sourceFile": "hub-semicircle-arc-segments.jsx",
+  "publication": {
+    "runId": "20261129T195442743Z-7bc1e8fda239",
+    "reviewId": "20261129T200348511Z-191bed2c2fae",
+    "draftSha256": "402eab367c7f8cb57f060c97e3c203edd878fb44aad8046f9f883509f7dbd284",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Four overlapping pillars of durable product fit",
+  "subtext": "Illustrative four-set Venn · overlapping translucent fills deepen at each intersection",
+  "sets": [
+    {
+      "icon": "tabler:calendar",
+      "name": "Market Timing",
+      "description": "External regulatory, platform, or behavioral shifts creating immediate buyer urgency."
+    },
+    {
+      "icon": "tabler:messages",
+      "name": "Channel Fit",
+      "description": "Repeatable distribution motions that reach decision-makers at viable acquisition cost."
+    },
+    {
+      "icon": "tabler:tool",
+      "name": "Technical Edge",
+      "description": "Defensible product architecture that delivers faster or more reliable outcomes."
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "name": "Business Model",
+      "description": "Pricing and unit economics that scale gross margin as customer usage expands."
+    }
+  ],
+  "ab": "Fast adoption",
+  "bc": "Scalable moat",
+  "cd": "High margin",
+  "ad": "Pricing power",
+  "center": "Durable Fit"
+}

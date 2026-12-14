@@ -1,0 +1,13 @@
+{
+  "title": "Where this quarter's qualified leads come from",
+  "subtext": "Five lead sources feeding one sales pipeline, Q3",
+  "suffix": "leads",
+  "totalLabel": "Qualified pipeline",
+  "parts": [
+    { "name": "Organic search", "value": 420 },
+    { "name": "Paid social", "value": 260 },
+    { "name": "Partner referrals", "value": 180 },
+    { "name": "Events", "value": 140 },
+    { "name": "Outbound email", "value": 90 }
+  ]
+}

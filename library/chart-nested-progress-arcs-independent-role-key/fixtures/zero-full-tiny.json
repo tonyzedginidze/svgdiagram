@@ -1,0 +1,18 @@
+{
+  "rows": [
+    {
+      "title": "Zero",
+      "value": 0
+    },
+    {
+      "title": "Complete",
+      "value": 100
+    },
+    {
+      "title": "Small",
+      "value": 0.0001
+    }
+  ],
+  "relation": "Independent shares; each ring has its own denominator of 100.",
+  "subtext": "Illustrative boundary observations; preserve the supplied values."
+}

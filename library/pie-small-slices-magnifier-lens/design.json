@@ -1,0 +1,16 @@
+{
+  "id": "pie-small-slices-magnifier-lens",
+  "title": "Pie chart · small slices enlarged in a lens · stated magnification · direct lens labels",
+  "description": "A pie whose run of small slices is bracketed and enlarged in a lens beside it at a stated magnification, with each small slice labelled from the lens. The larger slices carry their shares and a key below the pie.",
+  "usageNote": "Use for four to ten parts of one whole when a few adjacent parts are each under 8% and would be unreadable slivers: revenue with a long tail of products, spend with minor lines, traffic with small sources. The small parts must be adjacent, at least two, and together no more than 18% of the whole.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "pie-small-slices-magnifier-lens.jsx",
+  "publication": {
+    "runId": "20261128T162738292Z-de131a82bc1e",
+    "reviewId": "20261128T163417057Z-df8d8913f5dc",
+    "draftSha256": "eea8edb6d1929d7230c6d27b85f8628f6ff27ccfdc1a2b79bb5065b851f5fac0",
+    "fontId": "inter"
+  }
+}

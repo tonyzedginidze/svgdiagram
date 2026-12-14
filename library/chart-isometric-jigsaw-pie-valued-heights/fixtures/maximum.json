@@ -1,0 +1,38 @@
+{
+  "title": "Revenue mix and growth by product line · covering the first phase of the rollout",
+  "subtext": "Fiscal 2026 share of revenue, with year-on-year growth as recorded before the next release before the start of the pilot",
+  "heightLabel": "Key growth operation",
+  "heightUnit": "Shared %",
+  "segments": [
+    {
+      "label": "Key subscriptions review",
+      "value": 5,
+      "heightValue": 10000
+    },
+    {
+      "label": "Key services measurement",
+      "value": 5,
+      "heightValue": 8600
+    },
+    {
+      "label": "Key hardware measurement",
+      "value": 5,
+      "heightValue": 7200
+    },
+    {
+      "label": "Key marketplace estimate",
+      "value": 15,
+      "heightValue": 5800
+    },
+    {
+      "label": "Key licensing projection",
+      "value": 20,
+      "heightValue": 4400
+    },
+    {
+      "label": "Key subscriptions region",
+      "value": 50,
+      "heightValue": 3000
+    }
+  ]
+}

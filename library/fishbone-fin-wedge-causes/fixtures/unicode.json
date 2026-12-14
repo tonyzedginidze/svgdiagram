@@ -1,0 +1,56 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "effect": {
+    "label": "Zürich",
+    "description": "Review work in Zürich."
+  },
+  "categories": [
+    "Zürich",
+    "Łódź",
+    "İzmir",
+    "Malmö"
+  ],
+  "causes": [
+    {
+      "category": "Zürich",
+      "label": "Zürich",
+      "description": "Review work in Zürich."
+    },
+    {
+      "category": "Zürich",
+      "label": "Łódź",
+      "description": "Review work in Łódź."
+    },
+    {
+      "category": "Łódź",
+      "label": "İzmir",
+      "description": "Review work in İzmir."
+    },
+    {
+      "category": "Łódź",
+      "label": "Malmö",
+      "description": "Review work in Malmö."
+    },
+    {
+      "category": "İzmir",
+      "label": "Genève",
+      "description": "Review work in Genève."
+    },
+    {
+      "category": "İzmir",
+      "label": "Tromsø",
+      "description": "Review work in Tromsø."
+    },
+    {
+      "category": "Malmö",
+      "label": "A Coruña",
+      "description": "Review work in A Coruña."
+    },
+    {
+      "category": "Malmö",
+      "label": "Kraków",
+      "description": "Review work in Kraków."
+    }
+  ]
+}

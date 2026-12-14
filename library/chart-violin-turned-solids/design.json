@@ -1,0 +1,17 @@
+{
+  "id": "chart-violin-turned-solids",
+  "title": "Violin plot · turned solids of revolution on one value axis · darker quartile sleeve · median ring · sample dot strips",
+  "description": "Three to six groups stand side by side over one vertical value axis. Each group is a violin drawn as a turned solid: its radius at every height is the Gaussian kernel density of the supplied observations, scaled to that group's densest value, and it ends at the lowest and highest observation with a lit top cap. A darker sleeve between front cross-section rings spans the first to third quartile, a white ring marks the median, and a strip of dots beside each solid places every observation, stacking equal values sideways. Each group is named under its solid with its derived median and observation count.",
+  "usageNote": "Use to compare the shape of three to six distributions measured in one unit, where skew, a long tail or two clusters matter more than the average: sales cycle length by segment, response time by region, order value by channel, delivery days by carrier, salary by level, handling time by team. Needs 12 to 60 raw observations per group with at least two distinct values. Not for pre-binned counts (use a histogram), for two groups where every outlier matters (use a box plot with samples), or for values over time.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-violin-turned-solids.jsx",
+  "publication": {
+    "runId": "20261212T100729411Z-241de21dc27e",
+    "reviewId": "20261212T101015543Z-4a761ae9b4dc",
+    "draftSha256": "d6ed54499c60e8aa4aa06d0cfc5232c1fdf9abc598375aaa20505360e897ce89",
+    "fontId": "inter"
+  }
+}

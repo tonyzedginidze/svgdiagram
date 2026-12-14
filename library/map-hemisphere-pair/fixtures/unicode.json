@@ -1,0 +1,32 @@
+{
+  "title": "Observations près de Zürich et Łódź",
+  "subtext": "Exemple fictif avec positions et décomptes fournis",
+  "valueLabel": "Observations vérifiées",
+  "unit": "relevés",
+  "nodes": [
+    {
+      "label": "Réseau de Zürich",
+      "latitude": 47.3769,
+      "longitude": 8.5417,
+      "value": 180
+    },
+    {
+      "label": "Atelier d’İzmir",
+      "latitude": 38.4237,
+      "longitude": 27.1428,
+      "value": 67
+    },
+    {
+      "label": "Station de Łódź",
+      "latitude": 51.7592,
+      "longitude": 19.456,
+      "value": 81
+    },
+    {
+      "label": "Valparaíso",
+      "latitude": -33.0458,
+      "longitude": -71.6197,
+      "value": 14
+    }
+  ]
+}

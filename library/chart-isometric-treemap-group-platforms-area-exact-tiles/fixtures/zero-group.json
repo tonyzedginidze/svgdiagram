@@ -1,0 +1,32 @@
+{
+  "groups": [
+    {
+      "name": "Active"
+    },
+    {
+      "name": "Paused"
+    }
+  ],
+  "tiles": [
+    {
+      "label": "A",
+      "group": "Active",
+      "value": 60
+    },
+    {
+      "label": "B",
+      "group": "Active",
+      "value": 40
+    },
+    {
+      "label": "C",
+      "group": "Paused",
+      "value": 0
+    },
+    {
+      "label": "D",
+      "group": "Paused",
+      "value": 0
+    }
+  ]
+}

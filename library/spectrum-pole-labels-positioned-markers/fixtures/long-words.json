@@ -1,0 +1,31 @@
+{
+  "title": "Entwicklungsstand betrieblicher Fähigkeiten",
+  "subtext": "Beispielhafte Einordnung entlang benannter Entwicklungsstufen",
+  "axis": {
+    "label": "Entwicklungsstand",
+    "low": "Einzelfallarbeit",
+    "high": "Standardisierte Wege"
+  },
+  "levelNames": [
+    "Grundphase",
+    "Standardisiert",
+    "Weitergereift"
+  ],
+  "entries": [
+    {
+      "title": "Qualitätssicherung",
+      "description": "Manuelle Prüfungen im Projektteam",
+      "position": "Grundphase"
+    },
+    {
+      "title": "Datenschutzkoordination",
+      "description": "Dokumentierte Freigabeprozesse",
+      "position": "Standardisiert"
+    },
+    {
+      "title": "Telekommunikationsdienste",
+      "description": "Regelmäßige Überprüfung der Betriebsverfahren",
+      "position": "Weitergereift"
+    }
+  ]
+}

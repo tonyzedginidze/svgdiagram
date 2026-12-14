@@ -1,0 +1,42 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "stages": [
+    {
+      "title": "Geschäftsleitungssitzung",
+      "description": "Datenschnittstellendokumentation/Fachprüfung",
+      "value": 6
+    },
+    {
+      "title": "Anwendungsbereitstellung",
+      "description": "Verkaufsgesprächsdokumentation/Fachprüfung",
+      "value": 9
+    },
+    {
+      "title": "Rückmeldungsverarbeitung",
+      "description": "Wiederherstellungsstrategie/Fachprüfung",
+      "value": 2
+    },
+    {
+      "title": "Bestandskundenbetreuung",
+      "description": "Arbeitsablaufdokumentation/Fachprüfung",
+      "value": 5
+    },
+    {
+      "title": "Wiederanlaufüberprüfung",
+      "description": "Vertragsfreigabeverfahren/Fachprüfung",
+      "value": 8
+    },
+    {
+      "title": "Qualitätssicherungsplan",
+      "description": "Lieferantenqualifizierung/Fachprüfung",
+      "value": 6
+    }
+  ],
+  "scoreMax": 10,
+  "valueLabel": "Wiederherstellungsstrategie",
+  "currentMarker": {
+    "currentStage": "Wiederanlaufüberprüfung",
+    "currentLabel": "Datenschnittstellendokumentation"
+  }
+}

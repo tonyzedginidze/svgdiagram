@@ -1,0 +1,43 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Five observed fiscal years on a shared zero baseline plus the supplied FY26 growth target",
+  "unit": "$M",
+  "target": 96,
+  "targetLabel": "Platform-modernization",
+  "note": {
+    "title": "Review results with the team",
+    "description": "Multi-year enterprise contracts and self-serve upgrades lifted ARR 5.1x from FY21 through FY25, setting up the FY26 target."
+  },
+  "bars": [
+    {
+      "label": "Under-representation",
+      "value": 14,
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Internationalization",
+      "value": 28,
+      "icon": "tabler:clock"
+    },
+    {
+      "label": "Produktanforderungen",
+      "value": 44,
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Nutzerfreundlichkeit",
+      "value": 58,
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Operations Prototype",
+      "value": 72,
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Review results today",
+      "value": 14,
+      "icon": "tabler:search"
+    }
+  ]
+}

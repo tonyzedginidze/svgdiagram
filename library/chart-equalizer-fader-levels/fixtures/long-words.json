@@ -1,0 +1,34 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "unit": "K USD",
+  "valueLabel": "Platform-modernization",
+  "beforeLabel": "Sicherheitsüberprüfung",
+  "bars": [
+    {
+      "label": "Arbeitsplatzgestaltung",
+      "value": 84,
+      "before": 62
+    },
+    {
+      "label": "Service-level/targets",
+      "value": 46,
+      "before": 58
+    },
+    {
+      "label": "Zuständigkeitsbereich",
+      "value": 52,
+      "before": 40
+    },
+    {
+      "label": "Under-representation",
+      "value": 28,
+      "before": 35
+    },
+    {
+      "label": "Internationalization",
+      "value": 18,
+      "before": 12
+    }
+  ]
+}

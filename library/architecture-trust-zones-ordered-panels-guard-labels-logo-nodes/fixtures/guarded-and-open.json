@@ -1,0 +1,72 @@
+{
+  "title": "Support tooling zones",
+  "groups": [
+    {
+      "name": "Internet"
+    },
+    {
+      "name": "DMZ",
+      "description": "Perimeter network"
+    },
+    {
+      "name": "Internal network"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "agent",
+      "label": "Support agent",
+      "description": "Remote workers",
+      "icon": "tabler:users",
+      "group": "Internet"
+    },
+    {
+      "id": "status",
+      "label": "Status page",
+      "description": "Public updates",
+      "icon": "tabler:world",
+      "group": "Internet"
+    },
+    {
+      "id": "vpn",
+      "label": "VPN gateway",
+      "description": "Staff access",
+      "icon": "tabler:shield-lock",
+      "group": "DMZ"
+    },
+    {
+      "id": "proxy",
+      "label": "Reverse proxy",
+      "description": "Public routes",
+      "icon": "tabler:arrows-split",
+      "group": "DMZ"
+    },
+    {
+      "id": "tickets",
+      "label": "Ticket system",
+      "description": "Case history",
+      "icon": "thesvg-color:postgresql",
+      "group": "Internal network"
+    }
+  ],
+  "edges": [
+    {
+      "from": "agent",
+      "to": "vpn",
+      "label": "VPN"
+    },
+    {
+      "from": "status",
+      "to": "proxy"
+    },
+    {
+      "from": "vpn",
+      "to": "tickets",
+      "label": "Firewall rule"
+    },
+    {
+      "from": "proxy",
+      "to": "tickets"
+    }
+  ]
+}

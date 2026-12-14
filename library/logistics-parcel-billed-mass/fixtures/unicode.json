@@ -1,0 +1,23 @@
+{
+  "title": "Poids facturable du colis de Zürich",
+  "subtext": "Exemple fictif avec deux colis mesurés à Łódź",
+  "dimensionUnit": "cm",
+  "massUnit": "kg",
+  "volumeDivisor": 5000,
+  "parcels": [
+    {
+      "name": "Caisse d’Évry",
+      "length": 50,
+      "width": 25,
+      "height": 20,
+      "actualMass": 5
+    },
+    {
+      "name": "Colis d’İzmir",
+      "length": 35,
+      "width": 40,
+      "height": 20,
+      "actualMass": 3.2
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "chart-treemap-grouped-squarified-tiles-values",
+  "title": "Treemap · grouped regions with name-and-total bands · area-exact tiles · keyed small amounts",
+  "description": "Two-level treemap: ordered groups fill rows of a landscape plot, each headed by a band with its name, total and share, and split into tiles whose areas are exactly proportional to their amounts, shaded by value rank in the group's color. Tiles show label, amount and share when they fit; smaller tiles are numbered into a side key, and zero amounts are listed there without area.",
+  "usageNote": "Use to show how one whole divides into groups and parts at once: an operating budget by department and line item, revenue by region and product, headcount by function and team, or a portfolio by asset class and holding. Suits 3–24 nonnegative amounts in one unit across 2–6 groups. Not for amounts that do not add up to one whole, negative values, changes over time, or deeper hierarchies.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-treemap-grouped-squarified-tiles-values.jsx",
+  "publication": {
+    "runId": "20261014T105657329Z-cfe7b729a310",
+    "reviewId": "20261014T105925880Z-827dd2023f75",
+    "draftSha256": "5ba640eb67229be3e76ecee902c9dcacc928203b6e50d6e9518b0fcec38fec84",
+    "fontId": "inter"
+  }
+}

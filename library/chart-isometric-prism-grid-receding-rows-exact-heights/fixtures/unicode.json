@@ -1,0 +1,33 @@
+{
+  "title": "Umsätze in Zürich und Łódź",
+  "subtext": "İzmir und São Paulo",
+  "prefix": "€",
+  "suffix": "année",
+  "rows": [
+    "Zürich",
+    "Łódź",
+    "İzmir"
+  ],
+  "columns": [
+    "März",
+    "Június",
+    "Août"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 0
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 12.5
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "value": 8.125
+    }
+  ]
+}

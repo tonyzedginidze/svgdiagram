@@ -1,0 +1,60 @@
+{
+  "title": "Keep research and delivery paired at every phase",
+  "subtext": "Illustrative shared phases \u00b7 both streams contribute each time",
+  "tracks": [
+    {
+      "id": "research",
+      "title": "Research"
+    },
+    {
+      "id": "delivery",
+      "title": "Delivery"
+    }
+  ],
+  "stages": [
+    {
+      "id": "frame",
+      "title": "Frame"
+    },
+    {
+      "id": "try",
+      "title": "Try"
+    },
+    {
+      "id": "refine",
+      "title": "Refine"
+    }
+  ],
+  "tasks": [
+    {
+      "group": "research",
+      "stage": "frame",
+      "title": "Observe the existing experience"
+    },
+    {
+      "group": "delivery",
+      "stage": "frame",
+      "title": "Map the service constraints"
+    },
+    {
+      "group": "research",
+      "stage": "try",
+      "title": "Test the proposed direction"
+    },
+    {
+      "group": "delivery",
+      "stage": "try",
+      "title": "Prepare a bounded pilot"
+    },
+    {
+      "group": "research",
+      "stage": "refine",
+      "title": "Interpret the feedback"
+    },
+    {
+      "group": "delivery",
+      "stage": "refine",
+      "title": "Adjust the operating approach"
+    }
+  ]
+}

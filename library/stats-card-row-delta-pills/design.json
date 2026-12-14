@@ -1,0 +1,16 @@
+{
+  "id": "stats-card-row-delta-pills",
+  "title": "Stats · icon card row · supplied values and independent change pills",
+  "description": "Two to five measured icon cards align exact supplied display values, independently optional numeric change pills with explicit direction and favorability, separate supplied change units and context notes.",
+  "usageNote": "Use for supplied dashboard KPI sets such as revenue, active users, churn and latency. Changes may be incomplete and remain neutral unless favorability is supplied. Suits separate headline metrics rather than a time-series plot or composition of one whole. Requires known numeric current values; never invent missing measurements or intervals.",
+  "categories": [
+    "stats"
+  ],
+  "sourceFile": "stats-card-row-delta-pills.jsx",
+  "publication": {
+    "runId": "20261005T151849378Z-f9481a44f32e",
+    "reviewId": "20261005T183633659Z-13e29de79c74",
+    "draftSha256": "be03f21ebed1894f75a57878bd45a98e636c79270882acd0662d1d3de9ac2558",
+    "fontId": "inter"
+  }
+}

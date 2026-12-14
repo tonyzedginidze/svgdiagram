@@ -1,0 +1,99 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "leftLabel": "Zürich",
+  "rightLabel": "Łódź",
+  "beforeLabel": "Zürich",
+  "afterLabel": "Łódź",
+  "unit": "R$",
+  "levels": [
+    {
+      "label": "Zürich",
+      "left": {
+        "before": 64,
+        "after": 98
+      },
+      "right": {
+        "before": 41,
+        "after": 72
+      }
+    },
+    {
+      "label": "Łódź",
+      "left": {
+        "before": 88,
+        "after": 112
+      },
+      "right": {
+        "before": 63,
+        "after": 84
+      }
+    },
+    {
+      "label": "İzmir",
+      "left": {
+        "before": 116,
+        "after": 128
+      },
+      "right": {
+        "before": 92,
+        "after": 101
+      }
+    },
+    {
+      "label": "Malmö",
+      "left": {
+        "before": 142,
+        "after": 139
+      },
+      "right": {
+        "before": 118,
+        "after": 126
+      }
+    },
+    {
+      "label": "Genève",
+      "left": {
+        "before": 168,
+        "after": 151
+      },
+      "right": {
+        "before": 146,
+        "after": 139
+      }
+    },
+    {
+      "label": "Tromsø",
+      "left": {
+        "before": 181,
+        "after": 164
+      },
+      "right": {
+        "before": 162,
+        "after": 148
+      }
+    },
+    {
+      "label": "A Coruña",
+      "left": {
+        "before": 159,
+        "after": 127
+      },
+      "right": {
+        "before": 141,
+        "after": 118
+      }
+    },
+    {
+      "label": "Kraków",
+      "left": {
+        "before": 94,
+        "after": 61
+      },
+      "right": {
+        "before": 86,
+        "after": 57
+      }
+    }
+  ]
+}

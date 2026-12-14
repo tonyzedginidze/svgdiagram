@@ -1,0 +1,24 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "wholeLabel": "Verantwortungsübergabe",
+  "total": 1200,
+  "capacityLabel": "Qualitätssicherung",
+  "capacity": 150,
+  "periodLabel": "Abrechnungsüberprüfung",
+  "unit": "Rückverfolgbarkeit",
+  "parts": [
+    {
+      "label": "Arbeitsablaufplanung",
+      "value": 150
+    },
+    {
+      "label": "Bestandskundenbetreuung",
+      "value": 300
+    },
+    {
+      "label": "Verantwortungsübergabe",
+      "value": 450
+    }
+  ]
+}

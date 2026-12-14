@@ -1,0 +1,31 @@
+{
+  "xAxis": {
+    "label": "E"
+  },
+  "yAxis": {
+    "label": "V"
+  },
+  "xSplit": 5,
+  "ySplit": 5,
+  "quadrants": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "valueLabel": "$",
+  "nodes": [
+    {
+      "label": "P",
+      "x": 2,
+      "y": 8,
+      "value": 3
+    },
+    {
+      "label": "Q",
+      "x": 8,
+      "y": 3,
+      "value": 1
+    }
+  ]
+}

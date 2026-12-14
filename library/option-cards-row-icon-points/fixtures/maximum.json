@@ -1,0 +1,54 @@
+{
+  "title": "Four options for giving customers reliable support across regions and time zones",
+  "subtext": "Compare approaches for covering evenings and weekends while keeping product knowledge accessible to every customer team.",
+  "options": [
+    {
+      "name": "Follow-the-sun support teams",
+      "icon": "tabler:world",
+      "description": "A shared playbook keeps replies consistent across regional teams",
+      "points": [
+        "A shared playbook keeps replies consistent across regional teams",
+        "Experienced agents resolve complex requests with product context",
+        "Regional hires bring language knowledge closer to every customer",
+        "A specialist vendor answers overnight tickets under our own name"
+      ],
+      "bestFor": "Best for global customer support"
+    },
+    {
+      "name": "Regional customer care teams",
+      "icon": "tabler:users",
+      "description": "Experienced agents resolve complex requests with product context",
+      "points": [
+        "Experienced agents resolve complex requests with product context",
+        "Regional hires bring language knowledge closer to every customer",
+        "A specialist vendor answers overnight tickets under our own name",
+        "A shared playbook keeps replies consistent across regional teams"
+      ],
+      "bestFor": "Best for existing support agents"
+    },
+    {
+      "name": "Internal overnight help desk",
+      "icon": "tabler:clock",
+      "description": "Regional hires bring language knowledge closer to every customer",
+      "points": [
+        "Regional hires bring language knowledge closer to every customer",
+        "A specialist vendor answers overnight tickets under our own name",
+        "A shared playbook keeps replies consistent across regional teams",
+        "Experienced agents resolve complex requests with product context"
+      ],
+      "bestFor": "Best for flexible night coverage"
+    },
+    {
+      "name": "Managed overnight help desks",
+      "icon": "tabler:headset",
+      "description": "A specialist vendor answers overnight tickets under our own name",
+      "points": [
+        "A specialist vendor answers overnight tickets under our own name",
+        "A shared playbook keeps replies consistent across regional teams",
+        "Experienced agents resolve complex requests with product context",
+        "Regional hires bring language knowledge closer to every customer"
+      ],
+      "bestFor": "Best for global customer support"
+    }
+  ]
+}

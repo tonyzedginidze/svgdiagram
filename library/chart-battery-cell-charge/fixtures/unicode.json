@@ -1,0 +1,21 @@
+{
+  "title": "Relevés d’activité à Zürich, Łódź et İzmir",
+  "subtext": "Données fictives, vérifiées à Québec et à Göteborg.",
+  "metrics": [
+    {
+      "title": "Réserve d’İzmir",
+      "value": 100,
+      "description": "Vérifié après l’essai d’étanchéité"
+    },
+    {
+      "title": "Dépôt de Łódź",
+      "value": 73.5,
+      "description": "Préparé pour le débouché côtier"
+    },
+    {
+      "title": "Unité de Zürich",
+      "value": 0,
+      "description": "Réservé aux équipes de proximité"
+    }
+  ]
+}

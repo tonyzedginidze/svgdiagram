@@ -1,0 +1,33 @@
+{
+  "title": "Review the conditions around the launch",
+  "subtext": "Illustrative SWOT \u00b7 equal fields do not imply equal importance",
+  "center": "Launch review",
+  "strengths": {
+    "label": "Strengths",
+    "points": [
+      "Trusted support team",
+      "Clear service promise"
+    ]
+  },
+  "weaknesses": {
+    "label": "Weaknesses",
+    "points": [
+      "Limited opening hours",
+      "Manual case assignment"
+    ]
+  },
+  "opportunities": {
+    "label": "Opportunities",
+    "points": [
+      "New partner channels",
+      "Demand for guidance"
+    ]
+  },
+  "threats": {
+    "label": "Threats",
+    "points": [
+      "Lower-price alternatives",
+      "Hiring constraints"
+    ]
+  }
+}

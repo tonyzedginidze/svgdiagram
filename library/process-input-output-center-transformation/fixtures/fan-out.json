@@ -1,0 +1,32 @@
+{
+  "title": "Example publication workflow",
+  "inputs": [
+    {
+      "title": "Approved manuscript"
+    }
+  ],
+  "process": {
+    "title": "Prepare publication formats",
+    "description": "Create the requested versions from one approved source."
+  },
+  "outputs": [
+    {
+      "title": "Print edition"
+    },
+    {
+      "title": "Accessible PDF"
+    },
+    {
+      "title": "Web article"
+    },
+    {
+      "title": "EPUB edition"
+    },
+    {
+      "title": "Plain text edition"
+    }
+  ],
+  "inputsLabel": "Inputs",
+  "processLabel": "Process",
+  "outputsLabel": "Outputs"
+}

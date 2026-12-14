@@ -1,0 +1,37 @@
+{
+  "unit": "$",
+  "choices": [
+    {
+      "label": "A"
+    },
+    {
+      "label": "B"
+    }
+  ],
+  "outcomes": [
+    {
+      "choice": "A",
+      "label": "A",
+      "probability": 0.01,
+      "value": 0
+    },
+    {
+      "choice": "A",
+      "label": "B",
+      "probability": 99.99,
+      "value": 0
+    },
+    {
+      "choice": "B",
+      "label": "A",
+      "probability": 0.01,
+      "value": 0
+    },
+    {
+      "choice": "B",
+      "label": "B",
+      "probability": 99.99,
+      "value": 0
+    }
+  ]
+}

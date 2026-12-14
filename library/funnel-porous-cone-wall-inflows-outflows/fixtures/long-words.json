@@ -1,0 +1,57 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "unit": "Fallzahlen",
+  "stages": [
+    {
+      "title": "Haushaltsmittelplanung",
+      "count": 120
+    },
+    {
+      "title": "Voreinstellungsauswahl",
+      "count": 94
+    },
+    {
+      "title": "Einführungsbegleitung",
+      "count": 76
+    },
+    {
+      "title": "Kundennachweisführung",
+      "count": 60
+    }
+  ],
+  "inflows": [
+    {
+      "stage": "Haushaltsmittelplanung",
+      "label": "Geschäftsleitungssitzung",
+      "count": 18
+    },
+    {
+      "stage": "Voreinstellungsauswahl",
+      "label": "Anwendungsbereitstellung",
+      "count": 12
+    },
+    {
+      "stage": "Einführungsbegleitung",
+      "label": "Rückmeldungsverarbeitung",
+      "count": 6
+    }
+  ],
+  "outflows": [
+    {
+      "stage": "Haushaltsmittelplanung",
+      "label": "Auftragsbearbeitungszeit",
+      "count": 44
+    },
+    {
+      "stage": "Voreinstellungsauswahl",
+      "label": "Geschäftsleitungssitzung",
+      "count": 30
+    },
+    {
+      "stage": "Einführungsbegleitung",
+      "label": "Anwendungsbereitstellung",
+      "count": 22
+    }
+  ]
+}

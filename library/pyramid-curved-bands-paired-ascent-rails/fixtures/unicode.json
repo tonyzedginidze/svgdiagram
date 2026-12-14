@@ -1,0 +1,23 @@
+{
+  "title": "Zürich",
+  "left": {
+    "name": "Łódź"
+  },
+  "right": {
+    "name": "İzmir"
+  },
+  "levels": [
+    {
+      "label": "Málaga",
+      "description": "Genève"
+    },
+    {
+      "label": "Montréal",
+      "description": "Düsseldorf"
+    },
+    {
+      "label": "Évora",
+      "description": "Århus"
+    }
+  ]
+}

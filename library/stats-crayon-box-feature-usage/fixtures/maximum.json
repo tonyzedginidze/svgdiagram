@@ -1,0 +1,46 @@
+{
+  "title": "Which parts of the design tool customers actually use plan and verify the result",
+  "subtext": "Share of active accounts using each feature in the last 30 days, Q3 usage logs Q1 with the team responsible for delivery",
+  "features": [
+    {
+      "label": "Templates requirements",
+      "adoptionPercent": 100
+    },
+    {
+      "label": "International comments",
+      "adoptionPercent": 71
+    },
+    {
+      "label": "Annual version history",
+      "adoptionPercent": 46
+    },
+    {
+      "label": "Brand kit requirements",
+      "adoptionPercent": 29
+    },
+    {
+      "label": "Production auto layout",
+      "adoptionPercent": 52
+    },
+    {
+      "label": "Plugins implementation",
+      "adoptionPercent": 12
+    },
+    {
+      "label": "Production prototyping",
+      "adoptionPercent": 34
+    },
+    {
+      "label": "Scheduled offline mode",
+      "adoptionPercent": 0
+    },
+    {
+      "label": "Templates / A Coruña",
+      "adoptionPercent": 9
+    },
+    {
+      "label": "Comments / São Paulo",
+      "adoptionPercent": 28
+    }
+  ]
+}

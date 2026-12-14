@@ -1,0 +1,20 @@
+{
+  "title": "Illustrative infrastructure plan",
+  "phases": [
+    {
+      "name": "Telecommunications",
+      "description": "Plan infrastructure needs.",
+      "date": "Jan–Mar"
+    },
+    {
+      "name": "Interconnectivity",
+      "description": "Review interdependencies.",
+      "date": "Apr–Jun"
+    },
+    {
+      "name": "Electrification",
+      "description": "Coordinate implementation.",
+      "date": "Jul–Sep"
+    }
+  ]
+}

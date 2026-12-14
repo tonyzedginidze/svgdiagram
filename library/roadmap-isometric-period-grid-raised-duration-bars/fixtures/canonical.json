@@ -1,0 +1,10 @@
+{
+  "title": "A six-week product launch",
+  "subtext": "Illustrative launch plan · one column per week",
+  "periods": ["Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6"],
+  "initiatives": [
+    { "title": "Customer research", "start": "Week 1", "end": "Week 2" },
+    { "title": "Build and pilot", "start": "Week 2", "end": "Week 5" },
+    { "title": "Launch preparation", "start": "Week 4", "end": "Week 6" }
+  ]
+}

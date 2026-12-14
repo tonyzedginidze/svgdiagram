@@ -1,0 +1,74 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "segments": [
+    {
+      "name": "Arbeitsablaufplanung",
+      "kind": "won"
+    },
+    {
+      "name": "Bestandskundenbetreuung",
+      "kind": "won"
+    },
+    {
+      "name": "Verantwortungsübergabe",
+      "kind": "targeted"
+    },
+    {
+      "name": "Markterschließungsstrategie",
+      "kind": "targeted"
+    },
+    {
+      "name": "Beschaffungsorganisation",
+      "kind": "later"
+    },
+    {
+      "name": "Geschäftsprozessevaluierung",
+      "kind": "later"
+    },
+    {
+      "name": "Qualitätssicherung",
+      "kind": "later"
+    },
+    {
+      "name": "Zahlungsabwicklungsanalyse",
+      "kind": "later"
+    }
+  ],
+  "kinds": [
+    {
+      "kind": "won",
+      "name": "Marktanalyse"
+    },
+    {
+      "kind": "targeted",
+      "name": "Kundenbetreuung"
+    },
+    {
+      "kind": "later",
+      "name": "Rechnungsdaten"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Arbeitsablaufplanung",
+      "to": "Bestandskundenbetreuung"
+    },
+    {
+      "from": "Arbeitsablaufplanung",
+      "to": "Verantwortungsübergabe"
+    },
+    {
+      "from": "Bestandskundenbetreuung",
+      "to": "Markterschließungsstrategie"
+    },
+    {
+      "from": "Verantwortungsübergabe",
+      "to": "Geschäftsprozessevaluierung"
+    },
+    {
+      "from": "Markterschließungsstrategie",
+      "to": "Qualitätssicherung"
+    }
+  ]
+}

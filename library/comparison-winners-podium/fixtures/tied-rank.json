@@ -1,0 +1,11 @@
+{
+  "title": "Final evaluation of the support proposals",
+  "subtext": "Two proposals shared second place out of four",
+  "unit": "points",
+  "entries": [
+    { "name": "North desk", "value": 40, "description": "Full evening coverage and audited escalation records" },
+    { "name": "City desk", "value": 35, "description": "Strong weekday staffing and a shared case portal" },
+    { "name": "Central desk", "value": 35, "description": "Fast response with a separate evening team" },
+    { "name": "West desk", "value": 27, "description": "Reliable standard support during office hours" }
+  ]
+}

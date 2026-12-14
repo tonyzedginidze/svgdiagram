@@ -1,0 +1,29 @@
+{
+  "title": "Marketing budget by channel",
+  "subtext": "Planned spend for 2026, in US dollars",
+  "prefix": "$",
+  "suffix": "k",
+  "totalLabel": "Total budget",
+  "segments": [
+    {
+      "label": "Paid search",
+      "value": 420
+    },
+    {
+      "label": "Content and SEO",
+      "value": 310
+    },
+    {
+      "label": "Email",
+      "value": 150
+    },
+    {
+      "label": "Events",
+      "value": 260
+    },
+    {
+      "label": "Partnerships",
+      "value": 90
+    }
+  ]
+}

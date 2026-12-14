@@ -1,0 +1,32 @@
+{
+  "title": "A useful offer balances two views",
+  "center": "Service offer",
+  "left": {
+    "name": "Customer demand",
+    "segments": [
+      {
+        "label": "Quick answers"
+      },
+      {
+        "label": "Clear choices"
+      },
+      {
+        "label": "Trusted guidance"
+      }
+    ]
+  },
+  "right": {
+    "name": "Delivery strength",
+    "segments": [
+      {
+        "label": "Shared knowledge"
+      },
+      {
+        "label": "Simple workflows"
+      },
+      {
+        "label": "Expert support"
+      }
+    ]
+  }
+}

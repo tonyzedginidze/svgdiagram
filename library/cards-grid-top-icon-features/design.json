@@ -1,0 +1,16 @@
+{
+  "id": "cards-grid-top-icon-features",
+  "title": "Cards · grid · centered top icon badge · title and description",
+  "description": "A grid of two to four columns of white cards, each with a centered icon badge at the top over a centered title and one-sentence description; a shorter last row is centered.",
+  "usageNote": "Use for three to nine parallel features, benefits, capabilities, or values of one product, service, or team. Not for steps in order, timelines, comparisons of options, hierarchies, pricing tiers, or tables of numbers.",
+  "categories": [
+    "cards"
+  ],
+  "sourceFile": "cards-grid-top-icon-features.jsx",
+  "publication": {
+    "runId": "20261001T183328100Z-c43059ea8a67",
+    "reviewId": "20261001T183458073Z-fd85538d339b",
+    "draftSha256": "913bbe6590fbe32e34c406aa31401778e49eb5d8beffab81b298c9a67d9d21e7",
+    "fontId": "inter"
+  }
+}

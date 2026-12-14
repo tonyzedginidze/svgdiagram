@@ -1,0 +1,98 @@
+{
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Warenwirtschaftsteam"
+    },
+    {
+      "id": "b",
+      "label": "Beschaffungsplanung"
+    },
+    {
+      "id": "c",
+      "label": "Regionaldistribution"
+    },
+    {
+      "id": "d",
+      "label": "Verfügbarkeitsplanung"
+    },
+    {
+      "id": "e",
+      "label": "Beschaffungskalender"
+    },
+    {
+      "id": "f",
+      "label": "Lieferantenbewertung"
+    },
+    {
+      "id": "g",
+      "label": "Wiederbeschaffungsplan"
+    },
+    {
+      "id": "h",
+      "label": "Wareneingangskontrolle"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "e",
+      "label": "synchronisiert"
+    },
+    {
+      "from": "a",
+      "to": "f",
+      "label": "berücksichtigt"
+    },
+    {
+      "from": "a",
+      "to": "g",
+      "label": "mitverantwortet"
+    },
+    {
+      "from": "b",
+      "to": "e",
+      "label": "berücksichtigt"
+    },
+    {
+      "from": "b",
+      "to": "f",
+      "label": "berücksichtigt"
+    },
+    {
+      "from": "b",
+      "to": "h",
+      "label": "mitverantwortet"
+    },
+    {
+      "from": "c",
+      "to": "e",
+      "label": "berücksichtigt"
+    },
+    {
+      "from": "c",
+      "to": "g",
+      "label": "synchronisiert"
+    },
+    {
+      "from": "c",
+      "to": "h",
+      "label": "berücksichtigt"
+    },
+    {
+      "from": "d",
+      "to": "f",
+      "label": "berücksichtigt"
+    },
+    {
+      "from": "d",
+      "to": "g",
+      "label": "synchronisiert"
+    },
+    {
+      "from": "d",
+      "to": "h",
+      "label": "mitverantwortet"
+    }
+  ]
+}

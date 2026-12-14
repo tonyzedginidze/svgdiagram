@@ -1,0 +1,428 @@
+{
+  "title": "Kundenbetreuungsstrategie",
+  "subtext": "Kundenbetreuungsstrategie",
+  "cells": [
+    {
+      "id": "R01",
+      "row": 0,
+      "column": 0,
+      "value": 0,
+      "name": "Infrastrukturplanung"
+    },
+    {
+      "id": "R02",
+      "row": 0,
+      "column": 1,
+      "value": 1.25,
+      "name": "Global research planning"
+    },
+    {
+      "id": "R03",
+      "row": 0,
+      "column": 2,
+      "value": 2.5,
+      "name": "Global research services"
+    },
+    {
+      "id": "R04",
+      "row": 0,
+      "column": 3,
+      "value": 3.75,
+      "name": "Global research programs"
+    },
+    {
+      "id": "R05",
+      "row": 0,
+      "column": 4,
+      "value": 5,
+      "name": "Global research networks"
+    },
+    {
+      "id": "R06",
+      "row": 0,
+      "column": 5,
+      "value": 6.25,
+      "name": "Regional market research"
+    },
+    {
+      "id": "R07",
+      "row": 0,
+      "column": 6,
+      "value": 7.5,
+      "name": "Global research strategy"
+    },
+    {
+      "id": "R08",
+      "row": 0,
+      "column": 7,
+      "value": 8.75,
+      "name": "Global customer planning"
+    },
+    {
+      "id": "R09",
+      "row": 0,
+      "column": 8,
+      "value": 10,
+      "name": "Global customer services"
+    },
+    {
+      "id": "R10",
+      "row": 0,
+      "column": 9,
+      "value": 11.25,
+      "name": "Global customer programs"
+    },
+    {
+      "id": "R11",
+      "row": 2,
+      "column": 0,
+      "value": 12.5,
+      "name": "Global customer networks"
+    },
+    {
+      "id": "R12",
+      "row": 2,
+      "column": 1,
+      "value": 13.75,
+      "name": "Global customer research"
+    },
+    {
+      "id": "R13",
+      "row": 2,
+      "column": 2,
+      "value": 15,
+      "name": "Global customer strategy"
+    },
+    {
+      "id": "R14",
+      "row": 2,
+      "column": 3,
+      "value": 16.25,
+      "name": "Global supplier planning"
+    },
+    {
+      "id": "R15",
+      "row": 2,
+      "column": 4,
+      "value": 17.5,
+      "name": "Global supplier services"
+    },
+    {
+      "id": "R16",
+      "row": 2,
+      "column": 5,
+      "value": 18.75,
+      "name": "Global supplier programs"
+    },
+    {
+      "id": "R17",
+      "row": 2,
+      "column": 6,
+      "value": 20,
+      "name": "Global supplier networks"
+    },
+    {
+      "id": "R18",
+      "row": 2,
+      "column": 7,
+      "value": 21.25,
+      "name": "Global supplier research"
+    },
+    {
+      "id": "R19",
+      "row": 2,
+      "column": 8,
+      "value": 22.5,
+      "name": "Global supplier strategy"
+    },
+    {
+      "id": "R20",
+      "row": 2,
+      "column": 9,
+      "value": 23.75,
+      "name": "Global platform planning"
+    },
+    {
+      "id": "R21",
+      "row": 4,
+      "column": 0,
+      "value": 25,
+      "name": "Global platform services"
+    },
+    {
+      "id": "R22",
+      "row": 4,
+      "column": 1,
+      "value": 26.25,
+      "name": "Global platform programs"
+    },
+    {
+      "id": "R23",
+      "row": 4,
+      "column": 2,
+      "value": 27.5,
+      "name": "Global platform networks"
+    },
+    {
+      "id": "R24",
+      "row": 4,
+      "column": 3,
+      "value": 28.75,
+      "name": "Global platform research"
+    },
+    {
+      "id": "R25",
+      "row": 4,
+      "column": 4,
+      "value": 30,
+      "name": "Global platform strategy"
+    },
+    {
+      "id": "R26",
+      "row": 4,
+      "column": 5,
+      "value": 31.25,
+      "name": "Global delivery planning"
+    },
+    {
+      "id": "R27",
+      "row": 4,
+      "column": 6,
+      "value": 32.5,
+      "name": "Global delivery services"
+    },
+    {
+      "id": "R28",
+      "row": 4,
+      "column": 7,
+      "value": 33.75,
+      "name": "Global delivery programs"
+    },
+    {
+      "id": "R29",
+      "row": 4,
+      "column": 8,
+      "value": 35,
+      "name": "Global delivery networks"
+    },
+    {
+      "id": "R30",
+      "row": 4,
+      "column": 9,
+      "value": 36.25,
+      "name": "Global delivery research"
+    },
+    {
+      "id": "R31",
+      "row": 6,
+      "column": 0,
+      "value": 37.5,
+      "name": "Global delivery strategy"
+    },
+    {
+      "id": "R32",
+      "row": 6,
+      "column": 1,
+      "value": 38.75,
+      "name": "Global security planning"
+    },
+    {
+      "id": "R33",
+      "row": 6,
+      "column": 2,
+      "value": 40,
+      "name": "Global security services"
+    },
+    {
+      "id": "R34",
+      "row": 6,
+      "column": 3,
+      "value": 41.25,
+      "name": "Global security programs"
+    },
+    {
+      "id": "R35",
+      "row": 6,
+      "column": 4,
+      "value": 42.5,
+      "name": "Global security networks"
+    },
+    {
+      "id": "R36",
+      "row": 6,
+      "column": 5,
+      "value": 43.75,
+      "name": "Global security research"
+    },
+    {
+      "id": "R37",
+      "row": 6,
+      "column": 6,
+      "value": 45,
+      "name": "Global security strategy"
+    },
+    {
+      "id": "R38",
+      "row": 6,
+      "column": 7,
+      "value": 46.25,
+      "name": "Global operations groups"
+    },
+    {
+      "id": "R39",
+      "row": 6,
+      "column": 8,
+      "value": 47.5,
+      "name": "Global operations office"
+    },
+    {
+      "id": "R40",
+      "row": 6,
+      "column": 9,
+      "value": 48.75,
+      "name": "Global operations review"
+    },
+    {
+      "id": "R41",
+      "row": 8,
+      "column": 0,
+      "value": 50,
+      "name": "Global onboarding groups"
+    },
+    {
+      "id": "R42",
+      "row": 8,
+      "column": 1,
+      "value": 51.25,
+      "name": "Global onboarding office"
+    },
+    {
+      "id": "R43",
+      "row": 8,
+      "column": 2,
+      "value": 52.5,
+      "name": "Global onboarding review"
+    },
+    {
+      "id": "R44",
+      "row": 8,
+      "column": 3,
+      "value": 53.75,
+      "name": "Global development teams"
+    },
+    {
+      "id": "R45",
+      "row": 8,
+      "column": 4,
+      "value": 55,
+      "name": "Global development group"
+    },
+    {
+      "id": "R46",
+      "row": 8,
+      "column": 5,
+      "value": 56.25,
+      "name": "Regional support offices"
+    },
+    {
+      "id": "R47",
+      "row": 8,
+      "column": 6,
+      "value": 57.5,
+      "name": "Regional support reviews"
+    },
+    {
+      "id": "R48",
+      "row": 8,
+      "column": 7,
+      "value": 58.75,
+      "name": "Regional support program"
+    },
+    {
+      "id": "R49",
+      "row": 8,
+      "column": 8,
+      "value": 60,
+      "name": "Regional support network"
+    },
+    {
+      "id": "R50",
+      "row": 8,
+      "column": 9,
+      "value": 61.25,
+      "name": "Regional service offices"
+    },
+    {
+      "id": "R51",
+      "row": 10,
+      "column": 0,
+      "value": 62.5,
+      "name": "Regional service reviews"
+    },
+    {
+      "id": "R52",
+      "row": 10,
+      "column": 1,
+      "value": 63.75,
+      "name": "Regional service program"
+    },
+    {
+      "id": "R53",
+      "row": 10,
+      "column": 2,
+      "value": 65,
+      "name": "Regional service network"
+    },
+    {
+      "id": "R54",
+      "row": 10,
+      "column": 3,
+      "value": 66.25,
+      "name": "Regional research groups"
+    },
+    {
+      "id": "R55",
+      "row": 10,
+      "column": 4,
+      "value": 67.5,
+      "name": "Regional research office"
+    },
+    {
+      "id": "R56",
+      "row": 10,
+      "column": 5,
+      "value": 68.75,
+      "name": "Regional research review"
+    },
+    {
+      "id": "R57",
+      "row": 10,
+      "column": 6,
+      "value": 70,
+      "name": "Regional product offices"
+    },
+    {
+      "id": "R58",
+      "row": 10,
+      "column": 7,
+      "value": 71.25,
+      "name": "Regional product reviews"
+    },
+    {
+      "id": "R59",
+      "row": 10,
+      "column": 8,
+      "value": 72.5,
+      "name": "Regional product program"
+    },
+    {
+      "id": "R60",
+      "row": 10,
+      "column": 9,
+      "value": 73.75,
+      "name": "Regional product network"
+    }
+  ],
+  "prefix": "EUR",
+  "suffix": "quadrillions"
+}

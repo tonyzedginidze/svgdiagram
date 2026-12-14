@@ -1,0 +1,32 @@
+{
+  "title": "Deal progression from qualified opportunity to signature and where buyers leave",
+  "subtext": "The diagram shows sequential losses from the remaining deal flow at each approval and review before contract signing.",
+  "sourceLabel": "Core qualified opportunities",
+  "remainingLabel": "Independent signed contracts",
+  "kinks": [
+    {
+      "label": "Global discount approval",
+      "lossPercent": 30
+    },
+    {
+      "label": "Regional security review",
+      "lossPercent": 12
+    },
+    {
+      "label": "Quarterly legal redlines",
+      "lossPercent": 16
+    },
+    {
+      "label": "Global procurement queue",
+      "lossPercent": 8
+    },
+    {
+      "label": "Reference call requested",
+      "lossPercent": 24
+    },
+    {
+      "label": "Compliance documentation",
+      "lossPercent": 10
+    }
+  ]
+}

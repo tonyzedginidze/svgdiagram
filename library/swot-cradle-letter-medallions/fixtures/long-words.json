@@ -1,0 +1,32 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Rückverfolgbarkeitsanforderungen",
+  "strengths": {
+    "points": [
+      "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur",
+      "Kundenbindungswahrscheinlichkeit/Geschäftsprozessmodellierung",
+      "Telekommunikationsinfrastruktur/Rückverfolgbarkeitsanforderungen"
+    ]
+  },
+  "weaknesses": {
+    "points": [
+      "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit",
+      "Kundenbindungswahrscheinlichkeit/Telekommunikationsinfrastruktur",
+      "Telekommunikationsinfrastruktur/Geschäftsprozessmodellierung"
+    ]
+  },
+  "opportunities": {
+    "points": [
+      "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+      "Kundenbindungswahrscheinlichkeit/Rückverfolgbarkeitsanforderungen",
+      "Telekommunikationsinfrastruktur/Kundenbindungswahrscheinlichkeit"
+    ]
+  },
+  "threats": {
+    "points": [
+      "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+      "Kundenbindungswahrscheinlichkeit/Rückverfolgbarkeitsanforderungen",
+      "Telekommunikationsinfrastruktur/Kundenbindungswahrscheinlichkeit"
+    ]
+  }
+}

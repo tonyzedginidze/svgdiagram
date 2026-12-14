@@ -1,0 +1,71 @@
+{
+  "title": "Annual contract revenue by customer segment and by revenue stream in fiscal 2026",
+  "subtext": "Recognized revenue across six customer segments; the column widths show each segment’s share of the overall annual total",
+  "categories": [
+    "North American companies",
+    "Western Europe midmarket",
+    "Asia-Pacific governments",
+    "Latin American retailers",
+    "Middle East distributors",
+    "Nordic hospital networks"
+  ],
+  "series": [
+    {
+      "name": "Subscription licenses (SaaS)",
+      "values": [
+        184.25,
+        96.5,
+        41.75,
+        22.5,
+        12.25,
+        8.5
+      ]
+    },
+    {
+      "name": "Implementation and migration",
+      "values": [
+        62.5,
+        38.25,
+        22.5,
+        9.75,
+        6.5,
+        2.25
+      ]
+    },
+    {
+      "name": "Managed cloud infrastructure",
+      "values": [
+        48.75,
+        30.5,
+        18.25,
+        7.5,
+        4.75,
+        3.5
+      ]
+    },
+    {
+      "name": "Certification training seats",
+      "values": [
+        21.5,
+        14.25,
+        9.5,
+        4.25,
+        2.5,
+        1.25
+      ]
+    },
+    {
+      "name": "Partner referral commissions",
+      "values": [
+        12.75,
+        8.5,
+        3.25,
+        5.5,
+        1.75,
+        4.5
+      ]
+    }
+  ],
+  "prefix": "US$",
+  "suffix": "million/year"
+}

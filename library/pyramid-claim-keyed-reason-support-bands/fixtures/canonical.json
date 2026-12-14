@@ -1,0 +1,14 @@
+{
+  "title": "Give the offer a clear story",
+  "subtext": "Illustrative message hierarchy · proposed reasons and supporting materials",
+  "subject": { "title": "A guided start makes the offer easier to buy" },
+  "groups": [
+    { "id": "choice", "title": "Clearer choice", "description": "One defined entry service" },
+    { "id": "delivery", "title": "Consistent delivery", "description": "One common launch playbook" }
+  ],
+  "nodes": [
+    { "id": "brief", "group": "choice", "title": "Example brief", "description": "Shows the proposed scope" },
+    { "id": "guide", "group": "choice", "title": "Comparison guide", "description": "Explains who it suits" },
+    { "id": "playbook", "group": "delivery", "title": "Pilot playbook", "description": "Names the first handoffs" }
+  ]
+}

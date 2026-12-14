@@ -1,0 +1,28 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "État présent",
+  "targetLabel": "État désiré",
+  "rows": [
+    {
+      "label": "Chiens",
+      "low": "Adoptés",
+      "high": "Élevés",
+      "value": 1,
+      "target": 3
+    },
+    {
+      "label": "Forêts",
+      "low": "Protégée",
+      "high": "Exploitée",
+      "value": 5,
+      "target": 5
+    },
+    {
+      "label": "Crèches",
+      "low": "Réparties",
+      "high": "Réunies",
+      "value": 6,
+      "target": 1
+    }
+  ]
+}

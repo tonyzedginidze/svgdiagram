@@ -1,0 +1,59 @@
+{
+  "title": "Support à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "hub": {
+    "icon": "tabler:cloud"
+  },
+  "segments": [
+    {
+      "title": "Support à Zürich",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Łódź.",
+      "icon": "tabler:activity",
+      "value": 240
+    },
+    {
+      "title": "Platform à Łódź",
+      "description": "Le scénario fictif prévoit une phase de contrôle à İzmir.",
+      "icon": "tabler:shield-lock",
+      "value": 264
+    },
+    {
+      "title": "Training à İzmir",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Malmö.",
+      "icon": "tabler:world",
+      "value": 288
+    },
+    {
+      "title": "Network à Malmö",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Gdańsk.",
+      "icon": "tabler:database",
+      "value": 312
+    },
+    {
+      "title": "Delivery à Gdańsk",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Québec.",
+      "icon": "tabler:chart-bar",
+      "value": 336
+    },
+    {
+      "title": "Service à Québec",
+      "description": "Le scénario fictif prévoit une phase de contrôle à São Paulo.",
+      "icon": "tabler:server",
+      "value": 360
+    },
+    {
+      "title": "Security à São Paulo",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Sevilla.",
+      "icon": "tabler:search",
+      "value": 384
+    },
+    {
+      "title": "Research à Sevilla",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+      "icon": "tabler:adjustments",
+      "value": 408
+    }
+  ],
+  "prefix": "Crédit",
+  "suffix": "à Łódź"
+}

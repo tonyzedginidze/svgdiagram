@@ -1,0 +1,11 @@
+{
+  "title": "Same-day deliveries against promised windows",
+  "subtext": "Arrival times per route, Tuesday 9 December, illustrative",
+  "routes": [
+    { "name": "North loop", "start": "08:00", "end": "11:00", "arrivals": ["07:42", "08:20", "09:05", "09:50", "10:35", "11:25"] },
+    { "name": "Harbour district", "start": "09:00", "end": "12:00", "arrivals": ["09:12", "09:40", "10:18", "10:55", "11:30", "11:52"] },
+    { "name": "Airport cargo", "start": "10:00", "end": "13:00", "arrivals": ["10:25", "11:10", "12:05", "12:48", "13:20", "13:55"] },
+    { "name": "Old town", "start": "12:00", "end": "15:00", "arrivals": ["11:35", "11:50", "12:30", "13:15", "14:10", "14:45"] },
+    { "name": "Riverside", "start": "13:00", "end": "16:00", "arrivals": ["13:20", "14:05", "14:40", "15:30", "16:15", "16:40"] }
+  ]
+}

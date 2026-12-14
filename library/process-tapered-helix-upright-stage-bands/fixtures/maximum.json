@@ -1,0 +1,18 @@
+{
+  "title": "A complete view of the activities and relationships that guide our next decision",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "stages": [
+    {
+      "title": "Gather useful evidence",
+      "description": "Gather evidence from practical tests"
+    },
+    {
+      "title": "Consider every request",
+      "description": "Check the evidence before proceeding"
+    },
+    {
+      "title": "Discuss the next steps",
+      "description": "Present the results to all reviewers"
+    }
+  ]
+}

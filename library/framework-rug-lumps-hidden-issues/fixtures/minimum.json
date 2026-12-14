@@ -1,0 +1,21 @@
+{
+  "valueLabel": "A",
+  "unit": "A",
+  "issues": [
+    {
+      "label": "A",
+      "value": 0.01,
+      "ageMonths": 1
+    },
+    {
+      "label": "B",
+      "value": 0.01,
+      "ageMonths": 1
+    },
+    {
+      "label": "C",
+      "value": 0.01,
+      "ageMonths": 1
+    }
+  ]
+}

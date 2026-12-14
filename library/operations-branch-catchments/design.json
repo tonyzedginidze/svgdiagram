@@ -1,0 +1,17 @@
+{
+  "id": "operations-branch-catchments",
+  "title": "Branch catchments · nearest-site service demand",
+  "description": "Partition a square operating district by the nearest branch and assign each service location to that branch. The companion register totals the weekly stops in each territory.",
+  "usageNote": "Supply planar coordinates in kilometers on a common square district, its side length, branch sites and distinct service points with weekly stop counts. Use straight-line distance; each location must have a unique nearest branch.",
+  "categories": [
+    "map",
+    "comparison"
+  ],
+  "sourceFile": "operations-branch-catchments.jsx",
+  "publication": {
+    "runId": "20261127T223429469Z-9d8145f6698f",
+    "reviewId": "20261127T225439707Z-ce90000103e4",
+    "draftSha256": "226fa2ff0a3c27e5c43e8c64eae11778ae4d3adc82e02323060659c17ee2cc18",
+    "fontId": "inter"
+  }
+}

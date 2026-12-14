@@ -1,0 +1,22 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "unit": "candidates",
+  "markValue": 5,
+  "startCount": 150,
+  "outcomeLabel": "Datenverarbeitung",
+  "stages": [
+    {
+      "title": "Betriebsplanung",
+      "value": 90
+    },
+    {
+      "title": "Qualitätskontrolle",
+      "value": 45
+    },
+    {
+      "title": "Anwendungsanalyse",
+      "value": 15
+    }
+  ]
+}

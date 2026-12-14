@@ -1,0 +1,54 @@
+{
+  "title": "Field app program for fiscal 2026, from the first discovery interviews to retros",
+  "subtext": "Eight milestones for the offline field app, across product, design, engineering, security, and customer support in 2026.",
+  "milestones": [
+    {
+      "title": "Discovery interviews with the field team",
+      "description": "Twenty interviews with field teams about offline work and the tools they rely on",
+      "icon": "tabler:search",
+      "date": "Jan 5 – 16, 2026"
+    },
+    {
+      "title": "Design sprint with a clickable prototype",
+      "description": "A prototype of offline sync, tested with five customers over two days at a site.",
+      "icon": "tabler:pencil",
+      "date": "Feb 2 – 13, 2026"
+    },
+    {
+      "title": "Architecture review of the sync services",
+      "description": "Sync service design, conflict rules, and storage limits agreed with the platform",
+      "icon": "tabler:code",
+      "date": "Feb 16–27, 2026"
+    },
+    {
+      "title": "Private beta of the iOS and Android apps",
+      "description": "Three hundred users on iOS and Android, with crash reports and feedback prompts.",
+      "icon": "tabler:test-pipe",
+      "date": "Mar 2 – 24, 2026"
+    },
+    {
+      "title": "Security audit by an external pen tester",
+      "description": "An external penetration test, and fixes for all findings before the store review",
+      "icon": "tabler:shield-check",
+      "date": "May 4 – 15, 2026"
+    },
+    {
+      "title": "Store submission and the platform review",
+      "description": "Both stores reviewed the build, privacy labels, and screenshots within one week.",
+      "icon": "tabler:clipboard-check",
+      "date": "May 18–29, 2026"
+    },
+    {
+      "title": "Public launch with the customer mailings",
+      "description": "Released in both stores, with a launch email to all customers and one blog post.",
+      "icon": "tabler:speakerphone",
+      "date": "Jun 1 – 12, 2026"
+    },
+    {
+      "title": "First retrospective on the adoption data",
+      "description": "Adoption, store ratings, and support tickets from month one, with next steps set",
+      "icon": "tabler:chart-line",
+      "date": "Jul 6 – 10, 2026"
+    }
+  ]
+}

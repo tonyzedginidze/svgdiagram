@@ -1,0 +1,29 @@
+{
+  "title": "Zahlung aus Zürich nach Łódź",
+  "subtext": "Anfrage über İzmir und São Paulo",
+  "hops": [
+    {
+      "label": "Zürich Kundenportal",
+      "description": "Çalışma masası öffnen",
+      "icon": "tabler:world"
+    },
+    {
+      "label": "Łódź Edge-Knoten",
+      "description": "Zwischenspeicher für Bilder",
+      "icon": "tabler:cloud",
+      "via": "HTTPS über İzmir"
+    },
+    {
+      "label": "São Paulo Gateway",
+      "description": "Prüft Zugriffsrechte",
+      "icon": "tabler:route",
+      "via": "gRPC"
+    },
+    {
+      "label": "Östersund Zahlungen",
+      "description": "Autorisiert Kartenzahlung",
+      "icon": "tabler:credit-card",
+      "via": "gRPC"
+    }
+  ]
+}

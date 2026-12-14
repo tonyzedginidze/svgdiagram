@@ -1,0 +1,35 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "center": "Accessible communication",
+  "groups": [
+    {
+      "name": "Shared communication"
+    },
+    {
+      "name": "Shared relationships"
+    }
+  ],
+  "entries": [
+    {
+      "group": "Shared communication",
+      "label": "Practical coordination",
+      "description": "Review working relationships before launch"
+    },
+    {
+      "group": "Shared communication",
+      "label": "Customer communication",
+      "description": "Review working relationships with the team"
+    },
+    {
+      "group": "Shared relationships",
+      "label": "Customer relationships",
+      "description": "Review working relationships in daily work"
+    },
+    {
+      "group": "Shared relationships",
+      "label": "Customer participation",
+      "description": "Review daily operations across the service"
+    }
+  ]
+}

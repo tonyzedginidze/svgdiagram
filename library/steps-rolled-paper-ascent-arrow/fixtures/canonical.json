@@ -1,0 +1,11 @@
+{
+  "title": "Launching a new product line",
+  "subtext": "Illustrative four-step plan for a consumer hardware team",
+  "steps": [
+    { "title": "Research demand", "description": "Interview 40 buyers and size the market the team can reach", "icon": "tabler:search" },
+    { "title": "Build the prototype", "description": "Ship a working version to a small internal test group", "icon": "tabler:tool" },
+    { "title": "Run a paid pilot", "description": "Sell to ten early customers and track their repeat orders", "icon": "tabler:users" },
+    { "title": "Scale production", "description": "Add a second supplier and automate order handling", "icon": "tabler:building-factory-2" }
+  ],
+  "outcome": { "title": "Profitable product line", "description": "Sales cover the launch cost and fund the next range", "icon": "tabler:trending-up" }
+}

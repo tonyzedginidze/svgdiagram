@@ -1,0 +1,28 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "suffix": "leads",
+  "totalLabel": "Kundenbestandsverwaltung",
+  "parts": [
+    {
+      "name": "Jahresabschlussprüfung",
+      "value": 420
+    },
+    {
+      "name": "Instandhaltungsplanung",
+      "value": 260
+    },
+    {
+      "name": "Lieferkettenmanagement",
+      "value": 180
+    },
+    {
+      "name": "Entscheidungsgrundlage",
+      "value": 140
+    },
+    {
+      "name": "Betriebsmittelplanung",
+      "value": 90
+    }
+  ]
+}

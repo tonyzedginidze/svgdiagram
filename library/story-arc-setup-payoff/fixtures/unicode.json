@@ -1,0 +1,18 @@
+{
+  "title": "Scènes fictives à Łódź",
+  "subtext": "Les scènes sont proposées à titre d’exemple.",
+  "rows": [
+    {
+      "label": "Un reçu déchiré",
+      "description": "Émile retrouve la boutique à Zürich"
+    },
+    {
+      "label": "Une clé ébréchée",
+      "description": "La porte du dépôt à Łódź s’ouvre"
+    },
+    {
+      "label": "Un carnet oublié",
+      "description": "Zoë reconnaît l’écriture de Júlia"
+    }
+  ]
+}

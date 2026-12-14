@@ -1,0 +1,24 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "wholeLabel": "Relève à İzmir",
+  "total": 1200,
+  "capacityLabel": "Agence à Québec",
+  "capacity": 150,
+  "periodLabel": "Soutien à Liège",
+  "unit": "Comptes à Montréal",
+  "parts": [
+    {
+      "label": "Équipe de Zürich",
+      "value": 150
+    },
+    {
+      "label": "Dépôt à Łódź",
+      "value": 300
+    },
+    {
+      "label": "Relève à İzmir",
+      "value": 450
+    }
+  ]
+}

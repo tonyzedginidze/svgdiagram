@@ -1,0 +1,77 @@
+{
+  "title": "Illustrative independent numeric profiles across six regional service dimensions",
+  "subtext": "Example profiles retain each dimension scale and unit; connecting unlike quantities never implies a combined score here.",
+  "axes": [
+    {
+      "label": "Customer service support",
+      "unit": "measurements",
+      "start": 0,
+      "end": 100
+    },
+    {
+      "label": "Product development team",
+      "unit": "measurements",
+      "start": 0,
+      "end": 200
+    },
+    {
+      "label": "Administration functions",
+      "unit": "measurements",
+      "start": 0,
+      "end": 300
+    },
+    {
+      "label": "Data protection controls",
+      "unit": "measurements",
+      "start": 0,
+      "end": 400
+    },
+    {
+      "label": "Technical document tools",
+      "unit": "measurements",
+      "start": 0,
+      "end": 500
+    },
+    {
+      "label": "Enquiry handling process",
+      "unit": "measurements",
+      "start": 0,
+      "end": 600
+    }
+  ],
+  "series": [
+    {
+      "name": "Region 01 enquiry operations",
+      "values": [
+        25,
+        50,
+        75,
+        100,
+        125,
+        150
+      ]
+    },
+    {
+      "name": "Region 02 enquiry operations",
+      "values": [
+        50,
+        100,
+        150,
+        200,
+        250,
+        300
+      ]
+    },
+    {
+      "name": "Region 03 enquiry operations",
+      "values": [
+        75,
+        150,
+        225,
+        300,
+        375,
+        450
+      ]
+    }
+  ]
+}

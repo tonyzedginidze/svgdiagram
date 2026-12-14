@@ -1,0 +1,16 @@
+{
+  "id": "chart-tile-grid-map-positioned-codes-shaded-values",
+  "title": "Chart · tile grid map · equal tiles at supplied grid positions · short code and value in every tile · shade scale",
+  "description": "Equal square tiles placed at supplied rows and columns so the arrangement reads as a map of places without geographic outlines. Each tile carries its exact short code and value and takes a one-hue shade from the lowest value, palest, to the highest. A scale names the value range; a constant set uses a single-value key, places without a value are dashed and keyed separately from zero, and supplied full names appear in a compact key.",
+  "usageNote": "Use to show one measure across places whose rough arrangement matters, such as customers per million by US state, sales by European country, or incidents by office floor and zone, when every place should be equally visible regardless of its real size. Not for exact geography or distances, places without a short code, values in different units, good-or-bad ratings, or comparing a few named options.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-tile-grid-map-positioned-codes-shaded-values.jsx",
+  "publication": {
+    "runId": "20261017T141436925Z-7db46462cdf3",
+    "reviewId": "20261017T155947947Z-986de0820e3c",
+    "draftSha256": "de32a17ee596476a9e54bb48a2b1e0fd9fbc5b4c2129910c00dbf0d18294aa9b",
+    "fontId": "inter"
+  }
+}

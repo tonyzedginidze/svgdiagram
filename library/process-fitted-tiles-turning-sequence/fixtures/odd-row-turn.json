@@ -1,0 +1,24 @@
+{
+  "steps": [
+    {
+      "title": "Choose a question",
+      "description": "Agree one reader need worth answering."
+    },
+    {
+      "title": "Gather evidence",
+      "description": "Collect useful examples and check the claims."
+    },
+    {
+      "title": "Draft the story",
+      "description": "Build a clear argument around the evidence."
+    },
+    {
+      "title": "Review together",
+      "description": "Resolve accuracy, structure and tone."
+    },
+    {
+      "title": "Publish clearly",
+      "description": "Prepare the final page and its useful context."
+    }
+  ]
+}

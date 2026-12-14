@@ -1,0 +1,98 @@
+{
+  "title": "Telekommunikationsnetz",
+  "nodes": [
+    {
+      "id": "plants",
+      "label": "Qualitätsmanagement"
+    },
+    {
+      "id": "leaves",
+      "label": "Infrastrukturplanung"
+    },
+    {
+      "id": "roots",
+      "label": "Informationssystem"
+    },
+    {
+      "id": "sunlight",
+      "label": "Genehmigungsverfahren"
+    },
+    {
+      "id": "co2",
+      "label": "Zuständigkeitsbereich"
+    },
+    {
+      "id": "water",
+      "label": "Telekommunikationsnetz"
+    },
+    {
+      "id": "photosynthesis",
+      "label": "Donaudampfschifffahrt"
+    },
+    {
+      "id": "sugar",
+      "label": "Öffentlichkeitsarbeit"
+    },
+    {
+      "id": "oxygen",
+      "label": "Produktentwicklung"
+    }
+  ],
+  "edges": [
+    {
+      "from": "plants",
+      "to": "leaves",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "plants",
+      "to": "roots",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "leaves",
+      "to": "sunlight",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "leaves",
+      "to": "co2",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "roots",
+      "to": "water",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "sunlight",
+      "to": "photosynthesis",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "co2",
+      "to": "photosynthesis",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "water",
+      "to": "photosynthesis",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "photosynthesis",
+      "to": "sugar",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "photosynthesis",
+      "to": "oxygen",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "sugar",
+      "to": "plants",
+      "label": "Informationssystem"
+    }
+  ]
+}

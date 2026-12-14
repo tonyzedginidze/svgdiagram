@@ -1,0 +1,26 @@
+{
+  "title": "Product development lifecycle",
+  "steps": [
+    {
+      "title": "Discover",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Define",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Design",
+      "description": "Sketch flows, then test a clickable prototype with users.",
+      "icon": "tabler:pencil"
+    },
+    {
+      "title": "Build",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Test",
+      "icon": "tabler:test-pipe"
+    }
+  ]
+}

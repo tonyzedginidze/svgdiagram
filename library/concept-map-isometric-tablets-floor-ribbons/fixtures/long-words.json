@@ -1,0 +1,66 @@
+{
+  "title": "Telekommunikationsnetz",
+  "nodes": [
+    {
+      "id": "farms",
+      "label": "Qualitätsmanagement"
+    },
+    {
+      "id": "beans",
+      "label": "Infrastrukturplanung"
+    },
+    {
+      "id": "importers",
+      "label": "Informationssystem"
+    },
+    {
+      "id": "roasters",
+      "label": "Genehmigungsverfahren"
+    },
+    {
+      "id": "cafes",
+      "label": "Zuständigkeitsbereich"
+    },
+    {
+      "id": "shops",
+      "label": "Telekommunikationsnetz"
+    }
+  ],
+  "edges": [
+    {
+      "from": "farms",
+      "to": "beans",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "farms",
+      "to": "importers",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "beans",
+      "to": "roasters",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "importers",
+      "to": "roasters",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "roasters",
+      "to": "cafes",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "roasters",
+      "to": "shops",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "cafes",
+      "to": "farms",
+      "label": "Informationssystem"
+    }
+  ]
+}

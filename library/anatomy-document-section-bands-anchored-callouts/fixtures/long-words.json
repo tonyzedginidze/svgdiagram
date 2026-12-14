@@ -1,0 +1,30 @@
+{
+  "title": "Donaudampfschifffahrtsgesellschaft",
+  "subtext": "Fictional Arbeitsunfähigkeitsbescheinigung",
+  "subject": {
+    "title": "Arbeitsunfähigkeitsbescheinigung",
+    "description": "Kraftfahrzeug-Haftpflichtversicherung und Betriebsverantwortlichkeiten"
+  },
+  "sections": [
+    {
+      "label": "Verantwortlichkeitsbereiche",
+      "description": "Die Verantwortlichkeitsdokumentation erklärt Zuständigkeiten und überprüfbare Entscheidungen.",
+      "points": [
+        "Kraftfahrzeug-Haftpflichtversicherung",
+        "Arbeitsunfähigkeitsbescheinigung"
+      ]
+    },
+    {
+      "label": "Kommunikationsschnittstellen",
+      "description": "Die Kommunikationsschnittstellenbeschreibung hält Informationswege und bekannte Grenzen fest.",
+      "points": [
+        "/dokumentation/entscheidungsgrundlagen",
+        "Rechtsschutzversicherungsgesellschaften"
+      ]
+    },
+    {
+      "label": "Entscheidungsgrundlagen",
+      "description": "Die Entscheidungsgrundlagendokumentation trennt Beobachtungen von unbestätigten Annahmen."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "sides": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "members": [
+    {
+      "label": "A",
+      "group": "A"
+    },
+    {
+      "label": "B",
+      "group": "B"
+    }
+  ]
+}

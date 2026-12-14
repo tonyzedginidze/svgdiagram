@@ -1,0 +1,17 @@
+{
+  "id": "anatomy-three-zone-wedge-seam-component-markers",
+  "title": "Anatomy · crowned subject · three zones on a wedge seam · component markers",
+  "description": "One subject heading crowns an integrated field partitioned into three named zones: an emphasized primary zone above, a supporting zone below it, and a spanning zone that meets both along a wedge seam. Directly attached markers list the optional components each zone owns.",
+  "usageNote": "For explaining what one thing is made of as a primary part, the part that carries it out and a part that spans both: a service offer (scope, delivery, assurance), a product (core function, how it ships, support), a course (content, format, learner support), an event (program, logistics, hosting) or a team charter (mission, ways of working, backing). Adjacent zones partition one subject; their size measures nothing and components stay in their own zone. Not for more or fewer than three parts, package tiers, process timing, rankings or verified guarantees.",
+  "categories": [
+    "anatomy",
+    "framework"
+  ],
+  "sourceFile": "anatomy-three-zone-wedge-seam-component-markers.jsx",
+  "publication": {
+    "runId": "20261014T070104208Z-5eb50a5f46c6",
+    "reviewId": "20261014T081147310Z-1208e5b8a041",
+    "draftSha256": "c8c3f8df3c5afdfdf26b43fdba3e16ce676c7bdef7d28076d85049856a08d09e",
+    "fontId": "inter"
+  }
+}

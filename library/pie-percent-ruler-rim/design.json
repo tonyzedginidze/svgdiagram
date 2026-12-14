@@ -1,0 +1,16 @@
+{
+  "id": "pie-percent-ruler-rim",
+  "title": "Pie chart · solid slices · percent ruler rim · boundary marks · value ledger",
+  "description": "A pie inside a ruler rim of one hundred percent ticks, numbered every ten. Each slice colors its stretch of the rim and a mark stands on the rim where it ends, so shares and running totals read off the scale. A ledger lists every amount and share.",
+  "usageNote": "Use for two to eight parts of one whole when readers need to read shares and running totals precisely: budget by line, revenue by product, votes by option, time by activity. It does not suit parts that are not one whole, or more than eight parts.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "pie-percent-ruler-rim.jsx",
+  "publication": {
+    "runId": "20261128T162240251Z-d6d1985936fc",
+    "reviewId": "20261128T163417281Z-a29d84fe1f0f",
+    "draftSha256": "22c1224b083e7e1569769fb50c4d6a6c42a44629ea7a93d5ebf2e974c1e9282f",
+    "fontId": "inter"
+  }
+}

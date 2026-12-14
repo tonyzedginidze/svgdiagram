@@ -1,0 +1,46 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "left": {
+    "name": "Channel coordination",
+    "traits": [
+      {
+        "label": "North service coordination",
+        "value": 5
+      },
+      {
+        "label": "North account coordination",
+        "value": 5
+      },
+      {
+        "label": "North channel coordination",
+        "value": 5
+      },
+      {
+        "label": "North quarterly operations",
+        "value": 5
+      }
+    ]
+  },
+  "right": {
+    "name": "Client participation",
+    "traits": [
+      {
+        "label": "North enterprise assurance",
+        "value": 5
+      },
+      {
+        "label": "North partner coordination",
+        "value": 5
+      },
+      {
+        "label": "North client participation",
+        "value": 5
+      },
+      {
+        "label": "North central coordination",
+        "value": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Enterprise incident response lifecycle (illustrative)",
+  "subtext": "Four advancing operational phases from initial detection through structural hardening",
+  "steps": [
+    {
+      "title": "Detect & Triage",
+      "description": "Correlate automated alerts, confirm customer impact, and assign severity.",
+      "icon": "tabler:radar-2"
+    },
+    {
+      "title": "Contain & Mitigate",
+      "description": "Isolate affected regions, trigger failover, and restore core service.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Root Cause Analysis",
+      "description": "Trace failure propagation across logs, deployments, and dependencies.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Harden & Prevent",
+      "description": "Ship structural guardrails, update runbooks, and verify with game days.",
+      "icon": "tabler:tool"
+    }
+  ]
+}

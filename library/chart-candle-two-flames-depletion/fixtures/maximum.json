@@ -1,0 +1,23 @@
+{
+  "title": "The platform team is burning its quarter from both from the latest weekly report",
+  "subtext": "Illustrative Q4 engineering hours, as of the end of week 5 · from the latest weekly report before the start of the pilot",
+  "capacityLabel": "Key q4 team hours review",
+  "capacity": 1000000,
+  "prefix": "USD",
+  "suffix": "mill. units.",
+  "left": {
+    "label": "Key customer escalations",
+    "value": 300000,
+    "demandRate": 70000
+  },
+  "right": {
+    "label": "Key cloud migration East",
+    "value": 400000,
+    "demandRate": 80000
+  },
+  "timeUnit": "week",
+  "start": "2026-11-02",
+  "valueLabel": "Key spent review",
+  "remainingLabel": "Key left release",
+  "depletionLabel": "Shared hours run"
+}

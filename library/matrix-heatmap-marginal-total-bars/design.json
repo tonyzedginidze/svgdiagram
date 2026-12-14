@@ -1,0 +1,17 @@
+{
+  "id": "matrix-heatmap-marginal-total-bars",
+  "title": "Matrix · shaded value cells · column-total bars above · row-total bars beside · grand total corner",
+  "description": "A grid of rows by columns of cells shaded and labeled by their values, with a bar above every column for its computed total and a bar to the right of every row for its computed total, both flush with their exact column or row on one shared scale from zero, and the grand total where the two margins meet.",
+  "usageNote": "Use to show how one additive measure splits across two lists and which rows and columns carry the most, such as revenue by product line and region, support tickets by channel and weekday, headcount by department and office, or defects by component and release. Needs a value for every crossing so the totals are exact. Not for negative values, rates or averages that do not add up, values in different units, missing crossings, or good-or-bad ratings.",
+  "categories": [
+    "matrix",
+    "chart"
+  ],
+  "sourceFile": "matrix-heatmap-marginal-total-bars.jsx",
+  "publication": {
+    "runId": "20261015T194957558Z-78f02b62c86b",
+    "reviewId": "20261015T214151633Z-7c276ca63c01",
+    "draftSha256": "62f717c76e2dd62415dbded815fde6e3f0ad6923022c5740f2e6219f614ee531",
+    "fontId": "inter"
+  }
+}

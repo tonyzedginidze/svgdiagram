@@ -1,0 +1,34 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "startLabel": "Relève à İzmir",
+  "endLabel": "Entrepôt à Malmö",
+  "valueLabel": "Agence à Québec",
+  "unit": "Îlots",
+  "routes": [
+    {
+      "name": "Équipe de Zürich",
+      "loopCount": 0,
+      "value": 4,
+      "description": "Équipe de Zürich : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "name": "Dépôt à Łódź",
+      "loopCount": 1,
+      "value": 9,
+      "description": "Dépôt à Łódź : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "name": "Relève à İzmir",
+      "loopCount": 2,
+      "value": 15,
+      "description": "Relève à İzmir : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "name": "Entrepôt à Malmö",
+      "loopCount": 3,
+      "value": 23,
+      "description": "Entrepôt à Malmö : vérifié auprès de l’équipe chargée du dossier"
+    }
+  ]
+}

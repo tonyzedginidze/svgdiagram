@@ -1,0 +1,17 @@
+{
+  "id": "map-facility-reach-overlap",
+  "title": "Facility reach · clipped overlap lens · named coverage checks",
+  "description": "Two straight-line reach limits map onto one scaled floor plan. An exact overlap lens and an uncovered symbol show whether each listed location falls in one, both, or neither reach area.",
+  "usageNote": "Use for placement planning for signs, pickup points, lighting models, or workstations when the declared reach is a simple planar distance.",
+  "categories": [
+    "map",
+    "comparison"
+  ],
+  "sourceFile": "map-facility-reach-overlap.jsx",
+  "publication": {
+    "runId": "20261127T221138746Z-6cb0e3128620",
+    "reviewId": "20261127T224845592Z-a22ea306d4d8",
+    "draftSha256": "34f3be05cdf8cc87855402c0a347ef236368fc47cca85282d8d4b79ebd8b7fc6",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Inbound lead handoff",
+  "subtext": "How last quarter's inbound leads reached sales",
+  "sourceLabel": "Inbound leads",
+  "total": 2400,
+  "unit": "leads",
+  "stages": [
+    { "title": "Enrichment", "description": "Firmographics and contact data appended" },
+    { "title": "Scoring", "description": "Fit and intent scored against the ideal profile" },
+    { "title": "SDR qualification", "description": "Discovery call confirms need and budget" },
+    { "title": "Routing", "description": "Assigned by territory and segment" }
+  ],
+  "outputs": [
+    { "label": "Sales accepted", "value": 1080 },
+    { "label": "Nurture track", "value": 840 },
+    { "label": "Disqualified", "value": 480 }
+  ]
+}

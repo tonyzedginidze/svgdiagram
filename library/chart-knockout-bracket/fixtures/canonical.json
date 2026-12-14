@@ -1,0 +1,41 @@
+{
+  "title": "Feature request playoff",
+  "subtext": "Customer votes in each head-to-head round, Q3 roadmap survey",
+  "entrants": [
+    { "name": "Offline mode" },
+    { "name": "Dark theme" },
+    { "name": "SSO login" },
+    { "name": "Bulk export" },
+    { "name": "Audit log" },
+    { "name": "Slack sync" },
+    { "name": "Smart search" },
+    { "name": "Usage alerts" },
+    { "name": "AI summaries" },
+    { "name": "Guest access" },
+    { "name": "Custom fields" },
+    { "name": "API webhooks" },
+    { "name": "Calendar view" },
+    { "name": "Role permissions" },
+    { "name": "Mobile scanner" },
+    { "name": "Zapier connector" }
+  ],
+  "matches": [
+    { "winner": "Offline mode", "matchScores": { "winnerScore": "412", "loserScore": "288" } },
+    { "winner": "SSO login", "matchScores": { "winnerScore": "356", "loserScore": "301" } },
+    { "winner": "Slack sync", "matchScores": { "winnerScore": "391", "loserScore": "274" } },
+    { "winner": "Smart search", "matchScores": { "winnerScore": "448", "loserScore": "207" } },
+    { "winner": "AI summaries", "matchScores": { "winnerScore": "502", "loserScore": "163" } },
+    { "winner": "API webhooks", "matchScores": { "winnerScore": "337", "loserScore": "329" } },
+    { "winner": "Role permissions", "matchScores": { "winnerScore": "381", "loserScore": "245" } },
+    { "winner": "Zapier connector", "matchScores": { "winnerScore": "296", "loserScore": "284" } },
+    { "winner": "Offline mode", "matchScores": { "winnerScore": "389", "loserScore": "342" } },
+    { "winner": "Smart search", "matchScores": { "winnerScore": "421", "loserScore": "317" } },
+    { "winner": "AI summaries", "matchScores": { "winnerScore": "455", "loserScore": "268" } },
+    { "winner": "Role permissions", "matchScores": { "winnerScore": "312", "loserScore": "301" } },
+    { "winner": "Smart search", "matchScores": { "winnerScore": "436", "loserScore": "371" } },
+    { "winner": "AI summaries", "matchScores": { "winnerScore": "474", "loserScore": "290" } },
+    { "winner": "AI summaries", "matchScores": { "winnerScore": "518", "loserScore": "466" } }
+  ],
+  "roundLabels": ["Round of 16", "Quarterfinals", "Semifinals", "Final"],
+  "championLabel": "Top request"
+}

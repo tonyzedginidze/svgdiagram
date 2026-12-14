@@ -1,0 +1,9 @@
+{
+  "title": "Filter stock for telecommunications/electromechanical maintenance",
+  "subtext": "Illustrative steady demand and a lead time close to one replenishment cycle",
+  "unit": "filter packs",
+  "demandRate": 89.003478,
+  "quantity": 446,
+  "leadTime": 4.998234,
+  "safetyStock": 802.9025
+}

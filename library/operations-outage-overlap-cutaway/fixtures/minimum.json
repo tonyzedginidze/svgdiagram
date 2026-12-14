@@ -1,0 +1,12 @@
+{
+  "duration": 1,
+  "services": [
+    {
+      "label": "A"
+    },
+    {
+      "label": "B"
+    }
+  ],
+  "outages": []
+}

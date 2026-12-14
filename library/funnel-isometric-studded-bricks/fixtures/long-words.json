@@ -1,0 +1,26 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "stages": [
+    {
+      "title": "Platform-modernization",
+      "description": "Platform-modernization",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "Sicherheitsüberprüfung",
+      "description": "Sicherheitsüberprüfung",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Arbeitsplatzgestaltung",
+      "description": "Arbeitsplatzgestaltung",
+      "icon": "tabler:clock"
+    },
+    {
+      "title": "Service-level/targets",
+      "description": "Service-level/targets",
+      "icon": "tabler:award"
+    }
+  ]
+}

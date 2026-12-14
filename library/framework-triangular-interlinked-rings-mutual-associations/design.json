@@ -1,0 +1,16 @@
+{
+  "id": "framework-triangular-interlinked-rings-mutual-associations",
+  "title": "Framework · triangular interlinked rings · mutual associations",
+  "description": "Three captioned rings form a triangular partnership. Each ring weaves with both neighbours, preserving three mutual associations rather than a two-link chain.",
+  "usageNote": "Three mutually connected partners, disciplines or service roles. Use only for explicitly supplied all-to-all undirected associations. Ring overlap is a link motif, not set membership or measured overlap.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-triangular-interlinked-rings-mutual-associations.jsx",
+  "publication": {
+    "runId": "20261101T102556866Z-f6d0a04681ef",
+    "reviewId": "20261101T103244007Z-cdb33c8f80ae",
+    "draftSha256": "d9ba97c7ab8646770747c67b75c3488f1943c817158a21d3aa60a5e1ea3c1b50",
+    "fontId": "inter"
+  }
+}

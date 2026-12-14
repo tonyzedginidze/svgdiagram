@@ -1,0 +1,17 @@
+{
+  "id": "chart-paired-beeswarm-threshold",
+  "title": "Beeswarm · paired samples · shared service threshold",
+  "description": "Collision-packed dots retain every measured observation on a shared scale. Middle-half ranges and threshold counts summarize the paired samples.",
+  "usageNote": "Use to compare two teams' response times, two facilities' cycle times, or two supplier samples on the same numeric basis and the same inclusive upper target.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-paired-beeswarm-threshold.jsx",
+  "publication": {
+    "runId": "20261127T211119658Z-8860a8487849",
+    "reviewId": "20261127T211355427Z-2bbf520abbdf",
+    "draftSha256": "9efba6bac2df80d6050d79f079d1dc85279e1ce694aa09f1855f66aac1f23b31",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Illustrative operations model",
+  "subtext": "The values and names are fictional.",
+  "criteria": [
+    {
+      "label": "Angebotszuverlässig",
+      "weight": 25
+    },
+    {
+      "label": "Betriebsvorbereitung",
+      "weight": 30
+    },
+    {
+      "label": "Ressourcenverteilung",
+      "weight": 45
+    }
+  ],
+  "candidates": [
+    {
+      "label": "Vergabekommission"
+    },
+    {
+      "label": "Werkstattorganisation"
+    },
+    {
+      "label": "Prozessdokumentation"
+    }
+  ],
+  "ratings": [
+    {
+      "from": "Vergabekommission",
+      "to": "Angebotszuverlässig",
+      "value": 82.125
+    },
+    {
+      "from": "Vergabekommission",
+      "to": "Betriebsvorbereitung",
+      "value": 55
+    },
+    {
+      "from": "Vergabekommission",
+      "to": "Ressourcenverteilung",
+      "value": 50
+    },
+    {
+      "from": "Werkstattorganisation",
+      "to": "Angebotszuverlässig",
+      "value": 49
+    },
+    {
+      "from": "Werkstattorganisation",
+      "to": "Betriebsvorbereitung",
+      "value": 87.375
+    },
+    {
+      "from": "Werkstattorganisation",
+      "to": "Ressourcenverteilung",
+      "value": 62
+    },
+    {
+      "from": "Prozessdokumentation",
+      "to": "Angebotszuverlässig",
+      "value": 57
+    },
+    {
+      "from": "Prozessdokumentation",
+      "to": "Betriebsvorbereitung",
+      "value": 65
+    },
+    {
+      "from": "Prozessdokumentation",
+      "to": "Ressourcenverteilung",
+      "value": 88.125
+    }
+  ]
+}

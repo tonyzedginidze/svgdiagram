@@ -1,0 +1,60 @@
+{
+  "title": "Abatement options for a logistics fleet",
+  "subtext": "Illustrative potentials and costs per tonne for 2030",
+  "xAxis": {
+    "label": "Cumulative abatement",
+    "unit": "kt CO2e"
+  },
+  "yAxis": {
+    "label": "Cost per tonne",
+    "unit": "$/t"
+  },
+  "bars": [
+    {
+      "label": "Route optimisation",
+      "width": 42,
+      "value": -85
+    },
+    {
+      "label": "Eco-driving training",
+      "width": 18,
+      "value": -60
+    },
+    {
+      "label": "Tyre pressure checks",
+      "width": 9,
+      "value": -60
+    },
+    {
+      "label": "Idle shutdown",
+      "width": 12,
+      "value": -24
+    },
+    {
+      "label": "Aero trailer skirts",
+      "width": 15,
+      "value": 0
+    },
+    {
+      "label": "Renewable diesel",
+      "width": 55,
+      "value": 38
+    },
+    {
+      "label": "Battery-electric vans",
+      "width": 30,
+      "value": 72
+    },
+    {
+      "label": "Hydrogen trucks",
+      "width": 36,
+      "value": 165
+    }
+  ],
+  "referenceLine": {
+    "value": 140,
+    "label": "Carbon price",
+    "belowLabel": "Below carbon price",
+    "aboveLabel": "Above carbon price"
+  }
+}

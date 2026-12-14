@@ -1,0 +1,22 @@
+{
+  "floats": [
+    {
+      "label": "A",
+      "value": 1
+    },
+    {
+      "label": "B",
+      "value": 1
+    }
+  ],
+  "commitments": [
+    {
+      "label": "C",
+      "value": 1
+    }
+  ],
+  "capacityLabel": "D",
+  "totalLabel": "E",
+  "remainingLabel": "F",
+  "excessLabel": "G"
+}

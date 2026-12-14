@@ -1,0 +1,27 @@
+{
+  "sets": [
+    {
+      "name": "Hauslieferungsleistungen",
+      "elements": [
+        "Versandbenachrichtigungen",
+        "Zustellungsvereinbarungen"
+      ]
+    },
+    {
+      "name": "Bestellabholungsangebote",
+      "elements": [
+        "Abholungsbenachrichtigungen",
+        "Verfügbarkeitsbestätigungen"
+      ]
+    }
+  ],
+  "overlap": {
+    "elements": [
+      "Auftragsbestätigungen",
+      "Zahlungsbenachrichtigungen"
+    ],
+    "label": "Bestellungsinformationen"
+  },
+  "title": "Hauslieferungsleistungenen und Bestellabholungsangebote",
+  "subtext": "Versandbenachrichtigungen, Abholungsbenachrichtigungen und gemeinsame Auftragsbestätigungen"
+}

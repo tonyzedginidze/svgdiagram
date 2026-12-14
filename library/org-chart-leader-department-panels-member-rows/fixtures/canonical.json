@@ -1,0 +1,88 @@
+{
+  "title": "Brightline Studio",
+  "subtext": "Departments and their members for the 2026 season",
+  "leader": {
+    "name": "Maya Chen",
+    "role": "Studio Director"
+  },
+  "departments": [
+    {
+      "name": "Design",
+      "icon": "tabler:palette"
+    },
+    {
+      "name": "Engineering",
+      "icon": "tabler:code"
+    },
+    {
+      "name": "Marketing",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "name": "Operations",
+      "icon": "tabler:settings"
+    }
+  ],
+  "members": [
+    {
+      "department": "Design",
+      "name": "Jonas Weber",
+      "role": "Design Lead"
+    },
+    {
+      "department": "Design",
+      "name": "Aisha Rahman",
+      "role": "Product Designer"
+    },
+    {
+      "department": "Design",
+      "name": "Lucía Ortega",
+      "role": "Brand Designer"
+    },
+    {
+      "department": "Engineering",
+      "name": "Daniel Okafor",
+      "role": "Tech Lead"
+    },
+    {
+      "department": "Engineering",
+      "name": "Priya Nair",
+      "role": "Frontend Engineer"
+    },
+    {
+      "department": "Engineering",
+      "name": "Tom Becker",
+      "role": "Backend Engineer"
+    },
+    {
+      "department": "Engineering",
+      "name": "Ines Duarte",
+      "role": "QA Engineer"
+    },
+    {
+      "department": "Marketing",
+      "name": "Sofia Alvarez",
+      "role": "Marketing Lead"
+    },
+    {
+      "department": "Marketing",
+      "name": "Omar Haddad",
+      "role": "Content Writer"
+    },
+    {
+      "department": "Operations",
+      "name": "Marcus Hill",
+      "role": "Operations Manager"
+    },
+    {
+      "department": "Operations",
+      "name": "Kenji Sato",
+      "role": "Finance Lead"
+    },
+    {
+      "department": "Operations",
+      "name": "Elena Rossi",
+      "role": "People Partner"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "process-ribbon-loop-track",
+  "title": "Process · continuous ribbon loop-de-loop track · core icon medallions · aligned cards",
+  "description": "A continuous horizontal ribbon track that curls upward into three to five circular loop-de-loops with exact tangent joins, over-and-under crossing shadows, smooth inter-stage color transitions, centered loop icon badges, and aligned stage callout cards beneath the baseline.",
+  "usageNote": "Use for three to five sequential lifecycle stages, customer journeys, onboarding pipelines, or repeatable operational milestones that progress linearly while each stage forms a focused loop of activity. Works across customer lifecycle tracks, product delivery stages, sales pipelines, and service workflows. Not for branching decisions, hierarchical trees, or quantitative comparisons.",
+  "categories": [
+    "process",
+    "journey"
+  ],
+  "sourceFile": "process-ribbon-loop-track.jsx",
+  "publication": {
+    "runId": "20261201T214429525Z-8a683f4d3385",
+    "reviewId": "20261201T214736732Z-24bd2331f453",
+    "draftSha256": "9852175b046c850a02982688c3cea6eecec0ed694f9b41d04ad9d1bd4823aafa",
+    "fontId": "inter"
+  }
+}

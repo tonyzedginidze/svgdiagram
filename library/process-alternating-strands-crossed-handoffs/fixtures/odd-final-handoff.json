@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "id": "client",
+      "title": "Client"
+    },
+    {
+      "id": "studio",
+      "title": "Studio"
+    }
+  ],
+  "steps": [
+    {
+      "owner": "client",
+      "title": "Frame the need",
+      "label": "Brief"
+    },
+    {
+      "owner": "studio",
+      "title": "Explore directions",
+      "label": "Concept set"
+    },
+    {
+      "owner": "client",
+      "title": "Choose and clarify",
+      "label": "Focused feedback"
+    },
+    {
+      "owner": "studio",
+      "title": "Refine the direction",
+      "label": "Review version"
+    },
+    {
+      "owner": "client",
+      "title": "Frame the next revision",
+      "label": "Revision priorities"
+    }
+  ]
+}

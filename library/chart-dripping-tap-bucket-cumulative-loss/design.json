@@ -1,0 +1,17 @@
+{
+  "id": "chart-dripping-tap-bucket-cumulative-loss",
+  "title": "Cumulative loss chart · dripping tap over a cutaway bucket · one water layer per period, as thick as its loss · rim at the supplied capacity · derived periods until full",
+  "description": "A standpipe tap drips into a tapered bucket cut open down its axis. The bucket's inside depth is one value scale from zero at its floor to the supplied capacity at its rim. Each period's supplied loss is a layer of water in the cut section, as thick as that loss, stacked in time order so every layer's top is the running total; the water surface is the latest total, struck by the falling drops. Each layer is labeled with its period, running total and added loss, and the rim label derives how many periods remain until the bucket is full if the latest loss repeats.",
+  "usageNote": "Use for small recurring losses that add up toward a limit: revenue leakage against a write-off tolerance, churned seats against a retention allowance, unplanned downtime hours against a service budget, scrap against a waste allowance, cost overruns against a contingency. Needs three to eight positive losses at equal periods in one unit, totaling less than the capacity. Not for stocks that fall or recover, several series, losses split by cause (use a leaky bucket) or unequal period spacing.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-dripping-tap-bucket-cumulative-loss.jsx",
+  "publication": {
+    "runId": "20261210T202515188Z-380f58121e6d",
+    "reviewId": "20261210T202748824Z-71ddec314340",
+    "draftSha256": "7bee0fd03bce2311d4e8b191805debe158231586786bdf97b4691b4694027387",
+    "fontId": "inter"
+  }
+}

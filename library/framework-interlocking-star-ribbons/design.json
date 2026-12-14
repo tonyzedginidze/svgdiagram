@@ -1,0 +1,16 @@
+{
+  "id": "framework-interlocking-star-ribbons",
+  "title": "Framework · interlocking star of ribbon arms · each arm over one neighbour and under the other · open center aim · marker leaders to side-column notes",
+  "description": "A regular star whose every arm is a ribbon with visible thickness hugging one extended side of the center polygon. Each ribbon passes under its neighbour near its point and over its other neighbour at its far end, with a clear gap at every crossing, so the arms lock into one pinwheel around an open center holding the shared aim. A marker on each arm's point leads straight out to a note with the pillar's title and description in two side columns.",
+  "usageNote": "Use for six or seven mutually reinforcing parts of one aim: strategy pillars, operating principles, brand values, safety commitments, programme workstreams. Arms run clockwise from the top in supplied order; the weave, arm position and equal arm sizes are schematic and imply no rank, sequence, size or dependency between particular pillars. Not for ordered steps, measured shares or parts with nested points.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-interlocking-star-ribbons.jsx",
+  "publication": {
+    "runId": "20261128T210539882Z-9c17ceba3f07",
+    "reviewId": "20261128T212213000Z-af0626dbadc2",
+    "draftSha256": "4d4967795eb69dd85d88572ec636029036c1dc58e9d912525aa19e11bd0114a8",
+    "fontId": "inter"
+  }
+}

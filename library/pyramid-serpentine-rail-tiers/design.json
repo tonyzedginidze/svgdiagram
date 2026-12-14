@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-serpentine-rail-tiers",
+  "title": "Pyramid · serpentine switchback rail · sculpted 3D beveled capsule tiers · concentric hairpin turns · summit goal medallion · alternating side callouts",
+  "description": "Three to six narrowing sculpted 3D beveled capsule tiers stacked from base foundation to apex, threaded by one continuous tubular serpentine switchback rail that sweeps concentrically around alternating tier ends before cradling a summit goal badge and ending in a directional arrowhead. Each tier's unobstructed opposite end anchors a marker and horizontal leader to its description in alternating left and right columns, deepening along a progressive tonal ramp from base to apex.",
+  "usageNote": "Use for 3–6 ascending capability levels, maturity climbs, progressive training paths, or foundational-to-summit roadmaps where each tier narrows toward one overarching goal. Tier widths and taper are schematic and carry no numeric weight. Not for quantitative funnels, unordered lists, branching workflows, or models with fewer than three or more than six levels.",
+  "categories": [
+    "pyramid",
+    "process"
+  ],
+  "sourceFile": "pyramid-serpentine-rail-tiers.jsx",
+  "publication": {
+    "runId": "20261129T194810766Z-b6cafd975edf",
+    "reviewId": "20261129T200354986Z-d588f73d7b11",
+    "draftSha256": "775ac835acc1783efde8d70bc3ce8784faffc9f8e9f90503b8051b8146a030ca",
+    "fontId": "inter"
+  }
+}

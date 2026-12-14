@@ -1,0 +1,47 @@
+{
+  "title": "Thë hëró's jóürnëy",
+  "subtext": "Eïght-stágë cïrcülár nárrátïvë cróssïng fróm thë knówn wórld ïntó thë ünknówn",
+  "center": "Hëró's jóürnëy",
+  "phases": [
+    {
+      "label": "Ordïnáry wórld"
+    },
+    {
+      "label": "Spëcïál wórld"
+    }
+  ],
+  "stages": [
+    {
+      "label": "Cáll tó ádvëntürë",
+      "description": "A dïsrüptïón brëáks róütïnë ánd rëvëáls á hïddën stákë."
+    },
+    {
+      "label": "Mëntór & prëpárátïón",
+      "description": "Güïdáncë ánd á crücïál tóól ëqüïp thë hëró fór dëpártürë."
+    },
+    {
+      "label": "Cróssïng thë thrëshóld",
+      "description": "Thë hëró cómmïts ánd stëps ïntó ünfámïlïár rülës."
+    },
+    {
+      "label": "Trïáls & állïës",
+      "description": "Eárly tësts fórgë pártnërshïps ánd ëxpósë rëál óppónënts."
+    },
+    {
+      "label": "Thë órdëál",
+      "description": "At thë lówëst póïnt, thë cëntrál fëár ïs fácëd hëád-ón."
+    },
+    {
+      "label": "Sëïzïng thë rëwárd",
+      "description": "Sürvïvïng thë crïsïs yïëlds thë ïnsïght ór prïzë sóüght."
+    },
+    {
+      "label": "Thë róád báck",
+      "description": "Pürsüït ánd fïnál dóübts tëst thë nëwfóünd rësólvë."
+    },
+    {
+      "label": "Rëtürn tránsfórmëd",
+      "description": "Thë hëró brïngs thë lëssón hómë tó rënëw thë óld wórld."
+    }
+  ]
+}

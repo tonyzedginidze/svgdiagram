@@ -1,0 +1,17 @@
+{
+  "id": "architecture-isometric-zone-platforms-service-blocks",
+  "title": "Architecture · isometric zone platforms on one floor · solid service blocks · floor-routed directed links",
+  "description": "Thin touching isometric platforms, one per zone and named on its end cap, form one floor rising from front to back; each service is a solid block standing on its zone's platform with its icon on the roof and its name and description on the front face, and directed links run orthogonally along the floor into the next zone's blocks.",
+  "usageNote": "Use for two to four tiers, environments or network zones that a request or data flow crosses in order, each holding one to three services: a cloud web stack from edge to data, an IoT path from devices through gateways to analytics, a payments flow from channels through processing to ledgers. Block and platform sizes are schematic. Not for calls inside one zone or back toward an earlier zone, more than ten services, layer stacks without links, or process steps.",
+  "categories": [
+    "architecture"
+  ],
+  "sourceFile": "architecture-isometric-zone-platforms-service-blocks.jsx",
+  "wet": "high",
+  "publication": {
+    "runId": "20261015T212017211Z-f8fd6d8958d4",
+    "reviewId": "20261015T213520507Z-226c1252217d",
+    "draftSha256": "ff8abdc73d6976a2913d9cdfc1a6786069e0fa51f70432b64711dc50f63c4a95",
+    "fontId": "inter"
+  }
+}

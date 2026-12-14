@@ -1,0 +1,50 @@
+{
+  "title": "Access à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "hub": {
+    "label": "Access à Zürich",
+    "icon": "tabler:cpu"
+  },
+  "branches": [
+    {
+      "label": "Access à Zürich",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Łódź.",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "label": "Service à Łódź",
+      "description": "Le scénario fictif prévoit une phase de contrôle à İzmir.",
+      "icon": "tabler:git-branch"
+    },
+    {
+      "label": "Support à İzmir",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Malmö.",
+      "icon": "tabler:activity"
+    },
+    {
+      "label": "Delivery à Malmö",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Gdańsk.",
+      "icon": "tabler:coin"
+    },
+    {
+      "label": "Training à Gdańsk",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Québec.",
+      "icon": "tabler:world"
+    },
+    {
+      "label": "Security à Québec",
+      "description": "Le scénario fictif prévoit une phase de contrôle à São Paulo.",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Recovery à São Paulo",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Sevilla.",
+      "icon": "tabler:bell-ringing"
+    },
+    {
+      "label": "Planning à Sevilla",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+      "icon": "tabler:code"
+    }
+  ]
+}

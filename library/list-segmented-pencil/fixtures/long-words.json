@@ -1,0 +1,30 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "steps": [
+    {
+      "title": "Problembeschreibung",
+      "description": "Problembeschreibung und Qualitätskontrollverfahren bei der Umsetzung"
+    },
+    {
+      "title": "Arbeitsablaufzeichnung",
+      "description": "Arbeitsablaufzeichnung und Qualitätskontrollverfahren bei der Umsetzung"
+    },
+    {
+      "title": "Wirksamkeitsnachweis",
+      "description": "Wirksamkeitsnachweis und Qualitätskontrollverfahren bei der Umsetzung"
+    },
+    {
+      "title": "Verfügbarkeitsprüfung",
+      "description": "Verfügbarkeitsprüfung und Qualitätskontrollverfahren bei der Umsetzung"
+    },
+    {
+      "title": "Handlungsaufforderung",
+      "description": "Handlungsaufforderung und Qualitätskontrollverfahren bei der Umsetzung"
+    },
+    {
+      "title": "Veröffentlichungscheck",
+      "description": "Veröffentlichungscheck und Qualitätskontrollverfahren bei der Umsetzung"
+    }
+  ]
+}

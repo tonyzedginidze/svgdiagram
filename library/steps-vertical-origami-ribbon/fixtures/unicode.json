@@ -1,0 +1,44 @@
+{
+  "title": "Scope à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "subject": {
+    "title": "Scope à Zürich",
+    "description": "Le scénario fictif prévoit une phase de contrôle à Łódź."
+  },
+  "outcome": {
+    "title": "Scope à Zürich",
+    "description": "Le scénario fictif prévoit une phase de contrôle à Łódź."
+  },
+  "steps": [
+    {
+      "title": "Scope à Zürich",
+      "description": "Étude fictive d’un nouveau service à Łódź.",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "title": "Design à Łódź",
+      "description": "Étude fictive d’un nouveau service à İzmir.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Prepare à İzmir",
+      "description": "Étude fictive d’un nouveau service à Malmö.",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Pilot à Malmö",
+      "description": "Étude fictive d’un nouveau service à Gdańsk.",
+      "icon": "tabler:calculator"
+    },
+    {
+      "title": "Validate à Gdańsk",
+      "description": "Étude fictive d’un nouveau service à Québec.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "Launch à Québec",
+      "description": "Étude fictive d’un nouveau service à São Paulo.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

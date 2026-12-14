@@ -1,0 +1,48 @@
+{
+  "title": "See the work and the limit at the same time",
+  "capacityLabel": "WIP slots",
+  "groups": [
+    {
+      "id": "ready",
+      "name": "Ready to start",
+      "capacity": 4
+    },
+    {
+      "id": "active",
+      "name": "In progress",
+      "capacity": 2
+    },
+    {
+      "id": "review",
+      "name": "Ready for review",
+      "capacity": 3
+    }
+  ],
+  "cards": [
+    {
+      "group": "ready",
+      "title": "Clarify the brief",
+      "description": "Resolve the reader question and useful outcome."
+    },
+    {
+      "group": "active",
+      "title": "Draft the guide",
+      "description": "Build a clear first version around the evidence."
+    },
+    {
+      "group": "active",
+      "title": "Check the examples",
+      "description": "Confirm that the practical examples still work."
+    },
+    {
+      "group": "active",
+      "title": "Prepare the visuals",
+      "description": "Make the important relationships easy to see."
+    },
+    {
+      "group": "review",
+      "title": "Review the outline",
+      "description": "Resolve structure and scope before expanding it."
+    }
+  ]
+}

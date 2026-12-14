@@ -1,0 +1,46 @@
+{
+  "title": "The heavy motor shifts the load center to the right",
+  "subtext": "Illustrative packing layout · each object’s weight acts at its footprint center",
+  "platformLength": 250,
+  "platformDepth": 170,
+  "positionUnit": "cm",
+  "unit": "kg",
+  "appliedLoads": [
+    {
+      "label": "Tool chest",
+      "x": 15,
+      "y": 12,
+      "width": 65,
+      "depth": 50,
+      "height": 70,
+      "loadAmount": 32
+    },
+    {
+      "label": "Crated motor",
+      "x": 140,
+      "y": 20,
+      "width": 83,
+      "depth": 58,
+      "height": 62,
+      "loadAmount": 71
+    },
+    {
+      "label": "Spare parts",
+      "x": 70,
+      "y": 103,
+      "width": 69,
+      "depth": 52,
+      "height": 50,
+      "loadAmount": 24
+    },
+    {
+      "label": "Fastener box",
+      "x": 166,
+      "y": 106,
+      "width": 62,
+      "depth": 45,
+      "height": 46,
+      "loadAmount": 40
+    }
+  ]
+}

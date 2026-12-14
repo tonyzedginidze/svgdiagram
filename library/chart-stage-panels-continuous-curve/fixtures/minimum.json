@@ -1,0 +1,45 @@
+{
+  "attributes": [
+    "A",
+    "B"
+  ],
+  "stages": [
+    {
+      "title": "A",
+      "icon": "tabler:sparkles",
+      "description": "A",
+      "values": [
+        "A",
+        "B"
+      ],
+      "value": 0,
+      "period": "1"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:trending-up",
+      "description": "B",
+      "values": [
+        "A",
+        "B"
+      ],
+      "value": 1,
+      "period": "2"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:award",
+      "description": "C",
+      "values": [
+        "A",
+        "B"
+      ],
+      "value": 2,
+      "period": "3"
+    }
+  ],
+  "valueLabel": "A",
+  "xAxis": {
+    "label": "A"
+  }
+}

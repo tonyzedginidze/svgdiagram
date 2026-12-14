@@ -1,0 +1,61 @@
+{
+  "label": "Beratungsverantwortung",
+  "valueLabel": "Führungsverantwortung",
+  "leader": {
+    "id": "director",
+    "role": "Dienstleistungsverantwortung",
+    "icon": "tabler:briefcase"
+  },
+  "people": [
+    {
+      "id": "legal",
+      "parent": "director",
+      "role": "Dienstleistungsverantwortung",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "id": "finance",
+      "parent": "director",
+      "role": "Dienstleistungsverantwortung",
+      "icon": "tabler:coin"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "customer",
+      "parent": "director",
+      "role": "Dienstleistungsverantwortung",
+      "icon": "tabler:headset"
+    },
+    {
+      "id": "delivery",
+      "parent": "director",
+      "role": "Dienstleistungsverantwortung",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "support",
+      "parent": "customer",
+      "role": "Dienstleistungsverantwortung",
+      "icon": "tabler:headset"
+    },
+    {
+      "id": "success",
+      "parent": "customer",
+      "role": "Dienstleistungsverantwortung",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "engineering",
+      "parent": "delivery",
+      "role": "Dienstleistungsverantwortung",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "design",
+      "parent": "delivery",
+      "role": "Dienstleistungsverantwortung",
+      "icon": "tabler:palette"
+    }
+  ]
+}

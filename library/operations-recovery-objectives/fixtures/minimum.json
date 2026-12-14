@@ -1,0 +1,26 @@
+{
+  "recoveryPointTarget": 0.01,
+  "recoveryTimeTarget": 0.01,
+  "checkpoints": [
+    {
+      "label": "A",
+      "time": -0.01
+    },
+    {
+      "label": "B",
+      "time": 0
+    }
+  ],
+  "steps": [
+    {
+      "label": "C",
+      "time": 0.001,
+      "value": 0.01
+    },
+    {
+      "label": "D",
+      "time": 0.01,
+      "value": 100
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "title": "Customer portal trust zones",
+  "groups": [
+    {
+      "name": "Internet",
+      "description": "Untrusted clients"
+    },
+    {
+      "name": "DMZ",
+      "description": "Perimeter network"
+    },
+    {
+      "name": "Internal network",
+      "description": "Application tier"
+    },
+    {
+      "name": "Restricted data",
+      "description": "Regulated records"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "browser",
+      "label": "Web browser",
+      "description": "Customer sessions",
+      "icon": "tabler:world",
+      "group": "Internet"
+    },
+    {
+      "id": "partner",
+      "label": "Partner system",
+      "description": "Order submissions",
+      "icon": "tabler:building-store",
+      "group": "Internet"
+    },
+    {
+      "id": "waf",
+      "label": "Web gateway",
+      "description": "Terminates TLS",
+      "icon": "tabler:shield-lock",
+      "group": "DMZ"
+    },
+    {
+      "id": "apigw",
+      "label": "API gateway",
+      "description": "Validates keys",
+      "icon": "tabler:api",
+      "group": "DMZ"
+    },
+    {
+      "id": "app",
+      "label": "Portal service",
+      "description": "Business logic",
+      "icon": "thesvg-color:nodedotjs",
+      "group": "Internal network"
+    },
+    {
+      "id": "queue",
+      "label": "Job queue",
+      "description": "Async tasks",
+      "icon": "tabler:server-cog",
+      "group": "Internal network"
+    },
+    {
+      "id": "db",
+      "label": "Customer database",
+      "description": "Personal data",
+      "icon": "thesvg-color:postgresql",
+      "group": "Restricted data"
+    },
+    {
+      "id": "vault",
+      "label": "Secrets vault",
+      "description": "Encryption keys",
+      "icon": "tabler:key",
+      "group": "Restricted data"
+    }
+  ],
+  "edges": [
+    {
+      "from": "browser",
+      "to": "waf",
+      "label": "WAF"
+    },
+    {
+      "from": "partner",
+      "to": "apigw",
+      "label": "API key"
+    },
+    {
+      "from": "waf",
+      "to": "app",
+      "label": "Firewall rule"
+    },
+    {
+      "from": "apigw",
+      "to": "app",
+      "label": "mTLS"
+    },
+    {
+      "from": "app",
+      "to": "queue"
+    },
+    {
+      "from": "app",
+      "to": "db",
+      "label": "mTLS"
+    },
+    {
+      "from": "queue",
+      "to": "vault",
+      "label": "VPN"
+    }
+  ]
+}

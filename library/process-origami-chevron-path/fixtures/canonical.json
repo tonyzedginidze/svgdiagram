@@ -1,0 +1,26 @@
+{
+  "title": "Quarterly GTM launch sequence",
+  "subtext": "Illustrative four-stage progression from market targeting to revenue expansion",
+  "steps": [
+    {
+      "title": "Target & position",
+      "description": "Define ideal buyer segments, messaging pillars, and launch goals.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Validate demand",
+      "description": "Run discovery interviews and test pricing with design partners.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Enable & launch",
+      "description": "Ship release assets, train field teams, and activate campaigns.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Measure & expand",
+      "description": "Track pipeline velocity and scale high-converting channels.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

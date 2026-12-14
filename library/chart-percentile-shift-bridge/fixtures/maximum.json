@@ -1,0 +1,201 @@
+{
+  "title": "The middle ranks tighten while the observed upper tail remains broadly unchanged",
+  "subtext": "Both samples of 24 signed values use one measurement scale. Quantile estimates derive from interpolation between values.",
+  "beforeLabel": "Baseline line timing",
+  "afterLabel": "Adjusted line timing",
+  "unit": "microseconds",
+  "samples": [
+    {
+      "group": "Baseline line timing",
+      "value": -1000000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -890000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -710000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -610000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -545000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -499000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -390000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -245000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -163000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -128000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -79000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -16000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 0
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 20000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 66000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 122000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 342000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 412000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 490000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 650000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 680000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 880000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 920000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 1000000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -840000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -690000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -510000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -450000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -420000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -390000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -280000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -150000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -87000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -60000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -42000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -21000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 3000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 12000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 24000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 54000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 97000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 151000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 287000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 490000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 700000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 880000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 930000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 1000000
+    }
+  ]
+}

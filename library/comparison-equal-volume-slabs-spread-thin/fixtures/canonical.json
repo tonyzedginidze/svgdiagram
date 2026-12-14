@@ -1,0 +1,13 @@
+{
+  "title": "Where should next year's growth budget go?",
+  "subtext": "The same $12M, concentrated or spread",
+  "prefix": "$",
+  "suffix": "M",
+  "budget": 12,
+  "referenceLine": { "value": 1, "label": "Minimum effective spend", "belowLabel": "too thin", "aboveLabel": "effective" },
+  "options": [
+    { "name": "Focus", "values": [7, 5] },
+    { "name": "Balanced", "values": [4, 3, 2, 1.5, 1, 0.5] },
+    { "name": "Spread", "values": [2, 1.5, 1.5, 1, 1, 1, 0.75, 0.75, 0.75, 0.75, 0.5, 0.5] }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-isometric-bubble-floor-numeric-positions-area-discs",
+  "title": "Bubble chart · isometric numeric floor · proportional-area discs",
+  "description": "Two numeric scales position the visible roof centers of shallow solid discs on a fitted gridded plinth. Their top areas encode a third supplied amount, direct callouts retain exact metrics, and one reference disc identifies the size scale.",
+  "usageNote": "Use for acquisition channels by cost and conversion with spend, stores by traffic and sales with staffing, or products by growth and margin with revenue. Disc thickness is uniform and carries no data. Zero sizes retain their numeric position as open markers. Coordinates and areas are exact; overlapping observations that cannot fit remain explicit layout failures. Not for categorical quadrants, inferred priorities, trends or mixed size units.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-isometric-bubble-floor-numeric-positions-area-discs.jsx",
+  "publication": {
+    "runId": "20261017T230225613Z-ac8c2b1cc2b4",
+    "reviewId": "20261017T235126914Z-34da75ab8bb2",
+    "draftSha256": "2bcf1845ea1d420dd7345f1dbdce0de16c9b5be6914db0d4b875de4ff184a241",
+    "fontId": "inter"
+  }
+}

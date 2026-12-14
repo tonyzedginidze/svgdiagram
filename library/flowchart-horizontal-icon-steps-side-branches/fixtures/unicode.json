@@ -1,0 +1,69 @@
+{
+  "title": "Genehmigung einer Dienstreise nach Zürich",
+  "subtext": "Ablauf für Büros in Łódź, İzmir und Göteborg",
+  "nodes": [
+    {
+      "id": "antrag",
+      "label": "Antrag gestellt",
+      "kind": "start",
+      "icon": "tabler:file-text"
+    },
+    {
+      "id": "prüfung",
+      "label": "Budget in Zürich prüfen",
+      "kind": "process",
+      "icon": "tabler:calculator"
+    },
+    {
+      "id": "genehmigt",
+      "label": "Budget verfügbar?",
+      "kind": "decision"
+    },
+    {
+      "id": "łódź",
+      "label": "Freigabe aus Łódź einholen",
+      "kind": "process",
+      "icon": "tabler:user-check"
+    },
+    {
+      "id": "buchung",
+      "label": "Flug über İzmir buchen",
+      "kind": "process",
+      "icon": "tabler:plane"
+    },
+    {
+      "id": "fertig",
+      "label": "Reise gebucht",
+      "kind": "end",
+      "icon": "tabler:circle-check"
+    }
+  ],
+  "edges": [
+    {
+      "from": "antrag",
+      "to": "prüfung"
+    },
+    {
+      "from": "prüfung",
+      "to": "genehmigt"
+    },
+    {
+      "from": "genehmigt",
+      "to": "buchung",
+      "label": "Ja"
+    },
+    {
+      "from": "genehmigt",
+      "to": "łódź",
+      "label": "Nein"
+    },
+    {
+      "from": "łódź",
+      "to": "buchung"
+    },
+    {
+      "from": "buchung",
+      "to": "fertig"
+    }
+  ]
+}

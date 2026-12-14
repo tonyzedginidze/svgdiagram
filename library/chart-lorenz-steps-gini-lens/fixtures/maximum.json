@@ -1,0 +1,58 @@
+{
+  "title": "Where subscription revenue concentrates · to inform the next review this quarter",
+  "subtext": "Illustrative SaaS company, annual recurring revenue by plan tier to inform the next review before the start of the pilot",
+  "countLabel": "Key customers review",
+  "valueLabel": "Key revenue estimate",
+  "groups": [
+    {
+      "label": "Key enterprise operation",
+      "count": 9007199254740991,
+      "value": 1000000000
+    },
+    {
+      "label": "Key premium distribution",
+      "count": 4503599627370495,
+      "value": 2000000000
+    },
+    {
+      "label": "Key business measurement",
+      "count": 3002399751580330,
+      "value": 3000000000
+    },
+    {
+      "label": "Main growth distribution",
+      "count": 2251799813685247,
+      "value": 4000000000
+    },
+    {
+      "label": "Key basic implementation",
+      "count": 1801439850948198,
+      "value": 5000000000
+    },
+    {
+      "label": "Key starter distribution",
+      "count": 1501199875790165,
+      "value": 6000000000
+    },
+    {
+      "label": "New enterprise operation",
+      "count": 1286742750677284,
+      "value": 7000000000
+    },
+    {
+      "label": "New premium distribution",
+      "count": 1125899906842623,
+      "value": 8000000000
+    },
+    {
+      "label": "New business measurement",
+      "count": 1000799917193443,
+      "value": 9000000000
+    },
+    {
+      "label": "Local growth measurement",
+      "count": 900719925474099,
+      "value": 10000000000
+    }
+  ]
+}

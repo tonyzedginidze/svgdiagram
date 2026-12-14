@@ -1,0 +1,158 @@
+{
+  "title": "Every tested desktop and Postgres adapter pair works on all three runtime builds",
+  "subtext": "Illustrative release matrix covering every combination of three long-term runtime, desktop and Postgres adapter versions",
+  "runtimeVersions": [
+    "Runtime 4.10 LTS",
+    "Runtime 4.11 LTS",
+    "Runtime 4.12 LTS"
+  ],
+  "clientVersions": [
+    "Desktop 2.10 LTS",
+    "Desktop 2.11 LTS",
+    "Desktop 2.12 LTS"
+  ],
+  "adapterVersions": [
+    "Postgres 16.10.2",
+    "Postgres 16.11.2",
+    "Postgres 16.12.2"
+  ],
+  "supportedCombinations": [
+    {
+      "runtimeVersion": "Runtime 4.10 LTS",
+      "clientVersion": "Desktop 2.10 LTS",
+      "adapterVersion": "Postgres 16.10.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.10 LTS",
+      "clientVersion": "Desktop 2.10 LTS",
+      "adapterVersion": "Postgres 16.11.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.10 LTS",
+      "clientVersion": "Desktop 2.10 LTS",
+      "adapterVersion": "Postgres 16.12.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.10 LTS",
+      "clientVersion": "Desktop 2.11 LTS",
+      "adapterVersion": "Postgres 16.10.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.10 LTS",
+      "clientVersion": "Desktop 2.11 LTS",
+      "adapterVersion": "Postgres 16.11.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.10 LTS",
+      "clientVersion": "Desktop 2.11 LTS",
+      "adapterVersion": "Postgres 16.12.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.10 LTS",
+      "clientVersion": "Desktop 2.12 LTS",
+      "adapterVersion": "Postgres 16.10.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.10 LTS",
+      "clientVersion": "Desktop 2.12 LTS",
+      "adapterVersion": "Postgres 16.11.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.10 LTS",
+      "clientVersion": "Desktop 2.12 LTS",
+      "adapterVersion": "Postgres 16.12.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.11 LTS",
+      "clientVersion": "Desktop 2.10 LTS",
+      "adapterVersion": "Postgres 16.10.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.11 LTS",
+      "clientVersion": "Desktop 2.10 LTS",
+      "adapterVersion": "Postgres 16.11.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.11 LTS",
+      "clientVersion": "Desktop 2.10 LTS",
+      "adapterVersion": "Postgres 16.12.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.11 LTS",
+      "clientVersion": "Desktop 2.11 LTS",
+      "adapterVersion": "Postgres 16.10.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.11 LTS",
+      "clientVersion": "Desktop 2.11 LTS",
+      "adapterVersion": "Postgres 16.11.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.11 LTS",
+      "clientVersion": "Desktop 2.11 LTS",
+      "adapterVersion": "Postgres 16.12.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.11 LTS",
+      "clientVersion": "Desktop 2.12 LTS",
+      "adapterVersion": "Postgres 16.10.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.11 LTS",
+      "clientVersion": "Desktop 2.12 LTS",
+      "adapterVersion": "Postgres 16.11.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.11 LTS",
+      "clientVersion": "Desktop 2.12 LTS",
+      "adapterVersion": "Postgres 16.12.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.12 LTS",
+      "clientVersion": "Desktop 2.10 LTS",
+      "adapterVersion": "Postgres 16.10.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.12 LTS",
+      "clientVersion": "Desktop 2.10 LTS",
+      "adapterVersion": "Postgres 16.11.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.12 LTS",
+      "clientVersion": "Desktop 2.10 LTS",
+      "adapterVersion": "Postgres 16.12.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.12 LTS",
+      "clientVersion": "Desktop 2.11 LTS",
+      "adapterVersion": "Postgres 16.10.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.12 LTS",
+      "clientVersion": "Desktop 2.11 LTS",
+      "adapterVersion": "Postgres 16.11.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.12 LTS",
+      "clientVersion": "Desktop 2.11 LTS",
+      "adapterVersion": "Postgres 16.12.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.12 LTS",
+      "clientVersion": "Desktop 2.12 LTS",
+      "adapterVersion": "Postgres 16.10.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.12 LTS",
+      "clientVersion": "Desktop 2.12 LTS",
+      "adapterVersion": "Postgres 16.11.2"
+    },
+    {
+      "runtimeVersion": "Runtime 4.12 LTS",
+      "clientVersion": "Desktop 2.12 LTS",
+      "adapterVersion": "Postgres 16.12.2"
+    }
+  ],
+  "selectedClient": "Desktop 2.12 LTS",
+  "selectedAdapter": "Postgres 16.12.2"
+}

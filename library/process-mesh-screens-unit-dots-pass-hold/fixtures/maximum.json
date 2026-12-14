@@ -1,0 +1,26 @@
+{
+  "title": "Hiring screens for a senior data engineer with the team responsible for delivery",
+  "subtext": "Illustrative pipeline · one role, spring hiring round review and check the results against the previous reporting period",
+  "unit": "candidates",
+  "markValue": 1000000000,
+  "startCount": 40000000000,
+  "outcomeLabel": "Regional offers extended",
+  "stages": [
+    {
+      "title": "Production résumé screen",
+      "value": 34000000000
+    },
+    {
+      "title": "Local take-home exercise",
+      "value": 22000000000
+    },
+    {
+      "title": "Regional panel interview",
+      "value": 18000000000
+    },
+    {
+      "title": "Résumé screen assessment",
+      "value": 4000000000
+    }
+  ]
+}

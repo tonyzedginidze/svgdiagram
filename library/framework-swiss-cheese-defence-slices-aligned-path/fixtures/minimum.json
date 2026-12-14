@@ -1,0 +1,15 @@
+{
+  "threat": "A",
+  "loss": "B",
+  "layers": [
+    {
+      "name": "C"
+    },
+    {
+      "name": "D"
+    },
+    {
+      "name": "E"
+    }
+  ]
+}

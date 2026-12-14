@@ -1,0 +1,22 @@
+{
+  "title": "Contribution mix of the electromechanical line",
+  "subtext": "Illustrative telecommunications/spectrophotometer revenue and variable costs",
+  "unit": "pounds (GBP)",
+  "segments": [
+    {
+      "label": "Electromechanical",
+      "revenue": 111.123456789,
+      "contribution": 31.0023
+    },
+    {
+      "label": "Telecommunications hub",
+      "revenue": 211.0345,
+      "contribution": 35.4567
+    },
+    {
+      "label": "Spectrophotometer part",
+      "revenue": 68,
+      "contribution": -1.0156
+    }
+  ]
+}

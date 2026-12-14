@@ -1,0 +1,36 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "placedLabel": "Audit",
+  "missingLabel": "A",
+  "controls": [
+    {
+      "label": "Arbeitsablaufdokumentation",
+      "placed": true
+    },
+    {
+      "label": "Vertragsfreigabeverfahren",
+      "placed": true
+    },
+    {
+      "label": "Lieferantenqualifizierung",
+      "placed": true
+    },
+    {
+      "label": "Projektplanungsgrundlage",
+      "placed": false
+    },
+    {
+      "label": "Auftragsbearbeitungszeit",
+      "placed": true
+    },
+    {
+      "label": "Geschäftsleitungssitzung",
+      "placed": false
+    },
+    {
+      "label": "Anwendungsbereitstellung",
+      "placed": true
+    }
+  ]
+}

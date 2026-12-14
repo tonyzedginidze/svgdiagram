@@ -1,0 +1,24 @@
+{
+  "stages": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "D",
+      "description": "E",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

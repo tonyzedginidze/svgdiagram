@@ -1,0 +1,41 @@
+{
+  "title": "Internationalisierungsplattform",
+  "system": {
+    "label": "Abrechnungsplattform",
+    "description": "Telekommunikationsabrechnung",
+    "icon": "tabler:world"
+  },
+  "actors": [
+    {
+      "label": "Datenschutzbeauftragter",
+      "description": "Kundenbetreuungsmitarbeiter",
+      "icon": "tabler:user",
+      "relation": "Bearbeitungsanfragen"
+    },
+    {
+      "label": "Versicherungsnehmer",
+      "icon": "tabler:users",
+      "relation": "Schadensmeldungen"
+    }
+  ],
+  "externals": [
+    {
+      "label": "Zahlungsdienstleister",
+      "description": "Telekommunikation",
+      "icon": "tabler:credit-card",
+      "relation": "Rückerstattungsverfahren"
+    },
+    {
+      "label": "Rechenzentrumsbetreiber",
+      "description": "Hochverfügbarkeits-Cluster",
+      "icon": "tabler:server",
+      "relation": "Hochverfügbarkeitsdaten",
+      "inbound": true
+    },
+    {
+      "label": "api/v2/webhooks-endpoint",
+      "icon": "tabler:webhook",
+      "relation": "Benachrichtigungsdienst"
+    }
+  ]
+}

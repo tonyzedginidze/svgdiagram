@@ -1,0 +1,16 @@
+{
+  "id": "layers-concentric-rings-labeled-legend",
+  "title": "Layers · concentric rings around a core · label pills on the rings · legend with descriptions",
+  "description": "Three to five schematic concentric layers, with a central title, measured ring label pills and an explanatory legend on a neutral panel.",
+  "usageNote": "Use for named enclosing levels ordered from the core outward, with a description for each level. Circle sizes are schematic and do not establish quantitative areas, cumulative set membership or dependency direction. Use another design for sequences, cycles, comparisons or overlapping sets.",
+  "categories": [
+    "layers"
+  ],
+  "sourceFile": "layers-concentric-rings-labeled-legend.jsx",
+  "publication": {
+    "runId": "20261005T165904512Z-b285c0cd6f59",
+    "reviewId": "20261005T183614723Z-9b39b656db01",
+    "draftSha256": "9084f439a625d3a82b982802c7134590e8569a34ab2ba2e845e2a0ea2c5bbb48",
+    "fontId": "inter"
+  }
+}

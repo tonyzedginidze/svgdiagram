@@ -1,0 +1,21 @@
+{
+  "buffers": [
+    {
+      "label": "A",
+      "margin": 1,
+      "exposure": 1
+    },
+    {
+      "label": "B",
+      "margin": 1,
+      "exposure": 1
+    },
+    {
+      "label": "C",
+      "margin": 1,
+      "exposure": 1
+    }
+  ],
+  "marginLabel": "D",
+  "exposureLabel": "E"
+}

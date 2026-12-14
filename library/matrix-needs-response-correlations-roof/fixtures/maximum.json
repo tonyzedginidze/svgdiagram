@@ -1,0 +1,195 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "rowAxis": "Enterprise participation",
+  "columnAxis": "Operational coordination",
+  "footnote": "Omitted marks stay unspecified; neither contribution nor correlation follows from absence.",
+  "rows": [
+    {
+      "id": "Strategic implementation",
+      "name": "Channel communications"
+    },
+    {
+      "id": "Cross-regional readiness",
+      "name": "Delivery participation"
+    },
+    {
+      "id": "North American readiness",
+      "name": "Partner communications"
+    },
+    {
+      "id": "North regional readiness",
+      "name": "Internal participation"
+    }
+  ],
+  "columns": [
+    {
+      "id": "North customer readiness",
+      "name": "Central communications"
+    },
+    {
+      "id": "North service operations",
+      "name": "Operational operations"
+    },
+    {
+      "id": "North channel operations",
+      "name": "International planning"
+    },
+    {
+      "id": "North delivery assurance",
+      "name": "International outreach"
+    },
+    {
+      "id": "North quarterly services",
+      "name": "International research"
+    }
+  ],
+  "cells": [
+    {
+      "row": "Strategic implementation",
+      "column": "North customer readiness"
+    },
+    {
+      "row": "Strategic implementation",
+      "column": "North service operations"
+    },
+    {
+      "row": "Strategic implementation",
+      "column": "North channel operations"
+    },
+    {
+      "row": "Strategic implementation",
+      "column": "North delivery assurance"
+    },
+    {
+      "row": "Strategic implementation",
+      "column": "North quarterly services"
+    },
+    {
+      "row": "Cross-regional readiness",
+      "column": "North customer readiness"
+    },
+    {
+      "row": "Cross-regional readiness",
+      "column": "North service operations"
+    },
+    {
+      "row": "Cross-regional readiness",
+      "column": "North channel operations"
+    },
+    {
+      "row": "Cross-regional readiness",
+      "column": "North delivery assurance"
+    },
+    {
+      "row": "Cross-regional readiness",
+      "column": "North quarterly services"
+    },
+    {
+      "row": "North American readiness",
+      "column": "North customer readiness"
+    },
+    {
+      "row": "North American readiness",
+      "column": "North service operations"
+    },
+    {
+      "row": "North American readiness",
+      "column": "North channel operations"
+    },
+    {
+      "row": "North American readiness",
+      "column": "North delivery assurance"
+    },
+    {
+      "row": "North American readiness",
+      "column": "North quarterly services"
+    },
+    {
+      "row": "North regional readiness",
+      "column": "North customer readiness"
+    },
+    {
+      "row": "North regional readiness",
+      "column": "North service operations"
+    },
+    {
+      "row": "North regional readiness",
+      "column": "North channel operations"
+    },
+    {
+      "row": "North regional readiness",
+      "column": "North delivery assurance"
+    },
+    {
+      "row": "North regional readiness",
+      "column": "North quarterly services"
+    }
+  ],
+  "edges": [
+    {
+      "from": "North customer readiness",
+      "to": "North service operations",
+      "kind": "reinforce"
+    },
+    {
+      "from": "North customer readiness",
+      "to": "North channel operations",
+      "kind": "tension"
+    },
+    {
+      "from": "North customer readiness",
+      "to": "North delivery assurance",
+      "kind": "reinforce"
+    },
+    {
+      "from": "North customer readiness",
+      "to": "North quarterly services",
+      "kind": "tension"
+    },
+    {
+      "from": "North service operations",
+      "to": "North channel operations",
+      "kind": "reinforce"
+    },
+    {
+      "from": "North service operations",
+      "to": "North delivery assurance",
+      "kind": "tension"
+    },
+    {
+      "from": "North service operations",
+      "to": "North quarterly services",
+      "kind": "reinforce"
+    },
+    {
+      "from": "North channel operations",
+      "to": "North delivery assurance",
+      "kind": "reinforce"
+    },
+    {
+      "from": "North channel operations",
+      "to": "North quarterly services",
+      "kind": "tension"
+    },
+    {
+      "from": "North delivery assurance",
+      "to": "North quarterly services",
+      "kind": "reinforce"
+    }
+  ],
+  "codes": [
+    {
+      "code": "A",
+      "label": "North quarterly programs"
+    },
+    {
+      "code": "B",
+      "label": "North quarterly research"
+    },
+    {
+      "code": "C",
+      "label": "North quarterly response"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": null,
+  "subtext": null,
+  "subject": {
+    "title": "Help desk"
+  },
+  "doLabel": "Use",
+  "dontLabel": "Skip",
+  "rows": [
+    {
+      "id": "a",
+      "label": "Brief",
+      "left": {
+        "text": "Fixed."
+      },
+      "right": {
+        "text": "Your issue has been resolved."
+      }
+    },
+    {
+      "id": "b",
+      "label": "Kind",
+      "left": {
+        "text": "Thanks!"
+      },
+      "right": {
+        "text": "Ticket closed."
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Eligibility and final selection",
+  "stages": [
+    {
+      "title": "Applications",
+      "value": "100"
+    },
+    {
+      "title": "Eligible",
+      "value": "100",
+      "rate": "100%"
+    },
+    {
+      "title": "Selected",
+      "value": "0",
+      "rate": "0%"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "2026 in numbers",
+  "subtext": "Our first full year on the new platform",
+  "metrics": [
+    {
+      "value": "4.2M",
+      "description": "Up from 2.6M at the start of the year",
+      "title": "Monthly active users"
+    },
+    {
+      "value": "120+",
+      "description": "With local payment methods in 38",
+      "title": "Countries"
+    },
+    {
+      "value": "99.99%",
+      "description": "Across every region and service",
+      "title": "Uptime"
+    }
+  ]
+}

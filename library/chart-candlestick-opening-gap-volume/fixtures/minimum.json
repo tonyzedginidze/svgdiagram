@@ -1,0 +1,70 @@
+{
+  "priceUnit": "£",
+  "unit": "u",
+  "observations": [
+    {
+      "date": "2026-11-02",
+      "openPrice": 0,
+      "highPrice": 0,
+      "lowPrice": 0,
+      "closePrice": 0,
+      "tradedUnits": 0
+    },
+    {
+      "date": "2026-11-03",
+      "openPrice": 0,
+      "highPrice": 0,
+      "lowPrice": 0,
+      "closePrice": 0,
+      "tradedUnits": 0
+    },
+    {
+      "date": "2026-11-04",
+      "openPrice": 0,
+      "highPrice": 0,
+      "lowPrice": 0,
+      "closePrice": 0,
+      "tradedUnits": 0
+    },
+    {
+      "date": "2026-11-05",
+      "openPrice": 0,
+      "highPrice": 0,
+      "lowPrice": 0,
+      "closePrice": 0,
+      "tradedUnits": 0
+    },
+    {
+      "date": "2026-11-06",
+      "openPrice": 0,
+      "highPrice": 0,
+      "lowPrice": 0,
+      "closePrice": 0,
+      "tradedUnits": 0
+    },
+    {
+      "date": "2026-11-09",
+      "openPrice": 0,
+      "highPrice": 0,
+      "lowPrice": 0,
+      "closePrice": 0,
+      "tradedUnits": 0
+    },
+    {
+      "date": "2026-11-10",
+      "openPrice": 0,
+      "highPrice": 0,
+      "lowPrice": 0,
+      "closePrice": 0,
+      "tradedUnits": 0
+    },
+    {
+      "date": "2026-11-12",
+      "openPrice": 0,
+      "highPrice": 0,
+      "lowPrice": 0,
+      "closePrice": 0,
+      "tradedUnits": 0
+    }
+  ]
+}

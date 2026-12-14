@@ -1,0 +1,47 @@
+{
+  "title": "Most used features",
+  "subtext": "Share of weekly active users",
+  "suffix": "%",
+  "bars": [
+    {
+      "label": "Search",
+      "value": 92
+    },
+    {
+      "label": "Dashboards",
+      "value": 81
+    },
+    {
+      "label": "Reports",
+      "value": 64
+    },
+    {
+      "label": "Alerts",
+      "value": 58
+    },
+    {
+      "label": "Exports",
+      "value": 41
+    },
+    {
+      "label": "Comments",
+      "value": 37
+    },
+    {
+      "label": "Integrations",
+      "value": 29
+    },
+    {
+      "label": "API",
+      "value": 18
+    },
+    {
+      "label": "Audit log",
+      "value": 9
+    },
+    {
+      "label": "SSO",
+      "value": 6
+    }
+  ]
+}

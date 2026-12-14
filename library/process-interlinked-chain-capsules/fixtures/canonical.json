@@ -1,0 +1,22 @@
+{
+  "title": "Customer onboarding chain",
+  "subtext": "Each step locks into the one before it",
+  "steps": [
+    {
+      "title": "Kickoff",
+      "description": "Agree scope, owners and success metrics with the customer's project lead."
+    },
+    {
+      "title": "Data migration",
+      "description": "Import accounts and history once the agreed scope fixes which records move."
+    },
+    {
+      "title": "Configuration",
+      "description": "Build workflows and permissions on top of the migrated records."
+    },
+    {
+      "title": "Go-live",
+      "description": "Switch every user over after the customer signs off the configured workspace."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "xAxis": {
+    "label": "Verantwortungsübergabe"
+  },
+  "yAxis": {
+    "label": "Beschaffungsorganisation"
+  },
+  "stages": [
+    {
+      "title": "Arbeitsablaufplanung",
+      "description": "Arbeitsablaufplanung im Lieferantenbewertungsverfahren",
+      "x": 0,
+      "y": 22
+    },
+    {
+      "title": "Bestandskundenbetreuung",
+      "description": "Bestandskundenbetreuung im Lieferantenbewertungsverfahren",
+      "x": 12,
+      "y": 86
+    },
+    {
+      "title": "Verantwortungsübergabe",
+      "description": "Verantwortungsübergabe im Lieferantenbewertungsverfahren",
+      "x": 34,
+      "y": 18
+    },
+    {
+      "title": "Beschaffungsorganisation",
+      "description": "Markterschließungsstrategie im Lieferantenbewertungsverfahren",
+      "x": 55,
+      "y": 46
+    },
+    {
+      "title": "Qualitätssicherung",
+      "description": "Beschaffungsorganisation im Lieferantenbewertungsverfahren",
+      "x": 78,
+      "y": 74
+    },
+    {
+      "title": "Softwarebereitstellung",
+      "description": "Geschäftsprozessevaluierung im Lieferantenbewertungsverfahren",
+      "x": 100,
+      "y": 80
+    }
+  ],
+  "phases": [
+    {
+      "title": "Qualitätssicherung",
+      "end": 20
+    },
+    {
+      "title": "Rückverfolgbarkeit",
+      "end": 45
+    },
+    {
+      "title": "Prozessoptimierung",
+      "end": 80
+    },
+    {
+      "title": "Marktanalyse",
+      "end": 100
+    }
+  ]
+}

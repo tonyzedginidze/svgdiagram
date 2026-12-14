@@ -1,0 +1,13 @@
+{
+  "nodes": [
+    "Zürich",
+    "Łódź",
+    "Création"
+  ],
+  "edges": [
+    {
+      "from": "Zürich",
+      "to": "Łódź"
+    }
+  ]
+}

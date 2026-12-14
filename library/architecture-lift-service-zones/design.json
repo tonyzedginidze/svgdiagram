@@ -1,0 +1,17 @@
+{
+  "id": "architecture-lift-service-zones",
+  "title": "Lift service zones · projected building decks · transfer levels",
+  "description": "Served stops appear on up to three aligned shafts. For one selected trip, shared floors identify every option using one transfer, together with any direct car.",
+  "usageNote": "Use for a small supplied building, parking structure, or venue lift zoning plan. The stop model carries no operating times or accessibility claims.",
+  "categories": [
+    "architecture",
+    "comparison"
+  ],
+  "sourceFile": "architecture-lift-service-zones.jsx",
+  "publication": {
+    "runId": "20261127T184901552Z-98de544ae195",
+    "reviewId": "20261127T200927452Z-a1ce51cb38ee",
+    "draftSha256": "6f2301f1570b6e27973d1e1ce01f586870cd58ac96070a2aed4afb096af9f4ea",
+    "fontId": "inter"
+  }
+}

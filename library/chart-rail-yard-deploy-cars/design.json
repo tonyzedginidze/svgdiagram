@@ -1,0 +1,17 @@
+{
+  "id": "chart-rail-yard-deploy-cars",
+  "title": "Chart · projected rail yard · one track per lane · outcome-colored railcars sized by count · buffer-stop totals",
+  "description": "Three to six parallel projected rail tracks share one horizontal period axis. Each event is a solid railcar standing on its lane's track in its period, its length the exact supplied count on one common scale with one panel per unit, colored by a supplied positive or negative outcome. Derived event totals and the negative count with its rounded share sit beside each track's buffer stop.",
+  "usageNote": "Use for discrete batches per team or line across the days or weeks of one window, where cadence, batch size and outcome read together: deployments per team, shipments per depot, production runs per line, releases per product. Order within a period is the supplied order, not a time of day. Not for continuous values, durations, more than six lanes or seven periods, or batches larger than ten units.",
+  "categories": [
+    "chart",
+    "timeline"
+  ],
+  "sourceFile": "chart-rail-yard-deploy-cars.jsx",
+  "publication": {
+    "runId": "20261212T101231799Z-e54ce8d94232",
+    "reviewId": "20261212T101407123Z-eedf1a232a27",
+    "draftSha256": "b49f2547cccb7cabc4b674fdacf9f6f884ad683f849feb686082248cdb9a40b2",
+    "fontId": "inter"
+  }
+}

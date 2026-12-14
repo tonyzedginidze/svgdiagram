@@ -1,0 +1,21 @@
+{
+  "title": "Supplied access-control stage ranking",
+  "suffix": "seconds",
+  "entries": [
+    {
+      "rank": 1,
+      "label": "Authentication",
+      "value": 1.234567e-05
+    },
+    {
+      "rank": 2,
+      "label": "Authorization",
+      "value": 8.76543e-06
+    },
+    {
+      "rank": 3,
+      "label": "Internationalization",
+      "value": 2.456789e-05
+    }
+  ]
+}

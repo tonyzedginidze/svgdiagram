@@ -1,0 +1,26 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "unit": "Vermögensaufstellung",
+  "capacity": 72,
+  "totalLabel": "Vergleichsrechnung",
+  "remainingLabel": "Zugriffsverwaltung",
+  "segments": [
+    {
+      "label": "Jahresabschlussprüfung",
+      "value": 30
+    },
+    {
+      "label": "Instandhaltungsplanung",
+      "value": 12
+    },
+    {
+      "label": "Lieferkettenmanagement",
+      "value": 11
+    },
+    {
+      "label": "Entscheidungsgrundlage",
+      "value": 8
+    }
+  ]
+}

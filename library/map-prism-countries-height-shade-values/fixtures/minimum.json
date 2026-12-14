@@ -1,0 +1,14 @@
+{
+  "valueLabel": "Value",
+  "unit": "units",
+  "nodes": [
+    {
+      "id": "DEU",
+      "value": 524
+    },
+    {
+      "id": "GBR",
+      "value": 315
+    }
+  ]
+}

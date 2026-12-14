@@ -1,0 +1,29 @@
+{
+  "title": "Paid acquisition funnel",
+  "stages": [
+    {
+      "title": "Ad impressions",
+      "description": "Search and display ads across Google and LinkedIn.",
+      "icon": "thesvg-color:google-ads",
+      "value": "2.4M"
+    },
+    {
+      "title": "Landing page visits",
+      "description": "Clicked through to a campaign page.",
+      "icon": "tabler:click",
+      "value": "61K"
+    },
+    {
+      "title": "Leads in HubSpot",
+      "description": "Filled in the demo form and entered nurture.",
+      "icon": "thesvg-color:hubspot",
+      "value": "4,300"
+    },
+    {
+      "title": "Paid with Stripe",
+      "description": "Checked out on a monthly or annual plan.",
+      "icon": "thesvg-color:stripe",
+      "value": "520"
+    }
+  ]
+}

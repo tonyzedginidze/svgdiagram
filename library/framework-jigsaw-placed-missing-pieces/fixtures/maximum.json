@@ -1,0 +1,56 @@
+{
+  "title": "A launch readiness checklist shows the completed and missing pieces of the plan.",
+  "subtext": "Illustrative product launch preparations include twelve components, including elements in place and items still missing.",
+  "placedLabel": "Completed components",
+  "missingLabel": "Components not ready",
+  "components": [
+    {
+      "label": "Customer support setup",
+      "placed": true
+    },
+    {
+      "label": "Pricing and promotions",
+      "placed": false
+    },
+    {
+      "label": "Marketing landing page",
+      "placed": true
+    },
+    {
+      "label": "Sales enablement guide",
+      "placed": false
+    },
+    {
+      "label": "Security review checks",
+      "placed": true
+    },
+    {
+      "label": "Legal and policy audit",
+      "placed": false
+    },
+    {
+      "label": "Product onboarding kit",
+      "placed": true
+    },
+    {
+      "label": "Payment processing app",
+      "placed": false
+    },
+    {
+      "label": "Help center publishing",
+      "placed": true
+    },
+    {
+      "label": "Community outreach kit",
+      "placed": false
+    },
+    {
+      "label": "Customer account setup",
+      "placed": true
+    },
+    {
+      "label": "Partner launch support",
+      "placed": false
+    }
+  ]
+}

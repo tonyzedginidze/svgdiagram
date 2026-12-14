@@ -1,0 +1,22 @@
+{
+  "title": "Give the partnership one coherent shape",
+  "center": "Useful work together",
+  "groups": [
+    {
+      "name": "Who we serve",
+      "description": "People whose work needs more practical support."
+    },
+    {
+      "name": "What we contribute",
+      "description": "Complementary knowledge, contacts and delivery capacity."
+    },
+    {
+      "name": "How we work",
+      "description": "Clear commitments and an easy way to resolve friction."
+    },
+    {
+      "name": "What we learn",
+      "description": "A shared picture of useful results and open questions."
+    }
+  ]
+}

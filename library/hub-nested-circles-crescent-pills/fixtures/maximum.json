@@ -1,0 +1,43 @@
+{
+  "title": "Regional operations team and their areas of control, influence and wider concern",
+  "subtext": "Details belong to the named level around the operations lead; circle sizes and positions are schematic, without measures",
+  "hub": {
+    "title": "Regional operations lead",
+    "icon": "tabler:user-star"
+  },
+  "rings": [
+    {
+      "name": "Decisions within our control",
+      "points": [
+        "Hiring and org structure",
+        "Weekly planning meetings",
+        "Standard work procedures",
+        "Budget spend per quarter",
+        "Vendor choices for tools",
+        "Training for new joiners"
+      ]
+    },
+    {
+      "name": "Areas under shared influence",
+      "points": [
+        "Company strategy reviews",
+        "Product roadmap requests",
+        "Pricing for key accounts",
+        "Headcount across regions",
+        "Service level agreements",
+        "Culture and staff morale"
+      ]
+    },
+    {
+      "name": "External operational factors",
+      "points": [
+        "Interest and fuel prices",
+        "New laws on data privacy",
+        "Competitor price changes",
+        "Scarce skilled workforce",
+        "Supply chain disruptions",
+        "Exchange rate volatility"
+      ]
+    }
+  ]
+}

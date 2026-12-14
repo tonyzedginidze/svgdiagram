@@ -1,0 +1,17 @@
+{
+  "id": "layers-rocket-body-bands",
+  "title": "Layers · upright rocket with a round banded body · one icon band per stage, read bottom-up · numbered leaders to alternating side labels · layered flame and smoke",
+  "description": "An upright rocket drawn as a solid of revolution lit from the upper left: a dark nose cap, a pale cabin with a porthole, then three to six colored body bands whose seams curve around the hull, a dark skirt ring, swept fins with visible thickness and a flared nozzle. A layered flame and smoke puffs drawn from overlapping shapes sit below. Each band carries its stage's icon badge and a numbered marker on the hull's edge, with a leader to the stage's title and description, alternately right and left; stage 1 is the lowest band.",
+  "usageNote": "Use for three to six stages that build up to a launch or take-off, read from the bottom band upward: launch readiness checks, the components of a product launch, a go-to-market sequence, a fundraising build-up, an onboarding ramp to go-live. Equal bands show order only, never size, effort or duration; the hull's shape is schematic. Not for quantities, rankings by score, cycles, branching processes or dated timelines.",
+  "categories": [
+    "layers",
+    "process"
+  ],
+  "sourceFile": "layers-rocket-body-bands.jsx",
+  "publication": {
+    "runId": "20261128T161150375Z-8aea6eb0cc39",
+    "reviewId": "20261128T163421241Z-c61ac0c1d0a2",
+    "draftSha256": "b6e7d064e809254a60b2e275811bd182bde861295e28996f819dc0de19047dce",
+    "fontId": "inter"
+  }
+}

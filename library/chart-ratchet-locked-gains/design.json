@@ -1,0 +1,17 @@
+{
+  "id": "chart-ratchet-locked-gains",
+  "title": "Chart · ratchet wheel held by a spring-loaded pawl · one sawtooth per period, its arc proportional to the gain · full turn is the target · uncut rim for what remains · derived total on the hub",
+  "description": "A ratchet wheel with visible thickness, a recessed web with lightening holes and a hub collar. Clockwise from 12 o'clock, three to eight periods each cut one sawtooth into the rim, its arc proportional to that period's gain on a full turn equal to the supplied target, with an easing back and an undercut locking face; locked teeth alternate two tones of the accent. A curved pawl on a pivot, pressed by a coil spring from a post on a mounting plate, sits seated against the latest tooth's face. The rest of the rim is left uncut in steel, with a dashed arrow to the target and a label giving the derived remainder; leaders run from each tooth to its period and gain, and the hub carries the derived locked total and the target.",
+  "usageNote": "Use for gains that accumulate and cannot slip back, counted toward one target: cost savings secured each quarter against a program target, recurring revenue added per period against a plan, emission reductions locked in by phase against a commitment, price increases realized per renewal cycle. Every gain is positive and shares one unit, each at least 3% of the target, and together they do not exceed it. Not for values that can fall, for series without a target, or for comparing unrelated categories.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-ratchet-locked-gains.jsx",
+  "publication": {
+    "runId": "20261212T101239931Z-6a9f507a8e83",
+    "reviewId": "20261212T101403920Z-c6cbf3832158",
+    "draftSha256": "b74a24c0d46c33bf40a5671de336f20815a59a41a83c3004fa76a27454169e90",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-isometric-mirrored-lying-bars-label-spine-exact-lengths",
+  "title": "Mirrored bar chart · isometric bars lying on a plinth in opposite directions · category names on a central spine · one shared length scale · exact values at bar ends",
+  "description": "Three to seven category rows cross a long low spine standing on a projected plinth, each name upright on the spine's front face. Every row has two equal-section bars lying flat along one floor axis: the first side's toward the viewer, the second side's away on a deck raised so its bar tops meet the spine's top. Both sides share one zero-based length scale, with the exact value beyond each bar's end and a dotted heading pill per side along the plinth's back edge.",
+  "usageNote": "Use to compare two nonnegative series of one unit category by category, such as this year against last year by product, two regions by sales channel, two customer segments by survey answer or two teams by ticket type, when a solid presentation look suits the slide. Not for signed changes, more than two sides, mixed units, shares of one whole, long category names or precise reading against gridlines.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-isometric-mirrored-lying-bars-label-spine-exact-lengths.jsx",
+  "publication": {
+    "runId": "20261016T200000741Z-d6f1836d6ca4",
+    "reviewId": "20261016T215921052Z-f035d87b3f8c",
+    "draftSha256": "e2cdccdba9c68684d4ff7a55f36e48cf04a696a879dcfcce423fd9251224a2b6",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "process-quarter-pie-serpentine",
+  "title": "Process · quarter-pie serpentine · numbered hub joints · paired start and outcome bays",
+  "description": "Eight sequential process steps arranged as four alternating upper and lower semicircular arches split into shaded 90-degree quarter-pie sectors around four horizontally aligned circular hub joints (01–04), with centered icons and labels inside each sector and symmetric start and outcome callout blocks nested in the open lower-left and upper-right bays.",
+  "usageNote": "Suits eight-step sequential lifecycles organized into four paired phases from a defined entry trigger to a clear outcome, such as go-to-market launches, product delivery pipelines, customer onboarding journeys, or quarterly operational playbooks. Not for variable-count lists, branching flowcharts, or proportional pie charts.",
+  "categories": [
+    "process",
+    "timeline"
+  ],
+  "sourceFile": "process-quarter-pie-serpentine.jsx",
+  "publication": {
+    "runId": "20261205T170241441Z-6abc6c2566c4",
+    "reviewId": "20261205T173358010Z-1dc68da5a3ee",
+    "draftSha256": "cea8f4fce00eb191cba807731b81c71a2376b9fea09ac3f0eff6c0a59e557ecf",
+    "fontId": "inter"
+  }
+}

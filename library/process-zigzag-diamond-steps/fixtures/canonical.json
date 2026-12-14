@@ -1,0 +1,36 @@
+{
+  "title": "Six-stage enterprise deal workflow",
+  "subtext": "Sequential handoffs from initial discovery to signed expansion",
+  "steps": [
+    {
+      "title": "Discovery",
+      "description": "Map buyer pain points and target metrics",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Solutioning",
+      "description": "Scope technical fit and success criteria",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Stakeholders",
+      "description": "Align economic buyer and security leads",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Pilot build",
+      "description": "Validate workflow on live customer data",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Commercials",
+      "description": "Finalize pricing tiers and legal terms",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Closed won",
+      "description": "Sign contract and kick off onboarding",
+      "icon": "tabler:trophy"
+    }
+  ]
+}

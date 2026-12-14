@@ -1,0 +1,17 @@
+{
+  "id": "layers-iceberg-waterline-bands",
+  "title": "Layers · faceted iceberg at a waterline · visible tip and submerged bands · icon in each band · alternating side labels with leaders",
+  "description": "A low-poly iceberg in facets of one hue, its tip above a calm waterline and its submerged mass cut into two to five bands that deepen in tone with depth. The tip and every band carry an icon badge, and each is labelled beside the berg, alternately right and left, with a leader from its edge to its title and description. Two keys on the waterline name what lies above and below it.",
+  "usageNote": "Use for one visible part resting on hidden layers: a symptom over its root causes, a product over the work behind it, behaviour over beliefs and values, a cost over its hidden drivers. The first layer is the tip; the rest run from just below the surface to the deepest. Band sizes and the berg's outline are schematic and carry no value. Not for quantities, processes, cycles or rankings by score.",
+  "categories": [
+    "layers",
+    "framework"
+  ],
+  "sourceFile": "layers-iceberg-waterline-bands.jsx",
+  "publication": {
+    "runId": "20261128T161602348Z-c2de569b6176",
+    "reviewId": "20261128T163421817Z-188c70465907",
+    "draftSha256": "189867d2e58808e86adaa378edc6e09e4931107a500519b835468685dd8ed748",
+    "fontId": "inter"
+  }
+}

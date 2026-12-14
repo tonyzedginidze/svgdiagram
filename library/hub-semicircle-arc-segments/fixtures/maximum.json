@@ -1,0 +1,41 @@
+{
+  "title": "Annual contract revenue by customer segment and by revenue stream in fiscal 2026",
+  "subtext": "Example prices per compute hour for these regional facilities across twelve weekly samples, in one unified currency unit",
+  "hub": {
+    "title": "Core platform capabilities",
+    "description": "Reconcile operations assumptions before next quarter’s operational planning meeting with the executive committee",
+    "icon": "tabler:share"
+  },
+  "segments": [
+    {
+      "title": "North service operations",
+      "description": "Run the change on one pilot line and record execution steps and operational metrics.",
+      "icon": "tabler:eye"
+    },
+    {
+      "title": "Cross-team clear pricing",
+      "description": "Validate workflows with user interviews, competitive teardown, and early prototypes.",
+      "icon": "tabler:coins"
+    },
+    {
+      "title": "Core customer operations",
+      "description": "Publish stable APIs and reusable interface patterns for teams and delivery partners.",
+      "icon": "tabler:tool"
+    },
+    {
+      "title": "Forecast renewal revenue",
+      "description": "Record all pickup points and loading bays on the route maps for the regional depots.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Regional design function",
+      "description": "Make common account tasks work the same way across desktop browsers and mobile apps.",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "title": "Local operations support",
+      "description": "Report project guidelines and agree on corrective actions for any missed commitments",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

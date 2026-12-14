@@ -1,0 +1,39 @@
+{
+  "title": "Phone callers wait longest despite a shorter queue à Liège",
+  "subtext": "Support requests waiting at 10:00 by channel, illustrative à São Paulo",
+  "unit": "journées",
+  "timeUnit": "hour",
+  "markValue": 5,
+  "lanes": [
+    {
+      "name": "Phone à Liège",
+      "icon": "tabler:phone",
+      "queue": 30,
+      "capacity": 40
+    },
+    {
+      "name": "Malmö",
+      "icon": "tabler:message-circle",
+      "queue": 48,
+      "capacity": 120
+    },
+    {
+      "name": "Email à Genève",
+      "icon": "tabler:mail",
+      "queue": 35,
+      "capacity": 90
+    },
+    {
+      "name": "Nîmes",
+      "icon": "tabler:at",
+      "queue": 12,
+      "capacity": 30
+    },
+    {
+      "name": "Kraków",
+      "icon": "tabler:robot",
+      "queue": 22,
+      "capacity": 220
+    }
+  ]
+}

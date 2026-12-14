@@ -1,0 +1,17 @@
+{
+  "id": "stats-test-tube-rack-experiments",
+  "title": "Stats · glass test tubes in a wooden rack · liquid filled by volume to each share of target · liquid coloured by result so far · stoppers on concluded tubes · hanging paper tags",
+  "description": "Four to ten round-bottomed glass test tubes stand through the holed shelf of a projected wooden rack, one per trial. Each tube's liquid holds exactly the collected share of the volume up to its top graduation mark, solved through the round bottom, with quarter ticks on the glass and a meniscus at the level. The liquid takes the supplied result tone (positive, neutral, negative or warning) or the accent when there is no read yet, and a rubber stopper closes each concluded tube. A paper tag hangs under each tube with its name, result so far and collected over target; the base board's front carries the key.",
+  "usageNote": "Suits several trials or programmes each filling toward its own planned amount, with a result so far: A/B tests toward their sample size, pilots enrolling toward a sign-up goal, study sites recruiting toward quota, surveys gathering responses. Every tube fills to its own target, so levels compare progress shares, not sizes; the colour shows only a supplied polarity. Not for amounts past target, for comparing absolute totals, or for trends over time: use a bullet chart, a bar chart or a line chart.",
+  "categories": [
+    "stats",
+    "chart"
+  ],
+  "sourceFile": "stats-test-tube-rack-experiments.jsx",
+  "publication": {
+    "runId": "20261210T204116156Z-91df67dfd60a",
+    "reviewId": "20261210T204607146Z-a1428d51dbda",
+    "draftSha256": "27d49757dcecbee2552a492b30f6cfd7262a05655805eff198cc69899f0734fb",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Two of nine items in progress have gone stale à Zürich",
+  "subtext": "Illustrative platform team board, Thursday morning à Łódź",
+  "capacity": 12,
+  "threshold": 10,
+  "ages": [
+    14,
+    11,
+    9,
+    7,
+    6,
+    4,
+    3,
+    2,
+    1
+  ],
+  "completed": 7
+}

@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "id": "new",
+      "name": "Première visite"
+    },
+    {
+      "id": "returning",
+      "name": "Visite répétée"
+    }
+  ],
+  "columns": [
+    {
+      "id": "online",
+      "name": "À distance"
+    },
+    {
+      "id": "venue",
+      "name": "Présence à Zürich"
+    }
+  ],
+  "cells": [
+    {
+      "row": "new",
+      "column": "online",
+      "label": "Présentation guidée"
+    },
+    {
+      "row": "new",
+      "column": "venue",
+      "label": "Accueil à Zürich"
+    },
+    {
+      "row": "returning",
+      "column": "online",
+      "label": "Réutiliser le dossier"
+    },
+    {
+      "row": "returning",
+      "column": "venue",
+      "label": "Reprendre les activités"
+    }
+  ]
+}

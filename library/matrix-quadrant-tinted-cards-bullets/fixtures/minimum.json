@@ -1,0 +1,46 @@
+{
+  "xAxis": {
+    "label": "X",
+    "low": "A",
+    "high": "B"
+  },
+  "yAxis": {
+    "label": "Y",
+    "low": "C",
+    "high": "D"
+  },
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "E",
+      "icon": "tabler:compass",
+      "points": [
+        "I"
+      ]
+    },
+    {
+      "position": "top-right",
+      "title": "F",
+      "icon": "tabler:rocket",
+      "points": [
+        "J"
+      ]
+    },
+    {
+      "position": "bottom-left",
+      "title": "G",
+      "icon": "tabler:list-check",
+      "points": [
+        "K"
+      ]
+    },
+    {
+      "position": "bottom-right",
+      "title": "H",
+      "icon": "tabler:flame",
+      "points": [
+        "L"
+      ]
+    }
+  ]
+}

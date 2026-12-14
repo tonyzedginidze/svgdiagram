@@ -1,0 +1,18 @@
+{
+  "id": "timeline-extruded-road-valued-landings",
+  "title": "Timeline · solid extruded road dipping and climbing between landings · landing height on a value scale · value on each landing's wall · dated titles above",
+  "description": "A thick solid road runs left to right through four to seven evenly spaced landings joined by ramps. Each landing stands at the height of its supplied value on one quiet value scale, so the road dips and climbs exactly as the measure does, with the value printed on the landing's front wall. A stem rises from each landing to its date, title and description in a row above.",
+  "usageNote": "Use for four to seven ordered milestones that each carry one value of the same measure, when the story is the shape of the path: a cash J-curve through an investment, a turnaround plan, a satisfaction score recovering after a migration, headcount through a restructuring. Even spacing shows order only, never elapsed time. Not for undated or unvalued steps, mixed units, many periods (use a line chart) or comparing several series.",
+  "categories": [
+    "timeline",
+    "chart",
+    "roadmap"
+  ],
+  "sourceFile": "timeline-extruded-road-valued-landings.jsx",
+  "publication": {
+    "runId": "20261210T204452130Z-ea42ebd8c79a",
+    "reviewId": "20261210T204800113Z-4531434a209b",
+    "draftSha256": "4013c7d1255fa1f6f7710f6e2c5098b822cf1d0a0667ef2c18f8b5a50f4c9e7e",
+    "fontId": "inter"
+  }
+}

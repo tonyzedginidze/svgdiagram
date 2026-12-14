@@ -1,0 +1,90 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Orders for active stores",
+  "categories": [
+    "Jan27",
+    "Feb27",
+    "Mar27",
+    "Apr27",
+    "May27",
+    "Jun27",
+    "Jul27",
+    "Aug27",
+    "Sep27",
+    "Oct27",
+    "Nov27",
+    "Dec27"
+  ],
+  "series": [
+    {
+      "label": "FY2024",
+      "values": [
+        3,
+        5,
+        9,
+        14,
+        9,
+        6,
+        3,
+        1,
+        9,
+        13,
+        8,
+        2
+      ]
+    },
+    {
+      "label": "FY2025",
+      "values": [
+        0,
+        1,
+        2,
+        8,
+        14,
+        16,
+        18,
+        16,
+        12,
+        8,
+        3,
+        1
+      ]
+    },
+    {
+      "label": "FY2026",
+      "values": [
+        1,
+        2,
+        4,
+        9,
+        14,
+        25,
+        30,
+        26,
+        14,
+        10,
+        7,
+        4
+      ]
+    },
+    {
+      "label": "FY2027",
+      "values": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        26,
+        22,
+        12,
+        3,
+        2,
+        1
+      ]
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "per shipment"
+}

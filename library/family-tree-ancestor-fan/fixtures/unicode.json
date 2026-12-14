@@ -1,0 +1,28 @@
+{
+  "title": "Ascendance fictive à Zürich",
+  "people": [
+    {
+      "id": "p",
+      "name": "Zoë Łuczak"
+    },
+    {
+      "id": "a",
+      "name": "Émile Müller"
+    },
+    {
+      "id": "b",
+      "name": "İpek Özdemir"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a",
+        "b"
+      ],
+      "children": [
+        "p"
+      ]
+    }
+  ]
+}

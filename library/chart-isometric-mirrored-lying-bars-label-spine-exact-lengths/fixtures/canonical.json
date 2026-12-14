@@ -1,0 +1,13 @@
+{
+  "title": "Where qualified pipeline comes from",
+  "subtext": "Qualified opportunities by source, Q3 2026",
+  "beforeLabel": "North America",
+  "afterLabel": "Europe",
+  "changes": [
+    { "aspect": "Demo requests", "before": 148, "after": 96 },
+    { "aspect": "Partner deals", "before": 62, "after": 118 },
+    { "aspect": "Outbound calls", "before": 87, "after": 74 },
+    { "aspect": "Events", "before": 41, "after": 53 },
+    { "aspect": "Trial sign-ups", "before": 126, "after": 89 }
+  ]
+}

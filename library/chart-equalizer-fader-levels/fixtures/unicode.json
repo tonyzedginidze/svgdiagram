@@ -1,0 +1,34 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "unit": "R$",
+  "valueLabel": "Zürich",
+  "beforeLabel": "Łódź",
+  "bars": [
+    {
+      "label": "İzmir",
+      "value": 84,
+      "before": 62
+    },
+    {
+      "label": "Malmö",
+      "value": 46,
+      "before": 58
+    },
+    {
+      "label": "Genève",
+      "value": 52,
+      "before": 40
+    },
+    {
+      "label": "Tromsø",
+      "value": 28,
+      "before": 35
+    },
+    {
+      "label": "A Coruña",
+      "value": 18,
+      "before": 12
+    }
+  ]
+}

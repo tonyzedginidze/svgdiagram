@@ -1,0 +1,17 @@
+{
+  "id": "finance-preferred-exit-participation",
+  "title": "Venture finance · preference and conversion at exit",
+  "description": "Allocate exit proceeds between common and one non-participating preferred class. The preferred holder receives the greater of its capped preference payout and its as-converted equity share.",
+  "usageNote": "Supply net distributable exit proceeds after debt, the contractual preference amount and fully diluted preferred ownership. The exit range must include both preference exhaustion and conversion.",
+  "categories": [
+    "chart",
+    "framework"
+  ],
+  "sourceFile": "finance-preferred-exit-participation.jsx",
+  "publication": {
+    "runId": "20261127T215056534Z-550dd6773b18",
+    "reviewId": "20261127T220923984Z-e34795736fc4",
+    "draftSha256": "3ccba6370841c66a9898a0a23772f1b008d65d238d1801667788a24b6e62c6c5",
+    "fontId": "inter"
+  }
+}

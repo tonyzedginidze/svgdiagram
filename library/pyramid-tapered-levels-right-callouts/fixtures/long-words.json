@@ -1,0 +1,18 @@
+{
+  "title": "Software capability hierarchy",
+  "subtext": "A supplied foundation-to-apex model of application capabilities",
+  "levels": [
+    {
+      "title": "Infrastructure",
+      "description": "Deployment infrastructure supports the application services and their operating requirements."
+    },
+    {
+      "title": "Interoperability",
+      "description": "Shared interfaces let independently developed components exchange information reliably."
+    },
+    {
+      "title": "Internationalization",
+      "description": "Locale-aware application capabilities support work across languages and regions."
+    }
+  ]
+}

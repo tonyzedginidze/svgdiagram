@@ -1,0 +1,16 @@
+{
+  "id": "chart-melting-ice-cubes",
+  "title": "Chart · melting ice cubes · one cube per period · remaining value as ice volume · lost value as water area",
+  "description": "Three to six translucent projected ice cubes stand corner-on along one floor, one per period in order. Each cube's volume is exactly its period's value on the first period's scale, its edges rounding as it melts, with the first cube's size outlined behind every later one. The water pooled around each cube has an area exactly proportional to the value lost since the first period. Each value stands above its cube, each period and its cumulative loss sit on the floor's front face, and a key names what ice volume and water area measure.",
+  "usageNote": "Suits one asset eroding period after period, the melting ice cube of a business: a legacy product's revenue, a cash pile being spent, an expiring patent's margin, a shrinking installed base or a customer cohort that only declines. Needs three to six ordered periods with values that never rise, in one unit. Not for values that recover or grow, for several separate assets, or for precise comparison of close values: use a line, a bar chart or a waterfall.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-melting-ice-cubes.jsx",
+  "publication": {
+    "runId": "20261212T101136376Z-f7f4ac7bb827",
+    "reviewId": "20261212T101317114Z-cfff194b725f",
+    "draftSha256": "60304664906fcf78dc50c20043dd8c84e8ad40f99c4ae965fc62d2f1ab8796bf",
+    "fontId": "inter"
+  }
+}

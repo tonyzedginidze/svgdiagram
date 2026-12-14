@@ -1,0 +1,24 @@
+{
+  "title": "Livraisons reçues à Zürich et Łódź",
+  "subtext": "Exemple de total des colis reçus dans deux dépôts",
+  "terms": [
+    {
+      "label": "Dépôt de Zürich",
+      "icon": "tabler:package",
+      "description": "Colis reçus dans ce dépôt"
+    },
+    {
+      "label": "Dépôt de Łódź",
+      "icon": "tabler:package",
+      "description": "Colis reçus dans ce dépôt"
+    }
+  ],
+  "operators": [
+    "plus"
+  ],
+  "result": {
+    "label": "Colis réceptionnés",
+    "icon": "tabler:packages",
+    "description": "Total reçu dans les deux dépôts"
+  }
+}

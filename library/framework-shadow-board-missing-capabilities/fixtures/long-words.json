@@ -1,0 +1,64 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "placedLabel": "Audit",
+  "missingLabel": "A",
+  "groups": [
+    {
+      "name": "Projektplanungsgrundlage"
+    },
+    {
+      "name": "Auftragsbearbeitungszeit"
+    },
+    {
+      "name": "Geschäftsleitungssitzung"
+    }
+  ],
+  "parts": [
+    {
+      "label": "Geschäftsleitungssitzung",
+      "group": "Projektplanungsgrundlage",
+      "placed": true
+    },
+    {
+      "label": "Anwendungsbereitstellung",
+      "group": "Projektplanungsgrundlage",
+      "placed": false
+    },
+    {
+      "label": "Rückmeldungsverarbeitung",
+      "group": "Projektplanungsgrundlage",
+      "placed": true
+    },
+    {
+      "label": "Bestandskundenbetreuung",
+      "group": "Auftragsbearbeitungszeit",
+      "placed": true
+    },
+    {
+      "label": "Wiederanlaufüberprüfung",
+      "group": "Auftragsbearbeitungszeit",
+      "placed": false
+    },
+    {
+      "label": "Qualitätssicherungsplan",
+      "group": "Auftragsbearbeitungszeit",
+      "placed": true
+    },
+    {
+      "label": "Betriebsfreigabeprüfung",
+      "group": "Auftragsbearbeitungszeit",
+      "placed": true
+    },
+    {
+      "label": "Wirksamkeitsüberprüfung",
+      "group": "Geschäftsleitungssitzung",
+      "placed": true
+    },
+    {
+      "label": "Verantwortungsübergabe",
+      "group": "Geschäftsleitungssitzung",
+      "placed": false
+    }
+  ]
+}

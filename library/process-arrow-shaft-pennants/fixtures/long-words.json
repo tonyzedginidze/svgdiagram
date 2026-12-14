@@ -1,0 +1,19 @@
+{
+  "title": "Beispiel für Transportorganisation",
+  "subtext": "Die beschriebenen Vorgänge sind frei erfunden.",
+  "goal": "Zuständigkeitsverzeichnis abgleichen",
+  "steps": [
+    {
+      "title": "Anforderungsprüfung",
+      "description": "Die Warenwirtschaftssystemkonfiguration im Schichtbuch dokumentieren."
+    },
+    {
+      "title": "Bestandsüberwachung",
+      "description": "Die Lieferscheinkontrolle mit der Lagerverwaltung abstimmen."
+    },
+    {
+      "title": "Zuständigkeitsprüfung",
+      "description": "Für die Transportsicherheitsprüfung den Prüftermin vereinbaren."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "title": "Revenue by product line after the expansion of the international sales territory",
+  "subtext": "Reported in millions of euros per year using the same accounting period and excluding transfers between regional offices",
+  "prefix": "EUR",
+  "suffix": "million/year",
+  "rows": [
+    "Revenue operations",
+    "Corporate services",
+    "Continental Europe",
+    "Product operations"
+  ],
+  "columns": [
+    "January 2026",
+    "January 2027",
+    "Direct sales",
+    "Cloud income",
+    "Retail sales"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 20
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 28
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 36
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "value": 44
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "value": 52
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 32
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 40
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "value": 48
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "value": 56
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "value": 64
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "value": 44
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "value": 52
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "value": 60
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "value": 68
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "value": 76
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "value": 56
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "value": 64
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "value": 72
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "value": 80
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "value": 88
+    }
+  ]
+}

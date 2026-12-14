@@ -1,0 +1,13 @@
+{
+  "title": "Where the price of a $120 running shoe goes",
+  "subtext": "Illustrative cost and margin layers, from materials up to the shelf price",
+  "prefix": "$",
+  "segments": [
+    { "label": "Materials", "value": 28 },
+    { "label": "Factory labor and overhead", "value": 14 },
+    { "label": "Freight and import duties", "value": 9 },
+    { "label": "Brand marketing and margin", "value": 31 },
+    { "label": "Retailer margin", "value": 38 }
+  ],
+  "totalLabel": "Retail price"
+}

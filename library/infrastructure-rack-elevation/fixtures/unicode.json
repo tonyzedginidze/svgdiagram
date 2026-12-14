@@ -1,0 +1,29 @@
+{
+  "title": "La baie de Zürich dépasse son budget",
+  "subtext": "Exemple fictif pour le réseau de Łódź",
+  "capacity": 12,
+  "powerBudget": 1000,
+  "devices": [
+    {
+      "label": "Serveur d’İzmir",
+      "kind": "server",
+      "start": 8,
+      "quantity": 2,
+      "watts": 970.25
+    },
+    {
+      "label": "Stockage de Łódź",
+      "kind": "storage",
+      "start": 5,
+      "quantity": 2,
+      "watts": 145.05
+    },
+    {
+      "label": "Réseau de Zürich",
+      "kind": "switch",
+      "start": 2,
+      "quantity": 1,
+      "watts": 80
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative operations record",
+  "subtext": "All categories and readings are fictional.",
+  "stages": [
+    {
+      "label": "Anforderungsprüfung",
+      "owner": "Betriebsmittelverwaltung",
+      "description": "Team verifies the Zuständigkeitsdokumentation."
+    },
+    {
+      "label": "Inbetriebnahmeplanung",
+      "owner": "Ressourcenverantwortung",
+      "description": "The Instandhaltungsvereinbarung covers follow-up."
+    },
+    {
+      "label": "Serviceunterstützung",
+      "owner": "Verfügbarkeitsmanagement",
+      "description": "Service logs a Verfahrensdokumentationsnachweis."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Antragsbearbeitungsplan",
+      "description": "Local team reviews the Implementierungsvereinbarung."
+    },
+    {
+      "label": "Kommunikationsverwaltung",
+      "description": "Sets Wiederherstellungsanforderungen for a service."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "features": [
+    {
+      "label": "Betriebsplanung",
+      "adoptionPercent": 88
+    },
+    {
+      "label": "Qualitätskontrolle",
+      "adoptionPercent": 71
+    },
+    {
+      "label": "Anwendungsanalyse",
+      "adoptionPercent": 46
+    },
+    {
+      "label": "Kundenbetreuung",
+      "adoptionPercent": 29
+    },
+    {
+      "label": "Zugriffsplanung",
+      "adoptionPercent": 52
+    },
+    {
+      "label": "Datenverarbeitung",
+      "adoptionPercent": 12
+    },
+    {
+      "label": "Arbeitsverteilung",
+      "adoptionPercent": 34
+    },
+    {
+      "label": "Lieferverzögerung",
+      "adoptionPercent": 0
+    }
+  ]
+}

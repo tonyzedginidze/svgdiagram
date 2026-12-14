@@ -1,0 +1,24 @@
+{
+  "quadrants": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:bolt"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:heart-handshake"
+    },
+    {
+      "label": "D",
+      "description": "E",
+      "icon": "tabler:chart-arrows-vertical"
+    }
+  ]
+}

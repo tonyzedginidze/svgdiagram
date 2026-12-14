@@ -1,0 +1,74 @@
+import React from "react";
+import {
+  DESIGN_STYLE_OPTIONS, LINE_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, optionalPercentage, optionalText, presentationInstruction, presentationText, requireAllOrNone, requireList,
+  requireObject, requiredText,
+} from "svgdiagram/kit";
+import { TrapezoidFunnelBody, layoutTrapezoidFunnel } from "./funnel-flat-trapezoids-side-rates.jsx";
+
+export const id = "funnel-flat-trapezoids-side-rates";
+
+export const systemInstruction = `Show three to six stages of a narrowing funnel, such as sales conversion, hiring, or filtering. Bands show stage order, not quantities; the drawing visibly labels its schematic shape.
+Give each stage a title of 1 to 32 characters. Give an optional value of 1 to 12 characters only when the request supplies the count, amount, or percentage; preserve its meaning and units, never invent values, and give a value for every stage or none. Give an optional rate of 2 to 6 characters only when the request explicitly supplies the percentage reaching that stage from the previous stage. Rates must be between 0% and 100%; preserve up to two decimal places. Never give the first stage a rate; give rates for every later stage or none. Do not calculate rates from display values or substitute cumulative shares for previous-stage rates. Never invent numbers, dates, or quantities. ${presentationInstruction("that names the funnel")}`;
+
+export const responseSchema = {
+  type: "object",
+  properties: {
+    ...STABLE_RESPONSE_PROPERTIES,
+    stages: {
+      type: "array",
+      minItems: 3,
+      maxItems: 6,
+      items: {
+        type: "object",
+        properties: {
+          title: { type: "string", minLength: 1, maxLength: 32 },
+          value: { type: "string", minLength: 1, maxLength: 12 },
+          rate: { type: "string", minLength: 2, maxLength: 6 },
+        },
+        required: ["title"],
+      },
+    },
+  },
+  required: ["stages"],
+};
+
+export const options = {
+  ...Object.fromEntries(Object.entries(DESIGN_STYLE_OPTIONS).filter(([name]) => !name.startsWith("icon"))),
+  ...LINE_STYLE_OPTIONS,
+  accent: { type: "color", label: "Accent", optional: true },
+};
+
+function validStage(stage, index) {
+  const field = `stages[${index}]`;
+  requireObject(stage, field);
+  const value = optionalText(stage.value, `${field}.value`, { max: 12 });
+  const rate = optionalPercentage(optionalText(stage.rate, `${field}.rate`, { max: 6 }), `${field}.rate`);
+  if (rate !== undefined && Number(rate.replace("%", "").replace(",", ".").trim()) > 100) throw new TypeError(`${field}.rate must be between 0% and 100%`);
+  if (index === 0 && rate !== undefined) throw new TypeError("stages[0].rate must be left out: the first stage has no previous stage");
+  return {
+    title: requiredText(stage.title, `${field}.title`, { max: 32 }),
+    ...(value !== undefined && { value }),
+    ...(rate !== undefined && { rate }),
+  };
+}
+
+export function validate(value) {
+  requireObject(value, "parameters");
+  requireList(value.stages, "stages", { min: 3, max: 6, noun: "stages" });
+  const stages = value.stages.map(validStage);
+  requireAllOrNone(stages, "value", "Give a value for every stage or for none");
+  requireAllOrNone(stages.slice(1), "rate", "Give a rate for every stage after the first or for none");
+  return { ...presentationText(value), stages };
+}
+
+export function render({ title, subtext, stages }, { measureText, options }) {
+  const layout = layoutTrapezoidFunnel(stages, measureText, options);
+  return {
+    body: React.createElement(TrapezoidFunnelBody, { layout, options }),
+    width: layout.width,
+    height: layout.height,
+    text: { title, subtext },
+  };
+}
+
+export default { id, systemInstruction, responseSchema, options, validate, render };

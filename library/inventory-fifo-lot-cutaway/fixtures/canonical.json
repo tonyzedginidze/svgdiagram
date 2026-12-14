@@ -1,0 +1,28 @@
+{
+  "title": "The latest lots remain after the issue",
+  "subtext": "Illustrative cartridge stock · first receipts issued first",
+  "unit": "cartridges",
+  "issuedCount": 280,
+  "lots": [
+    {
+      "label": "Lot A17",
+      "date": "2026-03-02",
+      "receiptQuantity": 120
+    },
+    {
+      "label": "Lot A19",
+      "date": "2026-03-06",
+      "receiptQuantity": 100
+    },
+    {
+      "label": "Lot B02",
+      "date": "2026-03-10",
+      "receiptQuantity": 160
+    },
+    {
+      "label": "Lot B07",
+      "date": "2026-03-15",
+      "receiptQuantity": 90
+    }
+  ]
+}

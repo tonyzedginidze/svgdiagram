@@ -1,0 +1,17 @@
+{
+  "id": "framework-faceted-monolith-row",
+  "title": "Framework · faceted 3D monolith row · perspective side walls · radial cards",
+  "description": "A symmetric row of 3 or 5 tall 3D folded prism monoliths peaking at the center, where each monolith creases outward along its horizontal midline into a lit upper sloped face with a circular index badge, a shaded lower sloped face, and a deep 1-point perspective inner side wall tucking behind its taller neighbor, paired with left, right, and lower detail cards.",
+  "usageNote": "Suits symmetric 3- or 5-pillar strategic frameworks, core-and-wing architectures, or balanced capability models where one central anchor pillar is flanked by supporting domains, such as security pillars, operating principles, platform foundations, or brand architecture. Supports optional numeric values to scale monolith heights proportionally; otherwise heights are schematic.",
+  "categories": [
+    "framework",
+    "layers"
+  ],
+  "sourceFile": "framework-faceted-monolith-row.jsx",
+  "publication": {
+    "runId": "20261201T195656951Z-71c4c65d9c87",
+    "reviewId": "20261201T195756931Z-42dd18a47909",
+    "draftSha256": "7f43e205ba2d4fddd16ab0b85c0d6368a95167c265713b78d896c0ae588065d7",
+    "fontId": "inter"
+  }
+}

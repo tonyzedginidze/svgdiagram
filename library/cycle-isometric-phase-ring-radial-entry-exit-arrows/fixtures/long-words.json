@@ -1,0 +1,30 @@
+{
+  "center": "Kreislaufwirtschaft",
+  "stages": [
+    {
+      "kind": "entry",
+      "title": "Materialbeschaffung",
+      "description": "Wiederverwendungsplanung"
+    },
+    {
+      "kind": "phase",
+      "title": "Wiederaufbereitung",
+      "description": "Wiederverwendungsplanung"
+    },
+    {
+      "kind": "phase",
+      "title": "Produktverwendung",
+      "description": "Wiederverwendungsplanung"
+    },
+    {
+      "kind": "phase",
+      "title": "Wertstoffrückgewinnung",
+      "description": "Wiederverwendungsplanung"
+    },
+    {
+      "kind": "exit",
+      "title": "Reststoffentsorgung",
+      "description": "Wiederverwendungsplanung"
+    }
+  ]
+}

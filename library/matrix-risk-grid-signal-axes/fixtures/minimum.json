@@ -1,0 +1,78 @@
+{
+  "xAxis": {
+    "label": "A",
+    "levelNames": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "yAxis": {
+    "label": "A",
+    "levelNames": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "levelNames": [
+    "A",
+    "B"
+  ],
+  "cells": [
+    {
+      "row": "A",
+      "column": "A",
+      "level": "A",
+      "description": "A"
+    },
+    {
+      "row": "A",
+      "column": "B",
+      "level": "A",
+      "description": "B"
+    },
+    {
+      "row": "A",
+      "column": "C",
+      "level": "B",
+      "description": "C"
+    },
+    {
+      "row": "B",
+      "column": "A",
+      "level": "A",
+      "description": "D"
+    },
+    {
+      "row": "B",
+      "column": "B",
+      "level": "B",
+      "description": "E"
+    },
+    {
+      "row": "B",
+      "column": "C",
+      "level": "B",
+      "description": "F"
+    },
+    {
+      "row": "C",
+      "column": "A",
+      "level": "B",
+      "description": "G"
+    },
+    {
+      "row": "C",
+      "column": "B",
+      "level": "B",
+      "description": "H"
+    },
+    {
+      "row": "C",
+      "column": "C",
+      "level": "B",
+      "description": "I"
+    }
+  ]
+}

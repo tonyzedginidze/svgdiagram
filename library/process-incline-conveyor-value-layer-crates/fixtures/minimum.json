@@ -1,0 +1,16 @@
+{
+  "stages": [
+    {
+      "name": "A",
+      "value": 1
+    },
+    {
+      "name": "B",
+      "value": 0
+    },
+    {
+      "name": "C",
+      "value": 0
+    }
+  ]
+}

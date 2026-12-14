@@ -1,0 +1,27 @@
+{
+  "title": "Zürich 1",
+  "subtext": "Łódź 1",
+  "rows": [
+    {
+      "title": "İzmir 1",
+      "value": 100
+    },
+    {
+      "title": "Málaga 1",
+      "value": 100
+    },
+    {
+      "title": "Bogotá 1",
+      "value": 100
+    },
+    {
+      "title": "São Paulo 2",
+      "value": 100
+    },
+    {
+      "title": "Zürich 2",
+      "value": 100
+    }
+  ],
+  "relation": "Zürich : les anneaux montrent des parts indépendantes, pas un total commun."
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Why trial accounts stall in week one",
+  "subtext": "Signals gathered across support, product and sales",
+  "nodes": [
+    { "label": "Setup takes over 40 minutes", "description": "Onboarding funnel analytics" },
+    { "label": "Import fails on large CSVs", "description": "Support tickets, Q3" },
+    { "label": "Admins wait on IT approval", "description": "Customer interviews" },
+    { "label": "Few invites sent in week one", "description": "Product usage dashboard" },
+    { "label": "Trials rarely reach a report", "description": "Activation cohort study" },
+    { "label": "Price rarely cited at churn", "description": "Exit survey" },
+    { "label": "Rival offers guided setup", "description": "Competitor review" },
+    { "label": "Mobile signups up 18%", "description": "Acquisition report" },
+    { "label": "Help docs search spikes", "description": "Docs site analytics" }
+  ],
+  "edges": [
+    { "from": "Import fails on large CSVs", "to": "Help docs search spikes" },
+    { "from": "Rival offers guided setup", "to": "Setup takes over 40 minutes" },
+    { "from": "Price rarely cited at churn", "to": "Trials rarely reach a report" },
+    { "from": "Admins wait on IT approval", "to": "Help docs search spikes" }
+  ],
+  "conclusion": {
+    "label": "Setup friction, not price, stalls trials before first value",
+    "members": ["Setup takes over 40 minutes", "Import fails on large CSVs", "Few invites sent in week one", "Trials rarely reach a report", "Admins wait on IT approval"]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Product portfolio by share and growth",
+  "subtext": "Bubble area shows annual revenue",
+  "xAxis": {
+    "label": "Relative market share",
+    "unit": "×"
+  },
+  "yAxis": {
+    "label": "Market growth",
+    "unit": "%"
+  },
+  "xSplit": 1,
+  "ySplit": 10,
+  "quadrants": [
+    "Question marks",
+    "Stars",
+    "Dogs",
+    "Cash cows"
+  ],
+  "valueLabel": "Revenue",
+  "prefix": "$",
+  "suffix": "M",
+  "nodes": [
+    {
+      "label": "Cloud Suite",
+      "x": 1.6,
+      "y": 18,
+      "value": 420
+    },
+    {
+      "label": "Analytics",
+      "x": 1.2,
+      "y": 14,
+      "value": 160
+    },
+    {
+      "label": "Mobile App",
+      "x": 0.4,
+      "y": 22,
+      "value": 60
+    },
+    {
+      "label": "AI Assistant",
+      "x": 0.25,
+      "y": 15,
+      "value": 30
+    },
+    {
+      "label": "On-prem Server",
+      "x": 2.4,
+      "y": 4,
+      "value": 540
+    },
+    {
+      "label": "Support Plans",
+      "x": 1.4,
+      "y": 6,
+      "value": 210
+    },
+    {
+      "label": "Legacy CRM",
+      "x": 0.5,
+      "y": 2,
+      "value": 45
+    }
+  ]
+}

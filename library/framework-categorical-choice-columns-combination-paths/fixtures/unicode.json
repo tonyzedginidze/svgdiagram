@@ -1,0 +1,70 @@
+{
+  "title": "Łódź Shared development",
+  "subtext": "Łódź Shared improvement",
+  "dimensions": [
+    {
+      "id": "Łódź Practical planning",
+      "name": "Łódź Practical delivery"
+    },
+    {
+      "id": "Łódź Practical practice",
+      "name": "Łódź Practical learning"
+    },
+    {
+      "id": "Łódź Practical guidance",
+      "name": "Łódź Practical feedback"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Łódź Focused experience",
+      "group": "Łódź Practical planning",
+      "title": "Łódź Focused operations"
+    },
+    {
+      "id": "Łódź Team communication",
+      "group": "Łódź Practical planning",
+      "title": "Łódź Team relationships"
+    },
+    {
+      "id": "Łódź Team participation",
+      "group": "Łódź Practical practice",
+      "title": "Łódź Service experience"
+    },
+    {
+      "id": "Łódź Service operations",
+      "group": "Łódź Practical practice",
+      "title": "Łódź Local coordination"
+    },
+    {
+      "id": "Łódź Clear coordination",
+      "group": "Łódź Practical guidance",
+      "title": "Łódź Consistent support"
+    },
+    {
+      "id": "Łódź Consistent choices",
+      "group": "Łódź Practical guidance",
+      "title": "Łódź Responsive support"
+    }
+  ],
+  "combinations": [
+    {
+      "id": "A",
+      "name": "Łódź Inclusive guidance",
+      "values": [
+        "Łódź Focused experience",
+        "Łódź Team participation",
+        "Łódź Clear coordination"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Łódź Accessible support",
+      "values": [
+        "Łódź Team communication",
+        "Łódź Service operations",
+        "Łódź Consistent choices"
+      ]
+    }
+  ]
+}

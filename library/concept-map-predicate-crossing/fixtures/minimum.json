@@ -1,0 +1,37 @@
+{
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Sun"
+    },
+    {
+      "id": "b",
+      "label": "Wind"
+    },
+    {
+      "id": "c",
+      "label": "Light"
+    },
+    {
+      "id": "d",
+      "label": "Sails"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "c",
+      "label": "gives"
+    },
+    {
+      "from": "a",
+      "to": "d",
+      "label": "warms"
+    },
+    {
+      "from": "b",
+      "to": "d",
+      "label": "fills"
+    }
+  ]
+}

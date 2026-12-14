@@ -1,0 +1,27 @@
+{
+  "title": "Five illustrative storage units share the same exact reserve threshold in a bank",
+  "subtext": "Every illustrated case spans a 0 to 100 percent scale. The dashed mark shows the shared reserve threshold for all units.",
+  "target": 100,
+  "rows": [
+    {
+      "label": "North workshop battery reserve",
+      "value": 0.001
+    },
+    {
+      "label": "Loading dock emergency reserve",
+      "value": 0
+    },
+    {
+      "label": "Central service battery backup",
+      "value": 73.345
+    },
+    {
+      "label": "Dispatch room auxiliary supply",
+      "value": 99.999
+    },
+    {
+      "label": "Workshop portable battery bank",
+      "value": 100
+    }
+  ]
+}

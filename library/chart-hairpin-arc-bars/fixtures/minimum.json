@@ -1,0 +1,20 @@
+{
+  "bars": [
+    {
+      "label": "A",
+      "value": 88
+    },
+    {
+      "label": "B",
+      "value": 74
+    },
+    {
+      "label": "C",
+      "value": 62
+    },
+    {
+      "label": "D",
+      "value": 45
+    }
+  ]
+}

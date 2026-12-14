@@ -1,0 +1,24 @@
+{
+  "groups": [
+    {
+      "title": "A",
+      "description": "B"
+    },
+    {
+      "title": "C",
+      "description": "D"
+    },
+    {
+      "title": "E",
+      "description": "F"
+    },
+    {
+      "title": "G",
+      "description": "H"
+    }
+  ],
+  "subject": {
+    "title": "I",
+    "description": "J"
+  }
+}

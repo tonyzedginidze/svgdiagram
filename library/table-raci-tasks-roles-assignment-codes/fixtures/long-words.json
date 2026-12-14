@@ -1,0 +1,21 @@
+{
+  "title": "Verantwortlichkeiten für die Rechnungsverarbeitungsschnittstelle",
+  "subtext": "Datenschutz-Folgenabschätzung, Barrierefreiheitsanforderungen und Inbetriebnahme",
+  "itemLabel": "Arbeitspaket",
+  "roles": [
+    { "name": "Geschäftsführung", "icon": "tabler:building-bank" },
+    { "name": "Projektleitung", "icon": "tabler:clipboard-list" },
+    { "name": "Informationstechnologie", "icon": "tabler:code" },
+    { "name": "Qualitätssicherung", "icon": "tabler:checkup-list" },
+    { "name": "Datenschutzbeauftragter", "icon": "tabler:shield-lock" },
+    { "name": "Betriebsrat", "icon": "tabler:users-group" }
+  ],
+  "tasks": [
+    { "title": "Anforderungsspezifikation", "group": "Anforderungsanalyse", "assignments": ["A", "R", "C", "C", "I", "I"] },
+    { "title": "Datenschutz-Folgenabschätzung", "group": "Anforderungsanalyse", "assignments": ["I", "A", "C", "-", "R", "C"] },
+    { "title": "Rechnungsverarbeitungsschnittstelle", "group": "Implementierungsphase", "assignments": ["-", "A", "R", "C", "-", "-"] },
+    { "title": "Barrierefreiheitsanforderungen", "group": "Implementierungsphase", "assignments": ["-", "C", "R", "RA", "I", "-"] },
+    { "title": "Abnahme/Inbetriebnahme-Checkliste", "group": "Inbetriebnahme", "assignments": ["A", "R", "C", "R", "I", "C"] },
+    { "title": "Mitarbeiterinformationsveranstaltung", "group": "Inbetriebnahme", "assignments": ["C", "A", "-", "-", "C", "R"] }
+  ]
+}

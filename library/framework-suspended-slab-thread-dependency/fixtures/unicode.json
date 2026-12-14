@@ -1,0 +1,42 @@
+{
+  "title": "How much of Northwind hangs on a few customers à Liège",
+  "subtext": "Annual revenue by customer account, fiscal 2026 (illustrative) à São Paulo",
+  "subject": {
+    "title": "Northwind Components à Genève"
+  },
+  "supports": [
+    {
+      "label": "Halvorsen Retail à Liège",
+      "value": 4.2,
+      "status": "held"
+    },
+    {
+      "label": "Castell Pharma à Malmö",
+      "value": 1.6,
+      "status": "held"
+    },
+    {
+      "label": "Genève",
+      "value": 1.3,
+      "status": "at risk"
+    },
+    {
+      "label": "Meridian Health à Nîmes",
+      "value": 0.9,
+      "status": "held"
+    },
+    {
+      "label": "Kraków",
+      "value": 1.9,
+      "status": "lost"
+    },
+    {
+      "label": "Tromsø",
+      "value": 0.5,
+      "status": "lost"
+    }
+  ],
+  "valueLabel": "Besançon",
+  "prefix": "€",
+  "suffix": "millions"
+}

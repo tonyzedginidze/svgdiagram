@@ -1,0 +1,70 @@
+{
+  "title": "Analytics workspace pricing for indie hackers, startups, agencies, and platforms",
+  "subtext": "Prices in Swiss francs, excluding VAT; yearly billing and a thirty day refund are available on all of the paid plans too",
+  "tiers": [
+    {
+      "name": "Hobby tier for tinkerers",
+      "description": "For side projects that need clean charts and one dashboard shared with a friend.",
+      "price": "CHF 1,190.00",
+      "period": "billed once per year",
+      "features": [
+        "One workspace, shared with up to three users",
+        "Up to ten thousand tracked events each month",
+        "Funnel, retention, and trend charts included",
+        "Community forum and the help center articles",
+        "Data kept for twelve months in the EU region",
+        "Export any chart as a PNG image or CSV table"
+      ],
+      "cta": "Start the free trial"
+    },
+    {
+      "name": "Growth tier for startups",
+      "description": "For young product teams that track their funnels, retention, and revenue weekly.",
+      "price": "CHF 2,390.00",
+      "period": "billed once per year",
+      "features": [
+        "Unlimited members across all five workspaces",
+        "One million tracked product events per month",
+        "Cohorts, paths, and revenue by plan and team",
+        "Scheduled email reports for all stakeholders",
+        "Email support with a one business day answer",
+        "Data stored for twenty four months in the EU"
+      ],
+      "cta": "Pick the Growth tier"
+    },
+    {
+      "name": "Studio tier for agencies",
+      "description": "For agencies that run analytics for many clients and report to each one monthly.",
+      "price": "CHF 4,790.00",
+      "period": "billed once per year",
+      "features": [
+        "Unlimited client workspaces and client views",
+        "Five million tracked client events per month",
+        "White label reports on your agency's domains",
+        "Client roles, audit trails, and access rules",
+        "Priority chat support during EU office hours",
+        "Data stored for thirty six months in the EEA"
+      ],
+      "cta": "Pick the Studio tier"
+    },
+    {
+      "name": "Scale tier for platforms",
+      "description": "For platforms with heavy traffic, strict security reviews, and custom contracts.",
+      "price": "CHF 9,590.00",
+      "period": "billed once per year",
+      "features": [
+        "Unlimited tracked events and team workspaces",
+        "Single sign-on with SAML plus SCIM user sync",
+        "Dedicated data region in the EU or in the US",
+        "Custom data retention and legal team reviews",
+        "Named success manager and quarterly roadmaps",
+        "Uptime agreement with credits for any outage"
+      ],
+      "cta": "Book a platform demo"
+    }
+  ],
+  "highlight": {
+    "tier": 1,
+    "label": "Most chosen plan"
+  }
+}

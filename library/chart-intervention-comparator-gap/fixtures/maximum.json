@@ -1,0 +1,51 @@
+{
+  "title": "The signed timing gap narrows across eight paired laboratory observations in May",
+  "subtext": "Illustrative monitoring of two sites on the shared time basis. The scenario keeps the mean pre-rollout difference fixed.",
+  "targetLabel": "Production trial hub",
+  "comparisonLabel": "Comparator workspace",
+  "eventLabel": "Equipment rollout",
+  "eventDate": "2026-05-14",
+  "unit": "microseconds",
+  "observations": [
+    {
+      "date": "2026-05-04",
+      "value": -1000000,
+      "comparisonValue": -1000000
+    },
+    {
+      "date": "2026-05-07",
+      "value": -500000,
+      "comparisonValue": -480000
+    },
+    {
+      "date": "2026-05-11",
+      "value": 1000000,
+      "comparisonValue": 1000000
+    },
+    {
+      "date": "2026-05-14",
+      "value": 600000,
+      "comparisonValue": 380000
+    },
+    {
+      "date": "2026-05-18",
+      "value": 400000,
+      "comparisonValue": 500000
+    },
+    {
+      "date": "2026-05-21",
+      "value": 290000,
+      "comparisonValue": 320000
+    },
+    {
+      "date": "2026-05-25",
+      "value": 210000,
+      "comparisonValue": 219000
+    },
+    {
+      "date": "2026-05-28",
+      "value": 220000,
+      "comparisonValue": 222000
+    }
+  ]
+}

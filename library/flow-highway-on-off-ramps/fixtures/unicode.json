@@ -1,0 +1,41 @@
+{
+  "title": "How 10,000 paying customers became 11,500 à Liège",
+  "subtext": "Illustrative 2026 subscription ledger, in the order each movement was booked à São Paulo",
+  "startLabel": "Córdoba",
+  "total": 10000,
+  "endLabel": "Paying on 31 Dec à Malmö",
+  "inLabel": "Joined à Düsseldorf",
+  "outLabel": "Left à Göteborg",
+  "ramps": [
+    {
+      "label": "New sign-ups à Łódź",
+      "value": 3000,
+      "direction": "in"
+    },
+    {
+      "label": "Cancelled à İzmir",
+      "value": 1800,
+      "direction": "out"
+    },
+    {
+      "label": "Reactivated à Québec",
+      "value": 800,
+      "direction": "in"
+    },
+    {
+      "label": "Downgraded to free à Liège",
+      "value": 1000,
+      "direction": "out"
+    },
+    {
+      "label": "Upgraded from free à Malmö",
+      "value": 1200,
+      "direction": "in"
+    },
+    {
+      "label": "Payment failed à Genève",
+      "value": 700,
+      "direction": "out"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Illustrative example",
+  "groups": [
+    {
+      "name": "Telecommunications"
+    },
+    {
+      "name": "Electromechanical"
+    }
+  ],
+  "segments": [
+    {
+      "label": "Configuration-management",
+      "value": 22,
+      "group": "Telecommunications"
+    },
+    {
+      "label": "Acknowledgement",
+      "value": 3,
+      "group": "Telecommunications"
+    },
+    {
+      "label": "Interdepartmental review",
+      "value": 8,
+      "group": "Electromechanical"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "process-parallel-track-ribbons-shared-convergence",
+  "title": "Process · two parallel track ribbons · shared convergence point · keyed contributions",
+  "description": "Two integrated, segmented track ribbons converge on one shared milestone, with each track's terminal contribution keyed at its own entry.",
+  "usageNote": "For two ordered efforts that must both feed one shared milestone, review, decision or deliverable: product and marketing before a launch, research and engineering before a release, two teams before a merger or reorganisation, content and logistics before an event, legal and finance before a contract. Independent track order is preserved; corresponding positions do not imply simultaneity, dates or equal duration. Each incoming channel names its required terminal contribution. Not for arbitrary dependency graphs, more than two tracks, completed approval records or calendar schedules.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "process-parallel-track-ribbons-shared-convergence.jsx",
+  "publication": {
+    "runId": "20261014T074956065Z-9ad447c83db6",
+    "reviewId": "20261014T081321938Z-95b9b185cd01",
+    "draftSha256": "951dcd6ea38730035f7339e054b3a6742155deb15a913e5e73364a1dc14da189",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "title": "The platform in numbers for fiscal year 2026, across every region and every plan",
+  "subtext": "Figures from the annual report to shareholders, measured on December 31 and audited by the finance teams in mid-January.",
+  "metrics": [
+    {
+      "value": "4,210,000+",
+      "description": "Up from 2,600,000 at the start of the year, with the most gains in Asia Pacific.",
+      "title": "Monthly active users in December"
+    },
+    {
+      "value": "€2,140,500",
+      "description": "Across card, bank transfer, and wallet payments in 38 local currencies worldwide",
+      "title": "Payment volume processed in 2026"
+    },
+    {
+      "value": "99.99% SLA",
+      "description": "Measured each minute from six regions, excluding two planned maintenance windows",
+      "title": "Uptime across every API endpoint"
+    },
+    {
+      "value": "12,800 hrs",
+      "description": "From answers the help center gave before a ticket ever reached the support teams",
+      "title": "Support hours the help bot saved"
+    }
+  ]
+}

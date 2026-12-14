@@ -1,0 +1,24 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les noms et les dates sont donnés à titre d’exemple.",
+  "versions": [
+    {
+      "label": "Édition de Zürich",
+      "releaseDate": "2026-03-12",
+      "fullSupportEnd": "2026-07-12",
+      "supportEnd": "2026-08-22"
+    },
+    {
+      "label": "Version de Łódź",
+      "releaseDate": "2026-05-02",
+      "fullSupportEnd": "2026-06-12",
+      "supportEnd": "2026-12-12"
+    },
+    {
+      "label": "Révision à Genève",
+      "releaseDate": "2026-08-19",
+      "fullSupportEnd": "2026-12-01",
+      "supportEnd": "2027-03-01"
+    }
+  ]
+}

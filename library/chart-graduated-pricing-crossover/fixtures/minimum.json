@@ -1,0 +1,50 @@
+{
+  "unit": "u",
+  "priceUnit": "£",
+  "plans": [
+    {
+      "name": "A",
+      "baseCharge": 0
+    },
+    {
+      "name": "B",
+      "baseCharge": 0
+    },
+    {
+      "name": "C",
+      "baseCharge": 0
+    }
+  ],
+  "bands": [
+    {
+      "group": "A",
+      "end": 1,
+      "unitPrice": 0
+    },
+    {
+      "group": "A",
+      "end": 2,
+      "unitPrice": 0
+    },
+    {
+      "group": "B",
+      "end": 1,
+      "unitPrice": 0
+    },
+    {
+      "group": "B",
+      "end": 2,
+      "unitPrice": 0
+    },
+    {
+      "group": "C",
+      "end": 1,
+      "unitPrice": 0
+    },
+    {
+      "group": "C",
+      "end": 2,
+      "unitPrice": 0
+    }
+  ]
+}

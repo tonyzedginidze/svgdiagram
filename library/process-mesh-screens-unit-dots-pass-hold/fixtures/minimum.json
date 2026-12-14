@@ -1,0 +1,16 @@
+{
+  "unit": "candidates",
+  "markValue": 1,
+  "startCount": 3,
+  "outcomeLabel": "F",
+  "stages": [
+    {
+      "title": "A",
+      "value": 2
+    },
+    {
+      "title": "B",
+      "value": 1
+    }
+  ]
+}

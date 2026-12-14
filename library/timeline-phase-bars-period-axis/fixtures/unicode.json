@@ -1,0 +1,38 @@
+{
+  "title": "Brückensanierung in Zürich, Łódź und İzmir",
+  "subtext": "Bauphasen · été 2026 · Ingénierie",
+  "periods": [
+    "Mär 2026",
+    "Avr 2026",
+    "Mai 2026",
+    "Jún 2026",
+    "Júl 2026",
+    "Aoû 2026"
+  ],
+  "phases": [
+    {
+      "title": "Prüfung in Zürich",
+      "description": "Gutachten von Ingenieurin Müller",
+      "start": "Mär 2026",
+      "end": "Avr 2026"
+    },
+    {
+      "title": "Stahlbau in Łódź",
+      "description": "Träger aus Kraków und Gdańsk",
+      "start": "Avr 2026",
+      "end": "Jún 2026"
+    },
+    {
+      "title": "Kabel für İzmir",
+      "description": "Câbles étudiés à Genève",
+      "start": "Mai 2026",
+      "end": "Júl 2026"
+    },
+    {
+      "title": "Réouverture",
+      "description": "Façades révisées, fête à Zürich",
+      "start": "Aoû 2026",
+      "end": "Aoû 2026"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Niederschlagsmessungen auf zwei Hemisphären",
+  "subtext": "Fiktive Beobachtungen an benachbarten Standorten",
+  "valueLabel": "Wasserqualitätsmessungen",
+  "unit": "Messvorgänge",
+  "nodes": [
+    {
+      "label": "Partikelzählmessstation",
+      "latitude": 52.11,
+      "longitude": 8.03,
+      "value": 5816
+    },
+    {
+      "label": "Niederschlagsmessstation",
+      "latitude": 52.11,
+      "longitude": 8.03,
+      "value": 3454
+    },
+    {
+      "label": "Oberflächenmesssystem",
+      "latitude": 52.31,
+      "longitude": 8.2,
+      "value": 7273
+    },
+    {
+      "label": "Trinkwasserlabor",
+      "latitude": -31.53,
+      "longitude": -62.16,
+      "value": 2923
+    }
+  ]
+}

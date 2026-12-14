@@ -1,0 +1,27 @@
+{
+  "title": "Budgetzyklus für Zürich, Łódź und İzmir",
+  "subtext": "Cycle budgétaire annuel · équipe Finanzen",
+  "center": "Budget · Bütçe",
+  "stages": [
+    {
+      "title": "Planung in Zürich",
+      "description": "Frau Müller sammelt die Anforderungen aller Abteilungen.",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Zatwierdzenie w Łodzi",
+      "description": "Paweł Wójcik prüft die Zahlen mit dem Vorstand.",
+      "icon": "tabler:checklist"
+    },
+    {
+      "title": "Uygulama İzmir",
+      "description": "Çağla Öztürk verteilt die Mittel an die Teams.",
+      "icon": "tabler:coin"
+    },
+    {
+      "title": "Contrôle à Genève",
+      "description": "Écarts analysés chaque trimestre avant la révision.",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

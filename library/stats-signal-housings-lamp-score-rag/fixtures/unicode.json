@@ -1,0 +1,56 @@
+{
+  "title": "Q3 portfolio health · Zürich",
+  "subtext": "Delivery confidence by workstream against the quarter target · Łódź",
+  "valueLabel": "Delivery confidence · İzmir",
+  "targetLabel": "Quarter target · Québec",
+  "housings": [
+    {
+      "name": "Zürich",
+      "value": 4,
+      "status": "Zürich",
+      "tone": "positive",
+      "description": "Zürich",
+      "target": 4
+    },
+    {
+      "name": "Data platform · Łódź",
+      "value": 2,
+      "status": "At risk · Łódź",
+      "tone": "warning",
+      "description": "Łódź",
+      "target": 4
+    },
+    {
+      "name": "Mobile app 3.0 · İzmir",
+      "value": 5,
+      "status": "İzmir",
+      "tone": "positive",
+      "description": "İzmir",
+      "target": 4
+    },
+    {
+      "name": "Partner API · Québec",
+      "value": 1,
+      "status": "Québec",
+      "tone": "negative",
+      "description": "Québec",
+      "target": 3
+    },
+    {
+      "name": "Pricing pilot · Malmö",
+      "value": 3,
+      "status": "Malmö",
+      "tone": "warning",
+      "description": "Malmö",
+      "target": 4
+    },
+    {
+      "name": "Liège",
+      "value": 4,
+      "status": "Liège",
+      "tone": "positive",
+      "description": "Bot now resolves 38% of tickets without an agent · Liège",
+      "target": 3
+    }
+  ]
+}

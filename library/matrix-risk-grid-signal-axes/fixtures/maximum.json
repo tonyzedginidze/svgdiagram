@@ -1,0 +1,82 @@
+{
+  "title": "How operations teams assess and escalate service incidents across nine scenarios",
+  "subtext": "Illustrative response grid maps three probability and impact levels to the four response tiers used by operations teams.",
+  "xAxis": {
+    "label": "Impact on customer teams",
+    "levelNames": [
+      "Limited disruption",
+      "Regional data loss",
+      "Widespread failure"
+    ]
+  },
+  "yAxis": {
+    "label": "Likelihood of disruption",
+    "levelNames": [
+      "Extremely unlikely",
+      "Occasional outages",
+      "Repeated incidents"
+    ]
+  },
+  "levelNames": [
+    "Log for monitoring",
+    "Open a review case",
+    "Escalate to oncall",
+    "Activate major ops"
+  ],
+  "cells": [
+    {
+      "row": "Extremely unlikely",
+      "column": "Limited disruption",
+      "level": "Log for monitoring",
+      "description": "Track customer impact with the incident response team."
+    },
+    {
+      "row": "Extremely unlikely",
+      "column": "Regional data loss",
+      "level": "Open a review case",
+      "description": "Record the disruption with the incident response team."
+    },
+    {
+      "row": "Extremely unlikely",
+      "column": "Widespread failure",
+      "level": "Escalate to oncall",
+      "description": "Record unplanned outages and contact the duty manager."
+    },
+    {
+      "row": "Occasional outages",
+      "column": "Limited disruption",
+      "level": "Open a review case",
+      "description": "Record the escalation with the incident response team."
+    },
+    {
+      "row": "Occasional outages",
+      "column": "Regional data loss",
+      "level": "Escalate to oncall",
+      "description": "Log unplanned outages with the incident response team."
+    },
+    {
+      "row": "Occasional outages",
+      "column": "Widespread failure",
+      "level": "Escalate to oncall",
+      "description": "Log the production outage and notify the service lead."
+    },
+    {
+      "row": "Repeated incidents",
+      "column": "Limited disruption",
+      "level": "Escalate to oncall",
+      "description": "Log the production outage with the incident commander."
+    },
+    {
+      "row": "Repeated incidents",
+      "column": "Regional data loss",
+      "level": "Escalate to oncall",
+      "description": "Monitor unplanned outages and notify the service lead."
+    },
+    {
+      "row": "Repeated incidents",
+      "column": "Widespread failure",
+      "level": "Activate major ops",
+      "description": "Monitor unplanned outages with the incident commander."
+    }
+  ]
+}

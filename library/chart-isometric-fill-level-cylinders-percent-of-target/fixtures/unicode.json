@@ -1,0 +1,28 @@
+{
+  "title": "Umsätze in Zürich und Łódź",
+  "subtext": "İzmir und São Paulo",
+  "targetLabel": "Jährliches Ziel",
+  "metrics": [
+    {
+      "label": "Zürich",
+      "value": 0,
+      "target": 100,
+      "prefix": "€",
+      "suffix": "année"
+    },
+    {
+      "label": "Łódź",
+      "value": 50,
+      "target": 100,
+      "prefix": "€",
+      "suffix": "année"
+    },
+    {
+      "label": "İzmir",
+      "value": 100,
+      "target": 100,
+      "prefix": "€",
+      "suffix": "année"
+    }
+  ]
+}

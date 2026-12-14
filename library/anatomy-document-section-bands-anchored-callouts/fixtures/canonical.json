@@ -1,0 +1,41 @@
+{
+  "title": "Anatomy of a decision brief",
+  "subtext": "Fictional example · each section has a distinct job",
+  "subject": {
+    "title": "Decision brief"
+  },
+  "sections": [
+    {
+      "label": "Decision needed",
+      "points": [
+        "Choose the launch approach",
+        "Owner: product lead"
+      ],
+      "description": "States the choice and who can make it, before the reader gets lost in background."
+    },
+    {
+      "label": "Evidence and constraints",
+      "points": [
+        "Customer interviews",
+        "Support capacity"
+      ],
+      "description": "Separates known evidence from limits that the chosen approach must respect."
+    },
+    {
+      "label": "Options and trade-offs",
+      "points": [
+        "Self-serve launch",
+        "Guided customer rollout"
+      ],
+      "description": "Makes alternatives and their consequences explicit rather than hiding a preferred answer."
+    },
+    {
+      "label": "Recommendation and follow-up",
+      "points": [
+        "Pilot guided onboarding",
+        "Review adoption feedback"
+      ],
+      "description": "Connects the proposed choice to the next action and how it will be reviewed."
+    }
+  ]
+}

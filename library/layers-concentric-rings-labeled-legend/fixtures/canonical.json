@@ -1,0 +1,22 @@
+{
+  "title": "Onion architecture",
+  "subtext": "Named software layers ordered from the domain core to the surrounding infrastructure",
+  "layers": [
+    {
+      "title": "Domain model",
+      "description": "Entities and business rules with no dependencies on frameworks."
+    },
+    {
+      "title": "Domain services",
+      "description": "Logic that spans several entities, such as pricing or scheduling."
+    },
+    {
+      "title": "Application",
+      "description": "Use cases that orchestrate the domain for one user task."
+    },
+    {
+      "title": "Infrastructure",
+      "description": "Databases, queues, the web UI, and third-party APIs at the edge."
+    }
+  ]
+}

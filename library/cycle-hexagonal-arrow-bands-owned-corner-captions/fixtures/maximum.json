@@ -1,0 +1,31 @@
+{
+  "center": "Continuous improvement",
+  "stages": [
+    {
+      "title": "Understand the needs",
+      "description": "Gather evidence from practical tests"
+    },
+    {
+      "title": "Collect the evidence",
+      "description": "Check the evidence before proceeding"
+    },
+    {
+      "title": "Explore useful ideas",
+      "description": "Present the results to all reviewers"
+    },
+    {
+      "title": "Prepare the response",
+      "description": "Explore useful options with everyone"
+    },
+    {
+      "title": "Evaluate the results",
+      "description": "Gather evidence from practical tests"
+    },
+    {
+      "title": "Plan the next action",
+      "description": "Check the evidence before proceeding"
+    }
+  ],
+  "title": "Our complete view of the activities and relationships guiding our next decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps"
+}

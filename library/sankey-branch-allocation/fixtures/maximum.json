@@ -1,0 +1,38 @@
+{
+  "title": "An illustrative branch allocation divides six end uses across three main groups.",
+  "subtext": "Ribbon thickness uses one quantity scale from the whole allocation through both splits. Totals use the supplied amounts.",
+  "unit": "delivery units",
+  "label": "Central warehouse intake",
+  "rows": [
+    {
+      "label": "Direct replacement stock",
+      "group": "Scheduled deliveries",
+      "value": 1000000
+    },
+    {
+      "label": "Workshop priority stocks",
+      "group": "Scheduled deliveries",
+      "value": 900000
+    },
+    {
+      "label": "Bulk replenishment stock",
+      "group": "Manual handling team",
+      "value": 740000
+    },
+    {
+      "label": "Inspection sample packet",
+      "group": "Manual handling team",
+      "value": 660000
+    },
+    {
+      "label": "Temporary display stands",
+      "group": "Special release team",
+      "value": 510000
+    },
+    {
+      "label": "Customer training guides",
+      "group": "Special release team",
+      "value": 330000
+    }
+  ]
+}

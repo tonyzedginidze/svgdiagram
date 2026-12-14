@@ -1,0 +1,16 @@
+{
+  "id": "funnel-layered-chevron-cut-sheets",
+  "title": "Funnel · Layered · nested cut sheets",
+  "description": "Four narrowing cut-sheet chevrons overlap in a stepped taper, with each stage printed on its owning sheet.",
+  "usageNote": "Four qualitative stages for workshop enrolment, recruitment or sales. Geometry shows order, not quantities.",
+  "categories": [
+    "funnel"
+  ],
+  "sourceFile": "funnel-layered-chevron-cut-sheets.jsx",
+  "publication": {
+    "runId": "20261101T105432263Z-acc095b658cf",
+    "reviewId": "20261101T110045631Z-cbc7bed7ddf6",
+    "draftSha256": "b522a5b7811573770fdf36b8c43c257602c82fdbec37b454621af633146d35cf",
+    "fontId": "inter"
+  }
+}

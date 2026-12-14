@@ -1,0 +1,16 @@
+{
+  "id": "status-table-icon-rows-pills",
+  "title": "Status table · icon rows · uppercase headers · status pills",
+  "description": "A table panel with uppercase column headers and icon rows, each showing a title, optional subtitle, up to three shared value columns, and optional fixed-tone status pills. Numbers align right and progress values include measured bars.",
+  "usageNote": "Use for two to eight items that each have the same few facts and, optionally, a status, such as projects with owners and due dates, services with uptime, or leads with priority. Not for comparing options feature by feature, processes, timelines, or hierarchies.",
+  "categories": [
+    "table"
+  ],
+  "sourceFile": "status-table-icon-rows-pills.jsx",
+  "publication": {
+    "runId": "20261005T184516779Z-933ea6bbe82f",
+    "reviewId": "20261005T185130220Z-5d275855effb",
+    "draftSha256": "89d56a25901def3536598a6ceb34cea009511e41c42bb4956645c4a80899406a",
+    "fontId": "inter"
+  }
+}

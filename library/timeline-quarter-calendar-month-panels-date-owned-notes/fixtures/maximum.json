@@ -1,0 +1,53 @@
+{
+  "title": "A complete view of the activities and relationships that guide our next decision",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "months": [
+    {
+      "start": "2027-01-01",
+      "title": "January planning reviews"
+    },
+    {
+      "start": "2027-02-01",
+      "title": "February planning review"
+    },
+    {
+      "start": "2027-03-01",
+      "title": "March programme planning"
+    }
+  ],
+  "weekdays": [
+    "Mon / Lun",
+    "Tue / Mar",
+    "Wed / Mer",
+    "Thu / Jeu",
+    "Fri / Ven",
+    "Sat / Sam",
+    "Sun / Dim"
+  ],
+  "events": [
+    {
+      "date": "2027-01-12",
+      "title": "Prototype readiness review"
+    },
+    {
+      "date": "2027-01-28",
+      "title": "Prototype readiness review"
+    },
+    {
+      "date": "2027-02-12",
+      "title": "Prototype readiness review"
+    },
+    {
+      "date": "2027-02-25",
+      "title": "Prototype readiness review"
+    },
+    {
+      "date": "2027-03-12",
+      "title": "Prototype readiness review"
+    },
+    {
+      "date": "2027-03-26",
+      "title": "Prototype readiness review"
+    }
+  ]
+}

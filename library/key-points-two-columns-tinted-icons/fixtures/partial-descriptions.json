@@ -1,0 +1,28 @@
+{
+  "title": "Prepare a useful project handoff",
+  "points": [
+    {
+      "title": "Current owner",
+      "icon": "tabler:user",
+      "description": "Name the person who can answer questions about the work."
+    },
+    {
+      "title": "Next action",
+      "icon": "tabler:arrow-right"
+    },
+    {
+      "title": "Working documents",
+      "icon": "tabler:file-text",
+      "description": "Link the current files and explain which version to use."
+    },
+    {
+      "title": "Open questions",
+      "icon": "tabler:help"
+    },
+    {
+      "title": "Receiving team",
+      "icon": "tabler:users",
+      "description": "Identify the people taking responsibility for the next stage."
+    }
+  ]
+}

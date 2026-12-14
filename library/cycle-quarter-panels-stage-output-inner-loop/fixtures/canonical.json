@@ -1,0 +1,17 @@
+{
+  "title": "Turn customer learning into change",
+  "subtext": "Illustrative service improvement · planned activities and outputs",
+  "center": "What changes next?",
+  "stages": [
+    { "id": "listen", "title": "Listen", "description": "Collect recurring service friction", "icon": "tabler:ear" },
+    { "id": "choose", "title": "Choose", "description": "Select one useful change to try", "icon": "tabler:filter" },
+    { "id": "try", "title": "Try", "description": "Test the change in a small pilot", "icon": "tabler:flask" },
+    { "id": "review", "title": "Review", "description": "Carry unresolved needs into listening", "icon": "tabler:refresh" }
+  ],
+  "outputs": [
+    { "stage": "listen", "title": "Friction brief" },
+    { "stage": "choose", "title": "Pilot focus" },
+    { "stage": "try", "title": "Experience notes" },
+    { "stage": "review", "title": "Next-round questions" }
+  ]
+}

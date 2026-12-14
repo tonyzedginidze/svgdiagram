@@ -1,0 +1,55 @@
+{
+  "title": "An illustrative vendor rollout and the checks that each delivery team completes.",
+  "subtext": "An example based on a phased nationwide rollout, with separate workstreams for account migration and customer enablement",
+  "left": {
+    "name": "Product delivery",
+    "steps": [
+      {
+        "title": "Assess buyer workflows",
+        "description": "Interview buyers and record the tasks they need the platform to support."
+      },
+      {
+        "title": "Vendor readiness audit",
+        "description": "Review supplier references, privacy requirements and terms for the pilot"
+      },
+      {
+        "title": "Annual contract review",
+        "description": "Agree on migration costs, renewal terms and the level of annual support."
+      },
+      {
+        "title": "Confirm service access",
+        "description": "Check identity, billing and reporting using representative user records."
+      },
+      {
+        "title": "Pilot account transfer",
+        "description": "Move volunteer customers and measure the downtime seen during the pilot."
+      }
+    ]
+  },
+  "right": {
+    "name": "Regional rollout",
+    "steps": [
+      {
+        "title": "Service support roster",
+        "description": "Train service staff to handle migration and billing questions at launch."
+      },
+      {
+        "title": "Migration guide review",
+        "description": "Share the migration steps and confirm every help link continues to work."
+      },
+      {
+        "title": "Support case rehearsal",
+        "description": "Rehearse migration incidents and check that support can reach engineers."
+      },
+      {
+        "title": "Pilot support handover",
+        "description": "Ask pilot account owners what guidance they needed to complete the move."
+      },
+      {
+        "title": "Rollout communications",
+        "description": "Send one launch message to every eligible user and share the help guide."
+      }
+    ]
+  },
+  "goal": "Release the upgraded service"
+}

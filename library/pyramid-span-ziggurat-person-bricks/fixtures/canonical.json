@@ -1,0 +1,14 @@
+{
+  "title": "Directors and vice presidents manage too few people",
+  "subtext": "Illustrative product and engineering organisation, 172 people in five layers, 2026",
+  "unit": "people",
+  "valueLabel": "Average span of control",
+  "zone": { "label": "Target span", "start": 5, "end": 8 },
+  "layers": [
+    { "label": "Chief product officer", "count": 1 },
+    { "label": "Vice presidents", "count": 5 },
+    { "label": "Directors", "count": 12 },
+    { "label": "Managers", "count": 22 },
+    { "label": "Engineers and designers", "count": 132 }
+  ]
+}

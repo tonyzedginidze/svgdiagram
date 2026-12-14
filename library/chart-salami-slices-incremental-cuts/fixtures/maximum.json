@@ -1,0 +1,32 @@
+{
+  "title": "Quarterly reductions to the platform investment budget and the amount remaining",
+  "subtext": "The slices show individual budget reductions in order while the remaining block shows the balance after all changes.",
+  "prefix": "US$",
+  "suffix": "thousand USD",
+  "wholeLabel": "Independent FY25 platform budget",
+  "total": 1000000,
+  "remainingLabel": "Enterprise budget left",
+  "totalLabel": "Independent cut so far",
+  "segments": [
+    {
+      "label": "Core Q1 freeze",
+      "value": 100000
+    },
+    {
+      "label": "Global Q2 trim",
+      "value": 120000
+    },
+    {
+      "label": "New Q3 savings",
+      "value": 140000
+    },
+    {
+      "label": "Q4 reforecast.",
+      "value": 160000
+    },
+    {
+      "label": "Vendor savings",
+      "value": 180000
+    }
+  ]
+}

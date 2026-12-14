@@ -1,0 +1,58 @@
+{
+  "title": "Verantwortungsübergabe",
+  "subtext": "Verantwortungsübergabe",
+  "hub": {
+    "label": "Interoperability",
+    "icon": "tabler:database"
+  },
+  "cells": [
+    {
+      "row": 0,
+      "column": 4,
+      "label": "Internationalization",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "label": "Cross-functional",
+      "icon": "tabler:users-group"
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "label": "Customer-support",
+      "icon": "tabler:fingerprint"
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "label": "Knowledge-sharing",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "label": "Schlüsselübergabe",
+      "icon": "tabler:sparkles"
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "label": "Wiederverwendung",
+      "icon": "tabler:lock"
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "label": "Zusammenarbeit",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "label": "Responsibility",
+      "icon": "tabler:mail"
+    }
+  ]
+}

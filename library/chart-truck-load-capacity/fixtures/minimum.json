@@ -1,0 +1,23 @@
+{
+  "unit": "t",
+  "metrics": [
+    {
+      "title": "A",
+      "description": "A",
+      "capacity": 1,
+      "value": 0
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "capacity": 2,
+      "value": 1
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "capacity": 3,
+      "value": 2
+    }
+  ]
+}

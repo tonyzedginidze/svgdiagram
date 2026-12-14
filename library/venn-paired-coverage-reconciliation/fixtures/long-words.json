@@ -1,0 +1,28 @@
+{
+  "title": "Kundendienstportal nach Vertragsverlängerung",
+  "subtext": "Illustrative Kommunikationskanalzuordnung · one cohort across both snapshots",
+  "sets": [
+    {
+      "label": "Kundendienstportal"
+    },
+    {
+      "label": "Rahmenvertragswerte"
+    }
+  ],
+  "periods": [
+    {
+      "label": "Unterstützungsphase",
+      "firstOnly": 10,
+      "both": 900,
+      "secondOnly": 30,
+      "neither": 60
+    },
+    {
+      "label": "Konsolidierungsphase",
+      "firstOnly": 5,
+      "both": 950,
+      "secondOnly": 20,
+      "neither": 25
+    }
+  ]
+}

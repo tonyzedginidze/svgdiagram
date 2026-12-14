@@ -1,0 +1,17 @@
+{
+  "id": "map-team-hours-utc-overlap",
+  "title": "Team hours · located world map · shared UTC windows",
+  "description": "Located team markers share their keys with translated working hours. Exact UTC intersections show when every site is staffed.",
+  "usageNote": "Use for distributed teams, support offices, or coordination hubs with one supplied local working window and one UTC offset per site. Offsets are for the declared example, with date and daylight changes handled before input.",
+  "categories": [
+    "map",
+    "timeline"
+  ],
+  "sourceFile": "map-team-hours-utc-overlap.jsx",
+  "publication": {
+    "runId": "20261127T222307395Z-88b3a97e86f4",
+    "reviewId": "20261127T225030395Z-e62dfd4d5483",
+    "draftSha256": "0759507cebd0b009e4cd9b17978a1d487fc66bd63cf8178411f9a6f3c910daac",
+    "fontId": "inter"
+  }
+}

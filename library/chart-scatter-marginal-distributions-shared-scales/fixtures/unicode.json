@@ -1,0 +1,320 @@
+{
+  "title": "Zürich 1",
+  "subtext": "Łódź 1",
+  "xAxis": {
+    "label": "İzmir 1",
+    "unit": "Málaga 1"
+  },
+  "yAxis": {
+    "label": "Bogotá 1",
+    "unit": "São Paulo 2"
+  },
+  "groups": [
+    "Zürich 2",
+    "Łódź 2",
+    "İzmir 2",
+    "Málaga 2"
+  ],
+  "nodes": [
+    {
+      "x": 0,
+      "y": 0,
+      "group": "Zürich 2"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "group": "Łódź 2"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "group": "İzmir 2"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "group": "Málaga 2"
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "group": "Zürich 2"
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "group": "Łódź 2"
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "group": "İzmir 2"
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "group": "Málaga 2"
+    },
+    {
+      "x": 8,
+      "y": 2,
+      "group": "Zürich 2"
+    },
+    {
+      "x": 9,
+      "y": 0,
+      "group": "Łódź 2"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "group": "İzmir 2"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "group": "Málaga 2"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "group": "Zürich 2"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "group": "Łódź 2"
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "group": "İzmir 2"
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "group": "Málaga 2"
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "group": "Zürich 2"
+    },
+    {
+      "x": 7,
+      "y": 5,
+      "group": "Łódź 2"
+    },
+    {
+      "x": 8,
+      "y": 3,
+      "group": "İzmir 2"
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "group": "Málaga 2"
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "group": "Zürich 2"
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "group": "Łódź 2"
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "group": "İzmir 2"
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "group": "Málaga 2"
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "group": "Zürich 2"
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "group": "Łódź 2"
+    },
+    {
+      "x": 6,
+      "y": 8,
+      "group": "İzmir 2"
+    },
+    {
+      "x": 7,
+      "y": 6,
+      "group": "Málaga 2"
+    },
+    {
+      "x": 8,
+      "y": 7,
+      "group": "Zürich 2"
+    },
+    {
+      "x": 9,
+      "y": 8,
+      "group": "Łódź 2"
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "group": "İzmir 2"
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "group": "Málaga 2"
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "group": "Zürich 2"
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "group": "Łódź 2"
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "group": "İzmir 2"
+    },
+    {
+      "x": 5,
+      "y": 11,
+      "group": "Málaga 2"
+    },
+    {
+      "x": 6,
+      "y": 9,
+      "group": "Zürich 2"
+    },
+    {
+      "x": 7,
+      "y": 10,
+      "group": "Łódź 2"
+    },
+    {
+      "x": 8,
+      "y": 11,
+      "group": "İzmir 2"
+    },
+    {
+      "x": 9,
+      "y": 9,
+      "group": "Málaga 2"
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "group": "Zürich 2"
+    },
+    {
+      "x": 1,
+      "y": 14,
+      "group": "Łódź 2"
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "group": "İzmir 2"
+    },
+    {
+      "x": 3,
+      "y": 13,
+      "group": "Málaga 2"
+    },
+    {
+      "x": 4,
+      "y": 14,
+      "group": "Zürich 2"
+    },
+    {
+      "x": 5,
+      "y": 12,
+      "group": "Łódź 2"
+    },
+    {
+      "x": 6,
+      "y": 13,
+      "group": "İzmir 2"
+    },
+    {
+      "x": 7,
+      "y": 14,
+      "group": "Málaga 2"
+    },
+    {
+      "x": 8,
+      "y": 12,
+      "group": "Zürich 2"
+    },
+    {
+      "x": 9,
+      "y": 13,
+      "group": "Łódź 2"
+    },
+    {
+      "x": 0,
+      "y": 17,
+      "group": "İzmir 2"
+    },
+    {
+      "x": 1,
+      "y": 15,
+      "group": "Málaga 2"
+    },
+    {
+      "x": 2,
+      "y": 16,
+      "group": "Zürich 2"
+    },
+    {
+      "x": 3,
+      "y": 17,
+      "group": "Łódź 2"
+    },
+    {
+      "x": 4,
+      "y": 15,
+      "group": "İzmir 2"
+    },
+    {
+      "x": 5,
+      "y": 16,
+      "group": "Málaga 2"
+    },
+    {
+      "x": 6,
+      "y": 17,
+      "group": "Zürich 2"
+    },
+    {
+      "x": 7,
+      "y": 15,
+      "group": "Łódź 2"
+    },
+    {
+      "x": 8,
+      "y": 16,
+      "group": "İzmir 2"
+    },
+    {
+      "x": 9,
+      "y": 17,
+      "group": "Málaga 2"
+    }
+  ]
+}

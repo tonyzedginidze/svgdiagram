@@ -1,0 +1,17 @@
+{
+  "id": "finance-recurring-revenue-bridge",
+  "title": "Revenue bridge · opening balance to closing run rate",
+  "description": "Read signed drivers against a cumulative revenue scale, with the closing balance and net change derived from the ledger.",
+  "usageNote": "Use for an opening recurring-revenue balance and ordered, mutually exclusive movements over one period. All figures use the same currency and magnitude.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "finance-recurring-revenue-bridge.jsx",
+  "publication": {
+    "runId": "20261127T215136376Z-20b47aee1ba3",
+    "reviewId": "20261127T220935986Z-590b6f9df780",
+    "draftSha256": "a1fb64f564ece913d7b05341bbdf3ee92fe84f61b081c21807f2e882049f3cbd",
+    "fontId": "inter"
+  }
+}

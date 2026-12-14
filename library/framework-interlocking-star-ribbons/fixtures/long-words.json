@@ -1,0 +1,31 @@
+{
+  "title": "Kundenbeziehungsmanagement and Dienstleistungskoordination",
+  "center": "Dienstleistungskoordination/Plan",
+  "pillars": [
+    {
+      "title": "Ressourcenbedarfsplanung",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "title": "Vertragsänderungsprozess",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "title": "Wissensmanagement-Review",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "title": "Beschaffungsplanung/Plan",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "title": "Finanzberichterstattung",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "title": "Unternehmensarchitektur",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    }
+  ],
+  "subtext": "The Unternehmensarchitektur review also tracks quality-assurance/customer-relationship-management work"
+}

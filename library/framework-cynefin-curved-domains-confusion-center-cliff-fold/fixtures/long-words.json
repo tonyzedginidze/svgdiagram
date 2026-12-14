@@ -1,0 +1,60 @@
+{
+  "title": "Kundenbetreuungsstrategie",
+  "subtext": "Kundenbetreuungsstrategie",
+  "entries": [
+    {
+      "kind": "complex",
+      "points": [
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie"
+      ],
+      "label": "Complex conditions",
+      "description": "Probe, then sense and respond."
+    },
+    {
+      "kind": "complicated",
+      "points": [
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie"
+      ],
+      "label": "Complicated domain",
+      "description": "Sense, analyze, then respond."
+    },
+    {
+      "kind": "chaotic",
+      "points": [
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie"
+      ],
+      "label": "Chaotic conditions",
+      "description": "Act, then sense and respond."
+    },
+    {
+      "kind": "clear",
+      "points": [
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie"
+      ],
+      "label": "Clear environments",
+      "description": "Sense, categorize and respond."
+    },
+    {
+      "kind": "confusion",
+      "points": [
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie"
+      ],
+      "label": "Unclear conditions"
+    }
+  ],
+  "cliffLabel": "Collapse into chaotic work",
+  "unknownLabel": "Classification not given"
+}

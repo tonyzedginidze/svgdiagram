@@ -1,0 +1,18 @@
+{
+  "title": "Where fraud slips through our rule set",
+  "subtext": "Confirmed fraud cases last quarter against the rule set's known gaps",
+  "valueLabel": "Estimated annual exposure",
+  "prefix": "$",
+  "suffix": "k",
+  "countLabel": "Fraud cases",
+  "markValue": 1,
+  "caught": 46,
+  "gaps": [
+    { "label": "Card-not-present", "value": 420, "count": 7 },
+    { "label": "Account takeover", "value": 310, "count": 5 },
+    { "label": "Refund abuse", "value": 180, "count": 3 },
+    { "label": "Synthetic identities", "value": 260, "count": 4 },
+    { "label": "Promo stacking", "value": 90, "count": 2 },
+    { "label": "Gift card resale", "value": 140, "count": 3 }
+  ]
+}

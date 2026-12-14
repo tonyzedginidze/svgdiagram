@@ -1,0 +1,17 @@
+{
+  "suffix": "%",
+  "segments": [
+    {
+      "label": "Direct",
+      "value": 60
+    },
+    {
+      "label": "Partners",
+      "value": 39.9
+    },
+    {
+      "label": "Other supplied source",
+      "value": 0.1
+    }
+  ]
+}

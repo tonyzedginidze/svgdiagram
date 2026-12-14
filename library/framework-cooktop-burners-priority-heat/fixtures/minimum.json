@@ -1,0 +1,22 @@
+{
+  "frontLabel": "A",
+  "backLabel": "B",
+  "levelNames": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "initiatives": [
+    {
+      "name": "A",
+      "kind": "front",
+      "level": "A"
+    },
+    {
+      "name": "B",
+      "kind": "back",
+      "level": "B"
+    }
+  ]
+}

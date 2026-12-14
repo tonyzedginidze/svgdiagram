@@ -1,0 +1,50 @@
+{
+  "title": "Customer lifecycle growth loop",
+  "subtext": "Eight interlinked stages that turn first discovery into lasting retention and advocacy",
+  "hub": {
+    "icon": "tabler:trophy",
+    "label": "Customer Growth"
+  },
+  "stages": [
+    {
+      "icon": "tabler:search",
+      "title": "Attract",
+      "description": "Reach target buyers through helpful guides, partner channels and search discovery"
+    },
+    {
+      "icon": "tabler:bulb",
+      "title": "Engage",
+      "description": "Demonstrate core product value with interactive tours and tailored use-case proof"
+    },
+    {
+      "icon": "tabler:settings",
+      "title": "Convert",
+      "description": "Align commercial terms, security review and implementation scope to close cleanly"
+    },
+    {
+      "icon": "tabler:database",
+      "title": "Onboard",
+      "description": "Migrate workspaces, train key operators and confirm the first live milestone"
+    },
+    {
+      "icon": "tabler:eye",
+      "title": "Adopt",
+      "description": "Monitor daily workflows and coach teams so core features become weekly habits"
+    },
+    {
+      "icon": "tabler:target-arrow",
+      "title": "Expand",
+      "description": "Unlock adjacent teams and advanced capabilities as measurable outcomes grow"
+    },
+    {
+      "icon": "tabler:hourglass",
+      "title": "Renew",
+      "description": "Review realized value ahead of renewal to secure multi-year commitment"
+    },
+    {
+      "icon": "tabler:speakerphone",
+      "title": "Advocate",
+      "description": "Capture customer stories and referrals that feed fresh demand back into the loop"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "title": "Illustrative example",
+  "sides": [
+    {
+      "name": "Northern Shipping Office"
+    },
+    {
+      "name": "Southern Shipping Office"
+    }
+  ],
+  "remainingLabel": "Still managed by each office",
+  "rows": [
+    {
+      "left": {
+        "label": "Phone calls about deliveries"
+      },
+      "right": {
+        "label": "Carrier delivery query inbox"
+      },
+      "checked": true
+    },
+    {
+      "left": {
+        "label": "Local freight tracking board"
+      },
+      "right": {
+        "label": "Regional load tracking board"
+      },
+      "checked": true
+    },
+    {
+      "left": {
+        "label": "Returns from local customers"
+      },
+      "right": {
+        "label": "Return requests from dealers"
+      },
+      "checked": true
+    },
+    {
+      "left": {
+        "label": "Inbound loads booking system"
+      },
+      "right": {
+        "label": "Shipment reservation service"
+      },
+      "checked": true
+    },
+    {
+      "left": {
+        "label": "Customer delivery milestones"
+      },
+      "right": {
+        "label": "Local shipment status alerts"
+      },
+      "checked": true
+    },
+    {
+      "left": {
+        "label": "Driver shift requests online"
+      },
+      "right": {
+        "label": "Courier rota request mailbox"
+      },
+      "checked": false
+    },
+    {
+      "left": {
+        "label": "Warehouse supplier contracts"
+      },
+      "right": {
+        "label": "Regional transport contracts"
+      },
+      "checked": false
+    },
+    {
+      "left": {
+        "label": "Cross-border customs filings"
+      },
+      "right": {
+        "label": "Inbound cargo duty documents"
+      },
+      "checked": false
+    }
+  ]
+}

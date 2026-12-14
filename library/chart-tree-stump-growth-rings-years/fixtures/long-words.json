@@ -1,0 +1,50 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "rings": [
+    {
+      "year": "2015",
+      "value": 120
+    },
+    {
+      "year": "2016",
+      "value": 260
+    },
+    {
+      "year": "2017",
+      "value": 410,
+      "description": "Verantwortungsübergabe"
+    },
+    {
+      "year": "2018",
+      "value": 380
+    },
+    {
+      "year": "2019",
+      "value": 520
+    },
+    {
+      "year": "2020",
+      "value": 190,
+      "description": "Geschäftsprozessevaluierung"
+    },
+    {
+      "year": "2021",
+      "value": 610
+    },
+    {
+      "year": "2022",
+      "value": 450
+    },
+    {
+      "year": "2023",
+      "value": 240,
+      "description": "Dienstleistungsentwicklung"
+    },
+    {
+      "year": "2024",
+      "value": 530
+    }
+  ],
+  "valueLabel": "Markterschließungsstrategie"
+}

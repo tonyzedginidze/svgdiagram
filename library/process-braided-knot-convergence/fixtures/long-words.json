@@ -1,0 +1,38 @@
+{
+  "title": "Plattformmigration und Produktverantwortung",
+  "subtext": "Ein Beispiel für Schnittstellenkompatibilität und organisationsübergreifende Verantwortlichkeiten",
+  "inputs": [
+    {
+      "title": "Anforderungsanalyse",
+      "description": "Schnittstellenkompatibilität dokumentieren",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "Informationsschutz",
+      "description": "Schnittstellenkompatibilität dokumentieren",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Vertragsverhandlung",
+      "description": "Schnittstellenkompatibilität dokumentieren",
+      "icon": "tabler:receipt"
+    }
+  ],
+  "outputs": [
+    {
+      "title": "Integrationsprüfung",
+      "description": "Kundenserviceverantwortung dokumentieren",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Datenübertragung",
+      "description": "Kundenserviceverantwortung dokumentieren",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Plattformumstellung",
+      "description": "Kundenserviceverantwortung dokumentieren",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

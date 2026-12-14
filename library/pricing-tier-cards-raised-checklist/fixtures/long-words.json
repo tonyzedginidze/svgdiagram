@@ -1,0 +1,31 @@
+{
+  "title": "Datenschutzsoftware für Unternehmen",
+  "subtext": "Datenschutzfolgenabschätzung und Zugriffsberechtigungsverwaltung",
+  "tiers": [
+    {
+      "name": "Datenbankverwaltung",
+      "description": "Datenschutzfolgenabschätzung für Softwareentwicklungsprozesse",
+      "price": "CHF 99999.00",
+      "period": "pro Geschäftsjahr",
+      "features": [
+        "Softwareentwicklungsprozessdokumentation",
+        "https://example.com/datenschutzverwaltung"
+      ],
+      "cta": "Vertragsbedingungen"
+    },
+    {
+      "name": "Zugriffsberechtigung",
+      "description": "Rechtsschutzversicherungsgesellschaften",
+      "price": "Custom",
+      "features": [
+        "Zugriffsberechtigungsverwaltung",
+        "Datenschutzfolgenabschätzung"
+      ],
+      "cta": "Kontakt aufnehmen"
+    }
+  ],
+  "highlight": {
+    "tier": 1,
+    "label": "Empfehlung"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Illustrative values with full decimal precision",
+  "subtext": "Fictional reporting averages; each supplied value retains its own precision",
+  "beforeLabel": "North America",
+  "afterLabel": "Europe",
+  "changes": [
+    {
+      "aspect": "Demo requests",
+      "before": 18.27160477382716,
+      "after": 11.851851745185185
+    },
+    {
+      "aspect": "Partner deals",
+      "before": 7.654320918765432,
+      "after": 14.56790110345679
+    },
+    {
+      "aspect": "Outbound calls",
+      "before": 10.740740644074075,
+      "after": 9.13580238691358
+    },
+    {
+      "aspect": "Events",
+      "before": 5.061728349506173,
+      "after": 6.543209817654321
+    },
+    {
+      "aspect": "Trial sign-ups",
+      "before": 15.555555415555556,
+      "after": 10.987654222098765
+    }
+  ]
+}

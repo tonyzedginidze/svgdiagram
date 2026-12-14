@@ -1,0 +1,34 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "hurdles": [
+    {
+      "title": "Betriebsplanung",
+      "description": "Betriebsplanung/Betriebsplanung",
+      "value": 6
+    },
+    {
+      "title": "Qualitätskontrolle",
+      "description": "Qualitätskontrolle/Qualitätskontrolle",
+      "value": 9
+    },
+    {
+      "title": "Anwendungsanalyse",
+      "description": "Anwendungsanalyse/Anwendungsanalyse",
+      "value": 4
+    },
+    {
+      "title": "Kundenbetreuung",
+      "description": "Kundenbetreuung/Kundenbetreuung",
+      "value": 7
+    },
+    {
+      "title": "Zugriffsplanung",
+      "description": "Zugriffsplanung/Zugriffsplanung",
+      "value": 3
+    }
+  ],
+  "scoreMax": 10,
+  "valueLabel": "Zugriffsplanung",
+  "goal": "Datenverarbeitung"
+}

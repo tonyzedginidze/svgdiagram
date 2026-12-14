@@ -1,0 +1,55 @@
+{
+  "title": "Loss-making accounts erode the profit previously accumulated from other clients.",
+  "subtext": "Illustrative customer ledger with profit and loss after service cost on a common basis for the current reporting period.",
+  "unit": "US dollars",
+  "rows": [
+    {
+      "label": "Albion Technical Services",
+      "value": 1000000000
+    },
+    {
+      "label": "Brightline Supply Company",
+      "value": 820000000
+    },
+    {
+      "label": "Cranfield Building Supply",
+      "value": 420000000
+    },
+    {
+      "label": "Davenport Logistics Group",
+      "value": 350000000
+    },
+    {
+      "label": "Eastborough Design Office",
+      "value": 250000000
+    },
+    {
+      "label": "Foxborough Contract Works",
+      "value": 185000000
+    },
+    {
+      "label": "Glenhaven Packaging Works",
+      "value": 110000000
+    },
+    {
+      "label": "Harbourhouse Design Group",
+      "value": 0
+    },
+    {
+      "label": "Inglewood Parts Warehouse",
+      "value": 0
+    },
+    {
+      "label": "Juniper Mechanical Supply",
+      "value": -170000000
+    },
+    {
+      "label": "Kingsport Plumbing Supply",
+      "value": -420000000
+    },
+    {
+      "label": "Lakefield Service Network",
+      "value": -1000000000
+    }
+  ]
+}

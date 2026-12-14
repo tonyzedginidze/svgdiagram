@@ -1,0 +1,30 @@
+{
+  "title": "Recovery from the $340M asset sale · for the teams in the current planning cycle",
+  "subtext": "Proceeds paid by seniority; each class is paid in full before the next receives anything · from the latest weekly report",
+  "sourceLabel": "Key sale proceeds projection",
+  "total": 1000000000000,
+  "unit": "Current uSD millions",
+  "buckets": [
+    {
+      "label": "Key administrative group",
+      "capacity": 1000000000000
+    },
+    {
+      "label": "Shared secured term loan",
+      "capacity": 500000000000
+    },
+    {
+      "label": "Key senior notes release",
+      "capacity": 333333333333
+    },
+    {
+      "label": "Local subordinated notes",
+      "capacity": 250000000000
+    },
+    {
+      "label": "Key administrative check",
+      "capacity": 200000000000
+    }
+  ],
+  "remainingLabel": "Key shareholders release"
+}

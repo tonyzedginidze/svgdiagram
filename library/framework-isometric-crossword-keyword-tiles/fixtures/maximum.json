@@ -1,0 +1,34 @@
+{
+  "title": "Leadership practices that support the development of customer operations teams",
+  "subtext": "The theme word crosses six related practices and numbers indicate where each clue connects to the central idea.",
+  "hub": {
+    "label": "Leadership",
+    "description": "Regional managers review demand and delivery constraints before the next release"
+  },
+  "satellites": [
+    {
+      "label": "Learning",
+      "description": "Listen to colleagues and improve habits based on what they say after each review"
+    },
+    {
+      "label": "Advising",
+      "description": "Regional managers review demand and delivery constraints before the next release"
+    },
+    {
+      "label": "Decisive",
+      "description": "Make timely decisions using evidence and review their effects after each review."
+    },
+    {
+      "label": "Feedback",
+      "description": "Explain what went well and agree on the change needed next in the quarterly plan"
+    },
+    {
+      "label": "Coaching",
+      "description": "Regional managers review demand and delivery constraints before the next release"
+    },
+    {
+      "label": "Strategy",
+      "description": "Regional managers review demand and delivery constraints before the next release"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "hub": {
+    "title": "A",
+    "description": "A",
+    "icon": "tabler:brain"
+  },
+  "stages": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:filter"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:sitemap"
+    },
+    {
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:activity"
+    }
+  ],
+  "foundation": {
+    "label": "A",
+    "title": "A",
+    "components": [
+      {
+        "label": "A",
+        "icon": "tabler:cpu"
+      },
+      {
+        "label": "B",
+        "icon": "tabler:cloud"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Illustrative planning record",
+  "subtext": "The labels and values are fictional.",
+  "need": "Werkstattterminplanung",
+  "nodes": [
+    {
+      "label": "Werkstattterminplanung",
+      "x": 55,
+      "y": 91
+    },
+    {
+      "label": "Zuständigkeitsübersicht",
+      "x": 17,
+      "y": 64
+    },
+    {
+      "label": "Auftragsverfolgungsportal",
+      "x": 56,
+      "y": 55
+    },
+    {
+      "label": "Lagerbestandsverwaltung",
+      "x": 87,
+      "y": 18
+    }
+  ],
+  "edges": [
+    {
+      "from": "Werkstattterminplanung",
+      "to": "Zuständigkeitsübersicht"
+    },
+    {
+      "from": "Werkstattterminplanung",
+      "to": "Auftragsverfolgungsportal"
+    },
+    {
+      "from": "Auftragsverfolgungsportal",
+      "to": "Lagerbestandsverwaltung"
+    }
+  ]
+}

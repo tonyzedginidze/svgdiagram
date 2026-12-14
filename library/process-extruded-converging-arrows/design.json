@@ -1,0 +1,17 @@
+{
+  "id": "process-extruded-converging-arrows",
+  "title": "Process · radially fanned 3D extruded arrows · vertical spine · aligned detail cards",
+  "description": "Three to five thick, rounded 3D extruded arrows fanning radially from the left and converging toward a shared vertical spine, each with a lit top face carrying an icon, a seamless vertical extruded thickness wall, and an aligned detail card linked across the spine.",
+  "usageNote": "Suits 3–5 parallel inputs, drivers, levers, or criteria that converge toward a single focal outcome or decision: retention drivers, revenue inputs, risk factors, evaluation criteria, and multi-channel acquisition streams. Not for sequential step-by-step timelines, hierarchies, or quantitative proportions.",
+  "categories": [
+    "process",
+    "framework"
+  ],
+  "sourceFile": "process-extruded-converging-arrows.jsx",
+  "publication": {
+    "runId": "20261201T211505205Z-789d18f55116",
+    "reviewId": "20261201T212135795Z-83fcc387c9f1",
+    "draftSha256": "a5dbefe0b70d3527d39606f7b02990a3ade3691b41768134e30771e79e3b69ec",
+    "fontId": "inter"
+  }
+}

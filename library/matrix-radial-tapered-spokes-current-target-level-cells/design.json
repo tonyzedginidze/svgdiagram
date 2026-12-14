@@ -1,0 +1,17 @@
+{
+  "id": "matrix-radial-tapered-spokes-current-target-level-cells",
+  "title": "Matrix · radial tapered spokes · current and target level cells",
+  "description": "Six separated tapered spokes share five numbered ordinal positions. Exactly one filled current cell and one dashed target outline belong to each spoke; the complete level key remains below the figure.",
+  "usageNote": "Capability readiness, venue assessment or curriculum evaluation using one supplied ordered scale. Categories are ordinal, not measured distances; unselected cells imply no completed prerequisites. Every row needs an explicit current and target level.",
+  "categories": [
+    "matrix",
+    "comparison"
+  ],
+  "sourceFile": "matrix-radial-tapered-spokes-current-target-level-cells.jsx",
+  "publication": {
+    "runId": "20261101T113643675Z-bf84e20d55aa",
+    "reviewId": "20261101T114319388Z-8877c14ec02e",
+    "draftSha256": "215aad94353f813bee5be2a2eddc04c82e04eea7c5a17f78035bab9e1b64b1ca",
+    "fontId": "inter"
+  }
+}

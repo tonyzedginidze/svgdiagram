@@ -1,0 +1,46 @@
+{
+  "title": "Move research proposals from submission to an award",
+  "subtext": "Illustrative grant review · proposed requirements, not decisions",
+  "stages": [
+    {
+      "id": "proposal-eligibility",
+      "title": "Check eligibility of the bid",
+      "description": "Confirm that each submitted file meets all of the published rules"
+    },
+    {
+      "id": "peer-review-of-merit",
+      "title": "Peer review of all proposals",
+      "description": "Rate the scientific merit, feasibility and clarity of a work plan"
+    },
+    {
+      "id": "shortlist-interviews",
+      "title": "Interview shortlisted groups",
+      "description": "Test the delivery plan, the team's capacity and the cost estimate"
+    },
+    {
+      "id": "award-and-conditions",
+      "title": "Award and set the conditions",
+      "description": "Confirm the award, the reporting duties and the first instalments"
+    }
+  ],
+  "edges": [
+    {
+      "from": "proposal-eligibility",
+      "to": "peer-review-of-merit",
+      "label": "Does every proposal meet all of the entry rules?",
+      "description": "A complete file with every reference letter and the signed ethics form"
+    },
+    {
+      "from": "peer-review-of-merit",
+      "to": "shortlist-interviews",
+      "label": "Is the science strong enough to go to the panel?",
+      "description": "A panel score above the published threshold on each of the merit areas"
+    },
+    {
+      "from": "shortlist-interviews",
+      "to": "award-and-conditions",
+      "label": "Can this team deliver the work with this budget?",
+      "description": "A delivery plan the panel accepts, with named leads for each work area"
+    }
+  ]
+}

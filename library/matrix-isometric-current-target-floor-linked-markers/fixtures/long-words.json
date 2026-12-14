@@ -1,0 +1,52 @@
+{
+  "xAxis": {
+    "label": "Dienstleistungsqualität",
+    "unit": "Punkteskala"
+  },
+  "yAxis": {
+    "label": "Kundenorientierung",
+    "unit": "Punkteskala"
+  },
+  "xSplit": 50,
+  "ySplit": 50,
+  "quadrants": [
+    "Anforderungsermittlung",
+    "Dienstleistungsplanung",
+    "Qualifikationsprüfung",
+    "Entwicklungsreihenfolge"
+  ],
+  "currentLabel": "Ausgangsposition",
+  "targetLabel": "Zielvorstellung",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Dienstleistungsentwicklung",
+      "x": 25,
+      "y": 72,
+      "destination": {
+        "x": 70,
+        "y": 80
+      }
+    },
+    {
+      "id": "B",
+      "label": "Veranstaltungskoordination",
+      "x": 24,
+      "y": 24,
+      "destination": {
+        "x": 64,
+        "y": 38
+      }
+    },
+    {
+      "id": "C",
+      "label": "Weiterbildungsorganisation",
+      "x": 85,
+      "y": 20,
+      "destination": {
+        "x": 82,
+        "y": 64
+      }
+    }
+  ]
+}

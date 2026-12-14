@@ -1,0 +1,34 @@
+{
+  "levels": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:award"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "E",
+      "description": "F",
+      "icon": "tabler:plug"
+    },
+    {
+      "label": "G",
+      "description": "H",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "I",
+      "description": "J",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "K",
+      "description": "L",
+      "icon": "tabler:users"
+    }
+  ]
+}

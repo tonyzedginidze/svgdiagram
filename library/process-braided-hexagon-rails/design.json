@@ -1,0 +1,17 @@
+{
+  "id": "process-braided-hexagon-rails",
+  "title": "Process · braided hexagon rails · alternating over-under weave · flanking callouts",
+  "description": "Two continuous rounded-corner zigzag rails braiding over and under each other in true alternating depth around 3–6 flat-top rounded hexagon step tiles (with flat vertical bookend edges on the first and last tiles). Each tile carries a progressive tonal fill, icon, step numeral, and short phase label, while circular anchor markers on the alternating top and bottom rail crests connect via vertical stems to bordered callout cards.",
+  "usageNote": "Suits linear 3–6 step processes, delivery pipelines, implementation phases, and onboarding sequences where progressive buildup and alternating callout rhythm keep dense stage details easy to scan: product delivery, customer onboarding, audit workflows, or M&A integration. Not for branching decisions, cycles, or quantitative charts.",
+  "categories": [
+    "process",
+    "timeline"
+  ],
+  "sourceFile": "process-braided-hexagon-rails.jsx",
+  "publication": {
+    "runId": "20261205T165838697Z-5390da416eff",
+    "reviewId": "20261205T173338894Z-dd4c7ed15c0c",
+    "draftSha256": "0c1d45d00e281bc78c49521a1ab5f712a0e10d86b16a392c6d88d6f46f8fc38b",
+    "fontId": "inter"
+  }
+}

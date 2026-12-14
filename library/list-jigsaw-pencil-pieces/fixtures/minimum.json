@@ -1,0 +1,19 @@
+{
+  "parts": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:alert-circle"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:flask"
+    }
+  ]
+}

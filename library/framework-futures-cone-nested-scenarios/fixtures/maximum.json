@@ -1,0 +1,32 @@
+{
+  "title": "Scenario ranges for the regional grocery network across the planning period",
+  "subtext": "The cone places each future scenario in the range of outcomes it represents and identifies the preferred scenario.",
+  "start": "Present delivery outlook",
+  "end": "End of the planning term",
+  "scenarios": [
+    {
+      "title": "Projected implementation",
+      "description": "Regional managers review demand and delivery constraints before the next release"
+    },
+    {
+      "title": "Local probable portfolio",
+      "description": "Quick delivery becomes the norm in every city we serve during the spring rollout"
+    },
+    {
+      "title": "Plausible implementation",
+      "description": "A rival chain consolidates the market and squeezes margins in the quarterly plan"
+    },
+    {
+      "title": "Local possible portfolio",
+      "description": "Autonomous delivery removes the need for most local stores in the quarterly plan"
+    },
+    {
+      "title": "Unexpected consolidation",
+      "description": "Regional managers review demand and delivery constraints before the next release"
+    }
+  ],
+  "preferred": {
+    "title": "Preferred implementation",
+    "description": "Stores double as pickup hubs and own same-day delivery locally after each review"
+  }
+}

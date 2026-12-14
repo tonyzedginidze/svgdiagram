@@ -1,0 +1,225 @@
+{
+  "title": "ERP migration risk assessment",
+  "subtext": "Fictional programme \u00b7 inherent ratings and expected position after mitigation",
+  "yAxis": {
+    "label": "Likelihood",
+    "levelNames": [
+      "Rare",
+      "Unlikely",
+      "Possible",
+      "Likely",
+      "Almost certain"
+    ]
+  },
+  "xAxis": {
+    "label": "Impact",
+    "levelNames": [
+      "Minor",
+      "Moderate",
+      "Significant",
+      "Major",
+      "Severe"
+    ]
+  },
+  "levelNames": [
+    "Low",
+    "Medium",
+    "High",
+    "Critical"
+  ],
+  "cells": [
+    {
+      "row": "Rare",
+      "column": "Minor",
+      "level": "Low"
+    },
+    {
+      "row": "Rare",
+      "column": "Moderate",
+      "level": "Low"
+    },
+    {
+      "row": "Rare",
+      "column": "Significant",
+      "level": "Low"
+    },
+    {
+      "row": "Rare",
+      "column": "Major",
+      "level": "Low"
+    },
+    {
+      "row": "Rare",
+      "column": "Severe",
+      "level": "Medium"
+    },
+    {
+      "row": "Unlikely",
+      "column": "Minor",
+      "level": "Low"
+    },
+    {
+      "row": "Unlikely",
+      "column": "Moderate",
+      "level": "Low"
+    },
+    {
+      "row": "Unlikely",
+      "column": "Significant",
+      "level": "Medium"
+    },
+    {
+      "row": "Unlikely",
+      "column": "Major",
+      "level": "Medium"
+    },
+    {
+      "row": "Unlikely",
+      "column": "Severe",
+      "level": "High"
+    },
+    {
+      "row": "Possible",
+      "column": "Minor",
+      "level": "Low"
+    },
+    {
+      "row": "Possible",
+      "column": "Moderate",
+      "level": "Medium"
+    },
+    {
+      "row": "Possible",
+      "column": "Significant",
+      "level": "Medium"
+    },
+    {
+      "row": "Possible",
+      "column": "Major",
+      "level": "High"
+    },
+    {
+      "row": "Possible",
+      "column": "Severe",
+      "level": "High"
+    },
+    {
+      "row": "Likely",
+      "column": "Minor",
+      "level": "Low"
+    },
+    {
+      "row": "Likely",
+      "column": "Moderate",
+      "level": "Medium"
+    },
+    {
+      "row": "Likely",
+      "column": "Significant",
+      "level": "High"
+    },
+    {
+      "row": "Likely",
+      "column": "Major",
+      "level": "High"
+    },
+    {
+      "row": "Likely",
+      "column": "Severe",
+      "level": "Critical"
+    },
+    {
+      "row": "Almost certain",
+      "column": "Minor",
+      "level": "Medium"
+    },
+    {
+      "row": "Almost certain",
+      "column": "Moderate",
+      "level": "High"
+    },
+    {
+      "row": "Almost certain",
+      "column": "Significant",
+      "level": "High"
+    },
+    {
+      "row": "Almost certain",
+      "column": "Major",
+      "level": "Critical"
+    },
+    {
+      "row": "Almost certain",
+      "column": "Severe",
+      "level": "Critical"
+    }
+  ],
+  "entries": [
+    {
+      "id": "R1",
+      "label": "Data migration defects at cutover",
+      "row": "Likely",
+      "column": "Major",
+      "residual": {
+        "row": "Possible",
+        "column": "Moderate"
+      }
+    },
+    {
+      "id": "R2",
+      "label": "Key users unavailable for testing",
+      "row": "Likely",
+      "column": "Significant",
+      "residual": {
+        "row": "Unlikely",
+        "column": "Significant"
+      }
+    },
+    {
+      "id": "R3",
+      "label": "Custom integrations deliver late",
+      "row": "Possible",
+      "column": "Major"
+    },
+    {
+      "id": "R4",
+      "label": "Cutover window overruns",
+      "row": "Possible",
+      "column": "Severe",
+      "residual": {
+        "row": "Unlikely",
+        "column": "Severe"
+      }
+    },
+    {
+      "id": "R5",
+      "label": "Vendor consultant turnover",
+      "row": "Unlikely",
+      "column": "Moderate"
+    },
+    {
+      "id": "R6",
+      "label": "Licence costs exceed budget",
+      "row": "Almost certain",
+      "column": "Minor"
+    },
+    {
+      "id": "R7",
+      "label": "Finance team resists new workflows",
+      "row": "Almost certain",
+      "column": "Moderate",
+      "residual": {
+        "row": "Likely",
+        "column": "Minor"
+      }
+    },
+    {
+      "id": "R8",
+      "label": "Role permissions misconfigured",
+      "row": "Rare",
+      "column": "Major"
+    }
+  ],
+  "currentLabel": "Current",
+  "targetLabel": "After mitigation"
+}

@@ -1,0 +1,21 @@
+{
+  "unit": "a",
+  "stages": [
+    {
+      "title": "T",
+      "count": 1
+    },
+    {
+      "title": "A",
+      "count": 1
+    },
+    {
+      "title": "I",
+      "count": 1
+    },
+    {
+      "title": "R",
+      "count": 1
+    }
+  ]
+}

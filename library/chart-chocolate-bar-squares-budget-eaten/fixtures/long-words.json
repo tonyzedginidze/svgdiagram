@@ -1,0 +1,28 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "prefix": "$",
+  "suffix": "k",
+  "wholeLabel": "Datenschnittstellenprüfung",
+  "total": 360,
+  "unitValue": 10,
+  "remainingLabel": "Vergleichsrechnung",
+  "segments": [
+    {
+      "label": "Kontenabstimmung",
+      "value": 90
+    },
+    {
+      "label": "Vorhersagemodell",
+      "value": 50
+    },
+    {
+      "label": "Vertriebsgebiet",
+      "value": 40
+    },
+    {
+      "label": "Laufzeitprüfung",
+      "value": 20
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "How higher interest rates cool inflation",
+  "nodes": [
+    { "id": "bank", "label": "Central bank" },
+    { "id": "rates", "label": "Interest rates" },
+    { "id": "borrowing", "label": "Borrowing costs" },
+    { "id": "spending", "label": "Household spending" },
+    { "id": "investment", "label": "Business investment" },
+    { "id": "demand", "label": "Total demand" },
+    { "id": "prices", "label": "Price rises" },
+    { "id": "inflation", "label": "Inflation" }
+  ],
+  "edges": [
+    { "from": "bank", "to": "rates", "label": "raises" },
+    { "from": "rates", "to": "borrowing", "label": "lift" },
+    { "from": "borrowing", "to": "spending", "label": "curb" },
+    { "from": "borrowing", "to": "investment", "label": "delay" },
+    { "from": "spending", "to": "demand", "label": "lowers" },
+    { "from": "investment", "to": "demand", "label": "lowers" },
+    { "from": "demand", "to": "prices", "label": "eases" },
+    { "from": "prices", "to": "inflation", "label": "slow" },
+    { "from": "inflation", "to": "bank", "label": "guides" }
+  ]
+}

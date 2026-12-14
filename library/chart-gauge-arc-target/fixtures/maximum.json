@@ -1,0 +1,12 @@
+{
+  "title": "Stable service delivery supports teams with clear source data and shared reviews",
+  "subtext": "Stable service delivery supports teams with clear source data and shared review for customer planning and team capacity.",
+  "start": -20,
+  "end": 100,
+  "value": 60,
+  "target": 80,
+  "label": "Operational review readiness",
+  "targetLabel": "Shared data data",
+  "prefix": "USD",
+  "suffix": "net receipts"
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "stages": [
+    {
+      "title": "Geschäftsleitungssitzung",
+      "description": "Datenschnittstellendokumentation/Fachprüfung"
+    },
+    {
+      "title": "Anwendungsbereitstellung",
+      "description": "Verkaufsgesprächsdokumentation/Fachprüfung"
+    },
+    {
+      "title": "Rückmeldungsverarbeitung",
+      "description": "Wiederherstellungsstrategie/Fachprüfung"
+    },
+    {
+      "title": "Bestandskundenbetreuung",
+      "description": "Arbeitsablaufdokumentation/Fachprüfung"
+    },
+    {
+      "title": "Wiederanlaufüberprüfung",
+      "description": "Vertragsfreigabeverfahren/Fachprüfung"
+    }
+  ],
+  "focus": "Bestandskundenbetreuung",
+  "failure": "Datenschnittstellendokumentation/Fachprüfung"
+}

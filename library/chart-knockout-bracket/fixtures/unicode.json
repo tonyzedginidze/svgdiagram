@@ -1,0 +1,123 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "entrants": [
+    {
+      "name": "Zürich"
+    },
+    {
+      "name": "Łódź"
+    },
+    {
+      "name": "İzmir"
+    },
+    {
+      "name": "Malmö"
+    },
+    {
+      "name": "Genève"
+    },
+    {
+      "name": "Tromsø"
+    },
+    {
+      "name": "A Coruña"
+    },
+    {
+      "name": "Kraków"
+    },
+    {
+      "name": "Šiauliai"
+    },
+    {
+      "name": "Évora"
+    },
+    {
+      "name": "Pécs"
+    },
+    {
+      "name": "Gdańsk"
+    },
+    {
+      "name": "München"
+    },
+    {
+      "name": "Liège"
+    },
+    {
+      "name": "Córdoba"
+    },
+    {
+      "name": "Bogotá"
+    }
+  ],
+  "matches": [
+    {
+      "winner": "Zürich",
+      "matchScores": { "winnerScore": "Zürich", "loserScore": "Łódź" }
+    },
+    {
+      "winner": "İzmir",
+      "matchScores": { "winnerScore": "İzmir", "loserScore": "Malmö" }
+    },
+    {
+      "winner": "Tromsø",
+      "matchScores": { "winnerScore": "Genève", "loserScore": "Tromsø" }
+    },
+    {
+      "winner": "A Coruña",
+      "matchScores": { "winnerScore": "A Coruña", "loserScore": "Kraków" }
+    },
+    {
+      "winner": "Šiauliai",
+      "matchScores": { "winnerScore": "Šiauliai", "loserScore": "Évora" }
+    },
+    {
+      "winner": "Gdańsk",
+      "matchScores": { "winnerScore": "Pécs", "loserScore": "Gdańsk" }
+    },
+    {
+      "winner": "Liège",
+      "matchScores": { "winnerScore": "München", "loserScore": "Liège" }
+    },
+    {
+      "winner": "Bogotá",
+      "matchScores": { "winnerScore": "Córdoba", "loserScore": "Bogotá" }
+    },
+    {
+      "winner": "Zürich",
+      "matchScores": { "winnerScore": "Québec", "loserScore": "Á" }
+    },
+    {
+      "winner": "A Coruña",
+      "matchScores": { "winnerScore": "Örebro", "loserScore": "Västerås" }
+    },
+    {
+      "winner": "Šiauliai",
+      "matchScores": { "winnerScore": "Bragança", "loserScore": "Ó" }
+    },
+    {
+      "winner": "Liège",
+      "matchScores": { "winnerScore": "Yverdon", "loserScore": "Nîmes" }
+    },
+    {
+      "winner": "A Coruña",
+      "matchScores": { "winnerScore": "Ålesund", "loserScore": "Võru" }
+    },
+    {
+      "winner": "Šiauliai",
+      "matchScores": { "winnerScore": "Jūrmala", "loserScore": "Å" }
+    },
+    {
+      "winner": "Šiauliai",
+      "matchScores": { "winnerScore": "Brașov", "loserScore": "Szczecin" }
+    }
+  ],
+  "roundLabels": [
+    "Zürich",
+    "Łódź",
+    "İzmir",
+    "Malmö"
+  ],
+  "championLabel": "Genève"
+}

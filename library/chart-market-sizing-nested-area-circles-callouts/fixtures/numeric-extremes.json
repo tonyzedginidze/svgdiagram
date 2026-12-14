@@ -1,0 +1,8 @@
+{
+  "valueLabel": "Addressable devices",
+  "layers": [
+    { "label": "All devices", "value": 3.2e21 },
+    { "label": "Connected", "value": 3.199e21 },
+    { "label": "Ours", "value": 2.5e15 }
+  ]
+}

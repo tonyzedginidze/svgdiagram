@@ -1,0 +1,17 @@
+{
+  "id": "chart-ice-sheet-margin-load-cracks",
+  "title": "Margin against load · ice sheet in cross-section · ice thickness per margin · load height per exposure · cracks where load exceeds margin · side ruler",
+  "description": "One continuous projected sheet of ice over dark water, cut open at the front so its thickness reads against a ruler. Three to seven segments each have ice exactly as thick as their margin and carry a solid load block exactly as tall as their exposure on the same scale. Where the exposure exceeds the margin, the segment breaks into two plates tilted into the water, cracks radiate from the load and run down the cut face, and the load settles into the break. Labels above each segment give the name, both values and the derived status, holding with spare headroom or cracking by the excess.",
+  "usageNote": "Use to show buffers against the pressure on them, \"skating on thin ice\": debt covenant headroom against a downside case, capacity headroom against peak demand, compliance buffers against expected findings, budget contingency against known risks. Margin and exposure share one unit and scale. Not for values on different units, parts of a total, trends over time or scores without a margin.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-ice-sheet-margin-load-cracks.jsx",
+  "publication": {
+    "runId": "20261210T202619464Z-595fe29d86bd",
+    "reviewId": "20261210T202917247Z-cfc0a2cdf48b",
+    "draftSha256": "c52372d7b5ee8f7bbe6ea4d8136d0433d4570c9b6f254625235f3051708df088",
+    "fontId": "inter"
+  }
+}

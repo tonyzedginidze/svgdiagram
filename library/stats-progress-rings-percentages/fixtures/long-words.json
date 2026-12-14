@@ -1,0 +1,15 @@
+{
+  "title": "Fortschritt der Sicherheitsprüfung",
+  "metrics": [
+    {
+      "value": 37,
+      "title": "Zugriffsberechtigungen",
+      "description": "Berechtigungsverwaltung geprüft"
+    },
+    {
+      "value": 73,
+      "title": "Datensicherungsverfahren",
+      "description": "Wiederherstellungsübungen abgeschlossen"
+    }
+  ]
+}

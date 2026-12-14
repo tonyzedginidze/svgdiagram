@@ -1,0 +1,38 @@
+{
+  "title": "Build the proposal from the right inputs",
+  "subtext": "Proposed development flow",
+  "stages": [
+    {
+      "id": "need",
+      "title": "Clarify the need",
+      "description": "A shared problem worth solving."
+    },
+    {
+      "id": "approach",
+      "title": "Shape the approach",
+      "description": "A feasible way to deliver useful help."
+    },
+    {
+      "id": "plan",
+      "title": "Make the plan",
+      "description": "An owned, practical next step."
+    }
+  ],
+  "inputs": [
+    {
+      "stage": "need",
+      "label": "Customer context",
+      "description": "The people, situation and useful outcomes."
+    },
+    {
+      "stage": "approach",
+      "label": "Delivery expertise",
+      "description": "Practical knowledge of what could work."
+    },
+    {
+      "stage": "plan",
+      "label": "Operating constraints",
+      "description": "The people, timing and resources available."
+    }
+  ]
+}

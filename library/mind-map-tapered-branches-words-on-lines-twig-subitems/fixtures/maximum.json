@@ -1,0 +1,67 @@
+{
+  "title": "How regional teams plan customer service across a growing international business",
+  "subtext": "Illustrative planning data shows how teams coordinate delivery, review performance, and share services across the region",
+  "topic": "Enterprise infrastructure transformation",
+  "branches": [
+    {
+      "label": "Regional customer operations",
+      "icon": "tabler:users",
+      "points": [
+        "Global infrastructure transformation",
+        "Annual infrastructure transformation",
+        "Shared infrastructure transformation",
+        "Strategic development transformation"
+      ]
+    },
+    {
+      "label": "Global operations management",
+      "icon": "tabler:code",
+      "points": [
+        "Strategic infrastructure development",
+        "Technical development transformation",
+        "Technical infrastructure development",
+        "Community development transformation"
+      ]
+    },
+    {
+      "label": "Global onboarding operations",
+      "icon": "tabler:palette",
+      "points": [
+        "Community infrastructure development",
+        "Enterprise operations transformation",
+        "Enterprise onboarding transformation",
+        "Enterprise infrastructure operations"
+      ]
+    },
+    {
+      "label": "Global onboarding management",
+      "icon": "tabler:chart-bar",
+      "points": [
+        "Enterprise infrastructure management",
+        "International support transformation",
+        "International service transformation",
+        "International product transformation"
+      ]
+    },
+    {
+      "label": "Global infrastructure groups",
+      "icon": "tabler:speakerphone",
+      "points": [
+        "International operations development",
+        "International onboarding development",
+        "International development operations",
+        "International development management"
+      ]
+    },
+    {
+      "label": "Global infrastructure office",
+      "icon": "tabler:shield-check",
+      "points": [
+        "International infrastructure offices",
+        "International infrastructure reviews",
+        "International infrastructure program",
+        "International infrastructure network"
+      ]
+    }
+  ]
+}

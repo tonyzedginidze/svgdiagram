@@ -1,0 +1,31 @@
+{
+  "title": "An in-house build and a hosted platform weighed for one shared customer workflow",
+  "subtext": "Illustrative delivery trade-offs, with operational responsibility and integration effort recorded for both alternatives.",
+  "center": "Shared service buying choice",
+  "left": {
+    "icon": "tabler:tools",
+    "callouts": [
+      {
+        "title": "Full control of roadmap and data",
+        "description": "Retain control of the product roadmap and manage customer records inside our own managed hosting environment"
+      },
+      {
+        "title": "In-house support and maintenance",
+        "description": "Assign a named team to maintain the service and respond to unexpected security and service reliability risks"
+      }
+    ]
+  },
+  "right": {
+    "icon": "tabler:cloud",
+    "callouts": [
+      {
+        "title": "Quick launch with tested service",
+        "description": "Use a proven service and let the vendor manage common security checks, operational updates and user support."
+      },
+      {
+        "title": "Dependence on a vendor’s systems",
+        "description": "The vendor controls the pricing and the availability of integration APIs across participating customer teams"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Six pillars of customer-led growth",
+  "center": "Customer-led growth",
+  "pillars": [
+    { "title": "Customer insight", "description": "Interview active and lapsed buyers every quarter" },
+    { "title": "Focused product", "description": "Ship fewer features that solve proven problems" },
+    { "title": "Clear pricing", "description": "Simple plans that grow with each account" },
+    { "title": "Service quality", "description": "Resolve most requests on the first contact" },
+    { "title": "Partner reach", "description": "Co-sell with resellers in priority regions" },
+    { "title": "Shared data", "description": "One customer record across sales and support" }
+  ]
+}

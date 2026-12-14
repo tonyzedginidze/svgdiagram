@@ -1,0 +1,69 @@
+{
+  "title": "Internationalization-validation-pipeline",
+  "nodes": [
+    {
+      "id": "start",
+      "label": "Internationalization-requested",
+      "kind": "start"
+    },
+    {
+      "id": "validate",
+      "label": "Validate-schema/configuration",
+      "kind": "process"
+    },
+    {
+      "id": "valid",
+      "label": "Internationalization-ready?",
+      "kind": "decision"
+    },
+    {
+      "id": "rollback",
+      "label": "Restore-infrastructure/configuration",
+      "kind": "process"
+    },
+    {
+      "id": "failed",
+      "label": "Configuration-validation-failed",
+      "kind": "end"
+    },
+    {
+      "id": "apply",
+      "label": "Apply-production/cluster-configuration",
+      "kind": "process"
+    },
+    {
+      "id": "done",
+      "label": "Production-deployment-complete",
+      "kind": "end"
+    }
+  ],
+  "edges": [
+    {
+      "from": "start",
+      "to": "validate"
+    },
+    {
+      "from": "validate",
+      "to": "valid"
+    },
+    {
+      "from": "valid",
+      "to": "apply",
+      "label": "Schema-valid"
+    },
+    {
+      "from": "valid",
+      "to": "rollback",
+      "label": "Schema-invalid"
+    },
+    {
+      "from": "rollback",
+      "to": "failed"
+    },
+    {
+      "from": "apply",
+      "to": "done"
+    }
+  ],
+  "subtext": "packages/authentication/authorization"
+}

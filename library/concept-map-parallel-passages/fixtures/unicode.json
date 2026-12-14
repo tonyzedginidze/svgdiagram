@@ -1,0 +1,44 @@
+{
+  "title": "Proposition de rénovation à Montréal",
+  "subtext": "Chaque passage illustre une contribution.",
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Rénovation"
+    },
+    {
+      "id": "b",
+      "label": "Étanchéité"
+    },
+    {
+      "id": "c",
+      "label": "Éclairage à DEL"
+    },
+    {
+      "id": "d",
+      "label": "Énergie consommée"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b",
+      "label": "améliore l’"
+    },
+    {
+      "from": "a",
+      "to": "c",
+      "label": "intègre un"
+    },
+    {
+      "from": "b",
+      "to": "d",
+      "label": "réduit l’"
+    },
+    {
+      "from": "c",
+      "to": "d",
+      "label": "réduit l’"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Zürich, Łódź und İzmir im Vergleich",
+  "itemLabel": "Standort",
+  "targetLabel": "Soll",
+  "valueLabel": "Ist",
+  "unit": "Stück",
+  "metrics": [
+    {
+      "label": "Zürich Oerlikon",
+      "target": 320,
+      "value": 341
+    },
+    {
+      "label": "Łódź Śródmieście",
+      "target": 210,
+      "value": 188
+    },
+    {
+      "label": "İzmir Karşıyaka",
+      "target": 150,
+      "value": 162
+    }
+  ]
+}

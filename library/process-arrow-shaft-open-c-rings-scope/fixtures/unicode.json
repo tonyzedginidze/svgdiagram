@@ -1,0 +1,33 @@
+{
+  "title": "Payroll platform rollout à Liège",
+  "subtext": "Five waves, each sized by the employees it moves onto the new platform à São Paulo",
+  "valueLabel": "Besançon",
+  "unit": "salariés",
+  "stages": [
+    {
+      "title": "Pilot à Montréal",
+      "value": 1400,
+      "description": "Québec"
+    },
+    {
+      "title": "UK wave à Zürich",
+      "value": 2900,
+      "description": "All UK entities switch after the April tax year opens à Liège"
+    },
+    {
+      "title": "EU wave à Łódź",
+      "value": 4200,
+      "description": "Seven EU entities move with local works council sign-off à Malmö"
+    },
+    {
+      "title": "Americas wave à İzmir",
+      "value": 3100,
+      "description": "US and Canada cut over together on one shared calendar à Genève"
+    },
+    {
+      "title": "Québec",
+      "value": 1800,
+      "description": "Singapore and Sydney close the rollout and retire the old system à Nîmes"
+    }
+  ]
+}

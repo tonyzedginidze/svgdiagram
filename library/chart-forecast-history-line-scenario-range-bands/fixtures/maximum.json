@@ -1,0 +1,65 @@
+{
+  "title": "Annual recurring revenue run rate by fiscal quarter, against three planned cases",
+  "subtext": "Reported quarter-end run rate up to Q4 FY2023/24, followed by the board's three planning cases for five further quarters",
+  "categories": [
+    "Q1 FY2022/23",
+    "Q2 FY2022/23",
+    "Q3 FY2022/23",
+    "Q4 FY2022/23",
+    "Q1 FY2023/24",
+    "Q2 FY2023/24",
+    "Q3 FY2023/24",
+    "Q4 FY2023/24",
+    "Q1 FY2024/25",
+    "Q2 FY2024/25",
+    "Q3 FY2024/25",
+    "Q4 FY2024/25",
+    "Q1 FY2025/26"
+  ],
+  "values": [
+    41.8,
+    44.5,
+    47.9,
+    50.3,
+    54.6,
+    58.1,
+    61.9,
+    64.2
+  ],
+  "valueLabel": "Reported results",
+  "forecastLabel": "Board projection",
+  "scenarios": [
+    {
+      "name": "Slower enterprise uptake",
+      "values": [
+        65,
+        65.8,
+        67.1,
+        67.9,
+        69.2
+      ]
+    },
+    {
+      "name": "Expected enterprise pace",
+      "values": [
+        67.6,
+        71.2,
+        75,
+        78.9,
+        82.8
+      ]
+    },
+    {
+      "name": "Faster enterprise uptake",
+      "values": [
+        69.4,
+        74.9,
+        80.6,
+        86.3,
+        92.5
+      ]
+    }
+  ],
+  "prefix": "US$",
+  "suffix": "million/year"
+}

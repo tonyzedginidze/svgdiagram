@@ -1,0 +1,17 @@
+{
+  "id": "funnel-velocity-stepped-bands-count-heights-time-lengths",
+  "title": "Funnel · velocity · stepped bands · count heights · time lengths · total time bracket",
+  "description": "Three to six ordered stages run left to right as one stepped band centered on a shared line: each stage's height is exactly its count and its length exactly its time in stage, on shared scales. Label blocks alternate above and below their bands with the stage title, count, time and derived share kept from the previous stage, a key names what height, length and the shares show, and a bracket spans the derived total time.",
+  "usageNote": "Suits processes where both drop-off and time matter: sales pipeline velocity, hiring pipelines, customer onboarding, support escalations, grant or approval processes. Needs whole counts that never increase and positive durations in one unit, none shorter than a fortieth of the total. Not for funnels without times, stages that run in parallel, or counts that grow between stages.",
+  "categories": [
+    "funnel",
+    "chart"
+  ],
+  "sourceFile": "funnel-velocity-stepped-bands-count-heights-time-lengths.jsx",
+  "publication": {
+    "runId": "20261017T153821456Z-7b1f99c56200",
+    "reviewId": "20261017T160055587Z-4f5223a40d2d",
+    "draftSha256": "a5d8e42c1da8708842bbceafd3b861a0b5648b74977a181969a8d7d86f30e2a3",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Value chain of a mid-size e-bike maker",
+  "subtext": "Share of 2026 revenue by activity, with operating margin",
+  "primaryActivities": [
+    { "title": "Inbound logistics", "sharePercent": 9 },
+    { "title": "Operations", "sharePercent": 27 },
+    { "title": "Outbound logistics", "sharePercent": 7 },
+    { "title": "Marketing & sales", "sharePercent": 12 },
+    { "title": "Service", "sharePercent": 5 }
+  ],
+  "supportActivities": [
+    { "title": "Firm infrastructure", "sharePercent": 8 },
+    { "title": "Human resource management", "sharePercent": 6 },
+    { "title": "Technology development", "sharePercent": 7 },
+    { "title": "Procurement", "sharePercent": 4 }
+  ],
+  "marginPercent": 15
+}

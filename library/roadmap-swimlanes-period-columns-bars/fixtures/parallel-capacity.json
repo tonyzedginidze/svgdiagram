@@ -1,0 +1,70 @@
+{
+  "title": "Parallel launch work",
+  "periods": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+  ],
+  "laneLabel": "Team",
+  "lanes": [
+    {
+      "name": "Platform",
+      "icon": "tabler:server"
+    },
+    {
+      "name": "Support",
+      "icon": "tabler:headset"
+    }
+  ],
+  "initiatives": [
+    {
+      "lane": "Platform",
+      "title": "Authentication",
+      "start": "Q2",
+      "end": "Q3"
+    },
+    {
+      "lane": "Platform",
+      "title": "Rate limits",
+      "start": "Q2",
+      "end": "Q3"
+    },
+    {
+      "lane": "Platform",
+      "title": "Usage reporting",
+      "start": "Q2",
+      "end": "Q3"
+    },
+    {
+      "lane": "Platform",
+      "title": "Data residency",
+      "start": "Q2",
+      "end": "Q3"
+    },
+    {
+      "lane": "Platform",
+      "title": "Event delivery",
+      "start": "Q2",
+      "end": "Q3"
+    },
+    {
+      "lane": "Platform",
+      "title": "Audit logs",
+      "start": "Q2",
+      "end": "Q3"
+    },
+    {
+      "lane": "Support",
+      "title": "Training",
+      "start": "Q1",
+      "end": "Q1"
+    },
+    {
+      "lane": "Support",
+      "title": "Handover",
+      "start": "Q3",
+      "end": "Q3"
+    }
+  ]
+}

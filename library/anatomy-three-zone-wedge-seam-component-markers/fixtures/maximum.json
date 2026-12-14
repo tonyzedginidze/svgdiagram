@@ -1,0 +1,41 @@
+{
+  "title": "What the evening pottery course is made of",
+  "subtext": "Illustrative course outline for a community arts centre",
+  "subjectLabel": "Ten-week course for learners",
+  "subject": {
+    "title": "Evening wheel-throwing classes for novices",
+    "description": "Hands-on clay skills in a small studio group, two tutors"
+  },
+  "nodes": [
+    {
+      "name": "What learners master",
+      "title": "Centring, throwing, trimming",
+      "description": "Ten guided sessions, from centring clay to a glazed bowl",
+      "icon": "tabler:bowl",
+      "points": [
+        "Centring and pulling cylinders",
+        "Trimming feet, adding a handle"
+      ]
+    },
+    {
+      "name": "How the classes work",
+      "title": "Small weekly studio sessions",
+      "description": "Two-hour evening classes with demonstration and practice",
+      "icon": "tabler:calendar-time",
+      "points": [
+        "Demonstration, then practising",
+        "Bisque firing between sessions"
+      ]
+    },
+    {
+      "name": "Help around learning",
+      "title": "Tutor feedback, open studios",
+      "description": "Personal feedback and an optional open studio on Sundays",
+      "icon": "tabler:message-circle",
+      "points": [
+        "Weekly feedback on every piece",
+        "Open studio, Saturday mornings"
+      ]
+    }
+  ]
+}

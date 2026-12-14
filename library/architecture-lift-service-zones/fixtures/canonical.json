@@ -1,0 +1,42 @@
+{
+  "title": "A trip to level 7 changes lifts at the sky lobby",
+  "subtext": "Illustrative building directory · declared stops by lift bank",
+  "levels": [
+    "Ground",
+    "Level 1",
+    "Level 2",
+    "Level 3",
+    "Sky lobby",
+    "Level 6",
+    "Level 7"
+  ],
+  "cars": [
+    {
+      "name": "Lower local",
+      "stops": [
+        "Ground",
+        "Level 1",
+        "Level 2",
+        "Level 3",
+        "Sky lobby"
+      ]
+    },
+    {
+      "name": "Lobby express",
+      "stops": [
+        "Ground",
+        "Sky lobby"
+      ]
+    },
+    {
+      "name": "Upper local",
+      "stops": [
+        "Sky lobby",
+        "Level 6",
+        "Level 7"
+      ]
+    }
+  ],
+  "from": "Ground",
+  "to": "Level 7"
+}

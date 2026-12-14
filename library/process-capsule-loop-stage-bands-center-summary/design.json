@@ -1,0 +1,17 @@
+{
+  "id": "process-capsule-loop-stage-bands-center-summary",
+  "title": "Cycle · capsule loop · stage bands · center summary",
+  "description": "Opposed sequences run along the two straight sides of a continuous capsule and turn back around a shared center summary.",
+  "usageNote": "Recurring service review, replenishment operations and course improvement. A schematic repeated sequence, without inferred timing or completion.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "process-capsule-loop-stage-bands-center-summary.jsx",
+  "publication": {
+    "runId": "20261015T205139886Z-06cd139a5738",
+    "reviewId": "20261015T214301570Z-b4825bef8963",
+    "draftSha256": "b2477b4db7405bb16d0364758e7b9a6dde80323d0ad42c390a26c29c83f0ebb2",
+    "fontId": "inter"
+  }
+}

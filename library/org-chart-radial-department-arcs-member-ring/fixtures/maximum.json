@@ -1,0 +1,110 @@
+{
+  "title": "How regional teams plan customer service across a growing international business",
+  "subtext": "Illustrative planning data shows how teams coordinate delivery, review performance, and share services across the region",
+  "leader": {
+    "role": "International operations coordinator",
+    "name": "Alexandria Montgomery-Moreau"
+  },
+  "departments": [
+    {
+      "name": "Global sales development"
+    },
+    {
+      "name": "Global research planning"
+    },
+    {
+      "name": "Global research services"
+    },
+    {
+      "name": "Global research programs"
+    },
+    {
+      "name": "Global research networks"
+    },
+    {
+      "name": "Regional market research"
+    }
+  ],
+  "members": [
+    {
+      "department": "Global sales development",
+      "role": "International operations coordinator",
+      "name": "Christopher Wentworth-Moreau"
+    },
+    {
+      "department": "Global sales development",
+      "role": "International operations coordinator",
+      "name": "William Montgomery-Wentworth"
+    },
+    {
+      "department": "Global sales development",
+      "role": "International operations coordinator",
+      "name": "Miriam Montgomery-Cunningham"
+    },
+    {
+      "department": "Global sales development",
+      "role": "International operations coordinator",
+      "name": "Alexandra Montgomery-Bennett"
+    },
+    {
+      "department": "Global sales development",
+      "role": "International operations coordinator",
+      "name": "Benjamin Montgomery-Anderson"
+    },
+    {
+      "department": "Global sales development",
+      "role": "International operations coordinator",
+      "name": "Charlotte Montgomery-Bennett"
+    },
+    {
+      "department": "Global research planning",
+      "role": "International operations coordinator",
+      "name": "Dominique Montgomery-Bennett"
+    },
+    {
+      "department": "Global research planning",
+      "role": "International operations coordinator",
+      "name": "Francesca Montgomery-Bennett"
+    },
+    {
+      "department": "Global research services",
+      "role": "International operations coordinator",
+      "name": "Guillaume Montgomery-Bennett"
+    },
+    {
+      "department": "Global research services",
+      "role": "International operations coordinator",
+      "name": "Isabella Montgomery-Anderson"
+    },
+    {
+      "department": "Global research programs",
+      "role": "International operations coordinator",
+      "name": "Jonathan Montgomery-Anderson"
+    },
+    {
+      "department": "Global research programs",
+      "role": "International operations coordinator",
+      "name": "Katherine Montgomery-Bennett"
+    },
+    {
+      "department": "Global research networks",
+      "role": "International operations coordinator",
+      "name": "Leonardo Montgomery-Anderson"
+    },
+    {
+      "department": "Global research networks",
+      "role": "International operations coordinator",
+      "name": "Madeleine Montgomery-Bennett"
+    },
+    {
+      "department": "Regional market research",
+      "role": "International operations coordinator",
+      "name": "Nicolas Montgomery-Wentworth"
+    },
+    {
+      "department": "Regional market research",
+      "role": "International operations coordinator",
+      "name": "Sebastian Montgomery-Bennett"
+    }
+  ]
+}

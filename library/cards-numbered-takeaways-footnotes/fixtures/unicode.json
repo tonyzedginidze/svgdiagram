@@ -1,0 +1,31 @@
+{
+  "title": "Fünf Grundsätze für Café Zürich – von Łódź bis São Paulo",
+  "subtext": "Qualität, Frische und Fairness in jeder Röstung für Ærøskøbing und İzmir",
+  "takeaways": [
+    {
+      "title": "Frische Röstung",
+      "description": "Geröstet bei Dvořák & Søn in Brno, in kleinen Chargen à 12 kg.",
+      "footnote": "Wöchentlich"
+    },
+    {
+      "title": "Commerce équitable",
+      "description": "Direkt von Kooperativen in Äthiopien und Perú – ohne Zwischenhändler.",
+      "footnote": "Geprüft"
+    },
+    {
+      "title": "Sorgfältige Röstung",
+      "description": "Säure, Süße und Körper im Gleichgewicht, verkostet in Kraków.",
+      "footnote": "Röstmeister"
+    },
+    {
+      "title": "Lieferung bis Málaga",
+      "description": "Von Göteborg bis Málaga in zwei Werktagen, ohne Plastik verpackt.",
+      "footnote": "Europäisch"
+    },
+    {
+      "title": "Schulung für Büros",
+      "description": "Kurse für Espresso und Crème – auf Deutsch, Français oder Türkçe.",
+      "footnote": "Für Büros"
+    }
+  ]
+}

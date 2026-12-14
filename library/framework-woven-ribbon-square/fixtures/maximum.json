@@ -1,0 +1,30 @@
+{
+  "title": "Illustrative service operating model plan for a fictional local delivery network",
+  "subtext": "The fictional monthly team records service operating model results across the region before updating the operating plan.",
+  "pillars": [
+    {
+      "label": "Weekly access plan",
+      "title": "Service readiness assessment",
+      "description": "Improve regional delivery requirements with the team before handing ownership to the local team.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Service benchmarks",
+      "title": "Monthly support coordination",
+      "description": "Support the pilot with team leads to identify adjustments for the next regional service rollout.",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "Support priorities",
+      "title": "Monthly delivery preparation",
+      "description": "Plan readiness checks with team leads before confirming launch readiness with the site managers.",
+      "icon": "tabler:clock-hour-4"
+    },
+    {
+      "label": "Delivery readiness",
+      "title": "Quarterly training procedure",
+      "description": "Monitor service priorities with team leads before the team reports results to the project board.",
+      "icon": "tabler:settings"
+    }
+  ]
+}

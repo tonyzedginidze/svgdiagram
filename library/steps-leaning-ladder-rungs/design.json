@@ -1,0 +1,17 @@
+{
+  "id": "steps-leaning-ladder-rungs",
+  "title": "Steps · projected ladder leaning on a wall · numbered plates hung from rungs · wall notes on rung leaders · cast shadow · optional current level",
+  "description": "A projected ladder leaning against a wall at the 4:1 angle, seen from the front and a little left and above: two rails with lit tops, base-colored fronts and shaded ends, round rungs mortised through the near rail with their end grain showing, and a flat cast shadow running from the rail feet across the floor and up the wall. Each level is one rung, lowest first; its numbered title sits on a thick plate hung from the rung on two straps, and its note is written on the wall beside it, joined by a dotted leader continuing the rung. An optional current level paints its plate solid and carries a supplied caption above its note. Rungs are evenly spaced and show order only.",
+  "usageNote": "Use for three to seven levels climbed one at a time: engineering or sales career ladders, data or security maturity levels, certification paths, customer or partner tiers, skill progressions. Supply a current level only when the request names one. Not for quantities, durations or uneven gaps between levels, branching paths, cycles, or unordered categories.",
+  "categories": [
+    "process",
+    "layers"
+  ],
+  "sourceFile": "steps-leaning-ladder-rungs.jsx",
+  "publication": {
+    "runId": "20261205T172903839Z-bdf5df472278",
+    "reviewId": "20261205T173502972Z-01db459c3c71",
+    "draftSha256": "b26794a3c093132c58e76322637cce87e01a97b28e2f83fbbeec0f096b6b2811",
+    "fontId": "inter"
+  }
+}

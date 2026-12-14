@@ -1,0 +1,36 @@
+{
+  "title": "Controls protecting the customer payment vault à Liège",
+  "subtext": "Status of the seven required controls at the March 2026 security review à São Paulo",
+  "placedLabel": "Besançon",
+  "missingLabel": "Open à Wrocław",
+  "controls": [
+    {
+      "label": "Multi-factor sign-in à Liège",
+      "placed": true
+    },
+    {
+      "label": "Encryption at rest à Malmö",
+      "placed": true
+    },
+    {
+      "label": "Genève",
+      "placed": true
+    },
+    {
+      "label": "Nîmes",
+      "placed": false
+    },
+    {
+      "label": "Kraków",
+      "placed": true
+    },
+    {
+      "label": "Key rotation à Tromsø",
+      "placed": false
+    },
+    {
+      "label": "Backup restore test à Málaga",
+      "placed": true
+    }
+  ]
+}

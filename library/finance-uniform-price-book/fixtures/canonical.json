@@ -1,0 +1,38 @@
+{
+  "title": "Which bids clear the placement?",
+  "subtext": "Illustrative uniform-price auction · all winners pay the marginal bid price",
+  "unit": "USD",
+  "quantity": 950,
+  "bids": [
+    {
+      "label": "Atlas Fund",
+      "price": 27,
+      "quantity": 230
+    },
+    {
+      "label": "Mica Capital",
+      "price": 26,
+      "quantity": 290
+    },
+    {
+      "label": "Curve Partners",
+      "price": 25,
+      "quantity": 170
+    },
+    {
+      "label": "West End",
+      "price": 24,
+      "quantity": 400
+    },
+    {
+      "label": "Alder Group",
+      "price": 22,
+      "quantity": 200
+    },
+    {
+      "label": "Field Fund",
+      "price": 21,
+      "quantity": 160
+    }
+  ]
+}

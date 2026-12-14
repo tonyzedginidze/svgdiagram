@@ -1,0 +1,19 @@
+{
+  "title": "Raising the shelf now changes which of the two display cases clears its opening.",
+  "subtext": "Illustrative cabinet with fixed inside height and two display cases. Only the shelf elevation changes between the views.",
+  "unit": "decimeter",
+  "height": 100,
+  "thickness": 8,
+  "before": 40,
+  "after": 58,
+  "products": [
+    {
+      "name": "Communications console",
+      "height": 45
+    },
+    {
+      "name": "Electromagnetic shield",
+      "height": 51
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Relevés d’activité à Zürich, Łódź et İzmir",
+  "subtext": "Données fictives, vérifiées à Québec et à Göteborg.",
+  "unit": "Une équipe déployée",
+  "bars": [
+    {
+      "label": "Zürich",
+      "description": "Vérifié après l’essai d’étanchéité",
+      "count": 1
+    },
+    {
+      "label": "Łódź",
+      "description": "Préparé pour le débouché côtier",
+      "count": 4
+    },
+    {
+      "label": "İzmir",
+      "description": "Réservé aux équipes de proximité",
+      "count": 6
+    }
+  ]
+}

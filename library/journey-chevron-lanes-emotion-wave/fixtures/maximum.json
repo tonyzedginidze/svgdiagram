@@ -1,0 +1,138 @@
+{
+  "title": "An illustrative customer lifecycle rests on four shared operational capabilities",
+  "subtext": "Five stages from our patient interviews in spring: what patients did, thought, and struggled with, and what we could fix",
+  "stages": [
+    {
+      "title": "Customer expansion",
+      "description": "Open the billing and support services in the new market.",
+      "icon": "tabler:speakerphone",
+      "feeling": "very-negative",
+      "points": [
+        "Confirm contract guidelines with the leadership team",
+        "Confirm contract guidelines with regional leadership",
+        "Confirm contract guidelines with the operating teams"
+      ]
+    },
+    {
+      "title": "Customer discovery",
+      "description": "Give teams a reliable source of customer and usage data.",
+      "icon": "tabler:search",
+      "feeling": "negative",
+      "points": [
+        "Publish service performance with the operating teams",
+        "Publish launch commitments with the review committee",
+        "Publish launch requirements with the leadership team"
+      ]
+    },
+    {
+      "title": "Customer readiness",
+      "description": "Email, push and SMS triggered by real customer behaviour",
+      "icon": "tabler:shopping-cart",
+      "feeling": "neutral",
+      "points": [
+        "Reconcile supplier results with the review committee",
+        "Reconcile supplier reports with the review committee",
+        "Reconcile supplier metrics with the review committee"
+      ]
+    },
+    {
+      "title": "Customer retention",
+      "description": "Let approved partners sell and implement the new product",
+      "icon": "tabler:user-check",
+      "feeling": "positive",
+      "points": [
+        "Prepare account milestones with the review committee",
+        "Prepare account commitments with the leadership team",
+        "Prepare account commitments with regional leadership"
+      ]
+    },
+    {
+      "title": "Community advocacy",
+      "description": "Illustrative causes to verify with dispatch and carriers",
+      "icon": "tabler:heart",
+      "feeling": "very-positive",
+      "points": [
+        "Review support commitments with the review committee",
+        "Review support requirements with the leadership team",
+        "Review support requirements with regional leadership"
+      ]
+    }
+  ],
+  "touchpoints": [
+    {
+      "stage": "Customer expansion",
+      "label": "Network response",
+      "icon": "tabler:browser"
+    },
+    {
+      "stage": "Customer expansion",
+      "label": "Workspace annual",
+      "icon": "tabler:users"
+    },
+    {
+      "stage": "Customer expansion",
+      "label": "National process",
+      "icon": "tabler:ad"
+    },
+    {
+      "stage": "Customer discovery",
+      "label": "Service research",
+      "icon": "tabler:search"
+    },
+    {
+      "stage": "Customer discovery",
+      "label": "Supplier renewal",
+      "icon": "tabler:star"
+    },
+    {
+      "stage": "Customer discovery",
+      "label": "Partner supplier",
+      "icon": "tabler:mail"
+    },
+    {
+      "stage": "Customer readiness",
+      "label": "Delivery network",
+      "icon": "tabler:building-store"
+    },
+    {
+      "stage": "Customer readiness",
+      "label": "Checkout service",
+      "icon": "tabler:credit-card"
+    },
+    {
+      "stage": "Customer readiness",
+      "label": "Process european",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "stage": "Customer retention",
+      "label": "Delivery process",
+      "icon": "tabler:school"
+    },
+    {
+      "stage": "Customer retention",
+      "label": "Regional support",
+      "icon": "tabler:headset"
+    },
+    {
+      "stage": "Customer retention",
+      "label": "Product research",
+      "icon": "tabler:box"
+    },
+    {
+      "stage": "Community advocacy",
+      "label": "National service",
+      "icon": "tabler:share"
+    },
+    {
+      "stage": "Community advocacy",
+      "label": "Service capacity",
+      "icon": "tabler:message-star"
+    },
+    {
+      "stage": "Community advocacy",
+      "label": "Referral program",
+      "icon": "tabler:gift"
+    }
+  ]
+}

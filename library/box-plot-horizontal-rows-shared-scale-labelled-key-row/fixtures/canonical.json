@@ -1,0 +1,13 @@
+{
+  "title": "Delivery time by region",
+  "subtext": "Days from order to doorstep, fictional retailer, last quarter",
+  "valueLabel": "Days to deliver",
+  "groups": [
+    { "name": "Northeast", "start": 1, "lowerQuartile": 2, "median": 3, "upperQuartile": 4, "end": 7 },
+    { "name": "Southeast", "start": 2, "lowerQuartile": 3, "median": 4, "upperQuartile": 6, "end": 9 },
+    { "name": "Midwest", "start": 2, "lowerQuartile": 4, "median": 5, "upperQuartile": 7, "end": 12 },
+    { "name": "Mountain", "start": 3, "lowerQuartile": 5, "median": 7, "upperQuartile": 10, "end": 16 },
+    { "name": "Pacific", "start": 1, "lowerQuartile": 2, "median": 4, "upperQuartile": 5, "end": 8 }
+  ],
+  "suffix": "days"
+}

@@ -1,0 +1,89 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "capacityLabel": "Enterprise participation",
+  "groups": [
+    {
+      "id": "Operational coordination",
+      "name": "Account communications",
+      "capacity": 10
+    },
+    {
+      "id": "Strategic implementation",
+      "name": "Channel communications",
+      "capacity": 10
+    },
+    {
+      "id": "Cross-regional readiness",
+      "name": "Delivery participation",
+      "capacity": 10
+    },
+    {
+      "id": "North American readiness",
+      "name": "Partner communications",
+      "capacity": 10
+    }
+  ],
+  "cards": [
+    {
+      "group": "Operational coordination",
+      "title": "North regional readiness",
+      "description": "The operations team preserves the supplied plan."
+    },
+    {
+      "group": "Operational coordination",
+      "title": "North customer readiness",
+      "description": "The operations team preserves the supplied plan."
+    },
+    {
+      "group": "Operational coordination",
+      "title": "North customer assurance",
+      "description": "The operations team preserves the supplied plan."
+    },
+    {
+      "group": "Operational coordination",
+      "title": "North service operations",
+      "description": "The operations team preserves the supplied plan."
+    },
+    {
+      "group": "Operational coordination",
+      "title": "North account operations",
+      "description": "The operations team preserves the supplied plan."
+    },
+    {
+      "group": "Operational coordination",
+      "title": "North channel operations",
+      "description": "The operations team preserves the supplied plan."
+    },
+    {
+      "group": "Strategic implementation",
+      "title": "North regional readiness",
+      "description": "The operations team preserves the supplied plan."
+    },
+    {
+      "group": "Strategic implementation",
+      "title": "North customer readiness",
+      "description": "The operations team preserves the supplied plan."
+    },
+    {
+      "group": "Strategic implementation",
+      "title": "North customer assurance",
+      "description": "The operations team preserves the supplied plan."
+    },
+    {
+      "group": "Strategic implementation",
+      "title": "North service operations",
+      "description": "The operations team preserves the supplied plan."
+    },
+    {
+      "group": "Strategic implementation",
+      "title": "North account operations",
+      "description": "The operations team preserves the supplied plan."
+    },
+    {
+      "group": "Strategic implementation",
+      "title": "North channel operations",
+      "description": "The operations team preserves the supplied plan."
+    }
+  ]
+}

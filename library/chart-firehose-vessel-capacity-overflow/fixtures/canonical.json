@@ -1,0 +1,14 @@
+{
+  "title": "New hires absorb more each week, so less onboarding overflows",
+  "subtext": "Illustrative onboarding plan: material delivered against what a new hire can absorb",
+  "inflowLabel": "Delivered",
+  "capacityLabel": "Can absorb",
+  "excessLabel": "Overflow",
+  "unit": "hours of material",
+  "periods": [
+    { "label": "Week 1", "inflow": 40, "capacity": 12 },
+    { "label": "Week 2", "inflow": 32, "capacity": 18 },
+    { "label": "Week 3", "inflow": 26, "capacity": 23 },
+    { "label": "Week 4", "inflow": 18, "capacity": 28 }
+  ]
+}

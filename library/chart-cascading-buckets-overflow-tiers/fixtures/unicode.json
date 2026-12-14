@@ -1,0 +1,26 @@
+{
+  "title": "Recovery from the $340M asset sale à Zürich",
+  "subtext": "Proceeds paid by seniority; each class is paid in full before the next receives anything à Łódź",
+  "sourceLabel": "Sale proceeds à İzmir",
+  "total": 340,
+  "unit": "Équipe à Québec",
+  "buckets": [
+    {
+      "label": "Équipe à Genève",
+      "capacity": 12
+    },
+    {
+      "label": "Équipe à Liège",
+      "capacity": 180
+    },
+    {
+      "label": "Senior notes à Malmö",
+      "capacity": 110
+    },
+    {
+      "label": "Équipe à Bogotá",
+      "capacity": 90
+    }
+  ],
+  "remainingLabel": "Shareholders à Kraków"
+}

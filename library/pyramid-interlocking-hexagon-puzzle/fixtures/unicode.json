@@ -1,0 +1,36 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "levels": [
+    {
+      "label": "Zürich",
+      "description": "Review work in Zürich.",
+      "icon": "tabler:award"
+    },
+    {
+      "label": "Łódź",
+      "description": "Review work in Łódź.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "İzmir",
+      "description": "Review work in İzmir.",
+      "icon": "tabler:plug"
+    },
+    {
+      "label": "Malmö",
+      "description": "Review work in Malmö.",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Genève",
+      "description": "Review work in Genève.",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "Tromsø",
+      "description": "Review work in Tromsø.",
+      "icon": "tabler:users"
+    }
+  ]
+}

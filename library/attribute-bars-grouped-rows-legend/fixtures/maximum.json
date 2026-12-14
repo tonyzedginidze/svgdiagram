@@ -1,0 +1,65 @@
+{
+  "title": "How three data warehouse options compare for our analytics team this coming year",
+  "subtext": "Our data platform team's judgment after a month of trials with real dashboards, nightly batch loads, and ad hoc queries.",
+  "options": [
+    "A managed data warehouse",
+    "A self-hosted ClickHouse",
+    "A lakehouse on S3 tables"
+  ],
+  "scale": "levels",
+  "levelNames": [
+    "Rather small",
+    "Intermediate",
+    "Rather large"
+  ],
+  "attributes": [
+    {
+      "name": "Set-up effort for the first data",
+      "values": [
+        "low",
+        "high",
+        "medium"
+      ]
+    },
+    {
+      "name": "Ongoing work to operate and tune",
+      "values": [
+        "low",
+        "high",
+        "medium"
+      ]
+    },
+    {
+      "name": "Monthly cost at our current size",
+      "values": [
+        "high",
+        "low",
+        "medium"
+      ]
+    },
+    {
+      "name": "Speed for interactive dashboards",
+      "values": [
+        "medium",
+        "high",
+        "medium"
+      ]
+    },
+    {
+      "name": "Freedom to switch tools or cloud",
+      "values": [
+        "low",
+        "high",
+        "high"
+      ]
+    },
+    {
+      "name": "Built-in governance and controls",
+      "values": [
+        "high",
+        "medium",
+        "medium"
+      ]
+    }
+  ]
+}

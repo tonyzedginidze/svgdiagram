@@ -1,0 +1,39 @@
+{
+  "title": "Illustrative project records",
+  "subtext": "The labels and timing are fictional.",
+  "timeUnit": "min",
+  "dispatches": [
+    {
+      "name": "Versandzusammenzug",
+      "cutoff": 45,
+      "departure": 52
+    },
+    {
+      "name": "Tagesendverladung",
+      "cutoff": 90,
+      "departure": 95
+    }
+  ],
+  "orders": [
+    {
+      "name": "Befestigungsplatte",
+      "arrival": 0
+    },
+    {
+      "name": "Fahrzeugabdeckung",
+      "arrival": 45
+    },
+    {
+      "name": "Lagerkennzeichnung",
+      "arrival": 49
+    },
+    {
+      "name": "Sammelverpackung",
+      "arrival": 90
+    },
+    {
+      "name": "Verladeanweisungen",
+      "arrival": 91
+    }
+  ]
+}

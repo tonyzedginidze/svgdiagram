@@ -1,0 +1,36 @@
+{
+  "title": "Are our solar sites running at capacity? · Zürich",
+  "subtext": "Capacity online against installed capacity at each site, 1 December · Łódź",
+  "unit": "MW",
+  "unitValue": 5,
+  "valueLabel": "Online · Malmö",
+  "remainingLabel": "Offline · Liège",
+  "utilizationLabel": "Running, rounded · Nîmes",
+  "resources": [
+    {
+      "label": "Almería, Spain · Zürich",
+      "capacity": 40,
+      "value": 35
+    },
+    {
+      "label": "Łódź",
+      "capacity": 60,
+      "value": 45
+    },
+    {
+      "label": "Tucson, Arizona · İzmir",
+      "capacity": 30,
+      "value": 30
+    },
+    {
+      "label": "Bhadla, India · Québec",
+      "capacity": 75,
+      "value": 50
+    },
+    {
+      "label": "Atacama, Chile · Malmö",
+      "capacity": 50,
+      "value": 40
+    }
+  ]
+}

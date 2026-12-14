@@ -1,0 +1,27 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+  "center": "Vertriebscontrolling",
+  "quadrants": [
+    {
+      "title": "Schnittstellenkoordination",
+      "description": "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "title": "Verfügbarkeitsüberwachung",
+      "description": "Kundenbindungswahrscheinlichkeit/Telekommunikationsinfrastruktur",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Lieferantenkommunikation",
+      "description": "Telekommunikationsinfrastruktur/Geschäftsprozessmodellierung",
+      "icon": "tabler:refresh"
+    },
+    {
+      "title": "Unternehmensentwicklung",
+      "description": "Geschäftsprozessmodellierung/Rückverfolgbarkeitsanforderungen",
+      "icon": "tabler:gauge"
+    }
+  ]
+}

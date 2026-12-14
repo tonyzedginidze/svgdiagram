@@ -1,0 +1,24 @@
+{
+  "title": "Who holds authority for an equipment purchase?",
+  "subtext": "Illustrative approval policy · individual ceilings for equipment requests",
+  "unit": "EUR",
+  "maximum": 100000,
+  "roles": [
+    {
+      "name": "Team lead",
+      "maximum": 10000
+    },
+    {
+      "name": "Area manager",
+      "maximum": 25000
+    },
+    {
+      "name": "Operations director",
+      "maximum": 50000
+    },
+    {
+      "name": "Finance director",
+      "maximum": 80000
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "title": "Cloud spend by service and resource à Zürich",
+  "subtext": "November 2026 for a fictional software company, in thousands of US dollars à Łódź",
+  "nodes": [
+    {
+      "id": "spend",
+      "label": "Équipe à Québec"
+    },
+    {
+      "id": "compute",
+      "parent": "spend",
+      "label": "Compute à Malmö"
+    },
+    {
+      "id": "vm",
+      "parent": "compute",
+      "label": "VM instances à São Paulo",
+      "value": 118
+    },
+    {
+      "id": "k8s",
+      "parent": "compute",
+      "label": "Équipe à València",
+      "value": 64
+    },
+    {
+      "id": "fn",
+      "parent": "compute",
+      "label": "Serverless à München",
+      "value": 30
+    },
+    {
+      "id": "data",
+      "parent": "spend",
+      "label": "Databases à Nîmes"
+    },
+    {
+      "id": "pg",
+      "parent": "data",
+      "label": "Managed Postgres à Łódź",
+      "value": 78
+    },
+    {
+      "id": "dw",
+      "parent": "data",
+      "label": "Warehouse à Genève",
+      "value": 46
+    },
+    {
+      "id": "storage",
+      "parent": "spend",
+      "label": "Storage à Bogotá"
+    },
+    {
+      "id": "s3",
+      "parent": "storage",
+      "label": "Object storage à Tromsø",
+      "value": 56
+    },
+    {
+      "id": "ebs",
+      "parent": "storage",
+      "label": "Block volumes à Córdoba",
+      "value": 32
+    },
+    {
+      "id": "net",
+      "parent": "spend",
+      "label": "Network à Zamość"
+    },
+    {
+      "id": "egress",
+      "parent": "net",
+      "label": "Data egress à Jönköping",
+      "value": 40
+    },
+    {
+      "id": "lb",
+      "parent": "net",
+      "label": "Load balancers à İzmir",
+      "value": 16
+    }
+  ],
+  "prefix": "€",
+  "suffix": "millón"
+}

@@ -1,0 +1,112 @@
+{
+  "title": "The first of two equally large opening gaps followed the busiest trading session",
+  "subtext": "Illustrative commodity series with 13 observed sessions, a common quote currency, and traded contracts recorded per day.",
+  "priceUnit": "USD per unit",
+  "unit": "Vertragslose",
+  "observations": [
+    {
+      "date": "2026-12-21",
+      "openPrice": 8000000,
+      "highPrice": 8100000,
+      "lowPrice": 7800000,
+      "closePrice": 8000000,
+      "tradedUnits": 750000
+    },
+    {
+      "date": "2026-12-22",
+      "openPrice": 8100000,
+      "highPrice": 8250000,
+      "lowPrice": 8050000,
+      "closePrice": 8200000,
+      "tradedUnits": 1020000
+    },
+    {
+      "date": "2026-12-23",
+      "openPrice": 8160000,
+      "highPrice": 8190000,
+      "lowPrice": 8050000,
+      "closePrice": 8120000,
+      "tradedUnits": 871000
+    },
+    {
+      "date": "2026-12-24",
+      "openPrice": 8150000,
+      "highPrice": 8700000,
+      "lowPrice": 8130000,
+      "closePrice": 8500000,
+      "tradedUnits": 1000000000
+    },
+    {
+      "date": "2026-12-28",
+      "openPrice": 9100000,
+      "highPrice": 9400000,
+      "lowPrice": 8950000,
+      "closePrice": 9300000,
+      "tradedUnits": 889000
+    },
+    {
+      "date": "2026-12-29",
+      "openPrice": 9300000,
+      "highPrice": 9400000,
+      "lowPrice": 9020000,
+      "closePrice": 9120000,
+      "tradedUnits": 801500
+    },
+    {
+      "date": "2026-12-30",
+      "openPrice": 9100000,
+      "highPrice": 9500000,
+      "lowPrice": 9070000,
+      "closePrice": 9100000,
+      "tradedUnits": 1023000
+    },
+    {
+      "date": "2026-12-31",
+      "openPrice": 8500000,
+      "highPrice": 9100000,
+      "lowPrice": 8400000,
+      "closePrice": 8900000,
+      "tradedUnits": 3810000
+    },
+    {
+      "date": "2027-01-04",
+      "openPrice": 8920000,
+      "highPrice": 9400000,
+      "lowPrice": 8900000,
+      "closePrice": 9300000,
+      "tradedUnits": 700000
+    },
+    {
+      "date": "2027-01-05",
+      "openPrice": 9240000,
+      "highPrice": 10000000,
+      "lowPrice": 9210000,
+      "closePrice": 9880000,
+      "tradedUnits": 953500
+    },
+    {
+      "date": "2027-01-06",
+      "openPrice": 9950000,
+      "highPrice": 9980000,
+      "lowPrice": 9710000,
+      "closePrice": 9810000,
+      "tradedUnits": 996000
+    },
+    {
+      "date": "2027-01-07",
+      "openPrice": 9790000,
+      "highPrice": 9900000,
+      "lowPrice": 9690000,
+      "closePrice": 9830000,
+      "tradedUnits": 694000
+    },
+    {
+      "date": "2027-01-08",
+      "openPrice": 9850000,
+      "highPrice": 9860000,
+      "lowPrice": 9790000,
+      "closePrice": 9810000,
+      "tradedUnits": 799000
+    }
+  ]
+}

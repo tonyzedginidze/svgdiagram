@@ -1,0 +1,36 @@
+{
+  "title": "Relevés d’activité à Zürich, Łódź et İzmir",
+  "subtext": "Données fictives, vérifiées à Québec et à Göteborg.",
+  "unit": "mètres",
+  "xAxis": {
+    "label": "Décalage côtier",
+    "low": "Côté forêt",
+    "high": "Côté île"
+  },
+  "yAxis": {
+    "label": "Dérive latérale",
+    "low": "Vers l’îlot",
+    "high": "Vers la côte"
+  },
+  "rings": [
+    5,
+    10
+  ],
+  "observations": [
+    {
+      "label": "Forêt d’İzmir",
+      "x": 2.5,
+      "y": 4.25
+    },
+    {
+      "label": "Île de São Paulo",
+      "x": -3.5,
+      "y": 1.5
+    },
+    {
+      "label": "Côte de Québec",
+      "x": 3,
+      "y": -4
+    }
+  ]
+}

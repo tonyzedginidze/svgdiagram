@@ -1,0 +1,48 @@
+{
+  "title": "Ride-hailing context",
+  "system": {
+    "label": "Ride platform",
+    "description": "Dispatch and pricing",
+    "icon": "tabler:car"
+  },
+  "actors": [
+    {
+      "label": "Rider",
+      "description": "Mobile app",
+      "icon": "tabler:user",
+      "relation": "Requests rides"
+    }
+  ],
+  "externals": [
+    {
+      "label": "Google Maps",
+      "description": "Maps and traffic",
+      "icon": "thesvg-color:google-maps",
+      "relation": "Plans routes"
+    },
+    {
+      "label": "Stripe",
+      "description": "Card payments",
+      "icon": "thesvg-color:stripe",
+      "relation": "Charges riders"
+    },
+    {
+      "label": "Twilio",
+      "description": "SMS alerts",
+      "icon": "thesvg-color:twilio",
+      "relation": "Texts drivers"
+    },
+    {
+      "label": "Auth0",
+      "description": "Identity provider",
+      "icon": "thesvg-color:auth0",
+      "relation": "Signs users in"
+    },
+    {
+      "label": "Data warehouse",
+      "description": "Analytics",
+      "icon": "tabler:database",
+      "relation": "Receives trip events"
+    }
+  ]
+}

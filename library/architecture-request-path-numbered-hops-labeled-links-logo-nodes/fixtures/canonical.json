@@ -1,0 +1,41 @@
+{
+  "title": "Checkout request through the stack",
+  "subtext": "What happens between a click on Pay and a stored order",
+  "hops": [
+    {
+      "label": "Web browser",
+      "description": "Customer clicks Pay",
+      "icon": "tabler:world"
+    },
+    {
+      "label": "Cloudflare CDN",
+      "description": "Edge cache and WAF",
+      "icon": "thesvg-color:cloudflare",
+      "via": "HTTPS"
+    },
+    {
+      "label": "API gateway",
+      "description": "Auth and rate limits",
+      "icon": "tabler:route",
+      "via": "HTTP/2"
+    },
+    {
+      "label": "Checkout service",
+      "description": "Builds the order",
+      "icon": "thesvg-color:nodedotjs",
+      "via": "gRPC"
+    },
+    {
+      "label": "Payments API",
+      "description": "Charges the card",
+      "icon": "tabler:credit-card",
+      "via": "gRPC"
+    },
+    {
+      "label": "PostgreSQL",
+      "description": "Stores the order",
+      "icon": "thesvg-color:postgresql",
+      "via": "TCP"
+    }
+  ]
+}

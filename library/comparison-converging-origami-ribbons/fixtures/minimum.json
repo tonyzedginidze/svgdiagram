@@ -1,0 +1,21 @@
+{
+  "center": "A",
+  "left": {
+    "icon": "tabler:tools",
+    "callouts": [
+      {
+        "title": "A",
+        "description": "A"
+      }
+    ]
+  },
+  "right": {
+    "icon": "tabler:cloud",
+    "callouts": [
+      {
+        "title": "B",
+        "description": "B"
+      }
+    ]
+  }
+}

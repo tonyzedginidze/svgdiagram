@@ -1,0 +1,17 @@
+{
+  "id": "chart-juggling-arcs-dropped-balls",
+  "title": "Chart · juggling arcs side by side over one floor · one lit ball per item in the air, area by size · safe stretch of each arc set by its limit, over-limit stretch marked · dropped balls resting on the floor below",
+  "description": "Three to five juggling patterns side by side above one projected floor slab. Each group throws a parabolic arc between two cupped catch points, with a quieter return pass beneath it; the arc is as long as its slots, one fixed pitch per slot, so a group juggling more draws a taller, wider arc. Each item in progress is a lit sphere in the next slot along the arc, its area proportional to its supplied size. The first slots up to the group's limit form the arc's safe stretch; slots past the limit run on a marked over-limit stretch behind a limit tick, and unused safe slots stay as dashed open rings. Each dropped item lies on the floor below its group as a sphere of its own size with a contact shadow. Under the floor each group's name, count in the air against its limit and count dropped; a key below names the ball states and the size scale.",
+  "usageNote": "Use to show work in progress against a limit for several people or teams, with what slipped: engineering teams' tickets against their WIP limits with missed items, account managers' open deals against a safe load with lost ones, project leads' active projects against capacity with late ones, support agents' open cases with escalations dropped. Three to five groups, up to ten slots each, up to five dropped items each, every item with a positive size in one unit. Not for amounts that are not countable items, groups without a limit, or trends over time.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-juggling-arcs-dropped-balls.jsx",
+  "publication": {
+    "runId": "20261212T101120554Z-d993d5e8c916",
+    "reviewId": "20261212T101256930Z-e4494f703a2b",
+    "draftSha256": "251bf0a6026ae23ded53074955f03c23e29198fa09bd7f74c1ce5ff77c4d7702",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "observations": [
+    {
+      "label": "A",
+      "value": 1
+    },
+    {
+      "label": "B",
+      "value": 1
+    },
+    {
+      "label": "C",
+      "value": 1
+    }
+  ],
+  "capacity": 4,
+  "capacityLabel": "D",
+  "valueLabel": "E",
+  "timeUnit": "F"
+}

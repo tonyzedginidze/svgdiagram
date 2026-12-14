@@ -1,0 +1,26 @@
+{
+  "title": "Expanding from the first hospital segment",
+  "subtext": "Illustrative bowling alley plan for a clinical scheduling product",
+  "segments": [
+    { "name": "Radiology departments", "kind": "won" },
+    { "name": "Cardiology clinics", "kind": "won" },
+    { "name": "Oncology centers", "kind": "targeted" },
+    { "name": "Outpatient surgery", "kind": "targeted" },
+    { "name": "Physical therapy", "kind": "later" },
+    { "name": "Dental groups", "kind": "later" },
+    { "name": "Veterinary hospitals", "kind": "later" },
+    { "name": "Imaging chains", "kind": "later" }
+  ],
+  "kinds": [
+    { "kind": "won", "name": "Won" },
+    { "kind": "targeted", "name": "Targeted now" },
+    { "kind": "later", "name": "Later" }
+  ],
+  "edges": [
+    { "from": "Radiology departments", "to": "Cardiology clinics" },
+    { "from": "Radiology departments", "to": "Oncology centers" },
+    { "from": "Cardiology clinics", "to": "Outpatient surgery" },
+    { "from": "Oncology centers", "to": "Dental groups" },
+    { "from": "Outpatient surgery", "to": "Veterinary hospitals" }
+  ]
+}

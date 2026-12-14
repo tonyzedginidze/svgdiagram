@@ -1,0 +1,37 @@
+{
+  "timeUnit": "h",
+  "dispatches": [
+    {
+      "name": "A",
+      "cutoff": 1,
+      "departure": 1
+    },
+    {
+      "name": "B",
+      "cutoff": 2,
+      "departure": 2
+    }
+  ],
+  "orders": [
+    {
+      "name": "A",
+      "arrival": 0
+    },
+    {
+      "name": "B",
+      "arrival": 0
+    },
+    {
+      "name": "C",
+      "arrival": 0
+    },
+    {
+      "name": "D",
+      "arrival": 0
+    },
+    {
+      "name": "E",
+      "arrival": 0
+    }
+  ]
+}

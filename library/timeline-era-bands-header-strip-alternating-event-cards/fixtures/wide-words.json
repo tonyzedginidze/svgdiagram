@@ -1,0 +1,93 @@
+{
+  "title": "Rechtsschutzversicherungsgesellschaften",
+  "subtext": "Rechtsschutzversicherungsgesellschaften",
+  "phases": [
+    {
+      "title": "Infrastructure-as-code",
+      "start": "1967",
+      "end": "1978"
+    },
+    {
+      "title": "Global research planning",
+      "start": "1979",
+      "end": "1990"
+    },
+    {
+      "title": "Global research services",
+      "start": "1991",
+      "end": "2002"
+    },
+    {
+      "title": "Global research programs",
+      "start": "2003",
+      "end": "2014"
+    },
+    {
+      "title": "Global research networks",
+      "start": "2015",
+      "end": "2026"
+    }
+  ],
+  "events": [
+    {
+      "title": "Geschäftsprozessoptimierung",
+      "year": "1967",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    },
+    {
+      "title": "Global onboarding transformation",
+      "year": "1972",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    },
+    {
+      "title": "Global infrastructure operations",
+      "year": "1977",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    },
+    {
+      "title": "Global infrastructure management",
+      "year": "1982",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    },
+    {
+      "title": "Regional research transformation",
+      "year": "1987",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    },
+    {
+      "title": "Regional customer transformation",
+      "year": "1992",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    },
+    {
+      "title": "Regional supplier transformation",
+      "year": "1997",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    },
+    {
+      "title": "Regional platform transformation",
+      "year": "2002",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    },
+    {
+      "title": "Regional delivery transformation",
+      "year": "2007",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    },
+    {
+      "title": "Regional security transformation",
+      "year": "2012",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    },
+    {
+      "title": "International market development",
+      "year": "2017",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    },
+    {
+      "title": "Regional infrastructure planning",
+      "year": "2022",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    }
+  ]
+}

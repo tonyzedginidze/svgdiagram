@@ -1,0 +1,43 @@
+{
+  "subjectLabel": "Goal",
+  "goal": "B",
+  "columns": [
+    "Needs",
+    "Ideas",
+    "Tests"
+  ],
+  "opportunities": [
+    {
+      "id": "F",
+      "title": "G"
+    },
+    {
+      "id": "H",
+      "title": "I"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "V",
+      "group": "F",
+      "title": "W"
+    },
+    {
+      "id": "X",
+      "group": "H",
+      "title": "Y"
+    }
+  ],
+  "experiments": [
+    {
+      "group": "V",
+      "title": "Z",
+      "description": "["
+    },
+    {
+      "group": "X",
+      "title": "\\",
+      "description": "]"
+    }
+  ]
+}

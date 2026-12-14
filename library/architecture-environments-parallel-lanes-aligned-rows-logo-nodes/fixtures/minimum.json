@@ -1,0 +1,39 @@
+{
+  "lanes": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "a",
+      "label": "App",
+      "icon": "tabler:device-mobile",
+      "lane": "A",
+      "row": 0
+    },
+    {
+      "id": "b",
+      "label": "DB",
+      "icon": "tabler:database",
+      "lane": "A",
+      "row": 1
+    },
+    {
+      "id": "c",
+      "label": "App",
+      "icon": "tabler:device-mobile",
+      "lane": "B",
+      "row": 0
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "c"
+    }
+  ]
+}

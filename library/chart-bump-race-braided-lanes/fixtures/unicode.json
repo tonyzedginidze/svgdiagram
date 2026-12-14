@@ -1,0 +1,39 @@
+{
+  "title": "Relevés d’activité à Zürich, Łódź et İzmir",
+  "subtext": "Données fictives, vérifiées à Québec et à Göteborg.",
+  "valueLabel": "Coût par trajet, par ordre croissant",
+  "better": "lower",
+  "periods": [
+    "Février",
+    "Août",
+    "Décembre"
+  ],
+  "series": [
+    {
+      "name": "Zürich",
+      "values": [
+        10,
+        5,
+        3
+      ]
+    },
+    {
+      "name": "Łódź",
+      "values": [
+        30,
+        6,
+        2
+      ]
+    },
+    {
+      "name": "İzmir",
+      "values": [
+        25,
+        7,
+        15
+      ]
+    }
+  ],
+  "prefix": "€",
+  "suffix": "pièce"
+}

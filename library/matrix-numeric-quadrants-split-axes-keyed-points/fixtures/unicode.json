@@ -1,0 +1,28 @@
+{
+  "xAxis": {
+    "label": "Durée"
+  },
+  "yAxis": {
+    "label": "Volume"
+  },
+  "xSplit": 5,
+  "ySplit": 10,
+  "quadrants": [
+    "Zürich",
+    "Łódź",
+    "Création",
+    "Évaluation"
+  ],
+  "nodes": [
+    {
+      "label": "Équipe A",
+      "x": 3,
+      "y": 15
+    },
+    {
+      "label": "Équipe B",
+      "x": 8,
+      "y": 5
+    }
+  ]
+}

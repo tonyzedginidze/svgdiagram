@@ -1,0 +1,59 @@
+{
+  "title": "Hárbör Çöfféé áçröss thréé érás",
+  "subtext": "Fíçtíöñál çömpáñy hístöry, 2009 tö 2026",
+  "phases": [
+    {
+      "title": "Föüñdér röástéry",
+      "start": "2009",
+      "end": "2013"
+    },
+    {
+      "title": "Régíöñál éxpáñsíöñ",
+      "start": "2014",
+      "end": "2020"
+    },
+    {
+      "title": "Díréçt tö hömé",
+      "start": "2021",
+      "end": "2026"
+    }
+  ],
+  "events": [
+    {
+      "title": "Fírst çáfé öpéñs",
+      "year": "2009",
+      "description": "Hárbör Stréét, 40 séáts"
+    },
+    {
+      "title": "Öwñ röástér íñstálléd",
+      "year": "2011"
+    },
+    {
+      "title": "Séríés Á",
+      "year": "2014",
+      "description": "$8M tö öpéñ ñéw çítíés"
+    },
+    {
+      "title": "20th location",
+      "year": "2017"
+    },
+    {
+      "title": "Whölésálé tö gröçérs",
+      "year": "2019",
+      "description": "Béáñs íñ 300 störés"
+    },
+    {
+      "title": "Sübsçríptíöñ láüñçh",
+      "year": "2021",
+      "description": "Möñthly béáñs by máíl"
+    },
+    {
+      "title": "100,000 subscribers",
+      "year": "2024"
+    },
+    {
+      "title": "Çárböñ-ñéütrál röástíñg",
+      "year": "2025"
+    }
+  ]
+}

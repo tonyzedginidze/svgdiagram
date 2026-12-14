@@ -1,0 +1,21 @@
+{
+  "title": "Route zwischen Küstenlabor und Forschungsbasis",
+  "subtext": "Fiktive Route mit zwei nah beieinanderliegenden Stopps",
+  "nodes": [
+    {
+      "label": "Küstenniederschlagslabor",
+      "latitude": 54.26,
+      "longitude": 8.21
+    },
+    {
+      "label": "Seefahrtsforschungsbasis",
+      "latitude": 54.31,
+      "longitude": 8.19
+    },
+    {
+      "label": "Kanalumschlagterminal",
+      "latitude": 53.55,
+      "longitude": 9.9
+    }
+  ]
+}

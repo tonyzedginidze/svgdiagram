@@ -1,0 +1,83 @@
+{
+  "title": "This week's tasks by urgency and importance",
+  "columns": [
+    "Urgent",
+    "Not urgent"
+  ],
+  "rows": [
+    "Important",
+    "Not important"
+  ],
+  "quadrants": [
+    {
+      "position": "top-left",
+      "icon": "tabler:bolt",
+      "title": "Do now"
+    },
+    {
+      "position": "top-right",
+      "icon": "tabler:calendar-event",
+      "title": "Schedule"
+    },
+    {
+      "position": "bottom-left",
+      "icon": "tabler:users",
+      "title": "Delegate"
+    },
+    {
+      "position": "bottom-right",
+      "icon": "tabler:trash",
+      "title": "Drop"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Fix checkout outage",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Board deck for Friday",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Sign vendor contract",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Q4 hiring plan",
+      "quadrant": "top-right"
+    },
+    {
+      "title": "Mentor new PM",
+      "quadrant": "top-right"
+    },
+    {
+      "title": "Refactor billing module",
+      "quadrant": "top-right"
+    },
+    {
+      "title": "Customer research calls",
+      "quadrant": "top-right"
+    },
+    {
+      "title": "Book team offsite",
+      "quadrant": "bottom-left"
+    },
+    {
+      "title": "Expense reports",
+      "quadrant": "bottom-left"
+    },
+    {
+      "title": "Weekly status email",
+      "quadrant": "bottom-left"
+    },
+    {
+      "title": "Reorganize wiki",
+      "quadrant": "bottom-right"
+    },
+    {
+      "title": "Optional webinars",
+      "quadrant": "bottom-right"
+    }
+  ]
+}

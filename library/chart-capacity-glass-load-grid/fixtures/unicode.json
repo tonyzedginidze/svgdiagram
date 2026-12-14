@@ -1,0 +1,330 @@
+{
+  "title": "Team load against capacity, launch quarter à Zürich",
+  "subtext": "Booked hours per week against available hours; Feb 16 is a short holiday week à Łódź",
+  "rows": [
+    "Design à İzmir",
+    "Web à Québec",
+    "Mobile à Genève",
+    "Platform à Liège",
+    "QA à Malmö"
+  ],
+  "columns": [
+    "Bogotá",
+    "Kraków",
+    "É10",
+    "Tromsø",
+    "Montréal",
+    "València",
+    "Córdoba",
+    "É15",
+    "München",
+    "Zamość"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 112,
+      "capacity": 120
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 124,
+      "capacity": 120
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 118,
+      "capacity": 120
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "value": 96,
+      "capacity": 120
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "value": 80,
+      "capacity": 120
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "value": 64,
+      "capacity": 120
+    },
+    {
+      "row": 0,
+      "column": 6,
+      "value": 48,
+      "capacity": 96
+    },
+    {
+      "row": 0,
+      "column": 7,
+      "value": 40,
+      "capacity": 120
+    },
+    {
+      "row": 0,
+      "column": 8,
+      "value": 32,
+      "capacity": 120
+    },
+    {
+      "row": 0,
+      "column": 9,
+      "value": 24,
+      "capacity": 120
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 96,
+      "capacity": 160
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 120,
+      "capacity": 160
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "value": 148,
+      "capacity": 160
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "value": 168,
+      "capacity": 160
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "value": 172,
+      "capacity": 160
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "value": 160,
+      "capacity": 160
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "value": 136,
+      "capacity": 128
+    },
+    {
+      "row": 1,
+      "column": 7,
+      "value": 150,
+      "capacity": 160
+    },
+    {
+      "row": 1,
+      "column": 8,
+      "value": 120,
+      "capacity": 160
+    },
+    {
+      "row": 1,
+      "column": 9,
+      "value": 88,
+      "capacity": 160
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "value": 80,
+      "capacity": 160
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "value": 104,
+      "capacity": 160
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "value": 132,
+      "capacity": 160
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "value": 150,
+      "capacity": 160
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "value": 158,
+      "capacity": 160
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "value": 166,
+      "capacity": 160
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "value": 140,
+      "capacity": 128
+    },
+    {
+      "row": 2,
+      "column": 7,
+      "value": 128,
+      "capacity": 160
+    },
+    {
+      "row": 2,
+      "column": 8,
+      "value": 104,
+      "capacity": 160
+    },
+    {
+      "row": 2,
+      "column": 9,
+      "value": 72,
+      "capacity": 160
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "value": 176,
+      "capacity": 200
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "value": 188,
+      "capacity": 200
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "value": 196,
+      "capacity": 200
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "value": 212,
+      "capacity": 200
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "value": 204,
+      "capacity": 200
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "value": 184,
+      "capacity": 200
+    },
+    {
+      "row": 3,
+      "column": 6,
+      "value": 150,
+      "capacity": 160
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "value": 150,
+      "capacity": 200
+    },
+    {
+      "row": 3,
+      "column": 8,
+      "value": 132,
+      "capacity": 200
+    },
+    {
+      "row": 3,
+      "column": 9,
+      "value": 108,
+      "capacity": 200
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "value": 40,
+      "capacity": 120
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "value": 48,
+      "capacity": 120
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "value": 64,
+      "capacity": 120
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "value": 80,
+      "capacity": 120
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "value": 96,
+      "capacity": 120
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "value": 112,
+      "capacity": 120
+    },
+    {
+      "row": 4,
+      "column": 6,
+      "value": 120,
+      "capacity": 96
+    },
+    {
+      "row": 4,
+      "column": 7,
+      "value": 136,
+      "capacity": 120
+    },
+    {
+      "row": 4,
+      "column": 8,
+      "value": 148,
+      "capacity": 120
+    },
+    {
+      "row": 4,
+      "column": 9,
+      "value": 132,
+      "capacity": 120
+    }
+  ],
+  "unit": "h à Évora",
+  "valueLabel": "Équipe à Nîmes",
+  "capacityLabel": "Jönköping",
+  "excessLabel": "Équipe à Zürich",
+  "totalLabel": "Équipe à Łódź"
+}

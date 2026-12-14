@@ -1,0 +1,19 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "unit": "tickets",
+  "timeUnit": "week",
+  "markValue": 10,
+  "backlog": {
+    "label": "Kundenanfragenbearbeitung",
+    "count": 365
+  },
+  "constraint": {
+    "label": "Personaleinsatzplanung",
+    "capacity": 40
+  },
+  "passed": {
+    "label": "Abschlussdokumentation",
+    "count": 160
+  }
+}

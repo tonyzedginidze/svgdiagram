@@ -1,0 +1,30 @@
+{
+  "title": "From idea to shipped feature",
+  "steps": [
+    {
+      "title": "Plan the work",
+      "description": "Write the issue and size it in the sprint.",
+      "icon": "thesvg-color:linear"
+    },
+    {
+      "title": "Design it",
+      "description": "Mock up the screens and share them for comments.",
+      "icon": "thesvg-color:figma"
+    },
+    {
+      "title": "Build it",
+      "description": "Open a pull request with tests for the change.",
+      "icon": "thesvg-color:github-light"
+    },
+    {
+      "title": "Preview it",
+      "description": "Review the branch on its own preview deploy.",
+      "icon": "thesvg-color:vercel-light"
+    },
+    {
+      "title": "Announce it",
+      "description": "Post the release notes in the team channel.",
+      "icon": "thesvg-color:slack"
+    }
+  ]
+}

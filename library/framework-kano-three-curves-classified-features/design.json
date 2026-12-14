@@ -1,0 +1,17 @@
+{
+  "id": "framework-kano-three-curves-classified-features",
+  "title": "Kano model · three schematic satisfaction curves on crossed axes · classified features on their curve · class key",
+  "description": "Crossed implementation and satisfaction axes carry the three fixed Kano curves: must-be, performance and attractive. 4–12 labeled features sit on the curve of their supplied class in supplied order, with indifferent features on the neutral line, and a key names each class. Numbered keys join each feature mark to its complete name in the adjacent class list.",
+  "usageNote": "Suits classifying product features, service attributes, onboarding steps, store amenities or benefits by how their presence affects satisfaction, for product, service and customer-experience reviews. Not for measured satisfaction scores or survey results plotted as data: positions along each curve are qualitative and the curves are schematic.",
+  "categories": [
+    "framework",
+    "chart"
+  ],
+  "sourceFile": "framework-kano-three-curves-classified-features.jsx",
+  "publication": {
+    "runId": "20261014T132555847Z-e0ab190309e0",
+    "reviewId": "20261014T135319100Z-1ca2f1651212",
+    "draftSha256": "22dd51db8063220b01b75ba0c0fc0fe6cecabf8baf6019b0886bc403e3e5cc21",
+    "fontId": "inter"
+  }
+}

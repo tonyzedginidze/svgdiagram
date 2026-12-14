@@ -1,0 +1,17 @@
+{
+  "id": "process-braided-inputs-merge-arrow",
+  "title": "Process · braided input strands · alternating over-under crossings · strands merge into one outcome arrow · optional share widths",
+  "description": "Two to four inputs start as solid rounded heads stacked on the left, each holding an icon badge, title and description. From each head a band of constant width converges toward a shared axis and braids with the others along phase-shifted waves, every crossing alternating over and under with a thin panel-colored gap and a soft shadow on the strand beneath. After the braid the strands settle side by side into one cable that runs straight into a single solid arrow carrying the outcome. When values are supplied, each strand's width is its exact share of the arrow's width and the heads show the share and value, the arrow the total.",
+  "usageNote": "Use for two to four separate contributors that combine into one result: teams' workstreams into a launch, data sources into one model, funding sources into a project, departments into a merged organisation, research strands into a decision. Strand widths encode supplied amounts only when values are given; otherwise all strands are equal and carry no quantity. The braid shows combination, not sequence, dependency or timing. Not for more than four inputs, branching outcomes, ordered steps or flows that split again.",
+  "categories": [
+    "process",
+    "framework"
+  ],
+  "sourceFile": "process-braided-inputs-merge-arrow.jsx",
+  "publication": {
+    "runId": "20261128T210333249Z-1fad44188bdf",
+    "reviewId": "20261128T212220321Z-bca2d34ed4d9",
+    "draftSha256": "7e0b6403213fe4d53d29e10805ee650dd01e9a5042d518c5fc316e530893cc0d",
+    "fontId": "inter"
+  }
+}

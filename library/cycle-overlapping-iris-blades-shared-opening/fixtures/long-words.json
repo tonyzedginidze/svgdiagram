@@ -1,0 +1,28 @@
+{
+  "title": "Informationssicherheitsmanagement",
+  "subtext": "Informationssicherheitsmanagement",
+  "stages": [
+    {
+      "title": "Kundenrückgewinnung"
+    },
+    {
+      "title": "Wissensmanagement"
+    },
+    {
+      "title": "Interoperability"
+    },
+    {
+      "title": "Institutionalization"
+    },
+    {
+      "title": "Internationalization"
+    },
+    {
+      "title": "Cross-functional"
+    }
+  ],
+  "subject": {
+    "title": "Qualitätsverbesserung"
+  },
+  "relation": "Informationssicherheitsmanagement"
+}

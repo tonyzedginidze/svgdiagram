@@ -1,0 +1,26 @@
+{
+  "title": "Our story",
+  "subtext": "Ten years of building for bakeries",
+  "entries": [
+    {
+      "year": "2016",
+      "title": "Founded in Hamburg",
+      "description": "Two engineers build an ordering tool for a family bakery."
+    },
+    {
+      "year": "2018",
+      "title": "First 100 stores",
+      "description": "Chains in northern Germany move their orders online."
+    },
+    {
+      "year": "2021",
+      "title": "Series A",
+      "description": "€12M to open offices in Vienna and Zürich."
+    },
+    {
+      "year": "2026",
+      "title": "10,000 stores",
+      "description": "Forecasting and ordering for bakeries in six countries."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Beispiel einer gemeinsamen Entwicklungsplanung",
+  "laneLabel": "Arbeitsbereiche",
+  "lanes": [
+    "Benutzeroberfläche",
+    "Datenbankverwaltung",
+    "Berechtigungsprüfung"
+  ],
+  "periods": [
+    "Vorbereitung",
+    "Umsetzung",
+    "Überprüfung"
+  ],
+  "milestones": [
+    {
+      "lane": "Benutzeroberfläche",
+      "period": "Vorbereitung",
+      "title": "Komponentenbibliothek geprüft",
+      "description": "Bedienung und Tastatursteuerung mit dem Entwicklungsteam prüfen",
+      "icon": "tabler:layout"
+    },
+    {
+      "lane": "Datenbankverwaltung",
+      "period": "Umsetzung",
+      "title": "Datenbanksynchronisation bereit",
+      "description": "Übertragung zwischen den vorgesehenen Datenbanken kontrollieren",
+      "icon": "thesvg-color:postgresql"
+    },
+    {
+      "lane": "Berechtigungsprüfung",
+      "period": "Überprüfung",
+      "title": "Zugriffsberechtigungen bestätigt",
+      "description": "Berechtigungen und Wiederherstellung mit dem Betrieb abstimmen",
+      "icon": "tabler:shield"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cycle-puzzle-ring-stages",
+  "title": "Cycle · sculpted interlocking puzzle ring · beveled 3D annular jigsaw arcs · central cycle hub · edge-anchored numbered callouts",
+  "description": "Four to six recurring stages forming a closed circular ring of sculpted 3D interlocking jigsaw arcs: each piece extends a C1-continuous tangent-arc tab clockwise into the next stage's matching socket across an exact uniform seam channel, with extruded 3D thickness skirts, directional chamfered bevel rims, pillowed faces, lit crest highlights, and centered circular icon badges around a central cycle hub medallion. Edge-anchored markers and clean leaders connect each stage to its numbered flanking title and description.",
+  "usageNote": "Use for 4–6 recurring lifecycle phases, continuous improvement loops, product discovery cycles, or closed operational processes where the final stage feeds back into the first. Equal arc lengths are schematic and carry no duration or numeric weight. Not for linear one-way processes with a hard end, branching workflows, quantitative shares, or cycles with fewer than four or more than six stages.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-puzzle-ring-stages.jsx",
+  "publication": {
+    "runId": "20261129T195256908Z-6dab6589cc90",
+    "reviewId": "20261129T200345017Z-c6c5e3480a4b",
+    "draftSha256": "3ba5b2d477a6e3ea04d40b7b75edc2f42fd9e2c90556a09d71cf37af9307f9f3",
+    "fontId": "inter"
+  }
+}

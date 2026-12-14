@@ -1,0 +1,12 @@
+{
+  "title": "Kundendienstzentrale Nordrhein-Westfalen im Benchmark",
+  "subtext": "Fiktive Servicekennzahlen gegen bundesweite Vergleichsstandorte",
+  "subjectLabel": "Kundendienstzentrale-Rhein",
+  "peerLabel": "Bundesweite Vergleichsstandorte",
+  "metrics": [
+    {"label": "Erstlösungsquote", "start": 48, "lowerQuartile": 57, "median": 63, "upperQuartile": 70, "end": 82, "value": 74, "better": "higher", "suffix": "%"},
+    {"label": "Beschwerdebearbeitungsdauer", "start": 6, "lowerQuartile": 11, "median": 16, "upperQuartile": 22, "end": 38, "value": 19, "better": "lower", "suffix": "Stunden"},
+    {"label": "Rückrufterminvereinbarungsquote", "start": 38, "lowerQuartile": 52, "median": 61, "upperQuartile": 69, "end": 84, "value": 77, "better": "higher", "suffix": "%"},
+    {"label": "Mitarbeiterfluktuationsrate", "start": 7, "lowerQuartile": 11, "median": 14, "upperQuartile": 19, "end": 31, "value": 26, "better": "lower", "suffix": "%"}
+  ]
+}

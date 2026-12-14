@@ -1,0 +1,55 @@
+{
+  "title": "Illustrative workshop assignments",
+  "columns": [
+    {
+      "label": "Session",
+      "kind": "text"
+    },
+    {
+      "label": "Facilitator",
+      "kind": "text"
+    },
+    {
+      "label": "Room",
+      "kind": "text"
+    },
+    {
+      "label": "Format",
+      "kind": "text"
+    }
+  ],
+  "rows": [
+    {
+      "values": [
+        "Discovery",
+        "Maya Chen",
+        "North studio",
+        "Small groups"
+      ]
+    },
+    {
+      "values": [
+        "Prototyping",
+        "Tomás Ruiz",
+        "Design lab",
+        "Hands-on"
+      ]
+    },
+    {
+      "values": [
+        "Review",
+        "Priya Nair",
+        "South studio",
+        "Group discussion"
+      ]
+    },
+    {
+      "values": [
+        "Next steps",
+        "Jonas Berg",
+        "Main hall",
+        "Plenary"
+      ]
+    }
+  ]
+}

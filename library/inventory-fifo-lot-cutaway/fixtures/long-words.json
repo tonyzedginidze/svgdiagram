@@ -1,0 +1,23 @@
+{
+  "title": "Stock withdrawal for a telecommunications maintenance run",
+  "subtext": "Illustrative electromechanical replacements in receipt order",
+  "unit": "filter packs",
+  "issuedCount": 299,
+  "lots": [
+    {
+      "label": "Prequalification",
+      "date": "2026-02-10",
+      "receiptQuantity": 201
+    },
+    {
+      "label": "Counterbalancing",
+      "date": "2026-02-11",
+      "receiptQuantity": 188
+    },
+    {
+      "label": "Polymer laminate",
+      "date": "2026-02-19",
+      "receiptQuantity": 144
+    }
+  ]
+}

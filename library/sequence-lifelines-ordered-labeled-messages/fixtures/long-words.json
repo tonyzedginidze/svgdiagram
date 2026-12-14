@@ -1,0 +1,28 @@
+{
+  "participants": [
+    {
+      "id": "verwaltung",
+      "label": "Verwaltungsgesellschaft",
+      "description": "Donaudampfschifffahrtsge",
+      "icon": "tabler:building"
+    },
+    {
+      "id": "kunde",
+      "label": "Kundenbetreuungssystem",
+      "icon": "tabler:headset"
+    }
+  ],
+  "messages": [
+    {
+      "from": "verwaltung",
+      "to": "kunde",
+      "label": "Telekommunikationsdienst"
+    },
+    {
+      "from": "kunde",
+      "to": "verwaltung",
+      "label": "Rechtsschutzpolice/Versicher",
+      "kind": "reply"
+    }
+  ]
+}

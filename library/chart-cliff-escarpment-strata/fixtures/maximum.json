@@ -1,0 +1,120 @@
+{
+  "title": "Operational review of revenue after patent expiry in the latest reporting period",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "prefix": "USD",
+  "suffix": "mill. units.",
+  "eventLabel": "Patent expiration review",
+  "changeLabel": "Change by department",
+  "afterLabel": "Revenue after patent expiry plan",
+  "totalLabel": "Revenue improvements",
+  "categories": [
+    "Financial year 2020–2021",
+    "Financial year 2021–2022",
+    "Financial year 2022–2023",
+    "Financial year 2023–2024",
+    "Financial year 2024–2025",
+    "Financial year 2025–2026",
+    "Financial year 2026–2027",
+    "Financial year 2027–2028",
+    "Financial year 2028–2029",
+    "Financial year 2029–2030"
+  ],
+  "series": [
+    {
+      "name": "Diabetes therapies inventory",
+      "values": [
+        100,
+        110,
+        120,
+        130,
+        140,
+        150,
+        160,
+        170,
+        180,
+        19
+      ],
+      "period": "Financial year 2029–2030"
+    },
+    {
+      "name": "Heart medication development",
+      "values": [
+        110,
+        120,
+        130,
+        140,
+        150,
+        160,
+        170,
+        180,
+        19,
+        20
+      ],
+      "period": "Financial year 2028–2029"
+    },
+    {
+      "name": "Respiratory products results",
+      "values": [
+        120,
+        130,
+        140,
+        150,
+        160,
+        170,
+        180,
+        19,
+        20,
+        21
+      ],
+      "period": "Financial year 2027–2028"
+    },
+    {
+      "name": "Pain management improvements",
+      "values": [
+        130,
+        140,
+        150,
+        160,
+        170,
+        180,
+        19,
+        20,
+        21,
+        22
+      ],
+      "period": "Financial year 2026–2027"
+    },
+    {
+      "name": "Nutrition products inventory",
+      "values": [
+        140,
+        150,
+        160,
+        170,
+        180,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "period": "Financial year 2025–2026"
+    },
+    {
+      "name": "Skin treatments improvements",
+      "values": [
+        150,
+        160,
+        170,
+        180,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "period": "Financial year 2024–2025"
+    }
+  ]
+}

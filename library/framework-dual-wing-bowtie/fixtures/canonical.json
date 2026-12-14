@@ -1,0 +1,47 @@
+{
+  "title": "Platform migration bowtie (illustrative)",
+  "subtext": "Preventive readiness and recovery resilience converging on a single cutover window",
+  "hub": {
+    "title": "Core Cutover",
+    "description": "Zero-downtime release window",
+    "icon": "tabler:arrows-exchange"
+  },
+  "rings": [
+    {
+      "title": "Executive Governance",
+      "description": "Steering checkpoints, go/no-go criteria, and stakeholder sign-off frame every phase."
+    },
+    {
+      "title": "Shared Telemetry",
+      "description": "Real-time latency, error budgets, and synthetic probes validate readiness end to end."
+    }
+  ],
+  "left": {
+    "title": "Readiness",
+    "description": "Pre-flight gates reducing cutover risk.",
+    "branches": [
+      {
+        "label": "Schema Parity",
+        "icon": "tabler:database"
+      },
+      {
+        "label": "Load Rehearsal",
+        "icon": "tabler:gauge"
+      }
+    ]
+  },
+  "right": {
+    "title": "Resilience",
+    "description": "Post-cutover safeguards ensuring stability.",
+    "branches": [
+      {
+        "label": "Canary Rollback",
+        "icon": "tabler:rotate-clockwise"
+      },
+      {
+        "label": "Traffic Shift",
+        "icon": "tabler:route"
+      }
+    ]
+  }
+}

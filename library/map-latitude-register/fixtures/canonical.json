@@ -1,0 +1,32 @@
+{
+  "title": "Growing trials from north to south",
+  "subtext": "Illustrative trial plots, ordered by latitude",
+  "valueLabel": "Trial plots",
+  "unit": "plots",
+  "nodes": [
+    {
+      "label": "Uppsala",
+      "latitude": 59.86,
+      "longitude": 17.64,
+      "value": 16
+    },
+    {
+      "label": "Bologna",
+      "latitude": 44.49,
+      "longitude": 11.34,
+      "value": 23
+    },
+    {
+      "label": "Nairobi",
+      "latitude": -1.29,
+      "longitude": 36.82,
+      "value": 28
+    },
+    {
+      "label": "Mendoza",
+      "latitude": -32.89,
+      "longitude": -68.85,
+      "value": 19
+    }
+  ]
+}

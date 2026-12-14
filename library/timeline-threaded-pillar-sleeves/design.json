@@ -1,0 +1,17 @@
+{
+  "id": "timeline-threaded-pillar-sleeves",
+  "title": "Timeline · vertical projected post · dated sleeve blocks threaded bottom to top · dashed leaders to alternating callout columns",
+  "description": "A square post in projected depth, lit on three faces and capped, with one square sleeve block per milestone threaded on it from the earliest at the bottom to the latest at the top. Each sleeve is a real box wider than the post, its date laid into its front face, with bare post showing in the gaps between sleeves. A dashed leader leaves each sleeve's side face for a measured callout card holding the milestone's title and description; the cards alternate between two columns so the composition stays compact.",
+  "usageNote": "Use for three to seven dated milestones that build on each other: a company history from founding to expansion, a product roadmap by release, a programme's phases, a career or funding history. Equal sleeves and gaps show order only, never duration or elapsed time. Not for proportional date axes, overlapping periods, parallel workstreams or undated steps.",
+  "categories": [
+    "timeline",
+    "roadmap"
+  ],
+  "sourceFile": "timeline-threaded-pillar-sleeves.jsx",
+  "publication": {
+    "runId": "20261205T171053274Z-881a9fe63f4d",
+    "reviewId": "20261205T173520812Z-7b1e831d724a",
+    "draftSha256": "8acfd6663c08ec3fe7643407888e9439052c0f9f6285ff9b4ec07e15f2d5e88a",
+    "fontId": "inter"
+  }
+}

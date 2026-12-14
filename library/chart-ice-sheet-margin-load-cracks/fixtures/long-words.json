@@ -1,0 +1,34 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "buffers": [
+    {
+      "label": "Kundenbestandsverwaltung",
+      "margin": 42,
+      "exposure": 18
+    },
+    {
+      "label": "Deckungsbeitragsrechnung",
+      "margin": 24,
+      "exposure": 31
+    },
+    {
+      "label": "Längsschnittuntersuchung",
+      "margin": 55,
+      "exposure": 22
+    },
+    {
+      "label": "Nutzungsdatenauswertung",
+      "margin": 16,
+      "exposure": 27
+    },
+    {
+      "label": "Jahresabschlussprüfung",
+      "margin": 30,
+      "exposure": 12
+    }
+  ],
+  "unit": "Zeitverlauf",
+  "marginLabel": "Kapazitätsbedarfsberechnung",
+  "exposureLabel": "Kapazitätsbedarfsberechnung"
+}

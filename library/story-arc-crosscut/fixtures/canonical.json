@@ -1,0 +1,26 @@
+{
+  "title": "One storm, two viewpoints",
+  "subtext": "Read down the edit to follow the changes in viewpoint.",
+  "stages": [
+    {
+      "label": "Signal lost",
+      "description": "A radio operator hears the final call.",
+      "group": "Harbor"
+    },
+    {
+      "label": "Below deck",
+      "description": "The crew finds a failed transmitter.",
+      "group": "Ferry"
+    },
+    {
+      "label": "Search beam",
+      "description": "The keeper turns the lamp seaward.",
+      "group": "Harbor"
+    },
+    {
+      "label": "Landfall",
+      "description": "A deckhand catches the light.",
+      "group": "Ferry"
+    }
+  ]
+}

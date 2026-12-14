@@ -1,0 +1,34 @@
+{
+  "phases": [
+    {
+      "name": "A",
+      "icon": "tabler:hammer"
+    },
+    {
+      "name": "B",
+      "icon": "tabler:rocket"
+    }
+  ],
+  "steps": [
+    {
+      "group": "A",
+      "title": "C",
+      "description": "D"
+    },
+    {
+      "group": "A",
+      "title": "E",
+      "description": "F"
+    },
+    {
+      "group": "B",
+      "title": "G",
+      "description": "H"
+    },
+    {
+      "group": "B",
+      "title": "I",
+      "description": "J"
+    }
+  ]
+}

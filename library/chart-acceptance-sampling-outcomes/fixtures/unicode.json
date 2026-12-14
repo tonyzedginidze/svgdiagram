@@ -1,0 +1,12 @@
+{
+  "title": "Probabilité d’acceptation à Zürich",
+  "subtext": "Hypothèses pour Łódź et İzmir · échantillon de pièces prélevées indépendamment",
+  "sampleSize": 35,
+  "acceptanceNumber": 2,
+  "defectPercentages": [
+    1.5,
+    3.5,
+    7.5,
+    12.5
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "subtext": "Ersatzteilbeschaffungsverfahren und Netzbetreiber/Betriebsführung",
+  "center": "€1",
+  "unit": "Eurocent",
+  "segments": [
+    {
+      "label": "Lebensmittelüberwachung",
+      "value": 51.12
+    },
+    {
+      "label": "Gesundheitsberichterstattung",
+      "value": 31.23
+    },
+    {
+      "label": "Niederspannungsversorgung",
+      "value": 17.65
+    }
+  ]
+}

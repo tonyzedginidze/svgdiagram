@@ -1,0 +1,23 @@
+{
+  "title": "Supplied payment metrics",
+  "cards": [
+    {
+      "label": "Stripe volume",
+      "value": "$23.4K",
+      "icon": "thesvg-color:stripe",
+      "delta": 12.4,
+      "direction": "up",
+      "deltaUnit": "%",
+      "description": "Compared with the previous month"
+    },
+    {
+      "label": "PayPal volume",
+      "value": "$8.1K",
+      "icon": "thesvg-color:paypal",
+      "delta": 3.1,
+      "direction": "down",
+      "deltaUnit": "%",
+      "description": "Compared with the previous month"
+    }
+  ]
+}

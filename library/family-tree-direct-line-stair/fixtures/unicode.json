@@ -1,0 +1,59 @@
+{
+  "title": "Généalogie fictive de la famille à Łódź",
+  "subtext": "Les dates et les liens sont donnés à titre d’exemple.",
+  "people": [
+    {
+      "id": "a",
+      "name": "Zoë Łuczak",
+      "birthYear": 1815,
+      "deathYear": 1886,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "b",
+      "name": "Émile Müller",
+      "birthYear": 1841,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "c",
+      "name": "İpek Özdemir",
+      "birthYear": 1867,
+      "deathYear": 1938,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "d",
+      "name": "Étienne Lemaître",
+      "birthYear": 1893,
+      "deathYear": 1964,
+      "vitalStatus": "deceased"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a"
+      ],
+      "children": [
+        "b"
+      ]
+    },
+    {
+      "parents": [
+        "b"
+      ],
+      "children": [
+        "c"
+      ]
+    },
+    {
+      "parents": [
+        "c"
+      ],
+      "children": [
+        "d"
+      ]
+    }
+  ]
+}

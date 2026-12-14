@@ -1,0 +1,50 @@
+{
+  "title": "Cloud platform pillars (illustrative)",
+  "subtext": "Eight core engineering capabilities radiating from a shared reliability standard",
+  "hub": {
+    "label": "Core SLA",
+    "icon": "tabler:shield-check"
+  },
+  "satellites": [
+    {
+      "title": "API Gateway",
+      "description": "Unified ingress routing, rate limits, and schema validation.",
+      "icon": "tabler:api"
+    },
+    {
+      "title": "Observability",
+      "description": "Distributed traces, metrics, and real-time SLO burn alerts.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Data Mesh",
+      "description": "Federated event streams with versioned domain contracts.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "CI/CD Pipelines",
+      "description": "Automated canary rollouts with instant rollback guardrails.",
+      "icon": "tabler:git-branch"
+    },
+    {
+      "title": "Zero-Trust IAM",
+      "description": "Short-lived workload identities and least-privilege policies.",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "Cost Governance",
+      "description": "Per-team spend attribution and automated idle rightsizing.",
+      "icon": "tabler:coin"
+    },
+    {
+      "title": "Disaster Recovery",
+      "description": "Multi-region failover drills with verified recovery targets.",
+      "icon": "tabler:cloud-check"
+    },
+    {
+      "title": "Developer Portal",
+      "description": "Golden-path service templates and self-serve environments.",
+      "icon": "tabler:terminal-2"
+    }
+  ]
+}

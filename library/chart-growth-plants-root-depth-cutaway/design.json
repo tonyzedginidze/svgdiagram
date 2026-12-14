@@ -1,0 +1,17 @@
+{
+  "id": "chart-growth-plants-root-depth-cutaway",
+  "title": "Chart · plants growing left to right over a soil cutaway · height on a result scale · root depth on an investment scale · value tags at both tips · stage cards below",
+  "description": "Three to six drawn plants stand in a row on a solid soil slab cut open at the front. Each plant's height above the ground line is its stage's result and its taproot reaches down into the cut face to the stage's investment, both on one value scale read on one axis whose zero is the ground. Leaves and lateral roots grow with each measure, each tip carries its exact value tag, and a card under each plant holds the stage label, title and description.",
+  "usageNote": "Use for three to six ordered stages where a visible result rests on a hidden investment: startup revenue on capital invested, customer spend on marketing spend, billable hours on training hours. Both measures share one unit. Even spacing shows order only. Not for unvalued steps, negative values, measures in different units or more than two measures.",
+  "categories": [
+    "chart",
+    "process"
+  ],
+  "sourceFile": "chart-growth-plants-root-depth-cutaway.jsx",
+  "publication": {
+    "runId": "20261210T202603659Z-b3ba8ba20b43",
+    "reviewId": "20261210T202843023Z-58a9675dda89",
+    "draftSha256": "38de310a271a874d639bb98bd3ab9cf8f0a9329372236303145ed22af5454112",
+    "fontId": "inter"
+  }
+}

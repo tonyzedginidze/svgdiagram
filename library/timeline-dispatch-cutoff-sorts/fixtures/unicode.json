@@ -1,0 +1,39 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les noms et les dates sont donnés à titre d’exemple.",
+  "timeUnit": "durée h",
+  "dispatches": [
+    {
+      "name": "Tournée de Zürich",
+      "cutoff": 8,
+      "departure": 8.5
+    },
+    {
+      "name": "Mission de Genève",
+      "cutoff": 12,
+      "departure": 13.75
+    }
+  ],
+  "orders": [
+    {
+      "name": "Envoi à Łódź",
+      "arrival": 4.25
+    },
+    {
+      "name": "Colis d’Ålesund",
+      "arrival": 8
+    },
+    {
+      "name": "Équipe à Zürich",
+      "arrival": 8.1
+    },
+    {
+      "name": "Dépôt à Genève",
+      "arrival": 11.9
+    },
+    {
+      "name": "Série de Malmö",
+      "arrival": 15
+    }
+  ]
+}

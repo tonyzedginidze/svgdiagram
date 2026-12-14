@@ -1,0 +1,45 @@
+{
+  "title": "Value chain of a mid-size e-bike maker à Liège",
+  "subtext": "Share of 2026 revenue by activity, with operating margin à São Paulo",
+  "primaryActivities": [
+    {
+      "title": "Inbound logistics à Łódź",
+      "sharePercent": 9
+    },
+    {
+      "title": "Operations à İzmir",
+      "sharePercent": 27
+    },
+    {
+      "title": "Outbound logistics à Québec",
+      "sharePercent": 7
+    },
+    {
+      "title": "Marketing & sales à Liège",
+      "sharePercent": 12
+    },
+    {
+      "title": "Service à Malmö",
+      "sharePercent": 5
+    }
+  ],
+  "supportActivities": [
+    {
+      "title": "Firm infrastructure à Kraków",
+      "sharePercent": 8
+    },
+    {
+      "title": "Tromsø",
+      "sharePercent": 6
+    },
+    {
+      "title": "Málaga",
+      "sharePercent": 7
+    },
+    {
+      "title": "Procurement à Besançon",
+      "sharePercent": 4
+    }
+  ],
+  "marginPercent": 15
+}

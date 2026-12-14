@@ -1,0 +1,26 @@
+{
+  "title": "Five parts of a product platform that helps customers finish their work reliably",
+  "subtext": "An illustrative platform architecture that traces the customer experience back to service interfaces and source records.",
+  "levels": [
+    {
+      "title": "Governed account records",
+      "description": "Give teams a reliable source of customer and usage data."
+    },
+    {
+      "title": "Shared platform services",
+      "description": "Share identity, billing and search with platform groups."
+    },
+    {
+      "title": "Documented platform APIs",
+      "description": "Give partners stable APIs and tested integration guides."
+    },
+    {
+      "title": "Tested customer features",
+      "description": "Publish features only after passing accessibility review"
+    },
+    {
+      "title": "Consistent user journeys",
+      "description": "Give users a consistent experience on the web and mobile"
+    }
+  ]
+}

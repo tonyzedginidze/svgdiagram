@@ -1,0 +1,38 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "unit": "R$",
+  "target": 96,
+  "targetLabel": "Zürich",
+  "note": {
+    "title": "Zürich",
+    "description": "Review work in Zürich."
+  },
+  "bars": [
+    {
+      "label": "Zürich",
+      "value": 14,
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Łódź",
+      "value": 28,
+      "icon": "tabler:clock"
+    },
+    {
+      "label": "İzmir",
+      "value": 44,
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Malmö",
+      "value": 58,
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Genève",
+      "value": 72,
+      "icon": "tabler:settings"
+    }
+  ]
+}

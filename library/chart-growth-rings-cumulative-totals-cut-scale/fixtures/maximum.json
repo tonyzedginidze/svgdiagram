@@ -1,0 +1,41 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "New subscribers at month end",
+  "changeLabel": "Added over the month",
+  "periods": [
+    {
+      "label": "January 2027",
+      "value": 0
+    },
+    {
+      "label": "Feb. 28 2027",
+      "value": 110
+    },
+    {
+      "label": "Mar. 31 2027",
+      "value": 110
+    },
+    {
+      "label": "Apr. 30 2027",
+      "value": 230
+    },
+    {
+      "label": "May 31, 2027",
+      "value": 520
+    },
+    {
+      "label": "Jun. 30 2027",
+      "value": 630
+    },
+    {
+      "label": "Jul. 31 2027",
+      "value": 890
+    },
+    {
+      "label": "August, 2027",
+      "value": 1150
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "per campaign"
+}

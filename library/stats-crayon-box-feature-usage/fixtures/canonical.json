@@ -1,0 +1,14 @@
+{
+  "title": "Which parts of the design tool customers actually use",
+  "subtext": "Share of active accounts using each feature in the last 30 days, Q3 usage logs",
+  "features": [
+    { "label": "Templates", "adoptionPercent": 88 },
+    { "label": "Comments", "adoptionPercent": 71 },
+    { "label": "Version history", "adoptionPercent": 46 },
+    { "label": "Brand kit", "adoptionPercent": 29 },
+    { "label": "Auto layout", "adoptionPercent": 52 },
+    { "label": "Plugins", "adoptionPercent": 12 },
+    { "label": "Prototyping", "adoptionPercent": 34 },
+    { "label": "Offline mode", "adoptionPercent": 0 }
+  ]
+}

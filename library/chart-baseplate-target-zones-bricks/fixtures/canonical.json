@@ -1,0 +1,12 @@
+{
+  "title": "Sprint 42 capacity against the target mix",
+  "subtext": "Illustrative plan for one product team",
+  "capacityLabel": "Sprint 42 capacity",
+  "unit": "1 story point",
+  "parts": [
+    { "label": "Features", "plannedCount": 48, "actualCount": 58 },
+    { "label": "Tech debt", "plannedCount": 19, "actualCount": 12 },
+    { "label": "Bugs", "plannedCount": 14, "actualCount": 14 },
+    { "label": "Unplanned buffer", "plannedCount": 15, "actualCount": 0 }
+  ]
+}

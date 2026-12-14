@@ -1,0 +1,24 @@
+{
+  "causes": [
+    {
+      "label": "A",
+      "count": 0,
+      "addressableCount": 0
+    },
+    {
+      "label": "B",
+      "count": 1,
+      "addressableCount": 0
+    },
+    {
+      "label": "C",
+      "count": 0,
+      "addressableCount": 0
+    },
+    {
+      "label": "D",
+      "count": 0,
+      "addressableCount": 0
+    }
+  ]
+}

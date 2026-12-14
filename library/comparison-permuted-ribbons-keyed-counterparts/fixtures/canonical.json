@@ -1,0 +1,27 @@
+{
+  "title": "Keep the same responsibilities through a new structure",
+  "subtext": "Illustrative role-title mapping \u00b7 ribbons preserve identity",
+  "beforeLabel": "Previous title",
+  "afterLabel": "New title",
+  "rows": [
+    {
+      "label": "A",
+      "before": "Account owner",
+      "after": "Relationship lead",
+      "column": 2
+    },
+    {
+      "label": "B",
+      "before": "Service coordinator",
+      "after": "Delivery lead",
+      "column": 0
+    },
+    {
+      "label": "C",
+      "before": "Technical contact",
+      "after": "Solution advisor",
+      "column": 1
+    }
+  ],
+  "relation": "Each keyed ribbon is one exact counterpart pair; widths are schematic."
+}

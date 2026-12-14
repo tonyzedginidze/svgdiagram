@@ -1,0 +1,64 @@
+{
+  "title": "Position the Fortbildungsangebote on two criteria",
+  "subtext": "Illustrative training catalogue · supplied choices",
+  "options": [
+    {
+      "id": "ws1",
+      "name": "Arbeitsschutzunterweisung"
+    },
+    {
+      "id": "ws2",
+      "name": "Datenschutz-Grundverordnung"
+    },
+    {
+      "id": "ws3",
+      "name": "Projektmanagement/Agile"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "depth",
+      "name": "Fachliche Tiefe",
+      "low": "Grundlagenwissen",
+      "high": "Spezialisierung"
+    },
+    {
+      "id": "format",
+      "name": "Lernformat",
+      "low": "Selbstlernkurs",
+      "high": "Präsenzworkshop"
+    }
+  ],
+  "nodes": [
+    {
+      "group": "ws1",
+      "from": "depth",
+      "kind": "low"
+    },
+    {
+      "group": "ws1",
+      "from": "format",
+      "kind": "low"
+    },
+    {
+      "group": "ws2",
+      "from": "depth",
+      "kind": "balanced"
+    },
+    {
+      "group": "ws2",
+      "from": "format",
+      "kind": "high"
+    },
+    {
+      "group": "ws3",
+      "from": "depth",
+      "kind": "high"
+    },
+    {
+      "group": "ws3",
+      "from": "format",
+      "kind": "balanced"
+    }
+  ]
+}

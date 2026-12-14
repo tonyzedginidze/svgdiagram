@@ -1,0 +1,90 @@
+{
+  "title": "Parentage in the Lane family",
+  "subtext": "Read across a child’s row. Joined marks identify the two recorded parents. Illustrative genealogy.",
+  "people": [
+    {
+      "id": "theo",
+      "name": "Theo Lane",
+      "birthYear": 1932,
+      "deathYear": 2012
+    },
+    {
+      "id": "mae",
+      "name": "Mae Lane",
+      "birthYear": 1935,
+      "deathYear": 2021
+    },
+    {
+      "id": "eve",
+      "name": "Eve Lane",
+      "birthYear": 1957
+    },
+    {
+      "id": "jo",
+      "name": "Jo Page",
+      "birthYear": 1959
+    },
+    {
+      "id": "ian",
+      "name": "Ian Lane",
+      "birthYear": 1961
+    },
+    {
+      "id": "ruth",
+      "name": "Ruth Kerr",
+      "birthYear": 1962
+    },
+    {
+      "id": "milo",
+      "name": "Milo Page",
+      "birthYear": 1985
+    },
+    {
+      "id": "tess",
+      "name": "Tess Page",
+      "birthYear": 1988
+    },
+    {
+      "id": "nell",
+      "name": "Nell Lane",
+      "birthYear": 1990
+    },
+    {
+      "id": "kit",
+      "name": "Kit Lane",
+      "birthYear": 1994
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "theo",
+        "mae"
+      ],
+      "children": [
+        "eve",
+        "ian"
+      ]
+    },
+    {
+      "parents": [
+        "eve",
+        "jo"
+      ],
+      "children": [
+        "milo",
+        "tess"
+      ]
+    },
+    {
+      "parents": [
+        "ian",
+        "ruth"
+      ],
+      "children": [
+        "nell",
+        "kit"
+      ]
+    }
+  ]
+}

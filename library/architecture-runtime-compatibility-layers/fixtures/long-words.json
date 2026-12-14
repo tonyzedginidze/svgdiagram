@@ -1,0 +1,30 @@
+{
+  "title": "Fernwartung mit verschlüsselter Verbindung",
+  "subtext": "Fiktiver Kompatibilitätstest mit zwei Laufzeitumgebungen",
+  "runtimeVersions": [
+    "Anwendungsserver",
+    "Laufzeitumgebung"
+  ],
+  "clientVersions": [
+    "Betriebssystem",
+    "Fernwartungs-App"
+  ],
+  "adapterVersions": [
+    "Netzwerkadapter",
+    "Verschlüsselung"
+  ],
+  "supportedCombinations": [
+    {
+      "runtimeVersion": "Anwendungsserver",
+      "clientVersion": "Betriebssystem",
+      "adapterVersion": "Netzwerkadapter"
+    },
+    {
+      "runtimeVersion": "Anwendungsserver",
+      "clientVersion": "Fernwartungs-App",
+      "adapterVersion": "Verschlüsselung"
+    }
+  ],
+  "selectedClient": "Fernwartungs-App",
+  "selectedAdapter": "Verschlüsselung"
+}

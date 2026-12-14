@@ -1,0 +1,27 @@
+{
+  "title": "Principles for useful documentation",
+  "takeaways": [
+    {
+      "title": "Write for a reader",
+      "description": "Identify the question the reader needs to answer.",
+      "footnote": "Audience notes"
+    },
+    {
+      "title": "Explain the decision",
+      "description": "Describe the reasoning that makes the guidance useful."
+    },
+    {
+      "title": "Show an example",
+      "description": "Use a concrete example that matches the documented behavior.",
+      "footnote": "Example library"
+    },
+    {
+      "title": "Keep links relevant",
+      "description": "Link to the material needed for the next action."
+    },
+    {
+      "title": "Review changes",
+      "description": "Update the explanation when the behavior changes."
+    }
+  ]
+}

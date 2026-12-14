@@ -1,0 +1,21 @@
+{
+  "title": "Customer support maturity",
+  "levels": [
+    {
+      "title": "Reactive",
+      "description": "Tickets are answered in order, with no shared playbook"
+    },
+    {
+      "title": "Organized",
+      "description": "Queues, owners and response targets are agreed"
+    },
+    {
+      "title": "Proactive",
+      "description": "Trends from tickets feed product and help content"
+    },
+    {
+      "title": "Predictive",
+      "description": "Usage signals trigger outreach before customers ask"
+    }
+  ]
+}

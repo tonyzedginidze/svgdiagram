@@ -1,0 +1,17 @@
+{
+  "id": "layers-shield-horizontal-bands",
+  "title": "Layers · heater shield with a beveled metal rim · field cut into horizontal bands · icon in each band · alternating side labels with leaders",
+  "description": "A front-on heater shield with a raised, beveled metal rim around a domed field. The field is cut into three to six horizontal plates that follow the shield's taper down to its point, each in its own palette color with shading across the dome and an icon at its center. Each band is labelled beside the shield, alternately left and right, with a leader from the rim to its title and description.",
+  "usageNote": "Use for layered protection: defense in depth in IT security, risk controls in finance or operations, safeguards around a brand, product quality gates, or the cover a policy gives. Layers run from the top of the shield to its point. Band sizes and the outline are schematic and carry no value. Not for quantities, sequences in time, cycles or rankings by score.",
+  "categories": [
+    "layers",
+    "framework"
+  ],
+  "sourceFile": "layers-shield-horizontal-bands.jsx",
+  "publication": {
+    "runId": "20261128T161306847Z-adb2b13628a6",
+    "reviewId": "20261128T163420998Z-f132f2f45893",
+    "draftSha256": "3dfb71c3c5aec5c8a9d89d8296d9d1686d2a05addd4297d44e77af4bd7728f5c",
+    "fontId": "inter"
+  }
+}

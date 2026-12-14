@@ -1,0 +1,43 @@
+{
+  "title": "Temps d’arrêt partagé entre trois services",
+  "subtext": "Exemple fictif avec trois services touchés pendant le même intervalle",
+  "duration": 360,
+  "services": [
+    {
+      "label": "Réception d’Évry"
+    },
+    {
+      "label": "Équipe de Łódź"
+    },
+    {
+      "label": "Portail d’İzmir"
+    }
+  ],
+  "outages": [
+    {
+      "serviceId": "Réception d’Évry",
+      "start": 5,
+      "end": 95
+    },
+    {
+      "serviceId": "Équipe de Łódź",
+      "start": 70,
+      "end": 140
+    },
+    {
+      "serviceId": "Portail d’İzmir",
+      "start": 70,
+      "end": 95
+    },
+    {
+      "serviceId": "Équipe de Łódź",
+      "start": 140,
+      "end": 170
+    },
+    {
+      "serviceId": "Réception d’Évry",
+      "start": 170,
+      "end": 171
+    }
+  ]
+}

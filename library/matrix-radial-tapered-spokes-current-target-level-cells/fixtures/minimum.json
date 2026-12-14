@@ -1,0 +1,54 @@
+{
+  "currentLabel": "X",
+  "targetLabel": "Y",
+  "levelLabel": "x",
+  "levels": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    },
+    {
+      "name": "C"
+    },
+    {
+      "name": "D"
+    },
+    {
+      "name": "E"
+    }
+  ],
+  "rows": [
+    {
+      "name": "x",
+      "currentLevel": "A",
+      "targetLevel": "A"
+    },
+    {
+      "name": "x",
+      "currentLevel": "A",
+      "targetLevel": "A"
+    },
+    {
+      "name": "x",
+      "currentLevel": "A",
+      "targetLevel": "A"
+    },
+    {
+      "name": "x",
+      "currentLevel": "A",
+      "targetLevel": "A"
+    },
+    {
+      "name": "x",
+      "currentLevel": "A",
+      "targetLevel": "A"
+    },
+    {
+      "name": "x",
+      "currentLevel": "A",
+      "targetLevel": "A"
+    }
+  ]
+}

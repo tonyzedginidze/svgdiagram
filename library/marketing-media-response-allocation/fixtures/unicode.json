@@ -1,0 +1,26 @@
+{
+  "title": "Répartition hypothétique de la dépense à Zürich",
+  "subtext": "Exemple de réponse modélisée · montants fournis en zł",
+  "unit": "zł prévus",
+  "outcomeLabel": "Achats confirmés",
+  "channels": [
+    {
+      "label": "Recherche à Łódź",
+      "spend": 150.25,
+      "ceiling": 129,
+      "responseScale": 90
+    },
+    {
+      "label": "Publicité Zürich",
+      "spend": 57.75,
+      "ceiling": 167,
+      "responseScale": 19
+    },
+    {
+      "label": "Référencement İzmir",
+      "spend": 8.35,
+      "ceiling": 56,
+      "responseScale": 35
+    }
+  ]
+}

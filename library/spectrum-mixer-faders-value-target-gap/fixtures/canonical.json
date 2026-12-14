@@ -1,0 +1,15 @@
+{
+  "title": "Pricing and audience sit furthest from the 2027 position",
+  "subtext": "Illustrative positioning scores for one product, 0 to 10 on each spectrum",
+  "valueLabel": "Today",
+  "targetLabel": "2027 target",
+  "rows": [
+    { "label": "Product", "low": "Standardised", "high": "Bespoke", "value": 3, "target": 5 },
+    { "label": "Pricing", "low": "Budget", "high": "Premium", "value": 4, "target": 8 },
+    { "label": "Delivery", "low": "Self-serve", "high": "Fully managed", "value": 2.5, "target": 5 },
+    { "label": "Support", "low": "Community", "high": "Dedicated", "value": 6, "target": 7 },
+    { "label": "Audience", "low": "Niche", "high": "Mass market", "value": 8, "target": 4 },
+    { "label": "Brand voice", "low": "Playful", "high": "Formal", "value": 5, "target": 5 },
+    { "label": "Scope", "low": "Focused", "high": "Broad suite", "value": 9, "target": 6.5 }
+  ]
+}

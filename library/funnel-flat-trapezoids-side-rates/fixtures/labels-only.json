@@ -1,0 +1,17 @@
+{
+  "title": "Content filtering pipeline",
+  "stages": [
+    {
+      "title": "All uploads"
+    },
+    {
+      "title": "Passed automated checks"
+    },
+    {
+      "title": "Human reviewed"
+    },
+    {
+      "title": "Published"
+    }
+  ]
+}

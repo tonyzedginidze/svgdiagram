@@ -1,0 +1,16 @@
+{
+  "id": "cycle-donut-arrow-segments-outer-labels",
+  "title": "Cycle · donut of arrow segments · icon on each segment · labels outside · optional center",
+  "description": "Three to six equal clockwise arrow bands form a closed cycle, with an icon badge per band, measured outer label cards, and an optional loop-name pill in the center.",
+  "usageNote": "Use for three to six phases that repeat in a loop, such as plan-do-check-act, a software or product lifecycle, a customer or sales cycle, or a data lifecycle. Not for one-way processes with an end, timelines, comparisons, hierarchies, funnels, or more than six phases. Equal segments encode sequence and recurrence, never duration or quantitative shares.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-donut-arrow-segments-outer-labels.jsx",
+  "publication": {
+    "runId": "20261005T130132809Z-88b4f0607d00",
+    "reviewId": "20261005T184331437Z-be6eea2cd8ab",
+    "draftSha256": "5a2294b7877bec25f17c1cc1f2731713c51e70fd0145914d2b4f3870b865f66f",
+    "fontId": "inter"
+  }
+}

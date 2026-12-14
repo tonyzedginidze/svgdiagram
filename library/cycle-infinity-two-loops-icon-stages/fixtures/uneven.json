@@ -1,0 +1,39 @@
+{
+  "title": "Model training and serving",
+  "loops": [
+    "Train",
+    "Serve"
+  ],
+  "stages": [
+    {
+      "loop": "first",
+      "title": "Collect data",
+      "description": "Label fresh examples from production.",
+      "icon": "tabler:database"
+    },
+    {
+      "loop": "first",
+      "title": "Train",
+      "description": "Fine-tune on the new examples.",
+      "icon": "tabler:cpu"
+    },
+    {
+      "loop": "first",
+      "title": "Evaluate",
+      "description": "Compare against the current model.",
+      "icon": "tabler:scale"
+    },
+    {
+      "loop": "second",
+      "title": "Deploy",
+      "description": "Shadow traffic, then full rollout.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "loop": "second",
+      "title": "Observe",
+      "description": "Drift and error reports flag gaps.",
+      "icon": "tabler:eye"
+    }
+  ]
+}

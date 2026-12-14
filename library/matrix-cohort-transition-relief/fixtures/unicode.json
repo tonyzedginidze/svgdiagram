@@ -1,0 +1,67 @@
+{
+  "title": "Exemple de suivi à Łódź",
+  "subtext": "Les transitions et les états sont fictifs.",
+  "beforeLabel": "Réunion à Zürich",
+  "afterLabel": "Réunion de Genève",
+  "states": [
+    {
+      "id": "a",
+      "label": "À examiner"
+    },
+    {
+      "id": "A",
+      "label": "Décision reçue"
+    },
+    {
+      "id": "c",
+      "label": "Refusé"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "a",
+      "to": "a",
+      "count": 8
+    },
+    {
+      "from": "a",
+      "to": "A",
+      "count": 4
+    },
+    {
+      "from": "a",
+      "to": "c",
+      "count": 1
+    },
+    {
+      "from": "A",
+      "to": "a",
+      "count": 2
+    },
+    {
+      "from": "A",
+      "to": "A",
+      "count": 7
+    },
+    {
+      "from": "A",
+      "to": "c",
+      "count": 0
+    },
+    {
+      "from": "c",
+      "to": "a",
+      "count": 0
+    },
+    {
+      "from": "c",
+      "to": "A",
+      "count": 0
+    },
+    {
+      "from": "c",
+      "to": "c",
+      "count": 11
+    }
+  ]
+}

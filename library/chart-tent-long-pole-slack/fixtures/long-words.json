@@ -1,0 +1,32 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "tasks": [
+    {
+      "label": "Arbeitsablaufplanung",
+      "duration": 34
+    },
+    {
+      "label": "Qualitätssicherung",
+      "duration": 58
+    },
+    {
+      "label": "Rückverfolgbarkeit",
+      "duration": 21
+    },
+    {
+      "label": "Prozessoptimierung",
+      "duration": 47
+    },
+    {
+      "label": "Marktanalyse",
+      "duration": 16
+    },
+    {
+      "label": "Arbeitszeitregelung",
+      "duration": 40
+    }
+  ],
+  "unit": "Nutzungsanalyse",
+  "slackLabel": "Lagerverwaltung"
+}

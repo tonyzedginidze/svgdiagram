@@ -1,0 +1,16 @@
+{
+  "title": "Illustrative cohort entirely lost",
+  "capacityLabel": "Signups",
+  "capacity": 100,
+  "remainingLabel": "Retained",
+  "segments": [
+    {
+      "label": "Never activated",
+      "value": 40
+    },
+    {
+      "label": "Cancelled",
+      "value": 60
+    }
+  ]
+}

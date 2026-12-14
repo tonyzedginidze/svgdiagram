@@ -1,0 +1,12 @@
+{
+  "title": "Product delivery process",
+  "subtext": "Six stages from first question to measured result",
+  "steps": [
+    { "title": "Discover", "description": "Interview customers and map the jobs they struggle with today", "icon": "tabler:search" },
+    { "title": "Define", "description": "Frame one problem, the users it affects and the outcome to move", "icon": "tabler:target-arrow" },
+    { "title": "Design", "description": "Sketch flows and test clickable prototypes with five users", "icon": "tabler:pencil" },
+    { "title": "Build", "description": "Ship in weekly slices behind feature flags with automated tests", "icon": "tabler:code" },
+    { "title": "Launch", "description": "Roll out to a tenth of accounts, then widen as metrics hold", "icon": "tabler:rocket" },
+    { "title": "Measure", "description": "Compare activation and retention against the baseline", "icon": "tabler:chart-line" }
+  ]
+}

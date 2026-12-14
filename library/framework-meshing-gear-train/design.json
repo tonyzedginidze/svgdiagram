@@ -1,0 +1,17 @@
+{
+  "id": "framework-meshing-gear-train",
+  "title": "Framework · central hub gear with a labelled collar · three to six driver gears meshing with it tooth in gap · involute teeth, recessed web and visible thickness · icon hub on each driver · side labels with leaders",
+  "description": "A large hub gear whose collar holds the central goal's icon and title, surrounded by three to six equal driver gears. Every driver sits with its pitch circle exactly tangent to the hub's, rotated so its tooth gap receives a hub tooth, and the drivers stand clear of each other. Each gear has involute tooth flanks, a raised rim around a recessed web, visible thickness and an icon badge on its boss; leaders run from each driver to its title and description in a column on its side.",
+  "usageNote": "Use for the drivers of one central outcome that each engage it directly: levers of customer retention, capabilities behind a product launch, programs moving a sustainability goal, functions sustaining operational excellence. Drivers read left column top to bottom, then right column top to bottom; position implies no rank or sequence. Drivers mesh only with the hub, never with each other. Gear sizes are schematic: the hub is larger because it is the center, and equal drivers imply no equal weight. Not for sequential processes, chains where each driver turns the next, or quantities.",
+  "categories": [
+    "framework",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "framework-meshing-gear-train.jsx",
+  "publication": {
+    "runId": "20261128T210621427Z-010ca6e5c547",
+    "reviewId": "20261128T212214139Z-9dded290d90d",
+    "draftSha256": "6522071c1d2aaabc3b4a9679f5a26341669eff574138ec6bc65b123a2f3e0c99",
+    "fontId": "inter"
+  }
+}

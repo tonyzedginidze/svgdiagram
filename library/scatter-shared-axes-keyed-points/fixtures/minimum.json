@@ -1,0 +1,15 @@
+{
+  "xAxis": {
+    "label": "X"
+  },
+  "yAxis": {
+    "label": "Y"
+  },
+  "nodes": [
+    {
+      "label": "A",
+      "x": 0,
+      "y": 0
+    }
+  ]
+}

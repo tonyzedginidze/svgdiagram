@@ -1,0 +1,51 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "A",
+      "group": "A"
+    },
+    {
+      "id": "n2",
+      "label": "B",
+      "group": "A"
+    },
+    {
+      "id": "n3",
+      "label": "C",
+      "group": "A"
+    },
+    {
+      "id": "n4",
+      "label": "D",
+      "group": "B"
+    },
+    {
+      "id": "n5",
+      "label": "E",
+      "group": "B"
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n2",
+      "label": "to"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "label": "to"
+    },
+    {
+      "from": "n3",
+      "to": "n4",
+      "label": "to"
+    },
+    {
+      "from": "n4",
+      "to": "n5",
+      "label": "to"
+    }
+  ]
+}

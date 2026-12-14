@@ -1,0 +1,17 @@
+{
+  "id": "chart-baseplate-target-zones-bricks",
+  "title": "Chart · isometric studded baseplate of the capacity · dashed target zones · toy bricks covering each allocation · over-target second course · side callouts",
+  "description": "A projected toy-brick baseplate holds exactly one stud per unit of the derived capacity, the sum of the parts' targets. Each part owns a consecutive zone of studs, washed in its color and ringed by a dashed outline, as large as its target. Real one- and two-stud-deep bricks in the part's color cover exactly its allocated units inside the zone; open washed studs are target left unallocated, and allocation beyond the target stands as a second course over the zone. Callouts at the right name each part with its target, target share, allocation and gap, under a capacity summary, with a three-glyph key below.",
+  "usageNote": "Use to compare an allocation of a fixed capacity with its target mix: sprint points across features, tech debt and bugs, quarterly engineering hours across workstreams, investment units across a portfolio's themes, budget units across programs. Targets must be whole units adding up to the capacity. Not for continuous amounts, more than five parts, allocations above twice a target, or shares without a whole-unit capacity.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-baseplate-target-zones-bricks.jsx",
+  "publication": {
+    "runId": "20261212T100623580Z-60ea08df55ff",
+    "reviewId": "20261212T100758169Z-d14df097b60c",
+    "draftSha256": "ff1abdb03e6be0e53b507ab4ae1e96a50ce006705073a6c98c81854f5d72b024",
+    "fontId": "inter"
+  }
+}

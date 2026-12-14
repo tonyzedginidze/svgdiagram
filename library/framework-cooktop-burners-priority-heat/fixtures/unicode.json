@@ -1,0 +1,50 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "frontLabel": "Relève à İzmir",
+  "backLabel": "Entrepôt à Malmö",
+  "levelNames": [
+    "Équipe de Zürich",
+    "Dépôt à Łódź",
+    "Relève à İzmir",
+    "Entrepôt à Malmö"
+  ],
+  "initiatives": [
+    {
+      "name": "Équipe de Zürich",
+      "kind": "front",
+      "level": "Entrepôt à Malmö",
+      "description": "Équipe de Zürich"
+    },
+    {
+      "name": "Dépôt à Łódź",
+      "kind": "front",
+      "level": "Relève à İzmir",
+      "description": "Dépôt à Łódź"
+    },
+    {
+      "name": "Relève à İzmir",
+      "kind": "front",
+      "level": "Entrepôt à Malmö",
+      "description": "Relève à İzmir"
+    },
+    {
+      "name": "Entrepôt à Malmö",
+      "kind": "back",
+      "level": "Dépôt à Łódź",
+      "description": "Entrepôt à Malmö"
+    },
+    {
+      "name": "Agence à Québec",
+      "kind": "back",
+      "level": "Dépôt à Łódź",
+      "description": "Agence à Québec"
+    },
+    {
+      "name": "Clôture à Genève",
+      "kind": "back",
+      "level": "Équipe de Zürich",
+      "description": "Clôture à Genève"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Investigating why client orders arrive after the delivery date shown at checkout",
+  "subtext": "Illustrative hypotheses across six operational areas; each possible cause needs investigation before drawing conclusions",
+  "effect": {
+    "label": "Customer orders often arrive later than promised",
+    "description": "Customer orders delivered after the stated date seen at checkout"
+  },
+  "groups": [
+    {
+      "name": "People and team capacity",
+      "causes": [
+        "New hires are stretched across zones",
+        "Dock workers miss key handover steps",
+        "Drivers struggle with peak workloads",
+        "Dispatchers face unclear shift plans"
+      ]
+    },
+    {
+      "name": "Process and work methods",
+      "causes": [
+        "Order cutoffs are done twice by hand",
+        "Dispatch sign-off needs one person",
+        "Carrier bookings need two signatures",
+        "Address checks change without notice"
+      ]
+    },
+    {
+      "name": "Equipment and facilities",
+      "causes": [
+        "Label printers jam during rush hours",
+        "Handheld scanners run out of battery",
+        "Conveyor belts lose connection often",
+        "Loading bays run slower than planned"
+      ]
+    },
+    {
+      "name": "Materials and components",
+      "causes": [
+        "Pallet labels run out before restock",
+        "Packing supply orders are sent late",
+        "Replacement parts lack a clear count",
+        "Product batches wait on one supplier"
+      ]
+    },
+    {
+      "name": "Environment and location",
+      "causes": [
+        "Winter storms force a second attempt",
+        "Rural routes delay the morning round",
+        "Port delays add hours to long routes",
+        "Holiday peaks cut the daily capacity"
+      ]
+    },
+    {
+      "name": "Measurement and tracking",
+      "causes": [
+        "Stock counts miss events at the dock",
+        "Scan events are entered late by hand",
+        "Carrier reports rely on memory alone",
+        "Weekly dashboards lack a named owner"
+      ]
+    }
+  ]
+}

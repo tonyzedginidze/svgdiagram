@@ -1,0 +1,18 @@
+{
+  "title": "Production release go/no-go gate",
+  "subtext": "Decision criteria applied before promoting a build to all customers",
+  "levels": [
+    {
+      "title": "Block release",
+      "description": "Any security flaw, data-loss bug, or failing checkout check halts deployment immediately."
+    },
+    {
+      "title": "Hold for review",
+      "description": "Elevated error rates or incomplete rollback steps need engineering sign-off before launch."
+    },
+    {
+      "title": "Ready to ship",
+      "description": "Automated tests pass, canary metrics stay nominal, and on-call owners confirm runbooks."
+    }
+  ]
+}

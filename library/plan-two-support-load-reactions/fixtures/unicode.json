@@ -1,0 +1,26 @@
+{
+  "title": "Charges appliquées à l’établi de Zürich",
+  "subtext": "Exemple fictif · réactions aux deux appuis sous trois forces mesurées",
+  "platformLength": 716,
+  "leftSupport": 99,
+  "rightSupport": 655,
+  "positionUnit": "centimètre",
+  "unit": "décanewton",
+  "appliedLoads": [
+    {
+      "label": "Étalon de Łódź",
+      "loadPosition": 180,
+      "loadAmount": 10
+    },
+    {
+      "label": "Boîte du châssis",
+      "loadPosition": 378,
+      "loadAmount": 80
+    },
+    {
+      "label": "Moteur à İzmir",
+      "loadPosition": 584,
+      "loadAmount": 125
+    }
+  ]
+}

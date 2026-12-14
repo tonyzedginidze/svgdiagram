@@ -1,0 +1,18 @@
+{
+  "title": "Q3 release: what fits in 40 engineering days",
+  "subtext": "Roadmap items in priority order, effort estimated by the platform team",
+  "commitments": [
+    { "label": "SSO for enterprise", "value": 9 },
+    { "label": "Usage-based billing", "value": 12 },
+    { "label": "Audit log export", "value": 5 },
+    { "label": "Mobile offline mode", "value": 11 },
+    { "label": "Custom dashboards", "value": 8 },
+    { "label": "Slack integration", "value": 4 }
+  ],
+  "unit": "days",
+  "capacity": 40,
+  "capacityLabel": "Capacity",
+  "remainingLabel": "Room left",
+  "missedLabel": "Won't fit",
+  "excessLabel": "Over capacity"
+}

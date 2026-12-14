@@ -1,0 +1,14 @@
+{
+  "metrics": [
+    {
+      "title": "A",
+      "value": 0,
+      "description": "X"
+    },
+    {
+      "title": "B",
+      "value": 0,
+      "description": "Y"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Clearing the hurdles to a European launch",
+  "subtext": "Launch risks in the order we meet them, scored by severity",
+  "valueLabel": "Severity",
+  "scoreMax": 10,
+  "goal": "Launch in 6 EU markets",
+  "hurdles": [
+    { "title": "Data residency", "description": "Move customer data to the Frankfurt region before any pilot", "value": 6 },
+    { "title": "CE certification", "description": "Hardware needs a notified-body test; slots book 10 weeks out", "value": 9 },
+    { "title": "Local payments", "description": "Add SEPA debit and iDEAL so checkout matches local habits", "value": 4 },
+    { "title": "Support coverage", "description": "Hire German and French agents to cover business hours", "value": 7 },
+    { "title": "Pricing in euros", "description": "Set VAT-inclusive prices and update every channel listing", "value": 3 }
+  ]
+}

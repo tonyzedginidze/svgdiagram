@@ -1,0 +1,37 @@
+{
+  "title": "Illustrative model",
+  "subtext": "The inputs and labels are fictional.",
+  "xAxis": {
+    "label": "Bearbeitungsauslastungen",
+    "minimum": 0,
+    "maximum": 117
+  },
+  "yAxis": {
+    "label": "Betriebsmittelverbrauch",
+    "minimum": 0,
+    "maximum": 154
+  },
+  "ruleRegions": [
+    {
+      "label": "Schwellenwertprüfung",
+      "xLower": 24,
+      "xUpper": 68,
+      "yLower": 30,
+      "yUpper": 90
+    },
+    {
+      "label": "Prozessverantwortung",
+      "xLower": 40,
+      "xUpper": 88,
+      "yLower": 50,
+      "yUpper": 115
+    },
+    {
+      "label": "Verfahrensbedingungen",
+      "xLower": 65,
+      "xUpper": 112,
+      "yLower": 80,
+      "yUpper": 154
+    }
+  ]
+}

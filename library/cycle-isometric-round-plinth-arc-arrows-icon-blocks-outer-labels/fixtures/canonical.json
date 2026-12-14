@@ -1,0 +1,11 @@
+{
+  "title": "How we run each quarter",
+  "center": "Quarterly operating loop",
+  "stages": [
+    { "title": "Set priorities", "description": "Leadership picks three company goals and the metric each one moves.", "icon": "tabler:target" },
+    { "title": "Plan resourcing", "description": "Teams size their bets and agree headcount and budget by week two.", "icon": "tabler:users" },
+    { "title": "Execute", "description": "Weekly check-ins track progress and surface blockers early.", "icon": "tabler:rocket" },
+    { "title": "Review results", "description": "Each team reports goal scores against the metrics set at the start.", "icon": "tabler:chart-line" },
+    { "title": "Reset and learn", "description": "A retrospective feeds what worked into next quarter's priorities.", "icon": "tabler:refresh" }
+  ]
+}

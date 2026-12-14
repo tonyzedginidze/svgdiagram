@@ -1,0 +1,32 @@
+{
+  "groups": [
+    {
+      "name": "Core"
+    },
+    {
+      "name": "Growth"
+    }
+  ],
+  "tiles": [
+    {
+      "label": "A",
+      "group": "Core",
+      "value": 1
+    },
+    {
+      "label": "B",
+      "group": "Core",
+      "value": 1e-12
+    },
+    {
+      "label": "C",
+      "group": "Growth",
+      "value": 1e-08
+    },
+    {
+      "label": "D",
+      "group": "Growth",
+      "value": 0
+    }
+  ]
+}

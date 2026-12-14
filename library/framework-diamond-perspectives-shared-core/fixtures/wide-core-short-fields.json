@@ -1,0 +1,22 @@
+{
+  "title": "Give the partnership one coherent shape",
+  "center": "Kundenservice-Verantwortung",
+  "groups": [
+    {
+      "name": "Organisationsentwicklung",
+      "description": "A"
+    },
+    {
+      "name": "Verantwortungsübergabe",
+      "description": "A"
+    },
+    {
+      "name": "Internationalization",
+      "description": "A"
+    },
+    {
+      "name": "Interoperability",
+      "description": "A"
+    }
+  ]
+}

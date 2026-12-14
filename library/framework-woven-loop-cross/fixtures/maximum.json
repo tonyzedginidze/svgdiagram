@@ -1,0 +1,26 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Four pillars that only hold when each supports the other three",
+  "pillars": [
+    {
+      "title": "Review results by region",
+      "description": "Record the decisions and evidence needed to make the next review productive with the team.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Review partner readiness",
+      "description": "Record the decisions and evidence needed to make the next review productive before launch.",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "Review decision criteria",
+      "description": "Ask delivery teams to share recent examples and explain what made them work with the team.",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "Track outcomes by region",
+      "description": "Ask delivery teams to share recent examples and explain what made them work before launch.",
+      "icon": "tabler:database"
+    }
+  ]
+}

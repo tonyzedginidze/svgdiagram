@@ -1,0 +1,84 @@
+{
+  "title": "Hów hïghër ïntërëst rátës cóól ïnflátïón",
+  "nodes": [
+    {
+      "id": "bank",
+      "label": "Cëntrál bánk"
+    },
+    {
+      "id": "rates",
+      "label": "Intërëst rátës"
+    },
+    {
+      "id": "borrowing",
+      "label": "Bórrówïng cósts"
+    },
+    {
+      "id": "spending",
+      "label": "Hóüsëhóld spëndïng"
+    },
+    {
+      "id": "investment",
+      "label": "Büsïnëss ïnvëstmënt"
+    },
+    {
+      "id": "demand",
+      "label": "Tótál dëmánd"
+    },
+    {
+      "id": "prices",
+      "label": "Prïcë rïsës"
+    },
+    {
+      "id": "inflation",
+      "label": "Inflátïón"
+    }
+  ],
+  "edges": [
+    {
+      "from": "bank",
+      "to": "rates",
+      "label": "ráïsës"
+    },
+    {
+      "from": "rates",
+      "to": "borrowing",
+      "label": "lïft"
+    },
+    {
+      "from": "borrowing",
+      "to": "spending",
+      "label": "cürb"
+    },
+    {
+      "from": "borrowing",
+      "to": "investment",
+      "label": "dëláy"
+    },
+    {
+      "from": "spending",
+      "to": "demand",
+      "label": "lówërs"
+    },
+    {
+      "from": "investment",
+      "to": "demand",
+      "label": "lówërs"
+    },
+    {
+      "from": "demand",
+      "to": "prices",
+      "label": "ëásës"
+    },
+    {
+      "from": "prices",
+      "to": "inflation",
+      "label": "slów"
+    },
+    {
+      "from": "inflation",
+      "to": "bank",
+      "label": "güïdës"
+    }
+  ]
+}

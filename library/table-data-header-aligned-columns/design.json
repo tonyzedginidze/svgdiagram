@@ -1,0 +1,16 @@
+{
+  "id": "table-data-header-aligned-columns",
+  "title": "Data table · uppercase header row · text left, numbers right · optional closing row",
+  "description": "A table panel with an uppercase header row, up to six columns and twelve rows of supplied values, the first column naming each row, text columns left-aligned, number columns right-aligned, and an optional closing row such as totals under its own rule.",
+  "usageNote": "Use for plain tabular data of two to twelve rows and two to six columns, such as regional sales by quarter, a price list, specifications, or test results, with an optional supplied totals row. Not for comparing options feature by feature, items that each carry an icon and a status, timelines, hierarchies, or anything that needs a chart.",
+  "categories": [
+    "table"
+  ],
+  "sourceFile": "table-data-header-aligned-columns.jsx",
+  "publication": {
+    "runId": "20261011T024308612Z-21b90f86451a",
+    "reviewId": "20261011T073228736Z-f9f17772099a",
+    "draftSha256": "b01fafc4f1d7a8d7d85d19617e6dcdeb68443bdcaf9584484bab965731db231b",
+    "fontId": "inter"
+  }
+}

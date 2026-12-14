@@ -1,0 +1,63 @@
+{
+  "title": "Product & operations leadership",
+  "subtext": "Illustrative three-department leadership structure and direct reports",
+  "leader": {
+    "name": "Claire Bennett",
+    "role": "Chief Operating Officer"
+  },
+  "departments": [
+    {
+      "name": "Operations",
+      "leader": {
+        "name": "Jordan Lee",
+        "role": "VP of Operations"
+      }
+    },
+    {
+      "name": "Program Delivery",
+      "leader": {
+        "name": "Nadia Okafor",
+        "role": "Director of Programs"
+      }
+    },
+    {
+      "name": "Product Systems",
+      "leader": {
+        "name": "Tomasz Nowak",
+        "role": "Head of Product"
+      }
+    }
+  ],
+  "members": [
+    {
+      "department": "Operations",
+      "name": "Hannah Park",
+      "role": "Operations Specialist"
+    },
+    {
+      "department": "Operations",
+      "name": "Devon Brooks",
+      "role": "Process Analyst"
+    },
+    {
+      "department": "Program Delivery",
+      "name": "Mateo Silva",
+      "role": "Release Coordinator"
+    },
+    {
+      "department": "Program Delivery",
+      "name": "Priya Nair",
+      "role": "Program Designer"
+    },
+    {
+      "department": "Product Systems",
+      "name": "Avery Chen",
+      "role": "Staff Engineer"
+    },
+    {
+      "department": "Product Systems",
+      "name": "Lukas Weber",
+      "role": "Product Analyst"
+    }
+  ]
+}

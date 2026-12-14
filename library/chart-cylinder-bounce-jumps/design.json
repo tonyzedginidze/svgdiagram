@@ -1,0 +1,17 @@
+{
+  "id": "chart-cylinder-bounce-jumps",
+  "title": "Trend chart · projected cylinders of exact value height · parabolic jump arcs top to top · change chip at each apex · arrow into the last period",
+  "description": "Three to six projected cylinders stand in one row on a shared plinth, each as tall as its amount from one zero floor, with the value on its round face and its period on the plinth below. From each cylinder's top centre a parabolic arc leaps to the next one's, its apex a constant clearance above the higher top, carrying a chip with the derived change and its percentage of the earlier amount; the last arc ends in an arrowhead.",
+  "usageNote": "Use for one positive measure over three to six consecutive periods when each period-to-period change matters as much as the level: annual recurring revenue by year, subscribers or active users by quarter, store openings by year, assets under management, production volume. Declines draw as falling arcs. Not for categories without an order, zero or negative amounts, several series, long period names or more than six periods.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-cylinder-bounce-jumps.jsx",
+  "publication": {
+    "runId": "20261128T204725534Z-cd760fae7669",
+    "reviewId": "20261128T211906756Z-d2904c591724",
+    "draftSha256": "478ea3b2b67549263454dfdd77346a9ff03673fb8ebd7a5c42427cd87162dfb5",
+    "fontId": "inter"
+  }
+}

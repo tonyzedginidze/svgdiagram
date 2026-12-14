@@ -1,0 +1,30 @@
+{
+  "doors": [
+    {
+      "checked": false,
+      "title": "A"
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    }
+  ],
+  "todayDoor": 1
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Zürich",
+  "subtext": "Łódź",
+  "stages": [
+    {
+      "title": "İzmir",
+      "count": 24800
+    },
+    {
+      "title": "Málaga",
+      "count": 18600
+    },
+    {
+      "title": "Genève",
+      "count": 12900
+    },
+    {
+      "title": "Montréal",
+      "count": 8400
+    },
+    {
+      "title": "Düsseldorf",
+      "count": 5560
+    }
+  ]
+}

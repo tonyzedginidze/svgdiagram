@@ -1,0 +1,52 @@
+{
+  "title": "Annual recurring revenue expansion (illustrative)",
+  "subtext": "Six commercial milestones scaling from initial seed accounts to global enterprise footprint",
+  "prefix": "$",
+  "suffix": "M",
+  "subject": {
+    "title": "Initial Beachhead",
+    "description": "Founder-led design partners validating core workflow fit."
+  },
+  "outcome": {
+    "title": "Category Scale",
+    "description": "Multi-product platform compounding across global segments."
+  },
+  "stages": [
+    {
+      "title": "Seed",
+      "description": "Early adopters proving daily retention and repeatable value.",
+      "icon": "tabler:seedling",
+      "value": 1.2
+    },
+    {
+      "title": "Launch",
+      "description": "Public release with transparent packaging and onboarding.",
+      "icon": "tabler:rocket",
+      "value": 3.4
+    },
+    {
+      "title": "Self-Serve",
+      "description": "Product-led trials converting team workspaces organically.",
+      "icon": "tabler:users",
+      "value": 7.8
+    },
+    {
+      "title": "Mid-Market",
+      "description": "Dedicated account executives closing annual multi-seat deals.",
+      "icon": "tabler:briefcase",
+      "value": 16.5
+    },
+    {
+      "title": "Enterprise",
+      "description": "Security controls, SSO, and multi-year expansion contracts.",
+      "icon": "tabler:building",
+      "value": 31
+    },
+    {
+      "title": "Global",
+      "description": "Regional partner ecosystem and international go-to-market.",
+      "icon": "tabler:world",
+      "value": 54
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-market-sizing-nested-area-circles-callouts",
+  "title": "Market sizing · nested bottom-aligned circles by area · callout cards with amount and share of the outermost level",
+  "description": "Two to four nested circles sharing one bottom point under a heading naming the measured quantity, each circle's area proportional to its supplied amount, with leaders from each ring to a callout card holding its label, amount, share of the outermost amount and an optional description. Equal amounts share one circle and zero amounts sit on the bottom point.",
+  "usageNote": "Suits nested sizes of one quantity where each level is a subset of the one before: total, serviceable and obtainable market (TAM, SAM, SOM), addressable users narrowing to a target segment, a sales universe narrowing to qualified pipeline, or a budget envelope narrowing to committed spend. Amounts share one unit and never increase inward. Not for independent categories, parts of a whole that sit side by side, or overlapping sets; use a donut, treemap or Venn for those.",
+  "categories": [
+    "chart",
+    "layers"
+  ],
+  "sourceFile": "chart-market-sizing-nested-area-circles-callouts.jsx",
+  "publication": {
+    "runId": "20261014T113811244Z-98960a0547ab",
+    "reviewId": "20261014T135201893Z-22807a330a38",
+    "draftSha256": "70d4343af6f0bb1bfcf285085422da4e0dba69e095ff507b08f76339675c6c7a",
+    "fontId": "inter"
+  }
+}

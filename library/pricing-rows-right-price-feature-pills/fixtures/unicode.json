@@ -1,0 +1,45 @@
+{
+  "title": "Mitgliedschaften für Zürich, Łódź und İzmir",
+  "subtext": "Preise in Euro · TVA incluse",
+  "plans": [
+    {
+      "name": "Tagespass",
+      "audience": "Für Gäste, die gelegentlich einen Platz brauchen",
+      "icon": "tabler:ticket",
+      "price": "25 €",
+      "period": "pro Tag",
+      "features": [
+        "Café inclus",
+        "WLAN · Glasfaser"
+      ]
+    },
+    {
+      "name": "Bureau fixe",
+      "audience": "Pour les résidents qui veulent leur propre poste",
+      "icon": "tabler:armchair",
+      "price": "320 €",
+      "period": "pro Monat",
+      "features": [
+        "Schließfach",
+        "Accès 24 h/24",
+        "Adresse légale"
+      ]
+    },
+    {
+      "name": "Özel ofis",
+      "audience": "Küçük ekipler için kilitlenebilir oda",
+      "icon": "tabler:door",
+      "price": "890 €",
+      "period": "pro Monat",
+      "features": [
+        "Dört kişilik",
+        "Toplantı odası",
+        "Türkçe destek"
+      ]
+    }
+  ],
+  "highlight": {
+    "plan": 1,
+    "label": "Am beliebtesten"
+  }
+}

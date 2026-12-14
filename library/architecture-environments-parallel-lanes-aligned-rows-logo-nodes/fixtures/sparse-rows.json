@@ -1,0 +1,120 @@
+{
+  "title": "Blue and green deployment",
+  "lanes": [
+    {
+      "name": "Blue",
+      "description": "Current release"
+    },
+    {
+      "name": "Green",
+      "description": "Next release"
+    },
+    {
+      "name": "Canary",
+      "description": "Small share of traffic"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "blue-lb",
+      "label": "Load balancer",
+      "description": "Weighted routing",
+      "icon": "tabler:arrows-split",
+      "lane": "Blue",
+      "row": 0
+    },
+    {
+      "id": "green-lb",
+      "label": "Load balancer",
+      "description": "Weighted routing",
+      "icon": "tabler:arrows-split",
+      "lane": "Green",
+      "row": 0
+    },
+    {
+      "id": "blue-api",
+      "label": "API service",
+      "description": "Current build",
+      "icon": "thesvg-color:docker",
+      "lane": "Blue",
+      "row": 1
+    },
+    {
+      "id": "green-api",
+      "label": "API service",
+      "description": "New build",
+      "icon": "thesvg-color:docker",
+      "lane": "Green",
+      "row": 1
+    },
+    {
+      "id": "canary-api",
+      "label": "API service",
+      "description": "New build",
+      "icon": "thesvg-color:docker",
+      "lane": "Canary",
+      "row": 1
+    },
+    {
+      "id": "blue-cache",
+      "label": "Cache",
+      "description": "Warm sessions",
+      "icon": "thesvg-color:redis",
+      "lane": "Blue",
+      "row": 2
+    },
+    {
+      "id": "canary-db",
+      "label": "Database",
+      "description": "Shadow reads",
+      "icon": "thesvg-color:postgresql",
+      "lane": "Canary",
+      "row": 3
+    },
+    {
+      "id": "canary-queue",
+      "label": "Event queue",
+      "description": "Mirrored events",
+      "icon": "tabler:stack-2",
+      "lane": "Canary",
+      "row": 2
+    }
+  ],
+  "edges": [
+    {
+      "from": "blue-lb",
+      "to": "green-lb",
+      "label": "Shift traffic"
+    },
+    {
+      "from": "blue-api",
+      "to": "green-api",
+      "label": "Deploy"
+    },
+    {
+      "from": "green-api",
+      "to": "canary-api",
+      "label": "Deploy"
+    },
+    {
+      "from": "blue-lb",
+      "to": "blue-api"
+    },
+    {
+      "from": "green-lb",
+      "to": "green-api"
+    },
+    {
+      "from": "blue-api",
+      "to": "blue-cache"
+    },
+    {
+      "from": "canary-api",
+      "to": "canary-queue"
+    },
+    {
+      "from": "canary-queue",
+      "to": "canary-db"
+    }
+  ]
+}

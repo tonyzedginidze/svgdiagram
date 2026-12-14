@@ -1,0 +1,64 @@
+{
+  "title": "Place the shortlisted venues once visits are done",
+  "subtext": "Illustrative shortlist · no complete positions yet",
+  "options": [
+    {
+      "id": "hall",
+      "name": "Riverside Hall"
+    },
+    {
+      "id": "barn",
+      "name": "Old Barn"
+    },
+    {
+      "id": "loft",
+      "name": "City Loft"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "size",
+      "name": "Capacity",
+      "low": "Small groups",
+      "high": "Large crowds"
+    },
+    {
+      "id": "access",
+      "name": "Access",
+      "low": "Car needed",
+      "high": "Near transit"
+    }
+  ],
+  "nodes": [
+    {
+      "group": "hall",
+      "from": "size",
+      "kind": "unknown"
+    },
+    {
+      "group": "hall",
+      "from": "access",
+      "kind": "unknown"
+    },
+    {
+      "group": "barn",
+      "from": "size",
+      "kind": "high"
+    },
+    {
+      "group": "barn",
+      "from": "access",
+      "kind": "unknown"
+    },
+    {
+      "group": "loft",
+      "from": "size",
+      "kind": "unknown"
+    },
+    {
+      "group": "loft",
+      "from": "access",
+      "kind": "balanced"
+    }
+  ]
+}

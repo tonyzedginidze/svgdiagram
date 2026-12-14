@@ -1,0 +1,30 @@
+{
+  "target": 0.01,
+  "targetLabel": "A",
+  "suffix": "A",
+  "stages": [
+    "A",
+    "B",
+    "C"
+  ],
+  "tasks": [
+    {
+      "stage": "A",
+      "label": "A",
+      "kind": "required",
+      "duration": 0.01
+    },
+    {
+      "stage": "B",
+      "label": "B",
+      "kind": "value",
+      "duration": 0.01
+    },
+    {
+      "stage": "C",
+      "label": "C",
+      "kind": "value",
+      "duration": 0.01
+    }
+  ]
+}

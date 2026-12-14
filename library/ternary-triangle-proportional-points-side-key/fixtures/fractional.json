@@ -1,0 +1,17 @@
+{
+  "poles": [
+    "A",
+    "B",
+    "C"
+  ],
+  "nodes": [
+    {
+      "label": "Exact decimals",
+      "values": [
+        33.3,
+        33.3,
+        33.4
+      ]
+    }
+  ]
+}

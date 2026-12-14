@@ -1,0 +1,14 @@
+{
+  "title": "Q3 engineering capacity: what is on board",
+  "subtext": "Developer-weeks booked by kind of work against the quarter's 72",
+  "unit": "developer-weeks",
+  "capacity": 72,
+  "totalLabel": "Booked",
+  "remainingLabel": "Unused",
+  "segments": [
+    { "label": "Roadmap features", "value": 30 },
+    { "label": "Tech debt", "value": 12 },
+    { "label": "Bugs and incidents", "value": 11 },
+    { "label": "Customer requests", "value": 8 }
+  ]
+}

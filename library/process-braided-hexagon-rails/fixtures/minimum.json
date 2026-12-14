@@ -1,0 +1,22 @@
+{
+  "steps": [
+    {
+      "label": "A",
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "D",
+      "title": "E",
+      "description": "F",
+      "icon": "tabler:sitemap"
+    },
+    {
+      "label": "G",
+      "title": "H",
+      "description": "I",
+      "icon": "tabler:code"
+    }
+  ]
+}

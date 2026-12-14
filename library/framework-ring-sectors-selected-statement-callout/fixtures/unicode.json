@@ -1,0 +1,24 @@
+{
+  "title": "Wo der Radweg-Pilot zuerst startet",
+  "subtext": "Illustrative Auswahl des Bürgerbeirats",
+  "selectedLabel": "Warum dieser Stadtteil zuerst",
+  "subject": {
+    "title": "Sichere Schulwege",
+    "description": "Kinder in Ölberg fahren täglich über drei gefährliche Kreuzungen"
+  },
+  "options": [
+    {
+      "id": "olberg",
+      "name": "Ölberg"
+    },
+    {
+      "id": "sudstadt",
+      "name": "Südstadt & Łąki"
+    },
+    {
+      "id": "izmirstr",
+      "name": "İzmirstraße"
+    }
+  ],
+  "selectedId": "olberg"
+}

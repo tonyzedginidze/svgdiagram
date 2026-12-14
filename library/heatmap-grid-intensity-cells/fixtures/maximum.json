@@ -1,0 +1,634 @@
+{
+  "title": "Illustrative compute costs across twelve weekly samples and ten regional centers",
+  "subtext": "Example prices per compute hour for these regional facilities across twelve weekly samples, in one unified currency unit",
+  "prefix": "USD",
+  "suffix": "per CPU hour",
+  "columns": [
+    "2026-01-05",
+    "2026-01-12",
+    "2026-01-19",
+    "2026-01-26",
+    "2026-02-02",
+    "2026-02-09",
+    "2026-02-16",
+    "2026-02-23",
+    "2026-03-02",
+    "2026-03-09",
+    "2026-03-16",
+    "2026-03-23"
+  ],
+  "rows": [
+    "Northern Europe facility",
+    "Southern Europe facility",
+    "Eastern European cluster",
+    "Western European cluster",
+    "Northern African cluster",
+    "Southern African cluster",
+    "Eastern American cluster",
+    "Western American cluster",
+    "Central American cluster",
+    "Southern Pacific cluster"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 2.4
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 4.4
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 3.4
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "value": 3.7
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "value": 5.5
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "value": 4.3
+    },
+    {
+      "row": 0,
+      "column": 6,
+      "value": 5.4
+    },
+    {
+      "row": 0,
+      "column": 7,
+      "value": 6.1
+    },
+    {
+      "row": 0,
+      "column": 8,
+      "value": 6.4
+    },
+    {
+      "row": 0,
+      "column": 9,
+      "value": 4.7
+    },
+    {
+      "row": 0,
+      "column": 10,
+      "value": 6.1
+    },
+    {
+      "row": 0,
+      "column": 11,
+      "value": 7.2
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 3.2
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 5.2
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "value": 3.8
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "value": 5.3
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "value": 4.1
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "value": 6.8
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "value": 4.3
+    },
+    {
+      "row": 1,
+      "column": 7,
+      "value": 6.6
+    },
+    {
+      "row": 1,
+      "column": 8,
+      "value": 4.6
+    },
+    {
+      "row": 1,
+      "column": 9,
+      "value": 7.6
+    },
+    {
+      "row": 1,
+      "column": 10,
+      "value": 5.7
+    },
+    {
+      "row": 1,
+      "column": 11,
+      "value": 6.7
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "value": 4.5
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "value": 5.9
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "value": 4.3
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "value": 4.1
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "value": 5.3
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "value": 4.6
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "value": 6.3
+    },
+    {
+      "row": 2,
+      "column": 7,
+      "value": 7.6
+    },
+    {
+      "row": 2,
+      "column": 8,
+      "value": 5.4
+    },
+    {
+      "row": 2,
+      "column": 9,
+      "value": 7
+    },
+    {
+      "row": 2,
+      "column": 10,
+      "value": 7.7
+    },
+    {
+      "row": 2,
+      "column": 11,
+      "value": 7.1
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "value": 6.6
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "value": 6.7
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "value": 4.9
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "value": 6.6
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "value": 5.6
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "value": 5
+    },
+    {
+      "row": 3,
+      "column": 6,
+      "value": 5.7
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "value": 8.1
+    },
+    {
+      "row": 3,
+      "column": 8,
+      "value": 6.9
+    },
+    {
+      "row": 3,
+      "column": 9,
+      "value": 6.9
+    },
+    {
+      "row": 3,
+      "column": 10,
+      "value": 7.4
+    },
+    {
+      "row": 3,
+      "column": 11,
+      "value": 7.1
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "value": 6.4
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "value": 6.2
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "value": 6.8
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "value": 6
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "value": 6.3
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "value": 5.7
+    },
+    {
+      "row": 4,
+      "column": 6,
+      "value": 6.2
+    },
+    {
+      "row": 4,
+      "column": 7,
+      "value": 6.5
+    },
+    {
+      "row": 4,
+      "column": 8,
+      "value": 6.3
+    },
+    {
+      "row": 4,
+      "column": 9,
+      "value": 9
+    },
+    {
+      "row": 4,
+      "column": 10,
+      "value": 7.5
+    },
+    {
+      "row": 4,
+      "column": 11,
+      "value": 9.5
+    },
+    {
+      "row": 5,
+      "column": 0,
+      "value": 5.3
+    },
+    {
+      "row": 5,
+      "column": 1,
+      "value": 5.8
+    },
+    {
+      "row": 5,
+      "column": 2,
+      "value": 8.3
+    },
+    {
+      "row": 5,
+      "column": 3,
+      "value": 6.8
+    },
+    {
+      "row": 5,
+      "column": 4,
+      "value": 6.5
+    },
+    {
+      "row": 5,
+      "column": 5,
+      "value": 7.7
+    },
+    {
+      "row": 5,
+      "column": 6,
+      "value": 9
+    },
+    {
+      "row": 5,
+      "column": 7,
+      "value": 7.1
+    },
+    {
+      "row": 5,
+      "column": 8,
+      "value": 6.9
+    },
+    {
+      "row": 5,
+      "column": 9,
+      "value": 7.6
+    },
+    {
+      "row": 5,
+      "column": 10,
+      "value": 8.6
+    },
+    {
+      "row": 5,
+      "column": 11,
+      "value": 8
+    },
+    {
+      "row": 6,
+      "column": 0,
+      "value": 5.9
+    },
+    {
+      "row": 6,
+      "column": 1,
+      "value": 8.1
+    },
+    {
+      "row": 6,
+      "column": 2,
+      "value": 8.1
+    },
+    {
+      "row": 6,
+      "column": 3,
+      "value": 7.7
+    },
+    {
+      "row": 6,
+      "column": 4,
+      "value": 9
+    },
+    {
+      "row": 6,
+      "column": 5,
+      "value": 8.9
+    },
+    {
+      "row": 6,
+      "column": 6,
+      "value": 7.8
+    },
+    {
+      "row": 6,
+      "column": 7,
+      "value": 7.4
+    },
+    {
+      "row": 6,
+      "column": 8,
+      "value": 9.3
+    },
+    {
+      "row": 6,
+      "column": 9,
+      "value": 10.2
+    },
+    {
+      "row": 6,
+      "column": 10,
+      "value": 10
+    },
+    {
+      "row": 6,
+      "column": 11,
+      "value": 8
+    },
+    {
+      "row": 7,
+      "column": 0,
+      "value": 7.4
+    },
+    {
+      "row": 7,
+      "column": 1,
+      "value": 8.6
+    },
+    {
+      "row": 7,
+      "column": 2,
+      "value": 7.5
+    },
+    {
+      "row": 7,
+      "column": 3,
+      "value": 7.1
+    },
+    {
+      "row": 7,
+      "column": 4,
+      "value": 7.1
+    },
+    {
+      "row": 7,
+      "column": 5,
+      "value": 9.6
+    },
+    {
+      "row": 7,
+      "column": 6,
+      "value": 9.2
+    },
+    {
+      "row": 7,
+      "column": 7,
+      "value": 8
+    },
+    {
+      "row": 7,
+      "column": 8,
+      "value": 8.5
+    },
+    {
+      "row": 7,
+      "column": 9,
+      "value": 10.7
+    },
+    {
+      "row": 7,
+      "column": 10,
+      "value": 9.2
+    },
+    {
+      "row": 7,
+      "column": 11,
+      "value": 11
+    },
+    {
+      "row": 8,
+      "column": 0,
+      "value": 9.2
+    },
+    {
+      "row": 8,
+      "column": 1,
+      "value": 9.1
+    },
+    {
+      "row": 8,
+      "column": 2,
+      "value": 8.8
+    },
+    {
+      "row": 8,
+      "column": 3,
+      "value": 8.7
+    },
+    {
+      "row": 8,
+      "column": 4,
+      "value": 10.2
+    },
+    {
+      "row": 8,
+      "column": 5,
+      "value": 7.9
+    },
+    {
+      "row": 8,
+      "column": 6,
+      "value": 9.8
+    },
+    {
+      "row": 8,
+      "column": 7,
+      "value": 10.1
+    },
+    {
+      "row": 8,
+      "column": 8,
+      "value": 10.7
+    },
+    {
+      "row": 8,
+      "column": 9,
+      "value": 9.3
+    },
+    {
+      "row": 8,
+      "column": 10,
+      "value": 11.2
+    },
+    {
+      "row": 8,
+      "column": 11,
+      "value": 9.2
+    },
+    {
+      "row": 9,
+      "column": 0,
+      "value": 8.6
+    },
+    {
+      "row": 9,
+      "column": 1,
+      "value": 8.3
+    },
+    {
+      "row": 9,
+      "column": 2,
+      "value": 7.9
+    },
+    {
+      "row": 9,
+      "column": 3,
+      "value": 9.6
+    },
+    {
+      "row": 9,
+      "column": 4,
+      "value": 9.4
+    },
+    {
+      "row": 9,
+      "column": 5,
+      "value": 8.3
+    },
+    {
+      "row": 9,
+      "column": 6,
+      "value": 10.9
+    },
+    {
+      "row": 9,
+      "column": 7,
+      "value": 9.3
+    },
+    {
+      "row": 9,
+      "column": 8,
+      "value": 9.4
+    },
+    {
+      "row": 9,
+      "column": 9,
+      "value": 11.7
+    },
+    {
+      "row": 9,
+      "column": 10,
+      "value": 11.3
+    },
+    {
+      "row": 9,
+      "column": 11,
+      "value": 11.4
+    }
+  ]
+}

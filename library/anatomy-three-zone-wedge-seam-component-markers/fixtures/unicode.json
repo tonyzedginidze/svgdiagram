@@ -1,0 +1,35 @@
+{
+  "title": "Ce qui compose le festival",
+  "subjectLabel": "Festival d’été",
+  "subject": {
+    "title": "Rencontres musicales de Zürich",
+    "description": "Trois soirées à Zürich, Łódź et İzmir"
+  },
+  "nodes": [
+    {
+      "name": "Programme",
+      "title": "Concerts et créations",
+      "description": "Œuvres jouées par des ensembles invités",
+      "icon": "tabler:music",
+      "points": [
+        "Création à Łódź",
+        "Récital à İzmir"
+      ]
+    },
+    {
+      "name": "Logistique",
+      "title": "Salles et billetterie",
+      "description": "Accès, horaires et réservations",
+      "icon": "tabler:ticket",
+      "points": [
+        "Billetterie à Zürich"
+      ]
+    },
+    {
+      "name": "Accueil",
+      "title": "Hébergement des artistes",
+      "description": "Hôtels, repas et transferts réservés",
+      "icon": "tabler:bed"
+    }
+  ]
+}

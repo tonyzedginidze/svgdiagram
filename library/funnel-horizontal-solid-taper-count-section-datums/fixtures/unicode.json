@@ -1,0 +1,21 @@
+{
+  "unit": "adhérents",
+  "stages": [
+    {
+      "title": "Départ à Zürich",
+      "value": 1000
+    },
+    {
+      "title": "Sélection à Łódź",
+      "value": 700
+    },
+    {
+      "title": "Étude à İzmir",
+      "value": 400
+    },
+    {
+      "title": "Arrivée à São Paulo",
+      "value": 200
+    }
+  ]
+}

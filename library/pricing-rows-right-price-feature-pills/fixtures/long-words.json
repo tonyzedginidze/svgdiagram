@@ -1,0 +1,31 @@
+{
+  "title": "Internationalization-localization-subscriptions",
+  "subtext": "packages/billing-entitlements-authorization",
+  "plans": [
+    {
+      "name": "Internationalization",
+      "audience": "Cross-platform-microservices/authentication",
+      "icon": "tabler:rocket",
+      "price": "$99999999999",
+      "period": "per-workspace/month",
+      "features": [
+        "Internationalization",
+        "https://example.com/docs"
+      ]
+    },
+    {
+      "name": "Enterprise-localization",
+      "audience": "https://example.com/very/long/path/without",
+      "icon": "tabler:building",
+      "price": "Custom",
+      "features": [
+        "Workspace/authorization",
+        "Multilingual-publishing"
+      ]
+    }
+  ],
+  "highlight": {
+    "plan": 0,
+    "label": "Recommended"
+  }
+}

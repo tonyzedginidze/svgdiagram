@@ -1,0 +1,23 @@
+{
+  "title": "Rynek usług kurierskich: Łódź, Zürich i İzmir",
+  "subtext": "Szacunkowa wielkość dla fikcyjnej firmy, ćwiczenie",
+  "valueLabel": "Roczne przesyłki (mln)",
+  "suffix": "mln",
+  "layers": [
+    {
+      "label": "Wszystkie przesyłki",
+      "value": 312,
+      "description": "Doręczenia w Łodzi, Zürichu i İzmirze w ciągu roku"
+    },
+    {
+      "label": "Przesyłki B2B",
+      "value": 118,
+      "description": "Firmy z siedzibą w śródmieściu, zamówienia powyżej 5 kg"
+    },
+    {
+      "label": "Nasz cel",
+      "value": 14.5,
+      "description": "Ekspresowe doręczenia tego samego dnia, rowerem cargo"
+    }
+  ]
+}

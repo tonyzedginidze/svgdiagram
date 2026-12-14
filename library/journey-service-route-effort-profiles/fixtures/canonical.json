@@ -1,0 +1,63 @@
+{
+  "title": "The callback route keeps active effort at 21 minutes",
+  "subtext": "Illustrative application paths · supplied elapsed time split into work and waits",
+  "timeUnit": "minutes",
+  "routes": [
+    {
+      "name": "Upload route"
+    },
+    {
+      "name": "Callback route"
+    }
+  ],
+  "sections": [
+    {
+      "group": "Upload route",
+      "label": "Prepare form",
+      "kind": "active",
+      "duration": 14
+    },
+    {
+      "group": "Upload route",
+      "label": "Wait for review",
+      "kind": "waiting",
+      "duration": 28
+    },
+    {
+      "group": "Upload route",
+      "label": "Confirm details",
+      "kind": "active",
+      "duration": 7
+    },
+    {
+      "group": "Upload route",
+      "label": "Completion queue",
+      "kind": "waiting",
+      "duration": 16
+    },
+    {
+      "group": "Callback route",
+      "label": "Describe the case",
+      "kind": "active",
+      "duration": 9
+    },
+    {
+      "group": "Callback route",
+      "label": "Wait for a call",
+      "kind": "waiting",
+      "duration": 13
+    },
+    {
+      "group": "Callback route",
+      "label": "Resolve on the call",
+      "kind": "active",
+      "duration": 12
+    },
+    {
+      "group": "Callback route",
+      "label": "Final confirmation",
+      "kind": "waiting",
+      "duration": 4
+    }
+  ]
+}

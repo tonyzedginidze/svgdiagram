@@ -1,0 +1,41 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "startLabel": "Bestandskontrolle",
+  "total": 10000,
+  "endLabel": "Abschlussbericht",
+  "inLabel": "Auftragsbearbeitungszeit",
+  "outLabel": "Projektplanungsgrundlage",
+  "ramps": [
+    {
+      "label": "Arbeitsablaufdokumentation",
+      "value": 3000,
+      "direction": "in"
+    },
+    {
+      "label": "Vertragsfreigabeverfahren",
+      "value": 1800,
+      "direction": "out"
+    },
+    {
+      "label": "Lieferantenqualifizierung",
+      "value": 800,
+      "direction": "in"
+    },
+    {
+      "label": "Projektplanungsgrundlage",
+      "value": 1000,
+      "direction": "out"
+    },
+    {
+      "label": "Auftragsbearbeitungszeit",
+      "value": 1200,
+      "direction": "in"
+    },
+    {
+      "label": "Geschäftsleitungssitzung",
+      "value": 700,
+      "direction": "out"
+    }
+  ]
+}

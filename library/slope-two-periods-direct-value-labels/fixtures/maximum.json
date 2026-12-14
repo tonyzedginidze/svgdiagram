@@ -1,0 +1,52 @@
+{
+  "title": "Illustrative two-period comparisons of enquiries in eight regional service sites",
+  "subtext": "Example measurements preserve each regional value and the two supplied periods; crossing lines show changes of position.",
+  "axis": {
+    "label": "Weekly handled enquiries",
+    "unit": "enquiries/wk"
+  },
+  "beforeLabel": "Opening reporting period",
+  "afterLabel": "Closing reporting period",
+  "changes": [
+    {
+      "aspect": "Region 01 enquiry operations",
+      "before": 0,
+      "after": 70
+    },
+    {
+      "aspect": "Region 02 enquiry operations",
+      "before": 10,
+      "after": 60
+    },
+    {
+      "aspect": "Region 03 enquiry operations",
+      "before": 20,
+      "after": 50
+    },
+    {
+      "aspect": "Region 04 enquiry operations",
+      "before": 30,
+      "after": 40
+    },
+    {
+      "aspect": "Region 05 enquiry operations",
+      "before": 40,
+      "after": 30
+    },
+    {
+      "aspect": "Region 06 enquiry operations",
+      "before": 50,
+      "after": 20
+    },
+    {
+      "aspect": "Region 07 enquiry operations",
+      "before": 60,
+      "after": 10
+    },
+    {
+      "aspect": "Region 08 enquiry operations",
+      "before": 70,
+      "after": 0
+    }
+  ]
+}

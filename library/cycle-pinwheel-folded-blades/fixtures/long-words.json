@@ -1,0 +1,27 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Rückverfolgbarkeitsanforderungen",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit",
+  "center": "Geschäftsanforderungen",
+  "stages": [
+    {
+      "title": "Geschäftsprozessmodellierung",
+      "description": "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit"
+    },
+    {
+      "title": "Schnittstellenkoordination",
+      "description": "Kundenbindungswahrscheinlichkeit/Telekommunikationsinfrastruktur"
+    },
+    {
+      "title": "Verfügbarkeitsüberwachung",
+      "description": "Telekommunikationsinfrastruktur/Geschäftsprozessmodellierung"
+    },
+    {
+      "title": "Lieferantenkommunikation",
+      "description": "Geschäftsprozessmodellierung/Rückverfolgbarkeitsanforderungen"
+    },
+    {
+      "title": "Unternehmensentwicklung",
+      "description": "Schnittstellenkoordination/Kundenbindungswahrscheinlichkeit"
+    }
+  ]
+}

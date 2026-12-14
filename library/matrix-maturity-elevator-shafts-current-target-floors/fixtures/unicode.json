@@ -1,0 +1,32 @@
+{
+  "title": "Maturité fictive à Zürich",
+  "levels": [
+    {
+      "name": "Initial"
+    },
+    {
+      "name": "Développé"
+    },
+    {
+      "name": "Optimisé"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Équipe de données",
+      "currentLevel": "Initial",
+      "targetLevel": "Développé"
+    },
+    {
+      "name": "Sécurité à Łódź",
+      "currentLevel": "Développé"
+    },
+    {
+      "name": "Qualité des données",
+      "currentLevel": "Optimisé",
+      "targetLevel": "Optimisé"
+    }
+  ],
+  "currentLabel": "Actuel",
+  "targetLabel": "Objectif"
+}

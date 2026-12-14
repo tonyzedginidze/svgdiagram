@@ -1,0 +1,37 @@
+{
+  "title": "Exemple de règles à Łódź",
+  "subtext": "Les intervalles illustrés sont fictifs.",
+  "xAxis": {
+    "label": "Coût révisé",
+    "minimum": -12,
+    "maximum": 40
+  },
+  "yAxis": {
+    "label": "Durée mesurée",
+    "minimum": 10,
+    "maximum": 80
+  },
+  "ruleRegions": [
+    {
+      "label": "Révision à Zürich",
+      "xLower": -12,
+      "xUpper": 20,
+      "yLower": 12,
+      "yUpper": 45
+    },
+    {
+      "label": "Étude à Genève",
+      "xLower": 0,
+      "xUpper": 35,
+      "yLower": 27,
+      "yUpper": 65
+    },
+    {
+      "label": "Contrôle à Łódź",
+      "xLower": 20,
+      "xUpper": 40,
+      "yLower": 30,
+      "yUpper": 80
+    }
+  ]
+}

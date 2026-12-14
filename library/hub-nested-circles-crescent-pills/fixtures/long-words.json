@@ -1,0 +1,25 @@
+{
+  "title": "Internationalization architecture",
+  "subtext": "Language-aware components and their surrounding application context",
+  "hub": {
+    "title": "Internationalization",
+    "icon": "tabler:language"
+  },
+  "rings": [
+    {
+      "name": "Cross-platform localization",
+      "points": [
+        "Configuration-management",
+        "Language-aware rendering"
+      ]
+    },
+    {
+      "name": "Internationalization-support",
+      "points": [
+        "Translation-coordination",
+        "Locale-specific defaults",
+        "Cross-functional support"
+      ]
+    }
+  ]
+}

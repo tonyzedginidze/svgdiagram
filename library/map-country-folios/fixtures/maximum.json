@@ -1,0 +1,22 @@
+{
+  "title": "Four independently fitted maps for coastal and watershed studies",
+  "subtext": "Illustrative research briefs on different scales with one proposed focus area for each country",
+  "nodes": [
+    {
+      "id": "GBR",
+      "description": "Coastal observatories trace an entire tidal energy cycle"
+    },
+    {
+      "id": "NZL",
+      "description": "Field teams monitor seasonal streamflow and bank erosion"
+    },
+    {
+      "id": "CHL",
+      "description": "Research teams map glacial runoff on the southern slopes"
+    },
+    {
+      "id": "RUS",
+      "description": "Restoration groups monitor runoff in northern watersheds"
+    }
+  ]
+}

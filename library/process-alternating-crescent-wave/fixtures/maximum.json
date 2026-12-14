@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative renewal improvements for a trial across a statewide account network",
+  "subtext": "The fictional account team moves from documenting renewal delays to training staff on a tested customer renewal process.",
+  "steps": [
+    {
+      "label": "Confirm customer demands",
+      "description": "Interview account owners to learn when the current workflow prevents teams from completing renewals.",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Define intake parameters",
+      "description": "Agree which renewal signals the customer team should record before handing each account to an owner.",
+      "icon": "tabler:adjustments"
+    },
+    {
+      "label": "Launch a controlled test",
+      "description": "Configure the test workspace and lead account managers through the new renewal preparation workflow.",
+      "icon": "tabler:flask"
+    },
+    {
+      "label": "Assess pilot performance",
+      "description": "Review support tickets and renewal records to identify steps that are slow or difficult to complete.",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "label": "Train the operating team",
+      "description": "Publish the final instructions and invite account managers to rehearse the renewal process together.",
+      "icon": "tabler:school"
+    }
+  ]
+}

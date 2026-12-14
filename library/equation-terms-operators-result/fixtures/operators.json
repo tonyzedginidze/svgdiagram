@@ -1,0 +1,28 @@
+{
+  "title": "Walking distance left",
+  "terms": [
+    {
+      "label": "Route length",
+      "icon": "tabler:route",
+      "description": "The complete planned walk"
+    },
+    {
+      "label": "Morning distance",
+      "icon": "tabler:sun"
+    },
+    {
+      "label": "Afternoon distance",
+      "icon": "tabler:sunset",
+      "description": "Distance covered after lunch"
+    }
+  ],
+  "operators": [
+    "minus",
+    "minus"
+  ],
+  "result": {
+    "label": "Distance remaining",
+    "icon": "tabler:flag",
+    "description": "The part still to walk"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "chart-loss-cascade-stair-ghost-blocks",
+  "title": "Chart · loss cascade · stacked time slabs on one scale as a stair · lost time cut away as dashed ghost blocks · derived stage rates and overall share",
+  "description": "Three to four front-on oblique slabs stack into a stair on one shared scale: the base slab is the supplied starting total, and each slab above keeps exactly what the slab below kept minus that stage's supplied losses. The cut-away losses stand on the slab below as pale dashed ghost blocks of exactly their length, one per loss in supplied order and one color per stage, each tagged with its name and amount by a leader. Each slab's front face carries its level name and derived amount; a column beside the stair gives each stage's derived kept share and, at the top, the overall share of the starting total.",
+  "usageNote": "For a whole that is reduced stage by stage by named losses, all in one unit, where each stage's kept share and the overall share matter: overall equipment effectiveness (planned time, run time, net run time, fully productive time), paid hours down to billable hours, generated energy down to delivered energy, gross bookings down to collected revenue. Every length is to scale. Not for gains, for more than four levels or four losses per stage, for losses too small to see beside the whole, or for parts that do not subtract from one whole.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-loss-cascade-stair-ghost-blocks.jsx",
+  "publication": {
+    "runId": "20261212T100431097Z-e3df5bbc04f1",
+    "reviewId": "20261212T100604689Z-8a687dff37ea",
+    "draftSha256": "ccd4199b299683b5e07dcd79ac075ddb502acd844034d1f932254fe007e70630",
+    "fontId": "inter"
+  }
+}

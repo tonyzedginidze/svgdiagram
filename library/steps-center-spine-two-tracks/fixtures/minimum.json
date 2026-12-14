@@ -1,0 +1,28 @@
+{
+  "tracks": [
+    "A",
+    "B"
+  ],
+  "steps": [
+    {
+      "left": {
+        "title": "X",
+        "icon": "tabler:user"
+      },
+      "right": {
+        "title": "Y",
+        "icon": "tabler:server"
+      }
+    },
+    {
+      "left": {
+        "title": "Z",
+        "icon": "tabler:check"
+      },
+      "right": {
+        "title": "W",
+        "icon": "tabler:check"
+      }
+    }
+  ]
+}

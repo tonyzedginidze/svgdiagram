@@ -1,0 +1,17 @@
+{
+  "id": "chart-bookshelf-written-missing-docs",
+  "title": "Coverage · bookshelf with one shelf per area · one standing book per item written · dashed empty slots for items missing · derived share per shelf",
+  "description": "A projected bookcase with three to five shelves, one per area. Each shelf holds one standing book per supplied item that exists and one dashed empty slot per item still missing, closed by a bookend; the last book before a gap leans into it. A card beside each shelf names the area with its derived share and count, and a key totals both states.",
+  "usageNote": "Use for coverage gaps counted per area: documentation written against pages still missing per product area, policies in place against those required per department, training modules built against planned per team, runbooks per service. Takes whole counts, up to sixteen items per shelf. Book heights and shades are decorative. Not for amounts, trends, rankings or more than five areas.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-bookshelf-written-missing-docs.jsx",
+  "publication": {
+    "runId": "20261210T202418961Z-5b22755cfd2f",
+    "reviewId": "20261210T202654779Z-8b54230fa8a8",
+    "draftSha256": "031c441f48992683fda44e30fe5dc3da645679a56d8579d3dc149dafd90aa2d7",
+    "fontId": "inter"
+  }
+}

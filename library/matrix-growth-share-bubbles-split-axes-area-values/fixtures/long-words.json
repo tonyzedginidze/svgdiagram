@@ -1,0 +1,53 @@
+{
+  "title": "Geschäftsfeldportfolio nach Marktanteil und Marktwachstum",
+  "xAxis": {
+    "label": "Relativer Marktanteil",
+    "unit": "Verhältnis"
+  },
+  "yAxis": {
+    "label": "Marktwachstum",
+    "unit": "Prozent"
+  },
+  "xSplit": 1,
+  "ySplit": 10,
+  "quadrants": [
+    "Nachwuchsgeschäftsfelder",
+    "Wachstumsfeldsegmente",
+    "Auslaufproduktportfolio",
+    "Ertragssäulengeschäft"
+  ],
+  "valueLabel": "Jahresumsatz",
+  "suffix": "Mio. €",
+  "nodes": [
+    {
+      "label": "Rechnungsstellungssystem",
+      "x": 1.7,
+      "y": 16,
+      "value": 380
+    },
+    {
+      "label": "Versicherungsvermittlung",
+      "x": 0.3,
+      "y": 19,
+      "value": 70
+    },
+    {
+      "label": "Gebäudeautomatisierungssysteme",
+      "x": 2.2,
+      "y": 4,
+      "value": 510
+    },
+    {
+      "label": "Steuerberatungsleistungen",
+      "x": 0.6,
+      "y": 3,
+      "value": 55
+    },
+    {
+      "label": "Kundenservice-Plattform",
+      "x": 1.2,
+      "y": 12,
+      "value": 190
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "stages": [
+    {
+      "label": "Frame",
+      "description": "Agree the useful outcome"
+    },
+    {
+      "label": "Shape",
+      "description": "Check the idea with the audience"
+    },
+    {
+      "label": "Try",
+      "description": "Learn with a small audience"
+    }
+  ]
+}

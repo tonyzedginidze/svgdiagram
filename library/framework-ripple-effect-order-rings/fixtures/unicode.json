@@ -1,0 +1,50 @@
+{
+  "title": "Hów á prïcë rïsë rïpplës thróügh thë büsïnëss",
+  "subtext": "Illüstrátïvë ëffëcts óf ráïsïng thë sübscrïptïón prïcë",
+  "center": "Hïghër sübscrïptïón prïcë",
+  "rings": [
+    {
+      "label": "Fëlt át óncë"
+    },
+    {
+      "label": "Wïthïn á qüártër"
+    },
+    {
+      "label": "Ovër thë yëár"
+    }
+  ],
+  "nodes": [
+    {
+      "label": "Mórë rëvënüë për cüstómër",
+      "ring": 1
+    },
+    {
+      "label": "Süppórt qüëstïóns rïsë",
+      "ring": 1
+    },
+    {
+      "label": "Sómë cüstómërs cáncël",
+      "ring": 1
+    },
+    {
+      "label": "Sálës püsh ánnüál pláns",
+      "ring": 2
+    },
+    {
+      "label": "Cómpëtïtórs ündërcüt üs",
+      "ring": 2
+    },
+    {
+      "label": "Cáncëllátïóns sëttlë",
+      "ring": 2
+    },
+    {
+      "label": "Róóm tó fünd nëw fëátürës",
+      "ring": 3
+    },
+    {
+      "label": "Bránd rëáds ás prëmïüm",
+      "ring": 3
+    }
+  ]
+}

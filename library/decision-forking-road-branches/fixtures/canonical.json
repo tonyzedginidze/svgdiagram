@@ -1,0 +1,11 @@
+{
+  "title": "Where to take the analytics product next",
+  "subtext": "Four strategic options under review for the 2027 plan",
+  "currentLabel": "Today: one product, mid-market customers in Europe",
+  "options": [
+    { "title": "Expand to North America", "description": "Open a US sales team and host data in a US region for local buyers", "icon": "tabler:world" },
+    { "title": "Move upmarket", "description": "Add SSO, audit logs and dedicated support to win enterprise accounts", "icon": "tabler:building-skyscraper" },
+    { "title": "Launch a self-serve tier", "description": "Offer a free plan with card checkout to reach small teams directly", "icon": "tabler:rocket" },
+    { "title": "Partner with resellers", "description": "Bundle the product with consultancies that already serve our segment", "icon": "tabler:heart-handshake" }
+  ]
+}

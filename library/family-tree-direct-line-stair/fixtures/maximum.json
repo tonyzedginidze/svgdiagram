@@ -1,0 +1,89 @@
+{
+  "title": "A fictional family stair traces one direct line over six successive generations.",
+  "subtext": "Read down the staircase across six generations. Each step gives one person in the same fictional direct descendant line.",
+  "people": [
+    {
+      "id": "family-record-person-001",
+      "name": "Alexandra Catherine Hamilton",
+      "birthYear": 1815,
+      "deathYear": 1886,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-002",
+      "name": "Catherine Elizabeth Anderson",
+      "birthYear": 1841,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-003",
+      "name": "Theodore Alexander Nicholson",
+      "birthYear": 1867,
+      "deathYear": 1938,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-004",
+      "name": "Margaret Christine Henderson",
+      "birthYear": 1893,
+      "deathYear": 1964,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-005",
+      "name": "Elizabeth Victoria Robertson",
+      "birthYear": 1915,
+      "deathYear": 1986,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-006",
+      "name": "Benjamin Christopher Johnson",
+      "birthYear": 1941,
+      "deathYear": 2012,
+      "vitalStatus": "deceased"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "family-record-person-001"
+      ],
+      "children": [
+        "family-record-person-002"
+      ]
+    },
+    {
+      "parents": [
+        "family-record-person-002"
+      ],
+      "children": [
+        "family-record-person-003"
+      ]
+    },
+    {
+      "parents": [
+        "family-record-person-003"
+      ],
+      "children": [
+        "family-record-person-004"
+      ]
+    },
+    {
+      "parents": [
+        "family-record-person-004"
+      ],
+      "children": [
+        "family-record-person-005"
+      ]
+    },
+    {
+      "parents": [
+        "family-record-person-005"
+      ],
+      "children": [
+        "family-record-person-006"
+      ]
+    }
+  ]
+}

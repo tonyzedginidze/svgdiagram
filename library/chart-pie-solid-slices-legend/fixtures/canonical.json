@@ -1,0 +1,19 @@
+{
+  "title": "Support requests by channel",
+  "subtext": "Shares of 200 supplied requests",
+  "segments": [
+    {
+      "label": "Email",
+      "value": 100
+    },
+    {
+      "label": "Chat",
+      "value": 60
+    },
+    {
+      "label": "Phone",
+      "value": 40
+    }
+  ],
+  "suffix": "requests"
+}

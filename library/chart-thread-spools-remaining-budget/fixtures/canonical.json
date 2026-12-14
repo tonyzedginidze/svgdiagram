@@ -1,0 +1,15 @@
+{
+  "title": "Field marketing is running thin on its annual budget",
+  "subtext": "Illustrative remaining budget by cost line at the end of Q3",
+  "prefix": "$",
+  "suffix": "k",
+  "valueLabel": "Left",
+  "capacityLabel": "Budget",
+  "spools": [
+    { "label": "Paid search", "capacity": 420, "value": 230 },
+    { "label": "Field marketing", "capacity": 360, "value": 38 },
+    { "label": "Content", "capacity": 180, "value": 112 },
+    { "label": "Events", "capacity": 300, "value": 96 },
+    { "label": "Tooling", "capacity": 120, "value": 74 }
+  ]
+}

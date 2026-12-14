@@ -1,0 +1,12 @@
+{
+  "title": "Revenue by region and product line",
+  "subtext": "Fiscal 2026, in US dollars",
+  "prefix": "$",
+  "suffix": "M",
+  "categories": ["North America", "Europe", "Asia Pacific", "Latin America", "Middle East"],
+  "series": [
+    { "name": "Subscriptions", "values": [42.5, 31.8, 24.6, 12.4, 8.7] },
+    { "name": "Services", "values": [18.2, 12.4, 8.9, 5.2, 3.5] },
+    { "name": "Hardware", "values": [9.6, 6.1, 11.3, 1.8, 0] }
+  ]
+}

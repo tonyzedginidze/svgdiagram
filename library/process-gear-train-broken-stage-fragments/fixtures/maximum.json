@@ -1,0 +1,28 @@
+{
+  "title": "Where the March checkout release failed before the operations team could act",
+  "subtext": "The first three stages ran as expected. Alerting missed the global failure until an engineer began investigating",
+  "stages": [
+    {
+      "title": "Payment code review",
+      "description": "Two engineers approved the payment retry change for all accounts"
+    },
+    {
+      "title": "Automated test suite",
+      "description": "Unit and contract suites passed in 14 in May with signed records"
+    },
+    {
+      "title": "Limited canary",
+      "description": "Change reached 5% of checkout traffic for one hour with approval"
+    },
+    {
+      "title": "Error alerting and",
+      "description": "Managed error-rate alerts route to the on-call payments engineer"
+    },
+    {
+      "title": "Release rollback",
+      "description": "One command restores the previous release with the release owner"
+    }
+  ],
+  "focus": "Error alerting and",
+  "failure": "Regional paging thresholds missed the nine-percent checkout failure seen across all locations."
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Illustrative example",
+  "layers": [
+    {
+      "title": "Mission and operating values",
+      "description": "Teams use a shared mission when deciding which customers to serve now."
+    },
+    {
+      "title": "Decision rights and mandates",
+      "description": "People know which choices they can make without asking their managers."
+    },
+    {
+      "title": "Repeated management routines",
+      "description": "Weekly reviews give each team time to overcome obstacles to its goals."
+    },
+    {
+      "title": "Day-to-day team partnerships",
+      "description": "Teams settle on a named contact for every routine handoff they manage."
+    },
+    {
+      "title": "Customer-facing service work",
+      "description": "Service staff tell customers who will handle their requests each time."
+    },
+    {
+      "title": "Public reports and community",
+      "description": "The board shares its work and details setbacks at its public meetings."
+    }
+  ]
+}

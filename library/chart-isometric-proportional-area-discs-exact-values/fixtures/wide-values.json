@@ -1,0 +1,33 @@
+{
+  "title": "Illustrative values with full decimal precision",
+  "subtext": "Fictional reporting averages; each supplied value retains its own precision",
+  "valueLabel": "ARR",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "nodes": [
+    {
+      "label": "United States",
+      "value": 5.950617230395062
+    },
+    {
+      "label": "Germany",
+      "value": 1.4320987525432098
+    },
+    {
+      "label": "United Kingdom",
+      "value": 1.1604938167160495
+    },
+    {
+      "label": "Japan",
+      "value": 0.5061728349506173
+    },
+    {
+      "label": "Brazil",
+      "value": 0.1604938257160494
+    },
+    {
+      "label": "Singapore",
+      "value": 0.0740740734074074
+    }
+  ]
+}

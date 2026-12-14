@@ -1,0 +1,11 @@
+{
+  "title": "Make bakery voice guidance concrete",
+  "subtext": "Illustrative brand guidance; supplied fictional writing examples",
+  "subject": { "title": "Harbor bakery" },
+  "doLabel": "Prefer",
+  "dontLabel": "Avoid",
+  "rows": [
+    { "id": "welcome", "label": "Warm welcome", "left": { "text": "We saved you a table." }, "right": { "text": "Hey bestie, grab your seat!" } },
+    { "id": "directions", "label": "Plain directions", "left": { "text": "Collect your order at the counter." }, "right": { "text": "Proceed to our fulfilment interface." } }
+  ]
+}

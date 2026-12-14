@@ -1,0 +1,49 @@
+{
+  "title": "Zürich",
+  "levels": [
+    {
+      "id": "purpose",
+      "name": "Łódź"
+    },
+    {
+      "id": "approach",
+      "name": "İzmir"
+    },
+    {
+      "id": "support",
+      "name": "Málaga"
+    }
+  ],
+  "entries": [
+    {
+      "group": "purpose",
+      "label": "Genève",
+      "description": "Montréal"
+    },
+    {
+      "group": "approach",
+      "label": "Düsseldorf",
+      "description": "Évora"
+    },
+    {
+      "group": "approach",
+      "label": "Århus",
+      "description": "Tromsø"
+    },
+    {
+      "group": "support",
+      "label": "São Paulo",
+      "description": "Besançon"
+    },
+    {
+      "group": "support",
+      "label": "Zürich 12",
+      "description": "Łódź 13"
+    },
+    {
+      "group": "support",
+      "label": "İzmir 14",
+      "description": "Málaga 15"
+    }
+  ]
+}

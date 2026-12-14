@@ -1,0 +1,14 @@
+{
+  "title": "Data and AI capability stack",
+  "subtext": "Each layer builds on the ones below · share of the 2027 data and AI budget",
+  "valueLabel": "Share of 2027 budget",
+  "unit": "%",
+  "levels": [
+    { "title": "Cloud infrastructure", "description": "Elastic compute, storage and networking for every data workload", "icon": "tabler:cloud-computing", "value": 22 },
+    { "title": "Data platform", "description": "Lakehouse, streaming ingestion and a catalog of core datasets", "icon": "tabler:database", "value": 19 },
+    { "title": "Governance and security", "description": "Access policies, lineage and quality checks on every pipeline", "icon": "tabler:shield-lock", "value": 16 },
+    { "title": "Analytics and BI", "description": "Self-serve dashboards and certified metrics for business units", "icon": "tabler:chart-bar", "value": 15 },
+    { "title": "Machine learning", "description": "Forecasting, churn and pricing models retrained every week", "icon": "tabler:brain", "value": 15 },
+    { "title": "AI-driven decisions", "description": "Copilots and automated actions inside sales and supply planning", "icon": "tabler:bulb", "value": 13 }
+  ]
+}

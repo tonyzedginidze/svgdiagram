@@ -1,0 +1,29 @@
+{
+  "sets": [
+    {
+      "name": "Deliver",
+      "elements": [
+        "Courier tracking"
+      ]
+    },
+    {
+      "name": "Collection services",
+      "elements": [
+        "Choose a collection time",
+        "Inspect goods at the counter",
+        "Speak to a store assistant",
+        "Collect without a home visit"
+      ]
+    }
+  ],
+  "overlap": {
+    "elements": [
+      "Order online",
+      "Choose a payment method",
+      "Review purchase history",
+      "Receive a purchase receipt"
+    ],
+    "label": "Common services"
+  },
+  "title": "Uneven feature lists"
+}

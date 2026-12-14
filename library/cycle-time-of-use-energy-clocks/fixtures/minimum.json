@@ -1,0 +1,31 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "priceUnit": "€",
+  "tariffPeriods": [
+    {
+      "start": 0,
+      "end": 1,
+      "unitPrice": 0
+    },
+    {
+      "start": 1,
+      "end": 24,
+      "unitPrice": 0
+    }
+  ],
+  "loadIntervals": [
+    {
+      "group": "A",
+      "start": 0,
+      "end": 1,
+      "power": 0.001
+    },
+    {
+      "group": "B",
+      "start": 23,
+      "end": 24,
+      "power": 0.001
+    }
+  ]
+}

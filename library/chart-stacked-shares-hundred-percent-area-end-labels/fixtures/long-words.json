@@ -1,0 +1,61 @@
+{
+  "title": "Beitragsaufkommen nach Versicherungssparte",
+  "subtext": "Gebuchte Bruttobeiträge der Schaden-/Unfallversicherungsunternehmen je Geschäftsjahr",
+  "categories": [
+    "Geschäftsjahr 2021/2022",
+    "Geschäftsjahr 2022/2023",
+    "Geschäftsjahr 2023/2024",
+    "Geschäftsjahr 2024/2025"
+  ],
+  "series": [
+    {
+      "name": "Kraftfahrzeugversicherung",
+      "values": [
+        30214,
+        31877,
+        34106,
+        36920
+      ]
+    },
+    {
+      "name": "Haftpflichtversicherungen",
+      "values": [
+        8312,
+        8540,
+        8911,
+        9204
+      ]
+    },
+    {
+      "name": "Rechtsschutzversicherungen",
+      "values": [
+        4410,
+        4523,
+        4689,
+        4802
+      ]
+    },
+    {
+      "name": "Wohngebäudeversicherungen",
+      "values": [
+        9876,
+        11043,
+        12558,
+        13710
+      ]
+    },
+    {
+      "name": "Unfallversicherungsbeiträge",
+      "values": [
+        6512,
+        6488,
+        6430,
+        6395
+      ]
+    }
+  ],
+  "unit": "Mio. €",
+  "highlight": {
+    "name": "Wohngebäudeversicherungen"
+  }
+}

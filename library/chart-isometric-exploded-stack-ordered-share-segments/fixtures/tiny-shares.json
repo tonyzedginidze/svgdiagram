@@ -1,0 +1,12 @@
+{
+  "segments": [
+    {
+      "label": "Small supplied part",
+      "value": 0.000001
+    },
+    {
+      "label": "Main supplied part",
+      "value": 999.999999
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "chart-candle-two-flames-depletion",
+  "title": "Chart · candle burning at both ends · original length to scale on a ruler · burned ends with pooled wax · period rings converging to the meeting point",
+  "description": "A projected candle lies on two holders over a ruler plinth; its original length is the starting capacity on the ruler's scale. Each end has burned back by what its demand has used, with drips and a melted pool spanning exactly that length beneath, and a flame at each end names the demand and its rate per period. Rings on the remaining body mark one period of burn from each end at that end's rate, and a highlighted ring where the flames meet carries the derived periods left and, with a start date, the run-out date. Brackets under the ruler give each end's used amount, the remaining amount and the capacity.",
+  "usageNote": "Suits one finite capacity drawn down by exactly two demands at steady rates: a team's hours split between two fronts, cash consumed by two programmes, server capacity drawn by two workloads, a budget split between run and change work. Needs the capacity, each demand's amount used so far and its rate per day, week or month, in one unit. Not for more than two demands, for capacity that is replenished, or for comparing several separate budgets: use a burn-down line, a stacked bar or an hourglass row.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-candle-two-flames-depletion.jsx",
+  "publication": {
+    "runId": "20261210T202418954Z-a88ea79724ad",
+    "reviewId": "20261210T202704144Z-e05d3c1b1cd1",
+    "draftSha256": "4477a20811978577ec49659b6beb5080863bfa1f850749e16662dea003fe5cce",
+    "fontId": "inter"
+  }
+}

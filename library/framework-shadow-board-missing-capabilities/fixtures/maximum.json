@@ -1,0 +1,72 @@
+{
+  "title": "Tools and workflows the data team can operate without help during migration",
+  "subtext": "The inventory marks which capabilities have staff and tested tooling in place, by workstream, ahead of the migration.",
+  "placedLabel": "Ready to operate",
+  "missingLabel": "Gap in coverage",
+  "groups": [
+    {
+      "name": "Source data ingestion"
+    },
+    {
+      "name": "Data stewardship policy"
+    },
+    {
+      "name": "Business analytics tools"
+    },
+    {
+      "name": "Data integrity checks"
+    }
+  ],
+  "parts": [
+    {
+      "label": "Run nightly batch loads",
+      "group": "Source data ingestion",
+      "placed": true
+    },
+    {
+      "label": "Stream checkout events",
+      "group": "Source data ingestion",
+      "placed": false
+    },
+    {
+      "label": "Capture source updates",
+      "group": "Source data ingestion",
+      "placed": true
+    },
+    {
+      "label": "Search the data catalog",
+      "group": "Data stewardship policy",
+      "placed": true
+    },
+    {
+      "label": "Verify report lineage",
+      "group": "Data stewardship policy",
+      "placed": false
+    },
+    {
+      "label": "Enforce reader access",
+      "group": "Data stewardship policy",
+      "placed": true
+    },
+    {
+      "label": "Archive expired records",
+      "group": "Business analytics tools",
+      "placed": true
+    },
+    {
+      "label": "Publish dashboard views",
+      "group": "Business analytics tools",
+      "placed": true
+    },
+    {
+      "label": "Forecast product demand",
+      "group": "Business analytics tools",
+      "placed": false
+    },
+    {
+      "label": "Verify source schemas",
+      "group": "Data integrity checks",
+      "placed": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Material recovery channels in a circular electronics manufacturing operation",
+  "subtext": "The operating plant returns products and materials at several stages, with individual channels sized by annual flow.",
+  "suffix": "kilotonnes",
+  "inlet": {
+    "label": "Global take and make",
+    "value": 100,
+    "description": "Regional managers review demand and delivery constraints for the pilot"
+  },
+  "loops": [
+    {
+      "label": "Share implementation",
+      "value": 25,
+      "description": "Regional managers review demand and delivery constraints for the pilot"
+    },
+    {
+      "label": "Repair consolidation",
+      "value": 35,
+      "description": "Regional managers review demand and delivery constraints for the pilot"
+    },
+    {
+      "label": "Enterprise refurbish",
+      "value": 45,
+      "description": "Regional managers review demand and delivery constraints for the pilot"
+    },
+    {
+      "label": "Local recycle review",
+      "value": 55,
+      "description": "Regional managers review demand and delivery constraints for the pilot"
+    },
+    {
+      "label": "Resale consolidation",
+      "value": 65,
+      "description": "Regional managers review demand and delivery constraints for the pilot"
+    }
+  ],
+  "outlet": {
+    "label": "Local dispose report",
+    "value": 30,
+    "description": "Landfill and incineration of what no loop recovers across all regions."
+  }
+}

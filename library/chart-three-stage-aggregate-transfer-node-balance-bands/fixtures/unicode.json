@@ -1,0 +1,92 @@
+{
+  "kind": "complete-adjacent-counts",
+  "unit": "dossiers",
+  "stages": [
+    {
+      "id": "origine",
+      "name": "Origine"
+    },
+    {
+      "id": "parcours",
+      "name": "Parcours"
+    },
+    {
+      "id": "résultat",
+      "name": "Résultat"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "zürich",
+      "stage": "origine",
+      "name": "Zürich"
+    },
+    {
+      "id": "łódź",
+      "stage": "origine",
+      "name": "Łódź"
+    },
+    {
+      "id": "accueil",
+      "stage": "parcours",
+      "name": "Accueil général"
+    },
+    {
+      "id": "spécialisé",
+      "stage": "parcours",
+      "name": "Service spécialisé"
+    },
+    {
+      "id": "réglé",
+      "stage": "résultat",
+      "name": "Réglé à İzmir"
+    },
+    {
+      "id": "transféré",
+      "stage": "résultat",
+      "name": "Transféré ailleurs"
+    }
+  ],
+  "edges": [
+    {
+      "from": "zürich",
+      "to": "accueil",
+      "value": 12
+    },
+    {
+      "from": "zürich",
+      "to": "spécialisé",
+      "value": 8
+    },
+    {
+      "from": "łódź",
+      "to": "accueil",
+      "value": 9
+    },
+    {
+      "from": "łódź",
+      "to": "spécialisé",
+      "value": 11
+    },
+    {
+      "from": "accueil",
+      "to": "réglé",
+      "value": 15
+    },
+    {
+      "from": "accueil",
+      "to": "transféré",
+      "value": 6
+    },
+    {
+      "from": "spécialisé",
+      "to": "réglé",
+      "value": 4
+    },
+    {
+      "from": "spécialisé",
+      "to": "transféré",
+      "value": 15
+    }
+  ]
+}

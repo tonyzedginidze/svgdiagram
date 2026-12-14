@@ -1,0 +1,30 @@
+{
+  "title": "Enterprise rollout plan for the analytics platform, from kickoff to the renewals",
+  "subtext": "Illustrative annual revenues for five regional teams, ranked from highest to lowest for the current full reporting year.",
+  "steps": [
+    {
+      "title": "Regional migration pilot run",
+      "description": "Check results with the team and choose the next target"
+    },
+    {
+      "title": "Enterprise seller enablement",
+      "description": "Research and loyalty data that shape every bet we make"
+    },
+    {
+      "title": "Workflow requirements review",
+      "description": "Clear commitments and an easy way to resolve friction."
+    },
+    {
+      "title": "Train all staff in tech help",
+      "description": "Self-serve checkout live with annual and monthly plans"
+    },
+    {
+      "title": "Coordinated platform rollout",
+      "description": "Review the shared requirements with the service owner."
+    },
+    {
+      "title": "FY2026 revenue mix by region",
+      "description": "Summarize investment requests with the operating teams"
+    }
+  ]
+}

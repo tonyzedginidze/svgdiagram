@@ -1,0 +1,17 @@
+{
+  "id": "chart-capacity-glass-load-grid",
+  "title": "Chart · resource load grid · one projected glass capacity box per resource and period · solid fill to the booked amount · overload rising above the lid in a warning tone · derived period totals on a front plinth",
+  "description": "Three to six resource rows by six to twelve period columns, each row a projected shelf seen front-on with shallow depth. At every crossing a translucent box stands as tall as that period's supplied capacity, and a solid column inside it rises exactly to the booked amount on one common scale from zero; any amount above capacity continues past the lid in a warning tone with the derived excess above it. Booked amounts sit on each shelf's front face under their boxes, row names carry the derived booked and available totals, and a front plinth gives each period's derived total against its capacity, tinted where the total exceeds it.",
+  "usageNote": "Use for planned load against available capacity across a few resources and equal periods: team hours by week in a launch plan, machine hours by shift on a production line, nurse hours by ward and day, or consultant days by practice and month. Every resource and period needs a booked amount and a positive capacity in one shared unit. Not for more than six resources or twelve periods, for task-level schedules with dates, for shares of a whole, or for negative amounts.",
+  "categories": [
+    "chart",
+    "roadmap"
+  ],
+  "sourceFile": "chart-capacity-glass-load-grid.jsx",
+  "publication": {
+    "runId": "20261212T100503262Z-1bfdf3016a3d",
+    "reviewId": "20261212T100705860Z-2262ee11c3b2",
+    "draftSha256": "4f7e44bac4608628f919b5e8484494de8689eb6982652600b38337cf78777c3a",
+    "fontId": "inter"
+  }
+}

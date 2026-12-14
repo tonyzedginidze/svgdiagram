@@ -1,0 +1,32 @@
+{
+  "title": "Illustrative dispatch improvements for a test across a regional delivery network",
+  "subtext": "The fictional distribution team moves from documenting existing routes to checking the first month of its new schedules.",
+  "goal": "Launch the new regional schedule",
+  "parts": [
+    {
+      "title": "Map current pickup sites",
+      "description": "Locate warehouse entrances and mark the pickup bays that every driver can reach.",
+      "icon": "tabler:map-pin"
+    },
+    {
+      "title": "Interview dispatch leads",
+      "description": "Ask dispatchers to identify handoffs that delay the first deliveries of the day.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Design the regional test",
+      "description": "Select a depot and delivery route where a test can run during the morning shift.",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "Confirm the pilot roster",
+      "description": "Confirm the drivers, controllers and depot supervisors available for a test run.",
+      "icon": "tabler:checklist"
+    },
+    {
+      "title": "Release the routing tool",
+      "description": "Release the updated schedules and route instructions to the selected pilot lead.",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

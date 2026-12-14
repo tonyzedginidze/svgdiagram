@@ -1,0 +1,10 @@
+{
+  "stacks": 1,
+  "tiersHigh": 1,
+  "ports": [
+    {
+      "label": "A"
+    }
+  ],
+  "containers": []
+}

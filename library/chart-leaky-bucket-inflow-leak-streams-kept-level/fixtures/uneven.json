@@ -1,0 +1,16 @@
+{
+  "title": "Illustrative losses of unequal size",
+  "capacityLabel": "Signups",
+  "capacity": 100,
+  "remainingLabel": "Retained",
+  "segments": [
+    {
+      "label": "Small loss",
+      "value": 3
+    },
+    {
+      "label": "Large loss",
+      "value": 50
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "chart-stream-graph-centered-bands-in-band-names-end-amounts",
+  "title": "Stream graph · centered smooth bands · names inside bands · end amounts · period totals",
+  "description": "Two to seven series drawn as smooth bands stacked around a centered midline over four to twelve ordered periods, so the silhouette swells and narrows with the total. Each band's thickness is its amount, exact at every period; a band is named inside itself where it is thickest, or beside its last amount when it is too thin, with every first and last amount at the two ends and each period's total under its label.",
+  "usageNote": "Suits how the parts of a changing total rise, fade and replace each other over time: traffic by channel per year, revenue by product line per quarter, support tickets by topic per month, energy by source per decade, listening by format. Needs one nonnegative amount per series and period in one additive unit. It shows the overall movement and each part's swell, not precise mid-period values: use stacked columns or a table when every amount must be read, a 100% area for shares, and a line chart for unrelated rates.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-stream-graph-centered-bands-in-band-names-end-amounts.jsx",
+  "publication": {
+    "runId": "20261114T192038557Z-a0c7df248a33",
+    "reviewId": "20261114T193428014Z-141a66c2a9c1",
+    "draftSha256": "30ac4fce0afc07b9890651ba0f099a638e13c414bde39051f37d64ce994744c4",
+    "fontId": "inter"
+  }
+}

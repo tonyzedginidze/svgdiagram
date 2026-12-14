@@ -1,0 +1,37 @@
+{
+  "title": "Which support teams are under the most pressure · with the new baseline in place",
+  "subtext": "Open tickets this week against what each team can handle · covering the first phase of the rollout before launch in July",
+  "resources": [
+    {
+      "label": "Key billing review",
+      "value": 1000000000000,
+      "capacity": 1000000000000
+    },
+    {
+      "label": "Current onboarding",
+      "value": 890000000000,
+      "capacity": 920000000000
+    },
+    {
+      "label": "Local integrations",
+      "value": 780000000000,
+      "capacity": 840000000000
+    },
+    {
+      "label": "Key mobile release",
+      "value": 670000000000,
+      "capacity": 760000000000
+    },
+    {
+      "label": "Current enterprise",
+      "value": 560000000000,
+      "capacity": 680000000000
+    },
+    {
+      "label": "Key billing region",
+      "value": 450000000000,
+      "capacity": 600000000000
+    }
+  ],
+  "unit": "Key tickets estimate"
+}

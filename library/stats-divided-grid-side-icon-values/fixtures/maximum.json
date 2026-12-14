@@ -1,0 +1,36 @@
+{
+  "title": "Northwind Logistics supplied operating figures across our six regions since 2026",
+  "subtext": "Figures supplied by the operations team for the annual summary, preserving the original units and reporting definitions.",
+  "stats": [
+    {
+      "icon": "tabler:chart-bar",
+      "value": "1,840 trucks",
+      "label": "Trucks operating across North Europe"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "value": "12.4 million",
+      "label": "Parcels sent during the last quarter"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "value": "3,210 stores",
+      "label": "Retail stores served in North Europe"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "value": "96.8% timely",
+      "label": "Deliveries received before deadlines"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "value": "18,400 t CO2",
+      "label": "Emissions saved by electric vehicles"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "value": "22,600 staff",
+      "label": "Drivers and warehouse staff on duty."
+    }
+  ]
+}

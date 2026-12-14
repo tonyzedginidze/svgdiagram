@@ -1,0 +1,30 @@
+{
+  "title": "Illustrative enquiries across two quarters",
+  "axis": {
+    "label": "Handled enquiries"
+  },
+  "beforeLabel": "Q1",
+  "afterLabel": "Q2",
+  "changes": [
+    {
+      "aspect": "North",
+      "before": 80,
+      "after": 120
+    },
+    {
+      "aspect": "East",
+      "before": 110,
+      "after": 95
+    },
+    {
+      "aspect": "South",
+      "before": 60,
+      "after": 85
+    },
+    {
+      "aspect": "West",
+      "before": 95,
+      "after": 60
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Unternehmenskommunikation und Datenschutz",
+  "nodes": [
+    {
+      "id": "leader",
+      "name": "Anna Zimmermann",
+      "role": "Informationssicherheitsbeauftragte"
+    },
+    {
+      "id": "privacy",
+      "parent": "leader",
+      "name": "Elisabeth Müller",
+      "role": "Datenschutzbeauftragte"
+    },
+    {
+      "id": "communications",
+      "parent": "leader",
+      "name": "Martin Weiß",
+      "role": "Kommunikationsverantwortlicher"
+    },
+    {
+      "id": "privacy-review",
+      "parent": "privacy",
+      "role": "Datenschutzmanagementbeauftragter",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

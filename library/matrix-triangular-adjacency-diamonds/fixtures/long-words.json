@@ -1,0 +1,125 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "nodes": [
+    {
+      "label": "Platform-modernization"
+    },
+    {
+      "label": "Sicherheitsüberprüfung"
+    },
+    {
+      "label": "Arbeitsplatzgestaltung"
+    },
+    {
+      "label": "Service-level/targets"
+    },
+    {
+      "label": "Zuständigkeitsbereich"
+    },
+    {
+      "label": "Under-representation"
+    },
+    {
+      "label": "Internationalization"
+    }
+  ],
+  "relationKinds": [
+    {
+      "label": "Platform-modernization",
+      "tone": "positive"
+    },
+    {
+      "label": "Sicherheitsüberprüfung",
+      "tone": "neutral"
+    },
+    {
+      "label": "Arbeitsplatzgestaltung",
+      "tone": "warning"
+    },
+    {
+      "label": "Service-level/targets",
+      "tone": "negative"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Platform-modernization",
+      "to": "Sicherheitsüberprüfung",
+      "kind": "Platform-modernization",
+      "strength": 3
+    },
+    {
+      "from": "Platform-modernization",
+      "to": "Service-level/targets",
+      "kind": "Sicherheitsüberprüfung",
+      "strength": 2
+    },
+    {
+      "from": "Platform-modernization",
+      "to": "Internationalization",
+      "kind": "Platform-modernization",
+      "strength": 2
+    },
+    {
+      "from": "Sicherheitsüberprüfung",
+      "to": "Zuständigkeitsbereich",
+      "kind": "Service-level/targets",
+      "strength": 3
+    },
+    {
+      "from": "Sicherheitsüberprüfung",
+      "to": "Arbeitsplatzgestaltung",
+      "kind": "Platform-modernization",
+      "strength": 1
+    },
+    {
+      "from": "Arbeitsplatzgestaltung",
+      "to": "Under-representation",
+      "kind": "Arbeitsplatzgestaltung",
+      "strength": 2
+    },
+    {
+      "from": "Arbeitsplatzgestaltung",
+      "to": "Service-level/targets",
+      "kind": "Arbeitsplatzgestaltung",
+      "strength": 1
+    },
+    {
+      "from": "Service-level/targets",
+      "to": "Internationalization",
+      "kind": "Sicherheitsüberprüfung",
+      "strength": 3
+    },
+    {
+      "from": "Zuständigkeitsbereich",
+      "to": "Internationalization",
+      "kind": "Platform-modernization",
+      "strength": 3
+    },
+    {
+      "from": "Zuständigkeitsbereich",
+      "to": "Under-representation",
+      "kind": "Sicherheitsüberprüfung",
+      "strength": 1
+    },
+    {
+      "from": "Under-representation",
+      "to": "Internationalization",
+      "kind": "Arbeitsplatzgestaltung",
+      "strength": 2
+    },
+    {
+      "from": "Sicherheitsüberprüfung",
+      "to": "Under-representation",
+      "kind": "Service-level/targets",
+      "strength": 1
+    }
+  ],
+  "strengthLevels": [
+    "Customer-journey",
+    "Cross-functional",
+    "Standardization"
+  ],
+  "focus": "Zuständigkeitsbereich"
+}

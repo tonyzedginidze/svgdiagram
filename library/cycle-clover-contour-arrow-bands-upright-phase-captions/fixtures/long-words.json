@@ -1,0 +1,17 @@
+{
+  "center": "Wissensmanagement",
+  "stages": [
+    {
+      "title": "Wissensmanagement",
+      "description": "Weiterbildungsorganisation"
+    },
+    {
+      "title": "Fortbildungsplanung",
+      "description": "Weiterbildungsorganisation"
+    },
+    {
+      "title": "Unterrichtsmaterial",
+      "description": "Weiterbildungsorganisation"
+    }
+  ]
+}

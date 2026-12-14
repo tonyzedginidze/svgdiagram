@@ -1,0 +1,17 @@
+{
+  "id": "decision-forking-road-branches",
+  "title": "Decision · road in perspective forking into equal branch lanes · signpost card at each branch end · optional current-situation plate",
+  "description": "A broad road with a visible slab edge recedes from the viewer in true perspective and forks into two to five equal branch roads. Every road keeps solid edge lines that meet in a V at each fork and a dashed center line in its option's color, all narrowing with distance. Each branch ends at a signpost holding a card with the option's icon, title and description; an optional plate at the near end names the current situation.",
+  "usageNote": "Use for two to five mutually exclusive paths from one starting point: strategic options, scenarios, career paths, market entry choices, build-buy-partner decisions, policy alternatives. Equal branches in supplied order imply no ranking, likelihood or preference. Not for sequential steps, weighted or scored comparisons, probabilities, or decision trees with more than one level.",
+  "categories": [
+    "comparison",
+    "tree"
+  ],
+  "sourceFile": "decision-forking-road-branches.jsx",
+  "publication": {
+    "runId": "20261128T160803207Z-b613a73c1dfd",
+    "reviewId": "20261128T163428304Z-cf5e048f6fa8",
+    "draftSha256": "80a4711b98d72cbabe679779da6b30dfce725a50095b90507a27a9c2e7706497",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Q3 engineering capacity: what is on board à Zürich",
+  "subtext": "Developer-weeks booked by kind of work against the quarter's 72 à Łódź",
+  "unit": "Équipe à İzmir",
+  "capacity": 72,
+  "totalLabel": "Booked à Québec",
+  "remainingLabel": "Unused à Genève",
+  "segments": [
+    {
+      "label": "Équipe à Liège",
+      "value": 30
+    },
+    {
+      "label": "Tech debt à Malmö",
+      "value": 12
+    },
+    {
+      "label": "Équipe à Bogotá",
+      "value": 11
+    },
+    {
+      "label": "Équipe à Kraków",
+      "value": 8
+    }
+  ]
+}

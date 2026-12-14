@@ -1,0 +1,91 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "valueLabel": "Rohkaffeelieferungen",
+  "unit": "t",
+  "stages": [
+    {
+      "name": "Koordination"
+    },
+    {
+      "name": "Planung"
+    },
+    {
+      "name": "Prüfung"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "brazil",
+      "label": "Qualitätssicherung",
+      "stage": "Koordination"
+    },
+    {
+      "id": "ethiopia",
+      "label": "Zusammenarbeit",
+      "stage": "Koordination"
+    },
+    {
+      "id": "portland",
+      "label": "Kundenservice",
+      "stage": "Planung"
+    },
+    {
+      "id": "denver",
+      "label": "Global development",
+      "stage": "Planung"
+    },
+    {
+      "id": "cafes",
+      "label": "Global team review",
+      "stage": "Prüfung"
+    },
+    {
+      "id": "grocery",
+      "label": "Central operations",
+      "stage": "Prüfung"
+    },
+    {
+      "id": "online",
+      "label": "Central engagement",
+      "stage": "Prüfung"
+    }
+  ],
+  "edges": [
+    {
+      "from": "brazil",
+      "to": "portland",
+      "value": 100
+    },
+    {
+      "from": "brazil",
+      "to": "denver",
+      "value": 20
+    },
+    {
+      "from": "ethiopia",
+      "to": "denver",
+      "value": 50
+    },
+    {
+      "from": "portland",
+      "to": "cafes",
+      "value": 70
+    },
+    {
+      "from": "portland",
+      "to": "grocery",
+      "value": 30
+    },
+    {
+      "from": "denver",
+      "to": "grocery",
+      "value": 25
+    },
+    {
+      "from": "denver",
+      "to": "online",
+      "value": 45
+    }
+  ]
+}

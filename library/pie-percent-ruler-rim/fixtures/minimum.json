@@ -1,0 +1,12 @@
+{
+  "segments": [
+    {
+      "label": "A",
+      "value": 0.001
+    },
+    {
+      "label": "B",
+      "value": 999.999
+    }
+  ]
+}

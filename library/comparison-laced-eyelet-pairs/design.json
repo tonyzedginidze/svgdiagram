@@ -1,0 +1,17 @@
+{
+  "id": "comparison-laced-eyelet-pairs",
+  "title": "Comparison · two columns of solid eyelet rings on raised stays · one lace criss-crossing through every row with alternating over/under crossings · paired titles and descriptions beside each row",
+  "description": "Two raised eyelet stays, one per side, each holding a column of extruded eyelet rings with their inner walls showing. One solid lace runs straight across the bottom row, then criss-crosses up through every eyelet, its two strands passing over and under each other alternately between rows and leaving the top as two free ends with tips. Each row pairs a left item, right-aligned beside the left eyelet, with a right item, left-aligned beside the right eyelet, under two column headings.",
+  "usageNote": "Use for three to six matched pairs that tie two sides together row by row: a client's needs and the partner's responses, one team's asks and another team's commitments, business goals and the IT capabilities behind them, problems and solutions. Rows run top to bottom in the supplied order; equal spacing shows order only and the lace's crossings carry no meaning. Not for unpaired lists, quantities, scores, more than two sides or sequences of steps.",
+  "categories": [
+    "comparison",
+    "framework"
+  ],
+  "sourceFile": "comparison-laced-eyelet-pairs.jsx",
+  "publication": {
+    "runId": "20261210T203627636Z-6bd6a16bd3ec",
+    "reviewId": "20261210T203954314Z-ef2b61450ccd",
+    "draftSha256": "8ca72e1af0b8766e69dc9a629a6845811913b299644dd6d32661264fc0df6bba",
+    "fontId": "inter"
+  }
+}

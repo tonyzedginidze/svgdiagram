@@ -1,0 +1,21 @@
+{
+  "title": null,
+  "subtext": null,
+  "beforeLabel": "Now",
+  "center": "Change",
+  "afterLabel": "Next",
+  "rows": [
+    {
+      "aspect": "Inbox",
+      "before": "Mail piles up",
+      "title": "Daily sort",
+      "after": "Inbox stays clear"
+    },
+    {
+      "aspect": "Desk",
+      "before": "Papers everywhere",
+      "title": "One tray",
+      "after": "Desk is clear"
+    }
+  ]
+}

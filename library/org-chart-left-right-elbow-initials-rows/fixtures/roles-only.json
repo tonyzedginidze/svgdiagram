@@ -1,0 +1,46 @@
+{
+  "title": "Agency account team",
+  "nodes": [
+    {
+      "id": "director",
+      "role": "Account Director",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "strategy",
+      "parent": "director",
+      "role": "Strategy Lead",
+      "icon": "tabler:target"
+    },
+    {
+      "id": "research",
+      "parent": "strategy",
+      "role": "Researcher",
+      "icon": "tabler:search"
+    },
+    {
+      "id": "creative",
+      "parent": "director",
+      "role": "Creative Director",
+      "icon": "tabler:palette"
+    },
+    {
+      "id": "design",
+      "parent": "creative",
+      "role": "Designer",
+      "icon": "tabler:brush"
+    },
+    {
+      "id": "copy",
+      "parent": "creative",
+      "role": "Copywriter",
+      "icon": "tabler:pencil"
+    },
+    {
+      "id": "media",
+      "parent": "director",
+      "role": "Media Planner",
+      "icon": "tabler:speakerphone"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+import React from "react";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { NestedArchesBody, layoutNestedArches } from "./layers-nested-open-arches-owned-scope-captions.jsx";
+export const id="layers-nested-open-arches-owned-scope-captions";
+const text=maxLength=>({type:'string',minLength:1,maxLength}),layerFields={title:text(22),description:text(36)};
+export const responseSchema={type:'object',additionalProperties:false,properties:{...STABLE_RESPONSE_PROPERTIES,layers:{type:'array',minItems:3,maxItems:3,items:{type:'object',additionalProperties:false,properties:layerFields,required:Object.keys(layerFields)}}},required:['layers']};
+export const systemInstruction="Show exactly three cumulative scopes in inside-to-outside order. The second includes the first; the third includes both. Each layer has a distinct title up to 22 and description up to 36 naming only what that scope adds. Useful for support packages, learning stages or service coverage. The open nested arches show inclusion, not quantity, chronology, price, or an independent option comparison. Preserve supplied inclusion and additions; never invent benefits. "+presentationInstruction("that names the cumulative scope");
+export function validate(value){requireKnownFields(value,'parameters',responseSchema.properties);const layers=requireList(value.layers,'layers',{min:3,max:3}).map((layer,i)=>{const field=`layers[${i}]`;requireKnownFields(layer,field,layerFields);return{title:requiredText(layer.title,`${field}.title`,{max:22}),description:requiredText(layer.description,`${field}.description`,{max:36})};});requireDistinctText(layers.map(layer=>layer.title),'Layer titles');return{...presentationText(value),layers};}
+export const options = { typography: DESIGN_STYLE_OPTIONS.typography, finish: DESIGN_STYLE_OPTIONS.finish };
+export function render(parameters, { measureText, options }){const layout=layoutNestedArches(parameters, measureText, options);return{body:React.createElement(NestedArchesBody,{layout}),width:layout.width,height:layout.height,text:presentationText(parameters)};}
+export default{id,responseSchema,systemInstruction,options, validate,render};

@@ -1,0 +1,80 @@
+{
+  "title": "Event-driven order system",
+  "layers": [
+    {
+      "name": "Producers"
+    },
+    {
+      "name": "Broker"
+    },
+    {
+      "name": "Consumers"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "shop",
+      "label": "Storefront",
+      "description": "Publishes order events",
+      "icon": "tabler:building-store",
+      "layer": "Producers"
+    },
+    {
+      "id": "pos",
+      "label": "Point of sale",
+      "description": "Publishes in-store sales",
+      "icon": "tabler:cash-register",
+      "layer": "Producers"
+    },
+    {
+      "id": "kafka",
+      "label": "Kafka",
+      "description": "orders and sales topics",
+      "icon": "thesvg-color:kafka",
+      "layer": "Broker"
+    },
+    {
+      "id": "billing",
+      "label": "Billing",
+      "description": "Invoices and refunds",
+      "icon": "tabler:receipt",
+      "layer": "Consumers"
+    },
+    {
+      "id": "stock",
+      "label": "Inventory",
+      "description": "Publishes stock levels",
+      "icon": "tabler:packages",
+      "layer": "Consumers"
+    },
+    {
+      "id": "mail",
+      "label": "Notifications",
+      "description": "Order emails",
+      "icon": "tabler:mail",
+      "layer": "Consumers"
+    }
+  ],
+  "edges": [
+    {
+      "from": "shop",
+      "to": "kafka"
+    },
+    {
+      "from": "pos",
+      "to": "kafka"
+    },
+    {
+      "from": "kafka",
+      "to": "billing"
+    },
+    {
+      "from": "kafka",
+      "to": "mail"
+    },
+    {
+      "from": "stock",
+      "to": "kafka"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "left": {
+    "label": "A",
+    "entries": [
+      {
+        "title": "B",
+        "description": "C",
+        "icon": "tabler:database"
+      },
+      {
+        "title": "C",
+        "description": "D",
+        "icon": "tabler:mail"
+      },
+      {
+        "title": "D",
+        "description": "E",
+        "icon": "tabler:server"
+      }
+    ]
+  },
+  "right": {
+    "label": "A",
+    "entries": [
+      {
+        "title": "B",
+        "description": "C",
+        "icon": "tabler:chart-bar"
+      },
+      {
+        "title": "C",
+        "description": "D",
+        "icon": "tabler:lock"
+      },
+      {
+        "title": "D",
+        "description": "E",
+        "icon": "tabler:bolt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Illustrative operations record",
+  "subtext": "All categories and readings are fictional.",
+  "unit": "EUR",
+  "grades": [
+    {
+      "label": "Werkstattleitung",
+      "minimum": 28000,
+      "midpoint": 33000,
+      "maximum": 40000
+    },
+    {
+      "label": "Vertragsprüfung",
+      "minimum": 39000,
+      "midpoint": 48000,
+      "maximum": 56000
+    }
+  ],
+  "observations": [
+    {
+      "id": "p00",
+      "grade": "Werkstattleitung",
+      "value": 27500
+    },
+    {
+      "id": "p01",
+      "grade": "Werkstattleitung",
+      "value": 30000
+    },
+    {
+      "id": "p02",
+      "grade": "Werkstattleitung",
+      "value": 30000
+    },
+    {
+      "id": "p03",
+      "grade": "Werkstattleitung",
+      "value": 35000
+    },
+    {
+      "id": "p10",
+      "grade": "Vertragsprüfung",
+      "value": 47000
+    },
+    {
+      "id": "p11",
+      "grade": "Vertragsprüfung",
+      "value": 47500
+    },
+    {
+      "id": "p12",
+      "grade": "Vertragsprüfung",
+      "value": 49800
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Service-level attainment",
+  "subtext": "Actual progress against an explicit target",
+  "label": "Requests on time",
+  "targetLabel": "Target",
+  "value": 78,
+  "start": 0,
+  "end": 100,
+  "target": 90,
+  "suffix": "%"
+}

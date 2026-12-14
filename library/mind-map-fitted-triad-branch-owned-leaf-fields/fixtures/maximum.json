@@ -1,0 +1,28 @@
+{
+  "title": "Illustrative example of our activities and relationship supporting key decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "topic": "Customer communication",
+  "branches": [
+    {
+      "title": "Gather useful evidence",
+      "points": [
+        "Identify suitable topics",
+        "Gather relevant evidence"
+      ]
+    },
+    {
+      "title": "Consider every request",
+      "points": [
+        "Compare feasible options",
+        "Review incoming requests"
+      ]
+    },
+    {
+      "title": "Discuss the next steps",
+      "points": [
+        "Community learning teams",
+        "Independent study groups"
+      ]
+    }
+  ]
+}

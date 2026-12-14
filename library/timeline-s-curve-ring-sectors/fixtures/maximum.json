@@ -1,0 +1,56 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Two phases from first build to steady growth",
+  "phases": [
+    {
+      "name": "Customer-journey",
+      "icon": "tabler:hammer"
+    },
+    {
+      "name": "Cross-functional",
+      "icon": "tabler:rocket"
+    }
+  ],
+  "steps": [
+    {
+      "group": "Customer-journey",
+      "title": "Platform-modernization",
+      "description": "Review operating costs with the partner teams and regional leads"
+    },
+    {
+      "group": "Customer-journey",
+      "title": "Sicherheitsüberprüfung",
+      "description": "Track project outcomes with the partner teams and regional leads"
+    },
+    {
+      "group": "Customer-journey",
+      "title": "Arbeitsplatzgestaltung",
+      "description": "Track product feedback with the partner teams and regional leads"
+    },
+    {
+      "group": "Customer-journey",
+      "title": "Review goals by region",
+      "description": "Track quality requirements before the team commits its resources"
+    },
+    {
+      "group": "Cross-functional",
+      "title": "Review risks by region",
+      "description": "Record operating costs with the partner teams and regional leads"
+    },
+    {
+      "group": "Cross-functional",
+      "title": "Review operating costs",
+      "description": "Confirm delivery dates with the partner teams and regional leads"
+    },
+    {
+      "group": "Cross-functional",
+      "title": "Track next steps today",
+      "description": "Confirm customer needs with the partner teams and regional leads"
+    },
+    {
+      "group": "Cross-functional",
+      "title": "Track project outcomes",
+      "description": "Confirm milestone evidence before the team commits its resources"
+    }
+  ]
+}

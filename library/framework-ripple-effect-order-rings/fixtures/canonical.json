@@ -1,0 +1,16 @@
+{
+  "title": "How a price rise ripples through the business",
+  "subtext": "Illustrative effects of raising the subscription price",
+  "center": "Higher subscription price",
+  "rings": [{ "label": "Felt at once" }, { "label": "Within a quarter" }, { "label": "Over the year" }],
+  "nodes": [
+    { "label": "More revenue per customer", "ring": 1 },
+    { "label": "Support questions rise", "ring": 1 },
+    { "label": "Some customers cancel", "ring": 1 },
+    { "label": "Sales push annual plans", "ring": 2 },
+    { "label": "Competitors undercut us", "ring": 2 },
+    { "label": "Cancellations settle", "ring": 2 },
+    { "label": "Room to fund new features", "ring": 3 },
+    { "label": "Brand reads as premium", "ring": 3 }
+  ]
+}

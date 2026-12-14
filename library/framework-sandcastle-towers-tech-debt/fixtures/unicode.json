@@ -1,0 +1,31 @@
+{
+  "title": "A product built on sand à Liège",
+  "subtext": "How much of each platform component still stands after years of deferred fixes à São Paulo",
+  "valueLabel": "Code health à Besançon",
+  "referenceLine": {
+    "value": 40,
+    "label": "Besançon"
+  },
+  "components": [
+    {
+      "label": "Checkout à Córdoba",
+      "standingPercent": 82
+    },
+    {
+      "label": "Montréal",
+      "standingPercent": 64
+    },
+    {
+      "label": "Zürich",
+      "standingPercent": 31
+    },
+    {
+      "label": "Mobile app à Łódź",
+      "standingPercent": 57
+    },
+    {
+      "label": "Legacy reports à İzmir",
+      "standingPercent": 18
+    }
+  ]
+}

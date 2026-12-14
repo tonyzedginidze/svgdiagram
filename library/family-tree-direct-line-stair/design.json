@@ -1,0 +1,16 @@
+{
+  "id": "family-tree-direct-line-stair",
+  "title": "Family tree · direct lineage on a folded stair",
+  "description": "One continuous stair descends from an ancestor to their latest listed descendant, one tread per person.",
+  "usageNote": "Use for a single direct line of three to six people. Each union names one parent and one child on that line.",
+  "categories": [
+    "tree"
+  ],
+  "sourceFile": "family-tree-direct-line-stair.jsx",
+  "publication": {
+    "runId": "20261127T211211864Z-61ecba80090f",
+    "reviewId": "20261127T211449676Z-5ea7e7c5347a",
+    "draftSha256": "0b6241860a74c8c22698fb38e24ab1da372c8f6ff626560f7d9b02be90f6780d",
+    "fontId": "inter"
+  }
+}

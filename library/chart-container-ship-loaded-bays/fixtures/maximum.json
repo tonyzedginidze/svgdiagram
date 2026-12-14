@@ -1,0 +1,30 @@
+{
+  "title": "Current estimates of engineering capacity by project for the next planning cycle",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "unit": "Full developer weeks",
+  "capacity": 96,
+  "totalLabel": "Committed capacity",
+  "remainingLabel": "Available capacity",
+  "segments": [
+    {
+      "label": "Product features group",
+      "value": 46
+    },
+    {
+      "label": "Debt reduction results",
+      "value": 24
+    },
+    {
+      "label": "Incident response plan",
+      "value": 14
+    },
+    {
+      "label": "Customer requests plan",
+      "value": 11
+    },
+    {
+      "label": "Training by department",
+      "value": 1
+    }
+  ]
+}

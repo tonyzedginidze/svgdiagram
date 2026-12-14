@@ -1,0 +1,36 @@
+{
+  "title": "Enterprise launch workflow",
+  "subtext": "Six sequential delivery phases from discovery through post-launch review",
+  "steps": [
+    {
+      "title": "Discovery & Scope",
+      "description": "Align on target outcomes, technical constraints, and success metrics.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Architecture Plan",
+      "description": "Define service boundaries, data contracts, and security controls.",
+      "icon": "tabler:sitemap"
+    },
+    {
+      "title": "Core Build",
+      "description": "Implement features behind flags with automated regression coverage.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Readiness Review",
+      "description": "Validate load thresholds, runbooks, and rollback procedures.",
+      "icon": "tabler:checklist"
+    },
+    {
+      "title": "Staged Rollout",
+      "description": "Release progressively by cohort while monitoring error budgets.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Outcome Audit",
+      "description": "Measure adoption against targets and capture follow-up actions.",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

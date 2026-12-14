@@ -1,0 +1,33 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "levels": [
+    {
+      "title": "Current worldwide demand",
+      "description": "Global spend on workforce scheduling software during the rollout",
+      "value": 1000000000000
+    },
+    {
+      "title": "Global serviceable spend",
+      "description": "Spend from regions the team can legally serve during the rollout",
+      "value": 820000000000
+    },
+    {
+      "title": "Existing payroll clients",
+      "description": "Retailers and hospitality groups that run multi-site shift plans",
+      "value": 600000000000
+    },
+    {
+      "title": "Reachable regional spend",
+      "description": "Companies with payroll tools that the platform already supports.",
+      "value": 360000000000
+    },
+    {
+      "title": "First-year sales targets",
+      "description": "Accounts the regional sales teams can reach over the coming year",
+      "value": 190000000000
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "annually"
+}

@@ -1,0 +1,28 @@
+{
+  "title": "First-year subscription renewals by plan for a sample of one hundred subscribers",
+  "subtext": "Illustrative renewal status for one hundred customers at the same milestone, grouped by the renewal plan or exit status.",
+  "totalLabel": "Customers renewed after their first year",
+  "unit": "account contacts",
+  "segments": [
+    {
+      "label": "Annual contract renewals",
+      "count": 31,
+      "description": "Most customers renewed for the year after reviewing their first renewal reminder"
+    },
+    {
+      "label": "Monthly contract renewal",
+      "count": 27,
+      "description": "Most seasonal teams stayed on monthly billing because demand can vary by season."
+    },
+    {
+      "label": "Multiyear plan migration",
+      "count": 12,
+      "description": "Larger accounts switched to a multiyear plan after discussing the contract terms"
+    },
+    {
+      "label": "Non-renewing subscribers",
+      "count": 30,
+      "description": "People who departed cited higher price, different needs or a bundled alternative"
+    }
+  ]
+}

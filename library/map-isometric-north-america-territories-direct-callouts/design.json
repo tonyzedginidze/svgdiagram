@@ -1,0 +1,17 @@
+{
+  "id": "map-isometric-north-america-territories-direct-callouts",
+  "title": "Map · isometric North America territories · direct callouts",
+  "description": "Fixed real Canada, United States and Mexico outlines form one shallow solid geographic assembly. Every country piece supplied by the generalized basemap remains in place, with a direct country-owned caption retaining one short business fact.",
+  "usageNote": "A North American market-coverage overview for sales partnerships, recruiting coverage or distribution presence. Supports exactly the grounded Natural Earth identifiers CAN, USA and MEX, each once with a supplied short business fact. All 41 country polygons in the licensed 110m source remain, including the supplied Alaska, Hawaii and Canadian island pieces; no insets, island inflation or mainland crop. Fixed north-up Albers geography is gently viewed obliquely, with uniform nonquantitative thickness. Country area and color do not encode business magnitude; no locations, routes, quantitative shading or unspecified facts are inferred.",
+  "categories": [
+    "map",
+    "comparison"
+  ],
+  "sourceFile": "map-isometric-north-america-territories-direct-callouts.jsx",
+  "publication": {
+    "runId": "20261017T231147880Z-d8cc60870922",
+    "reviewId": "20261017T235618327Z-e75d9931a6de",
+    "draftSha256": "ca27bb53113ea32f5ab7a3d55aaddb3d3ba6e51caac183db800c1901c18ed7ba",
+    "fontId": "inter"
+  }
+}

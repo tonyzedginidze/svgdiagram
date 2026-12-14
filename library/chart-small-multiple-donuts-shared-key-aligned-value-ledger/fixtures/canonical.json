@@ -1,0 +1,19 @@
+{
+  "title": "Where each region's leads come from",
+  "subtext": "Fictional qualified leads, first half of 2026",
+  "focus": "Partners",
+  "totalLabel": "Total leads",
+  "segments": [
+    { "label": "Organic search" },
+    { "label": "Paid search" },
+    { "label": "Partners" },
+    { "label": "Events" },
+    { "label": "Referrals" }
+  ],
+  "groups": [
+    { "name": "North America", "values": [1240, 860, 410, 380, 290] },
+    { "name": "Europe", "values": [780, 420, 690, 310, 220] },
+    { "name": "Asia Pacific", "values": [520, 610, 940, 160, 130] },
+    { "name": "Latin America", "values": [310, 180, 120, 240, 150] }
+  ]
+}

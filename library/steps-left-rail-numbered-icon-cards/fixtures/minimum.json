@@ -1,0 +1,7 @@
+{
+  "steps": [
+    { "title": "Plug in", "icon": "tabler:plug" },
+    { "title": "Pair", "icon": "tabler:bluetooth" },
+    { "title": "Play", "icon": "tabler:player-play" }
+  ]
+}

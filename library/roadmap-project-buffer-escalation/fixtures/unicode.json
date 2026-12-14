@@ -1,0 +1,40 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les noms et les dates sont donnés à titre d’exemple.",
+  "unit": "czas h",
+  "buffer": 50,
+  "thresholds": [
+    {
+      "label": "Révision à Zürich",
+      "startPercent": 20,
+      "endPercent": 40
+    },
+    {
+      "label": "Analyse à Genève",
+      "startPercent": 40,
+      "endPercent": 80
+    }
+  ],
+  "checkpoints": [
+    {
+      "label": "Ébauche",
+      "progressPercent": 0,
+      "bufferUsed": 0
+    },
+    {
+      "label": "Révision",
+      "progressPercent": 20,
+      "bufferUsed": 12
+    },
+    {
+      "label": "Équipe de Łódź",
+      "progressPercent": 50,
+      "bufferUsed": 19
+    },
+    {
+      "label": "Dépôt à Malmö",
+      "progressPercent": 90,
+      "bufferUsed": 31
+    }
+  ]
+}

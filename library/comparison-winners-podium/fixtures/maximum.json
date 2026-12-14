@@ -1,0 +1,32 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "entries": [
+    {
+      "name": "North American sales teams",
+      "description": "Enterprise renewals brought large accounts into the analytics service each month",
+      "value": 1000000000000
+    },
+    {
+      "name": "Western European contracts",
+      "description": "Framework agreements in Germany and France opened public sector sales each month",
+      "value": 860000000000
+    },
+    {
+      "name": "Asia Pacific sales offices",
+      "description": "New implementation partners won contracts in Japan and Australia after training.",
+      "value": 680000000000
+    },
+    {
+      "name": "Latin American sales teams",
+      "description": "A local data centre helped regulated banks sign their first enterprise contracts",
+      "value": 550000000000
+    },
+    {
+      "name": "Middle Eastern sales teams",
+      "description": "Telecom trials in the Gulf turned into contracts with multi-year terms this week",
+      "value": 400000000000
+    }
+  ],
+  "unit": "euros per year"
+}

@@ -1,0 +1,27 @@
+{
+  "valueLabel": "A",
+  "targetLabel": "B",
+  "referenceLine": {
+    "value": 1,
+    "label": "C",
+    "belowLabel": "D",
+    "aboveLabel": "E"
+  },
+  "bars": [
+    {
+      "label": "F",
+      "value": 0,
+      "description": "G"
+    },
+    {
+      "label": "H",
+      "value": 0,
+      "description": "I"
+    },
+    {
+      "label": "J",
+      "value": 0,
+      "description": "K"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Sicherheit durch gemeinsame Fähigkeiten",
+  "subtext": "Verantwortung verbindet die parallel arbeitenden Teams",
+  "roof": {
+    "title": "Vertrauenswürdige Verwaltungssoftware",
+    "description": "Nachvollziehbare Entscheidungen und sichere Prozesse unterstützen die tägliche Arbeit."
+  },
+  "pillars": [
+    {
+      "title": "Berechtigungsverwaltung",
+      "icon": "tabler:key",
+      "points": [
+        "Authentifizierungsinfrastruktur",
+        "Datenschutzfolgenabschätzung"
+      ]
+    },
+    {
+      "title": "Qualitätssicherung",
+      "icon": "tabler:shield-check",
+      "points": [
+        "Informationssicherheitsmanagement",
+        "Datenbankverschlüsselung"
+      ]
+    },
+    {
+      "title": "Ressourcenschonung",
+      "icon": "tabler:leaf",
+      "points": [
+        "Energieverbrauchsoptimierung",
+        "Infrastrukturverantwortung"
+      ]
+    }
+  ],
+  "foundation": {
+    "title": "Zusammenarbeit und Verantwortungsbewusstsein",
+    "description": "Organisationsentwicklung stärkt gemeinsame Arbeitsweisen und langfristiges Lernen."
+  }
+}

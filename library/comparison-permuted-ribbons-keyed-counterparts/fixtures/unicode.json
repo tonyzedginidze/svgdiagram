@@ -1,0 +1,33 @@
+{
+  "title": "Zürich 1",
+  "subtext": "Łódź 1",
+  "beforeLabel": "İzmir 1",
+  "afterLabel": "Málaga 1",
+  "relation": "Zürich : rubans de même identité ; les croisements ne créent aucun lien.",
+  "rows": [
+    {
+      "label": "K1A",
+      "before": "São Paulo 2",
+      "after": "Zürich 2",
+      "column": 3
+    },
+    {
+      "label": "K2A",
+      "before": "São Paulo 2",
+      "after": "Zürich 2",
+      "column": 2
+    },
+    {
+      "label": "K3A",
+      "before": "São Paulo 2",
+      "after": "Zürich 2",
+      "column": 1
+    },
+    {
+      "label": "K4A",
+      "before": "São Paulo 2",
+      "after": "Zürich 2",
+      "column": 0
+    }
+  ]
+}

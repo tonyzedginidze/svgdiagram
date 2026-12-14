@@ -1,0 +1,32 @@
+{
+  "sets": [
+    {
+      "id": "A",
+      "label": "A"
+    },
+    {
+      "id": "B",
+      "label": "B"
+    }
+  ],
+  "combinations": [
+    {
+      "id": "a",
+      "count": 1
+    },
+    {
+      "id": "b",
+      "count": 1
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "A"
+    },
+    {
+      "from": "b",
+      "to": "B"
+    }
+  ]
+}

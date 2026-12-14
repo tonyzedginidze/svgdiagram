@@ -1,0 +1,68 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "unit": "Projektideen",
+  "stages": [
+    {
+      "title": "Haushaltsmittelplanung"
+    },
+    {
+      "title": "Voreinstellungsauswahl"
+    },
+    {
+      "title": "Einführungsbegleitung"
+    },
+    {
+      "title": "Kundennachweisführung"
+    },
+    {
+      "title": "Servicebereitstellung"
+    }
+  ],
+  "gates": [
+    {
+      "title": "Verantwortungsübergabe"
+    },
+    {
+      "title": "Datenmodellvalidierung"
+    },
+    {
+      "title": "Haushaltsmittelplanung"
+    },
+    {
+      "title": "Voreinstellungsauswahl"
+    }
+  ],
+  "series": [
+    {
+      "name": "Anforderungsanalyse",
+      "values": [
+        24,
+        13,
+        7,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "Kundenserviceportal",
+      "values": [
+        14,
+        8,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "Fachverantwortliche",
+      "values": [
+        10,
+        5,
+        3,
+        1,
+        1
+      ]
+    }
+  ]
+}

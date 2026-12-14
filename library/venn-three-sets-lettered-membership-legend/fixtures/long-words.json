@@ -1,0 +1,47 @@
+{
+  "title": "Zuordnung der Weiterbildungsangebote",
+  "itemLabel": "Weiterbildungsangebote",
+  "sets": [
+    {
+      "id": "fuehrung",
+      "name": "Führungskräfte"
+    },
+    {
+      "id": "verwaltung",
+      "name": "Verwaltungsmitarbeitende"
+    },
+    {
+      "id": "technik",
+      "name": "Instandhaltungstechnik"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "A",
+      "title": "Konfliktmanagementseminar",
+      "description": "Gesprächsführungstechniken/Deeskalationsstrategien",
+      "sets": [
+        "fuehrung",
+        "verwaltung"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Arbeitssicherheitsunterweisung",
+      "description": "Gefährdungsbeurteilungsverfahren",
+      "sets": [
+        "technik"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Datenschutzgrundlagen",
+      "description": "lernen.example/datenschutz-grundverordnung",
+      "sets": [
+        "fuehrung",
+        "verwaltung",
+        "technik"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "groups": [
+    {
+      "title": "Platform-modernization",
+      "description": "Platform-modernization"
+    },
+    {
+      "title": "Sicherheitsüberprüfung",
+      "description": "Sicherheitsüberprüfung"
+    }
+  ],
+  "branches": [
+    {
+      "label": "Platform-modernization",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Sicherheitsüberprüfung",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Arbeitsplatzgestaltung",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "label": "Service-level/targets",
+      "icon": "tabler:brain"
+    },
+    {
+      "label": "Zuständigkeitsbereich",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Under-representation",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Internationalization",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Produktanforderungen",
+      "icon": "tabler:eye"
+    },
+    {
+      "label": "Nutzerfreundlichkeit",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "label": "Product-development",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

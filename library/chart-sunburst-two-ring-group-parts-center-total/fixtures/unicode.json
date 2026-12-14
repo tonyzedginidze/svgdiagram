@@ -1,0 +1,83 @@
+{
+  "title": "Revenue by region and country",
+  "subtext": "Fiscal 2026 for a fictional software company, in US dollars",
+  "prefix": "$",
+  "suffix": "M",
+  "totalLabel": "Total régional",
+  "groups": [
+    {
+      "name": "Zürich"
+    },
+    {
+      "name": "Łódź"
+    },
+    {
+      "name": "İzmir"
+    },
+    {
+      "name": "Málaga"
+    }
+  ],
+  "segments": [
+    {
+      "label": "Région 1",
+      "group": "Zürich",
+      "value": 182
+    },
+    {
+      "label": "Région 2",
+      "group": "Zürich",
+      "value": 34
+    },
+    {
+      "label": "Région 3",
+      "group": "Zürich",
+      "value": 9
+    },
+    {
+      "label": "Région 4",
+      "group": "Łódź",
+      "value": 48
+    },
+    {
+      "label": "Région 5",
+      "group": "Łódź",
+      "value": 41
+    },
+    {
+      "label": "Région 6",
+      "group": "Łódź",
+      "value": 27
+    },
+    {
+      "label": "Région 7",
+      "group": "Łódź",
+      "value": 14
+    },
+    {
+      "label": "Région 8",
+      "group": "İzmir",
+      "value": 38
+    },
+    {
+      "label": "Région 9",
+      "group": "İzmir",
+      "value": 22
+    },
+    {
+      "label": "Région 10",
+      "group": "İzmir",
+      "value": 6
+    },
+    {
+      "label": "Région 11",
+      "group": "Málaga",
+      "value": 12
+    },
+    {
+      "label": "Région 12",
+      "group": "Málaga",
+      "value": 3
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "A community learning program",
+  "roof": {
+    "title": "Practical knowledge shared across the community",
+    "description": "Participants learn from each other and improve the resources together."
+  },
+  "pillars": [
+    {
+      "title": "Welcome",
+      "icon": "tabler:users",
+      "points": [
+        "Open introductions"
+      ]
+    },
+    {
+      "title": "Learn together",
+      "icon": "tabler:book",
+      "points": [
+        "Peer study groups",
+        "Practical demonstrations",
+        "Shared reading notes",
+        "Discussion of open questions"
+      ]
+    },
+    {
+      "title": "Contribute",
+      "icon": "tabler:heart-handshake",
+      "points": [
+        "Mentor new participants",
+        "Improve shared resources"
+      ]
+    }
+  ],
+  "foundation": {
+    "title": "Respect and accessible participation"
+  }
+}

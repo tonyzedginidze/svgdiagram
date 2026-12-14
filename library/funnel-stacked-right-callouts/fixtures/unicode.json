@@ -1,0 +1,30 @@
+{
+  "title": "Bewerbungen für Zürich, Łódź und İzmir",
+  "subtext": "Recrutement été 2026 · équipe Ingénierie",
+  "stages": [
+    {
+      "title": "Bewerbungen eingegangen",
+      "description": "Lebensläufe aus Zürich, Łódź und İzmir über das Karriereportal.",
+      "icon": "tabler:file-text",
+      "value": "1 280"
+    },
+    {
+      "title": "Vorauswahl bestätigt",
+      "description": "Profile mit passender Erfahrung und Sprachkenntnissen (Deutsch, Français, Türkçe).",
+      "icon": "tabler:filter",
+      "value": "312"
+    },
+    {
+      "title": "Entretiens réalisés",
+      "description": "Gespräche mit dem Fachbereich, café inclus, à Genève oder remote.",
+      "icon": "tabler:message-circle",
+      "value": "84"
+    },
+    {
+      "title": "Angebote angenommen",
+      "description": "Verträge unterschrieben; Start am 1. März in Zürich und Kraków.",
+      "icon": "tabler:trophy",
+      "value": "17"
+    }
+  ]
+}

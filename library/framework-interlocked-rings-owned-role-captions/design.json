@@ -1,0 +1,16 @@
+{
+  "id": "framework-interlocked-rings-owned-role-captions",
+  "title": "Framework · interlocked rings · owned role captions",
+  "description": "Three equally sized broad rings with shallow depth weave through their immediate neighbours. Each opening owns one role and a short contribution; alternating overlaps make the two associations visible.",
+  "usageNote": "Community service coordination, learning partnerships or distribution relationships. Adjacent roles are associated without direction; the two end roles have no direct link. Ring area and overlap encode no quantities.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-interlocked-rings-owned-role-captions.jsx",
+  "publication": {
+    "runId": "20261101T102333738Z-affbeaa48f7d",
+    "reviewId": "20261101T103216016Z-99e686323ee4",
+    "draftSha256": "afdf34f644a67f482d5cb3b238d0654843a641311ac006b9b851157aef3ecd13",
+    "fontId": "inter"
+  }
+}

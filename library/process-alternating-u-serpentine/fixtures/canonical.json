@@ -1,0 +1,36 @@
+{
+  "title": "Product launch workflow (illustrative)",
+  "subtext": "Six alternating stages from customer discovery through general availability",
+  "steps": [
+    {
+      "title": "Discovery",
+      "description": "Frame the customer problem, define success metrics, and align stakeholders on scope.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Research",
+      "description": "Validate workflows with user interviews, competitive teardown, and early prototypes.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Planning",
+      "description": "Lock technical architecture, milestone owners, and release readiness criteria.",
+      "icon": "tabler:checklist"
+    },
+    {
+      "title": "Build",
+      "description": "Implement core features, instrument telemetry, and verify edge cases in staging.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Enablement",
+      "description": "Train support and sales teams, publish documentation, and run a staged beta cohort.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Launch",
+      "description": "Roll out to general availability, monitor adoption funnels, and triage feedback.",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

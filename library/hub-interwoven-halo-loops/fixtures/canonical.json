@@ -1,0 +1,34 @@
+{
+  "title": "Product operating model (illustrative)",
+  "subtext": "Four interwoven capabilities reinforcing a shared customer platform",
+  "hub": {
+    "label": "Core Platform",
+    "icon": "tabler:layers-linked"
+  },
+  "rings": [
+    {
+      "label": "Discovery",
+      "title": "Customer Discovery",
+      "description": "Continuous interviews and usage telemetry surface high-value unmet needs.",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "Delivery",
+      "title": "Iterative Delivery",
+      "description": "Cross-functional squads ship weekly increments with automated quality gates.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Adoption",
+      "title": "Guided Adoption",
+      "description": "In-product onboarding and enablement turn launches into active workflows.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "label": "Governance",
+      "title": "Platform Governance",
+      "description": "Shared API standards, reliability budgets, and security reviews sustain scale.",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

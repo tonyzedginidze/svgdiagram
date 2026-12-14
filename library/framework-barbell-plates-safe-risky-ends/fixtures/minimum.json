@@ -1,0 +1,21 @@
+{
+  "middleLabel": "A",
+  "left": {
+    "name": "L",
+    "parts": [
+      {
+        "label": "A",
+        "value": 1
+      }
+    ]
+  },
+  "right": {
+    "name": "R",
+    "parts": [
+      {
+        "label": "B",
+        "value": 1
+      }
+    ]
+  }
+}

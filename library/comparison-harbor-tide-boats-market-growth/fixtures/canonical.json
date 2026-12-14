@@ -1,0 +1,13 @@
+{
+  "title": "Analytics and Payments outgrew the SaaS market",
+  "subtext": "Revenue growth by product line in 2025 against the global SaaS market",
+  "valueLabel": "Revenue growth, 2025",
+  "referenceLine": { "label": "Global SaaS market", "value": 12.4 },
+  "boats": [
+    { "label": "Analytics", "value": 21.8 },
+    { "label": "Payments", "value": 15.1 },
+    { "label": "CRM", "value": 12.9 },
+    { "label": "Messaging", "value": 9.6 },
+    { "label": "Storage", "value": 4.2 }
+  ]
+}

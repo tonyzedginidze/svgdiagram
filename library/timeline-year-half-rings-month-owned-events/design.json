@@ -1,0 +1,16 @@
+{
+  "id": "timeline-year-half-rings-month-owned-events",
+  "title": "Timeline · ordered year half rings · month-owned milestones",
+  "description": "Two or three ordered year arcs share twelve Gregorian month slots, with exact month-owned milestone keys and year-owned ledgers.",
+  "usageNote": "Use for multi-year product milestones, annual programme cycles or recurring reviews. Events are specified to month precision; equal month slots do not encode equal day counts or event durations.",
+  "categories": [
+    "timeline"
+  ],
+  "sourceFile": "timeline-year-half-rings-month-owned-events.jsx",
+  "publication": {
+    "runId": "20261015T211052916Z-94aa41c33843",
+    "reviewId": "20261015T214724411Z-57a3886ec309",
+    "draftSha256": "6b7c562aeeca8b84655e88ce22de51c3a9452f0a0392ad1e25cc86248720b299",
+    "fontId": "inter"
+  }
+}

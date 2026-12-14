@@ -1,0 +1,16 @@
+{
+  "subject": {
+    "name": "A",
+    "icon": "tabler:home"
+  },
+  "prosLabel": "Pros",
+  "consLabel": "Cons",
+  "pros": [
+    "Fast",
+    "Safe"
+  ],
+  "cons": [
+    "Cost",
+    "Risk"
+  ]
+}

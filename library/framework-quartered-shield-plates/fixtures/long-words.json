@@ -1,0 +1,31 @@
+{
+  "title": "Kundenbeziehungsmanagement and Dienstleistungskoordination",
+  "subtext": "The Unternehmensarchitektur review also tracks quality-assurance/customer-relationship-management work",
+  "valueLabel": "Dienstleistungskoordination-Review",
+  "pillars": [
+    {
+      "title": "Ressourcenbedarfsplanung",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "icon": "tabler:radar",
+      "value": 82
+    },
+    {
+      "title": "Vertragsänderungsprozess",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "icon": "tabler:lock",
+      "value": 68
+    },
+    {
+      "title": "Wissensmanagement-Review",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "icon": "tabler:eye",
+      "value": 45
+    },
+    {
+      "title": "Beschaffungsplanung/Plan",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "icon": "tabler:urgent",
+      "value": 30
+    }
+  ]
+}

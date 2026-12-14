@@ -1,0 +1,16 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:package"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:truck"
+    }
+  ]
+}

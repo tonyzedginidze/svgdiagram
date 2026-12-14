@@ -1,0 +1,17 @@
+{
+  "id": "cycle-head-profile-ring",
+  "title": "Cycle · head profile · skull ring of chevron-jointed step segments · numbered icons · central focus disc · leader labels on both sides",
+  "description": "A human head in side view, facing left. Its skull is an open ring of four to eight segments that runs clockwise from the throat, up the face and over the crown, to the nape; each segment is cut from the silhouette itself, so the first steps take the chin, lips, nose and brow, and segments meet at chevron joints that point the way the cycle turns. Each segment carries its step number and icon. A disc inside the ring holds the cycle's focus under a bulb, and each step's title and description sit beside the head with a leader from the segment's edge, the first half on the left and the rest on the right.",
+  "usageNote": "Use for four to eight steps of a repeating mental or learning process: a decision cycle, problem solving, design thinking, learning stages, a reflection or coaching loop, a research method. Steps run in order from the throat over the head; segments are equal, so their size carries no value. Not for quantities, hierarchies, comparisons, or processes with no thinking or learning subject.",
+  "categories": [
+    "cycle",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "cycle-head-profile-ring.jsx",
+  "publication": {
+    "runId": "20261128T162156104Z-71c10ce67d93",
+    "reviewId": "20261128T163541808Z-6a07b0cd923c",
+    "draftSha256": "d6e2c9a59330f7c5d2da8f4f6369a186b6b49a81bc7b861405b13e70c9dbacd4",
+    "fontId": "inter"
+  }
+}

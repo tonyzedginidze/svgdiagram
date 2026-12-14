@@ -1,0 +1,17 @@
+{
+  "id": "chart-hourly-headcount-glass-levels",
+  "title": "Chart · hour columns on a projected plinth · one stacked person token per person on duty · translucent glass box to each hour's required headcount · dashed missing-person ghosts in empty glass · surplus tokens above the lid · derived person-hours short and above",
+  "description": "Six to eighteen consecutive one-hour columns stand on one projected plinth seen front-on, each hour's start time on the plinth's front face. Every column stacks one solid person token per person on duty inside a clear glass box exactly as tall as that hour's required headcount, on one shared headcount scale. Where fewer are on duty, the empty glass above the stack is tinted in the negative tone and holds a dashed ghost token per missing person; where more are on duty, the extra tokens rise above the lid in a warning tone. A signed difference sits above every column that misses its requirement, and the key derives the total person-hours short and above and how many hours each spans.",
+  "usageNote": "Use for one day's or one shift's hourly headcount against the headcount each hour needs: contact-center agents by hour, nurses on a ward, store staff through opening hours, warehouse pickers through a shift, security guards across a venue's event day. Needs whole counts of people on duty and required per consecutive hour. Not for multi-day rosters, named individual schedules, fractional FTE, hours or money amounts, or more than twelve people in an hour.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-hourly-headcount-glass-levels.jsx",
+  "publication": {
+    "runId": "20261212T101016092Z-f4bf77b386b4",
+    "reviewId": "20261212T101056515Z-c2ce546a39af",
+    "draftSha256": "dd4059c6c65f0bb2f62ab6ef4db175d9a8bf88601a22cfc23b37377ab0509b8d",
+    "fontId": "inter"
+  }
+}

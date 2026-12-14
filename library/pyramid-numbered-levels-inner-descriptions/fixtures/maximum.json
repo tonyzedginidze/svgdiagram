@@ -1,0 +1,30 @@
+{
+  "title": "Engineering career framework, from a first year on the job to principal engineer",
+  "subtext": "Levels describe the scope of impact rather than years served and they are reviewed each cycle by the promotion committee",
+  "levels": [
+    {
+      "title": "Learning the codebase basics",
+      "description": "Ships small, well-tested changes under guidance and learns how the team reviews."
+    },
+    {
+      "title": "Owning a whole feature alone",
+      "description": "Delivers whole features from design to rollout and handles on-call issues alone."
+    },
+    {
+      "title": "Leading projects for a squad",
+      "description": "Plans multi-month projects, splits the work, and mentors two or three teammates."
+    },
+    {
+      "title": "Setting direction for groups",
+      "description": "Aligns several teams on a shared architecture and removes blockers between them."
+    },
+    {
+      "title": "Shaping strategy across orgs",
+      "description": "Chooses which platform bets to make and explains their trade-offs to leadership."
+    },
+    {
+      "title": "Guiding the company's future",
+      "description": "Sets the technical vision for years ahead and grows the new generation of leads."
+    }
+  ]
+}

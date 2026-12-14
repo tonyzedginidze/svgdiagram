@@ -1,0 +1,17 @@
+{
+  "id": "chart-terrain-ridge-curve-stage-flags",
+  "title": "Curve chart · solid terrain ridge through scored stages · flags with titles above · phase bands along the plinth",
+  "description": "One smooth monotone curve through four to seven stages placed by two supplied 0–100 scores, extruded into a solid terrain with a slope-shaded ridge, a front face and an end cap, standing on a plinth divided into two to four colored phase bands with their titles. A flag on the ridge's front edge marks each stage exactly, its pole rising to the stage's title and description in a row above; dashed gridlines, ticks and axis labels give both scales.",
+  "usageNote": "Use for a journey whose level rises and falls as progress grows, with named stages and phases: the confidence curve of learning a skill, new-hire ramp-up, tool or change adoption, morale through a reorganisation, entering a new market. The curve between stages is interpolated, never measured. Not for several series, unscored steps, dates on a time axis or values outside 0–100.",
+  "categories": [
+    "chart",
+    "journey"
+  ],
+  "sourceFile": "chart-terrain-ridge-curve-stage-flags.jsx",
+  "publication": {
+    "runId": "20261210T202916185Z-e1ead86e5e07",
+    "reviewId": "20261210T203206480Z-50341f09eb59",
+    "draftSha256": "56eb9f8e33890a5c8736adf6acdf777b597abb78f7671be0b7ccde285ba38886",
+    "fontId": "inter"
+  }
+}

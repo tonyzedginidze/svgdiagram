@@ -1,0 +1,43 @@
+{
+  "title": "The hero's journey",
+  "subtext": "Eight-stage circular narrative crossing from the known world into the unknown",
+  "center": "Hero's journey",
+  "phases": [
+    { "label": "Ordinary world" },
+    { "label": "Special world" }
+  ],
+  "stages": [
+    {
+      "label": "Call to adventure",
+      "description": "A disruption breaks routine and reveals a hidden stake."
+    },
+    {
+      "label": "Mentor & preparation",
+      "description": "Guidance and a crucial tool equip the hero for departure."
+    },
+    {
+      "label": "Crossing the threshold",
+      "description": "The hero commits and steps into unfamiliar rules."
+    },
+    {
+      "label": "Trials & allies",
+      "description": "Early tests forge partnerships and expose real opponents."
+    },
+    {
+      "label": "The ordeal",
+      "description": "At the lowest point, the central fear is faced head-on."
+    },
+    {
+      "label": "Seizing the reward",
+      "description": "Surviving the crisis yields the insight or prize sought."
+    },
+    {
+      "label": "The road back",
+      "description": "Pursuit and final doubts test the newfound resolve."
+    },
+    {
+      "label": "Return transformed",
+      "description": "The hero brings the lesson home to renew the old world."
+    }
+  ]
+}

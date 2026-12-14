@@ -1,0 +1,22 @@
+{
+  "title": "Illustrative enquiries by channel",
+  "unit": "enquiries",
+  "segments": [
+    {
+      "label": "Email",
+      "count": 40
+    },
+    {
+      "label": "Telephone",
+      "count": 30
+    },
+    {
+      "label": "Portal",
+      "count": 20
+    },
+    {
+      "label": "In person",
+      "count": 10
+    }
+  ]
+}

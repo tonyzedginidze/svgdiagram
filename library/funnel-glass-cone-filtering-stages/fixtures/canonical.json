@@ -1,0 +1,30 @@
+{
+  "title": "Candidate screening to hire funnel",
+  "subtext": "Six filtering stages from inbound applications to signed offer",
+  "stages": [
+    {
+      "title": "Application intake",
+      "description": "Inbound profiles, referrals and sourced candidates enter a shared role queue for review"
+    },
+    {
+      "title": "Resume screening",
+      "description": "Recruiters verify core domain experience, location eligibility and role alignment"
+    },
+    {
+      "title": "Hiring screen",
+      "description": "A thirty-minute call checks problem scope, motivation and team communication fit"
+    },
+    {
+      "title": "Technical exercise",
+      "description": "Candidates complete a structured work sample evaluated against a shared rubric"
+    },
+    {
+      "title": "Panel interviews",
+      "description": "Cross-functional leads assess system judgment, collaboration and ownership depth"
+    },
+    {
+      "title": "Offer and close",
+      "description": "Compensation, references and start date finalize into a signed employment agreement"
+    }
+  ]
+}

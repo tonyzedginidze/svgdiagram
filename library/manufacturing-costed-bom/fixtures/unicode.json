@@ -1,0 +1,51 @@
+{
+  "title": "Matériel pour l’atelier de Zürich",
+  "subtext": "Exemple fictif avec achats mutualisés",
+  "unit": "EUR",
+  "groups": [
+    {
+      "label": "Châssis de Łódź",
+      "quantity": 2
+    },
+    {
+      "label": "Tôle d’İzmir",
+      "quantity": 1
+    }
+  ],
+  "components": [
+    {
+      "label": "Équerre d’Évry",
+      "price": 4.5
+    },
+    {
+      "label": "Vis de sûreté",
+      "price": 0
+    },
+    {
+      "label": "Panneau isolé",
+      "price": 52.9
+    }
+  ],
+  "allocations": [
+    {
+      "from": "Châssis de Łódź",
+      "to": "Équerre d’Évry",
+      "quantity": 4
+    },
+    {
+      "from": "Châssis de Łódź",
+      "to": "Vis de sûreté",
+      "quantity": 8
+    },
+    {
+      "from": "Tôle d’İzmir",
+      "to": "Panneau isolé",
+      "quantity": 2
+    },
+    {
+      "from": "Tôle d’İzmir",
+      "to": "Équerre d’Évry",
+      "quantity": 1
+    }
+  ]
+}

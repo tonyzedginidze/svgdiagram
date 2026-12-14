@@ -1,0 +1,16 @@
+{
+  "id": "cycle-twin-loops-bridged",
+  "title": "Cycle · twin extruded segmented rings · crossing handoff bridges with an overpass · numbered faces · outer stage labels · hub names",
+  "description": "Two rings of thick beveled material seen in plan oblique, each cut into two to four numbered arc segments with a sloped inner bevel and visible walls, the loop's name and icon on a hub coin inside. Two extruded bridges leave one ring tangentially and enter the other with a pointed end, crossing between the loops in a figure eight: the forward bridge rises over the return bridge and casts its shadow on it. Each bridge carries its handoff label along its face; stage labels sit outside the rings.",
+  "usageNote": "Use for two linked loops that feed each other through one handoff in each direction: product discovery and delivery, build and learn, sales and customer success, research and operations, plan and review. Equal segments show order only, never duration or effort. Not for one loop, more than two loops, more than four stages per loop, several handoffs between the same loops or quantities.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-twin-loops-bridged.jsx",
+  "publication": {
+    "runId": "20261205T171138463Z-a09713015885",
+    "reviewId": "20261205T173236132Z-9dbc52587bc6",
+    "draftSha256": "14834a63865cdefef8b03525c28659dde7df04d3bbb50b3302159d6491873ea9",
+    "fontId": "inter"
+  }
+}

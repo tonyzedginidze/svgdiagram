@@ -1,0 +1,88 @@
+{
+  "title": "Werkstückmaßabweichung bei der Vorserienvermessung",
+  "subtext": "Illustrative Wiederholgenauigkeitsprüfung using a shared inclusive target",
+  "label": "Werkstückmaßabweichung",
+  "unit": "Mikrosekunde",
+  "referenceLine": {
+    "label": "Vermessungsrichtwert",
+    "value": 0.14123456789012345
+  },
+  "groups": [
+    {
+      "label": "Warenumschlagleitung"
+    },
+    {
+      "label": "Vorserienvermessung"
+    }
+  ],
+  "samples": [
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.1
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.1
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.10000012312345678
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.11
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.1234567890123456
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.1234567890123457
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.15
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.16
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.09
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.11
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.12
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.1251
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.1357
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.14
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.14123456789012345
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.17
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.19
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "family-tree-couple-rails",
+  "title": "Family tree · top-down generation bands · partnered couples · sibling rails · lifespans",
+  "description": "A descendant family tree in numbered generation bands. Each household shows its known parent or a pair of round initials avatars joined by a partnership line, with name and lifespan captions; a knot on the line drops to a rail over the children in supplied order. People born into the family take their branch color, partners who married in stay neutral. Supplied living or deceased status is shown independently of any unknown year.",
+  "usageNote": "Use for a family's descendants over two to four generations from one founding parent or couple, such as a family history, a reunion handout or a biography's lineage. Not for ancestors of one person, several unrelated family lines, remarriages, or org charts.",
+  "categories": [
+    "tree"
+  ],
+  "sourceFile": "family-tree-couple-rails.jsx",
+  "publication": {
+    "runId": "20261118T182252743Z-bd34cbdb0d6a",
+    "reviewId": "20261118T195243019Z-0cab293a8f36",
+    "draftSha256": "e9b849fd8e8f11c51941b73db36db4328b8adeff6ea1b7c096c3e193411e91c7",
+    "fontId": "inter"
+  }
+}

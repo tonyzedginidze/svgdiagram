@@ -1,0 +1,23 @@
+{
+  "title": "Dienstleistungen für Informationsverarbeitung",
+  "services": [
+    {
+      "name": "Informationsverarbeitung",
+      "icon": "tabler:files",
+      "points": [
+        "Dokumentenverarbeitung",
+        "Versicherungsnachweise"
+      ],
+      "description": "Prüft die gelieferten Anforderungen."
+    },
+    {
+      "name": "Kundenbetreuungsorganisation",
+      "icon": "tabler:users",
+      "points": [
+        "Kundenzufriedenheitsbefragungen",
+        "Antragsbearbeitung"
+      ],
+      "description": "Koordiniert die vereinbarten Arbeitsschritte."
+    }
+  ]
+}

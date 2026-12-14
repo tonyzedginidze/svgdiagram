@@ -1,0 +1,26 @@
+{
+  "title": "Data maturity model",
+  "subtext": "Where analytics teams stand, from raw data to automated decisions",
+  "levels": [
+    {
+      "title": "Collected",
+      "description": "Events and records are stored, but scattered across tools."
+    },
+    {
+      "title": "Reported",
+      "description": "Dashboards answer what happened last week or month."
+    },
+    {
+      "title": "Analyzed",
+      "description": "Analysts explain why metrics moved and test ideas."
+    },
+    {
+      "title": "Predicted",
+      "description": "Models forecast demand, churn, and risk ahead of time."
+    },
+    {
+      "title": "Automated",
+      "description": "Decisions run on data without waiting for people."
+    }
+  ]
+}

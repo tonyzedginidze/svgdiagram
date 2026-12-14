@@ -1,0 +1,36 @@
+{
+  "title": "Six scenes tell one fictional train delivery through two viewpoints in sequence.",
+  "subtext": "The continuous edit follows the supplied scene order. Each station stays on the track that belongs to its own viewpoint.",
+  "stages": [
+    {
+      "label": "Intake notices a missing crate",
+      "description": "The field team finds a gap on the rail cargo manifest.",
+      "group": "Field operations hub"
+    },
+    {
+      "label": "Dispatch checks the route card",
+      "description": "The dispatcher finds one recorded departure was moved.",
+      "group": "Regional dispatch HQ"
+    },
+    {
+      "label": "An alternate delivery is found",
+      "description": "Two stations appear as possible handover destinations.",
+      "group": "Regional dispatch HQ"
+    },
+    {
+      "label": "The field team reads the board",
+      "description": "The screen lists a transfer at the intercity terminal.",
+      "group": "Field operations hub"
+    },
+    {
+      "label": "Operations follows the new log",
+      "description": "A station worker confirms the recorded transfer entry.",
+      "group": "Field operations hub"
+    },
+    {
+      "label": "Dispatch records the handover.",
+      "description": "The last scene shows dispatch closing the case record.",
+      "group": "Regional dispatch HQ"
+    }
+  ]
+}

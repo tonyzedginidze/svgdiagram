@@ -1,0 +1,17 @@
+{
+  "id": "funnel-pull-tab-tiers",
+  "title": "Funnel · alternating pull-tab tiers · eyelet arms · opposed descriptions",
+  "description": "Three to five stacked tapered trapezoid funnel tiers narrowing to a rounded apex, each with an integrated C1-filleted horizontal pull-tab arm and punched eyelet alternating left and right, centered stage icons, stage titles nested beneath each pull-tab, and dotted-leader descriptions on the opposite side.",
+  "usageNote": "Suits 3–5 stage conversion funnels, qualification pipelines, recruitment filters, or decision narrowing processes where each tier needs a distinct headline and explanation. Taper is schematic and labeled as such. Not for proportional area charts or branching workflows.",
+  "categories": [
+    "funnel",
+    "process"
+  ],
+  "sourceFile": "funnel-pull-tab-tiers.jsx",
+  "publication": {
+    "runId": "20261205T165258718Z-a4dda9d36188",
+    "reviewId": "20261205T173311914Z-0326dcf79c89",
+    "draftSha256": "37e756dcafa9e5e27162258a309283453fd6cc2794d906391a88baadf299cada",
+    "fontId": "inter"
+  }
+}

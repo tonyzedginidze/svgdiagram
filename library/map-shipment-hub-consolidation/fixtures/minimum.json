@@ -1,0 +1,33 @@
+{
+  "unit": "n",
+  "distanceUnit": "m",
+  "origins": [
+    {
+      "label": "A",
+      "latitude": 39.1,
+      "longitude": -94.58,
+      "count": 1,
+      "directDistance": 0.01,
+      "hubDistance": 0.01
+    },
+    {
+      "label": "B",
+      "latitude": 39.10002,
+      "longitude": -94.58001,
+      "count": 1,
+      "directDistance": 0.01,
+      "hubDistance": 0.01
+    }
+  ],
+  "hub": {
+    "label": "H",
+    "latitude": 39.10001,
+    "longitude": -94.58
+  },
+  "deliverySite": {
+    "label": "D",
+    "latitude": 39.10001,
+    "longitude": -94.58001
+  },
+  "onwardDistance": 0.01
+}

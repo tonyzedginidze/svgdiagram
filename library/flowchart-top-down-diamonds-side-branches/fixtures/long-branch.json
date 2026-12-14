@@ -1,0 +1,72 @@
+{
+  "title": "Artwork approval before printing",
+  "nodes": [
+    {
+      "id": "s",
+      "label": "Artwork received",
+      "kind": "start"
+    },
+    {
+      "id": "d",
+      "label": "Ready to print?",
+      "kind": "decision"
+    },
+    {
+      "id": "p",
+      "label": "Print the approved artwork",
+      "kind": "process"
+    },
+    {
+      "id": "e",
+      "label": "Prints dispatched",
+      "kind": "end"
+    },
+    {
+      "id": "r",
+      "label": "Review the requested changes",
+      "kind": "process"
+    },
+    {
+      "id": "v",
+      "label": "Revise the artwork",
+      "kind": "process"
+    },
+    {
+      "id": "a",
+      "label": "Approve the revised proof",
+      "kind": "process"
+    }
+  ],
+  "edges": [
+    {
+      "from": "s",
+      "to": "d"
+    },
+    {
+      "from": "d",
+      "to": "p",
+      "label": "Yes"
+    },
+    {
+      "from": "d",
+      "to": "r",
+      "label": "No"
+    },
+    {
+      "from": "r",
+      "to": "v"
+    },
+    {
+      "from": "v",
+      "to": "a"
+    },
+    {
+      "from": "a",
+      "to": "p"
+    },
+    {
+      "from": "p",
+      "to": "e"
+    }
+  ]
+}

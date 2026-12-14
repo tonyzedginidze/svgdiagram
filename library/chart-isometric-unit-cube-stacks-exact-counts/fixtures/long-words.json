@@ -1,0 +1,31 @@
+{
+  "title": "Cross-functional/operations/A",
+  "subtext": "Cross-functional/operations/B",
+  "unit": "Internationalization/C",
+  "bars": [
+    {
+      "label": "Interoperability/D",
+      "value": 100
+    },
+    {
+      "label": "Interoperability/E",
+      "value": 100
+    },
+    {
+      "label": "Interoperability/F",
+      "value": 100
+    },
+    {
+      "label": "Interoperability/G",
+      "value": 100
+    },
+    {
+      "label": "Interoperability/H",
+      "value": 100
+    },
+    {
+      "label": "Interoperability/I",
+      "value": 100
+    }
+  ]
+}

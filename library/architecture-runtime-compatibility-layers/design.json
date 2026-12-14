@@ -1,0 +1,17 @@
+{
+  "id": "architecture-runtime-compatibility-layers",
+  "title": "Release compatibility · exploded version grids · one selected pair",
+  "description": "Each runtime has the same client-by-adapter grid. A vertical marker follows one selected pair through compatible and unsupported layers.",
+  "usageNote": "Use for three small version axes with a complete allowlist of supported exact combinations.",
+  "categories": [
+    "architecture",
+    "matrix"
+  ],
+  "sourceFile": "architecture-runtime-compatibility-layers.jsx",
+  "publication": {
+    "runId": "20261127T203159442Z-79d69febc338",
+    "reviewId": "20261127T204040876Z-655f224226fe",
+    "draftSha256": "c3a2abb11d2f68b4701c813b0909d6cbe66db80b16689850fd3e1ca9ce47b268",
+    "fontId": "inter"
+  }
+}

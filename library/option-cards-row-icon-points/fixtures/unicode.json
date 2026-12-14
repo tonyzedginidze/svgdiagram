@@ -1,0 +1,39 @@
+{
+  "title": "Drei Wege zum Büro in Zürich",
+  "subtext": "Für Pendler aus Winterthur, geprüft im Frühjahr – Preise ändern sich.",
+  "options": [
+    {
+      "name": "S-Bahn & Tram",
+      "icon": "tabler:train",
+      "description": "Zuverlässig und ruhig",
+      "points": [
+        "Halbstundentakt ab Winterthur",
+        "Zeit zum Lesen oder Arbeiten",
+        "Direkte Anschlüsse in Zürich"
+      ],
+      "bestFor": "Ideal für tägliche Pendler"
+    },
+    {
+      "name": "E-Bike",
+      "icon": "tabler:bike",
+      "description": "Frische Luft, kein Stau",
+      "points": [
+        "Bewegung vor dem Büro",
+        "Flexible Wege durch Zürich",
+        "Frische Luft auf dem Heimweg"
+      ],
+      "bestFor": "Ideal für Sportliche"
+    },
+    {
+      "name": "Auto",
+      "icon": "tabler:car",
+      "description": "Flexibel, aber teuer",
+      "points": [
+        "Platz für großes Gepäck",
+        "Flexible Abfahrt in Zürich",
+        "Praktisch für Termine in Łódź"
+      ],
+      "bestFor": "Ideal für Außendienst"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Reserved instances in use by region à Zürich",
+  "subtext": "Each bay is one reserved instance; a parked car is one running à Łódź",
+  "unit": "Équipe à İzmir",
+  "groups": [
+    {
+      "name": "Asia Pacific à Québec",
+      "capacity": 6,
+      "activeCount": 2
+    },
+    {
+      "name": "US West à Genève",
+      "capacity": 8,
+      "activeCount": 5
+    },
+    {
+      "name": "EU Central à Liège",
+      "capacity": 10,
+      "activeCount": 9
+    },
+    {
+      "name": "US East à Malmö",
+      "capacity": 12,
+      "activeCount": 12
+    }
+  ]
+}

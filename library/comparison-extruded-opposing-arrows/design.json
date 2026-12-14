@@ -1,0 +1,17 @@
+{
+  "id": "comparison-extruded-opposing-arrows",
+  "title": "Comparison · 3D extruded opposing S-arrows · icon faces · paired narrative cards",
+  "description": "Two thick 3D-extruded curved arrows interlocked in 180-degree rotational symmetry, each with continuous shaded vertical sidewalls, a lit curved front face carrying a circular icon badge, and an aligned side narrative card with description and optional supporting bullet points.",
+  "usageNote": "Use for two opposing, counterbalancing, or mutually reinforcing forces, trade-offs, push-pull dynamics, or two-way feedback loops where each side carries a short explanation and optional supporting points. Works across speed vs. reliability trade-offs, centralization vs. autonomy, growth vs. margin discipline, and supply-demand loops. Not for three or more options, quantitative comparisons, or linear multi-step workflows.",
+  "categories": [
+    "comparison",
+    "cycle"
+  ],
+  "sourceFile": "comparison-extruded-opposing-arrows.jsx",
+  "publication": {
+    "runId": "20261201T183611540Z-8a130ce35887",
+    "reviewId": "20261201T184832559Z-baaf1fe3b7d5",
+    "draftSha256": "59cc9d9c241363ee81bc568b10543db2819058c16825f16930a03176f6c2fbae",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Projet pilote à Montréal",
+  "subtext": "Données fictives données à titre d’exemple.",
+  "claim": "Créer un guichet partagé à Łódź",
+  "reasons": [
+    {
+      "id": "a",
+      "label": "Réduire les délais",
+      "evidence": "Le registre à Zürich cite des retards."
+    },
+    {
+      "id": "b",
+      "label": "Préserver la qualité",
+      "evidence": "Le rapport décrit la procédure révisée."
+    }
+  ],
+  "challenges": [
+    {
+      "from": "a",
+      "label": "L’équipe de nuit est-elle prête?",
+      "response": "Prévoir une vérification à São Paulo."
+    }
+  ]
+}

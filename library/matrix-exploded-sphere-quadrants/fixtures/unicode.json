@@ -1,0 +1,30 @@
+{
+  "title": "Support à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "quadrants": [
+    {
+      "label": "Support à Zürich",
+      "title": "Platform à Łódź",
+      "description": "Le scénario fictif prévoit une phase de contrôle à İzmir.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Platform à Łódź",
+      "title": "Training à İzmir",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Malmö.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Training à İzmir",
+      "title": "Network à Malmö",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Gdańsk.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Network à Malmö",
+      "title": "Delivery à Gdańsk",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Québec.",
+      "icon": "tabler:puzzle"
+    }
+  ]
+}

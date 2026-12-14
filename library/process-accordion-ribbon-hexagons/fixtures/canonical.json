@@ -1,0 +1,31 @@
+{
+  "title": "Customer onboarding playbook (illustrative)",
+  "subtext": "Five sequential milestones from initial kickoff through full account expansion",
+  "steps": [
+    {
+      "label": "Kickoff & Goals",
+      "description": "Confirm executive sponsors, target outcomes, and launch milestones.",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Workflow Design",
+      "description": "Map existing team processes into reusable workspace templates.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Data Migration",
+      "description": "Import historical records, validate schemas, and verify permissions.",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Live Telemetry",
+      "description": "Monitor early adoption signals, usage depth, and support tickets.",
+      "icon": "tabler:activity"
+    },
+    {
+      "label": "Value Review",
+      "description": "Quantify ROI milestones and align next-quarter expansion plans.",
+      "icon": "tabler:trophy"
+    }
+  ]
+}

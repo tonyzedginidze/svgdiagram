@@ -1,0 +1,32 @@
+{
+  "subject": {
+    "title": "A",
+    "description": "B"
+  },
+  "outcome": {
+    "title": "A",
+    "description": "B"
+  },
+  "stages": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:seedling"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "D",
+      "description": "E",
+      "icon": "tabler:briefcase"
+    }
+  ]
+}

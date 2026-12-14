@@ -1,0 +1,16 @@
+{
+  "id": "chart-isometric-stacked-area-joined-component-bands",
+  "title": "Stacked area · isometric joined component bands · absolute totals",
+  "description": "Additive components share one joined area solid, exact cumulative front boundaries and a common zero. The outer silhouette and period totals show the whole; direct latest labels identify each band.",
+  "usageNote": "Use for mutually exclusive additive components of one common quantity across equally spaced supplied periods. Source order runs bottom to top. Absolute amounts remain absolute, with no 100% normalization. Front boundaries encode amounts and totals; uniform depth is schematic. Straight connections are the area-chart convention between observations, not additional observations or a forecast. Zero components and periods remain empty, including ending zeros.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-isometric-stacked-area-joined-component-bands.jsx",
+  "publication": {
+    "runId": "20261017T233052763Z-b0a49358a75e",
+    "reviewId": "20261017T235305183Z-2ba810f997c3",
+    "draftSha256": "b89d8c023c2479cdfc653bc4b8f6a347d239d857104b1b701cb9b7d86d57bf68",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "options": [
+    {
+      "name": "A",
+      "icon": "tabler:train",
+      "description": "A",
+      "points": [
+        "Aid",
+        "Fit"
+      ]
+    },
+    {
+      "name": "B",
+      "icon": "tabler:car",
+      "description": "B",
+      "points": [
+        "Use",
+        "Run"
+      ]
+    }
+  ]
+}

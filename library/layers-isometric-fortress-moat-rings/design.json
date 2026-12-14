@@ -1,0 +1,17 @@
+{
+  "id": "layers-isometric-fortress-moat-rings",
+  "title": "Layers · isometric fortress · keep on an island ringed by nested square walls and water moats · ring titles beside the fortress on leaders",
+  "description": "A protected core drawn as a solid keep with turrets on a square island, surrounded by three to five nested square rings that alternate between raised hollow walls and sunken water moats, with an outer bank. The core's title and description stand above the keep, and each ring's title and description stand beside the fortress, joined by a leader to a visible point on that ring.",
+  "usageNote": "Use for a protected core and the layers that defend it, from the innermost out: a competitive moat (network effects, switching costs, scale), security defense in depth, customer retention layers, or the safeguards around a critical asset. Walls and moats alternate for the picture only and equal rings show order only, never strength or size. Not for quantities, sequences in time, or more than five layers.",
+  "categories": [
+    "layers",
+    "framework"
+  ],
+  "sourceFile": "layers-isometric-fortress-moat-rings.jsx",
+  "publication": {
+    "runId": "20261210T204132259Z-c00cdb57dad7",
+    "reviewId": "20261210T204450738Z-0f09d1cc0360",
+    "draftSha256": "39c65007fec4b6200f30972fb35c1cf29da0f2e10271606b3b32bf5742cd2f81",
+    "fontId": "inter"
+  }
+}

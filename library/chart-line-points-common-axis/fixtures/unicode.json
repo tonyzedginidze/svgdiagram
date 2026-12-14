@@ -1,0 +1,80 @@
+{
+  "title": "Zürich, Łódź und İzmir",
+  "subtext": "Zürich, Łódź und İzmir",
+  "categories": [
+    "A Crème brûlée",
+    "B Crème brûlée",
+    "C Crème brûlée",
+    "D Crème brûlée",
+    "E Crème brûlée",
+    "F Crème brûlée",
+    "G Crème brûlée",
+    "H Crème brûlée",
+    "I Crème brûlée",
+    "J Crème brûlée"
+  ],
+  "series": [
+    {
+      "name": "A Zürich, Łódź und İzmir",
+      "values": [
+        10,
+        21,
+        32,
+        43,
+        54,
+        15,
+        26,
+        37,
+        48,
+        59
+      ]
+    },
+    {
+      "name": "B Zürich, Łódź und İzmir",
+      "values": [
+        10,
+        21,
+        32,
+        43,
+        54,
+        15,
+        26,
+        37,
+        48,
+        59
+      ]
+    },
+    {
+      "name": "C Zürich, Łódź und İzmir",
+      "values": [
+        10,
+        21,
+        32,
+        43,
+        54,
+        15,
+        26,
+        37,
+        48,
+        59
+      ]
+    },
+    {
+      "name": "D Zürich, Łódź und İzmir",
+      "values": [
+        10,
+        21,
+        32,
+        43,
+        54,
+        15,
+        26,
+        37,
+        48,
+        59
+      ]
+    }
+  ],
+  "prefix": "à",
+  "suffix": "mètres"
+}

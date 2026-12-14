@@ -1,0 +1,37 @@
+{
+  "title": "Purchase request approval at a mid-size company, from the request to the payment",
+  "subtext": "Five hand-offs that each purchase over the team budget goes through, with the team that owns each step named on its card",
+  "steps": [
+    {
+      "title": "Submit a request with two quotes",
+      "description": "The requester describes the need, attaches two vendor quotes, and selects the budget line.",
+      "icon": "tabler:file-text",
+      "chip": "The requesting staff"
+    },
+    {
+      "title": "Budget check by the team manager",
+      "description": "The manager confirms that the spend fits this quarter's team budget and the business need.",
+      "icon": "tabler:user-check",
+      "chip": "Team budget managers"
+    },
+    {
+      "title": "Procurement review of the vendor",
+      "description": "Procurement verifies the vendor's security review, contract terms, and existing discounts.",
+      "icon": "tabler:shield-check",
+      "chip": "Procurement analysts"
+    },
+    {
+      "title": "Final approval by the finance VP",
+      "description": "Finance approves spend above the limit and records the commitment against the budget line.",
+      "icon": "tabler:rubber-stamp",
+      "chip": "The finance director"
+    },
+    {
+      "title": "Purchase order and vendor payout",
+      "description": "A purchase order goes to the vendor, and accounts payable pays the invoice when it is due.",
+      "icon": "tabler:cash",
+      "chip": "Accounts payable ops"
+    }
+  ],
+  "chipKind": "owner"
+}

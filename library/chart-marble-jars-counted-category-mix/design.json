@@ -1,0 +1,17 @@
+{
+  "id": "chart-marble-jars-counted-category-mix",
+  "title": "Unit chart · identical glass jars side by side · one shaded marble per unit packed from the bottom · marbles colored by category · empty sockets for the capacity left · name, count and mix under each jar · category key",
+  "description": "Two to five identical glass jars stand side by side, each sized to hold the one supplied capacity as staggered rows of marble sockets. Each jar is one group: exactly its count of shaded marbles fills the sockets from the bottom, colored by up to four categories in category order, and the sockets left over stay as faint empty rings, so the room left is countable too. Under each jar sit its name, its derived total against the capacity, the count per category beside a small marble, and an optional description; a key names the categories and states what one marble stands for.",
+  "usageNote": "Use to compare a few whole-number counts against one shared capacity where each unit should stay countable: hires per team against a headcount cap, customer segments by region against a quota, votes per option against the seats available, seats filled per cohort by company size. Each jar holds 12 to 60 marbles, so capacity divided by the units per marble must fall in that range and every count must be a whole number of marbles. Not for fractional or negative amounts, shares that must total 100, more than five groups, or trends over time.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-marble-jars-counted-category-mix.jsx",
+  "publication": {
+    "runId": "20261210T202723811Z-7a0570e76179",
+    "reviewId": "20261210T203104409Z-803d6158d943",
+    "draftSha256": "ab8e6253b99517e68b90aa1419c1fd886d59a4873548b1db1c0220f5aa46ca22",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-chocolate-bar-squares-budget-eaten",
+  "title": "Chart · chocolate bar of unit squares half out of its wrapper · broken-off pieces in front, one per consumer · squares left on the bar",
+  "description": "A supplied whole drawn as a chocolate bar of raised squares, each square one supplied unit, lying on its foil and pulled half out of its paper wrapper. Each consumer's share lies in front as a piece broken off the bar with that many squares, in supplied order; the squares still on the bar are the derived remainder, and the eaten squares leave dashed imprints in the foil. The bar is labeled with the whole, the unit and what is left; each piece with its consumer, amount, square count and share.",
+  "usageNote": "Use for who used up a shared whole in one unit: a budget eaten by teams, a quarter's capacity taken by projects, cloud credits used by services, a contingency spent by workstreams, holiday allowance taken by people. Every amount must be a whole number of squares, 12 to 40 squares in all, forming 3, 4 or 5 equal rows. Not for amounts that are not multiples of one unit, growth or additions, more than five consumers or time series.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-chocolate-bar-squares-budget-eaten.jsx",
+  "publication": {
+    "runId": "20261210T202427062Z-c935aa12b252",
+    "reviewId": "20261210T202712858Z-e628756c23aa",
+    "draftSha256": "253888ed431206278d879cb2a6a2bd6081e2d7ee4ba8a33dbbdd54b56017bd40",
+    "fontId": "inter"
+  }
+}

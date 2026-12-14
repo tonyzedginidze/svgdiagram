@@ -1,0 +1,66 @@
+{
+  "title": "Two proposed feedback loops linking a lake perch stock with spawning and angling",
+  "subtext": "Illustrative ecology hypotheses for a small freshwater lake; polarity signs are proposed and were never measured on site",
+  "subject": {
+    "id": "FI1",
+    "title": "Adult perch in this lake"
+  },
+  "left": {
+    "title": "Spawning and recruiting loop",
+    "nodes": [
+      {
+        "id": "SP1",
+        "title": "Eggs laid in each spring"
+      },
+      {
+        "id": "JU1",
+        "title": "Juvenile perch survivals"
+      }
+    ]
+  },
+  "right": {
+    "title": "Balancing the angling effort",
+    "nodes": [
+      {
+        "id": "AN1",
+        "title": "Weekend angler day trips"
+      },
+      {
+        "id": "CA1",
+        "title": "Fish kept by the anglers"
+      }
+    ]
+  },
+  "edges": [
+    {
+      "from": "FI1",
+      "to": "SP1",
+      "polarity": "positive"
+    },
+    {
+      "from": "SP1",
+      "to": "JU1",
+      "polarity": "positive"
+    },
+    {
+      "from": "JU1",
+      "to": "FI1",
+      "polarity": "positive"
+    },
+    {
+      "from": "FI1",
+      "to": "AN1",
+      "polarity": "positive"
+    },
+    {
+      "from": "AN1",
+      "to": "CA1",
+      "polarity": "positive"
+    },
+    {
+      "from": "CA1",
+      "to": "FI1",
+      "polarity": "negative"
+    }
+  ]
+}

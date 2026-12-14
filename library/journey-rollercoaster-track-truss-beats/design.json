@@ -1,0 +1,18 @@
+{
+  "id": "journey-rollercoaster-track-truss-beats",
+  "title": "Journey · rollercoaster track on a lattice truss · track height on an intensity scale · coaster car at the current stage · labels above each beat",
+  "description": "A rollercoaster seen in a gentle three-quarter view: twin rails on sleepers follow a smooth curve through four to seven evenly spaced stages, each stage standing at the height of its supplied intensity above the ground line on one stated scale. A lattice truss of verticals and cross-bracing, front and back, carries the track down to a ground slab. A small coaster train sits on the current stage under its caption, and each stage has a marker on the rail with its intensity, title and description above it.",
+  "usageNote": "Use for four to seven stages of a story whose felt intensity rises and falls on one scale starting at zero: a product launch's momentum, a quarter's team morale, a change programme's energy, a customer's emotion through onboarding. Even spacing shows order only, never elapsed time. Not for measures that go negative, mixed units, many periods (use a line chart) or comparing several journeys.",
+  "categories": [
+    "journey",
+    "timeline",
+    "chart"
+  ],
+  "sourceFile": "journey-rollercoaster-track-truss-beats.jsx",
+  "publication": {
+    "runId": "20261210T203923802Z-f3b232e8b297",
+    "reviewId": "20261210T204241240Z-ea05af40ac87",
+    "draftSha256": "6fe8fff0768966b538c357bb9acdb1eb5cdb203a2975b32dba3c04338e38833a",
+    "fontId": "inter"
+  }
+}

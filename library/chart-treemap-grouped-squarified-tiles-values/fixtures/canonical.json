@@ -1,0 +1,28 @@
+{
+  "title": "FY2027 operating budget",
+  "subtext": "Proposed spend by department and line item",
+  "prefix": "$",
+  "suffix": "M",
+  "groups": [
+    { "name": "Engineering" },
+    { "name": "Sales" },
+    { "name": "Marketing" },
+    { "name": "G&A" }
+  ],
+  "tiles": [
+    { "label": "Salaries", "group": "Engineering", "value": 18.4 },
+    { "label": "Cloud hosting", "group": "Engineering", "value": 6.2 },
+    { "label": "Tooling and licenses", "group": "Engineering", "value": 2.1 },
+    { "label": "Contractors", "group": "Engineering", "value": 1.6 },
+    { "label": "Quota-carrying reps", "group": "Sales", "value": 9.8 },
+    { "label": "Commissions", "group": "Sales", "value": 4.3 },
+    { "label": "Sales engineering", "group": "Sales", "value": 2.7 },
+    { "label": "Travel", "group": "Sales", "value": 0.9 },
+    { "label": "Paid acquisition", "group": "Marketing", "value": 5.1 },
+    { "label": "Events", "group": "Marketing", "value": 2.4 },
+    { "label": "Brand and content", "group": "Marketing", "value": 1.5 },
+    { "label": "Finance and legal", "group": "G&A", "value": 3.2 },
+    { "label": "Office leases", "group": "G&A", "value": 2.8 },
+    { "label": "People operations", "group": "G&A", "value": 1.3 }
+  ]
+}

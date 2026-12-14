@@ -1,0 +1,41 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "milestones": [
+    {
+      "date": "2014-03-10",
+      "title": "Betriebsplanung",
+      "description": "Betriebsplanung/Betriebsplanung"
+    },
+    {
+      "date": "2015-11-02",
+      "title": "Qualitätskontrolle",
+      "description": "Qualitätskontrolle/Qualitätskontrolle"
+    },
+    {
+      "date": "2017-06-19",
+      "title": "Anwendungsanalyse",
+      "description": "Anwendungsanalyse/Anwendungsanalyse"
+    },
+    {
+      "date": "2019-09-05",
+      "title": "Kundenbetreuung",
+      "description": "Kundenbetreuung/Kundenbetreuung"
+    },
+    {
+      "date": "2021-02-15",
+      "title": "Zugriffsplanung",
+      "description": "Zugriffsplanung/Zugriffsplanung"
+    },
+    {
+      "date": "2023-08-28",
+      "title": "Datenverarbeitung",
+      "description": "Datenverarbeitung/Datenverarbeitung"
+    },
+    {
+      "date": "2025-04-07",
+      "title": "Arbeitsverteilung",
+      "description": "Arbeitsverteilung/Arbeitsverteilung"
+    }
+  ]
+}

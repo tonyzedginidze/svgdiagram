@@ -1,0 +1,37 @@
+{
+  "threshold": 0,
+  "positiveLabel": "A",
+  "negativeLabel": "B",
+  "observations": [
+    {
+      "value": 0,
+      "positiveCount": 0,
+      "negativeCount": 1
+    },
+    {
+      "value": 1,
+      "positiveCount": 1,
+      "negativeCount": 0
+    },
+    {
+      "value": 2,
+      "positiveCount": 0,
+      "negativeCount": 1
+    },
+    {
+      "value": 3,
+      "positiveCount": 1,
+      "negativeCount": 1
+    },
+    {
+      "value": 4,
+      "positiveCount": 1,
+      "negativeCount": 0
+    },
+    {
+      "value": 5,
+      "positiveCount": 0,
+      "negativeCount": 1
+    }
+  ]
+}

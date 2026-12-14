@@ -1,0 +1,44 @@
+{
+  "title": "Review customer service across all teams during rollout, using the supplied plan",
+  "subtext": "Illustrative planning example: preserve each supplied role, relationship and amount without implying a completed outcome",
+  "start": "2024-01-01",
+  "end": "2025-01-01",
+  "footnote": "Right boundaries are exclusive; all supplied intervals preserve their exact calendar dates",
+  "stages": [
+    {
+      "label": "Customer delivery delivery",
+      "start": "2024-01-01",
+      "end": "2025-01-01"
+    },
+    {
+      "label": "Customer delivery planning",
+      "start": "2024-01-01",
+      "end": "2025-01-01"
+    },
+    {
+      "label": "Customer capacity delivery",
+      "start": "2024-01-01",
+      "end": "2025-01-01"
+    },
+    {
+      "label": "Customer capacity planning",
+      "start": "2024-01-01",
+      "end": "2025-01-01"
+    },
+    {
+      "label": "Customer portfolio renewal",
+      "start": "2024-01-01",
+      "end": "2025-01-01"
+    },
+    {
+      "label": "Customer research delivery",
+      "start": "2024-01-01",
+      "end": "2025-01-01"
+    },
+    {
+      "label": "Customer research planning",
+      "start": "2024-01-01",
+      "end": "2025-01-01"
+    }
+  ]
+}

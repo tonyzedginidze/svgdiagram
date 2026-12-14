@@ -1,0 +1,16 @@
+{
+  "id": "parallel-coordinates-independent-axis-profiles",
+  "title": "Parallel coordinates · independent axes · numeric profiles",
+  "description": "Ordered vertical numeric axes with exact profile values and a separate scale for each dimension.",
+  "usageNote": "Use to compare profiles across differently scaled or differently unit-bearing dimensions with explicit bounds. Unlike radar, axes need not share a unit or maximum; shape does not imply an aggregate score.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "parallel-coordinates-independent-axis-profiles.jsx",
+  "publication": {
+    "runId": "20261011T071142369Z-e3454c4ca51e",
+    "reviewId": "20261011T073133497Z-c5a090ca6f29",
+    "draftSha256": "a7d555fcc37274025f6093ad51948a5f63048a63b31d99c25482b41a9a17c57b",
+    "fontId": "inter"
+  }
+}

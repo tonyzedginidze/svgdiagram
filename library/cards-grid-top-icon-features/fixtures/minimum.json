@@ -1,0 +1,7 @@
+{
+  "cards": [
+    { "title": "Fast", "description": "Loads in a blink.", "icon": "tabler:bolt" },
+    { "title": "Safe", "description": "Private by default.", "icon": "tabler:lock" },
+    { "title": "Simple", "description": "No setup needed.", "icon": "tabler:sparkles" }
+  ]
+}

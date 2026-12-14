@@ -1,0 +1,17 @@
+{
+  "id": "story-arc-crosscut",
+  "title": "Story arc · crosscut between two storylines",
+  "description": "A continuous editing path moves between two named strands as the story changes viewpoint. Each station is one scene in telling order.",
+  "usageNote": "Use four to six ordered beats with two explicitly named viewpoints. Put the viewpoint in group.",
+  "categories": [
+    "framework",
+    "timeline"
+  ],
+  "sourceFile": "story-arc-crosscut.jsx",
+  "publication": {
+    "runId": "20261127T230620845Z-bff8b0bd41a0",
+    "reviewId": "20261127T231723502Z-2a842b3641d2",
+    "draftSha256": "5263d0a6f7832d102b02de71a9044fb02a9ea31b4eeccfb6ef05372c9128ff0c",
+    "fontId": "inter"
+  }
+}

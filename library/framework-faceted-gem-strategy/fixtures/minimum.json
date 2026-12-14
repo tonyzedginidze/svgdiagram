@@ -1,0 +1,23 @@
+{
+  "hub": {
+    "title": "A"
+  },
+  "pillars": [
+    {
+      "title": "B",
+      "description": "C"
+    },
+    {
+      "title": "D",
+      "description": "E"
+    },
+    {
+      "title": "F",
+      "description": "G"
+    },
+    {
+      "title": "H",
+      "description": "I"
+    }
+  ]
+}

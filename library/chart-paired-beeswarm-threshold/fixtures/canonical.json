@@ -1,0 +1,180 @@
+{
+  "title": "The priority queue responds more consistently",
+  "subtext": "Illustrative first-response sample · one dot per ticket",
+  "label": "First response",
+  "unit": "minutes",
+  "groups": [
+    {
+      "label": "Priority queue"
+    },
+    {
+      "label": "General queue"
+    }
+  ],
+  "samples": [
+    {
+      "group": "Priority queue",
+      "value": 8
+    },
+    {
+      "group": "Priority queue",
+      "value": 10
+    },
+    {
+      "group": "Priority queue",
+      "value": 11
+    },
+    {
+      "group": "Priority queue",
+      "value": 12
+    },
+    {
+      "group": "Priority queue",
+      "value": 12
+    },
+    {
+      "group": "Priority queue",
+      "value": 12
+    },
+    {
+      "group": "Priority queue",
+      "value": 13
+    },
+    {
+      "group": "Priority queue",
+      "value": 13
+    },
+    {
+      "group": "Priority queue",
+      "value": 14
+    },
+    {
+      "group": "Priority queue",
+      "value": 14
+    },
+    {
+      "group": "Priority queue",
+      "value": 14
+    },
+    {
+      "group": "Priority queue",
+      "value": 15
+    },
+    {
+      "group": "Priority queue",
+      "value": 15
+    },
+    {
+      "group": "Priority queue",
+      "value": 16
+    },
+    {
+      "group": "Priority queue",
+      "value": 16
+    },
+    {
+      "group": "Priority queue",
+      "value": 18
+    },
+    {
+      "group": "Priority queue",
+      "value": 19
+    },
+    {
+      "group": "Priority queue",
+      "value": 21
+    },
+    {
+      "group": "Priority queue",
+      "value": 25
+    },
+    {
+      "group": "Priority queue",
+      "value": 32
+    },
+    {
+      "group": "General queue",
+      "value": 9
+    },
+    {
+      "group": "General queue",
+      "value": 13
+    },
+    {
+      "group": "General queue",
+      "value": 16
+    },
+    {
+      "group": "General queue",
+      "value": 16
+    },
+    {
+      "group": "General queue",
+      "value": 18
+    },
+    {
+      "group": "General queue",
+      "value": 20
+    },
+    {
+      "group": "General queue",
+      "value": 21
+    },
+    {
+      "group": "General queue",
+      "value": 24
+    },
+    {
+      "group": "General queue",
+      "value": 25
+    },
+    {
+      "group": "General queue",
+      "value": 25
+    },
+    {
+      "group": "General queue",
+      "value": 28
+    },
+    {
+      "group": "General queue",
+      "value": 29
+    },
+    {
+      "group": "General queue",
+      "value": 29
+    },
+    {
+      "group": "General queue",
+      "value": 33
+    },
+    {
+      "group": "General queue",
+      "value": 37
+    },
+    {
+      "group": "General queue",
+      "value": 38
+    },
+    {
+      "group": "General queue",
+      "value": 42
+    },
+    {
+      "group": "General queue",
+      "value": 47
+    },
+    {
+      "group": "General queue",
+      "value": 54
+    },
+    {
+      "group": "General queue",
+      "value": 64
+    }
+  ],
+  "referenceLine": {
+    "label": "Response target",
+    "value": 25
+  }
+}

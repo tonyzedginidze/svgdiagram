@@ -1,0 +1,34 @@
+{
+  "title": "Projects waiting for a technical architecture review in the Netherlands in April",
+  "subtext": "Example figures from the modeling exercise. The estimates are provided here for discussion at the next planning meeting.",
+  "name": "Architecture review board review",
+  "description": "2 review slots per week for all accounts",
+  "inService": "Payments ledger split review",
+  "durationLabel": "Weeks holding operations",
+  "entries": [
+    {
+      "label": "EU checkout API v3 workforce",
+      "value": 24
+    },
+    {
+      "label": "EU search reindex operations",
+      "value": 24
+    },
+    {
+      "label": "Partner single sign-on owner",
+      "value": 24
+    },
+    {
+      "label": "Mobile offline mode approval",
+      "value": 24
+    },
+    {
+      "label": "Data retention policy review",
+      "value": 24
+    },
+    {
+      "label": "Support Checkout API v3 desk",
+      "value": 24
+    }
+  ]
+}

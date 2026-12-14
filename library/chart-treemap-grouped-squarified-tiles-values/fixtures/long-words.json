@@ -1,0 +1,63 @@
+{
+  "title": "Landeshaushalt: Investitionsschwerpunkte nach Ressortverantwortlichkeit",
+  "subtext": "Gesundheitsministerium, Verkehrsministerium und Digitalisierungsbeauftragte im Haushaltsentwurf",
+  "suffix": "Mio. EUR",
+  "groups": [
+    {
+      "name": "Infrastrukturförderung"
+    },
+    {
+      "name": "Digitalisierungsvorhaben"
+    },
+    {
+      "name": "Gesundheitsversorgung"
+    }
+  ],
+  "tiles": [
+    {
+      "label": "Straßenunterhaltungsmaßnahmen",
+      "group": "Infrastrukturförderung",
+      "value": 48.6
+    },
+    {
+      "label": "Brückenertüchtigung",
+      "group": "Infrastrukturförderung",
+      "value": 31.2
+    },
+    {
+      "label": "Kraftfahrzeughaftpflichtversicherung",
+      "group": "Infrastrukturförderung",
+      "value": 22.5
+    },
+    {
+      "label": "IT-Sicherheitsausgaben",
+      "group": "Digitalisierungsvorhaben",
+      "value": 14.8
+    },
+    {
+      "label": "Informationssicherheitsmanagement",
+      "group": "Digitalisierungsvorhaben",
+      "value": 11.3
+    },
+    {
+      "label": "https://bund.de/haushalt",
+      "group": "Digitalisierungsvorhaben",
+      "value": 3.1
+    },
+    {
+      "label": "Kindertagesstättenfinanzierung",
+      "group": "Gesundheitsversorgung",
+      "value": 39.7
+    },
+    {
+      "label": "Rettungsdienst/Notarzt",
+      "group": "Gesundheitsversorgung",
+      "value": 12.4
+    },
+    {
+      "label": "Lebensmittelüberwachungsbehörde",
+      "group": "Gesundheitsversorgung",
+      "value": 6.2
+    }
+  ]
+}

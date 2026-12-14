@@ -1,0 +1,27 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les valeurs et intitulés sont donnés à titre d’exemple.",
+  "unit": "coût €",
+  "rows": [
+    {
+      "category": "Contrats à Łódź",
+      "supplier": "Équipe de Zürich",
+      "value": 15
+    },
+    {
+      "category": "Contrats à Łódź",
+      "supplier": "Bureau de Genève",
+      "value": 8
+    },
+    {
+      "category": "Services à Malmö",
+      "supplier": "Équipe de Zürich",
+      "value": 23
+    },
+    {
+      "category": "Services à Malmö",
+      "supplier": "Atelier de Montréal",
+      "value": 31
+    }
+  ]
+}

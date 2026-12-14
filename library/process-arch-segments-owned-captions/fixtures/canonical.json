@@ -1,0 +1,21 @@
+{
+  "title": "Prepare the service for a clear launch",
+  "stages": [
+    {
+      "label": "Frame",
+      "description": "Agree the useful outcome"
+    },
+    {
+      "label": "Shape",
+      "description": "Make the first experience clear"
+    },
+    {
+      "label": "Try",
+      "description": "Learn with a small audience"
+    },
+    {
+      "label": "Launch",
+      "description": "Carry the learning forward"
+    }
+  ]
+}

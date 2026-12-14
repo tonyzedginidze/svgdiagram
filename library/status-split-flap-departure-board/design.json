@@ -1,0 +1,17 @@
+{
+  "id": "status-split-flap-departure-board",
+  "title": "Status board · split-flap departure board in a solid housing · one character per hinged flap · status flaps tinted by tone · optional as-of clock",
+  "description": "Four to ten entries on a split-flap departure board: a projected solid housing whose front holds one row per entry, its planned date, name and owner each spelled one character per hinged flap tile and its status on a whole-word flap tinted by status (on time, boarding, departed, delayed by a supplied amount, cancelled). An optional clock on a stem above the housing shows the supplied as-of time with exact hands.",
+  "usageNote": "Use for a status snapshot of dated items people track like departures: a release train, project launches, product drops, migration cutovers, campaign go-lives or event schedules, each with a short owner code. Rows keep the supplied order and show order only, never duration. Not for long names or descriptions, progress percentages, dependencies or more than ten items.",
+  "categories": [
+    "table",
+    "roadmap"
+  ],
+  "sourceFile": "status-split-flap-departure-board.jsx",
+  "publication": {
+    "runId": "20261210T204148483Z-e9d1fbd90450",
+    "reviewId": "20261210T204613953Z-b4b7b512deee",
+    "draftSha256": "4dd43f96952b71b2b6e234eb59a59ca064a88a1168654e2a77b71f34178c210b",
+    "fontId": "inter"
+  }
+}

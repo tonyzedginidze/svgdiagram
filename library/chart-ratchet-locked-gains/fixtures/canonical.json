@@ -1,0 +1,18 @@
+{
+  "title": "Savings we have locked in",
+  "subtext": "Run-rate procurement savings secured each quarter against the two-year program target (illustrative)",
+  "valueLabel": "Savings locked in",
+  "targetLabel": "Program target",
+  "remainingLabel": "Still to lock",
+  "prefix": "$",
+  "suffix": "M",
+  "target": 12,
+  "observations": [
+    { "label": "Q1 2025", "value": 1.4 },
+    { "label": "Q2 2025", "value": 2.1 },
+    { "label": "Q3 2025", "value": 1.2 },
+    { "label": "Q4 2025", "value": 1.8 },
+    { "label": "Q1 2026", "value": 2.4 },
+    { "label": "Q2 2026", "value": 0.9 }
+  ]
+}

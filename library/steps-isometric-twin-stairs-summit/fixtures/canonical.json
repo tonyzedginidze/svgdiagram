@@ -1,0 +1,22 @@
+{
+  "title": "Two tracks to one launch",
+  "subtext": "Product and go-to-market work meet at general availability",
+  "left": {
+    "name": "Product",
+    "steps": [
+      { "title": "Prototype", "description": "Clickable flow tested with eight design partners" },
+      { "title": "Private beta", "description": "Core workflow live for twenty accounts, weekly fixes" },
+      { "title": "Hardening", "description": "Load tests, audit logging and single sign-on" },
+      { "title": "Release candidate", "description": "Feature freeze, final security review passed" }
+    ]
+  },
+  "right": {
+    "name": "Go-to-market",
+    "steps": [
+      { "title": "Positioning", "description": "Message and pricing tested in twelve buyer interviews" },
+      { "title": "Sales enablement", "description": "Demo script, battle cards and onboarding guide" },
+      { "title": "Launch campaign", "description": "Press briefing, launch page and partner webinar" }
+    ]
+  },
+  "goal": "General availability"
+}

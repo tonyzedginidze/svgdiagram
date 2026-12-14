@@ -1,0 +1,17 @@
+{
+  "title": "How 10,000 paying customers became 11,500",
+  "subtext": "Illustrative 2026 subscription ledger, in the order each movement was booked",
+  "startLabel": "Paying on 1 Jan",
+  "total": 10000,
+  "endLabel": "Paying on 31 Dec",
+  "inLabel": "Joined",
+  "outLabel": "Left",
+  "ramps": [
+    { "label": "New sign-ups", "value": 3000, "direction": "in" },
+    { "label": "Cancelled", "value": 1800, "direction": "out" },
+    { "label": "Reactivated", "value": 800, "direction": "in" },
+    { "label": "Downgraded to free", "value": 1000, "direction": "out" },
+    { "label": "Upgraded from free", "value": 1200, "direction": "in" },
+    { "label": "Payment failed", "value": 700, "direction": "out" }
+  ]
+}

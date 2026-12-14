@@ -1,0 +1,32 @@
+{
+  "title": "Tabellenkalkulation und Entscheidungsunterstützung",
+  "subtext": "Entscheidungsgrundlagen für die Ressourcenallokation und Qualitätsüberprüfung",
+  "goal": "Entscheidungsunterstützung",
+  "levels": [
+    {
+      "title": "Tabellenkalkulation",
+      "description": "Datenqualitätsüberprüfung für Tabellenkalkulation",
+      "icon": "tabler:file-spreadsheet"
+    },
+    {
+      "title": "Berichtsinfrastruktur",
+      "description": "Einführungsdokumentation für Berichtsinfrastruktur",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Kennzahlenverwaltung",
+      "description": "Kundenkommunikationsplan für Kennzahlenverwaltung",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Abweichungserkennung",
+      "description": "Geschäftsprozessanalyse für Abweichungserkennung",
+      "icon": "tabler:bell"
+    },
+    {
+      "title": "Forecast-Kontrolle",
+      "description": "Produktivsystemüberwachung für Entscheidungsunterstützung",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

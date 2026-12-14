@@ -1,0 +1,36 @@
+{
+  "title": "Forward fulfillment and reverse returns",
+  "subtext": "Illustrative e-commerce operations · five paired layers",
+  "steps": [
+    {
+      "rightLabel": "Checkout validation",
+      "leftLabel": "Instant refund"
+    },
+    {
+      "rightLabel": "Warehouse picking",
+      "leftLabel": "Restock triage"
+    },
+    {
+      "rightLabel": "Regional hub sort",
+      "leftLabel": "Return consolidation"
+    },
+    {
+      "rightLabel": "Carrier linehaul",
+      "leftLabel": "Reverse pickup"
+    },
+    {
+      "rightLabel": "Doorstep delivery",
+      "leftLabel": "Claim intake"
+    }
+  ],
+  "notes": {
+    "left": {
+      "title": "Reverse return flow",
+      "description": "Each fulfillment layer pairs with a counter-step that recovers stock, credits buyers and closes claims."
+    },
+    "right": {
+      "title": "Forward fulfillment flow",
+      "description": "Orders expand outward from checkout through five concentric layers to doorstep delivery."
+    }
+  }
+}

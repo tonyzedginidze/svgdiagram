@@ -1,0 +1,17 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "sides": [
+    {
+      "name": "Arbeitszeitverkürzung",
+      "description": "Arbeitszeitverkürzung und Qualitätskontrollverfahren bei der Umsetzung",
+      "value": 8
+    },
+    {
+      "name": "Fünftagearbeitswoche",
+      "description": "Fünftagearbeitswoche und Qualitätskontrollverfahren bei der Umsetzung",
+      "value": 6
+    }
+  ],
+  "unit": "ballot votes"
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Getting a new customer live requirements and share the results with stakeholders",
+  "subtext": "Four steps from signed contract to first value / Łódź",
+  "steps": [
+    {
+      "icon": "tabler:calendar-event",
+      "title": "Kickoff / Zürich",
+      "description": "Annual agree goals, owners and the go-live date with the customer's project lead"
+    },
+    {
+      "icon": "tabler:database-import",
+      "title": "import and verify the result",
+      "description": "Annual move contacts and order history from the old system and check every field"
+    },
+    {
+      "icon": "tabler:school",
+      "title": "Team training implementation",
+      "description": "Run two requirements and check the results against the previous reporting period"
+    },
+    {
+      "icon": "tabler:rocket",
+      "title": "Go-live / Québec",
+      "description": "Regional switch traffic over and review usage together after the first two weeks"
+    },
+    {
+      "icon": "tabler:calendar-event",
+      "title": "Kickoff / Malmö",
+      "description": "Agree goals, owners and the go-live date with the customer's project lead review"
+    }
+  ]
+}

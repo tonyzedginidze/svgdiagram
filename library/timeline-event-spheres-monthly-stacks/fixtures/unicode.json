@@ -1,0 +1,108 @@
+{
+  "title": "Customer-impacting incidents in the first half à Liège",
+  "subtext": "Illustrative incident log, January to June 2026 à São Paulo",
+  "valueLabel": "Customers affected à Besançon",
+  "totalLabel": "Customers affected per month à İzmir",
+  "months": [
+    {
+      "start": "2026-01-01",
+      "label": "Tromsø"
+    },
+    {
+      "start": "2026-02-01",
+      "label": "Málaga"
+    },
+    {
+      "start": "2026-03-01",
+      "label": "Besançon"
+    },
+    {
+      "start": "2026-04-01",
+      "label": "Göteborg"
+    },
+    {
+      "start": "2026-05-01",
+      "label": "Île"
+    },
+    {
+      "start": "2026-06-01",
+      "label": "Wrocław"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Outage à Québec"
+    },
+    {
+      "name": "Slowdown à Liège"
+    },
+    {
+      "name": "Malmö"
+    },
+    {
+      "name": "Security à Genève"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-01-14",
+      "label": "Login outage à Nîmes",
+      "group": "Outage à Québec",
+      "value": 4200
+    },
+    {
+      "date": "2026-02-03",
+      "label": "Kraków",
+      "group": "Slowdown à Liège",
+      "value": 1800
+    },
+    {
+      "date": "2026-02-21",
+      "label": "Tromsø",
+      "group": "Malmö",
+      "value": 650
+    },
+    {
+      "date": "2026-03-09",
+      "label": "Málaga",
+      "group": "Security à Genève",
+      "value": 12400
+    },
+    {
+      "date": "2026-03-19",
+      "label": "Besançon",
+      "group": "Outage à Québec",
+      "value": 2600
+    },
+    {
+      "date": "2026-04-02",
+      "label": "Göteborg",
+      "group": "Slowdown à Liège",
+      "value": 300
+    },
+    {
+      "date": "2026-04-27",
+      "label": "Düsseldorf",
+      "group": "Malmö",
+      "value": 7800
+    },
+    {
+      "date": "2026-05-18",
+      "label": "Wrocław",
+      "group": "Security à Genève",
+      "value": 1100
+    },
+    {
+      "date": "2026-06-05",
+      "label": "São Paulo",
+      "group": "Outage à Québec",
+      "value": 2300
+    },
+    {
+      "date": "2026-06-24",
+      "label": "Córdoba",
+      "group": "Slowdown à Liège",
+      "value": 3500
+    }
+  ]
+}

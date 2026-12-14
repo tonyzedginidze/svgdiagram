@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-origami-ridge-bands",
+  "title": "Pyramid · folded origami ridge bands · continuous full-width tiers · icon and text wings",
+  "description": "Four to seven continuous horizontal ribbon bands that crease sharply upward at the center into a 3D faceted origami pyramid ridge with lit left facets, shaded right facets, a central spine highlight, an inverted-V shadowed base arch, left-wing icons and titles, and slope-hugging right-wing descriptions.",
+  "usageNote": "Use for a four-to-seven level maturity pyramid, capability hierarchy, or layered priority stack where each level pairs a concise title with an explanatory description across full-width bands. Not for branching flows, timelines, or quantitative charts.",
+  "categories": [
+    "pyramid",
+    "layers"
+  ],
+  "sourceFile": "pyramid-origami-ridge-bands.jsx",
+  "publication": {
+    "runId": "20261201T223437057Z-ced3b97f0aa6",
+    "reviewId": "20261201T223557200Z-44252559050b",
+    "draftSha256": "51c4a5535d565fee463204db129f8f3a5a352feb4dd9dc7e917f42a8bb2cc410",
+    "fontId": "inter"
+  }
+}

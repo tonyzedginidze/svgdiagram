@@ -1,0 +1,64 @@
+{
+  "title": "Engineering priorities under one shared goal and foundation for the design teams",
+  "subtext": "Each capability supports the same customer promise, and common values and a shared platform help the teams work together",
+  "roof": {
+    "title": "Build software people can trust throughout their working day",
+    "description": "Every team improves user experience through dependable services, clear decisions and shared learning"
+  },
+  "pillars": [
+    {
+      "title": "Quality and reliable service",
+      "icon": "tabler:shield-check",
+      "points": [
+        "Outcomes tracked for each service we provide",
+        "Peer reviews of complex cases held each week",
+        "Guidelines kept up to date with new evidence",
+        "Postmortems shared openly across every squad"
+      ]
+    },
+    {
+      "title": "Faster delivery and learning",
+      "icon": "tabler:rocket",
+      "points": [
+        "Preview environments for each product change",
+        "Build tools shared across product work teams",
+        "Small releases reviewed with pilot customers",
+        "Clear documentation for all common workflows"
+      ]
+    },
+    {
+      "title": "Customer insights and design",
+      "icon": "tabler:users",
+      "points": [
+        "Interviews explore user needs with customers",
+        "Feedback reviewed across every product squad",
+        "Customer feedback informs product priorities",
+        "Research findings shared before squads build"
+      ]
+    },
+    {
+      "title": "Privacy and trusted services",
+      "icon": "tabler:lock",
+      "points": [
+        "Access limited to the needs of each job role",
+        "Secrets stored in one shared protected vault",
+        "Privacy reviews before every workflow launch",
+        "Service owners review access rights together"
+      ]
+    },
+    {
+      "title": "Sustainable daily operations",
+      "icon": "tabler:leaf",
+      "points": [
+        "Idle resources removed from product clusters",
+        "Energy use reviewed across service workloads",
+        "Purchase decisions consider all resource use",
+        "Operational costs explained to product teams"
+      ]
+    }
+  ],
+  "foundation": {
+    "title": "Ownership, open learning and clearly shared responsibilities",
+    "description": "People work together on a shared platform with explicit responsibilities and practical documentation"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "First-time home buyer",
+  "stages": [
+    {
+      "title": "Browse",
+      "icon": "tabler:home-search",
+      "action": "Scrolls listings every evening on a phone.",
+      "thought": "Can we even afford this area?",
+      "painPoint": "Prices change before they can visit."
+    },
+    {
+      "title": "Get a mortgage",
+      "icon": "tabler:building-bank",
+      "action": "Collects payslips and bank statements.",
+      "thought": "Why do they need all of this again?",
+      "painPoint": "Each lender asks for different documents."
+    },
+    {
+      "title": "Make an offer",
+      "icon": "tabler:file-dollar",
+      "action": "Bids on a flat with the agent's advice.",
+      "thought": "Are we offering too much?",
+      "painPoint": "No idea what other buyers have bid."
+    },
+    {
+      "title": "Move in",
+      "icon": "tabler:key",
+      "action": "Gets the keys and books the movers.",
+      "thought": "It's finally ours.",
+      "painPoint": "Utilities take weeks to switch over."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "subject": {
+    "title": "A"
+  },
+  "nodes": [
+    {
+      "id": "b",
+      "kind": "rivalry",
+      "title": "C"
+    }
+  ]
+}

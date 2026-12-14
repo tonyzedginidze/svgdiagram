@@ -1,0 +1,23 @@
+{
+  "components": [
+    {
+      "name": "A",
+      "description": "A"
+    },
+    {
+      "name": "B",
+      "description": "B"
+    },
+    {
+      "name": "C",
+      "description": "C",
+      "restsOn": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "fragile": "A",
+  "fragileLabel": "A",
+  "atRiskLabel": "B"
+}

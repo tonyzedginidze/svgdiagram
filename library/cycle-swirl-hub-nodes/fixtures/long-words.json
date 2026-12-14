@@ -1,0 +1,36 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Rückverfolgbarkeitsanforderungen",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit",
+  "hub": {
+    "icon": "tabler:refresh",
+    "title": "Geschäftsanforderungen",
+    "description": "Rückverfolgbarkeitsanforderungen/Maß"
+  },
+  "stages": [
+    {
+      "icon": "tabler:compass",
+      "title": "Vertragsverwaltung",
+      "description": "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit"
+    },
+    {
+      "icon": "tabler:puzzle",
+      "title": "Produktentwicklung",
+      "description": "Kundenbindungswahrscheinlichkeit/Telekommunikationsinfrastruktur"
+    },
+    {
+      "icon": "tabler:hammer",
+      "title": "Zielgruppenanalyse",
+      "description": "Telekommunikationsinfrastruktur/Geschäftsprozessmodellierung"
+    },
+    {
+      "icon": "tabler:checklist",
+      "title": "Auftragsabwicklung",
+      "description": "Geschäftsprozessmodellierung/Rückverfolgbarkeitsanforderungen"
+    },
+    {
+      "icon": "tabler:trending-up",
+      "title": "Datenmodellierung",
+      "description": "Schnittstellenkoordination/Kundenbindungswahrscheinlichkeit"
+    }
+  ]
+}

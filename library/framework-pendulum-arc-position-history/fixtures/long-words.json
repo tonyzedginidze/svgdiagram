@@ -1,0 +1,41 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "axis": {
+    "label": "Projektplanungsgrundlage",
+    "low": "Kundenserviceportal",
+    "high": "Bereitstellung"
+  },
+  "entries": [
+    {
+      "label": "Vorbereitung",
+      "description": "Verkaufsgesprächsdokumentation",
+      "value": -75
+    },
+    {
+      "label": "Nachkontrolle",
+      "description": "Wiederherstellungsstrategie",
+      "value": -30
+    },
+    {
+      "label": "Abnahmeprüfung",
+      "description": "Arbeitsablaufdokumentation",
+      "value": 100
+    },
+    {
+      "label": "Wartung",
+      "description": "Vertragsfreigabeverfahren",
+      "value": 65
+    },
+    {
+      "label": "Fachprüfung",
+      "description": "Lieferantenqualifizierung",
+      "value": -5
+    },
+    {
+      "label": "Service",
+      "description": "Projektplanungsgrundlage/Fachprüfung",
+      "value": -55
+    }
+  ]
+}

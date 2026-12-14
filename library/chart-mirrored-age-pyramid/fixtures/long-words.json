@@ -1,0 +1,99 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "leftLabel": "Platform-modernization",
+  "rightLabel": "Sicherheitsüberprüfung",
+  "beforeLabel": "Customer-journey",
+  "afterLabel": "Cross-functional",
+  "unit": "employees",
+  "levels": [
+    {
+      "label": "Accessibility",
+      "left": {
+        "before": 64,
+        "after": 98
+      },
+      "right": {
+        "before": 41,
+        "after": 72
+      }
+    },
+    {
+      "label": "Requirements",
+      "left": {
+        "before": 88,
+        "after": 112
+      },
+      "right": {
+        "before": 63,
+        "after": 84
+      }
+    },
+    {
+      "label": "Maintenance",
+      "left": {
+        "before": 116,
+        "after": 128
+      },
+      "right": {
+        "before": 92,
+        "after": 101
+      }
+    },
+    {
+      "label": "Infrastructure",
+      "left": {
+        "before": 142,
+        "after": 139
+      },
+      "right": {
+        "before": 118,
+        "after": 126
+      }
+    },
+    {
+      "label": "Modernization",
+      "left": {
+        "before": 168,
+        "after": 151
+      },
+      "right": {
+        "before": 146,
+        "after": 139
+      }
+    },
+    {
+      "label": "Qualification",
+      "left": {
+        "before": 181,
+        "after": 164
+      },
+      "right": {
+        "before": 162,
+        "after": 148
+      }
+    },
+    {
+      "label": "Documentation",
+      "left": {
+        "before": 159,
+        "after": 127
+      },
+      "right": {
+        "before": 141,
+        "after": 118
+      }
+    },
+    {
+      "label": "Configuration",
+      "left": {
+        "before": 94,
+        "after": 61
+      },
+      "right": {
+        "before": 86,
+        "after": 57
+      }
+    }
+  ]
+}

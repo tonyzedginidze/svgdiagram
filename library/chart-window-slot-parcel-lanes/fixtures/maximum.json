@@ -1,0 +1,96 @@
+{
+  "title": "Delivery times against guaranteed arrival windows in the Netherlands in December",
+  "subtext": "Example figures from the modeling exercise. The estimates are provided here for discussion at the next planning meeting.",
+  "routes": [
+    {
+      "name": "North loop workforce",
+      "start": "08:00",
+      "end": "11:00",
+      "arrivals": [
+        "08:00",
+        "08:45",
+        "09:15",
+        "09:50",
+        "10:20",
+        "11:30",
+        "12:00",
+        "13:25"
+      ]
+    },
+    {
+      "name": "Harbour district log",
+      "start": "09:00",
+      "end": "12:00",
+      "arrivals": [
+        "08:00",
+        "08:45",
+        "09:15",
+        "09:50",
+        "10:20",
+        "11:30",
+        "12:00",
+        "13:25"
+      ]
+    },
+    {
+      "name": "Airport cargo review",
+      "start": "10:00",
+      "end": "13:00",
+      "arrivals": [
+        "08:00",
+        "08:45",
+        "09:15",
+        "09:50",
+        "10:20",
+        "11:30",
+        "12:00",
+        "13:25"
+      ]
+    },
+    {
+      "name": "Operational old town",
+      "start": "12:00",
+      "end": "15:00",
+      "arrivals": [
+        "08:00",
+        "08:45",
+        "09:15",
+        "09:50",
+        "10:20",
+        "11:30",
+        "12:00",
+        "13:25"
+      ]
+    },
+    {
+      "name": "Riverside operations",
+      "start": "13:00",
+      "end": "16:00",
+      "arrivals": [
+        "08:00",
+        "08:45",
+        "09:15",
+        "09:50",
+        "10:20",
+        "11:30",
+        "12:00",
+        "13:25"
+      ]
+    },
+    {
+      "name": "Support North review",
+      "start": "08:00",
+      "end": "11:00",
+      "arrivals": [
+        "08:00",
+        "08:45",
+        "09:15",
+        "09:50",
+        "10:20",
+        "11:30",
+        "12:00",
+        "13:25"
+      ]
+    }
+  ]
+}

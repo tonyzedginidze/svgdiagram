@@ -1,0 +1,12 @@
+{
+  "title": "What our managed security service includes",
+  "subtext": "Six components that work together as one offering",
+  "components": [
+    { "title": "Threat monitoring", "description": "Analysts watch endpoints, cloud and network logs around the clock", "icon": "tabler:radar" },
+    { "title": "Incident response", "description": "A named team contains and investigates breaches within one hour", "icon": "tabler:urgent" },
+    { "title": "Identity protection", "description": "Single sign-on, MFA and access reviews for every employee account", "icon": "tabler:fingerprint" },
+    { "title": "Vulnerability management", "description": "Monthly scans with patches ranked by real exposure, not raw counts", "icon": "tabler:bug" },
+    { "title": "Compliance reporting", "description": "Evidence packs for SOC 2, ISO 27001 and customer questionnaires", "icon": "tabler:file-certificate" },
+    { "title": "Security training", "description": "Short phishing drills and courses tailored to each team's risks", "icon": "tabler:school" }
+  ]
+}

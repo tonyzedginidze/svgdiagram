@@ -1,0 +1,46 @@
+{
+  "title": "Customer lifecycle",
+  "center": "Customer lifecycle",
+  "stages": [
+    {
+      "title": "Awareness",
+      "description": "Prospects find the product through search and referrals.",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "title": "Consideration",
+      "description": "They compare plans and read case studies.",
+      "icon": "tabler:scale"
+    },
+    {
+      "title": "Trial",
+      "description": "A fourteen-day trial with guided onboarding.",
+      "icon": "tabler:flask"
+    },
+    {
+      "title": "Purchase",
+      "description": "Checkout with annual or monthly billing.",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "title": "Onboarding",
+      "description": "A success manager sets up the first workspace.",
+      "icon": "tabler:user-check"
+    },
+    {
+      "title": "Adoption",
+      "description": "Teams use the core features every week.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Renewal",
+      "description": "Usage reviews before the contract ends.",
+      "icon": "tabler:refresh"
+    },
+    {
+      "title": "Advocacy",
+      "description": "Happy customers refer peers and write reviews.",
+      "icon": "tabler:heart"
+    }
+  ]
+}

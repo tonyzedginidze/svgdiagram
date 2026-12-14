@@ -1,0 +1,42 @@
+{
+  "title": "Déploiement coordonné à Liège",
+  "subtext": "Exemple suivi par les équipes de Bogotá, Zürich et İzmir",
+  "goal": "Déploiement à Zürich",
+  "stages": [
+    {
+      "title": "Étude à Liège",
+      "description": "À Liège, repérez les besoins de l'équipe avant la réunion."
+    },
+    {
+      "title": "Données à Łódź",
+      "description": "À Łódź, vérifiez la qualité des données avant l'import."
+    },
+    {
+      "title": "Accord à Bogotá",
+      "description": "À Bogotá, négociez l'échéance et le coût du déploiement."
+    },
+    {
+      "title": "Démo à Malmö",
+      "description": "À Malmö, présentez une démo à l'équipe locale."
+    },
+    {
+      "title": "Pilote à İzmir",
+      "description": "À İzmir, formez les équipes et recueillez leurs idées."
+    },
+    {
+      "title": "Lancement à Zürich",
+      "description": "À Zürich, envoyez le résumé du déploiement à l'équipe."
+    }
+  ],
+  "timing": {
+    "unit": "durée en j",
+    "durations": [
+      4,
+      5,
+      8,
+      6,
+      3,
+      2
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Aufgaben nach Aufwand und Ressourcen",
+  "subtext": "Qualitative Einordnung der Verwaltungsaufgaben",
+  "xAxis": {
+    "label": "Ressourcenverfügbarkeit",
+    "low": "Begrenzte Ressourcen",
+    "high": "Hohe Verfügbarkeit"
+  },
+  "yAxis": {
+    "label": "Umsetzungskomplexität",
+    "low": "Einzelaufgaben",
+    "high": "Verbundaufgaben"
+  },
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "Koordinationsbedarf",
+      "description": "Die Umsetzung benötigt Abstimmung zwischen Fachbereichen.",
+      "icon": "tabler:folder",
+      "points": [
+        "Verantwortungsbereiche klären",
+        "Zugriffsberechtigungen prüfen"
+      ]
+    },
+    {
+      "position": "top-right",
+      "title": "Gemeinschaftsaufgaben",
+      "description": "Mehrere Fachbereiche können gemeinsam an der Aufgabe arbeiten.",
+      "icon": "tabler:folder",
+      "points": [
+        "Informationssicherheit berücksichtigen",
+        "Dokumentenverwaltung abstimmen"
+      ]
+    },
+    {
+      "position": "bottom-left",
+      "title": "Einzelverantwortung",
+      "description": "Die Aufgabe hat einen begrenzten fachlichen Umfang.",
+      "icon": "tabler:folder",
+      "points": [
+        "Bearbeitungsreihenfolge festlegen"
+      ]
+    },
+    {
+      "position": "bottom-right",
+      "title": "Routinebearbeitung",
+      "description": "Vorhandene Ressourcen unterstützen wiederkehrende Aufgaben.",
+      "icon": "tabler:folder",
+      "points": [
+        "Rechnungsverarbeitung begleiten",
+        "Qualitätssicherung durchführen"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Three interlocking pillars of platform trust",
+  "subtext": "Illustrative hexagonal triad · three equal reinforcing pillars",
+  "blocks": [
+    {
+      "icon": "tabler:bulb",
+      "title": "Clear Standards",
+      "description": "Publish transparent data-handling policies and default privacy controls every team can audit."
+    },
+    {
+      "icon": "tabler:settings",
+      "title": "Resilient Controls",
+      "description": "Automate access reviews, encryption rotation, and anomaly detection across every service."
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "title": "Verified Proof",
+      "description": "Share live uptime telemetry and independent security attestations directly with customers."
+    }
+  ]
+}

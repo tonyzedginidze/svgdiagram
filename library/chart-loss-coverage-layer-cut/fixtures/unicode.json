@@ -1,0 +1,25 @@
+{
+  "title": "Franchise et couverture à Zürich et Łódź",
+  "subtext": "Exemple hypothétique · chaque incident est examiné séparément",
+  "unit": "zł",
+  "retention": 14.2,
+  "limit": 50.5,
+  "claims": [
+    {
+      "label": "Révision Łódź",
+      "lossAmount": 11.4
+    },
+    {
+      "label": "Câblage Zürich",
+      "lossAmount": 48.1
+    },
+    {
+      "label": "État d’İzmir",
+      "lossAmount": 64.7
+    },
+    {
+      "label": "Contrôle Skövde",
+      "lossAmount": 91.9
+    }
+  ]
+}

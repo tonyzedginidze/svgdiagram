@@ -1,0 +1,23 @@
+{
+  "title": "Should we move to a four-day work week?",
+  "subtext": "A 32-hour week at full pay for our 120-person product team.",
+  "subject": {
+    "name": "Four-day work week",
+    "icon": "tabler:calendar-week",
+    "description": "Everyone works Monday to Thursday, with Friday off and no change in pay."
+  },
+  "prosLabel": "Pros",
+  "consLabel": "Cons",
+  "pros": [
+    "Longer weekends cut burnout and sick days across the team.",
+    "A standout perk that helps hire senior engineers.",
+    "Fewer hours push teams to drop low-value meetings.",
+    "Most pilots report output holding steady or rising."
+  ],
+  "cons": [
+    "Customer support still needs cover on Fridays.",
+    "Deadlines can squeeze more stress into four days.",
+    "Harder to line up with partners on a five-day week."
+  ],
+  "verdict": "Run a six-month pilot with rotating Friday support before rolling it out company-wide."
+}

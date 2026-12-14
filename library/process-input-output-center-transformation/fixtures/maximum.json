@@ -1,0 +1,66 @@
+{
+  "title": "Sample input and output flows for a shared data preparation and delivery process",
+  "subtext": "Illustrative flow from supplied source records through validation and preparation into reports, alerts and training data",
+  "inputsLabel": "Collected source records",
+  "processLabel": "Data preparation process",
+  "outputsLabel": "Prepared output products",
+  "inputs": [
+    {
+      "title": "Application database change logs",
+      "description": "New database rows and changes captured from application storage.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Incoming device telemetry events",
+      "description": "Device readings collected from the configured telemetry sources.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "External partner message records",
+      "description": "Incoming messages received from the configured partner services.",
+      "icon": "tabler:api"
+    },
+    {
+      "title": "Customer interaction event feeds",
+      "description": "Recorded activity collected by the application event collectors.",
+      "icon": "tabler:pointer"
+    },
+    {
+      "title": "Unstructured customer note files",
+      "description": "Text supplied from customer interviews and support conversations",
+      "icon": "tabler:file-text"
+    }
+  ],
+  "process": {
+    "title": "Shared data preparation and delivery",
+    "description": "Validate source records, normalize their fields and prepare the supplied reporting, alerting and model training outputs.",
+    "icon": "tabler:cpu"
+  },
+  "outputs": [
+    {
+      "title": "Shared reporting warehouse views",
+      "description": "Structured records made available to the reporting applications.",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "Operational summary report pages",
+      "description": "Report pages aggregated from the prepared records and summaries.",
+      "icon": "tabler:layout-dashboard"
+    },
+    {
+      "title": "Configured incident alert events",
+      "description": "Notifications created when supplied monitoring rules are matched",
+      "icon": "tabler:bell-ringing"
+    },
+    {
+      "title": "Prepared machine learning inputs",
+      "description": "Specified features prepared for the downstream training process.",
+      "icon": "tabler:brain"
+    },
+    {
+      "title": "Processing trace and audit files",
+      "description": "Records of validation results and completed transformation tasks",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

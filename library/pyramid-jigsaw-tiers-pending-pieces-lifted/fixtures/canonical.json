@@ -1,0 +1,18 @@
+{
+  "title": "Launch readiness: two pieces still to place",
+  "subtext": "Illustrative readiness review six weeks before go-live",
+  "placedLabel": "In place",
+  "missingLabel": "Pending",
+  "components": [
+    { "row": 0, "title": "Public launch", "description": "Go live in all twelve markets on the announced date", "placed": false },
+    { "row": 1, "title": "Sales enablement", "description": "Pitch deck, demo script and objection handling for reps", "placed": true },
+    { "row": 1, "title": "Partner onboarding", "description": "Resellers trained and listed in the partner portal", "placed": true },
+    { "row": 2, "title": "Pricing and plans", "description": "Three tiers approved by finance with regional prices", "placed": true },
+    { "row": 2, "title": "Support playbooks", "description": "Runbooks and macros for the top forty ticket types", "placed": true },
+    { "row": 2, "title": "Launch campaign", "description": "Paid, email and press plan booked for launch week", "placed": false },
+    { "row": 3, "title": "Core platform", "description": "Release candidate passing load tests at twice peak", "placed": true },
+    { "row": 3, "title": "Security review", "description": "Penetration test closed with no high findings", "placed": true },
+    { "row": 3, "title": "Billing system", "description": "Invoices, taxes and refunds tested in every currency", "placed": true },
+    { "row": 3, "title": "Data migration", "description": "Customer accounts moved with checksums verified", "placed": true }
+  ]
+}

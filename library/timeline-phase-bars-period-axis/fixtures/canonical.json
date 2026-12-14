@@ -1,0 +1,44 @@
+{
+  "title": "Checkout redesign plan",
+  "subtext": "First half of 2026",
+  "periods": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+  ],
+  "phases": [
+    {
+      "title": "Discovery",
+      "description": "Interviews and funnel analysis",
+      "start": "Jan",
+      "end": "Feb"
+    },
+    {
+      "title": "Design",
+      "description": "Flows, prototypes, and tests",
+      "start": "Feb",
+      "end": "Mar"
+    },
+    {
+      "title": "Build",
+      "description": "Payments, wallets, and address",
+      "start": "Mar",
+      "end": "May"
+    },
+    {
+      "title": "Beta",
+      "description": "10% of traffic behind a flag",
+      "start": "May",
+      "end": "May"
+    },
+    {
+      "title": "Rollout",
+      "description": "All markets, one region a week",
+      "start": "Jun",
+      "end": "Jun"
+    }
+  ]
+}

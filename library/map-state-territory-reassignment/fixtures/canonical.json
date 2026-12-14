@@ -1,0 +1,72 @@
+{
+  "title": "Three states move to a different sales territory",
+  "subtext": "Illustrative territory plan · assignments shown for the supplied states",
+  "beforeLabel": "Current territory",
+  "afterLabel": "Proposed territory",
+  "groups": [
+    {
+      "id": "mountain",
+      "label": "Mountain"
+    },
+    {
+      "id": "central",
+      "label": "Central"
+    },
+    {
+      "id": "south",
+      "label": "Southern"
+    }
+  ],
+  "regions": [
+    {
+      "stateCode": "UT",
+      "before": "mountain",
+      "after": "mountain"
+    },
+    {
+      "stateCode": "CO",
+      "before": "mountain",
+      "after": "mountain"
+    },
+    {
+      "stateCode": "AZ",
+      "before": "mountain",
+      "after": "south"
+    },
+    {
+      "stateCode": "NM",
+      "before": "mountain",
+      "after": "south"
+    },
+    {
+      "stateCode": "WY",
+      "before": "mountain",
+      "after": "mountain"
+    },
+    {
+      "stateCode": "NE",
+      "before": "central",
+      "after": "central"
+    },
+    {
+      "stateCode": "KS",
+      "before": "central",
+      "after": "central"
+    },
+    {
+      "stateCode": "OK",
+      "before": "central",
+      "after": "south"
+    },
+    {
+      "stateCode": "TX",
+      "before": "south",
+      "after": "south"
+    },
+    {
+      "stateCode": "AR",
+      "before": "south",
+      "after": "south"
+    }
+  ]
+}

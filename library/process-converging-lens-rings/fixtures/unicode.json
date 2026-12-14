@@ -1,0 +1,43 @@
+{
+  "title": "Scope à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "stages": [
+    {
+      "label": "Scope à Zürich",
+      "title": "Design à Łódź",
+      "description": "Le scénario fictif prévoit une phase de contrôle à İzmir."
+    },
+    {
+      "label": "Design à Łódź",
+      "title": "Prepare à İzmir",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Malmö."
+    },
+    {
+      "label": "Prepare à İzmir",
+      "title": "Pilot à Malmö",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Gdańsk."
+    }
+  ],
+  "gates": [
+    {
+      "label": "Scope à Zürich",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Łódź.",
+      "left": {
+        "icon": "tabler:bulb"
+      },
+      "right": {
+        "icon": "tabler:database"
+      }
+    },
+    {
+      "label": "Design à Łódź",
+      "description": "Le scénario fictif prévoit une phase de contrôle à İzmir.",
+      "left": {
+        "icon": "tabler:clock"
+      },
+      "right": {
+        "icon": "tabler:target-arrow"
+      }
+    }
+  ]
+}

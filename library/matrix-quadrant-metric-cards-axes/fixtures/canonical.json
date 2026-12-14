@@ -1,0 +1,46 @@
+{
+  "title": "BCG growth-share matrix (illustrative)",
+  "subtext": "Four portfolio classifications mapped by market growth rate and relative market share",
+  "xAxis": {
+    "label": "Relative market share",
+    "low": "Low",
+    "high": "High"
+  },
+  "yAxis": {
+    "label": "Market growth",
+    "low": "Low",
+    "high": "High"
+  },
+  "xReversed": true,
+  "attributes": ["Growth", "Market share", "Strategy"],
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "Stars",
+      "description": "Market leaders in rapidly expanding categories that demand growth investment.",
+      "icon": "tabler:stars",
+      "values": ["High", "High", "Invest"]
+    },
+    {
+      "position": "top-right",
+      "title": "Question Marks",
+      "description": "Emerging products in fast-growing markets requiring selective bets.",
+      "icon": "tabler:help",
+      "values": ["High", "Low", "Selective"]
+    },
+    {
+      "position": "bottom-left",
+      "title": "Cash Cows",
+      "description": "Established leaders in mature markets generating steady surplus cash.",
+      "icon": "tabler:cash",
+      "values": ["Low", "High", "Harvest"]
+    },
+    {
+      "position": "bottom-right",
+      "title": "Dogs",
+      "description": "Low-share offerings in slow-growth markets with weak cash generation.",
+      "icon": "tabler:paw",
+      "values": ["Low", "Low", "Divest"]
+    }
+  ]
+}

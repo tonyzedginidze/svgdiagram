@@ -1,0 +1,20 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Abonnés à Noël",
+  "changeLabel": "Nouveaux inscrits",
+  "periods": [
+    {
+      "label": "Février",
+      "value": 0
+    },
+    {
+      "label": "Août",
+      "value": 8
+    },
+    {
+      "label": "Décembre",
+      "value": 24
+    }
+  ],
+  "suffix": "abonnés"
+}

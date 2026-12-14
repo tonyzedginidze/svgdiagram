@@ -1,0 +1,14 @@
+{
+  "title": "Q3 portfolio health",
+  "subtext": "Delivery confidence by workstream against the quarter target",
+  "valueLabel": "Delivery confidence",
+  "targetLabel": "Quarter target",
+  "housings": [
+    { "name": "Checkout rebuild", "value": 4, "status": "On track", "tone": "positive", "target": 4, "description": "Payments migrated; last two markets go live in August" },
+    { "name": "Data platform", "value": 2, "status": "At risk", "tone": "warning", "target": 4, "description": "Warehouse cutover slipped three weeks on vendor delays" },
+    { "name": "Mobile app 3.0", "value": 5, "status": "On track", "tone": "positive", "target": 4, "description": "Beta rating 4.7; release candidate already signed off" },
+    { "name": "Partner API", "value": 1, "status": "Off track", "tone": "negative", "target": 3, "description": "Two key partners paused integration pending new terms" },
+    { "name": "Pricing pilot", "value": 3, "status": "At risk", "tone": "warning", "target": 4, "description": "Conversion up 6% but churn data is still incomplete" },
+    { "name": "Support automation", "value": 4, "status": "On track", "tone": "positive", "target": 3, "description": "Bot now resolves 38% of tickets without an agent" }
+  ]
+}

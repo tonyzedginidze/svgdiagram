@@ -1,0 +1,35 @@
+{
+  "title": "Support tickets opened last week baseline with the team responsible for delivery",
+  "subtext": "Illustrative help desk queue, by category / Łódź",
+  "unit": "tickets",
+  "segments": [
+    {
+      "label": "Billing / Zürich",
+      "value": 28
+    },
+    {
+      "label": "Revised login and access",
+      "value": 22
+    },
+    {
+      "label": "Bug reports requirements",
+      "value": 16
+    },
+    {
+      "label": "Revised feature requests",
+      "value": 12
+    },
+    {
+      "label": "Revised how-to questions",
+      "value": 8
+    },
+    {
+      "label": "Billing / Liège",
+      "value": 4
+    }
+  ],
+  "newest": {
+    "group": "Bug reports requirements",
+    "label": "CSV guide with the team responsible for delivery"
+  }
+}

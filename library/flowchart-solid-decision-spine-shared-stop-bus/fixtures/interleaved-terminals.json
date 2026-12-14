@@ -1,0 +1,63 @@
+{
+  "title": "Three checks, one hold route",
+  "subtext": "Illustrative intake checks",
+  "nodes": [
+    {
+      "id": "ready",
+      "kind": "complete",
+      "title": "Start delivery"
+    },
+    {
+      "id": "scope",
+      "kind": "decision",
+      "title": "Within remit?"
+    },
+    {
+      "id": "hold",
+      "kind": "halt",
+      "title": "Hold for review"
+    },
+    {
+      "id": "brief",
+      "kind": "decision",
+      "title": "Brief complete?"
+    },
+    {
+      "id": "owner",
+      "kind": "decision",
+      "title": "Owner assigned?"
+    }
+  ],
+  "edges": [
+    {
+      "from": "owner",
+      "to": "hold",
+      "label": "No"
+    },
+    {
+      "from": "owner",
+      "to": "ready",
+      "label": "Yes"
+    },
+    {
+      "from": "brief",
+      "to": "hold",
+      "label": "No"
+    },
+    {
+      "from": "brief",
+      "to": "owner",
+      "label": "Yes"
+    },
+    {
+      "from": "scope",
+      "to": "hold",
+      "label": "No"
+    },
+    {
+      "from": "scope",
+      "to": "brief",
+      "label": "Yes"
+    }
+  ]
+}

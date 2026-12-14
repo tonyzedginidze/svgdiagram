@@ -1,0 +1,17 @@
+{
+  "id": "process-isometric-unit-cubes-consolidating-clusters",
+  "title": "Process · isometric unit-cube clusters left to right · one cube per counted unit · gaps closing stage by stage · one solid cube at the end",
+  "description": "Two to four isometric clusters in a row joined by arrows, each built from exactly as many identical unit cubes as its stage counts, stacked as a near-cubic block inside the same envelope, so fewer, larger cubes fill the same volume as the count falls. The gaps between cubes narrow from stage to stage until a final count of one is a single solid cube filling the envelope. Under each cluster sit its stage name, count and a short description; arrows carry how many fewer units the next stage has.",
+  "usageNote": "Use for consolidation in stages with real counts that fall to fewer, more integrated units: IT systems merged onto shared platforms, suppliers rationalized to a preferred few, teams or offices merged, data sources folded into one warehouse, product lines simplified. Cube counts are exact; the gaps between cubes are schematic and show order only, never a measured degree of integration. Not for counts that grow, more than 64 units in a stage, unrelated categories or splits into several outcomes.",
+  "categories": [
+    "process",
+    "chart"
+  ],
+  "sourceFile": "process-isometric-unit-cubes-consolidating-clusters.jsx",
+  "publication": {
+    "runId": "20261210T203211290Z-7b1c0fa97819",
+    "reviewId": "20261210T203554741Z-e690a7503d43",
+    "draftSha256": "114b32a412e49fe5a89ab382242488a07a9ec980afd362345ac7bf67f17847f1",
+    "fontId": "inter"
+  }
+}

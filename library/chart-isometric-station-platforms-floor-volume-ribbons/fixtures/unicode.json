@@ -1,0 +1,91 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "valueLabel": "İzmir Green coffee moved",
+  "unit": "tonnes",
+  "stages": [
+    {
+      "name": "Málaga Growers"
+    },
+    {
+      "name": "Genève Roasteries"
+    },
+    {
+      "name": "Örebro Channels"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "Zürich brazil",
+      "label": "Łódź Brazil farms",
+      "stage": "Málaga Growers"
+    },
+    {
+      "id": "İzmir ethiopia",
+      "label": "Cádiz",
+      "stage": "Málaga Growers"
+    },
+    {
+      "id": "Örebro portland",
+      "label": "Zürich Portland",
+      "stage": "Genève Roasteries"
+    },
+    {
+      "id": "Łódź denver",
+      "label": "İzmir Denver",
+      "stage": "Genève Roasteries"
+    },
+    {
+      "id": "Málaga cafes",
+      "label": "Genève Own cafés",
+      "stage": "Örebro Channels"
+    },
+    {
+      "id": "Örebro grocery",
+      "label": "Zürich Grocery",
+      "stage": "Örebro Channels"
+    },
+    {
+      "id": "Łódź online",
+      "label": "İzmir Online shop",
+      "stage": "Örebro Channels"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Zürich brazil",
+      "to": "Örebro portland",
+      "value": 100
+    },
+    {
+      "from": "Zürich brazil",
+      "to": "Łódź denver",
+      "value": 20
+    },
+    {
+      "from": "İzmir ethiopia",
+      "to": "Łódź denver",
+      "value": 50
+    },
+    {
+      "from": "Örebro portland",
+      "to": "Málaga cafes",
+      "value": 70
+    },
+    {
+      "from": "Örebro portland",
+      "to": "Örebro grocery",
+      "value": 30
+    },
+    {
+      "from": "Łódź denver",
+      "to": "Örebro grocery",
+      "value": 25
+    },
+    {
+      "from": "Łódź denver",
+      "to": "Łódź online",
+      "value": 45
+    }
+  ]
+}

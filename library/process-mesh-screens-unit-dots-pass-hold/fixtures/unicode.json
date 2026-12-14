@@ -1,0 +1,22 @@
+{
+  "title": "Hiring screens for a senior data engineer · Zürich",
+  "subtext": "Illustrative pipeline · one role, spring hiring round · Łódź",
+  "unit": "candidates",
+  "markValue": 5,
+  "startCount": 150,
+  "outcomeLabel": "Offers extended · Liège",
+  "stages": [
+    {
+      "title": "Résumé screen · Zürich",
+      "value": 90
+    },
+    {
+      "title": "Łódź",
+      "value": 45
+    },
+    {
+      "title": "Panel interview · İzmir",
+      "value": 15
+    }
+  ]
+}

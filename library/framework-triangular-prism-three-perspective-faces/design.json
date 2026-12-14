@@ -1,0 +1,16 @@
+{
+  "id": "framework-triangular-prism-three-perspective-faces",
+  "title": "Framework · standing triangular prism · three perspective plates · sunken shared court",
+  "description": "A standing isometric triangular prism of three plates around a sunken court: the two front plates carry their perspectives on their outer walls, the back plate on its inner wall facing across the court, and the court floor names the shared subject.",
+  "usageNote": "For three peer perspectives on one subject: desirability, feasibility and viability of an idea; people, process and technology of a change; customer, team and business views of a service. Plate placement is structural, not a ranking or dependency, and plate and court sizes are schematic. Not for sequences, more than three perspectives or measured weights.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-triangular-prism-three-perspective-faces.jsx",
+  "publication": {
+    "runId": "20261015T192200091Z-a02c4f64607b",
+    "reviewId": "20261015T214034674Z-348c631d4f31",
+    "draftSha256": "303fca855ff1e0232820b1d7963c495d53f020fd281d7f16df044b5db608ba99",
+    "fontId": "inter"
+  }
+}

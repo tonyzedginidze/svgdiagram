@@ -1,0 +1,132 @@
+{
+  "title": "Talentkalibrierung Geschäftsbereich Mitte",
+  "subtext": "Fiktives Beispiel",
+  "xAxis": {
+    "label": "Leistungsbeurteilung",
+    "levelNames": [
+      "Ausbaufähig",
+      "Erwartungsgemäß",
+      "Herausragend"
+    ]
+  },
+  "yAxis": {
+    "label": "Entwicklungspotenzial",
+    "levelNames": [
+      "Begrenzt",
+      "Steigerungsfähig",
+      "Ausgeprägt"
+    ]
+  },
+  "levelLabel": "Entwicklungsmaßnahme",
+  "levelNames": [
+    "Weiterqualifizierung",
+    "Bindungsmaßnahmen",
+    "Nachfolgeplanung"
+  ],
+  "cells": [
+    {
+      "column": "Ausbaufähig",
+      "row": "Begrenzt",
+      "name": "Leistungsrisiko",
+      "level": "Weiterqualifizierung"
+    },
+    {
+      "column": "Erwartungsgemäß",
+      "row": "Begrenzt",
+      "name": "Solide Fachkraft",
+      "level": "Bindungsmaßnahmen"
+    },
+    {
+      "column": "Herausragend",
+      "row": "Begrenzt",
+      "name": "Hochleistungsspezialist",
+      "level": "Bindungsmaßnahmen"
+    },
+    {
+      "column": "Ausbaufähig",
+      "row": "Steigerungsfähig",
+      "name": "Entwicklungskandidat",
+      "level": "Weiterqualifizierung"
+    },
+    {
+      "column": "Erwartungsgemäß",
+      "row": "Steigerungsfähig",
+      "name": "Leistungsträger",
+      "level": "Bindungsmaßnahmen"
+    },
+    {
+      "column": "Herausragend",
+      "row": "Steigerungsfähig",
+      "name": "Nachwuchsführungskraft",
+      "level": "Nachfolgeplanung"
+    },
+    {
+      "column": "Ausbaufähig",
+      "row": "Ausgeprägt",
+      "name": "Rohdiamant",
+      "level": "Weiterqualifizierung"
+    },
+    {
+      "column": "Erwartungsgemäß",
+      "row": "Ausgeprägt",
+      "name": "Zukunftsführungskraft",
+      "level": "Nachfolgeplanung"
+    },
+    {
+      "column": "Herausragend",
+      "row": "Ausgeprägt",
+      "name": "Spitzenkraft",
+      "level": "Nachfolgeplanung"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Hans-Jürgen Oberndorfer",
+      "description": "Produktionsplanungsingenieur",
+      "column": "Herausragend",
+      "row": "Ausgeprägt"
+    },
+    {
+      "name": "Friederike Zimmermann",
+      "description": "Qualitätssicherungsleiterin",
+      "column": "Herausragend",
+      "row": "Ausgeprägt"
+    },
+    {
+      "name": "Maximilian Rosenthal",
+      "description": "Vertriebsinnendienstleiter",
+      "column": "Erwartungsgemäß",
+      "row": "Ausgeprägt"
+    },
+    {
+      "name": "Konstantin Wolfsberger",
+      "description": "Instandhaltungskoordinator",
+      "column": "Herausragend",
+      "row": "Steigerungsfähig"
+    },
+    {
+      "name": "Henriette Grünewald",
+      "description": "Kundenbeziehungsmanagerin",
+      "column": "Erwartungsgemäß",
+      "row": "Steigerungsfähig"
+    },
+    {
+      "name": "Wolfgang Bergmüller",
+      "description": "Datenschutzbeauftragter",
+      "column": "Ausbaufähig",
+      "row": "Steigerungsfähig"
+    },
+    {
+      "name": "Cornelia Hasenkamp",
+      "description": "Arbeitssicherheitsfachkraft",
+      "column": "Erwartungsgemäß",
+      "row": "Begrenzt"
+    },
+    {
+      "name": "Bartholomäus Kranich",
+      "description": "Logistikverantwortlicher",
+      "column": "Herausragend",
+      "row": "Begrenzt"
+    }
+  ]
+}

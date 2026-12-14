@@ -1,0 +1,42 @@
+{
+  "title": "Launch of the new billing platform",
+  "subtext": "Team confidence at each stage, rated 0 to 10 in the weekly pulse survey",
+  "valueLabel": "Team confidence",
+  "scoreMax": 10,
+  "currentMarker": {
+    "currentStage": "Second rollout",
+    "currentLabel": "We are here"
+  },
+  "stages": [
+    {
+      "title": "Kickoff",
+      "description": "Scope agreed and a pilot group of 40 customers signed up",
+      "value": 6
+    },
+    {
+      "title": "Beta success",
+      "description": "Pilot invoices go out on time; support tickets fall by a third",
+      "value": 9
+    },
+    {
+      "title": "Tax engine outage",
+      "description": "Rollout paused for two weeks while VAT rounding is fixed",
+      "value": 2
+    },
+    {
+      "title": "Recovery",
+      "description": "Fix verified with finance; the pilot resumes at full volume",
+      "value": 5
+    },
+    {
+      "title": "Second rollout",
+      "description": "Half of all accounts move over with no failed payments",
+      "value": 8
+    },
+    {
+      "title": "Planned shutdown",
+      "description": "Plan: switch off the old system once the last accounts move",
+      "value": 6
+    }
+  ]
+}

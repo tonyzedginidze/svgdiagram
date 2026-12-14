@@ -1,0 +1,17 @@
+{
+  "id": "cycle-folded-aperture-square",
+  "title": "Cycle · origami folded aperture square · bevel-linked corner cards",
+  "description": "Four origami-folded trapezoidal bands pinwheeling clockwise around a central square aperture with 45-degree mitered outer bevels, tucked inner fold-shadow wedges, centered face icons, and four bevel-linked corner detail cards.",
+  "usageNote": "Suits four-stage continuous cycles and iterative loops where each phase folds seamlessly into the next, such as quarterly planning cycles, PDCA improvement loops, product discovery-delivery cadences, incident review loops, or brand-growth flywheels. Fixed at four stages; not for linear processes with variable step counts or quantitative charts.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-folded-aperture-square.jsx",
+  "publication": {
+    "runId": "20261201T191740737Z-6cf218f29f46",
+    "reviewId": "20261201T192229227Z-35f65a0a7b1f",
+    "draftSha256": "7ad4e3a444cc72dfc15e5428ef6ae09a43e5a1dcb3d466b5fbfc2cba2d88b4d8",
+    "fontId": "inter"
+  }
+}

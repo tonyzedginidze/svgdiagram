@@ -1,0 +1,37 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "entries": [
+    {
+      "title": "Zielgruppenbeschreibung",
+      "description": "Zielgruppenbeschreibung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Kundennachweisführung",
+      "description": "Kundennachweisführung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:message-check"
+    },
+    {
+      "title": "Vertriebsunterlagensatz",
+      "description": "Vertriebsunterlagensatz und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:presentation"
+    },
+    {
+      "title": "Erstanwendungsüberprüfung",
+      "description": "Erstanwendungsüberprüfung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "Markteinführungsmessung",
+      "description": "Markteinführungsmessung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Kundendienstbesetzung",
+      "description": "Kundendienstbesetzung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:target"
+    }
+  ],
+  "goal": "Kundenaktivierung/Markteinführungsstrategie"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "cycle-isometric-round-plinth-arc-arrows-icon-blocks-outer-labels",
+  "title": "Cycle · isometric round plinth · arc arrow channels · icon stage blocks · labels outside · optional center hub",
+  "description": "Three to six equal solid blocks, each with an icon on its roof, stand evenly around a round plinth; a raised arc channel with a painted head runs clockwise from each block to the next, an optional hub drum in the middle carries the loop's name upright on its roof, and each stage's title and optional description stand upright outside the plinth beside its block.",
+  "usageNote": "For a loop of three to six stages that repeats, such as plan-do-check-act, build-measure-learn, a sales or account cycle, quarterly planning, or a release or content cycle. Equal spacing shows order and recurrence, not duration, effort or share. Not for one-way processes with an end, branching flows, more than six stages or long stage descriptions.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-isometric-round-plinth-arc-arrows-icon-blocks-outer-labels.jsx",
+  "publication": {
+    "runId": "20261016T190620530Z-725a786963db",
+    "reviewId": "20261016T220111729Z-a479809aaf4e",
+    "draftSha256": "9b9c77f99d7a926a64e43710c5a1ee6e5f8679ae4e7004e577a7ab4f714e36ae",
+    "fontId": "inter"
+  }
+}

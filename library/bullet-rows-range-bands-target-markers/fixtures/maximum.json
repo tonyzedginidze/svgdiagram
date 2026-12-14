@@ -1,0 +1,64 @@
+{
+  "title": "Illustrative actual and target measures among eight regional dispatch operations",
+  "subtext": "Example counts use supplied target markers and common range boundaries; range tone implies no performance judgment here.",
+  "axis": {
+    "label": "Weekly handled enquiries",
+    "unit": "enquiries/wk"
+  },
+  "bands": [
+    {
+      "label": "Baseline handling region",
+      "end": 60
+    },
+    {
+      "label": "Standard handling region",
+      "end": 120
+    },
+    {
+      "label": "Extended handling region",
+      "end": 180
+    }
+  ],
+  "bars": [
+    {
+      "label": "Region 01 enquiry operations",
+      "value": 0,
+      "target": 100
+    },
+    {
+      "label": "Region 02 enquiry operations",
+      "value": 20,
+      "target": 110
+    },
+    {
+      "label": "Region 03 enquiry operations",
+      "value": 40,
+      "target": 120
+    },
+    {
+      "label": "Region 04 enquiry operations",
+      "value": 60,
+      "target": 130
+    },
+    {
+      "label": "Region 05 enquiry operations",
+      "value": 80,
+      "target": 140
+    },
+    {
+      "label": "Region 06 enquiry operations",
+      "value": 100,
+      "target": 150
+    },
+    {
+      "label": "Region 07 enquiry operations",
+      "value": 120,
+      "target": 160
+    },
+    {
+      "label": "Region 08 enquiry operations",
+      "value": 140,
+      "target": 170
+    }
+  ]
+}

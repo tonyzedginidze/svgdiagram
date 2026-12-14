@@ -1,0 +1,90 @@
+{
+  "title": "Městské technologie podle přínosu a časového horizontu",
+  "subtext": "Ilustrativní hodnocení pro fiktivní středoevropské město",
+  "yAxis": {
+    "label": "Přínos pro občany",
+    "levelNames": [
+      "Nízký",
+      "Střední",
+      "Vysoký",
+      "Zásadní"
+    ]
+  },
+  "xAxis": {
+    "label": "Časový horizont zavedení",
+    "levelNames": [
+      "Do dvou let",
+      "Dva až pět let",
+      "Pět až deset let",
+      "Přes deset let"
+    ]
+  },
+  "entries": [
+    {
+      "name": "Łódź chytré parkování",
+      "x": "Do dvou let",
+      "y": "Zásadní",
+      "icon": "tabler:parking"
+    },
+    {
+      "name": "İzmir jízdenky na trajekt",
+      "x": "Do dvou let",
+      "y": "Vysoký",
+      "icon": "tabler:ship"
+    },
+    {
+      "name": "Zürich nabíjení e-busů",
+      "x": "Dva až pět let",
+      "y": "Zásadní",
+      "icon": "tabler:bus"
+    },
+    {
+      "name": "Kraków senzory ovzduší",
+      "x": "Do dvou let",
+      "y": "Vysoký",
+      "icon": "tabler:wind"
+    },
+    {
+      "name": "Göteborg cyklostezky",
+      "x": "Dva až pět let",
+      "y": "Střední",
+      "icon": "tabler:bike"
+    },
+    {
+      "name": "Reykjavík geotermální síť",
+      "x": "Pět až deset let",
+      "y": "Vysoký",
+      "icon": "tabler:flame"
+    },
+    {
+      "name": "Brașov preference tramvají",
+      "x": "Dva až pět let",
+      "y": "Vysoký",
+      "icon": "tabler:train"
+    },
+    {
+      "name": "São Paulo otevřená data",
+      "x": "Pět až deset let",
+      "y": "Střední",
+      "icon": "tabler:database"
+    },
+    {
+      "name": "Ljubljana sdílená kola",
+      "x": "Do dvou let",
+      "y": "Nízký",
+      "icon": "tabler:bike"
+    },
+    {
+      "name": "Málaga digitální dvojče",
+      "x": "Přes deset let",
+      "y": "Střední",
+      "icon": "tabler:building-community"
+    },
+    {
+      "name": "Tórshavn podmořský tunel",
+      "x": "Přes deset let",
+      "y": "Nízký",
+      "icon": "tabler:road"
+    }
+  ]
+}

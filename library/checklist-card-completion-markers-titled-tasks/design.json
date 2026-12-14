@@ -1,0 +1,16 @@
+{
+  "id": "checklist-card-completion-markers-titled-tasks",
+  "title": "Checklist · supplied completion markers · titled tasks",
+  "description": "Three to ten titled tasks with explicitly supplied confirmation states, independently optional details and optional contiguous sections in one measured card.",
+  "usageNote": "Use for tasks to check or confirm. A check marks explicitly confirmed completion; an empty circle identifies a task still to check. Preserve supplied task order and section membership. Use a process diagram when sequence conveys dependencies.",
+  "categories": [
+    "list"
+  ],
+  "sourceFile": "checklist-card-completion-markers-titled-tasks.jsx",
+  "publication": {
+    "runId": "20261005T130129113Z-8309fb277dcf",
+    "reviewId": "20261005T184331249Z-5ee9167cdb67",
+    "draftSha256": "333d99e651fa9d6d1e6349486cd4ae359d32608ffdebfc70d949feff46fefd9c",
+    "fontId": "inter"
+  }
+}

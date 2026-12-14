@@ -1,0 +1,35 @@
+{
+  "title": "How our product team earns more from customer-led growth before the next release",
+  "center": "Customer-led growth coordination",
+  "pillars": [
+    {
+      "title": "Central customer insight",
+      "description": "Interview active and lapsed buyers every quarter across regions."
+    },
+    {
+      "title": "Regional focused product",
+      "description": "Ship fewer features that solve proven problems during the pilot."
+    },
+    {
+      "title": "Cross-team clear pricing",
+      "description": "Simple plans that grow with each account with the customer team."
+    },
+    {
+      "title": "Regional service quality",
+      "description": "Resolve most requests on the first contact with the service team"
+    },
+    {
+      "title": "Cross-team partner reach",
+      "description": "Co-sell with resellers in priority regions with the service team"
+    },
+    {
+      "title": "Shared data coordination",
+      "description": "One customer record across sales and support before the handoff."
+    },
+    {
+      "title": "Daily customer education",
+      "description": "Team leads review daily customer education with the service team"
+    }
+  ],
+  "subtext": "Seven practices bring customers into decisions across the entire product team. Owners report the results to their teams."
+}

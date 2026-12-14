@@ -1,0 +1,18 @@
+{
+  "metrics": [
+    {
+      "label": "A",
+      "description": "B",
+      "value": 42,
+      "start": -100,
+      "end": 100
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "value": 87.4,
+      "start": 0,
+      "end": 100
+    }
+  ]
+}

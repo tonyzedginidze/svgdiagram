@@ -1,0 +1,105 @@
+{
+  "title": "Pump failures follow the bathtub curve · covering the first phase of the rollout",
+  "subtext": "Field failures per 1,000 installed pumps per year, 2014 to 2025 fleet · as recorded before the next release this quarter",
+  "periods": [
+    {
+      "label": "Month 01",
+      "value": 1000000000
+    },
+    {
+      "label": "Month 02",
+      "value": 910000000
+    },
+    {
+      "label": "Month 03",
+      "value": 820000000
+    },
+    {
+      "label": "Month 04",
+      "value": 730000000
+    },
+    {
+      "label": "Month 05",
+      "value": 640000000
+    },
+    {
+      "label": "Month 06",
+      "value": 550000000
+    },
+    {
+      "label": "Month 07",
+      "value": 460000000
+    },
+    {
+      "label": "Month 08",
+      "value": 370000000
+    },
+    {
+      "label": "Month 09",
+      "value": 280000000
+    },
+    {
+      "label": "Month 10",
+      "value": 190000000
+    },
+    {
+      "label": "Month 11",
+      "value": 100000000
+    },
+    {
+      "label": "Month 12",
+      "value": 190000000
+    },
+    {
+      "label": "Month 13",
+      "value": 280000000
+    },
+    {
+      "label": "Month 14",
+      "value": 370000000
+    },
+    {
+      "label": "Month 15",
+      "value": 460000000
+    },
+    {
+      "label": "Month 16",
+      "value": 550000000
+    },
+    {
+      "label": "Month 17",
+      "value": 640000000
+    },
+    {
+      "label": "Month 18",
+      "value": 730000000
+    },
+    {
+      "label": "Month 19",
+      "value": 820000000
+    },
+    {
+      "label": "Month 20",
+      "value": 910000000
+    }
+  ],
+  "phases": [
+    {
+      "label": "Key early failures group",
+      "description": "Assembly and installation defects from the latest weekly report.",
+      "start": "Month 01"
+    },
+    {
+      "label": "Key useful life estimate",
+      "description": "Random failures at a low, steady rate to inform the next review.",
+      "start": "Month 07"
+    },
+    {
+      "label": "Key wear-out measurement",
+      "description": "Bearing and seal wear drives as recorded before the next release",
+      "start": "Month 14"
+    }
+  ],
+  "periodLabel": "Key years in service release",
+  "valueLabel": "Key failures per 1,000 group"
+}

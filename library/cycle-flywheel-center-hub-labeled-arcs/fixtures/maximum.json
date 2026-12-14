@@ -1,0 +1,30 @@
+{
+  "title": "Customer-centric growth flywheel for the online grocery business in every region",
+  "subtext": "How every improvement in the customer experience brings more orders, more partners, and lower costs for the next rounds.",
+  "hub": {
+    "title": "Delighted returning shoppers",
+    "icon": "tabler:heart"
+  },
+  "drivers": [
+    {
+      "title": "Lower prices on weekly groceries",
+      "description": "Lower prices make weekly shopping affordable and encourage more household orders"
+    },
+    {
+      "title": "More weekly orders per household",
+      "description": "More household orders attract farms and brands seeking steady demand for produce"
+    },
+    {
+      "title": "More farm and brand partnerships",
+      "description": "Local farms and brands shorten supply routes, helping vans reach more households"
+    },
+    {
+      "title": "Faster delivery on denser routes",
+      "description": "Denser delivery routes let each van serve more homes, reducing the basket’s cost"
+    },
+    {
+      "title": "Lower costs per delivered basket",
+      "description": "Lower costs free funds to reduce prices bringing more households into the market"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "PDCA continuous improvement cycle",
+  "subtext": "Four repeating stages for testing and standardizing process changes",
+  "stages": [
+    {
+      "title": "Plan",
+      "description": "Define target outcomes, diagnose root bottlenecks, and design a bounded process change.",
+      "icon": "tabler:clipboard-check"
+    },
+    {
+      "title": "Do",
+      "description": "Run the change on one pilot line and record execution steps and operational metrics.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Check",
+      "description": "Compare pilot results against the baseline to verify gains and surface side effects.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Act",
+      "description": "Standardize proven practices across teams or revise the hypothesis for the next pass.",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

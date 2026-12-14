@@ -1,0 +1,45 @@
+{
+  "quadrants": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "rings": [
+    "A",
+    "B",
+    "C"
+  ],
+  "entries": [
+    {
+      "label": "A",
+      "quadrant": "A",
+      "ring": 0
+    },
+    {
+      "label": "B",
+      "quadrant": "B",
+      "ring": 1
+    },
+    {
+      "label": "C",
+      "quadrant": "C",
+      "ring": 2
+    },
+    {
+      "label": "D",
+      "quadrant": "D",
+      "ring": 0
+    },
+    {
+      "label": "E",
+      "quadrant": "A",
+      "ring": 1
+    },
+    {
+      "label": "F",
+      "quadrant": "B",
+      "ring": 2
+    }
+  ]
+}

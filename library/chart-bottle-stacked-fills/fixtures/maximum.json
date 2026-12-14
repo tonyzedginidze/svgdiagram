@@ -1,0 +1,71 @@
+{
+  "title": "Illustrative annual production mix at the six packaging and materials warehouses",
+  "subtext": "Five material lines fill each plant’s allocation against the same upper limit in this illustrative dataset for the year.",
+  "unit": "Thousands of production tons",
+  "maximum": 80,
+  "categories": [
+    "Atlantic processing site",
+    "Southern production site",
+    "Northern production site",
+    "Central distribution hub",
+    "Pacific manufacturing HQ",
+    "Midland processing plant"
+  ],
+  "series": [
+    {
+      "name": "Recycled aluminium packaging",
+      "values": [
+        18,
+        15,
+        12,
+        24,
+        8,
+        0
+      ]
+    },
+    {
+      "name": "Food grade polyethylene film",
+      "values": [
+        14,
+        5,
+        3,
+        11,
+        0,
+        8
+      ]
+    },
+    {
+      "name": "High strength containerboard",
+      "values": [
+        10,
+        25,
+        13,
+        13,
+        21,
+        17
+      ]
+    },
+    {
+      "name": "Protective packaging cartons",
+      "values": [
+        7,
+        7,
+        26,
+        12,
+        5,
+        8
+      ]
+    },
+    {
+      "name": "Blended fibre transport wrap",
+      "values": [
+        0,
+        3,
+        12,
+        20,
+        5,
+        11
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "parts": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:clock"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "D",
+      "description": "E",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

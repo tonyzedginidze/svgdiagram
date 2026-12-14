@@ -1,0 +1,38 @@
+{
+  "title": "Technical debt swept under the rug à Liège",
+  "subtext": "Estimated effort to fix and how long each item has been deferred à São Paulo",
+  "valueLabel": "Effort to fix à Besançon",
+  "unit": "journées",
+  "issues": [
+    {
+      "label": "Zürich",
+      "value": 34,
+      "ageMonths": 30
+    },
+    {
+      "label": "Łódź",
+      "value": 12,
+      "ageMonths": 4
+    },
+    {
+      "label": "Flaky checkout tests à İzmir",
+      "value": 8,
+      "ageMonths": 14
+    },
+    {
+      "label": "Québec",
+      "value": 21,
+      "ageMonths": 22
+    },
+    {
+      "label": "Liège",
+      "value": 16,
+      "ageMonths": 9
+    },
+    {
+      "label": "Malmö",
+      "value": 6,
+      "ageMonths": 36
+    }
+  ]
+}

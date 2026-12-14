@@ -1,0 +1,16 @@
+{
+  "id": "framework-temple-fluted-columns",
+  "title": "Framework · classical temple · pediment and entablature carrying the goal · fluted round columns with icon badges · labels under each column · stepped podium foundation",
+  "description": "A classical temple seen straight on from a little above: a triangular pediment over an entablature whose architrave carries the goal, three to six fluted round columns with stone bases and capitals standing before a shaded cella wall, each in its own color with an icon badge and its title and description beneath, all on stepped stone tiers over a podium that carries an optional foundation.",
+  "usageNote": "Use when one overarching goal rests on several parallel supports: strategic priorities under a company aim, brand values under a promise, workstreams under a programme, principles under a school's ethos. Columns are equal and carry no value, rank or sequence. Not for quantities, processes, hierarchies or timelines.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-temple-fluted-columns.jsx",
+  "publication": {
+    "runId": "20261128T160823939Z-97357ddb8b88",
+    "reviewId": "20261128T163424721Z-43411d2354da",
+    "draftSha256": "f908c7546d352bf830eaa6a60b0f239353d6f88d05e96e6aae9c1d55fe8d49bb",
+    "fontId": "inter"
+  }
+}

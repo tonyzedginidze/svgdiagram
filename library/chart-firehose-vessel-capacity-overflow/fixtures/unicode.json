@@ -1,0 +1,30 @@
+{
+  "title": "New hires absorb more each week, so less onboarding overflows à Zürich",
+  "subtext": "Illustrative onboarding plan: material delivered against what a new hire can absorb à Łódź",
+  "inflowLabel": "Équipe à İzmir",
+  "capacityLabel": "Équipe à Québec",
+  "excessLabel": "Équipe à Genève",
+  "unit": "Équipe à Liège",
+  "periods": [
+    {
+      "label": "Week 1 à Malmö",
+      "inflow": 40,
+      "capacity": 12
+    },
+    {
+      "label": "Bogotá",
+      "inflow": 32,
+      "capacity": 18
+    },
+    {
+      "label": "Kraków",
+      "inflow": 26,
+      "capacity": 23
+    },
+    {
+      "label": "São Paulo",
+      "inflow": 18,
+      "capacity": 28
+    }
+  ]
+}

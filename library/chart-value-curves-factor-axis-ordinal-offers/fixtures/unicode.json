@@ -1,0 +1,11 @@
+{
+  "title": "Stadtführungen in Zürich, Łódź und İzmir im Vergleich",
+  "subtext": "Fiktive Einschätzung des Besuchserlebnisses, geordnete Stufen",
+  "categories": ["Preisgünstigkeit", "Führung auf Türkçe", "Barrierefreiheit", "Öffnungszeiten", "Gruppengröße", "Café & Rückzugsräume"],
+  "levelNames": ["Gering", "Mäßig", "Groß", "Überragend"],
+  "series": [
+    { "name": "Altstadt Zürich", "values": ["Gering", "Mäßig", "Groß", "Groß", "Mäßig", "Überragend"] },
+    { "name": "Manufaktura Łódź", "values": ["Groß", "Gering", "Überragend", "Überragend", "Groß", "Groß"] },
+    { "name": "Kemeraltı İzmir", "values": ["Überragend", "Überragend", "Gering", "Mäßig", "Gering", "Mäßig"] }
+  ]
+}

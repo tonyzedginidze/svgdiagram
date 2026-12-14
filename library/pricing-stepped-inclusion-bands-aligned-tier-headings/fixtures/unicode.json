@@ -1,0 +1,23 @@
+{
+  "label": "Chaque niveau inclut les avantages précédents",
+  "tiers": [
+    {
+      "name": "Équipe",
+      "price": "12 € / mois",
+      "title": "Accès à Zürich",
+      "description": "Projets et planification"
+    },
+    {
+      "name": "École",
+      "price": "24 € / mois",
+      "title": "Échanges à Łódź",
+      "description": "Revues et travail en équipe"
+    },
+    {
+      "name": "Réseau",
+      "price": "48 € / mois",
+      "title": "Contrôles à İzmir",
+      "description": "Historique et conformité"
+    }
+  ]
+}

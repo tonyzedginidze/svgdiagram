@@ -1,0 +1,35 @@
+{
+  "title": "Enterprise revenue growth drivers (illustrative)",
+  "subtext": "Five compounding levers ordered from primary expansion engine to emerging add-on revenue",
+  "hub": {
+    "title": "Growth Engine",
+    "description": "Five levers prioritized by strategic reach"
+  },
+  "stages": [
+    {
+      "title": "Enterprise Expansion",
+      "description": "Multi-year seat expansion and platform upsells across strategic accounts.",
+      "icon": "tabler:building-skyscraper"
+    },
+    {
+      "title": "Self-Serve Conversion",
+      "description": "Product-led trials converting active teams directly into paid workspaces.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Partner Co-Selling",
+      "description": "Cloud marketplace deals and systems-integrator referral pipelines.",
+      "icon": "tabler:heart-handshake"
+    },
+    {
+      "title": "Customer Retention",
+      "description": "Proactive adoption playbooks protecting net dollar retention at renewal.",
+      "icon": "tabler:trophy"
+    },
+    {
+      "title": "Data Monetization",
+      "description": "Usage-billed API tiers and benchmark analytics add-ons for power users.",
+      "icon": "tabler:database"
+    }
+  ]
+}

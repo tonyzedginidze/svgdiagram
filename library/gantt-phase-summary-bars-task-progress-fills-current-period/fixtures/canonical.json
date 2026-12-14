@@ -1,0 +1,19 @@
+{
+  "title": "Warehouse system migration plan",
+  "subtext": "Fictional project · status at the end of week 5",
+  "itemLabel": "Phase and task",
+  "valueLabel": "Complete",
+  "periods": ["Wk 1", "Wk 2", "Wk 3", "Wk 4", "Wk 5", "Wk 6", "Wk 7", "Wk 8", "Wk 9", "Wk 10"],
+  "tasks": [
+    { "group": "Prepare", "label": "Map current processes", "start": "Wk 1", "end": "Wk 2", "value": 100 },
+    { "group": "Prepare", "label": "Clean stock records", "start": "Wk 1", "end": "Wk 4", "value": 100 },
+    { "group": "Prepare", "label": "Agree cutover date", "start": "Wk 3", "end": "Wk 3", "value": 100 },
+    { "group": "Build", "label": "Configure locations", "start": "Wk 3", "end": "Wk 6", "value": 70 },
+    { "group": "Build", "label": "Connect carrier labels", "start": "Wk 4", "end": "Wk 7", "value": 40 },
+    { "group": "Build", "label": "Scanner rollout", "start": "Wk 5", "end": "Wk 8", "value": 15 },
+    { "group": "Go live", "label": "Train shift leads", "start": "Wk 7", "end": "Wk 8", "value": 0 },
+    { "group": "Go live", "label": "Cutover weekend", "start": "Wk 9", "end": "Wk 9", "value": 0 },
+    { "group": "Go live", "label": "Hypercare support", "start": "Wk 9", "end": "Wk 10", "value": 0 }
+  ],
+  "highlight": { "position": "Wk 5", "label": "Now" }
+}

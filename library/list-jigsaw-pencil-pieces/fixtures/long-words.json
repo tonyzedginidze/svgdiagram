@@ -1,0 +1,36 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "parts": [
+    {
+      "title": "Problemzusammenfassung",
+      "description": "Problemzusammenfassung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:alert-circle"
+    },
+    {
+      "title": "Forschungszieldefinition",
+      "description": "Forschungszieldefinition und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Stichprobenauswahl",
+      "description": "Stichprobenauswahl und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:flask"
+    },
+    {
+      "title": "Haushaltsmittelplanung",
+      "description": "Haushaltsmittelplanung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:coin"
+    },
+    {
+      "title": "Wirksamkeitsüberprüfung",
+      "description": "Wirksamkeitsüberprüfung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Kooperationsvereinbarung",
+      "description": "Kooperationsvereinbarung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:alert-circle"
+    }
+  ]
+}

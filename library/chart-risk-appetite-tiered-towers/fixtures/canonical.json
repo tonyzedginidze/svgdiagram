@@ -1,0 +1,14 @@
+{
+  "title": "Risk appetite against current exposure",
+  "subtext": "Illustrative limits by risk category, potential annual loss",
+  "exposureLabel": "Potential annual loss",
+  "prefix": "$",
+  "suffix": "M",
+  "risks": [
+    { "label": "Credit", "appetite": 40, "tolerance": 60, "capacity": 90, "exposure": 34 },
+    { "label": "Market", "appetite": 25, "tolerance": 40, "capacity": 60, "exposure": 46 },
+    { "label": "Operational", "appetite": 15, "tolerance": 25, "capacity": 40, "exposure": 21 },
+    { "label": "Liquidity", "appetite": 30, "tolerance": 45, "capacity": 70, "exposure": 28 },
+    { "label": "Cyber", "appetite": 10, "tolerance": 18, "capacity": 30, "exposure": 27 }
+  ]
+}

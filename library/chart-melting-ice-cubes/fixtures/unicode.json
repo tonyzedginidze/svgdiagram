@@ -1,0 +1,30 @@
+{
+  "title": "Legacy licence revenue is a melting ice cube à Zürich",
+  "subtext": "Illustrative on-premise licence revenue per fiscal year à Łódź",
+  "periods": [
+    {
+      "label": "İzmir",
+      "value": 48
+    },
+    {
+      "label": "Québec",
+      "value": 41
+    },
+    {
+      "label": "Genève",
+      "value": 32
+    },
+    {
+      "label": "Liège",
+      "value": 22
+    },
+    {
+      "label": "Malmö",
+      "value": 13
+    }
+  ],
+  "valueLabel": "Licence revenue à Bogotá",
+  "lostLabel": "Revenue lost à Kraków",
+  "prefix": "€",
+  "suffix": "millón"
+}

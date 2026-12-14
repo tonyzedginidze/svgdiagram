@@ -1,0 +1,36 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "observations": [
+    {
+      "label": "Zeitverlauf",
+      "value": 1.4
+    },
+    {
+      "label": "Grenzwert",
+      "value": 2.1
+    },
+    {
+      "label": "Kapazität",
+      "value": 1.2
+    },
+    {
+      "label": "Messpunkt",
+      "value": 1.8
+    },
+    {
+      "label": "Sollwert",
+      "value": 2.4
+    },
+    {
+      "label": "Abstand",
+      "value": 0.9
+    }
+  ],
+  "target": 12,
+  "targetLabel": "Vermögensaufstellung",
+  "valueLabel": "Vertrags-Verlängerung",
+  "remainingLabel": "Kostenträgerrechnung",
+  "prefix": "$",
+  "suffix": "M"
+}

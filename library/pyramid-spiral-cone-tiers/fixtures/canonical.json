@@ -1,0 +1,10 @@
+{
+  "title": "From mission to quarterly focus",
+  "subtext": "Read upward · each tier narrows what the company works on",
+  "levels": [
+    { "title": "Company mission", "description": "Why we exist and whom we serve over the long run" },
+    { "title": "Three-year strategy", "description": "Where we compete and the bets that set us apart" },
+    { "title": "Annual objectives", "description": "Measurable outcomes each team commits to this year" },
+    { "title": "Quarterly priorities", "description": "The few initiatives that get first call on people" }
+  ]
+}

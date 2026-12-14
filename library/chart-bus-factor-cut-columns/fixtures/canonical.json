@@ -1,0 +1,14 @@
+{
+  "title": "Who holds the knowledge in the checkout platform",
+  "subtext": "Share of merged changes per module, last six months",
+  "majorityLabel": "Bus factor",
+  "categories": ["Payments API", "Checkout UI", "Fraud rules", "Search index", "Notifications"],
+  "series": [
+    { "id": "AR", "name": "Ana Ruiz", "values": [148, 0, 41, 0, 52] },
+    { "id": "BO", "name": "Ben Okafor", "values": [46, 88, 0, 31, 30] },
+    { "id": "CW", "name": "Chen Wei", "values": [27, 0, 162, 25, 0] },
+    { "id": "DP", "name": "Dana Park", "values": [19, 79, 0, 46, 86] },
+    { "id": "EN", "name": "Eli Novak", "values": [0, 52, 0, 50, 41] },
+    { "id": "FA", "name": "Femi Adeyemi", "values": [0, 38, 26, 48, 0] }
+  ]
+}

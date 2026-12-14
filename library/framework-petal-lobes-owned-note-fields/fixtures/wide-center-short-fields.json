@@ -1,0 +1,22 @@
+{
+  "title": "Contributions that make one useful service",
+  "center": "Organisationsentwicklung",
+  "groups": [
+    {
+      "name": "Care",
+      "description": "A"
+    },
+    {
+      "name": "Help",
+      "description": "B"
+    },
+    {
+      "name": "Use",
+      "description": "C"
+    },
+    {
+      "name": "Learn",
+      "description": "D"
+    }
+  ]
+}

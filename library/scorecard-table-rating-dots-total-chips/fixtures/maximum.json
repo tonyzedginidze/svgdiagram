@@ -1,0 +1,103 @@
+{
+  "title": "CRM evaluation by the revenue operations team for the new sales region in Europe",
+  "subtext": "Scores from one to five, agreed in the steering group after three weeks of hands-on trials with eight account executives",
+  "scoreMax": 5,
+  "criteria": [
+    "Ease of everyday use",
+    "Reports & dashboards",
+    "Integration coverage",
+    "Support and training",
+    "Value for our budget"
+  ],
+  "candidates": [
+    {
+      "name": "HubSpot Sales Hub Enterprise",
+      "description": "Marketing team already uses it daily",
+      "scores": [
+        5,
+        4,
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "name": "Microsoft Dynamics 365 Sales",
+      "description": "Fits our existing Microsoft contract",
+      "scores": [
+        3,
+        4,
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "Salesforce Pro Suite edition",
+      "description": "Current tool, renewal due in October",
+      "scores": [
+        3,
+        5,
+        5,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "Zoho CRM Enterprise with Zia",
+      "description": "Lowest licence cost on the shortlist",
+      "scores": [
+        4,
+        3,
+        3,
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Pipedrive Enterprise edition",
+      "description": "Loved by reps in the pilot in Madrid",
+      "scores": [
+        5,
+        3,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Freshsales Pro and Freddy AI",
+      "description": "Bundles phone, chat, and email tools",
+      "scores": [
+        4,
+        3,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "Close CRM Enterprise edition",
+      "description": "Built-in dialer for outbound calling",
+      "scores": [
+        4,
+        2,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "monday sales CRM, Enterprise",
+      "description": "Same boards our project managers use",
+      "scores": [
+        4,
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  ],
+  "candidateLabel": "Shortlisted CRM tool"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "framework-hexagonal-interlock-triad",
+  "title": "Framework · hexagonal interlock triad · 3D chamber bevels · curved callouts",
+  "description": "Three 120-degree rotationally symmetric hexagonal C-blocks interlock around a central negative-space chamber with sculpted 3D inner bevel walls, centered icon medallions, and curved leader-linked callout cards.",
+  "usageNote": "Presenting three mutually supporting pillars, strategic options, or core capabilities that interlock around one shared foundation without implying sequence or numeric weighting. Fixed three-part schematic structure; not for variable counts, quantitative shares, or set-intersection Venn logic.",
+  "categories": [
+    "framework",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "framework-hexagonal-interlock-triad.jsx",
+  "publication": {
+    "runId": "20261129T194705900Z-336ce752b897",
+    "reviewId": "20261129T200346852Z-a134bfea7675",
+    "draftSha256": "28318b6f7ab096a34f843fcb118d80a239185585f4f8b40fb8d9d7bc86cd1189",
+    "fontId": "inter"
+  }
+}

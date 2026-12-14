@@ -1,0 +1,89 @@
+{
+  "title": "Order platform service calls",
+  "nodes": [
+    {
+      "id": "gateway",
+      "label": "API gateway",
+      "description": "Public entry point",
+      "icon": "tabler:api"
+    },
+    {
+      "id": "orders",
+      "label": "Orders service",
+      "description": "Places and tracks orders",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "id": "payments",
+      "label": "Payments service",
+      "description": "Charges and refunds",
+      "icon": "tabler:credit-card"
+    },
+    {
+      "id": "inventory",
+      "label": "Inventory service",
+      "description": "Stock reservations",
+      "icon": "tabler:packages"
+    },
+    {
+      "id": "notify",
+      "label": "Notifications",
+      "description": "Email and push",
+      "icon": "tabler:bell"
+    },
+    {
+      "id": "kafka",
+      "label": "Event bus",
+      "description": "Order events",
+      "icon": "thesvg-color:apache-kafka-light"
+    },
+    {
+      "id": "db",
+      "label": "Orders database",
+      "description": "Order records",
+      "icon": "thesvg-color:postgresql"
+    }
+  ],
+  "edges": [
+    {
+      "from": "gateway",
+      "to": "orders",
+      "label": "REST"
+    },
+    {
+      "from": "orders",
+      "to": "payments",
+      "label": "gRPC"
+    },
+    {
+      "from": "orders",
+      "to": "inventory",
+      "label": "gRPC"
+    },
+    {
+      "from": "payments",
+      "to": "orders",
+      "label": "events"
+    },
+    {
+      "from": "orders",
+      "to": "db",
+      "label": "SQL"
+    },
+    {
+      "from": "payments",
+      "to": "kafka",
+      "label": "events"
+    },
+    {
+      "from": "kafka",
+      "to": "notify",
+      "label": "events"
+    },
+    {
+      "from": "inventory",
+      "to": "kafka",
+      "label": "events"
+    }
+  ]
+}

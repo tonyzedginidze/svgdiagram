@@ -1,0 +1,80 @@
+{
+  "title": "Quarterly revenue by region",
+  "subtext": "Illustrative quarterly figures, in thousands of US dollars",
+  "columns": [
+    {
+      "label": "Region",
+      "kind": "text"
+    },
+    {
+      "label": "Q1",
+      "kind": "number"
+    },
+    {
+      "label": "Q2",
+      "kind": "number"
+    },
+    {
+      "label": "Q3",
+      "kind": "number"
+    },
+    {
+      "label": "Q4",
+      "kind": "number"
+    }
+  ],
+  "rows": [
+    {
+      "values": [
+        "North America",
+        "$4,820",
+        "$5,130",
+        "$5,460",
+        "$6,010"
+      ]
+    },
+    {
+      "values": [
+        "Europe",
+        "$3,640",
+        "$3,780",
+        "$3,950",
+        "$4,310"
+      ]
+    },
+    {
+      "values": [
+        "Asia Pacific",
+        "$2,910",
+        "$3,240",
+        "$3,580",
+        "$3,920"
+      ]
+    },
+    {
+      "values": [
+        "Latin America",
+        "$1,120",
+        "$1,230",
+        "$1,310",
+        "$1,470"
+      ]
+    },
+    {
+      "values": [
+        "Middle East and Africa",
+        "$840",
+        "$910",
+        "$990",
+        "$1,080"
+      ]
+    }
+  ],
+  "footer": [
+    "Total",
+    "$13,330",
+    "$14,290",
+    "$15,290",
+    "$16,790"
+  ]
+}

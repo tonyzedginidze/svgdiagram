@@ -1,0 +1,40 @@
+{
+  "title": "Integrations around the Northwind commerce platform, from core services to tools",
+  "subtext": "Six sources feed a shared customer data platform, giving downstream teams one record to work from with the service team.",
+  "hub": {
+    "label": "Customer billing API",
+    "icon": "tabler:database"
+  },
+  "satellites": [
+    {
+      "title": "Identity access controls",
+      "description": "The web shop and both marketplaces share one catalog, one price list, and live stock data.",
+      "icon": "tabler:fingerprint"
+    },
+    {
+      "title": "Core technology platform",
+      "description": "Points, tiers, and personal offers follow each member across the app, the web, and stores.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Documented platform APIs",
+      "description": "Routing rules tag the product and language, then assign the ticket to a local support team",
+      "icon": "tabler:bolt"
+    },
+    {
+      "title": "Daily marketing segments",
+      "description": "Orders from any channel ship from the closest shop, and returns are accepted at any store.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "Product growth lifecycle",
+      "description": "Deals that passed the security and legal reviews and were signed by the procurement leads.",
+      "icon": "tabler:send"
+    },
+    {
+      "title": "Forecast renewal revenue",
+      "description": "Leads that match the ideal customer profile and opened two campaign emails within a month.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

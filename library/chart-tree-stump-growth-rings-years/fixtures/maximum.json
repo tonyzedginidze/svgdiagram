@@ -1,0 +1,60 @@
+{
+  "title": "Year-by-year customer growth across the regions in the annual sales records",
+  "subtext": "Each ring records customer wins for one year, and selected callouts describe significant events from the sales records.",
+  "rings": [
+    {
+      "year": "2013",
+      "value": 80
+    },
+    {
+      "year": "2014",
+      "value": 100
+    },
+    {
+      "year": "2015",
+      "value": 120,
+      "description": "Opened the first European sales office"
+    },
+    {
+      "year": "2016",
+      "value": 140
+    },
+    {
+      "year": "2017",
+      "value": 80
+    },
+    {
+      "year": "2018",
+      "value": 100,
+      "description": "Pandemic froze most new purchasing"
+    },
+    {
+      "year": "2019",
+      "value": 120
+    },
+    {
+      "year": "2020",
+      "value": 140
+    },
+    {
+      "year": "2021",
+      "value": 80,
+      "description": "Buyers cut software budgets"
+    },
+    {
+      "year": "2022",
+      "value": 100
+    },
+    {
+      "year": "2023",
+      "value": 120
+    },
+    {
+      "year": "2024",
+      "value": 140,
+      "description": "The final sales office expanded its coverage"
+    }
+  ],
+  "valueLabel": "New customers implementation",
+  "suffix": "new accounts"
+}

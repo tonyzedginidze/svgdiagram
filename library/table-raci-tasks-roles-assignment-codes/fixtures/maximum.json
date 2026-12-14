@@ -1,0 +1,209 @@
+{
+  "title": "Responsibilities for the global HR platform rollout across all of our work sites",
+  "subtext": "Illustrative programme plan with one accountable owner per deliverable; regional teams confirm assignments every quarter",
+  "itemLabel": "Rollout deliverables",
+  "roles": [
+    {
+      "name": "Executive programme lead",
+      "icon": "tabler:crown"
+    },
+    {
+      "name": "Project delivery manager",
+      "icon": "tabler:clipboard-list"
+    },
+    {
+      "name": "Cloud platform engineers",
+      "icon": "tabler:code"
+    },
+    {
+      "name": "Data protection officers",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "name": "Finance business partner",
+      "icon": "tabler:coin"
+    },
+    {
+      "name": "Vendor delivery managers",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Business unit HR leaders",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "name": "Works council and unions",
+      "icon": "tabler:users"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Business case and funding approval in Q1",
+      "group": "Discovery and governance",
+      "assignments": [
+        "A",
+        "R",
+        "C",
+        "C",
+        "R",
+        "I",
+        "C",
+        "-"
+      ]
+    },
+    {
+      "title": "Vendor contract and data privacy annexes",
+      "group": "Discovery and governance",
+      "assignments": [
+        "I",
+        "A",
+        "C",
+        "R",
+        "R",
+        "C",
+        "-",
+        "-"
+      ]
+    },
+    {
+      "title": "Target architecture and identity mapping",
+      "group": "Discovery and governance",
+      "assignments": [
+        "I",
+        "C",
+        "RA",
+        "R",
+        "-",
+        "C",
+        "-",
+        "-"
+      ]
+    },
+    {
+      "title": "Data migration from the legacy platforms",
+      "group": "Design, build, integrate",
+      "assignments": [
+        "I",
+        "A",
+        "R",
+        "C",
+        "-",
+        "R",
+        "I",
+        "-"
+      ]
+    },
+    {
+      "title": "Integrations with payroll and HR systems",
+      "group": "Design, build, integrate",
+      "assignments": [
+        "-",
+        "C",
+        "RA",
+        "C",
+        "I",
+        "R",
+        "-",
+        "-"
+      ]
+    },
+    {
+      "title": "Security reviews and penetration testing",
+      "group": "Design, build, integrate",
+      "assignments": [
+        "I",
+        "I",
+        "R",
+        "RA",
+        "-",
+        "C",
+        "-",
+        "-"
+      ]
+    },
+    {
+      "title": "Training plan for managers and new staff",
+      "group": "Pilot with three regions",
+      "assignments": [
+        "I",
+        "A",
+        "-",
+        "-",
+        "I",
+        "R",
+        "R",
+        "C"
+      ]
+    },
+    {
+      "title": "Pilot cohort selection for three regions",
+      "group": "Pilot with three regions",
+      "assignments": [
+        "C",
+        "R",
+        "-",
+        "-",
+        "-",
+        "I",
+        "A",
+        "C"
+      ]
+    },
+    {
+      "title": "Pilot feedback reviews and a fix backlog",
+      "group": "Pilot with three regions",
+      "assignments": [
+        "I",
+        "A",
+        "R",
+        "C",
+        "-",
+        "R",
+        "C",
+        "C"
+      ]
+    },
+    {
+      "title": "Regional cutover plans and go-live check",
+      "group": "Go live and steady state",
+      "assignments": [
+        "A",
+        "R",
+        "R",
+        "C",
+        "I",
+        "R",
+        "C",
+        "I"
+      ]
+    },
+    {
+      "title": "Service desk runbooks and ticket routing",
+      "group": "Go live and steady state",
+      "assignments": [
+        "-",
+        "C",
+        "R",
+        "I",
+        "-",
+        "R",
+        "A",
+        "-"
+      ]
+    },
+    {
+      "title": "Hypercare reporting and benefits reviews",
+      "group": "Go live and steady state",
+      "assignments": [
+        "A",
+        "R",
+        "I",
+        "I",
+        "R",
+        "C",
+        "R",
+        "I"
+      ]
+    }
+  ]
+}

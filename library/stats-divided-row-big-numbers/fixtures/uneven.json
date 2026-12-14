@@ -1,0 +1,19 @@
+{
+  "title": "Supplied launch results",
+  "metrics": [
+    {
+      "value": "#1",
+      "title": "Product ranking"
+    },
+    {
+      "value": "4.9 / 5",
+      "title": "Customer rating",
+      "description": "Reported by verified customers during the launch period"
+    },
+    {
+      "value": "−12%",
+      "title": "Support wait change",
+      "description": "Compared with the prior month"
+    }
+  ]
+}

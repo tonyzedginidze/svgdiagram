@@ -1,0 +1,38 @@
+{
+  "title": "Map the work with the team. Review the requirements before choosing a direction.",
+  "subtext": "Review the shared context before choosing a direction. Document the practical requirements using the available evidence.",
+  "steps": [
+    {
+      "title": "Review the customer work",
+      "description": "Review the customer requirements using the available evidence."
+    },
+    {
+      "title": "Review the service needs",
+      "description": "Review the practical requirements before choosing a direction."
+    },
+    {
+      "title": "Review the service plans",
+      "description": "Review the practical constraints using the available evidence."
+    },
+    {
+      "title": "Review the proposed work",
+      "description": "Review the practical assumptions using the available evidence."
+    },
+    {
+      "title": "Review the local context",
+      "description": "Review the proposed requirements using the available evidence."
+    },
+    {
+      "title": "Review the local options",
+      "description": "Review the delivery requirements using the available evidence."
+    },
+    {
+      "title": "Review the local choices",
+      "description": "Review the available requirements before choosing a direction."
+    },
+    {
+      "title": "Review the local process",
+      "description": "Review the available constraints using the available evidence."
+    }
+  ]
+}

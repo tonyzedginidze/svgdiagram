@@ -1,0 +1,31 @@
+{
+  "title": "Payments platform release history",
+  "subtext": "Major releases of the checkout and billing platform",
+  "entries": [
+    {
+      "title": "Checkout v1",
+      "description": "Hosted card checkout for the web store, with 3-D Secure and saved cards.",
+      "date": "Mar 2024"
+    },
+    {
+      "title": "Subscriptions",
+      "description": "Recurring plans, trials, and prorated upgrades for the SaaS catalog.",
+      "date": "Aug 2024"
+    },
+    {
+      "title": "Local payment methods",
+      "description": "iDEAL, Bancontact, and SEPA Direct Debit for customers in the EU.",
+      "date": "Jan 2025"
+    },
+    {
+      "title": "Usage-based billing",
+      "description": "Metered API usage invoiced monthly from the events pipeline.",
+      "date": "Jun 2025"
+    },
+    {
+      "title": "Checkout v2",
+      "description": "One-page checkout with wallets first and address autocomplete.",
+      "date": "Feb 2026"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "people-compensation-band-architecture",
+  "title": "Compensation · grade ranges and incumbent pay",
+  "description": "Build a salary-range staircase across job grades and place every incumbent at their observed salary. A midpoint notch and out-of-band markers reveal where pay policy and actual pay diverge.",
+  "usageNote": "Supply grades in policy order with band minimum, midpoint and maximum. Supply salaries on the same full-time annual currency basis; each anonymous observation belongs to one grade.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "people-compensation-band-architecture.jsx",
+  "publication": {
+    "runId": "20261127T225235369Z-cf3f377fabf0",
+    "reviewId": "20261127T231926912Z-3011135e7d7d",
+    "draftSha256": "0ba10478070faf005c873f8a181d4cc6a2de588acb2348e748e0e7e263ef3da8",
+    "fontId": "inter"
+  }
+}

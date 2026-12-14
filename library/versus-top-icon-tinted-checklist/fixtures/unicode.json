@@ -1,0 +1,34 @@
+{
+  "title": "Café Zürich oder Crème de São Paulo: Kaffeeröstung im Vergleich",
+  "subtext": "Qualität, Säure und Röstgrad – von Łódź bis Ærøskøbing verkostet.",
+  "sides": [
+    {
+      "name": "Café Zürich",
+      "icon": "tabler:coffee",
+      "traits": [
+        "Hellröstung",
+        "Fruchtig & frisch",
+        "Säurebetont"
+      ],
+      "points": [
+        "Äthiopische Bohnen mit Noten von Jasmin, Zitrusschale und Pfirsich.",
+        "Schonend geröstet bei Dvořák & Søn in Brno, kleine Chargen à 12 kg.",
+        "Empfohlen für Filterkaffee, Chemex und Aeropress – nicht für Espresso."
+      ]
+    },
+    {
+      "name": "Crème de São Paulo",
+      "icon": "tabler:cup",
+      "traits": [
+        "Dunkelröstung",
+        "Schokoladig",
+        "Vollmundig"
+      ],
+      "points": [
+        "Brasilianische Bohnen mit Kakao, gerösteten Nüssen und Karamell.",
+        "Ideal für Espresso, Cappuccino und Café crème mit dichter Crema.",
+        "Geringe Säure, kräftiger Körper – beliebt von Kraków bis İzmir."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "quadrants": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

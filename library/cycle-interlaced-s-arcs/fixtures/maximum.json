@@ -1,0 +1,46 @@
+{
+  "title": "How successive delivery stages turn customer feedback into measured improvements",
+  "subtext": "A practical model of the path from customer evidence to the next delivery plan, repeated as the team checks all outcomes",
+  "stages": [
+    {
+      "title": "Initial Market Discovery",
+      "description": "The regional team checks the current reports before deciding on the next release",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Customer needs and scale",
+      "description": "The local team records any errors and assigns a named person to resolve each one",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Product concept delivery",
+      "description": "Review the revised plan with the delivery managers before the next sprint starts",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Phased workflow delivery",
+      "description": "The local team monitors the latest results and reports each change with the team",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Release timetable review",
+      "description": "Keep the local team informed of changes while reviewing current reports each day",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Customer onboarding work",
+      "description": "The local team agrees on a new plan after discussing the latest reports together",
+      "icon": "tabler:package"
+    },
+    {
+      "title": "Quarterly measurement QA",
+      "description": "Give each local team the latest results and decide who should resolve each issue",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Feedback action planning",
+      "description": "Compare the latest results with the plan and decide what the team should do next",
+      "icon": "tabler:repeat"
+    }
+  ]
+}

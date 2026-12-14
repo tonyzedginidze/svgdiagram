@@ -1,0 +1,12 @@
+{
+  "title": "Paid subscribers at year end",
+  "subtext": "Consumer plan, 2021 to 2025",
+  "suffix": "k",
+  "bars": [
+    { "label": "2021", "value": 120 },
+    { "label": "2022", "value": 185 },
+    { "label": "2023", "value": 260 },
+    { "label": "2024", "value": 345 },
+    { "label": "2025", "value": 450 }
+  ]
+}

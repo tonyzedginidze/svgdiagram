@@ -1,0 +1,11 @@
+{
+  "title": "Étagère d’atelier à Zürich",
+  "subtext": "Exemple fictif · le plateau d’étalonnage dépasse l’espace marqué",
+  "unit": "décimètre",
+  "cabinetDepth": 7,
+  "drawerDepth": 6,
+  "drawerWidth": 4,
+  "drawerHeight": 1,
+  "drawerTravel": 5,
+  "aisleClearance": 4
+}

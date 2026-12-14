@@ -1,0 +1,41 @@
+{
+  "title": "Illustrative values with full decimal precision",
+  "subtext": "Fictional reporting averages; each supplied value retains its own precision",
+  "better": "higher",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "bars": [
+    {
+      "label": "Jan",
+      "value": 5.185185138518518
+    },
+    {
+      "label": "Feb",
+      "value": 2.222222202222222
+    },
+    {
+      "label": "Mar",
+      "value": -1.481481468148148
+    },
+    {
+      "label": "Apr",
+      "value": -3.333333303333333
+    },
+    {
+      "label": "May",
+      "value": 0.9876543120987654
+    },
+    {
+      "label": "Jun",
+      "value": 4.320987615432099
+    },
+    {
+      "label": "Jul",
+      "value": -0.6172839450617283
+    },
+    {
+      "label": "Aug",
+      "value": 2.592592569259259
+    }
+  ]
+}

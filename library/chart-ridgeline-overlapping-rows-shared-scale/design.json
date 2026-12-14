@@ -1,0 +1,16 @@
+{
+  "id": "chart-ridgeline-overlapping-rows-shared-scale",
+  "title": "Ridgeline · overlapping smooth area rows · stepped baselines · shared value scale · peak captions",
+  "description": "Five to seven series drawn as smooth filled areas, each rising from its own baseline, with the baselines stepped down the page over one shared category axis of six to twelve ordered periods. Every row uses one value scale, drawn as a ruler beside the back row, and is tall enough to overlap the row behind it; each row is named beside its baseline with its highest amount and the period that reaches it.",
+  "usageNote": "Suits comparing when several series peak and how the peak shifts from one to the next: seasonal demand per product line, hourly visits per weekday, support load per region by month, energy use per building by hour, sign-ups per campaign by week. Needs one nonnegative amount per series and period in one unit. It shows shape and timing, and front rows hide parts of the rows behind: use small-multiple panels or a table when every amount must be read, a stacked area when the series add up to a total, and a line chart for two or three series.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-ridgeline-overlapping-rows-shared-scale.jsx",
+  "publication": {
+    "runId": "20261114T191935766Z-647266e9f8ae",
+    "reviewId": "20261114T193424880Z-bad24c023ed2",
+    "draftSha256": "0153fe5b50d88d863fa12eb11bbf0b264d50ecedc3f62fd08475ef070440d43c",
+    "fontId": "inter"
+  }
+}

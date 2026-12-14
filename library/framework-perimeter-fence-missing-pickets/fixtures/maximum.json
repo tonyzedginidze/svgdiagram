@@ -1,0 +1,47 @@
+{
+  "title": "Security control coverage against the annual baseline, across eight domains",
+  "subtext": "Every fence segment marks the required controls for one domain. Gaps show checks still open in the 2026 baseline review.",
+  "sections": [
+    {
+      "label": "Identity and credentials",
+      "plannedCount": 16,
+      "actualCount": 16
+    },
+    {
+      "label": "Internal network access",
+      "plannedCount": 16,
+      "actualCount": 15
+    },
+    {
+      "label": "Employee endpoint policy",
+      "plannedCount": 16,
+      "actualCount": 12
+    },
+    {
+      "label": "Data retention and keys",
+      "plannedCount": 16,
+      "actualCount": 16
+    },
+    {
+      "label": "Event logging and alerts",
+      "plannedCount": 16,
+      "actualCount": 8
+    },
+    {
+      "label": "Incident response drills",
+      "plannedCount": 16,
+      "actualCount": 7
+    },
+    {
+      "label": "Supplier access controls",
+      "plannedCount": 16,
+      "actualCount": 10
+    },
+    {
+      "label": "Backup and restore tests",
+      "plannedCount": 16,
+      "actualCount": 9
+    }
+  ],
+  "valueLabel": "Baseline control checks"
+}

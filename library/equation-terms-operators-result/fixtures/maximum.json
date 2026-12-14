@@ -1,0 +1,36 @@
+{
+  "title": "Tracking the available library copies from opening through to the end of the day",
+  "subtext": "An illustrative book balance using copies throughout, with returned and purchased books added and borrowed books removed",
+  "terms": [
+    {
+      "label": "Available opening copies",
+      "icon": "tabler:books",
+      "description": "Library copies available as the doors first open"
+    },
+    {
+      "label": "Copies returned by users",
+      "icon": "tabler:book",
+      "description": "Borrowed copies checked back in during this day"
+    },
+    {
+      "label": "Copies purchased for use",
+      "icon": "tabler:shopping-cart",
+      "description": "Purchased copies made available during this day"
+    },
+    {
+      "label": "Copies borrowed by users",
+      "icon": "tabler:book-upload",
+      "description": "Library copies checked out over this working day"
+    }
+  ],
+  "operators": [
+    "plus",
+    "plus",
+    "minus"
+  ],
+  "result": {
+    "label": "Available closing copies",
+    "icon": "tabler:books",
+    "description": "Library copies still available at closing today"
+  }
+}

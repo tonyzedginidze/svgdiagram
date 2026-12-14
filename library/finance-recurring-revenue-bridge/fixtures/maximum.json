@@ -1,0 +1,38 @@
+{
+  "title": "Recurring revenue closes higher after positive and negative movements reconcile.",
+  "subtext": "Illustrative bridge across seven movements. Opening and closing amounts use the same recurring revenue measure and unit.",
+  "unit": "US dollars (USD)",
+  "beforeLabel": "Opening revenue baseline",
+  "afterLabel": "Closing revenue baseline",
+  "start": 1000000000,
+  "rows": [
+    {
+      "label": "New subscriptions in Germany",
+      "delta": 400000000
+    },
+    {
+      "label": "Account upgrades in Portugal",
+      "delta": 152000000
+    },
+    {
+      "label": "Expansion in enterprise tier",
+      "delta": 230000000
+    },
+    {
+      "label": "Regional customer downgrades",
+      "delta": -180000000
+    },
+    {
+      "label": "Expired licensing agreements",
+      "delta": -95000000
+    },
+    {
+      "label": "Partner-channel reactivation",
+      "delta": 24000000
+    },
+    {
+      "label": "Recurring revenue correction",
+      "delta": 0
+    }
+  ]
+}

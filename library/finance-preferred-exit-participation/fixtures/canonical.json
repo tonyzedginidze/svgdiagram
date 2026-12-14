@@ -1,0 +1,9 @@
+{
+  "title": "When does the preferred investor convert?",
+  "subtext": "Illustrative single-class exit waterfall · net proceeds in USD millions",
+  "unit": "$M",
+  "preference": 10,
+  "ownershipPercent": 25,
+  "maximum": 75,
+  "value": 55
+}

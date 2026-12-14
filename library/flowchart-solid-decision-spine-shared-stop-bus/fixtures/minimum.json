@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "A",
+      "kind": "decision",
+      "title": "A"
+    },
+    {
+      "id": "B",
+      "kind": "decision",
+      "title": "B"
+    },
+    {
+      "id": "C",
+      "kind": "decision",
+      "title": "C"
+    },
+    {
+      "id": "D",
+      "kind": "complete",
+      "title": "D"
+    },
+    {
+      "id": "E",
+      "kind": "halt",
+      "title": "E"
+    }
+  ],
+  "edges": [
+    {
+      "from": "A",
+      "to": "B",
+      "label": "Y"
+    },
+    {
+      "from": "A",
+      "to": "E",
+      "label": "N"
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "label": "Y"
+    },
+    {
+      "from": "B",
+      "to": "E",
+      "label": "N"
+    },
+    {
+      "from": "C",
+      "to": "D",
+      "label": "Y"
+    },
+    {
+      "from": "C",
+      "to": "E",
+      "label": "N"
+    }
+  ]
+}

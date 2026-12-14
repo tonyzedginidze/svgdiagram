@@ -1,0 +1,29 @@
+{
+  "title": "Sample input and output flows for a shared data preparation and delivery process",
+  "subtext": "Illustrative operating cycle with a common period and average inventory, receivable and payable durations in whole days.",
+  "hub": {
+    "icon": "tabler:refresh"
+  },
+  "stages": [
+    {
+      "icon": "tabler:bulb",
+      "title": "Checkout redesign plan",
+      "description": "Store transactions and hold a regional read replica for recovery and reporting before going live"
+    },
+    {
+      "icon": "tabler:settings",
+      "title": "Named owner and review",
+      "description": "Route public traffic through the regional cache, TLS edge and application firewall in production"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "title": "Backups and validation",
+      "description": "Provide task scheduling, network isolation, telemetry and hardware redundancy at the next review"
+    },
+    {
+      "icon": "tabler:target",
+      "title": "Give a clear next step",
+      "description": "Show a short example next to the older process the product replaces throughout the current cycle"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Quarterly review of sprint capacity by workstream in the latest reporting period",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "capacityLabel": "Sprint capacity improvements",
+  "unit": "One story point schedule",
+  "parts": [
+    {
+      "label": "Feature delivery results",
+      "plannedCount": 60,
+      "actualCount": 48
+    },
+    {
+      "label": "Debt reduction inventory",
+      "plannedCount": 36,
+      "actualCount": 55
+    },
+    {
+      "label": "Annual bug fixes results",
+      "plannedCount": 24,
+      "actualCount": 24
+    },
+    {
+      "label": "Unscheduled work results",
+      "plannedCount": 16,
+      "actualCount": 0
+    },
+    {
+      "label": "Infrastructure inventory",
+      "plannedCount": 8,
+      "actualCount": 16
+    }
+  ]
+}

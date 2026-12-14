@@ -1,0 +1,193 @@
+{
+  "title": "Checkout platform trust zones on Google Cloud, from shoppers to backups",
+  "subtext": "Every crossing between zones names the control that guards the traffic on its way to payment data and cold storage.",
+  "groups": [
+    {
+      "name": "Customers & API partners",
+      "description": "Browsers, apps, and partners"
+    },
+    {
+      "name": "Edge and perimeter zone",
+      "description": "Cloud Armor with ingress"
+    },
+    {
+      "name": "Application services",
+      "description": "Namespace checkout workloads"
+    },
+    {
+      "name": "Regulated payment data",
+      "description": "Cardholder data environment"
+    },
+    {
+      "name": "Offline backup vault",
+      "description": "Air-gapped nightly copies"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "shopper-web-and-mobile-1",
+      "label": "Shoppers on web and apps",
+      "description": "Orders from storefronts",
+      "icon": "tabler:device-mobile",
+      "group": "Customers & API partners"
+    },
+    {
+      "id": "partner-marketplace-api1",
+      "label": "Partner marketplace APIs",
+      "description": "Amazon, Zalando, and Otto.de",
+      "icon": "tabler:building-store",
+      "group": "Customers & API partners"
+    },
+    {
+      "id": "cloud-armor-edge-gateway",
+      "label": "Cloud Armor edge gateway",
+      "description": "Bot rules plus rate limiting",
+      "icon": "thesvg-color:googlecloud",
+      "group": "Edge and perimeter zone"
+    },
+    {
+      "id": "google-load-balancer-001",
+      "label": "Global L7 load balancers",
+      "description": "HTTPS with managed certs",
+      "icon": "tabler:arrows-split",
+      "group": "Edge and perimeter zone"
+    },
+    {
+      "id": "api-gateway-for-partner1",
+      "label": "API gateway for partners",
+      "description": "Keys plus quotas per partner",
+      "icon": "tabler:key",
+      "group": "Edge and perimeter zone"
+    },
+    {
+      "id": "checkout-api-service-001",
+      "label": "Checkout API service pod",
+      "description": "Runs Node.js in replicas",
+      "icon": "thesvg-color:nodedotjs",
+      "group": "Application services"
+    },
+    {
+      "id": "pricing-rules-engine-001",
+      "label": "Pricing and promo engine",
+      "description": "Go service with rule caching",
+      "icon": "thesvg-color:go-light",
+      "group": "Application services"
+    },
+    {
+      "id": "order-events-worker-0001",
+      "label": "Order events worker pool",
+      "description": "Consumes orders from queue",
+      "icon": "tabler:server-cog",
+      "group": "Application services"
+    },
+    {
+      "id": "fraud-scoring-model-0001",
+      "label": "Fraud risk scoring model",
+      "description": "Python model served via gRPC",
+      "icon": "thesvg-color:python",
+      "group": "Application services"
+    },
+    {
+      "id": "cloud-sql-postgres-00001",
+      "label": "Cloud SQL for PostgreSQL",
+      "description": "Orders, carts, refund ledger",
+      "icon": "thesvg-color:postgresql",
+      "group": "Regulated payment data"
+    },
+    {
+      "id": "memorystore-redis-cache1",
+      "label": "Memorystore Redis caches",
+      "description": "Carts and session tokens",
+      "icon": "thesvg-color:redis",
+      "group": "Regulated payment data"
+    },
+    {
+      "id": "bigquery-order-analytic1",
+      "label": "BigQuery order analytics",
+      "description": "Daily revenue reports for BI",
+      "icon": "thesvg-color:googlecloud",
+      "group": "Regulated payment data"
+    },
+    {
+      "id": "aws-s3-backup-archive-01",
+      "label": "AWS S3 cold backup vault",
+      "description": "Encrypted nightly DB backups",
+      "icon": "thesvg-color:aws",
+      "group": "Offline backup vault"
+    },
+    {
+      "id": "snowflake-partner-share1",
+      "label": "Snowflake partner shares",
+      "description": "Daily sales feeds for brands",
+      "icon": "thesvg-color:snowflake",
+      "group": "Offline backup vault"
+    }
+  ],
+  "edges": [
+    {
+      "from": "shopper-web-and-mobile-1",
+      "to": "cloud-armor-edge-gateway",
+      "label": "Cloud Armor WAF"
+    },
+    {
+      "from": "cloud-armor-edge-gateway",
+      "to": "google-load-balancer-001"
+    },
+    {
+      "from": "partner-marketplace-api1",
+      "to": "api-gateway-for-partner1",
+      "label": "API key"
+    },
+    {
+      "from": "google-load-balancer-001",
+      "to": "checkout-api-service-001",
+      "label": "Firewall rule"
+    },
+    {
+      "from": "api-gateway-for-partner1",
+      "to": "checkout-api-service-001",
+      "label": "mTLS"
+    },
+    {
+      "from": "checkout-api-service-001",
+      "to": "pricing-rules-engine-001"
+    },
+    {
+      "from": "pricing-rules-engine-001",
+      "to": "order-events-worker-0001"
+    },
+    {
+      "from": "order-events-worker-0001",
+      "to": "fraud-scoring-model-0001"
+    },
+    {
+      "from": "checkout-api-service-001",
+      "to": "cloud-sql-postgres-00001",
+      "label": "mTLS"
+    },
+    {
+      "from": "checkout-api-service-001",
+      "to": "memorystore-redis-cache1",
+      "label": "Private link"
+    },
+    {
+      "from": "checkout-api-service-001",
+      "to": "bigquery-order-analytic1",
+      "label": "IAM and VPN"
+    },
+    {
+      "from": "fraud-scoring-model-0001",
+      "to": "cloud-sql-postgres-00001"
+    },
+    {
+      "from": "cloud-sql-postgres-00001",
+      "to": "aws-s3-backup-archive-01",
+      "label": "Encrypted export"
+    },
+    {
+      "from": "bigquery-order-analytic1",
+      "to": "snowflake-partner-share1",
+      "label": "Signed share"
+    }
+  ]
+}

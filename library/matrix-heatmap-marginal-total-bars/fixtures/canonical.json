@@ -1,0 +1,102 @@
+{
+  "title": "Quarterly revenue by product line and region",
+  "subtext": "Illustrative Q3 bookings in thousands of dollars",
+  "rowAxis": "Product line",
+  "columnAxis": "Region",
+  "prefix": "$",
+  "suffix": "k",
+  "rows": [
+    "Core platform",
+    "Analytics",
+    "Integrations",
+    "Support plans"
+  ],
+  "columns": [
+    "N. America",
+    "Europe",
+    "APAC",
+    "LATAM"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 420
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 310
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 180
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "value": 60
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 260
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 190
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "value": 140
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "value": 35
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "value": 150
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "value": 120
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "value": 95
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "value": 20
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "value": 90
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "value": 85
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "value": 40
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "value": 15
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "framework-bowling-alley-segment-pins",
+  "title": "Framework · bowling alley · turned pins in a triangle on a projected lane · head pin the beachhead · won pins fallen, targeted tilting, later standing · knock-on arcs",
+  "description": "A projected bowling lane with gutters and a ball rolling toward a triangle of three to ten turned pins. The head pin is the first segment, the beachhead; the rest fill the rows behind it in order. Each pin's posture shows its state: won pins lie knocked down, targeted pins lean, later pins stand. Supplied knock-on links run as arcs across the lane from one pin to another, and every pin leads to its name and state.",
+  "usageNote": "Use for Moore's bowling alley strategy and any plan that wins one foothold and uses it to take the next: market segments from a beachhead, land-and-expand across departments of one customer, a regional or country rollout, a product line extended to adjacent uses. Pin positions show order only, never size, value or distance; arcs only the supplied knock-on links. Not for quantities, timelines with dates, or more than ten segments.",
+  "categories": [
+    "framework",
+    "process"
+  ],
+  "sourceFile": "framework-bowling-alley-segment-pins.jsx",
+  "publication": {
+    "runId": "20261210T204332173Z-fe8be2888993",
+    "reviewId": "20261210T204729612Z-4e85cb6e3550",
+    "draftSha256": "a2727bccd75ad72e4f7398db8fee52acff7861002712f919a28cefd7d2be6d58",
+    "fontId": "inter"
+  }
+}

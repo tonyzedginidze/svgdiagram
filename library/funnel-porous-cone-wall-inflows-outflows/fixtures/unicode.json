@@ -1,0 +1,57 @@
+{
+  "title": "Open innovation pipeline à Liège",
+  "subtext": "R&D projects by stage, illustrative 2026 portfolio à São Paulo",
+  "unit": "projets",
+  "stages": [
+    {
+      "title": "Idea pool à Montréal",
+      "count": 120
+    },
+    {
+      "title": "Concept à Zürich",
+      "count": 94
+    },
+    {
+      "title": "Prototype à Łódź",
+      "count": 76
+    },
+    {
+      "title": "Market pilot à İzmir",
+      "count": 60
+    }
+  ],
+  "inflows": [
+    {
+      "stage": "Idea pool à Montréal",
+      "label": "Wrocław",
+      "count": 18
+    },
+    {
+      "stage": "Concept à Zürich",
+      "label": "São Paulo",
+      "count": 12
+    },
+    {
+      "stage": "Prototype à Łódź",
+      "label": "Córdoba",
+      "count": 6
+    }
+  ],
+  "outflows": [
+    {
+      "stage": "Idea pool à Montréal",
+      "label": "Nîmes",
+      "count": 44
+    },
+    {
+      "stage": "Concept à Zürich",
+      "label": "Licensed out à Kraków",
+      "count": 30
+    },
+    {
+      "stage": "Prototype à Łódź",
+      "label": "Spun off à Tromsø",
+      "count": 22
+    }
+  ]
+}

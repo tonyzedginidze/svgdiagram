@@ -1,0 +1,13 @@
+{
+  "title": "Where closed deals landed against forecast",
+  "subtext": "Illustrative: 44 deals closed in Q3, by closed value versus forecast value",
+  "label": "Value vs forecast",
+  "unit": "%",
+  "countLabel": "deals",
+  "start": -40,
+  "binWidth": 10,
+  "target": 0,
+  "targetLabel": "On forecast",
+  "markValue": 1,
+  "counts": [1, 3, 7, 12, 10, 6, 3, 2]
+}

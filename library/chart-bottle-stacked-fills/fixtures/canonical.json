@@ -1,0 +1,13 @@
+{
+  "title": "FY2026 revenue mix by region",
+  "subtext": "Recognized revenue by product line",
+  "unit": "USD millions",
+  "maximum": 100,
+  "categories": ["North America", "Europe", "Asia Pacific", "Latin America"],
+  "series": [
+    { "name": "Subscriptions", "values": [42, 30, 22, 12] },
+    { "name": "Services", "values": [18, 16, 20, 8] },
+    { "name": "Hardware", "values": [12, 14, 9, 5] },
+    { "name": "Licensing", "values": [9, 6, 4, 2] }
+  ]
+}

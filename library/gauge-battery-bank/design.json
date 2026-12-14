@@ -1,0 +1,17 @@
+{
+  "id": "gauge-battery-bank",
+  "title": "Gauge · battery bank with exact charge and reserve",
+  "description": "Each battery fills to its reported charge. A shared reserve threshold is marked independently on every casing.",
+  "usageNote": "Use for two to five devices or storage banks with supplied percentages and one shared minimum charge.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "gauge-battery-bank.jsx",
+  "publication": {
+    "runId": "20261127T214527995Z-4a249e56253e",
+    "reviewId": "20261127T221115446Z-527d5ee98e46",
+    "draftSha256": "c5e97e8703eaaf672242a3c468f4006cc1be4bfcc522e418d6998ac7c6a5eace",
+    "fontId": "inter"
+  }
+}

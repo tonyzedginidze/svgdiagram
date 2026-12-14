@@ -1,0 +1,45 @@
+{
+  "title": "Illustrative example",
+  "itemLabel": "Project workstreams",
+  "valueLabel": "Completed",
+  "periods": [
+    "Preimplement",
+    "Installation",
+    "Verification",
+    "Commissioned"
+  ],
+  "tasks": [
+    {
+      "group": "Telecommunications",
+      "label": "Electromechanical inspection",
+      "start": "Preimplement",
+      "end": "Preimplement",
+      "value": 100
+    },
+    {
+      "group": "Telecommunications",
+      "label": "Configuration-management",
+      "start": "Preimplement",
+      "end": "Installation",
+      "value": 80
+    },
+    {
+      "group": "Documentation",
+      "label": "Interdepartmental review",
+      "start": "Installation",
+      "end": "Verification",
+      "value": 50
+    },
+    {
+      "group": "Documentation",
+      "label": "Authentication certification",
+      "start": "Verification",
+      "end": "Commissioned",
+      "value": 0
+    }
+  ],
+  "highlight": {
+    "position": "Verification",
+    "label": "In progress"
+  }
+}

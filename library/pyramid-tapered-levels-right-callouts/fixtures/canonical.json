@@ -1,0 +1,26 @@
+{
+  "title": "Maslow's hierarchy of needs",
+  "subtext": "A conventional depiction of the model, with basic needs at the base and personal growth at the apex",
+  "levels": [
+    {
+      "title": "Physiological",
+      "description": "Food, water, warmth, and sleep keep the body running."
+    },
+    {
+      "title": "Safety",
+      "description": "Stable work, health, and a secure home remove daily threats."
+    },
+    {
+      "title": "Belonging",
+      "description": "Friends, family, and teams give a sense of connection."
+    },
+    {
+      "title": "Esteem",
+      "description": "Respect, recognition, and achievement build confidence."
+    },
+    {
+      "title": "Self-actualization",
+      "description": "Reaching full potential through creativity and growth."
+    }
+  ]
+}

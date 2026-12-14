@@ -1,0 +1,16 @@
+{
+  "id": "pyramid-inverted-curved-solid-tiers-owned-captions",
+  "title": "Pyramid · inverted curved solid tiers · owned captions",
+  "description": "Three to four curved front bands form one inverted cone with a shared elliptical cap and a pointed finish. Upright titles and descriptions belong inside their exact tier.",
+  "usageNote": "Broad-to-specific explanations, editorial hierarchies and narrowing priorities. Source order is top to bottom; widths and depths are schematic rather than quantities or conversion rates.",
+  "categories": [
+    "pyramid"
+  ],
+  "sourceFile": "pyramid-inverted-curved-solid-tiers-owned-captions.jsx",
+  "publication": {
+    "runId": "20261101T122113103Z-5b742489140f",
+    "reviewId": "20261101T122646119Z-bf299a7dbba4",
+    "draftSha256": "336bdee9aefd9bf72d1bf9366cf2860e315cc1c3fc72c8e8fe98db7ad32a326d",
+    "fontId": "inter"
+  }
+}

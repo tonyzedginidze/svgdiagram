@@ -1,0 +1,41 @@
+{
+  "title": "Illustrative measurements with supplied dividers",
+  "xAxis": {
+    "label": "Duration",
+    "unit": "minutes"
+  },
+  "yAxis": {
+    "label": "Weekly volume",
+    "unit": "enquiries"
+  },
+  "xSplit": 10,
+  "ySplit": 500,
+  "quadrants": [
+    "Short, high volume",
+    "Long, high volume",
+    "Short, low volume",
+    "Long, low volume"
+  ],
+  "nodes": [
+    {
+      "label": "Central",
+      "x": 8,
+      "y": 800
+    },
+    {
+      "label": "Riverside",
+      "x": 15,
+      "y": 700
+    },
+    {
+      "label": "Station",
+      "x": 5,
+      "y": 200
+    },
+    {
+      "label": "Hilltop",
+      "x": 20,
+      "y": 300
+    }
+  ]
+}

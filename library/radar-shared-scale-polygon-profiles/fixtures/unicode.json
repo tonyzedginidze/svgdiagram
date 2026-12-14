@@ -1,0 +1,28 @@
+{
+  "title": "Profils illustratifs",
+  "categories": [
+    "Création",
+    "Évaluation",
+    "Déploiement"
+  ],
+  "scoreMax": 10,
+  "series": [
+    {
+      "name": "Zürich",
+      "values": [
+        5,
+        8,
+        3
+      ]
+    },
+    {
+      "name": "Łódź",
+      "values": [
+        8,
+        3,
+        6
+      ]
+    }
+  ],
+  "subtext": "Données fictives; conserver les libellés, valeurs et règles fournis"
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Product portfolio repositioning, 2026 to 2029",
+  "subtext": "Illustrative plan for a fictional software company",
+  "xAxis": {
+    "label": "Customer value",
+    "unit": "index"
+  },
+  "yAxis": {
+    "label": "Operating margin",
+    "unit": "%"
+  },
+  "xSplit": 5,
+  "ySplit": 10,
+  "quadrants": [
+    "Harvest",
+    "Core winners",
+    "Fix or exit",
+    "Invest to monetize"
+  ],
+  "currentLabel": "2026 position",
+  "nodes": [
+    {
+      "label": "Atlas Payroll",
+      "x": 3,
+      "y": 22
+    },
+    {
+      "label": "Beacon CRM",
+      "x": 7,
+      "y": 2
+    },
+    {
+      "label": "Cobalt Analytics",
+      "x": 5.5,
+      "y": -4
+    },
+    {
+      "label": "Drift Mobile",
+      "x": 1.5,
+      "y": -6
+    },
+    {
+      "label": "Ember Billing",
+      "x": 8.5,
+      "y": 19
+    },
+    {
+      "label": "Fable Forms",
+      "x": 2.5,
+      "y": 5
+    }
+  ]
+}

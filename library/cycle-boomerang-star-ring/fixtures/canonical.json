@@ -1,0 +1,35 @@
+{
+  "title": "Customer value flywheel",
+  "subtext": "Illustrative five-stage recurring loop turning onboarding momentum into net expansion",
+  "hub": {
+    "title": "Net retention",
+    "description": "Core growth loop"
+  },
+  "stages": [
+    {
+      "title": "Rapid onboarding",
+      "description": "Deliver first measurable workflow outcome within fourteen days",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Guided adoption",
+      "description": "Activate key user cohorts with contextual templates and clinics",
+      "icon": "tabler:trophy"
+    },
+    {
+      "title": "Usage telemetry",
+      "description": "Surface health scores, feature depth, and early churn signals",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Executive review",
+      "description": "Quantify business ROI and align next-quarter expansion goals",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Account expansion",
+      "description": "Unlock new teams, tiers, and advocacy referrals automatically",
+      "icon": "tabler:target"
+    }
+  ]
+}

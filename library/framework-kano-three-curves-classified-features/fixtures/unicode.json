@@ -1,0 +1,24 @@
+{
+  "title": "Cafés de quartier à Łódź et İzmir : attentes des clients",
+  "subtext": "Classement illustratif d'après des entretiens réalisés en été",
+  "features": [
+    { "label": "Propreté des tables", "kind": "must-be" },
+    { "label": "Paiement sécurisé", "kind": "must-be" },
+    { "label": "Café servi bien chaud", "kind": "must-be" },
+    { "label": "Rapidité du service", "kind": "performance" },
+    { "label": "Choix de pâtisseries", "kind": "performance" },
+    { "label": "Prix du café crème", "kind": "performance" },
+    { "label": "Dégustation offerte", "kind": "attractive" },
+    { "label": "Spécialités d'İzmir", "kind": "attractive" },
+    { "label": "Pierogi de Łódź", "kind": "attractive" },
+    { "label": "Décor des serviettes", "kind": "indifferent" }
+  ],
+  "xAxis": { "label": "Degré de réalisation", "low": "Non réalisé", "high": "Entièrement réalisé" },
+  "yAxis": { "label": "Satisfaction éprouvée", "low": "Très déçu", "high": "Enchanté" },
+  "kinds": [
+    { "kind": "must-be", "name": "Élément de base", "description": "Attendu ; son absence déçoit" },
+    { "kind": "performance", "name": "Critère linéaire", "description": "Plus c'est réussi, plus on est ravi" },
+    { "kind": "attractive", "name": "Élément d'attrait", "description": "Inattendu ; sa présence enchante" },
+    { "kind": "indifferent", "name": "Élément indifférent", "description": "N'a aucun effet perçu" }
+  ]
+}

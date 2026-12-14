@@ -1,0 +1,9 @@
+{
+  "title": "Internationalization-localization-pipeline",
+  "subtext": "packages/authentication-authorization-middleware",
+  "steps": [
+    { "title": "Pseudopseudohypoparathyroidism", "description": "Pneumonoultramicroscopicsilicovolcanoconiosis-antidisestablishmentarianism-floccinaucinihilipilification", "icon": "tabler:flag" },
+    { "title": "Antidisestablishmentarianism", "description": "https://example.com/very/long/path/without/any/spaces/at/all/and/then/some/more/segments", "icon": "tabler:rocket" },
+    { "title": "Floccinaucinihilipilification", "description": "Hippopotomonstrosesquippedaliophobia", "icon": "tabler:chart-line" }
+  ]
+}

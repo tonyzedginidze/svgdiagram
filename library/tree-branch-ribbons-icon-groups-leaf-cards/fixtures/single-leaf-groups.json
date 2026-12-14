@@ -1,0 +1,50 @@
+{
+  "title": "What a healthy weekly routine includes",
+  "subtext": "Illustrative family routine · one example per area",
+  "subjectLabel": "Routine",
+  "subject": {
+    "title": "A balanced family week",
+    "description": "Simple habits everyone can keep",
+    "icon": "tabler:home-heart"
+  },
+  "groups": [
+    {
+      "id": "move",
+      "name": "Move together",
+      "description": "Activity the whole family enjoys",
+      "icon": "tabler:bike"
+    },
+    {
+      "id": "eat",
+      "name": "Eat well",
+      "description": "Shared meals planned ahead",
+      "icon": "tabler:salad"
+    },
+    {
+      "id": "rest",
+      "name": "Rest properly",
+      "description": "Calm evenings before school days",
+      "icon": "tabler:moon"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ride",
+      "group": "move",
+      "title": "Sunday bike ride",
+      "description": "One hour along the river path"
+    },
+    {
+      "id": "plan",
+      "group": "eat",
+      "title": "Weekly meal plan",
+      "description": "Pick five dinners on Saturday"
+    },
+    {
+      "id": "screens",
+      "group": "rest",
+      "title": "Screen-free hour",
+      "description": "Reading or games before bed"
+    }
+  ]
+}

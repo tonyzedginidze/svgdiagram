@@ -1,0 +1,20 @@
+{
+  "title": "Notion as our team wiki",
+  "subject": {
+    "name": "Notion",
+    "icon": "thesvg-color:notion",
+    "description": "Replacing Confluence for docs, specs, and meeting notes."
+  },
+  "prosLabel": "Pros",
+  "consLabel": "Cons",
+  "pros": [
+    "Docs, databases, and wikis live in one flexible workspace.",
+    "Templates make specs and meeting notes consistent.",
+    "Fast, pleasant editor that people actually use."
+  ],
+  "cons": [
+    "Search gets slow and noisy in large workspaces.",
+    "Permissions are coarse compared with Confluence.",
+    "Offline mode is limited on desktop and mobile."
+  ]
+}

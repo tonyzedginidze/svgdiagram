@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "E",
+      "description": "F",
+      "icon": "tabler:database"
+    }
+  ]
+}

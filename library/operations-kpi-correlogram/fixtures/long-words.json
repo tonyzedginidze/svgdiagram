@@ -1,0 +1,73 @@
+{
+  "title": "Zusammenhang zwischen Bestandslücke und Fertigung",
+  "subtext": "Fiktive Originalwerte auf getrennten Messskalen",
+  "metrics": [
+    {
+      "label": "Lagerbestandslücke"
+    },
+    {
+      "label": "Fertigungsmenge"
+    },
+    {
+      "label": "Versanddurchsatz"
+    }
+  ],
+  "periods": [
+    {
+      "label": "Planungswoche 1"
+    },
+    {
+      "label": "Planungswoche 2"
+    },
+    {
+      "label": "Planungswoche 3"
+    }
+  ],
+  "observations": [
+    {
+      "metric": "Lagerbestandslücke",
+      "period": "Planungswoche 1",
+      "value": 0
+    },
+    {
+      "metric": "Lagerbestandslücke",
+      "period": "Planungswoche 2",
+      "value": 2
+    },
+    {
+      "metric": "Lagerbestandslücke",
+      "period": "Planungswoche 3",
+      "value": 4
+    },
+    {
+      "metric": "Fertigungsmenge",
+      "period": "Planungswoche 1",
+      "value": 10
+    },
+    {
+      "metric": "Fertigungsmenge",
+      "period": "Planungswoche 2",
+      "value": 0
+    },
+    {
+      "metric": "Fertigungsmenge",
+      "period": "Planungswoche 3",
+      "value": 10
+    },
+    {
+      "metric": "Versanddurchsatz",
+      "period": "Planungswoche 1",
+      "value": 8
+    },
+    {
+      "metric": "Versanddurchsatz",
+      "period": "Planungswoche 2",
+      "value": 10
+    },
+    {
+      "metric": "Versanddurchsatz",
+      "period": "Planungswoche 3",
+      "value": 12
+    }
+  ]
+}

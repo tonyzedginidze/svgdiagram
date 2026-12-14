@@ -1,0 +1,32 @@
+{
+  "title": "Total retail turnover rose by one million euros in each of six consecutive years",
+  "subtext": "Illustrative observed revenue in millions of euros, measured on a strictly comparable basis over six consecutive periods",
+  "prefix": "EUR",
+  "suffix": "millions",
+  "bars": [
+    {
+      "label": "Fiscal year 2020",
+      "value": 101
+    },
+    {
+      "label": "Fiscal year 2021",
+      "value": 102
+    },
+    {
+      "label": "Fiscal year 2022",
+      "value": 103
+    },
+    {
+      "label": "Fiscal year 2023",
+      "value": 104
+    },
+    {
+      "label": "Fiscal year 2024",
+      "value": 105
+    },
+    {
+      "label": "Fiscal year 2025",
+      "value": 106
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "The inverted pyramid of news writing",
+  "subtext": "Readers get the most important facts first",
+  "levels": [
+    {
+      "title": "Lede",
+      "description": "Who, what, when, where, and why in the first sentence or two."
+    },
+    {
+      "title": "Key details",
+      "description": "Quotes, evidence, and facts that support the lede."
+    },
+    {
+      "title": "Background",
+      "description": "Context and history that help readers understand the story."
+    },
+    {
+      "title": "Extras",
+      "description": "Related links and minor details editors can cut first."
+    }
+  ]
+}

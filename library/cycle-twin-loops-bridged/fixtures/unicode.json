@@ -1,0 +1,52 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "loops": [
+    {
+      "name": "Zürich",
+      "icon": "tabler:bulb"
+    },
+    {
+      "name": "Łódź",
+      "icon": "tabler:rocket"
+    }
+  ],
+  "stages": [
+    {
+      "loop": "Zürich",
+      "label": "Zürich"
+    },
+    {
+      "loop": "Zürich",
+      "label": "Łódź"
+    },
+    {
+      "loop": "Zürich",
+      "label": "İzmir"
+    },
+    {
+      "loop": "Łódź",
+      "label": "Malmö"
+    },
+    {
+      "loop": "Łódź",
+      "label": "Genève"
+    },
+    {
+      "loop": "Łódź",
+      "label": "Tromsø"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Zürich",
+      "to": "Łódź",
+      "label": "Zürich"
+    },
+    {
+      "from": "Łódź",
+      "to": "Zürich",
+      "label": "Łódź"
+    }
+  ]
+}

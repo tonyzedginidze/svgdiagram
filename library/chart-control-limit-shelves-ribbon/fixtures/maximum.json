@@ -1,0 +1,129 @@
+{
+  "title": "Operational review of process variation by sample in the latest reporting period",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "observations": [
+    {
+      "label": "D-01",
+      "value": 100000000
+    },
+    {
+      "label": "D-02",
+      "value": 1000000000
+    },
+    {
+      "label": "D-03",
+      "value": -41614684
+    },
+    {
+      "label": "D-04",
+      "value": -1000000000
+    },
+    {
+      "label": "D-05",
+      "value": -65364362
+    },
+    {
+      "label": "D-06",
+      "value": 28366219
+    },
+    {
+      "label": "D-07",
+      "value": 96017029
+    },
+    {
+      "label": "D-08",
+      "value": 75390225
+    },
+    {
+      "label": "D-09",
+      "value": -14550003
+    },
+    {
+      "label": "D-10",
+      "value": -91113026
+    },
+    {
+      "label": "D-11",
+      "value": -83907153
+    },
+    {
+      "label": "D-12",
+      "value": 442570
+    },
+    {
+      "label": "D-13",
+      "value": 84385396
+    },
+    {
+      "label": "D-14",
+      "value": 90744678
+    },
+    {
+      "label": "D-15",
+      "value": 13673722
+    },
+    {
+      "label": "D-16",
+      "value": -75968791
+    },
+    {
+      "label": "D-17",
+      "value": -95765948
+    },
+    {
+      "label": "D-18",
+      "value": -27516334
+    },
+    {
+      "label": "D-19",
+      "value": 66031671
+    },
+    {
+      "label": "D-20",
+      "value": 98870462
+    },
+    {
+      "label": "D-21",
+      "value": 40808206
+    },
+    {
+      "label": "D-22",
+      "value": -54772926
+    },
+    {
+      "label": "D-23",
+      "value": -99996083
+    },
+    {
+      "label": "D-24",
+      "value": -53283302
+    },
+    {
+      "label": "D-25",
+      "value": 42417901
+    },
+    {
+      "label": "D-26",
+      "value": 99120281
+    },
+    {
+      "label": "D-27",
+      "value": 64691932
+    },
+    {
+      "label": "D-28",
+      "value": -29213881
+    },
+    {
+      "label": "D-29",
+      "value": -96260587
+    },
+    {
+      "label": "D-30",
+      "value": -74805753
+    }
+  ],
+  "periodLabel": "Annual sample number results",
+  "valueLabel": "Sensor deviation development",
+  "unit": "Microseconds"
+}

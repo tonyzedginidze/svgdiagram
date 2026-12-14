@@ -1,0 +1,49 @@
+{
+  "totalLabel": "A",
+  "groups": [
+    {
+      "name": "A",
+      "description": "B"
+    },
+    {
+      "name": "B",
+      "description": "C"
+    },
+    {
+      "name": "C",
+      "description": "D"
+    }
+  ],
+  "segments": [
+    {
+      "group": "A",
+      "label": "A",
+      "value": 1
+    },
+    {
+      "group": "A",
+      "label": "B",
+      "value": 1
+    },
+    {
+      "group": "B",
+      "label": "C",
+      "value": 1
+    },
+    {
+      "group": "B",
+      "label": "D",
+      "value": 1
+    },
+    {
+      "group": "C",
+      "label": "E",
+      "value": 1
+    },
+    {
+      "group": "C",
+      "label": "F",
+      "value": 1
+    }
+  ]
+}

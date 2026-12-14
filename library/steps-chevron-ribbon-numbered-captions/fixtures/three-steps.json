@@ -1,0 +1,17 @@
+{
+  "title": "How payouts work",
+  "steps": [
+    {
+      "title": "Customer pays",
+      "description": "The card is charged at checkout and the funds are held."
+    },
+    {
+      "title": "Funds settle",
+      "description": "The payment clears and moves to your available balance."
+    },
+    {
+      "title": "Payout lands",
+      "description": "The balance is sent to your bank account on your schedule."
+    }
+  ]
+}

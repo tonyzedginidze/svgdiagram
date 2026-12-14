@@ -1,0 +1,20 @@
+{
+  "observations": [
+    {
+      "label": "A",
+      "value": 1
+    },
+    {
+      "label": "B",
+      "value": 1
+    },
+    {
+      "label": "C",
+      "value": 1
+    }
+  ],
+  "target": 3,
+  "targetLabel": "D",
+  "valueLabel": "E",
+  "remainingLabel": "F"
+}

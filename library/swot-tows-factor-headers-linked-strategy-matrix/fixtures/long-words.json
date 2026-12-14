@@ -1,0 +1,56 @@
+{
+  "title": "Datenschutzfolgenabschätzung informs Beschaffungsstrategien",
+  "subtext": "Fiktives Beratungsunternehmen: vorgeschlagene Maßnahmen für Barrierefreiheitsanforderungen",
+  "factors": [
+    {
+      "id": "Kompetenzen",
+      "group": "strengths",
+      "label": "Barrierefreiheitsanforderungen sicher prüfen"
+    },
+    {
+      "id": "Kapazitäten",
+      "group": "weaknesses",
+      "label": "Beschaffungskapazitätsplanung bleibt begrenzt"
+    },
+    {
+      "id": "Nachfrage",
+      "group": "opportunities",
+      "label": "Datenschutzfolgenabschätzung wird angefragt"
+    },
+    {
+      "id": "Wettbewerber",
+      "group": "threats",
+      "label": "Informationssicherheitsmanagementsysteme konkurrieren"
+    }
+  ],
+  "strategies": [
+    {
+      "from": "Kompetenzen",
+      "to": "Nachfrage",
+      "description": "Datenschutzfolgenabschätzung mit Barrierefreiheitsanforderungen im Beratungsangebot verbinden."
+    },
+    {
+      "from": "Kapazitäten",
+      "to": "Wettbewerber",
+      "description": "Informationssicherheitsmanagementsysteme durch Kooperationsvereinbarungen gemeinsam entwickeln."
+    }
+  ],
+  "groups": [
+    {
+      "group": "strengths",
+      "label": "Fachkompetenzen"
+    },
+    {
+      "group": "weaknesses",
+      "label": "Kapazitätsgrenzen"
+    },
+    {
+      "group": "opportunities",
+      "label": "Beschaffungschancen"
+    },
+    {
+      "group": "threats",
+      "label": "Wettbewerbsdruck"
+    }
+  ]
+}

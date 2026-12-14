@@ -1,0 +1,30 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "letters": [
+    {
+      "title": "Politique à Lyon",
+      "description": "Équipe de Zürich : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "title": "Economie à Liège",
+      "description": "Dépôt à Łódź : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "title": "Société à Québec",
+      "description": "Relève à İzmir : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "title": "Technique à Łódź",
+      "description": "Entrepôt à Malmö : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "title": "Légalité à İzmir",
+      "description": "Agence à Québec : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "title": "Ecologie à Malmö",
+      "description": "Clôture à Genève : vérifié auprès de l’équipe chargée du dossier"
+    }
+  ]
+}

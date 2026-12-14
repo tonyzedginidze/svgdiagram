@@ -1,0 +1,100 @@
+{
+  "title": "What still holds up our release process à Liège",
+  "subtext": "Safeguards per layer after this year's budget cuts à São Paulo",
+  "layers": [
+    {
+      "label": "Infrastructure à Zürich"
+    },
+    {
+      "label": "Code quality à Łódź"
+    },
+    {
+      "label": "Testing à İzmir"
+    },
+    {
+      "label": "Release à Québec"
+    },
+    {
+      "label": "Operations à Liège"
+    }
+  ],
+  "blocks": [
+    {
+      "label": "Zürich",
+      "layer": "Infrastructure à Zürich",
+      "kind": "kept"
+    },
+    {
+      "label": "Łódź",
+      "layer": "Infrastructure à Zürich",
+      "kind": "kept"
+    },
+    {
+      "label": "İzmir",
+      "layer": "Infrastructure à Zürich",
+      "kind": "removed"
+    },
+    {
+      "label": "Peer review à Québec",
+      "layer": "Code quality à Łódź",
+      "kind": "kept"
+    },
+    {
+      "label": "Liège",
+      "layer": "Code quality à Łódź",
+      "kind": "kept"
+    },
+    {
+      "label": "Malmö",
+      "layer": "Code quality à Łódź",
+      "kind": "kept"
+    },
+    {
+      "label": "Genève",
+      "layer": "Testing à İzmir",
+      "kind": "removed"
+    },
+    {
+      "label": "Nîmes",
+      "layer": "Testing à İzmir",
+      "kind": "kept"
+    },
+    {
+      "label": "Device lab à Kraków",
+      "layer": "Testing à İzmir",
+      "kind": "atRisk"
+    },
+    {
+      "label": "Change board à Tromsø",
+      "layer": "Release à Québec",
+      "kind": "kept"
+    },
+    {
+      "label": "Málaga",
+      "layer": "Release à Québec",
+      "kind": "kept"
+    },
+    {
+      "label": "Besançon",
+      "layer": "Release à Québec",
+      "kind": "removed"
+    },
+    {
+      "label": "Göteborg",
+      "layer": "Operations à Liège",
+      "kind": "atRisk"
+    },
+    {
+      "label": "Runbooks à Düsseldorf",
+      "layer": "Operations à Liège",
+      "kind": "kept"
+    },
+    {
+      "label": "Status page à Wrocław",
+      "layer": "Operations à Liège",
+      "kind": "kept"
+    }
+  ],
+  "removedLabel": "Cut this year à Göteborg",
+  "atRiskLabel": "Under review à Liège"
+}

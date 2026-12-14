@@ -1,0 +1,24 @@
+{
+  "quadrants": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:cpu"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:sparkles"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "title": "D",
+      "description": "E",
+      "icon": "tabler:plug-connected"
+    }
+  ]
+}

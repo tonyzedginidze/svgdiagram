@@ -1,0 +1,28 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "unit": "Prozessoptimierung",
+  "targetLabel": "Testsystem",
+  "metronomes": [
+    {
+      "label": "Arbeitsablaufplanung",
+      "value": 4,
+      "target": 4
+    },
+    {
+      "label": "Verantwortungsübergabe",
+      "value": 2,
+      "target": 4
+    },
+    {
+      "label": "Qualitätssicherung",
+      "value": 9,
+      "target": 8
+    },
+    {
+      "label": "Softwarebereitstellung",
+      "value": 1.5,
+      "target": 2
+    }
+  ]
+}

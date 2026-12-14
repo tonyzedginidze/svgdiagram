@@ -1,0 +1,16 @@
+{
+  "id": "process-opposing-spiral-loops",
+  "title": "Process · concentric opposing spiral bands · paired directional arrows · optional flow notes",
+  "description": "Three to six concentric spiral bands wrap around a numbered core from 01 innermost to 0N outermost. Each band peels off horizontally to the upper-right as a crisp directional arrow with its right-side label, and emerges symmetrically to the lower-left as an opposing arrow with its left-side label, separated by uniform surface seams and exact tangent fillets. Optional summary notes sit in the open upper-left and lower-right bays.",
+  "usageNote": "Use for a three-to-six-layer process with paired opposing flows at every level: forward fulfillment and reverse returns, staged software rollout and rollback guardrails, preventive security layers and active response, or customer expansion and retention workflows. Concentric band widths are equal and schematic; not for measured volumes, durations, timelines, or branching decision trees.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-opposing-spiral-loops.jsx",
+  "publication": {
+    "runId": "20261128T210402935Z-b3d305d4af1c",
+    "reviewId": "20261128T212221926Z-28dfd0f4d27b",
+    "draftSha256": "55e42ae4df3d5731938f481e06267d6789a3d65b5e81222628530bca427679bf",
+    "fontId": "inter"
+  }
+}

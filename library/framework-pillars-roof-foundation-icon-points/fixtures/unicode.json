@@ -1,0 +1,38 @@
+{
+  "title": "Stratégie durable pour Zürich, Łódź et İzmir",
+  "subtext": "Équipes engagées · responsabilité partagée",
+  "roof": {
+    "title": "Un service fiable pour chaque équipe",
+    "description": "Une expérience cohérente relie l’écoute, la qualité et la confiance."
+  },
+  "pillars": [
+    {
+      "title": "Énergie propre",
+      "icon": "tabler:bolt",
+      "points": [
+        "Électricité renouvelable",
+        "Équipements réparables"
+      ]
+    },
+    {
+      "title": "Mobilität",
+      "icon": "tabler:bike",
+      "points": [
+        "Fahrräder in Zürich",
+        "Öffentlicher Verkehr"
+      ]
+    },
+    {
+      "title": "Döngüsel ekonomi",
+      "icon": "tabler:recycle",
+      "points": [
+        "Onarım önce gelir",
+        "Sürdürülebilir tedarik"
+      ]
+    }
+  ],
+  "foundation": {
+    "title": "Transparenz und öffentliche Verantwortung",
+    "description": "Öffentliche Berichte verbinden Zürich, Łódź und İzmir."
+  }
+}

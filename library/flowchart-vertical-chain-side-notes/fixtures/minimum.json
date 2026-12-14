@@ -1,0 +1,20 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "icon": "tabler:map"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:hammer",
+      "note": {
+        "text": "A",
+        "tone": "tip"
+      }
+    },
+    {
+      "title": "C",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

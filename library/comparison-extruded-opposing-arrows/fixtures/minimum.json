@@ -1,0 +1,14 @@
+{
+  "sides": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

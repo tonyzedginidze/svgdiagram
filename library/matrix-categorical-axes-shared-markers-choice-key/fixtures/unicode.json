@@ -1,0 +1,78 @@
+{
+  "title": "Compare the Łódź study options on effort and depth",
+  "subtext": "Illustrative course guide · supplied qualitative choices",
+  "options": [
+    {
+      "id": "krk",
+      "name": "Kraków evening course"
+    },
+    {
+      "id": "zrh",
+      "name": "Zürich summer school"
+    },
+    {
+      "id": "izm",
+      "name": "İzmir online seminar"
+    },
+    {
+      "id": "sao",
+      "name": "São Paulo exchange"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "effort",
+      "name": "Weekly effort",
+      "low": "Light",
+      "high": "Demanding"
+    },
+    {
+      "id": "depth",
+      "name": "Depth of study",
+      "low": "Survey",
+      "high": "Specialist"
+    }
+  ],
+  "nodes": [
+    {
+      "group": "krk",
+      "from": "effort",
+      "kind": "low"
+    },
+    {
+      "group": "krk",
+      "from": "depth",
+      "kind": "balanced"
+    },
+    {
+      "group": "zrh",
+      "from": "effort",
+      "kind": "high"
+    },
+    {
+      "group": "zrh",
+      "from": "depth",
+      "kind": "high"
+    },
+    {
+      "group": "izm",
+      "from": "effort",
+      "kind": "low"
+    },
+    {
+      "group": "izm",
+      "from": "depth",
+      "kind": "balanced"
+    },
+    {
+      "group": "sao",
+      "from": "effort",
+      "kind": "high"
+    },
+    {
+      "group": "sao",
+      "from": "depth",
+      "kind": "low"
+    }
+  ]
+}

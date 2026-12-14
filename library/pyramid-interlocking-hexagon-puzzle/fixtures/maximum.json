@@ -1,0 +1,36 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Six interlocking capabilities from foundational data infrastructure to executive value delivery",
+  "levels": [
+    {
+      "label": "Review results by region",
+      "description": "Compare customer research with the needs that the team identified during discovery during the trial.",
+      "icon": "tabler:award"
+    },
+    {
+      "label": "Review partner readiness",
+      "description": "Identify where clear ownership would help teams complete the work on time against the original plan.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Review decision criteria",
+      "description": "Record the decisions and evidence needed to make the next review productive after the first release.",
+      "icon": "tabler:plug"
+    },
+    {
+      "label": "Track outcomes by region",
+      "description": "Ask delivery teams to share recent examples and explain what made them work after the first release.",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Track the plan by region",
+      "description": "Show which activities contributed to the result and which still need review after the first release.",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "Track milestone evidence",
+      "description": "List the evidence required before the team commits additional resources for the next funding review.",
+      "icon": "tabler:users"
+    }
+  ]
+}

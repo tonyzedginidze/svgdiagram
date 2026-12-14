@@ -1,0 +1,17 @@
+{
+  "id": "org-chart-left-right-elbow-initials-rows",
+  "title": "Org chart · left to right · elbow links · compact initials rows",
+  "description": "A left-to-right reporting tree with measured horizontal avatar rows, up to four level columns, and one shared elbow trunk per sibling group. Named people show initials and unnamed roles use supplied icons; a flat soft graph panel preserves borderless card shapes.",
+  "usageNote": "Use for a reporting hierarchy of three to twenty people over up to four levels, with at most six direct reports each, such as a company down to its team leads or a department down to individual contributors, with or without names. Not for processes, timelines, comparisons, or taxonomies of things.",
+  "categories": [
+    "org-chart",
+    "tree"
+  ],
+  "sourceFile": "org-chart-left-right-elbow-initials-rows.jsx",
+  "publication": {
+    "runId": "20261005T144357173Z-b2aa29873a88",
+    "reviewId": "20261005T184425546Z-22c7b6f18dfe",
+    "draftSha256": "d60f40884dbb5182326d2dffc097f7ac60fa69d0b4de9bdc7c970332ed999604",
+    "fontId": "inter"
+  }
+}

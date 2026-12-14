@@ -1,0 +1,95 @@
+{
+  "title": "Global payments network organization following the merger and team restructuring",
+  "subtext": "The leader has five direct reports. Their teams are listed below, with each person linked only to their supplied manager",
+  "nodes": [
+    {
+      "id": "northwind-employee-00001",
+      "name": "Alexandria Andres Richardson",
+      "role": "Chief Executive and Board Co-Founder"
+    },
+    {
+      "id": "northwind-employee-00002",
+      "parent": "northwind-employee-00001",
+      "name": "Alexandria Gabriel Kowalczyk",
+      "role": "Vice President of Global Engineering"
+    },
+    {
+      "id": "northwind-employee-00003",
+      "parent": "northwind-employee-00002",
+      "name": "Bartholomew Marie Richardson",
+      "role": "Senior Engineer, Checkout Experience"
+    },
+    {
+      "id": "northwind-employee-00004",
+      "parent": "northwind-employee-00002",
+      "name": "Bartholomew Louise Lindqvist",
+      "role": "Senior Engineer, Mobile Payments SDK"
+    },
+    {
+      "id": "northwind-employee-00005",
+      "parent": "northwind-employee-00002",
+      "name": "Bartholomew Gabriel Martinez",
+      "role": "Senior Engineer, Merchant Onboarding"
+    },
+    {
+      "id": "northwind-employee-00006",
+      "parent": "northwind-employee-00002",
+      "name": "Bartholomew Isabel Rodriguez",
+      "role": "Site Reliability Engineer, Databases"
+    },
+    {
+      "id": "northwind-employee-00007",
+      "parent": "northwind-employee-00002",
+      "name": "Bartholomew Daniel Whitfield",
+      "role": "Senior Backend Engineer, Ledger APIs"
+    },
+    {
+      "id": "northwind-employee-00008",
+      "parent": "northwind-employee-00001",
+      "name": "Maximiliano Marie Richardson",
+      "role": "Vice President of Product and Design"
+    },
+    {
+      "id": "northwind-employee-00009",
+      "parent": "northwind-employee-00008",
+      "name": "Maximiliano Louise Lindqvist",
+      "role": "Senior Product Designer, Mobile Apps"
+    },
+    {
+      "id": "northwind-employee-00010",
+      "parent": "northwind-employee-00001",
+      "name": "Maximiliano Gabriel Martinez",
+      "role": "Vice President of Sales and Partners"
+    },
+    {
+      "id": "northwind-employee-00011",
+      "parent": "northwind-employee-00010",
+      "name": "Maximiliano Isabel Rodriguez",
+      "role": "Senior Account Executive, Enterprise"
+    },
+    {
+      "id": "northwind-employee-00012",
+      "parent": "northwind-employee-00001",
+      "name": "Maximiliano Daniel Whitfield",
+      "role": "Vice President of People and Culture"
+    },
+    {
+      "id": "northwind-employee-00013",
+      "parent": "northwind-employee-00012",
+      "name": "Gabriella Gabriel Richardson",
+      "role": "Senior Recruiter, Engineering Hiring"
+    },
+    {
+      "id": "northwind-employee-00014",
+      "parent": "northwind-employee-00001",
+      "name": "Konstantin Olivia Richardson",
+      "role": "Vice President of Finance Operations"
+    },
+    {
+      "id": "northwind-employee-00015",
+      "parent": "northwind-employee-00014",
+      "name": "Konstantin Claire Montgomery",
+      "role": "Senior Financial Analyst, FP&A Group"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "All four teams share 13:00–15:00 UTC",
+  "subtext": "Illustrative coverage plan · offsets supplied for the planned workday",
+  "sites": [
+    {
+      "label": "New York",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "offsetMinutes": -240,
+      "startMinute": 540,
+      "endMinute": 1020
+    },
+    {
+      "label": "London",
+      "latitude": 51.51,
+      "longitude": -0.13,
+      "offsetMinutes": 60,
+      "startMinute": 540,
+      "endMinute": 1020
+    },
+    {
+      "label": "São Paulo",
+      "latitude": -23.55,
+      "longitude": -46.63,
+      "offsetMinutes": -180,
+      "startMinute": 540,
+      "endMinute": 1020
+    },
+    {
+      "label": "Johannesburg",
+      "latitude": -26.2,
+      "longitude": 28.04,
+      "offsetMinutes": 120,
+      "startMinute": 540,
+      "endMinute": 1020
+    }
+  ]
+}

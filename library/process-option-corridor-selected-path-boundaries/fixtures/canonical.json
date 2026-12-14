@@ -1,0 +1,85 @@
+{
+  "title": "Narrow a service-location choice",
+  "flagLabel": "Proposed selection",
+  "footnote": "Corridor height follows supplied available choices; it does not show probability.",
+  "stages": [
+    {
+      "id": "discover",
+      "name": "Consider the region"
+    },
+    {
+      "id": "screen",
+      "name": "Check practical fit"
+    },
+    {
+      "id": "negotiate",
+      "name": "Compare site offers"
+    },
+    {
+      "id": "choose",
+      "name": "Name a preferred site"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "discover0",
+      "stage": "discover",
+      "label": "North district",
+      "flagged": false
+    },
+    {
+      "id": "discover1",
+      "stage": "discover",
+      "label": "City center",
+      "flagged": true
+    },
+    {
+      "id": "discover2",
+      "stage": "discover",
+      "label": "Riverside",
+      "flagged": false
+    },
+    {
+      "id": "discover3",
+      "stage": "discover",
+      "label": "South district",
+      "flagged": false
+    },
+    {
+      "id": "screen0",
+      "stage": "screen",
+      "label": "City center",
+      "flagged": true
+    },
+    {
+      "id": "screen1",
+      "stage": "screen",
+      "label": "Riverside",
+      "flagged": false
+    },
+    {
+      "id": "screen2",
+      "stage": "screen",
+      "label": "South district",
+      "flagged": false
+    },
+    {
+      "id": "negotiate0",
+      "stage": "negotiate",
+      "label": "Central station",
+      "flagged": false
+    },
+    {
+      "id": "negotiate1",
+      "stage": "negotiate",
+      "label": "Market square",
+      "flagged": true
+    },
+    {
+      "id": "choose0",
+      "stage": "choose",
+      "label": "Market square",
+      "flagged": true
+    }
+  ]
+}

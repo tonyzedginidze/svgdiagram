@@ -1,0 +1,14 @@
+{
+  "sides": [
+    {
+      "name": "A",
+      "description": "A",
+      "value": 1
+    },
+    {
+      "name": "B",
+      "description": "B",
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "title": "Supplier segmentation for the 2027 sourcing plan",
+  "subtext": "Fictional example with made-up supplier names",
+  "xAxis": {
+    "label": "Supplier delivery record",
+    "levelNames": [
+      "Often misses SLA",
+      "Mostly meets SLA",
+      "Always meets SLA"
+    ]
+  },
+  "yAxis": {
+    "label": "Strategic importance now",
+    "levelNames": [
+      "Readily replaced",
+      "Costly to switch",
+      "Mission critical"
+    ]
+  },
+  "levelLabel": "Supplier management plan",
+  "levelNames": [
+    "Replace or exit soon",
+    "Review every quarter",
+    "Develop the supplier",
+    "Strategic partnering"
+  ],
+  "cells": [
+    {
+      "column": "Often misses SLA",
+      "row": "Readily replaced",
+      "name": "Replace at next contract",
+      "level": "Replace or exit soon"
+    },
+    {
+      "column": "Mostly meets SLA",
+      "row": "Readily replaced",
+      "name": "Commodity, bid regularly",
+      "level": "Review every quarter"
+    },
+    {
+      "column": "Always meets SLA",
+      "row": "Readily replaced",
+      "name": "Reliable low-risk vendor",
+      "level": "Review every quarter"
+    },
+    {
+      "column": "Often misses SLA",
+      "row": "Costly to switch",
+      "name": "Fix performance or leave",
+      "level": "Replace or exit soon"
+    },
+    {
+      "column": "Mostly meets SLA",
+      "row": "Costly to switch",
+      "name": "Keep and tighten the SLA",
+      "level": "Review every quarter"
+    },
+    {
+      "column": "Always meets SLA",
+      "row": "Costly to switch",
+      "name": "Extend the contract term",
+      "level": "Develop the supplier"
+    },
+    {
+      "column": "Often misses SLA",
+      "row": "Mission critical",
+      "name": "Critical risk, fix today",
+      "level": "Review every quarter"
+    },
+    {
+      "column": "Mostly meets SLA",
+      "row": "Mission critical",
+      "name": "Raise to strategic level",
+      "level": "Develop the supplier"
+    },
+    {
+      "column": "Always meets SLA",
+      "row": "Mission critical",
+      "name": "Strategic partner status",
+      "level": "Strategic partnering"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Northwind Packaging Ltd.",
+      "description": "Packaging film, three plants",
+      "icon": "tabler:package",
+      "column": "Always meets SLA",
+      "row": "Mission critical"
+    },
+    {
+      "name": "Baltica Steel Components",
+      "description": "Machined parts from 2 plants",
+      "icon": "tabler:tool",
+      "column": "Always meets SLA",
+      "row": "Mission critical"
+    },
+    {
+      "name": "Helios Electronics Group",
+      "description": "Main control boards, sensors",
+      "icon": "tabler:cpu",
+      "column": "Always meets SLA",
+      "row": "Mission critical"
+    },
+    {
+      "name": "Carrow Logistics Partner",
+      "description": "Inbound freight, 12 EU lanes",
+      "icon": "tabler:truck",
+      "column": "Always meets SLA",
+      "row": "Mission critical"
+    },
+    {
+      "name": "Meridian Chemicals Group",
+      "description": "Coatings and resins, 2 sites",
+      "icon": "tabler:flask",
+      "column": "Mostly meets SLA",
+      "row": "Mission critical"
+    },
+    {
+      "name": "Atlas Fasteners & Fixing",
+      "description": "Bolts, nuts, rivets and pins",
+      "icon": "tabler:nut",
+      "column": "Mostly meets SLA",
+      "row": "Mission critical"
+    },
+    {
+      "name": "Kestrel Cloud Hosting AB",
+      "description": "Hosting for the order portal",
+      "icon": "tabler:cloud",
+      "column": "Often misses SLA",
+      "row": "Mission critical"
+    },
+    {
+      "name": "Orion Precision Castings",
+      "description": "Aluminium housings, 2 alloys",
+      "icon": "tabler:building-factory",
+      "column": "Always meets SLA",
+      "row": "Costly to switch"
+    },
+    {
+      "name": "Pinewood Pallets Company",
+      "description": "Returnable pallets and boxes",
+      "icon": "tabler:stack-2",
+      "column": "Always meets SLA",
+      "row": "Costly to switch"
+    },
+    {
+      "name": "Vantage Office Supply Co",
+      "description": "Paper, toners and stationery",
+      "icon": "tabler:paperclip",
+      "column": "Mostly meets SLA",
+      "row": "Costly to switch"
+    },
+    {
+      "name": "Delta Industrial Gas Ltd",
+      "description": "Nitrogen and argon cylinders",
+      "icon": "tabler:bottle",
+      "column": "Mostly meets SLA",
+      "row": "Costly to switch"
+    },
+    {
+      "name": "Summit Facility Cleaning",
+      "description": "Daily cleaning at four sites",
+      "icon": "tabler:spray",
+      "column": "Often misses SLA",
+      "row": "Costly to switch"
+    },
+    {
+      "name": "Granite Security Patrols",
+      "description": "Night patrols and gatehouses",
+      "icon": "tabler:shield",
+      "column": "Often misses SLA",
+      "row": "Costly to switch"
+    },
+    {
+      "name": "Lumen Lighting Wholesale",
+      "description": "LED fittings and spare lamps",
+      "icon": "tabler:bulb",
+      "column": "Always meets SLA",
+      "row": "Readily replaced"
+    },
+    {
+      "name": "Copperfield Cable Supply",
+      "description": "Wire looms and RF connectors",
+      "icon": "tabler:plug",
+      "column": "Mostly meets SLA",
+      "row": "Readily replaced"
+    },
+    {
+      "name": "Redwood Catering Service",
+      "description": "Canteen meals at both plants",
+      "icon": "tabler:tools-kitchen-2",
+      "column": "Mostly meets SLA",
+      "row": "Readily replaced"
+    },
+    {
+      "name": "Harbor Print & Labelling",
+      "description": "Product labels and handbooks",
+      "icon": "tabler:printer",
+      "column": "Often misses SLA",
+      "row": "Readily replaced"
+    },
+    {
+      "name": "Bluegate Temporary Staff",
+      "description": "Peak-season warehouse labour",
+      "icon": "tabler:users",
+      "column": "Often misses SLA",
+      "row": "Readily replaced"
+    }
+  ]
+}

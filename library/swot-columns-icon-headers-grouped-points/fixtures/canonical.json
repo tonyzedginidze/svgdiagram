@@ -1,0 +1,32 @@
+{
+  "strengths": {
+    "points": [
+      "Experienced bakers",
+      "Loyal regular customers",
+      "Flexible seasonal recipes"
+    ]
+  },
+  "weaknesses": {
+    "points": [
+      "Small storage area",
+      "Ageing equipment",
+      "Limited opening hours"
+    ]
+  },
+  "opportunities": {
+    "points": [
+      "Office catering partnerships",
+      "Community market events",
+      "Local baking workshops"
+    ]
+  },
+  "threats": {
+    "points": [
+      "New competing bakeries",
+      "Rising ingredient costs",
+      "Unreliable deliveries"
+    ]
+  },
+  "title": "SWOT of a neighbourhood bakery",
+  "subtext": "Internal capabilities and external conditions"
+}

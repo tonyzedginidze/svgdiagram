@@ -1,0 +1,130 @@
+{
+  "title": "Support à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "totalLabel": "Support à Zürich",
+  "unit": "réservations",
+  "groups": [
+    {
+      "name": "Support à Zürich",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Łódź."
+    },
+    {
+      "name": "Platform à Łódź",
+      "description": "Étude fictive d’un nouveau service à İzmir."
+    },
+    {
+      "name": "Training à İzmir",
+      "description": "Étude fictive d’un nouveau service à Malmö."
+    },
+    {
+      "name": "Network à Malmö",
+      "description": "Étude fictive d’un nouveau service à Gdańsk."
+    },
+    {
+      "name": "Delivery à Gdańsk",
+      "description": "Étude fictive d’un nouveau service à Québec."
+    }
+  ],
+  "segments": [
+    {
+      "group": "Support à Zürich",
+      "label": "Support à Zürich",
+      "value": 5
+    },
+    {
+      "group": "Support à Zürich",
+      "label": "Platform à Łódź",
+      "value": 5.25
+    },
+    {
+      "group": "Support à Zürich",
+      "label": "Training à İzmir",
+      "value": 5.5
+    },
+    {
+      "group": "Support à Zürich",
+      "label": "Network à Malmö",
+      "value": 5.75
+    },
+    {
+      "group": "Platform à Łódź",
+      "label": "Delivery à Gdańsk",
+      "value": 10
+    },
+    {
+      "group": "Platform à Łódź",
+      "label": "Service à Québec",
+      "value": 10.25
+    },
+    {
+      "group": "Platform à Łódź",
+      "label": "Suivi à São Paulo",
+      "value": 10.5
+    },
+    {
+      "group": "Platform à Łódź",
+      "label": "Research à Sevilla",
+      "value": 10.75
+    },
+    {
+      "group": "Training à İzmir",
+      "label": "Support à Zürich",
+      "value": 15
+    },
+    {
+      "group": "Training à İzmir",
+      "label": "Platform à Łódź",
+      "value": 15.25
+    },
+    {
+      "group": "Training à İzmir",
+      "label": "Training à İzmir",
+      "value": 15.5
+    },
+    {
+      "group": "Training à İzmir",
+      "label": "Network à Malmö",
+      "value": 15.75
+    },
+    {
+      "group": "Network à Malmö",
+      "label": "Delivery à Gdańsk",
+      "value": 20
+    },
+    {
+      "group": "Network à Malmö",
+      "label": "Service à Québec",
+      "value": 20.25
+    },
+    {
+      "group": "Network à Malmö",
+      "label": "Suivi à São Paulo",
+      "value": 20.5
+    },
+    {
+      "group": "Network à Malmö",
+      "label": "Research à Sevilla",
+      "value": 20.75
+    },
+    {
+      "group": "Delivery à Gdańsk",
+      "label": "Support à Zürich",
+      "value": 25
+    },
+    {
+      "group": "Delivery à Gdańsk",
+      "label": "Platform à Łódź",
+      "value": 25.25
+    },
+    {
+      "group": "Delivery à Gdańsk",
+      "label": "Training à İzmir",
+      "value": 25.5
+    },
+    {
+      "group": "Delivery à Gdańsk",
+      "label": "Network à Malmö",
+      "value": 25.75
+    }
+  ]
+}

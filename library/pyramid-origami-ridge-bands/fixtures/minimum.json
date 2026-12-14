@@ -1,0 +1,24 @@
+{
+  "levels": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "D",
+      "description": "E",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

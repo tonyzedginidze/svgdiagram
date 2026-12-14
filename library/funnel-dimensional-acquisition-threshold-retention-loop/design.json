@@ -1,0 +1,18 @@
+{
+  "id": "funnel-dimensional-acquisition-threshold-retention-loop",
+  "title": "Lifecycle · dimensional acquisition taper · joined threshold and recurring loop",
+  "description": "A continuous front-facing acquisition taper joins a recurring ring along its actual contour. One threshold state owns the entry throat; three directly labeled recurring stages return downstream of that threshold.",
+  "usageNote": "Use for one-time qualification into continuing customer, employee or member activity. Supply two entry steps, one threshold state and three recurring stages in execution order. The threshold is drawn once outside the recurring path; the final recurring stage returns to the first without repeating acquisition or onboarding. All widths, areas and material depth are schematic. Preserve supplied role wording and state explicitly that the taper does not encode counts.",
+  "categories": [
+    "funnel",
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "funnel-dimensional-acquisition-threshold-retention-loop.jsx",
+  "publication": {
+    "runId": "20261017T222633796Z-a2e36e8b0b0a",
+    "reviewId": "20261017T235529218Z-44603f5c5a2b",
+    "draftSha256": "ce971531e11ba7842dd8b96d741c789d662de0d1198dbc1a177e9bc826174c78",
+    "fontId": "inter"
+  }
+}

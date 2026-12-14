@@ -1,0 +1,13 @@
+{
+  "title": "Recurring revenue has snowballed since launch",
+  "subtext": "Illustrative annual recurring revenue at year end",
+  "prefix": "$",
+  "suffix": "M",
+  "bars": [
+    { "label": "2022", "value": 0.4 },
+    { "label": "2023", "value": 1.1 },
+    { "label": "2024", "value": 2.6 },
+    { "label": "2025", "value": 5.2 },
+    { "label": "2026", "value": 9.8 }
+  ]
+}

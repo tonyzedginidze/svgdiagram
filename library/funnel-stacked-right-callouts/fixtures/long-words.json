@@ -1,0 +1,24 @@
+{
+  "title": "Internationalization-localization-pipeline",
+  "subtext": "packages/authentication-authorization-middleware",
+  "stages": [
+    {
+      "title": "Supercalifragilisticexpialidocious",
+      "description": "Pneumonoultramicroscopicsilicovolcanoconiosis-antidisestablishmentarianism",
+      "icon": "tabler:filter",
+      "value": "987,654,321"
+    },
+    {
+      "title": "Antidisestablishmentarianism",
+      "description": "https://example.com/very/long/path/without/any/spaces/at/all",
+      "icon": "tabler:search",
+      "value": "123,456,789"
+    },
+    {
+      "title": "Floccinaucinihilipilification",
+      "description": "Hippopotomonstrosesquippedaliophobia",
+      "icon": "tabler:trophy",
+      "value": "12,345,678"
+    }
+  ]
+}

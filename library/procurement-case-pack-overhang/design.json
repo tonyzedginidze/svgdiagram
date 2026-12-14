@@ -1,0 +1,17 @@
+{
+  "id": "procurement-case-pack-overhang",
+  "title": "Case-pack purchasing · last-carton cutaways · surplus units",
+  "description": "A counted cutaway opens each item's final purchased case and separates its needed and surplus units. Full cases are reconciled separately.",
+  "usageNote": "Use for a purchase, stocking plan, or kit order where one item can be bought only in complete cases of a supplied arrangement.",
+  "categories": [
+    "comparison",
+    "process"
+  ],
+  "sourceFile": "procurement-case-pack-overhang.jsx",
+  "publication": {
+    "runId": "20261127T225406003Z-3e76299800f4",
+    "reviewId": "20261127T232007124Z-4b22d933b6ff",
+    "draftSha256": "ebbd2cbb8a1296ba679fbfa590a3698c2a9f57d36eb156d78fd2f2def573f023",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "beforeLabel": "Enterprise participation",
+  "afterLabel": "Operational coordination",
+  "footnote": "Widths show schematic levels, not measured contributions or any quantitative tradeoff.",
+  "levels": [
+    {
+      "label": "Account implementation",
+      "before": "Our regional team coordinates the supplied plan.",
+      "after": "The service team checks every supplied response."
+    },
+    {
+      "label": "Delivery participation",
+      "before": "Our regional team coordinates the supplied plan.",
+      "after": "The service team checks every supplied response."
+    },
+    {
+      "label": "Quarterly coordination",
+      "before": "Our regional team coordinates the supplied plan.",
+      "after": "The service team checks every supplied response."
+    },
+    {
+      "label": "Partner communications",
+      "before": "Our regional team coordinates the supplied plan.",
+      "after": "The service team checks every supplied response."
+    },
+    {
+      "label": "Partner implementation",
+      "before": "Our regional team coordinates the supplied plan.",
+      "after": "The service team checks every supplied response."
+    }
+  ]
+}

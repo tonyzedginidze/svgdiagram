@@ -1,0 +1,35 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Five interlocking operational pillars anchoring long-term enterprise trust",
+  "hub": {
+    "label": "Review goals with the team",
+    "description": "Review goals with the customer research team"
+  },
+  "satellites": [
+    {
+      "label": "Review results by region",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:lock"
+    },
+    {
+      "label": "Review partner readiness",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:activity"
+    },
+    {
+      "label": "Review decision criteria",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Track outcomes by region",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:receipt"
+    },
+    {
+      "label": "Track the plan by region",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:headset"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "finance-margin-mix-relief",
+  "title": "Margin mix · signed contribution relief · revenue widths",
+  "description": "Revenue determines each segment's width, contribution margin its signed height. Aligned faces compare total contribution while a common datum separates profit and loss.",
+  "usageNote": "Use for product lines, channels, or regions with additive revenue and contribution for one reporting period. All figures share the same currency, unit, and accounting basis.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "finance-margin-mix-relief.jsx",
+  "publication": {
+    "runId": "20261127T213745205Z-e84a6371ebd8",
+    "reviewId": "20261127T214358174Z-3afc6dd2704a",
+    "draftSha256": "e0bdfceb394d2ba9c49da93618dc2bf366262a03bcfbe018b3a92a67f9a6374a",
+    "fontId": "inter"
+  }
+}

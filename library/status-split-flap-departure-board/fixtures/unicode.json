@@ -1,0 +1,55 @@
+{
+  "title": "Q1 release train · Zürich",
+  "subtext": "Planned launches and where each one stands · Łódź",
+  "dateLabel": "Planned · İzmir",
+  "itemLabel": "Release · Québec",
+  "ownerLabel": "Team · Malmö",
+  "statusLabel": "Status · Liège",
+  "asOf": "09:40",
+  "entries": [
+    {
+      "date": "08 Jan",
+      "name": "Zürich",
+      "owner": "Zürich",
+      "status": "departed"
+    },
+    {
+      "date": "15 Jan",
+      "name": "Łódź",
+      "owner": "Łódź",
+      "status": "boarding"
+    },
+    {
+      "date": "22 Jan",
+      "name": "İzmir",
+      "owner": "İzmir",
+      "status": "onTime"
+    },
+    {
+      "date": "29 Jan",
+      "name": "Québec",
+      "owner": "Québec",
+      "status": "delayed",
+      "delay": "2 wk"
+    },
+    {
+      "date": "05 Feb",
+      "name": "Malmö",
+      "owner": "Malmö",
+      "status": "onTime"
+    },
+    {
+      "date": "12 Feb",
+      "name": "Liège",
+      "owner": "Liège",
+      "status": "cancelled"
+    },
+    {
+      "date": "19 Feb",
+      "name": "Nîmes",
+      "owner": "Nîmes",
+      "status": "delayed",
+      "delay": "5 days"
+    }
+  ]
+}

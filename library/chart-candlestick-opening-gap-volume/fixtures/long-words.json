@@ -1,0 +1,72 @@
+{
+  "title": "Handelssitzungen zum Kupferbeschaffungspreis",
+  "subtext": "Illustrative Rohstoffhandelsbeobachtungen on the same basis",
+  "priceUnit": "EUR/Tonne",
+  "unit": "Kupferbarren",
+  "observations": [
+    {
+      "date": "2026-11-02",
+      "openPrice": 0.12345678901234568,
+      "highPrice": 0.127,
+      "lowPrice": 0.119,
+      "closePrice": 0.125,
+      "tradedUnits": 650
+    },
+    {
+      "date": "2026-11-03",
+      "openPrice": 0.123,
+      "highPrice": 0.13,
+      "lowPrice": 0.122,
+      "closePrice": 0.127,
+      "tradedUnits": 890
+    },
+    {
+      "date": "2026-11-04",
+      "openPrice": 0.13,
+      "highPrice": 0.131,
+      "lowPrice": 0.124,
+      "closePrice": 0.125,
+      "tradedUnits": 1150
+    },
+    {
+      "date": "2026-11-05",
+      "openPrice": 0.125,
+      "highPrice": 0.126,
+      "lowPrice": 0.123,
+      "closePrice": 0.124,
+      "tradedUnits": 0
+    },
+    {
+      "date": "2026-11-06",
+      "openPrice": 0.125,
+      "highPrice": 0.133,
+      "lowPrice": 0.125,
+      "closePrice": 0.129,
+      "tradedUnits": 720
+    },
+    {
+      "date": "2026-11-09",
+      "openPrice": 0.11876543210987654,
+      "highPrice": 0.121,
+      "lowPrice": 0.115,
+      "closePrice": 0.12,
+      "tradedUnits": 1990
+    },
+    {
+      "date": "2026-11-10",
+      "openPrice": 0.12,
+      "highPrice": 0.121,
+      "lowPrice": 0.117,
+      "closePrice": 0.12,
+      "tradedUnits": 900
+    },
+    {
+      "date": "2026-11-12",
+      "openPrice": 0.12,
+      "highPrice": 0.125,
+      "lowPrice": 0.119,
+      "closePrice": 0.124,
+      "tradedUnits": 750
+    }
+  ]
+}

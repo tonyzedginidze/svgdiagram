@@ -1,0 +1,41 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "before": {
+    "quantity": 100,
+    "unitPrice": 20
+  },
+  "after": {
+    "quantity": 150,
+    "unitPrice": 30
+  },
+  "xAxis": {
+    "label": "Kundenkommunikation"
+  },
+  "yAxis": {
+    "label": "Unternehmensplanung"
+  },
+  "prefix": "$",
+  "callouts": [
+    {
+      "id": "original",
+      "label": "Geschäftsentwicklung"
+    },
+    {
+      "id": "quantity",
+      "label": "Dienstleistungsqualität"
+    },
+    {
+      "id": "price",
+      "label": "Qualitätssicherung"
+    },
+    {
+      "id": "joint",
+      "label": "Zusammenarbeit"
+    },
+    {
+      "id": "total",
+      "label": "Kundenservice"
+    }
+  ]
+}

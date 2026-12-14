@@ -1,0 +1,31 @@
+{
+  "title": "Engineering practices placed on a maturity scale, from ad hoc to fully optimised",
+  "subtext": "Illustrative milestones for four delivery streams across six named phases; each event retains its given stream and phase",
+  "goal": "Assurance product operations",
+  "levels": [
+    {
+      "title": "Review the useful work",
+      "description": "Simple plans that grow with each account with the customer team."
+    },
+    {
+      "title": "Migration guide review",
+      "description": "Keep a trusted and accurate source of records for every account."
+    },
+    {
+      "title": "Review the launch post",
+      "description": "210 of 240 services now run on the new clusters, in every region"
+    },
+    {
+      "title": "Train agency resellers",
+      "description": "Refresh contract results and flag any changes that need approval"
+    },
+    {
+      "title": "Essential service plan",
+      "description": "Builds live behavioral cohorts from purchase history and intent."
+    },
+    {
+      "title": "Read the intake report",
+      "description": "Co-sell with resellers in priority regions with the service team"
+    }
+  ]
+}

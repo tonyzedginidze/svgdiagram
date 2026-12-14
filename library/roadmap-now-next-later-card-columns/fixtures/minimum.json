@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "horizon": "now",
+      "title": "A"
+    },
+    {
+      "horizon": "next",
+      "title": "B"
+    },
+    {
+      "horizon": "later",
+      "title": "C"
+    }
+  ]
+}

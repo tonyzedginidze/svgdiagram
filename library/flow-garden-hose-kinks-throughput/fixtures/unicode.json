@@ -1,0 +1,24 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "sourceLabel": "Relève à İzmir",
+  "remainingLabel": "Entrepôt à Malmö",
+  "kinks": [
+    {
+      "label": "Équipe de Zürich",
+      "lossPercent": 15
+    },
+    {
+      "label": "Dépôt à Łódź",
+      "lossPercent": 25
+    },
+    {
+      "label": "Relève à İzmir",
+      "lossPercent": 20
+    },
+    {
+      "label": "Entrepôt à Malmö",
+      "lossPercent": 10
+    }
+  ]
+}

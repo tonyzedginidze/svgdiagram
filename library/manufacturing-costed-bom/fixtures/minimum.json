@@ -1,0 +1,22 @@
+{
+  "unit": "$",
+  "groups": [
+    {
+      "label": "A",
+      "quantity": 1
+    }
+  ],
+  "components": [
+    {
+      "label": "B",
+      "price": 0
+    }
+  ],
+  "allocations": [
+    {
+      "from": "A",
+      "to": "B",
+      "quantity": 1
+    }
+  ]
+}

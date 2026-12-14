@@ -1,0 +1,26 @@
+{
+  "title": "Where our teams work together",
+  "subtext": "Projects shipped jointly in 2026",
+  "valueLabel": "Joint projects",
+  "nodes": [
+    { "id": "design", "label": "Design", "icon": "tabler:palette" },
+    { "id": "product", "label": "Product", "icon": "tabler:bulb" },
+    { "id": "engineering", "label": "Engineering", "icon": "tabler:code" },
+    { "id": "data", "label": "Data", "icon": "tabler:chart-bar" },
+    { "id": "marketing", "label": "Marketing", "icon": "tabler:speakerphone" },
+    { "id": "sales", "label": "Sales", "icon": "tabler:briefcase" },
+    { "id": "support", "label": "Support", "icon": "tabler:headset" }
+  ],
+  "edges": [
+    { "from": "design", "to": "product", "value": 14 },
+    { "from": "product", "to": "engineering", "value": 22 },
+    { "from": "design", "to": "engineering", "value": 11 },
+    { "from": "engineering", "to": "data", "value": 9 },
+    { "from": "product", "to": "data", "value": 6 },
+    { "from": "data", "to": "marketing", "value": 7 },
+    { "from": "marketing", "to": "sales", "value": 12 },
+    { "from": "sales", "to": "support", "value": 8 },
+    { "from": "product", "to": "sales", "value": 5 },
+    { "from": "engineering", "to": "support", "value": 4 }
+  ]
+}

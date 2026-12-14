@@ -1,0 +1,24 @@
+{
+  "center": "A",
+  "footnote": "A",
+  "stages": [
+    {
+      "title": "A",
+      "description": "A",
+      "start": "00:00",
+      "end": "00:01"
+    },
+    {
+      "title": "B",
+      "description": "A",
+      "start": "00:01",
+      "end": "00:02"
+    },
+    {
+      "title": "C",
+      "description": "A",
+      "start": "00:02",
+      "end": "00:03"
+    }
+  ]
+}

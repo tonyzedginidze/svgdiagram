@@ -1,0 +1,17 @@
+{
+  "id": "hub-winged-compass-facets",
+  "title": "Hub & spoke · bilateral winged compass · folded ribbon facets · bowed label wings",
+  "description": "A sculpted central circular compass medallion flanked by four to twelve symmetrical horizontal winged arms arranged in left and right stacks. Each arm emerges from behind the central disc through a shaded back-fold neck into a two-tone faceted chevron collar holding an icon and bold two-digit index, extending into a surface label wing whose outer ends follow one continuous bowed arc.",
+  "usageNote": "Use for four to twelve capabilities, strategic pillars, operating domains, or ecosystem components organized around one central mission, platform, or core subject. Works best for balanced bilateral sets (especially 6, 8, 10, or 12 items) where numbered visual scanning and paired grouping around a single center clarify the whole. Arm widths and folds are schematic, never quantities or proportions. Not for numeric data, strict sequential timelines, branching hierarchies, or fewer than four items.",
+  "categories": [
+    "hub-and-spoke",
+    "framework"
+  ],
+  "sourceFile": "hub-winged-compass-facets.jsx",
+  "publication": {
+    "runId": "20261129T195515160Z-320adafaa4d4",
+    "reviewId": "20261129T200348926Z-7b95673b6b77",
+    "draftSha256": "9d9c8212518e43c6e915836a29f0cd6378102a3b42c1dbb9595f5a7f3469f95a",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Business unit portfolio by relative market share, growth rate and annual revenue",
+  "subtext": "Illustrative annual fund cash flows. All calls, distributions and residual net asset values share one investor and unit.",
+  "xAxis": {
+    "label": "Obtainable share in 2030",
+    "low": "National stewardship",
+    "high": "Integration platform"
+  },
+  "yAxis": {
+    "label": "Market growth, next year",
+    "low": "Performance delivery",
+    "high": "Validation workspace"
+  },
+  "xReversed": true,
+  "attributes": [
+    "Platform process",
+    "Platform rollout",
+    "Platform support"
+  ],
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "Recovery documentation",
+      "description": "Confirm that the example and every link work in the published article before you share the post.",
+      "icon": "tabler:stars",
+      "values": [
+        "Teams executive review",
+        "Teams sales enablement",
+        "Teams employee support"
+      ]
+    },
+    {
+      "position": "top-right",
+      "title": "Gather useful evidence",
+      "description": "Evaluate portfolio estimates before deciding which work should move into the next planning cycle",
+      "icon": "tabler:help",
+      "values": [
+        "Rollout implementation",
+        "Growth incident review",
+        "Model revenue planning"
+      ]
+    },
+    {
+      "position": "bottom-left",
+      "title": "Verify technical facts",
+      "description": "Validate commercial requests before deciding which work should move into the next planning cycle",
+      "icon": "tabler:cash",
+      "values": [
+        "Infrastructure renewal",
+        "Infrastructure partner",
+        "Infrastructure service"
+      ]
+    },
+    {
+      "position": "bottom-right",
+      "title": "Research participation",
+      "description": "Help the new workspace owner finish a first project in the setup session and share it with peers",
+      "icon": "tabler:paw",
+      "values": [
+        "Commercial stewardship",
+        "Readiness applications",
+        "Readiness distribution"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Customer retention drivers (illustrative)",
+  "subtext": "Four operational levers converging to sustain net revenue retention",
+  "inputs": [
+    {
+      "title": "Guided Onboarding",
+      "description": "Structured first-week milestones shorten time to initial product value.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Proactive Health",
+      "description": "Automated usage alerts flag declining adoption before renewal risk builds.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Rapid Support",
+      "description": "Dedicated engineering escalation keeps critical workflows unblocked.",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "title": "Expansion Playbooks",
+      "description": "Quarterly business reviews align new capabilities with team growth.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "title": "Twenty working days to the mobile app launch assessment after the initial review",
+  "subtext": "Day 14 of the release countdown / Łódź",
+  "doors": [
+    {
+      "title": "Scheduled release branch cut",
+      "icon": "tabler:git-branch",
+      "checked": true
+    },
+    {
+      "title": "Feature freeze signed off Q1",
+      "icon": "tabler:lock",
+      "checked": true
+    },
+    {
+      "title": "Crash reporting wired in run",
+      "icon": "tabler:bug",
+      "checked": true
+    },
+    {
+      "title": "Annual store listing drafted",
+      "icon": "tabler:file-text",
+      "checked": true
+    },
+    {
+      "title": "passed and verify the result",
+      "icon": "tabler:gauge",
+      "checked": true
+    },
+    {
+      "title": "Core privacy review approved",
+      "icon": "tabler:shield-check",
+      "checked": true
+    },
+    {
+      "title": "Beta opened to 500 users run",
+      "icon": "tabler:users",
+      "checked": true
+    },
+    {
+      "title": "Scheduled payments certified",
+      "icon": "tabler:credit-card",
+      "checked": true
+    },
+    {
+      "title": "Regional accessibility audit",
+      "checked": false
+    },
+    {
+      "title": "Regional push service scaled",
+      "icon": "tabler:server",
+      "checked": true
+    },
+    {
+      "title": "Local support macros written",
+      "icon": "tabler:message-circle",
+      "checked": true
+    },
+    {
+      "title": "Annual localized screenshots",
+      "checked": false
+    },
+    {
+      "title": "kit after the initial review",
+      "icon": "tabler:news",
+      "checked": true
+    },
+    {
+      "title": "Revised app Store submission",
+      "checked": false
+    },
+    {
+      "title": "Current / Malmö",
+      "checked": false
+    },
+    {
+      "title": "Current / Liège",
+      "checked": false
+    },
+    {
+      "title": "Current / Nîmes",
+      "checked": false
+    },
+    {
+      "title": "Current / Genève",
+      "checked": false
+    },
+    {
+      "title": "Current / A Coruña",
+      "checked": false
+    },
+    {
+      "title": "Current / São Paulo",
+      "checked": false
+    },
+    {
+      "title": "Operating release branch cut",
+      "icon": "tabler:git-branch",
+      "checked": true
+    },
+    {
+      "title": "International feature freeze",
+      "icon": "tabler:lock",
+      "checked": true
+    },
+    {
+      "title": "Crash reporting requirements",
+      "icon": "tabler:bug",
+      "checked": true
+    },
+    {
+      "title": "Store listing drafted review",
+      "icon": "tabler:file-text",
+      "checked": true
+    }
+  ],
+  "todayDoor": 24
+}

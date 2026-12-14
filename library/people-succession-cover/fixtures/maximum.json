@@ -1,0 +1,378 @@
+{
+  "title": "An illustrative succession matrix shows a simultaneous set of ready assignments.",
+  "subtext": "Each candidate may cover one position. The chosen links cover the most roles possible using only the supplied readiness.",
+  "roles": [
+    {
+      "label": "Regional desk lead 01"
+    },
+    {
+      "label": "Regional desk lead 02"
+    },
+    {
+      "label": "Regional desk lead 03"
+    },
+    {
+      "label": "Regional desk lead 04"
+    },
+    {
+      "label": "Regional desk lead 05"
+    },
+    {
+      "label": "Regional desk lead 06"
+    },
+    {
+      "label": "Regional desk lead 07"
+    },
+    {
+      "label": "Regional desk lead 08"
+    }
+  ],
+  "candidates": [
+    {
+      "label": "Fictional nominee 001"
+    },
+    {
+      "label": "Fictional nominee 002"
+    },
+    {
+      "label": "Fictional nominee 003"
+    },
+    {
+      "label": "Fictional nominee 004"
+    },
+    {
+      "label": "Fictional nominee 005"
+    },
+    {
+      "label": "Fictional nominee 006"
+    },
+    {
+      "label": "Fictional nominee 007"
+    },
+    {
+      "label": "Fictional nominee 008"
+    }
+  ],
+  "assessments": [
+    {
+      "from": "Regional desk lead 01",
+      "to": "Fictional nominee 001",
+      "kind": "now"
+    },
+    {
+      "from": "Regional desk lead 01",
+      "to": "Fictional nominee 002",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 01",
+      "to": "Fictional nominee 003",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 01",
+      "to": "Fictional nominee 004",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 01",
+      "to": "Fictional nominee 005",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 01",
+      "to": "Fictional nominee 006",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 01",
+      "to": "Fictional nominee 007",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 01",
+      "to": "Fictional nominee 008",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 02",
+      "to": "Fictional nominee 001",
+      "kind": "now"
+    },
+    {
+      "from": "Regional desk lead 02",
+      "to": "Fictional nominee 002",
+      "kind": "now"
+    },
+    {
+      "from": "Regional desk lead 02",
+      "to": "Fictional nominee 003",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 02",
+      "to": "Fictional nominee 004",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 02",
+      "to": "Fictional nominee 005",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 02",
+      "to": "Fictional nominee 006",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 02",
+      "to": "Fictional nominee 007",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 02",
+      "to": "Fictional nominee 008",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 03",
+      "to": "Fictional nominee 001",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 03",
+      "to": "Fictional nominee 002",
+      "kind": "now"
+    },
+    {
+      "from": "Regional desk lead 03",
+      "to": "Fictional nominee 003",
+      "kind": "now"
+    },
+    {
+      "from": "Regional desk lead 03",
+      "to": "Fictional nominee 004",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 03",
+      "to": "Fictional nominee 005",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 03",
+      "to": "Fictional nominee 006",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 03",
+      "to": "Fictional nominee 007",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 03",
+      "to": "Fictional nominee 008",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 04",
+      "to": "Fictional nominee 001",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 04",
+      "to": "Fictional nominee 002",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 04",
+      "to": "Fictional nominee 003",
+      "kind": "now"
+    },
+    {
+      "from": "Regional desk lead 04",
+      "to": "Fictional nominee 004",
+      "kind": "now"
+    },
+    {
+      "from": "Regional desk lead 04",
+      "to": "Fictional nominee 005",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 04",
+      "to": "Fictional nominee 006",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 04",
+      "to": "Fictional nominee 007",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 04",
+      "to": "Fictional nominee 008",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 05",
+      "to": "Fictional nominee 001",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 05",
+      "to": "Fictional nominee 002",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 05",
+      "to": "Fictional nominee 003",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 05",
+      "to": "Fictional nominee 004",
+      "kind": "now"
+    },
+    {
+      "from": "Regional desk lead 05",
+      "to": "Fictional nominee 005",
+      "kind": "now"
+    },
+    {
+      "from": "Regional desk lead 05",
+      "to": "Fictional nominee 006",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 05",
+      "to": "Fictional nominee 007",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 05",
+      "to": "Fictional nominee 008",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 06",
+      "to": "Fictional nominee 001",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 06",
+      "to": "Fictional nominee 002",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 06",
+      "to": "Fictional nominee 003",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 06",
+      "to": "Fictional nominee 004",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 06",
+      "to": "Fictional nominee 005",
+      "kind": "now"
+    },
+    {
+      "from": "Regional desk lead 06",
+      "to": "Fictional nominee 006",
+      "kind": "now"
+    },
+    {
+      "from": "Regional desk lead 06",
+      "to": "Fictional nominee 007",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 06",
+      "to": "Fictional nominee 008",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 07",
+      "to": "Fictional nominee 001",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 07",
+      "to": "Fictional nominee 002",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 07",
+      "to": "Fictional nominee 003",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 07",
+      "to": "Fictional nominee 004",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 07",
+      "to": "Fictional nominee 005",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 07",
+      "to": "Fictional nominee 006",
+      "kind": "now"
+    },
+    {
+      "from": "Regional desk lead 07",
+      "to": "Fictional nominee 007",
+      "kind": "now"
+    },
+    {
+      "from": "Regional desk lead 07",
+      "to": "Fictional nominee 008",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 08",
+      "to": "Fictional nominee 001",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 08",
+      "to": "Fictional nominee 002",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 08",
+      "to": "Fictional nominee 003",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 08",
+      "to": "Fictional nominee 004",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 08",
+      "to": "Fictional nominee 005",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 08",
+      "to": "Fictional nominee 006",
+      "kind": "developing"
+    },
+    {
+      "from": "Regional desk lead 08",
+      "to": "Fictional nominee 007",
+      "kind": "now"
+    },
+    {
+      "from": "Regional desk lead 08",
+      "to": "Fictional nominee 008",
+      "kind": "now"
+    }
+  ]
+}

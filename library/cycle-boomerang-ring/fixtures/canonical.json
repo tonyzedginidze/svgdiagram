@@ -1,0 +1,37 @@
+{
+  "title": "Product growth lifecycle",
+  "subtext": "Illustrative six-stage continuous feedback loop",
+  "center": "Product growth",
+  "stages": [
+    {
+      "title": "Discover",
+      "description": "Interview active users and inspect drop-off logs to isolate high-impact friction.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Prioritize",
+      "description": "Rank candidate bets by expected retention lift, reach, and engineering effort.",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Prototype",
+      "description": "Test clickable flows with target accounts before committing full build capacity.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Ship",
+      "description": "Release behind feature flags with clear telemetry and safe rollback guards.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Measure",
+      "description": "Compare cohort activation and repeat usage against pre-launch baselines.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Iterate",
+      "description": "Roll winning patterns into core onboarding and retire underperforming paths.",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "comparison-converging-origami-ribbons",
+  "title": "Comparison · converging origami zigzag ribbons · slanted center block · opposing icon arrowheads · callout pairs",
+  "description": "Two folded-paper accordion zigzag ribbons converging from left and right toward a slanted central subject parallelogram. Alternating bright front diagonal panels and darker shaded back-fold strips give origami crease depth, terminating in opposing curved arrowheads above and below the center block, each carrying a topic icon. One or two structured callout blocks sit above and below each ribbon in matching side accent colors.",
+  "usageNote": "Use to compare two opposing sides, options, or forces converging on one central decision, subject, or trade-off: build versus buy, pros versus cons, two architecture choices, or competing market pressures. Each side takes one icon and one or two titled callout blocks. Not for multi-option matrices, numeric data charts, or long checklists.",
+  "categories": [
+    "comparison"
+  ],
+  "sourceFile": "comparison-converging-origami-ribbons.jsx",
+  "publication": {
+    "runId": "20261128T205323289Z-5fb05f888322",
+    "reviewId": "20261128T212058388Z-f4d5f3935f32",
+    "draftSha256": "2df756277ce5cc3e650bd3f92697a2ad852d80d6076daf59ea57f36c4a3a821f",
+    "fontId": "inter"
+  }
+}

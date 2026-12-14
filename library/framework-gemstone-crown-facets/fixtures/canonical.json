@@ -1,0 +1,12 @@
+{
+  "title": "What makes our concierge plan premium",
+  "subtext": "Five qualities members name when they renew",
+  "center": "Concierge plan",
+  "pillars": [
+    { "title": "Dedicated advisor", "description": "One named expert who knows the account and answers within the hour" },
+    { "title": "Proactive reviews", "description": "Quarterly check-ins that flag savings and risks before renewal" },
+    { "title": "Priority access", "description": "Members skip the queue for support, bookings and new releases" },
+    { "title": "Tailored setup", "description": "Onboarding configured around the team's own tools and workflows" },
+    { "title": "Guaranteed outcome", "description": "A written service promise with credits if a target is missed" }
+  ]
+}

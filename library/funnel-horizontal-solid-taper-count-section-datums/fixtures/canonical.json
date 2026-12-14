@@ -1,0 +1,23 @@
+{
+  "title": "Follow one cohort through the conversion stages",
+  "subtext": "Illustrative checkout cohort \u00b7 front section heights share one count scale",
+  "unit": "visitors",
+  "stages": [
+    {
+      "title": "Product page",
+      "value": 1000
+    },
+    {
+      "title": "Add to cart",
+      "value": 640
+    },
+    {
+      "title": "Checkout",
+      "value": 280
+    },
+    {
+      "title": "Order placed",
+      "value": 120
+    }
+  ]
+}

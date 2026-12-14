@@ -1,0 +1,13 @@
+{
+  "title": "How the programme budget is allocated",
+  "subtext": "Illustrative funding and uses",
+  "valueLabel": "Reported allocation (€000)",
+  "sources": ["Memberships", "Grants"],
+  "destinations": ["Classes", "Outreach", "Administration"],
+  "edges": [
+    { "from": "Memberships", "to": "Classes", "value": 60 },
+    { "from": "Memberships", "to": "Outreach", "value": 30 },
+    { "from": "Grants", "to": "Outreach", "value": 20 },
+    { "from": "Grants", "to": "Administration", "value": 40 }
+  ]
+}

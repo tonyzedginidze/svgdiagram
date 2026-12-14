@@ -1,0 +1,38 @@
+{
+  "title": "Begründung für eine Datenschutzfolgenabschätzung",
+  "subject": {
+    "title": "Eine Datenschutzfolgenabschätzung verringert Haftungsrisiken"
+  },
+  "groups": [
+    {
+      "id": "rechtssicherheit",
+      "title": "Rechtssicherheit",
+      "description": "Aufsichtsbehördenanforderungen werden dokumentiert"
+    },
+    {
+      "id": "prozessqualitaet",
+      "title": "Prozessqualitätssicherung",
+      "description": "Verarbeitungsverzeichnis/Risikoanalyse verknüpft"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "vorlage",
+      "group": "rechtssicherheit",
+      "title": "Bewertungsvorlage",
+      "description": "Datenschutz-Grundverordnung-konforme Gliederung"
+    },
+    {
+      "id": "protokoll",
+      "group": "prozessqualitaet",
+      "title": "Abstimmungsprotokoll",
+      "description": "Informationssicherheitsbeauftragtenstellungnahme"
+    },
+    {
+      "id": "leitfaden",
+      "group": "prozessqualitaet",
+      "title": "Umsetzungsleitfaden",
+      "description": "intranet.example/datenschutz/folgenabschaetzung"
+    }
+  ]
+}

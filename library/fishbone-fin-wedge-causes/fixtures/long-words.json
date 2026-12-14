@@ -1,0 +1,56 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "effect": {
+    "label": "Platform-modernization",
+    "description": "Platform-modernization"
+  },
+  "categories": [
+    "Platform-modernization",
+    "Sicherheitsüberprüfung",
+    "Arbeitsplatzgestaltung",
+    "Service-level/targets"
+  ],
+  "causes": [
+    {
+      "category": "Platform-modernization",
+      "label": "Platform-modernization",
+      "description": "Platform-modernization"
+    },
+    {
+      "category": "Platform-modernization",
+      "label": "Sicherheitsüberprüfung",
+      "description": "Sicherheitsüberprüfung"
+    },
+    {
+      "category": "Sicherheitsüberprüfung",
+      "label": "Arbeitsplatzgestaltung",
+      "description": "Arbeitsplatzgestaltung"
+    },
+    {
+      "category": "Sicherheitsüberprüfung",
+      "label": "Service-level/targets",
+      "description": "Service-level/targets"
+    },
+    {
+      "category": "Arbeitsplatzgestaltung",
+      "label": "Zuständigkeitsbereich",
+      "description": "Zuständigkeitsbereich"
+    },
+    {
+      "category": "Arbeitsplatzgestaltung",
+      "label": "Under-representation",
+      "description": "Under-representation"
+    },
+    {
+      "category": "Service-level/targets",
+      "label": "Internationalization",
+      "description": "Internationalization"
+    },
+    {
+      "category": "Service-level/targets",
+      "label": "Produktanforderungen",
+      "description": "Produktanforderungen"
+    }
+  ]
+}

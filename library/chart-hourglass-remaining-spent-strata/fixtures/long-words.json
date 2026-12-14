@@ -1,0 +1,23 @@
+{
+  "title": "Illustrative infrastructure energy allowance",
+  "subtext": "Hypothetical electricity use by workstream",
+  "suffix": "megawatt",
+  "capacityLabel": "Electricity budget",
+  "capacity": 500,
+  "valueLabel": "Consumption",
+  "remainingLabel": "Unspent",
+  "segments": [
+    {
+      "label": "Telecommunications",
+      "value": 105
+    },
+    {
+      "label": "Interconnectivity",
+      "value": 80
+    },
+    {
+      "label": "Electrification",
+      "value": 65
+    }
+  ]
+}

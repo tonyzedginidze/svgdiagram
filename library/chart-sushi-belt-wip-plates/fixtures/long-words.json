@@ -1,0 +1,18 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "capacity": 12,
+  "threshold": 10,
+  "ages": [
+    14,
+    11,
+    9,
+    7,
+    6,
+    4,
+    3,
+    2,
+    1
+  ],
+  "completed": 7
+}

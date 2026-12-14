@@ -1,0 +1,28 @@
+{
+  "title": "Mobile plan prices by carrier",
+  "subtext": "Illustrative monthly prices for fictional carriers, including equal prices",
+  "valueLabel": "Monthly price",
+  "prefix": "$",
+  "suffix": "/mo",
+  "groups": [
+    { "name": "Vantel" },
+    { "name": "Orbix" },
+    { "name": "Sendra" }
+  ],
+  "entries": [
+    { "name": "Basic", "group": "Vantel", "price": 20 },
+    { "name": "Basic Plus", "group": "Vantel", "price": 20 },
+    { "name": "Unlimited", "group": "Vantel", "price": 45 },
+    { "name": "Lite", "group": "Orbix", "price": 20 },
+    { "name": "Lite Data", "group": "Orbix", "price": 21 },
+    { "name": "Max", "group": "Orbix", "price": 45 },
+    { "name": "Go", "group": "Sendra", "price": 30 },
+    { "name": "Go Family", "group": "Sendra", "price": 30 },
+    { "name": "Go Travel", "group": "Sendra", "price": 30 }
+  ],
+  "zones": [
+    { "name": "Budget", "start": 15, "end": 25 },
+    { "name": "Standard", "start": 25, "end": 40 },
+    { "name": "Unlimited", "start": 40, "end": 50 }
+  ]
+}

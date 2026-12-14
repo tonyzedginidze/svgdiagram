@@ -1,0 +1,21 @@
+{
+  "nodes": [
+    {
+      "id": "lead",
+      "role": "CEO",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "cto",
+      "parent": "lead",
+      "role": "CTO",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "dev",
+      "parent": "cto",
+      "role": "Dev",
+      "icon": "tabler:terminal"
+    }
+  ]
+}

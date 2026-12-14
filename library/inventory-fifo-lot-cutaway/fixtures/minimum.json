@@ -1,0 +1,21 @@
+{
+  "unit": "u",
+  "issuedCount": 0,
+  "lots": [
+    {
+      "label": "A",
+      "date": "2026-01-01",
+      "receiptQuantity": 1
+    },
+    {
+      "label": "B",
+      "date": "2026-01-02",
+      "receiptQuantity": 1
+    },
+    {
+      "label": "C",
+      "date": "2026-01-03",
+      "receiptQuantity": 1
+    }
+  ]
+}

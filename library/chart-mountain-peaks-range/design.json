@@ -1,0 +1,17 @@
+{
+  "id": "chart-mountain-peaks-range",
+  "title": "Column chart · overlapping faceted mountain peaks on a shared elevation scale · apex markers and values · labels and optional descriptions beneath",
+  "description": "Three to six overlapping faceted alpine mountain peaks rising from a shared zero baseline against a quiet left elevation scale with horizontal reference lines. Each peak's exact apex vertex sits at its scaled numeric value with a summit marker and formatted value perched above, and its label and optional description centered beneath the baseline.",
+  "usageNote": "Use to compare 3 to 6 positive numeric values on a shared zero-anchored scale with dramatic visual presence: annual revenue milestones, quarterly pipeline expansion, user growth across launches, regional output, or capacity targets. Not for negative or zero values, parts of a whole, or datasets requiring dense multi-series comparison.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-mountain-peaks-range.jsx",
+  "publication": {
+    "runId": "20261128T160530940Z-5e90ea42f0c9",
+    "reviewId": "20261128T163415772Z-184bab537950",
+    "draftSha256": "3eb6b60484e7984754137c614b172b2b3944d795f5f002862ea3a724b3b29c1b",
+    "fontId": "inter"
+  }
+}

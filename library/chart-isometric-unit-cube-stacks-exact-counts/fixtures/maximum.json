@@ -1,0 +1,31 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "unit": "signed enterprise client",
+  "bars": [
+    {
+      "label": "Customer assurance",
+      "value": 100
+    },
+    {
+      "label": "Service operations",
+      "value": 100
+    },
+    {
+      "label": "Account operations",
+      "value": 100
+    },
+    {
+      "label": "Channel operations",
+      "value": 100
+    },
+    {
+      "label": "Delivery readiness",
+      "value": 100
+    },
+    {
+      "label": "Delivery assurance",
+      "value": 100
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "features": [
+    { "label": "A", "kind": "must-be" },
+    { "label": "B", "kind": "performance" },
+    { "label": "C", "kind": "attractive" },
+    { "label": "D", "kind": "indifferent" }
+  ],
+  "xAxis": { "label": "X", "low": "E", "high": "F" },
+  "yAxis": { "label": "Y", "low": "G", "high": "H" },
+  "kinds": [
+    { "kind": "must-be", "name": "M", "description": "I" },
+    { "kind": "performance", "name": "P", "description": "J" },
+    { "kind": "attractive", "name": "A", "description": "K" },
+    { "kind": "indifferent", "name": "N", "description": "L" }
+  ]
+}

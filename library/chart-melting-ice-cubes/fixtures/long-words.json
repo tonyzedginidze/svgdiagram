@@ -1,0 +1,30 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "periods": [
+    {
+      "label": "Zeitverlauf",
+      "value": 48
+    },
+    {
+      "label": "Grenzwert",
+      "value": 41
+    },
+    {
+      "label": "Kapazität",
+      "value": 32
+    },
+    {
+      "label": "Messpunkt",
+      "value": 22
+    },
+    {
+      "label": "Sollwert",
+      "value": 13
+    }
+  ],
+  "valueLabel": "Kundenbestandsverwaltung",
+  "lostLabel": "Deckungsbeitragsrechnung",
+  "prefix": "$",
+  "suffix": "M"
+}

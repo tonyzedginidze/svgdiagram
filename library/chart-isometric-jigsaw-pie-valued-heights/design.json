@@ -1,0 +1,16 @@
+{
+  "id": "chart-isometric-jigsaw-pie-valued-heights",
+  "title": "Pie chart · isometric jigsaw wedges locked by tab and socket · angle exactly the share · height exactly a second value from zero · side labels with leaders",
+  "description": "A projected pie of three to six solid wedges, clockwise from the back, each wedge's angle exactly its percentage share of the whole and its height exactly a second supplied value on one scale from zero. Every wedge carries a jigsaw tab on its clockwise edge that locks into a matching socket in the next wedge, so taller tabs rise out of lower neighbours and lower tabs sit in slots cut into taller ones. Each wedge's leader runs from the visible part of its top to a side label with its name, share and second value, over a key stating both encodings.",
+  "usageNote": "Use for one whole split into three to six parts when each part also has one comparable non-negative measure: revenue mix with growth per product line, budget split with priority score, portfolio allocation with risk rating, headcount by team with engagement score. Shares must total 100 and each be at least 5%; heights share one unit and scale from zero, so negative values (declines) do not fit. The interlocking tabs are structural and carry no data. Not for trends over time, more than six parts, tiny parts, or values in different units.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-isometric-jigsaw-pie-valued-heights.jsx",
+  "publication": {
+    "runId": "20261210T202707809Z-d2dc0002210b",
+    "reviewId": "20261210T203057230Z-c19798766c97",
+    "draftSha256": "91177dad85acbaa891658573cbb10fcd88f5bbb55b3d3333aa588cbb2455251c",
+    "fontId": "inter"
+  }
+}

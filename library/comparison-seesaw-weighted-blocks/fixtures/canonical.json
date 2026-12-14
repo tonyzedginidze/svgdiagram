@@ -1,0 +1,9 @@
+{
+  "title": "Should the support team pilot a four-day week?",
+  "subtext": "Anonymous team vote, 14 of 14 agents responding",
+  "unit": "votes",
+  "sides": [
+    { "name": "Pilot four days", "description": "Same coverage through staggered rotas, with burnout cited as the top reason", "value": 9 },
+    { "name": "Keep five days", "description": "Worried about Friday ticket backlog and handover gaps on long weekends", "value": 5 }
+  ]
+}

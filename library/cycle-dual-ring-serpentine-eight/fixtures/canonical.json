@@ -1,0 +1,46 @@
+{
+  "title": "Continuous product lifecycle (illustrative)",
+  "subtext": "Eight connected stages flowing from market discovery through delivery and retention telemetry",
+  "stages": [
+    {
+      "label": "Signal Capture",
+      "description": "Aggregate customer interviews, support tickets, and usage anomalies.",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Opportunity Sizing",
+      "description": "Estimate addressable impact and align priorities with quarterly goals.",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Concept Testing",
+      "description": "Validate clickable prototypes with target operators before engineering.",
+      "icon": "tabler:eye"
+    },
+    {
+      "label": "Data Modeling",
+      "description": "Define clean schemas, event contracts, and reliability budgets.",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Core Engineering",
+      "description": "Ship incremental builds behind flags with automated test gates.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "System Integration",
+      "description": "Connect billing, permissions, and downstream partner webhooks.",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "label": "Controlled Rollout",
+      "description": "Expand cohort access while monitoring latency and error budgets.",
+      "icon": "tabler:filter"
+    },
+    {
+      "label": "Lifecycle Tuning",
+      "description": "Feed adoption cohorts back into next-cycle backlog prioritization.",
+      "icon": "tabler:settings"
+    }
+  ]
+}

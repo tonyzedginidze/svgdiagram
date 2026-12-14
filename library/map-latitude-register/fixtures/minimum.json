@@ -1,0 +1,12 @@
+{
+  "valueLabel": "N",
+  "unit": "n",
+  "nodes": [
+    {
+      "label": "A",
+      "latitude": -90,
+      "longitude": -180,
+      "value": 0
+    }
+  ]
+}

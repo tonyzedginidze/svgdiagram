@@ -1,0 +1,48 @@
+{
+  "title": "Checkout and payments roadmap for 2026 and 2027, from the payments platform team",
+  "subtext": "Illustrative service outage with backups before the disruption and six restoration milestones on the same elapsed scale.",
+  "milestones": [
+    {
+      "date": "September 10, 26",
+      "title": "Core technology platform",
+      "description": "The engineering team reviews the current reports before deciding on the next release",
+      "icon": "tabler:rocket"
+    },
+    {
+      "date": "September 11, 26",
+      "title": "Cross-team roadmap trust",
+      "description": "Run the change on one pilot line and record execution steps and operational metrics.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "date": "September 12, 26",
+      "title": "Stripe card payments API",
+      "description": "Publish stable APIs and reusable interface patterns for teams and delivery partners.",
+      "icon": "tabler:package"
+    },
+    {
+      "date": "September 13, 26",
+      "title": "Customer needs and scale",
+      "description": "Cloud migration 85% complete with automated deployment pipelines before the handoff.",
+      "icon": "tabler:trending-up"
+    },
+    {
+      "date": "September 14, 26",
+      "title": "Global access management",
+      "description": "Customer and order data unified; finance data still in legacy silos during the pilot",
+      "icon": "tabler:world"
+    },
+    {
+      "date": "September 15, 26",
+      "title": "Annual partner referrals",
+      "description": "Record all pickup points and loading bays on the route maps for the regional depots.",
+      "icon": "tabler:flag"
+    },
+    {
+      "date": "September 16, 26",
+      "title": "Platform resilience test",
+      "description": "Verify account guidelines and agree on corrective actions for any missed commitments",
+      "icon": "tabler:target"
+    }
+  ]
+}

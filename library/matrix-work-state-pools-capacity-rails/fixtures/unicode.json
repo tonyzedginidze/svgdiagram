@@ -1,0 +1,89 @@
+{
+  "title": "Zürich 1",
+  "subtext": "Łódź 1",
+  "capacityLabel": "İzmir 1",
+  "groups": [
+    {
+      "id": "Málaga 1",
+      "name": "Bogotá 1",
+      "capacity": 10
+    },
+    {
+      "id": "São Paulo 2",
+      "name": "Zürich 2",
+      "capacity": 10
+    },
+    {
+      "id": "Łódź 2",
+      "name": "İzmir 2",
+      "capacity": 10
+    },
+    {
+      "id": "Málaga 2",
+      "name": "Bogotá 2",
+      "capacity": 10
+    }
+  ],
+  "cards": [
+    {
+      "group": "Málaga 1",
+      "title": "São Paulo 3",
+      "description": "Zürich 3"
+    },
+    {
+      "group": "Málaga 1",
+      "title": "Łódź 3",
+      "description": "Zürich 3"
+    },
+    {
+      "group": "Málaga 1",
+      "title": "İzmir 3",
+      "description": "Zürich 3"
+    },
+    {
+      "group": "Málaga 1",
+      "title": "Málaga 3",
+      "description": "Zürich 3"
+    },
+    {
+      "group": "Málaga 1",
+      "title": "Bogotá 3",
+      "description": "Zürich 3"
+    },
+    {
+      "group": "Málaga 1",
+      "title": "São Paulo 4",
+      "description": "Zürich 3"
+    },
+    {
+      "group": "São Paulo 2",
+      "title": "São Paulo 3",
+      "description": "Zürich 3"
+    },
+    {
+      "group": "São Paulo 2",
+      "title": "Łódź 3",
+      "description": "Zürich 3"
+    },
+    {
+      "group": "São Paulo 2",
+      "title": "İzmir 3",
+      "description": "Zürich 3"
+    },
+    {
+      "group": "São Paulo 2",
+      "title": "Málaga 3",
+      "description": "Zürich 3"
+    },
+    {
+      "group": "São Paulo 2",
+      "title": "Bogotá 3",
+      "description": "Zürich 3"
+    },
+    {
+      "group": "São Paulo 2",
+      "title": "São Paulo 4",
+      "description": "Zürich 3"
+    }
+  ]
+}

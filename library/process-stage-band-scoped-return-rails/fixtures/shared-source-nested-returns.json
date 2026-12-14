@@ -1,0 +1,41 @@
+{
+  "stages": [
+    {
+      "id": "brief",
+      "title": "Agree the brief",
+      "description": "Name the reader and useful outcome."
+    },
+    {
+      "id": "draft",
+      "title": "Develop the draft",
+      "description": "Build the argument and examples."
+    },
+    {
+      "id": "review",
+      "title": "Review the evidence",
+      "description": "Check claims and supporting material."
+    },
+    {
+      "id": "approve",
+      "title": "Approve the edition",
+      "description": "Confirm the ready-to-release version."
+    }
+  ],
+  "edges": [
+    {
+      "from": "approve",
+      "to": "brief",
+      "label": "Reader needs changed"
+    },
+    {
+      "from": "approve",
+      "to": "draft",
+      "label": "Revise the draft"
+    },
+    {
+      "from": "approve",
+      "to": "review",
+      "label": "Review the supporting evidence"
+    }
+  ]
+}

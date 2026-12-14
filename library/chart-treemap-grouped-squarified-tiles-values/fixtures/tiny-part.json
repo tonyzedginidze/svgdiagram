@@ -1,0 +1,19 @@
+{
+  "title": "Cloud spend by service and account",
+  "subtext": "Monthly invoice, before credits",
+  "prefix": "$",
+  "groups": [
+    { "name": "Compute" },
+    { "name": "Storage" },
+    { "name": "Network" }
+  ],
+  "tiles": [
+    { "label": "Production cluster", "group": "Compute", "value": 184250 },
+    { "label": "Batch analytics", "group": "Compute", "value": 61480 },
+    { "label": "Sandbox", "group": "Compute", "value": 12 },
+    { "label": "Object archive", "group": "Storage", "value": 38900 },
+    { "label": "Block volumes", "group": "Storage", "value": 22130 },
+    { "label": "Egress", "group": "Network", "value": 17640 },
+    { "label": "DNS queries", "group": "Network", "value": 3 }
+  ]
+}

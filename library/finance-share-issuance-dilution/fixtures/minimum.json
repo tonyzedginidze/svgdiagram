@@ -1,0 +1,14 @@
+{
+  "holders": [
+    {
+      "name": "A",
+      "shares": 1
+    },
+    {
+      "name": "B",
+      "shares": 1
+    }
+  ],
+  "newHolder": "C",
+  "issuedShares": 1
+}

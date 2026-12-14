@@ -1,0 +1,37 @@
+{
+  "label": "x",
+  "lanes": [
+    {
+      "id": "action",
+      "title": "A"
+    },
+    {
+      "id": "frontstage",
+      "title": "B"
+    },
+    {
+      "id": "backstage",
+      "title": "C"
+    }
+  ],
+  "stages": [
+    {
+      "title": "A",
+      "action": "x",
+      "frontstage": "x",
+      "backstage": "x"
+    },
+    {
+      "title": "B",
+      "action": "x",
+      "frontstage": "x",
+      "backstage": "x"
+    },
+    {
+      "title": "C",
+      "action": "x",
+      "frontstage": "x",
+      "backstage": "x"
+    }
+  ]
+}

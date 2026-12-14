@@ -1,0 +1,21 @@
+{
+  "title": "Build or buy the billing platform",
+  "subtext": "Weighted 1 (minor) to 5 (decisive)",
+  "left": {
+    "name": "Build in-house",
+    "traits": [
+      { "label": "Full roadmap control", "value": 4 },
+      { "label": "Fits our data model", "value": 3 },
+      { "label": "No license fees", "value": 2 }
+    ]
+  },
+  "right": {
+    "name": "Buy a platform",
+    "traits": [
+      { "label": "Live this quarter", "value": 5 },
+      { "label": "Vendor runs upkeep", "value": 3 },
+      { "label": "Audited security", "value": 3 },
+      { "label": "Bundled support", "value": 1 }
+    ]
+  }
+}

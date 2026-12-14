@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-jigsaw-tiers-pending-pieces-lifted",
+  "title": "Pyramid · front view with real depth · three or four tiers cut into interlocking jigsaw pieces · pending pieces lifted out over dashed sockets · numbered pieces with leader labels · state key",
+  "description": "A front-facing pyramid with real thickness, its three or four tiers cut into six to ten jigsaw pieces whose tabs and sockets lock exactly. Pieces in place stand as one solid with a lit front, shaded right walls and white seams; a pending piece floats lifted out in front of its empty, dashed socket, casting a soft shadow on the face behind. Each piece carries its number and leads to its name and description beside the slope, over a key naming both states with the derived count in place.",
+  "usageNote": "Use for six to ten building blocks of one goal arranged from foundation to apex, and which are still pending: launch readiness, strategy building blocks, capability build-out, a programme's workstreams, the parts of an operating model. The apex is one piece; each lower tier holds up to one more piece than its tier number. Piece sizes, widths and neighbours carry no amount, and the taper is schematic. Not for ordered steps over time, measured quantities, dependencies between named parts or a ranking; use a process, chart, dependency map or plain pyramid for those.",
+  "categories": [
+    "pyramid",
+    "framework"
+  ],
+  "sourceFile": "pyramid-jigsaw-tiers-pending-pieces-lifted.jsx",
+  "publication": {
+    "runId": "20261210T203619351Z-d7e1c7ba6693",
+    "reviewId": "20261210T204104572Z-becedb3bf70c",
+    "draftSha256": "613083082dea42537f90ac102220c56a2f7d5221a0af549616949cf5137c7d11",
+    "fontId": "inter"
+  }
+}

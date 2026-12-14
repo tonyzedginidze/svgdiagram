@@ -1,0 +1,25 @@
+{
+  "title": "Where closed deals landed against forecast · as recorded before the next release",
+  "subtext": "Illustrative: 44 deals closed in Q3, by closed value versus forecast value · for the teams in the current planning cycle",
+  "label": "Main value vs forecast",
+  "unit": "Key % review",
+  "countLabel": "Key deals projection",
+  "start": 1000000,
+  "binWidth": 1000000,
+  "target": 11000000,
+  "targetLabel": "Key on forecast estimate",
+  "markValue": 2500000,
+  "counts": [
+    0,
+    20000000,
+    40000000,
+    60000000,
+    80000000,
+    100000000,
+    80000000,
+    60000000,
+    40000000,
+    20000000,
+    0
+  ]
+}

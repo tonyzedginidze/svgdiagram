@@ -1,0 +1,28 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "groups": [
+    {
+      "label": "Qualitätssicherung",
+      "shipped": 6,
+      "missed": 1
+    },
+    {
+      "label": "Rückverfolgbarkeit",
+      "shipped": 4,
+      "missed": 3
+    },
+    {
+      "label": "Prozessoptimierung",
+      "shipped": 5,
+      "missed": 0
+    },
+    {
+      "label": "Marktanalyse",
+      "shipped": 2,
+      "missed": 2
+    }
+  ],
+  "shippedLabel": "Softwarebereitstellung",
+  "missedLabel": "Abrechnungsüberprüfung"
+}

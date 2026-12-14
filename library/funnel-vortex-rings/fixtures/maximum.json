@@ -1,0 +1,51 @@
+{
+  "title": "Illustrative account qualification audit for a fictional weekly delivery network",
+  "subtext": "The fictional quarterly team records account qualification results across the region before updating the operating plan.",
+  "inputs": [
+    {
+      "label": "Weekly intake coordination"
+    },
+    {
+      "label": "Weekly screening checklist"
+    },
+    {
+      "label": "Weekly discovery reporting"
+    }
+  ],
+  "stages": [
+    {
+      "title": "Quarterly intake measurement",
+      "description": "Screen site readiness with the team before confirming the next rollout date.",
+      "value": 300
+    },
+    {
+      "title": "Weekly screening preparation",
+      "description": "Review staff coverage with the team before confirming the next rollout date.",
+      "value": 272
+    },
+    {
+      "title": "Monthly discovery assessment",
+      "description": "Assess the pilot with team leads before handing ownership to the local team.",
+      "value": 244
+    },
+    {
+      "title": "Multi-site review assessment",
+      "description": "Propose regional delivery requirements with the team before the next review.",
+      "value": 216
+    },
+    {
+      "title": "Quarterly proposal procedure",
+      "description": "Approve readiness checks with team leads before updating the operating plan.",
+      "value": 188
+    },
+    {
+      "title": "Quarterly approval checklist",
+      "description": "Deliver the current plan with team leads before updating the operating plan.",
+      "value": 160
+    }
+  ],
+  "unit": "thousand credits",
+  "outcome": {
+    "label": "Cross-functional intake guidance"
+  }
+}

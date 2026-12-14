@@ -1,0 +1,19 @@
+{
+  "title": "Q3 release train: six sprints against the quarter",
+  "subtext": "Sprint length in working days, target 14 days per sprint",
+  "durationUnit": "days",
+  "maximum": 90,
+  "target": 14,
+  "targetLabel": "Target sprint",
+  "belowLabel": "Within target",
+  "aboveLabel": "Over target",
+  "totalLabel": "Elapsed in quarter",
+  "stages": [
+    { "label": "Search filters", "duration": 14 },
+    { "label": "Saved carts", "duration": 13 },
+    { "label": "Checkout redesign", "duration": 17 },
+    { "label": "Loyalty points", "duration": 14 },
+    { "label": "Gift cards", "duration": 16 },
+    { "label": "Store pickup", "duration": 12 }
+  ]
+}

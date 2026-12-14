@@ -1,0 +1,40 @@
+{
+  "title": "Déploiement coordonné à Liège",
+  "subtext": "Exemple suivi par les équipes de Bogotá, Zürich et İzmir",
+  "steps": [
+    {
+      "leftLabel": "Préparation à Łódź",
+      "rightLabel": "Retour à Bogotá"
+    },
+    {
+      "leftLabel": "Contrôle à Liège",
+      "rightLabel": "Vérification à Zürich"
+    },
+    {
+      "leftLabel": "Tri à İzmir",
+      "rightLabel": "Bilan à Malmö"
+    },
+    {
+      "leftLabel": "Départ à Malmö",
+      "rightLabel": "Reçu à İzmir"
+    },
+    {
+      "leftLabel": "Arrivée à Zürich",
+      "rightLabel": "Alerte à Liège"
+    },
+    {
+      "leftLabel": "Clôture à Bogotá",
+      "rightLabel": "Demande à Łódź"
+    }
+  ],
+  "notes": {
+    "left": {
+      "title": "Contrôle à İzmir",
+      "description": "Le contrôle à İzmir précède le transfert de données."
+    },
+    "right": {
+      "title": "Données à Łódź",
+      "description": "Le résumé vérifié à Łódź déclenche l'étape suivante."
+    }
+  }
+}

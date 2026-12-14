@@ -1,0 +1,27 @@
+{
+  "hub": {
+    "label": "A"
+  },
+  "cells": [
+    {
+      "row": 1,
+      "column": 3,
+      "label": "B"
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "label": "C"
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "label": "D"
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "label": "E"
+    }
+  ]
+}

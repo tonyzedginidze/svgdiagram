@@ -1,0 +1,42 @@
+{
+  "title": "Example release plan with an empty track",
+  "subtext": "Only supplied milestones are shown; the Operations track has no events",
+  "laneLabel": "Team",
+  "lanes": [
+    "Product",
+    "Platform",
+    "Operations"
+  ],
+  "periods": [
+    "Plan",
+    "Build",
+    "Review",
+    "Release"
+  ],
+  "milestones": [
+    {
+      "lane": "Product",
+      "period": "Plan",
+      "title": "Scope agreed"
+    },
+    {
+      "lane": "Platform",
+      "period": "Build",
+      "title": "Sandbox ready",
+      "description": "Shared environment for integration checks"
+    },
+    {
+      "lane": "Product",
+      "period": "Review",
+      "title": "Accessibility review",
+      "icon": "tabler:accessible"
+    },
+    {
+      "lane": "Product",
+      "period": "Release",
+      "title": "Pilot release",
+      "description": "Available to the invited pilot group",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

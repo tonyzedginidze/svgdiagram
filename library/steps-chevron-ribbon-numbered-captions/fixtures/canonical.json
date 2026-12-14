@@ -1,0 +1,25 @@
+{
+  "title": "B2B sales process",
+  "steps": [
+    {
+      "title": "Prospect",
+      "description": "Build a list of accounts that match the ideal customer profile."
+    },
+    {
+      "title": "Qualify",
+      "description": "Confirm budget, authority, need, and timing on a discovery call."
+    },
+    {
+      "title": "Propose",
+      "description": "Send a tailored proposal with pricing and a rollout plan."
+    },
+    {
+      "title": "Negotiate",
+      "description": "Work through legal and procurement questions with the buyer."
+    },
+    {
+      "title": "Close",
+      "description": "Sign the contract and hand the account to onboarding."
+    }
+  ]
+}

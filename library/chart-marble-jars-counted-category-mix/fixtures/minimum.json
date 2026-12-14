@@ -1,0 +1,24 @@
+{
+  "unit": "A",
+  "capacity": 12,
+  "markValue": 1,
+  "series": [
+    {
+      "name": "B"
+    }
+  ],
+  "groups": [
+    {
+      "name": "C",
+      "values": [
+        0
+      ]
+    },
+    {
+      "name": "D",
+      "values": [
+        0
+      ]
+    }
+  ]
+}

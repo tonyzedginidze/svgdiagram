@@ -1,0 +1,34 @@
+{
+  "stages": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "E",
+      "description": "F",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "G",
+      "description": "H",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "I",
+      "description": "J",
+      "icon": "tabler:chart-arrows-vertical"
+    },
+    {
+      "label": "K",
+      "description": "L",
+      "icon": "tabler:building-community"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "hub": {
+    "label": "Zürich",
+    "description": "Review work in Zürich."
+  },
+  "satellites": [
+    {
+      "label": "Zürich",
+      "description": "Review work in Zürich.",
+      "icon": "tabler:lock"
+    },
+    {
+      "label": "Łódź",
+      "description": "Review work in Łódź.",
+      "icon": "tabler:activity"
+    },
+    {
+      "label": "İzmir",
+      "description": "Review work in İzmir.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Malmö",
+      "description": "Review work in Malmö.",
+      "icon": "tabler:receipt"
+    },
+    {
+      "label": "Genève",
+      "description": "Review work in Genève.",
+      "icon": "tabler:headset"
+    }
+  ]
+}

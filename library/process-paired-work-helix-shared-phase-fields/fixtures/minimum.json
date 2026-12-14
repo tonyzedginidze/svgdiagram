@@ -1,0 +1,58 @@
+{
+  "tracks": [
+    {
+      "id": "A",
+      "title": "A"
+    },
+    {
+      "id": "B",
+      "title": "B"
+    }
+  ],
+  "stages": [
+    {
+      "id": "A",
+      "title": "A"
+    },
+    {
+      "id": "B",
+      "title": "B"
+    },
+    {
+      "id": "C",
+      "title": "C"
+    }
+  ],
+  "tasks": [
+    {
+      "group": "A",
+      "stage": "A",
+      "title": "A"
+    },
+    {
+      "group": "B",
+      "stage": "A",
+      "title": "B"
+    },
+    {
+      "group": "A",
+      "stage": "B",
+      "title": "C"
+    },
+    {
+      "group": "B",
+      "stage": "B",
+      "title": "D"
+    },
+    {
+      "group": "A",
+      "stage": "C",
+      "title": "E"
+    },
+    {
+      "group": "B",
+      "stage": "C",
+      "title": "F"
+    }
+  ]
+}

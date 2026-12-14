@@ -1,0 +1,17 @@
+{
+  "id": "chart-loss-coverage-layer-cut",
+  "title": "Loss coverage · capped payout curve · classified loss stacks",
+  "description": "A supplied retention and coverage limit produce an exact payout schedule. Projected loss stacks split the same losses into retained, covered, and above-limit portions.",
+  "usageNote": "Use to illustrate a defined per-event retention and cap for insurance, service credits, or a capped reimbursement rule. All losses and limits use the same basis.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-loss-coverage-layer-cut.jsx",
+  "publication": {
+    "runId": "20261127T204030844Z-510c80e01e6a",
+    "reviewId": "20261127T210342622Z-52d38c7fb158",
+    "draftSha256": "0362e5f33b5da177c11ad4100e6517ae087b364cbdd156622ac15ea427582125",
+    "fontId": "inter"
+  }
+}

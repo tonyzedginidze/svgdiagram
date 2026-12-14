@@ -1,0 +1,13 @@
+{
+  "title": "Where the product and company stories meet",
+  "subtext": "Illustrative history · schematic period spacing",
+  "tracks": [{ "id": "product", "title": "Product" }, { "id": "company", "title": "Company" }],
+  "periods": ["2023", "2024", "2025", "2026"],
+  "milestones": [
+    { "column": 0, "title": "Private beta", "tracks": ["product"] },
+    { "column": 0, "title": "Founding team", "tracks": ["company"] },
+    { "column": 1, "title": "Public launch", "tracks": ["product", "company"] },
+    { "column": 2, "title": "API release", "tracks": ["product"] },
+    { "column": 3, "title": "European launch", "tracks": ["product", "company"] }
+  ]
+}

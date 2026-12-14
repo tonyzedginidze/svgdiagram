@@ -1,0 +1,44 @@
+{
+  "title": "Supplier capability review",
+  "subtext": "Illustrative scores, including zero and full-scale ratings",
+  "xAxis": {
+    "label": "Delivery reliability"
+  },
+  "yAxis": {
+    "label": "Innovation"
+  },
+  "scoreMax": 5,
+  "rings": [
+    "Watch",
+    "Develop",
+    "Preferred"
+  ],
+  "valueLabel": "Annual spend",
+  "unit": "$M",
+  "nodes": [
+    {
+      "label": "Kestrel Parts",
+      "x": 0,
+      "y": 3.2,
+      "value": 18
+    },
+    {
+      "label": "Orchard Metals",
+      "x": 4.1,
+      "y": 0,
+      "value": 11
+    },
+    {
+      "label": "Beacon Tooling",
+      "x": 5,
+      "y": 5,
+      "value": 24
+    },
+    {
+      "label": "Hollis Fabrication",
+      "x": 2.7,
+      "y": 2.2,
+      "value": 6
+    }
+  ]
+}

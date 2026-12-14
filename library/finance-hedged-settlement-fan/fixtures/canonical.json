@@ -1,0 +1,27 @@
+{
+  "title": "What a partial currency hedge changes at settlement",
+  "subtext": "Illustrative invoice · 60,000 of 100,000 EUR have a fixed rate",
+  "foreignUnit": "EUR",
+  "settlementUnit": "USD",
+  "foreignAmount": 100000,
+  "hedgedAmount": 60000,
+  "forwardRate": 1.1,
+  "scenarios": [
+    {
+      "name": "Low spot",
+      "spotRate": 1.02
+    },
+    {
+      "name": "Near fixed",
+      "spotRate": 1.08
+    },
+    {
+      "name": "Higher spot",
+      "spotRate": 1.14
+    },
+    {
+      "name": "High spot",
+      "spotRate": 1.2
+    }
+  ]
+}

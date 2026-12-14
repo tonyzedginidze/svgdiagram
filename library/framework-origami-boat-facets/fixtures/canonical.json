@@ -1,0 +1,10 @@
+{
+  "title": "What our wholesale marketplace launches with",
+  "subtext": "Four parts the steering group signed off for the March launch",
+  "pillars": [
+    { "title": "Clear destination", "description": "Sign 120 regional suppliers and reach 2,000 trade buyers in year one", "icon": "tabler:flag" },
+    { "title": "Launch crew", "description": "A six-person squad from product, sales and operations with one lead", "icon": "tabler:users" },
+    { "title": "Funded runway", "description": "Seed budget covering 14 months of build, onboarding and early sales", "icon": "tabler:coin" },
+    { "title": "Proven platform", "description": "Payments, invoicing and compliance tested with 15 pilot suppliers", "icon": "tabler:shield-check" }
+  ]
+}

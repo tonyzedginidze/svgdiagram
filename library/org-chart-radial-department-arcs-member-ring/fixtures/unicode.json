@@ -1,0 +1,89 @@
+{
+  "title": "Fíéldñöté prödüçt téám",
+  "subtext": "Whö wörks whéré, by dépártméñt",
+  "leader": {
+    "name": "Máyá Çhéñ",
+    "role": "Çhíéf Éxéçütívé"
+  },
+  "departments": [
+    {
+      "name": "Éñgíñééríñg"
+    },
+    {
+      "name": "Désígñ"
+    },
+    {
+      "name": "Sálés"
+    },
+    {
+      "name": "Öpérátíöñs"
+    }
+  ],
+  "members": [
+    {
+      "department": "Éñgíñééríñg",
+      "name": "Dáñíél Ökáför",
+      "role": "Téçh Léád"
+    },
+    {
+      "department": "Éñgíñééríñg",
+      "name": "Príyá Ñáír",
+      "role": "Fröñtéñd Éñgíñéér"
+    },
+    {
+      "department": "Éñgíñééríñg",
+      "name": "Töm Béçkér",
+      "role": "Báçkéñd Éñgíñéér"
+    },
+    {
+      "department": "Éñgíñééríñg",
+      "name": "Íñés Düárté",
+      "role": "QÁ Éñgíñéér"
+    },
+    {
+      "department": "Éñgíñééríñg",
+      "name": "Kéñjí Sátö",
+      "role": "Dátá Éñgíñéér"
+    },
+    {
+      "department": "Désígñ",
+      "name": "Jöñás Wébér",
+      "role": "Désígñ Léád"
+    },
+    {
+      "department": "Désígñ",
+      "name": "Áíshá Ráhmáñ",
+      "role": "Prödüçt Désígñér"
+    },
+    {
+      "department": "Sálés",
+      "name": "Söfíá Álváréz",
+      "role": "Héád öf Sálés"
+    },
+    {
+      "department": "Sálés",
+      "name": "Ömár Háddád",
+      "role": "Áççöüñt Éxéçütívé"
+    },
+    {
+      "department": "Sálés",
+      "name": "Léñá Físçhér",
+      "role": "Çüstömér Süççéss"
+    },
+    {
+      "department": "Öpérátíöñs",
+      "name": "Márçüs Híll",
+      "role": "Öpérátíöñs Máñágér"
+    },
+    {
+      "department": "Öpérátíöñs",
+      "name": "Éléñá Rössí",
+      "role": "Péöplé Pártñér"
+    },
+    {
+      "department": "Öpérátíöñs",
+      "name": "Ráví Kápöör",
+      "role": "Fíñáñçé Léád"
+    }
+  ]
+}

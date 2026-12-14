@@ -1,0 +1,40 @@
+{
+  "title": "Illustrative joined family lines",
+  "people": [
+    {
+      "id": "a",
+      "name": "Alexandria-Christopherson"
+    },
+    {
+      "id": "b",
+      "name": "Maximilian-Willoughby"
+    },
+    {
+      "id": "c",
+      "name": "Evangeline-Montgomery"
+    },
+    {
+      "id": "d",
+      "name": "Christopherson-Willoughby"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a",
+        "b"
+      ],
+      "children": [
+        "c"
+      ]
+    },
+    {
+      "parents": [
+        "d"
+      ],
+      "children": [
+        "a"
+      ]
+    }
+  ]
+}

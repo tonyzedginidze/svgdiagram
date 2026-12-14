@@ -1,0 +1,52 @@
+{
+  "xAxis": {
+    "label": "Qualité du service",
+    "unit": "points"
+  },
+  "yAxis": {
+    "label": "Valeur perçue",
+    "unit": "points"
+  },
+  "xSplit": 50,
+  "ySplit": 50,
+  "quadrants": [
+    "Préparer",
+    "Priorité",
+    "Réévaluer",
+    "Séquencer"
+  ],
+  "currentLabel": "État observé",
+  "targetLabel": "État proposé",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Portail des adhérents",
+      "x": 25,
+      "y": 72,
+      "destination": {
+        "x": 70,
+        "y": 80
+      }
+    },
+    {
+      "id": "B",
+      "label": "Répertoire partagé",
+      "x": 24,
+      "y": 24,
+      "destination": {
+        "x": 64,
+        "y": 38
+      }
+    },
+    {
+      "id": "C",
+      "label": "Gestion des réclamations",
+      "x": 85,
+      "y": 20,
+      "destination": {
+        "x": 82,
+        "y": 64
+      }
+    }
+  ]
+}

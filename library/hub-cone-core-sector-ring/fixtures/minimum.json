@@ -1,0 +1,19 @@
+{
+  "hub": {
+    "title": "H"
+  },
+  "satellites": [
+    {
+      "title": "A",
+      "description": "A"
+    },
+    {
+      "title": "B",
+      "description": "B"
+    },
+    {
+      "title": "C",
+      "description": "C"
+    }
+  ]
+}

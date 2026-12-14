@@ -1,0 +1,13 @@
+{
+  "title": "How Northwind Robotics grew",
+  "subtext": "Fictional company, from garage prototype to global supplier",
+  "milestones": [
+    { "date": "2014-03-10", "title": "Founded", "description": "Two engineers build a picking arm prototype in a rented garage" },
+    { "date": "2015-11-02", "title": "First customer", "description": "A regional grocer pilots four arms in one cold-storage warehouse" },
+    { "date": "2017-06-19", "title": "Series A", "description": "$12M raised to move from hand-built arms to a small assembly line" },
+    { "date": "2019-09-05", "title": "Vision platform", "description": "Camera software lets every arm pick unsorted items without retooling" },
+    { "date": "2021-02-15", "title": "European launch", "description": "Rotterdam office opens and signs three logistics operators" },
+    { "date": "2023-08-28", "title": "10,000 arms shipped", "description": "Second factory in Monterrey doubles annual production capacity" },
+    { "date": "2025-04-07", "title": "Fleet service", "description": "Arms leased by the hour with remote monitoring and next-day repair" }
+  ]
+}

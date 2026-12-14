@@ -1,0 +1,24 @@
+{
+  "sources": [
+    "Zürich",
+    "Łódź"
+  ],
+  "destinations": [
+    "Création",
+    "Évaluation"
+  ],
+  "edges": [
+    {
+      "from": "Zürich",
+      "to": "Création",
+      "value": 20
+    },
+    {
+      "from": "Łódź",
+      "to": "Évaluation",
+      "value": 30
+    }
+  ],
+  "title": "Exemple illustratif à Zürich et Łódź",
+  "subtext": "Données fictives; conserver les libellés, valeurs et règles fournis"
+}

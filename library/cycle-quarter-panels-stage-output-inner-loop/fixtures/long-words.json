@@ -1,0 +1,49 @@
+{
+  "title": "Continuous-improvement cycle for infrastructure-reliability engineering",
+  "subtext": "Illustrative engineering routine; planned outputs",
+  "center": "Is the service-level-objective met?",
+  "stages": [
+    {
+      "id": "observe",
+      "title": "Observability-instrumenting",
+      "description": "Instrument request-latency/error-rate dashboards",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "id": "analyse",
+      "title": "Incident-retrospectives",
+      "description": "Run blameless post-incident-review workshops",
+      "icon": "tabler:messages"
+    },
+    {
+      "id": "prioritise",
+      "title": "Reliability-prioritisation",
+      "description": "Rank remediation-work against feature-roadmap",
+      "icon": "tabler:list-numbers"
+    },
+    {
+      "id": "remediate",
+      "title": "Remediation-implementation",
+      "description": "Ship configuration/infrastructure-as-code fixes",
+      "icon": "tabler:tool"
+    }
+  ],
+  "outputs": [
+    {
+      "stage": "observe",
+      "title": "Latency/error-rate-dashboards"
+    },
+    {
+      "stage": "analyse",
+      "title": "Post-incident-review-documents"
+    },
+    {
+      "stage": "prioritise",
+      "title": "Prioritised-remediation-backlog"
+    },
+    {
+      "stage": "remediate",
+      "title": "Merged-infrastructure-changes"
+    }
+  ]
+}

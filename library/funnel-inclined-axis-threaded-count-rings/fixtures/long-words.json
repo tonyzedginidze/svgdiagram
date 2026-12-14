@@ -1,0 +1,26 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "stages": [
+    {
+      "title": "Geschäftsleitungssitzung",
+      "count": 860
+    },
+    {
+      "title": "Anwendungsbereitstellung",
+      "count": 612
+    },
+    {
+      "title": "Rückmeldungsverarbeitung",
+      "count": 418
+    },
+    {
+      "title": "Bestandskundenbetreuung",
+      "count": 291
+    },
+    {
+      "title": "Wiederanlaufüberprüfung",
+      "count": 188
+    }
+  ]
+}

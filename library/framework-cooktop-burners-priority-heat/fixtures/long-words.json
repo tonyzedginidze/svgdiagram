@@ -1,0 +1,50 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "frontLabel": "Verantwortungsübergabe",
+  "backLabel": "Beschaffungsorganisation",
+  "levelNames": [
+    "Marktanalyse",
+    "Kundenbetreuung",
+    "Rechnungsdaten",
+    "Nutzungsanalyse"
+  ],
+  "initiatives": [
+    {
+      "name": "Arbeitsablaufplanung",
+      "kind": "front",
+      "level": "Nutzungsanalyse",
+      "description": "Arbeitsablaufplanung"
+    },
+    {
+      "name": "Bestandskundenbetreuung",
+      "kind": "front",
+      "level": "Rechnungsdaten",
+      "description": "Bestandskundenbetreuung"
+    },
+    {
+      "name": "Verantwortungsübergabe",
+      "kind": "front",
+      "level": "Nutzungsanalyse",
+      "description": "Verantwortungsübergabe"
+    },
+    {
+      "name": "Markterschließungsstrategie",
+      "kind": "back",
+      "level": "Kundenbetreuung",
+      "description": "Markterschließungsstrategie"
+    },
+    {
+      "name": "Beschaffungsorganisation",
+      "kind": "back",
+      "level": "Kundenbetreuung",
+      "description": "Beschaffungsorganisation"
+    },
+    {
+      "name": "Geschäftsprozessevaluierung",
+      "kind": "back",
+      "level": "Marktanalyse",
+      "description": "Geschäftsprozessevaluierung"
+    }
+  ]
+}

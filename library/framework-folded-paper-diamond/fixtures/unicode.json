@@ -1,0 +1,27 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "center": "Zürich",
+  "pillars": [
+    {
+      "label": "Zürich",
+      "description": "Review work in Zürich.",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "Łódź",
+      "description": "Review work in Łódź.",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "İzmir",
+      "description": "Review work in İzmir.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Malmö",
+      "description": "Review work in Malmö.",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

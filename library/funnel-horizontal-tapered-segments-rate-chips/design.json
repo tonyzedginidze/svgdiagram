@@ -1,0 +1,16 @@
+{
+  "id": "funnel-horizontal-tapered-segments-rate-chips",
+  "title": "Funnel · horizontal tapered segments · labels above · rate chips",
+  "description": "A schematic left-to-right taper with measured stage label cards above, optional supplied values inside, and previous-stage rate chips below each seam.",
+  "usageNote": "Use for three to six narrowing stages in sales, checkout, hiring, or filtering. Optional values and conversion percentages must be supplied. Taper is schematic, not proportional to quantities. Not for measured population comparisons or non-narrowing processes.",
+  "categories": [
+    "funnel"
+  ],
+  "sourceFile": "funnel-horizontal-tapered-segments-rate-chips.jsx",
+  "publication": {
+    "runId": "20261005T164808088Z-5565ac19bb59",
+    "reviewId": "20261005T184403613Z-a3ab9892028a",
+    "draftSha256": "1a1a321ad98bec46300ebfd5a0e40e035b948fb3c3908d2a6fe0bfe632bc57fa",
+    "fontId": "inter"
+  }
+}

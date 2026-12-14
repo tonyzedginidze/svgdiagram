@@ -1,0 +1,60 @@
+{
+  "title": "Projects on the thresholds",
+  "xAxis": {
+    "label": "Effort",
+    "unit": "months"
+  },
+  "yAxis": {
+    "label": "Expected value",
+    "unit": "score"
+  },
+  "xSplit": 6,
+  "ySplit": 50,
+  "quadrants": [
+    "Quick wins",
+    "Major projects",
+    "Fill-ins",
+    "Thankless tasks"
+  ],
+  "valueLabel": "Budget",
+  "prefix": "$",
+  "suffix": "k",
+  "nodes": [
+    {
+      "label": "Checkout redesign",
+      "x": 6,
+      "y": 72,
+      "value": 240
+    },
+    {
+      "label": "Search tuning",
+      "x": 3,
+      "y": 50,
+      "value": 90
+    },
+    {
+      "label": "Data migration",
+      "x": 6,
+      "y": 50,
+      "value": 310
+    },
+    {
+      "label": "Help center",
+      "x": 2,
+      "y": 30,
+      "value": 60
+    },
+    {
+      "label": "Loyalty pilot",
+      "x": 2,
+      "y": 30,
+      "value": 140
+    },
+    {
+      "label": "Partner API",
+      "x": 9,
+      "y": 35,
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-bubble-grid-area-values-row-column-totals",
+  "title": "Chart · bubble grid · circle area proportional to value · guide lines · row and column totals · size key",
+  "description": "Rows by columns of circles on quiet guide lines, each circle's area exactly proportional to its value on one shared scale from zero, with exact values inside or below each circle, derived totals for every complete row and column past dividers, and a key of reference circles. Zero is a small open ring; a crossing without a supplied value is a dashed ring.",
+  "usageNote": "Use to show how one additive measure spreads across two lists when the pattern of large and small amounts matters more than exact shades, such as leads by channel and month, feature usage by customer segment, skills by team, or orders by store and weekday. Values share one unit and may be zero; unsupplied crossings stay visibly empty and drop their totals. Not for negative values, rates or averages that do not add up, values in different units, or good-or-bad ratings.",
+  "categories": [
+    "chart",
+    "matrix"
+  ],
+  "sourceFile": "chart-bubble-grid-area-values-row-column-totals.jsx",
+  "publication": {
+    "runId": "20261017T152719328Z-16a181798449",
+    "reviewId": "20261017T155756115Z-304f94662df2",
+    "draftSha256": "5ac16a7d9470ccabfb67194c2d0968fe5df602628d1bd2503c96148c7837b5ae",
+    "fontId": "inter"
+  }
+}

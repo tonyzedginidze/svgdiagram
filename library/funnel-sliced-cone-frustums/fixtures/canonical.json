@@ -1,0 +1,11 @@
+{
+  "title": "Engineering hiring funnel",
+  "subtext": "Illustrative quarter for one platform team",
+  "stages": [
+    { "title": "Applicants", "count": 2400, "description": "Inbound, referrals and sourced profiles" },
+    { "title": "Screened", "count": 960, "description": "Passed the recruiter call and résumé review" },
+    { "title": "Interviewed", "count": 312, "description": "Completed the technical and team loop" },
+    { "title": "Offers", "count": 48, "description": "Approved by the hiring committee" },
+    { "title": "Hires", "count": 36, "description": "Signed and scheduled a start date" }
+  ]
+}

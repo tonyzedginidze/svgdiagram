@@ -1,0 +1,17 @@
+{
+  "id": "calendar-grid-period-columns-slot-rows",
+  "title": "Calendar grid · period columns · time slot rows · event blocks filling their slots",
+  "description": "A calendar grid of two to seven period columns and up to twelve slot rows, with each supplied event drawn as a block that fills exactly the slots it occupies in its column. Slots without events stay empty. Equal-height rows encode slot membership rather than elapsed duration.",
+  "usageNote": "Use for a schedule laid out by period and time slot, such as a week timetable, a conference day plan, a content calendar by week, or a weekly meal or workout plan, with events that occupy one or more consecutive slots. Rows represent supplied slots, not proportional elapsed time. Not for undated steps, project bars spanning periods, milestones along a line, or events that overlap in the same period.",
+  "categories": [
+    "timeline",
+    "table"
+  ],
+  "sourceFile": "calendar-grid-period-columns-slot-rows.jsx",
+  "publication": {
+    "runId": "20261011T030714875Z-40a9ee44a0b1",
+    "reviewId": "20261011T073044332Z-42311b79bb44",
+    "draftSha256": "8d4fdd06bc24a4932fbb03a770af0b30bb50f3bea8bed8f0ffe8e3ba246540df",
+    "fontId": "inter"
+  }
+}

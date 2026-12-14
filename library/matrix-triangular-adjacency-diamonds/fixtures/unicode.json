@@ -1,0 +1,125 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "nodes": [
+    {
+      "label": "Zürich"
+    },
+    {
+      "label": "Łódź"
+    },
+    {
+      "label": "İzmir"
+    },
+    {
+      "label": "Malmö"
+    },
+    {
+      "label": "Genève"
+    },
+    {
+      "label": "Tromsø"
+    },
+    {
+      "label": "A Coruña"
+    }
+  ],
+  "relationKinds": [
+    {
+      "label": "Zürich",
+      "tone": "positive"
+    },
+    {
+      "label": "Łódź",
+      "tone": "neutral"
+    },
+    {
+      "label": "İzmir",
+      "tone": "warning"
+    },
+    {
+      "label": "Malmö",
+      "tone": "negative"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Zürich",
+      "to": "Łódź",
+      "kind": "Zürich",
+      "strength": 3
+    },
+    {
+      "from": "Zürich",
+      "to": "Malmö",
+      "kind": "Łódź",
+      "strength": 2
+    },
+    {
+      "from": "Zürich",
+      "to": "A Coruña",
+      "kind": "Zürich",
+      "strength": 2
+    },
+    {
+      "from": "Łódź",
+      "to": "Genève",
+      "kind": "Malmö",
+      "strength": 3
+    },
+    {
+      "from": "Łódź",
+      "to": "İzmir",
+      "kind": "Zürich",
+      "strength": 1
+    },
+    {
+      "from": "İzmir",
+      "to": "Tromsø",
+      "kind": "İzmir",
+      "strength": 2
+    },
+    {
+      "from": "İzmir",
+      "to": "Malmö",
+      "kind": "İzmir",
+      "strength": 1
+    },
+    {
+      "from": "Malmö",
+      "to": "A Coruña",
+      "kind": "Łódź",
+      "strength": 3
+    },
+    {
+      "from": "Genève",
+      "to": "A Coruña",
+      "kind": "Zürich",
+      "strength": 3
+    },
+    {
+      "from": "Genève",
+      "to": "Tromsø",
+      "kind": "Łódź",
+      "strength": 1
+    },
+    {
+      "from": "Tromsø",
+      "to": "A Coruña",
+      "kind": "İzmir",
+      "strength": 2
+    },
+    {
+      "from": "Łódź",
+      "to": "Tromsø",
+      "kind": "Malmö",
+      "strength": 1
+    }
+  ],
+  "strengthLevels": [
+    "Zürich",
+    "Łódź",
+    "İzmir"
+  ],
+  "focus": "Genève"
+}

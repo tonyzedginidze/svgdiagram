@@ -1,0 +1,40 @@
+{
+  "title": "Show the delivery detail without losing the contract context",
+  "subtext": "Illustrative contract overview \u00b7 the selected section owns every detail",
+  "itemLabel": "Contract overview",
+  "selectedLabel": "Inside this section",
+  "sections": [
+    {
+      "id": "purpose",
+      "title": "Purpose"
+    },
+    {
+      "id": "scope",
+      "title": "Scope"
+    },
+    {
+      "id": "delivery",
+      "title": "Delivery"
+    },
+    {
+      "id": "review",
+      "title": "Review"
+    }
+  ],
+  "selectedId": "delivery",
+  "entries": [
+    {
+      "title": "Included work",
+      "description": "The activities the service will provide"
+    },
+    {
+      "title": "Customer inputs",
+      "description": "What the customer needs to supply"
+    },
+    {
+      "title": "Acceptance basis",
+      "description": "How the completed work will be reviewed"
+    }
+  ],
+  "relation": "The expanded detail belongs to the selected delivery section."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "matrix-quadrant-trumpet-petals",
+  "title": "Matrix · 2×2 quadrant trumpet petals · folded origami wings · flanking callouts",
+  "description": "Four-quadrant 2×2 matrix drawn as a symmetric origami blossom: four lit quarter-circle core petals meeting at a central origin pin, each folding outward along both orthogonal axes into a pair of darker shaded quarter-circle trumpet wings with clipped crease shadows, centered core icons, and ring-anchored flanking callouts.",
+  "usageNote": "Suits four-part 2×2 strategic matrices, operating pillars, balanced scorecards, or four-domain frameworks where four equal-weight categories meet around one shared center. Not for quantitative scatter plots or more than four items.",
+  "categories": [
+    "matrix",
+    "framework"
+  ],
+  "sourceFile": "matrix-quadrant-trumpet-petals.jsx",
+  "publication": {
+    "runId": "20261205T165719610Z-1f32fb33c3dd",
+    "reviewId": "20261205T173333414Z-1ce2080a4a8a",
+    "draftSha256": "c91f49802e3ab6679041cb5430a22ce57973481c69eb32adb164aa36fad9acc1",
+    "fontId": "inter"
+  }
+}

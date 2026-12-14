@@ -1,0 +1,20 @@
+{
+  "title": "Margin expansion led the return on equity gain",
+  "subtext": "Illustrative DuPont attribution · factors replaced from left to right",
+  "periods": [
+    {
+      "label": "FY25",
+      "netIncome": 12,
+      "revenue": 150,
+      "averageAssets": 125,
+      "averageEquity": 75
+    },
+    {
+      "label": "FY26",
+      "netIncome": 16,
+      "revenue": 160,
+      "averageAssets": 128,
+      "averageEquity": 80
+    }
+  ]
+}

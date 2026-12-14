@@ -1,0 +1,46 @@
+{
+  "title": "Cross-functional/operations/A",
+  "subtext": "Cross-functional/operations/B",
+  "beforeLabel": "Interoperability/C",
+  "afterLabel": "Interoperability/D",
+  "totalLabel": "Interoperability/E",
+  "unit": "Interoperability/F",
+  "rows": [
+    {
+      "id": "Interoperability/G",
+      "title": "Internationalization/H",
+      "before": 100,
+      "after": 200
+    },
+    {
+      "id": "Interoperability/I",
+      "title": "Internationalization/J",
+      "before": 101,
+      "after": 201
+    },
+    {
+      "id": "Interoperability/K",
+      "title": "Internationalization/L",
+      "before": 102,
+      "after": 202
+    },
+    {
+      "id": "Interoperability/M",
+      "title": "Internationalization/N",
+      "before": 103,
+      "after": 203
+    },
+    {
+      "id": "Interoperability/O",
+      "title": "Internationalization/P",
+      "before": 104,
+      "after": 204
+    },
+    {
+      "id": "Interoperability/Q",
+      "title": "Internationalization/R",
+      "before": 105,
+      "after": 205
+    }
+  ]
+}

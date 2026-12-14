@@ -1,0 +1,168 @@
+{
+  "title": "Deploying the service strategy",
+  "subtext": "Illustrative annual plan · read the four sets of relationships around the X",
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Lift repeat revenue",
+      "kind": "goals"
+    },
+    {
+      "id": "b",
+      "label": "Lower cost to serve",
+      "kind": "goals"
+    },
+    {
+      "id": "c",
+      "label": "Scale enterprise",
+      "kind": "goals"
+    },
+    {
+      "id": "d",
+      "label": "Improve renewals",
+      "kind": "objectives"
+    },
+    {
+      "id": "e",
+      "label": "Shorten onboarding",
+      "kind": "objectives"
+    },
+    {
+      "id": "f",
+      "label": "Reduce rework",
+      "kind": "objectives"
+    },
+    {
+      "id": "g",
+      "label": "Account health reviews",
+      "kind": "priorities"
+    },
+    {
+      "id": "h",
+      "label": "Guided implementation",
+      "kind": "priorities"
+    },
+    {
+      "id": "i",
+      "label": "Fix intake quality",
+      "kind": "priorities"
+    },
+    {
+      "id": "j",
+      "label": "Renewal rate",
+      "kind": "measures"
+    },
+    {
+      "id": "k",
+      "label": "Days to first value",
+      "kind": "measures"
+    },
+    {
+      "id": "l",
+      "label": "First-pass yield",
+      "kind": "measures"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "d",
+      "kind": "primary"
+    },
+    {
+      "from": "b",
+      "to": "f",
+      "kind": "primary"
+    },
+    {
+      "from": "c",
+      "to": "e",
+      "kind": "primary"
+    },
+    {
+      "from": "d",
+      "to": "g",
+      "kind": "primary"
+    },
+    {
+      "from": "e",
+      "to": "h",
+      "kind": "primary"
+    },
+    {
+      "from": "e",
+      "to": "i",
+      "kind": "supporting"
+    },
+    {
+      "from": "f",
+      "to": "i",
+      "kind": "primary"
+    },
+    {
+      "from": "f",
+      "to": "g",
+      "kind": "supporting"
+    },
+    {
+      "from": "g",
+      "to": "j",
+      "kind": "primary"
+    },
+    {
+      "from": "g",
+      "to": "k",
+      "kind": "supporting"
+    },
+    {
+      "from": "h",
+      "to": "k",
+      "kind": "primary"
+    },
+    {
+      "from": "h",
+      "to": "j",
+      "kind": "supporting"
+    },
+    {
+      "from": "i",
+      "to": "l",
+      "kind": "primary"
+    },
+    {
+      "from": "i",
+      "to": "k",
+      "kind": "supporting"
+    },
+    {
+      "from": "j",
+      "to": "a",
+      "kind": "primary"
+    },
+    {
+      "from": "j",
+      "to": "c",
+      "kind": "supporting"
+    },
+    {
+      "from": "k",
+      "to": "b",
+      "kind": "primary"
+    },
+    {
+      "from": "k",
+      "to": "c",
+      "kind": "supporting"
+    },
+    {
+      "from": "l",
+      "to": "b",
+      "kind": "primary"
+    },
+    {
+      "from": "l",
+      "to": "a",
+      "kind": "supporting"
+    }
+  ]
+}

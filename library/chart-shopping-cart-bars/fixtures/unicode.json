@@ -1,0 +1,25 @@
+{
+  "title": "Relevés d’activité à Zürich, Łódź et İzmir",
+  "subtext": "Données fictives, vérifiées à Québec et à Göteborg.",
+  "unit": "€ par panier",
+  "bars": [
+    {
+      "label": "Zürich",
+      "value": 130.75,
+      "description": "Vérifié après l’essai d’étanchéité",
+      "icon": "tabler:building-store"
+    },
+    {
+      "label": "Łódź",
+      "value": 49,
+      "description": "Préparé pour le débouché côtier",
+      "icon": "tabler:device-mobile"
+    },
+    {
+      "label": "İzmir",
+      "value": 65,
+      "description": "Réservé aux équipes de proximité",
+      "icon": "tabler:world"
+    }
+  ]
+}

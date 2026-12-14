@@ -1,0 +1,125 @@
+{
+  "label": "Conditions à Zürich",
+  "groups": [
+    {
+      "id": "self",
+      "name": "Autonomie à Łódź"
+    },
+    {
+      "id": "assisted",
+      "name": "Accompagnement à İzmir"
+    }
+  ],
+  "columns": [
+    {
+      "id": "starter",
+      "group": "self",
+      "label": "Équipe"
+    },
+    {
+      "id": "team",
+      "group": "self",
+      "label": "École"
+    },
+    {
+      "id": "guided",
+      "group": "assisted",
+      "label": "Guidé"
+    },
+    {
+      "id": "managed",
+      "group": "assisted",
+      "label": "Géré"
+    }
+  ],
+  "rows": [
+    {
+      "id": "hosting",
+      "label": "Hébergement"
+    },
+    {
+      "id": "support",
+      "label": "Assistance"
+    },
+    {
+      "id": "onboarding",
+      "label": "Démarrage"
+    },
+    {
+      "id": "governance",
+      "label": "Gouvernance"
+    }
+  ],
+  "cells": [
+    {
+      "row": "hosting",
+      "columns": [
+        "starter",
+        "team"
+      ],
+      "value": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "row": "hosting",
+      "columns": [
+        "guided",
+        "managed"
+      ],
+      "value": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "starter"
+      ],
+      "value": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "team"
+      ],
+      "value": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "guided"
+      ],
+      "value": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "managed"
+      ],
+      "value": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "row": "onboarding",
+      "columns": [
+        "starter",
+        "team",
+        "guided",
+        "managed"
+      ],
+      "value": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "row": "governance",
+      "columns": [
+        "starter",
+        "team"
+      ],
+      "value": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "row": "governance",
+      "columns": [
+        "guided",
+        "managed"
+      ],
+      "value": "Échanges à Zürich, Łódź et İzmir"
+    }
+  ]
+}

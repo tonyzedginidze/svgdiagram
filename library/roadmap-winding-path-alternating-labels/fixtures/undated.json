@@ -1,0 +1,29 @@
+{
+  "title": "Learning path for data analysts",
+  "milestones": [
+    {
+      "title": "Spreadsheets",
+      "description": "Formulas, pivots, and clean data"
+    },
+    {
+      "title": "SQL basics",
+      "description": "Joins, grouping, and window functions"
+    },
+    {
+      "title": "Dashboards",
+      "description": "Metrics that answer one question each"
+    },
+    {
+      "title": "Python for data",
+      "description": "pandas notebooks and simple charts"
+    },
+    {
+      "title": "Experiments",
+      "description": "A/B tests and reading their results"
+    },
+    {
+      "title": "Storytelling",
+      "description": "Findings leaders act on"
+    }
+  ]
+}

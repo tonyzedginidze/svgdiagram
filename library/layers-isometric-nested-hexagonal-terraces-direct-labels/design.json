@@ -1,0 +1,16 @@
+{
+  "id": "layers-isometric-nested-hexagonal-terraces-direct-labels",
+  "title": "Layers · isometric nested hexagonal terraces · direct labels",
+  "description": "Three to four touching hexagonal solids form one nested terraced mass. Each outer terrace surrounds the inner layers, and every upright front face owns a directly readable title and description.",
+  "usageNote": "Protection layers, a product core with its surrounding platform, or organizational spheres of involvement. A dimensional containment alternative to concentric rings, distinct from a supporting slab stack or floating dependency plates. Schematic sizes, without quantitative shares or implied dependency direction.",
+  "categories": [
+    "layers"
+  ],
+  "sourceFile": "layers-isometric-nested-hexagonal-terraces-direct-labels.jsx",
+  "publication": {
+    "runId": "20261101T111220999Z-fba2f0947690",
+    "reviewId": "20261101T111820176Z-3a436e58d1d9",
+    "draftSha256": "4373eb0326b50cd09867d78346aac12aa17b5297b925635a4be426162d5775d6",
+    "fontId": "inter"
+  }
+}

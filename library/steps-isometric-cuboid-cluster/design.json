@@ -1,0 +1,17 @@
+{
+  "id": "steps-isometric-cuboid-cluster",
+  "title": "Steps · winding isometric cuboid stair on a shared grid · each step one course above the last on counted neutral blocks · flat numbers · side callouts",
+  "description": "Three to six solid cuboid steps on one isometric grid winding upward from the front corner: each next step sits one cell farther back, alternately back-left and back-right, sharing a full side with the step before, and stands on as many neutral blocks as there are earlier steps, so it rises exactly one course. Every cell in front of a step is lower, so each top face shows its flat number and each outer side face stays in view. Steps deepen along one accent ramp; odd steps are labelled on the right and even steps on the left, with a level leader landing on the step's outer face without crossing another block.",
+  "usageNote": "Use for three to six stages that each build on the ones before: a go-to-market expansion, a customer-success or data maturity path, a skills ladder, a platform rollout. Equal rises show order only, never duration, effort or quantities. Not for cycles, branching paths, parallel tracks or quantitative comparisons.",
+  "categories": [
+    "process",
+    "pyramid"
+  ],
+  "sourceFile": "steps-isometric-cuboid-cluster.jsx",
+  "publication": {
+    "runId": "20261205T170747116Z-0387d425e9cf",
+    "reviewId": "20261205T173500080Z-c3729481aac5",
+    "draftSha256": "06bc4fdf67d1c9f66f62e6549a136a388b5fe10cb7a860afc8b330c3f9fcba64",
+    "fontId": "inter"
+  }
+}

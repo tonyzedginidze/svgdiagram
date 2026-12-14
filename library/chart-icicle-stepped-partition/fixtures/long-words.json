@@ -1,0 +1,86 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "nodes": [
+    {
+      "id": "spend",
+      "label": "Deckungsbeitragsrechnung"
+    },
+    {
+      "id": "compute",
+      "parent": "spend",
+      "label": "Jahresabschlussprüfung"
+    },
+    {
+      "id": "vm",
+      "parent": "compute",
+      "label": "Entscheidungsgrundlage",
+      "value": 118
+    },
+    {
+      "id": "k8s",
+      "parent": "compute",
+      "label": "Vermögensaufstellung",
+      "value": 64
+    },
+    {
+      "id": "fn",
+      "parent": "compute",
+      "label": "Kundenbedarfsanalyse",
+      "value": 30
+    },
+    {
+      "id": "data",
+      "parent": "spend",
+      "label": "Bestandsüberwachung"
+    },
+    {
+      "id": "pg",
+      "parent": "data",
+      "label": "Transaktionsstatus",
+      "value": 78
+    },
+    {
+      "id": "dw",
+      "parent": "data",
+      "label": "Planungsübersicht",
+      "value": 46
+    },
+    {
+      "id": "storage",
+      "parent": "spend",
+      "label": "Vertriebsgebiet"
+    },
+    {
+      "id": "s3",
+      "parent": "storage",
+      "label": "Zusammenarbeit",
+      "value": 56
+    },
+    {
+      "id": "ebs",
+      "parent": "storage",
+      "label": "Grenzwert",
+      "value": 32
+    },
+    {
+      "id": "net",
+      "parent": "spend",
+      "label": "Sollwert"
+    },
+    {
+      "id": "egress",
+      "parent": "net",
+      "label": "markt",
+      "value": 40
+    },
+    {
+      "id": "lb",
+      "parent": "net",
+      "label": "Ziel",
+      "value": 16
+    }
+  ],
+  "prefix": "$",
+  "suffix": "K"
+}

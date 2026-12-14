@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Dokumentationspflicht"
+    },
+    {
+      "id": "b",
+      "label": "Betriebssicherheit"
+    },
+    {
+      "id": "c",
+      "label": "Wartungsunterlagen"
+    },
+    {
+      "id": "d",
+      "label": "Anlagenüberwachung"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b",
+      "label": "unterstützt"
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "label": "profitiert von"
+    },
+    {
+      "from": "c",
+      "to": "d",
+      "label": "informieren"
+    },
+    {
+      "from": "d",
+      "to": "a",
+      "label": "erfüllt"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Continuous product delivery loop",
+  "subtext": "Illustrative three-loop cycle linking discovery, core delivery, and market feedback",
+  "stages": [
+    {
+      "title": "Discover & frame",
+      "description": "Surface customer problems, validate demand, and scope high-leverage bets.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Build & ship",
+      "description": "Engineer, test, and release increments through the core delivery engine.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Measure & refine",
+      "description": "Track adoption outcomes and feed real usage signals back into the core.",
+      "icon": "tabler:target-arrow"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Illustrative example of our activities and relationship supporting key decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "nodes": [
+    {
+      "id": "record-00000000000000001",
+      "kind": "decision",
+      "title": "Is this request within scope"
+    },
+    {
+      "id": "record-00000000000000002",
+      "kind": "decision",
+      "title": "Is that brief fully complete"
+    },
+    {
+      "id": "record-00000000000000003",
+      "kind": "decision",
+      "title": "Has an owner been appointed?"
+    },
+    {
+      "id": "record-00000000000000004",
+      "kind": "complete",
+      "title": "Begin the scheduled delivery"
+    },
+    {
+      "id": "record-00000000000000005",
+      "kind": "halt",
+      "title": "Hold pending a formal review"
+    }
+  ],
+  "edges": [
+    {
+      "from": "record-00000000000000001",
+      "to": "record-00000000000000002",
+      "label": "Continue to review"
+    },
+    {
+      "from": "record-00000000000000001",
+      "to": "record-00000000000000005",
+      "label": "Pause for a review"
+    },
+    {
+      "from": "record-00000000000000002",
+      "to": "record-00000000000000003",
+      "label": "Continue to review"
+    },
+    {
+      "from": "record-00000000000000002",
+      "to": "record-00000000000000005",
+      "label": "Pause for a review"
+    },
+    {
+      "from": "record-00000000000000003",
+      "to": "record-00000000000000004",
+      "label": "Continue to review"
+    },
+    {
+      "from": "record-00000000000000003",
+      "to": "record-00000000000000005",
+      "label": "Pause for a review"
+    }
+  ]
+}

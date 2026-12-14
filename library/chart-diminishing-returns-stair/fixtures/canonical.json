@@ -1,0 +1,9 @@
+{
+  "title": "Each added 50k of search spend returns less",
+  "subtext": "Illustrative incremental revenue model · USD thousands",
+  "unit": "USD k",
+  "spend": 50,
+  "valueLabel": "Incremental revenue",
+  "minimumReturn": 1,
+  "values": [210, 360, 465, 537, 585, 615]
+}

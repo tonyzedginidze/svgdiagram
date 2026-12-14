@@ -1,0 +1,22 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "label": "Jahresabschlussprüfung",
+  "unit": "Zeitverlauf",
+  "countLabel": "Vermögensaufstellung",
+  "start": -40,
+  "binWidth": 10,
+  "target": 0,
+  "targetLabel": "Kundenbestandsverwaltung",
+  "markValue": 1,
+  "counts": [
+    1,
+    3,
+    7,
+    12,
+    10,
+    6,
+    3,
+    2
+  ]
+}

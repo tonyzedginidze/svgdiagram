@@ -1,0 +1,56 @@
+{
+  "title": "Workshop example: four platforms",
+  "xAxis": {
+    "label": "Team familiarity",
+    "low": "Less familiar",
+    "high": "More familiar"
+  },
+  "yAxis": {
+    "label": "Integration effort",
+    "low": "Lower effort",
+    "high": "Higher effort"
+  },
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "Kubernetes",
+      "description": "A placement supplied for this team workshop.",
+      "icon": "thesvg-color:kubernetes",
+      "points": [
+        "Qualitative team assessment",
+        "Review with the project team"
+      ]
+    },
+    {
+      "position": "top-right",
+      "title": "PostgreSQL",
+      "description": "A placement supplied for this team workshop.",
+      "icon": "thesvg-color:postgresql",
+      "points": [
+        "Qualitative team assessment",
+        "Review with the project team"
+      ]
+    },
+    {
+      "position": "bottom-left",
+      "title": "GitHub",
+      "description": "A placement supplied for this team workshop.",
+      "icon": "thesvg-color:github-light",
+      "points": [
+        "Qualitative team assessment",
+        "Review with the project team"
+      ]
+    },
+    {
+      "position": "bottom-right",
+      "title": "Next.js",
+      "description": "A placement supplied for this team workshop.",
+      "icon": "thesvg-color:nextdotjs",
+      "points": [
+        "Qualitative team assessment",
+        "Review with the project team"
+      ]
+    }
+  ],
+  "subtext": "Illustrative team placements, not product benchmarks"
+}

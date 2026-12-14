@@ -1,0 +1,21 @@
+{
+  "title": "Une équipe connectée",
+  "center": "Équipe de Zürich",
+  "poles": [
+    {
+      "title": "Équipe à Łódź",
+      "description": "Responsabilités partagées et coopération.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Méthodes à Malmö",
+      "description": "Améliorer les échanges au quotidien.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Outils à İzmir",
+      "description": "Informations fiables et accès sécurisé.",
+      "icon": "tabler:device-desktop"
+    }
+  ]
+}

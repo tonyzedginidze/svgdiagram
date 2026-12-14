@@ -1,0 +1,14 @@
+{
+  "title": "Compare acquisition channels",
+  "subtext": "Illustrative campaign review",
+  "xAxis": { "label": "Cost per lead", "unit": "USD" },
+  "yAxis": { "label": "Conversion", "unit": "%" },
+  "valueLabel": "Campaign spend",
+  "prefix": "$",
+  "suffix": "k",
+  "nodes": [
+    { "label": "Organic", "x": 22, "y": 3, "value": 30 },
+    { "label": "Search", "x": 42, "y": 6, "value": 80 },
+    { "label": "Partners", "x": 65, "y": 8, "value": 50 }
+  ]
+}

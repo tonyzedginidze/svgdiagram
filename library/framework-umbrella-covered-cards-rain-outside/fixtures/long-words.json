@@ -1,0 +1,36 @@
+{
+  "title": "Telekommunikationsnetz",
+  "subtext": "Telekommunikationsnetz",
+  "name": "Telekommunikationsnetz",
+  "branches": [
+    {
+      "label": "Qualitätsmanagement",
+      "description": "Telekommunikationsnetz"
+    },
+    {
+      "label": "Infrastrukturplanung",
+      "description": "Qualitätsmanagement"
+    },
+    {
+      "label": "Informationssystem",
+      "description": "Genehmigungsverfahren"
+    },
+    {
+      "label": "Produktentwicklung",
+      "description": "Infrastrukturplanung"
+    },
+    {
+      "label": "Ressourcenplanung",
+      "description": "Informationssystem"
+    }
+  ],
+  "externals": [
+    {
+      "label": "Mitarbeiterbindung"
+    },
+    {
+      "label": "Kundenkommunikation"
+    }
+  ],
+  "missingLabel": "Telekommunikationsnetz"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Umsatz in Zürich, Łódź und İzmir",
+  "subtext": "Ergebnis in Millionen, nach Währungsumrechnung für Kraków, Brașov und São Paulo",
+  "prefix": "€",
+  "suffix": "Mio.",
+  "beforeLabel": "Vorjahr Zürich",
+  "afterLabel": "Jahr Łódź",
+  "changes": [
+    {
+      "aspect": "Zürich Filialen",
+      "before": 12.5,
+      "after": 13.8
+    },
+    {
+      "aspect": "Łódź Standorte",
+      "before": 8.2,
+      "after": 9.9
+    },
+    {
+      "aspect": "İzmir Partner",
+      "before": 6.1,
+      "after": 5.7
+    },
+    {
+      "aspect": "Kraków Händler",
+      "before": 7.4,
+      "after": 8.8
+    },
+    {
+      "aspect": "São Paulo Läden",
+      "before": 9.3,
+      "after": 11.2
+    }
+  ]
+}

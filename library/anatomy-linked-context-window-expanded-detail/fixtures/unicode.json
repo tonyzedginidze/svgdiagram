@@ -1,0 +1,40 @@
+{
+  "title": "Zürich",
+  "subtext": "Łódź",
+  "itemLabel": "İzmir",
+  "selectedLabel": "Málaga",
+  "sections": [
+    {
+      "id": "purpose",
+      "title": "Genève"
+    },
+    {
+      "id": "scope",
+      "title": "Montréal"
+    },
+    {
+      "id": "delivery",
+      "title": "Düsseldorf"
+    },
+    {
+      "id": "review",
+      "title": "Évora"
+    }
+  ],
+  "selectedId": "delivery",
+  "entries": [
+    {
+      "title": "Århus",
+      "description": "Tromsø"
+    },
+    {
+      "title": "São Paulo",
+      "description": "Besançon"
+    },
+    {
+      "title": "Zürich 12",
+      "description": "Łódź 13"
+    }
+  ],
+  "relation": "İzmir 14"
+}

@@ -1,0 +1,22 @@
+{
+  "center": "An effective operating framework",
+  "poles": [
+    {
+      "title": "People and shared accountability",
+      "description": "Teams understand their roles, share decisions, and learn from customer feedback.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Processes and clear expectations",
+      "description": "Repeatable routines make handoffs clear and keep improvement part of daily work.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Technology and connected systems",
+      "description": "Connected tools give people reliable information and reduce repetitive busywork.",
+      "icon": "tabler:device-desktop"
+    }
+  ],
+  "title": "Three interdependent dimensions that shape a sustainable and effective workplace",
+  "subtext": "Each corner contributes a different capability; the triangle shows their connection without assigning a score or ranking"
+}

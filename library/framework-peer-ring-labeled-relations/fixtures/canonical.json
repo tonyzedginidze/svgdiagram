@@ -1,0 +1,44 @@
+{
+  "title": "Show how the delivery partners depend on one another",
+  "footnote": "Pairs read sender / receiver; crossing lines are not additional nodes.",
+  "nodes": [
+    {
+      "id": "research",
+      "name": "Research partner"
+    },
+    {
+      "id": "delivery",
+      "name": "Delivery team"
+    },
+    {
+      "id": "community",
+      "name": "Community hosts"
+    },
+    {
+      "id": "support",
+      "name": "Support team"
+    }
+  ],
+  "edges": [
+    {
+      "from": "research",
+      "to": "delivery",
+      "label": "Shares tested customer needs"
+    },
+    {
+      "from": "delivery",
+      "to": "community",
+      "label": "Provides the agreed service resources"
+    },
+    {
+      "from": "community",
+      "to": "support",
+      "label": "Raises practical questions from use"
+    },
+    {
+      "from": "support",
+      "to": "delivery",
+      "label": "Feeds back recurring service friction"
+    }
+  ]
+}

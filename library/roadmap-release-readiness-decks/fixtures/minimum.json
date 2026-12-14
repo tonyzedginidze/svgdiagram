@@ -1,0 +1,77 @@
+{
+  "workstreams": [
+    {
+      "id": "a",
+      "name": "A"
+    },
+    {
+      "id": "b",
+      "name": "B"
+    },
+    {
+      "id": "c",
+      "name": "C"
+    }
+  ],
+  "stages": [
+    {
+      "id": "a",
+      "name": "X"
+    },
+    {
+      "id": "b",
+      "name": "Y"
+    },
+    {
+      "id": "c",
+      "name": "Z"
+    }
+  ],
+  "requirements": [
+    {
+      "stage": "a",
+      "workstreamId": "a",
+      "status": "pending"
+    },
+    {
+      "stage": "a",
+      "workstreamId": "b",
+      "status": "pending"
+    },
+    {
+      "stage": "a",
+      "workstreamId": "c",
+      "status": "pending"
+    },
+    {
+      "stage": "b",
+      "workstreamId": "a",
+      "status": "confirmed"
+    },
+    {
+      "stage": "b",
+      "workstreamId": "b",
+      "status": "confirmed"
+    },
+    {
+      "stage": "b",
+      "workstreamId": "c",
+      "status": "confirmed"
+    },
+    {
+      "stage": "c",
+      "workstreamId": "a",
+      "status": "confirmed"
+    },
+    {
+      "stage": "c",
+      "workstreamId": "b",
+      "status": "confirmed"
+    },
+    {
+      "stage": "c",
+      "workstreamId": "c",
+      "status": "confirmed"
+    }
+  ]
+}

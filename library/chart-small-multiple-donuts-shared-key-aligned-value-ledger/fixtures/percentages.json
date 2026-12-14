@@ -1,0 +1,34 @@
+{
+  "segments": [
+    {
+      "label": "A"
+    },
+    {
+      "label": "B"
+    }
+  ],
+  "groups": [
+    {
+      "name": "A",
+      "values": [
+        0,
+        100
+      ]
+    },
+    {
+      "name": "B",
+      "values": [
+        10,
+        90
+      ]
+    },
+    {
+      "name": "C",
+      "values": [
+        20,
+        80
+      ]
+    }
+  ],
+  "suffix": "%"
+}

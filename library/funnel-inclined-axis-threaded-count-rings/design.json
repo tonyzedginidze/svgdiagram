@@ -1,0 +1,16 @@
+{
+  "id": "funnel-inclined-axis-threaded-count-rings",
+  "title": "Funnel · inclined tapering axis · thick solid rings threaded on it · ring diameter proportional to count · leadered stage labels with conversion",
+  "description": "A slim cone lies tilted across the canvas, its wide mouth at the upper left and its tip at the lower right, with one thick hollow ring threaded around it per stage. Each ring's outer diameter is exactly proportional to its stage's count, the rings sit at equal steps along the axis in stage order, and a leader runs from each ring to its stage name, count and the conversion from the previous stage.",
+  "usageNote": "Use for three to six funnel stages with supplied, non-increasing whole counts where the last keeps at least a fifth of the first: a sales pipeline, a hiring funnel, grant or application review, sign-up to purchase. Ring diameter carries the count; the cone's taper and the equal spacing show order only, never time or effort. Not for stages without counts, counts that grow, branching paths or steep funnels whose last stage is under a fifth of the first.",
+  "categories": [
+    "funnel"
+  ],
+  "sourceFile": "funnel-inclined-axis-threaded-count-rings.jsx",
+  "publication": {
+    "runId": "20261210T203739649Z-4258fa85b981",
+    "reviewId": "20261210T204126956Z-35d82037607a",
+    "draftSha256": "d5c9fff3ada8738b1fc2f9ca99956ec52c01d78228b8d5f2284fb7500b09eaa6",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "beforeLabel": "Direction to every level",
+  "afterLabel": "Evidence from each level",
+  "rows": [
+    {
+      "title": "Accessible participation",
+      "before": "Review customer needs across the service",
+      "after": "Feedback from the latest service reviews"
+    },
+    {
+      "title": "Consistent communication",
+      "before": "Review local delivery across the service",
+      "after": "Recurring friction in customer handovers"
+    },
+    {
+      "title": "Consistent relationships",
+      "before": "Review access requirements with the team",
+      "after": "Feedback patterns across service regions"
+    },
+    {
+      "title": "Consistent participation",
+      "before": "Review open questions across the service",
+      "after": "Lessons from recent customer discussions"
+    },
+    {
+      "title": "Responsive communication",
+      "before": "Review proposed approaches before launch",
+      "after": "Local evidence from service participants"
+    }
+  ],
+  "relation": "Defined levels carry direction down and evidence up without guaranteed alignment"
+}

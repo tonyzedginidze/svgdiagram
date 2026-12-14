@@ -1,0 +1,16 @@
+{
+  "id": "process-folded-strip-columns",
+  "title": "Process · standing accordion folding screen · alternating lit and shaded boards · coloured strip wrapped across the folds · numbered titles on the strip · icons above, descriptions below",
+  "description": "Four to seven boards of one folding screen standing on the floor in a projected view, folding alternately toward and away from the viewer so they take the light in turn: boards facing left are lit, boards facing right in shade, each with real thickness, a lit top edge and a contact shadow following the zigzag base. One coloured strip stands proud of the boards at a constant height and wraps across every fold, changing colour at each crease and shading with its board. Each strip panel holds the step number and title, the board above it the step's icon and the board below it the description, all upright and measured to the foreshortened board width.",
+  "usageNote": "Use for four to seven sequential steps read left to right: delivery methodologies, onboarding sequences, phased rollouts, sales or hiring pipelines, customer journeys, manufacturing stages. Not for cycles, branching flows, dated timelines, quantities, or more than seven steps.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-folded-strip-columns.jsx",
+  "publication": {
+    "runId": "20261205T170109075Z-ca744d819a8e",
+    "reviewId": "20261205T173352594Z-9fb84914e5a4",
+    "draftSha256": "17cb9f7edb1f38e27c710bd7d77322620d92360a7aaeaa0e385dda0dc2794a82",
+    "fontId": "inter"
+  }
+}

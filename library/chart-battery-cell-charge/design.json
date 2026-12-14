@@ -1,0 +1,17 @@
+{
+  "id": "chart-battery-cell-charge",
+  "title": "Chart · stacked batteries on one shared scale · ten segmented cells lit to the exact percentage · value beside · title and description",
+  "description": "Two to five batteries stacked with their cells aligned, each a beveled casing with a metal collar and terminal cap, a recessed window with a glossy top band, and ten cells of ten percent: full cells lit in the battery's color and the next cell lit for exactly the remaining share, with a bright charge front. The value sits beside each battery and the metric's title and description beside it; a key says one cell is ten percent.",
+  "usageNote": "Use for two to five percentages of one theme where capacity or charge is the idea: budget spent, capacity used or remaining, utilization, progress toward a goal, adoption or completion rates. Cells line up across batteries, so values compare on one scale. Colors identify metrics and never mean good or bad. Not for amounts that are not percentages, more than five metrics, or trends over time.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-battery-cell-charge.jsx",
+  "publication": {
+    "runId": "20261128T160238431Z-a78314825350",
+    "reviewId": "20261128T163238949Z-596ece9d5836",
+    "draftSha256": "1da3ad4ff9c0856c0112d032e1cbe2d18cbdb16f2a148bd4827d48752dd1867b",
+    "fontId": "inter"
+  }
+}

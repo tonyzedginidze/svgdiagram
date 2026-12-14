@@ -1,0 +1,16 @@
+{
+  "id": "ranked-list-number-badges-value-bars",
+  "title": "Ranked list · round rank badges · optional icons · value bars",
+  "description": "Supplied rank badges preserve ties and gaps; optional icons identify entries and comparable value bars share zero with exact endpoint labels.",
+  "usageNote": "Use for 3–10 supplied ranked entries, with ranks 1–999 preserved in order. Optional values must be comparable nonnegative amounts in common units. Values need not determine rank; no sorting or renumbering is inferred.",
+  "categories": [
+    "list"
+  ],
+  "sourceFile": "ranked-list-number-badges-value-bars.jsx",
+  "publication": {
+    "runId": "20261005T150912200Z-8da171c286c9",
+    "reviewId": "20261005T184447782Z-9a619037b33f",
+    "draftSha256": "182fc20ea96f32e61c60d15915a7f6383964235f1f5d5175353e7a02fbd3cc1f",
+    "fontId": "inter"
+  }
+}

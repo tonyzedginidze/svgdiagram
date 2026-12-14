@@ -1,0 +1,17 @@
+{
+  "id": "timeline-clothesline-items-waiting-age",
+  "title": "Timeline · clothesline sagging under its load between two solid posts · garments pegged at their days waiting · bleached past a supplied limit · tags with owner",
+  "description": "Four to eight entries hang as pegged garments on a clothesline strung between two solid wooden posts, each at its supplied days waiting on a day axis printed on a lawn strip below. The line sags more the more entries it carries. Entries waiting longer than a supplied limit hang bleached over a dried stretch of the strip, and each garment trails a tag naming the entry and who it waits on, with its exact days on the tag's eyelet.",
+  "usageNote": "Use for four to eight open items left waiting on someone else, placed by how long they have waited against one follow-up limit: approvals stuck with other teams, vendor replies, customer sign-offs, unanswered support escalations, pull requests awaiting review. Garment shapes vary only by order and mean nothing. Not for items without a waiting time, completed work, schedules with dates, or many items close together in age.",
+  "categories": [
+    "timeline",
+    "chart"
+  ],
+  "sourceFile": "timeline-clothesline-items-waiting-age.jsx",
+  "publication": {
+    "runId": "20261210T204443974Z-76ae350228b6",
+    "reviewId": "20261210T204754293Z-5e3ce2df7a9d",
+    "draftSha256": "ae1b8d254f83eb38e8f28819cfbb960c7c2722ec5f42903a067dca78cfda828b",
+    "fontId": "inter"
+  }
+}

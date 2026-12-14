@@ -1,0 +1,17 @@
+{
+  "id": "tree-branch-ribbons-icon-groups-leaf-cards",
+  "title": "Tree · top-down branch ribbons · icon group headings · leaf cards",
+  "description": "One labeled subject crowns a top-down ribbon tree. Two or three icon-headed groups each branch into one or two leaf cards with exact parent ownership.",
+  "usageNote": "For compact two-level breakdowns of one subject: a goal into levers and actions, a product into capability areas and features, a program into workstreams and initiatives, or a topic into themes and examples. Ribbons show membership; their uniform thickness does not imply investment, priority or a proven causal result. Leaves preserve explicit parent references and supplied order within each group. Not for deeper or wider hierarchies, observed metrics, forecasts, sequential tasks or cross-group dependencies.",
+  "categories": [
+    "tree",
+    "framework"
+  ],
+  "sourceFile": "tree-branch-ribbons-icon-groups-leaf-cards.jsx",
+  "publication": {
+    "runId": "20261014T071328494Z-beecedf751a3",
+    "reviewId": "20261014T081341469Z-c8ba44475c7c",
+    "draftSha256": "77e3d2eeb5b06c566b2e0b139c71d8cc136b82b692c5261fe34cd815513a1f32",
+    "fontId": "inter"
+  }
+}

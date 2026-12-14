@@ -1,0 +1,17 @@
+{
+  "id": "chart-seismograph-drum-shock-trace",
+  "title": "Chart · seismograph drum with unrolled paper strip · trace swings to scale per reading · pinned event spikes",
+  "description": "A recording drum stands on a base with gridded paper wrapped round it and a stylus arm writing at its front. The written paper unrolls flat to the left as a strip: one swing of the trace per supplied reading, reaching that reading's value above and below the centre line on one scale, with the period labels below and two to five supplied events pinned at their spikes with a label and a short note.",
+  "usageNote": "Use for twelve to forty ordered readings of one non-negative intensity measure with a few shocks to call out: incident severity by week, price volatility by day, support escalations by sprint, churn spikes by month, system load by hour. Equal spacing shows order only. Not for signed changes, several series, totals or comparisons between categories.",
+  "categories": [
+    "chart",
+    "timeline"
+  ],
+  "sourceFile": "chart-seismograph-drum-shock-trace.jsx",
+  "publication": {
+    "runId": "20261210T202827942Z-59bf4647948c",
+    "reviewId": "20261210T203038384Z-23383e4e4ed7",
+    "draftSha256": "bf67368fff1666f3a1edb4ba48809402c73e2c169b1d8b660bb9296f9adba4fe",
+    "fontId": "inter"
+  }
+}

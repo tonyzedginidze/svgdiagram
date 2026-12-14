@@ -1,0 +1,26 @@
+{
+  "title": "Product launch workflow (illustrative)",
+  "subtext": "Four progressive stages advancing from concept validation to general availability",
+  "steps": [
+    {
+      "title": "Concept Discovery",
+      "description": "Validate customer pain points, market sizing, and core value proposition.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Solution Design",
+      "description": "Define technical architecture, UX prototypes, and integration contracts.",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "title": "Beta Enablement",
+      "description": "Run design-partner pilots, gather telemetry, and train field teams.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "Global Launch",
+      "description": "Execute go-to-market campaigns, pricing tiers, and SLA monitoring.",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

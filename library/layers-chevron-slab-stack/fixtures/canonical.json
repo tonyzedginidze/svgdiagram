@@ -1,0 +1,42 @@
+{
+  "title": "Modern cloud platform stack",
+  "subtext": "Illustrative six-layer web architecture from global edge delivery to core infrastructure",
+  "layers": [
+    {
+      "title": "Edge & DNS",
+      "label": "Edge delivery",
+      "value": "CDN & WAF",
+      "description": "Global content caching, DDoS mitigation and TLS termination close to end users"
+    },
+    {
+      "title": "API Gateway",
+      "label": "Traffic routing",
+      "value": "Auth & limits",
+      "description": "Centralized request routing, token verification, rate limiting and schema checks"
+    },
+    {
+      "title": "Application Services",
+      "label": "Domain logic",
+      "value": "Stateless APIs",
+      "description": "Horizontally scaled services executing core product workflows and business rules"
+    },
+    {
+      "title": "Event & Queue Bus",
+      "label": "Async messaging",
+      "value": "Pub/Sub stream",
+      "description": "Durable event brokering for background jobs, webhooks and fan-out pipelines"
+    },
+    {
+      "title": "Data & Storage",
+      "label": "State & cache",
+      "value": "SQL & Redis",
+      "description": "Transactional relational stores, read replicas, object buckets and hot caches"
+    },
+    {
+      "title": "Cloud Infrastructure",
+      "label": "Compute base",
+      "value": "Multi-AZ mesh",
+      "description": "Automated container orchestration, private networking, telemetry and secret vaults"
+    }
+  ]
+}

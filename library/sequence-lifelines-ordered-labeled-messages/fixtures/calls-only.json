@@ -1,0 +1,37 @@
+{
+  "title": "Newsletter signup events",
+  "participants": [
+    {
+      "id": "form",
+      "label": "Signup form",
+      "icon": "tabler:forms"
+    },
+    {
+      "id": "crm",
+      "label": "CRM",
+      "icon": "tabler:address-book"
+    },
+    {
+      "id": "mailer",
+      "label": "Mail service",
+      "icon": "tabler:mail"
+    }
+  ],
+  "messages": [
+    {
+      "from": "form",
+      "to": "crm",
+      "label": "Create contact"
+    },
+    {
+      "from": "crm",
+      "to": "mailer",
+      "label": "Send welcome email"
+    },
+    {
+      "from": "mailer",
+      "to": "crm",
+      "label": "Log delivery"
+    }
+  ]
+}

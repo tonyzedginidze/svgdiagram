@@ -1,0 +1,174 @@
+{
+  "title": "Deal size against days to close",
+  "subtext": "Illustrative closed-won deals from one quarter, by customer segment",
+  "xAxis": {
+    "label": "Time to close",
+    "unit": "days"
+  },
+  "yAxis": {
+    "label": "Deal size",
+    "unit": "$k"
+  },
+  "groups": [
+    "SMB",
+    "Mid-market",
+    "Enterprise"
+  ],
+  "nodes": [
+    {
+      "x": 12,
+      "y": 18,
+      "group": "SMB"
+    },
+    {
+      "x": 15,
+      "y": 32,
+      "group": "SMB"
+    },
+    {
+      "x": 18,
+      "y": 24,
+      "group": "SMB"
+    },
+    {
+      "x": 21,
+      "y": 41,
+      "group": "SMB"
+    },
+    {
+      "x": 24,
+      "y": 15,
+      "group": "SMB"
+    },
+    {
+      "x": 26,
+      "y": 36,
+      "group": "SMB"
+    },
+    {
+      "x": 29,
+      "y": 52,
+      "group": "SMB"
+    },
+    {
+      "x": 31,
+      "y": 28,
+      "group": "SMB"
+    },
+    {
+      "x": 31,
+      "y": 28,
+      "group": "SMB"
+    },
+    {
+      "x": 34,
+      "y": 45,
+      "group": "SMB"
+    },
+    {
+      "x": 38,
+      "y": 22,
+      "group": "SMB"
+    },
+    {
+      "x": 22,
+      "y": 30,
+      "group": "SMB"
+    },
+    {
+      "x": 33,
+      "y": 64,
+      "group": "Mid-market"
+    },
+    {
+      "x": 38,
+      "y": 88,
+      "group": "Mid-market"
+    },
+    {
+      "x": 42,
+      "y": 72,
+      "group": "Mid-market"
+    },
+    {
+      "x": 45,
+      "y": 105,
+      "group": "Mid-market"
+    },
+    {
+      "x": 48,
+      "y": 96,
+      "group": "Mid-market"
+    },
+    {
+      "x": 52,
+      "y": 58,
+      "group": "Mid-market"
+    },
+    {
+      "x": 55,
+      "y": 120,
+      "group": "Mid-market"
+    },
+    {
+      "x": 58,
+      "y": 84,
+      "group": "Mid-market"
+    },
+    {
+      "x": 63,
+      "y": 132,
+      "group": "Mid-market"
+    },
+    {
+      "x": 67,
+      "y": 110,
+      "group": "Mid-market"
+    },
+    {
+      "x": 61,
+      "y": 148,
+      "group": "Enterprise"
+    },
+    {
+      "x": 70,
+      "y": 182,
+      "group": "Enterprise"
+    },
+    {
+      "x": 76,
+      "y": 165,
+      "group": "Enterprise"
+    },
+    {
+      "x": 84,
+      "y": 220,
+      "group": "Enterprise"
+    },
+    {
+      "x": 88,
+      "y": 196,
+      "group": "Enterprise"
+    },
+    {
+      "x": 95,
+      "y": 240,
+      "group": "Enterprise"
+    },
+    {
+      "x": 102,
+      "y": 205,
+      "group": "Enterprise"
+    },
+    {
+      "x": 110,
+      "y": 258,
+      "group": "Enterprise"
+    },
+    {
+      "x": 118,
+      "y": 176,
+      "group": "Enterprise"
+    }
+  ]
+}

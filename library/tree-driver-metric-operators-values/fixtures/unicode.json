@@ -1,0 +1,102 @@
+{
+  "title": "What drives operating profit",
+  "subtext": "Illustrative FY2026 figures for a fictional home goods retailer",
+  "nodes": [
+    {
+      "id": "profit",
+      "label": "Équipe Zürich 1",
+      "value": "€12,5M",
+      "change": "+$0.6M",
+      "tone": "positive",
+      "operator": "minus"
+    },
+    {
+      "id": "revenue",
+      "parent": "profit",
+      "label": "Équipe Zürich 2",
+      "value": "€12,5M",
+      "change": "+5%",
+      "tone": "positive",
+      "operator": "times"
+    },
+    {
+      "id": "traffic",
+      "parent": "revenue",
+      "label": "Équipe Zürich 3",
+      "value": "€12,5M",
+      "change": "+2%",
+      "tone": "positive",
+      "operator": "plus"
+    },
+    {
+      "id": "stores",
+      "parent": "traffic",
+      "label": "Équipe Zürich 4",
+      "value": "€12,5M",
+      "change": "-1%",
+      "tone": "negative",
+      "operator": "none"
+    },
+    {
+      "id": "online",
+      "parent": "traffic",
+      "label": "Équipe Zürich 5",
+      "value": "€12,5M",
+      "change": "+9%",
+      "tone": "positive",
+      "operator": "none"
+    },
+    {
+      "id": "conversion",
+      "parent": "revenue",
+      "label": "Équipe Zürich 6",
+      "value": "€12,5M",
+      "change": "+0.4 pts",
+      "tone": "positive",
+      "operator": "none"
+    },
+    {
+      "id": "basket",
+      "parent": "revenue",
+      "label": "Équipe Zürich 7",
+      "value": "€12,5M",
+      "operator": "none"
+    },
+    {
+      "id": "costs",
+      "parent": "profit",
+      "label": "Équipe Zürich 8",
+      "value": "€12,5M",
+      "change": "+4%",
+      "tone": "negative",
+      "operator": "plus"
+    },
+    {
+      "id": "goods",
+      "parent": "costs",
+      "label": "Équipe Zürich 9",
+      "value": "€12,5M",
+      "change": "+3%",
+      "tone": "negative",
+      "operator": "none"
+    },
+    {
+      "id": "labor",
+      "parent": "costs",
+      "label": "Équipe Zürich 10",
+      "value": "€12,5M",
+      "change": "+6%",
+      "tone": "negative",
+      "operator": "none"
+    },
+    {
+      "id": "occupancy",
+      "parent": "costs",
+      "label": "Équipe Zürich 11",
+      "value": "€12,5M",
+      "change": "0%",
+      "tone": "neutral",
+      "operator": "none"
+    }
+  ]
+}

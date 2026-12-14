@@ -1,0 +1,16 @@
+{
+  "id": "chart-cliff-escarpment-strata",
+  "title": "Chart · extruded stepped landform · stacked strata per item, exact yearly thickness · sheer cliff faces where totals fall · flags at each supplied event · faded tail after the event · derived totals row",
+  "description": "A stacked step chart drawn as one extruded landform: each period is a terrace whose front face stacks one stratum per item at its exact value, with a lit top and shaded cliff faces wherever the total falls into the next period. Items with a supplied event period are faded from that period on, and a flag planted on the brink names the event and each item's derived change against the previous period. Left callouts name each stratum with its first value; period labels and derived totals run under the terraces.",
+  "usageNote": "Use for additive revenue or volume streams that each lose most of their value at a known event: patent or exclusivity expiries in a drug portfolio, customer contracts ending, licences or subsidies running out, products reaching end of support. Streams with the earliest event sit on top so the cliffs descend as an escarpment; streams without an event sit at the bottom. Values are per period and are held across each terrace; uniform depth is schematic. Not for independent measures, shares of 100%, or series without events.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-cliff-escarpment-strata.jsx",
+  "publication": {
+    "runId": "20261212T100614997Z-e2b419845468",
+    "reviewId": "20261212T100708354Z-aa7472c0b73a",
+    "draftSha256": "214dfa960a83abb39fde8cc0b28864517f165b82680296a50f0e3b326e2af483",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "PDCA cycles lifting first-pass yield on assembly line 2",
+  "subtext": "Each gain held by a new standard before the next cycle",
+  "valueLabel": "First-pass yield",
+  "unit": "%",
+  "minimum": 60,
+  "maximum": 100,
+  "cycles": [
+    { "period": "Q1 2024", "value": 71, "standard": "Torque values posted at every station" },
+    { "period": "Q3 2024", "value": 79, "standard": "Standard work sheet for bracket fitting" },
+    { "period": "Q1 2025", "value": 86, "standard": "Poka-yoke jig on the bracket press" },
+    { "period": "Q3 2025", "value": 93, "standard": "Daily layered audit by team leaders" }
+  ]
+}

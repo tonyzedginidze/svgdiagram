@@ -1,0 +1,34 @@
+{
+  "title": "Monthly product metrics",
+  "subtext": "Supplied current values and changes versus the previous month",
+  "cards": [
+    {
+      "label": "Revenue",
+      "value": "$48.2K",
+      "icon": "tabler:currency-dollar",
+      "delta": 12.4,
+      "direction": "up",
+      "deltaUnit": "%",
+      "tone": "positive",
+      "description": "Compared with the previous month"
+    },
+    {
+      "label": "Active users",
+      "value": "12,400",
+      "icon": "tabler:users",
+      "delta": 320,
+      "direction": "up",
+      "description": "Compared with the previous month"
+    },
+    {
+      "label": "Churn",
+      "value": "3.1%",
+      "icon": "tabler:user-minus",
+      "delta": 0.4,
+      "direction": "down",
+      "deltaUnit": "points",
+      "tone": "positive",
+      "description": "Compared with the previous month"
+    }
+  ]
+}

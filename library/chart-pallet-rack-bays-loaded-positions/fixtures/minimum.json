@@ -1,0 +1,22 @@
+{
+  "unit": "A",
+  "valueLabel": "B",
+  "remainingLabel": "C",
+  "resources": [
+    {
+      "label": "D",
+      "capacity": 2,
+      "value": 0
+    },
+    {
+      "label": "E",
+      "capacity": 2,
+      "value": 0
+    },
+    {
+      "label": "F",
+      "capacity": 2,
+      "value": 0
+    }
+  ]
+}

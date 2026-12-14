@@ -1,0 +1,18 @@
+{
+  "title": "Notre réseau nord-américain",
+  "subtext": "Couverture illustrative au Canada, aux États-Unis et au Mexique",
+  "entries": [
+    {
+      "id": "CAN",
+      "description": "14 sites à Québec"
+    },
+    {
+      "id": "USA",
+      "description": "26 équipes réparties"
+    },
+    {
+      "id": "MEX",
+      "description": "9 sites à México"
+    }
+  ]
+}

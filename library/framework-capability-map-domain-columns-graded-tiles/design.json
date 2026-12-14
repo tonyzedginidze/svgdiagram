@@ -1,0 +1,17 @@
+{
+  "id": "framework-capability-map-domain-columns-graded-tiles",
+  "title": "Capability map · domain columns · graded capability tiles · grade key",
+  "description": "Three to six ordered domain panels side by side, each headed by its name and capability count, holding uniform capability tiles on one pitch, every tile shaded by its supplied grade on an ordered three- or four-step scale, with an optional flag marker and a grade key.",
+  "usageNote": "Suits an enterprise or business capability map graded by maturity, an investment heat map (divest, maintain, invest), a function-by-function readiness or risk rating, or a service catalog marked by coverage: what the organization does, grouped by domain, and how each capability rates. Grades are supplied classifications, not scores; tile position and panel size do not rank capabilities. Not for processes, dependencies between capabilities, or numeric measures.",
+  "categories": [
+    "framework",
+    "architecture"
+  ],
+  "sourceFile": "framework-capability-map-domain-columns-graded-tiles.jsx",
+  "publication": {
+    "runId": "20261014T124746982Z-53c610757d67",
+    "reviewId": "20261014T135250087Z-67d7b515cb62",
+    "draftSha256": "397384488a3b5fe800adf306b8784d4890b5c37dea616aed2ac599e703b16d49",
+    "fontId": "inter"
+  }
+}

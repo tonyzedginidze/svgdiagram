@@ -1,0 +1,30 @@
+{
+  "center": "x",
+  "stages": [
+    {
+      "kind": "entry",
+      "title": "A",
+      "description": "x"
+    },
+    {
+      "kind": "phase",
+      "title": "B",
+      "description": "x"
+    },
+    {
+      "kind": "phase",
+      "title": "C",
+      "description": "x"
+    },
+    {
+      "kind": "phase",
+      "title": "D",
+      "description": "x"
+    },
+    {
+      "kind": "exit",
+      "title": "E",
+      "description": "x"
+    }
+  ]
+}

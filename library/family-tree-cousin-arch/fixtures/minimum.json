@@ -1,0 +1,51 @@
+{
+  "people": [
+    {
+      "id": "a",
+      "name": "A"
+    },
+    {
+      "id": "b",
+      "name": "B"
+    },
+    {
+      "id": "c",
+      "name": "C"
+    },
+    {
+      "id": "d",
+      "name": "D"
+    },
+    {
+      "id": "e",
+      "name": "E"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a"
+      ],
+      "children": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "parents": [
+        "b"
+      ],
+      "children": [
+        "d"
+      ]
+    },
+    {
+      "parents": [
+        "c"
+      ],
+      "children": [
+        "e"
+      ]
+    }
+  ]
+}

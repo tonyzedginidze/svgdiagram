@@ -1,0 +1,17 @@
+{
+  "id": "chart-box-whisker-sample-combs",
+  "title": "Box plots · aligned samples · flagged observations outside the whiskers",
+  "description": "Each quartile box aligns to a packed row of raw measurements. The whiskers stop at actual observations inside the fences, and the points beyond stay visible.",
+  "usageNote": "Use for two groups with 10 to 24 observed numeric values each on the same measurement basis.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-box-whisker-sample-combs.jsx",
+  "publication": {
+    "runId": "20261127T203236317Z-1d2a92509dd3",
+    "reviewId": "20261127T203826711Z-319062d6bd1b",
+    "draftSha256": "9599705913a969d79773ce99009dff29183f3119bb0be8e4a351f4490cf09318",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Total cost of enterprise AI",
+  "subtext": "Visible model spend above the waterline versus hidden operational investment below",
+  "aboveLabel": "Visible Spend",
+  "belowLabel": "Hidden Foundations",
+  "cards": [
+    {
+      "layer": "above",
+      "title": "Model API Fees",
+      "description": "Per-token inference invoices and seat licenses shown on monthly budgets.",
+      "icon": "tabler:coin"
+    },
+    {
+      "layer": "above",
+      "title": "User Interface Polish",
+      "description": "Chat surfaces, prompt templates, and front-end workflow integrations.",
+      "icon": "tabler:layout-dashboard"
+    },
+    {
+      "layer": "below",
+      "title": "Data Cleaning & Sync",
+      "description": "Deduplicating records, resolving schemas, and maintaining fresh embeddings.",
+      "icon": "tabler:database"
+    },
+    {
+      "layer": "below",
+      "title": "Security & Access",
+      "description": "PII redaction, tenant isolation, audit logging, and compliance reviews.",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "layer": "below",
+      "title": "Eval & Monitoring",
+      "description": "Automated quality benchmarks, drift detection, and human review loops.",
+      "icon": "tabler:activity"
+    },
+    {
+      "layer": "below",
+      "title": "Change Management",
+      "description": "Team training, SOP rewrites, and support for legacy exception paths.",
+      "icon": "tabler:users-group"
+    }
+  ]
+}

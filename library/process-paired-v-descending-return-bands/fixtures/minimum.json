@@ -1,0 +1,20 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "A",
+  "rows": [
+    {
+      "label": "A",
+      "before": "A",
+      "after": "A"
+    },
+    {
+      "label": "B",
+      "before": "B",
+      "after": "B"
+    }
+  ],
+  "subject": {
+    "title": "A",
+    "description": "A"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "beforeLabel": "Enterprise participation",
+  "afterLabel": "Operational coordination",
+  "unit": "New outreach",
+  "changes": [
+    {
+      "aspect": "Account implementation",
+      "before": 1000000000,
+      "after": 1000000000
+    },
+    {
+      "aspect": "Channel communications",
+      "before": 1000000000,
+      "after": 1000000000
+    },
+    {
+      "aspect": "Channel implementation",
+      "before": 1000000000,
+      "after": 1000000000
+    },
+    {
+      "aspect": "Delivery participation",
+      "before": 1000000000,
+      "after": 1000000000
+    },
+    {
+      "aspect": "Quarterly coordination",
+      "before": 1000000000,
+      "after": 1000000000
+    },
+    {
+      "aspect": "Partner communications",
+      "before": 1000000000,
+      "after": 1000000000
+    },
+    {
+      "aspect": "Partner implementation",
+      "before": 1000000000,
+      "after": 1000000000
+    }
+  ]
+}

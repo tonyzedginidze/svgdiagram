@@ -1,0 +1,33 @@
+{
+  "unit": "m",
+  "xAxis": {
+    "label": "X",
+    "low": "W",
+    "high": "E"
+  },
+  "yAxis": {
+    "label": "Y",
+    "low": "S",
+    "high": "N"
+  },
+  "rings": [
+    1
+  ],
+  "observations": [
+    {
+      "label": "A",
+      "x": -1,
+      "y": 0
+    },
+    {
+      "label": "B",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "label": "C",
+      "x": 0,
+      "y": 0
+    }
+  ]
+}

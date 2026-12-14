@@ -1,0 +1,50 @@
+{
+  "title": "Illustrative example",
+  "sides": [
+    {
+      "name": "Dépôt Zürich"
+    },
+    {
+      "name": "Dépôt Łódź"
+    }
+  ],
+  "remainingLabel": "gérés séparément",
+  "rows": [
+    {
+      "left": {
+        "label": "Vérification"
+      },
+      "right": {
+        "label": "Véhicules"
+      },
+      "checked": true
+    },
+    {
+      "left": {
+        "label": "Expédition"
+      },
+      "right": {
+        "label": "Étiquetage"
+      },
+      "checked": true
+    },
+    {
+      "left": {
+        "label": "Réclamations"
+      },
+      "right": {
+        "label": "Téléphone"
+      },
+      "checked": false
+    },
+    {
+      "left": {
+        "label": "Dépôts"
+      },
+      "right": {
+        "label": "Réception"
+      },
+      "checked": false
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "tiers": [
+    {
+      "name": "A",
+      "features": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "name": "D",
+      "features": [
+        "E",
+        "F"
+      ]
+    }
+  ]
+}

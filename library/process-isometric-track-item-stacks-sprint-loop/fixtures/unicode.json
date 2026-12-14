@@ -1,0 +1,35 @@
+{
+  "title": "Checkout team delivery flow · Zürich",
+  "subtext": "User stories at each stage of the current quarter · Łódź",
+  "unit": "stories",
+  "markValue": 4,
+  "stages": [
+    {
+      "title": "Zürich",
+      "count": 46,
+      "description": "Ranked by the product owner and refined every Wednesday · Zürich"
+    },
+    {
+      "title": "Sprint backlog · Łódź",
+      "count": 14,
+      "description": "Pulled in at sprint planning against team capacity · Łódź"
+    },
+    {
+      "title": "In sprint · İzmir",
+      "count": 9,
+      "description": "İzmir"
+    },
+    {
+      "title": "Increment · Québec",
+      "count": 5,
+      "description": "Done and shown at the sprint review, ready to ship · Québec"
+    },
+    {
+      "title": "Released · Malmö",
+      "count": 30,
+      "description": "Live for every customer since the start of the quarter · Malmö"
+    }
+  ],
+  "repeatStage": "In sprint · İzmir",
+  "repeatLabel": "Two-week sprints · Nîmes"
+}

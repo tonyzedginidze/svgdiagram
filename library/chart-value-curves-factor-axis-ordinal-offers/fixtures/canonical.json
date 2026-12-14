@@ -1,0 +1,12 @@
+{
+  "title": "Where a budget design hotel competes",
+  "subtext": "Fictional strategy canvas against two established hotel types",
+  "categories": ["Price", "Lobby and lounges", "Room size", "Bed and sleep quality", "Room quiet", "Hygiene", "Fast check-in", "Location"],
+  "levelNames": ["Low", "Medium", "High"],
+  "series": [
+    { "name": "Luxury hotel", "values": ["High", "High", "High", "High", "High", "High", "Low", "High"] },
+    { "name": "Three-star hotel", "values": ["Medium", "Medium", "Medium", "Medium", "Medium", "Medium", "Medium", "Medium"] },
+    { "name": "Nova Rooms", "values": ["Low", "Low", "Low", "High", "High", "High", "High", "High"] }
+  ],
+  "highlight": { "name": "Nova Rooms" }
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Trois tarifs hypothétiques pour les ateliers de Łódź",
+  "subtext": "Prix simulés à Zürich et İzmir · les deux premières options sont à égalité au départ",
+  "unit": "séances",
+  "priceUnit": "zł/période",
+  "plans": [
+    {
+      "name": "Atelier Zürich",
+      "baseCharge": 0
+    },
+    {
+      "name": "Atelier Łódź",
+      "baseCharge": 0
+    },
+    {
+      "name": "Atelier İzmir",
+      "baseCharge": 9
+    }
+  ],
+  "bands": [
+    {
+      "group": "Atelier Zürich",
+      "end": 8,
+      "unitPrice": 2
+    },
+    {
+      "group": "Atelier Zürich",
+      "end": 20,
+      "unitPrice": 2
+    },
+    {
+      "group": "Atelier Łódź",
+      "end": 8,
+      "unitPrice": 2
+    },
+    {
+      "group": "Atelier Łódź",
+      "end": 20,
+      "unitPrice": 2
+    },
+    {
+      "group": "Atelier İzmir",
+      "end": 9,
+      "unitPrice": 1
+    },
+    {
+      "group": "Atelier İzmir",
+      "end": 20,
+      "unitPrice": 1
+    }
+  ]
+}

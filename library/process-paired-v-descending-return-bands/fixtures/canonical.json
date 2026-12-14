@@ -1,0 +1,27 @@
+{
+  "title": "From workshop brief to acceptance",
+  "subtext": "Illustrative delivery plan \u00b7 links name intended checks",
+  "beforeLabel": "Define",
+  "afterLabel": "Validate",
+  "rows": [
+    {
+      "label": "Experience fit",
+      "before": "Audience needs",
+      "after": "Participant review"
+    },
+    {
+      "label": "Content fit",
+      "before": "Learning outcomes",
+      "after": "Practice assessment"
+    },
+    {
+      "label": "Delivery fit",
+      "before": "Session design",
+      "after": "Facilitator rehearsal"
+    }
+  ],
+  "subject": {
+    "title": "Build the workshop",
+    "description": "Prepare material and practice activities"
+  }
+}

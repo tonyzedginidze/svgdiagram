@@ -1,0 +1,30 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "stages": [
+    {
+      "label": "Platform-modernization",
+      "description": "Platform-modernization",
+      "icon": "tabler:rocket",
+      "value": "Customer-journey"
+    },
+    {
+      "label": "Sicherheitsüberprüfung",
+      "description": "Sicherheitsüberprüfung",
+      "icon": "tabler:users",
+      "value": "Cross-functional"
+    },
+    {
+      "label": "Arbeitsplatzgestaltung",
+      "description": "Arbeitsplatzgestaltung",
+      "icon": "tabler:puzzle",
+      "value": "Standardization"
+    },
+    {
+      "label": "Service-level/targets",
+      "description": "Service-level/targets",
+      "icon": "tabler:bulb",
+      "value": "Infrastructure"
+    }
+  ]
+}

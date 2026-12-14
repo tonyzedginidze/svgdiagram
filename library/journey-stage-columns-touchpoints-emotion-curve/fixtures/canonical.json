@@ -1,0 +1,57 @@
+{
+  "title": "Online furniture buying journey",
+  "stages": [
+    {
+      "title": "Discover",
+      "icon": "tabler:eye",
+      "touchpoints": [
+        "Instagram ad",
+        "Word of mouth"
+      ],
+      "feeling": "positive",
+      "feelingLabel": "Curious"
+    },
+    {
+      "title": "Research",
+      "icon": "tabler:search",
+      "touchpoints": [
+        "Product pages",
+        "Customer reviews",
+        "Size guide"
+      ],
+      "feeling": "neutral",
+      "feelingLabel": "Unsure"
+    },
+    {
+      "title": "Purchase",
+      "icon": "tabler:shopping-cart",
+      "touchpoints": [
+        "Checkout",
+        "Delivery options"
+      ],
+      "feeling": "negative",
+      "feelingLabel": "Anxious"
+    },
+    {
+      "title": "Delivery",
+      "icon": "tabler:truck",
+      "touchpoints": [
+        "Tracking emails",
+        "Delivery call",
+        "Assembly"
+      ],
+      "feeling": "very-negative",
+      "feelingLabel": "Frustrated"
+    },
+    {
+      "title": "Enjoy",
+      "icon": "tabler:armchair",
+      "touchpoints": [
+        "Care guide",
+        "Review request"
+      ],
+      "feeling": "very-positive",
+      "feelingLabel": "Delighted"
+    }
+  ]
+}

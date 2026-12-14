@@ -1,0 +1,18 @@
+{
+  "title": "Recorded support incidents after the release",
+  "suffix": "incidents",
+  "bars": [
+    {
+      "label": "Account access",
+      "value": 0
+    },
+    {
+      "label": "Payment processing",
+      "value": 0
+    },
+    {
+      "label": "Workspace sharing",
+      "value": 0
+    }
+  ]
+}

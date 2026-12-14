@@ -1,0 +1,41 @@
+{
+  "title": "Incident response procedure for customer-facing outages on the payments platform",
+  "subtext": "Seven steps that the on-call engineers and the incident commander follow, from the first alert to the written postmortem",
+  "steps": [
+    {
+      "title": "Acknowledge the page within five minutes",
+      "description": "The on-call engineer takes the alert, joins the incident channel, and posts a first note about what the dashboards show.",
+      "icon": "tabler:bell-ringing"
+    },
+    {
+      "title": "Assess the impact on customers and money",
+      "description": "Check error rates, failed payments, and affected regions, then set a severity level from one to four using the runbooks.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Name an incident commander for the event",
+      "description": "For severity one or two, a senior engineer takes command, assigns the roles, and keeps a timeline of all decisions made.",
+      "icon": "tabler:user-star"
+    },
+    {
+      "title": "Tell customers on the public status page",
+      "description": "Post a short, plain update on the status page, then repeat it every thirty minutes until the incident is fully resolved.",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "title": "Mitigate first, then look for root cause",
+      "description": "Roll back the latest deploy, fail over to the standby region, or turn off the feature flag before digging into the code.",
+      "icon": "tabler:shield-half"
+    },
+    {
+      "title": "Confirm recovery, then close the channel",
+      "description": "Watch payments recover for thirty minutes, confirm with support that tickets have stopped, then close the incident room.",
+      "icon": "tabler:circle-check"
+    },
+    {
+      "title": "Write a blameless postmortem in one week",
+      "description": "Document the timeline, the root cause, and the follow-up tasks with owners, then review them with the team in a meeting.",
+      "icon": "tabler:file-text"
+    }
+  ]
+}

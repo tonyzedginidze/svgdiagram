@@ -1,0 +1,11 @@
+{
+  "title": "At full travel the equipment drawer reaches the marked aisle boundary precisely.",
+  "subtext": "Illustrative equipment bay with a stowed tray and its full extension, both measured against the same marked aisle plane.",
+  "unit": "millimeter",
+  "cabinetDepth": 900,
+  "drawerDepth": 900,
+  "drawerWidth": 900,
+  "drawerHeight": 900,
+  "drawerTravel": 900,
+  "aisleClearance": 900
+}

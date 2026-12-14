@@ -1,0 +1,48 @@
+{
+  "title": "Causes of lost recurring revenue and the repairs completed by the billing team",
+  "subtext": "Each outlet reflects the size of one source of losses, and sealed outlets indicate repairs already verified by finance.",
+  "prefix": "US$",
+  "suffix": "thousand USD",
+  "segments": [
+    {
+      "label": "Enterprise failed card",
+      "value": 50,
+      "plugged": true
+    },
+    {
+      "label": "Central unbilled usage",
+      "value": 65,
+      "plugged": false
+    },
+    {
+      "label": "Central discount creep",
+      "value": 80,
+      "plugged": false
+    },
+    {
+      "label": "Global missed renewals",
+      "value": 95,
+      "plugged": true
+    },
+    {
+      "label": "Central manual credits",
+      "value": 110,
+      "plugged": false
+    },
+    {
+      "label": "Central pricing errors",
+      "value": 125,
+      "plugged": false
+    },
+    {
+      "label": "Write-off adjustments.",
+      "value": 140,
+      "plugged": true
+    },
+    {
+      "label": "Uncollected surcharges",
+      "value": 155,
+      "plugged": false
+    }
+  ]
+}

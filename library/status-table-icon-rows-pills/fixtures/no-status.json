@@ -1,0 +1,43 @@
+{
+  "title": "Team directory",
+  "itemLabel": "Person",
+  "columns": [
+    {
+      "label": "Role",
+      "kind": "text"
+    },
+    {
+      "label": "Location",
+      "kind": "text"
+    }
+  ],
+  "rows": [
+    {
+      "title": "Maya Chen",
+      "description": "Payments",
+      "icon": "tabler:user",
+      "values": [
+        "Engineering lead",
+        "Berlin"
+      ]
+    },
+    {
+      "title": "Tomás Ruiz",
+      "description": "Discovery",
+      "icon": "tabler:user",
+      "values": [
+        "Product manager",
+        "Madrid"
+      ]
+    },
+    {
+      "title": "Priya Nair",
+      "description": "Platform",
+      "icon": "tabler:user",
+      "values": [
+        "Staff engineer",
+        "Bangalore"
+      ]
+    }
+  ]
+}

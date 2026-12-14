@@ -1,0 +1,31 @@
+{
+  "title": "How guided onboarding cascades into retention",
+  "subtext": "Five linked outcomes triggered when new accounts reach first value quickly",
+  "steps": [
+    {
+      "title": "Guided first setup",
+      "description": "Replace blank workspaces with tailored templates that run in minutes",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Faster time to value",
+      "description": "New teams complete a real workflow during their very first session",
+      "icon": "tabler:clock"
+    },
+    {
+      "title": "Broader team adoption",
+      "description": "Early champions invite colleagues once shared results become visible",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Habitual weekly usage",
+      "description": "Core workflows anchor the product inside recurring operational reviews",
+      "icon": "tabler:trending-up"
+    },
+    {
+      "title": "Durable expansion",
+      "description": "Satisfied accounts renew smoothly and upgrade into additional seats",
+      "icon": "tabler:target"
+    }
+  ]
+}

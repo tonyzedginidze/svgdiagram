@@ -1,0 +1,71 @@
+{
+  "title": "Why did the shelves run empty in weeks 9 and 10? à Zürich",
+  "subtext": "Illustrative weekly on-hand stock of one SKU, in cases à Łódź",
+  "unit": "İzmir",
+  "durationUnit": "Québec",
+  "openingStock": 400,
+  "reorderPoint": 220,
+  "safetyStock": 100,
+  "periods": [
+    {
+      "label": "Genève",
+      "demand": 70
+    },
+    {
+      "label": "Liège",
+      "demand": 80
+    },
+    {
+      "label": "Malmö",
+      "demand": 75
+    },
+    {
+      "label": "Bogotá",
+      "demand": 90
+    },
+    {
+      "label": "Kraków",
+      "demand": 80
+    },
+    {
+      "label": "É10",
+      "demand": 110
+    },
+    {
+      "label": "Tromsø",
+      "demand": 120
+    },
+    {
+      "label": "Montréal",
+      "demand": 95
+    },
+    {
+      "label": "València",
+      "demand": 80
+    },
+    {
+      "label": "Córdoba",
+      "demand": 70
+    },
+    {
+      "label": "É15",
+      "demand": 85
+    },
+    {
+      "label": "München",
+      "demand": 90
+    }
+  ],
+  "orders": [
+    {
+      "start": 3,
+      "end": 5,
+      "receiptQuantity": 350
+    },
+    {
+      "start": 7,
+      "end": 10,
+      "receiptQuantity": 380
+    }
+  ]
+}

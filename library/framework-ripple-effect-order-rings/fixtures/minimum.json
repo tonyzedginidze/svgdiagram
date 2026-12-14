@@ -1,0 +1,18 @@
+{
+  "center": "A",
+  "rings": [
+    {
+      "label": "B"
+    }
+  ],
+  "nodes": [
+    {
+      "label": "C",
+      "ring": 1
+    },
+    {
+      "label": "D",
+      "ring": 1
+    }
+  ]
+}

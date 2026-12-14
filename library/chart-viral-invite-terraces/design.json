@@ -1,0 +1,17 @@
+{
+  "id": "chart-viral-invite-terraces",
+  "title": "Chart · invitation generations as projected terraces stepping down toward the viewer · one tile per unit of invites on each terrace · raised unit cubes on the accepted tiles · derived k pill and acceptance per generation · derived total",
+  "description": "A stepped mass of projected terraces, the seed users on the highest terrace at the back and each later invitation generation one step lower in front of it, all starting from one shared left edge. Each generation's terrace top is laid with one inset tile per markValue of invites sent to it, and every accepted unit stands on its tile as a raised cube, filled column by column from the shared edge, so the cube run is a bar of the users who joined and the bare tiles are the invites that were not taken up. The seed terrace carries only cubes. Cubes are in the accent while a generation is at least as large as the one before it and amber once it shrinks. Each terrace is labeled on its left with its generation, the derived k (users joined over the previous generation's users), the users joined, the invites and the derived acceptance share; a key row gives the derived total and what a cube and a tile stand for.",
+  "usageNote": "Use for an invitation or referral loop measured generation by generation from supplied counts: users inviting users after a launch, customers referring customers, members recruiting members, a shared document spreading to new editors. Cubes and tiles are to scale; terrace heights are schematic steps. Not for single-step funnels, rates without counts, or counts that no whole cube value divides.",
+  "categories": [
+    "chart",
+    "process"
+  ],
+  "sourceFile": "chart-viral-invite-terraces.jsx",
+  "publication": {
+    "runId": "20261212T100521055Z-c52f74ac08e5",
+    "reviewId": "20261212T100723395Z-3a6f71147d5f",
+    "draftSha256": "6c3ae591abf306d100784b9f750038154b1094f08fb1cb1a6a03652acb80fcb4",
+    "fontId": "inter"
+  }
+}

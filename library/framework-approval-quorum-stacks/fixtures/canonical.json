@@ -1,0 +1,23 @@
+{
+  "title": "Three combinations can approve the release",
+  "subtext": "Illustrative steering committee · approval needs six weighted votes",
+  "threshold": 6,
+  "members": [
+    {
+      "label": "Product",
+      "voteWeight": 4
+    },
+    {
+      "label": "Operations",
+      "voteWeight": 3
+    },
+    {
+      "label": "Finance",
+      "voteWeight": 2
+    },
+    {
+      "label": "Support",
+      "voteWeight": 1
+    }
+  ]
+}

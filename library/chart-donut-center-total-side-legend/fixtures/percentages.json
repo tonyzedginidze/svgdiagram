@@ -1,0 +1,22 @@
+{
+  "title": "Traffic by source",
+  "suffix": "%",
+  "segments": [
+    {
+      "label": "Organic search",
+      "value": 48
+    },
+    {
+      "label": "Direct",
+      "value": 22
+    },
+    {
+      "label": "Referral",
+      "value": 18
+    },
+    {
+      "label": "Social",
+      "value": 12
+    }
+  ]
+}

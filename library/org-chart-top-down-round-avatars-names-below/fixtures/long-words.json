@@ -1,0 +1,34 @@
+{
+  "title": "Verantwortung im Rechenzentrum",
+  "nodes": [
+    {
+      "id": "leitung",
+      "role": "Geschäftsführung",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "sicherheit",
+      "parent": "leitung",
+      "role": "Informationssicherheitsbeauftragter",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "id": "verwaltung",
+      "parent": "leitung",
+      "role": "Rechenzentrumsverwaltung",
+      "icon": "tabler:server"
+    },
+    {
+      "id": "daten",
+      "parent": "verwaltung",
+      "role": "Datenbankadministration",
+      "icon": "tabler:database"
+    },
+    {
+      "id": "netz",
+      "parent": "verwaltung",
+      "role": "Netzwerkadministration",
+      "icon": "tabler:network"
+    }
+  ]
+}

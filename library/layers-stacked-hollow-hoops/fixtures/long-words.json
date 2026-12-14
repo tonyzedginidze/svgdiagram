@@ -1,0 +1,34 @@
+{
+  "title": "Netzwerkzugangskontrolle und Wiederherstellungsverfahren",
+  "subtext": "Entscheidungsgrundlagen für die Ressourcenallokation und Qualitätsüberprüfung",
+  "layers": [
+    {
+      "title": "Netzwerkzugangskontrolle",
+      "description": "Datenqualitätsüberprüfung für Netzwerkzugangskontrolle"
+    },
+    {
+      "title": "Identitätsüberprüfung",
+      "description": "Einführungsdokumentation für Identitätsüberprüfung"
+    },
+    {
+      "title": "Zugriffsberechtigung",
+      "description": "Kundenkommunikationsplan für Zugriffsberechtigung"
+    },
+    {
+      "title": "Anwendungssicherheitsprüfung",
+      "description": "Geschäftsprozessanalyse für Anwendungssicherheitsprüfung"
+    },
+    {
+      "title": "Störungsüberwachung",
+      "description": "Produktivsystemüberwachung für Störungsüberwachung"
+    },
+    {
+      "title": "Speicherverschlüsselung",
+      "description": "Anforderungsdokumentation für Speicherverschlüsselung"
+    },
+    {
+      "title": "Wiederherstellungsverfahren",
+      "description": "Berechtigungsmanagement für Wiederherstellungsverfahren"
+    }
+  ]
+}

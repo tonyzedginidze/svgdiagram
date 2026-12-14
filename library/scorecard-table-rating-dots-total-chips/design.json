@@ -1,0 +1,17 @@
+{
+  "id": "scorecard-table-rating-dots-total-chips",
+  "title": "Scorecard · candidate rows · rating dots · total score chips",
+  "description": "A measured table of named candidates with optional notes, three to five rating dots per criterion, and optional equal-weight totals. All highest totals share the same filled chip.",
+  "usageNote": "Use for two to eight options, vendors, candidates, or ideas rated on the same two to five criteria with whole-number scores out of three to five. Not for yes-or-no feature comparisons, items with statuses, processes, timelines, or requests that give no ratings.",
+  "categories": [
+    "table",
+    "comparison"
+  ],
+  "sourceFile": "scorecard-table-rating-dots-total-chips.jsx",
+  "publication": {
+    "runId": "20261005T151718237Z-81142cd8b18a",
+    "reviewId": "20261005T183624452Z-b19e4566db6a",
+    "draftSha256": "ae27ac620ddc2081c269b771606216fc60e4d8e7ba50c160b630cee44c4db2d5",
+    "fontId": "inter"
+  }
+}

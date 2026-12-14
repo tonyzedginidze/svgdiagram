@@ -1,0 +1,28 @@
+{
+  "title": "Choose where the year nine field trip goes first, and why the class agreed on it",
+  "subtext": "Illustrative school planning example: the class supplied the four options and its own choice, not a ranking or any score",
+  "subject": {
+    "title": "Year nine spring field trips",
+    "description": "The coastal reserve lets every student test water samples on one day out"
+  },
+  "options": [
+    {
+      "id": "coastal-site",
+      "name": "Coastal wetland reserves"
+    },
+    {
+      "id": "science-hall",
+      "name": "City science museum hall"
+    },
+    {
+      "id": "old-quarters",
+      "name": "Historic old town trails"
+    },
+    {
+      "id": "farm-by-avon",
+      "name": "Organic farm by the Avon"
+    }
+  ],
+  "selectedId": "coastal-site",
+  "selectedLabel": "Why the class prefers this place"
+}

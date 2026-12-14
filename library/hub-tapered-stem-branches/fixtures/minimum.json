@@ -1,0 +1,23 @@
+{
+  "hub": {
+    "title": "A",
+    "icon": "tabler:coins"
+  },
+  "branches": [
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "D",
+      "description": "E",
+      "icon": "tabler:brand-linkedin"
+    },
+    {
+      "title": "F",
+      "description": "G",
+      "icon": "tabler:calendar-event"
+    }
+  ]
+}

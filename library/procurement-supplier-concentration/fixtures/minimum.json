@@ -1,0 +1,25 @@
+{
+  "unit": "€",
+  "rows": [
+    {
+      "category": "A",
+      "supplier": "X",
+      "value": 0.001
+    },
+    {
+      "category": "A",
+      "supplier": "Y",
+      "value": 0.001
+    },
+    {
+      "category": "B",
+      "supplier": "X",
+      "value": 0.001
+    },
+    {
+      "category": "B",
+      "supplier": "Y",
+      "value": 0.001
+    }
+  ]
+}

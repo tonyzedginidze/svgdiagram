@@ -1,0 +1,17 @@
+{
+  "id": "chart-barrel-staves-minimum-water-level",
+  "title": "Law of the minimum · projected barrel · scored staves across the front · water at the lowest score · overflow over the limiting stave · labels on leaders",
+  "description": "A projected barrel with real stave thickness and iron hoops. Four to eight staves across its front each stand exactly as tall as one factor's score on a shared scale; the staves around the back stand at full scale. The water inside sits exactly at the lowest score and spills over the shortest stave into a puddle, and that stave is marked the limiting factor in the accent. Leaders tie every stave top to its label, score and description, and a heading names the scale.",
+  "usageNote": "Use to show that an outcome is held to its weakest factor, Liebig's barrel: team capability by skill, supply chain readiness by link, product launch readiness by workstream, security posture by control, growth by constraint. Scores share one scale from zero to a stated maximum. Not for factors on different scales, additive parts of a total, rankings without a weakest-link argument, or trends over time.",
+  "categories": [
+    "chart",
+    "framework"
+  ],
+  "sourceFile": "chart-barrel-staves-minimum-water-level.jsx",
+  "publication": {
+    "runId": "20261210T202323267Z-cee5367855b5",
+    "reviewId": "20261210T202616599Z-4dd4ecf738bf",
+    "draftSha256": "905c682edeecd44d64ae0d17615f9661f82ee06331fdb5e1198d2bf8830d2d6a",
+    "fontId": "inter"
+  }
+}

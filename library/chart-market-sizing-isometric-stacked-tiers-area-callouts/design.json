@@ -1,0 +1,17 @@
+{
+  "id": "chart-market-sizing-isometric-stacked-tiers-area-callouts",
+  "title": "Market sizing · isometric stacked cylinder tiers · top-face area by amount · leader labels with amount",
+  "description": "Two to four projected cylinder tiers of equal height stacked concentrically on a round board, the largest level at the bottom, each tier's top-face area exactly proportional to its supplied amount, so the ring each tier leaves exposed is the part of it outside the next level. Upright labels beside the stack hold each level's name, exact amount and optional description, with a leader to a marker on that tier's exposed ring; the board's front names the measured quantity.",
+  "usageNote": "Suits nested sizes of one quantity where each level is a subset of the one below it, when a solid presentation look suits the slide: total, serviceable and obtainable market (TAM, SAM, SOM), addressable users narrowing to reachable and converted users, a sales universe narrowing to qualified pipeline, or a total budget narrowing to allocated and spent. Amounts share one unit, are positive and never increase upward; tier height is equal and carries no data. Not for independent categories, parts of a whole side by side, overlapping sets, zero levels or precise reading of small differences; use a donut, treemap, Venn or the flat nested circles for those.",
+  "categories": [
+    "chart",
+    "layers"
+  ],
+  "sourceFile": "chart-market-sizing-isometric-stacked-tiers-area-callouts.jsx",
+  "publication": {
+    "runId": "20261016T204844506Z-4ee2ed18aa87",
+    "reviewId": "20261016T220058302Z-241df31f1ac3",
+    "draftSha256": "33e9b1e5aed6c08dfa59ff81dc16c9a21c44d204cb5f96e15988a9beb8a53ee5",
+    "fontId": "inter"
+  }
+}

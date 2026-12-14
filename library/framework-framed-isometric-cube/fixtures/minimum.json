@@ -1,0 +1,19 @@
+{
+  "pillars": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:database"
+    }
+  ]
+}

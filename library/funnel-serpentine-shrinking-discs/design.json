@@ -1,0 +1,17 @@
+{
+  "id": "funnel-serpentine-shrinking-discs",
+  "title": "Funnel · serpentine ribbon woven over and under a row of shrinking discs · disc area to scale · value inside each disc · caption and derived drop beside it",
+  "description": "A row of three to six coin-like discs whose data-disc areas are proportional to each stage's count, each ringed by a neutral rim scaled with it, threaded by one thick ribbon that wraps the top of every other disc and the bottom of the rest as arcs concentric with each disc, joined by crossing tangents between neighbours. The ribbon tapers with the disc radii and weaves: it lies over the discs it wraps from above and passes under the rims of the discs it wraps from below, with shadows cast across each crossing. Each disc holds its count; its caption and the derived, rounded share lost from the previous stage sit on the side its wrap leaves open, and a key names the counts and the drop.",
+  "usageNote": "Use for three to six stages of one count that only falls or holds from stage to stage: conversion and signup funnels, sales pipelines by deal count, hiring funnels, cohort retention, program or course attrition. Disc areas are to scale, so the last count must be at least 4% of the first. Not for amounts that rise, unrelated categories, parts of a whole, or stages without supplied counts.",
+  "categories": [
+    "funnel",
+    "chart"
+  ],
+  "sourceFile": "funnel-serpentine-shrinking-discs.jsx",
+  "publication": {
+    "runId": "20261205T165325440Z-347f242b20b0",
+    "reviewId": "20261205T173314189Z-2a4b7e1b3a9c",
+    "draftSha256": "60ee37425f3133200fafe05fc63dfd4ea71885ebc13f7500cd2a68bc1cd0d6f9",
+    "fontId": "inter"
+  }
+}

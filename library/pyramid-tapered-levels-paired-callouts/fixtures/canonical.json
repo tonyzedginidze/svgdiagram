@@ -1,0 +1,42 @@
+{
+  "title": "Two paths to applied learning",
+  "subtext": "Example programs compared at the same levels, from foundations to independent practice",
+  "sides": [
+    {
+      "name": "Mentored program"
+    },
+    {
+      "name": "Self-directed program"
+    }
+  ],
+  "levels": [
+    {
+      "title": "Foundations",
+      "values": [
+        "Guided concept workshops",
+        "Readings and worked examples"
+      ]
+    },
+    {
+      "title": "Guided practice",
+      "values": [
+        "Exercises with tutor feedback",
+        "Exercises with answer guides"
+      ]
+    },
+    {
+      "title": "Applied projects",
+      "values": [
+        "Project reviews with a mentor",
+        "Projects with peer review"
+      ]
+    },
+    {
+      "title": "Independent practice",
+      "values": [
+        "Mentor-supported learning plan",
+        "Self-assessed learning plan"
+      ]
+    }
+  ]
+}

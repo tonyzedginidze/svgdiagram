@@ -1,0 +1,45 @@
+{
+  "title": "Zuständigkeiten für wöchentliche Außendienstleistungen",
+  "subtext": "Fiktiver Servicebezirk mit Punkten nahe einer Gebietsgrenze",
+  "width": 1,
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Außendienstdisposition",
+      "x": 0.1,
+      "y": 0.1
+    },
+    {
+      "id": "a",
+      "label": "Kundenserviceabteilung",
+      "x": 0.3,
+      "y": 0.1
+    },
+    {
+      "id": "c",
+      "label": "Wareneingangsterminal",
+      "x": 0.9,
+      "y": 0.8
+    }
+  ],
+  "locations": [
+    {
+      "label": "Warenübergabestation",
+      "x": 0.20000000000000004,
+      "y": 0.1,
+      "count": 3
+    },
+    {
+      "label": "Materiallagerstation",
+      "x": 0.19999999999999998,
+      "y": 0.1,
+      "count": 8
+    },
+    {
+      "label": "Warenausgangsprüfung",
+      "x": 0.9,
+      "y": 0.8,
+      "count": 0
+    }
+  ]
+}

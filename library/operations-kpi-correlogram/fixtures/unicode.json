@@ -1,0 +1,91 @@
+{
+  "title": "Mesures d’exploitation sur quatre semaines",
+  "subtext": "Exemple fictif avec trois indicateurs et des périodes communes",
+  "metrics": [
+    {
+      "label": "Écart d’inventaire"
+    },
+    {
+      "label": "Livraisons à Łódź"
+    },
+    {
+      "label": "Retours d’İzmir"
+    }
+  ],
+  "periods": [
+    {
+      "label": "Semaine d’Été"
+    },
+    {
+      "label": "Semaine d’Août"
+    },
+    {
+      "label": "Semaine d’Évry"
+    },
+    {
+      "label": "Semaine Zürich"
+    }
+  ],
+  "observations": [
+    {
+      "metric": "Écart d’inventaire",
+      "period": "Semaine d’Été",
+      "value": -21
+    },
+    {
+      "metric": "Écart d’inventaire",
+      "period": "Semaine d’Août",
+      "value": -13
+    },
+    {
+      "metric": "Écart d’inventaire",
+      "period": "Semaine d’Évry",
+      "value": -24
+    },
+    {
+      "metric": "Écart d’inventaire",
+      "period": "Semaine Zürich",
+      "value": -8
+    },
+    {
+      "metric": "Livraisons à Łódź",
+      "period": "Semaine d’Été",
+      "value": 220
+    },
+    {
+      "metric": "Livraisons à Łódź",
+      "period": "Semaine d’Août",
+      "value": 250
+    },
+    {
+      "metric": "Livraisons à Łódź",
+      "period": "Semaine d’Évry",
+      "value": 205
+    },
+    {
+      "metric": "Livraisons à Łódź",
+      "period": "Semaine Zürich",
+      "value": 280
+    },
+    {
+      "metric": "Retours d’İzmir",
+      "period": "Semaine d’Été",
+      "value": 14
+    },
+    {
+      "metric": "Retours d’İzmir",
+      "period": "Semaine d’Août",
+      "value": 18
+    },
+    {
+      "metric": "Retours d’İzmir",
+      "period": "Semaine d’Évry",
+      "value": 16
+    },
+    {
+      "metric": "Retours d’İzmir",
+      "period": "Semaine Zürich",
+      "value": 13
+    }
+  ]
+}

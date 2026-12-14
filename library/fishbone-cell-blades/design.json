@@ -1,0 +1,17 @@
+{
+  "id": "fishbone-cell-blades",
+  "title": "Fishbone · counted causes · category blades leaning off the spine with areas to scale · organic cells per cause · leader labels",
+  "description": "A fishbone of leaning, tapering blades: one per category, standing above or below the spine, each with an area proportional to its total and divided into organic cells whose areas are its causes' counts. Each cause's label and count sit in a column beside its blade with a leader to its cell; each blade carries its category name and total, and the pointed head the effect and the overall total.",
+  "usageNote": "Use when every record of one outcome has been attributed to exactly one cause in two to six categories of one to five causes each, and the reader should see both which category and which cause carries the most: returned orders, defects, complaints, ticket reasons, incident causes. The smallest category total is at least an eighth of the largest. Not for brainstormed or unweighted hypotheses, records counted under several causes, zero counts, or rates that do not add up.",
+  "categories": [
+    "tree",
+    "chart"
+  ],
+  "sourceFile": "fishbone-cell-blades.jsx",
+  "publication": {
+    "runId": "20261128T160943337Z-63be51233d20",
+    "reviewId": "20261128T163427694Z-e85788673e77",
+    "draftSha256": "43fec69f7a0451d961dae374532215c82e89dde8d539066c09bfee6482a55f6c",
+    "fontId": "inter"
+  }
+}

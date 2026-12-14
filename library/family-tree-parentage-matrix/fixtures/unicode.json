@@ -1,0 +1,121 @@
+{
+  "title": "Généalogie fictive de la famille à Łódź",
+  "subtext": "Les dates et les liens sont donnés à titre d’exemple.",
+  "people": [
+    {
+      "id": "a",
+      "name": "Zoë Łuczak",
+      "birthYear": 1815,
+      "deathYear": 1886,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "b",
+      "name": "Émile Müller",
+      "birthYear": 1816,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "c",
+      "name": "İpek Özdemir",
+      "birthYear": 1842,
+      "deathYear": 1913,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "d",
+      "name": "Étienne Lemaître",
+      "birthYear": 1843,
+      "deathYear": 1914,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "e",
+      "name": "Mária Dvořák",
+      "birthYear": 1840,
+      "deathYear": 1911,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "f",
+      "name": "Núria Muñoz",
+      "birthYear": 1841,
+      "deathYear": 1912,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "g",
+      "name": "Félicie Løken",
+      "birthYear": 1867,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "h",
+      "name": "André Söderström",
+      "birthYear": 1868,
+      "deathYear": 1939,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "i",
+      "name": "Lucía Gómez",
+      "birthYear": 1865,
+      "deathYear": 1936,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "j",
+      "name": "Antonín Šimek",
+      "birthYear": 1866,
+      "deathYear": 1937,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "k",
+      "name": "Alžběta Němec",
+      "birthYear": 1867,
+      "deathYear": 1938,
+      "vitalStatus": "deceased"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a",
+        "b"
+      ],
+      "children": [
+        "c",
+        "d",
+        "e"
+      ]
+    },
+    {
+      "parents": [
+        "c",
+        "f"
+      ],
+      "children": [
+        "g",
+        "h"
+      ]
+    },
+    {
+      "parents": [
+        "d"
+      ],
+      "children": [
+        "i"
+      ]
+    },
+    {
+      "parents": [
+        "e"
+      ],
+      "children": [
+        "j",
+        "k"
+      ]
+    }
+  ]
+}

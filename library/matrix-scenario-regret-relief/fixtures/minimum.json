@@ -1,0 +1,72 @@
+{
+  "unit": "€",
+  "options": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    },
+    {
+      "name": "C"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "X"
+    },
+    {
+      "name": "Y"
+    },
+    {
+      "name": "Z"
+    }
+  ],
+  "costCells": [
+    {
+      "optionName": "A",
+      "scenarioName": "X",
+      "cost": 0
+    },
+    {
+      "optionName": "A",
+      "scenarioName": "Y",
+      "cost": 0
+    },
+    {
+      "optionName": "A",
+      "scenarioName": "Z",
+      "cost": 0
+    },
+    {
+      "optionName": "B",
+      "scenarioName": "X",
+      "cost": 0
+    },
+    {
+      "optionName": "B",
+      "scenarioName": "Y",
+      "cost": 0
+    },
+    {
+      "optionName": "B",
+      "scenarioName": "Z",
+      "cost": 0
+    },
+    {
+      "optionName": "C",
+      "scenarioName": "X",
+      "cost": 0
+    },
+    {
+      "optionName": "C",
+      "scenarioName": "Y",
+      "cost": 0
+    },
+    {
+      "optionName": "C",
+      "scenarioName": "Z",
+      "cost": 0
+    }
+  ]
+}

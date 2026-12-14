@@ -1,0 +1,36 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur",
+  "steps": [
+    {
+      "title": "Vertriebscontrolling",
+      "description": "Rückverfolgbarkeitsanforderungen/Anwenderdokumentation",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Kundenkommunikation",
+      "description": "Kundenbindungswahrscheinlichkeit/Kostenstellenrechnung",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Qualitätsmanagement",
+      "description": "Telekommunikationsinfrastruktur/Anwenderdokumentation",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Vertragsverwaltung",
+      "description": "Geschäftsprozessmodellierung/Geschäftsanforderungen",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Produktentwicklung",
+      "description": "Schnittstellenkoordination/Schnittstellenkoordination",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Zielgruppenanalyse",
+      "description": "Verfügbarkeitsüberwachung/Schnittstellenkoordination",
+      "icon": "tabler:trophy"
+    }
+  ]
+}

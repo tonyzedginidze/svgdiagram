@@ -1,0 +1,16 @@
+{
+  "title": "Cykl popularności technologii w Łodzi i Gdańsku",
+  "subtext": "Ocena zespołu IT z İzmiru i Zürichu; pozycje są jakościowe",
+  "entries": [
+    { "label": "Szyfrowanie postkwantowe", "stage": "trigger", "timeToPlateau": "5-10" },
+    { "label": "Asystenci AI dla biur", "stage": "peak", "timeToPlateau": "2-5" },
+    { "label": "Roboty usługowe w Łodzi", "stage": "peak", "timeToPlateau": "over-10" },
+    { "label": "Cyfrowe bliźniaki fabryk", "stage": "trough", "timeToPlateau": "5-10" },
+    { "label": "Suwerenna chmura", "stage": "slope", "timeToPlateau": "2-5" },
+    { "label": "Logowanie bez haseł", "stage": "slope", "timeToPlateau": "under-2" },
+    { "label": "Płatności zbliżeniowe", "stage": "plateau", "timeToPlateau": "under-2" },
+    { "label": "Faktury elektroniczne", "stage": "plateau", "timeToPlateau": "under-2" }
+  ],
+  "stageNames": ["Wyzwalacz innowacji", "Szczyt zawyżonych oczekiwań", "Dołek rozczarowania", "Zbocze oświecenia", "Plateau produktywności"],
+  "timeToPlateauLabel": "Lata do produktywności"
+}

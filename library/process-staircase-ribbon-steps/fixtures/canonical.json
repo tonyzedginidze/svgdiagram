@@ -1,0 +1,26 @@
+{
+  "title": "Enterprise rollout roadmap",
+  "subtext": "Illustrative five-step climb from initial pilot to organization-wide adoption",
+  "steps": [
+    {
+      "title": "Scope pilot",
+      "description": "Align sponsor goals and select initial team"
+    },
+    {
+      "title": "Configure workspace",
+      "description": "Connect identity, permissions, and core data"
+    },
+    {
+      "title": "Validate workflow",
+      "description": "Run live trials and resolve edge cases"
+    },
+    {
+      "title": "Train champions",
+      "description": "Enable team leads with playbooks and clinics"
+    },
+    {
+      "title": "Scale globally",
+      "description": "Roll out across regions with KPI tracking"
+    }
+  ]
+}

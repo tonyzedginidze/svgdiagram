@@ -1,0 +1,21 @@
+{
+  "title": "Illustrative spending with a small category",
+  "capacityLabel": "Allowance",
+  "capacity": 100,
+  "valueLabel": "Used",
+  "remainingLabel": "Remaining",
+  "segments": [
+    {
+      "label": "Small allocation",
+      "value": 5
+    },
+    {
+      "label": "Operations",
+      "value": 50
+    },
+    {
+      "label": "Research",
+      "value": 20
+    }
+  ]
+}

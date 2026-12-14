@@ -1,0 +1,154 @@
+{
+  "title": "Operational review of subscriber retention by cohort for the next planning cycle",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "periods": [
+    "Quarter 01",
+    "Quarter 02",
+    "Quarter 03",
+    "Quarter 04",
+    "Quarter 05",
+    "Quarter 06",
+    "Quarter 07",
+    "Quarter 08",
+    "Quarter 09"
+  ],
+  "countLabel": "New accounts",
+  "focus": "Quarter 03",
+  "cohorts": [
+    {
+      "name": "Intake year 2010",
+      "count": 10000000,
+      "values": [
+        10000000,
+        9100000,
+        8200000,
+        7300000,
+        6400000,
+        5500000,
+        4600000,
+        3700000,
+        2800000
+      ]
+    },
+    {
+      "name": "Intake year 2011",
+      "count": 10020000,
+      "values": [
+        10020000,
+        9160000,
+        8300000,
+        7440000,
+        6580000,
+        5720000,
+        4860000,
+        4000000,
+        3140000
+      ]
+    },
+    {
+      "name": "Intake year 2012",
+      "count": 10040000,
+      "values": [
+        10040000,
+        9220000,
+        8400000,
+        7580000,
+        6760000,
+        5940000,
+        5120000,
+        4300000,
+        3480000
+      ]
+    },
+    {
+      "name": "Intake year 2013",
+      "count": 10060000,
+      "values": [
+        10060000,
+        9280000,
+        8500000,
+        7720000,
+        6940000,
+        6160000,
+        5380000,
+        4600000,
+        3820000
+      ]
+    },
+    {
+      "name": "Intake year 2014",
+      "count": 10080000,
+      "values": [
+        10080000,
+        9340000,
+        8600000,
+        7860000,
+        7120000,
+        6380000,
+        5640000,
+        4900000,
+        4160000
+      ]
+    },
+    {
+      "name": "Intake year 2015",
+      "count": 10100000,
+      "values": [
+        10100000,
+        9400000,
+        8700000,
+        8000000,
+        7300000,
+        6600000,
+        5900000,
+        5200000,
+        4500000
+      ]
+    },
+    {
+      "name": "Intake year 2016",
+      "count": 10120000,
+      "values": [
+        10120000,
+        9460000,
+        8800000,
+        8140000,
+        7480000,
+        6820000,
+        6160000,
+        5500000,
+        4840000
+      ]
+    },
+    {
+      "name": "Intake year 2017",
+      "count": 10140000,
+      "values": [
+        10140000,
+        9520000,
+        8900000,
+        8280000,
+        7660000,
+        7040000,
+        6420000,
+        5800000,
+        5180000
+      ]
+    },
+    {
+      "name": "Intake year 2018",
+      "count": 10160000,
+      "values": [
+        10160000,
+        9580000,
+        9000000,
+        8420000,
+        7840000,
+        7260000,
+        6680000,
+        6100000,
+        5520000
+      ]
+    }
+  ]
+}

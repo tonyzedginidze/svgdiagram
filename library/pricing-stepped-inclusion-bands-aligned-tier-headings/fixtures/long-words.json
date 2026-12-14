@@ -1,0 +1,23 @@
+{
+  "label": "Spätere Stufen enthalten frühere Leistungen",
+  "tiers": [
+    {
+      "name": "Grundausstattung",
+      "price": "CHF 1.200 monatlich",
+      "title": "Wissensmanagement",
+      "description": "Weiterbildungsorganisation"
+    },
+    {
+      "name": "Zusammenarbeit",
+      "price": "CHF 2.400 monatlich",
+      "title": "Mitarbeiterentwicklung",
+      "description": "Weiterbildungsorganisation"
+    },
+    {
+      "name": "Unternehmenspaket",
+      "price": "CHF 3.600 monatlich",
+      "title": "Veranstaltungsplanung",
+      "description": "Weiterbildungsorganisation"
+    }
+  ]
+}

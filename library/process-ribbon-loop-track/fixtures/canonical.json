@@ -1,0 +1,26 @@
+{
+  "title": "Customer lifecycle value track",
+  "subtext": "Four continuous stages from initial discovery through advocacy and renewal",
+  "steps": [
+    {
+      "label": "Acquire",
+      "description": "Attract qualified teams via targeted content, partner referrals, and self-serve trials.",
+      "icon": "tabler:magnet"
+    },
+    {
+      "label": "Activate",
+      "description": "Guide new workspaces to their first completed workflow within the opening week.",
+      "icon": "tabler:bolt"
+    },
+    {
+      "label": "Engage",
+      "description": "Deepen daily product habits through team collaboration, templates, and health alerts.",
+      "icon": "tabler:heart"
+    },
+    {
+      "label": "Expand",
+      "description": "Grow seat adoption and multi-department rollouts ahead of annual renewal milestones.",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

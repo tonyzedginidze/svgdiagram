@@ -1,0 +1,14 @@
+{
+  "title": "Northwind Cloud against public SaaS peers",
+  "subtext": "Illustrative fiscal 2026 metrics for a fictional company and peer set",
+  "subjectLabel": "Northwind Cloud",
+  "peerLabel": "Public SaaS peers",
+  "metrics": [
+    {"label": "Revenue growth", "start": 4, "lowerQuartile": 14, "median": 22, "upperQuartile": 35, "end": 61, "value": 34, "better": "higher", "suffix": "%"},
+    {"label": "Net revenue retention", "start": 92, "lowerQuartile": 104, "median": 111, "upperQuartile": 118, "end": 131, "value": 121, "better": "higher", "suffix": "%"},
+    {"label": "CAC payback", "start": 9, "lowerQuartile": 15, "median": 21, "upperQuartile": 28, "end": 42, "value": 14, "better": "lower", "suffix": "months"},
+    {"label": "Gross margin", "start": 58, "lowerQuartile": 70, "median": 74, "upperQuartile": 78, "end": 84, "value": 86, "better": "higher", "suffix": "%"},
+    {"label": "Operating margin", "start": -38, "lowerQuartile": -18, "median": -6, "upperQuartile": 5, "end": 22, "value": -12, "better": "higher", "suffix": "%"},
+    {"label": "Rule of 40", "start": 4, "lowerQuartile": 18, "median": 28, "upperQuartile": 42, "end": 71, "value": 41, "better": "higher"}
+  ]
+}

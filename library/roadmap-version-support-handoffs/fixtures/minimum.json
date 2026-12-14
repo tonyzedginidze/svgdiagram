@@ -1,0 +1,22 @@
+{
+  "versions": [
+    {
+      "label": "A",
+      "releaseDate": "2028-02-28",
+      "fullSupportEnd": "2028-02-29",
+      "supportEnd": "2028-03-01"
+    },
+    {
+      "label": "B",
+      "releaseDate": "2028-02-29",
+      "fullSupportEnd": "2028-03-01",
+      "supportEnd": "2028-03-02"
+    },
+    {
+      "label": "C",
+      "releaseDate": "2028-03-02",
+      "fullSupportEnd": "2028-03-03",
+      "supportEnd": "2028-03-04"
+    }
+  ]
+}

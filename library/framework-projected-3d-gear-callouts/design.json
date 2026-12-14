@@ -1,0 +1,17 @@
+{
+  "id": "framework-projected-3d-gear-callouts",
+  "title": "Framework · projected 3D mechanical gear · face icons · split color-coded callouts",
+  "description": "A central tilted 3D extruded mechanical gear with trapezoidal teeth, shaded directional outer tooth flanks, a hollow through-bore with visible curved inner wall, icons mounted on the lit front face, and 4–6 aligned left/right detail cards linked by color-coded leaders and ring markers.",
+  "usageNote": "Suits 4–6 interlocked operational levers, system mechanics, or engine components that drive a unified outcome: revenue operations engines, manufacturing capabilities, platform reliability mechanics, supply chain drivers, and operating frameworks. Not for sequential timelines, hierarchies, or quantitative comparisons.",
+  "categories": [
+    "framework",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "framework-projected-3d-gear-callouts.jsx",
+  "publication": {
+    "runId": "20261201T195220128Z-14e8fb72a01c",
+    "reviewId": "20261201T195817078Z-37ea7b8340ed",
+    "draftSha256": "b3c48e808114ee7ba27c008ae6132d9da587ba0f1511cc50fa0603c9dd22aea2",
+    "fontId": "inter"
+  }
+}

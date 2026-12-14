@@ -1,0 +1,20 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "countLabel": "Vermögensaufstellung",
+  "edgeLabel": "Kundenbestandsverwaltung",
+  "groups": [
+    {
+      "name": "Jahresabschlussprüfung",
+      "count": 3
+    },
+    {
+      "name": "Instandhaltungsplanung",
+      "count": 6
+    },
+    {
+      "name": "Lieferkettenmanagement",
+      "count": 12
+    }
+  ]
+}

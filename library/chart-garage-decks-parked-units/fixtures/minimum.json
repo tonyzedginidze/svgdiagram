@@ -1,0 +1,15 @@
+{
+  "unit": "A",
+  "groups": [
+    {
+      "name": "B",
+      "capacity": 3,
+      "activeCount": 0
+    },
+    {
+      "name": "C",
+      "capacity": 3,
+      "activeCount": 0
+    }
+  ]
+}

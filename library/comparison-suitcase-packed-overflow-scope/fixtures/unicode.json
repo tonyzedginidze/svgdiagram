@@ -1,0 +1,36 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "commitments": [
+    {
+      "label": "Équipe de Zürich",
+      "value": 9
+    },
+    {
+      "label": "Dépôt à Łódź",
+      "value": 12
+    },
+    {
+      "label": "Relève à İzmir",
+      "value": 5
+    },
+    {
+      "label": "Entrepôt à Malmö",
+      "value": 11
+    },
+    {
+      "label": "Agence à Québec",
+      "value": 8
+    },
+    {
+      "label": "Clôture à Genève",
+      "value": 4
+    }
+  ],
+  "capacity": 40,
+  "unit": "Débit",
+  "capacityLabel": "Clôture à Genève",
+  "remainingLabel": "Soutien à Liège",
+  "missedLabel": "Comptes à Montréal",
+  "excessLabel": "Contrôle à Nîmes"
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Telecommunications spending",
+  "start": 3,
+  "unit": "workdays",
+  "stages": [
+    {
+      "name": "Conceptualization",
+      "duration": 1,
+      "label": "Telecommunications brief",
+      "value": 4
+    },
+    {
+      "name": "Reconfiguration",
+      "duration": 5,
+      "label": "Electromechanical tests",
+      "value": 9
+    },
+    {
+      "name": "Implementation",
+      "duration": 3,
+      "label": "Interdepartmental review",
+      "value": 11
+    },
+    {
+      "name": "Commercialization",
+      "duration": 4,
+      "label": "International expansion",
+      "value": 27
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Supplied task sections",
+  "tasks": [
+    {
+      "title": "Verify archived backups",
+      "checked": true,
+      "description": "Confirm that the supplied recovery evidence is available.",
+      "section": "Preparation"
+    },
+    {
+      "title": "Review service permissions",
+      "checked": false,
+      "description": "Check the requested roles and access boundaries.",
+      "section": "Preparation"
+    },
+    {
+      "title": "Confirm rollback ownership",
+      "checked": true,
+      "section": "Release checks"
+    },
+    {
+      "title": "Review customer notices",
+      "checked": false,
+      "description": "Keep the supplied communication details attached to this task.",
+      "section": "Release checks"
+    }
+  ]
+}

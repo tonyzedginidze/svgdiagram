@@ -1,0 +1,55 @@
+{
+  "title": "Anatomy of a complete decision brief",
+  "subtext": "Fictional example · section areas show structure rather than quantities",
+  "subject": {
+    "title": "Cross-team launch decision brief",
+    "description": "A fictional launch decision showing supplied evidence and next steps now"
+  },
+  "sections": [
+    {
+      "label": "Decision scope and ownership",
+      "description": "Names the decision owner and the exact choice so everyone can assess the proposal without delay.",
+      "points": [
+        "Choose the customer-facing launch approach",
+        "Confirm the accountable product lead first",
+        "State the required decision in plain terms"
+      ]
+    },
+    {
+      "label": "Evidence and key constraints",
+      "description": "Separates known evidence from assumptions and key limits so unproven claims remain identifiable.",
+      "points": [
+        "Summarize supplied customer research notes",
+        "Identify unresolved implementation defects",
+        "Keep the documented support capacity clear"
+      ]
+    },
+    {
+      "label": "Alternatives and known risks",
+      "description": "Compares the defined alternatives and their consequences without implying an unsupported winner.",
+      "points": [
+        "Contrast the supplied rollout alternatives",
+        "Describe known risks beside each next step",
+        "Retain meaningful disadvantages explicitly"
+      ]
+    },
+    {
+      "label": "Recommended course of action",
+      "description": "Connects the planned choice to its rationale while retaining drawbacks and unresolved questions.",
+      "points": [
+        "Propose guided onboarding for new accounts",
+        "Explain why this option fits present needs",
+        "Identify remaining assumptions to validate"
+      ]
+    },
+    {
+      "label": "Ownership and review actions",
+      "description": "Assigns the stated follow-up actions and describes what evidence could change the next decision.",
+      "points": [
+        "Name the supplied owner for each next step",
+        "Collect feedback about the initial rollout",
+        "Review the known evidence before expanding"
+      ]
+    }
+  ]
+}

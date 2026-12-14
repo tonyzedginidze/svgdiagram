@@ -1,0 +1,63 @@
+{
+  "xAxis": {
+    "label": "X",
+    "low": "L",
+    "high": "H"
+  },
+  "yAxis": {
+    "label": "Y",
+    "low": "L",
+    "high": "H"
+  },
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "A"
+    },
+    {
+      "position": "top-right",
+      "title": "B"
+    },
+    {
+      "position": "bottom-left",
+      "title": "C"
+    },
+    {
+      "position": "bottom-right",
+      "title": "D"
+    }
+  ],
+  "valueLabel": "V",
+  "nodes": [
+    {
+      "label": "E",
+      "quadrant": "top-left",
+      "value": 100
+    },
+    {
+      "label": "F",
+      "quadrant": "top-right",
+      "value": 1e-12
+    },
+    {
+      "label": "G",
+      "quadrant": "bottom-left",
+      "value": 80
+    },
+    {
+      "label": "H",
+      "quadrant": "bottom-right",
+      "value": 0
+    },
+    {
+      "label": "I",
+      "quadrant": "top-left",
+      "value": 40
+    },
+    {
+      "label": "J",
+      "quadrant": "top-right",
+      "value": 20
+    }
+  ]
+}

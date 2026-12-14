@@ -1,0 +1,17 @@
+{
+  "id": "org-chart-department-portraits",
+  "title": "Org chart · sculpted portrait cards · three-tier department bays",
+  "description": "A three-tier centered org chart of sculpted curved-crest portrait cards with straddling circular avatars: one executive over two to three department managers and their side-by-side direct reports, grouped by bottom department brackets.",
+  "usageNote": "Use for an executive leader over two to three functional departments where each department has one manager and one to three direct reports shown side by side. Reporting connectors show direct reporting lines from the executive to each department manager and from each manager to their listed reports. Not for deep multi-level trees, large teams over three reports per department, or matrix/dotted-line reporting.",
+  "categories": [
+    "org-chart",
+    "tree"
+  ],
+  "sourceFile": "org-chart-department-portraits.jsx",
+  "publication": {
+    "runId": "20261129T195335594Z-7d8d93f5756d",
+    "reviewId": "20261129T200351260Z-4361146916da",
+    "draftSha256": "c314466d0bafaed9aafb990a3b774882ede8ed4b5b6c69fae38cf8896391b590",
+    "fontId": "inter"
+  }
+}

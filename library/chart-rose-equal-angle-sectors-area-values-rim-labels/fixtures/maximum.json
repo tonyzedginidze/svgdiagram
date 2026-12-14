@@ -1,0 +1,57 @@
+{
+  "title": "How regional teams plan customer service across a growing international business",
+  "subtext": "Illustrative planning data shows how teams coordinate delivery, review performance, and share services across the region",
+  "valueLabel": "Enterprise infrastructure transformation",
+  "segments": [
+    {
+      "label": "Global sales offices",
+      "value": 0
+    },
+    {
+      "label": "Global sales reviews",
+      "value": 41
+    },
+    {
+      "label": "Global sales program",
+      "value": 52
+    },
+    {
+      "label": "Global sales network",
+      "value": 63
+    },
+    {
+      "label": "Global support teams",
+      "value": 74
+    },
+    {
+      "label": "Global support group",
+      "value": 85
+    },
+    {
+      "label": "Global service teams",
+      "value": 96
+    },
+    {
+      "label": "Global service group",
+      "value": 107
+    },
+    {
+      "label": "Global research team",
+      "value": 118
+    },
+    {
+      "label": "Global product teams",
+      "value": 129
+    },
+    {
+      "label": "Global product group",
+      "value": 140
+    },
+    {
+      "label": "Global customer team",
+      "value": 151
+    }
+  ],
+  "prefix": "EUR",
+  "suffix": "quadrillions"
+}

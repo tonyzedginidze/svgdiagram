@@ -1,0 +1,16 @@
+{
+  "id": "pyramid-numbered-levels-inner-descriptions",
+  "title": "Pyramid · numbered levels with inner descriptions",
+  "description": "Three to six supplied hierarchy levels rise from a foundation to an apex. Each measured tapered band holds its title and description, with a numbered badge outside the left slope and a visible schematic note.",
+  "usageNote": "Use for three to six levels that build upward from a foundation, such as a hierarchy of needs, a maturity model, a data-to-wisdom pyramid, or a skills framework, when each level needs a short explanation. Not for steps in time order, cycles, comparisons, funnels of stages that lose people, or unranked lists.",
+  "categories": [
+    "pyramid"
+  ],
+  "sourceFile": "pyramid-numbered-levels-inner-descriptions.jsx",
+  "publication": {
+    "runId": "20261005T171502214Z-3f2f12048460",
+    "reviewId": "20261005T183624062Z-ae95d7e694a9",
+    "draftSha256": "5322273b858bb7605d73f3926a622e7170e85c1aa1528cd842d68e91399de95d",
+    "fontId": "inter"
+  }
+}

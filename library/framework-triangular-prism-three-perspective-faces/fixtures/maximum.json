@@ -1,0 +1,19 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "center": "Review customer needs together",
+  "groups": [
+    {
+      "name": "Shared development",
+      "description": "Review community feedback across the service"
+    },
+    {
+      "name": "Shared improvement",
+      "description": "Clarify shared priorities across the service"
+    },
+    {
+      "name": "Practical planning",
+      "description": "Clarify customer participation before launch"
+    }
+  ]
+}

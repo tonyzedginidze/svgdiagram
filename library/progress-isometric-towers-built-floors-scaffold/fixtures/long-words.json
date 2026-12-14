@@ -1,0 +1,31 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "unit": "features",
+  "towers": [
+    {
+      "name": "Betriebsplanung",
+      "actualCount": 18,
+      "plannedCount": 24,
+      "description": "Betriebsplanung/Betriebsplanung"
+    },
+    {
+      "name": "Qualitätskontrolle",
+      "actualCount": 6,
+      "plannedCount": 20,
+      "description": "Qualitätskontrolle/Qualitätskontrolle"
+    },
+    {
+      "name": "Anwendungsanalyse",
+      "actualCount": 14,
+      "plannedCount": 16,
+      "description": "Anwendungsanalyse/Anwendungsanalyse"
+    },
+    {
+      "name": "Kundenbetreuung",
+      "actualCount": 9,
+      "plannedCount": 12,
+      "description": "Kundenbetreuung/Kundenbetreuung"
+    }
+  ]
+}

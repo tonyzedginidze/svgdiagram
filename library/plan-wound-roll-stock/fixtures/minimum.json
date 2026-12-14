@@ -1,0 +1,7 @@
+{
+  "unit": "m",
+  "coreRadius": 0.1,
+  "thickness": 0.0001,
+  "before": 0.2,
+  "after": 0.1
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-isometric-fill-level-cylinders-percent-of-target",
+  "title": "Progress chart · isometric cylinders of equal target height · exact accent fill level · plinth labels with targets",
+  "description": "Three to six projected cylinders of one size stand in a row on a shared plinth; each full cylinder stands for its own target, its accent fill rises exactly to the share of the target reached under a neutral unfilled rest, and any excess up to twice the target rises above it in a deeper accent. The derived percentage and actual value sit above each cylinder; the metric label and its target sit on the plinth's front face.",
+  "usageNote": "Use for several measures each tracked against its own target, compared by the share reached: sales quota attainment by region or rep, fundraising toward campaign goals, OKR key results, migration or rollout completion, hiring against plan. Values may use different units because each is read against its own target. Not for measures without targets, values more than twice their target, negative values, comparing absolute amounts across metrics, time series or more than six metrics.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-isometric-fill-level-cylinders-percent-of-target.jsx",
+  "publication": {
+    "runId": "20261016T195213683Z-4199de74f652",
+    "reviewId": "20261016T215905558Z-a395cf1a560e",
+    "draftSha256": "c158659b7d183601f21c4015cdc05e02781457ad958aa11a3da69b73910ee346",
+    "fontId": "inter"
+  }
+}

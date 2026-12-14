@@ -1,0 +1,38 @@
+{
+  "title": "Feature priorities in the product backlog",
+  "subtext": "Illustrative backlog ranks · gaps are unranked work",
+  "periods": [
+    "January",
+    "April",
+    "July"
+  ],
+  "series": [
+    {
+      "id": "SSO",
+      "name": "Single sign-on",
+      "values": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "EXP",
+      "name": "CSV export",
+      "values": [
+        4,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "API",
+      "name": "Public API",
+      "values": [
+        6,
+        2,
+        1
+      ]
+    }
+  ]
+}

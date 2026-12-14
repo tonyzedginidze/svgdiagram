@@ -1,0 +1,50 @@
+{
+  "title": "Illustrative planning record",
+  "subtext": "The labels and values are fictional.",
+  "beforeLabel": "Werkstattlastprofil",
+  "afterLabel": "Anlagenbelegungsplan",
+  "priceUnit": "EUR",
+  "tariffPeriods": [
+    {
+      "start": 0,
+      "end": 5,
+      "unitPrice": 0.04
+    },
+    {
+      "start": 5,
+      "end": 21,
+      "unitPrice": 0.21
+    },
+    {
+      "start": 21,
+      "end": 24,
+      "unitPrice": 0.13
+    }
+  ],
+  "loadIntervals": [
+    {
+      "group": "Werkstattlastprofil",
+      "start": 4,
+      "end": 7,
+      "power": 18.5
+    },
+    {
+      "group": "Werkstattlastprofil",
+      "start": 20,
+      "end": 24,
+      "power": 2
+    },
+    {
+      "group": "Anlagenbelegungsplan",
+      "start": 0,
+      "end": 5,
+      "power": 12.7
+    },
+    {
+      "group": "Anlagenbelegungsplan",
+      "start": 17,
+      "end": 19,
+      "power": 8.2
+    }
+  ]
+}

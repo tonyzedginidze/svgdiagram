@@ -1,0 +1,17 @@
+{
+  "id": "process-paired-v-descending-return-bands",
+  "title": "Process · paired V · descending and return bands",
+  "description": "Aligned descending and return bands surround exact paired evidence links; one implementation band connects both wings.",
+  "usageNote": "Event brief and acceptance, training needs and evaluation, or product requirements and verification. Paired stages are supplied correspondences; not a claim that tests passed.",
+  "categories": [
+    "process",
+    "framework"
+  ],
+  "sourceFile": "process-paired-v-descending-return-bands.jsx",
+  "publication": {
+    "runId": "20261015T205600336Z-ce741baa355d",
+    "reviewId": "20261015T214343591Z-c7b86471cc71",
+    "draftSha256": "615ecb68364ce4394f17c391d375896f1058e6ada895b1ea9b77c47ed5a0f121",
+    "fontId": "inter"
+  }
+}

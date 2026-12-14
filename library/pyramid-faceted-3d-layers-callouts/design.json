@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-faceted-3d-layers-callouts",
+  "title": "Strategic pyramid · 3D faceted stacked tiers · slope-anchored leaders · numbered detail cards",
+  "description": "A stacked 3D faceted pyramid of 4–6 tiers with true extruded depth, lit top ledges, shaded right flanks, inter-tier shadows, and centered icons and labels on each front face. Slope-anchored horizontal leaders connect each tier's right flank directly to an aligned numbered detail card on the right, with a schematic-shape note beneath the base.",
+  "usageNote": "Suits hierarchical models of 4–6 ordered layers from apex to foundation where each tier needs a short face label, an icon, and a paired title and description: corporate strategy pyramids, Maslow-style priority stacks, organizational maturity levels, security defense-in-depth layers, and brand architecture hierarchies. Taper and layer areas are schematic. Not for quantitative funnels or proportional area comparisons.",
+  "categories": [
+    "pyramid",
+    "framework"
+  ],
+  "sourceFile": "pyramid-faceted-3d-layers-callouts.jsx",
+  "publication": {
+    "runId": "20261129T194747712Z-558de77c793c",
+    "reviewId": "20261129T200354689Z-8d6ad42da93e",
+    "draftSha256": "900821e3b3a894d9cd2defd814970cd631ac1c2b1b35e6f7ad38d736c8692400",
+    "fontId": "inter"
+  }
+}

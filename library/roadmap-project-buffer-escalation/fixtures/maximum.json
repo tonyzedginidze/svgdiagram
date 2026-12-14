@@ -1,0 +1,55 @@
+{
+  "title": "Illustrative checkpoint tracking compares buffer usage with two escalation lines",
+  "subtext": "The lines use the supplied thresholds at zero and full completion. A later checkpoint can return to a lower policy band.",
+  "unit": "review hours",
+  "buffer": 1000,
+  "thresholds": [
+    {
+      "label": "Needs a closer check",
+      "startPercent": 50,
+      "endPercent": 160
+    },
+    {
+      "label": "Requires lead review",
+      "startPercent": 110,
+      "endPercent": 200
+    }
+  ],
+  "checkpoints": [
+    {
+      "label": "Confirm source scope",
+      "progressPercent": 0,
+      "bufferUsed": 0
+    },
+    {
+      "label": "Collect the evidence",
+      "progressPercent": 10,
+      "bufferUsed": 590
+    },
+    {
+      "label": "Review progress data",
+      "progressPercent": 25,
+      "bufferUsed": 1200
+    },
+    {
+      "label": "Approve scope checks",
+      "progressPercent": 40,
+      "bufferUsed": 1590
+    },
+    {
+      "label": "Adjust resource plan",
+      "progressPercent": 67,
+      "bufferUsed": 4000
+    },
+    {
+      "label": "Run the final review",
+      "progressPercent": 83,
+      "bufferUsed": 1100
+    },
+    {
+      "label": "Publish phase report",
+      "progressPercent": 100,
+      "bufferUsed": 2000
+    }
+  ]
+}

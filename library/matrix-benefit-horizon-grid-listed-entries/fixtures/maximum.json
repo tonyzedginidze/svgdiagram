@@ -1,0 +1,168 @@
+{
+  "title": "Hospital technology horizon scan by expected patient benefit and time to routine",
+  "subtext": "Illustrative assessment for a fictional regional hospital group, drafted by its clinical innovation board for 2027 plans",
+  "yAxis": {
+    "label": "Expected benefit to patients",
+    "levelNames": [
+      "Marginal",
+      "Moderate",
+      "Substantial",
+      "Step-change for care"
+    ]
+  },
+  "xAxis": {
+    "label": "Time to routine use in wards",
+    "levelNames": [
+      "Within 2 years",
+      "2 to 5 years",
+      "5 to 10 years",
+      "Beyond ten years out"
+    ]
+  },
+  "entries": [
+    {
+      "name": "Ambient clinical note-taking",
+      "x": "Within 2 years",
+      "y": "Step-change for care",
+      "icon": "tabler:microphone"
+    },
+    {
+      "name": "AI sepsis early warning",
+      "x": "2 to 5 years",
+      "y": "Step-change for care",
+      "icon": "tabler:alert-triangle"
+    },
+    {
+      "name": "Closed-loop insulin delivery",
+      "x": "2 to 5 years",
+      "y": "Step-change for care",
+      "icon": "tabler:droplet"
+    },
+    {
+      "name": "Precision oncology panels",
+      "x": "5 to 10 years",
+      "y": "Step-change for care",
+      "icon": "tabler:dna-2"
+    },
+    {
+      "name": "Autonomous surgical robots",
+      "x": "Beyond ten years out",
+      "y": "Step-change for care",
+      "icon": "tabler:robot"
+    },
+    {
+      "name": "Virtual wards",
+      "x": "Within 2 years",
+      "y": "Substantial",
+      "icon": "tabler:home"
+    },
+    {
+      "name": "Electronic prescribing",
+      "x": "Within 2 years",
+      "y": "Substantial",
+      "icon": "tabler:prescription"
+    },
+    {
+      "name": "Remote cardiac monitoring",
+      "x": "Within 2 years",
+      "y": "Substantial",
+      "icon": "tabler:heart-rate-monitor"
+    },
+    {
+      "name": "Smart infusion pumps",
+      "x": "Within 2 years",
+      "y": "Substantial",
+      "icon": "tabler:vaccine"
+    },
+    {
+      "name": "Bed management analytics",
+      "x": "Within 2 years",
+      "y": "Substantial",
+      "icon": "tabler:bed"
+    },
+    {
+      "name": "Patient portal messaging",
+      "x": "Within 2 years",
+      "y": "Substantial",
+      "icon": "tabler:message-2"
+    },
+    {
+      "name": "Digital pathology",
+      "x": "2 to 5 years",
+      "y": "Substantial",
+      "icon": "tabler:microscope"
+    },
+    {
+      "name": "Federated research data",
+      "x": "5 to 10 years",
+      "y": "Substantial",
+      "icon": "tabler:affiliate"
+    },
+    {
+      "name": "Barcode medication checks",
+      "x": "Within 2 years",
+      "y": "Moderate",
+      "icon": "tabler:barcode"
+    },
+    {
+      "name": "Voice assistants on wards",
+      "x": "2 to 5 years",
+      "y": "Moderate",
+      "icon": "tabler:message-chatbot"
+    },
+    {
+      "name": "Hospital digital twins",
+      "x": "5 to 10 years",
+      "y": "Moderate",
+      "icon": "tabler:building-hospital"
+    },
+    {
+      "name": "Rehabilitation exoskeletons",
+      "x": "5 to 10 years",
+      "y": "Moderate",
+      "icon": "tabler:walk"
+    },
+    {
+      "name": "Nanorobot drug delivery",
+      "x": "Beyond ten years out",
+      "y": "Moderate",
+      "icon": "tabler:atom"
+    },
+    {
+      "name": "Self-service check-in kiosks",
+      "x": "Within 2 years",
+      "y": "Marginal",
+      "icon": "tabler:device-desktop"
+    },
+    {
+      "name": "Virtual reality in the waiting rooms",
+      "x": "2 to 5 years",
+      "y": "Marginal",
+      "icon": "tabler:cardboards"
+    },
+    {
+      "name": "Blockchain health records",
+      "x": "5 to 10 years",
+      "y": "Marginal",
+      "icon": "tabler:link"
+    },
+    {
+      "name": "Holographic consultations",
+      "x": "Beyond ten years out",
+      "y": "Marginal",
+      "icon": "tabler:3d-cube-sphere"
+    },
+    {
+      "name": "Drone transport of samples",
+      "x": "Beyond ten years out",
+      "y": "Marginal",
+      "icon": "tabler:drone"
+    },
+    {
+      "name": "Brain-computer interfaces",
+      "x": "Beyond ten years out",
+      "y": "Marginal",
+      "icon": "tabler:brain"
+    }
+  ]
+}

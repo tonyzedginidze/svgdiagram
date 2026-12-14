@@ -1,0 +1,40 @@
+{
+  "title": "Illustrative workflow for outbound orders and their returns handled by one team.",
+  "subtext": "The paired steps show how the delivery team follows an order out to the customer and brings returned goods back to stock",
+  "steps": [
+    {
+      "leftLabel": "Sales transaction approval",
+      "rightLabel": "Refund processing approval"
+    },
+    {
+      "leftLabel": "Regional warehouse picking",
+      "rightLabel": "Stock count reconciliation"
+    },
+    {
+      "leftLabel": "Regional hub route sorting",
+      "rightLabel": "Inspect the returned stock"
+    },
+    {
+      "leftLabel": "Long-haul transfer handoff",
+      "rightLabel": "Reverse logistics transfer"
+    },
+    {
+      "leftLabel": "Last-mile courier delivery",
+      "rightLabel": "Courier collection receipt"
+    },
+    {
+      "leftLabel": "Doorstep delivery evidence",
+      "rightLabel": "Customer return permission"
+    }
+  ],
+  "notes": {
+    "left": {
+      "title": "Reverse fulfillment recovery",
+      "description": "Review the request, verify the pickup, inspect the parcel, reconcile the stock and issue the refund to the original payment method"
+    },
+    "right": {
+      "title": "Forward fulfillment workflow",
+      "description": "Check each order before picking and sorting stock, transfer it to the carrier and capture proof of delivery at the customer's door"
+    }
+  }
+}

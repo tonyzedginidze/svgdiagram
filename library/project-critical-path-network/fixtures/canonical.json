@@ -1,0 +1,63 @@
+{
+  "title": "Which work sets the launch date?",
+  "subtext": "Illustrative project plan · finish-to-start dependencies",
+  "unit": "days",
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Define scope",
+      "duration": 3
+    },
+    {
+      "id": "b",
+      "label": "Configure",
+      "duration": 6
+    },
+    {
+      "id": "c",
+      "label": "Prepare copy",
+      "duration": 4
+    },
+    {
+      "id": "d",
+      "label": "Test platform",
+      "duration": 4
+    },
+    {
+      "id": "e",
+      "label": "Review content",
+      "duration": 2
+    },
+    {
+      "id": "f",
+      "label": "Release",
+      "duration": 1
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b"
+    },
+    {
+      "from": "a",
+      "to": "c"
+    },
+    {
+      "from": "b",
+      "to": "d"
+    },
+    {
+      "from": "c",
+      "to": "e"
+    },
+    {
+      "from": "d",
+      "to": "f"
+    },
+    {
+      "from": "e",
+      "to": "f"
+    }
+  ]
+}

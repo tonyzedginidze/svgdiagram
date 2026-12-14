@@ -1,0 +1,30 @@
+{
+  "title": "Four growth levers driving net retention",
+  "subtext": "Illustrative convergence model · four equal inputs reinforcing one core outcome",
+  "hub": {
+    "title": "Net Retention",
+    "description": "Sustained account expansion through compounding product value"
+  },
+  "inputs": [
+    {
+      "icon": "tabler:chart-bar",
+      "title": "Usage Telemetry",
+      "description": "Surface adoption gaps early so teams intervene before renewal risk builds."
+    },
+    {
+      "icon": "tabler:bulb",
+      "title": "Guided Onboarding",
+      "description": "Shorten time to first workflow win with role-based setup templates."
+    },
+    {
+      "icon": "tabler:users",
+      "title": "Champion Network",
+      "description": "Equip internal advocates with executive ROI summaries and peer playbooks."
+    },
+    {
+      "icon": "tabler:leaf",
+      "title": "Modular Packaging",
+      "description": "Let accounts add seats and capabilities smoothly as team needs mature."
+    }
+  ]
+}

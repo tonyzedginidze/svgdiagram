@@ -1,0 +1,32 @@
+{
+  "title": "Keep the reuse loop distinct from entry and exit",
+  "subtext": "Illustrative lifecycle · widths do not represent quantities",
+  "center": "Réutilisation à Zürich",
+  "stages": [
+    {
+      "kind": "entry",
+      "title": "Arrivée",
+      "description": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "kind": "phase",
+      "title": "Préparer",
+      "description": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "kind": "phase",
+      "title": "Réutiliser",
+      "description": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "kind": "phase",
+      "title": "Récupérer",
+      "description": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "kind": "exit",
+      "title": "Départ",
+      "description": "Échanges à Zürich, Łódź et İzmir"
+    }
+  ]
+}

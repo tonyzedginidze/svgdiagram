@@ -1,0 +1,17 @@
+{
+  "id": "strategy-hoshin-deployment",
+  "title": "Hoshin Kanri · strategy deployment X-matrix",
+  "description": "Trace strategy through annual objectives, improvement priorities and measures in a four-way correlation matrix.",
+  "usageNote": "Use groups named goals, objectives, priorities and measures. Supply globally unique item ids and primary or supporting links between adjacent groups around the X.",
+  "categories": [
+    "matrix",
+    "framework"
+  ],
+  "sourceFile": "strategy-hoshin-deployment.jsx",
+  "publication": {
+    "runId": "20261127T230645100Z-08c944e747bf",
+    "reviewId": "20261127T232105123Z-e876e4108ed2",
+    "draftSha256": "13e7e8387b8cd02bd99495528927e38cadeb12f89c519f2a72d75ce0529d8c01",
+    "fontId": "inter"
+  }
+}

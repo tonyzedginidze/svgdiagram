@@ -1,0 +1,17 @@
+{
+  "title": "Turn a customer need into a clear proposal",
+  "stages": [
+    {
+      "label": "Understand",
+      "description": "Listen for the work customers need to do"
+    },
+    {
+      "label": "Shape",
+      "description": "Frame a focused offer and its limits"
+    },
+    {
+      "label": "Propose",
+      "description": "Explain the value and the next step"
+    }
+  ]
+}

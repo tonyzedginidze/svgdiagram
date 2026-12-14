@@ -1,0 +1,183 @@
+{
+  "nodes": [
+    {
+      "id": "commercial-metric-000000",
+      "label": "Customer service development",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "plus"
+    },
+    {
+      "id": "commercial-metric-000001",
+      "parent": "commercial-metric-000000",
+      "label": "Customer support development",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "minus"
+    },
+    {
+      "id": "commercial-metric-000002",
+      "parent": "commercial-metric-000000",
+      "label": "Customer account development",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "times"
+    },
+    {
+      "id": "commercial-metric-000003",
+      "parent": "commercial-metric-000000",
+      "label": "Customer delivery operations",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "divide"
+    },
+    {
+      "id": "commercial-metric-000004",
+      "parent": "commercial-metric-000000",
+      "label": "Customer delivery assessment",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "none"
+    },
+    {
+      "id": "commercial-metric-000005",
+      "parent": "commercial-metric-000001",
+      "label": "Customer process development",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "minus"
+    },
+    {
+      "id": "commercial-metric-000006",
+      "parent": "commercial-metric-000001",
+      "label": "Customer channel development",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "none"
+    },
+    {
+      "id": "commercial-metric-000007",
+      "parent": "commercial-metric-000001",
+      "label": "Customer capacity operations",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "none"
+    },
+    {
+      "id": "commercial-metric-000008",
+      "parent": "commercial-metric-000001",
+      "label": "Customer capacity assessment",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "none"
+    },
+    {
+      "id": "commercial-metric-000009",
+      "parent": "commercial-metric-000002",
+      "label": "Customer research operations",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "none"
+    },
+    {
+      "id": "commercial-metric-000010",
+      "parent": "commercial-metric-000002",
+      "label": "Customer research assessment",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "none"
+    },
+    {
+      "id": "commercial-metric-000011",
+      "parent": "commercial-metric-000002",
+      "label": "Customer governance delivery",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "none"
+    },
+    {
+      "id": "commercial-metric-000012",
+      "parent": "commercial-metric-000002",
+      "label": "Customer governance planning",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "none"
+    },
+    {
+      "id": "commercial-metric-000013",
+      "parent": "commercial-metric-000003",
+      "label": "Customer planning operations",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "none"
+    },
+    {
+      "id": "commercial-metric-000014",
+      "parent": "commercial-metric-000003",
+      "label": "Customer planning assessment",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "none"
+    },
+    {
+      "id": "commercial-metric-000015",
+      "parent": "commercial-metric-000003",
+      "label": "Customer management delivery",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "none"
+    },
+    {
+      "id": "commercial-metric-000016",
+      "parent": "commercial-metric-000003",
+      "label": "Customer management planning",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "none"
+    },
+    {
+      "id": "commercial-metric-000017",
+      "parent": "commercial-metric-000005",
+      "label": "Regional service development",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "none"
+    },
+    {
+      "id": "commercial-metric-000018",
+      "parent": "commercial-metric-000005",
+      "label": "Regional support development",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "none"
+    },
+    {
+      "id": "commercial-metric-000019",
+      "parent": "commercial-metric-000005",
+      "label": "Regional account development",
+      "value": "USD 12.3456789 M",
+      "change": "+12.3456 pts",
+      "tone": "neutral",
+      "operator": "none"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "title": "Northbay Goods monthly store dashboard",
+  "subtext": "Illustrative 2026 figures for a fictional online retailer",
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+  ],
+  "metrics": [
+    {
+      "label": "Revenue",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "prefix": "$",
+      "suffix": "K",
+      "better": "higher",
+      "icon": "tabler:currency-dollar"
+    },
+    {
+      "label": "Orders",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "better": "higher",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "label": "Conversion rate",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "suffix": "%",
+      "better": "higher",
+      "icon": "tabler:percentage"
+    },
+    {
+      "label": "Average order value",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "prefix": "$",
+      "better": "higher",
+      "icon": "tabler:receipt"
+    },
+    {
+      "label": "Return rate",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "suffix": "%",
+      "better": "lower",
+      "icon": "tabler:truck-return"
+    },
+    {
+      "label": "Net Promoter Score",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "better": "higher",
+      "icon": "tabler:mood-smile"
+    }
+  ]
+}

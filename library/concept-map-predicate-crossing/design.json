@@ -1,0 +1,17 @@
+{
+  "id": "concept-map-predicate-crossing",
+  "title": "Concept map · relationship lookup matrix",
+  "description": "Place source concepts down the left and destination concepts across the top. Each occupied crossing carries its verb.",
+  "usageNote": "Use for a connected bipartite map of two to four sources and two to four destinations. All links run from sources to destinations.",
+  "categories": [
+    "mind-map",
+    "framework"
+  ],
+  "sourceFile": "concept-map-predicate-crossing.jsx",
+  "publication": {
+    "runId": "20261127T183719418Z-489ed630b45f",
+    "reviewId": "20261127T201010232Z-e60218c4c811",
+    "draftSha256": "6d1800f9d8a08a5eb7cd745df736fe78704cb84e5c96d857770d8a11f9cc1e00",
+    "fontId": "inter"
+  }
+}

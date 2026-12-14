@@ -1,0 +1,17 @@
+{
+  "id": "cycle-square-hooked-corner-phase-ribbons",
+  "title": "Cycle · square corner ribbons · phase-owned text",
+  "description": "Four broad corner ribbons form a continuing square loop around a shared center with phase-owned text inside each corner.",
+  "usageNote": "For planning rhythms, service improvement or editorial operating cycles. Four corners show a fixed recurring sequence, not four independent lists or measured durations.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-square-hooked-corner-phase-ribbons.jsx",
+  "wet": "high",
+  "publication": {
+    "runId": "20261015T201334213Z-d5ea77c84b69",
+    "reviewId": "20261015T213735503Z-b36e16d100b7",
+    "draftSha256": "c544b136a9854a125577c23e8422783aca1e8feed3750dd7c4e9c212ba86e9dd",
+    "fontId": "inter"
+  }
+}

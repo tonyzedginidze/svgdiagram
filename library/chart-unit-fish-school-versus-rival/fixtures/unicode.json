@@ -1,0 +1,15 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "left": {
+    "name": "Relève à İzmir",
+    "count": 2000,
+    "unit": "Agence à Québec",
+    "markValue": 25,
+    "description": "Soutien à Liège : vérifié auprès de l’équipe chargée du dossier"
+  },
+  "right": {
+    "name": "Entrepôt à Malmö",
+    "description": "Agence à Québec : vérifié auprès de l’équipe chargée du dossier"
+  }
+}

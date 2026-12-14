@@ -1,0 +1,31 @@
+{
+  "segments": [
+    {
+      "name": "A",
+      "kind": "won"
+    },
+    {
+      "name": "B",
+      "kind": "won"
+    },
+    {
+      "name": "C",
+      "kind": "targeted"
+    }
+  ],
+  "kinds": [
+    {
+      "kind": "won",
+      "name": "A"
+    },
+    {
+      "kind": "targeted",
+      "name": "B"
+    },
+    {
+      "kind": "later",
+      "name": "C"
+    }
+  ],
+  "edges": []
+}

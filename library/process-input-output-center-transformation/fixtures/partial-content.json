@@ -1,0 +1,41 @@
+{
+  "title": "Example workshop preparation",
+  "subtext": "Five supplied resources feed one preparation step and two outputs",
+  "inputsLabel": "Resources",
+  "outputsLabel": "Deliverables",
+  "inputs": [
+    {
+      "title": "Workshop brief",
+      "description": "The purpose and scope agreed with the organizer",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Participant questions"
+    },
+    {
+      "title": "Venue information",
+      "icon": "tabler:building"
+    },
+    {
+      "title": "Source material",
+      "description": "Reference documents supplied for discussion"
+    },
+    {
+      "title": "Facilitator notes"
+    }
+  ],
+  "process": {
+    "title": "Prepare the workshop"
+  },
+  "outputs": [
+    {
+      "title": "Workshop agenda",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Participant handout",
+      "description": "Selected reference material and discussion prompts"
+    }
+  ],
+  "processLabel": "Process"
+}

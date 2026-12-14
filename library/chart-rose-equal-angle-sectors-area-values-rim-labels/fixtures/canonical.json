@@ -1,0 +1,19 @@
+{
+  "title": "Room nights by month at a coastal hotel",
+  "subtext": "Fictional 2025 bookings",
+  "valueLabel": "Room nights booked",
+  "segments": [
+    { "label": "Jan", "value": 410 },
+    { "label": "Feb", "value": 380 },
+    { "label": "Mar", "value": 520 },
+    { "label": "Apr", "value": 760 },
+    { "label": "May", "value": 1040 },
+    { "label": "Jun", "value": 1380 },
+    { "label": "Jul", "value": 1720 },
+    { "label": "Aug", "value": 1810 },
+    { "label": "Sep", "value": 1240 },
+    { "label": "Oct", "value": 830 },
+    { "label": "Nov", "value": 470 },
+    { "label": "Dec", "value": 560 }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Keys to a successful product launch",
+  "subtext": "What the go-to-market team must have in place before launch day",
+  "goal": "A launch that converts trial users into paying customers",
+  "entries": [
+    { "title": "Clear positioning", "description": "One sentence that says who the product is for and what it replaces", "icon": "tabler:target" },
+    { "title": "Customer proof", "description": "Three beta customers willing to be quoted with a measured result", "icon": "tabler:message-check" },
+    { "title": "Sales enablement", "description": "Demo script, pricing sheet and objection guide trained a week ahead", "icon": "tabler:presentation" },
+    { "title": "Onboarding path", "description": "A first-run flow that reaches the core value within ten minutes", "icon": "tabler:route" },
+    { "title": "Launch metrics", "description": "Activation and trial-to-paid targets agreed before day one", "icon": "tabler:chart-line" }
+  ]
+}

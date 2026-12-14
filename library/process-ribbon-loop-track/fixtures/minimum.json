@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:magnet"
+    },
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:bolt"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:heart"
+    }
+  ]
+}

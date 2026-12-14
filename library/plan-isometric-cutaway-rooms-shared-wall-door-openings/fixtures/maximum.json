@@ -1,0 +1,74 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "boundary": {
+    "id": "Local support operations",
+    "width": 24,
+    "height": 24
+  },
+  "groups": [
+    {
+      "id": "Local support management",
+      "label": "Local support team",
+      "x": 0,
+      "y": 0,
+      "width": 12.0,
+      "height": 24
+    },
+    {
+      "id": "Local operations support",
+      "label": "Local coordination",
+      "x": 12.0,
+      "y": 0,
+      "width": 12.0,
+      "height": 12.0
+    },
+    {
+      "id": "Local operations network",
+      "label": "Local partnerships",
+      "x": 12.0,
+      "y": 12.0,
+      "width": 12.0,
+      "height": 12.0
+    }
+  ],
+  "edges": [
+    {
+      "id": "Local services programme",
+      "kind": "entrance",
+      "label": "Local distribution",
+      "from": "Local support operations",
+      "to": "Local support management",
+      "endpoints": [
+        0.4,
+        24,
+        11.6,
+        24
+      ]
+    },
+    {
+      "id": "Local delivery programme",
+      "kind": "opening",
+      "from": "Local support management",
+      "to": "Local operations support",
+      "endpoints": [
+        12.0,
+        0.4,
+        12.0,
+        11.6
+      ]
+    },
+    {
+      "id": "Local development office",
+      "kind": "opening",
+      "from": "Local support management",
+      "to": "Local operations network",
+      "endpoints": [
+        12.0,
+        12.4,
+        12.0,
+        23.6
+      ]
+    }
+  ]
+}

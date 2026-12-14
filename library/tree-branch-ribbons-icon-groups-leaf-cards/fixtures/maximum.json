@@ -1,0 +1,68 @@
+{
+  "title": "Break the new course into themes and lessons",
+  "subtext": "Illustrative course outline · proposed lessons grouped by theme",
+  "subjectLabel": "Course under development",
+  "subject": {
+    "title": "Introduction to urban ecology for adults",
+    "description": "A ten-week evening course for all town residents",
+    "icon": "tabler:leaf"
+  },
+  "groups": [
+    {
+      "id": "city-habitats-theme1",
+      "name": "Habitats inside our cities",
+      "description": "Where city plants and animals make homes",
+      "icon": "tabler:building-community"
+    },
+    {
+      "id": "water-and-weather-02",
+      "name": "Water, soil and local heat",
+      "description": "How rain, heat and soil shape life there",
+      "icon": "tabler:droplet"
+    },
+    {
+      "id": "people-and-nature-03",
+      "name": "People living among nature",
+      "description": "How residents can support local wildlife",
+      "icon": "tabler:users"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "lesson-park-survey-1",
+      "group": "city-habitats-theme1",
+      "title": "Survey of the riverside park",
+      "description": "Count each species along one walking route"
+    },
+    {
+      "id": "lesson-green-roofs-2",
+      "group": "city-habitats-theme1",
+      "title": "Green roofs and wall gardens",
+      "description": "Visit two local buildings with green roofs"
+    },
+    {
+      "id": "lesson-rain-garden-3",
+      "group": "water-and-weather-02",
+      "title": "Rain gardens and urban trees",
+      "description": "See how planting slows the stormwater flow"
+    },
+    {
+      "id": "lesson-soil-tests-04",
+      "group": "water-and-weather-02",
+      "title": "Simple soil tests in gardens",
+      "description": "Compare soil samples from three city parks"
+    },
+    {
+      "id": "lesson-bird-feeds-05",
+      "group": "people-and-nature-03",
+      "title": "Feeding the birds in winters",
+      "description": "Choose the feeders and food the birds need"
+    },
+    {
+      "id": "lesson-pollinator-06",
+      "group": "people-and-nature-03",
+      "title": "Planting for the pollinators",
+      "description": "Plan a balcony bed that flowers all summer"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "bars": [
+    {
+      "label": "Large",
+      "count": 9007199254740990
+    },
+    {
+      "label": "Small",
+      "count": 1
+    }
+  ]
+}

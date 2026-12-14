@@ -1,0 +1,155 @@
+{
+  "title": "Risikobewertung Rechenzentrumsverlagerung/Netzwerkinfrastrukturmodernisierung",
+  "subtext": "Beispielbewertung · Eintrittswahrscheinlichkeit/Schadensausmaß vor und nach Gegenmaßnahmen",
+  "yAxis": {
+    "label": "Eintrittswahrscheinlichkeit/Jahr",
+    "levelNames": [
+      "Unwahrscheinlich",
+      "Gelegentlich",
+      "Wahrscheinlich",
+      "Häufig/Fast sicher"
+    ]
+  },
+  "xAxis": {
+    "label": "Schadensausmaß",
+    "levelNames": [
+      "Geringfügig",
+      "Beträchtlich",
+      "Schwerwiegend",
+      "Existenzbedrohend"
+    ]
+  },
+  "levelNames": [
+    "Tolerierbar",
+    "Überwachungsbedürftig",
+    "Inakzeptabel"
+  ],
+  "cells": [
+    {
+      "row": "Unwahrscheinlich",
+      "column": "Geringfügig",
+      "level": "Tolerierbar"
+    },
+    {
+      "row": "Unwahrscheinlich",
+      "column": "Beträchtlich",
+      "level": "Tolerierbar"
+    },
+    {
+      "row": "Unwahrscheinlich",
+      "column": "Schwerwiegend",
+      "level": "Tolerierbar"
+    },
+    {
+      "row": "Unwahrscheinlich",
+      "column": "Existenzbedrohend",
+      "level": "Überwachungsbedürftig"
+    },
+    {
+      "row": "Gelegentlich",
+      "column": "Geringfügig",
+      "level": "Tolerierbar"
+    },
+    {
+      "row": "Gelegentlich",
+      "column": "Beträchtlich",
+      "level": "Tolerierbar"
+    },
+    {
+      "row": "Gelegentlich",
+      "column": "Schwerwiegend",
+      "level": "Überwachungsbedürftig"
+    },
+    {
+      "row": "Gelegentlich",
+      "column": "Existenzbedrohend",
+      "level": "Überwachungsbedürftig"
+    },
+    {
+      "row": "Wahrscheinlich",
+      "column": "Geringfügig",
+      "level": "Tolerierbar"
+    },
+    {
+      "row": "Wahrscheinlich",
+      "column": "Beträchtlich",
+      "level": "Überwachungsbedürftig"
+    },
+    {
+      "row": "Wahrscheinlich",
+      "column": "Schwerwiegend",
+      "level": "Überwachungsbedürftig"
+    },
+    {
+      "row": "Wahrscheinlich",
+      "column": "Existenzbedrohend",
+      "level": "Inakzeptabel"
+    },
+    {
+      "row": "Häufig/Fast sicher",
+      "column": "Geringfügig",
+      "level": "Überwachungsbedürftig"
+    },
+    {
+      "row": "Häufig/Fast sicher",
+      "column": "Beträchtlich",
+      "level": "Überwachungsbedürftig"
+    },
+    {
+      "row": "Häufig/Fast sicher",
+      "column": "Schwerwiegend",
+      "level": "Inakzeptabel"
+    },
+    {
+      "row": "Häufig/Fast sicher",
+      "column": "Existenzbedrohend",
+      "level": "Inakzeptabel"
+    }
+  ],
+  "entries": [
+    {
+      "id": "RZ1",
+      "label": "Rechenzentrumsverlagerung verzögert sich",
+      "row": "Wahrscheinlich",
+      "column": "Schwerwiegend",
+      "residual": {
+        "row": "Gelegentlich",
+        "column": "Beträchtlich"
+      }
+    },
+    {
+      "id": "NI2",
+      "label": "Netzwerkinfrastrukturmodernisierung/WLAN",
+      "row": "Häufig/Fast sicher",
+      "column": "Existenzbedrohend",
+      "residual": {
+        "row": "Gelegentlich",
+        "column": "Existenzbedrohend"
+      }
+    },
+    {
+      "id": "DS3",
+      "label": "Datenschutz-Folgenabschätzung fehlerhaft",
+      "row": "Gelegentlich",
+      "column": "Schwerwiegend"
+    },
+    {
+      "id": "LV4",
+      "label": "Lieferantenabhängigkeit/Ersatzteillager",
+      "row": "Wahrscheinlich",
+      "column": "Beträchtlich",
+      "residual": {
+        "row": "Unwahrscheinlich",
+        "column": "Beträchtlich"
+      }
+    },
+    {
+      "id": "BK5",
+      "label": "Berechtigungskonzept-Überarbeitung fehlt",
+      "row": "Unwahrscheinlich",
+      "column": "Existenzbedrohend"
+    }
+  ],
+  "currentLabel": "Ausgangsposition",
+  "targetLabel": "Nach Maßnahmen"
+}

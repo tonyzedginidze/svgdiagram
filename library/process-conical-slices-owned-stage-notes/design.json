@@ -1,0 +1,17 @@
+{
+  "id": "process-conical-slices-owned-stage-notes",
+  "title": "Process · conical slices · owned stage notes",
+  "description": "Separated curved stage slices narrow toward one focus, while each stage keeps its own explanatory field.",
+  "usageNote": "Idea refinement; Supplier screening; Campaign development. Qualitative focus only; not a measured population funnel or conversion chart.",
+  "categories": [
+    "process",
+    "funnel"
+  ],
+  "sourceFile": "process-conical-slices-owned-stage-notes.jsx",
+  "publication": {
+    "runId": "20261015T205403562Z-0ed618257b6d",
+    "reviewId": "20261015T214306342Z-0c46d4b18bfd",
+    "draftSha256": "2c77e5fed651550f7dd97f14d10d5540a2e816b7de9ac5bad9c92e831e943fbc",
+    "fontId": "inter"
+  }
+}

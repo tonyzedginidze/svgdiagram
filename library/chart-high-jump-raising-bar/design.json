@@ -1,0 +1,17 @@
+{
+  "id": "chart-high-jump-raising-bar",
+  "title": "Chart · high-jump stands in a row on a shared plinth · striped crossbar at each period's standard on graduated uprights · flight arc peaking at the actual result over or under the bar",
+  "description": "A row of projected high-jump stands on one plinth, one per period, left to right. Each stand's square uprights carry graduations of one shared value scale, labelled beside the first stand, and a striped round crossbar rests on pegs at that period's standard. A dashed flight arc crosses the stand from front to back and peaks at the period's actual result, passing over a bar it cleared and under one it missed, with the exact clearance as a vertical gap. Period labels sit on the plinth's front wall; under each stand a column gives the result, the standard and the derived margin. A key names the bar and the result.",
+  "usageNote": "Use for a standard that is reset each period against an actual result in the same unit, where higher is better: a hiring bar against candidate scores, a minimum quality score against the audit result, a sales threshold against bookings, a pass mark against average exam scores. Three to six periods, oldest first. Not for lower-is-better measures, several measures at once, targets without results, or long series (use a line chart).",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-high-jump-raising-bar.jsx",
+  "publication": {
+    "runId": "20261212T101024983Z-58bdb0e49f75",
+    "reviewId": "20261212T101303378Z-c5861cc5af88",
+    "draftSha256": "7e195999ba698296df8492e2e47d45347e7de734e4a9fea4751afd1229479c1b",
+    "fontId": "inter"
+  }
+}

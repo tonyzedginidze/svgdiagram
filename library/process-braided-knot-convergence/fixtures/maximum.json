@@ -1,0 +1,38 @@
+{
+  "title": "An illustrative vendor rollout and the checks that each delivery team completes.",
+  "subtext": "An example based on a phased nationwide rollout, with separate workstreams for account migration and customer enablement",
+  "inputs": [
+    {
+      "title": "Account access records",
+      "description": "Roles, permissions and named account owners.",
+      "icon": "tabler:key"
+    },
+    {
+      "title": "Platform event history",
+      "description": "Account event times and usage by department.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Account payment ledger",
+      "description": "Agreement terms, invoices and payment dates.",
+      "icon": "tabler:receipt"
+    }
+  ],
+  "outputs": [
+    {
+      "title": "Account health metrics",
+      "description": "Use activity and payment history by customer",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Retention review queue",
+      "description": "Flag overdue renewals for customer managers.",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "Monthly finance report",
+      "description": "Reconcile account usage against billed seats",
+      "icon": "tabler:report-analytics"
+    }
+  ]
+}

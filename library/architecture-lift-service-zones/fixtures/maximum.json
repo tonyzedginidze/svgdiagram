@@ -1,0 +1,57 @@
+{
+  "title": "All three terminal lifts connect the rooftop garden directly to a west concourse",
+  "subtext": "Illustrative terminal directory with complete stopping patterns for three lift banks serving every floor in the terminal",
+  "levels": [
+    "West concourse",
+    "Ticketing hall",
+    "Platform north",
+    "Transit bridge",
+    "Mezzanine east",
+    "East stairwell",
+    "Galleries west",
+    "Rooftop garden"
+  ],
+  "cars": [
+    {
+      "name": "Terminal express car",
+      "stops": [
+        "West concourse",
+        "Ticketing hall",
+        "Platform north",
+        "Transit bridge",
+        "Mezzanine east",
+        "East stairwell",
+        "Galleries west",
+        "Rooftop garden"
+      ]
+    },
+    {
+      "name": "North concourse lift",
+      "stops": [
+        "West concourse",
+        "Ticketing hall",
+        "Platform north",
+        "Transit bridge",
+        "Mezzanine east",
+        "East stairwell",
+        "Galleries west",
+        "Rooftop garden"
+      ]
+    },
+    {
+      "name": "Observation deck car",
+      "stops": [
+        "West concourse",
+        "Ticketing hall",
+        "Platform north",
+        "Transit bridge",
+        "Mezzanine east",
+        "East stairwell",
+        "Galleries west",
+        "Rooftop garden"
+      ]
+    }
+  ],
+  "from": "West concourse",
+  "to": "Rooftop garden"
+}

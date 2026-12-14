@@ -1,0 +1,64 @@
+{
+  "title": "Data platform capability inventory à Liège",
+  "subtext": "What the platform team can run today, by area, ahead of the 2027 migration à São Paulo",
+  "placedLabel": "Besançon",
+  "missingLabel": "Wrocław",
+  "groups": [
+    {
+      "name": "Ingestion à Québec"
+    },
+    {
+      "name": "Governance à Liège"
+    },
+    {
+      "name": "Analytics à Malmö"
+    }
+  ],
+  "parts": [
+    {
+      "label": "Batch loads à Wrocław",
+      "group": "Ingestion à Québec",
+      "placed": true
+    },
+    {
+      "label": "São Paulo",
+      "group": "Ingestion à Québec",
+      "placed": false
+    },
+    {
+      "label": "Córdoba",
+      "group": "Ingestion à Québec",
+      "placed": true
+    },
+    {
+      "label": "Data catalog à Montréal",
+      "group": "Governance à Liège",
+      "placed": true
+    },
+    {
+      "label": "Column lineage à Zürich",
+      "group": "Governance à Liège",
+      "placed": false
+    },
+    {
+      "label": "Access policies à Łódź",
+      "group": "Governance à Liège",
+      "placed": true
+    },
+    {
+      "label": "Retention rules à İzmir",
+      "group": "Governance à Liège",
+      "placed": true
+    },
+    {
+      "label": "Québec",
+      "group": "Analytics à Malmö",
+      "placed": true
+    },
+    {
+      "label": "Liège",
+      "group": "Analytics à Malmö",
+      "placed": false
+    }
+  ]
+}

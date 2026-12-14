@@ -1,0 +1,69 @@
+{
+  "title": "At the strictest cutoff only the highest observed score is flagged for screening",
+  "subtext": "Illustrative binary review of 12 observed scores on a 0–100 scale, using outcomes determined separately from that score.",
+  "threshold": 100,
+  "positiveLabel": "Confirmed process flaw",
+  "negativeLabel": "Verified normal sample",
+  "observations": [
+    {
+      "value": 0,
+      "positiveCount": 0,
+      "negativeCount": 1000
+    },
+    {
+      "value": 20,
+      "positiveCount": 14,
+      "negativeCount": 600
+    },
+    {
+      "value": 30,
+      "positiveCount": 39,
+      "negativeCount": 410
+    },
+    {
+      "value": 40,
+      "positiveCount": 89,
+      "negativeCount": 380
+    },
+    {
+      "value": 50,
+      "positiveCount": 120,
+      "negativeCount": 220
+    },
+    {
+      "value": 51,
+      "positiveCount": 165,
+      "negativeCount": 281
+    },
+    {
+      "value": 60,
+      "positiveCount": 311,
+      "negativeCount": 133
+    },
+    {
+      "value": 70,
+      "positiveCount": 445,
+      "negativeCount": 68
+    },
+    {
+      "value": 80,
+      "positiveCount": 562,
+      "negativeCount": 49
+    },
+    {
+      "value": 90,
+      "positiveCount": 680,
+      "negativeCount": 13
+    },
+    {
+      "value": 99,
+      "positiveCount": 901,
+      "negativeCount": 1
+    },
+    {
+      "value": 100,
+      "positiveCount": 1000,
+      "negativeCount": 1
+    }
+  ]
+}

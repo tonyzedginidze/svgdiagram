@@ -1,0 +1,18 @@
+{
+  "categories": [
+    "A",
+    "B",
+    "C"
+  ],
+  "scoreMax": 1,
+  "series": [
+    {
+      "name": "X",
+      "values": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

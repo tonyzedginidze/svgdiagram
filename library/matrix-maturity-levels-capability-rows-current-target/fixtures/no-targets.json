@@ -1,0 +1,59 @@
+{
+  "title": "Data and analytics maturity",
+  "subtext": "Assessed capability levels and agreed 2027 targets",
+  "levels": [
+    {
+      "name": "Initial",
+      "description": "Ad hoc, person-dependent"
+    },
+    {
+      "name": "Developing",
+      "description": "Repeatable within teams"
+    },
+    {
+      "name": "Defined",
+      "description": "Shared standards and owners"
+    },
+    {
+      "name": "Managed",
+      "description": "Measured and monitored"
+    },
+    {
+      "name": "Optimized",
+      "description": "Continuously improved"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Data governance",
+      "icon": "tabler:shield-check",
+      "currentLevel": "Developing"
+    },
+    {
+      "name": "Data quality",
+      "icon": "tabler:circle-check",
+      "currentLevel": "Defined"
+    },
+    {
+      "name": "Self-service reporting",
+      "icon": "tabler:chart-bar",
+      "currentLevel": "Managed"
+    },
+    {
+      "name": "Data platform",
+      "icon": "tabler:database",
+      "currentLevel": "Defined"
+    },
+    {
+      "name": "Advanced analytics",
+      "icon": "tabler:brain",
+      "currentLevel": "Initial"
+    },
+    {
+      "name": "Data literacy",
+      "icon": "tabler:school",
+      "currentLevel": "Developing"
+    }
+  ],
+  "currentLabel": "Current level"
+}

@@ -1,0 +1,21 @@
+{
+  "axis": {
+    "label": "A",
+    "low": "A",
+    "high": "B"
+  },
+  "entries": [
+    {
+      "label": "A",
+      "value": -100
+    },
+    {
+      "label": "B",
+      "value": -100
+    },
+    {
+      "label": "C",
+      "value": -100
+    }
+  ]
+}

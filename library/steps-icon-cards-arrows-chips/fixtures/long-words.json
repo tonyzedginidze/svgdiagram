@@ -1,0 +1,25 @@
+{
+  "title": "Internationalization-localization-pipeline",
+  "subtext": "packages/authentication-authorization-middleware",
+  "steps": [
+    {
+      "title": "Pseudopseudohypoparathyroidism",
+      "description": "Pneumonoultramicroscopicsilicovolcanoconiosis",
+      "icon": "tabler:flag",
+      "chip": "Rechtsabteilung"
+    },
+    {
+      "title": "Antidisestablishmentarianism",
+      "description": "https://example.com/very/long/path/without/any/spaces/at/all",
+      "icon": "tabler:rocket",
+      "chip": "Qualitätssicherung"
+    },
+    {
+      "title": "Floccinaucinihilipilification",
+      "description": "Hippopotomonstrosesquippedaliophobia",
+      "icon": "tabler:chart-line",
+      "chip": "Betriebsorganisation"
+    }
+  ],
+  "chipKind": "owner"
+}

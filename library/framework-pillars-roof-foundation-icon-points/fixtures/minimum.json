@@ -1,0 +1,24 @@
+{
+  "roof": {
+    "title": "A"
+  },
+  "pillars": [
+    {
+      "title": "B",
+      "icon": "tabler:bolt",
+      "points": [
+        "C"
+      ]
+    },
+    {
+      "title": "D",
+      "icon": "tabler:leaf",
+      "points": [
+        "E"
+      ]
+    }
+  ],
+  "foundation": {
+    "title": "F"
+  }
+}

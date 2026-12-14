@@ -1,0 +1,12 @@
+{
+  "title": "What the platform includes",
+  "cards": [
+    { "title": "Search", "description": "Find anything fast.", "icon": "tabler:search" },
+    { "title": "Automated compliance reports", "description": "Evidence for SOC 2 and ISO 27001 audits is collected continuously from every connected system.", "icon": "tabler:file-certificate" },
+    { "title": "Alerts", "description": "Know when a job slips past its deadline.", "icon": "tabler:bell" },
+    { "title": "Roles", "description": "Admins, editors, and viewers.", "icon": "tabler:user-shield" },
+    { "title": "API", "description": "Automate anything the app can do with a documented REST API and webhooks.", "icon": "tabler:api" },
+    { "title": "Mobile apps", "description": "iOS and Android.", "icon": "tabler:device-mobile" },
+    { "title": "Backups", "description": "Hourly snapshots kept for thirty days.", "icon": "tabler:database" }
+  ]
+}

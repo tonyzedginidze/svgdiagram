@@ -1,0 +1,25 @@
+{
+  "title": "Métriques à Montréal",
+  "subtext": "Valeurs à Zürich et évolutions à Łódź",
+  "cards": [
+    {
+      "label": "Revenus à Zürich",
+      "value": "€12,345 à prévoir",
+      "icon": "tabler:chart-bar",
+      "delta": 3.125,
+      "direction": "up",
+      "deltaUnit": "à prévoir",
+      "description": "Comparé à février à Québec"
+    },
+    {
+      "label": "Clients à Łódź",
+      "value": "1,234 abonnés",
+      "icon": "tabler:chart-bar",
+      "delta": 15,
+      "direction": "down",
+      "deltaUnit": "abonnés",
+      "tone": "negative",
+      "description": "Évolution à İzmir"
+    }
+  ]
+}

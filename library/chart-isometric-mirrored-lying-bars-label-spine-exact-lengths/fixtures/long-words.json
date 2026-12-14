@@ -1,0 +1,24 @@
+{
+  "title": "Vertragsverlängerungen",
+  "subtext": "Kundenbetreuungsorganisation",
+  "beforeLabel": "Kundenentwicklung",
+  "afterLabel": "Bestandskundenumsatz",
+  "suffix": "transactions",
+  "changes": [
+    {
+      "aspect": "Neukundenumsatz",
+      "before": 20,
+      "after": 50
+    },
+    {
+      "aspect": "Vertriebsregion",
+      "before": 30,
+      "after": 40
+    },
+    {
+      "aspect": "Vertragslaufzeit",
+      "before": 40,
+      "after": 30
+    }
+  ]
+}

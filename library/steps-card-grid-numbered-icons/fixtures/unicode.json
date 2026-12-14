@@ -1,0 +1,31 @@
+{
+  "title": "Anmeldung in Zürich, Łódź und İzmir",
+  "subtext": "Démarches administratives · été 2026",
+  "steps": [
+    {
+      "title": "Termin in Zürich buchen",
+      "description": "Online beim Kreisbüro, Unterlagen von Frau Müller prüfen lassen.",
+      "icon": "tabler:calendar"
+    },
+    {
+      "title": "Dokumenty z Łodzi",
+      "description": "Geburtsurkunde aus Łódź, übersetzt und beglaubigt in Kraków.",
+      "icon": "tabler:file-certificate"
+    },
+    {
+      "title": "Rendez-vous à İzmir",
+      "description": "Dépôt du dossier au consulat, reçu signé par l'équipe d'Égée.",
+      "icon": "tabler:building"
+    },
+    {
+      "title": "Bestätigung erhalten",
+      "description": "Die Aufenthaltsbewilligung kommt per Post nach Zürich-Süd.",
+      "icon": "tabler:mail"
+    },
+    {
+      "title": "Ouvrir un compte",
+      "description": "Banque à Genève, carte envoyée en quelques jours ouvrés.",
+      "icon": "tabler:building-bank"
+    }
+  ]
+}

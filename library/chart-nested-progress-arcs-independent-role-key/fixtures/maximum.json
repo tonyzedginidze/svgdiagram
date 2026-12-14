@@ -1,0 +1,27 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "rows": [
+    {
+      "title": "Enterprise participation",
+      "value": 100
+    },
+    {
+      "title": "Operational coordination",
+      "value": 100
+    },
+    {
+      "title": "Strategic communications",
+      "value": 100
+    },
+    {
+      "title": "Strategic implementation",
+      "value": 100
+    },
+    {
+      "title": "International operations",
+      "value": 100
+    }
+  ],
+  "relation": "Each ring shows an independent share; the rings are not parts of a common total."
+}

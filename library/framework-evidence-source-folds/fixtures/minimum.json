@@ -1,0 +1,22 @@
+{
+  "evidenceRecords": [
+    {
+      "id": "a",
+      "label": "A"
+    },
+    {
+      "id": "b",
+      "label": "B"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "parent": "a"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "parent": "b"
+    }
+  ]
+}

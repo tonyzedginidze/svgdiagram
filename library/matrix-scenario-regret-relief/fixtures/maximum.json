@@ -1,0 +1,74 @@
+{
+  "title": "A fictional scenario comparison shows the cost of bypassing the cheapest choice.",
+  "subtext": "Every regret is a cost difference from the cheapest option in that scenario. The input omits all scenario probabilities.",
+  "unit": "budget units",
+  "options": [
+    {
+      "name": "Regional deployment"
+    },
+    {
+      "name": "Centralized service"
+    },
+    {
+      "name": "Specialist contract"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Peak demand quarter"
+    },
+    {
+      "name": "Extended transition"
+    },
+    {
+      "name": "Standard operations"
+    }
+  ],
+  "costCells": [
+    {
+      "optionName": "Regional deployment",
+      "scenarioName": "Peak demand quarter",
+      "cost": 0
+    },
+    {
+      "optionName": "Regional deployment",
+      "scenarioName": "Extended transition",
+      "cost": 1000000000
+    },
+    {
+      "optionName": "Regional deployment",
+      "scenarioName": "Standard operations",
+      "cost": 250000000
+    },
+    {
+      "optionName": "Centralized service",
+      "scenarioName": "Peak demand quarter",
+      "cost": 1000000000
+    },
+    {
+      "optionName": "Centralized service",
+      "scenarioName": "Extended transition",
+      "cost": 2
+    },
+    {
+      "optionName": "Centralized service",
+      "scenarioName": "Standard operations",
+      "cost": 250000000
+    },
+    {
+      "optionName": "Specialist contract",
+      "scenarioName": "Peak demand quarter",
+      "cost": 400000000
+    },
+    {
+      "optionName": "Specialist contract",
+      "scenarioName": "Extended transition",
+      "cost": 1
+    },
+    {
+      "optionName": "Specialist contract",
+      "scenarioName": "Standard operations",
+      "cost": 350000000
+    }
+  ]
+}

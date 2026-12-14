@@ -1,0 +1,17 @@
+{
+  "id": "venn-solid-parent-capsule-disjoint-child-membership-fields",
+  "title": "Venn · solid parent capsule · disjoint child membership fields",
+  "description": "One shallow parent capsule encloses two disjoint child ellipses. Owned captions remain inside each child, while two parent-only members occupy the true remaining region below them.",
+  "usageNote": "Covered people split into staff and learner subgroups, a course audience with two distinct tracks, or eligibility classes within one service. All four members belong to the parent; the children are disjoint and non-exhaustive. Areas are schematic.",
+  "categories": [
+    "venn",
+    "layers"
+  ],
+  "sourceFile": "venn-solid-parent-capsule-disjoint-child-membership-fields.jsx",
+  "publication": {
+    "runId": "20261101T125652541Z-f73afbd27db7",
+    "reviewId": "20261101T130153837Z-959be7f65346",
+    "draftSha256": "8ad117b50a12f4b0e3f404637e1a242d605cecc429bad4e1a3a7ed5eaf65dc4a",
+    "fontId": "inter"
+  }
+}

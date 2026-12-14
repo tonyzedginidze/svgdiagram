@@ -1,0 +1,63 @@
+{
+  "title": "One data store with nine connected services",
+  "hub": {
+    "title": "Northwind Commerce Cloud",
+    "icon": "tabler:building-store"
+  },
+  "satellites": [
+    {
+      "title": "Stripe card payments API",
+      "icon": "thesvg-color:stripe",
+      "ring": 1
+    },
+    {
+      "title": "PostgreSQL orders ledger",
+      "icon": "thesvg-color:postgresql",
+      "ring": 0
+    },
+    {
+      "title": "Salesforce customer data",
+      "icon": "thesvg-color:salesforce",
+      "ring": 1
+    },
+    {
+      "title": "Shopify storefront theme",
+      "icon": "thesvg-color:shopify",
+      "ring": 1
+    },
+    {
+      "title": "Slack alerts for refunds",
+      "icon": "thesvg-color:slack",
+      "ring": 1
+    },
+    {
+      "title": "HubSpot email automation",
+      "icon": "thesvg-color:hubspot",
+      "ring": 1
+    },
+    {
+      "title": "Zendesk customer support",
+      "icon": "thesvg-color:zendesk",
+      "ring": 1
+    },
+    {
+      "title": "GitHub storefront themes",
+      "icon": "thesvg-color:github-light",
+      "ring": 1
+    },
+    {
+      "title": "Figma design system kits",
+      "icon": "thesvg-color:figma",
+      "ring": 1
+    },
+    {
+      "title": "Google Analytics reports",
+      "icon": "thesvg-color:google-analytics",
+      "ring": 1
+    }
+  ],
+  "rings": [
+    "Data store",
+    "Connected services"
+  ]
+}

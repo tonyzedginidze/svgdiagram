@@ -1,0 +1,36 @@
+{
+  "strengths": {
+    "points": [
+      "Authentifizierungsinfrastruktur",
+      "Informationssicherheitsmanagement"
+    ],
+    "label": "Stärken"
+  },
+  "weaknesses": {
+    "points": [
+      "Aufwendige Datenschutzfolgenabschätzung",
+      "Unklare Infrastrukturverantwortung"
+    ],
+    "label": "Schwächen"
+  },
+  "opportunities": {
+    "points": [
+      "Verwaltungsmodernisierung",
+      "Organisationsentwicklung"
+    ],
+    "label": "Chancen"
+  },
+  "threats": {
+    "points": [
+      "Lieferkettenunterbrechungen",
+      "Fachkräftemangel"
+    ],
+    "label": "Risiken"
+  },
+  "title": "SWOT einer Verwaltungsplattform",
+  "subtext": "Interne Fähigkeiten und externe Rahmenbedingungen",
+  "groups": [
+    "Unternehmensintern",
+    "Umgebungsbedingungen"
+  ]
+}

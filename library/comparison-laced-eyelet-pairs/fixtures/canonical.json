@@ -1,0 +1,28 @@
+{
+  "title": "Retail partnership: what we need and what they bring",
+  "subtext": "Each need is matched by one partner commitment",
+  "leftLabel": "Our needs",
+  "rightLabel": "Partner commitments",
+  "rows": [
+    {
+      "left": { "title": "Faster delivery", "description": "Customers expect next-day delivery in every major city" },
+      "right": { "title": "Regional hubs", "description": "Twelve fulfilment hubs within two hours of each city" }
+    },
+    {
+      "left": { "title": "Stock visibility", "description": "Store teams cannot see warehouse stock in real time" },
+      "right": { "title": "Shared inventory feed", "description": "Live stock levels pushed to our store app every minute" }
+    },
+    {
+      "left": { "title": "Easier returns", "description": "Returns take nine days to reach a shelf again" },
+      "right": { "title": "Reverse logistics", "description": "Courier pickup at the door and grading at the nearest hub" }
+    },
+    {
+      "left": { "title": "Seasonal peaks", "description": "Order volume triples from November to January" },
+      "right": { "title": "Flexible capacity", "description": "Temporary staff and extra vans booked six weeks ahead" }
+    },
+    {
+      "left": { "title": "Lower carbon", "description": "Board target to halve delivery emissions" },
+      "right": { "title": "Electric fleet", "description": "Electric vans on all urban routes, reported quarterly" }
+    }
+  ]
+}

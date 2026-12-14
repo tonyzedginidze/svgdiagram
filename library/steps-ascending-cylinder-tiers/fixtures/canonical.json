@@ -1,0 +1,37 @@
+{
+  "title": "Enterprise expansion ladder",
+  "subtext": "Five ascending account tiers sized proportionally by annual contract value (K USD)",
+  "unit": "K USD",
+  "steps": [
+    {
+      "label": "Self-Serve Pilot",
+      "description": "Single-team trial workspace with core workflows and automated onboarding.",
+      "icon": "tabler:rocket",
+      "value": 48
+    },
+    {
+      "label": "Department Rollout",
+      "description": "Multi-team seats with shared templates, SSO login, and usage reporting.",
+      "icon": "tabler:users",
+      "value": 58
+    },
+    {
+      "label": "Division Standard",
+      "description": "Cross-functional deployment with role permissions and API integrations.",
+      "icon": "tabler:building",
+      "value": 68
+    },
+    {
+      "label": "Enterprise Platform",
+      "description": "Organization-wide governance, audit trails, and dedicated SLA support.",
+      "icon": "tabler:shield-check",
+      "value": 80
+    },
+    {
+      "label": "Global Strategic",
+      "description": "Multi-region tenancy, custom security controls, and executive advisory.",
+      "icon": "tabler:world",
+      "value": 92
+    }
+  ]
+}

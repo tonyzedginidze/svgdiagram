@@ -1,0 +1,73 @@
+{
+  "label": "Veranstaltungsplanung",
+  "start": 540,
+  "end": 720,
+  "tracks": [
+    {
+      "id": "design",
+      "title": "Produktentwicklung"
+    },
+    {
+      "id": "delivery",
+      "title": "Unterrichtsentwicklung"
+    }
+  ],
+  "events": [
+    {
+      "title": "Wissensmanagement",
+      "description": "Weiterbildungsorganisation",
+      "start": 540,
+      "end": 600,
+      "tracks": [
+        "design"
+      ]
+    },
+    {
+      "title": "Mitarbeiterentwicklung",
+      "description": "Weiterbildungsorganisation",
+      "start": 540,
+      "end": 600,
+      "tracks": [
+        "delivery"
+      ]
+    },
+    {
+      "title": "Veranstaltungsplanung",
+      "description": "Weiterbildungsorganisation",
+      "start": 600,
+      "end": 630,
+      "tracks": [
+        "design",
+        "delivery"
+      ]
+    },
+    {
+      "title": "Fortbildungsangebote",
+      "description": "Weiterbildungsorganisation",
+      "start": 630,
+      "end": 690,
+      "tracks": [
+        "design"
+      ]
+    },
+    {
+      "title": "Unterrichtsmaterialien",
+      "description": "Weiterbildungsorganisation",
+      "start": 630,
+      "end": 690,
+      "tracks": [
+        "delivery"
+      ]
+    },
+    {
+      "title": "Prüfungsvorbereitungen",
+      "description": "Weiterbildungsorganisation",
+      "start": 690,
+      "end": 720,
+      "tracks": [
+        "design",
+        "delivery"
+      ]
+    }
+  ]
+}

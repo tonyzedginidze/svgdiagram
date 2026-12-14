@@ -1,0 +1,56 @@
+{
+  "title": "Where a shift's 480 minutes go on Line 3 à Zürich",
+  "subtext": "Overall equipment effectiveness, average 8-hour shift, illustrative week à Łódź",
+  "stages": [
+    {
+      "label": "Équipe à İzmir",
+      "value": 480
+    },
+    {
+      "label": "Run time à Québec",
+      "rateLabel": "Genève"
+    },
+    {
+      "label": "Net run time à Liège",
+      "rateLabel": "Équipe à Malmö"
+    },
+    {
+      "label": "Équipe à Bogotá",
+      "rateLabel": "Kraków"
+    }
+  ],
+  "losses": [
+    {
+      "label": "Équipe à São Paulo",
+      "stage": "Run time à Québec",
+      "value": 47
+    },
+    {
+      "label": "Équipe à Montréal",
+      "stage": "Run time à Québec",
+      "value": 25
+    },
+    {
+      "label": "Équipe à Córdoba",
+      "stage": "Net run time à Liège",
+      "value": 34
+    },
+    {
+      "label": "Équipe à München",
+      "stage": "Net run time à Liège",
+      "value": 22
+    },
+    {
+      "label": "Scrap à Évora",
+      "stage": "Équipe à Bogotá",
+      "value": 19
+    },
+    {
+      "label": "Rework à Jönköping",
+      "stage": "Équipe à Bogotá",
+      "value": 11
+    }
+  ],
+  "overallLabel": "OEE à Łódź",
+  "suffix": "millón"
+}

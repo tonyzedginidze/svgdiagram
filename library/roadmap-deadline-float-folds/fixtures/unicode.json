@@ -1,0 +1,50 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les noms et les dates sont donnés à titre d’exemple.",
+  "timeUnit": "heures",
+  "deadline": 12,
+  "nodes": [
+    {
+      "id": "a"
+    },
+    {
+      "id": "A"
+    },
+    {
+      "id": "c"
+    },
+    {
+      "id": "d"
+    }
+  ],
+  "edges": [
+    {
+      "id": "a",
+      "label": "Réunion à Zürich",
+      "from": "a",
+      "to": "A",
+      "duration": 2
+    },
+    {
+      "id": "A",
+      "label": "Révision à Genève",
+      "from": "a",
+      "to": "c",
+      "duration": 3
+    },
+    {
+      "id": "b",
+      "label": "Préparer les pièces",
+      "from": "A",
+      "to": "c",
+      "duration": 2
+    },
+    {
+      "id": "c",
+      "label": "Vérification à Łódź",
+      "from": "c",
+      "to": "d",
+      "duration": 4
+    }
+  ]
+}

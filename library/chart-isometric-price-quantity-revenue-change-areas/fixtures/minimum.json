@@ -1,0 +1,38 @@
+{
+  "before": {
+    "quantity": 100,
+    "unitPrice": 20
+  },
+  "after": {
+    "quantity": 150,
+    "unitPrice": 30
+  },
+  "xAxis": {
+    "label": "A"
+  },
+  "yAxis": {
+    "label": "B"
+  },
+  "callouts": [
+    {
+      "id": "original",
+      "label": "C"
+    },
+    {
+      "id": "quantity",
+      "label": "D"
+    },
+    {
+      "id": "price",
+      "label": "E"
+    },
+    {
+      "id": "joint",
+      "label": "F"
+    },
+    {
+      "id": "total",
+      "label": "G"
+    }
+  ]
+}

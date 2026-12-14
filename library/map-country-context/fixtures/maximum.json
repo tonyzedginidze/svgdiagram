@@ -1,0 +1,10 @@
+{
+  "title": "A regional view of British tidal monitoring",
+  "subtext": "Illustrative atlas entry for a proposed monitoring program",
+  "nodes": [
+    {
+      "id": "GBR",
+      "description": "Coastal observatories trace an entire tidal energy cycle"
+    }
+  ]
+}

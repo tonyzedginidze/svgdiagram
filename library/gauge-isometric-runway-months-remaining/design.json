@@ -1,0 +1,17 @@
+{
+  "id": "gauge-isometric-runway-months-remaining",
+  "title": "Runway · isometric strip one month per centerline dash · painted month names · milestone signs · remaining-count board",
+  "description": "A solid airport runway drawn in true isometric projection, exactly one equal segment long for every month that remains: each segment carries one centerline dash and its month's name painted on the surface, between threshold markings at both ends. A plane lifts off over the first month, milestone signs stand beside the months they fall in with a stripe across the runway, and a board at the far end states the derived number of months with the supplied caption.",
+  "usageNote": "Use for the time something lasts at the current rate, three to eighteen periods with up to four dated milestones: a startup's cash runway, months of budget left on a project, weeks of stock on hand, or the notice period before a contract ends. Not for amounts that vary by month (use a chart), a schedule of tasks, progress toward a goal, or more than eighteen periods.",
+  "categories": [
+    "chart",
+    "timeline"
+  ],
+  "sourceFile": "gauge-isometric-runway-months-remaining.jsx",
+  "publication": {
+    "runId": "20261123T174337538Z-267802a38ea5",
+    "reviewId": "20261123T175559747Z-b87864857912",
+    "draftSha256": "a1793b92e8c4651ae6f616153e71421b607cb692a627ca25dd7e74b8bd633dca",
+    "fontId": "inter"
+  }
+}

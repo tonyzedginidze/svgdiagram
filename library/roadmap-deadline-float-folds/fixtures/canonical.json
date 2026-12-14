@@ -1,0 +1,60 @@
+{
+  "title": "How late can each task start and still meet the deadline?",
+  "subtext": "Illustrative opening plan · finish-to-start dependencies, elapsed days",
+  "timeUnit": "days",
+  "deadline": 17,
+  "nodes": [
+    {
+      "id": "start"
+    },
+    {
+      "id": "lease"
+    },
+    {
+      "id": "stock"
+    },
+    {
+      "id": "join"
+    },
+    {
+      "id": "finish"
+    }
+  ],
+  "edges": [
+    {
+      "id": "permit",
+      "label": "Approve layout",
+      "from": "start",
+      "to": "lease",
+      "duration": 4
+    },
+    {
+      "id": "fit",
+      "label": "Install fixtures",
+      "from": "lease",
+      "to": "join",
+      "duration": 7
+    },
+    {
+      "id": "order",
+      "label": "Order displays",
+      "from": "start",
+      "to": "stock",
+      "duration": 3
+    },
+    {
+      "id": "stage",
+      "label": "Stage displays",
+      "from": "stock",
+      "to": "join",
+      "duration": 5
+    },
+    {
+      "id": "check",
+      "label": "Opening checks",
+      "from": "join",
+      "to": "finish",
+      "duration": 3
+    }
+  ]
+}

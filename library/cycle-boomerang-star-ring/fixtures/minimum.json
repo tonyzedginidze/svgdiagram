@@ -1,0 +1,27 @@
+{
+  "hub": {
+    "title": "A"
+  },
+  "stages": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:trophy"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "D",
+      "description": "E",
+      "icon": "tabler:users"
+    }
+  ]
+}

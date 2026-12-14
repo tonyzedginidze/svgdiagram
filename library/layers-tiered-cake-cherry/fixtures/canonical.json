@@ -1,0 +1,12 @@
+{
+  "title": "What sets our service apart",
+  "subtext": "Five foundations under one finishing touch",
+  "layers": [
+    { "title": "Concierge onboarding", "description": "A named expert configures each account and trains the team in the first week", "icon": "tabler:sparkles" },
+    { "title": "Proactive support", "description": "Alerts reach customers before an incident affects their work", "icon": "tabler:bell-ringing" },
+    { "title": "Open integrations", "description": "Native connectors for CRM, billing and data warehouse tools", "icon": "tabler:plug-connected" },
+    { "title": "Clear reporting", "description": "Dashboards refresh every minute and export to any format", "icon": "tabler:chart-bar" },
+    { "title": "Reliable platform", "description": "Three regions with automatic failover and tested recovery plans", "icon": "tabler:server" },
+    { "title": "Secure foundation", "description": "Encryption at rest, audit trails and single sign-on on every plan", "icon": "tabler:shield-lock" }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "count": 48200,
+      "icon": "tabler:world"
+    },
+    {
+      "title": "B",
+      "count": 5784,
+      "icon": "tabler:user-plus"
+    },
+    {
+      "title": "C",
+      "count": 1967,
+      "icon": "tabler:filter"
+    }
+  ],
+  "countLabel": "D",
+  "rateLabel": "E"
+}

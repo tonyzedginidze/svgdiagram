@@ -1,0 +1,46 @@
+{
+  "title": "Map the work with the team. Review the requirements before choosing a direction.",
+  "subtext": "Review the shared context before choosing a direction. Document the practical requirements using the available evidence.",
+  "participants": [
+    {
+      "id": "review-the-direction",
+      "title": "Client stakeholder group"
+    },
+    {
+      "id": "review-the-resources",
+      "title": "Creative delivery studio"
+    }
+  ],
+  "steps": [
+    {
+      "owner": "review-the-direction",
+      "title": "Review the needs for the next phase.",
+      "label": "Customer requirements assessment"
+    },
+    {
+      "owner": "review-the-resources",
+      "title": "Review the direction with customers.",
+      "label": "Shared customer research summary"
+    },
+    {
+      "owner": "review-the-direction",
+      "title": "Review the priorities with the team.",
+      "label": "Documented customer expectations"
+    },
+    {
+      "owner": "review-the-resources",
+      "title": "Review the activities with the team.",
+      "label": "Initial service concept proposal"
+    },
+    {
+      "owner": "review-the-direction",
+      "title": "Review the resources with customers.",
+      "label": "Shared delivery planning summary"
+    },
+    {
+      "owner": "review-the-resources",
+      "title": "Review the questions with customers.",
+      "label": "Shared working assumptions brief"
+    }
+  ]
+}

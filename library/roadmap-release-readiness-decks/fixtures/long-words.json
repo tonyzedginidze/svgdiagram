@@ -1,0 +1,79 @@
+{
+  "title": "Illustrative project records",
+  "subtext": "The labels and timing are fictional.",
+  "workstreams": [
+    {
+      "id": "a",
+      "name": "Systemverantwortung"
+    },
+    {
+      "id": "b",
+      "name": "Prozessdokumentation"
+    },
+    {
+      "id": "c",
+      "name": "Servicevereinbarung"
+    }
+  ],
+  "stages": [
+    {
+      "id": "x",
+      "name": "Bereitstellungscheck"
+    },
+    {
+      "id": "y",
+      "name": "Veröffentlichung"
+    },
+    {
+      "id": "z",
+      "name": "Inbetriebnahmephase"
+    }
+  ],
+  "requirements": [
+    {
+      "stage": "x",
+      "workstreamId": "a",
+      "status": "confirmed"
+    },
+    {
+      "stage": "x",
+      "workstreamId": "b",
+      "status": "confirmed"
+    },
+    {
+      "stage": "x",
+      "workstreamId": "c",
+      "status": "confirmed"
+    },
+    {
+      "stage": "y",
+      "workstreamId": "a",
+      "status": "confirmed"
+    },
+    {
+      "stage": "y",
+      "workstreamId": "b",
+      "status": "confirmed"
+    },
+    {
+      "stage": "y",
+      "workstreamId": "c",
+      "status": "confirmed"
+    },
+    {
+      "stage": "z",
+      "workstreamId": "a",
+      "status": "confirmed"
+    },
+    {
+      "stage": "z",
+      "workstreamId": "b",
+      "status": "confirmed"
+    },
+    {
+      "stage": "z",
+      "workstreamId": "c",
+      "status": "confirmed"
+    }
+  ]
+}

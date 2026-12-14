@@ -1,0 +1,32 @@
+{
+  "title": "Which support teams are under the most pressure à Zürich",
+  "subtext": "Open tickets this week against what each team can handle à Łódź",
+  "resources": [
+    {
+      "label": "Billing à İzmir",
+      "value": 42,
+      "capacity": 120
+    },
+    {
+      "label": "Équipe à Québec",
+      "value": 96,
+      "capacity": 110
+    },
+    {
+      "label": "Équipe à Genève",
+      "value": 151,
+      "capacity": 130
+    },
+    {
+      "label": "Mobile à Liège",
+      "value": 64,
+      "capacity": 90
+    },
+    {
+      "label": "Enterprise à Malmö",
+      "value": 88,
+      "capacity": 100
+    }
+  ],
+  "unit": "tickets à Bogotá"
+}

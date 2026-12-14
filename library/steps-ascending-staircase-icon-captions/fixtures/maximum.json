@@ -1,0 +1,36 @@
+{
+  "title": "Engineering career ladder at a software company, from the first job to principal",
+  "subtext": "Six levels that engineers climb as their scope grows, from single tasks to the technical direction of the entire company",
+  "steps": [
+    {
+      "title": "Junior engineer on the core team",
+      "description": "Ships well-scoped tasks with review and learns the codebase, tools, and process.",
+      "icon": "tabler:school"
+    },
+    {
+      "title": "Engineer who owns whole features",
+      "description": "Delivers features end to end, writes the design notes, and reviews others' work.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Senior engineer leading projects",
+      "description": "Leads projects across a team, mentors engineers, and raises the bar for quality.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Staff engineer across many teams",
+      "description": "Sets the technical direction for a group of teams and removes the hard blockers.",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "Senior staff engineer for an org",
+      "description": "Shapes the architecture of a whole organization and guides its long-range plans.",
+      "icon": "tabler:building"
+    },
+    {
+      "title": "Principal engineer for a company",
+      "description": "Defines the strategy for the company's platform together with executive leaders.",
+      "icon": "tabler:crown"
+    }
+  ]
+}

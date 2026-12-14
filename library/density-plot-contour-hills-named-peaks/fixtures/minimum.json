@@ -1,0 +1,27 @@
+{
+  "xAxis": {
+    "label": "X"
+  },
+  "yAxis": {
+    "label": "Y"
+  },
+  "countLabel": "N",
+  "groups": [
+    {
+      "name": "A",
+      "x": 0,
+      "y": 0,
+      "width": 2,
+      "height": 2,
+      "count": 1
+    },
+    {
+      "name": "B",
+      "x": 6,
+      "y": 6,
+      "width": 2,
+      "height": 2,
+      "count": 1
+    }
+  ]
+}

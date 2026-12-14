@@ -1,0 +1,64 @@
+{
+  "title": "Q3 portfolio health readiness before presenting the result to the steering group",
+  "subtext": "Delivery confidence by workstream against the quarter target and check the results against the previous reporting period",
+  "valueLabel": "Regional delivery confidence",
+  "targetLabel": "Scheduled quarter target",
+  "housings": [
+    {
+      "name": "Revised checkout rebuild",
+      "value": 5,
+      "status": "Local on track",
+      "tone": "positive",
+      "description": "Payments migrated; last two markets go live in August Q1",
+      "target": 5
+    },
+    {
+      "name": "Production data platform",
+      "value": 2,
+      "status": "Annual at risk",
+      "tone": "warning",
+      "description": "Warehouse rollout with the team responsible for delivery",
+      "target": 5
+    },
+    {
+      "name": "Scheduled mobile app 3.0",
+      "value": 5,
+      "status": "On track guide",
+      "tone": "positive",
+      "description": "Beta rating 4.7; release candidate already signed off Q1",
+      "target": 5
+    },
+    {
+      "name": "Partner API requirements",
+      "value": 0,
+      "status": "Core off track",
+      "tone": "negative",
+      "description": "Two key partners paused integration pending new terms Q1",
+      "target": 5
+    },
+    {
+      "name": "Production pricing pilot",
+      "value": 3,
+      "status": "At risk review",
+      "tone": "warning",
+      "description": "Core conversion up 6% but churn data is still incomplete",
+      "target": 5
+    },
+    {
+      "name": "Local support automation",
+      "value": 4,
+      "status": "Regional track",
+      "tone": "positive",
+      "description": "Revised bot now resolves 38% of tickets without an agent",
+      "target": 5
+    },
+    {
+      "name": "Current checkout rebuild",
+      "value": 2,
+      "status": "track baseline",
+      "tone": "positive",
+      "description": "Payments baseline with the team responsible for delivery",
+      "target": 5
+    }
+  ]
+}

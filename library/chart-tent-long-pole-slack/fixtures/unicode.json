@@ -1,0 +1,32 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "tasks": [
+    {
+      "label": "Équipe de Zürich",
+      "duration": 34
+    },
+    {
+      "label": "Dépôt à Łódź",
+      "duration": 58
+    },
+    {
+      "label": "Relève à İzmir",
+      "duration": 21
+    },
+    {
+      "label": "Entrepôt à Malmö",
+      "duration": 47
+    },
+    {
+      "label": "Agence à Québec",
+      "duration": 16
+    },
+    {
+      "label": "Clôture à Genève",
+      "duration": 40
+    }
+  ],
+  "unit": "Entrepôt à Malmö",
+  "slackLabel": "Agence à Québec"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Illustrative inflow with little retained",
+  "capacityLabel": "Signups",
+  "capacity": 1000,
+  "remainingLabel": "Retained",
+  "segments": [
+    {
+      "label": "Never activated",
+      "value": 500
+    },
+    {
+      "label": "Cancelled",
+      "value": 440
+    }
+  ]
+}

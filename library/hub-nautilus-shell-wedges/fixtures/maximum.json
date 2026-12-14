@@ -1,0 +1,40 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Five compounding levers ordered from primary expansion engine to emerging add-on revenue",
+  "hub": {
+    "title": "Platform-modernization",
+    "description": "Review operating costs with the partner teams and regional leads"
+  },
+  "stages": [
+    {
+      "title": "Review results by region",
+      "description": "Identify where clear ownership would help teams complete the work on time with project sponsors.",
+      "icon": "tabler:building-skyscraper"
+    },
+    {
+      "title": "Review partner readiness",
+      "description": "Identify where clear ownership would help teams complete the work on time using recent examples.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Review decision criteria",
+      "description": "Record the decisions and evidence needed to make the next review productive with delivery leads.",
+      "icon": "tabler:heart-handshake"
+    },
+    {
+      "title": "Track outcomes by region",
+      "description": "Ask delivery teams to share recent examples and explain what made them work with delivery leads.",
+      "icon": "tabler:trophy"
+    },
+    {
+      "title": "Track the plan by region",
+      "description": "Show which activities contributed to the result and which still need review with delivery leads.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Track milestone evidence",
+      "description": "List the evidence required before the team commits additional resources after the first release.",
+      "icon": "tabler:building-skyscraper"
+    }
+  ]
+}

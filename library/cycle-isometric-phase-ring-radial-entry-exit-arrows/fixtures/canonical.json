@@ -1,0 +1,32 @@
+{
+  "title": "Keep the reuse loop distinct from entry and exit",
+  "subtext": "Illustrative lifecycle \u00b7 widths do not represent quantities",
+  "center": "Reuse loop",
+  "stages": [
+    {
+      "kind": "entry",
+      "title": "New materials",
+      "description": "Enter the making phase"
+    },
+    {
+      "kind": "phase",
+      "title": "Make",
+      "description": "Prepare for another use"
+    },
+    {
+      "kind": "phase",
+      "title": "Use",
+      "description": "Put the product to work"
+    },
+    {
+      "kind": "phase",
+      "title": "Recover",
+      "description": "Return usable material"
+    },
+    {
+      "kind": "exit",
+      "title": "Retired material",
+      "description": "Leave during use"
+    }
+  ]
+}

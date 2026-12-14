@@ -1,0 +1,50 @@
+{
+  "title": "The operating pillars that support a more dependable customer experience",
+  "subtext": "The experience pillar expands into five requirements that together determine how customers get answers and complete",
+  "roof": {
+    "title": "Earn customer trust through consistent support"
+  },
+  "pillars": [
+    {
+      "title": "Operational"
+    },
+    {
+      "title": "Customer experience"
+    },
+    {
+      "title": "Product development"
+    },
+    {
+      "title": "Staffing and development"
+    },
+    {
+      "title": "Financial discipline"
+    },
+    {
+      "title": "Regulatory preparedness"
+    }
+  ],
+  "focus": "Regulatory preparedness",
+  "components": [
+    {
+      "title": "Consistent service standards",
+      "description": "One response time and tone of voice across every channel across the team"
+    },
+    {
+      "title": "Monthly customer feedback",
+      "description": "Monthly survey results reviewed by each product team with signed records"
+    },
+    {
+      "title": "Self-service account portal",
+      "description": "Orders, invoices and returns handled without a call in May for the pilot"
+    },
+    {
+      "title": "Named account contacts",
+      "description": "A named contact for every customer above 50 seats with the release owner"
+    },
+    {
+      "title": "Incident resolution reviews",
+      "description": "One response time and tone of voice across every channel across the team"
+    }
+  ]
+}

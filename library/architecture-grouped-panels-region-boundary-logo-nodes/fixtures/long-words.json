@@ -1,0 +1,39 @@
+{
+  "title": "Nachrichtenverarbeitung im Rechenzentrum",
+  "boundary": {
+    "name": "Datenverarbeitungszentrum",
+    "description": "Zugriffsberechtigungen"
+  },
+  "groups": [
+    {
+      "name": "Nachrichtenannahme",
+      "description": "Eingangskontrolle"
+    },
+    {
+      "name": "Datenverarbeitung",
+      "description": "Hintergrundverarbeitung"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "eingang",
+      "label": "Nachrichtenwarteschlange",
+      "description": "Zustellungsbestätigung",
+      "icon": "tabler:inbox",
+      "group": "Nachrichtenannahme"
+    },
+    {
+      "id": "verarbeitung",
+      "label": "Transaktionsverarbeitung",
+      "description": "Idempotenzprüfung",
+      "icon": "tabler:server",
+      "group": "Datenverarbeitung"
+    }
+  ],
+  "edges": [
+    {
+      "from": "eingang",
+      "to": "verarbeitung"
+    }
+  ]
+}

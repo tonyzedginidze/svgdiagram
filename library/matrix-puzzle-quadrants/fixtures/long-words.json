@@ -1,0 +1,26 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Rückverfolgbarkeitsanforderungen",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit",
+  "quadrants": [
+    {
+      "title": "Schnittstellenkoordination",
+      "description": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "Verfügbarkeitsüberwachung",
+      "description": "Kundenbindungswahrscheinlichkeit/Rückverfolgbarkeitsanforderungen",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "title": "Lieferantenkommunikation",
+      "description": "Telekommunikationsinfrastruktur/Kundenbindungswahrscheinlichkeit",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "title": "Unternehmensentwicklung",
+      "description": "Geschäftsprozessmodellierung/Telekommunikationsinfrastruktur",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

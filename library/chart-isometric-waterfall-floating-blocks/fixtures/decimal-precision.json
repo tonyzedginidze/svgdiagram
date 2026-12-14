@@ -1,0 +1,16 @@
+{
+  "value": 0.1,
+  "beforeLabel": "Opening",
+  "afterLabel": "Closing",
+  "changes": [
+    {
+      "label": "Added",
+      "value": 0.2
+    },
+    {
+      "label": "Removed",
+      "value": -0.3
+    }
+  ],
+  "subtext": "Illustrative boundary observations; preserve the supplied values."
+}

@@ -1,0 +1,87 @@
+{
+  "title": "Team roles",
+  "leader": {
+    "role": "Studio Director",
+    "icon": "tabler:briefcase"
+  },
+  "departments": [
+    {
+      "name": "Design",
+      "icon": "tabler:palette"
+    },
+    {
+      "name": "Engineering",
+      "icon": "tabler:code"
+    },
+    {
+      "name": "Marketing",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "name": "Operations",
+      "icon": "tabler:settings"
+    }
+  ],
+  "members": [
+    {
+      "department": "Design",
+      "role": "Design Lead",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "department": "Design",
+      "role": "Product Designer",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "department": "Design",
+      "role": "Brand Designer",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "department": "Engineering",
+      "role": "Tech Lead",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "department": "Engineering",
+      "role": "Frontend Engineer",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "department": "Engineering",
+      "role": "Backend Engineer",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "department": "Engineering",
+      "role": "QA Engineer",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "department": "Marketing",
+      "role": "Marketing Lead",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "department": "Marketing",
+      "role": "Content Writer",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "department": "Operations",
+      "role": "Operations Manager",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "department": "Operations",
+      "role": "Finance Lead",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "department": "Operations",
+      "role": "People Partner",
+      "icon": "tabler:briefcase"
+    }
+  ]
+}

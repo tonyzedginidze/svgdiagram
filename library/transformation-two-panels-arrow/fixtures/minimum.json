@@ -1,0 +1,16 @@
+{
+  "before": {
+    "title": "A",
+    "icon": "tabler:file",
+    "points": [
+      "A"
+    ]
+  },
+  "after": {
+    "title": "B",
+    "icon": "tabler:folder",
+    "points": [
+      "B"
+    ]
+  }
+}

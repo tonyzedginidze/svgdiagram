@@ -1,0 +1,27 @@
+{
+  "title": "Online store request path",
+  "groups": [
+    { "name": "Edge" },
+    { "name": "Application" },
+    { "name": "Data" }
+  ],
+  "nodes": [
+    { "id": "cdn", "label": "CDN", "description": "Static assets, TLS", "icon": "thesvg-color:cloudflare", "group": "Edge" },
+    { "id": "gateway", "label": "API gateway", "description": "Auth, rate limits", "icon": "tabler:shield-lock", "group": "Edge" },
+    { "id": "web", "label": "Storefront", "description": "Next.js pages", "icon": "thesvg-color:nextdotjs", "group": "Application" },
+    { "id": "orders", "label": "Order service", "description": "Checkout, payments", "icon": "tabler:shopping-cart", "group": "Application" },
+    { "id": "search", "label": "Search service", "description": "Catalog queries", "icon": "tabler:search", "group": "Application" },
+    { "id": "postgres", "label": "Orders DB", "description": "Postgres primary", "icon": "thesvg-color:postgresql", "group": "Data", "kind": "store" },
+    { "id": "redis", "label": "Session cache", "description": "Redis cluster", "icon": "thesvg-color:redis", "group": "Data", "kind": "store" },
+    { "id": "elastic", "label": "Search index", "description": "Elasticsearch", "icon": "thesvg-color:elasticsearch", "group": "Data", "kind": "store" }
+  ],
+  "edges": [
+    { "from": "cdn", "to": "web" },
+    { "from": "gateway", "to": "orders" },
+    { "from": "gateway", "to": "search" },
+    { "from": "web", "to": "redis" },
+    { "from": "orders", "to": "postgres" },
+    { "from": "orders", "to": "redis" },
+    { "from": "search", "to": "elastic" }
+  ]
+}

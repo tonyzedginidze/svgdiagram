@@ -1,0 +1,16 @@
+{
+  "id": "steps-center-spine-two-tracks",
+  "title": "Steps · numbered center spine · two tracks · tinted icon tiles",
+  "description": "Numbered steps along a center spine within one shared panel; paired actions in two named tracks use mirrored text and icon badges, with neutral connectors joining each row.",
+  "usageNote": "Use for an ordered process of two to six steps where two things happen at each step, such as what the customer does and what the team does. Not for comparisons of two options, single-track lists, or hierarchies.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "steps-center-spine-two-tracks.jsx",
+  "publication": {
+    "runId": "20261005T153627364Z-6a23eda1a846",
+    "reviewId": "20261005T184531162Z-1c22569e63bf",
+    "draftSha256": "19508886242177b5b1139907fd16dcae6f8d50c5135be0d42c93052bada65128",
+    "fontId": "inter"
+  }
+}

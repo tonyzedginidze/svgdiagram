@@ -1,0 +1,89 @@
+{
+  "title": "Illustrative family records",
+  "subtext": "All names and relationships are fictional.",
+  "people": [
+    {
+      "id": "a",
+      "name": "Zoë Łuczak",
+      "birthYear": 1815,
+      "deathYear": 1886,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "b",
+      "name": "Émile Müller",
+      "birthYear": 1841,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "c",
+      "name": "İpek Özdemir",
+      "birthYear": 1867,
+      "deathYear": 1938,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "d",
+      "name": "Étienne Lemaître",
+      "birthYear": 1893,
+      "deathYear": 1964,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "e",
+      "name": "Mária Dvořák",
+      "birthYear": 1915,
+      "deathYear": 1986,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "f",
+      "name": "Núria Muñoz",
+      "birthYear": 1941,
+      "deathYear": 2012,
+      "vitalStatus": "deceased"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a"
+      ],
+      "children": [
+        "b"
+      ]
+    },
+    {
+      "parents": [
+        "b"
+      ],
+      "children": [
+        "c"
+      ]
+    },
+    {
+      "parents": [
+        "c"
+      ],
+      "children": [
+        "d"
+      ]
+    },
+    {
+      "parents": [
+        "d"
+      ],
+      "children": [
+        "e"
+      ]
+    },
+    {
+      "parents": [
+        "e"
+      ],
+      "children": [
+        "f"
+      ]
+    }
+  ]
+}

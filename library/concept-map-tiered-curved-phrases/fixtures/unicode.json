@@ -1,0 +1,98 @@
+{
+  "title": "Hów á plánt mákës ïts ówn fóód",
+  "nodes": [
+    {
+      "id": "plants",
+      "label": "Plánts"
+    },
+    {
+      "id": "leaves",
+      "label": "Lëávës"
+    },
+    {
+      "id": "roots",
+      "label": "Róóts"
+    },
+    {
+      "id": "sunlight",
+      "label": "Sünlïght"
+    },
+    {
+      "id": "co2",
+      "label": "Cárbón dïóxïdë"
+    },
+    {
+      "id": "water",
+      "label": "Wátër"
+    },
+    {
+      "id": "photosynthesis",
+      "label": "Phótósynthësïs"
+    },
+    {
+      "id": "sugar",
+      "label": "Sügár"
+    },
+    {
+      "id": "oxygen",
+      "label": "Oxygën"
+    }
+  ],
+  "edges": [
+    {
+      "from": "plants",
+      "to": "leaves",
+      "label": "grów"
+    },
+    {
+      "from": "plants",
+      "to": "roots",
+      "label": "grów"
+    },
+    {
+      "from": "leaves",
+      "to": "sunlight",
+      "label": "cáptürë"
+    },
+    {
+      "from": "leaves",
+      "to": "co2",
+      "label": "tákë ïn"
+    },
+    {
+      "from": "roots",
+      "to": "water",
+      "label": "ábsórb"
+    },
+    {
+      "from": "sunlight",
+      "to": "photosynthesis",
+      "label": "pówërs"
+    },
+    {
+      "from": "co2",
+      "to": "photosynthesis",
+      "label": "fëëds"
+    },
+    {
+      "from": "water",
+      "to": "photosynthesis",
+      "label": "fëëds"
+    },
+    {
+      "from": "photosynthesis",
+      "to": "sugar",
+      "label": "mákës"
+    },
+    {
+      "from": "photosynthesis",
+      "to": "oxygen",
+      "label": "rëlëásës"
+    },
+    {
+      "from": "sugar",
+      "to": "plants",
+      "label": "nóürïshës"
+    }
+  ]
+}

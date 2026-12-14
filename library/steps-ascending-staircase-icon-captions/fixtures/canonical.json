@@ -1,0 +1,30 @@
+{
+  "title": "Data maturity model",
+  "steps": [
+    {
+      "title": "Ad hoc",
+      "description": "Reports are built by hand in spreadsheets when someone asks.",
+      "icon": "tabler:file-spreadsheet"
+    },
+    {
+      "title": "Centralized",
+      "description": "One warehouse holds the core data with shared definitions.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Self-serve",
+      "description": "Teams explore trusted dashboards without waiting on analysts.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Predictive",
+      "description": "Forecasts and models guide planning, pricing, and staffing.",
+      "icon": "tabler:trending-up"
+    },
+    {
+      "title": "Data-driven",
+      "description": "Every major decision starts from data and is measured after.",
+      "icon": "tabler:trophy"
+    }
+  ]
+}

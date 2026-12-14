@@ -1,0 +1,17 @@
+{
+  "id": "stats-signal-housings-lamp-score-rag",
+  "title": "Stats · row of solid signal housings · hooded glass lamps lit from the bottom to each score in its red, amber or green status · optional target pointers on the rim · name, status, score and note under each",
+  "description": "Three to seven solid signal housings with real depth stand in one row, each holding five glass lenses under curved hoods. Lamps light from the bottom up to the item's whole-number score, in the color of its supplied red, amber or green status, and the rest stay dark; an optional pointer on each housing's rim marks its target level. Under each housing sit its name, a status chip with the score, and a short note, with a key for the score and the target.",
+  "usageNote": "Use for a RAG status board of three to seven items scored on a five-level scale: project or workstream health in a portfolio review, supplier risk, OKR confidence, launch or service readiness. Status color is supplied, never derived from the score. Not for continuous values, more than five levels, trends over time or long explanations.",
+  "categories": [
+    "stats",
+    "chart"
+  ],
+  "sourceFile": "stats-signal-housings-lamp-score-rag.jsx",
+  "publication": {
+    "runId": "20261210T203940009Z-fb306b001926",
+    "reviewId": "20261210T204436076Z-2807c46cfc8e",
+    "draftSha256": "0275146ffada526d39296d7998d39e7b849e0796fa06b8c357128553f5d8e526",
+    "fontId": "inter"
+  }
+}

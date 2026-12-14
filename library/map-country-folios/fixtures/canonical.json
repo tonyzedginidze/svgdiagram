@@ -1,0 +1,18 @@
+{
+  "title": "Three landscapes for field study",
+  "subtext": "Illustrative research sites · maps fitted independently",
+  "nodes": [
+    {
+      "id": "ISL",
+      "description": "Glacial retreat along the southern coast"
+    },
+    {
+      "id": "NAM",
+      "description": "Dune migration in the Namib Desert"
+    },
+    {
+      "id": "JPN",
+      "description": "Forest recovery on volcanic slopes"
+    }
+  ]
+}

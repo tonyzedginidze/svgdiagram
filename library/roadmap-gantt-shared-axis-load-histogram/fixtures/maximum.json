@@ -1,0 +1,112 @@
+{
+  "title": "Review customer service across all teams during rollout, using the supplied plan",
+  "subtext": "Illustrative planning example: preserve each supplied role, relationship and amount without implying a completed outcome",
+  "itemLabel": "Commercial portfolio",
+  "valueLabel": "Customer service renewal",
+  "unit": "Customer service",
+  "capacity": 20,
+  "capacityLabel": "Customer support",
+  "aboveLabel": "Commercial readiness",
+  "periods": [
+    "January week",
+    "Feb. opening",
+    "March period",
+    "April review",
+    "May delivery",
+    "June rollout",
+    "July service",
+    "August close"
+  ],
+  "tasks": [
+    {
+      "label": "Customer service development",
+      "start": "January week",
+      "end": "August close",
+      "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "label": "Customer support development",
+      "start": "January week",
+      "end": "August close",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "label": "Customer account development",
+      "start": "January week",
+      "end": "August close",
+      "values": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "label": "Customer delivery operations",
+      "start": "January week",
+      "end": "August close",
+      "values": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "label": "Customer delivery assessment",
+      "start": "January week",
+      "end": "August close",
+      "values": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "label": "Customer process development",
+      "start": "January week",
+      "end": "August close",
+      "values": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  ]
+}

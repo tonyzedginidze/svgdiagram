@@ -1,0 +1,34 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Équipe déployée",
+  "start": 0,
+  "unit": "journées",
+  "stages": [
+    {
+      "name": "Étude",
+      "duration": 2,
+      "label": "Accord à Zürich",
+      "value": 3
+    },
+    {
+      "name": "Révision",
+      "duration": 1,
+      "label": "Option retenue à Łódź",
+      "value": 6
+    },
+    {
+      "name": "Essai",
+      "duration": 2,
+      "label": "Essai lancé à İzmir",
+      "value": 4
+    },
+    {
+      "name": "Démarrage",
+      "duration": 2,
+      "label": "Travaux terminés",
+      "value": 10
+    }
+  ],
+  "position": "Révision",
+  "suffix": "salariés"
+}

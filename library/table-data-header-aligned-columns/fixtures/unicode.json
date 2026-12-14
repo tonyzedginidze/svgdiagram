@@ -1,0 +1,56 @@
+{
+  "title": "Illustrative Filialdaten",
+  "subtext": "Beispielwerte in lokalen Währungen, ohne gemeinsame Umsatzsumme",
+  "columns": [
+    {
+      "label": "Filiale",
+      "kind": "text"
+    },
+    {
+      "label": "Leitung",
+      "kind": "text"
+    },
+    {
+      "label": "Umsatz",
+      "kind": "number"
+    },
+    {
+      "label": "Zufriedenheit",
+      "kind": "number"
+    }
+  ],
+  "rows": [
+    {
+      "values": [
+        "Zürich Hauptbahnhof",
+        "Jürg Müller",
+        "1 240 000 €",
+        "4,6 von 5"
+      ]
+    },
+    {
+      "values": [
+        "Łódź Piotrkowska",
+        "Zofia Żółkiewska",
+        "980 500 zł",
+        "4,3 von 5"
+      ]
+    },
+    {
+      "values": [
+        "İzmir Alsancak",
+        "Çağla Şahin",
+        "2 150 000 TL",
+        "4,5 von 5"
+      ]
+    },
+    {
+      "values": [
+        "Århus Åboulevarden",
+        "Søren Ødegård",
+        "7 320 000 kr",
+        "4,1 von 5"
+      ]
+    }
+  ]
+}

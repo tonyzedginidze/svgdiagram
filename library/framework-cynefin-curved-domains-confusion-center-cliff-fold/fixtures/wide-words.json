@@ -1,0 +1,60 @@
+{
+  "title": "Rechtsschutzversicherungsgesellschaften",
+  "subtext": "Rechtsschutzversicherungsgesellschaften",
+  "entries": [
+    {
+      "kind": "complex",
+      "points": [
+        "Rechtsschutzversicherungsgesellschaften",
+        "Rechtsschutzversicherungsgesellschaften",
+        "Rechtsschutzversicherungsgesellschaften",
+        "Rechtsschutzversicherungsgesellschaften"
+      ],
+      "label": "Complex conditions",
+      "description": "Probe, then sense and respond."
+    },
+    {
+      "kind": "complicated",
+      "points": [
+        "Rechtsschutzversicherungsgesellschaften",
+        "Rechtsschutzversicherungsgesellschaften",
+        "Rechtsschutzversicherungsgesellschaften",
+        "Rechtsschutzversicherungsgesellschaften"
+      ],
+      "label": "Complicated domain",
+      "description": "Sense, analyze, then respond."
+    },
+    {
+      "kind": "chaotic",
+      "points": [
+        "Rechtsschutzversicherungsgesellschaften",
+        "Rechtsschutzversicherungsgesellschaften",
+        "Rechtsschutzversicherungsgesellschaften",
+        "Rechtsschutzversicherungsgesellschaften"
+      ],
+      "label": "Chaotic conditions",
+      "description": "Act, then sense and respond."
+    },
+    {
+      "kind": "clear",
+      "points": [
+        "Rechtsschutzversicherungsgesellschaften",
+        "Rechtsschutzversicherungsgesellschaften",
+        "Rechtsschutzversicherungsgesellschaften",
+        "Rechtsschutzversicherungsgesellschaften"
+      ],
+      "label": "Clear environments",
+      "description": "Sense, categorize and respond."
+    },
+    {
+      "kind": "confusion",
+      "points": [
+        "Rechtsschutzversicherungsgesellschaften",
+        "Rechtsschutzversicherungsgesellschaften"
+      ],
+      "label": "Unclear conditions"
+    }
+  ],
+  "cliffLabel": "Collapse into chaotic work",
+  "unknownLabel": "Classification not given"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Sicherheitsprüfungen in Zahlen",
+  "metrics": [
+    {
+      "value": "1.240",
+      "title": "Zugriffsberechtigungen",
+      "description": "Berechtigungsverwaltung für alle Produktionssysteme geprüft"
+    },
+    {
+      "value": "98,5%",
+      "title": "Datensicherungsverfahren",
+      "description": "Wiederherstellungsübungen für sämtliche Geschäftsbereiche"
+    }
+  ]
+}

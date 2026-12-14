@@ -1,0 +1,27 @@
+{
+  "subjectLabel": "Kit",
+  "subject": {
+    "title": "Box",
+    "description": "A kit"
+  },
+  "nodes": [
+    {
+      "name": "A",
+      "title": "Core",
+      "description": "Main part",
+      "icon": "tabler:box"
+    },
+    {
+      "name": "B",
+      "title": "Use",
+      "description": "How it runs",
+      "icon": "tabler:tool"
+    },
+    {
+      "name": "C",
+      "title": "Help",
+      "description": "Support",
+      "icon": "tabler:lifebuoy"
+    }
+  ]
+}

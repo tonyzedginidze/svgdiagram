@@ -1,0 +1,65 @@
+{
+  "title": "Where new subscribers fall out of the signup journey guide and verify the result",
+  "subtext": "Drop-off at each friction point, share of visitors reaching it, web funnel Q3 2026 requirements after the initial review",
+  "stages": [
+    {
+      "name": "Landing page / Zürich"
+    },
+    {
+      "name": "Scheduled plan selection"
+    },
+    {
+      "name": "Regional account details"
+    },
+    {
+      "name": "Payment / Québec"
+    },
+    {
+      "name": "Local email confirmation"
+    },
+    {
+      "name": "First login requirements"
+    },
+    {
+      "name": "Landing page / Nîmes"
+    }
+  ],
+  "frictions": [
+    {
+      "stage": "Landing page / Zürich",
+      "label": "Prices assessment with the team responsible for delivery",
+      "lossPercent": 100,
+      "kind": "fixed"
+    },
+    {
+      "stage": "Scheduled plan selection",
+      "label": "Production eleven required fields, phone number included",
+      "lossPercent": 24,
+      "kind": "open"
+    },
+    {
+      "stage": "Regional account details",
+      "label": "Card asked for before the free trial starts requirements",
+      "lossPercent": 36,
+      "kind": "open"
+    },
+    {
+      "stage": "Payment / Québec",
+      "label": "Confirmation plan with the team responsible for delivery",
+      "lossPercent": 47,
+      "kind": "open"
+    },
+    {
+      "stage": "Local email confirmation",
+      "label": "Prices readiness and share the results with stakeholders",
+      "lossPercent": 59,
+      "kind": "fixed"
+    },
+    {
+      "stage": "First login requirements",
+      "label": "Eleven required fields, phone number included assessment",
+      "lossPercent": 12,
+      "kind": "open"
+    }
+  ]
+}

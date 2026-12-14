@@ -1,0 +1,92 @@
+{
+  "kind": "complete-adjacent-counts",
+  "unit": "n",
+  "stages": [
+    {
+      "id": "a",
+      "name": "A"
+    },
+    {
+      "id": "b",
+      "name": "B"
+    },
+    {
+      "id": "c",
+      "name": "C"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "stage": "a",
+      "name": "P"
+    },
+    {
+      "id": "2",
+      "stage": "a",
+      "name": "Q"
+    },
+    {
+      "id": "3",
+      "stage": "b",
+      "name": "R"
+    },
+    {
+      "id": "4",
+      "stage": "b",
+      "name": "S"
+    },
+    {
+      "id": "5",
+      "stage": "c",
+      "name": "T"
+    },
+    {
+      "id": "6",
+      "stage": "c",
+      "name": "U"
+    }
+  ],
+  "edges": [
+    {
+      "from": "1",
+      "to": "3",
+      "value": 1
+    },
+    {
+      "from": "1",
+      "to": "4",
+      "value": 0
+    },
+    {
+      "from": "2",
+      "to": "3",
+      "value": 0
+    },
+    {
+      "from": "2",
+      "to": "4",
+      "value": 1
+    },
+    {
+      "from": "3",
+      "to": "5",
+      "value": 1
+    },
+    {
+      "from": "3",
+      "to": "6",
+      "value": 0
+    },
+    {
+      "from": "4",
+      "to": "5",
+      "value": 0
+    },
+    {
+      "from": "4",
+      "to": "6",
+      "value": 1
+    }
+  ]
+}

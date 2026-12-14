@@ -1,0 +1,17 @@
+{
+  "id": "framework-state-chain-link-owned-assumption-bays",
+  "title": "Framework · ordered state chain · link-owned assumption bays",
+  "description": "One continuous band keeps two to four states in supplied order. Routed adjacent transitions each own a measured assumption bay directly beneath their link interval, with a raised attachment and clear leader retaining exact transition ownership.",
+  "usageNote": "For theories of change, product or growth hypotheses, onboarding and engagement plans, policy or programme logic and process improvement proposals that explain which supplied assumption must hold for each step from one state to the next. Two to four exact states form one ordered chain; every adjacent pair has one explicitly supplied assumption. Links express proposed logic rather than proven causality, observed outcomes, probabilities, timing or approval gates. Not for peer reasons supporting one claim, independent assumption lists, branching causal networks or guaranteed results.",
+  "categories": [
+    "framework",
+    "process"
+  ],
+  "sourceFile": "framework-state-chain-link-owned-assumption-bays.jsx",
+  "publication": {
+    "runId": "20261014T080052627Z-d720788a5c7e",
+    "reviewId": "20261014T081254622Z-3a6a34754dad",
+    "draftSha256": "dcfbe32701a17de69b457e7911aeba806585dd8a97c7824ed27d6c756c47d3c6",
+    "fontId": "inter"
+  }
+}

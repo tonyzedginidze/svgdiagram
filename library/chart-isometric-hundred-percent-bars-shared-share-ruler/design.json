@@ -1,0 +1,17 @@
+{
+  "id": "chart-isometric-hundred-percent-bars-shared-share-ruler",
+  "title": "Chart · isometric 100% stacked bars · shared share ruler",
+  "description": "Equal-length segmented solid bars lie in parallel depth lanes on one compact plinth. Exact supplied percentages determine every segment length; a shared 0–100% ruler and one component key make compositions comparable.",
+  "usageNote": "Use to compare two or three complete percentage compositions with two or three shared parts, such as regional revenue mix, budget allocation or workforce mix. Not for absolute totals, incomplete shares, independent rates or observations with missing components.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-isometric-hundred-percent-bars-shared-share-ruler.jsx",
+  "publication": {
+    "runId": "20261017T213611616Z-4e4aa3af800c",
+    "reviewId": "20261017T235223278Z-5f3e1b2ad613",
+    "draftSha256": "7922c68ba7957caf965288968d7323476f2e92ca7609ce877710f2f89f8794cc",
+    "fontId": "inter"
+  }
+}

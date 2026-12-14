@@ -1,0 +1,16 @@
+{
+  "id": "cycle-flywheel-extruded-ring",
+  "title": "Cycle · projected flywheel ring · chevron-jointed segments cut through its thickness · names on the ring · hub label · side notes with leaders",
+  "description": "A thick projected ring seen from above, its outer wall shown below the front half and its inner wall at the back of the hole, cut into three to six equal segments whose joints are chevrons: each segment's head points clockwise into the next one's notch, with the cut faces drawn where they face the viewer. Each segment carries its name upright on its top face, a neutral hub in the hole carries the loop's name, and each segment's one-line note stands beside the ring on a leader to its outer rim.",
+  "usageNote": "Use for three to six stages that feed each other in a self-reinforcing loop, where finishing the last stage drives the first again: growth and marketing flywheels, customer success loops, content and community engines, product-led growth loops, continuous improvement cycles. Equal segments show order and recurrence only, never share, duration or effort. Not for one-way processes, dated timelines, branching flows or quantitative parts of a whole.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-flywheel-extruded-ring.jsx",
+  "publication": {
+    "runId": "20261205T164009068Z-f6d1615d5ffa",
+    "reviewId": "20261205T173135106Z-e8cbabd9b241",
+    "draftSha256": "23fd59aa56533ed8fc949150aec3df64b95c47ec6aa662f85dc6d63a399cd708",
+    "fontId": "inter"
+  }
+}

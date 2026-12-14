@@ -1,0 +1,22 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "footnote": "A",
+  "levels": [
+    {
+      "label": "C",
+      "before": "A",
+      "after": "B"
+    },
+    {
+      "label": "D",
+      "before": "A",
+      "after": "B"
+    },
+    {
+      "label": "E",
+      "before": "A",
+      "after": "B"
+    }
+  ]
+}

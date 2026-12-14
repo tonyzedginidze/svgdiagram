@@ -1,0 +1,22 @@
+{
+  "title": "Webhook delivery",
+  "hops": [
+    {
+      "label": "Stripe",
+      "description": "Sends the event",
+      "icon": "thesvg-color:stripe"
+    },
+    {
+      "label": "Webhook endpoint",
+      "description": "Verifies the signature",
+      "icon": "tabler:webhook",
+      "via": "HTTPS"
+    },
+    {
+      "label": "Order service",
+      "description": "Marks the order paid",
+      "icon": "tabler:server",
+      "via": "Queue message"
+    }
+  ]
+}

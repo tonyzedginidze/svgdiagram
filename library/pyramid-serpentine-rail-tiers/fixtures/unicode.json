@@ -1,0 +1,31 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "goal": "Équipe de Zürich",
+  "levels": [
+    {
+      "title": "Équipe de Zürich",
+      "description": "L’équipe de Zürich vérifie les résultats."
+    },
+    {
+      "title": "Équipe de Łódź",
+      "description": "L’équipe de Łódź vérifie les résultats."
+    },
+    {
+      "title": "Équipe de İzmir",
+      "description": "L’équipe de İzmir vérifie les résultats."
+    },
+    {
+      "title": "Équipe de Montréal",
+      "description": "L’équipe de Montréal vérifie les résultats."
+    },
+    {
+      "title": "Équipe de Gdańsk",
+      "description": "L’équipe de Gdańsk vérifie les résultats."
+    },
+    {
+      "title": "Équipe de München",
+      "description": "L’équipe de München vérifie les résultats."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les valeurs sont données à titre d’exemple.",
+  "beforeLabel": "Service de Montréal",
+  "afterLabel": "Équipe de Łódź",
+  "blocks": [
+    {
+      "block": "products",
+      "description": "Réservation en ligne"
+    },
+    {
+      "block": "relievers",
+      "description": "Préparer une visite à Zürich"
+    },
+    {
+      "block": "creators",
+      "description": "Réduire les démarches à Genève"
+    },
+    {
+      "block": "jobs",
+      "description": "Définir le créneau souhaité"
+    },
+    {
+      "block": "pains",
+      "description": "Déplacements à São Paulo"
+    },
+    {
+      "block": "gains",
+      "description": "Disponibilité vérifiée à Malmö"
+    }
+  ]
+}

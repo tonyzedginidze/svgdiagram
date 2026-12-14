@@ -1,0 +1,35 @@
+{
+  "title": "Łódź Shared development",
+  "subtext": "Łódź Shared improvement",
+  "center": "Łódź Practical planning",
+  "groups": [
+    {
+      "name": "Łódź Shared planning"
+    },
+    {
+      "name": "Łódź Shared delivery"
+    }
+  ],
+  "entries": [
+    {
+      "group": "Łódź Shared planning",
+      "label": "Łódź Shared experience",
+      "description": "Łódź Practical delivery"
+    },
+    {
+      "group": "Łódź Shared planning",
+      "label": "Łódź Shared operations",
+      "description": "Łódź Practical practice"
+    },
+    {
+      "group": "Łódź Shared delivery",
+      "label": "Łódź Practical support",
+      "description": "Łódź Practical learning"
+    },
+    {
+      "group": "Łódź Shared delivery",
+      "label": "Łódź Practical choices",
+      "description": "Łódź Practical guidance"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "stages": [
+    {
+      "title": "Équipe de Zürich",
+      "description": "L’équipe de Zürich vérifie les résultats.",
+      "icon": "tabler:clipboard-check"
+    },
+    {
+      "title": "Équipe de Łódź",
+      "description": "L’équipe de Łódź vérifie les résultats.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Équipe de İzmir",
+      "description": "L’équipe de İzmir vérifie les résultats.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Équipe de Montréal",
+      "description": "L’équipe de Montréal vérifie les résultats.",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Illustrative chain just started",
+  "doneLabel": "Complete",
+  "pendingLabel": "Pending",
+  "steps": [
+    {
+      "label": "Plan",
+      "checked": true
+    },
+    {
+      "label": "Build",
+      "checked": false
+    },
+    {
+      "label": "Review",
+      "checked": false
+    },
+    {
+      "label": "Launch",
+      "checked": false
+    }
+  ]
+}

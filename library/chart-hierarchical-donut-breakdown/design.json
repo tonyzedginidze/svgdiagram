@@ -1,0 +1,17 @@
+{
+  "id": "chart-hierarchical-donut-breakdown",
+  "title": "Chart · hierarchical donut breakdown · master summary · child sub-donuts",
+  "description": "A top-center master donut chart showing the exact proportional total across 3–5 parent groups, branching via quiet orthogonal tree rails into aligned child breakdown donuts below—each child donut splits its parent group into tonal sub-segments with its derived share and subtotal in the center medallion and a color-keyed breakdown card below.",
+  "usageNote": "Suits hierarchical part-to-whole quantitative breakdowns where a single total divides into 3–5 primary categories and each category further splits into 2–4 measured sub-streams, such as ARR by product line and tier, budget allocation by department and cost type, or traffic by channel and source. Every arc sweep, total, and percentage derives strictly from supplied numeric values.",
+  "categories": [
+    "chart",
+    "tree"
+  ],
+  "sourceFile": "chart-hierarchical-donut-breakdown.jsx",
+  "publication": {
+    "runId": "20261201T185208768Z-0a1978e22f1d",
+    "reviewId": "20261201T190243854Z-db1571788520",
+    "draftSha256": "e473a9890a010141b5446e9d9fc10d98bffb8eaabaab2e3eb33df2c872c70d36",
+    "fontId": "inter"
+  }
+}

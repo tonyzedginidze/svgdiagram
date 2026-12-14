@@ -1,0 +1,32 @@
+{
+  "title": "How a reporting team moves from spreadsheet-based reports to predictive insights",
+  "subtext": "Each level adds a new capability as teams standardize recurring reports, flag unusual results and use models in reviews.",
+  "goal": "Build reliable data for shared decisions",
+  "levels": [
+    {
+      "title": "Manual report production",
+      "description": "Inventory the spreadsheets analysts maintain & identify repeated reports on time",
+      "icon": "tabler:file-spreadsheet"
+    },
+    {
+      "title": "Report workspace rollout",
+      "description": "Move shared reporting jobs into one workspace with scheduled updates each month.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Current metric ownership",
+      "description": "Assign an owner and a calculation to every indicator used in reviews each month.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Automated anomaly alerts",
+      "description": "Detect reporting drift and notify metric owners when results leave a normal band",
+      "icon": "tabler:bell"
+    },
+    {
+      "title": "Forecast-aided decisions",
+      "description": "Use forecasts to flag churn and support inventory decisions before demand shifts",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

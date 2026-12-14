@@ -1,0 +1,17 @@
+{
+  "id": "concept-map-isometric-tablets-floor-ribbons",
+  "title": "Concept map · isometric floor · solid concept tablets in rows by level · flat ribbon links · upright phrase pills",
+  "description": "Concepts stand as solid tablets on one projected floor, in rows from the most general at the back to the most specific at the front, each row a shade paler. Every link is a flat ribbon lying on the floor from one tablet to another, ending in an arrowhead and carrying its linking phrase on an upright pill; a ribbon that does not step forward exactly one row is drawn in the accent as a cross-link.",
+  "usageNote": "Use for four to ten concepts joined by labeled relationships over at most four levels of at most four concepts, when the map should carry a slide on its own: a supply chain's actors, how a platform's parts depend on each other, a policy's logic, or a study topic. Not for a single central topic with branches, more than a dozen links, quantities, or ordered process steps.",
+  "categories": [
+    "mind-map",
+    "framework"
+  ],
+  "sourceFile": "concept-map-isometric-tablets-floor-ribbons.jsx",
+  "publication": {
+    "runId": "20261123T173800928Z-6fa4e7643cb3",
+    "reviewId": "20261123T175518421Z-8948f796203c",
+    "draftSha256": "924943f00c51e7e6a5e5bd8bb5f373d75058eff024d6257a041ece1e452b1e32",
+    "fontId": "inter"
+  }
+}

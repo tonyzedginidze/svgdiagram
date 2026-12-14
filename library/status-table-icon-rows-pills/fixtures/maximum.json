@@ -1,0 +1,118 @@
+{
+  "title": "Company projects for fiscal year 2026, with their owners, due dates, and budgets",
+  "subtext": "Every project in the portfolio with its owning team, the launch date, the budget spent so far, and the status this week.",
+  "itemLabel": "Project and its team",
+  "columns": [
+    {
+      "label": "Owner, then team",
+      "kind": "text"
+    },
+    {
+      "label": "Due date · gates",
+      "kind": "text"
+    },
+    {
+      "label": "Budget spent YTD",
+      "kind": "number"
+    }
+  ],
+  "statusLabel": "Status this week",
+  "rows": [
+    {
+      "title": "Checkout redesign for web stores",
+      "description": "Payments · Berlin, New York, and Toronto",
+      "icon": "tabler:credit-card",
+      "values": [
+        "Maya Chen · Web Payments",
+        "Oct 18, 2026 · QA review",
+        "$1,240,000 of $2,000,000"
+      ],
+      "status": "On track to ship",
+      "tone": "positive"
+    },
+    {
+      "title": "Search relevance and ranking fix",
+      "description": "Discovery · with data scientists, Zürich",
+      "icon": "tabler:search",
+      "values": [
+        "Tomás Ruiz · Search team",
+        "Nov 01, 2026 · beta gate",
+        "$1,880,000 of $2,200,000"
+      ],
+      "status": "At risk of delay",
+      "tone": "warning"
+    },
+    {
+      "title": "Billing API for partner platform",
+      "description": "Platform · with finance and legal review",
+      "icon": "tabler:api",
+      "values": [
+        "Priya Nair · Billing API",
+        "Nov 15, 2026 · audit end",
+        "$1,410,000 of $1,900,000"
+      ],
+      "status": "Blocked by legal",
+      "tone": "negative"
+    },
+    {
+      "title": "Offline mode for the mobile apps",
+      "description": "Mobile · iOS and Android weekly releases",
+      "icon": "tabler:device-mobile",
+      "values": [
+        "Jonas Berg · Mobile apps",
+        "Dec 06, 2026 · app store",
+        "$2,050,000 of $3,100,000"
+      ],
+      "status": "On track to ship",
+      "tone": "positive"
+    },
+    {
+      "title": "Data export for enterprise plans",
+      "description": "Platform · storage, exports, and backups",
+      "icon": "tabler:database",
+      "values": [
+        "Lena Okafor · Data infra",
+        "Jan 10, 2027 · data sync",
+        "$1,000,000 of $1,600,000"
+      ],
+      "status": "Not started (Q1)",
+      "tone": "neutral"
+    },
+    {
+      "title": "Status page for customer outages",
+      "description": "Reliability · with customer support desk",
+      "icon": "tabler:world",
+      "values": [
+        "Sam Weiss · Status pages",
+        "Feb 02, 2027 · rehearsal",
+        "$1,095,000 of $1,150,000"
+      ],
+      "status": "Paused until May",
+      "tone": "neutral"
+    },
+    {
+      "title": "Single sign-on across workspaces",
+      "description": "Security · SAML, SCIM, and audit logging",
+      "icon": "tabler:user",
+      "values": [
+        "Ava Holm · Identity team",
+        "Mar 14, 2027 · pen tests",
+        "$1,320,000 of $1,450,000"
+      ],
+      "status": "At risk of delay",
+      "tone": "warning"
+    },
+    {
+      "title": "Onboarding checklist for signups",
+      "description": "Growth · with sales and success in Dubai",
+      "icon": "tabler:folder",
+      "values": [
+        "Kenji Mori · Growth team",
+        "Apr 04, 2027 · docs live",
+        "$1,150,000 of $1,150,000"
+      ],
+      "status": "Done and shipped",
+      "tone": "positive"
+    }
+  ]
+}

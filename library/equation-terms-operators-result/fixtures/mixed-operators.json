@@ -1,0 +1,29 @@
+{
+  "title": "Total trip distance",
+  "subtext": "Steady speed applies during the ride; multiply before adding",
+  "terms": [
+    {
+      "label": "Walking distance",
+      "icon": "tabler:walk"
+    },
+    {
+      "label": "Riding speed",
+      "icon": "tabler:bike",
+      "description": "Distance per hour while riding"
+    },
+    {
+      "label": "Riding time",
+      "icon": "tabler:clock",
+      "description": "Hours spent riding"
+    }
+  ],
+  "operators": [
+    "plus",
+    "times"
+  ],
+  "result": {
+    "label": "Total distance",
+    "icon": "tabler:route",
+    "description": "Walking distance plus riding distance"
+  }
+}

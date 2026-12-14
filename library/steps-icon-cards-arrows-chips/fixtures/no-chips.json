@@ -1,0 +1,25 @@
+{
+  "title": "How a refund works",
+  "steps": [
+    {
+      "title": "Request a refund",
+      "description": "The customer picks the order and a reason in their account.",
+      "icon": "tabler:message-circle"
+    },
+    {
+      "title": "Return the item",
+      "description": "A prepaid label comes by email for the drop-off.",
+      "icon": "tabler:package"
+    },
+    {
+      "title": "Inspect the return",
+      "description": "The warehouse checks that the item is complete and unused.",
+      "icon": "tabler:clipboard-check"
+    },
+    {
+      "title": "Refund the card",
+      "description": "The money goes back to the original payment method.",
+      "icon": "tabler:credit-card"
+    }
+  ]
+}

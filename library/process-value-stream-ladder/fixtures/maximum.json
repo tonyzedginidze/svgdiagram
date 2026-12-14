@@ -1,0 +1,43 @@
+{
+  "title": "Waiting time and active work on kitchen cabinet orders in North America in April",
+  "subtext": "Illustrative figures for the quarterly review. The values are provided here for discussion at the next planning meeting.",
+  "stages": [
+    {
+      "label": "Design workforce",
+      "wait": 8,
+      "queue": 24,
+      "duration": 1
+    },
+    {
+      "label": "CNC cutting desk",
+      "wait": 8,
+      "queue": 24,
+      "duration": 1
+    },
+    {
+      "label": "Assembly records",
+      "wait": 8,
+      "queue": 24,
+      "duration": 1
+    },
+    {
+      "label": "Finishing review",
+      "wait": 8,
+      "queue": 24,
+      "duration": 1
+    },
+    {
+      "label": "Planning records",
+      "wait": 8,
+      "queue": 24,
+      "duration": 1
+    },
+    {
+      "label": "Support CNC desk",
+      "wait": 8,
+      "queue": 24,
+      "duration": 1
+    }
+  ],
+  "suffix": "working days"
+}

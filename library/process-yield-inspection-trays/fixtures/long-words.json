@@ -1,0 +1,23 @@
+{
+  "title": "Illustrative process records",
+  "subtext": "The names and quantities are supplied as a fictional example.",
+  "startCount": 21,
+  "stages": [
+    {
+      "label": "Schlagfestigkeitsmaß",
+      "rejectedCount": 1
+    },
+    {
+      "label": "Druckfestigkeitswert",
+      "rejectedCount": 4
+    },
+    {
+      "label": "Oberflächenprüfung",
+      "rejectedCount": 3
+    },
+    {
+      "label": "Endmaßbeurteilung",
+      "rejectedCount": 5
+    }
+  ]
+}

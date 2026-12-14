@@ -1,0 +1,18 @@
+{
+  "valueLabel": "Value",
+  "unit": "units",
+  "nodes": [
+    {
+      "label": "San Francisco",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "value": 1240
+    },
+    {
+      "label": "New York",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "value": 860
+    }
+  ]
+}

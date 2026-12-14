@@ -1,0 +1,27 @@
+{
+  "title": "How the print run is allocated",
+  "label": "Print run",
+  "unit": "copies",
+  "rows": [
+    {
+      "label": "Bookshops",
+      "group": "Retail",
+      "value": 260
+    },
+    {
+      "label": "Web orders",
+      "group": "Retail",
+      "value": 140
+    },
+    {
+      "label": "Schools",
+      "group": "Outreach",
+      "value": 220
+    },
+    {
+      "label": "Libraries",
+      "group": "Outreach",
+      "value": 80
+    }
+  ]
+}

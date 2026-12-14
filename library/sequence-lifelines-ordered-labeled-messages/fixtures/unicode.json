@@ -1,0 +1,47 @@
+{
+  "title": "Zürich–Łódź–İzmir handoff",
+  "participants": [
+    {
+      "id": "zurich",
+      "label": "Zürich Büro",
+      "description": "Größe prüfen",
+      "icon": "tabler:building"
+    },
+    {
+      "id": "lodz",
+      "label": "Łódź Oddział",
+      "description": "Żółć sprawdzona",
+      "icon": "tabler:building-warehouse"
+    },
+    {
+      "id": "izmir",
+      "label": "İzmir Şubesi",
+      "description": "Çağrı alındı",
+      "icon": "tabler:building-community"
+    }
+  ],
+  "messages": [
+    {
+      "from": "zurich",
+      "to": "lodz",
+      "label": "Überprüfung angefordert"
+    },
+    {
+      "from": "lodz",
+      "to": "izmir",
+      "label": "Zatwierdzenie gönderildi"
+    },
+    {
+      "from": "izmir",
+      "to": "lodz",
+      "label": "Çağrı tamamlandı",
+      "kind": "reply"
+    },
+    {
+      "from": "lodz",
+      "to": "zurich",
+      "label": "Bestätigung erhalten",
+      "kind": "reply"
+    }
+  ]
+}

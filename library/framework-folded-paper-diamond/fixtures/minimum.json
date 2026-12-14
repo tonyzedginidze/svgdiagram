@@ -1,0 +1,24 @@
+{
+  "pillars": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "E",
+      "description": "F",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "G",
+      "description": "H",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

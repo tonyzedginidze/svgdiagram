@@ -1,0 +1,32 @@
+{
+  "title": "SWOT: our open-source CLI",
+  "strengths": {
+    "points": [
+      "Fast, single binary with no dependencies",
+      "Active contributors from twelve companies",
+      "Clear, well-tested plugin API",
+      "Friendly docs with many recipes",
+      "Works on Linux, macOS, and Windows",
+      "Used by several large projects"
+    ]
+  },
+  "weaknesses": {
+    "points": [
+      "No paid support option",
+      "Maintainers are mostly volunteers"
+    ]
+  },
+  "opportunities": {
+    "points": [
+      "Teams are seeking hosted command-line services",
+      "Sponsorship from cloud vendors"
+    ]
+  },
+  "threats": {
+    "points": [
+      "A funded rival with a similar feature set",
+      "License changes in a core dependency",
+      "Competing projects recruit experienced maintainers"
+    ]
+  }
+}

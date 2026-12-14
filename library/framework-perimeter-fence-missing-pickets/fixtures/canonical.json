@@ -1,0 +1,13 @@
+{
+  "title": "Security control coverage by domain",
+  "subtext": "Required controls in place across the six domains of the 2026 baseline",
+  "valueLabel": "Required controls",
+  "sections": [
+    { "label": "Identity & access", "plannedCount": 14, "actualCount": 12 },
+    { "label": "Network", "plannedCount": 10, "actualCount": 9 },
+    { "label": "Endpoints", "plannedCount": 12, "actualCount": 8 },
+    { "label": "Data protection", "plannedCount": 11, "actualCount": 11 },
+    { "label": "Logging & monitoring", "plannedCount": 9, "actualCount": 5 },
+    { "label": "Incident response", "plannedCount": 8, "actualCount": 6 }
+  ]
+}

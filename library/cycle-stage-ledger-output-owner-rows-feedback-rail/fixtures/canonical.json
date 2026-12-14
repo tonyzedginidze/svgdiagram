@@ -1,0 +1,17 @@
+{
+  "title": "Make each customer round inform the next",
+  "subtext": "Illustrative service learning loop",
+  "center": "Make team planning easier",
+  "centerLabel": "Shared customer promise",
+  "stages": [
+    { "id": "listen", "title": "Listen", "description": "Hear planning friction", "owner": "Research" },
+    { "id": "try", "title": "Try", "description": "Trial a proposed change", "owner": "Customer success" },
+    { "id": "review", "title": "Review", "description": "Collect what still gets stuck", "owner": "Service lead" }
+  ],
+  "outputs": [
+    { "id": "brief", "stage": "listen", "title": "Need brief", "description": "Friction and open questions" },
+    { "id": "trial", "stage": "try", "title": "Trial notes", "description": "First-use context" },
+    { "id": "learning", "stage": "review", "title": "Learning record", "description": "Useful changes and unmet needs" }
+  ],
+  "edges": [{ "from": "learning", "to": "listen", "label": "Carry unmet needs into the next round" }]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Bestellung zwischen Zürich und Łódź",
+  "subtext": "Übergaben zwischen Kundin, Filiale und Lager in İzmir",
+  "lanes": [
+    {
+      "name": "Kundin",
+      "icon": "tabler:user"
+    },
+    {
+      "name": "Filiale Zürich",
+      "icon": "tabler:building-store"
+    },
+    {
+      "name": "Lager Łódź",
+      "icon": "tabler:building-warehouse"
+    }
+  ],
+  "steps": [
+    {
+      "id": "bestellen",
+      "label": "Bestellung aufgeben",
+      "kind": "start",
+      "lane": "Kundin"
+    },
+    {
+      "id": "prüfen",
+      "label": "Zahlung prüfen",
+      "kind": "process",
+      "lane": "Filiale Zürich"
+    },
+    {
+      "id": "versand",
+      "label": "Paket über İzmir versenden",
+      "kind": "process",
+      "lane": "Lager Łódź"
+    },
+    {
+      "id": "erhalten",
+      "label": "Paket erhalten",
+      "kind": "end",
+      "lane": "Kundin"
+    }
+  ],
+  "edges": [
+    {
+      "from": "bestellen",
+      "to": "prüfen"
+    },
+    {
+      "from": "prüfen",
+      "to": "versand"
+    },
+    {
+      "from": "versand",
+      "to": "erhalten"
+    }
+  ]
+}

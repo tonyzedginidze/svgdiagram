@@ -1,0 +1,89 @@
+{
+  "title": "Cross-functional/operations/A",
+  "subtext": "Cross-functional/operations/B",
+  "capacityLabel": "Internationalization/C",
+  "groups": [
+    {
+      "id": "Internationalization/D",
+      "name": "Internationalization/E",
+      "capacity": 10
+    },
+    {
+      "id": "Internationalization/F",
+      "name": "Internationalization/G",
+      "capacity": 10
+    },
+    {
+      "id": "Internationalization/H",
+      "name": "Internationalization/I",
+      "capacity": 10
+    },
+    {
+      "id": "Internationalization/J",
+      "name": "Internationalization/K",
+      "capacity": 10
+    }
+  ],
+  "cards": [
+    {
+      "group": "Internationalization/D",
+      "title": "Internationalization/L",
+      "description": "Cross-functional/operations/M"
+    },
+    {
+      "group": "Internationalization/D",
+      "title": "Internationalization/N",
+      "description": "Cross-functional/operations/M"
+    },
+    {
+      "group": "Internationalization/D",
+      "title": "Internationalization/O",
+      "description": "Cross-functional/operations/M"
+    },
+    {
+      "group": "Internationalization/D",
+      "title": "Internationalization/P",
+      "description": "Cross-functional/operations/M"
+    },
+    {
+      "group": "Internationalization/D",
+      "title": "Internationalization/Q",
+      "description": "Cross-functional/operations/M"
+    },
+    {
+      "group": "Internationalization/D",
+      "title": "Internationalization/R",
+      "description": "Cross-functional/operations/M"
+    },
+    {
+      "group": "Internationalization/F",
+      "title": "Internationalization/L",
+      "description": "Cross-functional/operations/M"
+    },
+    {
+      "group": "Internationalization/F",
+      "title": "Internationalization/N",
+      "description": "Cross-functional/operations/M"
+    },
+    {
+      "group": "Internationalization/F",
+      "title": "Internationalization/O",
+      "description": "Cross-functional/operations/M"
+    },
+    {
+      "group": "Internationalization/F",
+      "title": "Internationalization/P",
+      "description": "Cross-functional/operations/M"
+    },
+    {
+      "group": "Internationalization/F",
+      "title": "Internationalization/Q",
+      "description": "Cross-functional/operations/M"
+    },
+    {
+      "group": "Internationalization/F",
+      "title": "Internationalization/R",
+      "description": "Cross-functional/operations/M"
+    }
+  ]
+}

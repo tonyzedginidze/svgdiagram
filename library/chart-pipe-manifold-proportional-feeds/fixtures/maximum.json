@@ -1,0 +1,33 @@
+{
+  "title": "Where this quarter's qualified leads for the teams in the current planning cycle",
+  "subtext": "Five lead sources feeding one sales pipeline, Q3 · covering the first phase of the rollout before the start of the pilot",
+  "prefix": "USD",
+  "suffix": "mill. units.",
+  "totalLabel": "Local qualified pipeline",
+  "parts": [
+    {
+      "name": "Current organic search",
+      "value": 10000
+    },
+    {
+      "name": "Key paid social review",
+      "value": 8500
+    },
+    {
+      "name": "Main partner referrals",
+      "value": 7000
+    },
+    {
+      "name": "Key events measurement",
+      "value": 5500
+    },
+    {
+      "name": "Current outbound email",
+      "value": 4000
+    },
+    {
+      "name": "Central organic search",
+      "value": 2500
+    }
+  ]
+}

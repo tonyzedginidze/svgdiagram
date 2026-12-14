@@ -1,0 +1,19 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "center": "Collaborative coordination",
+  "groups": [
+    {
+      "name": "Accessible communication",
+      "description": "Review customer needs across the service"
+    },
+    {
+      "name": "Accessible relationships",
+      "description": "Review team practices across the service"
+    },
+    {
+      "name": "Accessible participation",
+      "description": "Review local delivery across the service"
+    }
+  ]
+}

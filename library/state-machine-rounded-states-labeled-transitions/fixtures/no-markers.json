@@ -1,0 +1,61 @@
+{
+  "title": "Subscription states",
+  "states": [
+    {
+      "id": "trial",
+      "kind": "state",
+      "name": "Trial",
+      "description": "Free for 14 days"
+    },
+    {
+      "id": "active",
+      "kind": "state",
+      "name": "Active",
+      "description": "Paid and current"
+    },
+    {
+      "id": "past-due",
+      "kind": "state",
+      "name": "Past due",
+      "description": "Payment failed"
+    },
+    {
+      "id": "cancelled",
+      "kind": "state",
+      "name": "Cancelled",
+      "description": "Access ends"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "trial",
+      "to": "active",
+      "label": "card added"
+    },
+    {
+      "from": "active",
+      "to": "past-due",
+      "label": "payment failed"
+    },
+    {
+      "from": "past-due",
+      "to": "active",
+      "label": "payment retried"
+    },
+    {
+      "from": "active",
+      "to": "cancelled",
+      "label": "cancelled by user"
+    },
+    {
+      "from": "past-due",
+      "to": "cancelled",
+      "label": "grace expired"
+    },
+    {
+      "from": "trial",
+      "to": "cancelled",
+      "label": "trial ended"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "unit": "features",
+  "towers": [
+    {
+      "name": "A",
+      "actualCount": 0,
+      "plannedCount": 1,
+      "description": "A"
+    },
+    {
+      "name": "B",
+      "actualCount": 0,
+      "plannedCount": 1,
+      "description": "B"
+    }
+  ]
+}

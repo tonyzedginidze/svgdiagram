@@ -1,0 +1,56 @@
+{
+  "title": "Telekommunikationsnetz",
+  "subtext": "Telekommunikationsnetz",
+  "valueLabel": "Telekommunikationsnetz",
+  "unit": "staff",
+  "nodes": [
+    {
+      "label": "Qualitätsmanagement",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "value": 1240
+    },
+    {
+      "label": "Infrastrukturplanung",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "value": 860
+    },
+    {
+      "label": "Informationssystem",
+      "latitude": -23.55,
+      "longitude": -46.63,
+      "value": 310
+    },
+    {
+      "label": "Genehmigungsverfahren",
+      "latitude": 51.51,
+      "longitude": -0.13,
+      "value": 720
+    },
+    {
+      "label": "Zuständigkeitsbereich",
+      "latitude": 52.52,
+      "longitude": 13.4,
+      "value": 280
+    },
+    {
+      "label": "Telekommunikationsnetz",
+      "latitude": 12.97,
+      "longitude": 77.59,
+      "value": 540
+    },
+    {
+      "label": "Donaudampfschifffahrt",
+      "latitude": 1.35,
+      "longitude": 103.82,
+      "value": 190
+    },
+    {
+      "label": "Öffentlichkeitsarbeit",
+      "latitude": -33.87,
+      "longitude": 151.21,
+      "value": 120
+    }
+  ]
+}

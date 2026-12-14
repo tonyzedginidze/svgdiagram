@@ -1,0 +1,20 @@
+{
+  "title": "Three factor substitutions reconcile the modeled change in the return on equity.",
+  "subtext": "Illustrative DuPont attribution with positive revenue, average assets and average equity in both modeled fiscal periods.",
+  "periods": [
+    {
+      "label": "Year ended June 2025",
+      "netIncome": -650000000,
+      "revenue": 7800000000,
+      "averageAssets": 10000000000,
+      "averageEquity": 2500000000
+    },
+    {
+      "label": "Year ended June 2026",
+      "netIncome": 1200000000,
+      "revenue": 10000000000,
+      "averageAssets": 8750000000,
+      "averageEquity": 3750000000
+    }
+  ]
+}

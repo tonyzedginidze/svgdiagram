@@ -1,0 +1,36 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "entries": [
+    {
+      "title": "Unternehmensvertrieb",
+      "description": "Unternehmensvertrieb und Qualitätskontrollverfahren bei der Umsetzung",
+      "position": "left"
+    },
+    {
+      "title": "Selbstbedienungskanal",
+      "description": "Selbstbedienungskanal und Qualitätskontrollverfahren bei der Umsetzung",
+      "position": "left"
+    },
+    {
+      "title": "Vertriebspartnerschaft",
+      "description": "Vertriebspartnerschaft und Qualitätskontrollverfahren bei der Umsetzung",
+      "position": "left"
+    },
+    {
+      "title": "Standorterweiterung",
+      "description": "Standorterweiterung und Qualitätskontrollverfahren bei der Umsetzung",
+      "position": "left"
+    },
+    {
+      "title": "Einführungsbegleitung",
+      "description": "Einführungsbegleitung und Qualitätskontrollverfahren bei der Umsetzung",
+      "position": "right"
+    },
+    {
+      "title": "Regulierungsberatung",
+      "description": "Regulierungsberatung und Qualitätskontrollverfahren bei der Umsetzung",
+      "position": "right"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Illustrative project records",
+  "subtext": "The labels and timing are fictional.",
+  "versions": [
+    {
+      "label": "Leitstellenbetrieb",
+      "releaseDate": "2026-01-02",
+      "fullSupportEnd": "2026-04-02",
+      "supportEnd": "2026-06-05"
+    },
+    {
+      "label": "Standardwartung",
+      "releaseDate": "2026-02-01",
+      "fullSupportEnd": "2026-08-01",
+      "supportEnd": "2027-04-10"
+    },
+    {
+      "label": "Wartungsfreigabe",
+      "releaseDate": "2026-04-10",
+      "fullSupportEnd": "2026-08-20",
+      "supportEnd": "2028-01-01"
+    }
+  ]
+}

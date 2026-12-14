@@ -1,0 +1,19 @@
+{
+  "milestones": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:tent"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:building-store"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:binoculars"
+    }
+  ]
+}

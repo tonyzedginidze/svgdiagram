@@ -1,0 +1,29 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "periods": [
+    "Januar 2027",
+    "Februar 2027",
+    "März 2027",
+    "April 2027",
+    "Mai 2027",
+    "Juni 2027"
+  ],
+  "initiatives": [
+    {
+      "title": "Regional communications planning",
+      "start": "Januar 2027",
+      "end": "Februar 2027"
+    },
+    {
+      "title": "Regional programmes coordination",
+      "start": "Februar 2027",
+      "end": "Mai 2027"
+    },
+    {
+      "title": "Unternehmensplanung",
+      "start": "April 2027",
+      "end": "Juni 2027"
+    }
+  ]
+}

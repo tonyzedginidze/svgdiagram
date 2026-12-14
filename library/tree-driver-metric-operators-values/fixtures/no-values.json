@@ -1,0 +1,71 @@
+{
+  "title": "What drives operating profit",
+  "subtext": "Illustrative FY2026 figures for a fictional home goods retailer",
+  "nodes": [
+    {
+      "id": "profit",
+      "label": "Operating profit",
+      "operator": "minus"
+    },
+    {
+      "id": "revenue",
+      "parent": "profit",
+      "label": "Revenue",
+      "operator": "times"
+    },
+    {
+      "id": "traffic",
+      "parent": "revenue",
+      "label": "Visits",
+      "operator": "plus"
+    },
+    {
+      "id": "stores",
+      "parent": "traffic",
+      "label": "Store visits",
+      "operator": "none"
+    },
+    {
+      "id": "online",
+      "parent": "traffic",
+      "label": "Online sessions",
+      "operator": "none"
+    },
+    {
+      "id": "conversion",
+      "parent": "revenue",
+      "label": "Conversion rate",
+      "operator": "none"
+    },
+    {
+      "id": "basket",
+      "parent": "revenue",
+      "label": "Average basket",
+      "operator": "none"
+    },
+    {
+      "id": "costs",
+      "parent": "profit",
+      "label": "Operating costs",
+      "operator": "plus"
+    },
+    {
+      "id": "goods",
+      "parent": "costs",
+      "label": "Cost of goods",
+      "operator": "none"
+    },
+    {
+      "id": "labor",
+      "parent": "costs",
+      "label": "Store labor",
+      "operator": "none"
+    },
+    {
+      "id": "occupancy",
+      "parent": "costs",
+      "label": "Occupancy",
+      "operator": "none"
+    }
+  ]
+}

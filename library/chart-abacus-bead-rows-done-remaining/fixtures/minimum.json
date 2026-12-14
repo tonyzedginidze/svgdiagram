@@ -1,0 +1,21 @@
+{
+  "valueLabel": "Y",
+  "remainingLabel": "N",
+  "rows": [
+    {
+      "label": "A",
+      "value": 0,
+      "denominator": 1
+    },
+    {
+      "label": "B",
+      "value": 0,
+      "denominator": 1
+    },
+    {
+      "label": "C",
+      "value": 1,
+      "denominator": 1
+    }
+  ]
+}

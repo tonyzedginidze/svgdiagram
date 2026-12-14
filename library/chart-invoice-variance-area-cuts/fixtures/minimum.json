@@ -1,0 +1,20 @@
+{
+  "unit": "u",
+  "priceUnit": "$",
+  "lineItems": [
+    {
+      "label": "A",
+      "quotedQuantity": 0,
+      "quotedUnitPrice": 0,
+      "billedQuantity": 1,
+      "billedUnitPrice": 1
+    },
+    {
+      "label": "B",
+      "quotedQuantity": 0,
+      "quotedUnitPrice": 0,
+      "billedQuantity": 0,
+      "billedUnitPrice": 0
+    }
+  ]
+}

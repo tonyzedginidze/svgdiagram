@@ -1,0 +1,28 @@
+{
+  "title": "Plan the launch around real calendar windows",
+  "start": "2026-10-01",
+  "end": "2026-11-12",
+  "footnote": "Date-only [start, end) windows; dashed right edges are exclusive.",
+  "stages": [
+    {
+      "label": "Customer invitations",
+      "start": "2026-10-03",
+      "end": "2026-10-12"
+    },
+    {
+      "label": "Pilot service",
+      "start": "2026-10-09",
+      "end": "2026-10-29"
+    },
+    {
+      "label": "Readiness review",
+      "start": "2026-10-24",
+      "end": "2026-11-02"
+    },
+    {
+      "label": "Broader availability",
+      "start": "2026-11-02",
+      "end": "2026-11-12"
+    }
+  ]
+}

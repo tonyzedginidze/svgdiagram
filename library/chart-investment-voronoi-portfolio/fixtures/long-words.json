@@ -1,0 +1,40 @@
+{
+  "title": "Fördermittelverteilung und Investitionskalkulation",
+  "subtext": "Illustrative portfolio for long-term Kapazitätsbereitstellungsplanung",
+  "unit": "Arbeitszeit",
+  "groups": [
+    {
+      "label": "Fördermittelverteilung"
+    },
+    {
+      "label": "Ressourcenfinanzierung"
+    }
+  ],
+  "allocations": [
+    {
+      "group": "Fördermittelverteilung",
+      "label": "Bewilligungsentscheidung",
+      "value": 60.3
+    },
+    {
+      "group": "Fördermittelverteilung",
+      "label": "Erstattungsvereinbarung",
+      "value": 23.65
+    },
+    {
+      "group": "Fördermittelverteilung",
+      "label": "Quartalsprüfungsnachweis",
+      "value": 12.1
+    },
+    {
+      "group": "Ressourcenfinanzierung",
+      "label": "Datenqualitätsmanagement",
+      "value": 10.25
+    },
+    {
+      "group": "Ressourcenfinanzierung",
+      "label": "Kundenidentitätsprüfung",
+      "value": 4.75
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "title": "The eight supplied profiles for the platform migration team and its workstreams.",
+  "subtext": "Supplied roles, backgrounds and topics for each participant in a platform migration, preserved with no inferred details.",
+  "people": [
+    {
+      "name": "Alexandra Marie Wilson-Smith",
+      "role": "Platform infrastructure team manager",
+      "description": "Maintains the shared release process and reviews deployment plans with the platform teams.",
+      "tags": [
+        "Platform roadmap",
+        "Release planning",
+        "Vendor contracts"
+      ]
+    },
+    {
+      "name": "Christopher James Montgomery",
+      "role": "Platform infrastructure team manager",
+      "description": "Maintains the shared release process and reviews deployment plans with the platform teams.",
+      "tags": [
+        "Platform roadmap",
+        "Release planning",
+        "Vendor contracts"
+      ]
+    },
+    {
+      "name": "Maria Fernanda Silva Pereira",
+      "role": "Platform infrastructure team manager",
+      "description": "Maintains the shared release process and reviews deployment plans with the platform teams.",
+      "tags": [
+        "Platform roadmap",
+        "Release planning",
+        "Vendor contracts"
+      ]
+    },
+    {
+      "name": "William Maximilian Worthmore",
+      "role": "Platform infrastructure team manager",
+      "description": "Maintains the shared release process and reviews deployment plans with the platform teams.",
+      "tags": [
+        "Platform roadmap",
+        "Release planning",
+        "Vendor contracts"
+      ]
+    },
+    {
+      "name": "Alexandra Marie Wilson-Jones",
+      "role": "Platform infrastructure team manager",
+      "description": "Maintains the shared release process and reviews deployment plans with the platform teams.",
+      "tags": [
+        "Platform roadmap",
+        "Release planning",
+        "Vendor contracts"
+      ]
+    },
+    {
+      "name": "Christopher James Montgomeri",
+      "role": "Platform infrastructure team manager",
+      "description": "Maintains the shared release process and reviews deployment plans with the platform teams.",
+      "tags": [
+        "Platform roadmap",
+        "Release planning",
+        "Vendor contracts"
+      ]
+    },
+    {
+      "name": "Mario Fernando Silva Pereira",
+      "role": "Platform infrastructure team manager",
+      "description": "Maintains the shared release process and reviews deployment plans with the platform teams.",
+      "tags": [
+        "Platform roadmap",
+        "Release planning",
+        "Vendor contracts"
+      ]
+    },
+    {
+      "name": "Willems Maximilian Worthland",
+      "role": "Platform infrastructure team manager",
+      "description": "Maintains the shared release process and reviews deployment plans with the platform teams.",
+      "tags": [
+        "Platform roadmap",
+        "Release planning",
+        "Vendor contracts"
+      ]
+    }
+  ]
+}

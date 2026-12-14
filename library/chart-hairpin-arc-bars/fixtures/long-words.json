@@ -1,0 +1,32 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "unit": "%",
+  "bars": [
+    {
+      "label": "Platform-modernization",
+      "value": 88,
+      "description": "Platform-modernization"
+    },
+    {
+      "label": "Sicherheitsüberprüfung",
+      "value": 74,
+      "description": "Sicherheitsüberprüfung"
+    },
+    {
+      "label": "Arbeitsplatzgestaltung",
+      "value": 62,
+      "description": "Arbeitsplatzgestaltung"
+    },
+    {
+      "label": "Service-level/targets",
+      "value": 45,
+      "description": "Service-level/targets"
+    },
+    {
+      "label": "Zuständigkeitsbereich",
+      "value": 28,
+      "description": "Zuständigkeitsbereich"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Formation fictive à l’analyse des livraisons",
+  "subtext": "Les étapes sont proposées à titre d’exemple.",
+  "steps": [
+    {
+      "title": "Relevé à Łódź",
+      "description": "Étudier le relevé de Łódź et reconnaître les écarts récurrents.",
+      "icon": "tabler:clipboard-list"
+    },
+    {
+      "title": "Pièces à Zürich",
+      "description": "Rapprocher les pièces justificatives des factures validées à Zürich.",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "Révision à İzmir",
+      "description": "Faire vérifier les résultats par l’équipe d’İzmir.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Dépôt à Malmö",
+      "description": "Déposer les pièces révisées dans le dossier partagé à Malmö.",
+      "icon": "tabler:file-invoice"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Ventes par ville",
+  "subtext": "Zürich, Łódź, İzmir et São Paulo",
+  "prefix": "€",
+  "suffix": "k",
+  "bars": [
+    {
+      "label": "Zürich",
+      "value": 128.4
+    },
+    {
+      "label": "Łódź",
+      "value": 96.2
+    },
+    {
+      "label": "İzmir",
+      "value": 88
+    },
+    {
+      "label": "São Paulo",
+      "value": 142.7
+    },
+    {
+      "label": "Kraków",
+      "value": 71.9
+    }
+  ]
+}

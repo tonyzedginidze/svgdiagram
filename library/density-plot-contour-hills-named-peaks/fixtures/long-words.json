@@ -1,0 +1,30 @@
+{
+  "title": "Illustrative example",
+  "xAxis": {
+    "label": "Telecommunications usage",
+    "unit": "minutes/week"
+  },
+  "yAxis": {
+    "label": "Subscription expenditure",
+    "unit": "dollars/week"
+  },
+  "countLabel": "Subscriptions",
+  "groups": [
+    {
+      "name": "Teleconferencing",
+      "x": 9,
+      "y": 6,
+      "width": 3,
+      "height": 2,
+      "count": 500
+    },
+    {
+      "name": "Lecture visitors",
+      "x": 24,
+      "y": 15,
+      "width": 4,
+      "height": 3,
+      "count": 230
+    }
+  ]
+}

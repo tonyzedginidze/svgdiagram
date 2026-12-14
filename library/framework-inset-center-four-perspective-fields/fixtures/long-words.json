@@ -1,0 +1,26 @@
+{
+  "title": "Verantwortungsübergabe",
+  "subtext": "Verantwortungsübergabe",
+  "groups": [
+    {
+      "title": "Verantwortungsübergabe",
+      "description": "Verantwortungsübergabe"
+    },
+    {
+      "title": "Organisationsentwicklung",
+      "description": "Kundenservice-Verantwortung"
+    },
+    {
+      "title": "Interoperability",
+      "description": "Organisationsentwicklung"
+    },
+    {
+      "title": "Internationalization",
+      "description": "Interoperability"
+    }
+  ],
+  "subject": {
+    "title": "Verantwortungsübergabe",
+    "description": "Internationalization"
+  }
+}

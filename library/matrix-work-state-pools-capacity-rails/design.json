@@ -1,0 +1,17 @@
+{
+  "id": "matrix-work-state-pools-capacity-rails",
+  "title": "Matrix · current work pools · task-slot capacity rails",
+  "description": "Actual work cards belong to current state pools whose explicit capacity rails retain empty slots and visible excess work.",
+  "usageNote": "For service queues, editorial work or project delivery. Cards show supplied current work-state membership; slot counts derive from cards, explicit WIP capacity stays separate, and excess work remains visible without predicting completion.",
+  "categories": [
+    "matrix",
+    "cards"
+  ],
+  "sourceFile": "matrix-work-state-pools-capacity-rails.jsx",
+  "publication": {
+    "runId": "20261015T204737313Z-9a7bbcd2edfd",
+    "reviewId": "20261015T214219131Z-773ac391b6e7",
+    "draftSha256": "b3ea483648cd460d630f89ab133722066048b27ec1848cd9858ae6f6524c7f02",
+    "fontId": "inter"
+  }
+}

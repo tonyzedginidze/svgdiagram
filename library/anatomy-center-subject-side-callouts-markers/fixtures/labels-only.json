@@ -1,0 +1,30 @@
+{
+  "title": "Parts of an invoice",
+  "subject": {
+    "title": "Invoice",
+    "icon": "tabler:file-invoice"
+  },
+  "callouts": [
+    {
+      "title": "Invoice number"
+    },
+    {
+      "title": "Issue and due date"
+    },
+    {
+      "title": "Seller and buyer"
+    },
+    {
+      "title": "Line items"
+    },
+    {
+      "title": "Tax breakdown"
+    },
+    {
+      "title": "Total due"
+    },
+    {
+      "title": "Payment details"
+    }
+  ]
+}

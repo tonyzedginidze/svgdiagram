@@ -1,0 +1,16 @@
+{
+  "id": "cards-profile-overlap-initials-tags",
+  "title": "Profiles · overlapping avatars · supplied roles and tags",
+  "description": "Two to eight measured profile cards with avatars overlapping their top edges, supplied roles, independent optional bios and tags.",
+  "usageNote": "Use for supplied team members, speakers, advisors or project participants. Preserve known names and use role icons for unnamed participants; do not infer roles, backgrounds or reporting relationships.",
+  "categories": [
+    "cards"
+  ],
+  "sourceFile": "cards-profile-overlap-initials-tags.jsx",
+  "publication": {
+    "runId": "20261005T125338069Z-a68cca48d6e6",
+    "reviewId": "20261005T184316209Z-9d6a6341eec4",
+    "draftSha256": "ba173b13fe18c655cf2b404bdb259b4586ec64923ae624550fc7adc29ab38d13",
+    "fontId": "inter"
+  }
+}

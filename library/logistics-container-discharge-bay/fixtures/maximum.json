@@ -1,0 +1,385 @@
+{
+  "title": "Ten full stacks span a five-port rotation",
+  "subtext": "Illustrative container bay with later destinations above earlier cargo in several stacks",
+  "stacks": 10,
+  "tiersHigh": 6,
+  "ports": [
+    {
+      "label": "North Basin Terminal"
+    },
+    {
+      "label": "West Harbor Terminal"
+    },
+    {
+      "label": "Redhaven Container B"
+    },
+    {
+      "label": "Stonebay Deepwater A"
+    },
+    {
+      "label": "Riverside Cargo Pier"
+    }
+  ],
+  "containers": [
+    {
+      "id": "BAY-04-S01-1",
+      "stack": 1,
+      "tier": 1,
+      "to": "North Basin Terminal"
+    },
+    {
+      "id": "BAY-04-S01-2",
+      "stack": 1,
+      "tier": 2,
+      "to": "West Harbor Terminal"
+    },
+    {
+      "id": "BAY-04-S01-3",
+      "stack": 1,
+      "tier": 3,
+      "to": "West Harbor Terminal"
+    },
+    {
+      "id": "BAY-04-S01-4",
+      "stack": 1,
+      "tier": 4,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S01-5",
+      "stack": 1,
+      "tier": 5,
+      "to": "Stonebay Deepwater A"
+    },
+    {
+      "id": "BAY-04-S01-6",
+      "stack": 1,
+      "tier": 6,
+      "to": "Riverside Cargo Pier"
+    },
+    {
+      "id": "BAY-04-S02-1",
+      "stack": 2,
+      "tier": 1,
+      "to": "Riverside Cargo Pier"
+    },
+    {
+      "id": "BAY-04-S02-2",
+      "stack": 2,
+      "tier": 2,
+      "to": "Stonebay Deepwater A"
+    },
+    {
+      "id": "BAY-04-S02-3",
+      "stack": 2,
+      "tier": 3,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S02-4",
+      "stack": 2,
+      "tier": 4,
+      "to": "West Harbor Terminal"
+    },
+    {
+      "id": "BAY-04-S02-5",
+      "stack": 2,
+      "tier": 5,
+      "to": "North Basin Terminal"
+    },
+    {
+      "id": "BAY-04-S02-6",
+      "stack": 2,
+      "tier": 6,
+      "to": "North Basin Terminal"
+    },
+    {
+      "id": "BAY-04-S03-1",
+      "stack": 3,
+      "tier": 1,
+      "to": "North Basin Terminal"
+    },
+    {
+      "id": "BAY-04-S03-2",
+      "stack": 3,
+      "tier": 2,
+      "to": "North Basin Terminal"
+    },
+    {
+      "id": "BAY-04-S03-3",
+      "stack": 3,
+      "tier": 3,
+      "to": "Stonebay Deepwater A"
+    },
+    {
+      "id": "BAY-04-S03-4",
+      "stack": 3,
+      "tier": 4,
+      "to": "Stonebay Deepwater A"
+    },
+    {
+      "id": "BAY-04-S03-5",
+      "stack": 3,
+      "tier": 5,
+      "to": "Stonebay Deepwater A"
+    },
+    {
+      "id": "BAY-04-S03-6",
+      "stack": 3,
+      "tier": 6,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S04-1",
+      "stack": 4,
+      "tier": 1,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S04-2",
+      "stack": 4,
+      "tier": 2,
+      "to": "Stonebay Deepwater A"
+    },
+    {
+      "id": "BAY-04-S04-3",
+      "stack": 4,
+      "tier": 3,
+      "to": "Riverside Cargo Pier"
+    },
+    {
+      "id": "BAY-04-S04-4",
+      "stack": 4,
+      "tier": 4,
+      "to": "West Harbor Terminal"
+    },
+    {
+      "id": "BAY-04-S04-5",
+      "stack": 4,
+      "tier": 5,
+      "to": "West Harbor Terminal"
+    },
+    {
+      "id": "BAY-04-S04-6",
+      "stack": 4,
+      "tier": 6,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S05-1",
+      "stack": 5,
+      "tier": 1,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S05-2",
+      "stack": 5,
+      "tier": 2,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S05-3",
+      "stack": 5,
+      "tier": 3,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S05-4",
+      "stack": 5,
+      "tier": 4,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S05-5",
+      "stack": 5,
+      "tier": 5,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S05-6",
+      "stack": 5,
+      "tier": 6,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S06-1",
+      "stack": 6,
+      "tier": 1,
+      "to": "West Harbor Terminal"
+    },
+    {
+      "id": "BAY-04-S06-2",
+      "stack": 6,
+      "tier": 2,
+      "to": "North Basin Terminal"
+    },
+    {
+      "id": "BAY-04-S06-3",
+      "stack": 6,
+      "tier": 3,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S06-4",
+      "stack": 6,
+      "tier": 4,
+      "to": "North Basin Terminal"
+    },
+    {
+      "id": "BAY-04-S06-5",
+      "stack": 6,
+      "tier": 5,
+      "to": "West Harbor Terminal"
+    },
+    {
+      "id": "BAY-04-S06-6",
+      "stack": 6,
+      "tier": 6,
+      "to": "Stonebay Deepwater A"
+    },
+    {
+      "id": "BAY-04-S07-1",
+      "stack": 7,
+      "tier": 1,
+      "to": "Riverside Cargo Pier"
+    },
+    {
+      "id": "BAY-04-S07-2",
+      "stack": 7,
+      "tier": 2,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S07-3",
+      "stack": 7,
+      "tier": 3,
+      "to": "North Basin Terminal"
+    },
+    {
+      "id": "BAY-04-S07-4",
+      "stack": 7,
+      "tier": 4,
+      "to": "North Basin Terminal"
+    },
+    {
+      "id": "BAY-04-S07-5",
+      "stack": 7,
+      "tier": 5,
+      "to": "Riverside Cargo Pier"
+    },
+    {
+      "id": "BAY-04-S07-6",
+      "stack": 7,
+      "tier": 6,
+      "to": "West Harbor Terminal"
+    },
+    {
+      "id": "BAY-04-S08-1",
+      "stack": 8,
+      "tier": 1,
+      "to": "Stonebay Deepwater A"
+    },
+    {
+      "id": "BAY-04-S08-2",
+      "stack": 8,
+      "tier": 2,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S08-3",
+      "stack": 8,
+      "tier": 3,
+      "to": "West Harbor Terminal"
+    },
+    {
+      "id": "BAY-04-S08-4",
+      "stack": 8,
+      "tier": 4,
+      "to": "Stonebay Deepwater A"
+    },
+    {
+      "id": "BAY-04-S08-5",
+      "stack": 8,
+      "tier": 5,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S08-6",
+      "stack": 8,
+      "tier": 6,
+      "to": "West Harbor Terminal"
+    },
+    {
+      "id": "BAY-04-S09-1",
+      "stack": 9,
+      "tier": 1,
+      "to": "West Harbor Terminal"
+    },
+    {
+      "id": "BAY-04-S09-2",
+      "stack": 9,
+      "tier": 2,
+      "to": "Stonebay Deepwater A"
+    },
+    {
+      "id": "BAY-04-S09-3",
+      "stack": 9,
+      "tier": 3,
+      "to": "Stonebay Deepwater A"
+    },
+    {
+      "id": "BAY-04-S09-4",
+      "stack": 9,
+      "tier": 4,
+      "to": "Riverside Cargo Pier"
+    },
+    {
+      "id": "BAY-04-S09-5",
+      "stack": 9,
+      "tier": 5,
+      "to": "North Basin Terminal"
+    },
+    {
+      "id": "BAY-04-S09-6",
+      "stack": 9,
+      "tier": 6,
+      "to": "North Basin Terminal"
+    },
+    {
+      "id": "BAY-04-S10-1",
+      "stack": 10,
+      "tier": 1,
+      "to": "North Basin Terminal"
+    },
+    {
+      "id": "BAY-04-S10-2",
+      "stack": 10,
+      "tier": 2,
+      "to": "West Harbor Terminal"
+    },
+    {
+      "id": "BAY-04-S10-3",
+      "stack": 10,
+      "tier": 3,
+      "to": "Redhaven Container B"
+    },
+    {
+      "id": "BAY-04-S10-4",
+      "stack": 10,
+      "tier": 4,
+      "to": "Stonebay Deepwater A"
+    },
+    {
+      "id": "BAY-04-S10-5",
+      "stack": 10,
+      "tier": 5,
+      "to": "Riverside Cargo Pier"
+    },
+    {
+      "id": "BAY-04-S10-6",
+      "stack": 10,
+      "tier": 6,
+      "to": "North Basin Terminal"
+    }
+  ]
+}

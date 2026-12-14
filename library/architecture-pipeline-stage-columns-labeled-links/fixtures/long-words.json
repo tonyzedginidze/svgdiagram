@@ -1,0 +1,34 @@
+{
+  "title": "Event instrumentation pipeline",
+  "stages": [
+    {
+      "name": "Instrumentation"
+    },
+    {
+      "name": "Stream synchronization"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "prod",
+      "label": "Instrumentation library",
+      "description": "Client-side authentication",
+      "icon": "tabler:antenna",
+      "stage": "Instrumentation"
+    },
+    {
+      "id": "proc",
+      "label": "Stream synchronization",
+      "description": "Windowed event aggregation",
+      "icon": "thesvg-color:apache-flink",
+      "stage": "Stream synchronization"
+    }
+  ],
+  "edges": [
+    {
+      "from": "prod",
+      "to": "proc",
+      "label": "Serialized bytes"
+    }
+  ]
+}

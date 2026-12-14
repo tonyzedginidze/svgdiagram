@@ -1,0 +1,43 @@
+{
+  "title": "Zürich Łódź İzmir",
+  "system": {
+    "label": "Café réservation",
+    "description": "Gestión de réservations",
+    "icon": "tabler:coffee"
+  },
+  "actors": [
+    {
+      "label": "Cliente exigeant",
+      "description": "Français et español",
+      "icon": "tabler:user",
+      "relation": "Réserve une table"
+    },
+    {
+      "label": "Gérant du café",
+      "description": "Łódź, İzmir, Zürich",
+      "icon": "tabler:user-star",
+      "relation": "Valide les réservations"
+    }
+  ],
+  "externals": [
+    {
+      "label": "Système de paiement",
+      "description": "Prélèvement sécurisé",
+      "icon": "tabler:credit-card",
+      "relation": "Débite les acomptes"
+    },
+    {
+      "label": "Agenda Zürich",
+      "description": "Calendrier partagé",
+      "icon": "tabler:calendar",
+      "relation": "Synchronise les créneaux",
+      "inbound": true
+    },
+    {
+      "label": "Service d’alertes",
+      "description": "Notifications push",
+      "icon": "tabler:bell",
+      "relation": "Envoie des rappels"
+    }
+  ]
+}

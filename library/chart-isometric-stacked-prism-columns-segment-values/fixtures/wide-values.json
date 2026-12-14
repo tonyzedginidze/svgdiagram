@@ -1,0 +1,45 @@
+{
+  "title": "Illustrative values with full decimal precision",
+  "subtext": "Fictional reporting averages; each supplied value retains its own precision",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "categories": [
+    "North America",
+    "Europe",
+    "Asia Pacific",
+    "Latin America",
+    "Middle East"
+  ],
+  "series": [
+    {
+      "name": "Subscriptions",
+      "values": [
+        5.246913533024691,
+        3.9259258905925924,
+        3.037037009703704,
+        1.5308641837530865,
+        1.0740740644074074
+      ]
+    },
+    {
+      "name": "Services",
+      "values": [
+        2.2469135600246912,
+        1.5308641837530865,
+        1.0987654222098766,
+        0.6419753028641976,
+        0.43209876154320986
+      ]
+    },
+    {
+      "name": "Hardware",
+      "values": [
+        1.1851851745185185,
+        0.7530864129753085,
+        1.3950617158395062,
+        0.2222222202222222,
+        0.0
+      ]
+    }
+  ]
+}

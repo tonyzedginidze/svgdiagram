@@ -1,0 +1,24 @@
+{
+  "pillars": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "E",
+      "description": "F",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "G",
+      "description": "H",
+      "icon": "tabler:database"
+    }
+  ]
+}

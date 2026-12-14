@@ -1,0 +1,56 @@
+{
+  "title": "Five supplied metrics retain full values and independently sourced change detail",
+  "subtext": "Every metric has known current value, explicit change direction, supplied favorability and the original comparison note.",
+  "cards": [
+    {
+      "label": "Regional revenue allocations",
+      "value": "US$12,345,678.901 income",
+      "icon": "tabler:chart-bar",
+      "delta": 12345.678901,
+      "direction": "down",
+      "deltaUnit": "million USDs",
+      "tone": "negative",
+      "description": "Compared with the previous twelve-month interval"
+    },
+    {
+      "label": "Monthly active subscriptions",
+      "value": "123,456,789 weekly users",
+      "icon": "tabler:chart-bar",
+      "delta": 12346.678901,
+      "direction": "up",
+      "deltaUnit": "active users",
+      "tone": "positive",
+      "description": "Compared with the previous twelve-month interval"
+    },
+    {
+      "label": "Completed deployment updates",
+      "value": "123,456,789 release jobs",
+      "icon": "tabler:chart-bar",
+      "delta": 12347.678901,
+      "direction": "down",
+      "deltaUnit": "deploy tasks",
+      "tone": "negative",
+      "description": "Compared with the previous twelve-month interval"
+    },
+    {
+      "label": "Customer satisfaction scores",
+      "value": "95.12345678 score points",
+      "icon": "tabler:chart-bar",
+      "delta": 12348.678901,
+      "direction": "up",
+      "deltaUnit": "score points",
+      "tone": "positive",
+      "description": "Compared with the previous twelve-month interval"
+    },
+    {
+      "label": "Service latency measurements",
+      "value": "123.4567890123456 millis",
+      "icon": "tabler:chart-bar",
+      "delta": 12349.678901,
+      "direction": "down",
+      "deltaUnit": "milliseconds",
+      "tone": "negative",
+      "description": "Compared with the previous twelve-month interval"
+    }
+  ]
+}

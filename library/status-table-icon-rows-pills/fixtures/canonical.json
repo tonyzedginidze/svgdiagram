@@ -1,0 +1,82 @@
+{
+  "title": "Q4 product projects",
+  "subtext": "Status as of October 3",
+  "itemLabel": "Project",
+  "columns": [
+    {
+      "label": "Owner",
+      "kind": "text"
+    },
+    {
+      "label": "Due",
+      "kind": "text"
+    },
+    {
+      "label": "Progress",
+      "kind": "progress"
+    }
+  ],
+  "statusLabel": "Status",
+  "rows": [
+    {
+      "title": "Checkout redesign",
+      "description": "Payments",
+      "icon": "tabler:credit-card",
+      "values": [
+        "Maya Chen",
+        "Oct 18",
+        "80%"
+      ],
+      "status": "On track",
+      "tone": "positive"
+    },
+    {
+      "title": "Search v2",
+      "description": "Discovery",
+      "icon": "tabler:search",
+      "values": [
+        "Tomás Ruiz",
+        "Nov 1",
+        "45%"
+      ],
+      "status": "At risk",
+      "tone": "warning"
+    },
+    {
+      "title": "Billing API",
+      "description": "Platform",
+      "icon": "tabler:api",
+      "values": [
+        "Priya Nair",
+        "Nov 15",
+        "20%"
+      ],
+      "status": "Blocked",
+      "tone": "negative"
+    },
+    {
+      "title": "Mobile offline mode",
+      "description": "Mobile",
+      "icon": "tabler:device-mobile",
+      "values": [
+        "Jonas Berg",
+        "Dec 6",
+        "60%"
+      ],
+      "status": "On track",
+      "tone": "positive"
+    },
+    {
+      "title": "Data export",
+      "description": "Platform",
+      "icon": "tabler:database",
+      "values": [
+        "Lena Okafor",
+        "Jan 10",
+        "0%"
+      ],
+      "status": "Not started",
+      "tone": "neutral"
+    }
+  ]
+}

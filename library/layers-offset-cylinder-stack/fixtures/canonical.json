@@ -1,0 +1,31 @@
+{
+  "title": "API request latency budget",
+  "subtext": "Four alternating infrastructure layers sized proportionally by median response time (ms)",
+  "unit": "ms",
+  "layers": [
+    {
+      "label": "Edge & CDN Routing",
+      "description": "TLS termination, geo-routing, and static asset caching at regional edge nodes.",
+      "icon": "tabler:world",
+      "value": 44
+    },
+    {
+      "label": "API Gateway & Auth",
+      "description": "Token verification, tenant rate limits, and schema validation before fan-out.",
+      "icon": "tabler:shield-lock",
+      "value": 68
+    },
+    {
+      "label": "Core Service Compute",
+      "description": "Stateless application workers executing pricing, inventory, and order rules.",
+      "icon": "tabler:cpu",
+      "value": 86
+    },
+    {
+      "label": "Primary Data Storage",
+      "description": "Transactional writes, read replicas, and hot-key cache invalidation.",
+      "icon": "tabler:database",
+      "value": 52
+    }
+  ]
+}

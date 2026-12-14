@@ -1,0 +1,35 @@
+{
+  "strengths": {
+    "points": [
+      "Equipo con experiencia",
+      "Clientes habituales fieles"
+    ],
+    "label": "Fortalezas"
+  },
+  "weaknesses": {
+    "points": [
+      "Poco espacio de almacén",
+      "Horario limitado"
+    ],
+    "label": "Debilidades"
+  },
+  "opportunities": {
+    "points": [
+      "Talleres de panadería",
+      "Pedidos de oficinas"
+    ],
+    "label": "Oportunidades"
+  },
+  "threats": {
+    "points": [
+      "Costes de materias primas",
+      "Nuevos competidores locales"
+    ],
+    "label": "Amenazas"
+  },
+  "title": "SWOT de una panadería local",
+  "groups": [
+    "Factores internos",
+    "Factores externos"
+  ]
+}

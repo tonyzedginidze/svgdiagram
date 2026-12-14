@@ -1,0 +1,24 @@
+{
+  "rowAxis": "M",
+  "columnAxis": "P",
+  "beforeLabel": "E",
+  "afterLabel": "N",
+  "entries": [
+    {
+      "kind": "market-penetration",
+      "points": []
+    },
+    {
+      "kind": "product-development",
+      "points": []
+    },
+    {
+      "kind": "market-development",
+      "points": []
+    },
+    {
+      "kind": "diversification",
+      "points": []
+    }
+  ]
+}

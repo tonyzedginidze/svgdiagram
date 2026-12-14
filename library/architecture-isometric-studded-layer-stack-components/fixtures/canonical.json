@@ -1,0 +1,11 @@
+{
+  "title": "Commerce platform architecture",
+  "subtext": "Five layers from cloud infrastructure to customer channels",
+  "layers": [
+    { "label": "Infrastructure", "components": ["Kubernetes", "Object storage", "CDN", "Secrets vault"] },
+    { "label": "Data", "components": ["Orders DB", "Event stream", "Warehouse", "Search index", "Cache"] },
+    { "label": "Core services", "components": ["Catalog", "Pricing", "Inventory", "Checkout", "Payments", "Fulfilment", "Accounts", "Promotions"] },
+    { "label": "API gateway", "components": ["Public API", "Partner API", "Auth"] },
+    { "label": "Channels", "components": ["Web store", "Mobile app"] }
+  ]
+}

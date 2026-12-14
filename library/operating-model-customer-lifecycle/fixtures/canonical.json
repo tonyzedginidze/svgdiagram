@@ -1,0 +1,31 @@
+{
+  "title": "How the service organization delivers",
+  "subtext": "Illustrative operating model · direct ownership above, shared capabilities below",
+  "stages": [
+    {
+      "label": "Acquire",
+      "owner": "Sales",
+      "description": "A signed service agreement"
+    },
+    {
+      "label": "Activate",
+      "owner": "Implementation",
+      "description": "A team ready to use the product"
+    },
+    {
+      "label": "Grow",
+      "owner": "Customer success",
+      "description": "A renewal plan tied to outcomes"
+    }
+  ],
+  "groups": [
+    {
+      "label": "Customer data",
+      "description": "One account record across all teams"
+    },
+    {
+      "label": "Revenue operations",
+      "description": "Consistent process, systems and reporting"
+    }
+  ]
+}

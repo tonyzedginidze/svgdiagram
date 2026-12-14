@@ -1,0 +1,16 @@
+{
+  "id": "steps-zigzag-folded-arrow",
+  "title": "Steps · zigzag folded paper ribbon · rising lit panels and shaded fold-backs · climbing peaks · arrowhead finish · numbered peaks · alternating captions",
+  "description": "One constant-width paper strip folded along level creases into a zigzag that climbs to the upper right: each step is a lit rising panel that turns over a mountain crease into a shorter, shaded folded-back panel, then over a valley crease into the next rising panel, so every peak stands higher than the last. The last panel ends in an arrowhead. A large two-digit number stands above each peak and the arrow's tip, an optional date runs along each rising panel, and each step's label and description sit above its peak or below its foot, alternating.",
+  "usageNote": "Use for three to six ordered steps that build toward a goal: a sales team's path to a revenue target, a learning programme, a product rollout, a career ladder, a fundraising plan or a transformation roadmap. Optional dates (for every step or none) run along the panels. Heights are schematic and show order only. Not for cycles, branching processes, parallel tracks or numeric comparisons.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "steps-zigzag-folded-arrow.jsx",
+  "publication": {
+    "runId": "20261205T170957842Z-c64a17f95454",
+    "reviewId": "20261205T173515949Z-f19ff3df1dd9",
+    "draftSha256": "958cdad00aa9e437dd1f8bacdb69fbbaf42cf32420718d81eee6f925c3220fdc",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "What the Aurora Health brand covers",
+  "subtext": "Illustrative brand architecture",
+  "name": "Aurora Health",
+  "branches": [
+    { "label": "Aurora Clinics", "description": "Walk-in and family care" },
+    { "label": "Aurora Pharmacy", "description": "Prescriptions and advice" },
+    { "label": "Aurora Online", "description": "Video visits, day or night" },
+    { "label": "Aurora Labs", "description": "Tests with same-day results" },
+    { "label": "Aurora Cover", "description": "Health plans for members" }
+  ],
+  "externals": [{ "label": "BrightSmile Dental" }, { "label": "Focus Vision" }],
+  "missingLabel": "Kept as separate brands"
+}

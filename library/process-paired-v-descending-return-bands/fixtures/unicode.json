@@ -1,0 +1,32 @@
+{
+  "title": "Zürich",
+  "subtext": "Zürich",
+  "beforeLabel": "Zürich",
+  "afterLabel": "Zürich",
+  "rows": [
+    {
+      "label": "Zürich",
+      "before": "Zürich",
+      "after": "Zürich"
+    },
+    {
+      "label": "Łódź",
+      "before": "Łódź",
+      "after": "Łódź"
+    },
+    {
+      "label": "İzmir",
+      "before": "İzmir",
+      "after": "İzmir"
+    },
+    {
+      "label": "Málaga",
+      "before": "Málaga",
+      "after": "Málaga"
+    }
+  ],
+  "subject": {
+    "title": "Zürich",
+    "description": "Zürich"
+  }
+}

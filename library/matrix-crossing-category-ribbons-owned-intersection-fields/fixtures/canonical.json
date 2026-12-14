@@ -1,0 +1,45 @@
+{
+  "title": "Match the welcome to each visit",
+  "rows": [
+    {
+      "id": "new",
+      "name": "First-time"
+    },
+    {
+      "id": "returning",
+      "name": "Returning"
+    }
+  ],
+  "columns": [
+    {
+      "id": "online",
+      "name": "Online"
+    },
+    {
+      "id": "venue",
+      "name": "In person"
+    }
+  ],
+  "cells": [
+    {
+      "row": "new",
+      "column": "online",
+      "label": "Short guided introduction"
+    },
+    {
+      "row": "new",
+      "column": "venue",
+      "label": "A welcome tour"
+    },
+    {
+      "row": "returning",
+      "column": "online",
+      "label": "Resume your saved work"
+    },
+    {
+      "row": "returning",
+      "column": "venue",
+      "label": "Check in and get started"
+    }
+  ]
+}

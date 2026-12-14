@@ -1,0 +1,17 @@
+{
+  "id": "hub-cone-core-sector-ring",
+  "title": "Hub · projected cone core rising from a sector ring · arc length optionally exact share · leadered outside labels",
+  "description": "A projected ring with real height stands on a round plinth, split by thin seams into three to six sector blocks, the first at the back and the rest clockwise in supplied order; a cone rises from the ring's hole above every sector and carries the hub's title and description over its apex. Each sector's arc is its exact share of the supplied total, or equal when no values are given, and a leader runs from a marker on each sector's top to its upright label in a column on either side.",
+  "usageNote": "Use for one core and the three to six components that serve it: a strategy and its enabling programs, a platform and its products, a mission and its workstreams, a budget and where it goes. With values in one shared unit, arc length shows each component's exact share; without values, equal arcs are schematic and say so. Not for sequences, hierarchies, negative or zero amounts, or more than six components.",
+  "categories": [
+    "hub-and-spoke",
+    "chart"
+  ],
+  "sourceFile": "hub-cone-core-sector-ring.jsx",
+  "publication": {
+    "runId": "20261128T210159761Z-2ec4e7f9520a",
+    "reviewId": "20261128T212216918Z-f5d45a3d8ea5",
+    "draftSha256": "c17cfa8f947f2b91321ed7453ac6878adea018885a26f7c59229459d572977b7",
+    "fontId": "inter"
+  }
+}

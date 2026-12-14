@@ -1,0 +1,17 @@
+{
+  "id": "framework-value-chain-extruded-chevron-margin",
+  "title": "Framework · value chain · extruded chevron row of primary activities · stacked support plates above · margin wedge at the tip · front areas to scale",
+  "description": "Porter's value chain as one solid arrow: the primary activities are consecutive extruded chevron segments pointing right, each as long as its share; the support activities are thin solid plates stacked above the full length of the row, each as thick as its share; the margin is a separate solid wedge forming the arrowhead. Every front face's area is drawn to one scale, and each part is labeled with its name and share.",
+  "usageNote": "Use for a value chain whose activities carry supplied shares of revenue or total value that, with a positive margin, sum to 100: a manufacturer, a SaaS company, a hospital, a retailer or a logistics firm. Not for value chains without numbers, loss-making firms (negative margin), more than six primary or four support activities, or generic process steps.",
+  "categories": [
+    "framework",
+    "chart"
+  ],
+  "sourceFile": "framework-value-chain-extruded-chevron-margin.jsx",
+  "publication": {
+    "runId": "20261210T203539618Z-389dcdf75b42",
+    "reviewId": "20261210T203924281Z-11856f559e4e",
+    "draftSha256": "1633cc39cd29b4508d6e9525aca3c56fe12cd0051ffec3ca4c82da6cfc323402",
+    "fontId": "inter"
+  }
+}

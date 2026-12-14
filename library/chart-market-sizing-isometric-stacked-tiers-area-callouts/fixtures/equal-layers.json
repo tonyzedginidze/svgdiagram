@@ -1,0 +1,21 @@
+{
+  "valueLabel": "Users",
+  "layers": [
+    {
+      "label": "A",
+      "value": 10
+    },
+    {
+      "label": "B",
+      "value": 10
+    },
+    {
+      "label": "C",
+      "value": 10
+    },
+    {
+      "label": "D",
+      "value": 10
+    }
+  ]
+}

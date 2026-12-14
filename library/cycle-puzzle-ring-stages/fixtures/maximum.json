@@ -1,0 +1,37 @@
+{
+  "title": "Six parts of a product platform that helps customers finish their work reliably.",
+  "subtext": "Six phases that a customer success team runs with each new enterprise account during its first full year on the platform",
+  "center": "Continuous improvement",
+  "stages": [
+    {
+      "title": "Product and design squad",
+      "description": "Gather customer interviews, usage trends and support signals to spot high-value gaps",
+      "icon": "tabler:eye"
+    },
+    {
+      "title": "Define measurable impact",
+      "description": "The engineering team reviews the current reports before deciding on the next release",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Product readiness review",
+      "description": "Validate workflows with user interviews, competitive teardown, and early prototypes.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Build regular engagement",
+      "description": "Assess operations priorities and share any material changes with the leadership team",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Annual product analytics",
+      "description": "Run the change on one pilot line and record execution steps and operational metrics.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Product growth lifecycle",
+      "description": "Review the revised plan with the delivery teams before the next round of work begins",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

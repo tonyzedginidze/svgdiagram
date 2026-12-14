@@ -1,0 +1,16 @@
+{
+  "id": "funnel-sliced-cone-frustums",
+  "title": "Funnel · projected cone sliced into separated frustums · open mouth · ghost cone in the gaps · stage counts with computed conversion · one side column of leaders",
+  "description": "One projected cone, point down, seen slightly from above and cut into three to six equal frustum slices with gaps between them. Each slice has elliptical rims at one tilt, a lit cut lip and a curved wall shaded by angle from its lit to its shaded flank; the top slice's open mouth shows the inner back wall. A faint ghost of the whole cone shows through the gaps so the silhouette stays continuous. Each slice carries a marker on its front face with a leader to one side column holding the stage's count, its conversion from the previous stage, its title and a one-line note.",
+  "usageNote": "Use for three to six ordered stages that narrow a counted cohort: hiring pipelines, sales pipelines, sign-up and checkout journeys, admissions, grant or vendor screening. Conversion between stages is calculated from the supplied counts; slice heights and taper are schematic and show order only. Not for proportional stage areas, uncounted conceptual stages, branching routes or stages that can grow.",
+  "categories": [
+    "funnel"
+  ],
+  "sourceFile": "funnel-sliced-cone-frustums.jsx",
+  "publication": {
+    "runId": "20261205T165353624Z-d4b06ba6063e",
+    "reviewId": "20261205T173316484Z-fd5f5889e895",
+    "draftSha256": "706572e563c71a5afd77d650f01581afcc0f2c00e7a5d3d2a6b091ec1c141823",
+    "fontId": "inter"
+  }
+}

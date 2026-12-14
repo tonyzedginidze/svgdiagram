@@ -1,0 +1,16 @@
+{
+  "id": "layers-chevron-slab-stack",
+  "title": "Layers · stacked 3D chevron slabs · slanted face labels · alternating side callouts",
+  "description": "Three to six architectural 3D slabs stack vertically in an upward-looking isometric chevron projection: each slab joins a mid-lit left front face and a brighter right front face at a crisp central vertical spine over a deep shaded diamond underside visible between tiers. Each slab carries its two-digit index and slanted face label (with optional right-face value) matched to the exact face skew angle, flanked by alternating left (odd layers) and right (even layers) callout columns linked by horizontal leaders.",
+  "usageNote": "Use for three- to six-layer stacked architectures, operating models, security defense-in-depth stacks, capability maturity tiers, or product technology stacks where each layer needs a concise on-slab label and a fuller side explanation. Slab thickness and spacing are schematic and carry no quantitative scale. Not for measured bar or area charts, branching trees, cycles, or stacks with fewer than three or more than six layers.",
+  "categories": [
+    "layers"
+  ],
+  "sourceFile": "layers-chevron-slab-stack.jsx",
+  "publication": {
+    "runId": "20261128T210011654Z-2a1a679a19a8",
+    "reviewId": "20261128T212218035Z-bf17e79d5e3c",
+    "draftSha256": "7fc9bd772f239b314230654f90a76056b1f005fef6cd017ad7ecfed0878796a4",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "matrix-supplier-reassignment-chain",
+  "title": "Supplier continuity · eligibility matrix · reassignment chain",
+  "description": "A supplied assignment is drawn inside its eligibility matrix. After one supplier is lost, a stepped chain follows each displaced assignment to a feasible replacement.",
+  "usageNote": "Use for one-to-one coverage of product families, specialist roles or partner responsibilities. Each supplier has capacity for one task, and edges are explicit eligibility only.",
+  "categories": [
+    "matrix",
+    "comparison"
+  ],
+  "sourceFile": "matrix-supplier-reassignment-chain.jsx",
+  "publication": {
+    "runId": "20261127T222931966Z-6b2d0061d4ed",
+    "reviewId": "20261127T225318890Z-6ad172d3f793",
+    "draftSha256": "9b802b274a84588583fe77f416681130630abd8f2e01e1176391e807df2faf2f",
+    "fontId": "inter"
+  }
+}

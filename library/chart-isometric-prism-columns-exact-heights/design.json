@@ -1,0 +1,17 @@
+{
+  "id": "chart-isometric-prism-columns-exact-heights",
+  "title": "Column chart · isometric square prisms · exact heights from one zero floor · optional group plinths",
+  "description": "Three to twelve projected square prisms of equal footprint stand corner to corner in one row, each height exactly proportional to its amount from a shared zero floor, with the exact value above its lit top, its category label on the plinth face below and, when grouped, one plinth and name per group.",
+  "usageNote": "Use for one nonnegative measure across categories, optionally clustered into two to four groups, such as revenue by region and quarter, units sold by store and month, survey responses by segment or headcount by team, when a solid presentation look suits the slide. Not for negative amounts, several measures, shares of one whole, long category names or precise reading against gridlines.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-isometric-prism-columns-exact-heights.jsx",
+  "wet": "high",
+  "publication": {
+    "runId": "20261015T192801691Z-ed4c6569d5f5",
+    "reviewId": "20261015T213545722Z-9f55f989c9e6",
+    "draftSha256": "5cdc8f765c6ea8aff81b746517bf91c5e70b1962147f4013768b42060206b3fd",
+    "fontId": "inter"
+  }
+}

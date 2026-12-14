@@ -1,0 +1,13 @@
+{
+  "title": "How 1,000 seed users became 5,900",
+  "subtext": "Referral invitations by generation after the spring launch",
+  "unit": "users",
+  "markValue": 100,
+  "total": 1000,
+  "rounds": [
+    { "value": 1400, "inviteCount": 4000 },
+    { "value": 1800, "inviteCount": 5600 },
+    { "value": 1200, "inviteCount": 4800 },
+    { "value": 500, "inviteCount": 2400 }
+  ]
+}

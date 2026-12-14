@@ -1,0 +1,12 @@
+{
+  "title": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "subtext": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "start": -20,
+  "end": 100,
+  "value": 60,
+  "target": 80,
+  "label": "Verantwortungsbewusstsein",
+  "targetLabel": "milliseconds",
+  "prefix": "EUR",
+  "suffix": "milliseconds"
+}

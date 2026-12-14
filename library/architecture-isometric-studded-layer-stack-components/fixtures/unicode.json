@@ -1,0 +1,53 @@
+{
+  "title": "Commerce platform architecture à Zürich",
+  "subtext": "Five layers from cloud infrastructure to customer channels à Łódź",
+  "layers": [
+    {
+      "label": "Infrastructure à İzmir",
+      "components": [
+        "Kubernetes à Québec",
+        "Équipe à Genève",
+        "CDN à Liège",
+        "Équipe à Malmö"
+      ]
+    },
+    {
+      "label": "Data à Bogotá",
+      "components": [
+        "Orders DB à Kraków",
+        "Équipe à São Paulo",
+        "Warehouse à Tromsø",
+        "Équipe à Montréal",
+        "Cache à València"
+      ]
+    },
+    {
+      "label": "Core services à Córdoba",
+      "components": [
+        "Catalog à Düsseldorf",
+        "Pricing à München",
+        "Inventory à Zamość",
+        "Checkout à Évora",
+        "Payments à Nîmes",
+        "Équipe à Jönköping",
+        "Accounts à Zürich",
+        "Promotions à Łódź"
+      ]
+    },
+    {
+      "label": "API gateway à İzmir",
+      "components": [
+        "Public API à Québec",
+        "Partner API à Genève",
+        "Auth à Liège"
+      ]
+    },
+    {
+      "label": "Channels à Malmö",
+      "components": [
+        "Web store à Bogotá",
+        "Mobile app à Kraków"
+      ]
+    }
+  ]
+}

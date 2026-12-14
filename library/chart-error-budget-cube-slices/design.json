@@ -1,0 +1,16 @@
+{
+  "id": "chart-error-budget-cube-slices",
+  "title": "Chart · error budget · unit-cube block in daily slices · incidents as hollow cubes · even-pace line",
+  "description": "A projected block of unit cubes cut into one slice per window day on a floor slab: the first slice stands at the full error budget derived from the objective and window, each later slice at the minutes left at the end of its day, and every incident's minutes stand as hollow dashed cubes on top of its day's slice, tagged with a chip naming the incident and its minutes. A dashed line on the block's front face falls evenly from the full budget to zero on the last day; remaining days are empty floor cells, and a block under the current day gives the minutes left and the burn rate against that even pace.",
+  "usageNote": "Use to show how a time-based service-level objective's error budget is being spent in the current window: API availability, checkout success, data freshness, latency or managed-service uptime, with each incident's downtime minutes. Cube counts, slice heights and the even-pace line are to scale. Not for overspent budgets, request-count budgets, several services at once or long histories of many windows.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-error-budget-cube-slices.jsx",
+  "publication": {
+    "runId": "20261212T101016090Z-f3dfb8a3bb48",
+    "reviewId": "20261212T101304465Z-68c28a844064",
+    "draftSha256": "d5104c1c390b06ca67b1e27027648e90f60283195fa3627cf343910e25eddf01",
+    "fontId": "inter"
+  }
+}

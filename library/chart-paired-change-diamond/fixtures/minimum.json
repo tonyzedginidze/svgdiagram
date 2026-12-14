@@ -1,0 +1,32 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "unit": "s",
+  "pairs": [
+    {
+      "label": "P",
+      "before": -1000000,
+      "after": -1000000
+    },
+    {
+      "label": "Q",
+      "before": -1000000,
+      "after": -1000000
+    },
+    {
+      "label": "R",
+      "before": -1000000,
+      "after": -1000000
+    },
+    {
+      "label": "S",
+      "before": -1000000,
+      "after": -1000000
+    },
+    {
+      "label": "T",
+      "before": -1000000,
+      "after": -1000000
+    }
+  ]
+}

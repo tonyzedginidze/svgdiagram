@@ -1,0 +1,86 @@
+{
+  "title": "What goes into one wall display kit?",
+  "subtext": "Illustrative bill of materials · the kit uses two identical side wings",
+  "assemblies": [
+    {
+      "id": "frame",
+      "name": "Wall frame",
+      "quantity": 1
+    },
+    {
+      "id": "wing",
+      "name": "Side wing",
+      "quantity": 2
+    },
+    {
+      "id": "insert",
+      "name": "Shelf insert",
+      "quantity": 1
+    }
+  ],
+  "parts": [
+    {
+      "id": "rail",
+      "name": "Rail"
+    },
+    {
+      "id": "bracket",
+      "name": "Bracket"
+    },
+    {
+      "id": "screw",
+      "name": "Screw"
+    },
+    {
+      "id": "shelf",
+      "name": "Shelf panel"
+    }
+  ],
+  "componentUses": [
+    {
+      "assemblyId": "frame",
+      "partId": "rail",
+      "quantity": 2
+    },
+    {
+      "assemblyId": "frame",
+      "partId": "bracket",
+      "quantity": 2
+    },
+    {
+      "assemblyId": "frame",
+      "partId": "screw",
+      "quantity": 4
+    },
+    {
+      "assemblyId": "wing",
+      "partId": "rail",
+      "quantity": 1
+    },
+    {
+      "assemblyId": "wing",
+      "partId": "bracket",
+      "quantity": 1
+    },
+    {
+      "assemblyId": "wing",
+      "partId": "screw",
+      "quantity": 2
+    },
+    {
+      "assemblyId": "insert",
+      "partId": "shelf",
+      "quantity": 2
+    },
+    {
+      "assemblyId": "insert",
+      "partId": "bracket",
+      "quantity": 2
+    },
+    {
+      "assemblyId": "insert",
+      "partId": "screw",
+      "quantity": 2
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Big rocks first: my working week à Zürich",
+  "subtext": "Hours planned against a 40-hour week, most important first à Łódź",
+  "unit": "hours à İzmir",
+  "capacity": 40,
+  "capacityLabel": "Working week à Québec",
+  "remainingLabel": "Unplanned à Genève",
+  "layers": [
+    {
+      "label": "Big rocks à Liège",
+      "value": 18,
+      "description": "Équipe à Malmö"
+    },
+    {
+      "label": "Pebbles à Bogotá",
+      "value": 10,
+      "description": "Équipe à Kraków"
+    },
+    {
+      "label": "Sand à São Paulo",
+      "value": 6,
+      "description": "Email, status updates, expense reports and ad hoc requests à Tromsø"
+    }
+  ]
+}

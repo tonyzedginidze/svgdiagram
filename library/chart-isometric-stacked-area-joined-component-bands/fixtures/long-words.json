@@ -1,0 +1,41 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "prefix": "$",
+  "suffix": "m",
+  "categories": [
+    "Januar 2027",
+    "Februar 2027",
+    "März 2027",
+    "April 2027"
+  ],
+  "series": [
+    {
+      "name": "Qualitätssicherung",
+      "values": [
+        40,
+        48,
+        56,
+        64
+      ]
+    },
+    {
+      "name": "Zusammenarbeit",
+      "values": [
+        20,
+        24,
+        28,
+        34
+      ]
+    },
+    {
+      "name": "Kundenservice",
+      "values": [
+        12,
+        18,
+        24,
+        30
+      ]
+    }
+  ]
+}

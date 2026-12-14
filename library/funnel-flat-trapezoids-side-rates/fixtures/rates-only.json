@@ -1,0 +1,20 @@
+{
+  "title": "Trial conversion",
+  "stages": [
+    {
+      "title": "Trial started"
+    },
+    {
+      "title": "Invited a teammate",
+      "rate": "46%"
+    },
+    {
+      "title": "Created a project",
+      "rate": "71%"
+    },
+    {
+      "title": "Upgraded to paid",
+      "rate": "18%"
+    }
+  ]
+}

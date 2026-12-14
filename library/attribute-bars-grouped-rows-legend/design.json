@@ -1,0 +1,17 @@
+{
+  "id": "attribute-bars-grouped-rows-legend",
+  "title": "Attribute bars · one row per attribute · a bar per option · color legend · scores or low, medium, high levels",
+  "description": "A panel with a color legend above grouped horizontal bars. Each attribute has one labeled bar per option, showing either scores against a shared maximum or the ordered levels low, medium, and high.",
+  "usageNote": "Use to compare two or three options across three to six attributes that can be scored or rated low, medium, or high, such as cost, speed, and effort. Not for yes-or-no feature lists, one option's details, processes, or timelines.",
+  "categories": [
+    "comparison",
+    "chart"
+  ],
+  "sourceFile": "attribute-bars-grouped-rows-legend.jsx",
+  "publication": {
+    "runId": "20261005T185858383Z-48e4d9d91fad",
+    "reviewId": "20261005T191225454Z-25f0575c28da",
+    "draftSha256": "8e43d9698775ed8b34ceb1a17f40cb8a0f70f0b64c86d15f4e096cede08f81b1",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Durée des dossiers ouverts à Zürich et Łódź",
+  "subtext": "Exemple hypothétique · durée en jours dans l’étape actuelle",
+  "stages": [
+    {
+      "label": "Découverte initiale",
+      "target": 5
+    },
+    {
+      "label": "Révision technique",
+      "target": 7
+    },
+    {
+      "label": "Accord à confirmer",
+      "target": 9
+    }
+  ],
+  "rows": [
+    {
+      "label": "Dépôt de Łódź",
+      "stage": "Découverte initiale",
+      "days": 4.1
+    },
+    {
+      "label": "Équipe d’İzmir",
+      "stage": "Découverte initiale",
+      "days": 5.25
+    },
+    {
+      "label": "Atelier Zürich",
+      "stage": "Découverte initiale",
+      "days": 6.5
+    },
+    {
+      "label": "Usine de Växjö",
+      "stage": "Révision technique",
+      "days": 3.2
+    },
+    {
+      "label": "Réserve Skövde",
+      "stage": "Révision technique",
+      "days": 7
+    },
+    {
+      "label": "Commande révisée",
+      "stage": "Accord à confirmer",
+      "days": 10.1
+    }
+  ]
+}

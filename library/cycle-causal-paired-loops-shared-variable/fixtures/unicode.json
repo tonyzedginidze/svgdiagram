@@ -1,0 +1,66 @@
+{
+  "title": "Zwei Rückkopplungen im Fahrradverleih in Łódź",
+  "subtext": "Illustrative Hypothesen für einen Verleih zwischen Zürich und İzmir",
+  "subject": {
+    "id": "RD1",
+    "title": "Verfügbare Räder"
+  },
+  "left": {
+    "title": "Nachfrage-Schleife",
+    "nodes": [
+      {
+        "id": "AU1",
+        "title": "Ausleihen pro Tag"
+      },
+      {
+        "id": "EI1",
+        "title": "Einnahmen für Wartung"
+      }
+    ]
+  },
+  "right": {
+    "title": "Verschleiß-Schleife",
+    "nodes": [
+      {
+        "id": "SC1",
+        "title": "Schäden an Rädern"
+      },
+      {
+        "id": "RE1",
+        "title": "Räder in Reparatur"
+      }
+    ]
+  },
+  "edges": [
+    {
+      "from": "RD1",
+      "to": "AU1",
+      "polarity": "positive"
+    },
+    {
+      "from": "AU1",
+      "to": "EI1",
+      "polarity": "positive"
+    },
+    {
+      "from": "EI1",
+      "to": "RD1",
+      "polarity": "positive"
+    },
+    {
+      "from": "RD1",
+      "to": "SC1",
+      "polarity": "positive"
+    },
+    {
+      "from": "SC1",
+      "to": "RE1",
+      "polarity": "positive"
+    },
+    {
+      "from": "RE1",
+      "to": "RD1",
+      "polarity": "negative"
+    }
+  ]
+}

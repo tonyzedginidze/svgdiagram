@@ -1,0 +1,17 @@
+{
+  "id": "process-isometric-work-blocks-wait-slabs-exact-durations",
+  "title": "Process · isometric corner-on row of stage blocks on a plinth · block heights exactly work time · floor gaps with lying slabs exactly waiting time · derived lead time on the plinth",
+  "description": "Three to six equal-footprint stage blocks stand corner-on in process order in one row on a shared plinth; each block's height is exactly its stage's work time on one scale, and the floor gap between neighbouring blocks, spanned corner to corner by a low lying slab of exactly that length, is exactly the waiting time before the later stage on a second scale. Each stage's name and work time stand upright above its block, each wait's value stands on the floor in front of its slab, the plinth's front face states the derived lead time as work plus waiting, and a key under the plinth names both encodings.",
+  "usageNote": "For showing how much of a process's lead time is work and how much is waiting, in three to six ordered stages with a supplied work time per stage and a supplied wait between consecutive stages, all in one time unit: order fulfilment, hiring pipelines, loan or claim approval, feature delivery, support tickets, procurement. Heights and gaps use separate scales, so compare heights with heights and gaps with gaps; the totals carry the work against waiting comparison. Not for branching or parallel flows, stages without known durations, costs or other non-time quantities, more than six stages or long stage names.",
+  "categories": [
+    "process",
+    "chart"
+  ],
+  "sourceFile": "process-isometric-work-blocks-wait-slabs-exact-durations.jsx",
+  "publication": {
+    "runId": "20261016T211110166Z-f7eb54a044a7",
+    "reviewId": "20261016T220241064Z-314db28178ba",
+    "draftSha256": "a4d9098264338ffaa3dea64c50b405c1d4608852e8e3a1faa00a0ded1645b5fc",
+    "fontId": "inter"
+  }
+}

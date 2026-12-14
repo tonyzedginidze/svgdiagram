@@ -1,0 +1,22 @@
+{
+  "hurdles": [
+    {
+      "title": "A",
+      "description": "A",
+      "value": 1
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "value": 1
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "value": 1
+    }
+  ],
+  "scoreMax": 1,
+  "valueLabel": "E",
+  "goal": "F"
+}

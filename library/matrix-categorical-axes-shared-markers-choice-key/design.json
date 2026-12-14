@@ -1,0 +1,17 @@
+{
+  "id": "matrix-categorical-axes-shared-markers-choice-key",
+  "title": "Matrix · two categorical axes · shared position markers · full choice key",
+  "description": "Three or four options share two opposed categorical axes, with exact joint-position markers and a complete grouped key retaining partial unknowns.",
+  "usageNote": "For supplied qualitative choices of three or four options on exactly two opposed criteria: competing brands on personalisation and pace, vendors on cost model and support depth, product concepts on complexity and audience, or initiatives on effort and reach. Low, balanced and high are named categories with schematic spacing, not numeric coordinates. Coincidence shares one marker; partial unknowns remain unplotted and keep both choices visibly in the key. Not for inferred assessment, distances, preference, numerical scores or actual market evidence.",
+  "categories": [
+    "matrix",
+    "comparison"
+  ],
+  "sourceFile": "matrix-categorical-axes-shared-markers-choice-key.jsx",
+  "publication": {
+    "runId": "20261014T071344272Z-eec6da4439c3",
+    "reviewId": "20261014T081314726Z-bc1ba76b19a7",
+    "draftSha256": "c8c0166f489606ec1e296028fa6c759a3c786db6607f98d0fdbc9bcbc9f6245e",
+    "fontId": "inter"
+  }
+}

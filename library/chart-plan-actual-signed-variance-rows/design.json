@@ -1,0 +1,17 @@
+{
+  "id": "chart-plan-actual-signed-variance-rows",
+  "title": "Chart · plan and actual ledger · signed variance rows",
+  "description": "Exact planned and actual amounts align with signed difference bars on one shared zero spine. Each measured row retains its source amounts and the calculated actual-minus-plan displacement.",
+  "usageNote": "For two to five categories of one comparable quantity and unit compared against a plan: budget against spend, staffing plan against headcount, stock orders against receipts, study hours planned against logged, or sales targets against results. Shows where actual amounts differ from plan, preserving the original pair beside the common variance scale. Not for mixed units, inferred performance judgments, percentages, running totals or unsupported forecasts.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-plan-actual-signed-variance-rows.jsx",
+  "publication": {
+    "runId": "20261014T065511983Z-acaed1bb0189",
+    "reviewId": "20261014T081147313Z-a787e2cf1e27",
+    "draftSha256": "8adf493a23cf07d09097ddeb8340c6230ee3353b5ea15e2f3d6d6842981fa605",
+    "fontId": "inter"
+  }
+}

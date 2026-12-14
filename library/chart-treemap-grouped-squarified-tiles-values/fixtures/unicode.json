@@ -1,0 +1,24 @@
+{
+  "title": "Umsatz nach Märkten und Städten – Geschäftsjahr 2026",
+  "subtext": "Vertriebsregionen Österreich, Polska, Türkiye und Ísland",
+  "prefix": "zł",
+  "suffix": "tys.",
+  "groups": [
+    { "name": "Österreich" },
+    { "name": "Polska" },
+    { "name": "Türkiye" },
+    { "name": "Ísland" }
+  ],
+  "tiles": [
+    { "label": "Wien Döbling", "group": "Österreich", "value": 812 },
+    { "label": "Graz Straßgang", "group": "Österreich", "value": 344 },
+    { "label": "Kärnten Völkermarkt", "group": "Österreich", "value": 128 },
+    { "label": "Łódź Śródmieście", "group": "Polska", "value": 655 },
+    { "label": "Kraków Podgórze", "group": "Polska", "value": 498 },
+    { "label": "Gdańsk Wrzeszcz", "group": "Polska", "value": 217 },
+    { "label": "İzmir Karşıyaka", "group": "Türkiye", "value": 403 },
+    { "label": "Eskişehir Odunpazarı", "group": "Türkiye", "value": 176 },
+    { "label": "Reykjavík Miðborg", "group": "Ísland", "value": 142 },
+    { "label": "Akureyri Höfði", "group": "Ísland", "value": 38 }
+  ]
+}

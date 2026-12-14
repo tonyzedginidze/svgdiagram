@@ -1,0 +1,36 @@
+{
+  "title": "Eingangskontrolle und Kundenimplementierung",
+  "subtext": "Entscheidungsgrundlagen für die Ressourcenallokation und Qualitätsüberprüfung",
+  "center": "Anfragequalifikation",
+  "outcome": {
+    "title": "Kundenimplementierung",
+    "description": "Datenqualitätsüberprüfung für Kundenimplementierung"
+  },
+  "stages": [
+    {
+      "title": "Eingangskontrolle",
+      "description": "Datenqualitätsüberprüfung für Eingangskontrolle",
+      "icon": "tabler:magnet"
+    },
+    {
+      "title": "Kundenqualifikation",
+      "description": "Einführungsdokumentation für Kundenqualifikation",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Machbarkeitsprüfung",
+      "description": "Kundenkommunikationsplan für Machbarkeitsprüfung",
+      "icon": "tabler:presentation"
+    },
+    {
+      "title": "Vertragsverhandlung",
+      "description": "Geschäftsprozessanalyse für Vertragsverhandlung",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Unterschriftsprozess",
+      "description": "Produktivsystemüberwachung für Unterschriftsprozess",
+      "icon": "tabler:signature"
+    }
+  ]
+}

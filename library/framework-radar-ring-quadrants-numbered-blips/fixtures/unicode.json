@@ -1,0 +1,111 @@
+{
+  "title": "Engineering technology radar",
+  "subtext": "Spring edition: what we adopt, trial, assess and hold across the platform team",
+  "quadrants": [
+    "Zürich",
+    "Łódź",
+    "İzmir",
+    "Málaga"
+  ],
+  "rings": [
+    "Établi",
+    "Essai",
+    "Étude",
+    "Différé"
+  ],
+  "entries": [
+    {
+      "label": "Équipe Zürich",
+      "quadrant": "Zürich",
+      "ring": 0
+    },
+    {
+      "label": "Réseau Łódź",
+      "quadrant": "Zürich",
+      "ring": 0
+    },
+    {
+      "label": "Service İzmir",
+      "quadrant": "Zürich",
+      "ring": 1,
+      "kind": "moved-in"
+    },
+    {
+      "label": "Málaga opérations",
+      "quadrant": "Zürich",
+      "ring": 2,
+      "kind": "new"
+    },
+    {
+      "label": "Crédit régional",
+      "quadrant": "Łódź",
+      "ring": 0
+    },
+    {
+      "label": "Données partagées",
+      "quadrant": "Łódź",
+      "ring": 1,
+      "kind": "new"
+    },
+    {
+      "label": "Révision clientèle",
+      "quadrant": "Łódź",
+      "ring": 3,
+      "kind": "moved-out"
+    },
+    {
+      "label": "Étude française",
+      "quadrant": "İzmir",
+      "ring": 0
+    },
+    {
+      "label": "Café numérique",
+      "quadrant": "İzmir",
+      "ring": 1
+    },
+    {
+      "label": "Qualité produit",
+      "quadrant": "İzmir",
+      "ring": 1
+    },
+    {
+      "label": "Marché européen",
+      "quadrant": "İzmir",
+      "ring": 2,
+      "kind": "new"
+    },
+    {
+      "label": "Déploiement local",
+      "quadrant": "Málaga",
+      "ring": 0
+    },
+    {
+      "label": "Rôle partagé",
+      "quadrant": "Málaga",
+      "ring": 2
+    },
+    {
+      "label": "Évolution réseau",
+      "quadrant": "Málaga",
+      "ring": 3
+    }
+  ],
+  "kinds": [
+    {
+      "kind": "unchanged",
+      "name": "État inchangé"
+    },
+    {
+      "kind": "new",
+      "name": "Nouvelle entrée"
+    },
+    {
+      "kind": "moved-in",
+      "name": "Vers le cœur"
+    },
+    {
+      "kind": "moved-out",
+      "name": "Vers le bord"
+    }
+  ]
+}

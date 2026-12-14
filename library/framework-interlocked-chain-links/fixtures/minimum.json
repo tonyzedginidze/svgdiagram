@@ -1,0 +1,19 @@
+{
+  "components": [
+    {
+      "title": "S",
+      "description": "S",
+      "icon": "tabler:building-factory-2"
+    },
+    {
+      "title": "W",
+      "description": "W",
+      "icon": "tabler:building-warehouse"
+    },
+    {
+      "title": "L",
+      "description": "L",
+      "icon": "tabler:truck-delivery"
+    }
+  ]
+}

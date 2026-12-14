@@ -1,0 +1,34 @@
+{
+  "title": "Illustrative capability profiles",
+  "subtext": "Fictional scores on the same zero-to-five assessment scale",
+  "categories": [
+    "Reliability",
+    "Usability",
+    "Coverage",
+    "Support",
+    "Maintainability"
+  ],
+  "scoreMax": 5,
+  "series": [
+    {
+      "name": "Current platform",
+      "values": [
+        4,
+        3,
+        2,
+        4,
+        3
+      ]
+    },
+    {
+      "name": "Proposed platform",
+      "values": [
+        3,
+        4,
+        4,
+        3,
+        5
+      ]
+    }
+  ]
+}

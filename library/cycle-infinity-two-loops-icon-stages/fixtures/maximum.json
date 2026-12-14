@@ -1,0 +1,58 @@
+{
+  "title": "DevOps lifecycle for the checkout service, from backlog to production monitoring",
+  "subtext": "How the checkout team plans, builds, and tests changes, then releases and runs them, feeding lessons back into planning.",
+  "loops": [
+    "Development workflow",
+    "Operating production"
+  ],
+  "stages": [
+    {
+      "loop": "first",
+      "title": "Backlog planning session",
+      "description": "Product and support rank the backlog by customer impact for each sprint.",
+      "icon": "tabler:list-check"
+    },
+    {
+      "loop": "first",
+      "title": "Coding in short branches",
+      "description": "Short-lived branches, each reviewed by one teammate before it is merged.",
+      "icon": "tabler:code"
+    },
+    {
+      "loop": "first",
+      "title": "Integration on any merge",
+      "description": "Every merge is compiled, linted, tested, and packed into a tagged image.",
+      "icon": "tabler:package"
+    },
+    {
+      "loop": "first",
+      "title": "Automated test pipelines",
+      "description": "Unit, integration, and security checks must all pass before any release.",
+      "icon": "tabler:test-pipe"
+    },
+    {
+      "loop": "second",
+      "title": "Release approval and tag",
+      "description": "Release managers tag the approved builds and write up the release notes.",
+      "icon": "tabler:tag"
+    },
+    {
+      "loop": "second",
+      "title": "Canary deployments first",
+      "description": "New versions take five percent of traffic first, then a gradual rollout.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "loop": "second",
+      "title": "Scaling and daily upkeep",
+      "description": "Autoscaling, patching, and nightly backups keep the service up all year.",
+      "icon": "tabler:server"
+    },
+    {
+      "loop": "second",
+      "title": "Monitoring with alerting",
+      "description": "Dashboards and alerts catch errors early and feed into the next backlog.",
+      "icon": "tabler:activity"
+    }
+  ]
+}

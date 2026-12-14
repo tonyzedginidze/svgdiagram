@@ -1,0 +1,19 @@
+{
+  "suffix": "h",
+  "stages": [
+    {
+      "label": "Receive",
+      "duration": 0.000001
+    },
+    {
+      "label": "Process",
+      "duration": 1,
+      "wait": 0.000002
+    },
+    {
+      "label": "Release",
+      "duration": 0,
+      "wait": 2
+    }
+  ]
+}

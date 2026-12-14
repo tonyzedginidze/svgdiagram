@@ -1,0 +1,17 @@
+{
+  "id": "map-prism-countries-height-shade-values",
+  "title": "Prism map · focused region seen from the south · countries raised to their values · shaded tops · direct labels",
+  "description": "A map framed on the supplied countries and tilted away from the viewer, where each supplied country is a solid raised straight up from its own outline to a height proportional to its value, its top shaded on the same sequential ramp and its south-facing walls in shadow. Neighboring countries without a value lie flat as context. Each raised country is named beside a dot on its top with its value, and a key gives the ramp's two ends.",
+  "usageNote": "Use for one amount in each of two to twelve neighboring countries, when the differences should be seen at a glance on a slide: sales, users, capacity or spending by country in Europe, Southeast Asia, South America or any one region. Not for countries scattered across continents, US states, exact cities (use a point map), rates where a tall block would mislead, or more than twelve countries.",
+  "categories": [
+    "map",
+    "chart"
+  ],
+  "sourceFile": "map-prism-countries-height-shade-values.jsx",
+  "publication": {
+    "runId": "20261123T174603287Z-74abdf5fd86f",
+    "reviewId": "20261123T175637797Z-15c5a3a26b41",
+    "draftSha256": "730dac1a234827830e3e85777cf30de32ec82faf783f2330c6b61ad88875ac12",
+    "fontId": "inter"
+  }
+}

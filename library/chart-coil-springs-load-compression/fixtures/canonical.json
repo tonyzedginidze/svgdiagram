@@ -1,0 +1,12 @@
+{
+  "title": "Which support teams are under the most pressure",
+  "subtext": "Open tickets this week against what each team can handle",
+  "unit": "tickets",
+  "resources": [
+    { "label": "Billing", "value": 42, "capacity": 120 },
+    { "label": "Onboarding", "value": 96, "capacity": 110 },
+    { "label": "Integrations", "value": 151, "capacity": 130 },
+    { "label": "Mobile", "value": 64, "capacity": 90 },
+    { "label": "Enterprise", "value": 88, "capacity": 100 }
+  ]
+}

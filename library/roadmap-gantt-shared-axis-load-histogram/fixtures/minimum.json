@@ -1,0 +1,31 @@
+{
+  "itemLabel": "A",
+  "valueLabel": "B",
+  "unit": "h",
+  "capacity": 0,
+  "capacityLabel": "C",
+  "aboveLabel": "D",
+  "periods": [
+    "A",
+    "B",
+    "C"
+  ],
+  "tasks": [
+    {
+      "label": "A",
+      "start": "A",
+      "end": "A",
+      "values": [
+        0
+      ]
+    },
+    {
+      "label": "B",
+      "start": "C",
+      "end": "C",
+      "values": [
+        0
+      ]
+    }
+  ]
+}

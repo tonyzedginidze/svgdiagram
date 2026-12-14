@@ -1,0 +1,20 @@
+{
+  "center": "S",
+  "nodes": [
+    {
+      "title": "R",
+      "description": "R",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:palette"
+    },
+    {
+      "title": "E",
+      "description": "E",
+      "icon": "tabler:code"
+    }
+  ]
+}

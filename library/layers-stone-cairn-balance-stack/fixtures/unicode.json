@@ -1,0 +1,39 @@
+{
+  "title": "Is our platform stack leaning on vendors? à Liège",
+  "subtext": "Engineering load per layer and how far each layer leans from the one beneath à São Paulo",
+  "valueLabel": "Besançon",
+  "suffix": "équiv.",
+  "leftLabel": "Besançon",
+  "rightLabel": "Göteborg",
+  "layers": [
+    {
+      "label": "Zürich",
+      "value": 34
+    },
+    {
+      "label": "Data platform à Łódź",
+      "value": 24,
+      "leanPercentage": 20
+    },
+    {
+      "label": "Core services à İzmir",
+      "value": 18,
+      "leanPercentage": -15
+    },
+    {
+      "label": "Payments API à Québec",
+      "value": 12,
+      "leanPercentage": 45
+    },
+    {
+      "label": "Liège",
+      "value": 8,
+      "leanPercentage": 50
+    },
+    {
+      "label": "Mobile app à Malmö",
+      "value": 5,
+      "leanPercentage": 40
+    }
+  ]
+}

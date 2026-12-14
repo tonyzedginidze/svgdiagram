@@ -1,0 +1,17 @@
+{
+  "id": "slope-two-periods-direct-value-labels",
+  "title": "Slope · two periods · shared scale · direct value labels",
+  "description": "Two numeric columns joined by category lines; measured end labels retain category names and exact values with leaders when needed.",
+  "usageNote": "Use to compare supplied observations for the same categories at two periods with a common unit. Unlike a dumbbell row chart, shared vertical positions reveal relative ordering changes. Not a time series with intermediate observations, a causal diagram or mixed-unit comparison.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "slope-two-periods-direct-value-labels.jsx",
+  "publication": {
+    "runId": "20261011T063831127Z-06bdcb8a0eff",
+    "reviewId": "20261011T073214257Z-123a923c00ed",
+    "draftSha256": "67cb84c478a1c95bf022c4242baa40bde8f5dd38e01eea82c11c305d0d448174",
+    "fontId": "inter"
+  }
+}

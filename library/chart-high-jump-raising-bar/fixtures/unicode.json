@@ -1,0 +1,33 @@
+{
+  "title": "Raising the hiring bar for engineers à Zürich",
+  "subtext": "Minimum interview score set each year against the average score of hires à Łódź",
+  "periods": [
+    {
+      "label": "2021 à İzmir",
+      "target": 62,
+      "value": 68
+    },
+    {
+      "label": "Québec",
+      "target": 66,
+      "value": 71
+    },
+    {
+      "label": "Genève",
+      "target": 72,
+      "value": 70
+    },
+    {
+      "label": "2024 à Liège",
+      "target": 75,
+      "value": 79
+    },
+    {
+      "label": "2025 à Malmö",
+      "target": 80,
+      "value": 81
+    }
+  ],
+  "targetLabel": "Équipe à Bogotá",
+  "valueLabel": "Équipe à Kraków"
+}

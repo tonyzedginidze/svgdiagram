@@ -1,0 +1,20 @@
+{
+  "bars": [
+    {
+      "label": "First tie",
+      "count": 5
+    },
+    {
+      "label": "Zero",
+      "count": 0
+    },
+    {
+      "label": "Second tie",
+      "count": 5
+    },
+    {
+      "label": "Third tie",
+      "count": 5
+    }
+  ]
+}

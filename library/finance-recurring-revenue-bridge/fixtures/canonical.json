@@ -1,0 +1,26 @@
+{
+  "title": "New business drove Q3 recurring revenue growth",
+  "subtext": "Illustrative Q3 ARR bridge · USD millions",
+  "unit": "$M",
+  "beforeLabel": "Opening ARR",
+  "afterLabel": "Closing ARR",
+  "start": 12.4,
+  "rows": [
+    {
+      "label": "New business",
+      "delta": 2.1
+    },
+    {
+      "label": "Expansion",
+      "delta": 0.9
+    },
+    {
+      "label": "Contraction",
+      "delta": -0.3
+    },
+    {
+      "label": "Churn",
+      "delta": -0.6
+    }
+  ]
+}

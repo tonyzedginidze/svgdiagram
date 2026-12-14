@@ -1,0 +1,29 @@
+{
+  "participants": [
+    {
+      "id": "client",
+      "title": "Client stakeholder group"
+    },
+    {
+      "id": "studio",
+      "title": "Creative delivery studio"
+    }
+  ],
+  "steps": [
+    {
+      "owner": "studio",
+      "title": "Scope",
+      "label": "Outline"
+    },
+    {
+      "owner": "client",
+      "title": "Review the outline",
+      "label": "Feedback"
+    },
+    {
+      "owner": "studio",
+      "title": "Refine the direction",
+      "label": "Review version"
+    }
+  ]
+}

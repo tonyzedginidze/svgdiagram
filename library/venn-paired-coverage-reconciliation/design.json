@@ -1,0 +1,17 @@
+{
+  "id": "venn-paired-coverage-reconciliation",
+  "title": "Coverage change · paired area-scaled Venn diagrams · exclusive counts",
+  "description": "Two matched Venn panels share one circle-area scale. An exclusive ledger reconciles gains and losses in the single-channel, shared, and uncovered populations.",
+  "usageNote": "Use for a fixed population covered by two channels, teams, or policy scopes under two measured plans. The panels compare counts across conditions.",
+  "categories": [
+    "venn",
+    "comparison"
+  ],
+  "sourceFile": "venn-paired-coverage-reconciliation.jsx",
+  "publication": {
+    "runId": "20261127T230838802Z-d83cad75caf6",
+    "reviewId": "20261127T232214342Z-d343b74197d8",
+    "draftSha256": "a7e106a164c5e75ec85abcdc77325fc07038bc7990a9e50bf6d27455f8038b7f",
+    "fontId": "inter"
+  }
+}

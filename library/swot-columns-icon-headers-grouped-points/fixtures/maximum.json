@@ -1,0 +1,52 @@
+{
+  "strengths": {
+    "points": [
+      "Our loyal customers return each week and recommend us to friends",
+      "Expert bakers keep recipes consistent across all our work shifts",
+      "Our adept staff can cover several roles during the busiest hours",
+      "Local suppliers work well with us to maintain ingredient quality",
+      "Fresh monthly recipes draw regular customers back to our counter",
+      "Experienced owners understand the needs of our own neighbourhood"
+    ],
+    "label": "Strengths we develop"
+  },
+  "weaknesses": {
+    "points": [
+      "Long lead times leave little room for new customer order changes",
+      "Our small storage space limits the variety we can stock each day",
+      "Manual order records make it harder to track our changing demand",
+      "A small supplier base leaves us exposed when deliveries run late",
+      "Limited opening hours keep some commuters from visiting our shop",
+      "Our older machinery requires frequent maintenance during service"
+    ],
+    "label": "Internal weak points"
+  },
+  "opportunities": {
+    "points": [
+      "Local office teams seek local suppliers for meeting refreshments",
+      "Community events give chances to introduce our seasonal products",
+      "Local schools are looking for partners to teach practical baking",
+      "Customers also seek clear information about our food ingredients",
+      "New delivery partners can help us reach regular office customers",
+      "Vacant market stalls provide a way to meet new weekend customers"
+    ],
+    "label": "External opportunity"
+  },
+  "threats": {
+    "points": [
+      "New nearby retailers compete for our regular breakfast customers",
+      "Higher ingredient costs put pressure on our usual product prices",
+      "Changeable weather can reduce our weekend footfall near the shop",
+      "Supplier disruptions can leave us short of essential ingredients",
+      "Reduced household budgets may limit spending on premium products",
+      "Changing dietary needs may outpace the range of products we sell"
+    ],
+    "label": "External threat list"
+  },
+  "title": "SWOT review of our neighbourhood bakery and the conditions shaping its next plan",
+  "subtext": "Internal capabilities and external conditions are reviewed together to inform our bakery teams and their later decisions",
+  "groups": [
+    "Internal team issues",
+    "External market view"
+  ]
+}

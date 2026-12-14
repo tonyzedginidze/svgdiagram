@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:clipboard-text"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:pencil"
+    },
+    {
+      "label": "E",
+      "description": "F",
+      "icon": "tabler:checklist"
+    }
+  ]
+}

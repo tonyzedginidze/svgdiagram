@@ -1,0 +1,26 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "quadrants": [
+    {
+      "title": "Low-effort account setup",
+      "description": "Help the new workspace owner finish a first project in the setup session and share it with peers",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Proactive client support",
+      "description": "Resolve recurring blockers before they stall daily work and confirm the answer with the customer",
+      "icon": "tabler:lifebuoy"
+    },
+    {
+      "title": "Clear subscription terms",
+      "description": "Show how new seats affect the monthly price and explain when the latest rate appears on invoices",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Customer-led peer groups",
+      "description": "Invite clients to share playbooks with peers and provide a space to compare what worked for them",
+      "icon": "tabler:users"
+    }
+  ]
+}

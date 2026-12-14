@@ -1,0 +1,39 @@
+{
+  "title": "Évaluer une expérience d’accueil à Zürich",
+  "subtext": "Exemple illustratif : idées groupées par thème, sans priorité ni séquence déduite.",
+  "topic": "Expérience d’accueil à Zürich",
+  "branches": [
+    {
+      "label": "Besoins à préciser",
+      "icon": "tabler:help",
+      "points": [
+        "Difficultés à l’arrivée",
+        "Préférences d’accessibilité"
+      ]
+    },
+    {
+      "label": "Équipes et rôles",
+      "icon": "tabler:users",
+      "points": [
+        "Référents à Zürich",
+        "Équipes à Łódź"
+      ]
+    },
+    {
+      "label": "Méthodes d’étude",
+      "icon": "tabler:search",
+      "points": [
+        "Tâches observées à İzmir",
+        "Entretiens à Montréal"
+      ]
+    },
+    {
+      "label": "Données à protéger",
+      "icon": "tabler:shield-check",
+      "points": [
+        "Consentement éclairé",
+        "Durée de conservation"
+      ]
+    }
+  ]
+}

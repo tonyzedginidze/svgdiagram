@@ -1,0 +1,27 @@
+{
+  "title": "Zürich and Łódź: Conversion from trial to renewal for self-serve accounts",
+  "subtext": "Teams in İzmir and Malmö review the plan with partners in Bogotá and Québec",
+  "unit": "Zürich accounts",
+  "stages": [
+    {
+      "title": "Zürich Trial sign-ups",
+      "count": 24800
+    },
+    {
+      "title": "Łódź Activated workspace",
+      "count": 18600
+    },
+    {
+      "title": "İzmir Invited a teammate",
+      "count": 12900
+    },
+    {
+      "title": "České Budějovice Reached",
+      "count": 8400
+    },
+    {
+      "title": "Malmö Paid subscribers",
+      "count": 5560
+    }
+  ]
+}

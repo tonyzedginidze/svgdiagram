@@ -1,0 +1,37 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "satellites": [
+    {
+      "title": "Einrichtungsbegleitung",
+      "description": "Einrichtungsbegleitung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Verlängerungsprognose",
+      "description": "Verlängerungsprognose und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:heart-rate-monitor"
+    },
+    {
+      "title": "Arbeitsplatzerweiterung",
+      "description": "Arbeitsplatzerweiterung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:users-plus"
+    },
+    {
+      "title": "Nutzungsabrechnung",
+      "description": "Nutzungsabrechnungsmodell und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:chart-arrows-vertical"
+    },
+    {
+      "title": "Geschäftsleitungsreview",
+      "description": "Geschäftsleitungsreview und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:presentation-analytics"
+    },
+    {
+      "title": "Rechnungssystemanbindung",
+      "description": "Rechnungssystemanbindung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:plug-connected"
+    }
+  ],
+  "goal": "Umsatzbindungszielvereinbarung"
+}

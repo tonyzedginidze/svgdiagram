@@ -1,0 +1,13 @@
+{
+  "unit": "t",
+  "baskets": [
+    {
+      "label": "A",
+      "count": 0
+    },
+    {
+      "label": "B",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "DevOps lifecycle",
+  "subtext": "Development and operations as one continuous loop",
+  "loops": [
+    "Dev",
+    "Ops"
+  ],
+  "stages": [
+    {
+      "loop": "first",
+      "title": "Plan",
+      "description": "Prioritize the backlog with product and support.",
+      "icon": "tabler:list-check"
+    },
+    {
+      "loop": "first",
+      "title": "Code",
+      "description": "Small branches reviewed by a teammate.",
+      "icon": "tabler:code"
+    },
+    {
+      "loop": "first",
+      "title": "Build",
+      "description": "Every merge builds a versioned artifact.",
+      "icon": "tabler:package"
+    },
+    {
+      "loop": "first",
+      "title": "Test",
+      "description": "Unit, integration, and security checks.",
+      "icon": "tabler:test-pipe"
+    },
+    {
+      "loop": "second",
+      "title": "Release",
+      "description": "Approved builds are tagged for production.",
+      "icon": "tabler:tag"
+    },
+    {
+      "loop": "second",
+      "title": "Deploy",
+      "description": "Rolling deploys with automatic rollback.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "loop": "second",
+      "title": "Operate",
+      "description": "Scale, patch, and keep services healthy.",
+      "icon": "tabler:server"
+    },
+    {
+      "loop": "second",
+      "title": "Monitor",
+      "description": "Metrics and alerts feed the next plan.",
+      "icon": "tabler:activity"
+    }
+  ]
+}

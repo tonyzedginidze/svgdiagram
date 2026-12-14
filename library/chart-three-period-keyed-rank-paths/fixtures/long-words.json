@@ -1,0 +1,37 @@
+{
+  "title": "Lieferantenbewertung über drei Runden",
+  "periods": [
+    "Erstbewertung",
+    "Werksbesichtigung",
+    "Abschlussbewertung"
+  ],
+  "series": [
+    {
+      "id": "NL1",
+      "name": "Präzisionswerkzeughersteller",
+      "values": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "AT1",
+      "name": "Verpackungsmaschinenbau-GmbH",
+      "values": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "CH1",
+      "name": "Qualitätssicherungslabor",
+      "values": [
+        3,
+        1,
+        2
+      ]
+    }
+  ]
+}

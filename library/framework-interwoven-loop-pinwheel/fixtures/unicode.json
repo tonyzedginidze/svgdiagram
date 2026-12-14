@@ -1,0 +1,27 @@
+{
+  "title": "Zürich and Łódź: How our teams launch a shared product",
+  "subtext": "Teams in İzmir and Malmö review the plan with partners in Bogotá and Québec",
+  "center": "Zürich Ship",
+  "nodes": [
+    {
+      "title": "Zürich Research",
+      "description": "Zürich teams review zürich research every Friday.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Łódź Design",
+      "description": "Łódź teams review łódź design every Friday.",
+      "icon": "tabler:palette"
+    },
+    {
+      "title": "İzmir Engineering",
+      "description": "İzmir teams review izmir engineering every Friday.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "České Budějovice Support",
+      "description": "České Budějovice teams review weekly.",
+      "icon": "tabler:headset"
+    }
+  ]
+}

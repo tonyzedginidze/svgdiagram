@@ -1,0 +1,26 @@
+{
+  "title": "Échantillonnage de Zürich à Łódź",
+  "subtext": "Itinéraire fictif avec retour au premier site",
+  "nodes": [
+    {
+      "label": "Zürich",
+      "latitude": 47.3769,
+      "longitude": 8.5417
+    },
+    {
+      "label": "Łódź",
+      "latitude": 51.7592,
+      "longitude": 19.456
+    },
+    {
+      "label": "İzmir",
+      "latitude": 38.4237,
+      "longitude": 27.1428
+    },
+    {
+      "label": "Zürich",
+      "latitude": 47.3769,
+      "longitude": 8.5417
+    }
+  ]
+}

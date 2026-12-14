@@ -1,0 +1,44 @@
+{
+  "title": "An illustrative customer lifecycle rests on four shared operational capabilities",
+  "subtext": "Every stage has an accountable owner and a supplied outcome. The base capabilities support every stage of the lifecycle.",
+  "stages": [
+    {
+      "label": "First account kickoff.",
+      "owner": "Regional service manager",
+      "description": "A lead partner confirms the initial appointment window."
+    },
+    {
+      "label": "Set up their workspace",
+      "owner": "Customer training office",
+      "description": "The new team finishes a guided setup for its workspace."
+    },
+    {
+      "label": "Maintain service usage",
+      "owner": "Operations support owner",
+      "description": "The customer receives responses during the named hours."
+    },
+    {
+      "label": "Review the next cycle.",
+      "owner": "Contract delivery leader",
+      "description": "The account owner shares the next term options in time."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Shared dispatch calendar",
+      "description": "Coordinates work slots across all service locations."
+    },
+    {
+      "label": "Operating service record",
+      "description": "Stores handover details so next teams can read them."
+    },
+    {
+      "label": "Recurring staff training",
+      "description": "Keeps the service team current on its written steps."
+    },
+    {
+      "label": "Customer contact routing",
+      "description": "Routes requests to the stated team for each subject."
+    }
+  ]
+}

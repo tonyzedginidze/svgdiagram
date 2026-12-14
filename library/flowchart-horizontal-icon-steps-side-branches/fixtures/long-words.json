@@ -1,0 +1,64 @@
+{
+  "title": "Internationalisierungsprozess",
+  "nodes": [
+    {
+      "id": "start",
+      "label": "Anforderungsdokumentation",
+      "kind": "start",
+      "icon": "tabler:webhook"
+    },
+    {
+      "id": "lint",
+      "label": "Softwareentwicklungsprozess",
+      "kind": "process",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "ok",
+      "label": "Internationalisierung?",
+      "kind": "decision"
+    },
+    {
+      "id": "fail",
+      "label": "Abgelehnt",
+      "kind": "end",
+      "icon": "tabler:circle-x"
+    },
+    {
+      "id": "ship",
+      "label": "Produktionsbereitstellung",
+      "kind": "process",
+      "icon": "tabler:package"
+    },
+    {
+      "id": "done",
+      "label": "Qualitätskontrolle",
+      "kind": "end",
+      "icon": "tabler:rocket"
+    }
+  ],
+  "edges": [
+    {
+      "from": "start",
+      "to": "lint"
+    },
+    {
+      "from": "lint",
+      "to": "ok"
+    },
+    {
+      "from": "ok",
+      "to": "ship",
+      "label": "Bestätigt"
+    },
+    {
+      "from": "ok",
+      "to": "fail",
+      "label": "Abgelehnt"
+    },
+    {
+      "from": "ship",
+      "to": "done"
+    }
+  ]
+}

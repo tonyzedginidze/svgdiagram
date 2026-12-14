@@ -1,0 +1,37 @@
+{
+  "title": "Security control coverage by domain à Liège",
+  "subtext": "Required controls in place across the six domains of the 2026 baseline à São Paulo",
+  "sections": [
+    {
+      "label": "Göteborg",
+      "plannedCount": 14,
+      "actualCount": 12
+    },
+    {
+      "label": "Network à Düsseldorf",
+      "plannedCount": 10,
+      "actualCount": 9
+    },
+    {
+      "label": "Endpoints à Wrocław",
+      "plannedCount": 12,
+      "actualCount": 8
+    },
+    {
+      "label": "São Paulo",
+      "plannedCount": 11,
+      "actualCount": 11
+    },
+    {
+      "label": "Córdoba",
+      "plannedCount": 9,
+      "actualCount": 5
+    },
+    {
+      "label": "Montréal",
+      "plannedCount": 8,
+      "actualCount": 6
+    }
+  ],
+  "valueLabel": "Besançon"
+}

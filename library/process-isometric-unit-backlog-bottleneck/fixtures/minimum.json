@@ -1,0 +1,17 @@
+{
+  "unit": "tickets",
+  "timeUnit": "week",
+  "markValue": 1,
+  "backlog": {
+    "label": "A",
+    "count": 1
+  },
+  "constraint": {
+    "label": "B",
+    "capacity": 1
+  },
+  "passed": {
+    "label": "C",
+    "count": 1
+  }
+}

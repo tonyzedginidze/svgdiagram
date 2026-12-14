@@ -1,0 +1,13 @@
+{
+  "title": "Active accounts through the platform migration",
+  "subtext": "Accounts at each stage, January to June",
+  "suffix": "accounts",
+  "stages": [
+    { "name": "Legacy platform", "value": 42000 },
+    { "name": "Opened the invite", "value": 30500 },
+    { "name": "Data moved", "value": 18200 },
+    { "name": "First login", "value": 15600 },
+    { "name": "Active after one month", "value": 21400 },
+    { "name": "Active after three months", "value": 33900 }
+  ]
+}

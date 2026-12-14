@@ -1,0 +1,17 @@
+{
+  "id": "gantt-season-wheel",
+  "title": "Gantt chart · seasonal work on month rings",
+  "description": "Each task spans its actual months on one annual wheel. The list uses matching colors and printed month ranges.",
+  "usageNote": "Use for a January–December schedule. Start and end are inclusive month numbers from 1 to 12 within the same year.",
+  "categories": [
+    "timeline",
+    "process"
+  ],
+  "sourceFile": "gantt-season-wheel.jsx",
+  "publication": {
+    "runId": "20261127T215424778Z-e1ac856cf8e3",
+    "reviewId": "20261127T221101060Z-c1d484a837d3",
+    "draftSha256": "d3389aed01914b4657322e3bbf7c68b34cb21de34a9e471f56146df3ff57ed91",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Two ways to learn together",
+  "beforeLabel": "Live sessions",
+  "afterLabel": "Self-paced study",
+  "changes": [
+    {
+      "aspect": "Schedule",
+      "before": "A shared weekly time",
+      "after": "Choose when to study"
+    },
+    {
+      "aspect": "Feedback",
+      "before": "Discuss questions together",
+      "after": "Review worked examples"
+    },
+    {
+      "aspect": "Pace",
+      "before": "Move with the group",
+      "after": "Repeat what you need"
+    }
+  ]
+}

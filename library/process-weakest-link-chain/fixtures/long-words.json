@@ -1,0 +1,24 @@
+{
+  "title": "Beispiel für Lieferkettenkapazität",
+  "subtext": "Die Teilkapazitäten sind frei erfunden.",
+  "valueLabel": "Warenumschlagskapazität",
+  "unit": "Sendungen",
+  "stages": [
+    {
+      "label": "Ladungskontrollstelle",
+      "value": 48.4
+    },
+    {
+      "label": "Zwischenlagerung",
+      "value": 39.2
+    },
+    {
+      "label": "Bestandsüberwachung",
+      "value": 15.25
+    },
+    {
+      "label": "Transportabfertigung",
+      "value": 57.125
+    }
+  ]
+}

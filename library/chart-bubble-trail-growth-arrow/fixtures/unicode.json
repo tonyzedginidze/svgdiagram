@@ -1,0 +1,67 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "categories": [
+    "Zürich",
+    "Łódź",
+    "İzmir",
+    "Malmö",
+    "Genève",
+    "Tromsø",
+    "A Coruña",
+    "Kraków",
+    "Šiauliai",
+    "Évora",
+    "Pécs",
+    "Gdańsk",
+    "München",
+    "Liège",
+    "Córdoba",
+    "Bogotá",
+    "Québec",
+    "Sønderborg",
+    "Örebro",
+    "Västerås"
+  ],
+  "values": [
+    1.2,
+    1.5,
+    1.9,
+    2.4,
+    2.2,
+    3.1,
+    3.8,
+    4.6,
+    5.9,
+    7.1,
+    8.4,
+    8.1,
+    9.8,
+    11.6,
+    13.9,
+    16.2,
+    19.5,
+    23.1,
+    27.4,
+    32
+  ],
+  "valueLabel": "Zürich",
+  "milestones": [
+    {
+      "position": "Tromsø",
+      "label": "Zürich",
+      "description": "Review work in Zürich."
+    },
+    {
+      "position": "Pécs",
+      "label": "Łódź",
+      "description": "Review work in Łódź."
+    },
+    {
+      "position": "Bogotá",
+      "label": "İzmir",
+      "description": "Review work in İzmir."
+    }
+  ],
+  "suffix": "R$"
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Order platform service calls",
+  "nodes": [
+    {
+      "id": "gateway",
+      "label": "API gateway",
+      "description": "Public entry point",
+      "icon": "tabler:api"
+    },
+    {
+      "id": "orders",
+      "label": "Orders service",
+      "description": "Places and tracks orders",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "id": "payments",
+      "label": "Payments service",
+      "description": "Charges and refunds",
+      "icon": "tabler:credit-card"
+    },
+    {
+      "id": "inventory",
+      "label": "Inventory service",
+      "description": "Stock reservations",
+      "icon": "tabler:packages"
+    },
+    {
+      "id": "db",
+      "label": "Orders database",
+      "description": "Order records",
+      "icon": "thesvg-color:postgresql"
+    }
+  ],
+  "edges": [
+    {
+      "from": "gateway",
+      "to": "orders"
+    },
+    {
+      "from": "orders",
+      "to": "payments"
+    },
+    {
+      "from": "orders",
+      "to": "inventory"
+    },
+    {
+      "from": "orders",
+      "to": "db"
+    },
+    {
+      "from": "payments",
+      "to": "db"
+    }
+  ]
+}

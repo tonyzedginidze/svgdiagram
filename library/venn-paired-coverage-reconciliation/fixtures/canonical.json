@@ -1,0 +1,28 @@
+{
+  "title": "Adding cross-channel reach leaves fewer customers uncovered",
+  "subtext": "Illustrative pilot · the same 100 accounts in both coverage snapshots",
+  "sets": [
+    {
+      "label": "Email support"
+    },
+    {
+      "label": "Portal support"
+    }
+  ],
+  "periods": [
+    {
+      "label": "Before pilot",
+      "firstOnly": 32,
+      "both": 18,
+      "secondOnly": 25,
+      "neither": 25
+    },
+    {
+      "label": "After pilot",
+      "firstOnly": 24,
+      "both": 36,
+      "secondOnly": 22,
+      "neither": 18
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Studio leadership and production",
+  "nodes": [
+    {
+      "id": "director",
+      "name": "Priya Nair",
+      "role": "Studio director"
+    },
+    {
+      "id": "production",
+      "parent": "director",
+      "name": "Maya Chen",
+      "role": "Head of production"
+    },
+    {
+      "id": "editor",
+      "parent": "production",
+      "name": "Tom Becker",
+      "role": "Editor"
+    },
+    {
+      "id": "sound",
+      "parent": "production",
+      "name": "Kenji Sato",
+      "role": "Sound designer"
+    },
+    {
+      "id": "camera",
+      "parent": "production",
+      "role": "Camera operator",
+      "name": "Willem Wouters"
+    },
+    {
+      "id": "finance",
+      "parent": "director",
+      "role": "Finance lead",
+      "icon": "tabler:coin"
+    },
+    {
+      "id": "legal",
+      "parent": "director",
+      "name": "Sofia Alvarez",
+      "role": "Legal counsel"
+    },
+    {
+      "id": "sales",
+      "parent": "director",
+      "role": "Sales lead",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "id": "people",
+      "parent": "director",
+      "name": "Amir Khan",
+      "role": "People lead"
+    },
+    {
+      "id": "operations",
+      "parent": "director",
+      "role": "Operations lead",
+      "icon": "tabler:briefcase"
+    }
+  ]
+}

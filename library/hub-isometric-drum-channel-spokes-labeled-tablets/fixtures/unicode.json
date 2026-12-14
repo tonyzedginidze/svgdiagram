@@ -1,0 +1,40 @@
+{
+  "title": "Łódź 1",
+  "hub": {
+    "title": "İzmir 2",
+    "description": "Málaga 3",
+    "icon": "tabler:database"
+  },
+  "satellites": [
+    {
+      "title": "São Paulo 4",
+      "description": "Bogotá 5",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "title": "Zürich 6",
+      "description": "Łódź 7",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "title": "İzmir 8",
+      "description": "Málaga 9",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "São Paulo 10",
+      "description": "Bogotá 11",
+      "icon": "tabler:layout-dashboard"
+    },
+    {
+      "title": "Zürich 12",
+      "description": "Łódź 13",
+      "icon": "tabler:coin"
+    },
+    {
+      "title": "İzmir 14",
+      "description": "Málaga 15",
+      "icon": "tabler:chart-dots"
+    }
+  ]
+}

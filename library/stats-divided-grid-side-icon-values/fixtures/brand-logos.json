@@ -1,0 +1,25 @@
+{
+  "title": "Where our community lives",
+  "stats": [
+    {
+      "icon": "thesvg-color:github-light",
+      "value": "18.2K",
+      "label": "GitHub stars"
+    },
+    {
+      "icon": "thesvg-color:slack",
+      "value": "6,400",
+      "label": "Slack members"
+    },
+    {
+      "icon": "thesvg-color:youtube",
+      "value": "41K",
+      "label": "YouTube subscribers"
+    },
+    {
+      "icon": "thesvg-color:linkedin",
+      "value": "12.9K",
+      "label": "LinkedIn followers"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Enterprise accounts by strategic fit and revenue potential for the 2027 planning",
+  "subtext": "Every named account in the EMEA and North America regions, grouped by the sales teams during the annual planning cycles.",
+  "xAxis": {
+    "label": "Revenue potential in ARR",
+    "low": "Under half a million",
+    "high": "Two million and more"
+  },
+  "yAxis": {
+    "label": "Strategic fit with plans",
+    "low": "Weak fit, no roadmap",
+    "high": "Strong fit, core ICP"
+  },
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "Nurture for the long-term future",
+      "description": "Accounts that match our ideal customer profile closely but are not yet ready to sign a big contract.",
+      "icon": "tabler:plant",
+      "points": [
+        "Assign a customer success manager for the next two terms",
+        "Share quarterly product roadmap briefings with sponsors.",
+        "Invite their architects to our customer advisory boards.",
+        "Revisit the expansion plans at the next annual planning."
+      ]
+    },
+    {
+      "position": "top-right",
+      "title": "Pursue now with the senior teams",
+      "description": "Accounts with a strong fit and a big budget; win them this year with executive attention and pilots.",
+      "icon": "tabler:target-arrow",
+      "points": [
+        "Staff each account with an executive sponsor this month.",
+        "Offer a paid pilot with clear success criteria up front.",
+        "Bring our solution engineers into each discovery meeting",
+        "Review the pipeline each week with the regional sales VP"
+      ]
+    },
+    {
+      "position": "bottom-left",
+      "title": "Deprioritize and serve self-help",
+      "description": "Small accounts outside our core market; move them to self-serve plans and automated onboarding flow.",
+      "icon": "tabler:arrow-down-circle",
+      "points": [
+        "Move them to self-serve plans at their next renewal date",
+        "Route all their support requests through the help center",
+        "Remove them from all outbound campaigns and field events",
+        "Check their usage twice a year for signals of an upgrade"
+      ]
+    },
+    {
+      "position": "bottom-right",
+      "title": "Qualify carefully before we bid.",
+      "description": "Large budgets but a weak fit; we bid only when a deal does not pull our roadmap away from its focus.",
+      "icon": "tabler:scale",
+      "points": [
+        "Ask the product team to review every custom requirement.",
+        "Price custom work separately from the core subscription.",
+        "Set a firm walk-away point before the first negotiation.",
+        "Limit the proposal work to two senior solution engineers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Only the core remains after the last stock comes off an illustrative paper roll.",
+  "subtext": "The end views show the same core before and after unwinding the stock, using the specified radii and material thickness.",
+  "unit": "micrometre",
+  "coreRadius": 2000,
+  "thickness": 100,
+  "before": 5000,
+  "after": 2000
+}

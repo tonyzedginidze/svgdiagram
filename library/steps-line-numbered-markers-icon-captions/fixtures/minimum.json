@@ -1,0 +1,16 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "icon": "tabler:help"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:tool"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:check"
+    }
+  ]
+}

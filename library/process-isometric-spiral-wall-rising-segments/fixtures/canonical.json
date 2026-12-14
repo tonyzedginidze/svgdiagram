@@ -1,0 +1,13 @@
+{
+  "title": "Data platform maturity, 2025 to 2027",
+  "subtext": "Thirty-two months from hand-built reports to embedded intelligence",
+  "valueLabel": "Maturity score",
+  "durationUnit": "months",
+  "stages": [
+    { "title": "Ad hoc reporting", "description": "Spreadsheets pulled by hand from five source systems", "duration": 3, "value": 1.2 },
+    { "title": "Central warehouse", "description": "Nightly loads into one warehouse with shared definitions", "duration": 5, "value": 2.1 },
+    { "title": "Self-serve dashboards", "description": "Every team builds its own views on certified datasets", "duration": 6, "value": 2.9 },
+    { "title": "Governed data products", "description": "Owned datasets with contracts, quality checks and SLAs", "duration": 8, "value": 3.8 },
+    { "title": "Embedded intelligence", "description": "Forecasts and alerts built into everyday product workflows", "duration": 10, "value": 4.6 }
+  ]
+}

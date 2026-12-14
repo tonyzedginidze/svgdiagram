@@ -1,0 +1,22 @@
+{
+  "title": "Illustrative service enquiry categories",
+  "unit": "enquiries",
+  "bars": [
+    {
+      "label": "Access",
+      "count": 45
+    },
+    {
+      "label": "Documents",
+      "count": 25
+    },
+    {
+      "label": "Payments",
+      "count": 20
+    },
+    {
+      "label": "Other",
+      "count": 10
+    }
+  ]
+}

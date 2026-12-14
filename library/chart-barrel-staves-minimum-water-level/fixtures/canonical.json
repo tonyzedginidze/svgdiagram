@@ -1,0 +1,14 @@
+{
+  "title": "Launch readiness is capped by localization",
+  "subtext": "Workstream readiness for the Q3 release, scored 0 to 10",
+  "valueLabel": "Readiness score",
+  "scoreMax": 10,
+  "staves": [
+    { "label": "Engineering", "description": "Feature complete; two minor bugs open on billing", "value": 8 },
+    { "label": "Quality assurance", "description": "Regression suite passing on all supported browsers", "value": 7 },
+    { "label": "Localization", "description": "Only 4 of 11 languages translated and reviewed", "value": 3 },
+    { "label": "Marketing", "description": "Launch page, demo video and press brief are ready", "value": 9 },
+    { "label": "Support", "description": "Help articles drafted; agent training next week", "value": 6 },
+    { "label": "Legal", "description": "Terms updated; data processing addendum signed", "value": 8 }
+  ]
+}

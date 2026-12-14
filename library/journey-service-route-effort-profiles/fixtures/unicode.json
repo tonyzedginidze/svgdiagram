@@ -1,0 +1,51 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les rôles et mesures sont donnés à titre d’exemple.",
+  "timeUnit": "durée h",
+  "routes": [
+    {
+      "name": "Accueil de Zürich"
+    },
+    {
+      "name": "Guichet de Łódź"
+    }
+  ],
+  "sections": [
+    {
+      "group": "Accueil de Zürich",
+      "label": "Réserver une visite",
+      "kind": "active",
+      "duration": 1
+    },
+    {
+      "group": "Accueil de Zürich",
+      "label": "Attendre le créneau",
+      "kind": "waiting",
+      "duration": 6
+    },
+    {
+      "group": "Accueil de Zürich",
+      "label": "Confirmer à Zürich",
+      "kind": "active",
+      "duration": 0.1
+    },
+    {
+      "group": "Guichet de Łódź",
+      "label": "Remplir le formulaire",
+      "kind": "active",
+      "duration": 0.5
+    },
+    {
+      "group": "Guichet de Łódź",
+      "label": "Vérification à Łódź",
+      "kind": "waiting",
+      "duration": 1.4
+    },
+    {
+      "group": "Guichet de Łódź",
+      "label": "Échanger un document",
+      "kind": "active",
+      "duration": 0.2
+    }
+  ]
+}

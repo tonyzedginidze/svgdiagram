@@ -1,0 +1,11 @@
+{
+  "title": "Inside our cloud platform",
+  "subtext": "Five managed services every customer workspace runs on",
+  "parts": [
+    { "title": "Identity", "description": "Single sign-on, roles and audit trails for every user and service account", "icon": "tabler:lock" },
+    { "title": "Compute", "description": "Containers scale with load across three regions with no servers to manage", "icon": "tabler:server" },
+    { "title": "Data storage", "description": "Postgres and object storage with nightly backups and point-in-time recovery", "icon": "tabler:database" },
+    { "title": "Analytics", "description": "Usage and cost dashboards refreshed hourly for each team", "icon": "tabler:chart-bar" },
+    { "title": "Support", "description": "A named engineer answers incidents within one hour, around the clock", "icon": "tabler:headset" }
+  ]
+}

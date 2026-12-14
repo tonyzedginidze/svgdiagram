@@ -1,0 +1,35 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "hazard": {
+    "title": "Hazard in this venue",
+    "label": "A large crowd gathering around the main entrance"
+  },
+  "topEvent": {
+    "title": "Loss of safe control",
+    "label": "Venue occupancy exceeds the agreed safe capacity"
+  },
+  "groups": [
+    {
+      "id": "causes",
+      "name": "Possible threat causes"
+    },
+    {
+      "id": "prevention",
+      "name": "Proposed safety checks"
+    },
+    {
+      "id": "recovery",
+      "name": "Proposed recovery plan"
+    },
+    {
+      "id": "consequences",
+      "name": "Potential consequences"
+    }
+  ],
+  "status": "Not supplied or assessed",
+  "relation": "Proposed controls do not guarantee prevention or a safe recovery",
+  "causes": [],
+  "consequences": [],
+  "barriers": []
+}

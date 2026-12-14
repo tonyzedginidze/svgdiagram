@@ -1,0 +1,32 @@
+{
+  "title": "Interoperability onboarding for every implementation partner",
+  "subtext": "Illustrative partner enablement plan",
+  "subjectLabel": "Integrationsplattform",
+  "branchLabel": "Partnerkategorie · Kanal",
+  "detailLabel": "Zugeschnittene Schwerpunkte",
+  "subject": {
+    "title": "Datenschutzgrundverordnungskonformität",
+    "description": "One compliance-by-design baseline shared across implementation partners",
+    "icon": "tabler:shield-check"
+  },
+  "branches": [
+    {
+      "name": "Systemintegrationsdienstleister",
+      "title": "Interoperabilitätsanforderungen in solution-architecture reviews",
+      "description": "Map https://docs.example.com/api/authorization-requirements",
+      "label": "Architekturwerkstatt"
+    },
+    {
+      "name": "Softwareentwicklungsagenturen",
+      "title": "Verschlüsselungsrichtlinien in continuous-integration pipelines",
+      "description": "Reuse /templates/secure-defaults/encryption-at-rest.yaml",
+      "label": "Entwicklerdokumentation"
+    },
+    {
+      "name": "Beratungsgesellschaften",
+      "title": "Auftragsverarbeitungsverträge for client change-programmes",
+      "description": "Brief client-side data-protection officers and procurement-leads",
+      "label": "Beratungsleitfaden"
+    }
+  ]
+}

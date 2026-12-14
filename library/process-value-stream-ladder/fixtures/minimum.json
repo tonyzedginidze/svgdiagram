@@ -1,0 +1,23 @@
+{
+  "stages": [
+    {
+      "label": "A",
+      "wait": 8,
+      "queue": 0,
+      "duration": 1
+    },
+    {
+      "label": "B",
+      "wait": 8,
+      "queue": 0,
+      "duration": 1
+    },
+    {
+      "label": "C",
+      "wait": 8,
+      "queue": 0,
+      "duration": 1
+    }
+  ],
+  "suffix": "A"
+}

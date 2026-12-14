@@ -1,0 +1,31 @@
+{
+  "title": "At one fixed exchange rate the modeled settlement approaches have the same cost.",
+  "subtext": "Illustrative partial hedge with a fixed rate for the hedged amount and the stated spot rate for the rest of the payment.",
+  "foreignUnit": "JP yen ¥",
+  "settlementUnit": "US cents",
+  "foreignAmount": 10000000,
+  "hedgedAmount": 9500000,
+  "forwardRate": 0.7,
+  "scenarios": [
+    {
+      "name": "Lower spot scenario",
+      "spotRate": 0.62
+    },
+    {
+      "name": "Fixed rate scenario",
+      "spotRate": 0.7
+    },
+    {
+      "name": "Upper spot scenario",
+      "spotRate": 0.78
+    },
+    {
+      "name": "Higher market quote",
+      "spotRate": 0.89
+    },
+    {
+      "name": "Higher spot outcome",
+      "spotRate": 1
+    }
+  ]
+}

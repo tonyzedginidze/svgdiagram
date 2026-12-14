@@ -1,0 +1,48 @@
+{
+  "title": "Review customer service across all teams during rollout, using the supplied plan",
+  "subtext": "Illustrative planning example: preserve each supplied role, relationship and amount without implying a completed outcome",
+  "strengths": {
+    "label": "Strengths in service",
+    "points": [
+      "Skilled service teams for the core service",
+      "Reliable support teams in regional markets",
+      "Clear account ownership across all regions",
+      "Clear service processes across local teams",
+      "Clear review standards across key accounts",
+      "Clear support coverage in regional markets"
+    ]
+  },
+  "weaknesses": {
+    "label": "Weaknesses to review",
+    "points": [
+      "Fragmented documentation across the market",
+      "Manual review processes across all regions",
+      "Manual review processes in the core market",
+      "Manual review processes across local teams",
+      "Slow support handoffs for the core service",
+      "Fragmented documentation in local services"
+    ]
+  },
+  "opportunities": {
+    "label": "Growth opportunities",
+    "points": [
+      "Growing regional demand across all regions",
+      "Growing regional demand in the core market",
+      "Emerging customer needs across all regions",
+      "Emerging customer needs in the core market",
+      "Growing market interest across all regions",
+      "Growing market interest in the core market"
+    ]
+  },
+  "threats": {
+    "label": "Threats to the offer",
+    "points": [
+      "Increasing competition in regional markets",
+      "Increasing competition across key accounts",
+      "Supplier concentration in regional markets",
+      "Supplier concentration across key accounts",
+      "New market competitors in the local market",
+      "Shifting customer needs in the core market"
+    ]
+  }
+}

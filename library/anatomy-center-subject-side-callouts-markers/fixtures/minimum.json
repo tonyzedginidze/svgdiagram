@@ -1,0 +1,17 @@
+{
+  "subject": {
+    "title": "A",
+    "icon": "tabler:cpu"
+  },
+  "callouts": [
+    {
+      "title": "B"
+    },
+    {
+      "title": "C"
+    },
+    {
+      "title": "D"
+    }
+  ]
+}

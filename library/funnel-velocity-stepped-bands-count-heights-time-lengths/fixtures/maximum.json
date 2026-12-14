@@ -1,0 +1,41 @@
+{
+  "title": "How regional teams plan customer service across a growing international business",
+  "subtext": "Illustrative planning data shows how teams coordinate delivery, review performance, and share services across the region",
+  "stages": [
+    {
+      "title": "Global sales development",
+      "count": 100,
+      "duration": 1
+    },
+    {
+      "title": "Global research planning",
+      "count": 85,
+      "duration": 2
+    },
+    {
+      "title": "Global research services",
+      "count": 70,
+      "duration": 3
+    },
+    {
+      "title": "Global research programs",
+      "count": 55,
+      "duration": 4
+    },
+    {
+      "title": "Global research networks",
+      "count": 40,
+      "duration": 5
+    },
+    {
+      "title": "Regional market research",
+      "count": 25,
+      "duration": 6
+    }
+  ],
+  "unit": "working days",
+  "countLabel": "Candidates entering each selection stage",
+  "durationLabel": "Average working days in each hiring step",
+  "rateLabel": "The share kept from the preceding stages",
+  "totalLabel": "Total elapsed time across all the stages"
+}

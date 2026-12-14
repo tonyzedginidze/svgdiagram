@@ -1,0 +1,8 @@
+{
+  "categories": ["A", "B", "C"],
+  "levelNames": ["L", "M", "H"],
+  "series": [
+    { "name": "X", "values": ["L", "M", "H"] },
+    { "name": "Y", "values": ["H", "M", "L"] }
+  ]
+}

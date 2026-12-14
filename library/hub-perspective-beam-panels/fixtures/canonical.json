@@ -1,0 +1,50 @@
+{
+  "title": "Platform governance framework",
+  "subtext": "Eight operational capabilities radiating from a unified engineering control plane",
+  "hub": {
+    "label": "Core Platform",
+    "icon": "tabler:cpu"
+  },
+  "branches": [
+    {
+      "label": "Identity & Access",
+      "description": "Centralized SSO, least-privilege roles, and short-lived service credentials.",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "label": "CI/CD Pipelines",
+      "description": "Standardized build templates, policy checks, and automated canary rollouts.",
+      "icon": "tabler:git-branch"
+    },
+    {
+      "label": "Observability",
+      "description": "Unified logs, distributed traces, and SLO alerting across every service.",
+      "icon": "tabler:activity"
+    },
+    {
+      "label": "Cost Governance",
+      "description": "Automated spend attribution, idle cleanup, and team budget guardrails.",
+      "icon": "tabler:coin"
+    },
+    {
+      "label": "API Gateway",
+      "description": "Consistent routing, schema validation, and tenant rate limiting at the edge.",
+      "icon": "tabler:world"
+    },
+    {
+      "label": "Data Mesh",
+      "description": "Discoverable domain datasets with lineage tracking and quality contracts.",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Incident Response",
+      "description": "On-call escalation paths, live status pages, and blameless postmortems.",
+      "icon": "tabler:bell-ringing"
+    },
+    {
+      "label": "Developer Portal",
+      "description": "Self-serve service catalogs, golden paths, and searchable runbooks.",
+      "icon": "tabler:code"
+    }
+  ]
+}

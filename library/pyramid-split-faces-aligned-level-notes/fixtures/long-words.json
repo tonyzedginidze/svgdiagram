@@ -1,0 +1,38 @@
+{
+  "title": "Donaudampfschifffahrtsgesellschaft",
+  "left": {
+    "name": "Interoperability"
+  },
+  "right": {
+    "name": "Infrastructure"
+  },
+  "levels": [
+    {
+      "label": "Implementation",
+      "left": {
+        "description": "Infrastructure"
+      },
+      "right": {
+        "description": "Implementation"
+      }
+    },
+    {
+      "label": "Reorganization",
+      "left": {
+        "description": "Commercialization"
+      },
+      "right": {
+        "description": "Cross-functional-review"
+      }
+    },
+    {
+      "label": "Interoperability 9",
+      "left": {
+        "description": "Responsibilities"
+      },
+      "right": {
+        "description": "Donaudampfschifffahrtsgesellschaft"
+      }
+    }
+  ]
+}

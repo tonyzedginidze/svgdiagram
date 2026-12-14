@@ -1,0 +1,30 @@
+{
+  "title": "The six product discovery & release steps from customer problem to measured use.",
+  "subtext": "The team identifies a problem, tests a solution, releases it to a controlled cohort and reviews adoption after rollouts.",
+  "steps": [
+    {
+      "title": "Isolate a customer problem",
+      "description": "Compare account interviews with support tickets and isolate a problem that repeats on time"
+    },
+    {
+      "title": "Scope the first experiment",
+      "description": "Pick the smallest change that could solve the problem and agree how to measure it each day"
+    },
+    {
+      "title": "Test interactive prototype",
+      "description": "Let customers try the new task without coaching and record the points where they get stuck"
+    },
+    {
+      "title": "Build a controlled release",
+      "description": "Ship feature to a small account cohort and watch which parts of the workflow break on time"
+    },
+    {
+      "title": "Expand product access plan",
+      "description": "Open the feature to all eligible accounts and update the help center for customer support."
+    },
+    {
+      "title": "Review uptake and outcomes",
+      "description": "Compare outcome measure with the launch baseline and follow up on remaining issues on time"
+    }
+  ]
+}

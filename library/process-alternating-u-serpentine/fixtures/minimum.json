@@ -1,0 +1,24 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:checklist"
+    },
+    {
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:settings"
+    }
+  ]
+}

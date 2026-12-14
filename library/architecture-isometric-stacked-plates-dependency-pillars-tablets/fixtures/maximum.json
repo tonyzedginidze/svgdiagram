@@ -1,0 +1,198 @@
+{
+  "title": "An illustrative view of how customer services connect across the operating model",
+  "subtext": "Illustrative example: supplied relationships and categories stay visible without implying future results or commitments.",
+  "layers": [
+    {
+      "label": "Customer readiness"
+    },
+    {
+      "label": "Regional readiness"
+    },
+    {
+      "label": "Digital operations"
+    },
+    {
+      "label": "Digital enablement"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "Strategic communications",
+      "label": "Customer readiness",
+      "description": "Digital communications",
+      "icon": "tabler:building-community",
+      "layer": "Customer readiness"
+    },
+    {
+      "id": "Strategic transformation",
+      "label": "Regional readiness",
+      "description": "Digital transformation",
+      "icon": "tabler:building-community",
+      "layer": "Customer readiness"
+    },
+    {
+      "id": "Operational coordination",
+      "label": "Digital operations",
+      "description": "Service communications",
+      "icon": "tabler:building-community",
+      "layer": "Customer readiness"
+    },
+    {
+      "id": "Operational distribution",
+      "label": "Digital enablement",
+      "description": "Service transformation",
+      "icon": "tabler:building-community",
+      "layer": "Customer readiness"
+    },
+    {
+      "id": "Customer customer skills",
+      "label": "Digital assessment",
+      "description": "Partner communications",
+      "icon": "tabler:building-community",
+      "layer": "Regional readiness"
+    },
+    {
+      "id": "Customer customer growth",
+      "label": "Digital management",
+      "description": "Partner transformation",
+      "icon": "tabler:building-community",
+      "layer": "Regional readiness"
+    },
+    {
+      "id": "Customer customer review",
+      "label": "Digital governance",
+      "description": "Account communications",
+      "icon": "tabler:building-community",
+      "layer": "Regional readiness"
+    },
+    {
+      "id": "Customer customer design",
+      "label": "Digital experience",
+      "description": "Account transformation",
+      "icon": "tabler:building-community",
+      "layer": "Regional readiness"
+    },
+    {
+      "id": "Customer service success",
+      "label": "Enterprise success",
+      "description": "Product communications",
+      "icon": "tabler:building-community",
+      "layer": "Digital operations"
+    },
+    {
+      "id": "Customer service control",
+      "label": "Enterprise control",
+      "description": "Product transformation",
+      "icon": "tabler:building-community",
+      "layer": "Digital operations"
+    },
+    {
+      "id": "Customer service support",
+      "label": "Enterprise support",
+      "description": "Strategic coordination",
+      "icon": "tabler:building-community",
+      "layer": "Digital operations"
+    },
+    {
+      "id": "Customer business skills",
+      "label": "Service operations",
+      "description": "Strategic distribution",
+      "icon": "tabler:building-community",
+      "layer": "Digital operations"
+    },
+    {
+      "id": "Customer business growth",
+      "label": "Service enablement",
+      "description": "Operational operations",
+      "icon": "tabler:building-community",
+      "layer": "Digital enablement"
+    },
+    {
+      "id": "Customer business review",
+      "label": "Service assessment",
+      "description": "Operational enablement",
+      "icon": "tabler:building-community",
+      "layer": "Digital enablement"
+    },
+    {
+      "id": "Customer business design",
+      "label": "Service management",
+      "description": "Operational assessment",
+      "icon": "tabler:building-community",
+      "layer": "Digital enablement"
+    },
+    {
+      "id": "Customer partner success",
+      "label": "Service governance",
+      "description": "Operational management",
+      "icon": "tabler:building-community",
+      "layer": "Digital enablement"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Strategic communications",
+      "to": "Customer customer skills"
+    },
+    {
+      "from": "Strategic transformation",
+      "to": "Customer customer growth"
+    },
+    {
+      "from": "Operational coordination",
+      "to": "Customer customer review"
+    },
+    {
+      "from": "Operational distribution",
+      "to": "Customer customer design"
+    },
+    {
+      "from": "Customer customer skills",
+      "to": "Customer service success"
+    },
+    {
+      "from": "Customer customer growth",
+      "to": "Customer service control"
+    },
+    {
+      "from": "Customer customer review",
+      "to": "Customer service support"
+    },
+    {
+      "from": "Customer customer design",
+      "to": "Customer business skills"
+    },
+    {
+      "from": "Customer service success",
+      "to": "Customer business growth"
+    },
+    {
+      "from": "Customer service control",
+      "to": "Customer business review"
+    },
+    {
+      "from": "Customer service support",
+      "to": "Customer business design"
+    },
+    {
+      "from": "Customer business skills",
+      "to": "Customer partner success"
+    },
+    {
+      "from": "Strategic communications",
+      "to": "Customer customer growth"
+    },
+    {
+      "from": "Strategic transformation",
+      "to": "Customer customer review"
+    },
+    {
+      "from": "Customer customer growth",
+      "to": "Customer service success"
+    },
+    {
+      "from": "Customer service success",
+      "to": "Customer business review"
+    }
+  ]
+}

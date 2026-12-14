@@ -1,0 +1,17 @@
+{
+  "id": "stats-trend-cards-sparkline-current-value",
+  "title": "Stats · trend card grid · zero-based sparklines · derived headline and change pills",
+  "description": "Three to eight equal cards in a measured grid share one sequence of four to twelve periods. Each card shows an optional icon and its label, the final period's value as the headline, a change pill against the previous period with that period named, and a filled sparkline on its own scale from zero to its peak, both labeled at its right end, with the first and last period labels beneath it.",
+  "usageNote": "Use for a dashboard of several metrics that each have a short history over the same periods: monthly e-commerce or SaaS KPIs, weekly support or operations metrics, quarterly business reviews. Change color appears only when a favorable direction is supplied. Each sparkline has its own scale, so cards show trends rather than comparing magnitudes. Not for single headline numbers without history, for comparing series on one shared axis, or for negative values.",
+  "categories": [
+    "stats",
+    "chart"
+  ],
+  "sourceFile": "stats-trend-cards-sparkline-current-value.jsx",
+  "publication": {
+    "runId": "20261014T130147260Z-064ce0e9f258",
+    "reviewId": "20261014T135356068Z-2b1765a584ec",
+    "draftSha256": "eedca0358fb22d3092d75f623d269c738953b661f8bd94ebd245e09470d287da",
+    "fontId": "inter"
+  }
+}

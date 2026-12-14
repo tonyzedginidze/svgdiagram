@@ -1,0 +1,38 @@
+{
+  "title": "Umverteilung in der Zustellorganisation",
+  "subtext": "Fiktiver Vertriebsplan für benachbarte Gebiete",
+  "beforeLabel": "Bestandsorganisation",
+  "afterLabel": "Gebietsneuzuordnung",
+  "groups": [
+    {
+      "id": "east",
+      "label": "Nordostzustellung"
+    },
+    {
+      "id": "internal",
+      "label": "Binnenlandvertrieb"
+    }
+  ],
+  "regions": [
+    {
+      "stateCode": "VT",
+      "before": "east",
+      "after": "east"
+    },
+    {
+      "stateCode": "NH",
+      "before": "east",
+      "after": "internal"
+    },
+    {
+      "stateCode": "MA",
+      "before": "east",
+      "after": "internal"
+    },
+    {
+      "stateCode": "PA",
+      "before": "internal",
+      "after": "internal"
+    }
+  ]
+}

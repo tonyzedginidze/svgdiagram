@@ -1,0 +1,47 @@
+{
+  "title": "Illustrative planning scenario showing a complete supported set of relationships",
+  "subtext": "Fictional planning data exercises every supported field and count to verify labels, geometry and relationships at limits",
+  "name": "Customer coordination strategy",
+  "branches": [
+    {
+      "label": "Customer development",
+      "description": "Customer planning for regional teams"
+    },
+    {
+      "label": "Product coordination",
+      "description": "Customer planning across all regions"
+    },
+    {
+      "label": "Partner coordination",
+      "description": "Customer research for regional teams"
+    },
+    {
+      "label": "Regional development",
+      "description": "Customer research across all regions"
+    },
+    {
+      "label": "Service coordination",
+      "description": "Customer services for regional teams"
+    },
+    {
+      "label": "Platform development",
+      "description": "Customer services across all regions"
+    },
+    {
+      "label": "Research development",
+      "description": "Customer delivery for regional teams"
+    }
+  ],
+  "externals": [
+    {
+      "label": "Delivery development"
+    },
+    {
+      "label": "Security development"
+    },
+    {
+      "label": "Workflow development"
+    }
+  ],
+  "missingLabel": "Customer support standards"
+}

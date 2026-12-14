@@ -1,0 +1,48 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "lanes": [
+    {
+      "id": "Local support operations",
+      "name": "Local support team"
+    },
+    {
+      "id": "Local support management",
+      "name": "Local coordination"
+    },
+    {
+      "id": "Local operations support",
+      "name": "Local partnerships"
+    },
+    {
+      "id": "partner-team-reference-a",
+      "name": "Community services"
+    }
+  ],
+  "steps": [
+    {
+      "lane": "Local support operations",
+      "title": "Local support partnerships"
+    },
+    {
+      "lane": "Local support management",
+      "title": "Local support coordination"
+    },
+    {
+      "lane": "Local operations support",
+      "title": "Local operations programme"
+    },
+    {
+      "lane": "Local support operations",
+      "title": "Local services development"
+    },
+    {
+      "lane": "partner-team-reference-a",
+      "title": "Coordinate public services"
+    },
+    {
+      "lane": "Local support operations",
+      "title": "Review delivery operations"
+    }
+  ]
+}

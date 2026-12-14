@@ -1,0 +1,17 @@
+{
+  "id": "chart-isometric-proportional-area-discs-exact-values",
+  "title": "Proportional area chart · isometric low discs in one front-aligned row · top areas to scale · exact values above · names on the plinth",
+  "description": "Three to seven projected low discs of one uniform height stand side by side in one row on a shared plinth, their front edges on one line; each disc's top area is exactly proportional to its amount, the exact value sits upright above its top, its name on the plinth's front face below, and a note under the plinth names the measure and states that areas are to scale and height carries no data.",
+  "usageNote": "Use for one positive measure across independent peers whose amounts span a wide range, where columns would flatten the small ones: market size by segment, revenue by country, users by platform, spend by department, deal value by account. Not for nested subsets of one total, shares that must add up to a whole, zero or negative amounts, time series, more than seven items or reading precise differences between close values.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-isometric-proportional-area-discs-exact-values.jsx",
+  "publication": {
+    "runId": "20261016T201752976Z-1c4368030b69",
+    "reviewId": "20261016T215951288Z-93435ddf6f48",
+    "draftSha256": "631d22a307d8899573ca2d6d5f6fefbbc3aaac052240a0464ba05cc05ab816a1",
+    "fontId": "inter"
+  }
+}

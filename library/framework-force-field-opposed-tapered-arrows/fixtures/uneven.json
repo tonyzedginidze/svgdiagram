@@ -1,0 +1,38 @@
+{
+  "title": "Illustrative forces for a proposed change",
+  "center": "New schedule",
+  "drivingLabel": "For",
+  "restrainingLabel": "Against",
+  "driving": [
+    {
+      "label": "Retention",
+      "strength": 4
+    },
+    {
+      "label": "Recruitment",
+      "strength": 3
+    },
+    {
+      "label": "Travel",
+      "strength": 2
+    },
+    {
+      "label": "Flexibility",
+      "strength": 5
+    },
+    {
+      "label": "Focus",
+      "strength": 1
+    }
+  ],
+  "restraining": [
+    {
+      "label": "Coverage",
+      "strength": 5
+    },
+    {
+      "label": "Coordination",
+      "strength": 3
+    }
+  ]
+}

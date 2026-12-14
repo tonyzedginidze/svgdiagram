@@ -1,0 +1,181 @@
+{
+  "title": "An illustrative project network shows early starts and float across twelve tasks",
+  "subtext": "Every dependency constrains the start of its successor. The longest timed chain determines the earliest possible finish.",
+  "unit": "support hours",
+  "nodes": [
+    {
+      "id": "release-key-01",
+      "label": "Confirm regional access.",
+      "duration": 100000
+    },
+    {
+      "id": "release-key-02",
+      "label": "Approve workshop layouts",
+      "duration": 89000
+    },
+    {
+      "id": "release-key-03",
+      "label": "Publish operating brief.",
+      "duration": 87000
+    },
+    {
+      "id": "release-key-04",
+      "label": "Prepare deployment guide",
+      "duration": 2000.15
+    },
+    {
+      "id": "release-key-05",
+      "label": "Arrange parts deliveries",
+      "duration": 7000.1
+    },
+    {
+      "id": "release-key-06",
+      "label": "Schedule repairs safely.",
+      "duration": 1500
+    },
+    {
+      "id": "release-key-07",
+      "label": "Install workspace points",
+      "duration": 35
+    },
+    {
+      "id": "release-key-08",
+      "label": "Train response operators",
+      "duration": 79
+    },
+    {
+      "id": "release-key-09",
+      "label": "Review readiness checks.",
+      "duration": 102.5
+    },
+    {
+      "id": "release-key-10",
+      "label": "Audit release inventory.",
+      "duration": 1750
+    },
+    {
+      "id": "release-key-11",
+      "label": "Record service handover.",
+      "duration": 720
+    },
+    {
+      "id": "release-key-12",
+      "label": "Release workshop service",
+      "duration": 90.125
+    }
+  ],
+  "edges": [
+    {
+      "from": "release-key-01",
+      "to": "release-key-04"
+    },
+    {
+      "from": "release-key-01",
+      "to": "release-key-05"
+    },
+    {
+      "from": "release-key-01",
+      "to": "release-key-06"
+    },
+    {
+      "from": "release-key-02",
+      "to": "release-key-04"
+    },
+    {
+      "from": "release-key-02",
+      "to": "release-key-05"
+    },
+    {
+      "from": "release-key-02",
+      "to": "release-key-06"
+    },
+    {
+      "from": "release-key-03",
+      "to": "release-key-04"
+    },
+    {
+      "from": "release-key-03",
+      "to": "release-key-05"
+    },
+    {
+      "from": "release-key-03",
+      "to": "release-key-06"
+    },
+    {
+      "from": "release-key-04",
+      "to": "release-key-07"
+    },
+    {
+      "from": "release-key-04",
+      "to": "release-key-08"
+    },
+    {
+      "from": "release-key-04",
+      "to": "release-key-09"
+    },
+    {
+      "from": "release-key-05",
+      "to": "release-key-07"
+    },
+    {
+      "from": "release-key-05",
+      "to": "release-key-08"
+    },
+    {
+      "from": "release-key-05",
+      "to": "release-key-09"
+    },
+    {
+      "from": "release-key-06",
+      "to": "release-key-07"
+    },
+    {
+      "from": "release-key-06",
+      "to": "release-key-08"
+    },
+    {
+      "from": "release-key-06",
+      "to": "release-key-09"
+    },
+    {
+      "from": "release-key-07",
+      "to": "release-key-10"
+    },
+    {
+      "from": "release-key-07",
+      "to": "release-key-11"
+    },
+    {
+      "from": "release-key-07",
+      "to": "release-key-12"
+    },
+    {
+      "from": "release-key-08",
+      "to": "release-key-10"
+    },
+    {
+      "from": "release-key-08",
+      "to": "release-key-11"
+    },
+    {
+      "from": "release-key-08",
+      "to": "release-key-12"
+    },
+    {
+      "from": "release-key-09",
+      "to": "release-key-10"
+    },
+    {
+      "from": "release-key-09",
+      "to": "release-key-11"
+    },
+    {
+      "from": "release-key-09",
+      "to": "release-key-12"
+    },
+    {
+      "from": "release-key-01",
+      "to": "release-key-12"
+    }
+  ]
+}

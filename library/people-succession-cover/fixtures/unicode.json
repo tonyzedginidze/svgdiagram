@@ -1,0 +1,48 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les rôles et mesures sont donnés à titre d’exemple.",
+  "roles": [
+    {
+      "label": "Responsable de Zürich"
+    },
+    {
+      "label": "Direction de Łódź"
+    },
+    {
+      "label": "Équipe de Genève"
+    }
+  ],
+  "candidates": [
+    {
+      "label": "Zoë Łuczak"
+    },
+    {
+      "label": "Émile Müller"
+    },
+    {
+      "label": "Íñigo Sáenz"
+    }
+  ],
+  "assessments": [
+    {
+      "from": "Responsable de Zürich",
+      "to": "Zoë Łuczak",
+      "kind": "now"
+    },
+    {
+      "from": "Responsable de Zürich",
+      "to": "Íñigo Sáenz",
+      "kind": "developing"
+    },
+    {
+      "from": "Direction de Łódź",
+      "to": "Zoë Łuczak",
+      "kind": "now"
+    },
+    {
+      "from": "Direction de Łódź",
+      "to": "Émile Müller",
+      "kind": "now"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "roadmap-isometric-period-grid-raised-duration-bars",
+  "title": "Roadmap · isometric period grid · raised duration bars",
+  "description": "Low solid duration bars cross shared equal-width period columns on a receding schedule floor. Upright row labels retain each task and its exact inclusive period span.",
+  "usageNote": "For a compact release plan, event preparation schedule or office move: two to five tasks across three to seven named periods. Each task owns one row and can overlap other tasks. Columns show supplied period membership, not precise elapsed-day duration. No dependencies, completion or resource capacity are represented.",
+  "categories": [
+    "roadmap",
+    "timeline"
+  ],
+  "sourceFile": "roadmap-isometric-period-grid-raised-duration-bars.jsx",
+  "publication": {
+    "runId": "20261017T231249867Z-17af3cd5bd8f",
+    "reviewId": "20261017T235720903Z-65fd59193d06",
+    "draftSha256": "3fbbb8ebc7c6c96b70fa3df98d5e18e76b501d8810ed8a42e9d5a92410554736",
+    "fontId": "inter"
+  }
+}

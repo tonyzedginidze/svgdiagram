@@ -1,0 +1,17 @@
+{
+  "title": "Responsabilités du lancement à Zürich, Łódź et İzmir",
+  "subtext": "Plan fictif · révisé en août",
+  "itemLabel": "Livrable",
+  "roles": [
+    { "name": "Équipe produit" },
+    { "name": "Ingénierie Łódź" },
+    { "name": "Juridique Zürich" },
+    { "name": "Ventes İzmir" }
+  ],
+  "tasks": [
+    { "title": "Étude de marché et périmètre", "group": "Préparation", "assignments": ["RA", "C", "I", "C"] },
+    { "title": "Conformité RGPD à Zürich", "group": "Préparation", "assignments": ["C", "I", "RA", "-"] },
+    { "title": "Mise en production à Łódź", "group": "Déploiement", "assignments": ["A", "R", "-", "I"] },
+    { "title": "Formation des équipes d’İzmir", "group": "Déploiement", "assignments": ["C", "-", "I", "RA"] }
+  ]
+}

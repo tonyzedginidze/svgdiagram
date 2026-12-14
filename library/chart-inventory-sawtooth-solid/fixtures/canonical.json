@@ -1,0 +1,27 @@
+{
+  "title": "Why did the shelves run empty in weeks 9 and 10?",
+  "subtext": "Illustrative weekly on-hand stock of one SKU, in cases",
+  "unit": "cases",
+  "durationUnit": "wk",
+  "openingStock": 400,
+  "reorderPoint": 220,
+  "safetyStock": 100,
+  "periods": [
+    { "label": "W1", "demand": 70 },
+    { "label": "W2", "demand": 80 },
+    { "label": "W3", "demand": 75 },
+    { "label": "W4", "demand": 90 },
+    { "label": "W5", "demand": 80 },
+    { "label": "W6", "demand": 110 },
+    { "label": "W7", "demand": 120 },
+    { "label": "W8", "demand": 95 },
+    { "label": "W9", "demand": 80 },
+    { "label": "W10", "demand": 70 },
+    { "label": "W11", "demand": 85 },
+    { "label": "W12", "demand": 90 }
+  ],
+  "orders": [
+    { "start": 3, "end": 5, "receiptQuantity": 350 },
+    { "start": 7, "end": 10, "receiptQuantity": 380 }
+  ]
+}

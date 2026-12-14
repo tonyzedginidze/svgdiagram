@@ -1,0 +1,58 @@
+{
+  "title": "Map the work with the team. Review the requirements before choosing a direction.",
+  "subtext": "Review the shared context before choosing a direction. Document the practical requirements using the available evidence.",
+  "stages": [
+    {
+      "id": "review-the-customer-work",
+      "title": "Review the customer work",
+      "description": "Review the shared context before choosing a direction."
+    },
+    {
+      "id": "review-the-service-needs",
+      "title": "Review the service needs",
+      "description": "Review the shared options before choosing a direction."
+    },
+    {
+      "id": "review-the-service-plans",
+      "title": "Review the service plans",
+      "description": "Review the shared requirements before the next review."
+    },
+    {
+      "id": "review-the-proposed-work",
+      "title": "Review the proposed work",
+      "description": "Review the shared requirements with the service owner."
+    },
+    {
+      "id": "review-the-local-context",
+      "title": "Review the local context",
+      "description": "Review the shared requirements to guide the next step."
+    }
+  ],
+  "inputs": [
+    {
+      "stage": "review-the-customer-work",
+      "label": "Review the customer work",
+      "description": "Review the context against the agreed brief."
+    },
+    {
+      "stage": "review-the-service-needs",
+      "label": "Review the service needs",
+      "description": "Review the context with the people affected."
+    },
+    {
+      "stage": "review-the-service-plans",
+      "label": "Review the service plans",
+      "description": "Review the evidence before sharing the plan."
+    },
+    {
+      "stage": "review-the-proposed-work",
+      "label": "Review the proposed work",
+      "description": "Review the evidence within the agreed scope."
+    },
+    {
+      "stage": "review-the-local-context",
+      "label": "Review the local context",
+      "description": "Review the direction before the next review."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Can the rack take another server?",
+  "subtext": "Illustrative infrastructure review · front elevation and planned electrical load",
+  "capacity": 18,
+  "powerBudget": 4800,
+  "devices": [
+    {
+      "label": "Network core",
+      "kind": "switch",
+      "start": 17,
+      "quantity": 2,
+      "watts": 220
+    },
+    {
+      "label": "Compute A",
+      "kind": "server",
+      "start": 13,
+      "quantity": 3,
+      "watts": 850
+    },
+    {
+      "label": "Compute B",
+      "kind": "server",
+      "start": 10,
+      "quantity": 3,
+      "watts": 850
+    },
+    {
+      "label": "Backup array",
+      "kind": "storage",
+      "start": 3,
+      "quantity": 4,
+      "watts": 720
+    },
+    {
+      "label": "Edge router",
+      "kind": "switch",
+      "start": 1,
+      "quantity": 1,
+      "watts": 130
+    }
+  ]
+}

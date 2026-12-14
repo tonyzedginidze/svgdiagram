@@ -1,0 +1,12 @@
+{
+  "bars": [
+    {
+      "label": "A",
+      "count": 1
+    },
+    {
+      "label": "B",
+      "count": 0
+    }
+  ]
+}

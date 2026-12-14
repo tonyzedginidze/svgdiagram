@@ -1,0 +1,17 @@
+{
+  "id": "hub-hot-air-balloon-gores",
+  "title": "Hub · hot air balloon · shaded curved gores holding icon badges · leaders to labels on both sides · woven basket with optional goal",
+  "description": "A hot air balloon whose round envelope is divided into three to six curved vertical gores, lit from the upper left and narrowing to the mouth, over a skirt, ropes, a burner and a woven basket. Each gore holds one item's icon badge, and a leader runs from it past the envelope to the item's title and description, half the items on each side. An optional short goal sits on a plate on the basket.",
+  "usageNote": "Use for three to six peer drivers that together lift one goal or outcome: growth levers, success factors, team strengths, funding sources, campaign pillars. Order runs down the left side, then the right; which gore holds an item implies no rank or size. Not for processes, quantities, hierarchies or comparisons.",
+  "categories": [
+    "hub-and-spoke",
+    "framework"
+  ],
+  "sourceFile": "hub-hot-air-balloon-gores.jsx",
+  "publication": {
+    "runId": "20261128T162306937Z-e709385e0924",
+    "reviewId": "20261128T163423963Z-6616e6e5a7bf",
+    "draftSha256": "8a48c9ed66932b2c71808ea62fb0323dcf8d89bdc99f3cafd4b9608e5652dc44",
+    "fontId": "inter"
+  }
+}

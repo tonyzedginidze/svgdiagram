@@ -1,0 +1,22 @@
+{
+  "title": "From opening to closing cash",
+  "subtext": "Signed changes in $k; closing balance is calculated",
+  "value": 120,
+  "changes": [
+    {
+      "label": "Sales",
+      "value": 80
+    },
+    {
+      "label": "Payroll",
+      "value": -55
+    },
+    {
+      "label": "Other costs",
+      "value": -25
+    }
+  ],
+  "suffix": "$k",
+  "beforeLabel": "Opening",
+  "afterLabel": "Closing"
+}

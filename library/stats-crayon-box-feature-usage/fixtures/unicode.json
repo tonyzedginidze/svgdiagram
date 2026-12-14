@@ -1,0 +1,38 @@
+{
+  "title": "Which parts of the design tool customers actually use · Zürich",
+  "subtext": "Share of active accounts using each feature in the last 30 days, Q3 usage logs · Łódź",
+  "features": [
+    {
+      "label": "Templates · Zürich",
+      "adoptionPercent": 88
+    },
+    {
+      "label": "Comments · Łódź",
+      "adoptionPercent": 71
+    },
+    {
+      "label": "İzmir",
+      "adoptionPercent": 46
+    },
+    {
+      "label": "Brand kit · Québec",
+      "adoptionPercent": 29
+    },
+    {
+      "label": "Auto layout · Malmö",
+      "adoptionPercent": 52
+    },
+    {
+      "label": "Plugins · Liège",
+      "adoptionPercent": 12
+    },
+    {
+      "label": "Prototyping · Nîmes",
+      "adoptionPercent": 34
+    },
+    {
+      "label": "Offline mode · Genève",
+      "adoptionPercent": 0
+    }
+  ]
+}

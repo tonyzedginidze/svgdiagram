@@ -1,0 +1,14 @@
+{
+  "countLabel": "A",
+  "edgeLabel": "B",
+  "groups": [
+    {
+      "name": "C",
+      "count": 2
+    },
+    {
+      "name": "D",
+      "count": 3
+    }
+  ]
+}

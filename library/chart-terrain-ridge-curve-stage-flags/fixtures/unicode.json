@@ -1,0 +1,66 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "xAxis": {
+    "label": "Relève à İzmir"
+  },
+  "yAxis": {
+    "label": "Entrepôt à Malmö"
+  },
+  "stages": [
+    {
+      "title": "Équipe de Zürich",
+      "description": "Équipe de Zürich : vérifié auprès de l’équipe chargée du dossier",
+      "x": 0,
+      "y": 22
+    },
+    {
+      "title": "Dépôt à Łódź",
+      "description": "Dépôt à Łódź : vérifié auprès de l’équipe chargée du dossier",
+      "x": 12,
+      "y": 86
+    },
+    {
+      "title": "Relève à İzmir",
+      "description": "Relève à İzmir : vérifié auprès de l’équipe chargée du dossier",
+      "x": 34,
+      "y": 18
+    },
+    {
+      "title": "Entrepôt à Malmö",
+      "description": "Entrepôt à Malmö : vérifié auprès de l’équipe chargée du dossier",
+      "x": 55,
+      "y": 46
+    },
+    {
+      "title": "Agence à Québec",
+      "description": "Agence à Québec : vérifié auprès de l’équipe chargée du dossier",
+      "x": 78,
+      "y": 74
+    },
+    {
+      "title": "Clôture à Genève",
+      "description": "Clôture à Genève : vérifié auprès de l’équipe chargée du dossier",
+      "x": 100,
+      "y": 80
+    }
+  ],
+  "phases": [
+    {
+      "title": "Équipe de Zürich",
+      "end": 20
+    },
+    {
+      "title": "Dépôt à Łódź",
+      "end": 45
+    },
+    {
+      "title": "Relève à İzmir",
+      "end": 80
+    },
+    {
+      "title": "Entrepôt à Malmö",
+      "end": 100
+    }
+  ]
+}

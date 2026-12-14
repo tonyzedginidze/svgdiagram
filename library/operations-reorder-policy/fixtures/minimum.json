@@ -1,0 +1,7 @@
+{
+  "unit": "u",
+  "demandRate": 0.01,
+  "quantity": 1,
+  "leadTime": 0.01,
+  "safetyStock": 0
+}

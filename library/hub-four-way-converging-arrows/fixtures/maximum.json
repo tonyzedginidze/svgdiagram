@@ -1,0 +1,30 @@
+{
+  "title": "Illustrative supplied enquiry flows among four source and four destination teams",
+  "subtext": "Illustrative proposal for one surgical ward: each row pairs its current condition with a proposed change and its outcome",
+  "hub": {
+    "title": "Retention review queue",
+    "description": "Capture proof of delivery and notify the customer through their account."
+  },
+  "inputs": [
+    {
+      "icon": "tabler:chart-bar",
+      "title": "Retention review queue",
+      "description": "Run account reviews and flag renewal risks before the due date at the next launch review"
+    },
+    {
+      "icon": "tabler:bulb",
+      "title": "Guided workflow pilots",
+      "description": "Ship a focused increment with telemetry wired in so real usage can be observed directly."
+    },
+    {
+      "icon": "tabler:users",
+      "title": "Four teams, one launch",
+      "description": "Publish stable APIs and reusable interface patterns for all teams and delivery partners."
+    },
+    {
+      "icon": "tabler:leaf",
+      "title": "Local coworking spaces",
+      "description": "Help users complete their daily work and reach the right support team when they need it."
+    }
+  ]
+}

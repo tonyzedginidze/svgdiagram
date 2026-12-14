@@ -1,0 +1,72 @@
+{
+  "title": "Where our revenue's centre of gravity sits · as recorded before the next release",
+  "subtext": "Annual revenue by segment, placed by price tier and customer type · with the new baseline in place before launch in July",
+  "xAxis": {
+    "label": "Key price tier operation",
+    "low": "Key budget operation",
+    "high": "Key premium estimate"
+  },
+  "yAxis": {
+    "label": "Key customer type review",
+    "low": "Key consumer release",
+    "high": "Key enterprise group"
+  },
+  "valueLabel": "Key annual revenue group",
+  "prefix": "USD",
+  "suffix": "millions",
+  "weights": [
+    {
+      "label": "Key self-serve starter",
+      "value": 10000,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "label": "Key family plan review",
+      "value": 9000,
+      "x": 0,
+      "y": 50
+    },
+    {
+      "label": "Key pro creators group",
+      "value": 8000,
+      "x": 0,
+      "y": 100
+    },
+    {
+      "label": "Current small business",
+      "value": 7000,
+      "x": 50,
+      "y": 0
+    },
+    {
+      "label": "Local mid-market suite",
+      "value": 6000,
+      "x": 50,
+      "y": 100
+    },
+    {
+      "label": "Key enterprise release",
+      "value": 5000,
+      "x": 100,
+      "y": 0
+    },
+    {
+      "label": "Key public sector East",
+      "value": 4000,
+      "x": 100,
+      "y": 50
+    },
+    {
+      "label": "New self-serve starter",
+      "value": 3000,
+      "x": 100,
+      "y": 100
+    }
+  ],
+  "before": {
+    "label": "Main 2022 centre",
+    "x": 100,
+    "y": 100
+  }
+}

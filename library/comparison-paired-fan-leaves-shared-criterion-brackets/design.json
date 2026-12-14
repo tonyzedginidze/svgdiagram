@@ -1,0 +1,16 @@
+{
+  "id": "comparison-paired-fan-leaves-shared-criterion-brackets",
+  "title": "Comparison · paired fan leaves · shared criterion brackets",
+  "description": "Paired shallow solid leaves with upright captions form one open fan. Each adjacent pair belongs to an outer criterion bracket; two consistent colours identify the alternatives across two to five pairs.",
+  "usageNote": "Compare service formats, travel arrangements or membership offers on two to five qualitative criteria. Adjacent leaves are counterparts, not sequential steps. Equal leaf areas and radii carry no numeric meaning.",
+  "categories": [
+    "comparison"
+  ],
+  "sourceFile": "comparison-paired-fan-leaves-shared-criterion-brackets.jsx",
+  "publication": {
+    "runId": "20261101T095312372Z-1fc2d06d6165",
+    "reviewId": "20261101T095607170Z-ab165adad499",
+    "draftSha256": "332f7b7e9a8070a35366eb2ec2b856292aa6258f55dbcb3cb6a28eec322208f8",
+    "fontId": "inter"
+  }
+}

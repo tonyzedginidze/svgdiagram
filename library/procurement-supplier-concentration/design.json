@@ -1,0 +1,17 @@
+{
+  "id": "procurement-supplier-concentration",
+  "title": "Procurement · supplier dependency by spend category",
+  "description": "Nest supplier spending inside category territories. The footprint of each cell approximates its fraction of total spend, while consolidated supplier shares expose dependence across categories.",
+  "usageNote": "Supply one positive spend amount per category and supplier pair in one currency basis. Reuse the exact supplier name across categories to consolidate it.",
+  "categories": [
+    "chart",
+    "framework"
+  ],
+  "sourceFile": "procurement-supplier-concentration.jsx",
+  "publication": {
+    "runId": "20261127T225604022Z-854d823c331e",
+    "reviewId": "20261127T232006903Z-8f91341b7529",
+    "draftSha256": "9d79de99ba1634f5268ff6302988c29ff744793ff5c8035af10a4517424763b8",
+    "fontId": "inter"
+  }
+}

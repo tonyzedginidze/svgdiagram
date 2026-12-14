@@ -1,0 +1,25 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "unit": "Interessenten",
+  "lostLabel": "Anforderungsanalyse",
+  "markValue": 20,
+  "stages": [
+    {
+      "title": "Haushaltsmittelplanung",
+      "value": 1200
+    },
+    {
+      "title": "Voreinstellungsauswahl",
+      "value": 720
+    },
+    {
+      "title": "Einführungsbegleitung",
+      "value": 380
+    },
+    {
+      "title": "Kundennachweisführung",
+      "value": 140
+    }
+  ]
+}

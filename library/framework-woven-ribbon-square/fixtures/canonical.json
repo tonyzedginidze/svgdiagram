@@ -1,0 +1,30 @@
+{
+  "title": "Platform operating model (illustrative)",
+  "subtext": "Four interwoven capabilities balancing strategic direction with reliable execution",
+  "pillars": [
+    {
+      "label": "Strategy",
+      "title": "Product Strategy",
+      "description": "Align roadmap bets, customer outcomes, and quarterly capital allocation.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Architecture",
+      "title": "Core Architecture",
+      "description": "Standardize shared APIs, data contracts, and resilient service boundaries.",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "Delivery",
+      "title": "Delivery Cadence",
+      "description": "Shorten release cycles with automated checks and clear team ownership.",
+      "icon": "tabler:clock-hour-4"
+    },
+    {
+      "label": "Operations",
+      "title": "Run Operations",
+      "description": "Sustain reliability targets through observability and incident playbooks.",
+      "icon": "tabler:settings"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "unitValue": 1,
+  "parts": [
+    {
+      "label": "A",
+      "value": 5
+    },
+    {
+      "label": "B",
+      "value": 1
+    },
+    {
+      "label": "C",
+      "value": 1
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "capacityLabel": "A",
+  "capacity": 1,
+  "left": {
+    "label": "B",
+    "value": 0,
+    "demandRate": 1
+  },
+  "right": {
+    "label": "C",
+    "value": 0,
+    "demandRate": 1
+  },
+  "timeUnit": "week",
+  "valueLabel": "D",
+  "remainingLabel": "E",
+  "depletionLabel": "F"
+}

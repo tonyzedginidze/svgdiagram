@@ -1,0 +1,31 @@
+{
+  "title": "Backup battery reserves across the five loading and cold storage service systems",
+  "subtext": "Illustrative charge levels were read at the end of the service shift, before the mobile units were reconnected to power.",
+  "metrics": [
+    {
+      "title": "Cold storage generator banks",
+      "value": 100,
+      "description": "Battery telemetry found full charge across the main cold storage generator bank in service"
+    },
+    {
+      "title": "Solar backup inverter arrays",
+      "value": 89.75,
+      "description": "The inverter bank was almost full after a clear afternoon with little demand from the site"
+    },
+    {
+      "title": "Emergency lighting batteries",
+      "value": 63.5,
+      "description": "The automatic lighting test ended with most of the emergency bank still available for duty"
+    },
+    {
+      "title": "Truck dock service batteries",
+      "value": 11.25,
+      "description": "Repeated loading cycles left only reserve charge in the service battery at the truck docks"
+    },
+    {
+      "title": "Portable battery rental bank",
+      "value": 0,
+      "description": "The portable rental batteries were discharged when staff started their winter inspections."
+    }
+  ]
+}

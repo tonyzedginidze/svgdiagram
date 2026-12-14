@@ -1,0 +1,190 @@
+{
+  "title": "The Acme checkout platform on Google Cloud, with its partner and export traffic.",
+  "subtext": "Production layout for the checkout service after the 2026 migration to GKE, with every network hop that a payment takes.",
+  "boundary": {
+    "name": "Google Cloud project acme-prod-7",
+    "description": "Project-owned cloud services"
+  },
+  "groups": [
+    {
+      "name": "Customers & API partners",
+      "description": "Browsers, apps, and partners",
+      "outside": true
+    },
+    {
+      "name": "Global edge plus ingress",
+      "description": "Anycast IPs with Cloud Armor"
+    },
+    {
+      "name": "GKE cluster for checkout",
+      "description": "Autopilot namespace checkout"
+    },
+    {
+      "name": "Managed storage services",
+      "description": "Private access for workloads"
+    },
+    {
+      "name": "Off-cloud data consumers",
+      "description": "Exports kept outside project",
+      "outside": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "shopper-web-and-mobile-1",
+      "label": "Shoppers on web and apps",
+      "description": "Around 40,000 orders per day",
+      "icon": "tabler:device-mobile",
+      "group": "Customers & API partners"
+    },
+    {
+      "id": "partner-marketplace-api1",
+      "label": "Partner marketplace APIs",
+      "description": "Amazon, Zalando, and Otto.de",
+      "icon": "tabler:building-store",
+      "group": "Customers & API partners"
+    },
+    {
+      "id": "cloud-armor-edge-gateway",
+      "label": "Cloud Armor edge gateway",
+      "description": "Bot rules plus rate limiting",
+      "icon": "thesvg-color:googlecloud",
+      "group": "Global edge plus ingress"
+    },
+    {
+      "id": "google-load-balancer-001",
+      "label": "Global L7 load balancers",
+      "description": "HTTPS with the managed certs",
+      "icon": "tabler:arrows-split",
+      "group": "Global edge plus ingress"
+    },
+    {
+      "id": "api-gateway-for-partner1",
+      "label": "API gateway for partners",
+      "description": "Keys plus quotas per partner",
+      "icon": "tabler:key",
+      "group": "Global edge plus ingress"
+    },
+    {
+      "id": "checkout-api-service-001",
+      "label": "Checkout API service pod",
+      "description": "Runs Node.js in six replicas",
+      "icon": "thesvg-color:nodedotjs",
+      "group": "GKE cluster for checkout"
+    },
+    {
+      "id": "pricing-rules-engine-001",
+      "label": "Pricing and promo engine",
+      "description": "Go service with rule caching",
+      "icon": "thesvg-color:go-light",
+      "group": "GKE cluster for checkout"
+    },
+    {
+      "id": "order-events-worker-0001",
+      "label": "Order events worker pool",
+      "description": "Consumes orders from Pub/Sub",
+      "icon": "tabler:server-cog",
+      "group": "GKE cluster for checkout"
+    },
+    {
+      "id": "fraud-scoring-model-0001",
+      "label": "Fraud risk scoring model",
+      "description": "Python model served via gRPC",
+      "icon": "thesvg-color:python",
+      "group": "GKE cluster for checkout"
+    },
+    {
+      "id": "cloud-sql-postgres-00001",
+      "label": "Cloud SQL for PostgreSQL",
+      "description": "Orders, carts, refund ledger",
+      "icon": "thesvg-color:postgresql",
+      "group": "Managed storage services"
+    },
+    {
+      "id": "memorystore-redis-cache1",
+      "label": "Memorystore Redis caches",
+      "description": "Carts and the session tokens",
+      "icon": "thesvg-color:redis",
+      "group": "Managed storage services"
+    },
+    {
+      "id": "bigquery-order-analytic1",
+      "label": "BigQuery order analytics",
+      "description": "Daily revenue reports for BI",
+      "icon": "thesvg-color:googlecloud",
+      "group": "Managed storage services"
+    },
+    {
+      "id": "aws-s3-backup-archive-01",
+      "label": "AWS S3 cold backup vault",
+      "description": "Encrypted nightly DB backups",
+      "icon": "thesvg-color:aws",
+      "group": "Off-cloud data consumers"
+    },
+    {
+      "id": "snowflake-partner-share1",
+      "label": "Snowflake partner shares",
+      "description": "Daily sales feeds for brands",
+      "icon": "thesvg-color:snowflake",
+      "group": "Off-cloud data consumers"
+    }
+  ],
+  "edges": [
+    {
+      "from": "shopper-web-and-mobile-1",
+      "to": "cloud-armor-edge-gateway"
+    },
+    {
+      "from": "cloud-armor-edge-gateway",
+      "to": "google-load-balancer-001"
+    },
+    {
+      "from": "partner-marketplace-api1",
+      "to": "api-gateway-for-partner1"
+    },
+    {
+      "from": "google-load-balancer-001",
+      "to": "checkout-api-service-001"
+    },
+    {
+      "from": "api-gateway-for-partner1",
+      "to": "checkout-api-service-001"
+    },
+    {
+      "from": "checkout-api-service-001",
+      "to": "pricing-rules-engine-001"
+    },
+    {
+      "from": "pricing-rules-engine-001",
+      "to": "order-events-worker-0001"
+    },
+    {
+      "from": "order-events-worker-0001",
+      "to": "fraud-scoring-model-0001"
+    },
+    {
+      "from": "checkout-api-service-001",
+      "to": "cloud-sql-postgres-00001"
+    },
+    {
+      "from": "checkout-api-service-001",
+      "to": "memorystore-redis-cache1"
+    },
+    {
+      "from": "checkout-api-service-001",
+      "to": "bigquery-order-analytic1"
+    },
+    {
+      "from": "fraud-scoring-model-0001",
+      "to": "cloud-sql-postgres-00001"
+    },
+    {
+      "from": "cloud-sql-postgres-00001",
+      "to": "aws-s3-backup-archive-01"
+    },
+    {
+      "from": "bigquery-order-analytic1",
+      "to": "snowflake-partner-share1"
+    }
+  ]
+}

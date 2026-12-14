@@ -1,0 +1,36 @@
+{
+  "title": "Déploiement coordonné à Liège",
+  "subtext": "Exemple suivi par les équipes de Bogotá, Zürich et İzmir",
+  "levels": [
+    {
+      "title": "Qualité confirmée",
+      "description": "Vérifiez la satisfaction d'un client à Zürich.",
+      "icon": "tabler:lifebuoy"
+    },
+    {
+      "title": "Parcours éprouvés",
+      "description": "Mesurez les délais réels sur le marché à Bogotá.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Fonctions testées",
+      "description": "Faites tester le produit par l'équipe à Malmö.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Accès documenté",
+      "description": "Partagez les accès avec les équipes à Liège.",
+      "icon": "tabler:network"
+    },
+    {
+      "title": "Services intégrés",
+      "description": "Réutilisez l'identité et la facturation sécurisées.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Données vérifiées",
+      "description": "Conservez les données à jour avant chaque clôture.",
+      "icon": "tabler:database"
+    }
+  ]
+}

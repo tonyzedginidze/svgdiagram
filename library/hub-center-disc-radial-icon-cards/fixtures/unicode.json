@@ -1,0 +1,30 @@
+{
+  "title": "Plattform für Zürich, Łódź und İzmir",
+  "subtext": "Services partagés · équipe Plattform 2026",
+  "hub": {
+    "title": "Kundenportal",
+    "icon": "tabler:world"
+  },
+  "satellites": [
+    {
+      "title": "Zahlungen Zürich",
+      "description": "Frau Müller betreut die Abrechnung in Franken.",
+      "icon": "tabler:credit-card"
+    },
+    {
+      "title": "Logistyka Łódź",
+      "description": "Paweł Wójcik plant den Versand nach Kraków.",
+      "icon": "tabler:truck"
+    },
+    {
+      "title": "Destek İzmir",
+      "description": "Çağla Öztürk beantwortet Anfragen auf Türkçe.",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Données à Genève",
+      "description": "Rapports hebdomadaires pour la direction.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

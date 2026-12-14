@@ -1,0 +1,16 @@
+{
+  "title": "The climb to launch",
+  "subtext": "People working on a fictional app release, at the end of each stage",
+  "valueLabel": "People on the launch",
+  "start": 2,
+  "unit": "wk",
+  "stages": [
+    { "name": "Discovery", "duration": 3, "label": "Scope agreed", "value": 4 },
+    { "name": "Prototype", "duration": 4, "label": "Prototype tested", "value": 9 },
+    { "name": "Build", "duration": 8, "label": "Feature complete", "value": 11 },
+    { "name": "Beta", "duration": 3, "label": "Beta open", "value": 19 },
+    { "name": "Launch", "duration": 2, "label": "Launch day", "value": 26 },
+    { "name": "Handover", "duration": 4, "label": "Support handed over", "value": 6 }
+  ],
+  "position": "Build"
+}

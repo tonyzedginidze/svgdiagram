@@ -1,0 +1,370 @@
+{
+  "title": "Academic records of relationships across all departments, teaching and enrolment",
+  "subtext": "Eight entity types with six fields each, including declared primary and foreign keys and all ten supplied relationships.",
+  "entities": [
+    {
+      "id": "academic-department-unit",
+      "name": "Academic department unit"
+    },
+    {
+      "id": "teaching-staff-directory",
+      "name": "Teaching staff directory"
+    },
+    {
+      "id": "student-registration-log",
+      "name": "Student registration log"
+    },
+    {
+      "id": "course-catalogue-entries",
+      "name": "Course catalogue entries"
+    },
+    {
+      "id": "classroom-space-registry",
+      "name": "Classroom space registry"
+    },
+    {
+      "id": "teaching-timetable-slots",
+      "name": "Teaching timetable slots"
+    },
+    {
+      "id": "student-course-enrolment",
+      "name": "Student course enrolment"
+    },
+    {
+      "id": "assessment-result-record",
+      "name": "Assessment result record"
+    }
+  ],
+  "fields": [
+    {
+      "entity": "academic-department-unit",
+      "name": "department_record_id",
+      "dataType": "character(128)",
+      "kind": "primary"
+    },
+    {
+      "entity": "academic-department-unit",
+      "name": "department_full_name",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "academic-department-unit",
+      "name": "department_home_code",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "academic-department-unit",
+      "name": "department_head_name",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "academic-department-unit",
+      "name": "department_note_text",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "academic-department-unit",
+      "name": "department_post_code",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "teaching-staff-directory",
+      "name": "teacher_directory_id",
+      "dataType": "character(128)",
+      "kind": "primary"
+    },
+    {
+      "entity": "teaching-staff-directory",
+      "name": "teacher_dept_link_id",
+      "dataType": "character(128)",
+      "kind": "foreign"
+    },
+    {
+      "entity": "teaching-staff-directory",
+      "name": "teacher_display_name",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "teaching-staff-directory",
+      "name": "teacher_contract_ref",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "teaching-staff-directory",
+      "name": "teacher_contact_mail",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "teaching-staff-directory",
+      "name": "teacher_phone_number",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "student-registration-log",
+      "name": "student_directory_id",
+      "dataType": "character(128)",
+      "kind": "primary"
+    },
+    {
+      "entity": "student-registration-log",
+      "name": "student_dept_link_id",
+      "dataType": "character(128)",
+      "kind": "foreign"
+    },
+    {
+      "entity": "student-registration-log",
+      "name": "student_display_name",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "student-registration-log",
+      "name": "student_contact_mail",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "student-registration-log",
+      "name": "student_postal_codes",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "student-registration-log",
+      "name": "student_phone_number",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "course-catalogue-entries",
+      "name": "course_catalogue_key",
+      "dataType": "character(128)",
+      "kind": "primary"
+    },
+    {
+      "entity": "course-catalogue-entries",
+      "name": "course_department_id",
+      "dataType": "character(128)",
+      "kind": "foreign"
+    },
+    {
+      "entity": "course-catalogue-entries",
+      "name": "course_display_title",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "course-catalogue-entries",
+      "name": "course_syllabus_link",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "course-catalogue-entries",
+      "name": "course_credit_points",
+      "dataType": "numeric(12, 2)"
+    },
+    {
+      "entity": "course-catalogue-entries",
+      "name": "course_maximum_class",
+      "dataType": "numeric(12, 2)"
+    },
+    {
+      "entity": "classroom-space-registry",
+      "name": "classroom_record_key",
+      "dataType": "character(128)",
+      "kind": "primary"
+    },
+    {
+      "entity": "classroom-space-registry",
+      "name": "classroom_room_label",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "classroom-space-registry",
+      "name": "classroom_block_code",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "classroom-space-registry",
+      "name": "classroom_seat_count",
+      "dataType": "numeric(12, 2)"
+    },
+    {
+      "entity": "classroom-space-registry",
+      "name": "classroom_media_type",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "classroom-space-registry",
+      "name": "classroom_access_way",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "teaching-timetable-slots",
+      "name": "timetable_record_key",
+      "dataType": "character(128)",
+      "kind": "primary"
+    },
+    {
+      "entity": "teaching-timetable-slots",
+      "name": "timetable_course_key",
+      "dataType": "character(128)",
+      "kind": "foreign"
+    },
+    {
+      "entity": "teaching-timetable-slots",
+      "name": "timetable_teacher_id",
+      "dataType": "character(128)",
+      "kind": "foreign"
+    },
+    {
+      "entity": "teaching-timetable-slots",
+      "name": "timetable_room_ident",
+      "dataType": "character(128)",
+      "kind": "foreign"
+    },
+    {
+      "entity": "teaching-timetable-slots",
+      "name": "timetable_start_time",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "teaching-timetable-slots",
+      "name": "timetable_clock_span",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "student-course-enrolment",
+      "name": "enrolment_record_key",
+      "dataType": "character(128)",
+      "kind": "primary"
+    },
+    {
+      "entity": "student-course-enrolment",
+      "name": "enrolment_student_id",
+      "dataType": "character(128)",
+      "kind": "foreign"
+    },
+    {
+      "entity": "student-course-enrolment",
+      "name": "enrolment_course_key",
+      "dataType": "character(128)",
+      "kind": "foreign"
+    },
+    {
+      "entity": "student-course-enrolment",
+      "name": "enrolment_term_label",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "student-course-enrolment",
+      "name": "enrolment_state_name",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "student-course-enrolment",
+      "name": "enrolment_start_date",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "assessment-result-record",
+      "name": "assessment_record_id",
+      "dataType": "character(128)",
+      "kind": "primary"
+    },
+    {
+      "entity": "assessment-result-record",
+      "name": "assessment_enrolment",
+      "dataType": "character(128)",
+      "kind": "foreign"
+    },
+    {
+      "entity": "assessment-result-record",
+      "name": "assessment_marker_id",
+      "dataType": "character(128)",
+      "kind": "foreign"
+    },
+    {
+      "entity": "assessment-result-record",
+      "name": "assessment_raw_score",
+      "dataType": "numeric(12, 2)"
+    },
+    {
+      "entity": "assessment-result-record",
+      "name": "assessment_grade_key",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "assessment-result-record",
+      "name": "assessment_marked_on",
+      "dataType": "character(128)"
+    }
+  ],
+  "edges": [
+    {
+      "from": "academic-department-unit",
+      "to": "course-catalogue-entries",
+      "label": "offers courses",
+      "fromCardinality": "one",
+      "toCardinality": "zero-or-many"
+    },
+    {
+      "from": "academic-department-unit",
+      "to": "teaching-staff-directory",
+      "label": "employs tutors",
+      "fromCardinality": "one",
+      "toCardinality": "one-or-many"
+    },
+    {
+      "from": "academic-department-unit",
+      "to": "student-registration-log",
+      "label": "admits student",
+      "fromCardinality": "one",
+      "toCardinality": "zero-or-many"
+    },
+    {
+      "from": "teaching-staff-directory",
+      "to": "assessment-result-record",
+      "label": "marks outcomes",
+      "fromCardinality": "one",
+      "toCardinality": "zero-or-many"
+    },
+    {
+      "from": "course-catalogue-entries",
+      "to": "teaching-timetable-slots",
+      "label": "schedules time",
+      "fromCardinality": "one",
+      "toCardinality": "one-or-many"
+    },
+    {
+      "from": "classroom-space-registry",
+      "to": "teaching-timetable-slots",
+      "label": "provides space",
+      "fromCardinality": "zero-or-one",
+      "toCardinality": "zero-or-many"
+    },
+    {
+      "from": "teaching-staff-directory",
+      "to": "teaching-timetable-slots",
+      "label": "teaches groups",
+      "fromCardinality": "one",
+      "toCardinality": "zero-or-many"
+    },
+    {
+      "from": "student-registration-log",
+      "to": "student-course-enrolment",
+      "label": "registers with",
+      "fromCardinality": "one",
+      "toCardinality": "zero-or-many"
+    },
+    {
+      "from": "course-catalogue-entries",
+      "to": "student-course-enrolment",
+      "label": "holds students",
+      "fromCardinality": "one",
+      "toCardinality": "zero-or-many"
+    },
+    {
+      "from": "student-course-enrolment",
+      "to": "assessment-result-record",
+      "label": "is graded with",
+      "fromCardinality": "one",
+      "toCardinality": "zero-or-many"
+    }
+  ]
+}

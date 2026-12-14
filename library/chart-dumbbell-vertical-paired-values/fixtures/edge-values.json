@@ -1,0 +1,29 @@
+{
+  "title": "Resolution time before and after",
+  "subtext": "Lower is faster; exact paired values in hours",
+  "beforeLabel": "Before",
+  "afterLabel": "After",
+  "changes": [
+    {
+      "aspect": "Billing",
+      "before": -20,
+      "after": -20
+    },
+    {
+      "aspect": "Technical",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "aspect": "Account",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "aspect": "Other",
+      "before": 0,
+      "after": 0
+    }
+  ],
+  "suffix": "hours"
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Where the 2026 data budget goes, by maturity level rollout and verify the result",
+  "subtext": "Illustrative plan: $6.0M across six levels of analytics maturity plan before presenting the result to the steering group",
+  "levels": [
+    {
+      "title": "Production data platform",
+      "value": 8.2,
+      "description": "Warehouse, pipelines and access control every team builds on run"
+    },
+    {
+      "title": "Data quality / Łódź",
+      "value": 6.2,
+      "description": "Scheduled tests, ownership and lineage for the forty core tables"
+    },
+    {
+      "title": "Reporting implementation",
+      "value": 5.1,
+      "description": "International certified finance, sales and operations dashboards"
+    },
+    {
+      "title": "Self-service / Québec",
+      "value": 7.3,
+      "description": "Semantic plan before presenting the result to the steering group"
+    },
+    {
+      "title": "Annual predictive models",
+      "value": 4,
+      "description": "Demand and churn forecasts reviewed with each business owner run"
+    },
+    {
+      "title": "Core automated decisions",
+      "value": 3.7,
+      "description": "Pricing guide before presenting the result to the steering group"
+    },
+    {
+      "title": "Data platform assessment",
+      "value": 3.1,
+      "description": "Warehouse, implementation with the team responsible for delivery"
+    },
+    {
+      "title": "Data quality / Genève",
+      "value": 2.9,
+      "description": "Operating tests, ownership and lineage for the forty core tables"
+    }
+  ],
+  "valueLabel": "2026 budget requirements",
+  "prefix": "$",
+  "suffix": "M"
+}

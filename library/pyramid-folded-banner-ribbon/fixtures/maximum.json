@@ -1,0 +1,30 @@
+{
+  "title": "Six parts of a product platform that helps customers finish their work reliably.",
+  "subtext": "An illustrative platform architecture that traces the customer experience back to service interfaces and source records.",
+  "levels": [
+    {
+      "title": "Governed operational records",
+      "description": "Keep reliable user records so every platform team starts from the same operational data."
+    },
+    {
+      "title": "Reusable platform operations",
+      "description": "Give all product teams tested identity, billing and catalog search services to build on."
+    },
+    {
+      "title": "Partners' integration access",
+      "description": "Publish stable APIs and reusable interface patterns for all teams and delivery partners."
+    },
+    {
+      "title": "Accessible platform features",
+      "description": "Release product features after usability tests, security checks and accessibility review"
+    },
+    {
+      "title": "Consistent account workflows",
+      "description": "Make common account workflows work the same way across desktop browsers and mobile apps."
+    },
+    {
+      "title": "Reliable customer experience",
+      "description": "Help users complete their daily work and reach the right support team when they need it."
+    }
+  ]
+}

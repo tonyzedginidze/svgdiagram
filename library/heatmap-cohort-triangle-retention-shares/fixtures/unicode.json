@@ -1,0 +1,53 @@
+{
+  "title": "Rétention des abonnés par mois d’inscription",
+  "subtext": "Part illustrative des abonnés de Zürich, Łódź et İzmir encore actifs chaque mois",
+  "periods": [
+    "Mês 0",
+    "Mês 1",
+    "Mês 2",
+    "Mês 3",
+    "Mês 4"
+  ],
+  "countLabel": "Başlangıç",
+  "averageLabel": "Średnia ważona",
+  "cohorts": [
+    {
+      "name": "Zürich · Jänner",
+      "count": 846,
+      "values": [
+        846,
+        685,
+        555,
+        450,
+        364
+      ]
+    },
+    {
+      "name": "Łódź · Luty",
+      "count": 702,
+      "values": [
+        702,
+        548,
+        427,
+        333
+      ]
+    },
+    {
+      "name": "İzmir · Şubat",
+      "count": 915,
+      "values": [
+        915,
+        769,
+        646
+      ]
+    },
+    {
+      "name": "Ærøskøbing · Març",
+      "count": 388,
+      "values": [
+        388,
+        291
+      ]
+    }
+  ]
+}

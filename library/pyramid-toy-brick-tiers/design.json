@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-toy-brick-tiers",
+  "title": "Pyramid · stepped toy-brick tiers in corner view · studs on every exposed ledge · numbered tier labels with leaders on the left",
+  "description": "Three to five square tiers of toy bricks with real thickness, seen corner on, each two brick courses tall in running bond and stepped in by one stud on every side so it sits wholly on the tier below. Round studs stand on each exposed ledge and on the top brick. Numbered labels with a title and description stand upright on the left, each joined by a level leader to its tier's corner.",
+  "usageNote": "Use for three to five layers where each rests on the one below: a product platform from data up to experience, capability foundations, a learning curriculum, an operating model, a needs hierarchy. Supply the foundation first. Tier sizes step evenly and are schematic, never amounts, effort or importance. Not for quantities, cycles, unordered categories or more than five layers.",
+  "categories": [
+    "pyramid",
+    "process"
+  ],
+  "sourceFile": "pyramid-toy-brick-tiers.jsx",
+  "publication": {
+    "runId": "20261128T211541052Z-d5d332c5afda",
+    "reviewId": "20261128T212222696Z-88559303bab0",
+    "draftSha256": "0c92c61f600152f66ddf1d3e54366b196826502adf5bc13d2d078594d4dfa7f0",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "How our green coffee moves each quarter",
+  "subtext": "Fictional roaster, tonnes per quarter",
+  "valueLabel": "Green coffee moved",
+  "unit": "t",
+  "stages": [
+    { "name": "Growers" },
+    { "name": "Roasteries" },
+    { "name": "Channels" }
+  ],
+  "nodes": [
+    { "id": "brazil", "label": "Brazil farms", "stage": "Growers" },
+    { "id": "ethiopia", "label": "Ethiopia co-op", "stage": "Growers" },
+    { "id": "portland", "label": "Portland", "stage": "Roasteries" },
+    { "id": "denver", "label": "Denver", "stage": "Roasteries" },
+    { "id": "cafes", "label": "Own cafés", "stage": "Channels" },
+    { "id": "grocery", "label": "Grocery", "stage": "Channels" },
+    { "id": "online", "label": "Online shop", "stage": "Channels" }
+  ],
+  "edges": [
+    { "from": "brazil", "to": "portland", "value": 100 },
+    { "from": "brazil", "to": "denver", "value": 20 },
+    { "from": "ethiopia", "to": "denver", "value": 50 },
+    { "from": "portland", "to": "cafes", "value": 70 },
+    { "from": "portland", "to": "grocery", "value": 30 },
+    { "from": "denver", "to": "grocery", "value": 25 },
+    { "from": "denver", "to": "online", "value": 45 }
+  ]
+}

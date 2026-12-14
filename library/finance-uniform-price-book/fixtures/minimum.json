@@ -1,0 +1,21 @@
+{
+  "unit": "$",
+  "quantity": 1,
+  "bids": [
+    {
+      "label": "A",
+      "price": 0.003,
+      "quantity": 1
+    },
+    {
+      "label": "B",
+      "price": 0.002,
+      "quantity": 1
+    },
+    {
+      "label": "C",
+      "price": 0.001,
+      "quantity": 1
+    }
+  ]
+}

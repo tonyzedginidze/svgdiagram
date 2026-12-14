@@ -1,0 +1,14 @@
+{
+  "title": "Revenue by stream, fiscal 2026",
+  "subtext": "Annual revenue of a software company",
+  "prefix": "$",
+  "suffix": "M",
+  "unitValue": 1,
+  "parts": [
+    { "label": "Subscriptions", "value": 18.5 },
+    { "label": "Professional services", "value": 9 },
+    { "label": "Marketplace fees", "value": 6.25 },
+    { "label": "Hardware", "value": 4 },
+    { "label": "Licensing", "value": 2.75 }
+  ]
+}

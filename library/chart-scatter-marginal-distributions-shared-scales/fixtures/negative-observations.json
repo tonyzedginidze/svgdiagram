@@ -1,0 +1,37 @@
+{
+  "xAxis": {
+    "label": "Change",
+    "unit": "units"
+  },
+  "yAxis": {
+    "label": "Deviation",
+    "unit": "units"
+  },
+  "nodes": [
+    {
+      "x": -3,
+      "y": 3
+    },
+    {
+      "x": -2,
+      "y": 2
+    },
+    {
+      "x": -1,
+      "y": 1
+    },
+    {
+      "x": 0,
+      "y": 0
+    },
+    {
+      "x": 1,
+      "y": -1
+    },
+    {
+      "x": 2,
+      "y": -2
+    }
+  ],
+  "subtext": "Illustrative boundary observations; preserve the supplied values."
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "center": "Under-representation",
+  "stages": [
+    {
+      "title": "Leistungsfähigkeit",
+      "description": "Platform-modernization"
+    },
+    {
+      "title": "Produktentwicklung",
+      "description": "Sicherheitsüberprüfung"
+    },
+    {
+      "title": "Qualitätssicherung",
+      "description": "Arbeitsplatzgestaltung"
+    },
+    {
+      "title": "Quality-assurance",
+      "description": "Service-level/targets"
+    }
+  ]
+}

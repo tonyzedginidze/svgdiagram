@@ -1,0 +1,13 @@
+{
+  "title": "Northern region took first place by a clear margin",
+  "subtext": "Illustrative Q3 new revenue by sales region",
+  "prefix": "$",
+  "suffix": "M",
+  "entries": [
+    { "name": "Northern", "value": 4.8 },
+    { "name": "Coastal", "value": 3.9 },
+    { "name": "Central", "value": 3.1 },
+    { "name": "Southern", "value": 2.2 },
+    { "name": "Islands", "value": 1.4 }
+  ]
+}

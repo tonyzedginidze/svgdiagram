@@ -1,0 +1,184 @@
+{
+  "title": "Sales and success OKRs for the second half of fiscal 2026, grouped by objectives",
+  "subtext": "A fictional software company at mid-year review, with each key result showing its baseline, current value and the target",
+  "goal": "Grow recurring revenue past US$40 million while churn stays flat",
+  "objectives": [
+    {
+      "title": "Double qualified pipeline in mid-market accounts"
+    },
+    {
+      "title": "Keep every enterprise renewal on contract terms"
+    },
+    {
+      "title": "Make onboarding self-serve for teams under fifty"
+    },
+    {
+      "title": "Ship the partner marketplace before the holidays"
+    }
+  ],
+  "keyResults": [
+    {
+      "group": "Double qualified pipeline in mid-market accounts",
+      "label": "Grow sales-qualified pipeline from mid-market",
+      "start": 4.2,
+      "value": 6.8,
+      "target": 8.5,
+      "prefix": "US$",
+      "suffix": "M",
+      "status": "Ahead of plan",
+      "tone": "positive"
+    },
+    {
+      "group": "Double qualified pipeline in mid-market accounts",
+      "label": "Book discovery meetings with target accounts",
+      "start": 120,
+      "value": 164,
+      "target": 240,
+      "suffix": "meetings",
+      "status": "Needs attention",
+      "tone": "warning"
+    },
+    {
+      "group": "Double qualified pipeline in mid-market accounts",
+      "label": "Raise win rate on qualified mid-market deals",
+      "start": 18,
+      "value": 21.5,
+      "target": 26,
+      "suffix": "%",
+      "status": "On track",
+      "tone": "positive"
+    },
+    {
+      "group": "Double qualified pipeline in mid-market accounts",
+      "label": "Shorten the median sales cycle for new accounts",
+      "start": 74,
+      "value": 66,
+      "target": 55,
+      "suffix": "working days",
+      "status": "Watch this month",
+      "tone": "warning"
+    },
+    {
+      "group": "Keep every enterprise renewal on contract terms",
+      "label": "Hold gross revenue retention for enterprise",
+      "start": 91,
+      "value": 92.4,
+      "target": 95,
+      "suffix": "%",
+      "status": "On track",
+      "tone": "positive"
+    },
+    {
+      "group": "Keep every enterprise renewal on contract terms",
+      "label": "Renew contracts at least ninety days early",
+      "start": 35,
+      "value": 38,
+      "target": 70,
+      "suffix": "%",
+      "status": "Waiting on legal",
+      "tone": "negative"
+    },
+    {
+      "group": "Keep every enterprise renewal on contract terms",
+      "label": "Close open executive escalations within a week",
+      "start": 11,
+      "value": 4,
+      "target": 0,
+      "suffix": "escalations",
+      "status": "Recovering in Q4",
+      "tone": "warning"
+    },
+    {
+      "group": "Keep every enterprise renewal on contract terms",
+      "label": "Expand seats in the twenty largest accounts",
+      "start": 1250000,
+      "value": 1410000,
+      "target": 1600000,
+      "prefix": "US$",
+      "suffix": "in new ARR",
+      "status": "Ahead of plan",
+      "tone": "positive"
+    },
+    {
+      "group": "Make onboarding self-serve for teams under fifty",
+      "label": "Cut the time from signup to first shared board",
+      "start": 3.5,
+      "value": 1.8,
+      "target": 0.5,
+      "suffix": "working days",
+      "status": "On track",
+      "tone": "positive"
+    },
+    {
+      "group": "Make onboarding self-serve for teams under fifty",
+      "label": "Raise the share of teams activated in week one",
+      "start": 42,
+      "value": 51,
+      "target": 65,
+      "suffix": "%",
+      "status": "Needs attention",
+      "tone": "warning"
+    },
+    {
+      "group": "Make onboarding self-serve for teams under fifty",
+      "label": "Lower setup tickets for each new small team",
+      "start": 2.4,
+      "value": 1.9,
+      "target": 0.8,
+      "suffix": "tickets/team",
+      "status": "Off track",
+      "tone": "negative"
+    },
+    {
+      "group": "Make onboarding self-serve for teams under fifty",
+      "label": "Publish guided templates for common workflows",
+      "start": 0,
+      "value": 18,
+      "target": 24,
+      "suffix": "templates",
+      "status": "Not started yet",
+      "tone": "neutral"
+    },
+    {
+      "group": "Ship the partner marketplace before the holidays",
+      "label": "Sign certified partners with listed integrations",
+      "start": 0,
+      "value": 22,
+      "target": 40,
+      "suffix": "partners",
+      "status": "On track",
+      "tone": "positive"
+    },
+    {
+      "group": "Ship the partner marketplace before the holidays",
+      "label": "Bring marketplace revenue share to break even",
+      "start": -180,
+      "value": -60,
+      "target": 0,
+      "prefix": "US$",
+      "suffix": "k per month",
+      "status": "Ahead of plan",
+      "tone": "positive"
+    },
+    {
+      "group": "Ship the partner marketplace before the holidays",
+      "label": "Pass the security review for every listed app",
+      "start": 0,
+      "value": 9,
+      "target": 40,
+      "suffix": "apps",
+      "status": "Blocked by audit",
+      "tone": "negative"
+    },
+    {
+      "group": "Ship the partner marketplace before the holidays",
+      "label": "Reach weekly active installs across all apps",
+      "start": 0,
+      "value": 2600,
+      "target": 12000,
+      "suffix": "installs",
+      "status": "Paused for hires",
+      "tone": "neutral"
+    }
+  ]
+}

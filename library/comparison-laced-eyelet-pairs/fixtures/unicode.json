@@ -1,0 +1,58 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "leftLabel": "Relève à İzmir",
+  "rightLabel": "Entrepôt à Malmö",
+  "rows": [
+    {
+      "left": {
+        "title": "Équipe de Zürich",
+        "description": "Dépôt à Łódź : vérifié auprès de l’équipe chargée du dossier"
+      },
+      "right": {
+        "title": "Équipe de Zürich",
+        "description": "Dépôt à Łódź : vérifié auprès de l’équipe chargée du dossier"
+      }
+    },
+    {
+      "left": {
+        "title": "Dépôt à Łódź",
+        "description": "Relève à İzmir : vérifié auprès de l’équipe chargée du dossier"
+      },
+      "right": {
+        "title": "Dépôt à Łódź",
+        "description": "Relève à İzmir : vérifié auprès de l’équipe chargée du dossier"
+      }
+    },
+    {
+      "left": {
+        "title": "Relève à İzmir",
+        "description": "Entrepôt à Malmö : vérifié auprès de l’équipe chargée du dossier"
+      },
+      "right": {
+        "title": "Relève à İzmir",
+        "description": "Entrepôt à Malmö : vérifié auprès de l’équipe chargée du dossier"
+      }
+    },
+    {
+      "left": {
+        "title": "Entrepôt à Malmö",
+        "description": "Agence à Québec : vérifié auprès de l’équipe chargée du dossier"
+      },
+      "right": {
+        "title": "Entrepôt à Malmö",
+        "description": "Agence à Québec : vérifié auprès de l’équipe chargée du dossier"
+      }
+    },
+    {
+      "left": {
+        "title": "Agence à Québec",
+        "description": "Clôture à Genève : vérifié auprès de l’équipe chargée du dossier"
+      },
+      "right": {
+        "title": "Agence à Québec",
+        "description": "Clôture à Genève : vérifié auprès de l’équipe chargée du dossier"
+      }
+    }
+  ]
+}

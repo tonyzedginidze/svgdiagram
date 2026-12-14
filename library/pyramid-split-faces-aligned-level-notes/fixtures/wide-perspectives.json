@@ -1,0 +1,38 @@
+{
+  "title": "Connect direction with delivery",
+  "left": {
+    "name": "WWF WHO WMO UNESCO"
+  },
+  "right": {
+    "name": "WMO WHO WWF UNESCO"
+  },
+  "levels": [
+    {
+      "label": "Purpose",
+      "left": {
+        "description": "Choose the promise"
+      },
+      "right": {
+        "description": "Define success"
+      }
+    },
+    {
+      "label": "Priorities",
+      "left": {
+        "description": "Focus the effort"
+      },
+      "right": {
+        "description": "Align the teams"
+      }
+    },
+    {
+      "label": "Practice",
+      "left": {
+        "description": "Set useful principles"
+      },
+      "right": {
+        "description": "Build daily routines"
+      }
+    }
+  ]
+}

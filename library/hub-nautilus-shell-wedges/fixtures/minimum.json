@@ -1,0 +1,28 @@
+{
+  "hub": {
+    "title": "A",
+    "description": "B"
+  },
+  "stages": [
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:building-skyscraper"
+    },
+    {
+      "title": "E",
+      "description": "F",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "G",
+      "description": "H",
+      "icon": "tabler:heart-handshake"
+    },
+    {
+      "title": "I",
+      "description": "J",
+      "icon": "tabler:trophy"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Who should build the new mobile app?",
+  "subtext": "Relative estimate from the product team's planning notes.",
+  "options": [
+    {
+      "name": "In-house team",
+      "icon": "tabler:users"
+    },
+    {
+      "name": "Agency",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Freelancers",
+      "icon": "tabler:user-star"
+    }
+  ],
+  "criteria": [
+    {
+      "name": "Cost",
+      "ratings": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Speed to start",
+      "ratings": [
+        2,
+        5,
+        4
+      ]
+    },
+    {
+      "name": "Quality control",
+      "ratings": [
+        5,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "Flexibility",
+      "ratings": [
+        3,
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Knowledge kept",
+      "ratings": [
+        5,
+        2,
+        2
+      ]
+    }
+  ]
+}

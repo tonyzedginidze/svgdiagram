@@ -1,0 +1,44 @@
+{
+  "title": "Risk appetite against current exposure à Zürich",
+  "subtext": "Illustrative limits by risk category, potential annual loss à Łódź",
+  "exposureLabel": "Potential annual loss à İzmir",
+  "prefix": "€",
+  "suffix": "millón",
+  "risks": [
+    {
+      "label": "Credit à Liège",
+      "appetite": 40,
+      "tolerance": 60,
+      "capacity": 90,
+      "exposure": 34
+    },
+    {
+      "label": "Market à Malmö",
+      "appetite": 25,
+      "tolerance": 40,
+      "capacity": 60,
+      "exposure": 46
+    },
+    {
+      "label": "Operational à Bogotá",
+      "appetite": 15,
+      "tolerance": 25,
+      "capacity": 40,
+      "exposure": 21
+    },
+    {
+      "label": "Liquidity à Kraków",
+      "appetite": 30,
+      "tolerance": 45,
+      "capacity": 70,
+      "exposure": 28
+    },
+    {
+      "label": "Cyber à São Paulo",
+      "appetite": 10,
+      "tolerance": 18,
+      "capacity": 30,
+      "exposure": 27
+    }
+  ]
+}

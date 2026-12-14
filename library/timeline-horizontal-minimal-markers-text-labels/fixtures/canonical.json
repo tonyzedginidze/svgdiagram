@@ -1,0 +1,36 @@
+{
+  "title": "Product history",
+  "subtext": "Seven years from the first prototype to the platform",
+  "milestones": [
+    {
+      "title": "First prototype",
+      "description": "Built in a garage for two pilot bakeries",
+      "date": "2019"
+    },
+    {
+      "title": "Seed round",
+      "description": "€1.2M to hire the first five engineers",
+      "date": "2020"
+    },
+    {
+      "title": "Public launch",
+      "description": "Ordering app released across Germany",
+      "date": "2021"
+    },
+    {
+      "title": "10,000 stores",
+      "description": "Expansion into Austria and Switzerland",
+      "date": "2023"
+    },
+    {
+      "title": "Platform APIs",
+      "description": "Partners build on inventory and orders",
+      "date": "2025"
+    },
+    {
+      "title": "AI forecasting",
+      "description": "Demand forecasts for every store daily",
+      "date": "2026"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "One customer data platform, many uses",
+  "subtext": "Illustrative setup: four sources feed one platform that serves five teams",
+  "inputsLabel": "Data sources",
+  "outputsLabel": "Uses",
+  "inputs": [
+    { "title": "CRM records", "description": "Accounts, contacts and deals" },
+    { "title": "Product events", "description": "Sign-ups, clicks and feature use" },
+    { "title": "Billing system", "description": "Invoices, plans and renewals" },
+    { "title": "Support tickets", "description": "Requests and resolution notes" }
+  ],
+  "process": { "title": "Customer data platform", "description": "Joins every source into one profile" },
+  "outputs": [
+    { "title": "Sales forecasts", "description": "Pipeline by region and quarter" },
+    { "title": "Churn alerts", "description": "Accounts showing risk signals" },
+    { "title": "Product analytics", "description": "Adoption of each feature" },
+    { "title": "Marketing segments", "description": "Audiences for campaigns" },
+    { "title": "Finance reports", "description": "Revenue and renewal outlook" }
+  ]
+}

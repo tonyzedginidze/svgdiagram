@@ -1,0 +1,21 @@
+{
+  "valueLabel": "A",
+  "referenceLine": {
+    "value": 1,
+    "label": "A"
+  },
+  "components": [
+    {
+      "label": "A",
+      "standingPercent": 0
+    },
+    {
+      "label": "B",
+      "standingPercent": 0
+    },
+    {
+      "label": "C",
+      "standingPercent": 0
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Internationalization-localization-lifecycle",
+  "subtext": "packages/authentication-authorization-middleware",
+  "center": "Softwareentwicklungsprozesse",
+  "stages": [
+    {
+      "title": "Datenschutzfolgenabschätzungen",
+      "description": "Rechtsschutzversicherungsgesellschaften prüfen den Zugriff auf Kundendaten",
+      "icon": "tabler:eye"
+    },
+    {
+      "title": "Zugriffsberechtigungsverwaltung",
+      "description": "https://example.com/access-control/authorization/audit-log/export",
+      "icon": "tabler:git-branch"
+    },
+    {
+      "title": "Sicherheitsüberprüfungen",
+      "description": "Dokumentationsanforderungen für nachvollziehbare Systemänderungen",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

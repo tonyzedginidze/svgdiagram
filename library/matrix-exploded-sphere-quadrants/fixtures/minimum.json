@@ -1,0 +1,28 @@
+{
+  "quadrants": [
+    {
+      "label": "A",
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "B",
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "C",
+      "title": "D",
+      "description": "E",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "D",
+      "title": "E",
+      "description": "F",
+      "icon": "tabler:puzzle"
+    }
+  ]
+}

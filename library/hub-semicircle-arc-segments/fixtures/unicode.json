@@ -1,0 +1,36 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "hub": {
+    "title": "Équipe de Zürich",
+    "description": "L’équipe de Zürich vérifie les résultats.",
+    "icon": "tabler:share"
+  },
+  "segments": [
+    {
+      "title": "Équipe de Zürich",
+      "description": "L’équipe de Zürich vérifie les résultats.",
+      "icon": "tabler:eye"
+    },
+    {
+      "title": "Équipe de Łódź",
+      "description": "L’équipe de Łódź vérifie les résultats.",
+      "icon": "tabler:coins"
+    },
+    {
+      "title": "Équipe de İzmir",
+      "description": "L’équipe de İzmir vérifie les résultats.",
+      "icon": "tabler:tool"
+    },
+    {
+      "title": "Équipe de Montréal",
+      "description": "L’équipe de Montréal vérifie les résultats.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Équipe de Gdańsk",
+      "description": "L’équipe de Gdańsk vérifie les résultats.",
+      "icon": "tabler:puzzle"
+    }
+  ]
+}

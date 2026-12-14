@@ -1,0 +1,17 @@
+{
+  "id": "framework-vault-door-bolts-controls",
+  "title": "Framework · round vault door in its frame · one locking bolt per control around the rim · engaged bolts thrown into their sockets, open sockets left empty",
+  "description": "A thick round vault door with a stepped edge and a spoked handle wheel, set in a square steel frame and seen at an oblique angle. Four to ten locking bolts radiate around the rim, one per named control: an engaged bolt is thrown across the gap into its socket in the frame, a disengaged one stays retracted and leaves its socket empty. Each bolt is labelled outside the frame with a lock or open-lock badge, and a nameplate on the frame gives the derived count of engaged and open bolts.",
+  "usageNote": "Use for the safeguards around one critical asset, each either in place or not: security controls on a crown-jewel system, approvals required before a release, conditions precedent before a deal closes, compliance checks on a regulated process, launch gates on a product. Counts are derived from the supplied states; bolt positions around the rim show order only. Not for scores, partial completion, more than ten controls, or controls spread across several assets.",
+  "categories": [
+    "framework",
+    "stats"
+  ],
+  "sourceFile": "framework-vault-door-bolts-controls.jsx",
+  "publication": {
+    "runId": "20261210T203619357Z-ab35eb14ac10",
+    "reviewId": "20261210T204022518Z-8f4415bbcc17",
+    "draftSha256": "2d531405248775cc699523fe7ffe9af72913646fdc4e4702830d78f9ce2e7b6f",
+    "fontId": "inter"
+  }
+}

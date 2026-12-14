@@ -1,0 +1,27 @@
+{
+  "title": "Illustrative regional sales ranking",
+  "subtext": "Hypothetical annual totals for five teams",
+  "suffix": "accounts",
+  "entries": [
+    {
+      "name": "Telecommunications",
+      "value": 100
+    },
+    {
+      "name": "Interconnectivity",
+      "value": 90
+    },
+    {
+      "name": "Electrification",
+      "value": 80
+    },
+    {
+      "name": "Infrastructure",
+      "value": 70
+    },
+    {
+      "name": "Manufacturing",
+      "value": 60
+    }
+  ]
+}

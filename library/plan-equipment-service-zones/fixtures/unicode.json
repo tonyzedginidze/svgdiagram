@@ -1,0 +1,36 @@
+{
+  "title": "Accès d’entretien de l’atelier à İzmir",
+  "subtext": "Exemple fictif · les pièces restent à leur position mesurée",
+  "unit": "décimètre",
+  "width": 104,
+  "depth": 78,
+  "equipment": [
+    {
+      "name": "Établi d’étalonnage",
+      "x": 20,
+      "y": 15,
+      "width": 25,
+      "depth": 18,
+      "accessSide": "south",
+      "serviceDepth": 23
+    },
+    {
+      "name": "Réservoir d’essai",
+      "x": 56,
+      "y": 23,
+      "width": 30,
+      "depth": 20,
+      "accessSide": "west",
+      "serviceDepth": 19
+    }
+  ],
+  "obstacles": [
+    {
+      "name": "Armoire de Zürich",
+      "x": 30,
+      "y": 44,
+      "width": 7,
+      "depth": 8
+    }
+  ]
+}

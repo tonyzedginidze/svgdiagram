@@ -1,0 +1,84 @@
+{
+  "title": "Délais de réponse à Zürich et Łódź",
+  "subtext": "Exemple hypothétique · huit réponses par groupe et une limite commune",
+  "label": "Délai de réponse",
+  "unit": "journées",
+  "referenceLine": {
+    "label": "Échéance à respecter",
+    "value": 3.5
+  },
+  "groups": [
+    {
+      "label": "Dépôt de Zürich"
+    },
+    {
+      "label": "Équipe de Łódź"
+    }
+  ],
+  "samples": [
+    {
+      "group": "Dépôt de Zürich",
+      "value": 1.4
+    },
+    {
+      "group": "Dépôt de Zürich",
+      "value": 1.8
+    },
+    {
+      "group": "Dépôt de Zürich",
+      "value": 2.1
+    },
+    {
+      "group": "Dépôt de Zürich",
+      "value": 2.3
+    },
+    {
+      "group": "Dépôt de Zürich",
+      "value": 2.7
+    },
+    {
+      "group": "Dépôt de Zürich",
+      "value": 3.2
+    },
+    {
+      "group": "Dépôt de Zürich",
+      "value": 3.5
+    },
+    {
+      "group": "Dépôt de Zürich",
+      "value": 3.8
+    },
+    {
+      "group": "Équipe de Łódź",
+      "value": 1.6
+    },
+    {
+      "group": "Équipe de Łódź",
+      "value": 2
+    },
+    {
+      "group": "Équipe de Łódź",
+      "value": 2.1
+    },
+    {
+      "group": "Équipe de Łódź",
+      "value": 2.9
+    },
+    {
+      "group": "Équipe de Łódź",
+      "value": 3.1
+    },
+    {
+      "group": "Équipe de Łódź",
+      "value": 3.5
+    },
+    {
+      "group": "Équipe de Łódź",
+      "value": 4.8
+    },
+    {
+      "group": "Équipe de Łódź",
+      "value": 5.7
+    }
+  ]
+}

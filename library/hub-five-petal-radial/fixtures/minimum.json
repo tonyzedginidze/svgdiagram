@@ -1,0 +1,30 @@
+{
+  "center": "A",
+  "segments": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:receipt"
+    },
+    {
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:lifebuoy"
+    },
+    {
+      "title": "E",
+      "description": "E",
+      "icon": "tabler:lock"
+    }
+  ]
+}

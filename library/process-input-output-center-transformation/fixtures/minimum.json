@@ -1,0 +1,18 @@
+{
+  "inputs": [
+    {
+      "title": "A"
+    }
+  ],
+  "process": {
+    "title": "P"
+  },
+  "outputs": [
+    {
+      "title": "X"
+    }
+  ],
+  "inputsLabel": "Inputs",
+  "processLabel": "Process",
+  "outputsLabel": "Outputs"
+}

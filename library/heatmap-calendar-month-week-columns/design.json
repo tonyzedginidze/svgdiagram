@@ -1,0 +1,17 @@
+{
+  "id": "heatmap-calendar-month-week-columns",
+  "title": "Calendar heatmap · actual dates · month fields · week columns",
+  "description": "Actual Gregorian dates occupy Monday-first weekday rows and week columns within named month fields; exact observed values remain separate from unknown dates and out-of-range blank slots.",
+  "usageNote": "For supplied daily activity over a compact actual date range: shipped orders, customer enquiries or campaign responses. Month boundaries and weekday positions use real calendar dates; color intensity follows one shared numeric domain. Known zero is explicitly shown as 0, missing or null observations as ?, and slots outside the date range or month stay blank. Unlike a period/slot calendar this is dated activity, not scheduled membership. Not for inferred zeros, time-of-day data, aggregated months or values with different units.",
+  "categories": [
+    "chart",
+    "timeline"
+  ],
+  "sourceFile": "heatmap-calendar-month-week-columns.jsx",
+  "publication": {
+    "runId": "20261015T203708815Z-d29ac68693a7",
+    "reviewId": "20261015T214123883Z-d4aa6c8ccbba",
+    "draftSha256": "4a28b91a0b4b412a0ce61156c00906e20c24e6f6ac3c13eb6a20705ade3fedbc",
+    "fontId": "inter"
+  }
+}

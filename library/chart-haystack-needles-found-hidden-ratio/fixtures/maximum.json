@@ -1,0 +1,12 @@
+{
+  "title": "Rules caught 17 of 24 fraudulent with results measured against the approved goal",
+  "subtext": "Card payments in March, checked against the full quarterly audit to inform the next review before the start of the pilot",
+  "stackLabel": "Key card payments screened in March East",
+  "totalCount": 1000000000000,
+  "relevantCount": 24000000000,
+  "foundCount": 18000000000,
+  "markValue": 1000000000,
+  "unit": "Key fraudulent payments East",
+  "foundLabel": "Main flagged by the rules engine",
+  "hiddenLabel": "Main missed, found only by audit"
+}

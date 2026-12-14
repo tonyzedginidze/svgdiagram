@@ -1,0 +1,29 @@
+{
+  "title": "What each layer of the store relies on",
+  "layers": [
+    { "label": "Experience" },
+    { "label": "Services" },
+    { "label": "Data" }
+  ],
+  "nodes": [
+    { "id": "web", "label": "Web store", "description": "Next.js storefront", "icon": "thesvg-color:nextdotjs", "layer": "Experience" },
+    { "id": "mobile", "label": "Mobile app", "description": "iOS and Android", "icon": "tabler:device-mobile", "layer": "Experience" },
+    { "id": "partner", "label": "Partner portal", "description": "Wholesale orders", "icon": "tabler:building-store", "layer": "Experience" },
+    { "id": "catalog", "label": "Catalog", "description": "Products and prices", "icon": "tabler:tags", "layer": "Services" },
+    { "id": "checkout", "label": "Checkout", "description": "Cart and payments", "icon": "tabler:shopping-cart", "layer": "Services" },
+    { "id": "accounts", "label": "Accounts", "description": "Sign-in, profiles", "icon": "tabler:user-circle", "layer": "Services" },
+    { "id": "search", "label": "Search index", "description": "Elasticsearch", "icon": "thesvg-color:elasticsearch", "layer": "Data" },
+    { "id": "orders", "label": "Orders DB", "description": "Postgres primary", "icon": "thesvg-color:postgresql", "layer": "Data" },
+    { "id": "cache", "label": "Session cache", "description": "Redis cluster", "icon": "thesvg-color:redis", "layer": "Data" }
+  ],
+  "edges": [
+    { "from": "web", "to": "catalog" },
+    { "from": "web", "to": "checkout" },
+    { "from": "mobile", "to": "checkout" },
+    { "from": "mobile", "to": "accounts" },
+    { "from": "partner", "to": "accounts" },
+    { "from": "catalog", "to": "search" },
+    { "from": "checkout", "to": "orders" },
+    { "from": "accounts", "to": "cache" }
+  ]
+}

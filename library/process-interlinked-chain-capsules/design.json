@@ -1,0 +1,16 @@
+{
+  "id": "process-interlinked-chain-capsules",
+  "title": "Process · linear chain of interlinked capsule links · over at the top, under at the bottom · numbered apex badges · notes inside each link",
+  "description": "Three to six tall stadium-shaped links of one constant band width stand in a row, each overlapping the next like chain links. Every pair weaves: the earlier link passes over its neighbour at the top crossing and under it at the bottom crossing, the under band cut by a clean gap with a soft contact shade on each side. Each band keeps one palette colour unbroken through its crossings and has a shaded inner and outer edge with a quiet highlight along its middle. A numbered badge sits on each link's apex, and the step's title and description sit in a tinted capsule panel inside the link's open interior, clear of the neighbouring legs.",
+  "usageNote": "Use for three to six sequential steps where each step locks into the next and cannot be skipped: a customer onboarding hand-off, a hiring pipeline, a release train, a supply chain from sourcing to delivery, a data pipeline from capture to reporting. Links are equal and schematic: they show order and that neighbours depend on each other, never duration, size, effort or measured results. Not for cycles, branching flows, independent categories or more than six steps.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-interlinked-chain-capsules.jsx",
+  "publication": {
+    "runId": "20261205T170137540Z-7ced51e599f1",
+    "reviewId": "20261205T173354148Z-e3469b920235",
+    "draftSha256": "bfde9168a10cb41595ae3348deaa4afe12839056125b82d1e59ef66eb553b501",
+    "fontId": "inter"
+  }
+}

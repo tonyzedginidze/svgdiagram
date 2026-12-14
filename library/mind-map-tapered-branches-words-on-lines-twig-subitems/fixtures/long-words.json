@@ -1,0 +1,67 @@
+{
+  "title": "Kundenbetreuungsstrategie",
+  "subtext": "Kundenbetreuungsstrategie",
+  "topic": "Kundenbetreuungsstrategie",
+  "branches": [
+    {
+      "label": "Kundenbetreuungsstrategie",
+      "icon": "tabler:users",
+      "points": [
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie"
+      ]
+    },
+    {
+      "label": "Global operations management",
+      "icon": "tabler:code",
+      "points": [
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie"
+      ]
+    },
+    {
+      "label": "Global onboarding operations",
+      "icon": "tabler:palette",
+      "points": [
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie"
+      ]
+    },
+    {
+      "label": "Global onboarding management",
+      "icon": "tabler:chart-bar",
+      "points": [
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie"
+      ]
+    },
+    {
+      "label": "Global infrastructure groups",
+      "icon": "tabler:speakerphone",
+      "points": [
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie"
+      ]
+    },
+    {
+      "label": "Global infrastructure office",
+      "icon": "tabler:shield-check",
+      "points": [
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie",
+        "Kundenbetreuungsstrategie"
+      ]
+    }
+  ]
+}

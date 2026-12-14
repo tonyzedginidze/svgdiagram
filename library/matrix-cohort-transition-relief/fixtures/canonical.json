@@ -1,0 +1,67 @@
+{
+  "title": "Most respondents stayed in the same satisfaction band",
+  "subtext": "Illustrative matched survey · the same 100 respondents answered twice",
+  "beforeLabel": "First survey",
+  "afterLabel": "Follow-up",
+  "states": [
+    {
+      "id": "low",
+      "label": "Dissatisfied"
+    },
+    {
+      "id": "mid",
+      "label": "Neutral"
+    },
+    {
+      "id": "high",
+      "label": "Satisfied"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "low",
+      "to": "low",
+      "count": 11
+    },
+    {
+      "from": "low",
+      "to": "mid",
+      "count": 10
+    },
+    {
+      "from": "low",
+      "to": "high",
+      "count": 4
+    },
+    {
+      "from": "mid",
+      "to": "low",
+      "count": 5
+    },
+    {
+      "from": "mid",
+      "to": "mid",
+      "count": 18
+    },
+    {
+      "from": "mid",
+      "to": "high",
+      "count": 17
+    },
+    {
+      "from": "high",
+      "to": "low",
+      "count": 2
+    },
+    {
+      "from": "high",
+      "to": "mid",
+      "count": 4
+    },
+    {
+      "from": "high",
+      "to": "high",
+      "count": 29
+    }
+  ]
+}

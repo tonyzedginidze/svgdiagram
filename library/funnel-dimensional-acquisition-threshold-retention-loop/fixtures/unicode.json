@@ -1,0 +1,26 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "steps": [
+    {
+      "title": "İzmir Lead"
+    },
+    {
+      "title": "Málaga Qualified"
+    }
+  ],
+  "subject": {
+    "title": "Genève Customer"
+  },
+  "stages": [
+    {
+      "title": "Örebro Use"
+    },
+    {
+      "title": "Zürich Support"
+    },
+    {
+      "title": "Łódź Renew"
+    }
+  ]
+}

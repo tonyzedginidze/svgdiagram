@@ -1,0 +1,32 @@
+{
+  "title": "Production and distribution costs per shipment across North America in September",
+  "subtext": "Hypothetical figures for the quarterly review. The values are provided here for discussion at the next planning meeting.",
+  "stages": [
+    {
+      "name": "EU materials workforce",
+      "value": 22
+    },
+    {
+      "name": "EU assembly operations",
+      "value": 14
+    },
+    {
+      "name": "Freight and duty owner",
+      "value": 9
+    },
+    {
+      "name": "Brand and marketing QA",
+      "value": 25
+    },
+    {
+      "name": "Retail margin approval",
+      "value": 50
+    },
+    {
+      "name": "Support Materials desk",
+      "value": 22
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "per contract"
+}

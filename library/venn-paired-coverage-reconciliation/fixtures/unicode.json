@@ -1,0 +1,28 @@
+{
+  "title": "Couverture par canal à Zürich et Łódź",
+  "subtext": "Exemple hypothétique · mêmes comptes suivis dans les deux périodes",
+  "sets": [
+    {
+      "label": "Courriels · Zürich"
+    },
+    {
+      "label": "Portail de Łódź"
+    }
+  ],
+  "periods": [
+    {
+      "label": "Début de l’essai",
+      "firstOnly": 13,
+      "both": 21,
+      "secondOnly": 42,
+      "neither": 24
+    },
+    {
+      "label": "Après le réglage",
+      "firstOnly": 18,
+      "both": 27,
+      "secondOnly": 49,
+      "neither": 6
+    }
+  ]
+}

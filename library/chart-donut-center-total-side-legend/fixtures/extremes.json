@@ -1,0 +1,21 @@
+{
+  "title": "Mixed magnitudes",
+  "segments": [
+    {
+      "label": "Tiny",
+      "value": 0.0004
+    },
+    {
+      "label": "Small",
+      "value": 3
+    },
+    {
+      "label": "Large",
+      "value": 1200000
+    },
+    {
+      "label": "Huge",
+      "value": 24500000
+    }
+  ]
+}

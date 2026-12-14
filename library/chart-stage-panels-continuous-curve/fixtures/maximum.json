@@ -1,0 +1,83 @@
+{
+  "title": "Illustrative process durations and waiting times across the whole delivery cycle",
+  "subtext": "Every module reads and writes the same product, order, and customer records, so the stores and the website always agree.",
+  "attributes": [
+    "Enterprise support",
+    "Enterprise program",
+    "Enterprise network",
+    "Annual fulfillment"
+  ],
+  "stages": [
+    {
+      "title": "Full product control",
+      "icon": "tabler:sparkles",
+      "description": "Open with a customer’s explanation of the blockage and examine how it delayed the task that day.",
+      "values": [
+        "Program distribution",
+        "Network applications",
+        "Network distribution",
+        "Applications renewal"
+      ],
+      "value": 0.4,
+      "period": "Year 1 (launch) Q1"
+    },
+    {
+      "title": "Product roadmap 2026",
+      "icon": "tabler:trending-up",
+      "description": "Store transactions and hold a regional read replica for recovery and reporting before going live",
+      "values": [
+        "Rollout distribution",
+        "Model infrastructure",
+        "Model implementation",
+        "Baseline fulfillment"
+      ],
+      "value": 2.1,
+      "period": "Year 2 (growth) Q2"
+    },
+    {
+      "title": "Illustrative example",
+      "icon": "tabler:award",
+      "description": "Execute product workflows and persist consistent state across regional services for the customer",
+      "values": [
+        "Infrastructure model",
+        "Infrastructure teams",
+        "Renewal applications",
+        "Renewal distribution"
+      ],
+      "value": 4.8,
+      "period": "Year 3 (growth) Q3"
+    },
+    {
+      "title": "Global sales offices",
+      "icon": "tabler:trending-down",
+      "description": "Connects the planned choice to its rationale while retaining drawbacks and unresolved questions.",
+      "values": [
+        "Commercial workspace",
+        "Commercial assurance",
+        "Readiness validation",
+        "Readiness operations"
+      ],
+      "value": 3,
+      "period": "Year 4 (mature) Q4"
+    },
+    {
+      "title": "Local support review",
+      "icon": "tabler:package",
+      "description": "Show a short example next to the older process the product replaces throughout the current cycle",
+      "values": [
+        "Assurance enterprise",
+        "Assurance enablement",
+        "Assurance investment",
+        "Approval fulfillment"
+      ],
+      "value": 60,
+      "period": "Year 5 (review) Q4"
+    }
+  ],
+  "valueLabel": "Annual instrument read count",
+  "xAxis": {
+    "label": "Sharper focus time"
+  },
+  "prefix": "CA$",
+  "suffix": "per sq ft/yr"
+}

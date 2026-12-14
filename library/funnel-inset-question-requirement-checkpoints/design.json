@@ -1,0 +1,18 @@
+{
+  "id": "funnel-inset-question-requirement-checkpoints",
+  "title": "Funnel · qualitative taper · inset boundary checkpoints · question and requirement",
+  "description": "A schematic taper of three or four ordered stages, each aligned with its objective; an inset seam at every adjacent boundary pairs the question asked there with the requirement for advancing to the next stage.",
+  "usageNote": "For staged decisions with explicit gates between adjacent stages: buyer journeys, hiring pipelines, grant or admissions review, product idea screening, vendor selection. Each boundary owns one supplied question and one proposed requirement to advance. Shows proposed requirements, never inferred approval, readiness, completion, conversion rates or evidence. Shape is schematic, not quantitative. Not for population funnels drawn to scale, branching processes or more than four stages.",
+  "categories": [
+    "funnel",
+    "journey",
+    "process"
+  ],
+  "sourceFile": "funnel-inset-question-requirement-checkpoints.jsx",
+  "publication": {
+    "runId": "20261014T071332602Z-b620803ded33",
+    "reviewId": "20261014T081314125Z-d0a777b9d4a1",
+    "draftSha256": "b08fb98ebde2e34b08e4c25472e0aced475ea0d97bb7023bb43292f25bc3faa9",
+    "fontId": "inter"
+  }
+}

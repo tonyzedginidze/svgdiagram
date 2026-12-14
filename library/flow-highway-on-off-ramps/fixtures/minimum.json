@@ -1,0 +1,24 @@
+{
+  "startLabel": "S",
+  "total": 1,
+  "endLabel": "E",
+  "inLabel": "I",
+  "outLabel": "O",
+  "ramps": [
+    {
+      "label": "A",
+      "value": 1,
+      "direction": "in"
+    },
+    {
+      "label": "B",
+      "value": 1,
+      "direction": "out"
+    },
+    {
+      "label": "C",
+      "value": 1,
+      "direction": "in"
+    }
+  ]
+}

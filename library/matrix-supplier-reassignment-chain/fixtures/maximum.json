@@ -1,0 +1,131 @@
+{
+  "title": "A complete supply eligibility grid finds one of multiple coverage contingencies.",
+  "subtext": "The matrix shows original and replacement assignments. A supplier can perform at most one of the listed tasks at a time.",
+  "tasks": [
+    {
+      "id": "task-assignment-01",
+      "name": "Prepare intake valves",
+      "supplierId": "supplier-record-01"
+    },
+    {
+      "id": "task-assignment-02",
+      "name": "Machine safety guards",
+      "supplierId": "supplier-record-02"
+    },
+    {
+      "id": "task-assignment-03",
+      "name": "Inspect frame casting",
+      "supplierId": "supplier-record-03"
+    },
+    {
+      "id": "task-assignment-04",
+      "name": "Package pressure kits",
+      "supplierId": "supplier-record-04"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "supplier-record-01",
+      "name": "Regional tooling team"
+    },
+    {
+      "id": "supplier-record-02",
+      "name": "Central casting group"
+    },
+    {
+      "id": "supplier-record-03",
+      "name": "Independent machining"
+    },
+    {
+      "id": "supplier-record-04",
+      "name": "Harbor logistics team"
+    },
+    {
+      "id": "supplier-record-05",
+      "name": "Remote inspection lab"
+    }
+  ],
+  "edges": [
+    {
+      "from": "task-assignment-01",
+      "to": "supplier-record-01"
+    },
+    {
+      "from": "task-assignment-01",
+      "to": "supplier-record-02"
+    },
+    {
+      "from": "task-assignment-01",
+      "to": "supplier-record-03"
+    },
+    {
+      "from": "task-assignment-01",
+      "to": "supplier-record-04"
+    },
+    {
+      "from": "task-assignment-01",
+      "to": "supplier-record-05"
+    },
+    {
+      "from": "task-assignment-02",
+      "to": "supplier-record-01"
+    },
+    {
+      "from": "task-assignment-02",
+      "to": "supplier-record-02"
+    },
+    {
+      "from": "task-assignment-02",
+      "to": "supplier-record-03"
+    },
+    {
+      "from": "task-assignment-02",
+      "to": "supplier-record-04"
+    },
+    {
+      "from": "task-assignment-02",
+      "to": "supplier-record-05"
+    },
+    {
+      "from": "task-assignment-03",
+      "to": "supplier-record-01"
+    },
+    {
+      "from": "task-assignment-03",
+      "to": "supplier-record-02"
+    },
+    {
+      "from": "task-assignment-03",
+      "to": "supplier-record-03"
+    },
+    {
+      "from": "task-assignment-03",
+      "to": "supplier-record-04"
+    },
+    {
+      "from": "task-assignment-03",
+      "to": "supplier-record-05"
+    },
+    {
+      "from": "task-assignment-04",
+      "to": "supplier-record-01"
+    },
+    {
+      "from": "task-assignment-04",
+      "to": "supplier-record-02"
+    },
+    {
+      "from": "task-assignment-04",
+      "to": "supplier-record-03"
+    },
+    {
+      "from": "task-assignment-04",
+      "to": "supplier-record-04"
+    },
+    {
+      "from": "task-assignment-04",
+      "to": "supplier-record-05"
+    }
+  ],
+  "failedSupplierId": "supplier-record-02"
+}

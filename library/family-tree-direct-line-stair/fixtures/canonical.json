@@ -1,0 +1,68 @@
+{
+  "title": "Five generations from Agnes to Maya",
+  "subtext": "One documented mother–daughter line · illustrative family history",
+  "people": [
+    {
+      "id": "agnes",
+      "name": "Agnes Webb",
+      "birthYear": 1881,
+      "deathYear": 1958
+    },
+    {
+      "id": "edith",
+      "name": "Edith Ray",
+      "birthYear": 1906,
+      "deathYear": 1984
+    },
+    {
+      "id": "joan",
+      "name": "Joan Ellis",
+      "birthYear": 1933,
+      "deathYear": 2011
+    },
+    {
+      "id": "lucy",
+      "name": "Lucy Park",
+      "birthYear": 1960
+    },
+    {
+      "id": "maya",
+      "name": "Maya Park",
+      "birthYear": 1989
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "agnes"
+      ],
+      "children": [
+        "edith"
+      ]
+    },
+    {
+      "parents": [
+        "edith"
+      ],
+      "children": [
+        "joan"
+      ]
+    },
+    {
+      "parents": [
+        "joan"
+      ],
+      "children": [
+        "lucy"
+      ]
+    },
+    {
+      "parents": [
+        "lucy"
+      ],
+      "children": [
+        "maya"
+      ]
+    }
+  ]
+}

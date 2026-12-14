@@ -1,0 +1,150 @@
+{
+  "title": "Choose a plan",
+  "subtext": "Billed yearly, per workspace",
+  "columns": [
+    {
+      "name": "Starter",
+      "description": "Free"
+    },
+    {
+      "name": "Pro",
+      "description": "$12 / seat / month"
+    },
+    {
+      "name": "Business",
+      "description": "$24 / seat / month"
+    }
+  ],
+  "highlight": {
+    "column": 1,
+    "label": "Most popular"
+  },
+  "rows": [
+    {
+      "group": "Workspace",
+      "feature": "Members"
+    },
+    {
+      "group": "Workspace",
+      "feature": "Storage"
+    },
+    {
+      "group": "Workspace",
+      "feature": "Guest access"
+    },
+    {
+      "group": "Security",
+      "feature": "Single sign-on"
+    },
+    {
+      "group": "Security",
+      "feature": "Audit log"
+    },
+    {
+      "group": "Support",
+      "feature": "Response time"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "kind": "text",
+      "text": "Up to 3"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "kind": "text",
+      "text": "Unlimited"
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "kind": "text",
+      "text": "Unlimited"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "kind": "text",
+      "text": "5 GB"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "kind": "text",
+      "text": "100 GB / seat"
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "kind": "text",
+      "text": "1 TB / seat"
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "kind": "dash"
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "kind": "check"
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "kind": "check"
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "kind": "dash"
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "kind": "partial"
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "kind": "check"
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "kind": "dash"
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "kind": "dash"
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "kind": "check"
+    },
+    {
+      "row": 5,
+      "column": 0,
+      "kind": "text",
+      "text": "Community"
+    },
+    {
+      "row": 5,
+      "column": 1,
+      "kind": "text",
+      "text": "1 business day"
+    },
+    {
+      "row": 5,
+      "column": 2,
+      "kind": "text",
+      "text": "4 hours, 24/7"
+    }
+  ],
+  "partialLabel": "Limited"
+}

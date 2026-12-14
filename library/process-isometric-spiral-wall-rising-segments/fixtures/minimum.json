@@ -1,0 +1,24 @@
+{
+  "valueLabel": "C",
+  "durationUnit": "months",
+  "stages": [
+    {
+      "title": "A",
+      "description": "A",
+      "duration": 1,
+      "value": 1
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "duration": 1,
+      "value": 1
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "duration": 1,
+      "value": 1
+    }
+  ]
+}

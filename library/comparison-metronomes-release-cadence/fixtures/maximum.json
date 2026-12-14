@@ -1,0 +1,33 @@
+{
+  "title": "The cadence of software releases compared with planned delivery rates",
+  "subtext": "The metronomes compare deployments across teams and show the target cadence each team approved for the planning period.",
+  "unit": "releases per month",
+  "targetLabel": "New target",
+  "metronomes": [
+    {
+      "label": "Payments consolidation",
+      "value": 0,
+      "target": 2
+    },
+    {
+      "label": "Independent mobile app",
+      "value": 4,
+      "target": 6
+    },
+    {
+      "label": "Local search portfolio",
+      "value": 7,
+      "target": 10
+    },
+    {
+      "label": "Core identity platform",
+      "value": 10,
+      "target": 14
+    },
+    {
+      "label": "Inventory integration.",
+      "value": 13,
+      "target": 18
+    }
+  ]
+}

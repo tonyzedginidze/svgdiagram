@@ -1,0 +1,11 @@
+{
+  "title": "Share responsibility across the operating model",
+  "subtext": "Illustrative central and local team roles",
+  "beforeLabel": "Central team",
+  "afterLabel": "Local teams",
+  "levels": [
+    { "label": "Strategy", "before": "Set direction", "after": "Shape priorities" },
+    { "label": "Coordination", "before": "Define standards", "after": "Adapt routines" },
+    { "label": "Execution", "before": "Enable teams", "after": "Deliver locally" }
+  ]
+}

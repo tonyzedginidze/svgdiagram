@@ -1,0 +1,16 @@
+{
+  "id": "gauge-thermometer-goal-level-milestone-callouts",
+  "title": "Goal thermometer · level by value on a ticked scale · goal and milestone callouts on the left · headline amount and share of goal on the right",
+  "description": "Progress toward one goal drawn as a glass thermometer. The column rises from the bulb to the supplied value on a ticked scale that runs past the goal, the goal and up to four supplied milestones are marked on the left at their own levels, and the amount reached is the headline on the right, level with the top of the column, with its derived share of the goal.",
+  "usageNote": "Suits one running total against one goal, the classic fundraising thermometer: donations raised, signatures collected, sales against quota, sign-ups before a launch, savings toward a purchase. Needs a value and a goal in one unit, with optional milestones on the way. Not for several measures, a value that can be negative, or change over time: use a bullet chart, fill-level cylinders or a line chart. Milestones must be far enough apart on the scale to draw distinct marks.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "gauge-thermometer-goal-level-milestone-callouts.jsx",
+  "publication": {
+    "runId": "20261118T180207524Z-b0499bb4c51f",
+    "reviewId": "20261118T195303762Z-e37c2d793ab9",
+    "draftSha256": "816684214bfebb9cb6704c29f95005438738c5e444abb6fc3a5cf80ebbb83d0c",
+    "fontId": "inter"
+  }
+}

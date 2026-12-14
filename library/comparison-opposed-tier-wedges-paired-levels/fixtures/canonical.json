@@ -1,0 +1,23 @@
+{
+  "title": "Make support and ownership explicit at every level",
+  "beforeLabel": "Coach contribution",
+  "afterLabel": "Team contribution",
+  "footnote": "Paired roles at shared levels; widths are schematic, not measured contribution.",
+  "levels": [
+    {
+      "label": "Observe",
+      "before": "Demonstrate a complete piece of work.",
+      "after": "Ask questions and notice the decisions."
+    },
+    {
+      "label": "Practice",
+      "before": "Make space to try and give useful feedback.",
+      "after": "Carry out a bounded task with support."
+    },
+    {
+      "label": "Own",
+      "before": "Remain available for exceptional situations.",
+      "after": "Take responsibility for the agreed work."
+    }
+  ]
+}

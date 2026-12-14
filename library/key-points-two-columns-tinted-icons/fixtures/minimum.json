@@ -1,0 +1,20 @@
+{
+  "points": [
+    {
+      "title": "A",
+      "icon": "tabler:check"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:check"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:check"
+    },
+    {
+      "title": "D",
+      "icon": "tabler:check"
+    }
+  ]
+}

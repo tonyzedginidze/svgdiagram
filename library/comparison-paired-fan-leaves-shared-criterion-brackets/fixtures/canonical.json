@@ -1,0 +1,22 @@
+{
+  "title": "Choose how you want to learn",
+  "beforeLabel": "Guided",
+  "afterLabel": "Self-led",
+  "changes": [
+    {
+      "aspect": "Schedule",
+      "before": "Weekly",
+      "after": "Any time"
+    },
+    {
+      "aspect": "Feedback",
+      "before": "Live discussion",
+      "after": "Worked examples"
+    },
+    {
+      "aspect": "Pace",
+      "before": "Group pace",
+      "after": "Your pace"
+    }
+  ]
+}

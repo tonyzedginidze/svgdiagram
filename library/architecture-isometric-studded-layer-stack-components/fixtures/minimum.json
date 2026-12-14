@@ -1,0 +1,22 @@
+{
+  "layers": [
+    {
+      "label": "A",
+      "components": [
+        "B"
+      ]
+    },
+    {
+      "label": "C",
+      "components": [
+        "D"
+      ]
+    },
+    {
+      "label": "E",
+      "components": [
+        "F"
+      ]
+    }
+  ]
+}

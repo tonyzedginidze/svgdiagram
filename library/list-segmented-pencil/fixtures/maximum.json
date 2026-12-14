@@ -1,0 +1,30 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "steps": [
+    {
+      "title": "Show the user friction",
+      "description": "Open with a customer’s explanation of the blockage and examine how it delayed the task that day."
+    },
+    {
+      "title": "Draw the updated steps",
+      "description": "Show a short example next to the older process the product replaces throughout the current cycle"
+    },
+    {
+      "title": "Use a verified example",
+      "description": "Quote a client who has approved publication and explain what the shared workflow helped them do."
+    },
+    {
+      "title": "Explain implementation",
+      "description": "Tell readers who gets the update and whether they need to change plans for the accounts in scope"
+    },
+    {
+      "title": "Give a clear next step",
+      "description": "Link directly to the screen where readers can try the new action with an example they can apply."
+    },
+    {
+      "title": "Review the launch post",
+      "description": "Confirm that the example and every link work in the published article before you share the post."
+    }
+  ]
+}

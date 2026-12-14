@@ -1,0 +1,17 @@
+{
+  "id": "architecture-cloud-jigsaw-pieces-missing",
+  "title": "Architecture · cloud silhouette cut into solid interlocking jigsaw pieces · missing pieces lifted out beside dashed sockets · icon labels with leaders · state key",
+  "description": "A cloud outline built from round lobes, cut in two rows into three to six jigsaw pieces whose tabs and sockets lock exactly, raised as one solid with lit tops and shaded walls. A component in place sits locked into the cloud; a missing one floats lifted out beside its empty, dashed socket, casting its shadow on the floor. Each piece leads to an icon badge, name and description at the side, above or below the cloud, over a key naming both states with the derived count in place.",
+  "usageNote": "Use for the parts of one cloud platform, hosted service or product suite and which are still missing: cloud migration scope, landing zone readiness, platform capabilities, the modules of a SaaS suite. Needs three to six components, at least one in place and at most two missing. Piece sizes and neighbours carry no meaning. Not for ordered steps, amounts, dependencies between parts, graded maturity or wholes that are not a cloud offering; use a process, chart, dependency map or the flat jigsaw for those.",
+  "categories": [
+    "architecture",
+    "framework"
+  ],
+  "sourceFile": "architecture-cloud-jigsaw-pieces-missing.jsx",
+  "publication": {
+    "runId": "20261210T202323278Z-48204933cb7d",
+    "reviewId": "20261210T202534189Z-899ac4bbec18",
+    "draftSha256": "fa3433e159844bbb72a6bf8eeac44de20c59a81f56cbf50ae17d6b728520edc5",
+    "fontId": "inter"
+  }
+}

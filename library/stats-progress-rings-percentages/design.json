@@ -1,0 +1,16 @@
+{
+  "id": "stats-progress-rings-percentages",
+  "title": "Progress rings with supplied percentages",
+  "description": "Two to four independently supplied percentages, drawn exactly out of 100 with measured centered values, titles and optional context.",
+  "usageNote": "Use for independent supplied completion, adoption, satisfaction or capacity percentages. Do not derive percentages from counts or treat shares of one whole as independent rates.",
+  "categories": [
+    "stats"
+  ],
+  "sourceFile": "stats-progress-rings-percentages.jsx",
+  "publication": {
+    "runId": "20261005T152727225Z-bdbf3d3aefcf",
+    "reviewId": "20261005T184510535Z-445cd500254f",
+    "draftSha256": "7bfcfa9d3560eff30c200b082f7351376dbb6ffeaf6ad5e7e92972ad851305b3",
+    "fontId": "inter"
+  }
+}

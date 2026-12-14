@@ -1,0 +1,11 @@
+{
+  "title": "Offers at extreme magnitudes",
+  "valueLabel": "Price",
+  "groups": [{ "name": "Lower" }, { "name": "Upper" }],
+  "entries": [
+    { "name": "Zero", "group": "Lower", "price": 0 },
+    { "name": "Tiny", "group": "Lower", "price": 5e-324 },
+    { "name": "Half", "group": "Upper", "price": 9e307 },
+    { "name": "Largest", "group": "Upper", "price": 1.7976931348623157e308 }
+  ]
+}

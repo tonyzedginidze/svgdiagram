@@ -1,0 +1,19 @@
+{
+  "nodes": [
+    {
+      "id": "a",
+      "title": "B"
+    },
+    {
+      "id": "c",
+      "title": "D"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "c",
+      "label": "E"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "unit": "Fallzahlen",
+  "markValue": 1,
+  "upLabel": "Beförderungen",
+  "inLabel": "Neueinstellung",
+  "outLabel": "Vertragsende",
+  "levels": [
+    {
+      "label": "Projektplanungsgrundlage",
+      "count": 52,
+      "inCount": 8,
+      "outCount": 5
+    },
+    {
+      "label": "Auftragsbearbeitungszeit",
+      "count": 38,
+      "upCount": 7,
+      "inCount": 2,
+      "outCount": 3
+    },
+    {
+      "label": "Geschäftsleitungssitzung",
+      "count": 21,
+      "upCount": 5,
+      "inCount": 3,
+      "outCount": 2
+    },
+    {
+      "label": "Anwendungsbereitstellung",
+      "count": 11,
+      "upCount": 1,
+      "inCount": 4,
+      "outCount": 1
+    },
+    {
+      "label": "Rückmeldungsverarbeitung",
+      "count": 4,
+      "upCount": 1,
+      "inCount": 0,
+      "outCount": 1
+    }
+  ]
+}

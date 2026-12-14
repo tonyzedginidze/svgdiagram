@@ -1,0 +1,38 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Fictional B2B software company, prospects in Q3",
+  "stages": [
+    {
+      "title": "Review results by region",
+      "count": 1000000,
+      "icon": "tabler:world"
+    },
+    {
+      "title": "Review partner readiness",
+      "count": 100000,
+      "icon": "tabler:user-plus"
+    },
+    {
+      "title": "Review decision criteria",
+      "count": 10000,
+      "icon": "tabler:filter"
+    },
+    {
+      "title": "Track outcomes by region",
+      "count": 1000,
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Track the plan by region",
+      "count": 100,
+      "icon": "tabler:trophy"
+    },
+    {
+      "title": "Track milestone evidence",
+      "count": 10,
+      "icon": "tabler:world"
+    }
+  ],
+  "countLabel": "Review goals for the next funding review",
+  "rateLabel": "Review risks for the next funding review"
+}

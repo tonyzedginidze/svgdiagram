@@ -1,0 +1,10 @@
+{
+  "title": "Warranty claims by product line and defect type",
+  "subtext": "No claims were filed in the first month after launch",
+  "categories": ["Headphones", "Speakers", "Turntables"],
+  "series": [
+    { "name": "Hardware fault", "values": [0, 0, 0] },
+    { "name": "Shipping damage", "values": [0, 0, 0] },
+    { "name": "Software issue", "values": [0, 0, 0] }
+  ]
+}

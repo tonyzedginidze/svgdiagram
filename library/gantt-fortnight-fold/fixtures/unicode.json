@@ -1,0 +1,21 @@
+{
+  "title": "Échéancier de l’équipe à Łódź",
+  "subtext": "Durées données à titre d’exemple.",
+  "tasks": [
+    {
+      "label": "Repérage à Montréal",
+      "start": 1,
+      "end": 4
+    },
+    {
+      "label": "Préparer l’éclairage",
+      "start": 4,
+      "end": 8
+    },
+    {
+      "label": "Tournage à São Paulo",
+      "start": 7,
+      "end": 14
+    }
+  ]
+}

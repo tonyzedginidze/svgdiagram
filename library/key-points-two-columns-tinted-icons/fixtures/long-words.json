@@ -1,0 +1,25 @@
+{
+  "title": "Areas covered by the supplied engineering notes",
+  "points": [
+    {
+      "title": "Authentication",
+      "icon": "tabler:key",
+      "description": "Authentication requirements describe how a person proves their identity."
+    },
+    {
+      "title": "Authorization",
+      "icon": "tabler:shield-check",
+      "description": "Authorization defines which actions that identity may perform."
+    },
+    {
+      "title": "Internationalization",
+      "icon": "tabler:world",
+      "description": "Internationalization prepares the interface for different locales."
+    },
+    {
+      "title": "Interoperability",
+      "icon": "tabler:arrows-exchange",
+      "description": "Interoperability describes how the supported systems exchange information."
+    }
+  ]
+}

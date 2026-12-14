@@ -1,0 +1,35 @@
+{
+  "title": "Kundenbeziehungsmanagement and Dienstleistungskoordination",
+  "hub": {
+    "title": "Finanzberichterstattung/Plan",
+    "icon": "tabler:heart-handshake"
+  },
+  "satellites": [
+    {
+      "title": "Finanzberichterstattung/Plan",
+      "description": "Dienstleistungskoordination-Review is checked before the next regional planning cycle.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Unternehmensarchitektur/Plan",
+      "description": "Dienstleistungskoordination-Review is checked before the next regional planning cycle.",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Kundenbindungsprogramme/Plan",
+      "description": "Dienstleistungskoordination-Review is checked before the next regional planning cycle.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Dienstleistungskoordination",
+      "description": "Dienstleistungskoordination-Review is checked before the next regional planning cycle.",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Leistungsüberwachung-Review",
+      "description": "Dienstleistungskoordination-Review is checked before the next regional planning cycle.",
+      "icon": "tabler:users-group"
+    }
+  ],
+  "subtext": "The Unternehmensarchitektur review also tracks quality-assurance/customer-relationship-management work"
+}

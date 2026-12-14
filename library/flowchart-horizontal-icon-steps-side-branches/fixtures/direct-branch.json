@@ -1,0 +1,58 @@
+{
+  "title": "Checkout",
+  "nodes": [
+    {
+      "id": "cart",
+      "label": "Cart opened",
+      "kind": "start",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "id": "coupon",
+      "label": "Has a coupon?",
+      "kind": "decision"
+    },
+    {
+      "id": "apply",
+      "label": "Apply the discount",
+      "kind": "process",
+      "icon": "tabler:discount"
+    },
+    {
+      "id": "pay",
+      "label": "Collect payment",
+      "kind": "process",
+      "icon": "tabler:credit-card"
+    },
+    {
+      "id": "done",
+      "label": "Order placed",
+      "kind": "end",
+      "icon": "tabler:circle-check"
+    }
+  ],
+  "edges": [
+    {
+      "from": "cart",
+      "to": "coupon"
+    },
+    {
+      "from": "coupon",
+      "to": "apply",
+      "label": "Yes"
+    },
+    {
+      "from": "coupon",
+      "to": "pay",
+      "label": "No"
+    },
+    {
+      "from": "apply",
+      "to": "pay"
+    },
+    {
+      "from": "pay",
+      "to": "done"
+    }
+  ]
+}

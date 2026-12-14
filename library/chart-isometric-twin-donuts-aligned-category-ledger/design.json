@@ -1,0 +1,17 @@
+{
+  "id": "chart-isometric-twin-donuts-aligned-category-ledger",
+  "title": "Chart · isometric twin donuts · aligned category ledger",
+  "description": "Two separate shallow rings compare the same two to six categories. Exact totals occupy the openings and an aligned ledger preserves every count and within-ring share.",
+  "usageNote": "Acquisition mix, service demand or a budget composition across two supplied groups or periods. Equal ring size compares composition, not absolute totals; counts remain explicit. Not a nesting or overlap model.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-isometric-twin-donuts-aligned-category-ledger.jsx",
+  "publication": {
+    "runId": "20261101T092844743Z-efccf71d03ee",
+    "reviewId": "20261101T093620230Z-05d93922d46d",
+    "draftSha256": "bed10c499b49a7083f7eb49396fd2fa20131ac1f7524e23f27f7c1448aff8b4e",
+    "fontId": "inter"
+  }
+}

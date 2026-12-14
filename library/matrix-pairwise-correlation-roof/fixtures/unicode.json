@@ -1,0 +1,66 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "characteristics": [
+    {
+      "name": "Zürich",
+      "description": "Review work in Zürich."
+    },
+    {
+      "name": "Łódź",
+      "description": "Review work in Łódź."
+    },
+    {
+      "name": "İzmir",
+      "description": "Review work in İzmir."
+    },
+    {
+      "name": "Malmö",
+      "description": "Review work in Malmö."
+    }
+  ],
+  "codes": [
+    {
+      "code": "S",
+      "label": "Zürich",
+      "description": "Review work in Zürich."
+    },
+    {
+      "code": "P",
+      "label": "Łódź",
+      "description": "Review work in Łódź."
+    },
+    {
+      "code": "T",
+      "label": "İzmir",
+      "description": "Review work in İzmir."
+    },
+    {
+      "code": "C",
+      "label": "Malmö",
+      "description": "Review work in Malmö."
+    }
+  ],
+  "correlations": [
+    {
+      "from": "Zürich",
+      "to": "Łódź",
+      "code": "S"
+    },
+    {
+      "from": "Łódź",
+      "to": "İzmir",
+      "code": "P"
+    },
+    {
+      "from": "Zürich",
+      "to": "İzmir",
+      "code": "C"
+    },
+    {
+      "from": "Zürich",
+      "to": "Malmö",
+      "code": "T"
+    }
+  ]
+}

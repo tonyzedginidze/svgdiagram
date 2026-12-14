@@ -1,0 +1,30 @@
+{
+  "placedLabel": "A",
+  "missingLabel": "B",
+  "components": [
+    {
+      "label": "C",
+      "placed": true
+    },
+    {
+      "label": "D",
+      "placed": false
+    },
+    {
+      "label": "E",
+      "placed": true
+    },
+    {
+      "label": "F",
+      "placed": false
+    },
+    {
+      "label": "G",
+      "placed": true
+    },
+    {
+      "label": "H",
+      "placed": false
+    }
+  ]
+}

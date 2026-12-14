@@ -1,0 +1,48 @@
+{
+  "title": "Whërë lëádërs stánd ón thë bïllïng rëbüïld",
+  "subtext": "Illüstrátïvë pósïtïóns bëfórë thë plánnïng rëvïëw",
+  "sides": [
+    {
+      "name": "Rëbüïld nów",
+      "description": "Rëplácë thë systëm thïs yëár"
+    },
+    {
+      "name": "Këëp pátchïng",
+      "description": "Fïx próblëms ás thëy áppëár"
+    }
+  ],
+  "members": [
+    {
+      "label": "CTO",
+      "group": "Rëbüïld nów"
+    },
+    {
+      "label": "Fïnáncë lëád",
+      "group": "Rëbüïld nów"
+    },
+    {
+      "label": "Süppórt lëád",
+      "group": "Rëbüïld nów"
+    },
+    {
+      "label": "Bïllïng tëám",
+      "group": "Rëbüïld nów"
+    },
+    {
+      "label": "Sëcürïty lëád",
+      "group": "Rëbüïld nów"
+    },
+    {
+      "label": "Sálës lëád",
+      "group": "Këëp pátchïng"
+    },
+    {
+      "label": "Pródüct lëád",
+      "group": "Këëp pátchïng"
+    },
+    {
+      "label": "CEO",
+      "group": "Këëp pátchïng"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "unit": "Kontenabstimmung",
+  "unitValue": 10,
+  "referenceLine": {
+    "value": 60,
+    "label": "Vermögensaufstellung",
+    "belowLabel": "Vergleichsrechnung",
+    "aboveLabel": "Zugriffsverwaltung"
+  },
+  "bars": [
+    {
+      "label": "Kostenträgerrechnung",
+      "value": 84
+    },
+    {
+      "label": "Prozessdokumentation",
+      "value": 112
+    },
+    {
+      "label": "Kundenbedarfsanalyse",
+      "value": 47
+    },
+    {
+      "label": "Leistungsbeurteilung",
+      "value": 23
+    },
+    {
+      "label": "Geschäftsentwicklung",
+      "value": 65
+    }
+  ]
+}

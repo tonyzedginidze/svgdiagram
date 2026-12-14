@@ -1,0 +1,79 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les noms et les dates sont donnés à titre d’exemple.",
+  "workstreams": [
+    {
+      "id": "a",
+      "name": "Équipe de Łódź"
+    },
+    {
+      "id": "b",
+      "name": "Atelier de Zürich"
+    },
+    {
+      "id": "c",
+      "name": "Soutien à Malmö"
+    }
+  ],
+  "stages": [
+    {
+      "id": "a",
+      "name": "Vérification"
+    },
+    {
+      "id": "b",
+      "name": "Réunion préparée"
+    },
+    {
+      "id": "c",
+      "name": "Dépôt à Genève"
+    }
+  ],
+  "requirements": [
+    {
+      "stage": "a",
+      "workstreamId": "a",
+      "status": "pending"
+    },
+    {
+      "stage": "a",
+      "workstreamId": "b",
+      "status": "confirmed"
+    },
+    {
+      "stage": "a",
+      "workstreamId": "c",
+      "status": "blocked"
+    },
+    {
+      "stage": "b",
+      "workstreamId": "a",
+      "status": "confirmed"
+    },
+    {
+      "stage": "b",
+      "workstreamId": "b",
+      "status": "confirmed"
+    },
+    {
+      "stage": "b",
+      "workstreamId": "c",
+      "status": "confirmed"
+    },
+    {
+      "stage": "c",
+      "workstreamId": "a",
+      "status": "confirmed"
+    },
+    {
+      "stage": "c",
+      "workstreamId": "b",
+      "status": "pending"
+    },
+    {
+      "stage": "c",
+      "workstreamId": "c",
+      "status": "confirmed"
+    }
+  ]
+}

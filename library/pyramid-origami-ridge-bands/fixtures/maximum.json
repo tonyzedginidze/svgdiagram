@@ -1,0 +1,41 @@
+{
+  "title": "Illustrative service maturity assessment for a fictional weekly delivery network",
+  "subtext": "The fictional weekly team records service maturity results across the region before handing ownership to the local team.",
+  "levels": [
+    {
+      "title": "Weekly foundation guidance",
+      "description": "Review the service checklist with the team before the next review.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Weekly delivery benchmarks",
+      "description": "Improve the pilot with team leads before approving the next phase.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Weekly monitoring handover",
+      "description": "Support service priorities with team leads before the next review.",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Weekly recovery monitoring",
+      "description": "Plan the pilot with team leads before updating the operating plan.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Weekly governance forecast",
+      "description": "Monitor the operating plan with team leads before the next review.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Monthly improvement report",
+      "description": "Assess existing handoff records with local staff before the trial.",
+      "icon": "tabler:cloud"
+    },
+    {
+      "title": "Quarterly performance plan",
+      "description": "Revise the operating plan with local staff before the next review.",
+      "icon": "tabler:search"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "The new expense policy has reached four of seven teams",
+  "subtext": "Illustrative rollout chain: each team briefs the next",
+  "doneLabel": "Rolled out",
+  "pendingLabel": "Still to come",
+  "steps": [
+    { "label": "Finance", "checked": true },
+    { "label": "People team", "checked": true },
+    { "label": "Sales", "checked": true },
+    { "label": "Marketing", "checked": true },
+    { "label": "Engineering", "checked": false },
+    { "label": "Support", "checked": false },
+    { "label": "Operations", "checked": false }
+  ]
+}

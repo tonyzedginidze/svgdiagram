@@ -1,0 +1,13 @@
+{
+  "title": "Where work happens keeps swinging",
+  "subtext": "Illustrative history of one company's workplace policy",
+  "axis": { "label": "Workplace policy", "low": "Office first", "high": "Remote first" },
+  "entries": [
+    { "label": "2015", "description": "Open-plan HQ, a desk for everyone", "value": -75 },
+    { "label": "2018", "description": "Hot desks, two home days", "value": -30 },
+    { "label": "2020", "description": "Lockdown, everyone remote", "value": 100 },
+    { "label": "2021", "description": "Remote by default", "value": 65 },
+    { "label": "2023", "description": "Hybrid, three office days", "value": -5 },
+    { "label": "2025", "description": "Return-to-office mandate", "value": -55 }
+  ]
+}

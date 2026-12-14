@@ -1,0 +1,32 @@
+{
+  "title": "Ocean observation stations",
+  "subtext": "Illustrative active sensor inventory",
+  "valueLabel": "Active instruments",
+  "unit": "sensors",
+  "nodes": [
+    {
+      "label": "Halifax",
+      "latitude": 44.65,
+      "longitude": -63.57,
+      "value": 38
+    },
+    {
+      "label": "Valparaíso",
+      "latitude": -33.05,
+      "longitude": -71.62,
+      "value": 24
+    },
+    {
+      "label": "Cape Town",
+      "latitude": -33.92,
+      "longitude": 18.42,
+      "value": 31
+    },
+    {
+      "label": "Hobart",
+      "latitude": -42.88,
+      "longitude": 147.33,
+      "value": 46
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Most platform investment funds core services",
+  "subtext": "Illustrative annual allocation · USD millions",
+  "unit": "USD M",
+  "groups": [
+    {
+      "label": "Core services"
+    },
+    {
+      "label": "New markets"
+    },
+    {
+      "label": "Risk and resilience"
+    }
+  ],
+  "allocations": [
+    {
+      "group": "Core services",
+      "label": "Billing platform",
+      "value": 24
+    },
+    {
+      "group": "Core services",
+      "label": "Search relevance",
+      "value": 16
+    },
+    {
+      "group": "Core services",
+      "label": "Merchant tools",
+      "value": 14
+    },
+    {
+      "group": "New markets",
+      "label": "Local payments",
+      "value": 13
+    },
+    {
+      "group": "New markets",
+      "label": "Market localization",
+      "value": 11
+    },
+    {
+      "group": "Risk and resilience",
+      "label": "Recovery testing",
+      "value": 12
+    },
+    {
+      "group": "Risk and resilience",
+      "label": "Data governance",
+      "value": 10
+    }
+  ]
+}

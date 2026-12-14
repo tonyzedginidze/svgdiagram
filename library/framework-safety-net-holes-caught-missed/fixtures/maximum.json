@@ -1,0 +1,52 @@
+{
+  "title": "Confirmed fraud the rule set caught, with losses traced to the gaps it missed",
+  "subtext": "Each hole shows exposure for a known fraud route. Counters below each opening record the cases that escaped the rule",
+  "valueLabel": "Estimated annual fraud exposure",
+  "prefix": "USD",
+  "suffix": "million loss",
+  "countLabel": "Confirmed fraud",
+  "markValue": 1000000000,
+  "caught": 60000000000,
+  "gaps": [
+    {
+      "label": "Remote card purchases",
+      "value": 420,
+      "count": 20000000000
+    },
+    {
+      "label": "Compromised accounts",
+      "value": 385,
+      "count": 18000000000
+    },
+    {
+      "label": "Refund claims abuse",
+      "value": 350,
+      "count": 16000000000
+    },
+    {
+      "label": "Synthetic identities",
+      "value": 315,
+      "count": 14000000000
+    },
+    {
+      "label": "Combined promo codes",
+      "value": 280,
+      "count": 12000000000
+    },
+    {
+      "label": "Gift card resales",
+      "value": 245,
+      "count": 10000000000
+    },
+    {
+      "label": "Duplicate claim runs",
+      "value": 210,
+      "count": 8000000000
+    },
+    {
+      "label": "Stolen loyalty",
+      "value": 175,
+      "count": 6000000000
+    }
+  ]
+}

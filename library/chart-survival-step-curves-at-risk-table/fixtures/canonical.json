@@ -1,0 +1,462 @@
+{
+  "title": "Subscriber survival by plan",
+  "subtext": "Illustrative figures for a fictional software company",
+  "timeUnit": "Months",
+  "valueLabel": "Still subscribed",
+  "countLabel": "At risk",
+  "atRiskTimes": [
+    0,
+    6,
+    12,
+    18,
+    24
+  ],
+  "groups": [
+    {
+      "name": "Monthly",
+      "count": 640
+    },
+    {
+      "name": "Annual",
+      "count": 420
+    },
+    {
+      "name": "Team",
+      "count": 180
+    }
+  ],
+  "observations": [
+    {
+      "group": "Monthly",
+      "time": 1,
+      "eventCount": 47,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 2,
+      "eventCount": 43,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 3,
+      "eventCount": 39,
+      "censored": 14
+    },
+    {
+      "group": "Monthly",
+      "time": 4,
+      "eventCount": 35,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 5,
+      "eventCount": 32,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 6,
+      "eventCount": 29,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 7,
+      "eventCount": 27,
+      "censored": 12
+    },
+    {
+      "group": "Monthly",
+      "time": 8,
+      "eventCount": 24,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 9,
+      "eventCount": 22,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 10,
+      "eventCount": 20,
+      "censored": 11
+    },
+    {
+      "group": "Monthly",
+      "time": 11,
+      "eventCount": 18,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 12,
+      "eventCount": 16,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 13,
+      "eventCount": 15,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 14,
+      "eventCount": 14,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 15,
+      "eventCount": 13,
+      "censored": 9
+    },
+    {
+      "group": "Monthly",
+      "time": 16,
+      "eventCount": 11,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 17,
+      "eventCount": 10,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 18,
+      "eventCount": 10,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 19,
+      "eventCount": 9,
+      "censored": 8
+    },
+    {
+      "group": "Monthly",
+      "time": 20,
+      "eventCount": 8,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 21,
+      "eventCount": 7,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 22,
+      "eventCount": 7,
+      "censored": 6
+    },
+    {
+      "group": "Monthly",
+      "time": 23,
+      "eventCount": 6,
+      "censored": 0
+    },
+    {
+      "group": "Monthly",
+      "time": 24,
+      "eventCount": 5,
+      "censored": 113
+    },
+    {
+      "group": "Annual",
+      "time": 1,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 2,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 3,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 4,
+      "eventCount": 2,
+      "censored": 10
+    },
+    {
+      "group": "Annual",
+      "time": 5,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 6,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 7,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 8,
+      "eventCount": 2,
+      "censored": 9
+    },
+    {
+      "group": "Annual",
+      "time": 9,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 10,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 11,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 12,
+      "eventCount": 110,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 13,
+      "eventCount": 1,
+      "censored": 8
+    },
+    {
+      "group": "Annual",
+      "time": 14,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 15,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 16,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 17,
+      "eventCount": 1,
+      "censored": 7
+    },
+    {
+      "group": "Annual",
+      "time": 18,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 19,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 20,
+      "eventCount": 1,
+      "censored": 6
+    },
+    {
+      "group": "Annual",
+      "time": 21,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 22,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 23,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual",
+      "time": 24,
+      "eventCount": 64,
+      "censored": 173
+    },
+    {
+      "group": "Team",
+      "time": 1,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 2,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 3,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 4,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 5,
+      "eventCount": 2,
+      "censored": 6
+    },
+    {
+      "group": "Team",
+      "time": 6,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 7,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 8,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 9,
+      "eventCount": 2,
+      "censored": 5
+    },
+    {
+      "group": "Team",
+      "time": 10,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 11,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 12,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 13,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 14,
+      "eventCount": 2,
+      "censored": 5
+    },
+    {
+      "group": "Team",
+      "time": 15,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 16,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 17,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 18,
+      "eventCount": 1,
+      "censored": 4
+    },
+    {
+      "group": "Team",
+      "time": 19,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 20,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 21,
+      "eventCount": 1,
+      "censored": 4
+    },
+    {
+      "group": "Team",
+      "time": 22,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 23,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Team",
+      "time": 24,
+      "eventCount": 1,
+      "censored": 118
+    }
+  ]
+}

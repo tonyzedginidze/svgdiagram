@@ -1,0 +1,32 @@
+{
+  "groups": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "A",
+      "label": "A",
+      "icon": "tabler:server",
+      "group": "A",
+      "kind": "store"
+    },
+    {
+      "id": "B",
+      "label": "B",
+      "icon": "tabler:database",
+      "group": "B",
+      "kind": "store"
+    }
+  ],
+  "edges": [
+    {
+      "from": "A",
+      "to": "B"
+    }
+  ]
+}

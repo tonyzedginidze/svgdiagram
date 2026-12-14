@@ -1,0 +1,28 @@
+{
+  "center": "Q",
+  "outcome": {
+    "title": "Z"
+  },
+  "stages": [
+    {
+      "title": "A",
+      "icon": "tabler:magnet"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:presentation"
+    },
+    {
+      "title": "D",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "E",
+      "icon": "tabler:signature"
+    }
+  ]
+}

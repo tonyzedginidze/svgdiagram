@@ -1,0 +1,17 @@
+{
+  "id": "process-zigzag-diamond-steps",
+  "title": "Process · zigzag interlocking diamond chain · sculpted 3D beveled tiles · forward tongue-and-pocket seams · barbed terminal arrow capstone",
+  "description": "Four to six sequential steps arranged in a compact alternating zigzag of 45-degree rounded diamonds that lock together across uniform diagonal channels via forward-protruding tongue-and-pocket seams, culminating in a bold barbed 45-degree terminal arrow capstone. Each tile is drawn with an extruded 3D thickness skirt, directional chamfered bevel rim, pillowed face, lit crest highlights, a circular icon badge, step numeral, title, and description measured to clear the diamond's actual tapered walls, deepening along a progressive tonal ramp toward the outcome arrow.",
+  "usageNote": "Use for 4–6 sequential process stages, sales or delivery workflows, product lifecycles, or rollout phases that build step by step toward a concrete outcome or milestone. Equal diamond sizes are schematic and carry no duration or volume weight. Not for branching workflows, parallel tracks, quantitative funnels, or processes with fewer than four or more than six stages.",
+  "categories": [
+    "process",
+    "framework"
+  ],
+  "sourceFile": "process-zigzag-diamond-steps.jsx",
+  "publication": {
+    "runId": "20261129T195439892Z-761d2d76fd37",
+    "reviewId": "20261129T200354309Z-7c5126d39250",
+    "draftSha256": "12aabe3b61516ca88da7ad1bafafccad0cecb19a9efeb8b8f9c1e29ebceda54c",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "valueLabel": "Verantwortungsübergabe",
+  "maximum": 100,
+  "suffix": "Kundenkonto",
+  "edgeLabel": "Softwarebereitstellung",
+  "nodes": [
+    {
+      "name": "Arbeitsablaufplanung",
+      "value": 78,
+      "description": "Arbeitsablaufplanung"
+    },
+    {
+      "name": "Qualitätssicherung",
+      "value": 64,
+      "description": "Bestandskundenbetreuung"
+    },
+    {
+      "name": "Rückverfolgbarkeit",
+      "value": 52,
+      "description": "Verantwortungsübergabe"
+    },
+    {
+      "name": "Prozessoptimierung",
+      "value": 21,
+      "description": "Markterschließungsstrategie"
+    },
+    {
+      "name": "Marktanalyse",
+      "value": 45,
+      "description": "Beschaffungsorganisation"
+    },
+    {
+      "name": "Arbeitszeitregelung",
+      "value": 33,
+      "description": "Geschäftsprozessevaluierung"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Arbeitsablaufplanung",
+      "to": "Qualitätssicherung"
+    },
+    {
+      "from": "Qualitätssicherung",
+      "to": "Rückverfolgbarkeit"
+    },
+    {
+      "from": "Rückverfolgbarkeit",
+      "to": "Prozessoptimierung"
+    }
+  ]
+}

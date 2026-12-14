@@ -1,0 +1,61 @@
+{
+  "title": "Illustrative four-generation family",
+  "people": [
+    {
+      "id": "a",
+      "name": "Alice",
+      "start": 1900,
+      "end": 1980
+    },
+    {
+      "id": "b",
+      "name": "Bruno",
+      "start": 1901,
+      "end": 1985
+    },
+    {
+      "id": "c",
+      "name": "Clara",
+      "start": 1930,
+      "end": 2010
+    },
+    {
+      "id": "d",
+      "name": "Dina",
+      "start": 1960,
+      "aliveThrough": 2020
+    },
+    {
+      "id": "e",
+      "name": "Evan",
+      "start": 1990
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a",
+        "b"
+      ],
+      "children": [
+        "c"
+      ]
+    },
+    {
+      "parents": [
+        "c"
+      ],
+      "children": [
+        "d"
+      ]
+    },
+    {
+      "parents": [
+        "d"
+      ],
+      "children": [
+        "e"
+      ]
+    }
+  ]
+}

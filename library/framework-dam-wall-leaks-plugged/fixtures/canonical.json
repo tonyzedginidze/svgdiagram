@@ -1,0 +1,14 @@
+{
+  "title": "Revenue leakage: $52k a month is still escaping",
+  "subtext": "Illustrative monthly losses by cause, after this quarter's fixes",
+  "prefix": "$",
+  "suffix": "k",
+  "segments": [
+    { "label": "Failed card payments", "value": 18, "plugged": true },
+    { "label": "Unbilled usage", "value": 14, "plugged": false },
+    { "label": "Discount creep", "value": 9, "plugged": false },
+    { "label": "Missed renewals", "value": 22, "plugged": false },
+    { "label": "Manual credits", "value": 5, "plugged": true },
+    { "label": "Pricing errors", "value": 7, "plugged": false }
+  ]
+}

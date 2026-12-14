@@ -1,0 +1,18 @@
+{
+  "title": "Where new subscribers fall out of the signup journey",
+  "subtext": "Drop-off at each friction point, share of visitors reaching it, web funnel Q3 2026",
+  "stages": [
+    { "name": "Landing page" },
+    { "name": "Plan selection" },
+    { "name": "Account details" },
+    { "name": "Payment" },
+    { "name": "Email confirmation" },
+    { "name": "First login" }
+  ],
+  "frictions": [
+    { "stage": "Plan selection", "label": "Prices shown only after choosing a plan", "lossPercent": 9, "kind": "fixed" },
+    { "stage": "Account details", "label": "Eleven required fields, phone number included", "lossPercent": 22, "kind": "open" },
+    { "stage": "Payment", "label": "Card asked for before the free trial starts", "lossPercent": 31, "kind": "open" },
+    { "stage": "Email confirmation", "label": "Confirmation email lands in spam", "lossPercent": 12, "kind": "open" }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Umleitung an der Beförderungsanlage",
+  "subtext": "Fiktiver Arbeitsplan mit dicht versetzten Wegpunkten",
+  "unit": "m",
+  "width": 160,
+  "depth": 40,
+  "waypoints": [
+    {
+      "id": "A",
+      "name": "Wartungszugang",
+      "x": 10,
+      "y": 15
+    },
+    {
+      "id": "a",
+      "name": "Materialübergabepunkt",
+      "x": 59.95,
+      "y": 15.001
+    },
+    {
+      "id": "b",
+      "name": "Betriebsmittelkammer",
+      "x": 60,
+      "y": 15
+    },
+    {
+      "id": "c",
+      "name": "Warenverladestation",
+      "x": 90,
+      "y": 15
+    }
+  ],
+  "referencePath": [
+    "A",
+    "a",
+    "c"
+  ],
+  "alternatePath": [
+    "A",
+    "b",
+    "c"
+  ]
+}

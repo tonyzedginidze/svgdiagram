@@ -1,0 +1,38 @@
+{
+  "title": "Partner in Zürich, Łódź und İzmir",
+  "subtext": "Écosystème régional · équipe Partner 2026",
+  "hub": {
+    "title": "Plattform Zürich",
+    "icon": "tabler:building"
+  },
+  "satellites": [
+    {
+      "title": "Müller Logistik",
+      "icon": "tabler:truck",
+      "ring": 0
+    },
+    {
+      "title": "Wójcik Łódź",
+      "icon": "tabler:building-factory",
+      "ring": 0
+    },
+    {
+      "title": "Öztürk İzmir",
+      "icon": "tabler:ship",
+      "ring": 0
+    },
+    {
+      "title": "Café Genève",
+      "icon": "tabler:coffee",
+      "ring": 0
+    },
+    {
+      "title": "Dvořák Brno",
+      "icon": "tabler:tools",
+      "ring": 0
+    }
+  ],
+  "rings": [
+    "Partners"
+  ]
+}

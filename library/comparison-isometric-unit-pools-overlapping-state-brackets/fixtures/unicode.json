@@ -1,0 +1,22 @@
+{
+  "beforeLabel": "Équipe précédente",
+  "afterLabel": "Équipe actuelle",
+  "unit": "adhérent",
+  "groups": [
+    {
+      "kind": "removed",
+      "name": "Départs à Zürich",
+      "value": 2
+    },
+    {
+      "kind": "retained",
+      "name": "Membres de Łódź",
+      "value": 8
+    },
+    {
+      "kind": "added",
+      "name": "Arrivées à İzmir",
+      "value": 3
+    }
+  ]
+}

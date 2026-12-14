@@ -1,0 +1,15 @@
+{
+  "title": "Who came and went in 2026",
+  "subtext": "Illustrative hires and leavers at one 140-person engineering team",
+  "unit": "people",
+  "markValue": 1,
+  "inLabel": "Hires",
+  "outLabel": "Leavers",
+  "totalLabel": "Net change in 2026",
+  "periods": [
+    { "label": "Q1", "inCount": 9, "outCount": 4 },
+    { "label": "Q2", "inCount": 12, "outCount": 5 },
+    { "label": "Q3", "inCount": 6, "outCount": 10 },
+    { "label": "Q4", "inCount": 4, "outCount": 7 }
+  ]
+}

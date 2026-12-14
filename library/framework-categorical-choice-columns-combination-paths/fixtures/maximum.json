@@ -1,0 +1,106 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "dimensions": [
+    {
+      "id": "Accessible communication",
+      "name": "Accessible relationships"
+    },
+    {
+      "id": "Accessible participation",
+      "name": "Consistent communication"
+    },
+    {
+      "id": "Consistent relationships",
+      "name": "Consistent participation"
+    },
+    {
+      "id": "Responsive communication",
+      "name": "Responsive relationships"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Team needs and knowledge",
+      "group": "Accessible communication",
+      "title": "Strengthen new opportunities"
+    },
+    {
+      "id": "Team needs and ownership",
+      "group": "Accessible communication",
+      "title": "Strengthen relevant evidence"
+    },
+    {
+      "id": "Team needs and questions",
+      "group": "Accessible communication",
+      "title": "Support handoff expectations"
+    },
+    {
+      "id": "Team needs and decisions",
+      "group": "Accessible participation",
+      "title": "Examine handoff expectations"
+    },
+    {
+      "id": "Team questions and needs",
+      "group": "Accessible participation",
+      "title": "Coordinate shared priorities"
+    },
+    {
+      "id": "Team decisions and needs",
+      "group": "Accessible participation",
+      "title": "Coordinate practical support"
+    },
+    {
+      "id": "Local planning and needs",
+      "group": "Consistent relationships",
+      "title": "Coordinate new opportunities"
+    },
+    {
+      "id": "Local delivery and needs",
+      "group": "Consistent relationships",
+      "title": "Coordinate relevant evidence"
+    },
+    {
+      "id": "Local practice and needs",
+      "group": "Consistent relationships",
+      "title": "Identify access requirements"
+    },
+    {
+      "id": "Local learning and needs",
+      "group": "Responsive communication",
+      "title": "Identify proposed approaches"
+    },
+    {
+      "id": "Local guidance and needs",
+      "group": "Responsive communication",
+      "title": "Plan customer needs together"
+    },
+    {
+      "id": "Local feedback and needs",
+      "group": "Responsive communication",
+      "title": "Plan team practices together"
+    }
+  ],
+  "combinations": [
+    {
+      "id": "ALT",
+      "name": "Shared needs and support",
+      "values": [
+        "Team needs and knowledge",
+        "Team needs and decisions",
+        "Local planning and needs",
+        "Local learning and needs"
+      ]
+    },
+    {
+      "id": "NEW",
+      "name": "Useful needs and choices",
+      "values": [
+        "Team needs and ownership",
+        "Team questions and needs",
+        "Local delivery and needs",
+        "Local guidance and needs"
+      ]
+    }
+  ]
+}

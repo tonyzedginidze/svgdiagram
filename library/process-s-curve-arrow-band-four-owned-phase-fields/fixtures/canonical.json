@@ -1,0 +1,21 @@
+{
+  "title": "Turn a useful idea into a finished release",
+  "stages": [
+    {
+      "title": "Discover",
+      "description": "Understand the need"
+    },
+    {
+      "title": "Shape",
+      "description": "Choose a clear approach"
+    },
+    {
+      "title": "Build",
+      "description": "Make and test the work"
+    },
+    {
+      "title": "Release",
+      "description": "Hand over the result"
+    }
+  ]
+}

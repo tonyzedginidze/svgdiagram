@@ -1,0 +1,24 @@
+{
+  "quadrants": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:lifebuoy"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:users"
+    }
+  ]
+}

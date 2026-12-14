@@ -1,0 +1,54 @@
+{
+  "title": "Zusatzproduktoptionen und Bestellabschluss",
+  "subtext": "Illustrative Produktkonfigurationsoberfläche observed in one viewport",
+  "regions": [
+    {
+      "label": "Zusatzproduktoptionen",
+      "x": 0,
+      "y": 0,
+      "width": 31.4,
+      "height": 100
+    },
+    {
+      "label": "Bestellübersicht",
+      "x": 31.4,
+      "y": 0,
+      "width": 42,
+      "height": 30
+    },
+    {
+      "label": "Vertragsbestätigung",
+      "x": 31.4,
+      "y": 30,
+      "width": 42,
+      "height": 40
+    }
+  ],
+  "points": [
+    {
+      "x": 31.399999999999995,
+      "y": 15,
+      "count": 18
+    },
+    {
+      "x": 31.4,
+      "y": 15,
+      "count": 9
+    },
+    {
+      "x": 31.4,
+      "y": 30,
+      "count": 77
+    },
+    {
+      "x": 100,
+      "y": 25,
+      "count": 3
+    },
+    {
+      "x": 58,
+      "y": 51,
+      "count": 54
+    }
+  ]
+}

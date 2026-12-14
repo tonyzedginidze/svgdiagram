@@ -1,0 +1,19 @@
+{
+  "layers": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:world"
+    },
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:cpu"
+    }
+  ]
+}

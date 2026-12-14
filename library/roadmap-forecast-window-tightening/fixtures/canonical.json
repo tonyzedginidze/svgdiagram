@@ -1,0 +1,27 @@
+{
+  "title": "The launch window narrowed and moved beyond the target",
+  "subtext": "Illustrative delivery review · one milestone, four updates",
+  "targetDate": "2026-08-17",
+  "checkpoints": [
+    {
+      "date": "2026-07-06",
+      "earliestDate": "2026-07-30",
+      "latestDate": "2026-08-27"
+    },
+    {
+      "date": "2026-07-13",
+      "earliestDate": "2026-08-05",
+      "latestDate": "2026-08-24"
+    },
+    {
+      "date": "2026-07-20",
+      "earliestDate": "2026-08-12",
+      "latestDate": "2026-08-25"
+    },
+    {
+      "date": "2026-07-27",
+      "earliestDate": "2026-08-18",
+      "latestDate": "2026-08-24"
+    }
+  ]
+}

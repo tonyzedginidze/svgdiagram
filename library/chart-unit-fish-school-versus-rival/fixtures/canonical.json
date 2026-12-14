@@ -1,0 +1,15 @@
+{
+  "title": "Independent bike shops against one national chain",
+  "subtext": "Illustrative membership of a regional dealer cooperative",
+  "left": {
+    "name": "Independent bike shops",
+    "count": 2000,
+    "unit": "shops",
+    "markValue": 25,
+    "description": "Pooled buying, shared repair training and one loyalty card across every member"
+  },
+  "right": {
+    "name": "Velomart",
+    "description": "National chain with 140 superstores and its own house brands"
+  }
+}

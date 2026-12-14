@@ -1,0 +1,99 @@
+{
+  "title": "How much of the claims book is still unpaid?",
+  "subtext": "Illustrative chain-ladder estimate · cumulative paid claims in USD millions",
+  "unit": "$M",
+  "cohorts": [
+    {
+      "label": "2022"
+    },
+    {
+      "label": "2023"
+    },
+    {
+      "label": "2024"
+    },
+    {
+      "label": "2025"
+    },
+    {
+      "label": "2026"
+    }
+  ],
+  "observations": [
+    {
+      "cohort": "2022",
+      "ageIndex": 1,
+      "value": 10
+    },
+    {
+      "cohort": "2022",
+      "ageIndex": 2,
+      "value": 16
+    },
+    {
+      "cohort": "2022",
+      "ageIndex": 3,
+      "value": 20
+    },
+    {
+      "cohort": "2022",
+      "ageIndex": 4,
+      "value": 22
+    },
+    {
+      "cohort": "2022",
+      "ageIndex": 5,
+      "value": 23
+    },
+    {
+      "cohort": "2023",
+      "ageIndex": 1,
+      "value": 12
+    },
+    {
+      "cohort": "2023",
+      "ageIndex": 2,
+      "value": 19
+    },
+    {
+      "cohort": "2023",
+      "ageIndex": 3,
+      "value": 23
+    },
+    {
+      "cohort": "2023",
+      "ageIndex": 4,
+      "value": 25
+    },
+    {
+      "cohort": "2024",
+      "ageIndex": 1,
+      "value": 15
+    },
+    {
+      "cohort": "2024",
+      "ageIndex": 2,
+      "value": 22
+    },
+    {
+      "cohort": "2024",
+      "ageIndex": 3,
+      "value": 27
+    },
+    {
+      "cohort": "2025",
+      "ageIndex": 1,
+      "value": 14
+    },
+    {
+      "cohort": "2025",
+      "ageIndex": 2,
+      "value": 23
+    },
+    {
+      "cohort": "2026",
+      "ageIndex": 1,
+      "value": 17
+    }
+  ]
+}

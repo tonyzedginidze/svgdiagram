@@ -1,0 +1,69 @@
+{
+  "title": "Zürich–Łódź–İzmir routes",
+  "entities": [
+    {
+      "id": "zurich",
+      "name": "Zürich Büro"
+    },
+    {
+      "id": "lodz",
+      "name": "Łódź Oddział"
+    },
+    {
+      "id": "izmir",
+      "name": "İzmir Şubesi"
+    }
+  ],
+  "fields": [
+    {
+      "entity": "zurich",
+      "name": "straße",
+      "dataType": "text",
+      "kind": "primary"
+    },
+    {
+      "entity": "zurich",
+      "name": "größe",
+      "dataType": "integer"
+    },
+    {
+      "entity": "lodz",
+      "name": "miasto_łódź",
+      "dataType": "text",
+      "kind": "primary"
+    },
+    {
+      "entity": "lodz",
+      "name": "żółć",
+      "dataType": "text",
+      "kind": "foreign"
+    },
+    {
+      "entity": "izmir",
+      "name": "şube_adı",
+      "dataType": "text",
+      "kind": "primary"
+    },
+    {
+      "entity": "izmir",
+      "name": "çağrı",
+      "dataType": "integer"
+    }
+  ],
+  "edges": [
+    {
+      "from": "zurich",
+      "to": "lodz",
+      "label": "betreut",
+      "fromCardinality": "one",
+      "toCardinality": "zero-or-many"
+    },
+    {
+      "from": "lodz",
+      "to": "izmir",
+      "label": "obsługuje",
+      "fromCardinality": "zero-or-one",
+      "toCardinality": "one-or-many"
+    }
+  ]
+}

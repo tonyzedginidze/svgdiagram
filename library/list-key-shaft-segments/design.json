@@ -1,0 +1,17 @@
+{
+  "id": "list-key-shaft-segments",
+  "title": "List · flat key seen front-on · goal in the round bow · numbered icon segments along the blade, each ending in a tooth · labels alternating above and below on leaders",
+  "description": "A large horizontal key with a visible edge thickness: a round metal bow pierced by a keyring hole holds the goal, a shouldered neck leads into a blade cut into equal colored segments, each segment carrying an icon badge and its number and ending in a tooth, and a chamfered metal tip closes the blade. Each segment's title and description sit on a leader, alternating above and below the blade.",
+  "usageNote": "Use for three to six ordered factors behind one goal: keys to success, critical success factors for a launch or a hire, the conditions that unlock a funding round, the essentials of a safety or onboarding programme. Read from the bow to the tip; equal segments imply no weight, size or duration. Not for quantities, rankings by value, long titles, hierarchies or cycles.",
+  "categories": [
+    "list",
+    "process"
+  ],
+  "sourceFile": "list-key-shaft-segments.jsx",
+  "publication": {
+    "runId": "20261128T162227803Z-19244091acd0",
+    "reviewId": "20261128T163419278Z-efddc0056aaa",
+    "draftSha256": "a69875192cd06548675f8b70cbe8b10966156dfd6df6fae4072ff821ce26626a",
+    "fontId": "inter"
+  }
+}

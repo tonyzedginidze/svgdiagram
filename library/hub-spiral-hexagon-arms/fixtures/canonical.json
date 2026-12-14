@@ -1,0 +1,39 @@
+{
+  "title": "Global fulfillment network (illustrative)",
+  "subtext": "Six coordinated transport modes radiating from one central orchestration hub",
+  "hub": {
+    "label": "Core Hub"
+  },
+  "satellites": [
+    {
+      "title": "Regional Fleet",
+      "description": "Dedicated line-haul trucks connect regional hubs with nightly replenishment.",
+      "icon": "tabler:truck"
+    },
+    {
+      "title": "Metro Shuttles",
+      "description": "Electric urban vans handle high-density metro drop-offs on fixed windows.",
+      "icon": "tabler:bus"
+    },
+    {
+      "title": "Air Express",
+      "description": "Priority cargo charters guarantee next-morning cross-continent delivery.",
+      "icon": "tabler:plane"
+    },
+    {
+      "title": "Ocean Freight",
+      "description": "Containerized sea lanes carry bulk inventory at lowest unit cost.",
+      "icon": "tabler:ship"
+    },
+    {
+      "title": "Intermodal Rail",
+      "description": "Scheduled freight corridors link inland depots with lower emissions.",
+      "icon": "tabler:train"
+    },
+    {
+      "title": "Last-Mile Courier",
+      "description": "Hyper-local walkers and micro-hubs complete final doorstep handoffs.",
+      "icon": "tabler:walk"
+    }
+  ]
+}

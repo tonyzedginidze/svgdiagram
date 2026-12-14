@@ -1,0 +1,33 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "stages": [
+    {
+      "title": "Zürich",
+      "count": 48200,
+      "icon": "tabler:world"
+    },
+    {
+      "title": "Łódź",
+      "count": 5784,
+      "icon": "tabler:user-plus"
+    },
+    {
+      "title": "İzmir",
+      "count": 1967,
+      "icon": "tabler:filter"
+    },
+    {
+      "title": "Malmö",
+      "count": 612,
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Genève",
+      "count": 171,
+      "icon": "tabler:trophy"
+    }
+  ],
+  "countLabel": "Zürich",
+  "rateLabel": "Łódź"
+}

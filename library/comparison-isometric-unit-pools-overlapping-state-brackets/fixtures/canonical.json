@@ -1,0 +1,24 @@
+{
+  "title": "Reconcile the previous and current client base",
+  "subtext": "Illustrative reconciliation \u00b7 retained membership is explicitly supplied",
+  "beforeLabel": "Previous client base",
+  "afterLabel": "Current client base",
+  "unit": "client",
+  "groups": [
+    {
+      "kind": "removed",
+      "name": "Removed",
+      "value": 3
+    },
+    {
+      "kind": "retained",
+      "name": "Retained",
+      "value": 8
+    },
+    {
+      "kind": "added",
+      "name": "Added",
+      "value": 5
+    }
+  ]
+}

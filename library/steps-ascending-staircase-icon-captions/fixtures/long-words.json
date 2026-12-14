@@ -1,0 +1,21 @@
+{
+  "title": "Internationalization-localization-maturity",
+  "subtext": "packages/authentication-authorization-middleware",
+  "steps": [
+    {
+      "title": "Internationalization-readiness",
+      "description": "Cross-platform-authentication-and-authorization",
+      "icon": "tabler:seedling"
+    },
+    {
+      "title": "Workspace/authorization",
+      "description": "https://example.com/very/long/path/without/any/spaces/at/all",
+      "icon": "tabler:plant"
+    },
+    {
+      "title": "Multilingual-publishing",
+      "description": "Content-distribution-and-synchronization",
+      "icon": "tabler:tree"
+    }
+  ]
+}

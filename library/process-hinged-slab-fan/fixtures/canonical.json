@@ -1,0 +1,11 @@
+{
+  "title": "Raising a new product line",
+  "subtext": "Five stages from first sketch to full production",
+  "steps": [
+    { "title": "Concept", "description": "Sketch three directions and test them with twelve loyal customers" },
+    { "title": "Prototype", "description": "Build working samples and fix the issues found in the first trials" },
+    { "title": "Pilot run", "description": "Produce 500 units on one line and sell them in two flagship stores" },
+    { "title": "Launch", "description": "Open online sales and ship to every partner retailer at once" },
+    { "title": "Full production", "description": "Move to three lines and hand quality checks to the plant team" }
+  ]
+}

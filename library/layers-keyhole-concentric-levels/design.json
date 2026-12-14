@@ -1,0 +1,17 @@
+{
+  "id": "layers-keyhole-concentric-levels",
+  "title": "Layers · projected concentric ring slabs stepping down from a raised hub · keyhole wedge cut to the hub exposing each level's lit and shaded section · alternating leader labels from the sections",
+  "description": "Three to five nested ring slabs around a raised cylindrical hub, drawn as one projected solid: each level steps down from the one inside it, so its riser shows all round the front. A wedge-shaped slot is cut from the front edge to the hub through every level, and its two walls show each level's cross-section as a stepped stratum, lit on one wall and shaded on the other. The hub's front, framed by the slot, holds the core's icon badge. Each level's label and description sit on a leader from a marker on its own section, alternating left and right, and the core's label leads from the hub's top.",
+  "usageNote": "Use for a core surrounded by three to five ordered layers that each wrap the ones inside: defence-in-depth security layers around protected data, a brand onion from essence to visible attributes, product levels from core benefit to augmented service, stakeholder circles around a team, or the rings of an onion architecture. Ring widths and the height steps are equal and show order only. Not for quantities, shares, sequences in time, or independent categories with no nesting.",
+  "categories": [
+    "layers",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "layers-keyhole-concentric-levels.jsx",
+  "publication": {
+    "runId": "20261205T165623416Z-91c4ee01e025",
+    "reviewId": "20261205T173329442Z-cff9556441f5",
+    "draftSha256": "7b06c997870797553cbc283b2d16206acbde6e45d75ce680bce0832d6f5e4baa",
+    "fontId": "inter"
+  }
+}

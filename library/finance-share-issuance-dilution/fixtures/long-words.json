@@ -1,0 +1,20 @@
+{
+  "title": "Capitalization after a telecommunications/spectrophotometry spinout",
+  "subtext": "Illustrative issuance with a small holder and a large incoming stake",
+  "holders": [
+    {
+      "name": "Telecommunications LP",
+      "shares": 120000
+    },
+    {
+      "name": "Electromechanical LP",
+      "shares": 1000
+    },
+    {
+      "name": "Spectrophotometer Co.",
+      "shares": 1
+    }
+  ],
+  "newHolder": "Counterbalance Trust",
+  "issuedShares": 142000
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Telekommunikationsnetz",
+  "subtext": "Telekommunikationsnetz",
+  "yAxis": {
+    "label": "Telekommunikationsnetz",
+    "unit": "weeks"
+  },
+  "valueLabel": "Telekommunikationsnetz",
+  "unit": "k EUR",
+  "entries": [
+    {
+      "label": "Qualitätsmanagement",
+      "y": 1,
+      "value": 18
+    },
+    {
+      "label": "Infrastrukturplanung",
+      "y": 2,
+      "value": 26
+    },
+    {
+      "label": "Informationssystem",
+      "y": 3.5,
+      "value": 12
+    },
+    {
+      "label": "Genehmigungsverfahren",
+      "y": 5,
+      "value": 22
+    },
+    {
+      "label": "Zuständigkeitsbereich",
+      "y": 8,
+      "value": 30
+    },
+    {
+      "label": "Telekommunikationsnetz",
+      "y": 11,
+      "value": 36
+    },
+    {
+      "label": "Donaudampfschifffahrt",
+      "y": 15,
+      "value": 44
+    },
+    {
+      "label": "Öffentlichkeitsarbeit",
+      "y": 18,
+      "value": 52
+    }
+  ],
+  "capacity": 6,
+  "capacityLabel": "Telekommunikationsnetz"
+}

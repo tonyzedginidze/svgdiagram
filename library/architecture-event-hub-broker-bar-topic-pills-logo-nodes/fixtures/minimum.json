@@ -1,0 +1,18 @@
+{
+  "hub": {
+    "label": "Bus",
+    "icon": "tabler:topology-star"
+  },
+  "producers": [
+    {
+      "label": "API",
+      "icon": "tabler:api"
+    }
+  ],
+  "consumers": [
+    {
+      "label": "Worker",
+      "icon": "tabler:server-cog"
+    }
+  ]
+}

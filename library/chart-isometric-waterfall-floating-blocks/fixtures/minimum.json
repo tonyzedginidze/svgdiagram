@@ -1,0 +1,15 @@
+{
+  "value": 0,
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "changes": [
+    {
+      "label": "C",
+      "value": 0
+    },
+    {
+      "label": "D",
+      "value": 0
+    }
+  ]
+}

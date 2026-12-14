@@ -1,0 +1,44 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Illustrative cumulative savings on monthly cloud spend at each step",
+  "valueLabel": "Review goals for the next funding review",
+  "unit": "%",
+  "steps": [
+    {
+      "label": "Review goals with the team",
+      "description": "List the evidence required before the team commits additional resources.",
+      "icon": "tabler:eye",
+      "value": 4
+    },
+    {
+      "label": "Review goals before launch",
+      "description": "Share the result of the trial with the teams responsible for later work.",
+      "icon": "tabler:tags",
+      "value": 9
+    },
+    {
+      "label": "Review risks with the team",
+      "description": "Review international expansion with the partner teams and regional leads",
+      "icon": "tabler:adjustments-horizontal",
+      "value": 17
+    },
+    {
+      "label": "Review risks before launch",
+      "description": "Record international expansion with the partner teams and regional leads",
+      "icon": "tabler:receipt",
+      "value": 26
+    },
+    {
+      "label": "Review team capacity today",
+      "description": "Document quarterly projections with the partner teams and regional leads",
+      "icon": "tabler:robot",
+      "value": 31
+    },
+    {
+      "label": "Track next steps by region",
+      "description": "Report international expansion with the partner teams and regional leads",
+      "icon": "tabler:eye",
+      "value": 4
+    }
+  ]
+}

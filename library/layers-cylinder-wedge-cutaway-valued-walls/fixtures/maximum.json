@@ -1,0 +1,39 @@
+{
+  "title": "Security spending per defense layer from the critical data to the perimeter",
+  "subtext": "The wall heights reflect each layer’s allocation from the same budget, using the order in which the protections apply.",
+  "layers": [
+    {
+      "label": "Sensitive data protection",
+      "value": 12,
+      "description": "Encryption, key management and data loss prevention this quarter"
+    },
+    {
+      "label": "Web application safeguards",
+      "value": 14,
+      "description": "Operational code scanning, secrets management and a web firewall"
+    },
+    {
+      "label": "Employee endpoint defenses",
+      "value": 16,
+      "description": "Managed detection and response agents on every laptop and server"
+    },
+    {
+      "label": "Internal network security",
+      "value": 18,
+      "description": "Segmentation, zero trust access and traffic monitoring each week"
+    },
+    {
+      "label": "Internet perimeter defense",
+      "value": 20,
+      "description": "Email filtering, DDoS protection and edge firewalls this quarter"
+    },
+    {
+      "label": "Identity and access policy",
+      "value": 22,
+      "description": "Encryption, key management and data loss prevention this quarter"
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "millions",
+  "totalLabel": "Annual security budget"
+}

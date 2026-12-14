@@ -1,0 +1,35 @@
+{
+  "title": "How far does this order take the picker?",
+  "subtext": "Illustrative fulfillment layout · one front cross-aisle, return to dispatch",
+  "aisles": 4,
+  "bays": 6,
+  "aisleSpacing": 4,
+  "baySpacing": 2,
+  "stops": [
+    {
+      "label": "Mailer boxes",
+      "aisle": 1,
+      "bay": 4
+    },
+    {
+      "label": "Labels",
+      "aisle": 1,
+      "bay": 6
+    },
+    {
+      "label": "Packing tape",
+      "aisle": 3,
+      "bay": 2
+    },
+    {
+      "label": "Insert cards",
+      "aisle": 3,
+      "bay": 5
+    },
+    {
+      "label": "Paper rolls",
+      "aisle": 4,
+      "bay": 3
+    }
+  ]
+}

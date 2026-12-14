@@ -1,0 +1,87 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "unit": "Kapazitätsbedarfsberechnung",
+  "periods": [
+    {
+      "label": "01:00",
+      "count": 4,
+      "required": 3
+    },
+    {
+      "label": "02:00",
+      "count": 5,
+      "required": 5
+    },
+    {
+      "label": "03:00",
+      "count": 6,
+      "required": 8
+    },
+    {
+      "label": "04:00",
+      "count": 8,
+      "required": 10
+    },
+    {
+      "label": "05:00",
+      "count": 11,
+      "required": 11
+    },
+    {
+      "label": "06:00",
+      "count": 12,
+      "required": 11
+    },
+    {
+      "label": "07:00",
+      "count": 12,
+      "required": 10
+    },
+    {
+      "label": "08:00",
+      "count": 9,
+      "required": 9
+    },
+    {
+      "label": "09:00",
+      "count": 7,
+      "required": 8
+    },
+    {
+      "label": "10:00",
+      "count": 8,
+      "required": 8
+    },
+    {
+      "label": "11:00",
+      "count": 8,
+      "required": 9
+    },
+    {
+      "label": "12:00",
+      "count": 8,
+      "required": 10
+    },
+    {
+      "label": "13:00",
+      "count": 9,
+      "required": 9
+    },
+    {
+      "label": "14:00",
+      "count": 8,
+      "required": 7
+    },
+    {
+      "label": "15:00",
+      "count": 6,
+      "required": 5
+    },
+    {
+      "label": "16:00",
+      "count": 3,
+      "required": 3
+    }
+  ]
+}

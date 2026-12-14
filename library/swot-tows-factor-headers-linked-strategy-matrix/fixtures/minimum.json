@@ -1,0 +1,25 @@
+{
+  "factors": [
+    {
+      "id": "S",
+      "group": "strengths",
+      "label": "S"
+    },
+    {
+      "id": "W",
+      "group": "weaknesses",
+      "label": "W"
+    },
+    {
+      "id": "O",
+      "group": "opportunities",
+      "label": "O"
+    },
+    {
+      "id": "T",
+      "group": "threats",
+      "label": "T"
+    }
+  ],
+  "strategies": []
+}

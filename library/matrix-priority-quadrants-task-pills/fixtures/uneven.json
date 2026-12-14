@@ -1,0 +1,76 @@
+{
+  "title": "Team planning classifications",
+  "columns": [
+    "Urgent",
+    "Not urgent"
+  ],
+  "rows": [
+    "Important",
+    "Not important"
+  ],
+  "quadrants": [
+    {
+      "position": "top-left",
+      "icon": "tabler:bolt",
+      "title": "Immediate priorities"
+    },
+    {
+      "position": "top-right",
+      "icon": "tabler:calendar-event",
+      "title": "Schedule"
+    },
+    {
+      "position": "bottom-left",
+      "icon": "tabler:users",
+      "title": "Delegate"
+    },
+    {
+      "position": "bottom-right",
+      "icon": "tabler:trash",
+      "title": "Drop"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Restore checkout",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Patch login",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Send incident notice",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Verify data integrity",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Rotate keys",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Test rollback",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Update support team",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Confirm recovery",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Plan mentoring",
+      "quadrant": "top-right"
+    },
+    {
+      "title": "Book room",
+      "quadrant": "bottom-left"
+    }
+  ],
+  "subtext": "The team supplied these urgency and importance assignments."
+}

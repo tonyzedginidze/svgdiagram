@@ -1,0 +1,26 @@
+{
+  "title": "Product launch rollout",
+  "subtext": "Illustrative four-stage release workflow · schematic peaks",
+  "stages": [
+    {
+      "title": "Discovery",
+      "description": "Interview target buyers, map workflow friction, and lock core launch scope.",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "Architecture",
+      "description": "Finalize data contracts, design system tokens, and release readiness criteria.",
+      "icon": "tabler:layout-grid"
+    },
+    {
+      "title": "Pilot rollout",
+      "description": "Onboard design-partner cohorts, monitor telemetry, and close top defects.",
+      "icon": "tabler:flask"
+    },
+    {
+      "title": "General release",
+      "description": "Publish enablement guides, activate billing tiers, and open self-serve signup.",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

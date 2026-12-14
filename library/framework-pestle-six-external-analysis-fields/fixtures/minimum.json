@@ -1,0 +1,39 @@
+{
+  "groups": [
+    {
+      "kind": "political",
+      "title": "Political",
+      "points": []
+    },
+    {
+      "kind": "economic",
+      "title": "Economic",
+      "points": []
+    },
+    {
+      "kind": "social",
+      "title": "Social",
+      "points": []
+    },
+    {
+      "kind": "technological",
+      "title": "Technological",
+      "points": []
+    },
+    {
+      "kind": "legal",
+      "title": "Legal",
+      "points": []
+    },
+    {
+      "kind": "environmental",
+      "title": "Environmental",
+      "points": []
+    }
+  ],
+  "subject": {
+    "title": "G",
+    "description": "H"
+  },
+  "unknownLabel": "Not specified"
+}

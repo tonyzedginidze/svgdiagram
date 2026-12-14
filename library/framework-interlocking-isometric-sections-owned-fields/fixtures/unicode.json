@@ -1,0 +1,27 @@
+{
+  "title": "Łódź Shared development",
+  "subtext": "Łódź Shared improvement",
+  "footnote": "Schematischer Zusammenbau; Größen messen keinen Beitrag.",
+  "groups": [
+    {
+      "id": "upper-a",
+      "name": "Łódź Sustainable",
+      "description": "Łódź Practical delivery"
+    },
+    {
+      "id": "upper-b",
+      "name": "Łódź Independent",
+      "description": "Łódź Practical practice"
+    },
+    {
+      "id": "lower-a",
+      "name": "Łódź development",
+      "description": "Łódź Practical learning"
+    },
+    {
+      "id": "lower-b",
+      "name": "Łódź improvement",
+      "description": "Łódź Practical guidance"
+    }
+  ]
+}

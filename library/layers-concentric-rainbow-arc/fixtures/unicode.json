@@ -1,0 +1,37 @@
+{
+  "title": "Storage à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "unit": "plán units",
+  "layers": [
+    {
+      "label": "Suivi à Zürich",
+      "title": "Network à Łódź",
+      "description": "Le scénario fictif prévoit une phase de contrôle à İzmir.",
+      "value": 2704
+    },
+    {
+      "label": "Network à Łódź",
+      "title": "Access à İzmir",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Malmö.",
+      "value": 5040
+    },
+    {
+      "label": "Access à İzmir",
+      "title": "Services à Malmö",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Gdańsk.",
+      "value": 7632
+    },
+    {
+      "label": "Suivi à Malmö",
+      "title": "Governance à Gdańsk",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Québec.",
+      "value": 10224
+    },
+    {
+      "label": "Suivi à Gdańsk",
+      "title": "Monitoring à Québec",
+      "description": "Le scénario fictif prévoit une phase de contrôle à São Paulo.",
+      "value": 12816
+    }
+  ]
+}

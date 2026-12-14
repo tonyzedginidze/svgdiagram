@@ -1,0 +1,138 @@
+{
+  "title": "Deployments by team, week of 10 November à Zürich",
+  "subtext": "Illustrative release log à Łódź",
+  "periods": [
+    "İzmir",
+    "Québec",
+    "Genève",
+    "Liège",
+    "Malmö"
+  ],
+  "lanes": [
+    "Bogotá",
+    "Kraków",
+    "São Paulo",
+    "Tromsø",
+    "Montréal"
+  ],
+  "positiveLabel": "València",
+  "negativeLabel": "Échecs",
+  "countLabel": "Équipe à Düsseldorf",
+  "totalLabel": "Déployés",
+  "events": [
+    {
+      "lane": "Bogotá",
+      "period": "İzmir",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Bogotá",
+      "period": "Québec",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Bogotá",
+      "period": "Québec",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Bogotá",
+      "period": "Genève",
+      "count": 2,
+      "kind": "negative"
+    },
+    {
+      "lane": "Bogotá",
+      "period": "Liège",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Bogotá",
+      "period": "Malmö",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Kraków",
+      "period": "İzmir",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Kraków",
+      "period": "İzmir",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Kraków",
+      "period": "Québec",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Kraków",
+      "period": "Genève",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Kraków",
+      "period": "Genève",
+      "count": 2,
+      "kind": "negative"
+    },
+    {
+      "lane": "Kraków",
+      "period": "Liège",
+      "count": 1,
+      "kind": "positive"
+    },
+    {
+      "lane": "Kraków",
+      "period": "Malmö",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "São Paulo",
+      "period": "İzmir",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "São Paulo",
+      "period": "Genève",
+      "count": 2,
+      "kind": "negative"
+    },
+    {
+      "lane": "São Paulo",
+      "period": "Liège",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Tromsø",
+      "period": "Québec",
+      "count": 2,
+      "kind": "negative"
+    },
+    {
+      "lane": "Tromsø",
+      "period": "Malmö",
+      "count": 2,
+      "kind": "positive"
+    },
+    {
+      "lane": "Montréal",
+      "period": "Liège",
+      "count": 2,
+      "kind": "positive"
+    }
+  ]
+}

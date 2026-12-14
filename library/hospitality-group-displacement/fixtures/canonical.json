@@ -1,0 +1,36 @@
+{
+  "title": "Does the group block pay for the rooms it displaces?",
+  "subtext": "Illustrative hotel revenue decision · each mark is one sellable room-night",
+  "unit": "USD",
+  "capacity": 30,
+  "rows": [
+    {
+      "label": "Thursday",
+      "demand": 18,
+      "quantity": 8,
+      "transientRate": 140,
+      "groupRate": 115
+    },
+    {
+      "label": "Friday",
+      "demand": 28,
+      "quantity": 8,
+      "transientRate": 160,
+      "groupRate": 115
+    },
+    {
+      "label": "Saturday",
+      "demand": 35,
+      "quantity": 8,
+      "transientRate": 175,
+      "groupRate": 115
+    },
+    {
+      "label": "Sunday",
+      "demand": 16,
+      "quantity": 8,
+      "transientRate": 130,
+      "groupRate": 115
+    }
+  ]
+}

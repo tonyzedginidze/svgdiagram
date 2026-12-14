@@ -1,0 +1,35 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Five levels from associate to principal engineer",
+  "levels": [
+    {
+      "label": "Review results by region",
+      "description": "List the evidence required before the team commits additional resources."
+    },
+    {
+      "label": "Review partner readiness",
+      "description": "Share the result of the trial with the teams responsible for later work."
+    },
+    {
+      "label": "Review decision criteria",
+      "description": "Review international expansion with the partner teams and regional leads"
+    },
+    {
+      "label": "Track outcomes by region",
+      "description": "Record international expansion with the partner teams and regional leads"
+    },
+    {
+      "label": "Track the plan by region",
+      "description": "Document quarterly projections with the partner teams and regional leads"
+    },
+    {
+      "label": "Track milestone evidence",
+      "description": "Report international expansion with the partner teams and regional leads"
+    },
+    {
+      "label": "Track service experience",
+      "description": "Assess international expansion with the partner teams and regional leads"
+    }
+  ],
+  "currentMarker": { "currentLevel": "Review decision criteria", "currentLabel": "Record results by region" }
+}

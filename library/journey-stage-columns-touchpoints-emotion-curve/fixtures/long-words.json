@@ -1,0 +1,36 @@
+{
+  "title": "Kundenreise zur Antragsbearbeitung",
+  "subtext": "Beobachtete Kontakte und berichtete Gefühle",
+  "stages": [
+    {
+      "title": "Informationsbeschaffung",
+      "icon": "tabler:search",
+      "touchpoints": [
+        "Informationsportal",
+        "Kontaktverzeichnis"
+      ],
+      "feeling": "neutral",
+      "feelingLabel": "Unentschlossen"
+    },
+    {
+      "title": "Dokumentenübermittlung",
+      "icon": "tabler:upload",
+      "touchpoints": [
+        "Versicherungsnachweis",
+        "Dokumentenverwaltung"
+      ],
+      "feeling": "negative",
+      "feelingLabel": "Überfordert"
+    },
+    {
+      "title": "Bearbeitungsbestätigung",
+      "icon": "tabler:mail",
+      "touchpoints": [
+        "Eingangsbestätigung",
+        "Verfahrensinformation"
+      ],
+      "feeling": "positive",
+      "feelingLabel": "Zuversichtlich"
+    }
+  ]
+}

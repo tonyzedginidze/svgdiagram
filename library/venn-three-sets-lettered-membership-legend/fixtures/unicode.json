@@ -1,0 +1,55 @@
+{
+  "title": "Hangi gezi hangi ilgiye uyar",
+  "subtext": "Örnek sınıflandırma · verilen üyelikler",
+  "itemLabel": "Önerilen geziler",
+  "sets": [
+    {
+      "id": "tarih",
+      "name": "Tarih meraklıları"
+    },
+    {
+      "id": "doğa",
+      "name": "Doğa yürüyüşçüleri"
+    },
+    {
+      "id": "yemek",
+      "name": "Yemek tutkunları"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "A",
+      "title": "İzmir çarşı turu",
+      "description": "Kemeraltı’nda tarih ve sokak lezzetleri",
+      "sets": [
+        "tarih",
+        "yemek"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Łódź fabrika müzeleri",
+      "description": "Sanayi mirası ve eski dokuma atölyeleri",
+      "sets": [
+        "tarih"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Zürich göl kıyısı yürüyüşü",
+      "description": "Göl boyunca sakin bir öğleden sonra",
+      "sets": [
+        "doğa"
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Bağ evi kahvaltısı",
+      "description": "Ege köylerinde yöresel ürünler",
+      "sets": [
+        "doğa",
+        "yemek"
+      ]
+    }
+  ]
+}

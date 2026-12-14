@@ -1,0 +1,38 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "valueLabel": "Anwendungsanalyse",
+  "durationUnit": "months",
+  "stages": [
+    {
+      "title": "Betriebsplanung",
+      "description": "Betriebsplanung/Betriebsplanung",
+      "duration": 3,
+      "value": 1.2
+    },
+    {
+      "title": "Qualitätskontrolle",
+      "description": "Qualitätskontrolle/Qualitätskontrolle",
+      "duration": 5,
+      "value": 2.1
+    },
+    {
+      "title": "Anwendungsanalyse",
+      "description": "Anwendungsanalyse/Anwendungsanalyse",
+      "duration": 6,
+      "value": 2.9
+    },
+    {
+      "title": "Kundenbetreuung",
+      "description": "Kundenbetreuung/Kundenbetreuung",
+      "duration": 8,
+      "value": 3.8
+    },
+    {
+      "title": "Zugriffsplanung",
+      "description": "Zugriffsplanung/Zugriffsplanung",
+      "duration": 10,
+      "value": 4.6
+    }
+  ]
+}

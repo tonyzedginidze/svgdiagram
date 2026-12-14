@@ -1,0 +1,99 @@
+{
+  "title": "Weekly inventory and replenishment for the central distribution warehouse",
+  "subtext": "Illustrative weekly on-hand stock of one SKU, in cases",
+  "unit": "packed cases",
+  "durationUnit": "one week",
+  "openingStock": 10000000,
+  "reorderPoint": 5000000,
+  "safetyStock": 2000000,
+  "periods": [
+    {
+      "label": "Week 101",
+      "demand": 10000000
+    },
+    {
+      "label": "Week 102",
+      "demand": 9500000
+    },
+    {
+      "label": "Week 103",
+      "demand": 9000000
+    },
+    {
+      "label": "Week 104",
+      "demand": 8500000
+    },
+    {
+      "label": "Week 105",
+      "demand": 8000000
+    },
+    {
+      "label": "Week 106",
+      "demand": 7500000
+    },
+    {
+      "label": "Week 107",
+      "demand": 7000000
+    },
+    {
+      "label": "Week 108",
+      "demand": 6500000
+    },
+    {
+      "label": "Week 109",
+      "demand": 6000000
+    },
+    {
+      "label": "Week 110",
+      "demand": 5500000
+    },
+    {
+      "label": "Week 111",
+      "demand": 5000000
+    },
+    {
+      "label": "Week 112",
+      "demand": 4500000
+    },
+    {
+      "label": "Week 113",
+      "demand": 4000000
+    },
+    {
+      "label": "Week 114",
+      "demand": 3500000
+    }
+  ],
+  "orders": [
+    {
+      "start": 0,
+      "end": 3,
+      "receiptQuantity": 10000000
+    },
+    {
+      "start": 2,
+      "end": 5,
+      "receiptQuantity": 10000000
+    },
+    {
+      "start": 4,
+      "end": 7,
+      "receiptQuantity": 10000000
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "receiptQuantity": 10000000
+    },
+    {
+      "start": 8,
+      "end": 11,
+      "receiptQuantity": 10000000
+    },
+    {
+      "start": 10,
+      "end": 13,
+      "receiptQuantity": 10000000
+    }
+  ]
+}

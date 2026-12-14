@@ -1,0 +1,17 @@
+{
+  "id": "framework-pendulum-arc-position-history",
+  "title": "Framework · pendulum · solid pivot bracket · rod and shaded bob swung to each period's position · ghosted past bobs on a graduated arc · nested swing trail · pole pills at the arc ends",
+  "description": "A pendulum hangs from a solid ceiling bracket over a graduated arc whose two ends are the named poles of one spectrum. Each of three to eight periods is a bob on the arc, swung from straight down by an angle exactly proportional to its supplied position from -100 to +100 (60 degrees at either pole); earlier periods are ghosted bobs and rods, older ones fainter, and the latest is the solid pendulum. Nested arcs with arrowheads trace each swing from one period to the next, and every bob carries its period and an optional short note.",
+  "usageNote": "Use to show how a choice between two poles has swung back and forth over time: centralize versus decentralize, office versus remote work, insource versus outsource, build versus buy, growth versus profit, regulation versus deregulation. Positions are supplied on a -100 to +100 scale and the periods are listed oldest first. Not for items placed once on an ordered scale (use a spectrum), events without a position (use a timeline), two independent measures (use a matrix), or exact values over time (use a line chart).",
+  "categories": [
+    "framework",
+    "timeline"
+  ],
+  "sourceFile": "framework-pendulum-arc-position-history.jsx",
+  "publication": {
+    "runId": "20261210T203107414Z-a8925f6ab45a",
+    "reviewId": "20261210T203325495Z-670085841574",
+    "draftSha256": "2e045a7dc532324642bfe4b435cf1e2505b2ba36836117d5067177e51759b2c0",
+    "fontId": "inter"
+  }
+}

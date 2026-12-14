@@ -1,0 +1,67 @@
+{
+  "title": "Directional drift in nine illustrative measurements taken on optical test stages",
+  "subtext": "The trials show where calibrated stages overshot or undershot against shared tolerances on each stage during setup tests",
+  "unit": "µm drift",
+  "xAxis": {
+    "label": "Horizontal drift",
+    "low": "Left of setpoint",
+    "high": "Rightward offset"
+  },
+  "yAxis": {
+    "label": "Vertical descent",
+    "low": "Below target row",
+    "high": "Above target row"
+  },
+  "rings": [
+    180,
+    340,
+    500
+  ],
+  "observations": [
+    {
+      "label": "North microscope stage",
+      "x": 700,
+      "y": 0
+    },
+    {
+      "label": "South microscope stage",
+      "x": -200,
+      "y": -245
+    },
+    {
+      "label": "Upper measuring camera",
+      "x": 100,
+      "y": 285
+    },
+    {
+      "label": "Lower measuring camera",
+      "x": 225,
+      "y": 335
+    },
+    {
+      "label": "Front inspection stage",
+      "x": -140,
+      "y": 120
+    },
+    {
+      "label": "Rear calibration stage",
+      "x": -550,
+      "y": 0
+    },
+    {
+      "label": "Central projection bay",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "label": "Secondary fixture bank",
+      "x": 190,
+      "y": -330
+    },
+    {
+      "label": "Primary inspection bay",
+      "x": 180,
+      "y": -340
+    }
+  ]
+}

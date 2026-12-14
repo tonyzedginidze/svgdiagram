@@ -1,0 +1,30 @@
+{
+  "stages": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "a",
+      "label": "A",
+      "icon": "tabler:device-mobile",
+      "stage": "A"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "icon": "tabler:database",
+      "stage": "B"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "title": "Can the succession slate cover simultaneous vacancies?",
+  "subtext": "Illustrative leadership review · one simultaneous assignment per candidate",
+  "roles": [
+    {
+      "label": "Operations lead"
+    },
+    {
+      "label": "Service lead"
+    },
+    {
+      "label": "Commercial lead"
+    },
+    {
+      "label": "Product lead"
+    }
+  ],
+  "candidates": [
+    {
+      "label": "A. Chen"
+    },
+    {
+      "label": "B. Ortiz"
+    },
+    {
+      "label": "C. Singh"
+    },
+    {
+      "label": "D. Bell"
+    }
+  ],
+  "assessments": [
+    {
+      "from": "Operations lead",
+      "to": "A. Chen",
+      "kind": "now"
+    },
+    {
+      "from": "Operations lead",
+      "to": "D. Bell",
+      "kind": "developing"
+    },
+    {
+      "from": "Service lead",
+      "to": "A. Chen",
+      "kind": "now"
+    },
+    {
+      "from": "Service lead",
+      "to": "C. Singh",
+      "kind": "developing"
+    },
+    {
+      "from": "Commercial lead",
+      "to": "B. Ortiz",
+      "kind": "now"
+    },
+    {
+      "from": "Commercial lead",
+      "to": "C. Singh",
+      "kind": "developing"
+    },
+    {
+      "from": "Product lead",
+      "to": "C. Singh",
+      "kind": "now"
+    },
+    {
+      "from": "Product lead",
+      "to": "D. Bell",
+      "kind": "developing"
+    }
+  ]
+}

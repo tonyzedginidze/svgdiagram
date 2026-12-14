@@ -1,0 +1,52 @@
+{
+  "title": "Illustrative account qualification audit for a fictional weekly delivery network",
+  "subtext": "The fictional quarterly team records account qualification results across the region before updating the operating plan.",
+  "subject": {
+    "title": "Weekly intake guidance",
+    "description": "Screen customer feedback with the team before committing to the revised launch plan."
+  },
+  "outcome": {
+    "title": "Managed launch outcome",
+    "description": "Assign every new account to its local service team and begin the scheduled rollouts."
+  },
+  "stages": [
+    {
+      "title": "Weekly intake guidance",
+      "description": "Screen site readiness with the team before confirming the next rollout date.",
+      "icon": "tabler:seedling",
+      "value": 240
+    },
+    {
+      "title": "Weekly screening board",
+      "description": "Review staff coverage with the team before confirming the next rollout date.",
+      "icon": "tabler:rocket",
+      "value": 264
+    },
+    {
+      "title": "Discovery coordination",
+      "description": "Assess the pilot with team leads before handing ownership to the local team.",
+      "icon": "tabler:users",
+      "value": 288
+    },
+    {
+      "title": "Weekly review proposal",
+      "description": "Propose regional delivery requirements with the team before the next review.",
+      "icon": "tabler:briefcase",
+      "value": 312
+    },
+    {
+      "title": "Monthly proposal board",
+      "description": "Approve readiness checks with team leads before updating the operating plan.",
+      "icon": "tabler:building",
+      "value": 336
+    },
+    {
+      "title": "District-wide approval",
+      "description": "Deliver the current plan with team leads before updating the operating plan.",
+      "icon": "tabler:world",
+      "value": 360
+    }
+  ],
+  "prefix": "Budget US$",
+  "suffix": "each year."
+}

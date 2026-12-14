@@ -1,0 +1,29 @@
+{
+  "title": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "subtext": "Ersatzteilbeschaffungsverfahren und Netzbetreiber/Betriebsführung",
+  "unit": "Kilowattstunden/Tagesbetrieb",
+  "maximum": 100,
+  "categories": [
+    "Lebensmittelüberwachung",
+    "Datenverarbeitung",
+    "Qualitätssicherung"
+  ],
+  "series": [
+    {
+      "name": "Spitzenlastmanagement",
+      "values": [
+        10.125,
+        40,
+        0
+      ]
+    },
+    {
+      "name": "Niederspannungsversorgung",
+      "values": [
+        0.125,
+        50,
+        12.5
+      ]
+    }
+  ]
+}

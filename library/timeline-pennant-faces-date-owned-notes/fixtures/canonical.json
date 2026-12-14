@@ -1,0 +1,25 @@
+{
+  "title": "Milestones that carry a clear purpose",
+  "entries": [
+    {
+      "date": "May",
+      "label": "Align",
+      "description": "Agree the useful outcome"
+    },
+    {
+      "date": "June",
+      "label": "Prepare",
+      "description": "Make responsibilities clear"
+    },
+    {
+      "date": "July",
+      "label": "Pilot",
+      "description": "Learn before extending"
+    },
+    {
+      "date": "August",
+      "label": "Launch",
+      "description": "Carry useful practice forward"
+    }
+  ]
+}

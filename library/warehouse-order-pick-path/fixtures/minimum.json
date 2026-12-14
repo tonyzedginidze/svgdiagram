@@ -1,0 +1,13 @@
+{
+  "aisles": 1,
+  "bays": 1,
+  "aisleSpacing": 0.1,
+  "baySpacing": 0.1,
+  "stops": [
+    {
+      "label": "A",
+      "aisle": 1,
+      "bay": 1
+    }
+  ]
+}

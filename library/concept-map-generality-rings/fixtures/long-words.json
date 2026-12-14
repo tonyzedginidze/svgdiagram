@@ -1,0 +1,98 @@
+{
+  "title": "Telekommunikationsnetz",
+  "nodes": [
+    {
+      "id": "ecosystem",
+      "label": "Qualitätsmanagement"
+    },
+    {
+      "id": "living",
+      "label": "Infrastrukturplanung"
+    },
+    {
+      "id": "environment",
+      "label": "Informationssystem"
+    },
+    {
+      "id": "producers",
+      "label": "Genehmigungsverfahren"
+    },
+    {
+      "id": "consumers",
+      "label": "Zuständigkeitsbereich"
+    },
+    {
+      "id": "decomposers",
+      "label": "Telekommunikationsnetz"
+    },
+    {
+      "id": "sunlight",
+      "label": "Donaudampfschifffahrt"
+    },
+    {
+      "id": "water",
+      "label": "Öffentlichkeitsarbeit"
+    },
+    {
+      "id": "soil",
+      "label": "Produktentwicklung"
+    }
+  ],
+  "edges": [
+    {
+      "from": "ecosystem",
+      "to": "living",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "ecosystem",
+      "to": "environment",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "living",
+      "to": "producers",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "living",
+      "to": "consumers",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "living",
+      "to": "decomposers",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "environment",
+      "to": "sunlight",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "environment",
+      "to": "water",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "environment",
+      "to": "soil",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "sunlight",
+      "to": "producers",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "consumers",
+      "to": "producers",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "decomposers",
+      "to": "soil",
+      "label": "Informationssystem"
+    }
+  ]
+}

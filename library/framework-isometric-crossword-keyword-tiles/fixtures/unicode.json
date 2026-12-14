@@ -1,0 +1,26 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "hub": {
+    "label": "Customer",
+    "description": "Entrepôt à Malmö : vérifié auprès de l’équipe chargée du dossier"
+  },
+  "satellites": [
+    {
+      "label": "Trust",
+      "description": "Équipe de Zürich : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "label": "Speed",
+      "description": "Dépôt à Łódź : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "label": "Care",
+      "description": "Relève à İzmir : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "label": "Listen",
+      "description": "Entrepôt à Malmö : vérifié auprès de l’équipe chargée du dossier"
+    }
+  ]
+}

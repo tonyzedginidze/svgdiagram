@@ -1,0 +1,24 @@
+{
+  "title": "Ajustement du châssis à Zürich",
+  "subtext": "Exemple fictif · trois mesures pour l’ouverture et chaque pièce",
+  "unit": "décimètre",
+  "opening": {
+    "minimum": 2.92,
+    "nominal": 3,
+    "maximum": 3.1
+  },
+  "parts": [
+    {
+      "label": "Cale intérieure",
+      "minimum": 0.92,
+      "nominal": 1,
+      "maximum": 1.07
+    },
+    {
+      "label": "Équerre côté droit",
+      "minimum": 1.8,
+      "nominal": 2,
+      "maximum": 2.1
+    }
+  ]
+}

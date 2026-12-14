@@ -1,0 +1,47 @@
+{
+  "periods": [
+    {
+      "label": "1",
+      "value": 1
+    },
+    {
+      "label": "2",
+      "value": 0
+    },
+    {
+      "label": "3",
+      "value": 0
+    },
+    {
+      "label": "4",
+      "value": 0
+    },
+    {
+      "label": "5",
+      "value": 0
+    },
+    {
+      "label": "6",
+      "value": 0
+    }
+  ],
+  "phases": [
+    {
+      "label": "G",
+      "description": "H",
+      "start": "1"
+    },
+    {
+      "label": "J",
+      "description": "K",
+      "start": "3"
+    },
+    {
+      "label": "M",
+      "description": "N",
+      "start": "5"
+    }
+  ],
+  "periodLabel": "P",
+  "valueLabel": "Q"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "funnel-glass-cone-filtering-stages",
+  "title": "Funnel · sculpted curved-wall glass cone · nested arrow-tab filter bowls · alternating callouts",
+  "description": "Three to six colored bowl-shaped filter tiers stacked inside a sculpted curved-wall 3D funnel housing with concave inner-wall shading. Tier 01 opens with a deep elliptical mouth under a downward entry arrow; each bowl conforms to the curved funnel profile, carries a centered two-digit numeral, and protrudes a downward arrow-tab into the next tier until the final spout exits the base. Odd and even stages pair with aligned left and right callout columns.",
+  "usageNote": "Use for three to six sequential filtering or qualification stages read top to bottom: a hiring and screening pipeline, a B2B sales qualification funnel, an idea-to-launch product filter, or a support triage workflow. Funnel width is schematic and carries no quantitative scale. Not for measured conversion counts, proportional volumes, cycles, or unordered lists.",
+  "categories": [
+    "funnel"
+  ],
+  "sourceFile": "funnel-glass-cone-filtering-stages.jsx",
+  "publication": {
+    "runId": "20261128T210154623Z-a48638cfe13e",
+    "reviewId": "20261128T212215567Z-b67346e2b71b",
+    "draftSha256": "5ca58aa8fc60106ab842d88ba0d120952bfa66c6cbad0035f7fa49e9d71cca82",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Expense approval flow",
+  "steps": [
+    {
+      "title": "Submit the claim",
+      "description": "Upload receipts and pick a cost center in the expense app.",
+      "icon": "tabler:receipt",
+      "chip": "Employee"
+    },
+    {
+      "title": "Manager review",
+      "description": "The manager checks the business reason and the amounts.",
+      "icon": "tabler:user-check",
+      "chip": "Line manager"
+    },
+    {
+      "title": "Finance check",
+      "description": "Finance matches receipts to policy limits and VAT rules.",
+      "icon": "tabler:calculator",
+      "chip": "Finance team"
+    },
+    {
+      "title": "Reimbursement",
+      "description": "Approved claims are paid with the next monthly payroll.",
+      "icon": "tabler:cash",
+      "chip": "Payroll"
+    }
+  ],
+  "chipKind": "owner"
+}

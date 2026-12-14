@@ -1,0 +1,46 @@
+{
+  "title": "The extended calendar reaches day six four days sooner",
+  "subtext": "Illustrative service calendars · both count from the same Friday receipt",
+  "receivedDate": "2026-08-07",
+  "workingDaysDue": 6,
+  "calendars": [
+    {
+      "name": "Standard desk",
+      "workingWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "Extended desk",
+      "workingWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "closures": [
+    {
+      "group": "Standard desk",
+      "date": "2026-08-12",
+      "label": "Scheduled closure"
+    },
+    {
+      "group": "Standard desk",
+      "date": "2026-08-14",
+      "label": "Training day"
+    },
+    {
+      "group": "Extended desk",
+      "date": "2026-08-12",
+      "label": "Scheduled closure"
+    }
+  ]
+}

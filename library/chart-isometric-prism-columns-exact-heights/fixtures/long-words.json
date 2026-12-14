@@ -1,0 +1,68 @@
+{
+  "title": "Cross-functional/operations/A",
+  "subtext": "Cross-functional/operations/B",
+  "prefix": "CHF",
+  "suffix": "Workforce/C",
+  "bars": [
+    {
+      "label": "Reorganization/D",
+      "group": "Interoperability/E",
+      "value": 1000
+    },
+    {
+      "label": "Reorganization/F",
+      "group": "Interoperability/E",
+      "value": 1001
+    },
+    {
+      "label": "Reorganization/G",
+      "group": "Interoperability/E",
+      "value": 1002
+    },
+    {
+      "label": "Reorganization/H",
+      "group": "Interoperability/E",
+      "value": 1003
+    },
+    {
+      "label": "Reorganization/I",
+      "group": "Interoperability/E",
+      "value": 1004
+    },
+    {
+      "label": "Reorganization/J",
+      "group": "Interoperability/E",
+      "value": 1005
+    },
+    {
+      "label": "Reorganization/D",
+      "group": "Interoperability/K",
+      "value": 1006
+    },
+    {
+      "label": "Reorganization/F",
+      "group": "Interoperability/K",
+      "value": 1007
+    },
+    {
+      "label": "Reorganization/G",
+      "group": "Interoperability/K",
+      "value": 1008
+    },
+    {
+      "label": "Reorganization/H",
+      "group": "Interoperability/K",
+      "value": 1009
+    },
+    {
+      "label": "Reorganization/I",
+      "group": "Interoperability/K",
+      "value": 1010
+    },
+    {
+      "label": "Reorganization/J",
+      "group": "Interoperability/K",
+      "value": 1011
+    }
+  ]
+}

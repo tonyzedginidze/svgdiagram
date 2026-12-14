@@ -1,0 +1,757 @@
+{
+  "title": "Subscriber survival by plan",
+  "subtext": "Illustrative figures for a fictional software company",
+  "timeUnit": "Key months group",
+  "valueLabel": "Current still subscribed",
+  "countLabel": "Key at risk East",
+  "atRiskTimes": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35
+  ],
+  "groups": [
+    {
+      "name": "Monthly subscription",
+      "count": 60
+    },
+    {
+      "name": "Annual subscriptions",
+      "count": 90
+    },
+    {
+      "name": "Quarterly membership",
+      "count": 120
+    },
+    {
+      "name": "Corporate enrollment",
+      "count": 150
+    }
+  ],
+  "observations": [
+    {
+      "group": "Monthly subscription",
+      "time": 1,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 1,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 1,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 1,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 2,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 2,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 2,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 2,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 3,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 3,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 3,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 3,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 4,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 4,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 4,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 4,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 5,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 5,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 5,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 5,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 6,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 6,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 6,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 6,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 7,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 7,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 7,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 7,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 8,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 8,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 8,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 8,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 9,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 9,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 9,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 9,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 10,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 10,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 10,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 10,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 11,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 11,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 11,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 11,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 12,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 12,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 12,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 12,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 13,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 13,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 13,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 13,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 14,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 14,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 14,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 14,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 15,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 15,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 15,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 15,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 16,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 16,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 16,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 16,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 17,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 17,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 17,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 17,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 18,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 18,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 18,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 18,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 19,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 19,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 19,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 19,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 20,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 20,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 20,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 20,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 21,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 21,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 21,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 21,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 22,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 22,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 22,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 22,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 23,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 23,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 23,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 23,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 24,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 24,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 24,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 24,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 25,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 25,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 25,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 25,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 26,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 26,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 26,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 26,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 27,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 27,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 27,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 27,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 28,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 28,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 28,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 28,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 29,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 29,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 29,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 29,
+      "eventCount": 4,
+      "censored": 1
+    },
+    {
+      "group": "Monthly subscription",
+      "time": 30,
+      "eventCount": 1,
+      "censored": 1
+    },
+    {
+      "group": "Annual subscriptions",
+      "time": 30,
+      "eventCount": 2,
+      "censored": 1
+    },
+    {
+      "group": "Quarterly membership",
+      "time": 30,
+      "eventCount": 3,
+      "censored": 1
+    },
+    {
+      "group": "Corporate enrollment",
+      "time": 30,
+      "eventCount": 4,
+      "censored": 1
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Illustrative operations model",
+  "subtext": "The values and names are fictional.",
+  "unit": "EUR",
+  "rows": [
+    {
+      "category": "Materialbeschaffung",
+      "supplier": "Anlageninstandhaltung",
+      "value": 48
+    },
+    {
+      "category": "Materialbeschaffung",
+      "supplier": "Beschichtungsbetrieb",
+      "value": 35
+    },
+    {
+      "category": "Lagerbewirtschaftung",
+      "supplier": "Anlageninstandhaltung",
+      "value": 71
+    },
+    {
+      "category": "Lagerbewirtschaftung",
+      "supplier": "Lieferantenbetreuung",
+      "value": 26
+    }
+  ]
+}

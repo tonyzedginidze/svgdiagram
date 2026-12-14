@@ -1,0 +1,21 @@
+{
+  "title": "Launch week",
+  "metrics": [
+    {
+      "value": "12K",
+      "title": "Signups"
+    },
+    {
+      "value": "#1",
+      "title": "on Product Hunt"
+    },
+    {
+      "value": "4.9 / 5",
+      "title": "App Store rating"
+    },
+    {
+      "value": "38",
+      "title": "Press mentions"
+    }
+  ]
+}

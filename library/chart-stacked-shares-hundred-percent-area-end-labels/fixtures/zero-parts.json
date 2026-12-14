@@ -1,0 +1,79 @@
+{
+  "title": "Recorded music revenue by format",
+  "subtext": "Live video launched in 2022; download sales closed in 2025",
+  "categories": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+  ],
+  "series": [
+    {
+      "name": "Streaming",
+      "values": [
+        812,
+        904,
+        1018,
+        1122,
+        1240,
+        1336,
+        1428
+      ]
+    },
+    {
+      "name": "Physical",
+      "values": [
+        214,
+        176,
+        182,
+        169,
+        158,
+        151,
+        139
+      ]
+    },
+    {
+      "name": "Downloads",
+      "values": [
+        96,
+        71,
+        52,
+        34,
+        18,
+        6,
+        0
+      ]
+    },
+    {
+      "name": "Live video",
+      "values": [
+        0,
+        0,
+        0,
+        22,
+        61,
+        94,
+        118
+      ]
+    },
+    {
+      "name": "Ringtones",
+      "values": [
+        0.6,
+        0.4,
+        0.3,
+        0.2,
+        0.1,
+        0.1,
+        0.1
+      ]
+    }
+  ],
+  "unit": "$M",
+  "highlight": {
+    "name": "Downloads"
+  }
+}

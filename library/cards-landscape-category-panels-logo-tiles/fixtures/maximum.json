@@ -1,0 +1,278 @@
+{
+  "groups": [
+    {
+      "name": "Customer service development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Customer support development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Customer account development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Customer delivery operations",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Customer delivery assessment",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Customer process development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Customer channel development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Customer capacity operations",
+      "icon": "tabler:building"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Customer service renewal",
+      "group": "Customer service development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Customer support renewal",
+      "group": "Customer service development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Customer account renewal",
+      "group": "Customer service development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Customer delivery review",
+      "group": "Customer service development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Customer process renewal",
+      "group": "Customer service development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Customer channel renewal",
+      "group": "Customer service development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Customer capacity review",
+      "group": "Customer support development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Customer research review",
+      "group": "Customer support development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Customer planning review",
+      "group": "Customer support development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Regional service renewal",
+      "group": "Customer support development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Regional support renewal",
+      "group": "Customer support development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Regional account renewal",
+      "group": "Customer support development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Regional delivery review",
+      "group": "Customer account development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Regional process renewal",
+      "group": "Customer account development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Regional channel renewal",
+      "group": "Customer account development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Regional capacity review",
+      "group": "Customer account development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Regional research review",
+      "group": "Customer account development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Regional planning review",
+      "group": "Customer account development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Platform service renewal",
+      "group": "Customer delivery operations",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Platform support renewal",
+      "group": "Customer delivery operations",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Platform account renewal",
+      "group": "Customer delivery operations",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Platform delivery review",
+      "group": "Customer delivery operations",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Platform process renewal",
+      "group": "Customer delivery operations",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Platform channel renewal",
+      "group": "Customer delivery operations",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Platform capacity review",
+      "group": "Customer delivery assessment",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Platform research review",
+      "group": "Customer delivery assessment",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Platform planning review",
+      "group": "Customer delivery assessment",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Internal service renewal",
+      "group": "Customer delivery assessment",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Internal support renewal",
+      "group": "Customer delivery assessment",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Internal account renewal",
+      "group": "Customer delivery assessment",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Internal delivery review",
+      "group": "Customer process development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Internal process renewal",
+      "group": "Customer process development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Internal channel renewal",
+      "group": "Customer process development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Internal capacity review",
+      "group": "Customer process development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Internal research review",
+      "group": "Customer process development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Internal planning review",
+      "group": "Customer process development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Digital service delivery",
+      "group": "Customer channel development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Digital service planning",
+      "group": "Customer channel development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Digital support delivery",
+      "group": "Customer channel development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Digital support planning",
+      "group": "Customer channel development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Digital account delivery",
+      "group": "Customer channel development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Digital account planning",
+      "group": "Customer channel development",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Digital delivery renewal",
+      "group": "Customer capacity operations",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Digital process delivery",
+      "group": "Customer capacity operations",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Digital process planning",
+      "group": "Customer capacity operations",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Digital channel delivery",
+      "group": "Customer capacity operations",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Digital channel planning",
+      "group": "Customer capacity operations",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Digital capacity renewal",
+      "group": "Customer capacity operations",
+      "icon": "tabler:building"
+    }
+  ]
+}

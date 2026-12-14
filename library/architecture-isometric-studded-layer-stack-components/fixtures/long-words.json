@@ -1,0 +1,53 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "layers": [
+    {
+      "label": "Kundenbestandsverwaltung",
+      "components": [
+        "Vermögensaufstellung",
+        "Kostenträgerrechnung",
+        "Prozessdokumentation",
+        "Kundenbedarfsanalyse"
+      ]
+    },
+    {
+      "label": "Deckungsbeitragsrechnung",
+      "components": [
+        "Leistungsbeurteilung",
+        "Geschäftsentwicklung",
+        "Bestandsüberwachung",
+        "Vergleichsrechnung",
+        "Zugriffsverwaltung"
+      ]
+    },
+    {
+      "label": "Längsschnittuntersuchung",
+      "components": [
+        "Transaktionsstatus",
+        "Qualitätssicherung",
+        "Abrechnungsmodell",
+        "Planungsübersicht",
+        "Kontenabstimmung",
+        "Vorhersagemodell",
+        "Vertriebsgebiet",
+        "Laufzeitprüfung"
+      ]
+    },
+    {
+      "label": "Nutzungsdatenauswertung",
+      "components": [
+        "Standortplanung",
+        "Zusammenarbeit",
+        "Verfügbarkeit"
+      ]
+    },
+    {
+      "label": "Jahresabschlussprüfung",
+      "components": [
+        "Zeitverlauf",
+        "Grenzwert"
+      ]
+    }
+  ]
+}

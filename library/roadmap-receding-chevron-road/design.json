@@ -1,0 +1,16 @@
+{
+  "id": "roadmap-receding-chevron-road",
+  "title": "Roadmap · chevron plates receding in true perspective · projected ring markers · destination badge on a pad · alternating leader labels",
+  "description": "Three to six chevron plates with real thickness laid end to end on a ground plane seen by one perspective camera, so nearer plates are larger and the gaps between them foreshorten toward a round destination pad carrying an icon badge on a pole. Each plate points toward the destination, carries a ring marker lying flat on its lit top, and sends a vertical leader to its date pill, title and note, alternating above and below the road.",
+  "usageNote": "Use for three to six dated milestones that lead to one destination: product launch roadmaps toward general availability, company plans toward profitability, programme rollouts, migrations, certification paths and team goals. Plates are evenly spaced and show order, never elapsed time. Not for parallel workstreams, durations or Gantt-style overlaps, branching plans or undated stages.",
+  "categories": [
+    "roadmap"
+  ],
+  "sourceFile": "roadmap-receding-chevron-road.jsx",
+  "publication": {
+    "runId": "20261205T170600739Z-7cf73bb8822e",
+    "reviewId": "20261205T173414081Z-477c279c36bc",
+    "draftSha256": "2cd8d03214ec6afcd0c7af358df0a4c6fa1b29dfa3a647676bed691ced46aa5a",
+    "fontId": "inter"
+  }
+}

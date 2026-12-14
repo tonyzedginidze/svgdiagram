@@ -1,0 +1,15 @@
+{
+  "title": "The regional dealer cooperative compared with its largest national competitor",
+  "subtext": "Small fish each represent a fixed number of member stores, while the large fish identifies the rival retail business.",
+  "left": {
+    "name": "Quarterly independent bike shops",
+    "count": 120000000000,
+    "unit": "member bicycle shops",
+    "markValue": 1000000000,
+    "description": "Regional managers review demand and delivery constraints at quarter end across all regions"
+  },
+  "right": {
+    "name": "Global velomart programme update",
+    "description": "National chain with 140 superstores and its own house brands to meet the committed targets"
+  }
+}

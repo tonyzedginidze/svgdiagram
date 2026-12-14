@@ -1,0 +1,59 @@
+{
+  "title": "Illustrative service investment guidance for a fictional weekly delivery network",
+  "subtext": "The fictional team uses the service investment to coordinate work and compare service results across multiple locations.",
+  "hub": {
+    "icon": "tabler:cloud"
+  },
+  "segments": [
+    {
+      "title": "Weekly support signoff",
+      "description": "Review site readiness with the team before confirming the next rollout date.",
+      "icon": "tabler:activity",
+      "value": 240
+    },
+    {
+      "title": "Weekly platform checks",
+      "description": "Improve the service checklist with the team before approving the next phase.",
+      "icon": "tabler:shield-lock",
+      "value": 264
+    },
+    {
+      "title": "Weekly training report",
+      "description": "Support the operating plan with the team before updating the operating plan.",
+      "icon": "tabler:world",
+      "value": 288
+    },
+    {
+      "title": "Monthly network review",
+      "description": "Plan existing handoff records with the team before approving the next phase.",
+      "icon": "tabler:database",
+      "value": 312
+    },
+    {
+      "title": "Monthly delivery board",
+      "description": "Monitor readiness checks with team leads before updating the operating plan.",
+      "icon": "tabler:chart-bar",
+      "value": 336
+    },
+    {
+      "title": "Monthly service report",
+      "description": "Assess the current plan with local staff before updating the operating plan.",
+      "icon": "tabler:server",
+      "value": 360
+    },
+    {
+      "title": "Regional security plan",
+      "description": "Revise handoff risks with the pilot team before updating the operating plan.",
+      "icon": "tabler:search",
+      "value": 384
+    },
+    {
+      "title": "Internal research plan",
+      "description": "Maintain site readiness with local staff before updating the operating plan.",
+      "icon": "tabler:adjustments",
+      "value": 408
+    }
+  ],
+  "prefix": "Budget US$",
+  "suffix": "each year."
+}

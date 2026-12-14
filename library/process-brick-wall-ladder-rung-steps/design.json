@@ -1,0 +1,17 @@
+{
+  "id": "process-brick-wall-ladder-rung-steps",
+  "title": "Process · solid brick wall one course per blocker · ladder leaning on it with one numbered rung per step · step labels beside the ladder, blockers beside their courses",
+  "description": "A solid brick wall in staggered bond with toothed ends, one course per supplied blocker from the base up, named by a heading beside its top. A ladder with real rails and rungs leans on the wall's top edge, one rung per step from the bottom, each rung led to its numbered title and description on the left; each course is led to its blocker on the right.",
+  "usageNote": "Use for three to seven ordered steps that get over a barrier made of three to six named blockers: entering a regulated market, winning adoption of a new tool, getting a stalled project approved, closing a skills gap. Courses count the blockers and rungs count the steps; neither shows size, effort or duration. Not for quantities, timelines, cycles or branching paths.",
+  "categories": [
+    "process",
+    "framework"
+  ],
+  "sourceFile": "process-brick-wall-ladder-rung-steps.jsx",
+  "publication": {
+    "runId": "20261210T204548240Z-8522725a360c",
+    "reviewId": "20261210T204845839Z-ebd8975d9162",
+    "draftSha256": "01acf67da6b75a2a44b88efa8db93e2060f7f97913eb949463e486b95744eafa",
+    "fontId": "inter"
+  }
+}

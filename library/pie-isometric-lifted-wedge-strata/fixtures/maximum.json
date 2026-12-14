@@ -1,0 +1,55 @@
+{
+  "title": "Receipts from six service lines with application management fees split by origin",
+  "subtext": "These illustrative receipts cover six types of work with the largest category split into five main kinds of client fees.",
+  "prefix": "USD",
+  "suffix": "net receipts",
+  "segments": [
+    {
+      "label": "Managed application services",
+      "value": 45
+    },
+    {
+      "label": "Intercity equipment delivery",
+      "value": 19
+    },
+    {
+      "label": "Enterprise security upgrades",
+      "value": 13
+    },
+    {
+      "label": "Technical planning contracts",
+      "value": 11
+    },
+    {
+      "label": "Partner enablement workshops",
+      "value": 7
+    },
+    {
+      "label": "Remote infrastructure audits",
+      "value": 5
+    }
+  ],
+  "breakdownOf": "Managed application services",
+  "breakdown": [
+    {
+      "label": "Annual maintenance contracts",
+      "value": 14
+    },
+    {
+      "label": "Cloud integration agreements",
+      "value": 12
+    },
+    {
+      "label": "Equipment support agreements",
+      "value": 9
+    },
+    {
+      "label": "Staging and migration grants",
+      "value": 6
+    },
+    {
+      "label": "Routine site inspection fees",
+      "value": 4
+    }
+  ]
+}

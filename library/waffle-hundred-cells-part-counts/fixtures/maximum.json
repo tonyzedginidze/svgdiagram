@@ -1,0 +1,39 @@
+{
+  "title": "Illustrative complete enquiry composition across eight regional service channels",
+  "subtext": "Illustrative counts retain the common quantity and category order; category colors identify membership within one whole.",
+  "unit": "enquiries/wk",
+  "segments": [
+    {
+      "label": "Region 01 enquiry operations",
+      "count": 20
+    },
+    {
+      "label": "Region 02 enquiry operations",
+      "count": 18
+    },
+    {
+      "label": "Region 03 enquiry operations",
+      "count": 16
+    },
+    {
+      "label": "Region 04 enquiry operations",
+      "count": 14
+    },
+    {
+      "label": "Region 05 enquiry operations",
+      "count": 12
+    },
+    {
+      "label": "Region 06 enquiry operations",
+      "count": 10
+    },
+    {
+      "label": "Region 07 enquiry operations",
+      "count": 6
+    },
+    {
+      "label": "Region 08 enquiry operations",
+      "count": 4
+    }
+  ]
+}

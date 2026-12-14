@@ -1,0 +1,40 @@
+{
+  "title": "Where women’s share of the workforce falls across six company seniority bands",
+  "subtext": "The tracked share is calculated separately within each level. The glass floor marks the single largest drop as ranks",
+  "unit": "staff members",
+  "markValue": 1000000000,
+  "trackedLabel": "Women on staff",
+  "otherLabel": "Other employees",
+  "levels": [
+    {
+      "label": "Entry-level employees",
+      "trackedCount": 20000000000,
+      "otherCount": 20000000000
+    },
+    {
+      "label": "Senior individual roles",
+      "trackedCount": 17000000000,
+      "otherCount": 20000000000
+    },
+    {
+      "label": "First-line managers",
+      "trackedCount": 14000000000,
+      "otherCount": 20000000000
+    },
+    {
+      "label": "Functional directors",
+      "trackedCount": 11000000000,
+      "otherCount": 20000000000
+    },
+    {
+      "label": "Division vice presidents",
+      "trackedCount": 8000000000,
+      "otherCount": 20000000000
+    },
+    {
+      "label": "Executive leadership",
+      "trackedCount": 5000000000,
+      "otherCount": 20000000000
+    }
+  ]
+}

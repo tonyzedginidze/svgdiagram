@@ -1,0 +1,27 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "stages": [
+    {
+      "title": "Accessible communication",
+      "label": "Review service choices before launch"
+    },
+    {
+      "title": "Accessible relationships",
+      "label": "Review service choices with the team"
+    },
+    {
+      "title": "Accessible participation",
+      "label": "Review service choices in daily work"
+    },
+    {
+      "title": "Consistent communication",
+      "label": "Review handoff expectations together"
+    },
+    {
+      "title": "Consistent relationships",
+      "label": "Clarify customer needs before launch"
+    }
+  ],
+  "relation": "Qualitative profile; phase widths do not measure elapsed time or expected result"
+}

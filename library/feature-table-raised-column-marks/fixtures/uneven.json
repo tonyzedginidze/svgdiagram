@@ -1,0 +1,126 @@
+{
+  "title": "Choose a storage plan for a small studio",
+  "columns": [
+    {
+      "name": "Starter"
+    },
+    {
+      "name": "Studio",
+      "description": "For shared client projects"
+    },
+    {
+      "name": "Enterprise",
+      "description": "For larger organizations"
+    }
+  ],
+  "rows": [
+    {
+      "feature": "Storage",
+      "group": "Files"
+    },
+    {
+      "feature": "Recover earlier versions after accidental edits",
+      "group": "Files"
+    },
+    {
+      "feature": "File sharing",
+      "group": "Files"
+    },
+    {
+      "feature": "Single sign-on",
+      "group": "Access"
+    },
+    {
+      "feature": "Live support",
+      "group": "Help"
+    }
+  ],
+  "highlight": {
+    "column": 2,
+    "label": "Selected by team"
+  },
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "kind": "text",
+      "text": "10 GB"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "kind": "text",
+      "text": "100 GB"
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "kind": "text",
+      "text": "1 TB"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "kind": "text",
+      "text": "7 days"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "kind": "text",
+      "text": "30 days"
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "kind": "text",
+      "text": "1 year"
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "kind": "check"
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "kind": "check"
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "kind": "check"
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "kind": "dash"
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "kind": "partial"
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "kind": "check"
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "kind": "dash"
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "kind": "partial"
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "kind": "check"
+    }
+  ],
+  "partialLabel": "Paid add-on"
+}

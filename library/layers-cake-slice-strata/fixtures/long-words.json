@@ -1,0 +1,33 @@
+{
+  "title": "Werkstoffbeschaffung und Einzelhandelsvertrieb",
+  "subtext": "Entscheidungsgrundlagen für die Ressourcenallokation und Qualitätsüberprüfung",
+  "totalLabel": "Herstellungskosten",
+  "prefix": "EUR",
+  "suffix": "million/year",
+  "segments": [
+    {
+      "label": "Werkstoffbeschaffung",
+      "value": 24
+    },
+    {
+      "label": "Produktionsgemeinschaft",
+      "value": 20
+    },
+    {
+      "label": "Transportversicherung",
+      "value": 17
+    },
+    {
+      "label": "Einfuhrabgabenerhebung",
+      "value": 15
+    },
+    {
+      "label": "Markenkommunikation",
+      "value": 13
+    },
+    {
+      "label": "Einzelhandelsvertrieb",
+      "value": 11
+    }
+  ]
+}

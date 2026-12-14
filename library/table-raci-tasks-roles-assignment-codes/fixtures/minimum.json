@@ -1,0 +1,12 @@
+{
+  "itemLabel": "Task",
+  "roles": [
+    { "name": "PM" },
+    { "name": "QA" },
+    { "name": "Ops" }
+  ],
+  "tasks": [
+    { "title": "Budget", "assignments": ["A", "R", "-"] },
+    { "title": "Release", "assignments": ["C", "A", "R"] }
+  ]
+}

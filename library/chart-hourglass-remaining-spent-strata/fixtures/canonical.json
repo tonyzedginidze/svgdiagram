@@ -1,0 +1,16 @@
+{
+  "title": "A third of the Q4 marketing budget is still unspent",
+  "subtext": "Illustrative spend to date by category",
+  "prefix": "$",
+  "suffix": "k",
+  "capacityLabel": "Q4 budget",
+  "capacity": 120,
+  "valueLabel": "Spent",
+  "remainingLabel": "Remaining",
+  "segments": [
+    { "label": "Paid search", "value": 38 },
+    { "label": "Events", "value": 22 },
+    { "label": "Content", "value": 14 },
+    { "label": "Tools", "value": 6 }
+  ]
+}

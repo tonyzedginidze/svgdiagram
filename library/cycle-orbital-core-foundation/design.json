@@ -1,0 +1,17 @@
+{
+  "id": "cycle-orbital-core-foundation",
+  "title": "Orbital cycle · dark core medallion · mirrored stage callouts · foundation bar",
+  "description": "An even ring of 4, 6, or 8 numbered circular stage nodes orbiting a central dark core medallion along a segmented clockwise track with tangent arrowheads. Each stage node connects horizontally to a mirrored left or right callout card, anchored over a full-width foundation bar listing supporting infrastructure components.",
+  "usageNote": "Suits continuous multi-stage lifecycles built around a shared core and underlying platform: AI development and knowledge lifecycles, DevSecOps loops, product feedback cycles, data platform operations, and clinical or manufacturing quality systems. Needs an even count of 4–8 ordered stages, a central core summary, and a foundation bar with 2–4 supporting components. Not for odd stage counts, branching workflows, or quantitative comparisons.",
+  "categories": [
+    "cycle",
+    "architecture"
+  ],
+  "sourceFile": "cycle-orbital-core-foundation.jsx",
+  "publication": {
+    "runId": "20261129T195155652Z-55f1bcf90601",
+    "reviewId": "20261129T200344248Z-2a30b4d92130",
+    "draftSha256": "21fa1867eab50ea8f2a9e7326d3c80630e5d70c1bc1ee3d5bfbc0c7732a181d8",
+    "fontId": "inter"
+  }
+}

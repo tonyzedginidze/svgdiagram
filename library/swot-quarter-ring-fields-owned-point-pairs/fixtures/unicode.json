@@ -1,0 +1,31 @@
+{
+  "strengths": {
+    "label": "Forces",
+    "points": [
+      "Équipe à Zürich",
+      "Lieu accessible à Łódź"
+    ]
+  },
+  "weaknesses": {
+    "label": "Faiblesses",
+    "points": [
+      "Capacité réduite",
+      "Horaires limités"
+    ]
+  },
+  "opportunities": {
+    "label": "Possibilités",
+    "points": [
+      "École partenaire à İzmir",
+      "Demandes de formation"
+    ]
+  },
+  "threats": {
+    "label": "Menaces",
+    "points": [
+      "Coûts de location élevés",
+      "Événements concurrents"
+    ]
+  },
+  "center": "Communauté à Zürich"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "before": {
+    "quantity": 100,
+    "unitPrice": 20
+  },
+  "after": {
+    "quantity": 150,
+    "unitPrice": 30
+  },
+  "xAxis": {
+    "label": "Local support operations"
+  },
+  "yAxis": {
+    "label": "Local support management"
+  },
+  "prefix": "dollars:",
+  "callouts": [
+    {
+      "id": "original",
+      "label": "Local operations support"
+    },
+    {
+      "id": "quantity",
+      "label": "Local operations network"
+    },
+    {
+      "id": "price",
+      "label": "Local services programme"
+    },
+    {
+      "id": "joint",
+      "label": "Local delivery programme"
+    },
+    {
+      "id": "total",
+      "label": "Local development office"
+    }
+  ],
+  "suffix": "per campaign"
+}

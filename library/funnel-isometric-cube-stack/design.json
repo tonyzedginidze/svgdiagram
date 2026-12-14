@@ -1,0 +1,16 @@
+{
+  "id": "funnel-isometric-cube-stack",
+  "title": "Funnel · five isometric cubes in a V-stack · face numerals and icons · stepped capsule wings · apex outcome",
+  "description": "Five true isometric cubes lock edge-to-edge in a converging three-tier V-funnel: two outer cubes at the top framing a centered funnel-mouth label, two inner cubes in the middle, and one apex cube at the bottom. Each cube shows three lit isometric faces with a slanted stage numeral (01–05) on the left face and a matching icon on the shaded right face, while stepped capsule wing banners extend outward left and right from each tier in matching face shades to carry each stage's title, optional description, and the converged outcome.",
+  "usageNote": "Use for five-stage qualitative funnels that converge from a broad entry pool to a single outcome across three tiers: a B2B sales funnel, a recruiting pipeline, a product discovery-to-launch funnel, or a content conversion path. Cube size and V-taper are schematic and carry no quantitative scale. Not for measured conversion counts, proportional volumes, cycles, or funnels with fewer or more than five stages.",
+  "categories": [
+    "funnel"
+  ],
+  "sourceFile": "funnel-isometric-cube-stack.jsx",
+  "publication": {
+    "runId": "20261128T205927491Z-349768ea9893",
+    "reviewId": "20261128T212216805Z-66e66c0ef55d",
+    "draftSha256": "db97f614d434c41612706342cf3005cc6a9a3556e0f900d15dd73efaf99dc7f9",
+    "fontId": "inter"
+  }
+}

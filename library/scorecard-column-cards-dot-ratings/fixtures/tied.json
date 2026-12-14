@@ -1,0 +1,44 @@
+{
+  "title": "Where to hold the team offsite",
+  "subtext": "Relative estimate from the planning committee's notes.",
+  "options": [
+    {
+      "name": "Lisbon",
+      "icon": "tabler:sun"
+    },
+    {
+      "name": "Berlin",
+      "icon": "tabler:building"
+    }
+  ],
+  "criteria": [
+    {
+      "name": "Travel time",
+      "ratings": [
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Venue cost",
+      "ratings": [
+        4,
+        3
+      ]
+    },
+    {
+      "name": "Weather",
+      "ratings": [
+        5,
+        3
+      ]
+    },
+    {
+      "name": "Things to do",
+      "ratings": [
+        4,
+        5
+      ]
+    }
+  ]
+}

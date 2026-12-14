@@ -1,0 +1,18 @@
+{
+  "id": "cycle-stage-ledger-output-owner-rows-feedback-rail",
+  "title": "Cycle · stage ledger · activity, output and owner rows · feedback rail",
+  "description": "A labeled shared goal spans an ordered stage ledger with activity, exact produced work and accountable owner rows; the final stage's output returns to the first stage on a separate feedback rail.",
+  "usageNote": "For 3–5 stage recurring loops with named owners, produced work and an explicit final-to-first feedback artifact: customer learning loops, hiring or onboarding routines, editorial cycles, release reviews and continuous-improvement rounds. Stage spacing is schematic; evidence must be supplied or visibly illustrative. Not for one-off linear processes, invented observed findings, measured rates or guaranteed outcomes.",
+  "categories": [
+    "cycle",
+    "journey",
+    "framework"
+  ],
+  "sourceFile": "cycle-stage-ledger-output-owner-rows-feedback-rail.jsx",
+  "publication": {
+    "runId": "20261014T072433273Z-fac95ddc1094",
+    "reviewId": "20261014T081236404Z-bba6e80c0288",
+    "draftSha256": "c0200c752ccb57bcec090f30a4d97c5c06f066be27bbfe287eb06bf3016f7131",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Four keys to durable customer retention",
+  "subtext": "The four operating habits that keep enterprise accounts renewing year after year",
+  "center": "Net revenue retention",
+  "pillars": [
+    {
+      "title": "Fast time to value",
+      "description": "Guided onboarding that delivers a measurable customer win within thirty days",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Early health signals",
+      "description": "Weekly usage signals that flag adoption drops before renewal talks begin",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Executive alignment",
+      "description": "Quarterly business reviews tying product usage directly to buyer outcomes",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Predictable reliability",
+      "description": "Transparent status updates and zero-downtime releases that earn daily trust",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

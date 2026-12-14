@@ -1,0 +1,11 @@
+{
+  "title": "Support tickets by channel, month by month",
+  "subtext": "Fictional 2025 tickets for an online retailer",
+  "valueLabel": "Tickets opened",
+  "categories": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  "series": [
+    { "name": "Phone", "values": [310, 280, 260, 240, 220, 210, 200, 210, 230, 260, 380, 460] },
+    { "name": "Email", "values": [420, 390, 360, 330, 310, 300, 290, 300, 330, 380, 560, 690] },
+    { "name": "Chat", "values": [520, 500, 480, 470, 450, 440, 430, 450, 500, 600, 940, 1180] }
+  ]
+}

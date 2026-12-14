@@ -1,0 +1,54 @@
+{
+  "title": "Design tool evaluation",
+  "subtext": "Scored by the product design team",
+  "scoreMax": 5,
+  "criteria": [
+    "Collaboration",
+    "Prototyping",
+    "Handoff",
+    "Price"
+  ],
+  "candidates": [
+    {
+      "name": "Figma",
+      "description": "Current team standard",
+      "scores": [
+        5,
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "name": "Sketch",
+      "description": "Mac only",
+      "scores": [
+        3,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "Penpot",
+      "description": "Open source",
+      "scores": [
+        3,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Framer",
+      "description": "Site builder focus",
+      "scores": [
+        4,
+        5,
+        2,
+        3
+      ]
+    }
+  ],
+  "candidateLabel": "Tool"
+}

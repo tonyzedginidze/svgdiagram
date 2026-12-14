@@ -1,0 +1,17 @@
+{
+  "id": "framework-jigsaw-puzzle-cube",
+  "title": "Framework · isometric puzzle cube · three faces, one per group · four interlocking jigsaw pieces per face, tabs folding across the cube's edges · leadered labels in two columns · face captions",
+  "description": "One isometric cube whose three visible faces each stand for one group, colored by group and shaded by the shared light. Every face is cut into four jigsaw pieces whose tabs and sockets lock exactly, both within a face and across the cube's edges, where a tab folds over onto the neighbouring face. Each piece is one component: a leader runs from a marker on the piece to its title and description in a column on either side, and each face carries its group's caption.",
+  "usageNote": "Use for one whole made of three groups of four parts that fit together: the people, process and technology of an operating model, the layers of a product offering, the pillars of a strategy, the subject areas of a curriculum. Needs exactly three groups with exactly four components each. Equal pieces carry no size or weight; piece position and which neighbours lock imply no rank, sequence or dependency. Not for quantities, ordered steps, rankings or groups of unequal size.",
+  "categories": [
+    "framework",
+    "list"
+  ],
+  "sourceFile": "framework-jigsaw-puzzle-cube.jsx",
+  "publication": {
+    "runId": "20261128T210102481Z-b4d937de693b",
+    "reviewId": "20261128T212214190Z-8b20e5fc56a8",
+    "draftSha256": "30aba4a54c7ecbf810dc2ff54f8469591d34f53d2929b0f8f040c91881f9623c",
+    "fontId": "inter"
+  }
+}

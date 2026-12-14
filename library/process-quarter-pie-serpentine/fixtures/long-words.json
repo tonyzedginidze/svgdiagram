@@ -1,0 +1,46 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "subject": {
+    "title": "Platform-modernization",
+    "description": "Platform-modernization"
+  },
+  "outcome": {
+    "title": "Sicherheitsüberprüfung",
+    "description": "Sicherheitsüberprüfung"
+  },
+  "steps": [
+    {
+      "label": "Release-plan",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Market scope",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Feature-fit",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "Partner test",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Support setup",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Regional pilot",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Growth review",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Renewal plan",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

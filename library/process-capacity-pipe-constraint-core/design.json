@@ -1,0 +1,16 @@
+{
+  "id": "process-capacity-pipe-constraint-core",
+  "title": "Capacity pipe · round pipe with diameter as stage capacity · constraint-wide core stream · names above, capacities and unused amounts below",
+  "description": "Four to six ordered stages drawn as one continuous lit round pipe, its diameter at each stage exactly proportional to that stage's supplied capacity on one zero-based scale, with flared reducers and collars between stages and an open end showing the wall. A solid core stream as wide as the narrowest stage runs the whole length, so the pale shell around it is the capacity each wider stage leaves unused; the narrowest stage is filled by the core and marked as the constraint. Stage names sit above, capacities and derived unused amounts below, with a diameter scale and key.",
+  "usageNote": "Suits a line of stages whose throughput is set by its tightest stage when the capacities are known: order fulfilment, a manufacturing line, a hiring pipeline, a data pipeline, a support queue, a release process. Needs one positive capacity per stage in one unit. It shows where the constraint is and how much capacity elsewhere goes unused, not how many items survive each stage: use a funnel for narrowing counts and a schematic bottleneck when no capacities are supplied. Not for branching or parallel flows.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-capacity-pipe-constraint-core.jsx",
+  "publication": {
+    "runId": "20261114T190949755Z-a96c59fb3c51",
+    "reviewId": "20261114T193512921Z-86e1615795cb",
+    "draftSha256": "bac57b02a21c95d64ff85e6fa36aff601e0384d09bd430c1a769ad4bebdc330f",
+    "fontId": "inter"
+  }
+}

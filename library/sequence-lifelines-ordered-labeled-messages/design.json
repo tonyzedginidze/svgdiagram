@@ -1,0 +1,16 @@
+{
+  "id": "sequence-lifelines-ordered-labeled-messages",
+  "title": "Sequence diagram · icon participant cards · dashed lifelines · ordered labeled messages",
+  "description": "Two to six icon participant cards with a dashed lifeline under each, and labeled messages running down between lifelines in the order they happen, calls as solid arrows and replies as dashed ones.",
+  "usageNote": "Use to show who talks to whom and in what order, such as an API call, a login or payment flow, or a handoff between teams, with up to fourteen messages between two to six participants. Not for components that only depend on each other without an order (use the dependency graph), a request's path through hops, decisions, or states, and not for a participant messaging itself.",
+  "categories": [
+    "architecture"
+  ],
+  "sourceFile": "sequence-lifelines-ordered-labeled-messages.jsx",
+  "publication": {
+    "runId": "20261011T002424872Z-f8452a782da9",
+    "reviewId": "20261011T073213730Z-726aad966edb",
+    "draftSha256": "a304ba8b237b9ba4b673f3846b934b4c88bc95ef2a9179c0fe13499a3e97fc37",
+    "fontId": "inter"
+  }
+}

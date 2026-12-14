@@ -1,0 +1,52 @@
+{
+  "title": "Nine-stage operating cycle",
+  "subtext": "Illustrative continuous workflow from market sensing through scaled renewal",
+  "center": "Operating cycle",
+  "stages": [
+    {
+      "title": "Sense market",
+      "description": "Track buyer shifts and emerging demand signals.",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "Ideate bets",
+      "description": "Shape product hypotheses with highest strategic fit.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Set targets",
+      "description": "Commit quarterly outcomes and measurable guardrails.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Align teams",
+      "description": "Coordinate product, engineering, and field owners.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Integrate scope",
+      "description": "Sequence dependencies and shared platform work.",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "title": "Verify readiness",
+      "description": "Pass security, reliability, and launch checklists.",
+      "icon": "tabler:check"
+    },
+    {
+      "title": "Operate live",
+      "description": "Monitor uptime, adoption, and support throughput.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Review metrics",
+      "description": "Compare actual conversion and retention to plan.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Reward & renew",
+      "description": "Capture case studies and feed wins into next cycle.",
+      "icon": "tabler:trophy"
+    }
+  ]
+}

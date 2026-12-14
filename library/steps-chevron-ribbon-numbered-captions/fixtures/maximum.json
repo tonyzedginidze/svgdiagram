@@ -1,0 +1,30 @@
+{
+  "title": "Enterprise rollout plan for the analytics platform, from kickoff to the renewals",
+  "subtext": "Six phases that a customer success team runs with each new enterprise account during its first full year on the platform",
+  "steps": [
+    {
+      "title": "Kickoff with the executive teams",
+      "description": "Agree on goals, success metrics, and the owners for each workstream in a two-hour meeting."
+    },
+    {
+      "title": "Technical discovery and planning",
+      "description": "Map data sources, security needs, and single sign-on setup with the customer IT team lead."
+    },
+    {
+      "title": "Warehouse integration and checks",
+      "description": "Connect the warehouse, load a year of history, and reconcile totals with the finance data."
+    },
+    {
+      "title": "Pilot with the two sales regions",
+      "description": "Two teams use live dashboards for eight weeks and report what blocks them in weekly calls."
+    },
+    {
+      "title": "Company-wide launch and training",
+      "description": "Run role-based training, open a help desk, and hold office hours for each department team."
+    },
+    {
+      "title": "Quarterly review and the renewal",
+      "description": "Review adoption against the kickoff goals, then agree on the plan for the second contract."
+    }
+  ]
+}

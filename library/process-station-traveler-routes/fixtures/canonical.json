@@ -1,0 +1,35 @@
+{
+  "title": "Two repair travelers through the same workshop",
+  "subtext": "Illustrative job records · numbered in actual visit order",
+  "stations": [
+    "Intake",
+    "Wash",
+    "Bench",
+    "Test",
+    "Dispatch"
+  ],
+  "routes": [
+    {
+      "name": "Pump housing",
+      "stops": [
+        "Intake",
+        "Wash",
+        "Bench",
+        "Test",
+        "Bench",
+        "Test",
+        "Dispatch"
+      ]
+    },
+    {
+      "name": "Valve body",
+      "stops": [
+        "Intake",
+        "Bench",
+        "Wash",
+        "Test",
+        "Dispatch"
+      ]
+    }
+  ]
+}

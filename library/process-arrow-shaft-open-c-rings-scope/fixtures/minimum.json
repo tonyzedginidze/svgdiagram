@@ -1,0 +1,20 @@
+{
+  "valueLabel": "A",
+  "stages": [
+    {
+      "title": "A",
+      "value": 0.01,
+      "description": "A"
+    },
+    {
+      "title": "B",
+      "value": 0.01,
+      "description": "B"
+    },
+    {
+      "title": "C",
+      "value": 0.01,
+      "description": "C"
+    }
+  ]
+}

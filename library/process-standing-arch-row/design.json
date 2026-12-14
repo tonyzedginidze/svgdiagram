@@ -1,0 +1,16 @@
+{
+  "id": "process-standing-arch-row",
+  "title": "Process · row of standing extruded arches · shaded barrel and inner walls · crown numbers · text columns below",
+  "description": "Three to six equal thick arches standing side by side on one shared floor slab, each a half annulus on two straight legs extruded back in depth: its front face carries the step number on its crown, its outer barrel shows over the crown and down its right leg and tucks behind the next arch's front leg, and its inner wall shows up its left leg through the opening, every curved wall shaded continuously by the direction it faces. Each step's title and description sit in a column centered under its arch.",
+  "usageNote": "Use for three to six steps that follow one another in order: onboarding journeys, implementation phases, hiring or sales processes, product launch plans, research or service delivery stages. Equal arches show order only, never duration, size or effort. Not for cycles, branching flows, dated timelines or quantities.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-standing-arch-row.jsx",
+  "publication": {
+    "runId": "20261205T170312244Z-77cdfe8032f3",
+    "reviewId": "20261205T173359161Z-98ad4bdc8c96",
+    "draftSha256": "8b1c565f539e675ed2ff193f1f9688ece9d4ff3fbe888b30021be044027a05b4",
+    "fontId": "inter"
+  }
+}

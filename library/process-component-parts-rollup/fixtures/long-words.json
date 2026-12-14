@@ -1,0 +1,52 @@
+{
+  "title": "Illustrative process records",
+  "subtext": "The names and quantities are supplied as a fictional example.",
+  "assemblies": [
+    {
+      "id": "rail",
+      "name": "Führungsschienen",
+      "quantity": 1
+    },
+    {
+      "id": "support",
+      "name": "Sicherungsabdeckung",
+      "quantity": 2
+    }
+  ],
+  "parts": [
+    {
+      "id": "rack",
+      "name": "Befestigungswinkel"
+    },
+    {
+      "id": "bolt",
+      "name": "Montageschraubensatz"
+    },
+    {
+      "id": "guard",
+      "name": "Kunststoffabdeckung"
+    }
+  ],
+  "componentUses": [
+    {
+      "assemblyId": "rail",
+      "partId": "rack",
+      "quantity": 2
+    },
+    {
+      "assemblyId": "rail",
+      "partId": "bolt",
+      "quantity": 4
+    },
+    {
+      "assemblyId": "support",
+      "partId": "bolt",
+      "quantity": 2
+    },
+    {
+      "assemblyId": "support",
+      "partId": "guard",
+      "quantity": 3
+    }
+  ]
+}

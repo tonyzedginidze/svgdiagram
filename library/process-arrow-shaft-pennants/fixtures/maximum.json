@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative dispatch improvements for a test across a regional delivery network",
+  "subtext": "The fictional distribution team moves from documenting existing routes to checking the first month of its new schedules.",
+  "goal": "Publish the approved regional route plan",
+  "steps": [
+    {
+      "title": "Map current pickup sites",
+      "description": "Mark the docks and pickup points along the existing daily delivery runs."
+    },
+    {
+      "title": "Interview dispatch leads",
+      "description": "Ask the controllers which handoffs lead to delays on the morning shifts."
+    },
+    {
+      "title": "Design the regional test",
+      "description": "Select a depot, a driver and a route for a trial on the afternoon shift."
+    },
+    {
+      "title": "Confirm the pilot roster",
+      "description": "Confirm who dispatches, drives and receives the goods on the test route."
+    },
+    {
+      "title": "Release the routing tool",
+      "description": "Give the test team a route plan with every pickup point and dock marked."
+    },
+    {
+      "title": "Train depot driver crews",
+      "description": "Rehearse dispatch steps with the full team before opening the new route."
+    }
+  ]
+}

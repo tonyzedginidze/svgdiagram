@@ -1,0 +1,30 @@
+{
+  "title": "Bulky cartons can bill above the scale reading",
+  "subtext": "Illustrative parcels · dimensional divisor 5,000 cubic cm per kg",
+  "dimensionUnit": "cm",
+  "massUnit": "kg",
+  "volumeDivisor": 5000,
+  "parcels": [
+    {
+      "name": "Compact hardware",
+      "length": 34,
+      "width": 25,
+      "height": 20,
+      "actualMass": 8.2
+    },
+    {
+      "name": "Protective foam",
+      "length": 62,
+      "width": 45,
+      "height": 36,
+      "actualMass": 4.8
+    },
+    {
+      "name": "Print supplies",
+      "length": 50,
+      "width": 30,
+      "height": 26,
+      "actualMass": 7.8
+    }
+  ]
+}

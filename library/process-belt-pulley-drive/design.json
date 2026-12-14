@@ -1,0 +1,16 @@
+{
+  "id": "process-belt-pulley-drive",
+  "title": "Process · zigzag compound pulleys · open flat belts on exact tangents · icon hubs · captions above and below",
+  "description": "Four to seven compound pulleys alternate low and high from left to right. Each stage's spoked front step drives the next pulley's rim through its own flat belt, drawn as a band of real width along the exact external tangents and wrapped round the far side of each pulley. The stage icon sits in each hub; number, label and description sit above high pulleys and below low ones, centered on their pulley.",
+  "usageNote": "Use for a sequence where each stage powers the next: a sales pipeline, a content production line, a hiring process, teams feeding one another in an operating model, a product delivery chain. Pulleys are equal and schematic; not for stage values, durations, branching or loops back to an earlier stage.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-belt-pulley-drive.jsx",
+  "publication": {
+    "runId": "20261128T210147924Z-fb3d6183aac6",
+    "reviewId": "20261128T212220192Z-d3640d3e950e",
+    "draftSha256": "ea3a871d44f01b50ee3cdfafe4250e913d2bcee762fa68c20270e890186a0b31",
+    "fontId": "inter"
+  }
+}

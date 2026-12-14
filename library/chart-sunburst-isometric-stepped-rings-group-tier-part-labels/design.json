@@ -1,0 +1,16 @@
+{
+  "id": "chart-sunburst-isometric-stepped-rings-group-tier-part-labels",
+  "title": "Sunburst · isometric stepped rings · raised group tier · part labels around the plinth",
+  "description": "One whole split into two to six groups and their parts as two projected ring tiers on a round plinth: the taller inner ring's sectors are the groups, the lower outer ring splits each group into its parts, every sector sweeping an angle exactly proportional to its amount, with each part's amount and label upright around the plinth, the total in the center and a group key with group totals.",
+  "usageNote": "Suits a two-level breakdown of one total: revenue by region and country, a budget by department and line item, headcount by function and team, traffic by channel and source. Needs positive amounts in one unit, up to four parts per group. Height marks the level, not a value. Use the flat sunburst for more parts per group and a treemap when areas should compare directly.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-sunburst-isometric-stepped-rings-group-tier-part-labels.jsx",
+  "publication": {
+    "runId": "20261114T192137044Z-a960947f1270",
+    "reviewId": "20261114T193437002Z-09f844960dcf",
+    "draftSha256": "6c2c6c6c917639be3209a0110aa5b779c838fddcab2b0cb4f7b4f1b91d710950",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Illustrative rollout progress across eight departments in a strict handover path",
+  "subtext": "A fictional policy moves from team to team; the first four have completed handovers and four still await their briefing.",
+  "doneLabel": "Teams briefed so far",
+  "pendingLabel": "Teams yet to be told",
+  "steps": [
+    {
+      "label": "Finance and accounts",
+      "checked": true
+    },
+    {
+      "label": "People and workplace",
+      "checked": true
+    },
+    {
+      "label": "Marketing operations",
+      "checked": true
+    },
+    {
+      "label": "Engineering services",
+      "checked": true
+    },
+    {
+      "label": "Customer care center",
+      "checked": false
+    },
+    {
+      "label": "Product design group",
+      "checked": false
+    },
+    {
+      "label": "Regional sales teams",
+      "checked": false
+    },
+    {
+      "label": "Business development",
+      "checked": false
+    }
+  ]
+}

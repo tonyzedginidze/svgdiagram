@@ -1,0 +1,77 @@
+{
+  "title": "Counts of innovation ideas qualifying through the next product launch gate",
+  "subtext": "Idea units remain grouped by their category. The gate labels mark when a reviewer decided what advanced to the next",
+  "unit": "submitted ideas",
+  "stages": [
+    {
+      "title": "Idea submissions"
+    },
+    {
+      "title": "Business case drafting"
+    },
+    {
+      "title": "Technical feasibility"
+    },
+    {
+      "title": "Product development"
+    },
+    {
+      "title": "Controlled release"
+    },
+    {
+      "title": "Customer expansion"
+    }
+  ],
+  "gates": [
+    {
+      "title": "Screen incoming ideas"
+    },
+    {
+      "title": "Assess commercial case"
+    },
+    {
+      "title": "Verify technical"
+    },
+    {
+      "title": "Approve release scope"
+    },
+    {
+      "title": "Authorize expansion"
+    }
+  ],
+  "series": [
+    {
+      "name": "New product concepts",
+      "values": [
+        32,
+        22,
+        17,
+        13,
+        9,
+        6
+      ]
+    },
+    {
+      "name": "Workflow improvement",
+      "values": [
+        28,
+        21,
+        15,
+        12,
+        7,
+        5
+      ]
+    },
+    {
+      "name": "New revenue streams",
+      "values": [
+        20,
+        15,
+        12,
+        8,
+        6,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "B2B lead qualification funnel",
+  "subtext": "Illustrative quarterly conversion from inbound channels to closed-won accounts",
+  "inputs": [
+    { "label": "Organic search" },
+    { "label": "Partner referrals" },
+    { "label": "Field events" }
+  ],
+  "unit": "accounts",
+  "stages": [
+    {
+      "title": "Captured leads",
+      "description": "Inbound inquiries enriched with firmographic profile data",
+      "value": 1200
+    },
+    {
+      "title": "Marketing qualified",
+      "description": "Accounts matching target segment and intent thresholds",
+      "value": 740
+    },
+    {
+      "title": "Discovery completed",
+      "description": "Confirmed pain points, timeline, and buying committee",
+      "value": 420
+    },
+    {
+      "title": "Proposal reviewed",
+      "description": "Scoped solution, security sign-off, and pricing terms",
+      "value": 230
+    },
+    {
+      "title": "Closed-won",
+      "description": "Signed agreement handed over to onboarding team",
+      "value": 120
+    }
+  ],
+  "outcome": {
+    "label": "10% net conversion"
+  }
+}

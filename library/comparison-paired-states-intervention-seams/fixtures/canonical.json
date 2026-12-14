@@ -1,0 +1,12 @@
+{
+  "title": "A clearer path from enquiry to proposal",
+  "subtext": "Illustrative operating change · proposed states",
+  "beforeLabel": "Today",
+  "center": "Proposed change",
+  "afterLabel": "With the change",
+  "rows": [
+    { "aspect": "Intake", "before": "Requests scattered across inboxes", "title": "One intake brief", "after": "Context arrives together" },
+    { "aspect": "Ownership", "before": "Several teams chase the same lead", "title": "Named lead owner", "after": "One person coordinates the reply" },
+    { "aspect": "Proposal", "before": "Scope is rewritten from scratch", "title": "Shared scope blocks", "after": "Team reviews a reusable starting point" }
+  ]
+}

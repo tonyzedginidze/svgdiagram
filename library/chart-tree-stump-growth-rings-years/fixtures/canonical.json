@@ -1,0 +1,17 @@
+{
+  "title": "Ten years of customer growth, ring by ring",
+  "subtext": "Illustrative figures: new customers won each year, oldest at the center",
+  "valueLabel": "New customers",
+  "rings": [
+    { "year": "2015", "value": 120 },
+    { "year": "2016", "value": 260 },
+    { "year": "2017", "value": 410, "description": "Opened the first European sales office" },
+    { "year": "2018", "value": 380 },
+    { "year": "2019", "value": 520 },
+    { "year": "2020", "value": 190, "description": "Pandemic froze most new purchasing" },
+    { "year": "2021", "value": 610 },
+    { "year": "2022", "value": 450 },
+    { "year": "2023", "value": 240, "description": "Buyers cut software budgets" },
+    { "year": "2024", "value": 530 }
+  ]
+}

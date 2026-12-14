@@ -1,0 +1,36 @@
+{
+  "title": "Partner program tiers · Zürich",
+  "subtext": "Where our agency stands on the path to a strategic alliance · Łódź",
+  "steps": [
+    {
+      "title": "Registered · Zürich",
+      "status": "Unlocked · Zürich",
+      "kind": "open",
+      "description": "Signed the partner agreement and listed in the public directory · Zürich"
+    },
+    {
+      "title": "Certified · Łódź",
+      "status": "Unlocked · Łódź",
+      "kind": "open",
+      "description": "Four consultants passed the platform certification exams · Łódź"
+    },
+    {
+      "title": "Silver partner · İzmir",
+      "status": "In review · İzmir",
+      "kind": "ajar",
+      "description": "Ten client launches submitted; the partner team is checking them · İzmir"
+    },
+    {
+      "title": "Gold partner · Québec",
+      "status": "Locked · Québec",
+      "kind": "closed",
+      "description": "Needs twenty launches and a named technical lead · Québec"
+    },
+    {
+      "title": "Strategic alliance · Malmö",
+      "status": "Malmö",
+      "kind": "closed",
+      "description": "Malmö"
+    }
+  ]
+}

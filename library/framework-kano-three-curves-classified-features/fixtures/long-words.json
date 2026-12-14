@@ -1,0 +1,24 @@
+{
+  "title": "Kano-Klassifizierung der Onlinebanking-App",
+  "subtext": "Beispielhafte Einordnung aus Kundeninterviews",
+  "features": [
+    { "label": "Datenschutzkonformität", "kind": "must-be" },
+    { "label": "Transaktionssicherheit", "kind": "must-be" },
+    { "label": "Echtzeitkontostand", "kind": "must-be" },
+    { "label": "Überweisungsdauer", "kind": "performance" },
+    { "label": "Benutzerfreundlichkeit", "kind": "performance" },
+    { "label": "Serviceerreichbarkeit", "kind": "performance" },
+    { "label": "Ausgabenkategorisierung", "kind": "attractive" },
+    { "label": "Sparziel-Visualisierung", "kind": "attractive" },
+    { "label": "Push-Benachrichtigungen", "kind": "attractive" },
+    { "label": "Hintergrundbildauswahl", "kind": "indifferent" }
+  ],
+  "xAxis": { "label": "Implementierungsgrad", "low": "Nicht vorhanden", "high": "Vollständig erfüllt" },
+  "yAxis": { "label": "Kundenzufriedenheit", "low": "Sehr unzufrieden", "high": "Begeistert" },
+  "kinds": [
+    { "kind": "must-be", "name": "Basismerkmal", "description": "Selbstverständlich; Fehlen frustriert" },
+    { "kind": "performance", "name": "Leistungsmerkmal", "description": "Mehr Leistung, mehr Zufriedenheit" },
+    { "kind": "attractive", "name": "Begeisterungsmerkmal", "description": "Unerwartet; Vorhandensein begeistert" },
+    { "kind": "indifferent", "name": "Neutrales Merkmal", "description": "Ohne Einfluss auf die Zufriedenheit" }
+  ]
+}

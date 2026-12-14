@@ -1,0 +1,10 @@
+{
+  "title": "How revenue mix differs by region",
+  "subtext": "Illustrative shares · each regional bar represents 100%",
+  "categories": ["North America", "Europe", "Asia Pacific"],
+  "series": [
+    { "name": "New subscriptions", "values": [55, 35, 25] },
+    { "name": "Renewals", "values": [30, 45, 50] },
+    { "name": "Services", "values": [15, 20, 25] }
+  ]
+}

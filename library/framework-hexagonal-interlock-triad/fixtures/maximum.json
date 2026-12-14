@@ -1,0 +1,21 @@
+{
+  "title": "Six parts of a product platform that helps customers finish their work reliably.",
+  "subtext": "Illustrative machine room with three machines and three fixed obstacles. Each access strip extends from its stated face.",
+  "blocks": [
+    {
+      "icon": "tabler:bulb",
+      "title": "Chromium assay standards",
+      "description": "Assign a named team to maintain the service and respond to unexpected security and service reliability risks"
+    },
+    {
+      "icon": "tabler:settings",
+      "title": "Identity access controls",
+      "description": "Use a proven service and let the vendor manage common security checks, operational updates and user support."
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "title": "Platform resilience test",
+      "description": "Retain control of the product roadmap and manage customer records inside our own managed hosting environment"
+    }
+  ]
+}

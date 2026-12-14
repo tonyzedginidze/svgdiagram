@@ -1,0 +1,59 @@
+{
+  "title": "Keep a sold-out venue within safe capacity",
+  "subtext": "Illustrative risk bow-tie · proposed controls for discussion",
+  "hazard": {
+    "title": "Hazard",
+    "label": "A large arriving audience"
+  },
+  "topEvent": {
+    "title": "Loss of control",
+    "label": "Occupancy exceeds safe capacity"
+  },
+  "groups": [
+    {
+      "id": "causes",
+      "name": "Threats"
+    },
+    {
+      "id": "prevention",
+      "name": "Prevention controls"
+    },
+    {
+      "id": "recovery",
+      "name": "Recovery controls"
+    },
+    {
+      "id": "consequences",
+      "name": "Potential consequences"
+    }
+  ],
+  "status": "Not supplied",
+  "relation": "Controls are proposals; their effectiveness is not established.",
+  "causes": [
+    {
+      "id": "count",
+      "label": "Entry count becomes inaccurate"
+    },
+    {
+      "id": "door",
+      "label": "An unstaffed side door is used"
+    }
+  ],
+  "consequences": [
+    {
+      "id": "crowd",
+      "label": "Crowd movement becomes restricted"
+    },
+    {
+      "id": "delay",
+      "label": "Evacuation takes longer"
+    }
+  ],
+  "barriers": [
+    {
+      "path": "count",
+      "kind": "prevention",
+      "label": "Reconcile live entry and exit counts"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Possible causes of delayed dispatch",
+  "subtext": "Illustrative partial analysis; empty categories remain open",
+  "effect": {
+    "label": "Delayed dispatch"
+  },
+  "groups": [
+    {
+      "name": "People",
+      "causes": [
+        "Unclear handover"
+      ]
+    },
+    {
+      "name": "Process",
+      "causes": [
+        "Unclear handover",
+        "Manual address checks"
+      ]
+    },
+    {
+      "name": "Equipment",
+      "causes": []
+    }
+  ]
+}

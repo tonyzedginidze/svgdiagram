@@ -1,0 +1,26 @@
+{
+  "title": "Load reactions for an electromechanical calibration bench",
+  "subtext": "Illustrative telecommunications/spectrophotometer fixtures",
+  "platformLength": 950,
+  "leftSupport": 70,
+  "rightSupport": 875,
+  "positionUnit": "centimeter",
+  "unit": "kilonewton",
+  "appliedLoads": [
+    {
+      "label": "Electromechanical",
+      "loadPosition": 175,
+      "loadAmount": 14.363
+    },
+    {
+      "label": "Spectrophotometer",
+      "loadPosition": 434,
+      "loadAmount": 22.885
+    },
+    {
+      "label": "Telecommunications",
+      "loadPosition": 780,
+      "loadAmount": 18.575
+    }
+  ]
+}

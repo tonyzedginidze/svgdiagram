@@ -1,0 +1,80 @@
+{
+  "title": "Connect the objectives behind a city library strategy",
+  "subtext": "Illustrative proposal · supplied objectives and influence hypotheses",
+  "nodes": [
+    {
+      "id": "LE1",
+      "kind": "learning-growth",
+      "title": "Train all staff in tech help"
+    },
+    {
+      "id": "LE2",
+      "kind": "learning-growth",
+      "title": "Share loan data across sites"
+    },
+    {
+      "id": "PR1",
+      "kind": "internal-processes",
+      "title": "Speed up holds and transfers"
+    },
+    {
+      "id": "PR2",
+      "kind": "internal-processes",
+      "title": "Open later on weekday nights"
+    },
+    {
+      "id": "RE1",
+      "kind": "customer",
+      "title": "Help more readers find books"
+    },
+    {
+      "id": "RE2",
+      "kind": "customer",
+      "title": "Win back lapsed card holders"
+    },
+    {
+      "id": "FI1",
+      "kind": "financial",
+      "title": "Hold running costs per visit"
+    },
+    {
+      "id": "FI2",
+      "kind": "financial",
+      "title": "Grow grants and donor income"
+    }
+  ],
+  "edges": [
+    {
+      "from": "LE1",
+      "to": "PR1"
+    },
+    {
+      "from": "LE2",
+      "to": "PR1"
+    },
+    {
+      "from": "LE2",
+      "to": "PR2"
+    },
+    {
+      "from": "LE1",
+      "to": "PR2"
+    },
+    {
+      "from": "PR1",
+      "to": "RE1"
+    },
+    {
+      "from": "PR2",
+      "to": "RE2"
+    },
+    {
+      "from": "RE1",
+      "to": "FI2"
+    },
+    {
+      "from": "RE2",
+      "to": "FI1"
+    }
+  ]
+}

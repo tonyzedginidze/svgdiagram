@@ -1,0 +1,42 @@
+{
+  "title": "Data stack around the warehouse",
+  "hub": {
+    "title": "Snowflake",
+    "icon": "thesvg-color:snowflake"
+  },
+  "satellites": [
+    {
+      "title": "PostgreSQL",
+      "icon": "thesvg-color:postgresql",
+      "ring": 0
+    },
+    {
+      "title": "Stripe",
+      "icon": "thesvg-color:stripe",
+      "ring": 0
+    },
+    {
+      "title": "Kafka",
+      "icon": "thesvg-color:apache-kafka-light",
+      "ring": 0
+    },
+    {
+      "title": "Airflow",
+      "icon": "thesvg-color:apache-airflow",
+      "ring": 0
+    },
+    {
+      "title": "Looker",
+      "icon": "thesvg-color:looker",
+      "ring": 0
+    },
+    {
+      "title": "HubSpot",
+      "icon": "thesvg-color:hubspot",
+      "ring": 0
+    }
+  ],
+  "rings": [
+    "Integrations"
+  ]
+}

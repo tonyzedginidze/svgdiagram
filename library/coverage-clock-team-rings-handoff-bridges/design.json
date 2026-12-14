@@ -1,0 +1,17 @@
+{
+  "id": "coverage-clock-team-rings-handoff-bridges",
+  "title": "Coverage clock · 24-hour dial · one ring per team · handoff bridges between rings · uncovered wedges",
+  "description": "A 24-hour dial in one reference time zone with a concentric ring per team: each ring carries that team's working-hours arc at its exact start and end, cut into hour cells, over a track shaded for the team's local night. Where two teams are on together, a bridge joins their rings across the exact shared window; hours no team covers are a dashed wedge through every ring. Upright labels around the dial name each team with its reference and local hours, each handoff with its derived length, and each uncovered stretch.",
+  "usageNote": "Suits who is on at any hour of a repeating day: follow-the-sun support sites, on-call rotations, factory or hospital shifts, broadcast or control-room rosters. Needs each team's start and end in one reference zone and its offset from that zone. Not for a one-off agenda of consecutive sessions (use the scheduled-arcs clock face), multi-day schedules (use a Gantt or calendar), or more than two teams on at once.",
+  "categories": [
+    "timeline",
+    "cycle"
+  ],
+  "sourceFile": "coverage-clock-team-rings-handoff-bridges.jsx",
+  "publication": {
+    "runId": "20261114T191802079Z-cf4344c6a8fd",
+    "reviewId": "20261114T193444779Z-0a088802e907",
+    "draftSha256": "bcea08e9e84bf9f56d90d3f3aa4ee70841a2fcaecc4ecf1adb569022758cf1ea",
+    "fontId": "inter"
+  }
+}

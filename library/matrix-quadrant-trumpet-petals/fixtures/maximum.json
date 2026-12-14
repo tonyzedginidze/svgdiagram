@@ -1,0 +1,26 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Four reinforcing disciplines balanced across acquisition, engagement, innovation, and ecosystem fit",
+  "quadrants": [
+    {
+      "label": "Review results by region",
+      "description": "Compare customer research with the needs that the team identified during discovery during the trial.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Review partner readiness",
+      "description": "Identify where clear ownership would help teams complete the work on time against the original plan.",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Review decision criteria",
+      "description": "Record the decisions and evidence needed to make the next review productive after the first release.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Track outcomes by region",
+      "description": "Ask delivery teams to share recent examples and explain what made them work after the first release.",
+      "icon": "tabler:puzzle"
+    }
+  ]
+}

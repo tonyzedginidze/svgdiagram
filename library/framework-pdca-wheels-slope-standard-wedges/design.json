@@ -1,0 +1,18 @@
+{
+  "id": "framework-pdca-wheels-slope-standard-wedges",
+  "title": "Framework · PDCA wheels climbing a valued solid slope · standard wedge under each wheel · period, level and standard on the plinth",
+  "description": "Two to five successive Plan-Do-Check-Act cycles drawn as thick extruded wheels of four arrowed quarters, each standing on a solid ramp whose surface rises from cycle to cycle to the supplied level on a stated scale, held from rolling back by a solid wedge. The ramp's plinth names each cycle's period, level and the standard that locked the gain in, and a gauge post at the end shows the scale.",
+  "usageNote": "Use for continuous improvement measured over successive PDCA or Deming cycles: a Lean line's first-pass yield, a support team's resolution rate, a product's maturity score or a capability level, where each gain was held by a named standard, rule or practice. Levels must be non-decreasing on one stated scale; wheel spacing shows order only, not elapsed time. Not for cycles without a measured level, falling values, or more than five cycles.",
+  "categories": [
+    "cycle",
+    "framework",
+    "process"
+  ],
+  "sourceFile": "framework-pdca-wheels-slope-standard-wedges.jsx",
+  "publication": {
+    "runId": "20261210T203107417Z-c9f6612378fd",
+    "reviewId": "20261210T203314912Z-988baba07c56",
+    "draftSha256": "c85cc87629c8123c7d16cdd78361c05464d7b277f4952c753fe6c52e76368731",
+    "fontId": "inter"
+  }
+}

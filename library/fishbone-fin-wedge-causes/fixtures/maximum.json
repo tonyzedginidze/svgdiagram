@@ -1,0 +1,108 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Illustrative contributing hypotheses grouped across four operational categories",
+  "effect": {
+    "label": "Review goals with project sponsors",
+    "description": "Review results with the partner teams and regional leads"
+  },
+  "categories": [
+    "Platform-modernization",
+    "Sicherheitsüberprüfung",
+    "Arbeitsplatzgestaltung",
+    "Review goals by region",
+    "Review risks by region",
+    "Review operating costs"
+  ],
+  "causes": [
+    {
+      "category": "Platform-modernization",
+      "label": "Review goals with the team",
+      "description": "Identify where clear ownership would help teams complete the work on time."
+    },
+    {
+      "category": "Platform-modernization",
+      "label": "Review goals before launch",
+      "description": "Document international expansion with the partner teams and regional leads"
+    },
+    {
+      "category": "Platform-modernization",
+      "label": "Review risks with the team",
+      "description": "Identify where clear ownership would help teams complete the work on time."
+    },
+    {
+      "category": "Sicherheitsüberprüfung",
+      "label": "Review risks before launch",
+      "description": "Document international expansion with the partner teams and regional leads"
+    },
+    {
+      "category": "Sicherheitsüberprüfung",
+      "label": "Review team capacity today",
+      "description": "Identify where clear ownership would help teams complete the work on time."
+    },
+    {
+      "category": "Sicherheitsüberprüfung",
+      "label": "Track next steps by region",
+      "description": "Document international expansion with the partner teams and regional leads"
+    },
+    {
+      "category": "Arbeitsplatzgestaltung",
+      "label": "Track delivery dates today",
+      "description": "Identify where clear ownership would help teams complete the work on time."
+    },
+    {
+      "category": "Arbeitsplatzgestaltung",
+      "label": "Track customer needs today",
+      "description": "Document international expansion with the partner teams and regional leads"
+    },
+    {
+      "category": "Arbeitsplatzgestaltung",
+      "label": "Track quality requirements",
+      "description": "Identify where clear ownership would help teams complete the work on time."
+    },
+    {
+      "category": "Review goals by region",
+      "label": "Record goals with the team",
+      "description": "Document international expansion with the partner teams and regional leads"
+    },
+    {
+      "category": "Review goals by region",
+      "label": "Record goals before launch",
+      "description": "Identify where clear ownership would help teams complete the work on time."
+    },
+    {
+      "category": "Review goals by region",
+      "label": "Record risks with the team",
+      "description": "Document international expansion with the partner teams and regional leads"
+    },
+    {
+      "category": "Review risks by region",
+      "label": "Record risks before launch",
+      "description": "Identify where clear ownership would help teams complete the work on time."
+    },
+    {
+      "category": "Review risks by region",
+      "label": "Record team capacity today",
+      "description": "Document international expansion with the partner teams and regional leads"
+    },
+    {
+      "category": "Review risks by region",
+      "label": "Confirm outcomes by region",
+      "description": "Identify where clear ownership would help teams complete the work on time."
+    },
+    {
+      "category": "Review operating costs",
+      "label": "Confirm the plan by region",
+      "description": "Document international expansion with the partner teams and regional leads"
+    },
+    {
+      "category": "Review operating costs",
+      "label": "Confirm milestone evidence",
+      "description": "Identify where clear ownership would help teams complete the work on time."
+    },
+    {
+      "category": "Review operating costs",
+      "label": "Confirm service experience",
+      "description": "Document international expansion with the partner teams and regional leads"
+    }
+  ]
+}

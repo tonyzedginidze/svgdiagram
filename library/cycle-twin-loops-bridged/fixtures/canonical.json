@@ -1,0 +1,20 @@
+{
+  "title": "Dual-track product development",
+  "subtext": "Discovery and delivery run as two loops that feed each other",
+  "loops": [
+    { "name": "Discovery", "icon": "tabler:bulb" },
+    { "name": "Delivery", "icon": "tabler:rocket" }
+  ],
+  "stages": [
+    { "loop": "Discovery", "label": "Frame the problem" },
+    { "loop": "Discovery", "label": "Research users" },
+    { "loop": "Discovery", "label": "Test prototypes" },
+    { "loop": "Delivery", "label": "Plan the release" },
+    { "loop": "Delivery", "label": "Build and ship" },
+    { "loop": "Delivery", "label": "Measure adoption" }
+  ],
+  "edges": [
+    { "from": "Discovery", "to": "Delivery", "label": "Validated ideas" },
+    { "from": "Delivery", "to": "Discovery", "label": "Learning from release" }
+  ]
+}

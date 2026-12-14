@@ -1,0 +1,13 @@
+{
+  "floors": [
+    {
+      "label": "A",
+      "area": 1
+    },
+    {
+      "label": "B",
+      "area": 1
+    }
+  ],
+  "leases": []
+}

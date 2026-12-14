@@ -1,0 +1,31 @@
+{
+  "title": "Give the workshop day a clear shape",
+  "center": "Wirtschaftswachstumsprognose",
+  "footnote": "Local same-day schedule; unallocated gaps remain open on the 24-hour clock.",
+  "stages": [
+    {
+      "title": "Frame the challenge",
+      "description": "Agree the question the group needs to answer.",
+      "start": "09:00",
+      "end": "10:30"
+    },
+    {
+      "title": "Explore possibilities",
+      "description": "Develop useful options in small groups.",
+      "start": "10:45",
+      "end": "12:00"
+    },
+    {
+      "title": "Make choices",
+      "description": "Compare the options against the shared question.",
+      "start": "13:00",
+      "end": "14:30"
+    },
+    {
+      "title": "Agree next steps",
+      "description": "Name owners and the next useful actions.",
+      "start": "15:00",
+      "end": "16:00"
+    }
+  ]
+}

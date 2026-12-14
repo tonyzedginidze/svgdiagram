@@ -1,0 +1,11 @@
+{
+  "title": "From closed beta to a paid product in five phases",
+  "subtext": "Illustrative 2027 roadmap for the analytics add-on",
+  "phases": [
+    { "name": "Closed beta", "date": "Jan–Feb", "description": "Twenty design partners test the core reports and send weekly feedback." },
+    { "name": "Open beta", "date": "Mar–Apr", "description": "Self-serve signup opens with usage limits and an in-app guide." },
+    { "name": "Pricing trial", "date": "May", "description": "Three price points run side by side to find the plan people keep." },
+    { "name": "General release", "date": "Jun–Aug", "description": "Billing goes live and support moves to the main help desk." },
+    { "name": "Team features", "date": "Sep–Dec", "description": "Shared dashboards, roles and single sign-on for larger accounts." }
+  ]
+}

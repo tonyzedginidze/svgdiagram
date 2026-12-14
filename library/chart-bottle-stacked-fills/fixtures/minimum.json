@@ -1,0 +1,27 @@
+{
+  "unit": "g",
+  "maximum": 0.125,
+  "categories": [
+    "A",
+    "B",
+    "C"
+  ],
+  "series": [
+    {
+      "name": "X",
+      "values": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Y",
+      "values": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

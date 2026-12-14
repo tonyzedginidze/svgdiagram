@@ -1,0 +1,30 @@
+{
+  "sets": [
+    {
+      "name": "Home delivery",
+      "elements": [
+        "Choose a delivery slot",
+        "Track your courier",
+        "Receive goods at home"
+      ]
+    },
+    {
+      "name": "Store collection",
+      "elements": [
+        "Pick a collection time",
+        "Collect at the counter",
+        "Inspect goods in store"
+      ]
+    }
+  ],
+  "overlap": {
+    "elements": [
+      "Order online",
+      "Pay with saved details",
+      "Receive a receipt"
+    ],
+    "label": "Shared services"
+  },
+  "title": "Delivery and collection services",
+  "subtext": "Exclusive fulfilment features and shared checkout services"
+}

@@ -1,0 +1,73 @@
+{
+  "title": "Marketplace event backbone for orders, payments, and listings",
+  "subtext": "Every service publishes once and subscribes to only what it needs",
+  "hub": {
+    "label": "Marketplace event stream",
+    "description": "Replicated ordered topic log",
+    "icon": "thesvg-color:apache-kafka-light"
+  },
+  "producers": [
+    {
+      "label": "Storefront web app",
+      "description": "Browse and checkout",
+      "icon": "tabler:world",
+      "topic": "cart.checkout.start"
+    },
+    {
+      "label": "Mobile checkout services",
+      "description": "iOS and Android APIs",
+      "icon": "tabler:device-mobile",
+      "topic": "orders.created.eu.v2"
+    },
+    {
+      "label": "Payments gateway",
+      "description": "Cards and bank debit capture",
+      "icon": "tabler:credit-card",
+      "topic": "payments.captured.v1"
+    },
+    {
+      "label": "Inventory service",
+      "description": "Stock counts across sites",
+      "icon": "tabler:packages",
+      "topic": "inventory.adjusted"
+    },
+    {
+      "label": "Seller portal",
+      "description": "Seller listings and pricing",
+      "icon": "tabler:building-store",
+      "topic": "listings.published"
+    }
+  ],
+  "consumers": [
+    {
+      "label": "Billing and invoicing",
+      "description": "Tax-ready invoices",
+      "icon": "tabler:receipt",
+      "topic": "payments.captured.v1"
+    },
+    {
+      "label": "Search indexing pipeline",
+      "description": "Catalog search index",
+      "icon": "thesvg-color:elasticsearch",
+      "topic": "listings.published"
+    },
+    {
+      "label": "Fraud scoring service",
+      "description": "Real-time order risk scores",
+      "icon": "tabler:shield-check",
+      "topic": "orders.created.eu.v2"
+    },
+    {
+      "label": "Customer notifications",
+      "description": "Email, SMS, and push sends",
+      "icon": "tabler:bell",
+      "topic": "orders.created.eu.v2"
+    },
+    {
+      "label": "Analytics warehouse",
+      "description": "Reporting loads each hour",
+      "icon": "thesvg-color:snowflake",
+      "topic": "inventory.adjusted"
+    }
+  ]
+}

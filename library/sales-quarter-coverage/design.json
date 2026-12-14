@@ -1,0 +1,17 @@
+{
+  "id": "sales-quarter-coverage",
+  "title": "Sales · bookings and committed upside against quota",
+  "description": "Show signed bookings and additional commitments by quarter on one quota scale. The open distance to target distinguishes the forecast shortfall from the volume already won.",
+  "usageNote": "Use for two to four periods on the same monetary basis. Give booked, committed additional pipeline and quota; commitments exclude booked business.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "sales-quarter-coverage.jsx",
+  "publication": {
+    "runId": "20261127T230558292Z-2f0e7c62d678",
+    "reviewId": "20261127T232123052Z-245bf3d1958f",
+    "draftSha256": "c8249a1e6c5a28dcb095968e653c052f1aa7d08c87233e38d36ceccdd3f9f3e9",
+    "fontId": "inter"
+  }
+}

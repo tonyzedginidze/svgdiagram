@@ -1,0 +1,17 @@
+{
+  "id": "pricing-tier-cards-raised-checklist",
+  "title": "Pricing · tier cards side by side · raised highlighted tier · feature checklist",
+  "description": "Two to four plan cards side by side with names, optional descriptions, supplied price strings and periods, included-feature checklists and optional call-to-action bands. A requested recommended tier extends above and below its neighbors and carries a label pill.",
+  "usageNote": "Use for two to four plans or packages of one product with a price (or none), a few included features each, and optionally one recommended plan. Not for feature-by-feature tables with many rows, usage rates by volume, processes, or a single product's details.",
+  "categories": [
+    "pricing",
+    "cards"
+  ],
+  "sourceFile": "pricing-tier-cards-raised-checklist.jsx",
+  "publication": {
+    "runId": "20261005T183621942Z-e52b95239aba",
+    "reviewId": "20261005T184306203Z-0b0298ac4818",
+    "draftSha256": "143355ccf0fc16319e0cdb514592cd2b3502dbac115bbe77c0c0c896aaf4b955",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Engineering initiatives grouped by priority and by current level of investment",
+  "subtext": "The front and back rows reflect delivery priorities, and each burner shows the effort assigned to the named initiative.",
+  "frontLabel": "Independent front burner",
+  "backLabel": "Local back burner review",
+  "levelNames": [
+    "Local off review",
+    "Quarterly simmer",
+    "Quarterly steady",
+    "Global full heat"
+  ],
+  "initiatives": [
+    {
+      "name": "Enterprise checkout redesign",
+      "kind": "front",
+      "level": "Local off review",
+      "description": "Two squads, launch before peak season"
+    },
+    {
+      "name": "Regional mobile offline mode",
+      "kind": "front",
+      "level": "Quarterly simmer",
+      "description": "One squad, beta with field sales at quarter end."
+    },
+    {
+      "name": "Regional usage-based pricing",
+      "kind": "front",
+      "level": "Quarterly steady",
+      "description": "Finance and growth pairing weekly at quarter end"
+    },
+    {
+      "name": "Regional partner marketplace",
+      "kind": "front",
+      "level": "Global full heat",
+      "description": "Discovery interviews only in the quarterly plan."
+    },
+    {
+      "name": "Independent in-app assistant",
+      "kind": "back",
+      "level": "Local off review",
+      "description": "One prototype engineer during the spring rollout"
+    },
+    {
+      "name": "Desktop app programme update",
+      "kind": "back",
+      "level": "Quarterly simmer",
+      "description": "Paused until the July review across all regions."
+    },
+    {
+      "name": "Billing recovery automation.",
+      "kind": "back",
+      "level": "Quarterly steady",
+      "description": "Replace manual follow-ups with scheduled retries"
+    },
+    {
+      "name": "EU PCI compliance dashboards",
+      "kind": "back",
+      "level": "Global full heat",
+      "description": "Report changes in payment risk to engineers"
+    }
+  ]
+}

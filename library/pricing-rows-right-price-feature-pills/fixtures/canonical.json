@@ -1,0 +1,56 @@
+{
+  "title": "Sketchpad plans",
+  "subtext": "Prices per editor, billed monthly",
+  "plans": [
+    {
+      "name": "Starter",
+      "audience": "For trying Sketchpad on your own",
+      "icon": "tabler:user",
+      "price": "Free",
+      "features": [
+        "3 projects",
+        "Basic export"
+      ]
+    },
+    {
+      "name": "Professional",
+      "audience": "For designers and freelancers",
+      "icon": "tabler:pencil",
+      "price": "$12",
+      "period": "per month",
+      "features": [
+        "Unlimited projects",
+        "Version history",
+        "Shared libraries"
+      ]
+    },
+    {
+      "name": "Organization",
+      "audience": "For design teams across a company",
+      "icon": "tabler:users",
+      "price": "$45",
+      "period": "per month",
+      "features": [
+        "Design systems",
+        "Branching",
+        "SSO"
+      ]
+    },
+    {
+      "name": "Enterprise",
+      "audience": "For large companies with strict controls",
+      "icon": "tabler:building-skyscraper",
+      "price": "$75",
+      "period": "per month",
+      "features": [
+        "Guest controls",
+        "Audit log",
+        "Dedicated support"
+      ]
+    }
+  ],
+  "highlight": {
+    "plan": 1,
+    "label": "Most popular"
+  }
+}

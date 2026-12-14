@@ -1,0 +1,11 @@
+{
+  "title": "What a fundable grant proposal holds",
+  "subtext": "Five parts reviewers score before they read anything else",
+  "parts": [
+    { "title": "Problem statement", "description": "Who is affected, how many, and the evidence that the gap exists today", "icon": "tabler:alert-circle" },
+    { "title": "Specific aims", "description": "Two or three outcomes the project commits to, each one testable by its end date", "icon": "tabler:target" },
+    { "title": "Methods", "description": "How each aim is reached: design, sample, partners and the timeline of the work", "icon": "tabler:flask" },
+    { "title": "Budget justification", "description": "Every cost tied to an aim, with staff time and equipment explained line by line", "icon": "tabler:coin" },
+    { "title": "Evaluation plan", "description": "The measures, the baseline and who reports progress to the funder each quarter", "icon": "tabler:chart-line" }
+  ]
+}

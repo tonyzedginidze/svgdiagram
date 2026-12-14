@@ -1,0 +1,32 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "center": "Review daily operations together",
+  "groups": [
+    {
+      "id": "less",
+      "name": "Do less of this work",
+      "description": "Review working relationships while preserving the supplied roles"
+    },
+    {
+      "id": "more",
+      "name": "Do more of this work",
+      "description": "Review access requirements before choosing a practical next step"
+    },
+    {
+      "id": "start",
+      "name": "Start this new habit",
+      "description": "Review proposed approaches before choosing a practical next step"
+    },
+    {
+      "id": "keep",
+      "name": "Keep doing this work",
+      "description": "Clarify community feedback before choosing a practical next step"
+    },
+    {
+      "id": "stop",
+      "name": "Stop doing this work",
+      "description": "Clarify handoff expectations while preserving the supplied roles"
+    }
+  ]
+}

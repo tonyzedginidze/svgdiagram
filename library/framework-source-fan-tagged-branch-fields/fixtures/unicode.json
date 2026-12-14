@@ -1,0 +1,32 @@
+{
+  "title": "Ein gemeinsames Gesundheitsprogramm für jede Schulstufe",
+  "subtext": "Illustrativer Plan der Schulbehörde Zürich",
+  "subjectLabel": "Gemeinsame Grundlage",
+  "branchLabel": "Schulstufe · Format",
+  "detailLabel": "Angepasster Schwerpunkt",
+  "subject": {
+    "title": "Bewegung & Ernährung für Schüler",
+    "description": "Gleiche Grundsätze für Kinder in Zürich, Łódź und İzmir",
+    "icon": "tabler:apple"
+  },
+  "branches": [
+    {
+      "name": "Primarstufe (6–9 Jahre)",
+      "title": "Spielerische Übungen während der großen Pause",
+      "description": "Lehrkräfte führen kurze Spiele im Schulhof durch",
+      "label": "Tägliche Bewegungspause"
+    },
+    {
+      "name": "Sekundarstufe I",
+      "title": "Ernährungswissen im Fach Natur & Technik",
+      "description": "Schülerinnen vergleichen Frühstücke aus Øresund und Kraków",
+      "label": "Projektwoche"
+    },
+    {
+      "name": "Gymnasium",
+      "title": "Selbstständige Trainingspläne mit Begleitung",
+      "description": "Jugendliche planen sechs Wochen und reflektieren gemeinsam",
+      "label": "Wahlfach · Sport"
+    }
+  ]
+}

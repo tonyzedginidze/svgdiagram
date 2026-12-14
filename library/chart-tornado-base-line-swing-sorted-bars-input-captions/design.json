@@ -1,0 +1,17 @@
+{
+  "id": "chart-tornado-base-line-swing-sorted-bars-input-captions",
+  "title": "Chart · tornado · base-case line · bars sorted by swing · outcome and input setting at each end",
+  "description": "One vertical line marks the supplied base-case outcome. Each uncertain input is a horizontal bar from its low-setting outcome to its high-setting outcome on one shared scale, ordered widest swing first so the bars narrow downward; each end carries its exact outcome and the input setting that produced it.",
+  "usageNote": "Use for a one-at-a-time sensitivity analysis of four to ten inputs against one outcome: a business case's net present value, a project's finish date, a price scenario's margin, a forecast's revenue, a budget's total cost. Shows which inputs move the outcome most and in which direction. Not for inputs whose two outcomes fall on the same side of the base, combined scenarios, probability distributions, unrelated metrics, or requests without supplied outcomes.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-tornado-base-line-swing-sorted-bars-input-captions.jsx",
+  "publication": {
+    "runId": "20261017T142153425Z-6ecf87feecc2",
+    "reviewId": "20261017T160001053Z-34bba2b9e0ab",
+    "draftSha256": "2433443ebc2871611b964e4b8467dde7b10a685973617a015328732f891d5766",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Déploiement coordonné à Liège",
+  "subtext": "Exemple suivi par les équipes de Bogotá, Zürich et İzmir",
+  "unit": "heures à Zürich",
+  "inputs": [
+    {
+      "title": "Étude à Liège",
+      "description": "Données comparées avec l'équipe de Bogotá",
+      "icon": "tabler:compass",
+      "value": 800000000
+    },
+    {
+      "title": "Données à Łódź",
+      "description": "Données comparées avec l'équipe de Bogotá",
+      "icon": "tabler:shield-check",
+      "value": 1000000000
+    },
+    {
+      "title": "Accord à Bogotá",
+      "description": "Données comparées avec l'équipe de Bogotá",
+      "icon": "tabler:receipt",
+      "value": 800000000
+    },
+    {
+      "title": "Démo à Malmö",
+      "description": "Données comparées avec l'équipe de Bogotá",
+      "icon": "tabler:code",
+      "value": 800000000
+    }
+  ],
+  "outcome": {
+    "title": "Déploiement à Liège",
+    "description": "Équipe prête à opérer à Liège",
+    "icon": "tabler:rocket"
+  }
+}

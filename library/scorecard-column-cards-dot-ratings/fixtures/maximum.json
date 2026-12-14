@@ -1,0 +1,68 @@
+{
+  "title": "Which cloud data platform suits our analytics team best over the next few years?",
+  "subtext": "Ratings from 1 to 5, agreed by the data platform team after a six-week proof of concept with real workloads and reports.",
+  "options": [
+    {
+      "name": "A managed data warehouse",
+      "icon": "tabler:cloud"
+    },
+    {
+      "name": "A self-hosted ClickHouse",
+      "icon": "tabler:server"
+    },
+    {
+      "name": "Open lakehouse on AWS S3",
+      "icon": "tabler:database"
+    }
+  ],
+  "criteria": [
+    {
+      "name": "Time to load the first data sets",
+      "ratings": [
+        5,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "Speed for interactive dashboards",
+      "ratings": [
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "name": "Effort to run and tune each week",
+      "ratings": [
+        5,
+        1,
+        3
+      ]
+    },
+    {
+      "name": "Monthly cost at the current size",
+      "ratings": [
+        2,
+        5,
+        4
+      ]
+    },
+    {
+      "name": "Freedom to switch tools or cloud",
+      "ratings": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "Built-in governance and controls",
+      "ratings": [
+        5,
+        3,
+        3
+      ]
+    }
+  ]
+}

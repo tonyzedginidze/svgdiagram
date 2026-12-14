@@ -1,0 +1,14 @@
+{
+  "title": "Q4 marketing budget: where we dial up and down (illustrative)",
+  "subtext": "Monthly budget per channel in thousands of US dollars, against the Q3 level",
+  "unit": "K USD",
+  "valueLabel": "Q4 monthly budget",
+  "beforeLabel": "Q3 monthly budget",
+  "bars": [
+    { "label": "Paid search", "value": 84, "before": 62 },
+    { "label": "Paid social", "value": 46, "before": 58 },
+    { "label": "Content and SEO", "value": 52, "before": 40 },
+    { "label": "Events", "value": 28, "before": 35 },
+    { "label": "Partner co-marketing", "value": 18, "before": 12 }
+  ]
+}

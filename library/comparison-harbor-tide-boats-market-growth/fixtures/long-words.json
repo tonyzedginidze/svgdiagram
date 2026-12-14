@@ -1,0 +1,31 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "valueLabel": "Verantwortungsübergabe",
+  "referenceLine": {
+    "label": "Markterschließungsstrategie",
+    "value": 12.4
+  },
+  "boats": [
+    {
+      "label": "Arbeitsablaufplanung",
+      "value": 21.8
+    },
+    {
+      "label": "Qualitätssicherung",
+      "value": 15.1
+    },
+    {
+      "label": "Rückverfolgbarkeit",
+      "value": 12.9
+    },
+    {
+      "label": "Prozessoptimierung",
+      "value": 9.6
+    },
+    {
+      "label": "Marktanalyse",
+      "value": 4.2
+    }
+  ]
+}

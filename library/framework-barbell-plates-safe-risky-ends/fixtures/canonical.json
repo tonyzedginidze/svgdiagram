@@ -1,0 +1,23 @@
+{
+  "title": "Barbell reserve strategy",
+  "subtext": "Illustrative allocation of a foundation's reserve fund",
+  "prefix": "$",
+  "suffix": "M",
+  "middleLabel": "Nothing in the middle",
+  "left": {
+    "name": "Hyper-conservative",
+    "parts": [
+      { "label": "Treasury bills", "value": 4.2 },
+      { "label": "Cash reserve", "value": 2.1 },
+      { "label": "Gold", "value": 1.3 }
+    ]
+  },
+  "right": {
+    "name": "Hyper-aggressive",
+    "parts": [
+      { "label": "Venture fund", "value": 0.9 },
+      { "label": "Crypto assets", "value": 0.5 },
+      { "label": "Call options", "value": 0.3 }
+    ]
+  }
+}

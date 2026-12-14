@@ -1,0 +1,55 @@
+{
+  "label": "x",
+  "start": 0,
+  "end": 60,
+  "tracks": [
+    {
+      "id": "A",
+      "title": "A"
+    },
+    {
+      "id": "B",
+      "title": "B"
+    }
+  ],
+  "events": [
+    {
+      "title": "x",
+      "description": "x",
+      "start": 0,
+      "end": 15,
+      "tracks": [
+        "A"
+      ]
+    },
+    {
+      "title": "x",
+      "description": "x",
+      "start": 0,
+      "end": 15,
+      "tracks": [
+        "B"
+      ]
+    },
+    {
+      "title": "x",
+      "description": "x",
+      "start": 15,
+      "end": 30,
+      "tracks": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "title": "x",
+      "description": "x",
+      "start": 45,
+      "end": 60,
+      "tracks": [
+        "A",
+        "B"
+      ]
+    }
+  ]
+}

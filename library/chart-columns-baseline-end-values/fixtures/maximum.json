@@ -1,0 +1,48 @@
+{
+  "title": "Operating profit by each region after the full rollout of the new sales platform",
+  "subtext": "Reported in millions of euros per year using the same accounting period and excluding transfers between regional offices",
+  "prefix": "EUR",
+  "suffix": "million/year",
+  "bars": [
+    {
+      "label": "Northern region accounts",
+      "value": 1240.5
+    },
+    {
+      "label": "Southern region accounts",
+      "value": 1315.25
+    },
+    {
+      "label": "Central region customers",
+      "value": -980
+    },
+    {
+      "label": "Western region customers",
+      "value": 1410.75
+    },
+    {
+      "label": "Eastern region customers",
+      "value": 1522
+    },
+    {
+      "label": "Iberian region customers",
+      "value": 1604.5
+    },
+    {
+      "label": "Pacific region customers",
+      "value": 1388
+    },
+    {
+      "label": "Atlantic region accounts",
+      "value": 1701.25
+    },
+    {
+      "label": "Balkans region customers",
+      "value": 1812
+    },
+    {
+      "label": "Maghreb region customers",
+      "value": 1950.5
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "stages": [
+    {
+      "label": "A",
+      "value": 3
+    },
+    {
+      "label": "B",
+      "rateLabel": "A"
+    },
+    {
+      "label": "C",
+      "rateLabel": "B"
+    }
+  ],
+  "losses": [
+    {
+      "label": "D",
+      "stage": "B",
+      "value": 1
+    },
+    {
+      "label": "F",
+      "stage": "C",
+      "value": 1
+    }
+  ],
+  "overallLabel": "H",
+  "suffix": "min"
+}

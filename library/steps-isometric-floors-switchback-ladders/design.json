@@ -1,0 +1,17 @@
+{
+  "id": "steps-isometric-floors-switchback-ladders",
+  "title": "Steps · building section of projected floor slabs · ladders through floor openings switching side each level · gap heights to scale with dimension labels · named front faces · optional current level",
+  "description": "A building section of three to six solid floor slabs stacked on a ground slab, seen corner-on so every front face runs straight across and faces the viewer. Each floor is reached by a projected ladder that stands on the floor below and rises through an opening near one end of the floor above, switching side from floor to floor. The height of the gap below each floor is its supplied effort on one shared scale, measured by a dimension line with its value, and the ground slab carries the scale key. Each floor's front face holds its numbered level name and description; an optional current level deepens its floor and carries a supplied caption.",
+  "usageNote": "Use for three to six levels climbed in order where the effort to reach each one is known in a common unit: career ladders with months at each grade, certification paths with study hours, maturity models with months of work per stage, training programs with course days. Supply a current level only when the request names one. Not for levels without a supplied effort, efforts that differ more than fourfold, branching paths, cycles or unordered categories.",
+  "categories": [
+    "process",
+    "layers"
+  ],
+  "sourceFile": "steps-isometric-floors-switchback-ladders.jsx",
+  "publication": {
+    "runId": "20261210T204252096Z-849edd1de601",
+    "reviewId": "20261210T204632215Z-925dc201bcb4",
+    "draftSha256": "82049558678f6601f9ae684c6c89e8994c8058b782061fa43033be989575c179",
+    "fontId": "inter"
+  }
+}

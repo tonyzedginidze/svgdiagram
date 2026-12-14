@@ -1,0 +1,17 @@
+{
+  "id": "sankey-retention-branches",
+  "title": "Sankey · retention trunk with explicit exits",
+  "description": "A trunk narrows after each recorded exit. Every exit has a name and an exact count. The final branch carries all remaining units.",
+  "usageNote": "Supply an opening count, two to four sequential exits with positive integer counts, and the name of the retained outcome. The remaining count must be positive.",
+  "categories": [
+    "chart",
+    "process"
+  ],
+  "sourceFile": "sankey-retention-branches.jsx",
+  "publication": {
+    "runId": "20261127T230613647Z-14f8e238740f",
+    "reviewId": "20261127T232123035Z-dc2d09915236",
+    "draftSha256": "e548b10a9b95679703bfe43fe9f09df41f918e3f2e5bc35ea279aa11f732bb8b",
+    "fontId": "inter"
+  }
+}

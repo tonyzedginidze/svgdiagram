@@ -1,0 +1,27 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "unit": "systems",
+  "stages": [
+    {
+      "label": "Betriebsplanung/Betriebsplanung",
+      "count": 27,
+      "description": "Betriebsplanung/Betriebsplanung"
+    },
+    {
+      "label": "Qualitätskontrolle",
+      "count": 12,
+      "description": "Qualitätskontrolle/Qualitätskontrolle"
+    },
+    {
+      "label": "Anwendungsanalyse",
+      "count": 4,
+      "description": "Anwendungsanalyse/Anwendungsanalyse"
+    },
+    {
+      "label": "Umsatzsteigerung/Kundenbetreuung",
+      "count": 1,
+      "description": "Kundenbetreuung/Kundenbetreuung"
+    }
+  ]
+}

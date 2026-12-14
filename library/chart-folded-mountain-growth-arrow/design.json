@@ -1,0 +1,18 @@
+{
+  "id": "chart-folded-mountain-growth-arrow",
+  "title": "Chart · folded mountain growth ribbon · proportional peaks · labeled target arrow",
+  "description": "A continuous 3D accordion-folded mountain ribbon rising from a shared zero baseline across four to six value-proportional peaks (bright ascending front faces over dark shaded descending fold-back faces with crease shadows), paired with peak icons, exact value chips, baseline category labels, an optional upper-left insight card, and an optional labeled target growth arrow scaled to the same axis.",
+  "usageNote": "Suits 4–6 period revenue trajectories, adoption milestones, capacity growth, and multi-stage quantitative progressions on a shared zero baseline, with an optional explicitly labeled target or forecast arrow. Not for negative values, dense time series, or non-quantitative lists.",
+  "categories": [
+    "chart",
+    "timeline",
+    "process"
+  ],
+  "sourceFile": "chart-folded-mountain-growth-arrow.jsx",
+  "publication": {
+    "runId": "20261205T163449587Z-825bdf9ae4e6",
+    "reviewId": "20261205T173024593Z-2f263a48db3e",
+    "draftSha256": "158aba0b662029648ccbcf6654ba31295f0b3def77c1d8e290f875dfab6532a0",
+    "fontId": "inter"
+  }
+}

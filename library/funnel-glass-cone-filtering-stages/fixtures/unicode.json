@@ -1,0 +1,30 @@
+{
+  "title": "Zürich and Łódź: How a candidate progresses from first contact to hire",
+  "subtext": "Teams in İzmir and Malmö review the plan with partners in Bogotá and Québec",
+  "stages": [
+    {
+      "title": "Zürich Application intake",
+      "description": "Zürich teams review zürich application intake every Friday."
+    },
+    {
+      "title": "Łódź Resume screening",
+      "description": "Łódź teams review łódź resume screening every Friday."
+    },
+    {
+      "title": "İzmir Hiring screen",
+      "description": "İzmir teams review izmir hiring screen every Friday."
+    },
+    {
+      "title": "České Budějovice Technical",
+      "description": "České Budějovice teams review české budějovice technical every Friday."
+    },
+    {
+      "title": "Malmö Panel interviews",
+      "description": "Malmö teams review malmö panel interviews every Friday."
+    },
+    {
+      "title": "Québec Offer and close",
+      "description": "Québec teams review québec offer and close every Friday."
+    }
+  ]
+}

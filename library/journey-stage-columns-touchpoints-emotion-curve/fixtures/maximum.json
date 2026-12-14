@@ -1,0 +1,78 @@
+{
+  "title": "Onboarding journey of a small-business owner on our accounting software in 2026.",
+  "subtext": "Six stages from the first ad to the renewal, and how owners told us they felt at each stage in our latest customer study",
+  "stages": [
+    {
+      "title": "Hears about the software",
+      "icon": "tabler:speakerphone",
+      "touchpoints": [
+        "Google search ad click",
+        "Sponsored podcast spot",
+        "Referral by accountant",
+        "Comparison review site"
+      ],
+      "feeling": "positive",
+      "feelingLabel": "Hopeful and keen"
+    },
+    {
+      "title": "Starts a free trial plan",
+      "icon": "tabler:user-plus",
+      "touchpoints": [
+        "Pricing and plans page",
+        "Sign-up form on mobile",
+        "Welcome email sequence",
+        "Guided setup checklist"
+      ],
+      "feeling": "very-positive",
+      "feelingLabel": "Excited to start"
+    },
+    {
+      "title": "Sets up the bank account",
+      "icon": "tabler:building-bank",
+      "touchpoints": [
+        "Bank connection wizard",
+        "Transaction categories",
+        "Live chat with support",
+        "Help center bank guide"
+      ],
+      "feeling": "negative",
+      "feelingLabel": "Confused by bank"
+    },
+    {
+      "title": "Bills the first customer",
+      "icon": "tabler:file-invoice",
+      "touchpoints": [
+        "Branded invoice editor",
+        "Payment link in emails",
+        "Late payment reminders",
+        "Mobile app push alerts"
+      ],
+      "feeling": "positive",
+      "feelingLabel": "Proud and upbeat"
+    },
+    {
+      "title": "Prepares quarterly taxes",
+      "icon": "tabler:receipt-tax",
+      "touchpoints": [
+        "Tax summary in the app",
+        "Accountant invite link",
+        "Quarterly filing email",
+        "Webinar on tax filings"
+      ],
+      "feeling": "very-negative",
+      "feelingLabel": "Worried by taxes"
+    },
+    {
+      "title": "Renews for a second year",
+      "icon": "tabler:refresh",
+      "touchpoints": [
+        "Renewal reminder email",
+        "Loyalty discount offer",
+        "Account manager's call",
+        "Year-in-review summary"
+      ],
+      "feeling": "very-positive",
+      "feelingLabel": "Loyal and secure"
+    }
+  ]
+}

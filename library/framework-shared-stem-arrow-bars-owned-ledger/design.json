@@ -1,0 +1,16 @@
+{
+  "id": "framework-shared-stem-arrow-bars-owned-ledger",
+  "title": "Framework · shared stem arrow bars · aligned contribution ledger",
+  "description": "A single named stem opens into narrow arrow bars, each owning its aligned explanatory field.",
+  "usageNote": "Use for a shared platform with delivery routes, a campaign with distinct outputs or one programme with several contributions. Bars express ownership and common origin, not measured quantities, ranking or chronology.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-shared-stem-arrow-bars-owned-ledger.jsx",
+  "publication": {
+    "runId": "20261015T191942699Z-4050ba78953a",
+    "reviewId": "20261015T214031282Z-7c5314dc1f28",
+    "draftSha256": "84870c6205447b6a4dce6ec593ce4e06b292a01bbeaf58622bcaa946722f1499",
+    "fontId": "inter"
+  }
+}

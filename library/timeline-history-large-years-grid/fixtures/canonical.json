@@ -1,0 +1,35 @@
+{
+  "title": "A short history of the web",
+  "entries": [
+    {
+      "year": "1989",
+      "title": "A proposal at CERN",
+      "description": "Tim Berners-Lee proposes a hypertext system for sharing research papers."
+    },
+    {
+      "year": "1993",
+      "title": "Mosaic",
+      "description": "The first popular graphical browser shows images inline with text."
+    },
+    {
+      "year": "1998",
+      "title": "Google",
+      "description": "PageRank orders search results by the links pointing to each page."
+    },
+    {
+      "year": "2004",
+      "title": "Web 2.0",
+      "description": "Blogs, wikis, and social sites turn readers into publishers."
+    },
+    {
+      "year": "2007",
+      "title": "The iPhone",
+      "description": "A full browser in a pocket starts the shift to mobile-first design."
+    },
+    {
+      "year": "2014",
+      "title": "HTML5",
+      "description": "Video, audio, and app features become part of the open standard."
+    }
+  ]
+}

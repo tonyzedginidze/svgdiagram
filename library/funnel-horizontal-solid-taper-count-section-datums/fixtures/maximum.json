@@ -1,0 +1,23 @@
+{
+  "unit": "Learning session",
+  "stages": [
+    {
+      "title": "Gather useful evidence",
+      "value": 1000000
+    },
+    {
+      "title": "Consider every request",
+      "value": 1000000
+    },
+    {
+      "title": "Discuss the next steps",
+      "value": 1000000
+    },
+    {
+      "title": "Prepare a clear answer",
+      "value": 1000000
+    }
+  ],
+  "title": "Our complete view of the activities and relationships guiding our next decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps"
+}

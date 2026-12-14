@@ -1,0 +1,29 @@
+{
+  "title": "Workforce scheduling software market sizing for one fictional product, 2030 view",
+  "subtext": "Illustrative top-down sizing from analyst totals, narrowed by firm size, region and by our current direct sales capacity",
+  "valueLabel": "Annual spend on scheduling tools",
+  "prefix": "US$",
+  "suffix": "billion/year",
+  "layers": [
+    {
+      "label": "Total addressable market",
+      "value": 1234.56,
+      "description": "Scheduling and time tracking software bought by employers of any size in each sector, in all regions"
+    },
+    {
+      "label": "Serviceable market, 2030",
+      "value": 987.65,
+      "description": "Hourly-workforce firms with 50 to 2,000 staff in North America or Europe that schedule shifts weekly"
+    },
+    {
+      "label": "Obtainable share in 2030",
+      "value": 123.45,
+      "description": "Reachable within five years through our direct sales teams and partner networks at current win rates"
+    },
+    {
+      "label": "Revenue target, year one",
+      "value": 12.34,
+      "description": "Contracts we expect to sign in year one from the existing sales pipeline and from renewals of pilots"
+    }
+  ]
+}

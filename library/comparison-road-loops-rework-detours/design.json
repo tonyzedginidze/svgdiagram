@@ -1,0 +1,17 @@
+{
+  "id": "comparison-road-loops-rework-detours",
+  "title": "Comparison · parallel solid roads from one start line to one end line · one self-crossing loop with an overpass per supplied repeat · straight direct route · derived multiples of the direct route",
+  "description": "Two to five solid asphalt roads with real width and thickness run side by side across a floor seen from above, from one shared start line to a checkered end line. The direct route runs straight; every other road ties itself into one loop per supplied repeat, each loop crossing itself on a raised deck that casts its shadow on the road below. Beside each road its name, loop count, value and reason; past the end line its value as a multiple of the direct route's.",
+  "usageNote": "Use to compare routes through the same work by how often each goes back over the same ground: process variants with rework rounds, approval chains with resubmissions, customer journeys with repeat contacts, delivery paths with re-handoffs. Exactly one route is direct; up to four loops per road. Loop size and road length are schematic. Not for sequential steps, branching flows, timelines or routes with no shared start and end.",
+  "categories": [
+    "comparison",
+    "process"
+  ],
+  "sourceFile": "comparison-road-loops-rework-detours.jsx",
+  "publication": {
+    "runId": "20261210T204228282Z-e9dbb18e4710",
+    "reviewId": "20261210T204516300Z-48ae74675cf4",
+    "draftSha256": "f064f444b80a5bb8f55ade547d554188351dbd7185a7f3ee10ef3582abbe0196",
+    "fontId": "inter"
+  }
+}

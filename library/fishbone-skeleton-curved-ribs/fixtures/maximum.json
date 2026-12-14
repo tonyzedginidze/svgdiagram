@@ -1,0 +1,63 @@
+{
+  "title": "Illustrative example",
+  "effect": {
+    "label": "Shipments arrive after the promised date",
+    "description": "Illustrative causes to verify with dispatch and carriers"
+  },
+  "groups": [
+    {
+      "name": "Dispatch desk scheduling",
+      "causes": [
+        "Late updates to the daily route plan",
+        "Drivers wait for final confirmations",
+        "Unfilled shifts at the handover desk",
+        "Unclear cutoffs for next-day service"
+      ]
+    },
+    {
+      "name": "Regional carrier network",
+      "causes": [
+        "Too few relief drivers on peak days.",
+        "Long transfer waits at regional hubs",
+        "Saturday routes use smaller vehicles",
+        "Careful loading makes pickups slower"
+      ]
+    },
+    {
+      "name": "Outgoing parcel labeling",
+      "causes": [
+        "Return labels printed as main labels",
+        "Faded print on warehouse label rolls",
+        "Poor barcode placement on small bags",
+        "Some orders are missing street codes"
+      ]
+    },
+    {
+      "name": "Order processing systems",
+      "causes": [
+        "Stock checks happen after the cutoff",
+        "Delayed approval for unusual returns",
+        "New orders join the wrong pick queue",
+        "Mixed orders need two shipping trays"
+      ]
+    },
+    {
+      "name": "Warehouse inventory team",
+      "causes": [
+        "Lost items require a full shelf scan",
+        "New staff miss overflow shelf labels",
+        "Popular sizes stored far from intake",
+        "Broken carts slow down heavy pickups"
+      ]
+    },
+    {
+      "name": "External weather impacts",
+      "causes": [
+        "Flood warnings close some main roads",
+        "Road crews close lanes to clear snow",
+        "Downpours delay loading at open bays",
+        "Ice pushes vans onto smaller streets"
+      ]
+    }
+  ]
+}

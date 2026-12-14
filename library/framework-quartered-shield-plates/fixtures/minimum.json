@@ -1,0 +1,29 @@
+{
+  "valueLabel": "P",
+  "pillars": [
+    {
+      "title": "I",
+      "description": "I",
+      "icon": "tabler:radar",
+      "value": 0
+    },
+    {
+      "title": "P",
+      "description": "P",
+      "icon": "tabler:lock",
+      "value": 0
+    },
+    {
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:eye",
+      "value": 0
+    },
+    {
+      "title": "R",
+      "description": "R",
+      "icon": "tabler:urgent",
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Mobile app and its API",
+  "groups": [
+    {
+      "name": "Internet",
+      "description": "Untrusted clients"
+    },
+    {
+      "name": "Internal network",
+      "description": "Private services"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "app",
+      "label": "Mobile app",
+      "description": "iOS and Android",
+      "icon": "tabler:device-mobile",
+      "group": "Internet"
+    },
+    {
+      "id": "api",
+      "label": "Orders API",
+      "description": "Public endpoints",
+      "icon": "tabler:api",
+      "group": "Internal network"
+    },
+    {
+      "id": "db",
+      "label": "Orders database",
+      "description": "Order history",
+      "icon": "thesvg-color:postgresql",
+      "group": "Internal network"
+    }
+  ],
+  "edges": [
+    {
+      "from": "app",
+      "to": "api",
+      "label": "API key"
+    },
+    {
+      "from": "api",
+      "to": "db"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "stages": [
+    {
+      "label": "A",
+      "owner": "X",
+      "description": "A"
+    },
+    {
+      "label": "B",
+      "owner": "Y",
+      "description": "B"
+    },
+    {
+      "label": "C",
+      "owner": "Z",
+      "description": "C"
+    }
+  ],
+  "groups": [
+    {
+      "label": "A",
+      "description": "A"
+    },
+    {
+      "label": "B",
+      "description": "B"
+    }
+  ]
+}

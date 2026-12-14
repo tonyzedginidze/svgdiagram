@@ -1,0 +1,53 @@
+{
+  "title": "Continuous-improvement loop for infrastructure-reliability engineering",
+  "subtext": "Illustrative engineering routine; planned outputs",
+  "center": "Keep service-level-objectives within error-budgets",
+  "centerLabel": "Reliability-engineering-goal",
+  "stages": [
+    {
+      "id": "observe",
+      "title": "Observability",
+      "description": "Instrument request-latency/error-rate-dashboards",
+      "owner": "Site-reliability-engineering"
+    },
+    {
+      "id": "analyse",
+      "title": "Retrospectives",
+      "description": "Facilitate blameless post-incident-reviews",
+      "owner": "Incident-commander-rotation"
+    },
+    {
+      "id": "remediate",
+      "title": "Remediation",
+      "description": "Ship configuration/infrastructure-as-code-fixes",
+      "owner": "Platform-engineering-team"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "dashboards",
+      "stage": "observe",
+      "title": "Latency/error-rate-dashboards",
+      "description": "Grafana-dashboards/alerting-configuration"
+    },
+    {
+      "id": "reviews",
+      "stage": "analyse",
+      "title": "Post-incident-review-documents",
+      "description": "Timeline/contributing-factors/action-items"
+    },
+    {
+      "id": "changes",
+      "stage": "remediate",
+      "title": "Merged-infrastructure-changes",
+      "description": "Terraform-modules/Kubernetes-manifests"
+    }
+  ],
+  "edges": [
+    {
+      "from": "changes",
+      "to": "observe",
+      "label": "Unresolved-action-items/contributing-factors feed observing"
+    }
+  ]
+}

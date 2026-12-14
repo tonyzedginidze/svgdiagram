@@ -1,0 +1,16 @@
+{
+  "id": "waffle-hundred-cells-part-counts",
+  "title": "Waffle · hundred cells · integer part counts",
+  "description": "One hundred equal cells grouped in supplied part order, with exact counts and percentages in a side key.",
+  "usageNote": "Use for a complete one-hundred-unit composition with integer counts. Unlike donut arcs, equal cells support direct counting; unlike separate percentages, parts total exactly 100. Not for fractional shares, incomplete compositions or rounding arbitrary measurements into cells.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "waffle-hundred-cells-part-counts.jsx",
+  "publication": {
+    "runId": "20261011T063354768Z-87409dfd698d",
+    "reviewId": "20261011T073300806Z-8bb3d1cb57f2",
+    "draftSha256": "b7668aad6b6b9267c9ca797eab8214bf3d456625fd9e1001ea4a7c13cbf32197",
+    "fontId": "inter"
+  }
+}

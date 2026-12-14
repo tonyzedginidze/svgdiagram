@@ -1,0 +1,25 @@
+{
+  "title": "Observed actions only",
+  "stages": [
+    {
+      "title": "Sign up",
+      "icon": "tabler:user-plus",
+      "action": "Creates an account from the pricing page."
+    },
+    {
+      "title": "Set up",
+      "icon": "tabler:settings",
+      "action": "Connects a data source and invites a teammate."
+    },
+    {
+      "title": "First value",
+      "icon": "tabler:chart-bar",
+      "action": "Builds a first dashboard from a template."
+    },
+    {
+      "title": "Decide",
+      "icon": "tabler:credit-card",
+      "action": "Compares plans before the trial ends."
+    }
+  ]
+}

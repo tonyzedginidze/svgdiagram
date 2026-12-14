@@ -1,0 +1,28 @@
+{
+  "title": "Accès à la terrasse depuis le sous-sol",
+  "subtext": "Exemple fictif du centre culturel de Zürich",
+  "levels": [
+    "Sous-sol",
+    "Entrée",
+    "Étage privé",
+    "Terrasse d’Été"
+  ],
+  "cars": [
+    {
+      "name": "Ascenseur Zürich",
+      "stops": [
+        "Sous-sol",
+        "Entrée"
+      ]
+    },
+    {
+      "name": "Ascenseur Łódź",
+      "stops": [
+        "Étage privé",
+        "Terrasse d’Été"
+      ]
+    }
+  ],
+  "from": "Sous-sol",
+  "to": "Terrasse d’Été"
+}

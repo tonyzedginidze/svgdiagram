@@ -1,0 +1,43 @@
+{
+  "title": "One outbound shipment leg carries all 320 parcels",
+  "subtext": "Illustrative planning scenario · route distances supplied for comparison",
+  "unit": "parcels",
+  "distanceUnit": "mi",
+  "origins": [
+    {
+      "label": "Seattle",
+      "latitude": 47.6,
+      "longitude": -122.33,
+      "count": 120,
+      "directDistance": 2840,
+      "hubDistance": 1870
+    },
+    {
+      "label": "Las Vegas",
+      "latitude": 36.17,
+      "longitude": -115.14,
+      "count": 85,
+      "directDistance": 2510,
+      "hubDistance": 1340
+    },
+    {
+      "label": "Denver",
+      "latitude": 39.74,
+      "longitude": -104.99,
+      "count": 115,
+      "directDistance": 1760,
+      "hubDistance": 605
+    }
+  ],
+  "hub": {
+    "label": "Kansas City",
+    "latitude": 39.1,
+    "longitude": -94.58
+  },
+  "deliverySite": {
+    "label": "Newark",
+    "latitude": 40.73,
+    "longitude": -74.17
+  },
+  "onwardDistance": 1190
+}

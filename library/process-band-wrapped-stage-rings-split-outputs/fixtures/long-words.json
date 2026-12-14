@@ -1,0 +1,39 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "sourceLabel": "Geschäftsleitungssitzung",
+  "total": 2400,
+  "unit": "Fallzahlen",
+  "stages": [
+    {
+      "title": "Haushaltsmittelplanung",
+      "description": "Datenschnittstellendokumentation/Fachprüfung"
+    },
+    {
+      "title": "Voreinstellungsauswahl",
+      "description": "Verkaufsgesprächsdokumentation/Fachprüfung"
+    },
+    {
+      "title": "Einführungsbegleitung",
+      "description": "Wiederherstellungsstrategie/Fachprüfung"
+    },
+    {
+      "title": "Kundennachweisführung",
+      "description": "Arbeitsablaufdokumentation/Fachprüfung"
+    }
+  ],
+  "outputs": [
+    {
+      "label": "Verantwortungsübergabe",
+      "value": 1080
+    },
+    {
+      "label": "Datenmodellvalidierung",
+      "value": 840
+    },
+    {
+      "label": "Haushaltsmittelplanung",
+      "value": 480
+    }
+  ]
+}

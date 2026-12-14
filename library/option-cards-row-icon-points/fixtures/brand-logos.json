@@ -1,0 +1,38 @@
+{
+  "title": "Choosing a primary database",
+  "options": [
+    {
+      "name": "PostgreSQL",
+      "icon": "thesvg-color:postgresql",
+      "description": "Relational and extensible",
+      "points": [
+        "Strict schemas and joins",
+        "JSONB for flexible fields",
+        "Mature tooling everywhere"
+      ],
+      "bestFor": "Best for most SaaS apps"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "thesvg-color:mongodb-light",
+      "description": "Flexible documents",
+      "points": [
+        "Schemas change per record",
+        "Built-in horizontal sharding",
+        "Aggregation pipelines"
+      ],
+      "bestFor": "Best for varied content"
+    },
+    {
+      "name": "Redis",
+      "icon": "thesvg-color:redis",
+      "description": "In-memory speed",
+      "points": [
+        "Fast reads from memory",
+        "Streams, queues, and caches",
+        "Flexible expiration policies"
+      ],
+      "bestFor": "Best for caching and queues"
+    }
+  ]
+}

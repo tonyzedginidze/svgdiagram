@@ -1,0 +1,17 @@
+{
+  "title": "Product scope",
+  "layers": [
+    {
+      "title": "Core benefit",
+      "description": "The need the customer wants to meet."
+    },
+    {
+      "title": "Actual product",
+      "description": "The features and packaging that deliver that benefit."
+    },
+    {
+      "title": "Augmented product",
+      "description": "Support and services that surround the purchase."
+    }
+  ]
+}

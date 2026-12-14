@@ -1,0 +1,57 @@
+{
+  "title": "Alternating reported extremes",
+  "stages": [
+    {
+      "title": "Discover",
+      "icon": "tabler:eye",
+      "touchpoints": [
+        "Instagram ad",
+        "Word of mouth"
+      ],
+      "feeling": "very-negative",
+      "feelingLabel": "Frustrated"
+    },
+    {
+      "title": "Research",
+      "icon": "tabler:search",
+      "touchpoints": [
+        "Product pages",
+        "Customer reviews",
+        "Size guide"
+      ],
+      "feeling": "very-positive",
+      "feelingLabel": "Delighted"
+    },
+    {
+      "title": "Purchase",
+      "icon": "tabler:shopping-cart",
+      "touchpoints": [
+        "Checkout",
+        "Delivery options"
+      ],
+      "feeling": "very-negative",
+      "feelingLabel": "Frustrated"
+    },
+    {
+      "title": "Delivery",
+      "icon": "tabler:truck",
+      "touchpoints": [
+        "Tracking emails",
+        "Delivery call",
+        "Assembly"
+      ],
+      "feeling": "very-positive",
+      "feelingLabel": "Delighted"
+    },
+    {
+      "title": "Enjoy",
+      "icon": "tabler:armchair",
+      "touchpoints": [
+        "Care guide",
+        "Review request"
+      ],
+      "feeling": "very-negative",
+      "feelingLabel": "Frustrated"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "beforeLabel": "X",
+  "afterLabel": "Y",
+  "states": [
+    {
+      "id": "a",
+      "label": "A"
+    },
+    {
+      "id": "b",
+      "label": "B"
+    },
+    {
+      "id": "c",
+      "label": "C"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "a",
+      "to": "a",
+      "count": 0
+    },
+    {
+      "from": "a",
+      "to": "b",
+      "count": 1
+    },
+    {
+      "from": "a",
+      "to": "c",
+      "count": 0
+    },
+    {
+      "from": "b",
+      "to": "a",
+      "count": 0
+    },
+    {
+      "from": "b",
+      "to": "b",
+      "count": 0
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "count": 0
+    },
+    {
+      "from": "c",
+      "to": "a",
+      "count": 0
+    },
+    {
+      "from": "c",
+      "to": "b",
+      "count": 0
+    },
+    {
+      "from": "c",
+      "to": "c",
+      "count": 0
+    }
+  ]
+}

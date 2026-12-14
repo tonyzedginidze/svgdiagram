@@ -1,0 +1,92 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "doors": [
+    {
+      "title": "Betriebsplanung",
+      "icon": "tabler:git-branch",
+      "checked": true
+    },
+    {
+      "title": "Qualitätskontrolle",
+      "icon": "tabler:lock",
+      "checked": true
+    },
+    {
+      "title": "Anwendungsanalyse",
+      "icon": "tabler:bug",
+      "checked": true
+    },
+    {
+      "title": "Kundenbetreuung",
+      "icon": "tabler:file-text",
+      "checked": true
+    },
+    {
+      "title": "Zugriffsplanung",
+      "icon": "tabler:gauge",
+      "checked": true
+    },
+    {
+      "title": "Datenverarbeitung",
+      "icon": "tabler:shield-check",
+      "checked": true
+    },
+    {
+      "title": "Arbeitsverteilung",
+      "icon": "tabler:users",
+      "checked": true
+    },
+    {
+      "title": "Lieferverzögerung",
+      "icon": "tabler:credit-card",
+      "checked": true
+    },
+    {
+      "title": "Kapazitätsplanung",
+      "checked": false
+    },
+    {
+      "title": "Einsatzbereitschaft",
+      "icon": "tabler:server",
+      "checked": true
+    },
+    {
+      "title": "Kundenbedarfsanalyse",
+      "icon": "tabler:message-circle",
+      "checked": true
+    },
+    {
+      "title": "Betriebskostenvergleich",
+      "checked": false
+    },
+    {
+      "title": "Nachfrageentwicklung",
+      "icon": "tabler:news",
+      "checked": true
+    },
+    {
+      "title": "Konnektivitätsprüfung",
+      "checked": false
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    }
+  ],
+  "todayDoor": 14
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "hub": {
+    "title": "Platform-modernization",
+    "description": "Platform-modernization"
+  },
+  "stages": [
+    {
+      "title": "Platform-modernization",
+      "description": "Platform-modernization",
+      "icon": "tabler:building-skyscraper"
+    },
+    {
+      "title": "Sicherheitsüberprüfung",
+      "description": "Sicherheitsüberprüfung",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Arbeitsplatzgestaltung",
+      "description": "Arbeitsplatzgestaltung",
+      "icon": "tabler:heart-handshake"
+    },
+    {
+      "title": "Service-level/targets",
+      "description": "Service-level/targets",
+      "icon": "tabler:trophy"
+    },
+    {
+      "title": "Zuständigkeitsbereich",
+      "description": "Zuständigkeitsbereich",
+      "icon": "tabler:database"
+    }
+  ]
+}

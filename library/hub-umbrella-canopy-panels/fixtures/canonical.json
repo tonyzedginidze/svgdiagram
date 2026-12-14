@@ -1,0 +1,13 @@
+{
+  "title": "One managed IT contract",
+  "subtext": "Six services our clients get under a single agreement",
+  "hub": { "title": "Mid-size client offices", "icon": "tabler:building-community" },
+  "satellites": [
+    { "title": "Help desk", "description": "Staff reach a named engineer by phone or chat from 7am to 7pm", "icon": "tabler:headset" },
+    { "title": "Device management", "description": "Laptops and phones are enrolled, patched and wiped remotely", "icon": "tabler:device-laptop" },
+    { "title": "Security monitoring", "description": "Alerts from endpoints and email are triaged around the clock", "icon": "tabler:shield-check" },
+    { "title": "Backup and recovery", "description": "Files and mailboxes are backed up nightly and restore tested monthly", "icon": "tabler:database" },
+    { "title": "Cloud hosting", "description": "Line-of-business apps run on managed servers with set uptime terms", "icon": "tabler:cloud" },
+    { "title": "Licensing", "description": "Software seats are bought, assigned and renewed in one place", "icon": "tabler:license" }
+  ]
+}

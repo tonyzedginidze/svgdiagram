@@ -1,0 +1,17 @@
+{
+  "id": "process-interlocked-chain-steps",
+  "title": "Process · interlocked tubular chain links · alternating narrow and tall stadium links · true over-under weave · staggered numbered callouts",
+  "description": "Four to seven sequential stages drawn as a taut horizontal chain of alternating sculpted 3D stadium links woven with true over-under crossings (narrow horizontal links passing over tall open-face links along the top rim and under them along the bottom rim). Tall links hold centered numbered circular badges inside their apertures with staggered callouts below, while narrow links carry stem-mounted numbered badges and callouts above, deepening along a progressive tonal ramp from first handoff to final stage.",
+  "usageNote": "Use for 4–7 tightly coupled sequential handoffs, supply-chain stages, order-to-cash workflows, or dependent operational pipelines where every link depends directly on its neighbors. Equal link widths are schematic and carry no duration or volume weight. Not for branching workflows, parallel tracks, quantitative funnels, or processes with fewer than four or more than seven stages.",
+  "categories": [
+    "process",
+    "framework"
+  ],
+  "sourceFile": "process-interlocked-chain-steps.jsx",
+  "publication": {
+    "runId": "20261129T195517058Z-bf8738a57d1a",
+    "reviewId": "20261129T200352711Z-ce6a5b5dd742",
+    "draftSha256": "b51ded11fbda135674e52bc13cf20b4fdd9991e072bdcc7a96cd6a2cd1266c79",
+    "fontId": "inter"
+  }
+}

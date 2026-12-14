@@ -1,0 +1,20 @@
+{
+  "title": "Rentabilité des capitaux à Zürich",
+  "subtext": "Exemple fictif · substitution des trois facteurs de gauche à droite",
+  "periods": [
+    {
+      "label": "Bilan clôturé 2025",
+      "netIncome": 10,
+      "revenue": 125,
+      "averageAssets": 151,
+      "averageEquity": 42
+    },
+    {
+      "label": "Bilan clôturé 2026",
+      "netIncome": 12,
+      "revenue": 151,
+      "averageAssets": 148,
+      "averageEquity": 53
+    }
+  ]
+}

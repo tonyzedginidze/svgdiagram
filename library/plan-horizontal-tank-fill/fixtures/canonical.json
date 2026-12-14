@@ -1,0 +1,9 @@
+{
+  "title": "A rise in tank level doesn’t translate linearly into volume",
+  "subtext": "Illustrative flat-ended water tank · same radius and length in both cutaways",
+  "unit": "m",
+  "radius": 1.2,
+  "length": 4.4,
+  "before": 0.58,
+  "after": 1.42
+}

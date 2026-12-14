@@ -1,0 +1,23 @@
+{
+  "title": "Łódź Shared development",
+  "subtext": "Łódź Shared improvement",
+  "center": "Łódź Practical planning",
+  "groups": [
+    {
+      "name": "Łódź Shared experience",
+      "description": "Łódź Practical delivery"
+    },
+    {
+      "name": "Łódź Shared operations",
+      "description": "Łódź Practical practice"
+    },
+    {
+      "name": "Łódź Practical support",
+      "description": "Łódź Practical learning"
+    },
+    {
+      "name": "Łódź Practical choices",
+      "description": "Łódź Practical guidance"
+    }
+  ]
+}

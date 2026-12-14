@@ -1,0 +1,32 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "options": [
+    {
+      "title": "Open a North American office",
+      "description": "Open a sales office and place customer data in a domestic region for the accounts in scope",
+      "icon": "tabler:world"
+    },
+    {
+      "title": "Offer central policy control",
+      "description": "Add central policy controls and audit records for regulated clients for teams in the pilot",
+      "icon": "tabler:building-skyscraper"
+    },
+    {
+      "title": "Launch a self-serve buy path",
+      "description": "Let small teams try one workspace and pay by card without a demo for the accounts in scope",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Start a new reseller channel",
+      "description": "Bundle analytics with partner implementation and migration services for teams in the pilot",
+      "icon": "tabler:heart-handshake"
+    },
+    {
+      "title": "Specialise in retail tooling",
+      "description": "Build a complete scheduling workflow for multi-site operators throughout the current cycle",
+      "icon": "tabler:world"
+    }
+  ],
+  "currentLabel": "Today the team serves mid-market accounts during the rollout"
+}

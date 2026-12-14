@@ -1,0 +1,17 @@
+{
+  "id": "process-falling-domino-slabs",
+  "title": "Process · 3D falling domino slabs on a baseline rail · progressive clockwise tilt with icon badges and step numbers · aligned columns below",
+  "description": "Three to six rounded 3D domino slabs standing on a shared horizontal ground rail and tipping progressively rightward from upright to steeply angled. Each solid slab renders a sunlit top bevel, shaded right thickness wall, subtle front gradient, specular edge highlight, and floor contact shadow, carrying a circular icon badge, center divider bar, and zero-padded step number on its tilted front face. A continuous ground rail with end ticks separates the domino cascade from aligned title and description columns centered below each slab.",
+  "usageNote": "Use for three to six sequential steps where each action triggers or builds momentum into the next—such as domino-effect business cascades, operational bottleneck chains, incident propagation paths, onboarding-to-retention sequences, or phased rollout momentum. Tilt progression shows sequence and momentum only, never quantitative size, duration, or severity. Not for branching flows, cycles, parallel tracks, dated timelines, or numeric comparisons.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "process-falling-domino-slabs.jsx",
+  "publication": {
+    "runId": "20261128T161837723Z-6484fb82e059",
+    "reviewId": "20261128T163415914Z-5e445da28d4c",
+    "draftSha256": "52e6f10bcfb1dcbba003085886ef096490da2d8baf4d999583cd512196c56da5",
+    "fontId": "inter"
+  }
+}

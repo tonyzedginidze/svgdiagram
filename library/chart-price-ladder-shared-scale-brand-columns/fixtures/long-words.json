@@ -1,0 +1,27 @@
+{
+  "title": "Monatsbeiträge der Krankenzusatzversicherungen im Anbietervergleich",
+  "subtext": "Illustrative Beitragssätze fiktiver Versicherungsgesellschaften für Erwachsene",
+  "valueLabel": "Monatlicher Beitragssatz",
+  "suffix": "EUR/Monat",
+  "groups": [
+    { "name": "Krankenversicherungs-AG" },
+    { "name": "Ersatzkassenverbund" },
+    { "name": "Betriebskrankenkasse" }
+  ],
+  "entries": [
+    { "name": "Grundversorgungstarif", "group": "Krankenversicherungs-AG", "price": 18.9, "tierName": "Basisabsicherung" },
+    { "name": "Zahnzusatzversicherung", "group": "Krankenversicherungs-AG", "price": 34.5, "tierName": "Komfortleistung" },
+    { "name": "Pflegezusatzversicherung", "group": "Krankenversicherungs-AG", "price": 61.2, "tierName": "Premiumschutz" },
+    { "name": "Vorsorgeuntersuchungen", "group": "Ersatzkassenverbund", "price": 22.4, "tierName": "Basisabsicherung" },
+    { "name": "Krankenhauszusatztarif", "group": "Ersatzkassenverbund", "price": 47.8, "tierName": "Komfortleistung" },
+    { "name": "Heilpraktikerleistungen", "group": "Betriebskrankenkasse", "price": 15.6, "tierName": "Basisabsicherung" },
+    { "name": "Auslandsreiseschutz-Plus", "group": "Betriebskrankenkasse", "price": 39.9, "tierName": "Komfortleistung" },
+    { "name": "Krankenhaustagegeldversicherung", "group": "Betriebskrankenkasse", "price": 72.3, "tierName": "Premiumschutz" }
+  ],
+  "zones": [
+    { "name": "Einstiegsbereich", "start": 10, "end": 30 },
+    { "name": "Mittelklasse", "start": 30, "end": 50 },
+    { "name": "Oberklassetarife", "start": 50, "end": 80 }
+  ],
+  "highlight": { "name": "Ersatzkassenverbund" }
+}

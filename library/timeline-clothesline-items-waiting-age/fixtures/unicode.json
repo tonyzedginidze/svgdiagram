@@ -1,0 +1,43 @@
+{
+  "title": "Left hanging: launch requests waiting on other teams · Zürich",
+  "durationLabel": "Days waiting · İzmir",
+  "targetLabel": "Chase after · Québec",
+  "target": 14,
+  "entries": [
+    {
+      "label": "Security review · Zürich",
+      "owner": "Infosec · Zürich",
+      "days": 3
+    },
+    {
+      "label": "Łódź",
+      "owner": "Legal · Łódź",
+      "days": 6
+    },
+    {
+      "label": "Pricing approval · İzmir",
+      "owner": "Finance · İzmir",
+      "days": 9
+    },
+    {
+      "label": "Québec",
+      "owner": "Québec",
+      "days": 13
+    },
+    {
+      "label": "Malmö",
+      "owner": "Design · Malmö",
+      "days": 17
+    },
+    {
+      "label": "CRM data export · Liège",
+      "owner": "RevOps · Liège",
+      "days": 22
+    },
+    {
+      "label": "Nîmes",
+      "owner": "Marketing · Nîmes",
+      "days": 28
+    }
+  ]
+}

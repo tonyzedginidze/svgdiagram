@@ -1,0 +1,16 @@
+{
+  "itemLabel": "I",
+  "rows": [
+    {
+      "title": "A",
+      "icon": "tabler:folder",
+      "values": []
+    },
+    {
+      "title": "B",
+      "icon": "tabler:folder",
+      "values": []
+    }
+  ],
+  "columns": []
+}

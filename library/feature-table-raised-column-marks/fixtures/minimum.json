@@ -1,0 +1,55 @@
+{
+  "columns": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "rows": [
+    {
+      "feature": "X"
+    },
+    {
+      "feature": "Y"
+    },
+    {
+      "feature": "Z"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "kind": "check"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "kind": "dash"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "kind": "partial"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "kind": "check"
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "kind": "dash"
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "kind": "text",
+      "text": "1"
+    }
+  ],
+  "partialLabel": "Limited"
+}

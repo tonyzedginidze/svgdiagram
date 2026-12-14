@@ -1,0 +1,36 @@
+{
+  "title": "Defense-in-depth cloud security",
+  "subtext": "Six layered controls from edge traffic filtering to encrypted data at rest",
+  "levels": [
+    {
+      "title": "Edge & DDoS shield",
+      "description": "Filter volumetric floods and automated bots before traffic reaches core apps",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Identity & access",
+      "description": "Enforce phishing-resistant MFA and short-lived least-privilege tokens",
+      "icon": "tabler:key"
+    },
+    {
+      "title": "Network segmentation",
+      "description": "Isolate east-west traffic inside zero-trust virtual private subnets",
+      "icon": "tabler:network"
+    },
+    {
+      "title": "Application hardening",
+      "description": "Validate inputs, pin dependencies, and gate builds with SAST checks",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Runtime monitoring",
+      "description": "Correlate container telemetry to detect and contain anomalies quickly",
+      "icon": "tabler:radar"
+    },
+    {
+      "title": "Data encryption",
+      "description": "Protect records at rest and in transit with customer-managed keys",
+      "icon": "tabler:lock"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "How much of the platform still meets the maintenance baseline after deferrals",
+  "subtext": "Engineering rated six components. The line marks where the team considers full rebuild work instead of a targeted",
+  "valueLabel": "Code health assessment",
+  "referenceLine": {
+    "value": 99,
+    "label": "Full rebuild trigger"
+  },
+  "components": [
+    {
+      "label": "Checkout and payments",
+      "standingPercent": 100
+    },
+    {
+      "label": "Search indexing engine",
+      "standingPercent": 74
+    },
+    {
+      "label": "Subscription invoicing",
+      "standingPercent": 63
+    },
+    {
+      "label": "Mobile ordering client",
+      "standingPercent": 38
+    },
+    {
+      "label": "Legacy reporting views",
+      "standingPercent": 12
+    },
+    {
+      "label": "Core identity gateway",
+      "standingPercent": 0
+    }
+  ]
+}

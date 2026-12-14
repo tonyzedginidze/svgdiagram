@@ -1,0 +1,14 @@
+{
+  "title": "Turnaround plan",
+  "subtext": "Two years from cash crisis to a profitable business",
+  "goal": "Profitable in every region",
+  "durationUnit": "months",
+  "elapsed": 11,
+  "phases": [
+    { "title": "Stabilise cash", "duration": 3 },
+    { "title": "Cut fixed costs", "duration": 5 },
+    { "title": "Refocus the product line", "duration": 6 },
+    { "title": "Rebuild the sales team", "duration": 6 },
+    { "title": "Grow margins", "duration": 4 }
+  ]
+}

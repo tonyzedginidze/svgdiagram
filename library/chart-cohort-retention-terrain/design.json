@@ -1,0 +1,16 @@
+{
+  "id": "chart-cohort-retention-terrain",
+  "title": "Cohort retention · projected staircase terrain · one terrace of touching columns per cohort · column height is the retained share · optional focus period",
+  "description": "A projected stepped plinth holds one terrace per cohort, the first cohort at the front and each later one a row further back. Each terrace is a run of touching columns, one per period the cohort has reached, each as tall as the derived share of its starting members still retained, with the rounded share on its top. Unreached periods leave the plinth out, so the terrain forms the cohort triangle. Cohort names and starting counts stand in a staircase beside the 100% ridge; an optional focus period is drawn in the accent across every cohort, with its first and last shares summarized in the empty corner.",
+  "usageNote": "Suits retention of groups that started together, read as a landscape: customers by signup month, employees by hiring class, buyers by first-order week, students by intake year. Takes whole-number starting and retained counts, oldest cohort first, each observing no more periods than the one before. Not for percentages without counts, revenue retention above 100%, or cohorts whose retention differs so sharply that a cohort in front would hide the one behind; use the cohort heatmap for those.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-cohort-retention-terrain.jsx",
+  "publication": {
+    "runId": "20261212T101008741Z-1083417b0aca",
+    "reviewId": "20261212T101157135Z-3ca5e8d5b7ab",
+    "draftSha256": "4be02c1e28e78dd3548645d7eeffab784c46111a6185256c0fd1836cc98f63e8",
+    "fontId": "inter"
+  }
+}

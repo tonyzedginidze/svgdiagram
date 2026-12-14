@@ -1,0 +1,38 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "placedLabel": "Vermögensaufstellung",
+  "missingLabel": "Kostenträgerrechnung",
+  "components": [
+    {
+      "title": "Kundenbestandsverwaltung",
+      "description": "Anforderungsspezifikationsprüfung/Informationssicherheitsmanagement",
+      "icon": "tabler:lock",
+      "placed": true
+    },
+    {
+      "title": "Deckungsbeitragsrechnung",
+      "description": "Unternehmensanwendungsintegration/Projektfortschrittsüberprüfung",
+      "icon": "tabler:network",
+      "placed": true
+    },
+    {
+      "title": "Längsschnittuntersuchung",
+      "description": "Informationssicherheitsmanagement/Zugangsberechtigungsverwaltung",
+      "icon": "tabler:receipt",
+      "placed": true
+    },
+    {
+      "title": "Nutzungsdatenauswertung",
+      "description": "Projektfortschrittsüberprüfung/Kapazitätsbedarfsberechnung",
+      "icon": "tabler:server",
+      "placed": true
+    },
+    {
+      "title": "Jahresabschlussprüfung",
+      "description": "Zugangsberechtigungsverwaltung/Datenschnittstellenprüfung",
+      "icon": "tabler:refresh-alert",
+      "placed": false
+    }
+  ]
+}

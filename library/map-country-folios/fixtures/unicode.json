@@ -1,0 +1,18 @@
+{
+  "title": "Trois fiches pour les équipes de terrain",
+  "subtext": "Exemples fictifs de programmes d’observation",
+  "nodes": [
+    {
+      "id": "CIV",
+      "description": "Suivi hydrographique près de Yamoussoukro"
+    },
+    {
+      "id": "CZE",
+      "description": "Végétation et sédiments le long de la Vltava"
+    },
+    {
+      "id": "PRY",
+      "description": "Données hydrologiques près du Río Paraguay"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "An illustrative view of how customer services connect across the operating model",
+  "subtext": "Illustrative example: supplied relationships and categories stay visible without implying future results or commitments.",
+  "hub": {
+    "title": "Strategic communications",
+    "description": "Shared services coordinate the work across each customer channel",
+    "icon": "tabler:building-community"
+  },
+  "satellites": [
+    {
+      "title": "Customer readiness",
+      "description": "Coordinates customer service teams",
+      "icon": "tabler:building-community"
+    },
+    {
+      "title": "Regional readiness",
+      "description": "Shares regional service objectives",
+      "icon": "tabler:building-community"
+    },
+    {
+      "title": "Digital operations",
+      "description": "Maintains customer support records",
+      "icon": "tabler:building-community"
+    },
+    {
+      "title": "Digital enablement",
+      "description": "Connects business planning systems",
+      "icon": "tabler:building-community"
+    },
+    {
+      "title": "Digital assessment",
+      "description": "Provides operational support tools",
+      "icon": "tabler:building-community"
+    },
+    {
+      "title": "Digital management",
+      "description": "Reviews regional delivery progress",
+      "icon": "tabler:building-community"
+    },
+    {
+      "title": "Digital governance",
+      "description": "Enables enterprise support reviews",
+      "icon": "tabler:building-community"
+    },
+    {
+      "title": "Digital experience",
+      "description": "Aligns customer experience efforts",
+      "icon": "tabler:building-community"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Raising a new product line implementation with the team responsible for delivery",
+  "subtext": "Five stages from first sketch to full production / Łódź",
+  "steps": [
+    {
+      "title": "Concept / Zürich",
+      "description": "Sketch three directions and test them with twelve loyal customers implementation"
+    },
+    {
+      "title": "Prototype / Łódź",
+      "description": "International build working samples and fix the issues found in the first trials"
+    },
+    {
+      "title": "run after the initial review",
+      "description": "International produce 500 units on one line and sell them in two flagship stores"
+    },
+    {
+      "title": "Launch and verify the result",
+      "description": "Open online baseline and check the results against the previous reporting period"
+    },
+    {
+      "title": "Full production requirements",
+      "description": "Move to requirements and check the results against the previous reporting period"
+    },
+    {
+      "title": "Concept / Liège",
+      "description": "Sketch three rollout and check the results against the previous reporting period"
+    }
+  ]
+}

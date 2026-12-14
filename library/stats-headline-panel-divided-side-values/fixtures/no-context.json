@@ -1,0 +1,21 @@
+{
+  "title": "Annual headline without commentary",
+  "headline": {
+    "label": "Annual revenue",
+    "value": "$12.4M"
+  },
+  "stats": [
+    {
+      "label": "Gross margin",
+      "value": "68.2%"
+    },
+    {
+      "label": "Customers",
+      "value": "24,800"
+    },
+    {
+      "label": "Employees",
+      "value": "320"
+    }
+  ]
+}

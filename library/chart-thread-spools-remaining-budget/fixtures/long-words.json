@@ -1,0 +1,35 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "prefix": "É",
+  "suffix": "Auswertung",
+  "valueLabel": "Datenzugriff",
+  "capacityLabel": "Auswertung",
+  "spools": [
+    {
+      "label": "Arbeitsablaufplanung",
+      "capacity": 420,
+      "value": 230
+    },
+    {
+      "label": "Verantwortungsübergabe",
+      "capacity": 360,
+      "value": 38
+    },
+    {
+      "label": "Qualitätssicherung",
+      "capacity": 180,
+      "value": 112
+    },
+    {
+      "label": "Softwarebereitstellung",
+      "capacity": 300,
+      "value": 96
+    },
+    {
+      "label": "Abrechnungsüberprüfung",
+      "capacity": 120,
+      "value": 74
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Compare two aggregate transitions in an enquiry cohort",
+  "subtext": "Illustrative aggregate counts \u00b7 individual paths not supplied",
+  "kind": "complete-adjacent-counts",
+  "unit": "enquiries",
+  "stages": [
+    {
+      "id": "origin",
+      "name": "Origin"
+    },
+    {
+      "id": "route",
+      "name": "Route"
+    },
+    {
+      "id": "offer",
+      "name": "Offer"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "referral",
+      "stage": "origin",
+      "name": "Referral"
+    },
+    {
+      "id": "web",
+      "stage": "origin",
+      "name": "Web"
+    },
+    {
+      "id": "self",
+      "stage": "route",
+      "name": "Self-service"
+    },
+    {
+      "id": "adviser",
+      "stage": "route",
+      "name": "Adviser"
+    },
+    {
+      "id": "standard",
+      "stage": "offer",
+      "name": "Standard"
+    },
+    {
+      "id": "custom",
+      "stage": "offer",
+      "name": "Custom"
+    }
+  ],
+  "edges": [
+    {
+      "from": "referral",
+      "to": "self",
+      "value": 20
+    },
+    {
+      "from": "referral",
+      "to": "adviser",
+      "value": 30
+    },
+    {
+      "from": "web",
+      "to": "self",
+      "value": 30
+    },
+    {
+      "from": "web",
+      "to": "adviser",
+      "value": 20
+    },
+    {
+      "from": "self",
+      "to": "standard",
+      "value": 40
+    },
+    {
+      "from": "self",
+      "to": "custom",
+      "value": 10
+    },
+    {
+      "from": "adviser",
+      "to": "standard",
+      "value": 10
+    },
+    {
+      "from": "adviser",
+      "to": "custom",
+      "value": 40
+    }
+  ]
+}

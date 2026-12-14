@@ -1,0 +1,47 @@
+{
+  "title": "Illustrative ten-part launch checklist",
+  "placedLabel": "Ready",
+  "missingLabel": "Missing",
+  "components": [
+    {
+      "label": "Customer support setup",
+      "placed": true
+    },
+    {
+      "label": "Pricing and promotions",
+      "placed": true
+    },
+    {
+      "label": "Marketing landing page",
+      "placed": false
+    },
+    {
+      "label": "Sales enablement guide",
+      "placed": true
+    },
+    {
+      "label": "Security review checks",
+      "placed": false
+    },
+    {
+      "label": "Legal and policy audit",
+      "placed": true
+    },
+    {
+      "label": "Product onboarding kit",
+      "placed": true
+    },
+    {
+      "label": "Payment processing app",
+      "placed": false
+    },
+    {
+      "label": "Help center publishing",
+      "placed": true
+    },
+    {
+      "label": "Community outreach kit",
+      "placed": true
+    }
+  ]
+}

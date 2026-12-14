@@ -1,0 +1,16 @@
+{
+  "id": "cycle-isometric-loop-track-stage-blocks",
+  "title": "Cycle · isometric loop track · stage blocks · descriptions on track runs",
+  "description": "A raised closed track loops around a floor; each stage is a solid block seated on the track, and the run of track it owns to the next stage carries its description and a painted direction arrow.",
+  "usageNote": "For a recurring process of four to six stages, such as a delivery, feedback or improvement loop, where each stage hands over to the next and the last returns to the first. Track lengths and block sizes are schematic: they show order and recurrence, not duration, effort or volume. Not for branching processes, one-off sequences or more than six stages.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-isometric-loop-track-stage-blocks.jsx",
+  "publication": {
+    "runId": "20261015T183313335Z-8f30f134d4ec",
+    "reviewId": "20261015T213733319Z-d10f8abcb2d8",
+    "draftSha256": "5774bd0ed3b5e5decdcea31635ab9b11434717259b4562100df2406dd6da997c",
+    "fontId": "inter"
+  }
+}

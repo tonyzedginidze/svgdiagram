@@ -1,0 +1,41 @@
+{
+  "id": "maximum",
+  "parameters": {
+    "title": "Eight supplied points retain their full titles, explanations and source ordering",
+    "subtext": "Every explanation remains attached to its supplied point, with full measured text and structural numbers in source order",
+    "points": [
+      {
+        "title": "Keep the supplied record order and explanations.",
+        "description": "Preserve each supplied explanation and source context, keeping the whole meaning attached to the point it describes now."
+      },
+      {
+        "title": "Preserve the original source meaning throughout.",
+        "description": "Preserve each supplied explanation and source context, keeping the whole meaning attached to the point it describes now."
+      },
+      {
+        "title": "Retain full context beside every supplied point.",
+        "description": "Preserve each supplied explanation and source context, keeping the whole meaning attached to the point it describes now."
+      },
+      {
+        "title": "Show each complete title with its attached notes",
+        "description": "Preserve each supplied explanation and source context, keeping the whole meaning attached to the point it describes now."
+      },
+      {
+        "title": "Measure whole explanatory blocks before drawing.",
+        "description": "Preserve each supplied explanation and source context, keeping the whole meaning attached to the point it describes now."
+      },
+      {
+        "title": "Use clear structural numbering for every record.",
+        "description": "Preserve each supplied explanation and source context, keeping the whole meaning attached to the point it describes now."
+      },
+      {
+        "title": "Keep independently missing explanations omitted.",
+        "description": "Preserve each supplied explanation and source context, keeping the whole meaning attached to the point it describes now."
+      },
+      {
+        "title": "Preserve meaningful words without forced breaks.",
+        "description": "Preserve each supplied explanation and source context, keeping the whole meaning attached to the point it describes now."
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-seedling-tray-germination-cells",
+  "title": "Chart · projected seedling trays side by side · one recessed soil cell per unit · sprouted seedling or unsprouted seed in each cell · clip-on tray tags with derived rate · highest rate tinted",
+  "description": "Three to five identical seedling trays stand side by side, each a projected solid with a recessed cell grid sized from the largest group. Every cell holds one unit of that group: a sprouted seedling for each unit with the positive outcome, a bare seed on soil for each without, and an empty well where the tray has more cells than the group has units. Cells fill from the back row forward, positives first, so the green reads as a count. A clip-on tag under each tray carries the group's name, its derived rate rounded to 0.1% and the counts behind it; the groups with the highest exact rate take a tinted tag, and a key names both outcomes and the unit.",
+  "usageNote": "Suits comparing a binary outcome across a few small groups where each unit can be shown: onboarding activation per pilot cohort, trial-to-paid conversion per sales team, adoption per beta group, pass rate per training class. Needs whole counts of 6 to 30 units per group, with the number that reached the outcome. Not for large samples, which need a bar or dot chart of rates, for more than two outcomes, or for change over time.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-seedling-tray-germination-cells.jsx",
+  "publication": {
+    "runId": "20261212T100413745Z-f27645356cce",
+    "reviewId": "20261212T100613870Z-b9c2864c5718",
+    "draftSha256": "b2adedd516eb7364c043e43452369847cad5f04924321bc97ceb1b4f8b5bd7d3",
+    "fontId": "inter"
+  }
+}

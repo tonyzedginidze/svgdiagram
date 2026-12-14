@@ -1,0 +1,31 @@
+{
+  "unknownLabel": "Unknown",
+  "footnote": "One icon is one supplied unit; positions do not identify individuals.",
+  "metrics": [
+    {
+      "title": "Zero",
+      "description": "No supplied units are selected.",
+      "numerator": 0,
+      "denominator": 30
+    },
+    {
+      "title": "Full",
+      "description": "Every supplied unit is selected.",
+      "numerator": 30,
+      "denominator": 30
+    },
+    {
+      "title": "Unknown share",
+      "description": "The numerator has not been supplied.",
+      "numerator": null,
+      "denominator": 30
+    },
+    {
+      "title": "Unknown total",
+      "description": "Neither count has been supplied.",
+      "numerator": null,
+      "denominator": null
+    }
+  ],
+  "subtext": "Illustrative boundary observations; preserve the supplied values."
+}

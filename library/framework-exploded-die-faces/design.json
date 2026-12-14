@@ -1,0 +1,17 @@
+{
+  "id": "framework-exploded-die-faces",
+  "title": "Framework · isometric die pulled apart into three face slabs · icon and pips on each face · numbered leader entries on both sides",
+  "description": "An isometric die whose three visible faces are thick rounded slabs pulled a short way out from a neutral core along their own normals, so the core shows through the seams, over a cast and contact shadow. Each face carries one pillar's icon and as many pips as its number, laid flat into the face's plane, and a marker whose leader runs to a numbered entry with the pillar's title and description, two entries on the left and one on the right. Exactly three pillars.",
+  "usageNote": "Use for exactly three parts that together make one whole or decide one outcome: the three dimensions of a decision, three pillars of a strategy or offer, three risk factors behind a bet, people, process and technology. The faces are equal and carry no size, weight or score. Not for two, four or more items, sequences, rankings or quantities.",
+  "categories": [
+    "framework",
+    "list"
+  ],
+  "sourceFile": "framework-exploded-die-faces.jsx",
+  "publication": {
+    "runId": "20261128T160614210Z-95285b6aef24",
+    "reviewId": "20261128T163427511Z-1bb7f99f4361",
+    "draftSha256": "bc6a791f353510881d1495bd07e19575e9e446491b4b8b47ed5aaffa3c91ddf0",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "strategy-wardley-landscape",
+  "title": "Wardley map · service dependencies and evolution",
+  "description": "Position a service and its dependencies by visibility to the user and stage of evolution. Arrows point from a need to the component it depends on.",
+  "usageNote": "Supply one anchored user need, component positions on 0–100 axes (evolution and visibility), and directed dependencies. The four equal evolution bands are genesis, custom-built, product and commodity.",
+  "categories": [
+    "framework",
+    "architecture"
+  ],
+  "sourceFile": "strategy-wardley-landscape.jsx",
+  "publication": {
+    "runId": "20261127T230707201Z-766ac53d6b51",
+    "reviewId": "20261127T232047517Z-6da18f2976dd",
+    "draftSha256": "a924db5a047adbeda98f4a58a1e59edfe55e95d004093a7f67d6d9e2e5cdea58",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "unit": "u",
+  "groups": [
+    {
+      "label": "A"
+    },
+    {
+      "label": "B"
+    }
+  ],
+  "allocations": [
+    {
+      "group": "A",
+      "label": "P",
+      "value": 0.0001
+    },
+    {
+      "group": "A",
+      "label": "Q",
+      "value": 0.0001
+    },
+    {
+      "group": "B",
+      "label": "R",
+      "value": 0.0001
+    },
+    {
+      "group": "B",
+      "label": "S",
+      "value": 0.0001
+    }
+  ]
+}

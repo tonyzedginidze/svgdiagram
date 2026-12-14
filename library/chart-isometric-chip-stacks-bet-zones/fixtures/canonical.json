@@ -1,0 +1,23 @@
+{
+  "title": "Innovation portfolio for next year",
+  "subtext": "A $10M budget placed across three horizons",
+  "prefix": "$",
+  "suffix": "M",
+  "unitValue": 0.25,
+  "levelLabel": "Risk",
+  "levelNames": ["Low", "Medium", "High"],
+  "groups": [
+    { "name": "Core" },
+    { "name": "Adjacent" },
+    { "name": "Transformational" }
+  ],
+  "allocations": [
+    { "label": "Checkout redesign", "group": "Core", "level": "Low", "value": 3 },
+    { "label": "Loyalty tiers", "group": "Core", "level": "Low", "value": 2.5 },
+    { "label": "Mobile app speed", "group": "Core", "level": "Medium", "value": 1.5 },
+    { "label": "Small business plan", "group": "Adjacent", "level": "Medium", "value": 1.25 },
+    { "label": "Partner marketplace", "group": "Adjacent", "level": "High", "value": 0.75 },
+    { "label": "AI shopping assistant", "group": "Transformational", "level": "High", "value": 0.75 },
+    { "label": "Drone delivery pilot", "group": "Transformational", "level": "High", "value": 0.25 }
+  ]
+}

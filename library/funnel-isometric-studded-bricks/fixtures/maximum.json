@@ -1,0 +1,31 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Four modular stages narrowing broad inbound demand into closed partnerships",
+  "stages": [
+    {
+      "title": "Review goals with the team",
+      "description": "Record the decisions and evidence needed to make the next review productive today.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "Review goals before launch",
+      "description": "Ask delivery teams to share recent examples and explain what made them work today.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Review risks with the team",
+      "description": "Show which activities contributed to the result and which still need review today.",
+      "icon": "tabler:clock"
+    },
+    {
+      "title": "Review risks before launch",
+      "description": "List the evidence required before the team commits additional resources by region.",
+      "icon": "tabler:award"
+    },
+    {
+      "title": "Review team capacity today",
+      "description": "Share the result of the trial with the teams responsible for later work by region.",
+      "icon": "tabler:users-group"
+    }
+  ]
+}

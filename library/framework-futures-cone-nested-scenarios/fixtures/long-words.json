@@ -1,0 +1,28 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "start": "Verantwortungsübergabe",
+  "end": "Beschaffungsorganisation",
+  "scenarios": [
+    {
+      "title": "Arbeitsablaufplanung",
+      "description": "Arbeitsablaufplanung im Lieferantenbewertungsverfahren"
+    },
+    {
+      "title": "Bestandskundenbetreuung",
+      "description": "Bestandskundenbetreuung im Lieferantenbewertungsverfahren"
+    },
+    {
+      "title": "Verantwortungsübergabe",
+      "description": "Verantwortungsübergabe im Lieferantenbewertungsverfahren"
+    },
+    {
+      "title": "Beschaffungsorganisation",
+      "description": "Markterschließungsstrategie im Lieferantenbewertungsverfahren"
+    }
+  ],
+  "preferred": {
+    "title": "Softwarebereitstellung",
+    "description": "Qualitätssicherung im Lieferantenbewertungsverfahren"
+  }
+}

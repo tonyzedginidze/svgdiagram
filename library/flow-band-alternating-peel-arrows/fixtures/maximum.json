@@ -1,0 +1,52 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Illustrative 30-day trial cohort, in the order each outcome happened",
+  "sourceLabel": "Review results by region",
+  "total": 11800,
+  "unit": "USD",
+  "upLabel": "Review partner readiness",
+  "downLabel": "Review decision criteria",
+  "remainingLabel": "Track outcomes by region",
+  "streams": [
+    {
+      "label": "Review results with the team",
+      "value": 1000,
+      "direction": "down"
+    },
+    {
+      "label": "Review results before launch",
+      "value": 1100,
+      "direction": "up"
+    },
+    {
+      "label": "Review operating costs today",
+      "value": 1200,
+      "direction": "down"
+    },
+    {
+      "label": "Review quarterly projections",
+      "value": 1300,
+      "direction": "up"
+    },
+    {
+      "label": "Track goals during the trial",
+      "value": 1400,
+      "direction": "down"
+    },
+    {
+      "label": "Track risks during the trial",
+      "value": 1500,
+      "direction": "up"
+    },
+    {
+      "label": "Track outcomes with the team",
+      "value": 1600,
+      "direction": "down"
+    },
+    {
+      "label": "Track outcomes before launch",
+      "value": 1700,
+      "direction": "up"
+    }
+  ]
+}

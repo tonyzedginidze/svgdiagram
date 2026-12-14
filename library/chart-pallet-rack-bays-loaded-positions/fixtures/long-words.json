@@ -1,0 +1,29 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "unit": "Kontenabstimmung",
+  "valueLabel": "Vorhersagemodell",
+  "remainingLabel": "Vertriebsgebiet",
+  "resources": [
+    {
+      "label": "Kundenbestandsverwaltung",
+      "capacity": 10,
+      "value": 9
+    },
+    {
+      "label": "Deckungsbeitragsrechnung",
+      "capacity": 8,
+      "value": 5
+    },
+    {
+      "label": "Längsschnittuntersuchung",
+      "capacity": 6,
+      "value": 2
+    },
+    {
+      "label": "Nutzungsdatenauswertung",
+      "capacity": 4,
+      "value": 4
+    }
+  ]
+}

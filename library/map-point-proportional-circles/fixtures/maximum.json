@@ -1,0 +1,68 @@
+{
+  "title": "Illustrative planning scenario showing a complete supported set of relationships",
+  "subtext": "Fictional planning data exercises every supported field and count to verify labels, geometry and relationships at limits",
+  "valueLabel": "Customer operations strategy",
+  "unit": "Customer support",
+  "nodes": [
+    {
+      "label": "Community infrastructure",
+      "latitude": 51.5,
+      "longitude": -0.1,
+      "value": 1000000000
+    },
+    {
+      "label": "Community communications",
+      "latitude": 32.8,
+      "longitude": -96.8,
+      "value": 10000000
+    },
+    {
+      "label": "Community implementation",
+      "latitude": -23.5,
+      "longitude": -46.6,
+      "value": 20000000
+    },
+    {
+      "label": "Community transformation",
+      "latitude": 6.5,
+      "longitude": 3.4,
+      "value": 30000000
+    },
+    {
+      "label": "Community administration",
+      "latitude": 40.4,
+      "longitude": -3.7,
+      "value": 40000000
+    },
+    {
+      "label": "Technical infrastructure",
+      "latitude": 53.3,
+      "longitude": -6.3,
+      "value": 50000000
+    },
+    {
+      "label": "Technical communications",
+      "latitude": 25.8,
+      "longitude": -80.2,
+      "value": 60000000
+    },
+    {
+      "label": "Technical implementation",
+      "latitude": 30,
+      "longitude": 31.2,
+      "value": 70000000
+    },
+    {
+      "label": "Technical transformation",
+      "latitude": 59.9,
+      "longitude": 10.7,
+      "value": 80000000
+    },
+    {
+      "label": "Technical administration",
+      "latitude": -33.9,
+      "longitude": 18.4,
+      "value": 90000000
+    }
+  ]
+}

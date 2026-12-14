@@ -1,0 +1,67 @@
+{
+  "title": "Where to build and where to buy",
+  "subtext": "Illustrative merchant service · arrows follow what each component depends on",
+  "need": "Merchant checkout",
+  "nodes": [
+    {
+      "label": "Merchant checkout",
+      "x": 62,
+      "y": 97
+    },
+    {
+      "label": "Risk decision",
+      "x": 23,
+      "y": 72
+    },
+    {
+      "label": "Payment gateway",
+      "x": 63,
+      "y": 65
+    },
+    {
+      "label": "Event pipeline",
+      "x": 48,
+      "y": 36
+    },
+    {
+      "label": "Risk models",
+      "x": 13,
+      "y": 31
+    },
+    {
+      "label": "Cloud compute",
+      "x": 88,
+      "y": 8
+    }
+  ],
+  "edges": [
+    {
+      "from": "Merchant checkout",
+      "to": "Risk decision"
+    },
+    {
+      "from": "Merchant checkout",
+      "to": "Payment gateway"
+    },
+    {
+      "from": "Risk decision",
+      "to": "Event pipeline"
+    },
+    {
+      "from": "Risk decision",
+      "to": "Risk models"
+    },
+    {
+      "from": "Payment gateway",
+      "to": "Event pipeline"
+    },
+    {
+      "from": "Event pipeline",
+      "to": "Cloud compute"
+    },
+    {
+      "from": "Risk models",
+      "to": "Cloud compute"
+    }
+  ]
+}

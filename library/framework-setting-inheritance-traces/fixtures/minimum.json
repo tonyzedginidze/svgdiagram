@@ -1,0 +1,41 @@
+{
+  "nodes": [
+    {
+      "id": "a",
+      "label": "A"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "parent": "a"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "parent": "a"
+    },
+    {
+      "id": "d",
+      "label": "D",
+      "parent": "b"
+    }
+  ],
+  "settings": [
+    {
+      "id": "x",
+      "label": "X",
+      "value": "A"
+    },
+    {
+      "id": "y",
+      "label": "Y",
+      "value": "B"
+    },
+    {
+      "id": "z",
+      "label": "Z",
+      "value": "C"
+    }
+  ],
+  "overrides": []
+}

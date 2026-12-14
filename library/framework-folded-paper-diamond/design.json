@@ -1,0 +1,17 @@
+{
+  "id": "framework-folded-paper-diamond",
+  "title": "Framework · folded paper diamond · cylindrical flaps · flanking callouts",
+  "description": "A four-part rounded diamond formed by two cylindrically shaded folded-paper vertical flaps wrapping over a recessed central window and two shaded side wings, with numbered circular medallions on each face, precision leaders, and four paired flanking callout blocks.",
+  "usageNote": "Suits four-pillar frameworks, operating models, balanced strategic lenses, or four-part core models around a shared center, such as product operating models, cloud governance pillars, customer lifecycle models, or capability frameworks. Not for variable-count lists, branching workflows, or quantitative comparisons.",
+  "categories": [
+    "framework",
+    "process"
+  ],
+  "sourceFile": "framework-folded-paper-diamond.jsx",
+  "publication": {
+    "runId": "20261205T164954745Z-3217cc5b2df2",
+    "reviewId": "20261205T173252483Z-545c486ae376",
+    "draftSha256": "5ce9c89cdc03ec14d8cbeb220f4bcff5f0c44f1d234949d318b371d0b2d9b236",
+    "fontId": "inter"
+  }
+}

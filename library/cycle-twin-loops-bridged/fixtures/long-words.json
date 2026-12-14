@@ -1,0 +1,52 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "loops": [
+    {
+      "name": "Leistungsfähigkeit",
+      "icon": "tabler:bulb"
+    },
+    {
+      "name": "Produktentwicklung",
+      "icon": "tabler:rocket"
+    }
+  ],
+  "stages": [
+    {
+      "loop": "Leistungsfähigkeit",
+      "label": "Platform-modernization"
+    },
+    {
+      "loop": "Leistungsfähigkeit",
+      "label": "Sicherheitsüberprüfung"
+    },
+    {
+      "loop": "Leistungsfähigkeit",
+      "label": "Arbeitsplatzgestaltung"
+    },
+    {
+      "loop": "Produktentwicklung",
+      "label": "Service-level/targets"
+    },
+    {
+      "loop": "Produktentwicklung",
+      "label": "Zuständigkeitsbereich"
+    },
+    {
+      "loop": "Produktentwicklung",
+      "label": "Under-representation"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Leistungsfähigkeit",
+      "to": "Produktentwicklung",
+      "label": "Platform-modernization"
+    },
+    {
+      "from": "Produktentwicklung",
+      "to": "Leistungsfähigkeit",
+      "label": "Sicherheitsüberprüfung"
+    }
+  ]
+}

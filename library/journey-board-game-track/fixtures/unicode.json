@@ -1,0 +1,42 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "goal": "Zürich",
+  "flagLabel": "Zürich",
+  "focusLabel": "Tromsø",
+  "currentLabel": "Zürich",
+  "steps": [
+    {
+      "title": "Łódź"
+    },
+    {
+      "title": "İzmir"
+    },
+    {
+      "title": "Malmö"
+    },
+    {
+      "title": "Genève"
+    },
+    {
+      "title": "Tromsø"
+    },
+    {
+      "title": "A Coruña"
+    },
+    {
+      "title": "Kraków",
+      "flagged": true
+    },
+    {
+      "title": "Šiauliai"
+    },
+    {
+      "title": "Évora"
+    },
+    {
+      "title": "Pécs",
+      "flagged": true
+    }
+  ]
+}

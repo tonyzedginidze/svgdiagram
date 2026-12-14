@@ -1,0 +1,49 @@
+{
+  "title": "Separate subgroup membership from the wider set",
+  "subtext": "Illustrative covered people \u00b7 the two subgroups are disjoint",
+  "label": "Schematic areas",
+  "sets": [
+    {
+      "id": "covered",
+      "name": "Covered people"
+    },
+    {
+      "id": "staff",
+      "name": "Staff",
+      "parent": "covered"
+    },
+    {
+      "id": "learners",
+      "name": "Learners",
+      "parent": "covered"
+    }
+  ],
+  "elements": [
+    {
+      "title": "Service coordinators",
+      "sets": [
+        "covered",
+        "staff"
+      ]
+    },
+    {
+      "title": "Training participants",
+      "sets": [
+        "covered",
+        "learners"
+      ]
+    },
+    {
+      "title": "Partner observers",
+      "sets": [
+        "covered"
+      ]
+    },
+    {
+      "title": "Office visitors",
+      "sets": [
+        "covered"
+      ]
+    }
+  ]
+}

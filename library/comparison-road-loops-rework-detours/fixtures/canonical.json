@@ -1,0 +1,14 @@
+{
+  "title": "Supplier invoice approval: four routes to payment",
+  "subtext": "Median lead time per invoice, Q3 2026 finance operations review",
+  "startLabel": "Invoice received",
+  "endLabel": "Paid",
+  "valueLabel": "Lead time",
+  "unit": "days",
+  "routes": [
+    { "name": "Matched to PO", "loopCount": 0, "value": 4, "description": "Three-way match passes first time and pays on the next run" },
+    { "name": "Price variance", "loopCount": 1, "value": 9, "description": "Buyer confirms the new unit price, then the invoice is rematched" },
+    { "name": "Missing receipt", "loopCount": 2, "value": 15, "description": "Warehouse posts the goods receipt late, twice re-queued" },
+    { "name": "Wrong cost centre", "loopCount": 3, "value": 23, "description": "Bounced between budget owners before the right one approves" }
+  ]
+}

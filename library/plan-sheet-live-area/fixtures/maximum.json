@@ -1,0 +1,9 @@
+{
+  "title": "Three boundaries lay out the finished size, bleed and text inset for the sample.",
+  "subtext": "Illustrative printed label with a uniform bleed outside trim and a uniform inset keeping small text clear of every edge.",
+  "unit": "microns (µm)",
+  "width": 10000,
+  "height": 10000,
+  "bleed": 1000,
+  "inset": 1000
+}

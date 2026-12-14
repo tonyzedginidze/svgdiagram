@@ -1,0 +1,216 @@
+{
+  "title": "Support requests cluster around midweek mornings",
+  "subtext": "Illustrative week · each dot is one recorded batch",
+  "measureLabel": "Requests",
+  "weekdays": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "observations": [
+    {
+      "weekdayIndex": 0,
+      "minute": 495,
+      "count": 11
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 528,
+      "count": 17
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 574,
+      "count": 20
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 649,
+      "count": 8
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 899,
+      "count": 11
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 966,
+      "count": 9
+    },
+    {
+      "weekdayIndex": 1,
+      "minute": 472,
+      "count": 12
+    },
+    {
+      "weekdayIndex": 1,
+      "minute": 507,
+      "count": 25
+    },
+    {
+      "weekdayIndex": 1,
+      "minute": 526,
+      "count": 27
+    },
+    {
+      "weekdayIndex": 1,
+      "minute": 563,
+      "count": 21
+    },
+    {
+      "weekdayIndex": 1,
+      "minute": 588,
+      "count": 16
+    },
+    {
+      "weekdayIndex": 1,
+      "minute": 634,
+      "count": 17
+    },
+    {
+      "weekdayIndex": 1,
+      "minute": 944,
+      "count": 10
+    },
+    {
+      "weekdayIndex": 2,
+      "minute": 491,
+      "count": 20
+    },
+    {
+      "weekdayIndex": 2,
+      "minute": 524,
+      "count": 26
+    },
+    {
+      "weekdayIndex": 2,
+      "minute": 551,
+      "count": 29
+    },
+    {
+      "weekdayIndex": 2,
+      "minute": 593,
+      "count": 20
+    },
+    {
+      "weekdayIndex": 2,
+      "minute": 637,
+      "count": 17
+    },
+    {
+      "weekdayIndex": 2,
+      "minute": 805,
+      "count": 6
+    },
+    {
+      "weekdayIndex": 2,
+      "minute": 898,
+      "count": 10
+    },
+    {
+      "weekdayIndex": 2,
+      "minute": 954,
+      "count": 8
+    },
+    {
+      "weekdayIndex": 3,
+      "minute": 541,
+      "count": 14
+    },
+    {
+      "weekdayIndex": 3,
+      "minute": 560,
+      "count": 13
+    },
+    {
+      "weekdayIndex": 3,
+      "minute": 632,
+      "count": 11
+    },
+    {
+      "weekdayIndex": 3,
+      "minute": 852,
+      "count": 12
+    },
+    {
+      "weekdayIndex": 3,
+      "minute": 885,
+      "count": 16
+    },
+    {
+      "weekdayIndex": 3,
+      "minute": 935,
+      "count": 18
+    },
+    {
+      "weekdayIndex": 3,
+      "minute": 965,
+      "count": 17
+    },
+    {
+      "weekdayIndex": 3,
+      "minute": 992,
+      "count": 10
+    },
+    {
+      "weekdayIndex": 4,
+      "minute": 536,
+      "count": 10
+    },
+    {
+      "weekdayIndex": 4,
+      "minute": 601,
+      "count": 15
+    },
+    {
+      "weekdayIndex": 4,
+      "minute": 690,
+      "count": 9
+    },
+    {
+      "weekdayIndex": 4,
+      "minute": 906,
+      "count": 12
+    },
+    {
+      "weekdayIndex": 4,
+      "minute": 940,
+      "count": 10
+    },
+    {
+      "weekdayIndex": 5,
+      "minute": 639,
+      "count": 4
+    },
+    {
+      "weekdayIndex": 5,
+      "minute": 840,
+      "count": 5
+    },
+    {
+      "weekdayIndex": 5,
+      "minute": 971,
+      "count": 3
+    },
+    {
+      "weekdayIndex": 6,
+      "minute": 571,
+      "count": 3
+    },
+    {
+      "weekdayIndex": 6,
+      "minute": 696,
+      "count": 4
+    },
+    {
+      "weekdayIndex": 6,
+      "minute": 898,
+      "count": 5
+    }
+  ]
+}

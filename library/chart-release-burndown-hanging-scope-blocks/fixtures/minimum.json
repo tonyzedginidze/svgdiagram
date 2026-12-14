@@ -1,0 +1,25 @@
+{
+  "total": 1,
+  "openingLabel": "A",
+  "doneLabel": "B",
+  "introducedLabel": "C",
+  "remainingLabel": "D",
+  "projectionLabel": "E",
+  "periods": [
+    {
+      "label": "F",
+      "completed": 0,
+      "added": 0
+    },
+    {
+      "label": "G",
+      "completed": 0,
+      "added": 0
+    },
+    {
+      "label": "H",
+      "completed": 0,
+      "added": 0
+    }
+  ]
+}

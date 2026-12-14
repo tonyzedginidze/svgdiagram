@@ -1,0 +1,44 @@
+{
+  "title": "Two ways wetlands protect rivers",
+  "subtext": "Trace either passage from the wetland to the shared outcome.",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Wetland"
+    },
+    {
+      "id": "n2",
+      "label": "Flood storage"
+    },
+    {
+      "id": "n3",
+      "label": "Water filtration"
+    },
+    {
+      "id": "n4",
+      "label": "River health"
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n2",
+      "label": "provides"
+    },
+    {
+      "from": "n1",
+      "to": "n3",
+      "label": "supports"
+    },
+    {
+      "from": "n2",
+      "to": "n4",
+      "label": "protects"
+    },
+    {
+      "from": "n3",
+      "to": "n4",
+      "label": "improves"
+    }
+  ]
+}

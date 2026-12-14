@@ -1,0 +1,26 @@
+{
+  "title": "Should our platform team shift every production workload to a managed cloud now?",
+  "subtext": "Weighing a full move from our two leased data centers to a managed cloud provider over the next eighteen months of work.",
+  "subject": {
+    "name": "Full migration to a public managed cloud",
+    "icon": "tabler:cloud",
+    "description": "Moving all 140 services, their databases, and the build fleet off leased racks onto a managed cloud."
+  },
+  "prosLabel": "Why we should go",
+  "consLabel": "Why we might not",
+  "pros": [
+    "Capacity follows real traffic, so quiet weekends no longer pay for launch peaks.",
+    "Managed databases take backups, patching, and failover off the on-call rotation.",
+    "New regions open in hours, which unblocks our planned expansion into South Asia.",
+    "Teams provision their own environments instead of queueing up tickets for weeks.",
+    "The data center lease renewals and the next hardware refresh both go away fully."
+  ],
+  "cons": [
+    "Monthly spend turns variable and needs a FinOps owner to keep it within budgets.",
+    "Egress fees make the nightly analytics exports noticeably more expensive to run.",
+    "Engineers must learn the cloud provider’s IAM, networking, and billing consoles.",
+    "Moving 140 services safely takes most of the platform team for well over a year.",
+    "Deeper use of managed services makes a later move to another cloud a lot harder."
+  ],
+  "verdict": "Migrate, but start with stateless services, set a budget for each team, and keep the analytics clusters on-prem for now."
+}

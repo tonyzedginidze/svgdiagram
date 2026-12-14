@@ -1,0 +1,45 @@
+{
+  "title": "Secteurs de service près de Zürich",
+  "subtext": "Exemple fictif de desserte selon les distances déclarées",
+  "width": 20,
+  "nodes": [
+    {
+      "id": "west",
+      "label": "Équipe de Łódź",
+      "x": 3,
+      "y": 5
+    },
+    {
+      "id": "east",
+      "label": "Secteur d’İzmir",
+      "x": 17,
+      "y": 5
+    },
+    {
+      "id": "north",
+      "label": "Atelier de Zürich",
+      "x": 10,
+      "y": 17
+    }
+  ],
+  "locations": [
+    {
+      "label": "Dépôt Ouest",
+      "x": 4,
+      "y": 4,
+      "count": 24
+    },
+    {
+      "label": "Réception d’Évry",
+      "x": 16,
+      "y": 3,
+      "count": 18
+    },
+    {
+      "label": "Dépôt Nord",
+      "x": 11,
+      "y": 15,
+      "count": 42
+    }
+  ]
+}

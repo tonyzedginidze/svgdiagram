@@ -1,0 +1,37 @@
+{
+  "title": "Product development lifecycle",
+  "subtext": "How the team moves from an idea to the next iteration",
+  "center": "Build · measure · learn",
+  "stages": [
+    {
+      "title": "Discover",
+      "description": "Interview customers and map the jobs they need done.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Define",
+      "description": "Turn findings into one problem statement and goals.",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Design",
+      "description": "Prototype flows and test them with five users.",
+      "icon": "tabler:pencil"
+    },
+    {
+      "title": "Build",
+      "description": "Ship in small increments behind feature flags.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Launch",
+      "description": "Roll out to all customers with release notes.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Measure",
+      "description": "Track adoption and feedback to plan what's next.",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

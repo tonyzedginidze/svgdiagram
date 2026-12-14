@@ -1,0 +1,24 @@
+{
+  "unitValue": 1,
+  "categories": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "series": [
+    {
+      "name": "E",
+      "values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "referenceLine": {
+    "value": 1,
+    "label": "F"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Four recurring stages linking live telemetry, experiment design, validation, and operational rollout",
+  "stages": [
+    {
+      "title": "Review results by region",
+      "description": "Identify where clear ownership would help teams complete the work on time before the team commits its resources.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Review partner readiness",
+      "description": "Identify where clear ownership would help teams complete the work on time before the team commits its resources.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Review decision criteria",
+      "description": "Identify where clear ownership would help teams complete the work on time before the team commits its resources.",
+      "icon": "tabler:clipboard-check"
+    },
+    {
+      "title": "Track outcomes by region",
+      "description": "Identify where clear ownership would help teams complete the work on time before the team commits its resources.",
+      "icon": "tabler:settings"
+    }
+  ]
+}

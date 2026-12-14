@@ -1,0 +1,16 @@
+{
+  "id": "hub-isometric-drum-channel-spokes-labeled-tablets",
+  "title": "Hub · isometric central drum · floor-channel spokes · labeled satellite tablets",
+  "description": "One plinth seen corner-on carries a central drum with the hub's title and description on its round front and an optional icon on its roof; four to eight low tablets stand in two columns either side, each joined to the drum by its own channel cut into the plinth and carrying its title, optional icon and one-line role on its front face.",
+  "usageNote": "For a core platform, team or offer and the four to eight parts that each depend on it directly, such as the services on a shared data platform, the departments around a customer team, the channels fed by one campaign, or the partners around a core product. Each satellite states its own role toward the hub. Tablet positions and channel lengths are schematic: they show direct association, not sequence, rank or quantity. Not for links between satellites, more than eight parts or long descriptions.",
+  "categories": [
+    "hub-and-spoke"
+  ],
+  "sourceFile": "hub-isometric-drum-channel-spokes-labeled-tablets.jsx",
+  "publication": {
+    "runId": "20261016T191500031Z-66a8f2545d36",
+    "reviewId": "20261016T220124590Z-799f9e1cc73a",
+    "draftSha256": "e82735c39fd64846cc38a31c582f2dc017e1eaea34b163eb4b73b0490a964416",
+    "fontId": "inter"
+  }
+}

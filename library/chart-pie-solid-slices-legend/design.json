@@ -1,0 +1,16 @@
+{
+  "id": "chart-pie-solid-slices-legend",
+  "title": "Pie chart · solid slices and side legend",
+  "description": "Show 2–6 positive supplied finite amounts as solid pie slices with a keyed side legend. Segments contain distinct labels up to 28 characters and value. All amounts must share one unit and partition one total. The renderer derives rounded shares and preserves exact amounts. If suffix is %, values must total 100 and prefix must be absent. Do not invent shares.",
+  "usageNote": "Show 2–6 positive supplied finite amounts as solid pie slices with a keyed side legend. Segments contain distinct labels up to 28 characters and value. All amounts must share one unit and partition one total. The renderer derives rounded shares and preserves exact amounts. If suffix is %, values must total 100 and prefix must be absent. Do not invent shares.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-pie-solid-slices-legend.jsx",
+  "publication": {
+    "runId": "20261011T091218874Z-980736455db2",
+    "reviewId": "20261011T172541679Z-a653db2925d1",
+    "draftSha256": "3dc8cd18cccefccffa5a95a90eeb1b9126621104533b2d911bbdf3162be317d3",
+    "fontId": "inter"
+  }
+}

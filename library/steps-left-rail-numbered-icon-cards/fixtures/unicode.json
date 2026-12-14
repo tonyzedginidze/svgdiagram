@@ -1,0 +1,9 @@
+{
+  "title": "Einrichtung in Zürich, Łódź und İzmir",
+  "subtext": "Procédure d'accueil · été 2026",
+  "steps": [
+    { "title": "Zugang in Zürich beantragen", "description": "Badge und Schlüssel bei Frau Müller im Büro an der Bahnhofstraße abholen.", "icon": "tabler:key" },
+    { "title": "Szkolenie w Łodzi", "description": "Sicherheitsschulung mit dem Team aus Kraków und Gdańsk, auf Polnisch und Deutsch.", "icon": "tabler:school" },
+    { "title": "Première visite à İzmir", "description": "Visite du site de l'Égée avec l'équipe, déjeuner et présentation des collègues.", "icon": "tabler:building" }
+  ]
+}

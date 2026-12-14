@@ -1,0 +1,41 @@
+{
+  "title": "Are our solar sites running at capacity? and share the results with stakeholders",
+  "subtext": "Capacity online against installed capacity at each site, 1 December requirements and share the results with stakeholders",
+  "unit": "MW",
+  "unitValue": 100000000000,
+  "valueLabel": "Scheduled online",
+  "remainingLabel": "Regional offline",
+  "utilizationLabel": "Revised running, rounded",
+  "resources": [
+    {
+      "label": "Scheduled almería, Spain",
+      "capacity": 1000000000000,
+      "value": 1000000000000
+    },
+    {
+      "label": "Kalgoorlie, Australia Q1",
+      "capacity": 800000000000,
+      "value": 700000000000
+    },
+    {
+      "label": "Regional tucson, Arizona",
+      "capacity": 700000000000,
+      "value": 500000000000
+    },
+    {
+      "label": "Production bhadla, India",
+      "capacity": 900000000000,
+      "value": 800000000000
+    },
+    {
+      "label": "Scheduled atacama, Chile",
+      "capacity": 800000000000,
+      "value": 200000000000
+    },
+    {
+      "label": "Operating almería, Spain",
+      "capacity": 900000000000,
+      "value": 900000000000
+    }
+  ]
+}

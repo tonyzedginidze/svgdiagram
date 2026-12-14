@@ -1,0 +1,29 @@
+{
+  "title": "Clara Lindqvist's ancestry",
+  "subtext": "Illustrative family over three generations",
+  "people": [
+    { "id": "clara", "name": "Clara Lindqvist", "start": 1990 },
+    { "id": "erik", "name": "Erik Lindqvist", "start": 1958 },
+    { "id": "maria", "name": "Maria Costa", "start": 1961 },
+    { "id": "johan", "name": "Johan Lindqvist", "start": 1929, "end": 2004 },
+    { "id": "ingrid", "name": "Ingrid Holm", "start": 1932, "end": 2015 },
+    { "id": "paulo", "name": "Paulo Costa", "start": 1930, "end": 1998 },
+    { "id": "lucia", "name": "Lucia Reis", "start": 1935 },
+    { "id": "anders", "name": "Anders Lindqvist", "start": 1898, "end": 1971 },
+    { "id": "greta", "name": "Greta Berg", "start": 1902, "end": 1980 },
+    { "id": "nils", "name": "Nils Holm", "start": 1900, "end": 1966 },
+    { "id": "astrid", "name": "Astrid Nyberg", "start": 1905, "end": 1993 },
+    { "id": "manuel", "name": "Manuel Costa", "start": 1897, "end": 1960 },
+    { "id": "rosa", "name": "Rosa Pinto", "start": 1901, "end": 1975 },
+    { "id": "antonio", "name": "Antonio Reis", "start": 1903, "end": 1979 }
+  ],
+  "unions": [
+    { "parents": ["erik", "maria"], "children": ["clara"] },
+    { "parents": ["johan", "ingrid"], "children": ["erik"] },
+    { "parents": ["paulo", "lucia"], "children": ["maria"] },
+    { "parents": ["anders", "greta"], "children": ["johan"] },
+    { "parents": ["nils", "astrid"], "children": ["ingrid"] },
+    { "parents": ["manuel", "rosa"], "children": ["paulo"] },
+    { "parents": ["antonio"], "children": ["lucia"] }
+  ]
+}

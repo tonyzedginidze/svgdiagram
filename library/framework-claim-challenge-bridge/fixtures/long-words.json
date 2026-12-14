@@ -1,0 +1,28 @@
+{
+  "title": "Illustrative proposal review",
+  "subtext": "The claims, evidence and challenges are fictional.",
+  "claim": "Pilot an integrated request intake process",
+  "reasons": [
+    {
+      "id": "routing",
+      "label": "Verantwortungsverteilung",
+      "evidence": "The fictional review cited a Bearbeitungszeit measurement."
+    },
+    {
+      "id": "logging",
+      "label": "Rückverfolgbarkeitsprüfung",
+      "evidence": "The toy study checked Systematisierungsrichtlinien."
+    }
+  ],
+  "challenges": [
+    {
+      "from": "routing",
+      "label": "Verfahrensdokumentation may be incomplete.",
+      "response": "Publish the Verantwortungsübersicht."
+    },
+    {
+      "from": "logging",
+      "label": "Prüfungsverantwortung is not yet allocated."
+    }
+  ]
+}

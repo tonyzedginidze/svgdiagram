@@ -1,0 +1,25 @@
+{
+  "unit": "x",
+  "label": "x",
+  "totalLabel": "x",
+  "categories": [
+    "A",
+    "B"
+  ],
+  "series": [
+    {
+      "name": "X",
+      "values": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Y",
+      "values": [
+        0,
+        0
+      ]
+    }
+  ]
+}

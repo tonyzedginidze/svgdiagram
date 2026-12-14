@@ -1,0 +1,27 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "beforeLabel": "İzmir Previous",
+  "afterLabel": "Málaga Current",
+  "axis": {
+    "label": "Genève Handling time",
+    "unit": "mètres"
+  },
+  "changes": [
+    {
+      "aspect": "Örebro Standard orders",
+      "before": 42,
+      "after": 24
+    },
+    {
+      "aspect": "Zürich Bulk orders",
+      "before": 32,
+      "after": 18
+    },
+    {
+      "aspect": "Łódź Custom orders",
+      "before": 16,
+      "after": 22
+    }
+  ]
+}

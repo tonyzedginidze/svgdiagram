@@ -1,0 +1,17 @@
+{
+  "title": "Signed measurements at extreme magnitudes",
+  "bars": [
+    {
+      "label": "Negative",
+      "value": -1e+308
+    },
+    {
+      "label": "Zero",
+      "value": 0
+    },
+    {
+      "label": "Positive",
+      "value": 1e+308
+    }
+  ]
+}

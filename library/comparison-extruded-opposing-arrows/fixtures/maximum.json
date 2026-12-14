@@ -1,0 +1,28 @@
+{
+  "title": "Illustrative service operating choices plan for a fictional key delivery network",
+  "subtext": "The fictional interdepartmental team records service operating choices results across the region before the next review.",
+  "sides": [
+    {
+      "label": "Current rollout coordination",
+      "description": "Review the service procedures agreed with local staff with local staff before the team reports results to the project board.",
+      "icon": "tabler:rocket",
+      "points": [
+        "Document operating rules with the team before the trial.",
+        "Plan customer feedback with team leads before the trial.",
+        "Measure staff coverage with team leads before the trial.",
+        "Test readiness checks with local staff before the trial."
+      ]
+    },
+    {
+      "label": "Weekly proposed requirements",
+      "description": "Assess regional delivery requirements with regional service leads before confirming launch readiness with the site managers.",
+      "icon": "tabler:shield-check",
+      "points": [
+        "Plan customer feedback with team leads before the trial.",
+        "Measure staff coverage with team leads before the trial.",
+        "Test readiness checks with local staff before the trial.",
+        "Revise site readiness with local staff before the trial."
+      ]
+    }
+  ]
+}

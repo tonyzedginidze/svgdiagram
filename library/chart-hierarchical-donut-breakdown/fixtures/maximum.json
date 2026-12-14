@@ -1,0 +1,130 @@
+{
+  "title": "Illustrative service investment guidance for a fictional weekly delivery network",
+  "subtext": "The fictional team uses the service investment to coordinate work and compare service results across multiple locations.",
+  "totalLabel": "Weekly support audit",
+  "unit": "thousand credits",
+  "groups": [
+    {
+      "name": "Weekly support audit",
+      "description": "Review operating rules with the team before each launch."
+    },
+    {
+      "name": "Platform measurement",
+      "description": "Improve staff coverage with the team before each launch."
+    },
+    {
+      "name": "Training preparation",
+      "description": "Support the current plan with the team before the trial."
+    },
+    {
+      "name": "Network requirements",
+      "description": "Plan customer feedback with team leads before the trial."
+    },
+    {
+      "name": "Local delivery board",
+      "description": "Monitor staff coverage with team leads before the trial."
+    }
+  ],
+  "segments": [
+    {
+      "group": "Weekly support audit",
+      "label": "Support assessment",
+      "value": 5
+    },
+    {
+      "group": "Weekly support audit",
+      "label": "Platform checklist",
+      "value": 5.25
+    },
+    {
+      "group": "Weekly support audit",
+      "label": "Training reporting",
+      "value": 5.5
+    },
+    {
+      "group": "Weekly support audit",
+      "label": "Network monitoring",
+      "value": 5.75
+    },
+    {
+      "group": "Platform measurement",
+      "label": "Quarterly delivery",
+      "value": 10
+    },
+    {
+      "group": "Platform measurement",
+      "label": "Multi-site service",
+      "value": 10.25
+    },
+    {
+      "group": "Platform measurement",
+      "label": "Team security plan",
+      "value": 10.5
+    },
+    {
+      "group": "Platform measurement",
+      "label": "Live research plan",
+      "value": 10.75
+    },
+    {
+      "group": "Training preparation",
+      "label": "Joint support plan",
+      "value": 15
+    },
+    {
+      "group": "Training preparation",
+      "label": "Key platform audit",
+      "value": 15.25
+    },
+    {
+      "group": "Training preparation",
+      "label": "Key training board",
+      "value": 15.5
+    },
+    {
+      "group": "Training preparation",
+      "label": "Early network plan",
+      "value": 15.75
+    },
+    {
+      "group": "Network requirements",
+      "label": "Scheduled delivery",
+      "value": 20
+    },
+    {
+      "group": "Network requirements",
+      "label": "Live service board",
+      "value": 20.25
+    },
+    {
+      "group": "Network requirements",
+      "label": "Security checklist",
+      "value": 20.5
+    },
+    {
+      "group": "Network requirements",
+      "label": "Research reporting",
+      "value": 20.75
+    },
+    {
+      "group": "Local delivery board",
+      "label": "Core support audit",
+      "value": 25
+    },
+    {
+      "group": "Local delivery board",
+      "label": "Quarterly platform",
+      "value": 25.25
+    },
+    {
+      "group": "Local delivery board",
+      "label": "Practical training",
+      "value": 25.5
+    },
+    {
+      "group": "Local delivery board",
+      "label": "Pilot network plan",
+      "value": 25.75
+    }
+  ]
+}

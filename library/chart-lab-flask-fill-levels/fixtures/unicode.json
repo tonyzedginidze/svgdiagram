@@ -1,0 +1,26 @@
+{
+  "title": "Relevés d’activité à Zürich, Łódź et İzmir",
+  "subtext": "Données fictives, vérifiées à Québec et à Göteborg.",
+  "metrics": [
+    {
+      "title": "L’eau régénérée",
+      "value": 100,
+      "description": "Vérifié après l’essai d’étanchéité"
+    },
+    {
+      "title": "Pâte enrichie",
+      "value": 76.5,
+      "description": "Préparé pour le débouché côtier"
+    },
+    {
+      "title": "Vapeur brûlée",
+      "value": 28.5,
+      "description": "Réservé aux équipes de proximité"
+    },
+    {
+      "title": "Échantillon témoin",
+      "value": 0,
+      "description": "Négocié selon la méthode d’Élodie"
+    }
+  ]
+}

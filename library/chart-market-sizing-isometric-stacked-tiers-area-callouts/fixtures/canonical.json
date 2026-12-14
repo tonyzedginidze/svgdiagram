@@ -1,0 +1,24 @@
+{
+  "title": "Market opportunity for shift scheduling software",
+  "subtext": "Illustrative sizing for a fictional B2B scheduling product",
+  "valueLabel": "Annual software spend",
+  "prefix": "$",
+  "suffix": "B",
+  "layers": [
+    {
+      "label": "TAM",
+      "value": 24.6,
+      "description": "Scheduling software spend in every industry, worldwide"
+    },
+    {
+      "label": "SAM",
+      "value": 6.8,
+      "description": "Hourly-workforce firms of 50–2,000 staff in US and Europe"
+    },
+    {
+      "label": "SOM",
+      "value": 0.42,
+      "description": "Reachable in five years with current sales capacity"
+    }
+  ]
+}

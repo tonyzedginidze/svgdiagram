@@ -1,0 +1,77 @@
+{
+  "title": "Illustrative values with full decimal precision",
+  "subtext": "Fictional reporting averages; each supplied value retains its own precision",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "groups": [
+    {
+      "name": "Equities"
+    },
+    {
+      "name": "Fixed income"
+    },
+    {
+      "name": "Real assets"
+    },
+    {
+      "name": "Alternatives"
+    }
+  ],
+  "tiles": [
+    {
+      "label": "US large cap",
+      "group": "Equities",
+      "value": 50.864197073086416
+    },
+    {
+      "label": "International developed",
+      "group": "Equities",
+      "value": 29.13580220691358
+    },
+    {
+      "label": "Emerging markets",
+      "group": "Equities",
+      "value": 12.098765323209877
+    },
+    {
+      "label": "US small cap",
+      "group": "Equities",
+      "value": 9.13580238691358
+    },
+    {
+      "label": "Treasuries",
+      "group": "Fixed income",
+      "value": 33.08641945530864
+    },
+    {
+      "label": "Corporate bonds",
+      "group": "Fixed income",
+      "value": 22.716049178271604
+    },
+    {
+      "label": "Municipal bonds",
+      "group": "Fixed income",
+      "value": 7.530864129753087
+    },
+    {
+      "label": "Real estate",
+      "group": "Real assets",
+      "value": 17.530864039753087
+    },
+    {
+      "label": "Infrastructure",
+      "group": "Real assets",
+      "value": 10.864197433086419
+    },
+    {
+      "label": "Private equity",
+      "group": "Alternatives",
+      "value": 14.814814681481481
+    },
+    {
+      "label": "Hedge funds",
+      "group": "Alternatives",
+      "value": 6.666666606666666
+    }
+  ]
+}

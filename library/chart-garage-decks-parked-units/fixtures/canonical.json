@@ -1,0 +1,11 @@
+{
+  "title": "Reserved instances in use by region",
+  "subtext": "Each bay is one reserved instance; a parked car is one running",
+  "unit": "instances",
+  "groups": [
+    { "name": "Asia Pacific", "capacity": 6, "activeCount": 2 },
+    { "name": "US West", "capacity": 8, "activeCount": 5 },
+    { "name": "EU Central", "capacity": 10, "activeCount": 9 },
+    { "name": "US East", "capacity": 12, "activeCount": 12 }
+  ]
+}

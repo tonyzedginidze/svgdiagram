@@ -1,0 +1,45 @@
+{
+  "title": "Staff engineers are mostly hired from outside à Liège",
+  "subtext": "Illustrative engineering team, promotions and hires by level in 2026 à São Paulo",
+  "unit": "journées",
+  "markValue": 1,
+  "upLabel": "Promové",
+  "inLabel": "Engagé",
+  "outLabel": "Parti à Paris",
+  "levels": [
+    {
+      "label": "Engineer à Québec",
+      "count": 52,
+      "inCount": 8,
+      "outCount": 5
+    },
+    {
+      "label": "Senior engineer à Liège",
+      "count": 38,
+      "upCount": 7,
+      "inCount": 2,
+      "outCount": 3
+    },
+    {
+      "label": "Lead engineer à Malmö",
+      "count": 21,
+      "upCount": 5,
+      "inCount": 3,
+      "outCount": 2
+    },
+    {
+      "label": "Staff engineer à Genève",
+      "count": 11,
+      "upCount": 1,
+      "inCount": 4,
+      "outCount": 1
+    },
+    {
+      "label": "Principal à Nîmes",
+      "count": 4,
+      "upCount": 1,
+      "inCount": 0,
+      "outCount": 1
+    }
+  ]
+}

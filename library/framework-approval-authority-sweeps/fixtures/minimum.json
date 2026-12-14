@@ -1,0 +1,10 @@
+{
+  "unit": "€",
+  "maximum": 2,
+  "roles": [
+    {
+      "name": "A",
+      "maximum": 1
+    }
+  ]
+}

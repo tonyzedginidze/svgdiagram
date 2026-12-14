@@ -1,0 +1,310 @@
+{
+  "title": "Which rack can take the new 4U GPU server? à Liège",
+  "subtext": "Illustrative capacity review of row C · 42U cabinets, planned load against each rack's power budget à São Paulo",
+  "racks": [
+    {
+      "name": "C01 à Łódź",
+      "capacity": 42,
+      "powerBudget": 6000
+    },
+    {
+      "name": "C02 à İzmir",
+      "capacity": 42,
+      "powerBudget": 8000
+    },
+    {
+      "name": "C03 à Québec",
+      "capacity": 42,
+      "powerBudget": 8000
+    }
+  ],
+  "devices": [
+    {
+      "group": "C01 à Łódź",
+      "kind": "patch-panel",
+      "start": 42,
+      "quantity": 1,
+      "watts": 0
+    },
+    {
+      "group": "C01 à Łódź",
+      "kind": "switch",
+      "start": 41,
+      "quantity": 1,
+      "watts": 180
+    },
+    {
+      "group": "C01 à Łódź",
+      "kind": "switch",
+      "start": 40,
+      "quantity": 1,
+      "watts": 180
+    },
+    {
+      "group": "C01 à Łódź",
+      "kind": "server",
+      "start": 37,
+      "quantity": 2,
+      "watts": 620
+    },
+    {
+      "group": "C01 à Łódź",
+      "kind": "server",
+      "start": 35,
+      "quantity": 2,
+      "watts": 620
+    },
+    {
+      "group": "C01 à Łódź",
+      "kind": "server",
+      "start": 33,
+      "quantity": 2,
+      "watts": 620
+    },
+    {
+      "group": "C01 à Łódź",
+      "kind": "server",
+      "start": 30,
+      "quantity": 2,
+      "watts": 620
+    },
+    {
+      "group": "C01 à Łódź",
+      "kind": "server",
+      "start": 28,
+      "quantity": 2,
+      "watts": 620
+    },
+    {
+      "group": "C01 à Łódź",
+      "kind": "storage",
+      "start": 22,
+      "quantity": 4,
+      "watts": 780
+    },
+    {
+      "group": "C01 à Łódź",
+      "kind": "storage",
+      "start": 18,
+      "quantity": 4,
+      "watts": 780
+    },
+    {
+      "group": "C01 à Łódź",
+      "kind": "server",
+      "start": 12,
+      "quantity": 2,
+      "watts": 520
+    },
+    {
+      "group": "C01 à Łódź",
+      "kind": "server",
+      "start": 10,
+      "quantity": 2,
+      "watts": 520
+    },
+    {
+      "group": "C01 à Łódź",
+      "kind": "pdu",
+      "start": 1,
+      "quantity": 1,
+      "watts": 0
+    },
+    {
+      "group": "C02 à İzmir",
+      "kind": "patch-panel",
+      "start": 42,
+      "quantity": 1,
+      "watts": 0
+    },
+    {
+      "group": "C02 à İzmir",
+      "kind": "switch",
+      "start": 41,
+      "quantity": 1,
+      "watts": 160
+    },
+    {
+      "group": "C02 à İzmir",
+      "kind": "switch",
+      "start": 40,
+      "quantity": 1,
+      "watts": 160
+    },
+    {
+      "group": "C02 à İzmir",
+      "kind": "server",
+      "start": 37,
+      "quantity": 1,
+      "watts": 350
+    },
+    {
+      "group": "C02 à İzmir",
+      "kind": "server",
+      "start": 35,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C02 à İzmir",
+      "kind": "server",
+      "start": 32,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C02 à İzmir",
+      "kind": "server",
+      "start": 30,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C02 à İzmir",
+      "kind": "server",
+      "start": 25,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C02 à İzmir",
+      "kind": "server",
+      "start": 23,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C02 à İzmir",
+      "kind": "server",
+      "start": 20,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C02 à İzmir",
+      "kind": "storage",
+      "start": 16,
+      "quantity": 4,
+      "watts": 760
+    },
+    {
+      "group": "C02 à İzmir",
+      "kind": "server",
+      "start": 12,
+      "quantity": 1,
+      "watts": 350
+    },
+    {
+      "group": "C02 à İzmir",
+      "kind": "server",
+      "start": 10,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C02 à İzmir",
+      "kind": "storage",
+      "start": 4,
+      "quantity": 4,
+      "watts": 760
+    },
+    {
+      "group": "C02 à İzmir",
+      "kind": "pdu",
+      "start": 1,
+      "quantity": 1,
+      "watts": 0
+    },
+    {
+      "group": "C03 à Québec",
+      "kind": "patch-panel",
+      "start": 42,
+      "quantity": 1,
+      "watts": 0
+    },
+    {
+      "group": "C03 à Québec",
+      "kind": "switch",
+      "start": 41,
+      "quantity": 1,
+      "watts": 160
+    },
+    {
+      "group": "C03 à Québec",
+      "kind": "switch",
+      "start": 40,
+      "quantity": 1,
+      "watts": 160
+    },
+    {
+      "group": "C03 à Québec",
+      "kind": "server",
+      "start": 36,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C03 à Québec",
+      "kind": "server",
+      "start": 34,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C03 à Québec",
+      "kind": "server",
+      "start": 30,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C03 à Québec",
+      "kind": "storage",
+      "start": 26,
+      "quantity": 4,
+      "watts": 760
+    },
+    {
+      "group": "C03 à Québec",
+      "kind": "server",
+      "start": 20,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C03 à Québec",
+      "kind": "server",
+      "start": 18,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C03 à Québec",
+      "kind": "server",
+      "start": 8,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C03 à Québec",
+      "kind": "server",
+      "start": 6,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C03 à Québec",
+      "kind": "storage",
+      "start": 2,
+      "quantity": 4,
+      "watts": 760
+    },
+    {
+      "group": "C03 à Québec",
+      "kind": "pdu",
+      "start": 1,
+      "quantity": 1,
+      "watts": 0
+    }
+  ]
+}

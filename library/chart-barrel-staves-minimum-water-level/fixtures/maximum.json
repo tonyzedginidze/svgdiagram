@@ -1,0 +1,48 @@
+{
+  "title": "Launch readiness is capped by localization · as recorded before the next release",
+  "subtext": "Workstream readiness for the Q3 release, scored 0 to 10 with results measured against the approved goal during the pilot",
+  "staves": [
+    {
+      "label": "Key engineering estimate",
+      "description": "Independent feature complete; two minor bugs open on billing",
+      "value": 1000
+    },
+    {
+      "label": "Shared quality assurance",
+      "description": "Scheduled regression suite passing on all supported browsers",
+      "value": 925
+    },
+    {
+      "label": "Key localization release",
+      "description": "International only 4 of 11 languages translated and reviewed",
+      "value": 850
+    },
+    {
+      "label": "Key marketing projection",
+      "description": "Commercial launch page, demo video and press brief are ready",
+      "value": 775
+    },
+    {
+      "label": "Key support distribution",
+      "description": "Consolidated help articles drafted; agent training next week",
+      "value": 700
+    },
+    {
+      "label": "Key legal implementation",
+      "description": "International terms updated; data processing addendum signed",
+      "value": 625
+    },
+    {
+      "label": "Key engineering forecast",
+      "description": "Operational feature complete; two minor bugs open on billing",
+      "value": 550
+    },
+    {
+      "label": "Annual quality assurance",
+      "description": "Dedicated regression suite passing on all supported browsers",
+      "value": 475
+    }
+  ],
+  "scoreMax": 1000,
+  "valueLabel": "Key readiness score East"
+}

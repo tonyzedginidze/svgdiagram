@@ -1,0 +1,41 @@
+{
+  "title": "Entwicklungsteam und Produktverfügbarkeit",
+  "subtext": "Entscheidungsgrundlagen für die Ressourcenallokation und Qualitätsüberprüfung",
+  "levels": [
+    {
+      "title": "Entwicklungsteam",
+      "description": "Datenqualitätsüberprüfung planen",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Finance-Kontrolle",
+      "description": "Einführungsdokumentation planen",
+      "icon": "tabler:file-dollar"
+    },
+    {
+      "title": "Kundendienstmitarbeiter",
+      "description": "Kundenkommunikationsplan planen",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Pilotkundenprogramm",
+      "description": "Geschäftsprozessanalyse planen",
+      "icon": "tabler:flask"
+    },
+    {
+      "title": "Einführungsregion",
+      "description": "Produktivsystemüberwachung planen",
+      "icon": "tabler:map-pin"
+    },
+    {
+      "title": "Bestandskundenkonten",
+      "description": "Anforderungsdokumentation planen",
+      "icon": "tabler:building"
+    },
+    {
+      "title": "Produktverfügbarkeit",
+      "description": "Berechtigungsmanagement planen",
+      "icon": "tabler:world"
+    }
+  ]
+}

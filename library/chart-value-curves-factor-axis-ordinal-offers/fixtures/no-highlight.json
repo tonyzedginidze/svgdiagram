@@ -1,0 +1,12 @@
+{
+  "title": "How four onboarding programmes compare",
+  "subtext": "Equal standing; no programme is singled out",
+  "categories": ["Time to first value", "Self-paced guides", "Live training", "Dedicated contact", "Data migration help", "Price"],
+  "levelNames": ["None", "Basic", "Strong", "Best in class"],
+  "series": [
+    { "name": "Starter", "values": ["Basic", "Strong", "None", "None", "None", "None"] },
+    { "name": "Team", "values": ["Strong", "Strong", "Basic", "None", "Basic", "Basic"] },
+    { "name": "Business", "values": ["Strong", "Strong", "Strong", "Basic", "Strong", "Strong"] },
+    { "name": "Enterprise", "values": ["Best in class", "Strong", "Best in class", "Best in class", "Best in class", "Best in class"] }
+  ]
+}

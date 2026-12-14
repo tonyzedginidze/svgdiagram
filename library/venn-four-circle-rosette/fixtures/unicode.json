@@ -1,0 +1,31 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "sets": [
+    {
+      "icon": "tabler:calendar",
+      "name": "Élodie Martín",
+      "description": "L’équipe de Zürich vérifie les résultats."
+    },
+    {
+      "icon": "tabler:messages",
+      "name": "Łukasz Nowak",
+      "description": "L’équipe de Łódź vérifie les résultats."
+    },
+    {
+      "icon": "tabler:tool",
+      "name": "İpek Yılmaz",
+      "description": "L’équipe de İzmir vérifie les résultats."
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "name": "Zoë Fréchette",
+      "description": "L’équipe de Montréal vérifie les résultats."
+    }
+  ],
+  "ab": "Équipe de Zürich",
+  "bc": "Équipe de Zürich",
+  "cd": "Équipe de Zürich",
+  "ad": "Équipe de Zürich",
+  "center": "Équipe de Zürich"
+}

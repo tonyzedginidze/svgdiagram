@@ -1,0 +1,61 @@
+{
+  "title": "Which support plan fits?",
+  "subtext": "A quick guide for new customers choosing a plan",
+  "nodes": [
+    {
+      "id": "q1",
+      "kind": "question",
+      "title": "Do you run production workloads?"
+    },
+    {
+      "id": "q2",
+      "parent": "q1",
+      "answer": "Yes",
+      "kind": "question",
+      "title": "Do you need a 24/7 response?"
+    },
+    {
+      "id": "enterprise",
+      "parent": "q2",
+      "answer": "Yes",
+      "kind": "outcome",
+      "title": "Enterprise",
+      "description": "One-hour response, a named engineer, and phone support.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "id": "business",
+      "parent": "q2",
+      "answer": "No",
+      "kind": "outcome",
+      "title": "Business",
+      "description": "Four-hour response on business days by email and chat.",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "q3",
+      "parent": "q1",
+      "answer": "No",
+      "kind": "question",
+      "title": "Is your team larger than five?"
+    },
+    {
+      "id": "team",
+      "parent": "q3",
+      "answer": "Yes",
+      "kind": "outcome",
+      "title": "Team",
+      "description": "Shared inbox and next-day answers for everyone.",
+      "icon": "tabler:users"
+    },
+    {
+      "id": "community",
+      "parent": "q3",
+      "answer": "No",
+      "kind": "outcome",
+      "title": "Community",
+      "description": "Forums and docs, answered by the community.",
+      "icon": "tabler:messages"
+    }
+  ]
+}

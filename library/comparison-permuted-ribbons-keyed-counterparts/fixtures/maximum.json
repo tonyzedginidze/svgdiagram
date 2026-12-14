@@ -1,0 +1,33 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "beforeLabel": "Enterprise participation",
+  "afterLabel": "Operational coordination",
+  "relation": "Ribbons preserve supplied identities; crossings never join or merge the records.",
+  "rows": [
+    {
+      "label": "K1A",
+      "before": "Each team records the supplied plan.",
+      "after": "Each team reviews the supplied plan.",
+      "column": 3
+    },
+    {
+      "label": "K2A",
+      "before": "Each team records the supplied plan.",
+      "after": "Each team reviews the supplied plan.",
+      "column": 2
+    },
+    {
+      "label": "K3A",
+      "before": "Each team records the supplied plan.",
+      "after": "Each team reviews the supplied plan.",
+      "column": 1
+    },
+    {
+      "label": "K4A",
+      "before": "Each team records the supplied plan.",
+      "after": "Each team reviews the supplied plan.",
+      "column": 0
+    }
+  ]
+}

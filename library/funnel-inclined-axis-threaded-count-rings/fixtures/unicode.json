@@ -1,0 +1,26 @@
+{
+  "title": "Enterprise sales pipeline à Liège",
+  "subtext": "Opportunities by stage, second half of the year à São Paulo",
+  "stages": [
+    {
+      "title": "Montréal",
+      "count": 860
+    },
+    {
+      "title": "Product demos à Zürich",
+      "count": 612
+    },
+    {
+      "title": "Proposals sent à Łódź",
+      "count": 418
+    },
+    {
+      "title": "Negotiation à İzmir",
+      "count": 291
+    },
+    {
+      "title": "Closed won à Québec",
+      "count": 188
+    }
+  ]
+}

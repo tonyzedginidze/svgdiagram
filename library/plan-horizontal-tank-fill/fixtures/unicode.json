@@ -1,0 +1,9 @@
+{
+  "title": "Réservoir d’étalonnage de l’atelier à Zürich",
+  "subtext": "Exemple fictif · départ à vide puis niveau à mi-hauteur",
+  "unit": "mètre",
+  "radius": 0.8,
+  "length": 4.6,
+  "before": 0,
+  "after": 0.8
+}

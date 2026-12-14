@@ -1,0 +1,17 @@
+{
+  "id": "process-double-helix-rungs",
+  "title": "Process · double helix of two named twisting ribbons · over/under crossings · shaded rungs holding one step each · numbered labels on alternating sides",
+  "description": "Two ribbon strands wound around one vertical axis, each named at its top end, turning edge-on at the sides and crossing over and under each other at the center, the strand in front occluding the one behind. Between the strands, rungs run through the depth, blending from one strand's color to the other's, each carrying a step's icon; a leader runs from the helix to the step's number, title and description, alternately left and right.",
+  "usageNote": "Use for four, six or eight ordered steps that two sides own together: business and technology delivery, people and process change, plan and execution, sales and product launches, research and engineering. Steps run top to bottom; the twist and the side a strand is on carry no meaning. Not for steps owned by one side only, cycles, branching flows, quantities or dated timelines.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "process-double-helix-rungs.jsx",
+  "publication": {
+    "runId": "20261128T161750750Z-64c7932e987e",
+    "reviewId": "20261128T163416272Z-37764209f75b",
+    "draftSha256": "80882d99fac2701bdd9307aa96e7da6bfe8c1e8e496a30203ff88c49e921d4a3",
+    "fontId": "inter"
+  }
+}

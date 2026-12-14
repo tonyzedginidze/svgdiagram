@@ -1,0 +1,16 @@
+{
+  "metrics": [
+    {
+      "label": "A",
+      "value": 0,
+      "target": 0
+    },
+    {
+      "label": "B",
+      "value": 0,
+      "target": 0
+    }
+  ],
+  "beforeLabel": "Actual",
+  "afterLabel": "Target"
+}

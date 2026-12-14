@@ -1,0 +1,22 @@
+{
+  "beforeLabel": "Down",
+  "afterLabel": "Up",
+  "rows": [
+    {
+      "title": "C",
+      "before": "D",
+      "after": "E"
+    },
+    {
+      "title": "F",
+      "before": "G",
+      "after": "H"
+    },
+    {
+      "title": "I",
+      "before": "J",
+      "after": "K"
+    }
+  ],
+  "relation": "Supplied levels: direction down, evidence up; arrows do not mean authority."
+}

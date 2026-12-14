@@ -1,0 +1,17 @@
+{
+  "id": "framework-umbrella-covered-cards-rain-outside",
+  "title": "Umbrella · named canopy with one panel per covered item · cards standing dry beneath · uncovered cards out in the rain",
+  "description": "An open umbrella seen from the front whose canopy carries the umbrella's name and has exactly one panel, between two ribs, for each covered item, so it is only as wide as what it covers. The covered items stand as cards in the dry space beneath, one under each panel, around the shaft and its hooked handle. Items that are not covered stand outside the canopy as dashed cards under a supplied heading, where the rain that the canopy keeps off the others falls.",
+  "usageNote": "Use for two to seven things gathered under one name and, optionally, up to three that are left outside it: an umbrella brand and its sub-brands, what an insurance policy or a contract covers and excludes, the initiatives of a programme, or the teams under one function. Not for a hierarchy deeper than one level, steps in order, quantities, or a comparison of two options.",
+  "categories": [
+    "framework",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "framework-umbrella-covered-cards-rain-outside.jsx",
+  "publication": {
+    "runId": "20261123T174238230Z-c1c1e4f91412",
+    "reviewId": "20261123T175553646Z-fdbe2f0a091d",
+    "draftSha256": "df37a31e9c9d77988f00d357d53605054f3c65d176fcfbddf073af181591ad31",
+    "fontId": "inter"
+  }
+}

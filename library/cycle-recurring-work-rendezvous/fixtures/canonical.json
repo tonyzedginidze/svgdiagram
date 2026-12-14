@@ -1,0 +1,28 @@
+{
+  "title": "Week 24 brings four maintenance routines together",
+  "subtext": "Illustrative facility schedule · due times counted from the start of the window",
+  "timeUnit": "weeks",
+  "horizonLength": 24,
+  "routines": [
+    {
+      "name": "Sensor check",
+      "firstDue": 4,
+      "repeatEvery": 4
+    },
+    {
+      "name": "Filter cleaning",
+      "firstDue": 6,
+      "repeatEvery": 6
+    },
+    {
+      "name": "Belt inspection",
+      "firstDue": 8,
+      "repeatEvery": 8
+    },
+    {
+      "name": "Controls test",
+      "firstDue": 12,
+      "repeatEvery": 12
+    }
+  ]
+}

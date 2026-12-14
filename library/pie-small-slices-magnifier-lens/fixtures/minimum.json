@@ -1,0 +1,20 @@
+{
+  "segments": [
+    {
+      "label": "A",
+      "value": 57
+    },
+    {
+      "label": "B",
+      "value": 39
+    },
+    {
+      "label": "X",
+      "value": 2.1
+    },
+    {
+      "label": "Y",
+      "value": 1.9
+    }
+  ]
+}

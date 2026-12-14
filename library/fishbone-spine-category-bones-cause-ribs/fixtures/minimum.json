@@ -1,0 +1,15 @@
+{
+  "effect": {
+    "label": "X"
+  },
+  "groups": [
+    {
+      "name": "A",
+      "causes": []
+    },
+    {
+      "name": "B",
+      "causes": []
+    }
+  ]
+}

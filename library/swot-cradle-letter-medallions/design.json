@@ -1,0 +1,17 @@
+{
+  "id": "swot-cradle-letter-medallions",
+  "title": "SWOT · concave hub cradle · corner letter medallions · bulleted quadrants",
+  "description": "Four sculpted concave-notched SWOT quadrants cradle a central four-segment circular SWOT medallion, each carrying an outer corner letter badge with halo arc, category icon header, and neutral bulleted points.",
+  "usageNote": "Use for a classic four-part SWOT analysis (Strengths, Weaknesses, Opportunities, Threats) with two to five concise factors per quadrant, where a cohesive radial-quadrant centerpiece frames all four dimensions around one shared subject. Supports optional all-or-none translated quadrant labels while keeping fixed SWOT positions and semantic roles. Not for TOWS strategy matrices, scored comparisons, or more than five points per quadrant.",
+  "categories": [
+    "swot",
+    "framework"
+  ],
+  "sourceFile": "swot-cradle-letter-medallions.jsx",
+  "publication": {
+    "runId": "20261129T194747325Z-d18bf1f49dd2",
+    "reviewId": "20261129T200355214Z-803aaf9e53b9",
+    "draftSha256": "5028858ce43b1c942d829e2ae88ef1f286a74c8e10ce800ff76ce8341fd5efaf",
+    "fontId": "inter"
+  }
+}

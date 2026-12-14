@@ -1,0 +1,17 @@
+{
+  "id": "finance-uniform-price-book",
+  "title": "Capital markets · uniform-price allocation book",
+  "description": "Sort bids by limit price and locate the offered quantity on the cumulative bid staircase. A companion book reports the quantity filled at the common clearing price.",
+  "usageNote": "Supply one oversubscribed sale with distinct limit prices and whole-unit bids. Highest-priced bids fill first, and all winners pay the last accepted price. Tied price levels must be aggregated into one bid.",
+  "categories": [
+    "chart",
+    "framework"
+  ],
+  "sourceFile": "finance-uniform-price-book.jsx",
+  "publication": {
+    "runId": "20261127T215016109Z-419f5b4fd12b",
+    "reviewId": "20261127T220911206Z-57956c2894c3",
+    "draftSha256": "4a7c308befc4b40fb3301b16aa4e8bd7742600a65ea0a5faa93974123cdf22f8",
+    "fontId": "inter"
+  }
+}

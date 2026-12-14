@@ -1,0 +1,17 @@
+{
+  "id": "chart-carrot-stick-levers",
+  "title": "Chart · carrot and stick · ranked rows on two mirrored effect half-axes · carrot roots and bark sticks drawn to exact length · carrot tops in a central gutter",
+  "description": "Three to eight levers ranked from the largest measured effect down, each drawn on one row as an object whose length from its zero line is exactly its effect on one shared scale. Incentives are tapered carrot roots with ridged skin running right from the central gutter, their feathery tops growing inside it; penalties and mandates are wooden sticks with bark grain, a knot, a side twig and a cut end running left. Each lever's label sits across the gutter on the empty side, its value at the object's tip, over mirrored axes with matching ticks and a caption naming the measure.",
+  "usageNote": "For comparing the measured effect of incentive levers against penalty or mandate levers on one outcome: adoption drivers in a rollout, behaviour-change or public-health policies, compliance programs, sales-team motivation schemes, customer payment terms. Every effect is positive and shares one unit, with at least one carrot and one stick. Not for judged scores without a measurement, levers that reduced the outcome, unrelated measures, or forces for and against a change (use a force-field design).",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-carrot-stick-levers.jsx",
+  "publication": {
+    "runId": "20261212T100503260Z-37c1bf3bca9b",
+    "reviewId": "20261212T100549756Z-f2545b784132",
+    "draftSha256": "0006d06aa473e03d153c89c8e353bfe8a512c0378b1780c76c01ad70c4c110bc",
+    "fontId": "inter"
+  }
+}

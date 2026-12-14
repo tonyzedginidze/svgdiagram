@@ -1,0 +1,64 @@
+{
+  "title": "Illustrative planning scenario showing a complete supported set of relationships",
+  "subtext": "Fictional planning data exercises every supported field and count to verify labels, geometry and relationships at limits",
+  "yAxis": {
+    "label": "Community infrastructure",
+    "unit": "person-weeks"
+  },
+  "valueLabel": "Customer operations strategy",
+  "unit": "person-weeks",
+  "entries": [
+    {
+      "label": "Product infrastructure",
+      "y": 0,
+      "value": 10000000
+    },
+    {
+      "label": "Product communications",
+      "y": 100000000,
+      "value": 20000000
+    },
+    {
+      "label": "Product implementation",
+      "y": 200000000,
+      "value": 30000000
+    },
+    {
+      "label": "Product transformation",
+      "y": 300000000,
+      "value": 40000000
+    },
+    {
+      "label": "Product administration",
+      "y": 400000000,
+      "value": 50000000
+    },
+    {
+      "label": "Partner infrastructure",
+      "y": 500000000,
+      "value": 60000000
+    },
+    {
+      "label": "Partner communications",
+      "y": 600000000,
+      "value": 70000000
+    },
+    {
+      "label": "Partner implementation",
+      "y": 700000000,
+      "value": 80000000
+    },
+    {
+      "label": "Partner transformation",
+      "y": 800000000,
+      "value": 90000000
+    },
+    {
+      "label": "Partner administration",
+      "y": 900000000,
+      "value": 1000000000
+    }
+  ],
+  "capacity": 1000000000,
+  "capacityLabel": "Customer coordination strategy"
+}

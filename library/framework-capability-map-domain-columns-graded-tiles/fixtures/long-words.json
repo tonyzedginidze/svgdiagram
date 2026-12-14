@@ -1,0 +1,171 @@
+{
+  "title": "Harbor Mutual capability map",
+  "subtext": "Illustrative maturity assessment for a fictional insurer",
+  "levelLabel": "Maturity",
+  "levelNames": [
+    "Initial",
+    "Developing",
+    "Established",
+    "Leading"
+  ],
+  "groups": [
+    {
+      "name": "Customers and channels"
+    },
+    {
+      "name": "Underwriting"
+    },
+    {
+      "name": "Policy servicing"
+    },
+    {
+      "name": "Claims"
+    },
+    {
+      "name": "Finance and risk"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Internationalization",
+      "group": "Customers and channels",
+      "level": "Established"
+    },
+    {
+      "name": "Interoperability",
+      "group": "Customers and channels",
+      "level": "Initial",
+      "flagged": true
+    },
+    {
+      "name": "Commercialization",
+      "group": "Customers and channels",
+      "level": "Developing",
+      "flagged": true
+    },
+    {
+      "name": "Cross-functional-review",
+      "group": "Customers and channels",
+      "level": "Developing"
+    },
+    {
+      "name": "Internationalization 2",
+      "group": "Customers and channels",
+      "level": "Established"
+    },
+    {
+      "name": "Interoperability 2",
+      "group": "Customers and channels",
+      "level": "Initial"
+    },
+    {
+      "name": "Commercialization 2",
+      "group": "Underwriting",
+      "level": "Established"
+    },
+    {
+      "name": "Cross-functional-review 2",
+      "group": "Underwriting",
+      "level": "Leading"
+    },
+    {
+      "name": "Internationalization 3",
+      "group": "Underwriting",
+      "level": "Established"
+    },
+    {
+      "name": "Interoperability 3",
+      "group": "Underwriting",
+      "level": "Developing",
+      "flagged": true
+    },
+    {
+      "name": "Commercialization 3",
+      "group": "Underwriting",
+      "level": "Established"
+    },
+    {
+      "name": "Cross-functional-review 3",
+      "group": "Policy servicing",
+      "level": "Established"
+    },
+    {
+      "name": "Internationalization 4",
+      "group": "Policy servicing",
+      "level": "Developing"
+    },
+    {
+      "name": "Interoperability 4",
+      "group": "Policy servicing",
+      "level": "Established"
+    },
+    {
+      "name": "Commercialization 4",
+      "group": "Policy servicing",
+      "level": "Leading"
+    },
+    {
+      "name": "Cross-functional-review 4",
+      "group": "Policy servicing",
+      "level": "Initial"
+    },
+    {
+      "name": "Internationalization 5",
+      "group": "Claims",
+      "level": "Developing",
+      "flagged": true
+    },
+    {
+      "name": "Interoperability 5",
+      "group": "Claims",
+      "level": "Initial"
+    },
+    {
+      "name": "Commercialization 5",
+      "group": "Claims",
+      "level": "Developing",
+      "flagged": true
+    },
+    {
+      "name": "Cross-functional-review 5",
+      "group": "Claims",
+      "level": "Established"
+    },
+    {
+      "name": "Internationalization 6",
+      "group": "Claims",
+      "level": "Leading"
+    },
+    {
+      "name": "Interoperability 6",
+      "group": "Claims",
+      "level": "Initial"
+    },
+    {
+      "name": "Commercialization 6",
+      "group": "Finance and risk",
+      "level": "Leading"
+    },
+    {
+      "name": "Cross-functional-review 6",
+      "group": "Finance and risk",
+      "level": "Established"
+    },
+    {
+      "name": "Internationalization 7",
+      "group": "Finance and risk",
+      "level": "Established"
+    },
+    {
+      "name": "Interoperability 7",
+      "group": "Finance and risk",
+      "level": "Developing"
+    },
+    {
+      "name": "Commercialization 7",
+      "group": "Finance and risk",
+      "level": "Developing"
+    }
+  ],
+  "flagLabel": "Strategic priority"
+}

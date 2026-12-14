@@ -1,0 +1,20 @@
+{
+  "unit": "$",
+  "capacity": 5,
+  "rows": [
+    {
+      "label": "A",
+      "demand": 0,
+      "quantity": 0,
+      "transientRate": 0,
+      "groupRate": 0
+    },
+    {
+      "label": "B",
+      "demand": 0,
+      "quantity": 1,
+      "transientRate": 0,
+      "groupRate": 0
+    }
+  ]
+}

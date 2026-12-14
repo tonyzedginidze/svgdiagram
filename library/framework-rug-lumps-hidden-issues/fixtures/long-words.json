@@ -1,0 +1,38 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "valueLabel": "Geschäftsleitungssitzung",
+  "unit": "Arbeitstage",
+  "issues": [
+    {
+      "label": "Wiederherstellungsstrategie",
+      "value": 34,
+      "ageMonths": 30
+    },
+    {
+      "label": "Arbeitsablaufdokumentation",
+      "value": 12,
+      "ageMonths": 4
+    },
+    {
+      "label": "Vertragsfreigabeverfahren",
+      "value": 8,
+      "ageMonths": 14
+    },
+    {
+      "label": "Lieferantenqualifizierung",
+      "value": 21,
+      "ageMonths": 22
+    },
+    {
+      "label": "Projektplanungsgrundlage",
+      "value": 16,
+      "ageMonths": 9
+    },
+    {
+      "label": "Auftragsbearbeitungszeit",
+      "value": 6,
+      "ageMonths": 36
+    }
+  ]
+}

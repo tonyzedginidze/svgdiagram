@@ -1,0 +1,35 @@
+{
+  "title": "Continuous product excellence loop (illustrative)",
+  "subtext": "Five interlocking disciplines rotating around sustained customer value",
+  "hub": {
+    "label": "Customer Value",
+    "icon": "tabler:trophy"
+  },
+  "stages": [
+    {
+      "label": "Signal Analysis",
+      "description": "Synthesize usage telemetry, funnel drop-offs, and customer interviews into crisp hypotheses.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Concept Design",
+      "description": "Prototype focused workflow improvements and validate trade-offs with design partners.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Timed Delivery",
+      "description": "Ship incremental releases with clear guardrails, rollout gates, and observability.",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "label": "Outcome Review",
+      "description": "Measure activation, retention, and support impact against pre-launch targets.",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "System Hardening",
+      "description": "Automate regressions, retire debt, and fold proven patterns into shared platform defaults.",
+      "icon": "tabler:settings"
+    }
+  ]
+}

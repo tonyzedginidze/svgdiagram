@@ -1,0 +1,32 @@
+{
+  "title": "SWOT-Analyse: Filialen in Zürich, Łódź und İzmir",
+  "subtext": "Stand: Août 2026 · équipe Opérations",
+  "strengths": {
+    "label": "Stärken",
+    "points": [
+      "Starke Marke in Zürich und Genève",
+      "Erfahrene Leitung: Jürg Müller"
+    ]
+  },
+  "weaknesses": {
+    "label": "Schwächen",
+    "points": [
+      "Hohe Mieten am Hauptbahnhof",
+      "Wenig Präsenz in Łódź"
+    ]
+  },
+  "opportunities": {
+    "label": "Chancen",
+    "points": [
+      "Nachfrage nach lokalen Angeboten in İzmir Alsancak",
+      "Çalışanlar suchen ölfreie Mittagsgerichte"
+    ]
+  },
+  "threats": {
+    "label": "Risiken",
+    "points": [
+      "Steigende Energiepreise",
+      "Wettbewerb in Genève · Plainpalais"
+    ]
+  }
+}

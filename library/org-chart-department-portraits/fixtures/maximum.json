@@ -1,0 +1,91 @@
+{
+  "title": "Six parts of a product platform that helps customers finish their work reliably.",
+  "subtext": "Illustrative studio layout. The two views use the same room, hinge, and panel reach, and show the three fixed obstacles.",
+  "leader": {
+    "name": "Jonathan Christopher Bennett",
+    "role": "Chief Executive and Board Co-Founder",
+    "icon": "tabler:search"
+  },
+  "departments": [
+    {
+      "name": "Pacific Coast operations",
+      "leader": {
+        "name": "Christopher Alexander Jordan",
+        "role": "Vice President, Worldwide Operations",
+        "icon": "tabler:search"
+      }
+    },
+    {
+      "name": "Regional product program",
+      "leader": {
+        "name": "Customer capacity operations",
+        "role": "Sales Enablement supplier enablement",
+        "icon": "tabler:list-check"
+      }
+    },
+    {
+      "name": "Depth of product context",
+      "leader": {
+        "name": "Region 01 enquiry operations",
+        "role": "Vice President of Product and Design",
+        "icon": "tabler:settings"
+      }
+    }
+  ],
+  "members": [
+    {
+      "department": "Pacific Coast operations",
+      "name": "Customer planning operations",
+      "role": "Vice President, Worldwide Operations",
+      "icon": "tabler:search"
+    },
+    {
+      "department": "Regional product program",
+      "name": "Junior Product Research Lead",
+      "role": "Senior Financial Analyst, FP&A Group",
+      "icon": "tabler:list-check"
+    },
+    {
+      "department": "Depth of product context",
+      "name": "Maria Fernanda Silva Pereira",
+      "role": "International operations coordinator",
+      "icon": "tabler:settings"
+    },
+    {
+      "department": "Pacific Coast operations",
+      "name": "Local operations development",
+      "role": "Senior Product Designer, Mobile Apps",
+      "icon": "tabler:users"
+    },
+    {
+      "department": "Regional product program",
+      "name": "Regional delivery operations",
+      "role": "Senior Engineer, Checkout Experience",
+      "icon": "tabler:package"
+    },
+    {
+      "department": "Depth of product context",
+      "name": "Local development operations",
+      "role": "Vice President of Product and Design",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "department": "Pacific Coast operations",
+      "name": "Regional research operations",
+      "role": "Resource Allocation sales enablement",
+      "icon": "tabler:target"
+    },
+    {
+      "department": "Regional product program",
+      "name": "Customer delivery operations",
+      "role": "Employee Support operating portfolio",
+      "icon": "tabler:rocket"
+    },
+    {
+      "department": "Depth of product context",
+      "name": "Global Field Operations Lead",
+      "role": "Product Operations compliance review",
+      "icon": "tabler:shield"
+    }
+  ]
+}

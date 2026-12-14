@@ -1,0 +1,17 @@
+{
+  "id": "hospitality-group-displacement",
+  "title": "Hotel revenue · group displacement by night",
+  "description": "Allocate every room-night between expected transient stays and a proposed group. The inventory marks separate group rooms taken from spare capacity from rooms displacing transient business.",
+  "usageNote": "Supply a common sellable inventory of up to 80 rooms, forecast transient demand and group block size by night. Room contribution per night is price net of variable cost. Assume no ancillary income or stay-through effects.",
+  "categories": [
+    "comparison",
+    "chart"
+  ],
+  "sourceFile": "hospitality-group-displacement.jsx",
+  "publication": {
+    "runId": "20261127T214705450Z-cafba3a9edb6",
+    "reviewId": "20261127T221129144Z-70bf76e1674a",
+    "draftSha256": "96e5c9d47c24c221c27c9f2a26fb2cd3c05f0dba92a70c67219bc6a2352fca90",
+    "fontId": "inter"
+  }
+}

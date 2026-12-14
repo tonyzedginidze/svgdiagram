@@ -1,0 +1,44 @@
+{
+  "title": "Observatories grouped from the pole to the Southern Ocean",
+  "subtext": "Illustrative monitoring sites with annual counts, including two sites at the same latitude",
+  "valueLabel": "Annual instrument read count",
+  "unit": "instrument reads",
+  "nodes": [
+    {
+      "label": "Northern ocean station A",
+      "latitude": 90,
+      "longitude": 180,
+      "value": 1000000000
+    },
+    {
+      "label": "Northern ocean station B",
+      "latitude": 60,
+      "longitude": -65,
+      "value": 8250000
+    },
+    {
+      "label": "Pacific reef observatory",
+      "latitude": 8.2,
+      "longitude": 165.5,
+      "value": 8200
+    },
+    {
+      "label": "Gulf current observatory",
+      "latitude": 8.2,
+      "longitude": -88.2,
+      "value": 947
+    },
+    {
+      "label": "Deep ocean receiver east",
+      "latitude": -32.9,
+      "longitude": 153.3,
+      "value": 1902
+    },
+    {
+      "label": "Southern ocean station A",
+      "latitude": -59.2,
+      "longitude": -143.3,
+      "value": 8281
+    }
+  ]
+}

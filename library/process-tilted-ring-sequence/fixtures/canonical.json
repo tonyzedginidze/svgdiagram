@@ -1,0 +1,11 @@
+{
+  "title": "Customer onboarding",
+  "subtext": "From signed contract to a team that runs on its own",
+  "steps": [
+    { "title": "Kickoff", "description": "Agree goals, owners and the success metrics the rollout will be judged on" },
+    { "title": "Workspace setup", "description": "Connect single sign-on, import users and map the existing data sources" },
+    { "title": "Pilot team", "description": "One team works live for two weeks while we tune templates and alerts" },
+    { "title": "Company rollout", "description": "Remaining teams join in waves, each with a short hands-on training" },
+    { "title": "Handover", "description": "Admins take over support, and quarterly reviews track adoption from here" }
+  ]
+}

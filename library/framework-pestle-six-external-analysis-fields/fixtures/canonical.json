@@ -1,0 +1,53 @@
+{
+  "title": "Read the external context before shaping the programme",
+  "subtext": "Illustrative PESTLE working assumptions \u00b7 findings require local verification",
+  "groups": [
+    {
+      "kind": "political",
+      "title": "Political",
+      "points": [
+        "Local priorities may affect public support."
+      ]
+    },
+    {
+      "kind": "economic",
+      "title": "Economic",
+      "points": [
+        "Household budgets may constrain paid access."
+      ]
+    },
+    {
+      "kind": "social",
+      "title": "Social",
+      "points": [
+        "Different groups may need different entry routes."
+      ]
+    },
+    {
+      "kind": "technological",
+      "title": "Technological",
+      "points": [
+        "Digital access may shape how people participate."
+      ]
+    },
+    {
+      "kind": "legal",
+      "title": "Legal",
+      "points": [
+        "Applicable access and data duties need review."
+      ]
+    },
+    {
+      "kind": "environmental",
+      "title": "Environmental",
+      "points": [
+        "Travel and venue choices may affect resource use."
+      ]
+    }
+  ],
+  "subject": {
+    "title": "Community learning",
+    "description": "External context for the proposed service."
+  },
+  "unknownLabel": "Not yet assessed"
+}

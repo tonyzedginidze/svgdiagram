@@ -1,0 +1,27 @@
+{
+  "title": "Measurement deviations",
+  "label": "Deviation from nominal size",
+  "suffix": "mm",
+  "bins": [
+    {
+      "start": -0.2,
+      "end": -0.1,
+      "count": 3
+    },
+    {
+      "start": -0.1,
+      "end": 0,
+      "count": 11
+    },
+    {
+      "start": 0,
+      "end": 0.1,
+      "count": 15
+    },
+    {
+      "start": 0.1,
+      "end": 0.2,
+      "count": 4
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Smaller share of a bigger market",
+  "subtext": "Global workflow-automation software spend and Northwind's share",
+  "valueLabel": "Market",
+  "partLabel": "Northwind",
+  "prefix": "$",
+  "unit": "B",
+  "periods": [
+    { "label": "2023", "value": 12.4, "sharePercent": 18 },
+    { "label": "2025", "value": 19.6, "sharePercent": 15 },
+    { "label": "2027 forecast", "value": 31.5, "sharePercent": 12 }
+  ]
+}

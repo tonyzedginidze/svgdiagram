@@ -1,0 +1,53 @@
+{
+  "title": "One factor supports several distinct proposals",
+  "subtext": "Fictional specialist studio · proposals, not commitments",
+  "factors": [
+    {
+      "id": "S1",
+      "group": "strengths",
+      "label": "Strong accessibility expertise"
+    },
+    {
+      "id": "W1",
+      "group": "weaknesses",
+      "label": "Limited delivery capacity"
+    },
+    {
+      "id": "O1",
+      "group": "opportunities",
+      "label": "Demand for accessible procurement"
+    },
+    {
+      "id": "T1",
+      "group": "threats",
+      "label": "Low-cost generalist competitors"
+    }
+  ],
+  "strategies": [
+    {
+      "from": "S1",
+      "to": "O1",
+      "description": "Package specialist accessibility reviews for procurement teams."
+    },
+    {
+      "from": "S1",
+      "to": "O1",
+      "description": "Develop training that helps procurement staff specify accessible requirements."
+    },
+    {
+      "from": "W1",
+      "to": "O1",
+      "description": "Partner with delivery studios while retaining specialist review."
+    },
+    {
+      "from": "S1",
+      "to": "T1",
+      "description": "Differentiate through documented accessibility outcomes."
+    },
+    {
+      "from": "W1",
+      "to": "T1",
+      "description": "Decline low-margin work that displaces specialist projects."
+    }
+  ]
+}

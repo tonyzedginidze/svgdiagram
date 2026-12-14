@@ -1,0 +1,31 @@
+{
+  "title": "Unternehmensentwicklungsprozess",
+  "subtext": "Verantwortlichkeiten/Weiterbildungsprogramm",
+  "center": "Lieferkettenüberwachung",
+  "stages": [
+    {
+      "title": "Unternehmensberatung",
+      "description": "Kapazitätsüberwachung/Wirkungsgradüberwachung"
+    },
+    {
+      "title": "Versorgungsnetz",
+      "description": "Datenqualitätsbericht/Wirkungsgradüberwachung"
+    },
+    {
+      "title": "Kundenrückgewinnung",
+      "description": "Auftragsverfolgung/Wirkungsgradüberwachung"
+    },
+    {
+      "title": "Auftragsüberwachung",
+      "description": "Vertragsverhandlungen/Wirkungsgradüberwachung"
+    },
+    {
+      "title": "Lieferantenbewertung",
+      "description": "Kundenzufriedenheit/Wirkungsgradüberwachung"
+    },
+    {
+      "title": "Abrechnungssoftware",
+      "description": "Lieferkettenanalyse/Wirkungsgradüberwachung"
+    }
+  ]
+}

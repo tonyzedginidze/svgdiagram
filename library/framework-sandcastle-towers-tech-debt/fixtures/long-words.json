@@ -1,0 +1,31 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "valueLabel": "Geschäftsleitungssitzung",
+  "referenceLine": {
+    "value": 40,
+    "label": "Kundenserviceportal"
+  },
+  "components": [
+    {
+      "label": "Datenmodellvalidierung",
+      "standingPercent": 82
+    },
+    {
+      "label": "Haushaltsmittelplanung",
+      "standingPercent": 64
+    },
+    {
+      "label": "Voreinstellungsauswahl",
+      "standingPercent": 31
+    },
+    {
+      "label": "Einführungsbegleitung",
+      "standingPercent": 57
+    },
+    {
+      "label": "Kundennachweisführung",
+      "standingPercent": 18
+    }
+  ]
+}

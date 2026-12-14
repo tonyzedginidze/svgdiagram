@@ -1,0 +1,17 @@
+{
+  "title": "Three reasons to switch",
+  "takeaways": [
+    {
+      "title": "Faster reviews",
+      "description": "Reviewers see the change, the tests, and the preview in one place."
+    },
+    {
+      "title": "Fewer handoffs",
+      "description": "Design, code, and QA comments live on the same pull request."
+    },
+    {
+      "title": "Clear ownership",
+      "description": "Every file has an owner who is asked to review it automatically."
+    }
+  ]
+}

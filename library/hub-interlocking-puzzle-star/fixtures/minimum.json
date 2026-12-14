@@ -1,0 +1,32 @@
+{
+  "hub": {
+    "label": "A"
+  },
+  "satellites": [
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:lock"
+    },
+    {
+      "label": "D",
+      "description": "E",
+      "icon": "tabler:activity"
+    },
+    {
+      "label": "F",
+      "description": "G",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "H",
+      "description": "I",
+      "icon": "tabler:receipt"
+    },
+    {
+      "label": "J",
+      "description": "K",
+      "icon": "tabler:headset"
+    }
+  ]
+}

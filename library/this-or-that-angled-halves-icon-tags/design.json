@@ -1,0 +1,16 @@
+{
+  "id": "this-or-that-angled-halves-icon-tags",
+  "title": "This or that · angled halves · icons and tag pills",
+  "description": "One panel split along an angled seam, with a centered VS badge. Each half holds an icon badge, a name, and two or three descriptive tag pills.",
+  "usageNote": "Use for a quick, punchy either-or between exactly two options, such as cats or dogs, tea or coffee, or two products, each summed up by a few one- or two-word tags. Not for detailed point-by-point contrasts, three or more options, pros and cons, processes, or timelines.",
+  "categories": [
+    "comparison"
+  ],
+  "sourceFile": "this-or-that-angled-halves-icon-tags.jsx",
+  "publication": {
+    "runId": "20261005T172252635Z-e36f5a18cbcf",
+    "reviewId": "20261005T184547557Z-becabed3c88a",
+    "draftSha256": "961c474d6dbe109718deeff99fa39623d3921015fe8bdb60947aee6987780370",
+    "fontId": "inter"
+  }
+}

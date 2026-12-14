@@ -1,0 +1,36 @@
+{
+  "title": "Décisions à Zürich, à Łódź et à İzmir",
+  "subtext": "Synthèse préparée à Montréal, révisée à Genève et complétée à Québec",
+  "satellites": [
+    {
+      "title": "Objectif à Liège",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Équipe à Łódź",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Bilan à Zürich",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Réglages à Malmö",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Modèles à Québec",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:layout-grid"
+    },
+    {
+      "title": "Succès à İzmir",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

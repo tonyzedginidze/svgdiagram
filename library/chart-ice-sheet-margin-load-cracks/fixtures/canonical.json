@@ -1,0 +1,14 @@
+{
+  "title": "Two covenants crack under the downside case",
+  "subtext": "EBITDA headroom per covenant against the board's downside scenario, FY2027",
+  "unit": "$M",
+  "marginLabel": "EBITDA headroom",
+  "exposureLabel": "Downside EBITDA hit",
+  "buffers": [
+    { "label": "Net leverage", "margin": 42, "exposure": 18 },
+    { "label": "Interest cover", "margin": 24, "exposure": 31 },
+    { "label": "Minimum liquidity", "margin": 55, "exposure": 22 },
+    { "label": "Fixed charge cover", "margin": 16, "exposure": 27 },
+    { "label": "Capex basket", "margin": 30, "exposure": 12 }
+  ]
+}

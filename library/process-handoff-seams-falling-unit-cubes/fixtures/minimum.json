@@ -1,0 +1,26 @@
+{
+  "unit": "A",
+  "markValue": 1,
+  "total": 1,
+  "stages": [
+    {
+      "title": "A"
+    },
+    {
+      "title": "B"
+    },
+    {
+      "title": "C"
+    }
+  ],
+  "handoffs": [
+    {
+      "label": "A",
+      "value": 0
+    },
+    {
+      "label": "B",
+      "value": 0
+    }
+  ]
+}

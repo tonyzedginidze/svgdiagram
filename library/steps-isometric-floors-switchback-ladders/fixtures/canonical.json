@@ -1,0 +1,37 @@
+{
+  "title": "Cloud architect certification path",
+  "subtext": "Study hours needed to climb to each certification level",
+  "unit": "hours",
+  "valueLabel": "Study hours to reach each level",
+  "levels": [
+    {
+      "label": "Cloud Practitioner",
+      "description": "Explains core services, pricing models and shared responsibility.",
+      "value": 40
+    },
+    {
+      "label": "Associate Architect",
+      "description": "Designs resilient, cost-aware workloads across regions and zones.",
+      "value": 70
+    },
+    {
+      "label": "Professional Architect",
+      "description": "Plans multi-account landing zones, migrations and hybrid network links.",
+      "value": 110
+    },
+    {
+      "label": "Security Specialist",
+      "description": "Hardens identity, encryption keys and logging across every account.",
+      "value": 90
+    },
+    {
+      "label": "Principal Architect",
+      "description": "Sets reference architectures and reviews designs for the whole company.",
+      "value": 140
+    }
+  ],
+  "currentMarker": {
+    "currentLevel": "Associate Architect",
+    "currentLabel": "You are here"
+  }
+}

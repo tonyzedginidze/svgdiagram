@@ -1,0 +1,36 @@
+{
+  "title": "Show the delivery detail without losing the contract context",
+  "subtext": "Illustrative contract overview · the selected section owns every detail",
+  "itemLabel": "Contract overview",
+  "selectedLabel": "Inside this section",
+  "sections": [
+    {
+      "id": "purpose",
+      "title": "Purpose"
+    },
+    {
+      "id": "scope",
+      "title": "Scope"
+    },
+    {
+      "id": "delivery",
+      "title": "Delivery"
+    },
+    {
+      "id": "review",
+      "title": "Review"
+    }
+  ],
+  "selectedId": "purpose",
+  "entries": [
+    {
+      "title": "Purpose",
+      "description": "The reason for this illustrative agreement"
+    },
+    {
+      "title": "Audience",
+      "description": "The people the agreement is intended to serve"
+    }
+  ],
+  "relation": "The first overview section owns the expanded detail."
+}

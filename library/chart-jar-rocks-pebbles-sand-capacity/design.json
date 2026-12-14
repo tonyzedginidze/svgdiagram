@@ -1,0 +1,17 @@
+{
+  "id": "chart-jar-rocks-pebbles-sand-capacity",
+  "title": "Capacity chart · glass jar filled to exact height · big rocks, pebbles and sand as counted stones and grains · unused room below the capacity line · labels on leaders",
+  "description": "A lidded glass jar whose body, from floor to a dashed capacity line, holds the supplied capacity. Three layers fill it from the floor in priority order, each exactly as tall as its value: big rocks and pebbles as shaded, packed stones counted against a stated value per stone, curving with the jar's round front, and sand as fine grains. The room left above the fill is the unused capacity. A ruler beside the jar marks each cumulative level, leaders tie every layer and the unused room to its label, value and description, and a key states what one rock and one pebble hold.",
+  "usageNote": "Use to show how one fixed capacity is filled most important first, the big rocks metaphor: a working week by priority, a budget by must-have, nice-to-have and filler items, sprint points by committed, stretch and small tasks, portfolio capacity by strategic bets, improvements and upkeep. Layer heights are exact on the capacity's scale, so the layers together must fit within it. Not for more or fewer than three layers, amounts over capacity, comparisons of several capacities, or trends.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-jar-rocks-pebbles-sand-capacity.jsx",
+  "publication": {
+    "runId": "20261210T202707827Z-4d9f6631456e",
+    "reviewId": "20261210T203003584Z-9f9ed8ccec7e",
+    "draftSha256": "ae1f8225f18709c9df78f45cd357b681b948138579ebf3d6d327aed9b0c88dc7",
+    "fontId": "inter"
+  }
+}

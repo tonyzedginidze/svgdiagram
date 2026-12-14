@@ -1,0 +1,16 @@
+{
+  "id": "process-fitted-tiles-turning-sequence",
+  "title": "Process · fitted fields · turning sequence",
+  "description": "Broad fitted fields keep adjacent stages physically connected through a two-row ordered workflow.",
+  "usageNote": "For recruitment, editorial production or vendor onboarding. Field order shows the proposed sequence and adjacent handoffs; widths do not encode duration or completion.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-fitted-tiles-turning-sequence.jsx",
+  "publication": {
+    "runId": "20261015T205525169Z-272e632a4714",
+    "reviewId": "20261015T214338128Z-71ce0aa72318",
+    "draftSha256": "08a6b076ef264ef4b384035ce26a763f868dd334cbd1c30c2a4bc3ed2e4f5404",
+    "fontId": "inter"
+  }
+}

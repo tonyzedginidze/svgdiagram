@@ -1,0 +1,50 @@
+{
+  "title": "Continuous product operating flywheel",
+  "subtext": "Illustrative eight-stage recurring cycle from signal capture to customer advocacy",
+  "hub": {
+    "title": "Product flywheel",
+    "description": "Weekly release cadence"
+  },
+  "stages": [
+    {
+      "title": "Signal intake",
+      "description": "Aggregate support tickets, win-loss notes, and usage spikes",
+      "icon": "tabler:bell"
+    },
+    {
+      "title": "Opportunity sizing",
+      "description": "Estimate revenue impact and affected customer segments",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Prototype testing",
+      "description": "Validate clickable flows with target buyers in five days",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Scoped build",
+      "description": "Ship incremental slices behind progressive feature flags",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Quality gates",
+      "description": "Verify latency budgets, security scans, and rollback plans",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Guided rollout",
+      "description": "Enable cohorts with in-app walkthroughs and release notes",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Adoption telemetry",
+      "description": "Measure activation, repeat depth, and workflow drop-off",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Customer advocacy",
+      "description": "Capture ROI benchmarks and feed insights into next sprint",
+      "icon": "tabler:users"
+    }
+  ]
+}

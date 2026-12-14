@@ -1,0 +1,23 @@
+{
+  "title": "Illustrative membership growth",
+  "subtext": "Hypothetical monthly totals",
+  "suffix": "subscribers",
+  "bars": [
+    {
+      "label": "September",
+      "value": 100
+    },
+    {
+      "label": "October",
+      "value": 110
+    },
+    {
+      "label": "November",
+      "value": 120
+    },
+    {
+      "label": "December",
+      "value": 130
+    }
+  ]
+}

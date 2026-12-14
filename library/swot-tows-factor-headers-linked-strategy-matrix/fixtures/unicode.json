@@ -1,0 +1,61 @@
+{
+  "title": "Zürich, Łódź and İzmir explore possible studio actions",
+  "subtext": "Fictional café studio: naïve assumptions remain hypotheses; proposals are neither evidence nor commitments.",
+  "factors": [
+    {
+      "id": "Stärke",
+      "group": "strengths",
+      "label": "Zürich specialists understand café accessibility"
+    },
+    {
+      "id": "Schwäche",
+      "group": "weaknesses",
+      "label": "Łódź delivery capacity remains limited"
+    },
+    {
+      "id": "Möglichkeit",
+      "group": "opportunities",
+      "label": "İzmir buyers request accessible cafés"
+    },
+    {
+      "id": "Gefährdung",
+      "group": "threats",
+      "label": "São Paulo rivals offer cheaper services"
+    }
+  ],
+  "strategies": [
+    {
+      "from": "Stärke",
+      "to": "Möglichkeit",
+      "description": "Offer cafés in İzmir a Zürich-led accessibility review."
+    },
+    {
+      "from": "Schwäche",
+      "to": "Möglichkeit",
+      "description": "Propose a Łódź partnership for İzmir café delivery."
+    },
+    {
+      "from": "Stärke",
+      "to": "Gefährdung",
+      "description": "Explain the café review method alongside São Paulo offers."
+    }
+  ],
+  "groups": [
+    {
+      "group": "strengths",
+      "label": "Stärken"
+    },
+    {
+      "group": "weaknesses",
+      "label": "Schwächen"
+    },
+    {
+      "group": "opportunities",
+      "label": "Möglichkeiten"
+    },
+    {
+      "group": "threats",
+      "label": "Gefährdungen"
+    }
+  ]
+}

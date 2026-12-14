@@ -1,0 +1,16 @@
+{
+  "id": "chart-donut-center-total-side-legend",
+  "title": "Donut chart · arcs clockwise from the top · optional total in the hole · side legend with values and rounded shares",
+  "description": "A flat ring of two to six arcs sized exactly by supplied positive amounts, clockwise from the top, an optional derived total with its label in the hole, and a legend beside it keying every arc with its exact value and its rounded share of the whole.",
+  "usageNote": "Use for one meaningful whole split into two to six supplied positive amounts in one common unit, or a complete percentage distribution, such as a budget by category, revenue by source or traffic by channel. Not for unrelated rates, partial percentage totals, zero or negative parts, mixed quantities, trends over time, more than six parts or requests that give no numbers. Very small parts keep their exact values in the legend even when their arc is imperceptible.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-donut-center-total-side-legend.jsx",
+  "publication": {
+    "runId": "20261011T062628775Z-a8ea7ec19d9a",
+    "reviewId": "20261011T073054403Z-d248b2be395c",
+    "draftSha256": "0d8db3a26b5b14696234fe3653ff4cf04186b991af65a95d68e5ef0c77385dd8",
+    "fontId": "inter"
+  }
+}

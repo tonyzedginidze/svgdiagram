@@ -1,0 +1,16 @@
+{
+  "id": "framework-interwoven-lattice-bars",
+  "title": "Framework · four interwoven stadium bars in a 2x2 basket-weave lattice · numbered over-crossings · circular icon caps · flanking callout columns",
+  "description": "Four rounded stadium bars woven over and under each other in a 2x2 basket-weave lattice: two horizontal and two vertical bars cross at four intersections so each bar passes over one neighbour and under the other, with subtle cast-shadow creases along every crossing edge. Each bar carries a circular icon badge in its outer cap and a bold two-digit numeral at its over-crossing square, paired with four aligned callout blocks in left and right columns.",
+  "usageNote": "Use for four mutually reinforcing pillars, capabilities or workstreams that lock together as one system: operating models, product-led growth pillars, governance foundations, customer trust frameworks. Bars run clockwise from the top left; the basket weave, bar positions and equal bar sizes are schematic and imply no rank, sequence, measured weight or one-way dependency. Not for ordered processes, hierarchies, quantities or sets with fewer or more than four parts.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-interwoven-lattice-bars.jsx",
+  "publication": {
+    "runId": "20261128T210539887Z-187f80156128",
+    "reviewId": "20261128T212213170Z-fc1abd9a5fe5",
+    "draftSha256": "3883bfcc1c4d9a4ae118a7be2b0806ea8a03387a88538ee181c72244763799dc",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Global field-service software market",
+  "subtext": "Illustrative estimates for a fictional market, $B",
+  "categories": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025E",
+    "2026E",
+    "2027E",
+    "2028E"
+  ],
+  "series": [
+    {
+      "name": "Région Zürich 1",
+      "values": [
+        4.1,
+        4.5,
+        5,
+        5.4,
+        5.9,
+        6.5,
+        7.1,
+        7.7,
+        8.4
+      ]
+    },
+    {
+      "name": "Région Zürich 2",
+      "values": [
+        2.6,
+        3,
+        3.5,
+        4,
+        4.6,
+        5.3,
+        6.1,
+        7,
+        8
+      ]
+    },
+    {
+      "name": "Région Zürich 3",
+      "values": [
+        0.8,
+        1,
+        1.3,
+        1.7,
+        2.2,
+        2.8,
+        3.5,
+        4.3,
+        5.2
+      ]
+    },
+    {
+      "name": "Région Zürich 4",
+      "values": [
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.8,
+        1.9,
+        2.1,
+        2.2
+      ]
+    }
+  ],
+  "prefix": "$",
+  "suffix": "B",
+  "span": {
+    "start": "2024",
+    "end": "2028E"
+  },
+  "forecast": {
+    "start": "2025E",
+    "label": "Prévisions"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Server-side-rendering or static-site-generation for the documentation-portal?",
+  "subtext": "Incremental-static-regeneration/edge-caching considerations for internationalization",
+  "left": {
+    "name": "Server-side-rendering",
+    "icon": "tabler:server",
+    "tags": [
+      "Always-up-to-date",
+      "Per-request-cost"
+    ]
+  },
+  "right": {
+    "name": "Static-site-generation",
+    "icon": "tabler:file-code",
+    "tags": [
+      "CDN-cacheable/fast",
+      "Rebuild-on-change"
+    ]
+  }
+}

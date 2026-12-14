@@ -1,0 +1,22 @@
+{
+  "title": "People, process and technology",
+  "subtext": "Three connected dimensions of a working operating model",
+  "center": "Operating model",
+  "poles": [
+    {
+      "title": "People",
+      "description": "Clear ownership, shared skills and confident decisions.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Process",
+      "description": "Repeatable practices that turn intent into daily work.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Technology",
+      "description": "Reliable tools and information that support the team.",
+      "icon": "tabler:device-desktop"
+    }
+  ]
+}

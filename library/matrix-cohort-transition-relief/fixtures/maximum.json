@@ -1,0 +1,106 @@
+{
+  "title": "A closed cohort in an illustrative review moves among four classification states",
+  "subtext": "Each cell counts the same people between two observations. Rows show the first state and columns show the closing state.",
+  "beforeLabel": "Initial review records",
+  "afterLabel": "Follow-up review files",
+  "states": [
+    {
+      "id": "state-register-a",
+      "label": "Review requested"
+    },
+    {
+      "id": "state-register-b",
+      "label": "Under assessment"
+    },
+    {
+      "id": "state-register-c",
+      "label": "Deferred outcome"
+    },
+    {
+      "id": "state-register-d",
+      "label": "Confirmed result"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "state-register-a",
+      "to": "state-register-a",
+      "count": 10000000
+    },
+    {
+      "from": "state-register-a",
+      "to": "state-register-b",
+      "count": 3
+    },
+    {
+      "from": "state-register-a",
+      "to": "state-register-c",
+      "count": 5
+    },
+    {
+      "from": "state-register-a",
+      "to": "state-register-d",
+      "count": 0
+    },
+    {
+      "from": "state-register-b",
+      "to": "state-register-a",
+      "count": 54
+    },
+    {
+      "from": "state-register-b",
+      "to": "state-register-b",
+      "count": 8200000
+    },
+    {
+      "from": "state-register-b",
+      "to": "state-register-c",
+      "count": 5
+    },
+    {
+      "from": "state-register-b",
+      "to": "state-register-d",
+      "count": 2
+    },
+    {
+      "from": "state-register-c",
+      "to": "state-register-a",
+      "count": 1
+    },
+    {
+      "from": "state-register-c",
+      "to": "state-register-b",
+      "count": 9700000
+    },
+    {
+      "from": "state-register-c",
+      "to": "state-register-c",
+      "count": 5150
+    },
+    {
+      "from": "state-register-c",
+      "to": "state-register-d",
+      "count": 1
+    },
+    {
+      "from": "state-register-d",
+      "to": "state-register-a",
+      "count": 0
+    },
+    {
+      "from": "state-register-d",
+      "to": "state-register-b",
+      "count": 3000
+    },
+    {
+      "from": "state-register-d",
+      "to": "state-register-c",
+      "count": 900
+    },
+    {
+      "from": "state-register-d",
+      "to": "state-register-d",
+      "count": 6400000
+    }
+  ]
+}

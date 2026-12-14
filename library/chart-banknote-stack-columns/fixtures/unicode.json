@@ -1,0 +1,23 @@
+{
+  "title": "Relevés d’activité à Zürich, Łódź et İzmir",
+  "subtext": "Données fictives, vérifiées à Québec et à Göteborg.",
+  "prefix": "€",
+  "suffix": "millón",
+  "bars": [
+    {
+      "label": "Zürich",
+      "value": 3.25,
+      "description": "Vérifié après l’essai d’étanchéité"
+    },
+    {
+      "label": "Łódź",
+      "value": 17.5,
+      "description": "Préparé pour le débouché côtier"
+    },
+    {
+      "label": "İzmir",
+      "value": 12.125,
+      "description": "Réservé aux équipes de proximité"
+    }
+  ]
+}

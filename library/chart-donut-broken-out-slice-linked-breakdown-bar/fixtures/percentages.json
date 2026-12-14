@@ -1,0 +1,28 @@
+{
+  "segments": [
+    {
+      "label": "A",
+      "value": 20
+    },
+    {
+      "label": "B",
+      "value": 40
+    },
+    {
+      "label": "C",
+      "value": 40
+    }
+  ],
+  "breakdownOf": "A",
+  "breakdown": [
+    {
+      "label": "A",
+      "value": 8
+    },
+    {
+      "label": "B",
+      "value": 12
+    }
+  ],
+  "suffix": "%"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Illustrative room booking change",
+  "subtext": "Fictional before-and-after example; fewer booking channels also remove walk-in access",
+  "before": {
+    "title": "Previous arrangement",
+    "icon": "tabler:door",
+    "points": [
+      "Bookings accepted at the front desk",
+      "Paper calendar kept beside reception"
+    ]
+  },
+  "after": {
+    "title": "New arrangement",
+    "icon": "tabler:calendar",
+    "points": [
+      "Bookings accepted through a shared calendar",
+      "Walk-in booking is no longer available"
+    ]
+  }
+}

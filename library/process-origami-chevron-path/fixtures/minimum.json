@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:settings"
+    }
+  ]
+}

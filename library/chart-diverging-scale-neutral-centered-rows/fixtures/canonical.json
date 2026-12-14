@@ -1,0 +1,13 @@
+{
+  "title": "Compare checkout ease for first and repeat visits",
+  "subtext": "Fictional complete response counts · neutral responses are centered",
+  "categories": ["First visit", "Repeat visit"],
+  "unit": "responses",
+  "series": [
+    { "name": "Very hard", "kind": "lowest", "values": [20, 10] },
+    { "name": "Hard", "kind": "lower", "values": [30, 20] },
+    { "name": "Neutral", "kind": "neutral", "values": [20, 10] },
+    { "name": "Easy", "kind": "higher", "values": [20, 30] },
+    { "name": "Very easy", "kind": "highest", "values": [10, 30] }
+  ]
+}

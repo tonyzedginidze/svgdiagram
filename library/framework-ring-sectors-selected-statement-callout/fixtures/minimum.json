@@ -1,0 +1,22 @@
+{
+  "subject": {
+    "title": "A",
+    "description": "B"
+  },
+  "options": [
+    {
+      "id": "c",
+      "name": "C"
+    },
+    {
+      "id": "d",
+      "name": "D"
+    },
+    {
+      "id": "e",
+      "name": "E"
+    }
+  ],
+  "selectedId": "c",
+  "selectedLabel": "F"
+}

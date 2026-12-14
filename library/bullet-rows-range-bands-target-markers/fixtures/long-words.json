@@ -1,0 +1,30 @@
+{
+  "title": "Fiktive Bearbeitungsziele",
+  "axis": {
+    "label": "Dokumentenfreigaben",
+    "unit": "pro Woche"
+  },
+  "bands": [
+    {
+      "label": "Grundkapazität",
+      "end": 30
+    },
+    {
+      "label": "Zusatzkapazität",
+      "end": 60
+    }
+  ],
+  "bars": [
+    {
+      "label": "Dokumentenverwaltung",
+      "value": 42,
+      "target": 45
+    },
+    {
+      "label": "Berechtigungsprüfung",
+      "value": 30,
+      "target": 40
+    }
+  ],
+  "subtext": "Illustrative Beispieldaten zur Dokumentenverwaltung und Berechtigungsprüfung"
+}

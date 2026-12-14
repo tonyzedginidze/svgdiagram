@@ -1,0 +1,35 @@
+{
+  "title": "Supplied notes across the trial",
+  "stages": [
+    {
+      "title": "Discover",
+      "icon": "tabler:search",
+      "action": "Opens the overview page.",
+      "thought": "Could this work for my team?"
+    },
+    {
+      "title": "Sign up",
+      "icon": "tabler:user-plus",
+      "action": "Creates an account.",
+      "painPoint": "The confirmation email is delayed."
+    },
+    {
+      "title": "Set up",
+      "icon": "tabler:settings",
+      "action": "Opens a sample workspace.",
+      "opportunity": "Keep the sample available during setup."
+    },
+    {
+      "title": "Explore",
+      "icon": "tabler:compass",
+      "action": "Builds a draft dashboard.",
+      "thought": "I can see the workflow now.",
+      "opportunity": "Explain how to save the draft."
+    },
+    {
+      "title": "Review",
+      "icon": "tabler:clipboard-check",
+      "action": "Reviews the draft with a teammate."
+    }
+  ]
+}

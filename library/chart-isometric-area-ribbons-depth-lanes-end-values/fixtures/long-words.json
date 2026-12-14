@@ -1,0 +1,31 @@
+{
+  "title": "Vertragsverlängerungen",
+  "subtext": "Kundenbetreuungsorganisation",
+  "suffix": "transactions",
+  "categories": [
+    "Wiederverkäufer",
+    "Bestandskunden",
+    "Neukundengewinnung",
+    "Kundenentwicklung"
+  ],
+  "series": [
+    {
+      "name": "Unternehmensdienstleistungen",
+      "values": [
+        10,
+        40,
+        20,
+        50
+      ]
+    },
+    {
+      "name": "Vertriebsorganisationsbudget",
+      "values": [
+        35,
+        30,
+        40,
+        20
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Measured site volume differs from the fulfillment plan",
+  "subtext": "Illustrative plan and actual volume in the same reporting window, including confirmed zeroes",
+  "unit": "units shipped",
+  "sites": [
+    {
+      "label": "North boundary depot",
+      "latitude": 50,
+      "longitude": -110,
+      "plannedCount": 1000000,
+      "actualCount": 1000000
+    },
+    {
+      "label": "West regional origin",
+      "latitude": 32,
+      "longitude": -125,
+      "plannedCount": 100000,
+      "actualCount": 125000
+    },
+    {
+      "label": "Eastern cargo origin",
+      "latitude": 48,
+      "longitude": -66,
+      "plannedCount": 450000,
+      "actualCount": 700000
+    },
+    {
+      "label": "South boundary depot",
+      "latitude": 24,
+      "longitude": -120,
+      "plannedCount": 450000,
+      "actualCount": 1000000
+    },
+    {
+      "label": "Central shipment hub",
+      "latitude": 39.1,
+      "longitude": -94.58,
+      "plannedCount": 1000000,
+      "actualCount": 0
+    },
+    {
+      "label": "East receiving depot",
+      "latitude": 38.64,
+      "longitude": -76.2,
+      "plannedCount": 0,
+      "actualCount": 750000
+    }
+  ]
+}

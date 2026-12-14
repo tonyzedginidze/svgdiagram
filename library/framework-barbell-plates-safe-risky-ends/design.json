@@ -1,0 +1,17 @@
+{
+  "id": "framework-barbell-plates-safe-risky-ends",
+  "title": "Framework · barbell · solid plates loaded at a safe and a risky end · plate face area proportional to amount · empty middle bracket · leadered plate labels",
+  "description": "A solid barbell lies in three-quarter view: a lit cylindrical bar with collars and clamps, and at each end one to five named parts loaded as true cylindrical plates with rims, recessed faces and hubs. Each plate's face area is exactly proportional to its supplied amount on one shared scale, so the bar tilts until both ends rest on the floor. The bare middle of the bar carries a bracket with the supplied empty-middle caption; each plate has a leader to its name and amount, and each end its name, derived total and share.",
+  "usageNote": "Use for a barbell strategy that concentrates amounts at two extremes and deliberately leaves the middle empty: an investment portfolio split between very safe and very speculative holdings, a product portfolio of core bets and moonshots, a time or skills mix of deep fundamentals and wild experiments, a budget of guaranteed and high-risk spend. Every part needs a positive supplied amount in one common unit. Not for a spread of moderate options, more than two groups, amounts with mixed units, or ends without amounts.",
+  "categories": [
+    "framework",
+    "chart"
+  ],
+  "sourceFile": "framework-barbell-plates-safe-risky-ends.jsx",
+  "publication": {
+    "runId": "20261210T204252106Z-06a916d9cba8",
+    "reviewId": "20261210T204715004Z-52c6380dcf54",
+    "draftSha256": "4931f108a1ee4d11a7dffcbfa70d0b026137af2ae2f5787ee0c6e6776f92156b",
+    "fontId": "inter"
+  }
+}

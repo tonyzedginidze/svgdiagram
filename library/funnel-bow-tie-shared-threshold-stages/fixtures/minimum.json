@@ -1,0 +1,40 @@
+{
+  "groups": [
+    {
+      "id": "A",
+      "title": "A"
+    },
+    {
+      "id": "B",
+      "title": "B"
+    }
+  ],
+  "stages": [
+    {
+      "group": "A",
+      "title": "A",
+      "description": "A"
+    },
+    {
+      "group": "A",
+      "title": "B",
+      "description": "A"
+    },
+    {
+      "group": "B",
+      "title": "C",
+      "description": "A"
+    },
+    {
+      "group": "B",
+      "title": "D",
+      "description": "A"
+    }
+  ],
+  "subject": {
+    "title": "A",
+    "description": "A",
+    "icon": "tabler:flag"
+  },
+  "footnote": "A"
+}

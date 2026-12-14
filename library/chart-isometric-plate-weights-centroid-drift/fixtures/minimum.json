@@ -1,0 +1,33 @@
+{
+  "xAxis": {
+    "label": "A",
+    "low": "B",
+    "high": "C"
+  },
+  "yAxis": {
+    "label": "D",
+    "low": "E",
+    "high": "F"
+  },
+  "valueLabel": "G",
+  "weights": [
+    {
+      "label": "H",
+      "value": 1,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "label": "I",
+      "value": 1,
+      "x": 0,
+      "y": 10
+    },
+    {
+      "label": "J",
+      "value": 1,
+      "x": 10,
+      "y": 0
+    }
+  ]
+}

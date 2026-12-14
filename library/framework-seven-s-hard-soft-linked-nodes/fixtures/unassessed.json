@@ -1,0 +1,36 @@
+{
+  "title": "Operating model before the regional expansion",
+  "subtext": "7S snapshot of a fictional 120-person software company, without an alignment assessment",
+  "blocks": [
+    {
+      "block": "shared-values",
+      "description": "Customers first, written by the founders and repeated in onboarding"
+    },
+    {
+      "block": "strategy",
+      "description": "Grow mid-market accounts in Germany and the Nordics within two years"
+    },
+    {
+      "block": "structure",
+      "description": "Product squads report to one VP; sales is organized by country"
+    },
+    {
+      "block": "systems",
+      "description": "Quarterly OKRs, a shared CRM and weekly pipeline reviews"
+    },
+    {
+      "block": "style",
+      "description": "Hands-on founders who decide quickly and coach in person"
+    },
+    {
+      "block": "staff",
+      "description": "Mostly senior engineers; two new country managers being hired"
+    },
+    {
+      "block": "skills",
+      "description": "Deep product engineering; little experience with partner channels"
+    }
+  ],
+  "hardLabel": "Hard elements",
+  "softLabel": "Soft elements"
+}

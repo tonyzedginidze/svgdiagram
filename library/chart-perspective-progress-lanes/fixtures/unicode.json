@@ -1,0 +1,43 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "goal": "Équipe de Zürich",
+  "tracks": [
+    {
+      "name": "Élodie Martín",
+      "description": "L’équipe de Zürich vérifie les résultats.",
+      "icon": "tabler:search",
+      "progress": 82
+    },
+    {
+      "name": "Łukasz Nowak",
+      "description": "L’équipe de Łódź vérifie les résultats.",
+      "icon": "tabler:bulb",
+      "progress": 64
+    },
+    {
+      "name": "İpek Yılmaz",
+      "description": "L’équipe de İzmir vérifie les résultats.",
+      "icon": "tabler:tool",
+      "progress": 48
+    },
+    {
+      "name": "Zoë Fréchette",
+      "description": "L’équipe de Montréal vérifie les résultats.",
+      "icon": "tabler:settings",
+      "progress": 74
+    },
+    {
+      "name": "André Bérubé",
+      "description": "L’équipe de Gdańsk vérifie les résultats.",
+      "icon": "tabler:chart-bar",
+      "progress": 56
+    },
+    {
+      "name": "Léa Krämer",
+      "description": "L’équipe de München vérifie les résultats.",
+      "icon": "tabler:trophy",
+      "progress": 91
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-distribution-threshold-cut",
+  "title": "Distribution · mirrored cumulative and frequency plots · threshold cut",
+  "description": "An exact bin-boundary cut divides a frequency distribution with its cumulative checkpoints on the same axis.",
+  "usageNote": "Use for a service deadline, production tolerance cutoff, or delivery-time commitment when raw counts are available in equally spaced contiguous bins and the cutoff is one interior bin edge.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-distribution-threshold-cut.jsx",
+  "publication": {
+    "runId": "20261127T211300459Z-cd3f91c72533",
+    "reviewId": "20261127T211740025Z-4910900a55b2",
+    "draftSha256": "4f0fb1ffbbae98b89f3c51ab5a454fc8ae5b24d65d336308264af005504adadf",
+    "fontId": "inter"
+  }
+}

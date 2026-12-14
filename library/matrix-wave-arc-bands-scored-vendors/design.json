@@ -1,0 +1,18 @@
+{
+  "id": "matrix-wave-arc-bands-scored-vendors",
+  "title": "Wave matrix · shared score axes · concentric arc bands from the origin · scored entries · optional presence area · band ledger",
+  "description": "Two to twelve entries placed by two scores on one shared scale, inside three or four schematic quarter-arc bands that widen from the bottom-left origin, with optional marker area for a third amount and a ledger grouping the exact scores by band.",
+  "usageNote": "Analyst-style evaluations where two scores on one scale decide standing: vendor or product evaluations (strategy against current offering), supplier and partner assessments, shortlisted solutions in a procurement review, agencies or candidates rated on two criteria. Not for axes with different units or ranges (use a scatter or numeric quadrant matrix), for categorical positions, or for thresholds that split the plot into four named quadrants.",
+  "categories": [
+    "matrix",
+    "chart"
+  ],
+  "sourceFile": "matrix-wave-arc-bands-scored-vendors.jsx",
+  "wet": "high",
+  "publication": {
+    "runId": "20261014T113035876Z-159b13b5e8c6",
+    "reviewId": "20261014T113356512Z-7c4178ab5ce0",
+    "draftSha256": "6828b0963bee2a2f58051afc061e5705e0c12d6c1fc6c63e972d302fbf91b347",
+    "fontId": "inter"
+  }
+}

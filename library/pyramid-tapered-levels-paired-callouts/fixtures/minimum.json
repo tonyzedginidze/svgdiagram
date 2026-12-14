@@ -1,0 +1,33 @@
+{
+  "sides": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "levels": [
+    {
+      "title": "X",
+      "values": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "title": "Y",
+      "values": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "title": "Z",
+      "values": [
+        "E",
+        "F"
+      ]
+    }
+  ]
+}

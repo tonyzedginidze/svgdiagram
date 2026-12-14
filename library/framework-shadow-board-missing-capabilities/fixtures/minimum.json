@@ -1,0 +1,34 @@
+{
+  "placedLabel": "A",
+  "missingLabel": "B",
+  "groups": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "parts": [
+    {
+      "label": "A",
+      "group": "A",
+      "placed": false
+    },
+    {
+      "label": "B",
+      "group": "A",
+      "placed": false
+    },
+    {
+      "label": "C",
+      "group": "B",
+      "placed": false
+    },
+    {
+      "label": "D",
+      "group": "B",
+      "placed": false
+    }
+  ]
+}

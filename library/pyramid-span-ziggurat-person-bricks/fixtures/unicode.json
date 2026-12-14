@@ -1,0 +1,33 @@
+{
+  "title": "Directors and vice presidents manage too few people à Liège",
+  "subtext": "Illustrative product and engineering organisation, 172 people in five layers, 2026 à São Paulo",
+  "unit": "journées",
+  "valueLabel": "Besançon",
+  "zone": {
+    "label": "Target span à Wrocław",
+    "start": 5,
+    "end": 8
+  },
+  "layers": [
+    {
+      "label": "Zürich",
+      "count": 1
+    },
+    {
+      "label": "Vice presidents à Łódź",
+      "count": 5
+    },
+    {
+      "label": "Directors à İzmir",
+      "count": 12
+    },
+    {
+      "label": "Managers à Québec",
+      "count": 22
+    },
+    {
+      "label": "Liège",
+      "count": 132
+    }
+  ]
+}

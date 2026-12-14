@@ -1,0 +1,27 @@
+{
+  "title": "Zürich",
+  "strengths": {
+    "points": [
+      "Łódź",
+      "İzmir"
+    ]
+  },
+  "weaknesses": {
+    "points": [
+      "Málaga",
+      "Genève"
+    ]
+  },
+  "opportunities": {
+    "points": [
+      "Montréal",
+      "Düsseldorf"
+    ]
+  },
+  "threats": {
+    "points": [
+      "Évora",
+      "Århus"
+    ]
+  }
+}

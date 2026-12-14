@@ -1,0 +1,41 @@
+{
+  "title": "Compare one metric across selected European markets",
+  "subtext": "Illustrative country values · fixed geographic areas",
+  "valueLabel": "Client base",
+  "unit": "customers",
+  "label": "Not supplied",
+  "nodes": [
+    {
+      "id": "SVN",
+      "value": null
+    },
+    {
+      "id": "CHE",
+      "value": null
+    },
+    {
+      "id": "HUN",
+      "value": 55
+    },
+    {
+      "id": "AUT",
+      "value": 0
+    },
+    {
+      "id": "SVK",
+      "value": 28
+    },
+    {
+      "id": "CZE",
+      "value": 46
+    },
+    {
+      "id": "POL",
+      "value": 84
+    },
+    {
+      "id": "DEU",
+      "value": 120
+    }
+  ]
+}

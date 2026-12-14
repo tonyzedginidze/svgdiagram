@@ -1,0 +1,26 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "changes": [
+    {
+      "aspect": "Gruppenbesprechungen",
+      "before": "x",
+      "after": "y"
+    },
+    {
+      "aspect": "Prüfungsvorbereitung",
+      "before": "x",
+      "after": "y"
+    },
+    {
+      "aspect": "Weiterbildungsbedarf",
+      "before": "x",
+      "after": "y"
+    },
+    {
+      "aspect": "Lernvoraussetzungen",
+      "before": "x",
+      "after": "y"
+    }
+  ]
+}

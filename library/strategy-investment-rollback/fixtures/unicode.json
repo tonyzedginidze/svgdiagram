@@ -1,0 +1,39 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les valeurs sont données à titre d’exemple.",
+  "unit": "€",
+  "choices": [
+    {
+      "label": "Rénover à Łódź"
+    },
+    {
+      "label": "Préparer à Zürich"
+    }
+  ],
+  "outcomes": [
+    {
+      "choice": "Rénover à Łódź",
+      "label": "Durée prolongée",
+      "probability": 40,
+      "value": -200
+    },
+    {
+      "choice": "Rénover à Łódź",
+      "label": "Accès accéléré",
+      "probability": 60,
+      "value": 300
+    },
+    {
+      "choice": "Préparer à Zürich",
+      "label": "Équipe indisponible",
+      "probability": 60,
+      "value": 0
+    },
+    {
+      "choice": "Préparer à Zürich",
+      "label": "Déploiement à Genève",
+      "probability": 40,
+      "value": 350
+    }
+  ]
+}

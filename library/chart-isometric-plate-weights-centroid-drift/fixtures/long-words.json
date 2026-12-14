@@ -1,0 +1,66 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "xAxis": {
+    "label": "Kundenbestandsverwaltung",
+    "low": "Vermögensaufstellung",
+    "high": "Kostenträgerrechnung"
+  },
+  "yAxis": {
+    "label": "Deckungsbeitragsrechnung",
+    "low": "Prozessdokumentation",
+    "high": "Kundenbedarfsanalyse"
+  },
+  "valueLabel": "Längsschnittuntersuchung",
+  "prefix": "$",
+  "suffix": "M",
+  "weights": [
+    {
+      "label": "Jahresabschlussprüfung",
+      "value": 6.4,
+      "x": 14,
+      "y": 12
+    },
+    {
+      "label": "Instandhaltungsplanung",
+      "value": 9.8,
+      "x": 38,
+      "y": 22
+    },
+    {
+      "label": "Lieferkettenmanagement",
+      "value": 7.1,
+      "x": 70,
+      "y": 30
+    },
+    {
+      "label": "Entscheidungsgrundlage",
+      "value": 12.6,
+      "x": 46,
+      "y": 56
+    },
+    {
+      "label": "Betriebsmittelplanung",
+      "value": 15.2,
+      "x": 72,
+      "y": 70
+    },
+    {
+      "label": "Anwenderdokumentation",
+      "value": 10.5,
+      "x": 88,
+      "y": 90
+    },
+    {
+      "label": "Leistungsbeurteilung",
+      "value": 3.9,
+      "x": 24,
+      "y": 84
+    }
+  ],
+  "before": {
+    "label": "Kontenabstimmung",
+    "x": 41,
+    "y": 38
+  }
+}

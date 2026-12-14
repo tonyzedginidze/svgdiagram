@@ -1,0 +1,11 @@
+{
+  "title": "Launch readiness for the mobile app release",
+  "subtext": "Each stage must be signed off before the next one starts",
+  "stages": [
+    { "title": "Feature freeze", "description": "Scope locked, open bugs triaged and release branch cut", "icon": "tabler:lock" },
+    { "title": "QA sign-off", "description": "Regression suite green on iOS and Android test devices", "icon": "tabler:shield-check" },
+    { "title": "Store review", "description": "Builds, screenshots and privacy labels approved by both stores", "icon": "tabler:device-mobile-check" },
+    { "title": "Support ready", "description": "Help articles live and agents trained on the new flows", "icon": "tabler:headset" },
+    { "title": "Launch campaign", "description": "Email, in-app banner and blog post scheduled for release day", "icon": "tabler:speakerphone" }
+  ]
+}

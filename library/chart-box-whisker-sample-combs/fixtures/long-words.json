@@ -1,0 +1,101 @@
+{
+  "title": "Abweichungen nach Maschinenneukalibrierung",
+  "subtext": "Illustrative working measurements for two Wiederholgenauigkeitsprüfungen",
+  "beforeLabel": "Geschwindigkeitsfehler",
+  "afterLabel": "Positionsabweichungen",
+  "unit": "microseconds",
+  "samples": [
+    {
+      "group": "Geschwindigkeitsfehler",
+      "value": -0.01999999999999999
+    },
+    {
+      "group": "Geschwindigkeitsfehler",
+      "value": -0.01000000000000001
+    },
+    {
+      "group": "Geschwindigkeitsfehler",
+      "value": -0.01000000000000001
+    },
+    {
+      "group": "Geschwindigkeitsfehler",
+      "value": -1.23456789e-7
+    },
+    {
+      "group": "Geschwindigkeitsfehler",
+      "value": -1.23456789e-7
+    },
+    {
+      "group": "Geschwindigkeitsfehler",
+      "value": 0
+    },
+    {
+      "group": "Geschwindigkeitsfehler",
+      "value": 0.09000000000000001
+    },
+    {
+      "group": "Geschwindigkeitsfehler",
+      "value": 0.12345678901234568
+    },
+    {
+      "group": "Geschwindigkeitsfehler",
+      "value": 0.22345678901234567
+    },
+    {
+      "group": "Geschwindigkeitsfehler",
+      "value": 0.32345678901234565
+    },
+    {
+      "group": "Geschwindigkeitsfehler",
+      "value": 0.4234567890123457
+    },
+    {
+      "group": "Positionsabweichungen",
+      "value": -0.01
+    },
+    {
+      "group": "Positionsabweichungen",
+      "value": -0.01
+    },
+    {
+      "group": "Positionsabweichungen",
+      "value": -0.002
+    },
+    {
+      "group": "Positionsabweichungen",
+      "value": -0.002
+    },
+    {
+      "group": "Positionsabweichungen",
+      "value": 0
+    },
+    {
+      "group": "Positionsabweichungen",
+      "value": 0.01345678901234568
+    },
+    {
+      "group": "Positionsabweichungen",
+      "value": 0.02
+    },
+    {
+      "group": "Positionsabweichungen",
+      "value": 0.03
+    },
+    {
+      "group": "Positionsabweichungen",
+      "value": 0.03
+    },
+    {
+      "group": "Positionsabweichungen",
+      "value": 0.05
+    },
+    {
+      "group": "Positionsabweichungen",
+      "value": 0.08
+    },
+    {
+      "group": "Positionsabweichungen",
+      "value": 0.09
+    }
+  ]
+}

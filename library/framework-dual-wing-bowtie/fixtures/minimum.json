@@ -1,0 +1,45 @@
+{
+  "hub": {
+    "title": "A",
+    "description": "B",
+    "icon": "tabler:arrows-exchange"
+  },
+  "rings": [
+    {
+      "title": "A",
+      "description": "B"
+    },
+    {
+      "title": "B",
+      "description": "C"
+    }
+  ],
+  "left": {
+    "title": "A",
+    "description": "B",
+    "branches": [
+      {
+        "label": "C",
+        "icon": "tabler:database"
+      },
+      {
+        "label": "D",
+        "icon": "tabler:gauge"
+      }
+    ]
+  },
+  "right": {
+    "title": "A",
+    "description": "B",
+    "branches": [
+      {
+        "label": "C",
+        "icon": "tabler:rotate-clockwise"
+      },
+      {
+        "label": "D",
+        "icon": "tabler:route"
+      }
+    ]
+  }
+}

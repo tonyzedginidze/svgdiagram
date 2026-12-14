@@ -1,0 +1,16 @@
+{
+  "wholeLabel": "A",
+  "total": 12,
+  "unitValue": 1,
+  "remainingLabel": "B",
+  "segments": [
+    {
+      "label": "C",
+      "value": 1
+    },
+    {
+      "label": "D",
+      "value": 1
+    }
+  ]
+}

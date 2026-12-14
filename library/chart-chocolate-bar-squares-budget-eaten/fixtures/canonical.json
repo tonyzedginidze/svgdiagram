@@ -1,0 +1,16 @@
+{
+  "title": "Who ate the platform budget",
+  "subtext": "Illustrative FY26 tooling budget, spend by team through Q3",
+  "prefix": "$",
+  "suffix": "k",
+  "wholeLabel": "FY26 tooling budget",
+  "total": 360,
+  "unitValue": 10,
+  "remainingLabel": "Still on the bar",
+  "segments": [
+    { "label": "Data", "value": 90 },
+    { "label": "Mobile", "value": 50 },
+    { "label": "Security", "value": 40 },
+    { "label": "Web", "value": 20 }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les valeurs sont données à titre d’exemple.",
+  "timeUnit": "godziny",
+  "horizonLength": 32,
+  "routines": [
+    {
+      "name": "Révision à Zürich",
+      "firstDue": 6,
+      "repeatEvery": 6
+    },
+    {
+      "name": "Contrôle à Łódź",
+      "firstDue": 4,
+      "repeatEvery": 4
+    },
+    {
+      "name": "Dépôt à Genève",
+      "firstDue": 7,
+      "repeatEvery": 7
+    }
+  ]
+}

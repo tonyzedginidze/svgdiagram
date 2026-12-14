@@ -1,0 +1,24 @@
+{
+  "width": 10,
+  "shelves": [
+    {
+      "label": "A"
+    }
+  ],
+  "products": [
+    {
+      "label": "A",
+      "shelf": "A",
+      "kind": "can",
+      "facings": 1,
+      "width": 0.1
+    },
+    {
+      "label": "B",
+      "shelf": "A",
+      "kind": "bottle",
+      "facings": 1,
+      "width": 0.1
+    }
+  ]
+}

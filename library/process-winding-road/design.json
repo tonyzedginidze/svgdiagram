@@ -1,0 +1,17 @@
+{
+  "id": "process-winding-road",
+  "title": "Process · broad winding road of U-turns ending in an arrow · one colored turn per step · icon on each turn · numbered step labels above and below",
+  "description": "A broad road winding in alternating U-turns from a start stem to an arrowhead, each turn painted in its step's color with a dotted center line and the step's icon at its apex. A short stem leads from each apex to a numbered pill, the step's title and its description, alternately above and below the road.",
+  "usageNote": "Use for three to six ordered steps toward a goal: project phases, onboarding journeys, implementation or go-to-market plans, customer journeys. Equal turns show order only, never duration or effort. Not for cycles, branching processes, dated timelines that need a time scale, or comparisons.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "process-winding-road.jsx",
+  "publication": {
+    "runId": "20261128T161056721Z-1e5905188120",
+    "reviewId": "20261128T163414453Z-32e2f02868f5",
+    "draftSha256": "a12373bdc922a60954deaaeb69a2725b5260a99bb4ee372d0118ca84686ee1ca",
+    "fontId": "inter"
+  }
+}

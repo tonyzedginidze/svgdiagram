@@ -1,0 +1,17 @@
+{
+  "id": "layers-coverage-block-tower",
+  "title": "Coverage tower · crossed block layers · one block per holder · sole-holder layers marked",
+  "description": "A tower of crossed layers, one per capability, with one block for each holder who covers it. A layer resting on a single block is marked, and each holder's name sits on the end of their block.",
+  "usageNote": "Use to show how many people, suppliers or systems can cover each of three to six capabilities, parts or duties, and where only one can. Each layer takes one to three holders. It does not rank the layers or show how much each holder contributes.",
+  "categories": [
+    "layers",
+    "matrix"
+  ],
+  "sourceFile": "layers-coverage-block-tower.jsx",
+  "publication": {
+    "runId": "20261128T161011028Z-ca907888ca96",
+    "reviewId": "20261128T163422622Z-bea1f9b63e6f",
+    "draftSha256": "7afe1f02010d4d80edbd851ff0b79adc268b5a229b0a413a1e92bc799b8a73f9",
+    "fontId": "inter"
+  }
+}

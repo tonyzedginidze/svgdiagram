@@ -1,0 +1,77 @@
+{
+  "title": "An illustrative view of how customer services connect across the operating model",
+  "subtext": "Illustrative example: supplied relationships and categories stay visible without implying future results or commitments.",
+  "rings": [
+    "Customer success",
+    "Customer control",
+    "Customer support"
+  ],
+  "groups": [
+    "Strategic communications",
+    "Strategic transformation",
+    "Operational coordination",
+    "Operational distribution"
+  ],
+  "entries": [
+    {
+      "label": "Customer customer growth",
+      "group": "Strategic communications",
+      "ring": 0
+    },
+    {
+      "label": "Customer customer review",
+      "group": "Strategic communications",
+      "ring": 0
+    },
+    {
+      "label": "Customer customer design",
+      "group": "Strategic communications",
+      "ring": 0
+    },
+    {
+      "label": "Customer service success",
+      "group": "Strategic transformation",
+      "ring": 1
+    },
+    {
+      "label": "Customer service control",
+      "group": "Strategic transformation",
+      "ring": 1
+    },
+    {
+      "label": "Customer service support",
+      "group": "Strategic transformation",
+      "ring": 1
+    },
+    {
+      "label": "Customer business skills",
+      "group": "Operational coordination",
+      "ring": 2
+    },
+    {
+      "label": "Customer business growth",
+      "group": "Operational coordination",
+      "ring": 2
+    },
+    {
+      "label": "Customer business review",
+      "group": "Operational coordination",
+      "ring": 2
+    },
+    {
+      "label": "Customer business design",
+      "group": "Operational distribution",
+      "ring": 0
+    },
+    {
+      "label": "Customer partner success",
+      "group": "Operational distribution",
+      "ring": 0
+    },
+    {
+      "label": "Customer partner control",
+      "group": "Operational distribution",
+      "ring": 0
+    }
+  ]
+}

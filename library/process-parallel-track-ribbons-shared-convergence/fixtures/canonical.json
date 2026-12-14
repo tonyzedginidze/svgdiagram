@@ -1,0 +1,19 @@
+{
+  "title": "Bring the launch story and service together",
+  "subtext": "Illustrative pilot plan · sequence within each workstream",
+  "tracks": [
+    { "id": "market", "title": "Market story", "icon": "tabler:speakerphone" },
+    { "id": "service", "title": "Service readiness", "icon": "tabler:headset" }
+  ],
+  "steps": [
+    { "id": "audience", "group": "market", "title": "Agree the audience", "description": "Choose the first use case" },
+    { "id": "copy", "group": "market", "title": "Prepare launch copy", "description": "Explain the offer clearly" },
+    { "id": "owners", "group": "service", "title": "Choose service owners", "description": "Name the support team" },
+    { "id": "playbook", "group": "service", "title": "Prepare the playbook", "description": "Set the escalation path" }
+  ],
+  "subject": { "id": "pilot", "title": "Pilot launch review", "description": "Consider both contributions before opening the pilot", "icon": "tabler:flag" },
+  "edges": [
+    { "from": "copy", "to": "pilot", "label": "Launch copy" },
+    { "from": "playbook", "to": "pilot", "label": "Support playbook" }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "valueLabel": "Value",
+  "unit": "units",
+  "nodes": [
+    {
+      "label": "Northern Virginia",
+      "latitude": 39.04,
+      "longitude": -77.49,
+      "value": 2400
+    },
+    {
+      "label": "Dallas",
+      "latitude": 32.78,
+      "longitude": -96.8,
+      "value": 1100
+    }
+  ]
+}

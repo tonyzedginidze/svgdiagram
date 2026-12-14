@@ -1,0 +1,98 @@
+{
+  "title": "Product line review",
+  "xAxis": {
+    "label": "Market attractiveness",
+    "levelNames": [
+      "Low",
+      "Medium",
+      "High"
+    ]
+  },
+  "yAxis": {
+    "label": "Business strength",
+    "levelNames": [
+      "Weak",
+      "Average",
+      "Strong"
+    ]
+  },
+  "cells": [
+    {
+      "column": "Low",
+      "row": "Weak",
+      "name": "Divest"
+    },
+    {
+      "column": "Medium",
+      "row": "Weak",
+      "name": "Limited harvest"
+    },
+    {
+      "column": "High",
+      "row": "Weak",
+      "name": "Build selectively"
+    },
+    {
+      "column": "Low",
+      "row": "Average",
+      "name": "Harvest"
+    },
+    {
+      "column": "Medium",
+      "row": "Average",
+      "name": "Manage for earnings"
+    },
+    {
+      "column": "High",
+      "row": "Average",
+      "name": "Invest to build"
+    },
+    {
+      "column": "Low",
+      "row": "Strong",
+      "name": "Protect and refocus"
+    },
+    {
+      "column": "Medium",
+      "row": "Strong",
+      "name": "Grow selectively"
+    },
+    {
+      "column": "High",
+      "row": "Strong",
+      "name": "Protect position"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Home Wi-Fi routers",
+      "icon": "tabler:router",
+      "column": "Medium",
+      "row": "Strong"
+    },
+    {
+      "name": "Smart thermostats",
+      "icon": "tabler:temperature",
+      "column": "High",
+      "row": "Average"
+    },
+    {
+      "name": "Desk phones",
+      "icon": "tabler:phone",
+      "column": "Low",
+      "row": "Average"
+    },
+    {
+      "name": "Security cameras",
+      "icon": "tabler:camera",
+      "column": "High",
+      "row": "Strong"
+    },
+    {
+      "name": "Fax adapters",
+      "icon": "tabler:printer",
+      "column": "Low",
+      "row": "Weak"
+    }
+  ]
+}

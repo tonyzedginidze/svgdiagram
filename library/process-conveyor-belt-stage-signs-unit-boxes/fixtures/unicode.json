@@ -1,0 +1,23 @@
+{
+  "title": "Demandes en cours à Zürich",
+  "subtext": "Exemple fictif du traitement des demandes",
+  "unit": "demandes",
+  "stages": [
+    {
+      "name": "Réception",
+      "count": 2
+    },
+    {
+      "name": "Évaluation",
+      "count": 4
+    },
+    {
+      "name": "Résolution",
+      "count": 1
+    },
+    {
+      "name": "Clôture",
+      "count": 0
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Each layer builds on the ones below · share of the 2027 data and AI budget",
+  "valueLabel": "Review results by region",
+  "unit": "%",
+  "levels": [
+    {
+      "title": "Review team capacity by region",
+      "description": "Review operating costs with the partner teams and regional leads",
+      "icon": "tabler:cloud-computing",
+      "value": 22
+    },
+    {
+      "title": "Review partner readiness today",
+      "description": "Track project outcomes with the partner teams and regional leads",
+      "icon": "tabler:database",
+      "value": 19
+    },
+    {
+      "title": "Review decision criteria today",
+      "description": "Track product feedback with the partner teams and regional leads",
+      "icon": "tabler:shield-lock",
+      "value": 16
+    },
+    {
+      "title": "Review international expansion",
+      "description": "Track quality requirements before the team commits its resources",
+      "icon": "tabler:chart-bar",
+      "value": 15
+    },
+    {
+      "title": "Track goals in the next review",
+      "description": "Record operating costs with the partner teams and regional leads",
+      "icon": "tabler:brain",
+      "value": 15
+    },
+    {
+      "title": "Track goals before work begins",
+      "description": "Confirm delivery dates with the partner teams and regional leads",
+      "icon": "tabler:bulb",
+      "value": 13
+    },
+    {
+      "title": "Track risks in the next review",
+      "description": "Confirm customer needs with the partner teams and regional leads",
+      "icon": "tabler:cloud-computing",
+      "value": 22
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Customer onboarding journey",
+  "subtext": "Six steps from signed contract to the first value review",
+  "steps": [
+    { "title": "Contract signed", "description": "Sales hands over goals and success criteria to onboarding", "icon": "tabler:signature" },
+    { "title": "Kickoff call", "description": "Agree scope, owners and the go-live date with the customer", "icon": "tabler:users" },
+    { "title": "Data migration", "description": "Import historical records and verify every field mapping", "icon": "tabler:database-import" },
+    { "title": "Team training", "description": "Run role-based sessions for admins and everyday users", "icon": "tabler:school" },
+    { "title": "Go-live", "description": "Switch production over with support on standby", "icon": "tabler:rocket" },
+    { "title": "Value review", "description": "Measure adoption against the goals and plan expansion", "icon": "tabler:chart-line" }
+  ]
+}

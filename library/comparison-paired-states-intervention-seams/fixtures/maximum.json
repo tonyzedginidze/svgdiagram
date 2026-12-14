@@ -1,0 +1,33 @@
+{
+  "title": "How the weekly hospital ward handover changes under the proposed new shift plans",
+  "subtext": "Illustrative proposal for one surgical ward: each row pairs its current condition with a proposed change and its outcome",
+  "beforeLabel": "Current handover routine",
+  "center": "Proposed handover change",
+  "afterLabel": "Expected handover result",
+  "rows": [
+    {
+      "aspect": "Bedside patient briefing",
+      "before": "Each nurse gives verbal updates at the station while the new shift waits",
+      "title": "Bedside handover with a printed list",
+      "after": "Incoming nurses meet each patient and confirm the priorities in the room"
+    },
+    {
+      "aspect": "Medication dose schedule",
+      "before": "Due doses are jotted on scraps of paper and are often missed at handover",
+      "title": "One shared board for every dose time",
+      "after": "One board shows each due dose, so none rely on notes from the last shift"
+    },
+    {
+      "aspect": "Family callback requests",
+      "before": "Calls from relatives go into a notebook that the next shift seldom reads",
+      "title": "Named family contact for every shift",
+      "after": "One nurse per shift owns callbacks and notes them where everyone can see"
+    },
+    {
+      "aspect": "Equipment faults on ward",
+      "before": "Faulty pumps are mentioned aloud, then forgotten before engineers arrive",
+      "title": "Fault log reviewed at every handover",
+      "after": "Open faults are read out at every handover until an engineer closes them"
+    }
+  ]
+}

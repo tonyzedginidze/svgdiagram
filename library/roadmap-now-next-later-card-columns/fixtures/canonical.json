@@ -1,0 +1,52 @@
+{
+  "title": "Checkout roadmap",
+  "subtext": "Payments team priorities",
+  "notes": {
+    "now": "This quarter",
+    "next": "Q1 2027",
+    "later": "2027 and beyond"
+  },
+  "items": [
+    {
+      "horizon": "now",
+      "title": "Apple Pay and Google Pay",
+      "description": "Wallet buttons on the first checkout step",
+      "status": "In progress",
+      "tone": "positive"
+    },
+    {
+      "horizon": "now",
+      "title": "Address autocomplete",
+      "description": "Fewer typos and failed deliveries",
+      "status": "At risk",
+      "tone": "warning"
+    },
+    {
+      "horizon": "now",
+      "title": "3-D Secure 2",
+      "description": "Frictionless flow for low-risk cards",
+      "status": "In review",
+      "tone": "neutral"
+    },
+    {
+      "horizon": "next",
+      "title": "Saved carts",
+      "description": "Carts sync across web and the app"
+    },
+    {
+      "horizon": "next",
+      "title": "Buy now, pay later",
+      "description": "Klarna in DACH and the Nordics"
+    },
+    {
+      "horizon": "later",
+      "title": "One-click checkout",
+      "description": "Returning customers skip every form"
+    },
+    {
+      "horizon": "later",
+      "title": "Local payment methods",
+      "description": "Pix, UPI, and iDEAL"
+    }
+  ]
+}

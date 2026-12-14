@@ -1,0 +1,21 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Rückverfolgbarkeitsanforderungen",
+  "stages": [
+    {
+      "icon": "tabler:bulb",
+      "title": "Lieferantenkommunikation",
+      "description": "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur"
+    },
+    {
+      "icon": "tabler:settings",
+      "title": "Unternehmensentwicklung",
+      "description": "Kundenbindungswahrscheinlichkeit/Geschäftsprozessmodellierung"
+    },
+    {
+      "icon": "tabler:users",
+      "title": "Geschäftsanforderungen",
+      "description": "Telekommunikationsinfrastruktur/Rückverfolgbarkeitsanforderungen"
+    }
+  ]
+}

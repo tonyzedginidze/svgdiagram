@@ -1,0 +1,20 @@
+{
+  "center": "Team workspace",
+  "poles": [
+    {
+      "title": "GitHub",
+      "description": "Code and review",
+      "icon": "thesvg-color:github-light"
+    },
+    {
+      "title": "Slack",
+      "description": "Conversation",
+      "icon": "thesvg-color:slack"
+    },
+    {
+      "title": "PostgreSQL",
+      "description": "Shared data",
+      "icon": "thesvg-color:postgresql"
+    }
+  ]
+}

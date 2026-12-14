@@ -1,0 +1,36 @@
+{
+  "title": "Managed Kubernetes platforms versus self-hosted clusters for fast product teams.",
+  "subtext": "How operations effort, cost control, upgrade cadence, and on-call load change as engineering grows past its first teams.",
+  "sides": [
+    {
+      "name": "Managed Kubernetes cloud service",
+      "icon": "tabler:cloud",
+      "traits": [
+        "Hands-off upgrades",
+        "Pay-as-you-go cost",
+        "Provider SLA cover"
+      ],
+      "points": [
+        "Control plane upgrades, security patches, and node repairs are handled by the managed providers.",
+        "Autoscaling node pools follow real traffic, so quiet weekends cost less than heavy launch weeks.",
+        "Integrated load balancers, managed volumes, and IAM roles all work together with no custom glue.",
+        "Regional failover and a published uptime SLA reduce how often the whole team is paged overnight."
+      ]
+    },
+    {
+      "name": "Self-hosted bare-metal clusters.",
+      "icon": "tabler:server",
+      "traits": [
+        "Full hardware say.",
+        "Predictable spend.",
+        "In-house expertise"
+      ],
+      "points": [
+        "Every node, network switch, and storage array is chosen, tuned, and replaced by your own people.",
+        "Hardware is paid for up front, so monthly spend stays flat and predictable after racks are live.",
+        "Data never leaves your own facilities, which simplifies strict residency and audit requirements.",
+        "Upgrades, capacity planning, and incident response need a dedicated platform team on call, 24/7."
+      ]
+    }
+  ]
+}

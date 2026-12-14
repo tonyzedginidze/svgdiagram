@@ -1,0 +1,17 @@
+{
+  "id": "matrix-isometric-ring-terraces-sector-wedges-labeled-blocks",
+  "title": "Matrix · isometric concentric terraces rising to the center · seamed sector wedges · ring name pills on the front axis · equal cube blocks labeled beside them",
+  "description": "Two or three concentric ring terraces, the innermost a disc standing highest, all split into the same two to four seamed sector wedges in one color per sector, named outside the terraces beside a key cube; three to twelve equal cube blocks stand on the terrace top of their ring and sector in supplied order clockwise, each labeled upright beside it, with the ring names as pills from the disc's center down the front axis and a note that areas and heights are schematic.",
+  "usageNote": "Use when entries are sorted by two categories, one of them a ring order from closest or core outward: an innovation ambition matrix (core, adjacent, transformational by business line), a technology radar by adoption ring and quadrant, stakeholders by proximity and group, partner ecosystem tiers by category, now, next and later by team. Ring widths, heights and sector sizes are schematic and carry no amount; position inside a cell carries no rank. Not for numeric scores or amounts, more than three rings, more than four sectors, more than three entries in one ring and sector or more than twelve in all.",
+  "categories": [
+    "matrix",
+    "layers"
+  ],
+  "sourceFile": "matrix-isometric-ring-terraces-sector-wedges-labeled-blocks.jsx",
+  "publication": {
+    "runId": "20261016T214827250Z-7c43960ef312",
+    "reviewId": "20261016T220223257Z-d2199c96e001",
+    "draftSha256": "6ec17cfa6b41b9e36c834956f828f1712eaecdbec6fd2b944a5d8ea9aaed618b",
+    "fontId": "inter"
+  }
+}

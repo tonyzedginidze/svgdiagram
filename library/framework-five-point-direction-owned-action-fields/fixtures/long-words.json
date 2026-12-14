@@ -1,0 +1,32 @@
+{
+  "title": "Verantwortungsübergabe",
+  "subtext": "Verantwortungsübergabe",
+  "center": "Verantwortungsübergabe",
+  "groups": [
+    {
+      "id": "less",
+      "name": "Weniger",
+      "description": "Statusbesprechungen ohne Entscheidungen reduzieren"
+    },
+    {
+      "id": "more",
+      "name": "Mehr",
+      "description": "Kundenrückmeldungen bereichsübergreifend besprechen"
+    },
+    {
+      "id": "start",
+      "name": "Beginnen",
+      "description": "Verantwortungsübergabe frühzeitig dokumentieren"
+    },
+    {
+      "id": "keep",
+      "name": "Beibehalten",
+      "description": "Gemeinsame Qualitätsverbesserung weiterführen"
+    },
+    {
+      "id": "stop",
+      "name": "Beenden",
+      "description": "Zusatzanforderungen ohne Prioritätsklärung aufnehmen"
+    }
+  ]
+}

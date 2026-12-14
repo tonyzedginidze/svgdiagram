@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative checklist not yet ready",
+  "placedLabel": "Ready",
+  "missingLabel": "Missing",
+  "components": [
+    {
+      "label": "Plan",
+      "placed": false
+    },
+    {
+      "label": "Build",
+      "placed": false
+    },
+    {
+      "label": "Test",
+      "placed": false
+    },
+    {
+      "label": "Train",
+      "placed": false
+    },
+    {
+      "label": "Review",
+      "placed": false
+    },
+    {
+      "label": "Launch",
+      "placed": false
+    }
+  ]
+}

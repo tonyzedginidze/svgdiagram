@@ -1,0 +1,140 @@
+{
+  "title": "Illustrative example",
+  "categories": [
+    "First week of January 27",
+    "Week two of January 2027",
+    "Third week of January 27",
+    "Final week of January 27",
+    "Week one of February ’27",
+    "Early February inventory",
+    "Week three, February ’27",
+    "Last week of February 27",
+    "First full week of March",
+    "The second week of March",
+    "Third full week of March",
+    "Final full week in March"
+  ],
+  "series": [
+    {
+      "name": "North American downhill skis",
+      "values": [
+        33,
+        22,
+        9,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        22
+      ]
+    },
+    {
+      "name": "Waterproof cycling outerwear",
+      "values": [
+        3,
+        5,
+        9,
+        14,
+        9,
+        6,
+        3,
+        1,
+        9,
+        13,
+        8,
+        2
+      ]
+    },
+    {
+      "name": "Electric bikes for commuters",
+      "values": [
+        0,
+        1,
+        2,
+        8,
+        14,
+        16,
+        18,
+        16,
+        12,
+        8,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "Family size waterproof tents",
+      "values": [
+        1,
+        2,
+        4,
+        9,
+        14,
+        25,
+        30,
+        26,
+        14,
+        10,
+        7,
+        4
+      ]
+    },
+    {
+      "name": "Quick-drying outdoor apparel",
+      "values": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        26,
+        22,
+        12,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "Weatherproof hiking footwear",
+      "values": [
+        2,
+        3,
+        6,
+        6,
+        8,
+        10,
+        9,
+        12,
+        18,
+        14,
+        8,
+        3
+      ]
+    },
+    {
+      "name": "Limited edition touring skis",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ]
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "per shipment"
+}

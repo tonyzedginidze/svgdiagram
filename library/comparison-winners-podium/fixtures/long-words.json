@@ -1,0 +1,32 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "entries": [
+    {
+      "name": "Unternehmensabschlüsse",
+      "description": "Unternehmensabschlüsse und Qualitätskontrollverfahren bei der Umsetzung",
+      "value": 88.5
+    },
+    {
+      "name": "Rahmenvereinbarungen",
+      "description": "Rahmenvereinbarungen und Qualitätskontrollverfahren bei der Umsetzung",
+      "value": 74.25
+    },
+    {
+      "name": "Wiederverkäufernetz",
+      "description": "Wiederverkäufernetz und Qualitätskontrollverfahren bei der Umsetzung",
+      "value": 60
+    },
+    {
+      "name": "Bankkundenanbindung",
+      "description": "Bankkundenanbindung und Qualitätskontrollverfahren bei der Umsetzung",
+      "value": 45.75
+    },
+    {
+      "name": "Mehrjahresverträge",
+      "description": "Mehrjahresverträge und Qualitätskontrollverfahren bei der Umsetzung",
+      "value": 31.5
+    }
+  ],
+  "unit": "million euros"
+}

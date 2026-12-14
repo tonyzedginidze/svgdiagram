@@ -1,0 +1,212 @@
+{
+  "title": "Illustrative planning scenario showing a complete supported set of relationships",
+  "subtext": "Fictional planning data exercises every supported field and count to verify labels, geometry and relationships at limits",
+  "valueLabel": "Customer operations strategy",
+  "unit": "Customer support",
+  "nodes": [
+    {
+      "id": "AL",
+      "value": 1000000000
+    },
+    {
+      "id": "AK",
+      "value": 1000000
+    },
+    {
+      "id": "AZ",
+      "value": 2000000
+    },
+    {
+      "id": "CO",
+      "value": 3000000
+    },
+    {
+      "id": "FL",
+      "value": 4000000
+    },
+    {
+      "id": "GA",
+      "value": 5000000
+    },
+    {
+      "id": "IN",
+      "value": 6000000
+    },
+    {
+      "id": "KS",
+      "value": 7000000
+    },
+    {
+      "id": "ME",
+      "value": 8000000
+    },
+    {
+      "id": "MA",
+      "value": 9000000
+    },
+    {
+      "id": "MN",
+      "value": 10000000
+    },
+    {
+      "id": "NJ",
+      "value": 11000000
+    },
+    {
+      "id": "NC",
+      "value": 12000000
+    },
+    {
+      "id": "ND",
+      "value": 13000000
+    },
+    {
+      "id": "OK",
+      "value": 14000000
+    },
+    {
+      "id": "PA",
+      "value": 15000000
+    },
+    {
+      "id": "SD",
+      "value": 16000000
+    },
+    {
+      "id": "TX",
+      "value": 17000000
+    },
+    {
+      "id": "WY",
+      "value": 18000000
+    },
+    {
+      "id": "CT",
+      "value": 19000000
+    },
+    {
+      "id": "MO",
+      "value": 20000000
+    },
+    {
+      "id": "WV",
+      "value": 21000000
+    },
+    {
+      "id": "IL",
+      "value": 22000000
+    },
+    {
+      "id": "NM",
+      "value": 23000000
+    },
+    {
+      "id": "AR",
+      "value": 24000000
+    },
+    {
+      "id": "CA",
+      "value": 25000000
+    },
+    {
+      "id": "DE",
+      "value": 26000000
+    },
+    {
+      "id": "DC",
+      "value": 27000000
+    },
+    {
+      "id": "HI",
+      "value": 28000000
+    },
+    {
+      "id": "IA",
+      "value": 29000000
+    },
+    {
+      "id": "KY",
+      "value": 30000000
+    },
+    {
+      "id": "MD",
+      "value": 31000000
+    },
+    {
+      "id": "MI",
+      "value": 32000000
+    },
+    {
+      "id": "MS",
+      "value": 33000000
+    },
+    {
+      "id": "MT",
+      "value": 34000000
+    },
+    {
+      "id": "NH",
+      "value": 35000000
+    },
+    {
+      "id": "NY",
+      "value": 36000000
+    },
+    {
+      "id": "OH",
+      "value": 37000000
+    },
+    {
+      "id": "OR",
+      "value": 38000000
+    },
+    {
+      "id": "TN",
+      "value": 39000000
+    },
+    {
+      "id": "UT",
+      "value": 40000000
+    },
+    {
+      "id": "VA",
+      "value": 41000000
+    },
+    {
+      "id": "WA",
+      "value": 42000000
+    },
+    {
+      "id": "WI",
+      "value": 43000000
+    },
+    {
+      "id": "NE",
+      "value": 44000000
+    },
+    {
+      "id": "SC",
+      "value": 45000000
+    },
+    {
+      "id": "ID",
+      "value": 46000000
+    },
+    {
+      "id": "NV",
+      "value": 47000000
+    },
+    {
+      "id": "VT",
+      "value": 48000000
+    },
+    {
+      "id": "LA",
+      "value": 49000000
+    },
+    {
+      "id": "RI",
+      "value": 50000000
+    }
+  ]
+}

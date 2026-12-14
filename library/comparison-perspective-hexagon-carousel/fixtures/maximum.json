@@ -1,0 +1,21 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Unified customer data at center stage flanked by predictive intelligence and workflow automation",
+  "hero": {
+    "title": "Review goals with the team",
+    "description": "Identify where clear ownership would help teams complete the work on time before the team commits its resources.",
+    "icon": "tabler:users-group"
+  },
+  "cards": [
+    {
+      "title": "Product Feature Review",
+      "description": "Identify where clear ownership would help teams complete the work on time with the team.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Customer Service Pilot",
+      "description": "Identify where clear ownership would help teams complete the work on time before launch.",
+      "icon": "tabler:puzzle"
+    }
+  ]
+}

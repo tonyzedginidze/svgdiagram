@@ -1,0 +1,27 @@
+{
+  "title": "Verantwortungsübergabe",
+  "subtext": "Verantwortungsübergabe",
+  "footnote": "Schematischer Zusammenbau; Größen messen keinen Beitrag.",
+  "groups": [
+    {
+      "id": "upper-a",
+      "name": "Interoperability",
+      "description": "Verantwortungsübergabe"
+    },
+    {
+      "id": "upper-b",
+      "name": "Cross-functional",
+      "description": "Organisationsentwicklung"
+    },
+    {
+      "id": "lower-a",
+      "name": "Customer-support",
+      "description": "Interoperability"
+    },
+    {
+      "id": "lower-b",
+      "name": "Wiederverwendung",
+      "description": "Internationalization"
+    }
+  ]
+}

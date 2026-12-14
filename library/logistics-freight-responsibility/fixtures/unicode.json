@@ -1,0 +1,20 @@
+{
+  "title": "Transport de l’atelier d’İzmir à Zürich",
+  "subtext": "Accord fictif entre parties et emplacements nommés",
+  "legs": [
+    {
+      "from": "Dépôt d’İzmir",
+      "to": "Gare de Łódź",
+      "kind": "rail",
+      "payer": "Équipe d’İzmir",
+      "riskHolder": "Équipe d’İzmir"
+    },
+    {
+      "from": "Gare de Łódź",
+      "to": "Entrepôt de Zürich",
+      "kind": "road",
+      "payer": "Équipe d’İzmir",
+      "riskHolder": "Équipe de Zürich"
+    }
+  ]
+}

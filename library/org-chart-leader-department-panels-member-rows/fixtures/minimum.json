@@ -1,0 +1,28 @@
+{
+  "leader": {
+    "role": "A",
+    "icon": "tabler:user"
+  },
+  "departments": [
+    {
+      "name": "A",
+      "icon": "tabler:code"
+    },
+    {
+      "name": "B",
+      "icon": "tabler:coin"
+    }
+  ],
+  "members": [
+    {
+      "department": "A",
+      "role": "B",
+      "icon": "tabler:code"
+    },
+    {
+      "department": "B",
+      "role": "C",
+      "icon": "tabler:coin"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "A complete view of the activities and relationships that guide our next decision",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "label": "Every later tier includes all preceding benefits",
+  "tiers": [
+    {
+      "name": "Shared teaching team",
+      "price": "CHF 1,200 per team/month",
+      "title": "Community learning teams",
+      "description": "Review practical options for each team"
+    },
+    {
+      "name": "Independent learners",
+      "price": "EUR 2,400 per team/month",
+      "title": "Independent study groups",
+      "description": "Review practical options for each team"
+    },
+    {
+      "name": "Personal study plans",
+      "price": "GBP 3,600 per team/month",
+      "title": "Professional development",
+      "description": "Review practical options for each team"
+    }
+  ]
+}

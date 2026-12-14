@@ -1,0 +1,34 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Hambrick and Fredrickson's five elements of a business strategy",
+  "hub": {
+    "title": "Review results with the team",
+    "description": "Review operating costs with the partner teams and regional leads"
+  },
+  "pillars": [
+    {
+      "title": "Review results by region",
+      "description": "Identify where clear ownership would help teams complete the work on time with project sponsors."
+    },
+    {
+      "title": "Review partner readiness",
+      "description": "Identify where clear ownership would help teams complete the work on time using recent examples."
+    },
+    {
+      "title": "Review decision criteria",
+      "description": "Record the decisions and evidence needed to make the next review productive with delivery leads."
+    },
+    {
+      "title": "Track outcomes by region",
+      "description": "Ask delivery teams to share recent examples and explain what made them work with delivery leads."
+    },
+    {
+      "title": "Track the plan by region",
+      "description": "Show which activities contributed to the result and which still need review with delivery leads."
+    },
+    {
+      "title": "Track milestone evidence",
+      "description": "List the evidence required before the team commits additional resources after the first release."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Incident response loop",
+  "stages": [
+    {
+      "title": "Alert in Datadog",
+      "description": "A monitor fires when error rates cross the threshold.",
+      "icon": "thesvg-color:datadog"
+    },
+    {
+      "title": "Page on-call in PagerDuty",
+      "description": "The on-call engineer acknowledges within minutes.",
+      "icon": "thesvg-color:pagerduty"
+    },
+    {
+      "title": "Coordinate in Slack",
+      "description": "An incident channel collects updates and decisions.",
+      "icon": "thesvg-color:slack"
+    },
+    {
+      "title": "Follow up in Jira",
+      "description": "Action items from the review are tracked to done.",
+      "icon": "thesvg-color:jira"
+    }
+  ]
+}

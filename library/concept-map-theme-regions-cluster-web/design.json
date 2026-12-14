@@ -1,0 +1,17 @@
+{
+  "id": "concept-map-theme-regions-cluster-web",
+  "title": "Concept map · theme clusters · continuous tinted regions · linking phrases on straight links",
+  "description": "Concept bubbles gathered by theme: each theme's concepts sit on a small ring wrapped in one continuous tinted region that carries the theme's name, and the themes stand apart around the map. Straight arrows join the bubbles, each with its linking phrase set in a gap of the line, so the links that cross from one region into another show how the themes depend on each other. The map turns and orders each cluster so no link runs through a concept it does not join.",
+  "usageNote": "Use for five to twelve concepts in two to four themes of at most five concepts each, joined by labeled relationships, where the links between themes matter: how a business model's parts feed each other, a subject's topics across disciplines, causes spanning teams, or a system's actors and resources. Not for a strict general-to-specific hierarchy (use the tiered concept map), a central topic with branches, ordered steps, or quantities.",
+  "categories": [
+    "mind-map",
+    "framework"
+  ],
+  "sourceFile": "concept-map-theme-regions-cluster-web.jsx",
+  "publication": {
+    "runId": "20261123T174006289Z-ff5fe8fb1941",
+    "reviewId": "20261123T175532802Z-8eb13e1955dd",
+    "draftSha256": "b2d9adca43835beda05f29f2000af5ff349ee8956766cef44a2de6d8bd4d1de9",
+    "fontId": "inter"
+  }
+}

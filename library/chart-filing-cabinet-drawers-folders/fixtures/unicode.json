@@ -1,0 +1,28 @@
+{
+  "title": "Where the contract backlog is piling up à Zürich",
+  "subtext": "Contracts waiting for legal review, by type, at the end of November à Łódź",
+  "drawers": [
+    {
+      "label": "Équipe à İzmir",
+      "value": 14
+    },
+    {
+      "label": "Équipe à Québec",
+      "value": 22
+    },
+    {
+      "label": "NDAs à Genève",
+      "value": 4
+    },
+    {
+      "label": "Employment à Liège",
+      "value": 0
+    },
+    {
+      "label": "Partnerships à Malmö",
+      "value": 10
+    }
+  ],
+  "unit": "contracts à Bogotá",
+  "markValue": 2
+}

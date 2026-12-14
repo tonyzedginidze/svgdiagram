@@ -1,0 +1,18 @@
+{
+  "title": "A release from review to rollout",
+  "steps": [
+    {
+      "title": "Review",
+      "icon": "tabler:check"
+    },
+    {
+      "title": "Prepare the release notes",
+      "description": "Summarize the changes and explain the migration steps that customers need to take",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Publish",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Décisions à Zürich, à Łódź et à İzmir",
+  "subtext": "Synthèse préparée à Montréal, révisée à Genève et complétée à Québec",
+  "options": [
+    {
+      "name": "Équipe à Zürich",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:code",
+      "value": 88.5
+    },
+    {
+      "name": "Agence à Liège",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:shopping-cart",
+      "value": 74.25
+    }
+  ],
+  "unit": "score à Łódź"
+}

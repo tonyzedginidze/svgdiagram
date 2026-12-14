@@ -1,0 +1,81 @@
+{
+  "title": "How regional teams plan customer service across a growing international business",
+  "subtext": "Illustrative planning data shows how teams coordinate delivery, review performance, and share services across the region",
+  "valueLabel": "Regional customer operations",
+  "baseLabel": "Local sales team",
+  "base": 100,
+  "sensitivities": [
+    {
+      "label": "Regional customer operations",
+      "lowInput": "Local sales team",
+      "highInput": "Local management",
+      "lowValue": 20,
+      "highValue": 190
+    },
+    {
+      "label": "Global operations management",
+      "lowInput": "Regional support",
+      "highInput": "National support",
+      "lowValue": 25,
+      "highValue": 185
+    },
+    {
+      "label": "Global onboarding operations",
+      "lowInput": "Regional service",
+      "highInput": "National service",
+      "lowValue": 30,
+      "highValue": 180
+    },
+    {
+      "label": "Global onboarding management",
+      "lowInput": "Regional product",
+      "highInput": "National product",
+      "lowValue": 35,
+      "highValue": 175
+    },
+    {
+      "label": "Global infrastructure groups",
+      "lowInput": "Regional offices",
+      "highInput": "National offices",
+      "lowValue": 40,
+      "highValue": 170
+    },
+    {
+      "label": "Global infrastructure office",
+      "lowInput": "Regional reviews",
+      "highInput": "National reviews",
+      "lowValue": 45,
+      "highValue": 165
+    },
+    {
+      "label": "Global infrastructure review",
+      "lowInput": "Regional program",
+      "highInput": "National program",
+      "lowValue": 50,
+      "highValue": 160
+    },
+    {
+      "label": "Regional support development",
+      "lowInput": "Regional network",
+      "highInput": "National network",
+      "lowValue": 55,
+      "highValue": 155
+    },
+    {
+      "label": "Regional service development",
+      "lowInput": "Local operations",
+      "highInput": "Customer support",
+      "lowValue": 60,
+      "highValue": 150
+    },
+    {
+      "label": "Regional research operations",
+      "lowInput": "Local onboarding",
+      "highInput": "Customer service",
+      "lowValue": 65,
+      "highValue": 145
+    }
+  ],
+  "prefix": "EUR",
+  "suffix": "quadrillions"
+}

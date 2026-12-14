@@ -1,0 +1,54 @@
+{
+  "title": "Ñörthwíñd's fírst fíftééñ yéárs",
+  "subtext": "Fíçtíöñál çömpáñy hístöry, 2011 tö 2026",
+  "valueLabel": "Téám sízé át phásé éñd",
+  "suffix": "people",
+  "phases": [
+    {
+      "title": "Gárágé stártüp",
+      "start": "2011",
+      "end": "2014",
+      "value": 12
+    },
+    {
+      "title": "Régíöñál gröwth",
+      "start": "2014",
+      "end": "2019",
+      "value": 85
+    },
+    {
+      "title": "Ñátíöñál sçálé",
+      "start": "2019",
+      "end": "2023",
+      "value": 240
+    },
+    {
+      "title": "Plátförm érá",
+      "start": "2023",
+      "end": "2026",
+      "value": 410
+    }
+  ],
+  "milestones": [
+    {
+      "year": "2012",
+      "label": "Fírst 100 páyíñg çüstömérs"
+    },
+    {
+      "year": "2014",
+      "label": "Séríés Á ráísés $12M"
+    },
+    {
+      "year": "2017",
+      "label": "Öpéñs Çhíçágö áñd Déñvér öffíçés"
+    },
+    {
+      "year": "2021",
+      "label": "Çrössés 1 míllíöñ üsérs"
+    },
+    {
+      "year": "2024",
+      "label": "Láüñçhés pártñér ÁPÍ"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "title": "Twelve components form one illustrative service landscape with core dependencies",
+  "subtext": "Arrows point toward dependencies. Component positions retain their exact input coordinates on the two named layout axes.",
+  "need": "Schedule my repair session",
+  "nodes": [
+    {
+      "label": "Schedule my repair session",
+      "x": 54,
+      "y": 100
+    },
+    {
+      "label": "Local appointment matching",
+      "x": 10,
+      "y": 78
+    },
+    {
+      "label": "Customer booking interface",
+      "x": 43,
+      "y": 76
+    },
+    {
+      "label": "Service quality review log",
+      "x": 83,
+      "y": 78
+    },
+    {
+      "label": "Regional account directory",
+      "x": 6,
+      "y": 51
+    },
+    {
+      "label": "Calendar service interface",
+      "x": 27,
+      "y": 54
+    },
+    {
+      "label": "Technician scheduling desk",
+      "x": 66,
+      "y": 52
+    },
+    {
+      "label": "Historical demand tracking",
+      "x": 94,
+      "y": 47
+    },
+    {
+      "label": "Control and routing module",
+      "x": 17,
+      "y": 22
+    },
+    {
+      "label": "Workshop connectivity link",
+      "x": 44,
+      "y": 12
+    },
+    {
+      "label": "Core platform compute pool",
+      "x": 72,
+      "y": 19
+    },
+    {
+      "label": "Archived repair event data",
+      "x": 100,
+      "y": 0
+    }
+  ],
+  "edges": [
+    {
+      "from": "Schedule my repair session",
+      "to": "Local appointment matching"
+    },
+    {
+      "from": "Schedule my repair session",
+      "to": "Customer booking interface"
+    },
+    {
+      "from": "Schedule my repair session",
+      "to": "Service quality review log"
+    },
+    {
+      "from": "Local appointment matching",
+      "to": "Regional account directory"
+    },
+    {
+      "from": "Local appointment matching",
+      "to": "Calendar service interface"
+    },
+    {
+      "from": "Customer booking interface",
+      "to": "Calendar service interface"
+    },
+    {
+      "from": "Customer booking interface",
+      "to": "Technician scheduling desk"
+    },
+    {
+      "from": "Service quality review log",
+      "to": "Technician scheduling desk"
+    },
+    {
+      "from": "Service quality review log",
+      "to": "Historical demand tracking"
+    },
+    {
+      "from": "Regional account directory",
+      "to": "Control and routing module"
+    },
+    {
+      "from": "Calendar service interface",
+      "to": "Control and routing module"
+    },
+    {
+      "from": "Calendar service interface",
+      "to": "Workshop connectivity link"
+    },
+    {
+      "from": "Technician scheduling desk",
+      "to": "Workshop connectivity link"
+    },
+    {
+      "from": "Technician scheduling desk",
+      "to": "Core platform compute pool"
+    },
+    {
+      "from": "Historical demand tracking",
+      "to": "Core platform compute pool"
+    },
+    {
+      "from": "Historical demand tracking",
+      "to": "Archived repair event data"
+    },
+    {
+      "from": "Local appointment matching",
+      "to": "Control and routing module"
+    },
+    {
+      "from": "Customer booking interface",
+      "to": "Control and routing module"
+    },
+    {
+      "from": "Customer booking interface",
+      "to": "Core platform compute pool"
+    },
+    {
+      "from": "Service quality review log",
+      "to": "Archived repair event data"
+    },
+    {
+      "from": "Regional account directory",
+      "to": "Workshop connectivity link"
+    },
+    {
+      "from": "Technician scheduling desk",
+      "to": "Archived repair event data"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative regional rollout assessment for a fictional weekly delivery network",
+  "subtext": "The fictional weekly team records regional rollout results across the region before handing ownership to the local team.",
+  "steps": [
+    {
+      "label": "Weekly scope procedure",
+      "description": "Define the current plan with the team before confirming launch readiness with the site managers.",
+      "icon": "tabler:magnet"
+    },
+    {
+      "label": "Weekly design briefing",
+      "description": "Plan service priorities with the team before confirming launch readiness with the site managers.",
+      "icon": "tabler:bolt"
+    },
+    {
+      "label": "Weekly prepare roadmap",
+      "description": "Test the operating plan with the team before confirming launch readiness with the site managers.",
+      "icon": "tabler:heart"
+    },
+    {
+      "label": "Weekly pilot readiness",
+      "description": "Measure handoff risks with team leads before confirming launch readiness with the site managers.",
+      "icon": "tabler:trending-up"
+    },
+    {
+      "label": "Monthly validate board",
+      "description": "Launch staff coverage with team leads before confirming launch readiness with the site managers.",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

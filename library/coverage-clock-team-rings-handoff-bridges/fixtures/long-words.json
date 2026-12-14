@@ -1,0 +1,27 @@
+{
+  "title": "Illustrative example",
+  "timeReference": "UTC",
+  "overlapLabel": "Overlapping",
+  "gapLabel": "Unstaffed",
+  "footnote": "Each shaded section marks local nighttime.",
+  "rings": [
+    {
+      "name": "Telecommunications",
+      "start": "00:00",
+      "end": "09:00",
+      "offset": 0
+    },
+    {
+      "name": "Central operations",
+      "start": "08:00",
+      "end": "16:00",
+      "offset": 0
+    },
+    {
+      "name": "Infrastructure",
+      "start": "15:00",
+      "end": "23:00",
+      "offset": 0
+    }
+  ]
+}

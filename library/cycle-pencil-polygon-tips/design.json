@@ -1,0 +1,17 @@
+{
+  "id": "cycle-pencil-polygon-tips",
+  "title": "Cycle · pencils tip to tail around a closed polygon · titles along the barrels · numbered descriptions outside · optional center plate",
+  "description": "Three to six sharpened pencils lie on the sides of a regular polygon, each pointing clockwise at the next pencil's eraser end. Every pencil is drawn from shapes: a rounded eraser, a ridged metal ferrule, a hexagonal barrel shown as three lit facets in a hexagon's projected shares with scalloped ends, and a wooden cone ending in a colored lead. Each barrel carries its stage's title, turned to stay upright; a numbered description stands outside the polygon beside its pencil, and an optional label sits on a polygon plate in the middle.",
+  "usageNote": "Use for three to six stages of a repeating creative or production loop: a writing or editorial cycle, iterative design steps, content production, lesson planning, review and revision rounds. Order is clockwise from the top; equal pencils imply no size, duration or rank. Not for quantities, linear processes with a fixed end, long stage titles, more than six stages or hierarchies.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-pencil-polygon-tips.jsx",
+  "publication": {
+    "runId": "20261128T162222821Z-f7109b46431e",
+    "reviewId": "20261128T163428798Z-4cefd988f554",
+    "draftSha256": "99e73da57ba95b1cb87f4fd0c803b3dcf8701eccb6ae0005a0067ee4c6ed2299",
+    "fontId": "inter"
+  }
+}

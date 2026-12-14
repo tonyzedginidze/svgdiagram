@@ -1,0 +1,39 @@
+{
+  "center": "x",
+  "people": [
+    {
+      "id": "A",
+      "role": "A",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "B",
+      "role": "B",
+      "icon": "tabler:briefcase"
+    }
+  ],
+  "members": [
+    {
+      "role": "x",
+      "icon": "tabler:server",
+      "parents": [
+        "A"
+      ]
+    },
+    {
+      "role": "x",
+      "icon": "tabler:code",
+      "parents": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "role": "x",
+      "icon": "tabler:palette",
+      "parents": [
+        "B"
+      ]
+    }
+  ]
+}

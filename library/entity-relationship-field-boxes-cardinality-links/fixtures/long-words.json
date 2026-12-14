@@ -1,0 +1,43 @@
+{
+  "entities": [
+    {
+      "id": "company",
+      "name": "Schifffahrtsgesellschaft"
+    },
+    {
+      "id": "route",
+      "name": "Donaudampfschiff-Linie"
+    }
+  ],
+  "fields": [
+    {
+      "entity": "company",
+      "name": "Unternehmenskennung",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "company",
+      "name": "Gesellschaftsname",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "route",
+      "name": "Linienkennung",
+      "dataType": "character(128)"
+    },
+    {
+      "entity": "route",
+      "name": "Streckenbezeichnung",
+      "dataType": "character(128)"
+    }
+  ],
+  "edges": [
+    {
+      "from": "company",
+      "to": "route",
+      "label": "betreibt",
+      "fromCardinality": "one",
+      "toCardinality": "one-or-many"
+    }
+  ]
+}

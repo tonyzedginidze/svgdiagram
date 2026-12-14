@@ -1,0 +1,24 @@
+{
+  "title": "Marktpotenzial für Schichtplanungssoftware im Gesundheitswesen",
+  "subtext": "Veranschaulichende Größenordnung für ein fiktives Produkt",
+  "valueLabel": "Jahresausgaben/Softwarelizenzen",
+  "prefix": "€",
+  "suffix": "Mrd.",
+  "layers": [
+    {
+      "label": "Gesamtmarktvolumen",
+      "value": 18.4,
+      "description": "Personaleinsatzplanungssoftware-Ausgaben aller Krankenhausträger"
+    },
+    {
+      "label": "Bedienbarer Teilmarkt",
+      "value": 5.2,
+      "description": "Krankenhausverbünde/Universitätskliniken mit Schichtdienstmodellen"
+    },
+    {
+      "label": "Erreichbarer Marktanteil",
+      "value": 0.36,
+      "description": "Kundenbeziehungsmanagement-gestützte Vertriebskapazität bis 2030"
+    }
+  ]
+}

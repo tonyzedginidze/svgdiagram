@@ -1,0 +1,17 @@
+{
+  "id": "matrix-quartered-heart-quadrants",
+  "title": "Matrix · sculpted four-quadrant heart · beveled cross-channel pieces · centered circular icon badges · flanking callouts",
+  "description": "Four peer quadrants forming a sculpted dimensional heart split by crisp vertical and horizontal cross-channels: two rounded upper lobes and two tapered lower halves, each drawn with an extruded thickness skirt, directional chamfered bevel rim, pillowed volume face, and centered circular icon badge over a flat contact shadow beneath the tip. Right-aligned left callouts and left-aligned right callouts connect to the exact outer heart contour with markers and leaders.",
+  "usageNote": "Use for four equal pillars, core values, loyalty drivers, brand trust dimensions, product principles, or team commitments that together form the heart of an organization, product, or customer relationship. Quadrant areas are schematic and carry no numeric weight or axis coordinates. Not for quantitative shares, 2x2 axis-plotted scores, hierarchies, timelines, or processes with more or fewer than four parts.",
+  "categories": [
+    "matrix",
+    "framework"
+  ],
+  "sourceFile": "matrix-quartered-heart-quadrants.jsx",
+  "publication": {
+    "runId": "20261128T161525172Z-3545ccc520df",
+    "reviewId": "20261128T163418670Z-0d7f6f920d4b",
+    "draftSha256": "ccf92c4a716ba54eba5355a3380082790c83fe14740de8fc1b993d559dfb969f",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Our climb to data-driven decisions",
+  "subtext": "Four maturity levels from hand-built reports to prediction",
+  "goal": "Every decision backed by data",
+  "levels": [
+    { "title": "Ad-hoc reports", "description": "Analysts rebuild spreadsheets by hand for every monthly review", "icon": "tabler:file-spreadsheet" },
+    { "title": "Shared dashboards", "description": "Sales and finance metrics refresh daily in one BI workspace", "icon": "tabler:chart-bar" },
+    { "title": "Governed metrics", "description": "One owner and one definition for each of the 40 company KPIs", "icon": "tabler:shield-check" },
+    { "title": "Predictive insight", "description": "Forecasts flag churn and demand shifts weeks before they land", "icon": "tabler:trending-up" }
+  ]
+}

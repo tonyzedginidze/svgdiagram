@@ -1,0 +1,43 @@
+{
+  "title": "Détour entre l’accueil et le dépôt",
+  "subtext": "Plan fictif avec deux trajets presque identiques",
+  "unit": "m",
+  "width": 60,
+  "depth": 25,
+  "waypoints": [
+    {
+      "id": "lobby",
+      "name": "Accueil d’Évry",
+      "x": 4,
+      "y": 7
+    },
+    {
+      "id": "a",
+      "name": "Passage de Łódź",
+      "x": 28,
+      "y": 7
+    },
+    {
+      "id": "b",
+      "name": "Entrée d’İzmir",
+      "x": 30,
+      "y": 7
+    },
+    {
+      "id": "c",
+      "name": "Dépôt de Zürich",
+      "x": 53,
+      "y": 7
+    }
+  ],
+  "referencePath": [
+    "lobby",
+    "a",
+    "c"
+  ],
+  "alternatePath": [
+    "lobby",
+    "b",
+    "c"
+  ]
+}

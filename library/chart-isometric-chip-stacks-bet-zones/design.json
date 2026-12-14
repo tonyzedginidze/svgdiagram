@@ -1,0 +1,17 @@
+{
+  "id": "chart-isometric-chip-stacks-bet-zones",
+  "title": "Chart · projected felt table split into named zones · stacks of poker chips, one chip per stated unit · risk-coloured chips with a key · zone totals and shares on the table edge",
+  "description": "A projected felt table divided into two to four named zones, with three to nine named allocations standing in their zones as stacks of poker chips: one chip per stated unit of the amount, so stack height is the amount to scale. Chip colour gives each allocation's risk level from a three-level key, each stack leads to its name and amount on the felt, and the table's front edge gives each zone's derived total and share.",
+  "usageNote": "Use to show how one budget or fund is placed across a few named categories and bets with a stated risk level: an innovation portfolio split core, adjacent and transformational, a venture fund by stage, a marketing test budget by channel, R&D spend by horizon. Every amount must be a whole number of one stated unit. Not for negative amounts, amounts that do not divide into the unit, more than sixteen units in one allocation, or time series.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-isometric-chip-stacks-bet-zones.jsx",
+  "publication": {
+    "runId": "20261210T202627571Z-ae08da924b3b",
+    "reviewId": "20261210T202927713Z-a5e7918a6897",
+    "draftSha256": "fdb8a502781f912220e0c04dd5f6c589d4a81fc18389ce02c93f48c69f42f331",
+    "fontId": "inter"
+  }
+}

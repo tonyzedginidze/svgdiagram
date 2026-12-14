@@ -1,0 +1,27 @@
+{
+  "sets": [
+    {
+      "name": "Livraison à Zürich",
+      "elements": [
+        "Créneau à Genève",
+        "Livraison à İzmir"
+      ]
+    },
+    {
+      "name": "Retrait à Łódź",
+      "elements": [
+        "Retrait à Malmö",
+        "Conseil à Bogotá"
+      ]
+    }
+  ],
+  "overlap": {
+    "elements": [
+      "Paiement à crédit",
+      "Reçu à Québec"
+    ],
+    "label": "Services à Montréal"
+  },
+  "title": "Livraison à Zürich et retrait à Łódź",
+  "subtext": "Préférences à İzmir, paiement à crédit et reçus à Québec"
+}

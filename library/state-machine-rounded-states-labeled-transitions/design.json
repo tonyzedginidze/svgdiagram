@@ -1,0 +1,16 @@
+{
+  "id": "state-machine-rounded-states-labeled-transitions",
+  "title": "State machine · rounded states · start and end markers · labeled transitions",
+  "description": "Three to ten rounded state cards, with an optional start marker and end markers, arranged downward and joined by routed transitions that may return to earlier states, each optionally labeled with the event that causes it.",
+  "usageNote": "Use for the states a thing moves through and the events that move it, such as an order lifecycle, a ticket status, a subscription, or a device mode, including transitions back to an earlier state. Not for steps with decisions (use a flowchart), software components calling each other, a request's path, or a hierarchy.",
+  "categories": [
+    "flowchart"
+  ],
+  "sourceFile": "state-machine-rounded-states-labeled-transitions.jsx",
+  "publication": {
+    "runId": "20261011T005259374Z-38cee4553df9",
+    "reviewId": "20261011T073229095Z-8515d473ea36",
+    "draftSha256": "0c469527cf840155e3be8ab6ab5d6e3b772461ac07f5f546c1f28fc66702804b",
+    "fontId": "inter"
+  }
+}

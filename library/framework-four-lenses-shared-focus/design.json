@@ -1,0 +1,16 @@
+{
+  "id": "framework-four-lenses-shared-focus",
+  "title": "Framework · four conceptual lenses · shared focus",
+  "description": "Four named conceptual lenses share one explicit focus while their own descriptions remain in distinct outer lobes.",
+  "usageNote": "Use for a product proposal examined through four perspectives, community priorities or the principles behind an offer. Overlaps are conceptual lenses, not set-membership regions or quantitative Venn areas.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-four-lenses-shared-focus.jsx",
+  "publication": {
+    "runId": "20261015T190507898Z-fe6b45ebe1d3",
+    "reviewId": "20261015T213850400Z-beac31fe6a95",
+    "draftSha256": "52b6a2cbb5a89e1a1c014a130e87eebc7b1534ae7d6224315982b8c3ed0c84ec",
+    "fontId": "inter"
+  }
+}

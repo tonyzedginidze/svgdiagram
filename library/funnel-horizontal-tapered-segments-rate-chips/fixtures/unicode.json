@@ -1,0 +1,29 @@
+{
+  "title": "Bewerbungen für Zürich, Łódź und İzmir",
+  "subtext": "Recrutement été 2026 · équipe Ingénierie",
+  "stages": [
+    {
+      "title": "Bewerbungen",
+      "description": "Lebensläufe über das Karriereportal",
+      "value": "1 280"
+    },
+    {
+      "title": "Vorauswahl",
+      "description": "Deutsch, Français, Türkçe",
+      "value": "312",
+      "rate": "24 %"
+    },
+    {
+      "title": "Entretiens",
+      "description": "Café inclus, à Genève",
+      "value": "84",
+      "rate": "27 %"
+    },
+    {
+      "title": "Zusagen",
+      "description": "Start in Zürich und Kraków",
+      "value": "17",
+      "rate": "20 %"
+    }
+  ]
+}

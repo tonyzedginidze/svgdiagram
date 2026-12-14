@@ -1,0 +1,34 @@
+{
+  "title": "Zürich 1",
+  "subtext": "Łódź 1",
+  "beforeLabel": "İzmir 1",
+  "afterLabel": "Málaga 1",
+  "footnote": "Zürich : les largeurs sont schématiques, sans contribution mesurée.",
+  "levels": [
+    {
+      "label": "São Paulo 2",
+      "before": "Zürich 2",
+      "after": "Łódź 2"
+    },
+    {
+      "label": "İzmir 2",
+      "before": "Zürich 2",
+      "after": "Łódź 2"
+    },
+    {
+      "label": "Málaga 2",
+      "before": "Zürich 2",
+      "after": "Łódź 2"
+    },
+    {
+      "label": "Bogotá 2",
+      "before": "Zürich 2",
+      "after": "Łódź 2"
+    },
+    {
+      "label": "São Paulo 3",
+      "before": "Zürich 2",
+      "after": "Łódź 2"
+    }
+  ]
+}

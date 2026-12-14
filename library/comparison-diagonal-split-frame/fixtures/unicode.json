@@ -1,0 +1,30 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "hub": {
+    "label": "Équipe de Zürich",
+    "icon": "tabler:bulb"
+  },
+  "sides": [
+    {
+      "title": "Équipe de Zürich",
+      "description": "L’équipe de Zürich vérifie les résultats.",
+      "points": [
+        "L’équipe de Zürich vérifie les résultats.",
+        "L’équipe de Łódź vérifie les résultats.",
+        "L’équipe de İzmir vérifie les résultats."
+      ],
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Équipe de Łódź",
+      "description": "L’équipe de Łódź vérifie les résultats.",
+      "points": [
+        "L’équipe de Zürich vérifie les résultats.",
+        "L’équipe de Łódź vérifie les résultats.",
+        "L’équipe de İzmir vérifie les résultats."
+      ],
+      "icon": "tabler:building"
+    }
+  ]
+}

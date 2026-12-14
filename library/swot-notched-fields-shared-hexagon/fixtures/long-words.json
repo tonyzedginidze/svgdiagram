@@ -1,0 +1,27 @@
+{
+  "title": "Donaudampfschifffahrtsgesellschaft",
+  "strengths": {
+    "points": [
+      "Unternehmensentwicklung",
+      "Internationalization"
+    ]
+  },
+  "weaknesses": {
+    "points": [
+      "Interoperability",
+      "Infrastructure"
+    ]
+  },
+  "opportunities": {
+    "points": [
+      "Implementation",
+      "Multidisciplinary"
+    ]
+  },
+  "threats": {
+    "points": [
+      "Commercialization",
+      "Cross-functional-review"
+    ]
+  }
+}

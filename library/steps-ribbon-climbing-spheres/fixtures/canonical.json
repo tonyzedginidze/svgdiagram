@@ -1,0 +1,13 @@
+{
+  "title": "Cloud cost optimization path",
+  "subtext": "Illustrative cumulative savings on monthly cloud spend at each step",
+  "valueLabel": "Cumulative savings on cloud spend",
+  "unit": "%",
+  "steps": [
+    { "label": "Visibility", "description": "Tag every resource and report spend by team weekly", "icon": "tabler:eye", "value": 4 },
+    { "label": "Cost allocation", "description": "Charge each product line for the capacity it uses", "icon": "tabler:tags", "value": 9 },
+    { "label": "Rightsizing", "description": "Shrink idle instances and storage to match real load", "icon": "tabler:adjustments-horizontal", "value": 17 },
+    { "label": "Commitment discounts", "description": "Cover steady workloads with reserved and savings plans", "icon": "tabler:receipt", "value": 26 },
+    { "label": "Automation", "description": "Schedule, scale and clean up resources without tickets", "icon": "tabler:robot", "value": 31 }
+  ]
+}

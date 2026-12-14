@@ -1,0 +1,29 @@
+{
+  "title": "Self-serve trial conversion, October · Zürich",
+  "subtext": "Illustrative SaaS funnel · drop-outs collected at each step · Łódź",
+  "unit": "visitors",
+  "lostLabel": "Dropped out · Québec",
+  "markValue": 100,
+  "stages": [
+    {
+      "title": "Zürich",
+      "value": 2200
+    },
+    {
+      "title": "Trial sign-ups · Łódź",
+      "value": 1400
+    },
+    {
+      "title": "İzmir",
+      "value": 800
+    },
+    {
+      "title": "Québec",
+      "value": 500
+    },
+    {
+      "title": "Malmö",
+      "value": 300
+    }
+  ]
+}

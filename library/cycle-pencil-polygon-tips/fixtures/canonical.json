@@ -1,0 +1,13 @@
+{
+  "title": "Our editorial cycle",
+  "subtext": "Every long-form article goes round this loop until it ships",
+  "center": "Published article",
+  "stages": [
+    { "title": "Pitch", "description": "A writer brings one angle, the reader it serves and two sources to the Monday meeting" },
+    { "title": "Research", "description": "Interviews, data pulls and a fact sheet the editor signs off before drafting starts" },
+    { "title": "Draft", "description": "A full first draft in the shared doc, written to the agreed length and outline" },
+    { "title": "Edit", "description": "Structural edit first, then a line edit; the writer answers every comment" },
+    { "title": "Fact-check", "description": "Each claim traced to its source; anything unverifiable is cut or attributed" },
+    { "title": "Review results", "description": "Read time and replies a week after publishing feed the next round of pitches" }
+  ]
+}

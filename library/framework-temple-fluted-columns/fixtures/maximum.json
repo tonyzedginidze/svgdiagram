@@ -1,0 +1,42 @@
+{
+  "title": "How the release team prepares a customer service to open across business regions",
+  "subtext": "The pilot exercise connects customer needs, service reliability and the work teams complete before opening a new region.",
+  "roof": {
+    "title": "Reliable service across the regions from day one"
+  },
+  "pillars": [
+    {
+      "title": "Identity and permissions",
+      "description": "The team checks access grants against team ownership before opening the next region.",
+      "icon": "tabler:key"
+    },
+    {
+      "title": "Customer data protection",
+      "description": "The team checks privacy limits using regional policy before opening the next region.",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "Service recovery testing",
+      "description": "The team runs recovery steps against previous incidents before customers get access.",
+      "icon": "tabler:refresh"
+    },
+    {
+      "title": "Production observability",
+      "description": "The team tracks health signals against regional outages before customers get access.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Customer support handoff",
+      "description": "The team reviews support scripts against pilot feedback before customers get access.",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Migration and onboarding",
+      "description": "The team checks migration timing against pilot accounts before customers get access.",
+      "icon": "tabler:arrows-exchange"
+    }
+  ],
+  "foundation": {
+    "title": "Shared ownership and accountability across regional launch teams"
+  }
+}

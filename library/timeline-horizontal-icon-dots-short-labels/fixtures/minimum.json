@@ -1,0 +1,16 @@
+{
+  "events": [
+    {
+      "label": "A",
+      "icon": "tabler:flag"
+    },
+    {
+      "label": "B",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "C",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

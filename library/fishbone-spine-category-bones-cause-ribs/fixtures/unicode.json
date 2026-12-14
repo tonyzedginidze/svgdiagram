@@ -1,0 +1,37 @@
+{
+  "title": "Retards de livraison à Zürich et Łódź",
+  "subtext": "Hypothèses illustratives à vérifier, sans conclusions établies",
+  "effect": {
+    "label": "Livraisons retardées",
+    "description": "Causes possibles dans les dépôts de Zürich et Łódź"
+  },
+  "groups": [
+    {
+      "name": "Équipes",
+      "causes": [
+        "Formation incomplète",
+        "Relève mal organisée"
+      ]
+    },
+    {
+      "name": "Procédures",
+      "causes": [
+        "Adresses vérifiées à la main",
+        "Délais de préparation variables"
+      ]
+    },
+    {
+      "name": "Équipement",
+      "causes": [
+        "Étiqueteuses en panne"
+      ]
+    },
+    {
+      "name": "Approvisionnement",
+      "causes": [
+        "Emballages épuisés",
+        "Réceptions décalées"
+      ]
+    }
+  ]
+}

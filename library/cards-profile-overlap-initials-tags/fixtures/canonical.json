@@ -1,0 +1,41 @@
+{
+  "title": "Meet the platform team",
+  "subtext": "The people behind the new developer platform",
+  "people": [
+    {
+      "name": "Maya Chen",
+      "role": "Head of Platform",
+      "description": "Sets the platform roadmap and runs the weekly review.",
+      "tags": [
+        "Roadmap",
+        "Hiring"
+      ]
+    },
+    {
+      "name": "Daniel Okafor",
+      "role": "Staff Engineer",
+      "description": "Designs the build system that every team deploys with.",
+      "tags": [
+        "Kubernetes",
+        "CI/CD"
+      ]
+    },
+    {
+      "name": "Priya Raman",
+      "role": "Product Manager",
+      "description": "Talks to product teams and decides what ships first.",
+      "tags": [
+        "Research"
+      ]
+    },
+    {
+      "name": "Lucas Moreau",
+      "role": "Site Reliability Engineer",
+      "description": "Keeps the clusters healthy and leads incident reviews.",
+      "tags": [
+        "On-call",
+        "SLOs"
+      ]
+    }
+  ]
+}

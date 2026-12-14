@@ -1,0 +1,74 @@
+{
+  "title": "The flexible plan limits the largest cost penalty",
+  "subtext": "Illustrative service planning · the three scenarios have no assigned probabilities",
+  "unit": "kUSD",
+  "options": [
+    {
+      "name": "Lean plan"
+    },
+    {
+      "name": "Flexible plan"
+    },
+    {
+      "name": "Surge plan"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Quiet week"
+    },
+    {
+      "name": "Expected week"
+    },
+    {
+      "name": "Peak week"
+    }
+  ],
+  "costCells": [
+    {
+      "scenarioName": "Quiet week",
+      "optionName": "Lean plan",
+      "cost": 80
+    },
+    {
+      "scenarioName": "Quiet week",
+      "optionName": "Flexible plan",
+      "cost": 110
+    },
+    {
+      "scenarioName": "Quiet week",
+      "optionName": "Surge plan",
+      "cost": 160
+    },
+    {
+      "scenarioName": "Expected week",
+      "optionName": "Lean plan",
+      "cost": 140
+    },
+    {
+      "scenarioName": "Expected week",
+      "optionName": "Flexible plan",
+      "cost": 115
+    },
+    {
+      "scenarioName": "Expected week",
+      "optionName": "Surge plan",
+      "cost": 150
+    },
+    {
+      "scenarioName": "Peak week",
+      "optionName": "Lean plan",
+      "cost": 220
+    },
+    {
+      "scenarioName": "Peak week",
+      "optionName": "Flexible plan",
+      "cost": 165
+    },
+    {
+      "scenarioName": "Peak week",
+      "optionName": "Surge plan",
+      "cost": 140
+    }
+  ]
+}

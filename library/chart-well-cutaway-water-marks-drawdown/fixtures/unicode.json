@@ -1,0 +1,36 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "observations": [
+    {
+      "label": "Dépôt à Łódź",
+      "value": 9.4
+    },
+    {
+      "label": "Équipe",
+      "value": 8.6
+    },
+    {
+      "label": "Étude",
+      "value": 8.1
+    },
+    {
+      "label": "Dépôt",
+      "value": 7
+    },
+    {
+      "label": "Débit",
+      "value": 6.2
+    },
+    {
+      "label": "Îlots",
+      "value": 5.1
+    }
+  ],
+  "minimum": 2,
+  "minimumLabel": "Agence à Québec",
+  "valueLabel": "Clôture à Genève",
+  "timeUnit": "Vélos",
+  "prefix": "Ö",
+  "suffix": "Fûts"
+}

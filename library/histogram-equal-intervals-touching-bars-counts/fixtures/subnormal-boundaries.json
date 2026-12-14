@@ -1,0 +1,21 @@
+{
+  "title": "Very small supplied intervals",
+  "label": "Observed value",
+  "bins": [
+    {
+      "start": 0,
+      "end": 5e-324,
+      "count": 2
+    },
+    {
+      "start": 5e-324,
+      "end": 1e-323,
+      "count": 0
+    },
+    {
+      "start": 1e-323,
+      "end": 1.5e-323,
+      "count": 3
+    }
+  ]
+}

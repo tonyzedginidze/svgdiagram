@@ -1,0 +1,17 @@
+{
+  "title": "Illustrative example",
+  "layers": [
+    {
+      "title": "Institutional accountability",
+      "description": "Representatives audit organizational responsibilities."
+    },
+    {
+      "title": "Interdepartmental operations",
+      "description": "Cross-departmental teams share configuration-management duties."
+    },
+    {
+      "title": "Telecommunications services",
+      "description": "Electromechanical systems pass telecommunications certification."
+    }
+  ]
+}

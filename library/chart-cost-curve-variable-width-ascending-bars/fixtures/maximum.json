@@ -1,0 +1,100 @@
+{
+  "title": "Marginal abatement cost curves for a regional utility portfolio of 2030 measures",
+  "subtext": "Fictional potentials and costs per tonne for sixteen measures, compared with the internal carbon price used for planning",
+  "xAxis": {
+    "label": "Cumulative CO2 abatement",
+    "unit": "Mt CO2e/year"
+  },
+  "yAxis": {
+    "label": "Abatement cost per tonne",
+    "unit": "EUR/t of CO2"
+  },
+  "bars": [
+    {
+      "label": "Northern Wind Repowering",
+      "width": 12.5,
+      "value": -42.5
+    },
+    {
+      "label": "Coastal Solar Farm Phase",
+      "width": 4.25,
+      "value": 18.25
+    },
+    {
+      "label": "Industrial Heat Recovery",
+      "width": 18,
+      "value": -61
+    },
+    {
+      "label": "Rooftop Solar Portfolios",
+      "width": 6.75,
+      "value": 4.75
+    },
+    {
+      "label": "Battery Storage Retrofit",
+      "width": 3.5,
+      "value": 96.5
+    },
+    {
+      "label": "Hydro Pump Upgrade South",
+      "width": 9,
+      "value": 33
+    },
+    {
+      "label": "Biogas Capture at Plants",
+      "width": 2.25,
+      "value": -12.25
+    },
+    {
+      "label": "Fleet Electric Vans 2028",
+      "width": 7.5,
+      "value": 27.5
+    },
+    {
+      "label": "District Heating Network",
+      "width": 11,
+      "value": 55.75
+    },
+    {
+      "label": "Building Insulation Wave",
+      "width": 15.75,
+      "value": -3.5
+    },
+    {
+      "label": "LED Lighting Replacement",
+      "width": 5.5,
+      "value": -88.25
+    },
+    {
+      "label": "Green Hydrogen Pilot One",
+      "width": 1.25,
+      "value": 182.5
+    },
+    {
+      "label": "Carbon Capture for Kilns",
+      "width": 8.5,
+      "value": 121
+    },
+    {
+      "label": "Heat Pumps in Warehouses",
+      "width": 10,
+      "value": 12
+    },
+    {
+      "label": "Offshore Wind Lease East",
+      "width": 14.25,
+      "value": 71.25
+    },
+    {
+      "label": "Direct Air Capture Trial",
+      "width": 0.75,
+      "value": 248.75
+    }
+  ],
+  "referenceLine": {
+    "value": 85.125,
+    "label": "Carbon price ETS",
+    "belowLabel": "Pays off at carbon price",
+    "aboveLabel": "Too costly at that price"
+  }
+}

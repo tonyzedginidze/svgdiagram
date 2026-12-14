@@ -1,0 +1,22 @@
+{
+  "title": "Illustrative open orders",
+  "unit": "orders",
+  "stages": [
+    {
+      "name": "Received",
+      "count": 0
+    },
+    {
+      "name": "Picking",
+      "count": 1
+    },
+    {
+      "name": "Packing",
+      "count": 18
+    },
+    {
+      "name": "Dispatch",
+      "count": 0
+    }
+  ]
+}

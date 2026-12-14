@@ -1,0 +1,28 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "label": "Délai de préparation",
+  "suffix": "journées",
+  "bins": [
+    {
+      "start": 0,
+      "end": 2,
+      "count": 12
+    },
+    {
+      "start": 2,
+      "end": 4,
+      "count": 28
+    },
+    {
+      "start": 4,
+      "end": 6,
+      "count": 20
+    },
+    {
+      "start": 6,
+      "end": 8,
+      "count": 8
+    }
+  ]
+}

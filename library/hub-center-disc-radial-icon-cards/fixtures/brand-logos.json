@@ -1,0 +1,34 @@
+{
+  "title": "Salesforce integrations",
+  "hub": {
+    "title": "Salesforce",
+    "icon": "thesvg-color:salesforce"
+  },
+  "satellites": [
+    {
+      "title": "Slack",
+      "description": "Deal alerts in the account channel.",
+      "icon": "thesvg-color:slack"
+    },
+    {
+      "title": "HubSpot",
+      "description": "Marketing leads synced every hour.",
+      "icon": "thesvg-color:hubspot"
+    },
+    {
+      "title": "Stripe",
+      "description": "Invoices and payments on the account.",
+      "icon": "thesvg-color:stripe"
+    },
+    {
+      "title": "Zendesk",
+      "description": "Open tickets shown on each contact.",
+      "icon": "thesvg-color:zendesk"
+    },
+    {
+      "title": "Google Workspace",
+      "description": "Email and meetings logged to deals.",
+      "icon": "thesvg-color:google"
+    }
+  ]
+}

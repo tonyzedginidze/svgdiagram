@@ -1,0 +1,36 @@
+{
+  "title": "Supplied effort estimates for four product ideas",
+  "axis": {
+    "label": "Effort",
+    "low": "Low",
+    "high": "High"
+  },
+  "levelNames": [
+    "Trivial",
+    "Small",
+    "Medium",
+    "Large",
+    "Huge"
+  ],
+  "entries": [
+    {
+      "title": "Dark mode",
+      "description": "A theme switch for the whole app",
+      "position": "Small"
+    },
+    {
+      "title": "Search filters",
+      "description": "Faceted search over every field",
+      "position": "Large"
+    },
+    {
+      "title": "Export to CSV",
+      "position": "Small"
+    },
+    {
+      "title": "Single sign-on",
+      "description": "Company identity provider support",
+      "position": "Huge"
+    }
+  ]
+}

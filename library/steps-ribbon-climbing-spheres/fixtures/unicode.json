@@ -1,0 +1,38 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "valueLabel": "Zürich",
+  "unit": "R$",
+  "steps": [
+    {
+      "label": "Zürich",
+      "description": "Review work in Zürich.",
+      "icon": "tabler:eye",
+      "value": 4
+    },
+    {
+      "label": "Łódź",
+      "description": "Review work in Łódź.",
+      "icon": "tabler:tags",
+      "value": 9
+    },
+    {
+      "label": "İzmir",
+      "description": "Review work in İzmir.",
+      "icon": "tabler:adjustments-horizontal",
+      "value": 17
+    },
+    {
+      "label": "Malmö",
+      "description": "Review work in Malmö.",
+      "icon": "tabler:receipt",
+      "value": 26
+    },
+    {
+      "label": "Genève",
+      "description": "Review work in Genève.",
+      "icon": "tabler:robot",
+      "value": 31
+    }
+  ]
+}

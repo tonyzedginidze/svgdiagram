@@ -1,0 +1,19 @@
+{
+  "title": "Most deliveries arrived under the 12-hour target",
+  "subtext": "Illustrative sample · equal 3-hour intervals",
+  "label": "Delivery time",
+  "unit": "hours",
+  "start": 0,
+  "binWidth": 3,
+  "threshold": 12,
+  "counts": [
+    11,
+    39,
+    70,
+    78,
+    35,
+    14,
+    7,
+    2
+  ]
+}

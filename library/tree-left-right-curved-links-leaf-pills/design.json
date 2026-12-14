@@ -1,0 +1,17 @@
+{
+  "id": "tree-left-right-curved-links-leaf-pills",
+  "title": "Tree · left to right · curved links · category cards · leaf pills",
+  "description": "A left-to-right taxonomy with measured root and category cards, compact leaf pills, and curved parent-child links. Every subtree uses its top-level branch color; terminal root branches are drawn honestly as leaves.",
+  "usageNote": "Use for a classification of four to thirty concepts under two to six root branches over up to four levels, such as a product catalog, content taxonomy or platform service catalog. A branch may be terminal or have descendants; only nodes with children draw category cards. Not for processes, timelines, people org charts, comparisons or yes/no decisions.",
+  "categories": [
+    "tree",
+    "mind-map"
+  ],
+  "sourceFile": "tree-left-right-curved-links-leaf-pills.jsx",
+  "publication": {
+    "runId": "20261005T172634290Z-3858f71aae34",
+    "reviewId": "20261005T185205471Z-4c501022463d",
+    "draftSha256": "3e0ae86cf378e53b2224551bff6a57bf089d2057a57889f1ff7f7829f0ac9c6c",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "matrix-low-hanging-fruit-tree-effort-heights",
+  "title": "Low-hanging fruit · tree · fruit hung at its effort on a shared scale · fruit area as payoff · reach line",
+  "description": "A tree whose fruits hang from the canopy on stems, each fruit's center exactly at its supplied effort on a vertical scale that starts at the ground, so the easiest options hang lowest, and each fruit's area proportional to its payoff. An optional reach line at a supplied effort shades what is within reach and fills those fruits, while fruits above it stay outlined. Each fruit is named with its payoff and effort, beside an effort axis and a size key.",
+  "usageNote": "Use for three to ten options weighed by effort against payoff when the point is which to pick first: backlog ideas, cost-saving measures, sales opportunities, process fixes or research bets, with an optional line for the effort available now. Not for options without a numeric effort and payoff (use a two-by-two matrix), more than ten options, schedules, or negative values.",
+  "categories": [
+    "matrix",
+    "chart"
+  ],
+  "sourceFile": "matrix-low-hanging-fruit-tree-effort-heights.jsx",
+  "publication": {
+    "runId": "20261123T174644706Z-c050285860d1",
+    "reviewId": "20261123T175649926Z-4526f4f4715b",
+    "draftSha256": "3c38bdfc29d0d8d94174a65804e679653f00b63b2a13a0252fc5685a82f5dd20",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Three account-team priorities for keeping existing customers through renewal",
+  "subtext": "The scores reflect service outcomes observed in Q3. The lower leg shows the area that most reduces confidence at",
+  "pillars": [
+    {
+      "title": "Product reliability",
+      "description": "Defects down by half since the spring platform rewrite each week",
+      "value": 1000
+    },
+    {
+      "title": "Customer success support",
+      "description": "Operational a named manager for every account above the top tier",
+      "value": 800
+    },
+    {
+      "title": "Predictable renewals",
+      "description": "Renewal quotes still surprise one client in three before rollout",
+      "value": 400
+    }
+  ],
+  "scoreMax": 1000,
+  "valueLabel": "Retention readiness",
+  "goal": "Retain our largest customers"
+}

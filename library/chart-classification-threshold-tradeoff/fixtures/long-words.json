@@ -1,0 +1,39 @@
+{
+  "title": "Schwellenwertprüfung im Überwachungsverfahren",
+  "subtext": "Illustrative Entscheidungsgrenzwertprüfung · no observed score reaches the selected cutoff",
+  "threshold": 96,
+  "positiveLabel": "Überwachungsabweichung",
+  "negativeLabel": "Qualitätsfreigabe",
+  "observations": [
+    {
+      "value": 5,
+      "positiveCount": 0,
+      "negativeCount": 9
+    },
+    {
+      "value": 21,
+      "positiveCount": 1,
+      "negativeCount": 14
+    },
+    {
+      "value": 43,
+      "positiveCount": 1,
+      "negativeCount": 1
+    },
+    {
+      "value": 50,
+      "positiveCount": 9,
+      "negativeCount": 5
+    },
+    {
+      "value": 74,
+      "positiveCount": 29,
+      "negativeCount": 3
+    },
+    {
+      "value": 95,
+      "positiveCount": 34,
+      "negativeCount": 1
+    }
+  ]
+}

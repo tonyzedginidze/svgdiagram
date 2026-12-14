@@ -1,0 +1,115 @@
+{
+  "title": "Which boxes block an earlier port discharge?",
+  "subtext": "Illustrative bay plan · port order and obstructing boxes",
+  "stacks": 6,
+  "tiersHigh": 4,
+  "ports": [
+    {
+      "label": "Port A"
+    },
+    {
+      "label": "Port B"
+    },
+    {
+      "label": "Port C"
+    }
+  ],
+  "containers": [
+    {
+      "id": "1-1",
+      "stack": 1,
+      "tier": 1,
+      "to": "Port C"
+    },
+    {
+      "id": "1-2",
+      "stack": 1,
+      "tier": 2,
+      "to": "Port C"
+    },
+    {
+      "id": "2-1",
+      "stack": 2,
+      "tier": 1,
+      "to": "Port B"
+    },
+    {
+      "id": "2-2",
+      "stack": 2,
+      "tier": 2,
+      "to": "Port C"
+    },
+    {
+      "id": "2-3",
+      "stack": 2,
+      "tier": 3,
+      "to": "Port A"
+    },
+    {
+      "id": "3-1",
+      "stack": 3,
+      "tier": 1,
+      "to": "Port C"
+    },
+    {
+      "id": "3-2",
+      "stack": 3,
+      "tier": 2,
+      "to": "Port A"
+    },
+    {
+      "id": "3-3",
+      "stack": 3,
+      "tier": 3,
+      "to": "Port B"
+    },
+    {
+      "id": "4-1",
+      "stack": 4,
+      "tier": 1,
+      "to": "Port C"
+    },
+    {
+      "id": "4-2",
+      "stack": 4,
+      "tier": 2,
+      "to": "Port B"
+    },
+    {
+      "id": "4-3",
+      "stack": 4,
+      "tier": 3,
+      "to": "Port A"
+    },
+    {
+      "id": "4-4",
+      "stack": 4,
+      "tier": 4,
+      "to": "Port A"
+    },
+    {
+      "id": "5-1",
+      "stack": 5,
+      "tier": 1,
+      "to": "Port A"
+    },
+    {
+      "id": "5-2",
+      "stack": 5,
+      "tier": 2,
+      "to": "Port B"
+    },
+    {
+      "id": "6-1",
+      "stack": 6,
+      "tier": 1,
+      "to": "Port B"
+    },
+    {
+      "id": "6-2",
+      "stack": 6,
+      "tier": 2,
+      "to": "Port B"
+    }
+  ]
+}

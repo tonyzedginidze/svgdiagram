@@ -1,0 +1,38 @@
+{
+  "title": "Illustrative weekly dispatch targets",
+  "axis": {
+    "label": "Dispatched orders",
+    "unit": "orders"
+  },
+  "bands": [
+    {
+      "label": "Initial capacity",
+      "end": 60
+    },
+    {
+      "label": "Planned capacity",
+      "end": 100
+    },
+    {
+      "label": "Extended capacity",
+      "end": 140
+    }
+  ],
+  "bars": [
+    {
+      "label": "Central warehouse",
+      "value": 96,
+      "target": 100
+    },
+    {
+      "label": "North warehouse",
+      "value": 112,
+      "target": 100
+    },
+    {
+      "label": "Riverside warehouse",
+      "value": 74,
+      "target": 90
+    }
+  ]
+}

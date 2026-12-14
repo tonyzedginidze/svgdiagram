@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative platform readiness",
+  "placedLabel": "Ready",
+  "missingLabel": "Missing",
+  "components": [
+    {
+      "label": "Telecommunications",
+      "placed": true
+    },
+    {
+      "label": "Interconnectivity",
+      "placed": false
+    },
+    {
+      "label": "Electrification",
+      "placed": true
+    },
+    {
+      "label": "Infrastructure",
+      "placed": true
+    },
+    {
+      "label": "Authentication",
+      "placed": false
+    },
+    {
+      "label": "Synchronization",
+      "placed": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "unit": "t",
+  "bars": [
+    {
+      "label": "A",
+      "description": "X",
+      "count": 1
+    },
+    {
+      "label": "B",
+      "description": "Y",
+      "count": 1
+    },
+    {
+      "label": "C",
+      "description": "Z",
+      "count": 1
+    }
+  ]
+}

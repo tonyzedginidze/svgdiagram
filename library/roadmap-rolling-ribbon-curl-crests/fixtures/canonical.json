@@ -1,0 +1,14 @@
+{
+  "title": "Product roadmap and ARR targets",
+  "subtext": "Planned releases with the annual recurring revenue each one targets, in US dollars",
+  "valueLabel": "ARR target",
+  "prefix": "$",
+  "suffix": "M",
+  "milestones": [
+    { "date": "Q1 2026", "title": "Self-serve launch", "description": "Free trial and card checkout open to every team", "value": 2.4 },
+    { "date": "Q3 2026", "title": "Team plans", "description": "Shared workspaces with seat-based billing", "value": 4.8 },
+    { "date": "Q1 2027", "title": "Enterprise tier", "description": "SSO, audit logs and annual contracts", "value": 8.5 },
+    { "date": "Q3 2027", "title": "Partner channel", "description": "Resellers in the UK, DACH and the Nordics", "value": 12.6 },
+    { "date": "Q1 2028", "title": "EU region", "description": "Frankfurt hosting and local billing go live", "value": 17.2 }
+  ]
+}

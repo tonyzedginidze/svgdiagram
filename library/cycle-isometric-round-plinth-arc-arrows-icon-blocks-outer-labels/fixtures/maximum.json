@@ -1,0 +1,37 @@
+{
+  "title": "Illustrative operating cycles with six stages for reviewing priorities and plans",
+  "subtext": "Teams review the supplied evidence, agree practical actions and carry the lessons into the next complete operating cycle",
+  "center": "Coordinated improvement loop",
+  "stages": [
+    {
+      "title": "Review customer expectations",
+      "description": "Teams compare feedback with the commitments agreed at the previous cycle",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Choose the practical actions",
+      "description": "Owners choose practical improvements using the evidence from this review",
+      "icon": "tabler:pencil"
+    },
+    {
+      "title": "Prepare the next shared plan",
+      "description": "Teams agree the scope and identify resources needed for the new delivery",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Coordinate the delivery work",
+      "description": "Owners coordinate handoffs and resolve issues that might delay this work",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Measure the delivery results",
+      "description": "Teams compare observed results with expectations agreed at the beginning",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Apply lessons from this work",
+      "description": "The next cycle starts with the lessons and open questions stated clearly",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

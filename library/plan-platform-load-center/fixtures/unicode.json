@@ -1,0 +1,37 @@
+{
+  "title": "Plateforme d’étalonnage à Zürich",
+  "subtext": "Exemple fictif · le poids est appliqué au milieu de chaque empreinte",
+  "platformLength": 180,
+  "platformDepth": 120,
+  "positionUnit": "centimètre",
+  "unit": "décagramme",
+  "appliedLoads": [
+    {
+      "label": "Boîte d’essai",
+      "x": 16,
+      "y": 17,
+      "width": 40,
+      "depth": 27,
+      "height": 62,
+      "loadAmount": 2000
+    },
+    {
+      "label": "Établi à roulettes",
+      "x": 76,
+      "y": 13,
+      "width": 57,
+      "depth": 43,
+      "height": 62,
+      "loadAmount": 6200
+    },
+    {
+      "label": "Caisse de Łódź",
+      "x": 20,
+      "y": 73,
+      "width": 50,
+      "depth": 34,
+      "height": 44,
+      "loadAmount": 1200
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Marketplace growth flywheel",
+  "subtext": "Why each improvement makes the next one easier",
+  "hub": {
+    "title": "Growth",
+    "icon": "tabler:trending-up"
+  },
+  "drivers": [
+    {
+      "title": "Lower prices",
+      "description": "Lower prices attract buyers who return for their next purchase."
+    },
+    {
+      "title": "More buyers",
+      "description": "Growing buyer demand makes the marketplace more attractive to sellers."
+    },
+    {
+      "title": "More sellers",
+      "description": "New sellers bring products that broaden the available selection."
+    },
+    {
+      "title": "Wider selection",
+      "description": "Broader selection increases seller competition and helps lower prices."
+    }
+  ]
+}

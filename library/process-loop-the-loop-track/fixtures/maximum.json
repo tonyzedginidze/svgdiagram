@@ -1,0 +1,42 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Two loops repeat before the release moves on",
+  "steps": [
+    {
+      "label": "Review results by region",
+      "description": "Review operating costs before the team commits its resources",
+      "repeatLabel": "Under-representation",
+      "icon": "tabler:check"
+    },
+    {
+      "label": "Review partner readiness",
+      "description": "Review quarterly projections with the customer research team",
+      "repeatLabel": "Internationalization",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Review decision criteria",
+      "description": "Track project outcomes before the team commits its resources",
+      "repeatLabel": "Produktanforderungen",
+      "icon": "tabler:check"
+    },
+    {
+      "label": "Track outcomes by region",
+      "description": "Track product feedback before the team commits its resources",
+      "repeatLabel": "Nutzerfreundlichkeit",
+      "icon": "tabler:code"
+    },
+    {
+      "label": "Track the plan by region",
+      "description": "Record operating costs before the team commits its resources"
+    },
+    {
+      "label": "Track milestone evidence",
+      "description": "Record quarterly projections with the customer research team"
+    },
+    {
+      "label": "Track service experience",
+      "description": "Confirm next steps with the partner teams and regional leads"
+    }
+  ]
+}

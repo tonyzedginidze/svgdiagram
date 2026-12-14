@@ -1,0 +1,42 @@
+{
+  "title": "A slot and its five liner sections have clearance at all three tolerance limits.",
+  "subtext": "Illustrative packaging channel with five liner blocks in order. The tight and loose views combine the supplied extremes.",
+  "unit": "millimeter",
+  "opening": {
+    "minimum": 9850,
+    "nominal": 9950,
+    "maximum": 10000
+  },
+  "parts": [
+    {
+      "label": "Cabinet trim plate",
+      "minimum": 1970,
+      "nominal": 1980,
+      "maximum": 1990
+    },
+    {
+      "label": "Cable support rail",
+      "minimum": 2010,
+      "nominal": 2020,
+      "maximum": 2030
+    },
+    {
+      "label": "Registration block",
+      "minimum": 1780,
+      "nominal": 1790,
+      "maximum": 1810
+    },
+    {
+      "label": "Pneumatic end wall",
+      "minimum": 1950,
+      "nominal": 1960,
+      "maximum": 1970
+    },
+    {
+      "label": "Polycarbonate shim",
+      "minimum": 1890,
+      "nominal": 1900,
+      "maximum": 1910
+    }
+  ]
+}

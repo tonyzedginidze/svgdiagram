@@ -1,0 +1,21 @@
+{
+  "title": "Illustrative undated onboarding plan",
+  "phases": [
+    {
+      "name": "Welcome",
+      "description": "Meet the team."
+    },
+    {
+      "name": "Learn",
+      "description": "Read the guide."
+    },
+    {
+      "name": "Practice",
+      "description": "Try the workflow."
+    },
+    {
+      "name": "Review",
+      "description": "Review progress."
+    }
+  ]
+}

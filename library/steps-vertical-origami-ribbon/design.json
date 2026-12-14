@@ -1,0 +1,17 @@
+{
+  "id": "steps-vertical-origami-ribbon",
+  "title": "Vertical origami ribbon · accordion-folded zig-zag steps · swallowtail entry · arrowhead exit",
+  "description": "A continuous vertical accordion-folded paper ribbon zig-zagging top-to-bottom across 4–6 sequential steps. The top bar opens with a swallowtail notched entry tail on the left, alternating darkened diagonal back-fold strips connect each bar behind the fold in true zig-zag order, and the final bar exits right into a pointed arrowhead. Each bar carries alternating icons, step indices, titles, and concise subtitles, flanked by top-left entry and bottom-right outcome cards.",
+  "usageNote": "Suits linear 4–6 step operational workflows, approval chains, onboarding sequences, or staged handoffs moving from a defined starting trigger to a clear final deliverable: procurement approval, release pipelines, customer onboarding, or compliance sign-off. Not for branching decisions, parallel tracks, or quantitative charts.",
+  "categories": [
+    "process",
+    "timeline"
+  ],
+  "sourceFile": "steps-vertical-origami-ribbon.jsx",
+  "publication": {
+    "runId": "20261201T224703946Z-a5a9a8105144",
+    "reviewId": "20261201T230111528Z-41d7c4e0862b",
+    "draftSha256": "859ea63b5b850a25f583178f8499d65bbcb9ac6005ccab3486db2a34f7c40edc",
+    "fontId": "inter"
+  }
+}

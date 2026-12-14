@@ -1,0 +1,33 @@
+{
+  "title": "Turnaround plan plan and check the results against the previous reporting period",
+  "subtext": "Two years from cash crisis to a profitable business baseline and check the results against the previous reporting period",
+  "goal": "Local profitable in every region",
+  "durationUnit": "months",
+  "elapsed": 4535,
+  "phases": [
+    {
+      "title": "International stabilise cash",
+      "duration": 1000
+    },
+    {
+      "title": "Cut fixed costs requirements",
+      "duration": 970
+    },
+    {
+      "title": "Refocus the product line run",
+      "duration": 850
+    },
+    {
+      "title": "Local rebuild the sales team",
+      "duration": 725
+    },
+    {
+      "title": "Grow margins / Malmö",
+      "duration": 650
+    },
+    {
+      "title": "Stabilise cash / Liège",
+      "duration": 540
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Échanges confirmés",
+  "nodes": [
+    {
+      "id": "équipe",
+      "name": "Équipe",
+      "group": "Zürich"
+    },
+    {
+      "id": "étiquettes",
+      "name": "Étiquettes",
+      "group": "Zürich"
+    },
+    {
+      "id": "réception",
+      "name": "Réception",
+      "group": "Zürich"
+    },
+    {
+      "id": "énergie",
+      "name": "Énergie",
+      "group": "Łódź"
+    },
+    {
+      "id": "révision",
+      "name": "Révision",
+      "group": "Łódź"
+    },
+    {
+      "id": "dépôt",
+      "name": "Dépôt",
+      "group": "Łódź"
+    }
+  ],
+  "edges": [
+    {
+      "from": "équipe",
+      "to": "étiquettes",
+      "value": 1
+    },
+    {
+      "from": "étiquettes",
+      "to": "réception",
+      "value": 1
+    },
+    {
+      "from": "réception",
+      "to": "énergie",
+      "value": 1
+    },
+    {
+      "from": "énergie",
+      "to": "révision",
+      "value": 1
+    },
+    {
+      "from": "révision",
+      "to": "dépôt",
+      "value": 1
+    }
+  ]
+}

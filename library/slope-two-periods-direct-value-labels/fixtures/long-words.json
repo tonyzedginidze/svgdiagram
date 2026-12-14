@@ -1,0 +1,22 @@
+{
+  "axis": {
+    "label": "Bearbeitungszeit",
+    "unit": "Minuten"
+  },
+  "beforeLabel": "Vorjahresquartal",
+  "afterLabel": "Berichtsquartal",
+  "changes": [
+    {
+      "aspect": "Dokumentenverwaltung",
+      "before": 20,
+      "after": 12
+    },
+    {
+      "aspect": "Berechtigungsprüfung",
+      "before": 8,
+      "after": 16
+    }
+  ],
+  "title": "Fiktive Dokumentationsübersicht",
+  "subtext": "Illustrative Beispieldaten zur Dokumentenverwaltung und Berechtigungsprüfung"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Fehlmengenauswertung und Auftragsbearbeitung",
+  "subtext": "Illustrative Bestandsfehlbuchungserfassung · cases counted by original category",
+  "causes": [
+    {
+      "label": "Fehlmengenauswertung",
+      "count": 26,
+      "addressableCount": 11
+    },
+    {
+      "label": "Auftragsbearbeitung",
+      "count": 36,
+      "addressableCount": 26
+    },
+    {
+      "label": "Bestandsfehlbuchung",
+      "count": 19,
+      "addressableCount": 4
+    },
+    {
+      "label": "Wareneingangsfehler",
+      "count": 7,
+      "addressableCount": 7
+    }
+  ]
+}

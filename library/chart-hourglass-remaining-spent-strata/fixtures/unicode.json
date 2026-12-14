@@ -1,0 +1,24 @@
+{
+  "title": "Budget prévisionnel à Zürich",
+  "subtext": "Données fictives pour les équipes régionales",
+  "prefix": "CHF",
+  "suffix": "millions",
+  "capacityLabel": "Budget régional",
+  "capacity": 120,
+  "valueLabel": "Dépensé",
+  "remainingLabel": "Restant",
+  "segments": [
+    {
+      "label": "Équipe Zürich",
+      "value": 30
+    },
+    {
+      "label": "Équipe Łódź",
+      "value": 25
+    },
+    {
+      "label": "Équipe İzmir",
+      "value": 15
+    }
+  ]
+}

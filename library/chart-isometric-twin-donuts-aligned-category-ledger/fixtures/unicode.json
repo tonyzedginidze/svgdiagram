@@ -1,0 +1,28 @@
+{
+  "unit": "adhérents",
+  "label": "Origine des adhésions",
+  "totalLabel": "Total déclaré",
+  "categories": [
+    "Zürich",
+    "Łódź",
+    "İzmir"
+  ],
+  "series": [
+    {
+      "name": "Première période",
+      "values": [
+        40,
+        25,
+        35
+      ]
+    },
+    {
+      "name": "Deuxième période",
+      "values": [
+        40,
+        25,
+        35
+      ]
+    }
+  ]
+}

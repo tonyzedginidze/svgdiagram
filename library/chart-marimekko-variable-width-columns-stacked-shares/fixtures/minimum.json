@@ -1,0 +1,7 @@
+{
+  "categories": ["A", "B"],
+  "series": [
+    { "name": "X", "values": [30, 10] },
+    { "name": "Y", "values": [10, 20] }
+  ]
+}

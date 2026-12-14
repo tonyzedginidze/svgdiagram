@@ -1,0 +1,15 @@
+{
+  "title": "Subscription revenue outlook",
+  "subtext": "Illustrative figures for a fictional software company",
+  "categories": ["FY2021", "FY2022", "FY2023", "FY2024", "FY2025", "FY2026", "FY2027", "FY2028"],
+  "values": [42, 55, 68, 79, 94],
+  "valueLabel": "Actual",
+  "forecastLabel": "Forecast",
+  "scenarios": [
+    { "name": "Downside", "values": [101, 106, 110] },
+    { "name": "Base case", "values": [110, 126, 142] },
+    { "name": "Upside", "values": [118, 144, 172] }
+  ],
+  "prefix": "$",
+  "suffix": "M"
+}

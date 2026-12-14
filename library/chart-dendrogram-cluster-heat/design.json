@@ -1,0 +1,17 @@
+{
+  "id": "chart-dendrogram-cluster-heat",
+  "title": "Chart · horizontal dendrogram · bracket links at exact join distances on a reversed axis · shaded gap band where one cut makes the groups · cluster bands colored per group · optional value cells per leaf · group brackets",
+  "description": "A hierarchical clustering drawn as a dendrogram that grows from a root on the left to four to twelve leaves on the right, each join a rounded bracket placed at its exact distance on a shared axis that reads zero at the leaves. A shaded band marks the distance interval in which one cut gives the supplied groups; inside it the group stems change from the neutral upper tree to each group's color. Each group sits on a tinted band that runs from the cut through its leaf names and an optional strip of one to four value cells per leaf, shaded within each column, and ends at a bracket carrying the group name.",
+  "usageNote": "Use for the result of a hierarchical cluster analysis: customer or market segments grouped by behavior, products grouped by co-purchase similarity, survey respondents or features grouped by response profile, stores or regions grouped by performance. Join distances come from the analysis and never decrease toward the root, and the groups are what one cut through the tree gives. Not for org charts, decision trees, category taxonomies without join distances, or groups chosen by hand.",
+  "categories": [
+    "chart",
+    "tree"
+  ],
+  "sourceFile": "chart-dendrogram-cluster-heat.jsx",
+  "publication": {
+    "runId": "20261212T100843767Z-b391a9a9f393",
+    "reviewId": "20261212T101004486Z-4073d722ff7d",
+    "draftSha256": "ae3ffe731dfd2594802d25a45138704774f421173de197ad98a6e1c1bc029a90",
+    "fontId": "inter"
+  }
+}

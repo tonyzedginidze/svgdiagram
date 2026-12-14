@@ -1,0 +1,17 @@
+{
+  "title": "One failed service darkens checkout",
+  "subtext": "Synchronous call chain behind a single checkout request",
+  "startLabel": "Checkout request",
+  "reachedLabel": "Responding",
+  "fragileLabel": "Down",
+  "atRiskLabel": "Never reached",
+  "services": [
+    { "name": "API gateway", "status": "up" },
+    { "name": "Auth service", "status": "up" },
+    { "name": "Cart service", "status": "up" },
+    { "name": "Pricing engine", "status": "down" },
+    { "name": "Payments", "status": "up" },
+    { "name": "Inventory", "status": "up" },
+    { "name": "Order ledger", "status": "up" }
+  ]
+}

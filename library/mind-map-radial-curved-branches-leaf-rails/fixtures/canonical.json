@@ -1,0 +1,47 @@
+{
+  "title": "Plan a useful customer research program",
+  "topic": "Customer research",
+  "branches": [
+    {
+      "label": "Questions",
+      "icon": "tabler:help",
+      "points": [
+        "Adoption barriers",
+        "Unmet needs"
+      ]
+    },
+    {
+      "label": "Participants",
+      "icon": "tabler:users",
+      "points": [
+        "New customers",
+        "Experienced users"
+      ]
+    },
+    {
+      "label": "Methods",
+      "icon": "tabler:search",
+      "points": [
+        "Interviews",
+        "Observed tasks"
+      ]
+    },
+    {
+      "label": "Evidence",
+      "icon": "tabler:clipboard",
+      "points": [
+        "Direct quotations",
+        "Observed behavior"
+      ]
+    },
+    {
+      "label": "Decisions",
+      "icon": "tabler:target",
+      "points": [
+        "Prioritize changes",
+        "Plan follow-up"
+      ]
+    }
+  ],
+  "subtext": "Branches group research topics; positions do not indicate priority or sequence."
+}

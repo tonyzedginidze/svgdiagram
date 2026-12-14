@@ -1,0 +1,21 @@
+{
+  "title": "Illustrative planning record",
+  "subtext": "The labels and values are fictional.",
+  "unit": "Stück",
+  "count": 32,
+  "remainingLabel": "Werkstattverantwortung",
+  "stages": [
+    {
+      "label": "Nachverfolgungsprozess",
+      "count": 9
+    },
+    {
+      "label": "Bestandsrückführung",
+      "count": 5
+    },
+    {
+      "label": "Berechtigungsprüfung",
+      "count": 6
+    }
+  ]
+}

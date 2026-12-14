@@ -1,0 +1,44 @@
+{
+  "title": "How regional teams plan customer service across a growing international business",
+  "subtext": "Illustrative planning data shows how teams coordinate delivery, review performance, and share services across the region",
+  "totalLabel": "Global sales development",
+  "segments": [
+    {
+      "label": "Regional customer operations",
+      "count": 25
+    },
+    {
+      "label": "Global operations management",
+      "count": 25
+    },
+    {
+      "label": "Global onboarding operations",
+      "count": 25
+    },
+    {
+      "label": "Global onboarding management",
+      "count": 25
+    },
+    {
+      "label": "Global infrastructure groups",
+      "count": 25
+    },
+    {
+      "label": "Global infrastructure office",
+      "count": 25
+    },
+    {
+      "label": "Global infrastructure review",
+      "count": 25
+    },
+    {
+      "label": "Regional support development",
+      "count": 25
+    }
+  ],
+  "unit": "participants",
+  "referenceLine": {
+    "value": 200,
+    "label": "Global sales offices"
+  }
+}

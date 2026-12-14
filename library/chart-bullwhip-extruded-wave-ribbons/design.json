@@ -1,0 +1,16 @@
+{
+  "id": "chart-bullwhip-extruded-wave-ribbons",
+  "title": "Chart · stacked extruded wave ribbons · one shared period axis and value scale · row height grows with each series' swing · range brackets with derived ratio to the first series",
+  "description": "Three to five series over eight to twenty ordered periods, each drawn as a solid ribbon with real thickness whose front top edge passes through its exact values on one shared value scale, extruded back in shallow oblique projection so its lit top and shaded walls show every rise and fall. The ribbons stack down the page in supplied order over one shared period axis, each row as tall as its own swing, so rows that vary more take more height. Markers sit on each series' highest and lowest periods, dashed guides run to a square bracket spanning that range, and beside each bracket the derived range ratio to the first series, the range and its lowest and highest values.",
+  "usageNote": "Suits showing how variability grows or shrinks along a chain of linked series measured in one unit: weekly orders from consumer demand up to the manufacturer (the bullwhip effect), daily load from a front end through services to the database, monthly price swings from spot to futures to retail, or forecast error from item to region to plant. Needs one finite nonnegative amount per series and period, every series varying. It compares swing, not totals or exact period values: use a line chart to read individual periods, and a ridgeline to compare when series peak.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-bullwhip-extruded-wave-ribbons.jsx",
+  "publication": {
+    "runId": "20261212T100455032Z-1d91b37c9f63",
+    "reviewId": "20261212T100652881Z-a9b8bfc4b40b",
+    "draftSha256": "44c722dfcdfad312d3f8e99276e5aa3de16c15e0c5ad90cdd14f3450c9e62fee",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Budget envelope and committed spend",
+  "subtext": "Fictional marketing budget, this fiscal year",
+  "valueLabel": "Marketing budget",
+  "prefix": "$",
+  "suffix": "k",
+  "layers": [
+    { "label": "Envelope", "value": 900, "description": "Approved by the board in January" },
+    { "label": "Allocated", "value": 900, "description": "Assigned to campaigns and teams" },
+    { "label": "Committed", "value": 640, "description": "Signed contracts and purchase orders" },
+    { "label": "Spent", "value": 640 }
+  ]
+}

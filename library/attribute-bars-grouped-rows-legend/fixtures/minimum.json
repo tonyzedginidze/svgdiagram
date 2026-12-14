@@ -1,0 +1,30 @@
+{
+  "options": [
+    "A",
+    "B"
+  ],
+  "scale": "levels",
+  "attributes": [
+    {
+      "name": "X",
+      "values": [
+        "low",
+        "high"
+      ]
+    },
+    {
+      "name": "Y",
+      "values": [
+        "low",
+        "high"
+      ]
+    },
+    {
+      "name": "Z",
+      "values": [
+        "low",
+        "high"
+      ]
+    }
+  ]
+}

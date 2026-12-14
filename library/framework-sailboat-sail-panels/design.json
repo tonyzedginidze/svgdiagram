@@ -1,0 +1,17 @@
+{
+  "id": "framework-sailboat-sail-panels",
+  "title": "Framework · sailboat with curved mainsail and jib split into equal-area cloth panels · icon badges on panels · optional wind pill · callouts on both sides",
+  "description": "Three to six parts that move an effort forward drawn as equal-area cloth panels across a sailboat's mainsail and jib: the first half fill the mainsail from head to foot with callouts to the left, and the rest fill the jib with callouts to the right. Each panel carries cylindrical cloth shading, stitched curved seams and a centered icon badge, over a shaded hull with coachroof, waterline reflection and calm waves. An optional wind pill labels the outside force filling the sails.",
+  "usageNote": "Use for three to six capabilities, teams, habits or levers that together propel one initiative forward: what drives a product launch, the pillars of a growth engine, the functions behind a delivery team, or the elements powering a transformation. Panel sizes are schematic and carry no numeric weight. Not for quantities, timelines, rankings, hierarchies or cycles.",
+  "categories": [
+    "framework",
+    "list"
+  ],
+  "sourceFile": "framework-sailboat-sail-panels.jsx",
+  "publication": {
+    "runId": "20261128T160841235Z-030ce65047aa",
+    "reviewId": "20261128T163425077Z-ec29a3812ec6",
+    "draftSha256": "c274e3d030b605cf5db6a2730924189bac48eb79a682543d3abea4f9c9500891",
+    "fontId": "inter"
+  }
+}

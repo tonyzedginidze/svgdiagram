@@ -1,0 +1,27 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "beforeLabel": "Local operations",
+  "afterLabel": "Local programmes",
+  "axis": {
+    "label": "Local support operations",
+    "unit": "hours worked"
+  },
+  "changes": [
+    {
+      "aspect": "Local support management",
+      "before": 42,
+      "after": 24
+    },
+    {
+      "aspect": "Local operations support",
+      "before": 32,
+      "after": 18
+    },
+    {
+      "aspect": "Local operations network",
+      "before": 16,
+      "after": 22
+    }
+  ]
+}

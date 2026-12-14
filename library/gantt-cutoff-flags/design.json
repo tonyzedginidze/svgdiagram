@@ -1,0 +1,17 @@
+{
+  "id": "gantt-cutoff-flags",
+  "title": "Gantt chart · planned work against individual due dates",
+  "description": "Each task ends at its scheduled finish. Its own deadline flag marks the end of the specified due day; a connecting span reveals slack or lateness.",
+  "usageNote": "Use for individually dated tasks on one project-day axis. Start, end and target are inclusive day numbers.",
+  "categories": [
+    "timeline",
+    "process"
+  ],
+  "sourceFile": "gantt-cutoff-flags.jsx",
+  "publication": {
+    "runId": "20261127T202800264Z-d2f5b6d4ed65",
+    "reviewId": "20261127T204050523Z-77f8d41d8d54",
+    "draftSha256": "cba6c3773dec6756a755c857411f090000224947db8c0c569ec81503d2cd6f64",
+    "fontId": "inter"
+  }
+}

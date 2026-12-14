@@ -1,0 +1,17 @@
+{
+  "id": "chart-thread-spools-remaining-budget",
+  "title": "Chart · row of projected wooden thread spools · wound thread cross-section to scale of the amount left · dashed ring for the original amount · loose thread ends · amount and original under each spool",
+  "description": "A row of three to six wooden thread spools standing side by side, each drawn as a true projected solid: two wooden flanges on a shared core with the wound thread between them, shaded and striped with its windings. The wound thread's cross-section area is exactly the supplied amount left, on one scale shared by every spool, and a dashed ring on both flanges, joined by dashed silhouette lines, marks where the thread reached when the original amount was wound, so a spool that is running thin shows a wide gap between its thread and the ring. A loose thread end trails from each spool onto the floor, and each spool carries its name with the amount left and the original amount beneath it.",
+  "usageNote": "Use for three to six line items that each started with their own supplied amount and have some of it left: remaining budget per team or cost line, hours left per contract, stock left per product, runway or credits left per account, vacation days left per person. Thread area and the dashed ring share one scale, so spools also compare across items. Not for overspent items (remaining below zero or above the original), for amounts in different units, for a single item, or for sequences over time.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-thread-spools-remaining-budget.jsx",
+  "publication": {
+    "runId": "20261210T202932301Z-0f6425b46681",
+    "reviewId": "20261210T203215627Z-be53a5b131ff",
+    "draftSha256": "61c68521f1df55c3bd0d9ab0ff0afc2bb52742f7345427df3ca23d020cd3f833",
+    "fontId": "inter"
+  }
+}

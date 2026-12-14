@@ -1,0 +1,26 @@
+{
+  "title": "Continuous improvement cycle",
+  "subtext": "Illustrative four-stage closed loop from insight generation to timed validation",
+  "stages": [
+    {
+      "title": "Ideate",
+      "description": "Synthesize customer friction into testable product hypotheses",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Focus",
+      "description": "Prioritize the highest-leverage bet with clear success metrics",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Execute",
+      "description": "Build and automate the core workflow in weekly increments",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Measure",
+      "description": "Evaluate cycle time and retention lift to guide the next loop",
+      "icon": "tabler:hourglass"
+    }
+  ]
+}

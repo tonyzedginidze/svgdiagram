@@ -1,0 +1,17 @@
+{
+  "id": "framework-multitool-blades-adoption-angles",
+  "title": "Framework · solid multitool body with two pivots · tool blades opened to their adoption angle · folded tools keyed below",
+  "description": "A pocket multitool lying on its side, its rounded body a solid with two scales around a steel core and a rivet at each end. Three to eight named tools, each drawn with its own blade shape, fan out of the body from the two pivots, one fan over the back and one over the front, each opened to an angle set by its adoption percentage: folded flush at 0%, upright at 50% and fully open at 100%. Open tools carry their label and percentage at the tip; folded and planned tools show a dashed tip on the body and are listed with a tip icon below.",
+  "usageNote": "Use for one offering made of several capabilities with a supplied adoption or usage percentage each: platform features by share of accounts using them, a consulting firm's service lines by share of clients buying them, a team's skills by share of members practising them. The opening angle encodes the supplied percentage exactly; tools absent a percentage are shown as planned. Not for amounts that add up to a whole, rankings without percentages, sequences or comparisons between offerings.",
+  "categories": [
+    "framework",
+    "chart"
+  ],
+  "sourceFile": "framework-multitool-blades-adoption-angles.jsx",
+  "publication": {
+    "runId": "20261210T204628049Z-be924be82db9",
+    "reviewId": "20261210T204924047Z-43536074a2b1",
+    "draftSha256": "1bd7085ba8591c7840e4e61bd2ac67a704b3f255f00c4215cd2bd022e0a47b62",
+    "fontId": "inter"
+  }
+}

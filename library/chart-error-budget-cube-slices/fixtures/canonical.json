@@ -1,0 +1,14 @@
+{
+  "title": "Checkout API has spent 62.5% of its error budget",
+  "subtext": "99.9% availability objective, 30-day window, day 18",
+  "target": 99.9,
+  "horizonLength": 30,
+  "elapsed": 18,
+  "markValue": 5,
+  "events": [
+    { "label": "Config push", "start": 3, "value": 4 },
+    { "label": "DB failover", "start": 8, "value": 11.5 },
+    { "label": "Cache stampede", "start": 12, "value": 3 },
+    { "label": "Region outage", "start": 16, "value": 8.5 }
+  ]
+}

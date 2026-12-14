@@ -1,0 +1,26 @@
+{
+  "title": "Data operating model",
+  "subtext": "Four pillars that only hold when each supports the other three",
+  "pillars": [
+    {
+      "title": "People",
+      "description": "Data-literate teams own their metrics and act on them in weekly reviews.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Process",
+      "description": "Shared intake, review and release rituals keep work moving between teams.",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "Technology",
+      "description": "One governed platform for ingestion, modelling and self-serve analytics.",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "Data",
+      "description": "Trusted, documented datasets with clear owners and automated quality checks.",
+      "icon": "tabler:database"
+    }
+  ]
+}

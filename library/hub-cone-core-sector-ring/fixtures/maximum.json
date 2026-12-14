@@ -1,0 +1,44 @@
+{
+  "title": "How the company divides its growth budget across six recurring revenue programs.",
+  "subtext": "The annual plan funds programs for sales, trials, partnerships, renewals, pricing and telemetry in the reporting period.",
+  "hub": {
+    "title": "Grow recurring revenue goals",
+    "description": "Expand enterprise recurring revenue by funding customer programs"
+  },
+  "satellites": [
+    {
+      "title": "Enterprise seller enablement",
+      "description": "Train sales teams to run paid pilots and develop major contracts",
+      "value": 24
+    },
+    {
+      "title": "Self-service trial expansion",
+      "description": "Improve the first-session checklist in the self-service product.",
+      "value": 20
+    },
+    {
+      "title": "Reseller partner recruitment",
+      "description": "Screen regional resellers for vertical fit and support coverage.",
+      "value": 17
+    },
+    {
+      "title": "Renewal and success coverage",
+      "description": "Run reviews and flag renewal risks before the due date each week",
+      "value": 15
+    },
+    {
+      "title": "Usage-based pricing controls",
+      "description": "Model new usage tiers against existing customer bills and margin",
+      "value": 13
+    },
+    {
+      "title": "Product telemetry governance",
+      "description": "Track activation events and publish a consistent usage baseline.",
+      "value": 11
+    }
+  ],
+  "measurement": {
+    "label": "Forecast annual program investment total",
+    "unit": "millions of euros a year"
+  }
+}

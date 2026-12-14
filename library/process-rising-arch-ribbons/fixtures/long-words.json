@@ -1,0 +1,31 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur",
+  "steps": [
+    {
+      "title": "Lieferantenkommunikation",
+      "description": "Rückverfolgbarkeitsanforderungen/Rückverfolgbarkeitsanforderungen",
+      "icon": "tabler:shield"
+    },
+    {
+      "title": "Unternehmensentwicklung",
+      "description": "Kundenbindungswahrscheinlichkeit/Kundenbindungswahrscheinlichkeit",
+      "icon": "tabler:heart"
+    },
+    {
+      "title": "Geschäftsanforderungen",
+      "description": "Telekommunikationsinfrastruktur/Telekommunikationsinfrastruktur",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Wettbewerbsbeobachtung",
+      "description": "Geschäftsprozessmodellierung/Geschäftsprozessmodellierung",
+      "icon": "tabler:link"
+    },
+    {
+      "title": "Anwenderdokumentation",
+      "description": "Schnittstellenkoordination/Rückverfolgbarkeitsanforderungen",
+      "icon": "tabler:currency-dollar"
+    }
+  ]
+}

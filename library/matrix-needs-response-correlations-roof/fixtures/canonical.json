@@ -1,0 +1,91 @@
+{
+  "title": "Choose a useful service package",
+  "rowAxis": "Customer needs",
+  "columnAxis": "Proposed provisions",
+  "footnote": "Proposed relationships; unmarked cells and roof pairs remain unspecified.",
+  "rows": [
+    {
+      "id": "speed",
+      "name": "Get started quickly"
+    },
+    {
+      "id": "confidence",
+      "name": "Know what to expect"
+    },
+    {
+      "id": "control",
+      "name": "Stay in control"
+    }
+  ],
+  "columns": [
+    {
+      "id": "guide",
+      "name": "Guided setup"
+    },
+    {
+      "id": "plan",
+      "name": "Clear service plan"
+    },
+    {
+      "id": "self",
+      "name": "Self-service tools"
+    },
+    {
+      "id": "advisor",
+      "name": "Named advisor"
+    }
+  ],
+  "cells": [
+    {
+      "row": "speed",
+      "column": "guide"
+    },
+    {
+      "row": "confidence",
+      "column": "plan"
+    },
+    {
+      "row": "confidence",
+      "column": "advisor"
+    },
+    {
+      "row": "control",
+      "column": "self"
+    },
+    {
+      "row": "control",
+      "column": "plan"
+    }
+  ],
+  "edges": [
+    {
+      "from": "guide",
+      "to": "plan",
+      "kind": "reinforce"
+    },
+    {
+      "from": "self",
+      "to": "advisor",
+      "kind": "tension"
+    },
+    {
+      "from": "plan",
+      "to": "advisor",
+      "kind": "reinforce"
+    }
+  ],
+  "codes": [
+    {
+      "code": "A",
+      "label": "Addresses need"
+    },
+    {
+      "code": "B",
+      "label": "Reinforce one another"
+    },
+    {
+      "code": "C",
+      "label": "Design tension"
+    }
+  ]
+}

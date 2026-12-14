@@ -1,0 +1,18 @@
+{
+  "id": "feature-table-raised-column-marks",
+  "title": "Feature table · raised highlighted column · check, partial, dash, and text cells",
+  "description": "Options across the top and grouped features down the left, with check, partial, dash, or short text cells. An optional recommendation rises above the neutral table as a tinted column with a measured label pill.",
+  "usageNote": "Use to compare two to four plans, products, or tools feature by feature, with three to twelve rows in up to four labelled groups, and optionally one recommended option. Not for processes, timelines, one item's details, or lists of items with statuses.",
+  "categories": [
+    "table",
+    "comparison",
+    "pricing"
+  ],
+  "sourceFile": "feature-table-raised-column-marks.jsx",
+  "publication": {
+    "runId": "20261005T185211098Z-274384be826d",
+    "reviewId": "20261005T191238253Z-25a04857ef9b",
+    "draftSha256": "514946125dcf9ca3122f54d24814fadab93f15d4e37b248f6f836e8ca6386474",
+    "fontId": "inter"
+  }
+}

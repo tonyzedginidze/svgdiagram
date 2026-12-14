@@ -1,0 +1,26 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "pillars": [
+    {
+      "title": "Platform-modernization",
+      "description": "Platform-modernization",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Sicherheitsüberprüfung",
+      "description": "Sicherheitsüberprüfung",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "Arbeitsplatzgestaltung",
+      "description": "Arbeitsplatzgestaltung",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "Service-level/targets",
+      "description": "Service-level/targets",
+      "icon": "tabler:database"
+    }
+  ]
+}

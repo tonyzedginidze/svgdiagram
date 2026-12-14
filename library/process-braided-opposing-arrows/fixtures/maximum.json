@@ -1,0 +1,36 @@
+{
+  "title": "An illustrative order and returns workflow across four shared processing stages.",
+  "subtext": "The two streams share a single order record, so each stage can update both the delivery state and the status of a return",
+  "strands": [
+    {
+      "leftLabel": "Customer order screening",
+      "rightLabel": "Authorize refund payment"
+    },
+    {
+      "leftLabel": "Warehouse inventory pick",
+      "rightLabel": "Approve the stock return"
+    }
+  ],
+  "stages": [
+    {
+      "title": "Buyer workflow discovery",
+      "description": "Interview buyers and warehouse teams to record the most common problems they face placing and returning orders",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "Supplier reference check",
+      "description": "Check carrier references, insurance terms and support coverage before offering deliveries and returns locally.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Commercial terms revised",
+      "description": "Agree on migration costs, renewal terms and staffing for support with the shortlisted supplier before signing.",
+      "icon": "tabler:receipt"
+    },
+    {
+      "title": "Integration verification",
+      "description": "Test identity, billing and reporting with representative user records before inviting users to join the pilot.",
+      "icon": "tabler:code"
+    }
+  ]
+}

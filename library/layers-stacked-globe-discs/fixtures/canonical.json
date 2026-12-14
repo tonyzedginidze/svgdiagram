@@ -1,0 +1,13 @@
+{
+  "title": "What makes up our customer data platform",
+  "subtext": "Seven layers from raw events to the decisions they support",
+  "layers": [
+    { "title": "Collection", "description": "SDKs and connectors capture events from web, mobile and point of sale", "icon": "tabler:database" },
+    { "title": "Identity", "description": "Profiles merge devices and emails into one person per customer", "icon": "tabler:fingerprint" },
+    { "title": "Processing", "description": "Streams are cleaned, deduplicated and enriched within seconds", "icon": "tabler:settings" },
+    { "title": "Insights", "description": "Segments, lifetime value and churn scores update every hour", "icon": "tabler:chart-line" },
+    { "title": "Activation", "description": "Audiences sync to ads, email and support tools automatically", "icon": "tabler:target" },
+    { "title": "Governance", "description": "Consent, retention and access rules apply to every field", "icon": "tabler:shield-check" },
+    { "title": "Experimentation", "description": "Teams test offers and journeys and measure the lift", "icon": "tabler:flask" }
+  ]
+}

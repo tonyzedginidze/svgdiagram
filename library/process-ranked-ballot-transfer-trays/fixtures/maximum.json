@@ -1,0 +1,125 @@
+{
+  "title": "A full set of ranked ballot types shows how votes move in the illustrative tally",
+  "subtext": "Every unique ranking appears once. Only ballots for the eliminated choice move, and some can leave the continuing tally.",
+  "candidates": [
+    {
+      "name": "Night service trial"
+    },
+    {
+      "name": "Expanded pickup hub"
+    },
+    {
+      "name": "Express pickup desk"
+    }
+  ],
+  "ballots": [
+    {
+      "ranking": [
+        "Night service trial"
+      ],
+      "count": 16
+    },
+    {
+      "ranking": [
+        "Night service trial",
+        "Expanded pickup hub"
+      ],
+      "count": 1
+    },
+    {
+      "ranking": [
+        "Night service trial",
+        "Express pickup desk"
+      ],
+      "count": 1
+    },
+    {
+      "ranking": [
+        "Night service trial",
+        "Expanded pickup hub",
+        "Express pickup desk"
+      ],
+      "count": 1
+    },
+    {
+      "ranking": [
+        "Night service trial",
+        "Express pickup desk",
+        "Expanded pickup hub"
+      ],
+      "count": 1
+    },
+    {
+      "ranking": [
+        "Expanded pickup hub"
+      ],
+      "count": 12
+    },
+    {
+      "ranking": [
+        "Expanded pickup hub",
+        "Night service trial"
+      ],
+      "count": 1
+    },
+    {
+      "ranking": [
+        "Expanded pickup hub",
+        "Express pickup desk"
+      ],
+      "count": 1
+    },
+    {
+      "ranking": [
+        "Expanded pickup hub",
+        "Night service trial",
+        "Express pickup desk"
+      ],
+      "count": 1
+    },
+    {
+      "ranking": [
+        "Expanded pickup hub",
+        "Express pickup desk",
+        "Night service trial"
+      ],
+      "count": 1
+    },
+    {
+      "ranking": [
+        "Express pickup desk"
+      ],
+      "count": 8
+    },
+    {
+      "ranking": [
+        "Express pickup desk",
+        "Night service trial"
+      ],
+      "count": 1
+    },
+    {
+      "ranking": [
+        "Express pickup desk",
+        "Expanded pickup hub"
+      ],
+      "count": 1
+    },
+    {
+      "ranking": [
+        "Express pickup desk",
+        "Night service trial",
+        "Expanded pickup hub"
+      ],
+      "count": 1
+    },
+    {
+      "ranking": [
+        "Express pickup desk",
+        "Expanded pickup hub",
+        "Night service trial"
+      ],
+      "count": 1
+    }
+  ]
+}

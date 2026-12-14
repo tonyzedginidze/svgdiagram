@@ -1,0 +1,17 @@
+{
+  "id": "chart-speedometer-dial-bank",
+  "title": "Chart · speedometer dial bank · 270° segmented wedge fans filled exactly to value · beveled bezels with ticks and scale numbers · tapered needles · optional target notches · optional larger focus dial",
+  "description": "Two to four instrument dials side by side, each a beveled bezel with a lit top rim and shaded inner wall, ticks and three scale numbers, around a face holding a 270° fan of ten equal wedge segments separated by hairline gaps. Segments are filled from the start of the scale exactly up to the value, the segment holding the value filled only to it, and a tapered needle on a hub cap points at the value. The value reads in the open bottom of the face, with an optional target notch on the bezel keyed beside it; each measure's label and note stand below its dial. A dial singled out as the focus is drawn larger.",
+  "usageNote": "Use for a small dashboard of independent measures that each have a known range: customer satisfaction or NPS, on-time delivery, utilization, uptime, quota attainment, budget burn, readiness scores. Each dial has its own scale, so dials are read separately, not compared by fill. Not for parts of one whole, trends over time, or more than four measures.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-speedometer-dial-bank.jsx",
+  "publication": {
+    "runId": "20261205T163705824Z-99f990f70c6c",
+    "reviewId": "20261205T173107756Z-6aa32fd770ab",
+    "draftSha256": "1efb6096aef7b57727ba284fb57ce5b7e8ea9943cf2072c273a09672562f07fe",
+    "fontId": "inter"
+  }
+}

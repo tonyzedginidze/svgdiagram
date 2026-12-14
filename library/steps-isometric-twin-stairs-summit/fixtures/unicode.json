@@ -1,0 +1,55 @@
+{
+  "title": "Déploiement coordonné à Liège",
+  "subtext": "Exemple suivi par les équipes de Bogotá, Zürich et İzmir",
+  "left": {
+    "name": "Équipe à Liège",
+    "steps": [
+      {
+        "title": "Étude à Liège",
+        "description": "À Liège, repérez les besoins de l'équipe avant la réunion."
+      },
+      {
+        "title": "Données à Łódź",
+        "description": "À Łódź, vérifiez la qualité des données avant l'import."
+      },
+      {
+        "title": "Accord à Bogotá",
+        "description": "À Bogotá, négociez l'échéance et le coût du déploiement."
+      },
+      {
+        "title": "Démo à Malmö",
+        "description": "À Malmö, présentez une démo à l'équipe locale."
+      },
+      {
+        "title": "Pilote à İzmir",
+        "description": "À İzmir, formez les équipes et recueillez leurs idées."
+      }
+    ]
+  },
+  "right": {
+    "name": "Équipe à Łódź",
+    "steps": [
+      {
+        "title": "Services intégrés",
+        "description": "Réutilisez l'identité et la facturation sécurisées."
+      },
+      {
+        "title": "Accès documenté",
+        "description": "Partagez les accès avec les équipes à Liège."
+      },
+      {
+        "title": "Fonctions testées",
+        "description": "Faites tester le produit par l'équipe à Malmö."
+      },
+      {
+        "title": "Parcours éprouvés",
+        "description": "Mesurez les délais réels sur le marché à Bogotá."
+      },
+      {
+        "title": "Qualité confirmée",
+        "description": "Vérifiez la satisfaction d'un client à Zürich."
+      }
+    ]
+  },
+  "goal": "Déploiement à Zürich"
+}

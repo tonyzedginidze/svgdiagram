@@ -1,0 +1,22 @@
+{
+  "title": "Illustrative example",
+  "stages": [
+    {
+      "title": "Réception",
+      "capacity": 12
+    },
+    {
+      "title": "Contrôle",
+      "capacity": 9
+    },
+    {
+      "title": "Étiquetage",
+      "capacity": 8
+    },
+    {
+      "title": "Expédition",
+      "capacity": 10
+    }
+  ],
+  "unit": "colis par journée"
+}

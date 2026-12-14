@@ -1,0 +1,83 @@
+{
+  "title": "Revenue by region and country",
+  "subtext": "Fiscal 2026 for a fictional software company, in US dollars",
+  "prefix": "$",
+  "suffix": "M",
+  "totalLabel": "Total revenue",
+  "groups": [
+    {
+      "name": "North America"
+    },
+    {
+      "name": "Europe"
+    },
+    {
+      "name": "Asia-Pacific"
+    },
+    {
+      "name": "Latin America"
+    }
+  ],
+  "segments": [
+    {
+      "label": "Internationalization",
+      "group": "North America",
+      "value": 182
+    },
+    {
+      "label": "Interoperability",
+      "group": "North America",
+      "value": 34
+    },
+    {
+      "label": "Commercialization",
+      "group": "North America",
+      "value": 9
+    },
+    {
+      "label": "Internationalization 2",
+      "group": "Europe",
+      "value": 48
+    },
+    {
+      "label": "Interoperability 2",
+      "group": "Europe",
+      "value": 41
+    },
+    {
+      "label": "Commercialization 2",
+      "group": "Europe",
+      "value": 27
+    },
+    {
+      "label": "Internationalization 3",
+      "group": "Europe",
+      "value": 14
+    },
+    {
+      "label": "Interoperability 3",
+      "group": "Asia-Pacific",
+      "value": 38
+    },
+    {
+      "label": "Commercialization 3",
+      "group": "Asia-Pacific",
+      "value": 22
+    },
+    {
+      "label": "Internationalization 4",
+      "group": "Asia-Pacific",
+      "value": 6
+    },
+    {
+      "label": "Interoperability 4",
+      "group": "Latin America",
+      "value": 12
+    },
+    {
+      "label": "Commercialization 4",
+      "group": "Latin America",
+      "value": 3
+    }
+  ]
+}

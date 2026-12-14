@@ -1,0 +1,30 @@
+{
+  "title": "Stable service delivery supports teams with clear source data and shared reviews",
+  "subtext": "Stable service delivery supports teams with clear source data and shared review for customer planning and team capacity.",
+  "pillars": [
+    {
+      "label": "A Data stewardship readiness",
+      "description": "Stable service delivery supports teams with clear source data and shared reviews"
+    },
+    {
+      "label": "B Data stewardship readiness",
+      "description": "Stable service delivery supports teams with clear source data and shared reviews"
+    },
+    {
+      "label": "C Data stewardship readiness",
+      "description": "Stable service delivery supports teams with clear source data and shared reviews"
+    },
+    {
+      "label": "D Data stewardship readiness",
+      "description": "Stable service delivery supports teams with clear source data and shared reviews"
+    },
+    {
+      "label": "E Data stewardship readiness",
+      "description": "Stable service delivery supports teams with clear source data and shared reviews"
+    }
+  ],
+  "foundation": {
+    "label": "F Data stewardship readiness",
+    "description": "Stable service delivery supports teams with clear source data and shared reviews"
+  }
+}

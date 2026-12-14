@@ -1,0 +1,21 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les valeurs sont données à titre d’exemple.",
+  "unit": "pièces",
+  "count": 20,
+  "remainingLabel": "Restées à Łódź",
+  "stages": [
+    {
+      "label": "Envoyées à Zürich",
+      "count": 4
+    },
+    {
+      "label": "Contrôlées à Genève",
+      "count": 6
+    },
+    {
+      "label": "Expédiées à Ålesund",
+      "count": 2
+    }
+  ]
+}

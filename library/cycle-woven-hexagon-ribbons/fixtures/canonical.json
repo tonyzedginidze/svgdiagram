@@ -1,0 +1,31 @@
+{
+  "title": "Continuous product delivery cycle",
+  "subtext": "Six recurring stages that keep discovery, release and measurement in one closed loop",
+  "center": "Continuous Delivery",
+  "stages": [
+    {
+      "title": "Discover",
+      "description": "Gather customer interviews, usage trends and support signals to spot high-value gaps"
+    },
+    {
+      "title": "Frame",
+      "description": "Define problem scope, target outcomes and constraints before committing capacity"
+    },
+    {
+      "title": "Design",
+      "description": "Prototype core workflows and validate usability with target accounts early"
+    },
+    {
+      "title": "Build",
+      "description": "Ship incremental slices behind feature flags with automated verification checks"
+    },
+    {
+      "title": "Launch",
+      "description": "Coordinate rollout, customer enablement and release notes across segments"
+    },
+    {
+      "title": "Measure",
+      "description": "Track adoption, retention and operational health to inform the next cycle"
+    }
+  ]
+}

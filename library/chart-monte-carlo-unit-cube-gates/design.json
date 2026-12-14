@@ -1,0 +1,16 @@
+{
+  "id": "chart-monte-carlo-unit-cube-gates",
+  "title": "Chart · Monte Carlo forecast · unit-cube histogram on a date plinth · derived confidence gates · committed-date split",
+  "description": "A histogram of identical projected unit cubes in a shallow front-on view, one touching column per consecutive finish window on a shared date plinth, each holding exactly its runs divided by the cube value. Thin translucent gates stand across the axis at the end of the first windows whose cumulative runs reach 50%, 85% and 95%, each flagged with its share and date. The plinth's front face carries the dates, a row below gives the cumulative share at each date, and an optional committed date splits the cubes into on-time and late colors with a callout of its probability.",
+  "usageNote": "Use for any simulated or sampled finish date shown as a distribution with confidence dates: a backlog's delivery forecast, a construction phase's completion, a hiring plan's fill date, a migration cutover, launch readiness. Needs five to twelve consecutive equal windows with whole run counts that divide by one cube value. Not for unequal windows, raw run lists, continuous densities or several forecasts compared side by side.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-monte-carlo-unit-cube-gates.jsx",
+  "publication": {
+    "runId": "20261212T101145382Z-3964523858b6",
+    "reviewId": "20261212T101347741Z-f5b96a29879f",
+    "draftSha256": "0add29ac91acfd462c6725a9b24b5405bea3cbba6fca0fcc1724431168877da9",
+    "fontId": "inter"
+  }
+}

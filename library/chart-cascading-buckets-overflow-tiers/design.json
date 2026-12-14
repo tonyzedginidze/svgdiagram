@@ -1,0 +1,17 @@
+{
+  "id": "chart-cascading-buckets-overflow-tiers",
+  "title": "Overflow waterfall · projected buckets on descending shelves · volume to scale · overflow streams as wide as the amount passed on · tier labels on the shelf fronts",
+  "description": "A projected staircase descending left to right with one open, tapered bucket standing on each shelf. A source spout pours the supplied amount into the first bucket; each capped bucket's volume is its capacity on one shared scale, it fills to the lesser of its capacity and what reaches it, and only the excess spills over its lip as a stream, as wide as the amount it carries, into the next bucket. The last, uncapped bucket is sized to the whole inflow and holds whatever remains. Each shelf front names its tier with the amount received, the capacity and whether the flow overflows, ends there or never reaches it.",
+  "usageNote": "Use for amounts paid out in strict priority, each tier filled before the next receives anything: a private-equity distribution waterfall, creditor recovery by seniority, budget priorities funded in order, insurance layers absorbing a loss, cash allocated to reserves before dividends. Amounts share one unit and scale. Not for tiers paid in parallel or pro rata, for running totals that rise and fall (use a bridge waterfall), or for shares of a whole without an order of priority.",
+  "categories": [
+    "chart",
+    "process"
+  ],
+  "sourceFile": "chart-cascading-buckets-overflow-tiers.jsx",
+  "publication": {
+    "runId": "20261210T202427060Z-f1194f84cc8d",
+    "reviewId": "20261210T202948671Z-c8dc044d1f8a",
+    "draftSha256": "7f5b920e6d4d59f887ce986ffa09790cffc89f6e87ba2597fcacc984123e1d73",
+    "fontId": "inter"
+  }
+}

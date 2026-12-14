@@ -1,0 +1,17 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "capacity": 5,
+  "capacityLabel": "Entrepôt à Malmö",
+  "contenderLabel": "Agence à Québec",
+  "excessLabel": "Clôture à Genève",
+  "contenders": [
+    "Équipe de Zürich",
+    "Dépôt à Łódź",
+    "Relève à İzmir",
+    "Entrepôt à Malmö",
+    "Agence à Québec",
+    "Clôture à Genève",
+    "Soutien à Liège"
+  ]
+}

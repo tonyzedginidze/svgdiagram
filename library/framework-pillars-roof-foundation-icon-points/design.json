@@ -1,0 +1,16 @@
+{
+  "id": "framework-pillars-roof-foundation-icon-points",
+  "title": "Framework · gabled roof · icon pillars with bulleted points · foundation band",
+  "description": "One gabled goal spans two to five parallel icon pillars with neutral bullet points, all standing on a common foundation. Measured equal columns preserve supplied order; the architectural shape is schematic.",
+  "usageNote": "Use for one overarching goal, vision, or mission held up by two to five parallel pillars (priorities, principles, capabilities, workstreams) on a shared foundation of values or enablers. Not for steps in order, timelines, hierarchies of levels, comparisons, or cycles.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-pillars-roof-foundation-icon-points.jsx",
+  "publication": {
+    "runId": "20261005T164808088Z-972064ad912f",
+    "reviewId": "20261005T183550755Z-4ef67fdf4e11",
+    "draftSha256": "a679a4d72658b251e00bdc6f87db64f758970a3547033e0679cac4b8e739c2f0",
+    "fontId": "inter"
+  }
+}

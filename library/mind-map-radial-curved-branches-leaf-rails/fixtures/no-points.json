@@ -1,0 +1,32 @@
+{
+  "topic": "Design research",
+  "branches": [
+    {
+      "label": "Questions",
+      "icon": "tabler:help",
+      "points": []
+    },
+    {
+      "label": "Participants",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Methods",
+      "icon": "tabler:search",
+      "points": []
+    },
+    {
+      "label": "Evidence",
+      "icon": "tabler:clipboard"
+    },
+    {
+      "label": "Ethics",
+      "icon": "tabler:shield-check",
+      "points": []
+    },
+    {
+      "label": "Decisions",
+      "icon": "tabler:target"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "framework-temple-pillars-exploded-focus-column",
+  "title": "Framework · classical temple · pediment carrying the goal · equal fluted columns, one in the accent · that column exploded beside the temple into stacked drums · one drum per component with leader labels",
+  "description": "A classical temple seen straight on from a little above: a pediment and entablature whose architrave carries the goal, three to six equal fluted round columns before a shaded cella wall on three stone steps, each named beneath. The focus column stands in the accent, and a quiet tinted projection band carries it out to an enlarged copy beside the temple, taken apart into its plinth, two to five floating fluted drums and its capital. Each drum, bottom first, is one component of that pillar, led out to its title and description.",
+  "usageNote": "Use when one goal rests on several parallel pillars and one of them needs its own breakdown: strategy pillars with a deep dive into one, company values with one expanded into behaviours, a capability framework with one capability split into its building blocks, a programme's workstreams with one opened into its projects. Columns are equal and carry no value or rank; drums read bottom first as the components' supplied order, never as sizes or scores. Not for quantities, processes, timelines or breakdowns of more than one pillar.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-temple-pillars-exploded-focus-column.jsx",
+  "publication": {
+    "runId": "20261210T203434400Z-d59cd81679c9",
+    "reviewId": "20261210T203916248Z-2637e5609c8f",
+    "draftSha256": "019cecc7fbcb8b36543f78b4e319df3c81ab6ac79bd820a0a9febaf8a96b9d59",
+    "fontId": "inter"
+  }
+}

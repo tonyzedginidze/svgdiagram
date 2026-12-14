@@ -1,0 +1,17 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "capacity": 5,
+  "capacityLabel": "Beschaffungsorganisation",
+  "contenderLabel": "Qualitätssicherung",
+  "excessLabel": "Softwarebereitstellung",
+  "contenders": [
+    "Arbeitsablaufplanung",
+    "Qualitätssicherung",
+    "Rückverfolgbarkeit",
+    "Prozessoptimierung",
+    "Marktanalyse",
+    "Arbeitszeitregelung",
+    "Kundenbetreuung"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "spectrum-mixer-faders-value-target-gap",
+  "title": "Spectrum profile · mixing console · one fader channel per row · value cap and target flag on one shared scale · lit slot for the gap · pole names above and below",
+  "description": "Three to seven rows drawn as the fader channels of one console panel. Each channel has a name plate, its high pole above and its low pole below a recessed slot with an engraved 0 to 10 scale. A raised fader cap in the accent rests at the row's value and a neutral flag with a needle marks its target on the same scale; the stretch of slot between them is lit, so each gap is a visible length. A readout under each channel shows both numbers, with a key along the bottom of the panel.",
+  "usageNote": "Suits a profile of several traits, each scored between two named opposites and compared with a second profile: product positioning today against a target, a team's working style against the role it needs, a current against a target operating model, a brand's personality against a competitor's. Needs a value and a target from 0 to 10 for every row. Not for one scale holding many items, for more than two profiles, or for traits without opposite poles: use a spectrum, a radar or a bullet chart there.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "spectrum-mixer-faders-value-target-gap.jsx",
+  "publication": {
+    "runId": "20261114T191644297Z-1d355b5b0bf1",
+    "reviewId": "20261114T193515775Z-686ffa4aaa64",
+    "draftSha256": "cc2b44c6f8c23fbebe8f45b4445e6c40635ff7e0672d5fedf7cf19aaa7a52f01",
+    "fontId": "inter"
+  }
+}

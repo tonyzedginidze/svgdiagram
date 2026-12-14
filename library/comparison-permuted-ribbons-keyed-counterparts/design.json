@@ -1,0 +1,16 @@
+{
+  "id": "comparison-permuted-ribbons-keyed-counterparts",
+  "title": "Comparison · permuted ribbons · keyed counterparts",
+  "description": "Equal schematic identity ribbons carry exact before and after counterparts through a supplied reordering, with crossings kept separate.",
+  "usageNote": "Role-title migration, terminology replacement and offer repositioning. Identity correspondence, without quantities, strength or a many-to-one merger.",
+  "categories": [
+    "comparison"
+  ],
+  "sourceFile": "comparison-permuted-ribbons-keyed-counterparts.jsx",
+  "publication": {
+    "runId": "20261015T194639438Z-f6fbf814240c",
+    "reviewId": "20261015T213708198Z-fc6817f736d4",
+    "draftSha256": "b063fbb78e9c5231365d60fb8fcf709948def3190a67801f1ce9e9af33c61aae",
+    "fontId": "inter"
+  }
+}

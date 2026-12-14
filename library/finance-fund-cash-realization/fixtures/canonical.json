@@ -1,0 +1,49 @@
+{
+  "title": "How much fund value has reached investors?",
+  "subtext": "Illustrative private fund · net investor cash flows and closing residual value",
+  "unit": "$M",
+  "periods": [
+    {
+      "label": "Y1",
+      "capitalCall": 30,
+      "distribution": 0,
+      "netAssetValue": 27
+    },
+    {
+      "label": "Y2",
+      "capitalCall": 35,
+      "distribution": 0,
+      "netAssetValue": 61
+    },
+    {
+      "label": "Y3",
+      "capitalCall": 20,
+      "distribution": 4,
+      "netAssetValue": 89
+    },
+    {
+      "label": "Y4",
+      "capitalCall": 10,
+      "distribution": 14,
+      "netAssetValue": 100
+    },
+    {
+      "label": "Y5",
+      "capitalCall": 5,
+      "distribution": 30,
+      "netAssetValue": 97
+    },
+    {
+      "label": "Y6",
+      "capitalCall": 0,
+      "distribution": 45,
+      "netAssetValue": 71
+    },
+    {
+      "label": "Y7",
+      "capitalCall": 0,
+      "distribution": 38,
+      "netAssetValue": 40
+    }
+  ]
+}

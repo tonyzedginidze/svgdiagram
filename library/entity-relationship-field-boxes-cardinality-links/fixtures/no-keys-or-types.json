@@ -1,0 +1,61 @@
+{
+  "title": "Library catalogue",
+  "entities": [
+    {
+      "id": "member",
+      "name": "Member"
+    },
+    {
+      "id": "loan",
+      "name": "Loan"
+    },
+    {
+      "id": "book",
+      "name": "Book"
+    }
+  ],
+  "fields": [
+    {
+      "entity": "member",
+      "name": "name"
+    },
+    {
+      "entity": "member",
+      "name": "email"
+    },
+    {
+      "entity": "loan",
+      "name": "due date"
+    },
+    {
+      "entity": "loan",
+      "name": "returned on"
+    },
+    {
+      "entity": "book",
+      "name": "title"
+    },
+    {
+      "entity": "book",
+      "name": "author"
+    },
+    {
+      "entity": "book",
+      "name": "isbn"
+    }
+  ],
+  "edges": [
+    {
+      "from": "member",
+      "to": "loan",
+      "fromCardinality": "one",
+      "toCardinality": "zero-or-many"
+    },
+    {
+      "from": "book",
+      "to": "loan",
+      "fromCardinality": "one",
+      "toCardinality": "zero-or-many"
+    }
+  ]
+}

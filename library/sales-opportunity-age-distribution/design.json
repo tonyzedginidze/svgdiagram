@@ -1,0 +1,17 @@
+{
+  "id": "sales-opportunity-age-distribution",
+  "title": "Sales operations · stage aging and stalled opportunities",
+  "description": "Place each opportunity on its exact age and stack colliding points within the stage. A threshold separates the deals requiring follow-up; the oldest deal and count over target are calculated per stage.",
+  "usageNote": "Supply stages in pipeline order, their maximum target age in days and one row per open opportunity with its current stage and elapsed days in stage.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "sales-opportunity-age-distribution.jsx",
+  "publication": {
+    "runId": "20261127T230549536Z-9e95a74ee8dd",
+    "reviewId": "20261127T232105126Z-8c373a08f7e0",
+    "draftSha256": "b6a203ef57bd06a62881b3f9d338e2e889db953f563e184a523458e42a6804df",
+    "fontId": "inter"
+  }
+}

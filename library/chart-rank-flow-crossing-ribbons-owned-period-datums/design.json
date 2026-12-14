@@ -1,0 +1,17 @@
+{
+  "id": "chart-rank-flow-crossing-ribbons-owned-period-datums",
+  "title": "Rank flow · continuous solid ribbons · owned period datums",
+  "description": "Three broad continuously named ribbons carry exact ordinal ranks at three review stations. Constant material layers keep pairwise crossings distinct without joins, detached keys or shifted observation positions.",
+  "usageNote": "Use for three named options ranked first, second and third across three explicit reviews: supplier preference, product popularity or survey priorities. Each interval supports at most one pairwise swap. Names appear once inside their own ribbon, while direct rank numerals retain all observations. Thickness, material depth, crossings and inter-period routes carry no scores, intermediate observations or causal meaning. Ties, incomplete rankings and simultaneous multi-pair reorderings are outside this compact composition.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-rank-flow-crossing-ribbons-owned-period-datums.jsx",
+  "publication": {
+    "runId": "20261017T233349793Z-617f6e5f0780",
+    "reviewId": "20261017T235347437Z-d847c723fead",
+    "draftSha256": "4d1b3f85dedca9c5bd0d76775c286f913ed0253238e61a38ab582e9a9588d19f",
+    "fontId": "inter"
+  }
+}

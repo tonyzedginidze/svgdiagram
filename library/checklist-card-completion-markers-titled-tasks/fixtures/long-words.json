@@ -1,0 +1,19 @@
+{
+  "title": "Bereitstellungsprüfung",
+  "tasks": [
+    {
+      "title": "Wiederherstellungsbestätigung",
+      "checked": true,
+      "description": "Die dokumentierten Ergebnisse bleiben bei dieser Prüfung."
+    },
+    {
+      "title": "Benutzerberechtigungsverwaltung",
+      "checked": false
+    },
+    {
+      "title": "Kundenkommunikationsvorbereitung",
+      "checked": false,
+      "description": "Die bereitgestellten Einzelheiten müssen erhalten bleiben."
+    }
+  ]
+}

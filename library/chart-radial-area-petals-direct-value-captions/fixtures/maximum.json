@@ -1,0 +1,23 @@
+{
+  "title": "Complete view of the activities and relationships that guide our next decisions.",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "unit": "Learning session",
+  "nodes": [
+    {
+      "label": "Community learning teams",
+      "value": 1000000
+    },
+    {
+      "label": "Independent study groups",
+      "value": 1000000
+    },
+    {
+      "label": "Professional development",
+      "value": 1000000
+    },
+    {
+      "label": "Workshop enrolment count",
+      "value": 1000000
+    }
+  ]
+}

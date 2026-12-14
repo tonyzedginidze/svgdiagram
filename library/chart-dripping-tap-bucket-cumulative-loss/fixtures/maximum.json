@@ -1,0 +1,44 @@
+{
+  "title": "Small leaks add up · from the latest weekly report before the start of the pilot",
+  "subtext": "Monthly revenue leakage from billing errors, against the year's write-off tolerance as recorded before the next release.",
+  "observations": [
+    {
+      "label": "Key jan East",
+      "value": 100000000000
+    },
+    {
+      "label": "Key feb East",
+      "value": 110000000000
+    },
+    {
+      "label": "Key mar East",
+      "value": 120000000000
+    },
+    {
+      "label": "Key apr East",
+      "value": 100000000000
+    },
+    {
+      "label": "Key may East",
+      "value": 110000000000
+    },
+    {
+      "label": "Key jun East",
+      "value": 120000000000
+    },
+    {
+      "label": "Key jan West",
+      "value": 100000000000
+    },
+    {
+      "label": "Key feb West",
+      "value": 110000000000
+    }
+  ],
+  "capacity": 1000000000000,
+  "capacityLabel": "Key write-off tolerance East",
+  "valueLabel": "Key revenue leaked operation",
+  "timeUnit": "Local months",
+  "prefix": "USD",
+  "suffix": "millions"
+}

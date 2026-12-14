@@ -1,0 +1,23 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les valeurs sont données à titre d’exemple.",
+  "unit": "pièces",
+  "label": "Réception à Zürich",
+  "rows": [
+    {
+      "label": "Équipement à Łódź",
+      "group": "Préparation",
+      "value": 12
+    },
+    {
+      "label": "Pièces de Genève",
+      "group": "Préparation",
+      "value": 8
+    },
+    {
+      "label": "Lot à São Paulo",
+      "group": "Vérification",
+      "value": 9
+    }
+  ]
+}

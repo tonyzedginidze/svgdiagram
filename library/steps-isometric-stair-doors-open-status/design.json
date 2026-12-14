@@ -1,0 +1,17 @@
+{
+  "id": "steps-isometric-stair-doors-open-status",
+  "title": "Steps · isometric solid staircase · a hinged door on every tread opened by its status · light spilling onto open treads · titles with status pills on leaders",
+  "description": "Three to six solid steps climbing away from the viewer, each tread carrying a framed door whose leaf, with real thickness, swings on its hinge closed, ajar or wide open according to the step's supplied status, so light from the doorway falls across the tread in a wedge as wide as the opening allows. A leader runs from each door to the step's numbered title, status pill and description beside the stair.",
+  "usageNote": "Use for three to six ordered stages that unlock one after another, where each stage has a known state of closed, ajar or open: career or growth opportunities, market entry steps, partner or certification tiers, stages of a program being unlocked. Equal steps show order only, never duration or effort; the door angle shows only the supplied state. Not for percentages, quantities, cycles or branching paths.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "steps-isometric-stair-doors-open-status.jsx",
+  "publication": {
+    "runId": "20261210T204339967Z-c568c9487178",
+    "reviewId": "20261210T204742715Z-dcd6dc3b6425",
+    "draftSha256": "f12ba21d29371a4ecaf03194e874ccedf7b9f278a85e0be430fa2cdf3f09fb05",
+    "fontId": "inter"
+  }
+}

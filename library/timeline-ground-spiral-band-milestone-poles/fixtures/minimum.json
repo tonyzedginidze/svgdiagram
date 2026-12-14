@@ -1,0 +1,24 @@
+{
+  "milestones": [
+    {
+      "date": "2014-03-10",
+      "title": "A",
+      "description": "A"
+    },
+    {
+      "date": "2015-11-02",
+      "title": "B",
+      "description": "B"
+    },
+    {
+      "date": "2017-06-19",
+      "title": "C",
+      "description": "C"
+    },
+    {
+      "date": "2019-09-05",
+      "title": "D",
+      "description": "D"
+    }
+  ]
+}

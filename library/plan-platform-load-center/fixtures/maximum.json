@@ -1,0 +1,55 @@
+{
+  "title": "Five loaded crates take their combined load center beyond the platform midpoint.",
+  "subtext": "Illustrative equipment platform. Each weight acts through the center of its footprint at the supplied measured position.",
+  "platformLength": 2800,
+  "platformDepth": 2800,
+  "positionUnit": "millimeter",
+  "unit": "kilogramme",
+  "appliedLoads": [
+    {
+      "label": "Differential flow skid",
+      "x": 200,
+      "y": 250,
+      "width": 500,
+      "depth": 700,
+      "height": 750,
+      "loadAmount": 40
+    },
+    {
+      "label": "Refrigeration test rig",
+      "x": 1670,
+      "y": 115,
+      "width": 960,
+      "depth": 950,
+      "height": 2000,
+      "loadAmount": 860
+    },
+    {
+      "label": "Emergency response kit",
+      "x": 680,
+      "y": 1330,
+      "width": 700,
+      "depth": 800,
+      "height": 850,
+      "loadAmount": 23
+    },
+    {
+      "label": "Electrical panels rack",
+      "x": 1810,
+      "y": 1290,
+      "width": 620,
+      "depth": 630,
+      "height": 1400,
+      "loadAmount": 170
+    },
+    {
+      "label": "Power controls cabinet",
+      "x": 1780,
+      "y": 2200,
+      "width": 550,
+      "depth": 480,
+      "height": 1500,
+      "loadAmount": 105
+    }
+  ]
+}

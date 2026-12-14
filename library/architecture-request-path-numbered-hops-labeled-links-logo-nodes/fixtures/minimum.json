@@ -1,0 +1,16 @@
+{
+  "hops": [
+    {
+      "label": "Browser",
+      "icon": "tabler:world"
+    },
+    {
+      "label": "API",
+      "icon": "tabler:server"
+    },
+    {
+      "label": "DB",
+      "icon": "tabler:database"
+    }
+  ]
+}

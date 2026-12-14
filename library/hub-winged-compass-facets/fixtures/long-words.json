@@ -1,0 +1,71 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+  "hub": {
+    "title": "Geschäftsprozessmodellierung",
+    "description": "Rückverfolgbarkeitsanforderungen/Datenintegrität",
+    "icon": "tabler:compass"
+  },
+  "satellites": [
+    {
+      "title": "Geschäftsprozessmodellierung",
+      "description": "Rückverfolgbarkeitsanforderungen/Wettbewerbsbeobachtung",
+      "icon": "tabler:flag"
+    },
+    {
+      "title": "Schnittstellenkoordination",
+      "description": "Kundenbindungswahrscheinlichkeit/Anwenderdokumentation",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Verfügbarkeitsüberwachung",
+      "description": "Telekommunikationsinfrastruktur/Lieferantenkommunikation",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Lieferantenkommunikation",
+      "description": "Geschäftsprozessmodellierung/Verfügbarkeitsüberwachung",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Unternehmensentwicklung",
+      "description": "Schnittstellenkoordination/Verfügbarkeitsüberwachung",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "Geschäftsanforderungen",
+      "description": "Verfügbarkeitsüberwachung/Lieferantenkommunikation",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "Wettbewerbsbeobachtung",
+      "description": "Lieferantenkommunikation/Telekommunikationsinfrastruktur",
+      "icon": "tabler:plug"
+    },
+    {
+      "title": "Anwenderdokumentation",
+      "description": "Unternehmensentwicklung/Kundenbindungswahrscheinlichkeit",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Kostenstellenrechnung",
+      "description": "Geschäftsanforderungen/Telekommunikationsinfrastruktur",
+      "icon": "tabler:school"
+    },
+    {
+      "title": "Vertriebscontrolling",
+      "description": "Wettbewerbsbeobachtung/Geschäftsprozessmodellierung",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Kundenkommunikation",
+      "description": "Anwenderdokumentation/Kundenbindungswahrscheinlichkeit",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Qualitätsmanagement",
+      "description": "Kostenstellenrechnung/Telekommunikationsinfrastruktur",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

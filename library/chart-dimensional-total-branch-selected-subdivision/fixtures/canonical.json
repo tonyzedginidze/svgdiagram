@@ -1,0 +1,18 @@
+{
+  "title": "Where the programme budget goes",
+  "subtext": "Illustrative allocation and delivery costs",
+  "totalLabel": "Programme budget",
+  "segments": [
+    { "label": "Delivery", "value": 120 },
+    { "label": "Outreach", "value": 50 },
+    { "label": "Administration", "value": 30 }
+  ],
+  "breakdownOf": "Delivery",
+  "breakdown": [
+    { "label": "Staff", "value": 60 },
+    { "label": "Venues", "value": 35 },
+    { "label": "Materials", "value": 25 }
+  ],
+  "prefix": "£",
+  "suffix": "k"
+}

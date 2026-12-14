@@ -1,0 +1,22 @@
+{
+  "title": "Illustrative example",
+  "stages": [
+    {
+      "title": "Telecommunications",
+      "capacity": 8
+    },
+    {
+      "title": "Acknowledgement",
+      "capacity": 4
+    },
+    {
+      "title": "Reclassification",
+      "capacity": 1
+    },
+    {
+      "title": "Interdepartmental",
+      "capacity": 7
+    }
+  ],
+  "unit": "authorizations/day"
+}

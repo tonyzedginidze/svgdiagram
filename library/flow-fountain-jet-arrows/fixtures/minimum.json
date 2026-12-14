@@ -1,0 +1,27 @@
+{
+  "hub": {
+    "label": "A"
+  },
+  "branches": [
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "D",
+      "description": "E",
+      "icon": "tabler:bell-ringing"
+    },
+    {
+      "label": "F",
+      "description": "G",
+      "icon": "tabler:receipt"
+    },
+    {
+      "label": "H",
+      "description": "I",
+      "icon": "tabler:cpu"
+    }
+  ]
+}

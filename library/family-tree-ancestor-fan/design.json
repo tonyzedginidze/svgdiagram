@@ -1,0 +1,16 @@
+{
+  "id": "family-tree-ancestor-fan",
+  "title": "Family tree · ancestor fan chart · half circle · one ring per generation · names along wedges",
+  "description": "One person's ancestry as a half-circle fan: the person in a half disc at the hinge, and one ring per generation above them, each ancestor a wedge that halves their child's. Inner rings set name and lifespan across their wedge, the outermost ring of eight sets them along the radius. Missing ancestors are empty dashed wedges. Supplied living or deceased status is shown independently of any unknown year.",
+  "usageNote": "Use for the ancestors of one person over one to three generations, such as a genealogy summary, a heritage or school family project, or a biography's background. Not for descendants, siblings and cousins, a whole extended family, or organisations.",
+  "categories": [
+    "tree"
+  ],
+  "sourceFile": "family-tree-ancestor-fan.jsx",
+  "publication": {
+    "runId": "20261118T182205947Z-a8591e3f08c5",
+    "reviewId": "20261118T195239256Z-bfe4fc43ce13",
+    "draftSha256": "aabb549b18cfb2bd6a63e4f1db9869a5338ca59bd0f44f9b456096f79339e798",
+    "fontId": "inter"
+  }
+}

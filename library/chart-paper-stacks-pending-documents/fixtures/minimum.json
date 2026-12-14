@@ -1,0 +1,24 @@
+{
+  "unit": "A",
+  "unitValue": 1,
+  "referenceLine": {
+    "value": 1,
+    "label": "B",
+    "belowLabel": "C",
+    "aboveLabel": "D"
+  },
+  "bars": [
+    {
+      "label": "E",
+      "value": 1
+    },
+    {
+      "label": "F",
+      "value": 1
+    },
+    {
+      "label": "G",
+      "value": 1
+    }
+  ]
+}

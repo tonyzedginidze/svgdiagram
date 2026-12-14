@@ -1,0 +1,16 @@
+{
+  "title": "Campaign launch team load",
+  "itemLabel": "Workstream",
+  "valueLabel": "Weekly load",
+  "unit": "person-days",
+  "capacity": 7,
+  "capacityLabel": "Team capacity",
+  "aboveLabel": "Over capacity",
+  "periods": ["Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6"],
+  "tasks": [
+    { "label": "Audience research", "start": "Week 1", "end": "Week 2", "values": [3, 2] },
+    { "label": "Campaign concepts", "start": "Week 2", "end": "Week 4", "values": [3, 4, 2] },
+    { "label": "Landing page build", "start": "Week 3", "end": "Week 5", "values": [4, 4, 3] },
+    { "label": "Launch assets", "start": "Week 4", "end": "Week 6", "values": [3, 4, 2] }
+  ]
+}

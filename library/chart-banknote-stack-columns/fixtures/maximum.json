@@ -1,0 +1,38 @@
+{
+  "title": "Illustrative revenue breakdown for six banking divisions in the last fiscal year",
+  "subtext": "The credit and property lines led a fictional comparison of six divisions ahead of the upcoming annual financial review.",
+  "prefix": "USD",
+  "suffix": "millions",
+  "bars": [
+    {
+      "label": "Commercial real estate loans",
+      "value": 30,
+      "description": "Loans were repriced as new commercial leases came up for review."
+    },
+    {
+      "label": "Consumer loan servicing team",
+      "value": 22.75,
+      "description": "Personal credit and vehicle financing were the two main sources."
+    },
+    {
+      "label": "Private capital markets desk",
+      "value": 17.5,
+      "description": "Managed portfolios produced an unusually high share of new fees."
+    },
+    {
+      "label": "Public sector lending region",
+      "value": 11.25,
+      "description": "Payments from municipal and state accounts outweighed loan fees."
+    },
+    {
+      "label": "Midmarket distributor region",
+      "value": 6.5,
+      "description": "Demand for new lines of credit grew among regional distributors."
+    },
+    {
+      "label": "Small business loan services",
+      "value": 3.125,
+      "description": "New merchant accounts offset lower revenue from business lending"
+    }
+  ]
+}

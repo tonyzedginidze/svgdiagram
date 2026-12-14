@@ -1,0 +1,44 @@
+{
+  "title": "Rechtsschutzversicherungsgesellschaften",
+  "subtext": "Rechtsschutzversicherungsgesellschaften",
+  "totalLabel": "Infrastructure-as-code",
+  "segments": [
+    {
+      "label": "Geschäftsprozessoptimierung",
+      "count": 25
+    },
+    {
+      "label": "Global operations management",
+      "count": 25
+    },
+    {
+      "label": "Global onboarding operations",
+      "count": 25
+    },
+    {
+      "label": "Global onboarding management",
+      "count": 25
+    },
+    {
+      "label": "Global infrastructure groups",
+      "count": 25
+    },
+    {
+      "label": "Global infrastructure office",
+      "count": 25
+    },
+    {
+      "label": "Global infrastructure review",
+      "count": 25
+    },
+    {
+      "label": "Regional support development",
+      "count": 25
+    }
+  ],
+  "unit": "participants",
+  "referenceLine": {
+    "value": 200,
+    "label": "Infrastrukturplanung"
+  }
+}

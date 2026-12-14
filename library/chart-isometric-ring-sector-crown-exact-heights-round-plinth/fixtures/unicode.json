@@ -1,0 +1,55 @@
+{
+  "title": "Ördérs by möñth át á gárdéñ shöp",
+  "subtext": "Fíçtíöñál 2025 öñlíñé ördérs",
+  "valueLabel": "Ördérs pláçéd",
+  "segments": [
+    {
+      "label": "Jáñ",
+      "value": 620
+    },
+    {
+      "label": "Féb",
+      "value": 740
+    },
+    {
+      "label": "Már",
+      "value": 1480
+    },
+    {
+      "label": "Ápr",
+      "value": 2350
+    },
+    {
+      "label": "Máy",
+      "value": 2810
+    },
+    {
+      "label": "Jüñ",
+      "value": 2140
+    },
+    {
+      "label": "Jül",
+      "value": 1560
+    },
+    {
+      "label": "Áüg",
+      "value": 1190
+    },
+    {
+      "label": "Sép",
+      "value": 1320
+    },
+    {
+      "label": "Öçt",
+      "value": 980
+    },
+    {
+      "label": "Ñöv",
+      "value": 1130
+    },
+    {
+      "label": "Déç",
+      "value": 1670
+    }
+  ]
+}

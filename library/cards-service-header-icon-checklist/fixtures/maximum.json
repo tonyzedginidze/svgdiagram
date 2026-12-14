@@ -1,0 +1,50 @@
+{
+  "title": "The four supplied offerings and their included deliverables for the project team",
+  "subtext": "Included points and descriptions reflect supplied scope, preserving each offering and its agreed deliverables in detail.",
+  "services": [
+    {
+      "name": "Platform implementation services",
+      "icon": "tabler:code",
+      "points": [
+        "Review the supplied project scope with the delivery team",
+        "Record the agreed project targets with the delivery team",
+        "Discuss the supplied requirements with the project team.",
+        "Document the agreed deliverables with the delivery team."
+      ],
+      "description": "Review supplied scope with a team and document agreed deliverables for our work."
+    },
+    {
+      "name": "Customer research and interviews",
+      "icon": "tabler:users",
+      "points": [
+        "Review the supplied project scope with the delivery team",
+        "Record the agreed project targets with the delivery team",
+        "Discuss the supplied requirements with the project team.",
+        "Document the agreed deliverables with the delivery team."
+      ],
+      "description": "Review supplied scope with a team and document agreed deliverables for our work."
+    },
+    {
+      "name": "Brand positioning and identities",
+      "icon": "tabler:palette",
+      "points": [
+        "Review the supplied project scope with the delivery team",
+        "Record the agreed project targets with the delivery team",
+        "Discuss the supplied requirements with the project team.",
+        "Document the agreed deliverables with the delivery team."
+      ],
+      "description": "Review supplied scope with a team and document agreed deliverables for our work."
+    },
+    {
+      "name": "Website accessibility assessment",
+      "icon": "tabler:accessible",
+      "points": [
+        "Review the supplied project scope with the delivery team",
+        "Record the agreed project targets with the delivery team",
+        "Discuss the supplied requirements with the project team.",
+        "Document the agreed deliverables with the delivery team."
+      ],
+      "description": "Review supplied scope with a team and document agreed deliverables for our work."
+    }
+  ]
+}

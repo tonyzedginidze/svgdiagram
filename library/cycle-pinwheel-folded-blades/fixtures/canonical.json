@@ -1,0 +1,27 @@
+{
+  "title": "How customer feedback drives every product cycle",
+  "subtext": "Illustrative five-stage product loop · clockwise order",
+  "center": "Product loop",
+  "stages": [
+    {
+      "title": "Capture signals",
+      "description": "Collect support tickets, churn notes, and usage drop-offs into one shared queue."
+    },
+    {
+      "title": "Frame opportunities",
+      "description": "Cluster recurring friction by revenue impact and size effort before scoping."
+    },
+    {
+      "title": "Prototype early",
+      "description": "Test clickable flows with five target accounts to cut rework before engineering."
+    },
+    {
+      "title": "Ship incrementally",
+      "description": "Roll out behind feature flags with clear telemetry and rollback thresholds."
+    },
+    {
+      "title": "Measure adoption",
+      "description": "Review activation and retention after thirty days to feed the next planning cycle."
+    }
+  ]
+}

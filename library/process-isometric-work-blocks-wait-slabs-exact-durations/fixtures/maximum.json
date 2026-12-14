@@ -1,0 +1,36 @@
+{
+  "title": "Illustrative process durations and waiting times across the whole delivery cycle",
+  "subtext": "Illustrative process times use one common unit; block heights show work and the separate floor gaps show waiting periods",
+  "suffix": "microseconds",
+  "stages": [
+    {
+      "label": "Review enquiries",
+      "duration": 1
+    },
+    {
+      "label": "Approve requests",
+      "duration": 20.5,
+      "wait": 0
+    },
+    {
+      "label": "Prepare delivery",
+      "duration": 300,
+      "wait": 200
+    },
+    {
+      "label": "Confirm handoffs",
+      "duration": 4.25,
+      "wait": 0.75
+    },
+    {
+      "label": "Complete rollout",
+      "duration": 5,
+      "wait": 4.5
+    },
+    {
+      "label": "Measure outcomes",
+      "duration": 6,
+      "wait": 1
+    }
+  ]
+}

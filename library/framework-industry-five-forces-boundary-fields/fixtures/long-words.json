@@ -1,0 +1,34 @@
+{
+  "title": "Wettbewerbskräfte in der Elektrofahrzeugladeinfrastruktur",
+  "subtext": "Fictional discussion hypotheses",
+  "subject": {
+    "title": "Ladeinfrastrukturbetreiber"
+  },
+  "nodes": [
+    {
+      "id": "E1",
+      "kind": "entrants",
+      "title": "Energieversorgungsunternehmen add charge-points"
+    },
+    {
+      "id": "S1",
+      "kind": "suppliers",
+      "title": "Schnellladesäulenhersteller face supply-limits"
+    },
+    {
+      "id": "B1",
+      "kind": "buyers",
+      "title": "Flottenbetreiber negotiate volume-based-tariffs"
+    },
+    {
+      "id": "T1",
+      "kind": "substitutes",
+      "title": "Heimladestationen via photovoltaic-self-supply"
+    },
+    {
+      "id": "R1",
+      "kind": "rivalry",
+      "title": "Roaming-Plattformen undercut ad-hoc-pricing"
+    }
+  ]
+}

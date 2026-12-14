@@ -1,0 +1,33 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "unit": "reports",
+  "markValue": 2,
+  "levels": [
+    {
+      "label": "Betriebsplanung/Betriebsplanung",
+      "count": 2,
+      "description": "Betriebsplanung/Betriebsplanung"
+    },
+    {
+      "label": "Qualitätskontrolle",
+      "count": 6,
+      "description": "Qualitätskontrolle/Qualitätskontrolle"
+    },
+    {
+      "label": "Anwendungsanalyse",
+      "count": 24,
+      "description": "Anwendungsanalyse/Anwendungsanalyse"
+    },
+    {
+      "label": "Umsatzsteigerung/Kundenbetreuung",
+      "count": 58,
+      "description": "Kundenbetreuung/Kundenbetreuung"
+    },
+    {
+      "label": "Betriebsplanung/Zugriffsplanung",
+      "count": 150,
+      "description": "Zugriffsplanung/Zugriffsplanung"
+    }
+  ]
+}

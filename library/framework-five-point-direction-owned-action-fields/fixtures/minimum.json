@@ -1,0 +1,30 @@
+{
+  "center": "A",
+  "groups": [
+    {
+      "id": "less",
+      "name": "Less",
+      "description": "C"
+    },
+    {
+      "id": "more",
+      "name": "More",
+      "description": "E"
+    },
+    {
+      "id": "start",
+      "name": "Start",
+      "description": "G"
+    },
+    {
+      "id": "keep",
+      "name": "Keep",
+      "description": "I"
+    },
+    {
+      "id": "stop",
+      "name": "Stop",
+      "description": "K"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Where morning trains wait and overtake on the Harbour line",
+  "subtext": "Illustrative weekday timetable, southbound. L stopping services, X expresses",
+  "distanceUnit": "km",
+  "stations": [
+    { "name": "Harbour Central", "value": 0 },
+    { "name": "Mill Lane", "value": 7 },
+    { "name": "Eastgate", "value": 15 },
+    { "name": "Fairfield", "value": 24 },
+    { "name": "Oakridge", "value": 33 },
+    { "name": "Kingsbury", "value": 46 }
+  ],
+  "services": [
+    { "name": "L701", "stops": ["07:00", "07:08-07:09", "07:17-07:18", "07:27-07:33", "07:42-07:43", "07:56"] },
+    { "name": "X711", "stops": ["07:12", "07:18", "07:24-07:25", "07:31", "07:38-07:39", "07:48"] },
+    { "name": "L703", "stops": ["07:20", "07:28-07:29", "07:37-07:38", "07:47-07:48", "07:57-07:58", "08:11"] },
+    { "name": "X713", "stops": ["07:30", "07:36", "07:42-07:50", "07:56", "08:02-08:03", "08:12"] },
+    { "name": "L705", "stops": ["07:40", "07:48-07:49", "07:57-07:58", "08:07-08:12", "08:21-08:22", "08:35"] },
+    { "name": "X715", "stops": ["07:50", "07:56", "08:02-08:03", "08:10", "08:15-08:16", "08:25"] }
+  ]
+}

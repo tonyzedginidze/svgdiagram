@@ -1,0 +1,17 @@
+{
+  "id": "story-arc-setup-payoff",
+  "title": "Story arc · nested setups and payoffs",
+  "description": "Each drawn arch joins a setup to its own payoff. The earliest setup returns last.",
+  "usageNote": "Give two to four setup and payoff pairs in setup order, only for a narrative whose payoffs resolve in reverse order. Use label for the setup and description for the payoff.",
+  "categories": [
+    "framework",
+    "timeline"
+  ],
+  "sourceFile": "story-arc-setup-payoff.jsx",
+  "publication": {
+    "runId": "20261127T230637702Z-a2190e31a343",
+    "reviewId": "20261127T231742057Z-088b682a2d4e",
+    "draftSha256": "c77de7d3420c9542b10f06f670c547d248187550bd7b075da70804172da4488f",
+    "fontId": "inter"
+  }
+}

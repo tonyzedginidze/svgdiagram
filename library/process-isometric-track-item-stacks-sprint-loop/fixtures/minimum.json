@@ -1,0 +1,23 @@
+{
+  "unit": "stories",
+  "markValue": 1,
+  "stages": [
+    {
+      "title": "A",
+      "count": 1,
+      "description": "A"
+    },
+    {
+      "title": "B",
+      "count": 2,
+      "description": "B"
+    },
+    {
+      "title": "C",
+      "count": 1,
+      "description": "C"
+    }
+  ],
+  "repeatStage": "A",
+  "repeatLabel": "G"
+}

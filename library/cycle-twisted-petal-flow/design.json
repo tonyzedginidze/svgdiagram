@@ -1,0 +1,17 @@
+{
+  "id": "cycle-twisted-petal-flow",
+  "title": "Cycle · twisted S-curve petal ring · center core · icon-keyed detail grid",
+  "description": "Six to nine rotationally symmetric S-curved twisted petal blades forming a circular aperture ring around a labeled center medallion, paired with an icon- and number-keyed grid of stage descriptions.",
+  "usageNote": "Use for a six-to-nine stage continuous cycle, operating model, or recurring workflow where a visual overview ring anchors a compact multi-column breakdown of each stage. Not for linear timelines with dates, branching flows, or quantitative charts.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-twisted-petal-flow.jsx",
+  "publication": {
+    "runId": "20261129T195442746Z-1b95e2c367da",
+    "reviewId": "20261129T200346124Z-33f62b7f3f06",
+    "draftSha256": "1ad6582941a3404c23ad104c2ad34f04c334f018d4cf4101a0e72581a92a738f",
+    "fontId": "inter"
+  }
+}

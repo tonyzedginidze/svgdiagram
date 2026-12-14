@@ -1,0 +1,26 @@
+{
+  "title": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "subtext": "Ersatzteilbeschaffungsverfahren und Netzbetreiber/Betriebsführung",
+  "metrics": [
+    {
+      "title": "Lebensmittelüberwachung",
+      "value": 0.125,
+      "description": "Lieferkettenplanung und Vorratsdatenauswertung"
+    },
+    {
+      "title": "Rückstandsmessverfahren",
+      "value": 50.375,
+      "description": "Qualitätssicherung / Stichprobenkontrolle"
+    },
+    {
+      "title": "Niederspannungsprüfung",
+      "value": 98.875,
+      "description": "Versorgungssicherheit und Ersatzteilbeschaffung"
+    },
+    {
+      "title": "Reinraumüberwachung",
+      "value": 100,
+      "description": "Vertragslaufzeiten und Gewährleistungsfristen"
+    }
+  ]
+}

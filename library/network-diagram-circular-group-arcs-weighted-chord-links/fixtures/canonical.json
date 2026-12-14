@@ -1,0 +1,39 @@
+{
+  "title": "Who works with whom on the checkout rebuild",
+  "subtext": "Shared workstreams between teams at a fictional retailer",
+  "valueLabel": "Shared workstreams",
+  "nodes": [
+    { "id": "pay", "name": "Payments", "group": "Engineering" },
+    { "id": "web", "name": "Storefront", "group": "Engineering" },
+    { "id": "app", "name": "Mobile app", "group": "Engineering" },
+    { "id": "plat", "name": "Platform", "group": "Engineering" },
+    { "id": "des", "name": "Design", "group": "Product" },
+    { "id": "res", "name": "Research", "group": "Product" },
+    { "id": "pm", "name": "Product managers", "group": "Product" },
+    { "id": "fraud", "name": "Fraud", "group": "Risk" },
+    { "id": "legal", "name": "Legal", "group": "Risk" },
+    { "id": "sup", "name": "Support", "group": "Operations" },
+    { "id": "fin", "name": "Finance", "group": "Operations" },
+    { "id": "log", "name": "Logistics", "group": "Operations" }
+  ],
+  "edges": [
+    { "from": "pay", "to": "web", "value": 4 },
+    { "from": "pay", "to": "fraud", "value": 3 },
+    { "from": "pay", "to": "fin", "value": 2 },
+    { "from": "pay", "to": "legal", "value": 1 },
+    { "from": "web", "to": "des", "value": 3 },
+    { "from": "web", "to": "app", "value": 2 },
+    { "from": "app", "to": "des", "value": 2 },
+    { "from": "plat", "to": "pay", "value": 2 },
+    { "from": "plat", "to": "web", "value": 1 },
+    { "from": "des", "to": "res", "value": 3 },
+    { "from": "pm", "to": "pay", "value": 2 },
+    { "from": "pm", "to": "des", "value": 2 },
+    { "from": "pm", "to": "sup", "value": 1 },
+    { "from": "fraud", "to": "sup", "value": 2 },
+    { "from": "fraud", "to": "legal", "value": 1 },
+    { "from": "sup", "to": "log", "value": 2 },
+    { "from": "fin", "to": "log", "value": 1 },
+    { "from": "res", "to": "sup", "value": 1 }
+  ]
+}

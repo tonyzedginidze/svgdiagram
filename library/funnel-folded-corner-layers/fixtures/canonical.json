@@ -1,0 +1,30 @@
+{
+  "title": "Enterprise pipeline funnel",
+  "subtext": "Illustrative quarterly progression from outbound reach to signed contracts",
+  "stages": [
+    {
+      "title": "Outbound reach",
+      "description": "Target accounts contacted via campaigns and partner referrals.",
+      "icon": "tabler:speakerphone",
+      "value": "4,800"
+    },
+    {
+      "title": "Discovery & audit",
+      "description": "Technical scoping calls confirm budget, timeline, and fit.",
+      "icon": "tabler:search",
+      "value": "1,150"
+    },
+    {
+      "title": "Proposal review",
+      "description": "Tailored commercial terms and security reviews evaluated.",
+      "icon": "tabler:clipboard-check",
+      "value": "290"
+    },
+    {
+      "title": "Closed won",
+      "description": "Final contracts executed and handed over to onboarding.",
+      "icon": "tabler:target-arrow",
+      "value": "64"
+    }
+  ]
+}

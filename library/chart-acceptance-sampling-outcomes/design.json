@@ -1,0 +1,17 @@
+{
+  "id": "chart-acceptance-sampling-outcomes",
+  "title": "Acceptance sampling · operating curve · outcome strips",
+  "description": "The acceptance-probability curve connects to discrete defect-count distributions for supplied quality levels. The same cutoff separates passing and failing samples.",
+  "usageNote": "Use to explain an existing batch inspection, transaction audit, or application screening rule under independent trials with one fixed defect probability. Values are model outputs for the supplied rule.",
+  "categories": [
+    "chart",
+    "framework"
+  ],
+  "sourceFile": "chart-acceptance-sampling-outcomes.jsx",
+  "publication": {
+    "runId": "20261127T191805737Z-0b843bfaf8da",
+    "reviewId": "20261127T200949430Z-a830932bf8be",
+    "draftSha256": "1edaae5c5c63259a7d6b1199827e091ee595123e9ef650102433b919821b0908",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "External factors affecting the planned launch of electric bicycles in Europe",
+  "subtext": "Six letters identify the main classes of risk and opportunity the business will assess before investing in a new market.",
+  "letters": [
+    {
+      "title": "Political change",
+      "description": "City subsidies for e-bikes and new rules on cycle lanes in Paris and Berlin at quarter end"
+    },
+    {
+      "title": "Economic outlook",
+      "description": "Rising battery cell costs and buyers trading cars for cheaper commuting after each review."
+    },
+    {
+      "title": "Social behaviour",
+      "description": "Commuters return to offices three days a week and want to arrive fresh across all regions."
+    },
+    {
+      "title": "Technology shift",
+      "description": "Lighter mid-drive motors and theft tracking built into every frame before the next release"
+    },
+    {
+      "title": "Legal compliance",
+      "description": "EN 15194 certification and the 25 km/h assist limit for pedelecs during the spring rollout"
+    },
+    {
+      "title": "Ecological risks",
+      "description": "Battery recycling duties under the EU Battery Regulation from 2027 before the next release"
+    }
+  ]
+}

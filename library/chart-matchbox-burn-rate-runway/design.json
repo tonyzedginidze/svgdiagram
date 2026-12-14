@@ -1,0 +1,16 @@
+{
+  "id": "chart-matchbox-burn-rate-runway",
+  "title": "Chart · open matchbox burn rate · one match per budget unit · burnt matches grouped by period in front of their empty slots · live matches left in the tray · derived runway",
+  "description": "A projected matchbox lies open, its tray pulled out of the sleeve. Each match stands for one supplied unit of the starting amount, and every match has its own slot along the tray. Slots already spent are empty; their burnt matches, with charred heads and curled blackened sticks, lie on the table directly in front of them, grouped and bracketed by the period in which they were spent. The matches still in the tray keep their red heads and are bracketed with the remaining amount. Beside the box, the runway is derived as the remaining amount divided by the latest period's spend.",
+  "usageNote": "Suits one finite amount spent down period by period where the question is how long what is left will last: a startup's cash runway, a project's contingency budget, a team's annual training days, a grant's funding, a stock of licences. Needs the starting amount, the amount one match stands for (dividing every amount exactly), and the amount spent in each of 2 to 8 periods. Not for replenished amounts, several separate budgets, or spend that does not divide into whole units: use a burn-down line or a waterfall.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-matchbox-burn-rate-runway.jsx",
+  "publication": {
+    "runId": "20261210T202732013Z-f4aba9c64664",
+    "reviewId": "20261210T203116349Z-df585173fc5a",
+    "draftSha256": "5def2ba66e505e593fd7a225fe37bf02e32a82c10390e8dcaf3dd421db273857",
+    "fontId": "inter"
+  }
+}

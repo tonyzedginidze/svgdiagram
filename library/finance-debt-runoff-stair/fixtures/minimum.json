@@ -1,0 +1,17 @@
+{
+  "unit": "$",
+  "periods": [
+    {
+      "label": "A",
+      "maturity": 0
+    },
+    {
+      "label": "B",
+      "maturity": 1
+    },
+    {
+      "label": "C",
+      "maturity": 0
+    }
+  ]
+}

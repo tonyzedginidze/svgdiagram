@@ -1,0 +1,31 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les rôles et mesures sont donnés à titre d’exemple.",
+  "stages": [
+    {
+      "label": "Accueil à Zürich",
+      "owner": "Équipe de Łódź",
+      "description": "La cliente reçoit son créneau à l’avance."
+    },
+    {
+      "label": "Suivi à Malmö",
+      "owner": "Référente de Genève",
+      "description": "L’équipe prépare une révision du dossier."
+    },
+    {
+      "label": "Renouvellement",
+      "owner": "Bureau de São Paulo",
+      "description": "Le client confirme la prochaine période."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Documentation à Łódź",
+      "description": "Gère les échanges entre les équipes."
+    },
+    {
+      "label": "Contrôle qualité à Malmö",
+      "description": "Conserve la procédure approuvée."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "steps": [
+    {
+      "label": "Zürich",
+      "description": "Review work in Zürich."
+    },
+    {
+      "label": "Łódź",
+      "description": "Review work in Łódź.",
+      "repeatLabel": "Zürich",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "İzmir",
+      "description": "Review work in İzmir."
+    },
+    {
+      "label": "Malmö",
+      "description": "Review work in Malmö.",
+      "repeatLabel": "Łódź",
+      "icon": "tabler:code"
+    },
+    {
+      "label": "Genève",
+      "description": "Review work in Genève."
+    }
+  ]
+}

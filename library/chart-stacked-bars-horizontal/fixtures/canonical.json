@@ -1,0 +1,40 @@
+{
+  "title": "Revenue mix by quarter",
+  "subtext": "Amounts in thousands; segment lengths share one scale",
+  "categories": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+  ],
+  "series": [
+    {
+      "name": "Product",
+      "values": [
+        40,
+        52,
+        60,
+        72
+      ]
+    },
+    {
+      "name": "Services",
+      "values": [
+        20,
+        24,
+        30,
+        32
+      ]
+    },
+    {
+      "name": "Partners",
+      "values": [
+        10,
+        14,
+        15,
+        18
+      ]
+    }
+  ],
+  "suffix": "$k"
+}

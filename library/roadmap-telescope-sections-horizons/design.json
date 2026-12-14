@@ -1,0 +1,17 @@
+{
+  "id": "roadmap-telescope-sections-horizons",
+  "title": "Roadmap · extended spyglass · one drawn-out tube section per horizon, length to scale · listed points above each section · cumulative scale on the stand",
+  "description": "A collapsible spyglass lying on a ruled stand, drawn out from the eyepiece to the objective lens. Each tube section is one horizon, its length proportional to the supplied duration and its diameter widening in order toward the lens, with collars at the joints. Each horizon's name, duration and listed points sit above its section on a short leader; the stand's rail carries the cumulative time scale with a tick at every joint.",
+  "usageNote": "Use for two to five ordered horizons of unequal length, each with one to four points: a product roadmap by quarter spans, a strategy's near and long-term bets, a research programme's phases, a hiring plan's waves. Section lengths follow the supplied durations; widening diameter shows order only. Not for dated milestones, overlapping workstreams, statuses or unscheduled Now / Next / Later lists.",
+  "categories": [
+    "roadmap",
+    "timeline"
+  ],
+  "sourceFile": "roadmap-telescope-sections-horizons.jsx",
+  "publication": {
+    "runId": "20261210T203827813Z-05b8c3bf0f31",
+    "reviewId": "20261210T204149396Z-d00f35466800",
+    "draftSha256": "ad347f5666ab65932cf74f321798ed55af40e6e7a6a83095ccefa3b2af67cf47",
+    "fontId": "inter"
+  }
+}

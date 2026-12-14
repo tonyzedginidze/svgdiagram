@@ -1,0 +1,42 @@
+{
+  "title": "How a two-sided marketplace handles orders",
+  "subtext": "Illustrative example with three seller lanes and two buyer lanes",
+  "hub": {
+    "icon": "tabler:building-store"
+  },
+  "left": {
+    "name": "Buyers",
+    "lanes": [
+      {
+        "label": "Find relevant products",
+        "description": "Search for items and compare the listing details before committing to an order.",
+        "icon": "tabler:search"
+      },
+      {
+        "label": "Receive the purchase",
+        "description": "Track delivery and sign in to confirm the order if support is needed.",
+        "icon": "tabler:truck-delivery"
+      }
+    ]
+  },
+  "right": {
+    "name": "Sellers",
+    "lanes": [
+      {
+        "label": "Publish new inventory",
+        "description": "Add listing details and keep available quantities aligned with sales.",
+        "icon": "tabler:package"
+      },
+      {
+        "label": "Prepare the shipment",
+        "description": "Pack each confirmed order and hand it to the carrier with tracking.",
+        "icon": "tabler:truck-delivery"
+      },
+      {
+        "label": "Review weekly payouts",
+        "description": "Reconcile the settlements with the orders and refunds for that week.",
+        "icon": "tabler:cash"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Stadt oder Land – wo wohnen wir nächstes Jahr?",
+  "subtext": "Zürich gegen ein Dorf bei Łódź, gefragt von einer Familie aus İzmir.",
+  "left": {
+    "name": "Zürich",
+    "icon": "tabler:building-skyscraper",
+    "tags": [
+      "Kurze Wege",
+      "Kultur & Cafés",
+      "Höhere Mieten"
+    ]
+  },
+  "right": {
+    "name": "Dorf bei Łódź",
+    "icon": "tabler:trees",
+    "tags": [
+      "Ruhe & Natur",
+      "Großer Garten",
+      "Längere Pendelzeit"
+    ]
+  }
+}

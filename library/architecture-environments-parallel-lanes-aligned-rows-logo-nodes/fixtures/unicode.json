@@ -1,0 +1,68 @@
+{
+  "title": "Système de réservation à Zürich",
+  "subtext": "Réplication entre régions européennes",
+  "lanes": [
+    {
+      "name": "Région Zürich",
+      "description": "Données à Łódź"
+    },
+    {
+      "name": "Région İzmir",
+      "description": "Réplique à São Paulo"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "zrh-web",
+      "label": "Interface réservée",
+      "description": "Éditeur à Málaga",
+      "icon": "tabler:world",
+      "lane": "Région Zürich",
+      "row": 0
+    },
+    {
+      "id": "izm-web",
+      "label": "Interface réservée",
+      "description": "Éditeur à Málaga",
+      "icon": "tabler:world",
+      "lane": "Région İzmir",
+      "row": 0
+    },
+    {
+      "id": "zrh-api",
+      "label": "Service d’annuaire",
+      "description": "Gestion des accès à Köln",
+      "icon": "tabler:server",
+      "lane": "Région Zürich",
+      "row": 1
+    },
+    {
+      "id": "izm-api",
+      "label": "Service d’annuaire",
+      "description": "Gestion des accès à Köln",
+      "icon": "tabler:server",
+      "lane": "Région İzmir",
+      "row": 1
+    }
+  ],
+  "edges": [
+    {
+      "from": "zrh-web",
+      "to": "izm-web",
+      "label": "Réplication"
+    },
+    {
+      "from": "zrh-api",
+      "to": "izm-api",
+      "label": "Synchronisé"
+    },
+    {
+      "from": "zrh-web",
+      "to": "zrh-api"
+    },
+    {
+      "from": "izm-web",
+      "to": "izm-api"
+    }
+  ]
+}

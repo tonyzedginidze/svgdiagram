@@ -1,0 +1,17 @@
+{
+  "id": "chart-leaky-bucket-inflow-leak-streams-kept-level",
+  "title": "Leaky bucket · one inflow stream · leak streams from the base, width by amount · kept amount as the water level · callouts and fanned leak labels",
+  "description": "One amount flowing in and where it is lost, drawn as a leaky bucket. A stream as wide as the supplied inflow pours into a clear bucket; two to four leaks fall from holes in its base, each stream as wide as its supplied loss on the same scale; and the water left in the bucket is the derived amount kept, its level set by area. Callouts name the inflow and the kept amount, and each leak is named below its stream with its amount and share.",
+  "usageNote": "Suits showing how much of something coming in is lost and where: customers gained and churned by reason, leads lost by stage, budget lost to waste, revenue leakage, energy or water losses. Needs one inflow and two to four losses in the same unit that do not exceed it, with each loss and any positive retained amount large enough relative to the inflow to draw visibly. Not for a multi-stage funnel, flows between several sources and uses, or change over time: use a funnel, a Sankey diagram or a line chart.",
+  "categories": [
+    "chart",
+    "funnel"
+  ],
+  "sourceFile": "chart-leaky-bucket-inflow-leak-streams-kept-level.jsx",
+  "publication": {
+    "runId": "20261118T175929758Z-31bcc675f77c",
+    "reviewId": "20261118T195229297Z-e45a23786efb",
+    "draftSha256": "235b49fd31e558723d15cced5522d0309b2150236de7beb1f61bda91d423c7fe",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Engineering practices placed on a maturity scale, from ad hoc to fully optimised",
+  "subtext": "Illustrative placements for this example only; these levels describe one agreed order, not scores or survey measurements",
+  "axis": {
+    "label": "Team capability maturity",
+    "low": "Ad hoc and unplanned",
+    "high": "Fully optimised flow"
+  },
+  "levelNames": [
+    "Early practice",
+    "Repeated tasks",
+    "Defined habits",
+    "Managed groups",
+    "Measured goals",
+    "Optimised flow",
+    "Shared mastery"
+  ],
+  "entries": [
+    {
+      "title": "Shared onboarding checklists",
+      "description": "Every new hire follows the same written steps for access and first tasks",
+      "position": "Early practice"
+    },
+    {
+      "title": "Short-lived feature branches",
+      "description": "Work merges back into the main branch within a day, never left to linger",
+      "position": "Early practice"
+    },
+    {
+      "title": "Automated regression testing",
+      "description": "A suite replays the key user journeys before every new release goes live",
+      "position": "Repeated tasks"
+    },
+    {
+      "title": "Static analysis in the build",
+      "description": "Linters and type checks run on every build and block known bad practices",
+      "position": "Repeated tasks"
+    },
+    {
+      "title": "Decision records for changes",
+      "description": "Important design decisions are written down with their reasons and dates",
+      "position": "Defined habits"
+    },
+    {
+      "title": "Automated end-to-end testing",
+      "description": "Browser tests cover the main flows from sign-in right through to payment",
+      "position": "Managed groups"
+    },
+    {
+      "title": "Continuous delivery pipeline",
+      "description": "Every merge goes through the same pipeline from build to staging release",
+      "position": "Managed groups"
+    },
+    {
+      "title": "One-click production deploys",
+      "description": "A single command ships a reviewed build to production after final checks",
+      "position": "Managed groups"
+    },
+    {
+      "title": "Dashboards for every service",
+      "description": "Every service has a dashboard with its latency, errors and traffic shown",
+      "position": "Measured goals"
+    },
+    {
+      "title": "Distributed tracing coverage",
+      "description": "A request can be traced across every service it passes through, in order",
+      "position": "Optimised flow"
+    },
+    {
+      "title": "Written incident postmortems",
+      "description": "Every incident gets a written review with causes and agreed next actions",
+      "position": "Shared mastery"
+    },
+    {
+      "title": "Automated dependency updates",
+      "description": "Library updates arrive as automatic pull requests that tests check first",
+      "position": "Shared mastery"
+    }
+  ]
+}

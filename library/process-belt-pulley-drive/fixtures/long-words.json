@@ -1,0 +1,41 @@
+{
+  "title": "Eingangskontrolle und Einführungsschulung",
+  "subtext": "Entscheidungsgrundlagen für die Ressourcenallokation und Qualitätsüberprüfung",
+  "stages": [
+    {
+      "label": "Eingangskontrolle",
+      "description": "Datenqualitätsüberprüfung für Eingangskontrolle",
+      "icon": "tabler:magnet"
+    },
+    {
+      "label": "Kundenqualifikation",
+      "description": "Einführungsdokumentation für Kundenqualifikation",
+      "icon": "tabler:list-check"
+    },
+    {
+      "label": "Machbarkeitsprüfung",
+      "description": "Kundenkommunikationsplan für Machbarkeitsprüfung",
+      "icon": "tabler:presentation"
+    },
+    {
+      "label": "Vertragsverhandlung",
+      "description": "Geschäftsprozessanalyse für Vertragsverhandlung",
+      "icon": "tabler:file-text"
+    },
+    {
+      "label": "Unterschriftsprozess",
+      "description": "Produktivsystemüberwachung für Unterschriftsprozess",
+      "icon": "tabler:signature"
+    },
+    {
+      "label": "Kundenimplementierung",
+      "description": "Anforderungsdokumentation für Kundenimplementierung",
+      "icon": "tabler:award"
+    },
+    {
+      "label": "Einführungsschulung",
+      "description": "Berechtigungsmanagement für Einführungsschulung",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

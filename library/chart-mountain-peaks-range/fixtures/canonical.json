@@ -1,0 +1,27 @@
+{
+  "title": "Annual recurring revenue across fiscal milestones",
+  "subtext": "Closed ARR in millions of dollars at year-end across four growth stages",
+  "unit": "$M",
+  "bars": [
+    {
+      "label": "FY22 Seed",
+      "value": 4.6,
+      "description": "Initial self-serve teams across North America"
+    },
+    {
+      "label": "FY23 Series A",
+      "value": 11.8,
+      "description": "Mid-market sales motion and annual billing"
+    },
+    {
+      "label": "FY24 Series B",
+      "value": 24.5,
+      "description": "European expansion and partner channel launch"
+    },
+    {
+      "label": "FY25 Scale",
+      "value": 38.4,
+      "description": "Enterprise multi-year contracts and expansion"
+    }
+  ]
+}

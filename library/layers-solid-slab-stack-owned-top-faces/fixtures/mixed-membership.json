@@ -1,0 +1,33 @@
+{
+  "title": "How the commerce platform is layered",
+  "layers": [
+    {
+      "label": "Experience",
+      "components": [
+        "Web store",
+        "Mobile app",
+        "Partner portal"
+      ]
+    },
+    {
+      "label": "Services",
+      "components": []
+    },
+    {
+      "label": "Data",
+      "components": [
+        "Customer data",
+        "Orders",
+        "Analytics"
+      ]
+    },
+    {
+      "label": "Foundation",
+      "components": [
+        "Cloud hosting",
+        "Identity",
+        "Monitoring"
+      ]
+    }
+  ]
+}

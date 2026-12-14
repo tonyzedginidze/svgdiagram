@@ -1,0 +1,21 @@
+{
+  "title": "Build distinct event concepts",
+  "subtext": "Illustrative combinations · categorical alternatives, not ratings",
+  "dimensions": [
+    { "id": "audience", "name": "Audience" },
+    { "id": "experience", "name": "Experience" },
+    { "id": "delivery", "name": "Delivery" }
+  ],
+  "choices": [
+    { "id": "founders", "group": "audience", "title": "Founders" },
+    { "id": "operators", "group": "audience", "title": "Operators" },
+    { "id": "clinic", "group": "experience", "title": "Working clinic" },
+    { "id": "roundtable", "group": "experience", "title": "Peer roundtable" },
+    { "id": "local", "group": "delivery", "title": "Local meetup" },
+    { "id": "online", "group": "delivery", "title": "Live online" }
+  ],
+  "combinations": [
+    { "id": "A", "name": "Founder clinic", "values": ["founders", "clinic", "online"] },
+    { "id": "B", "name": "Operator exchange", "values": ["operators", "roundtable", "local"] }
+  ]
+}

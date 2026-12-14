@@ -1,0 +1,32 @@
+{
+  "title": "What propels a SaaS launch",
+  "subtext": "Five capabilities working together under customer demand",
+  "drivingLabel": "Inbound demand",
+  "parts": [
+    {
+      "title": "Product vision",
+      "description": "Clear scope that solves the buyer's primary workflow bottleneck",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Customer onboarding",
+      "description": "Guided setup that brings new accounts to first value in days",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "Trust and security",
+      "description": "Audited controls and uptime guarantees required by procurement",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Go-to-market push",
+      "description": "Targeted campaigns and partner launches that open new segments",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Revenue analytics",
+      "description": "Conversion and retention signals that guide weekly iteration",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

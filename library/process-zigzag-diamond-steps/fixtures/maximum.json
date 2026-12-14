@@ -1,0 +1,36 @@
+{
+  "title": "Six parts of a product platform that helps customers finish their work reliably.",
+  "subtext": "A hypothetical roadmap describes these planned phases, from initial discovery through delivery and operational handover.",
+  "steps": [
+    {
+      "title": "Workflow integration",
+      "description": "Check results with the team and choose the next target",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Next-round questions",
+      "description": "Scope locked, open bugs triaged and release branch cut",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Executive escalation",
+      "description": "Keeps the clusters healthy and leads incident reviews.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Missing integrations",
+      "description": "Customer discovers a problem and encounters the brand.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Local support office",
+      "description": "Self-serve onboarding and pricing for mid-market teams",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Hands off to success",
+      "description": "Affiliate network and enterprise co-marketing campaign",
+      "icon": "tabler:trophy"
+    }
+  ]
+}

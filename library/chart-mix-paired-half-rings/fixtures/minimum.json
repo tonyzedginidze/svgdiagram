@@ -1,0 +1,22 @@
+{
+  "countLabel": "n",
+  "valueLabel": "v",
+  "unit": "$",
+  "segments": [
+    {
+      "label": "A",
+      "count": 1,
+      "value": 1
+    },
+    {
+      "label": "B",
+      "count": 0,
+      "value": 0
+    },
+    {
+      "label": "C",
+      "count": 0,
+      "value": 0
+    }
+  ]
+}

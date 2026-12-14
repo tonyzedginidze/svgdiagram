@@ -1,0 +1,41 @@
+{
+  "label": "A",
+  "countLabel": "A",
+  "bins": [
+    {
+      "start": 0,
+      "end": 10,
+      "count": 1
+    },
+    {
+      "start": 10,
+      "end": 20,
+      "count": 1
+    },
+    {
+      "start": 20,
+      "end": 30,
+      "count": 1
+    },
+    {
+      "start": 30,
+      "end": 40,
+      "count": 1
+    },
+    {
+      "start": 40,
+      "end": 50,
+      "count": 1
+    }
+  ],
+  "tiers": [
+    {
+      "name": "A",
+      "price": 0
+    },
+    {
+      "name": "B",
+      "price": 20
+    }
+  ]
+}

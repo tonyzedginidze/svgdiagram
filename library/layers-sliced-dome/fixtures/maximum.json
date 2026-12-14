@@ -1,0 +1,33 @@
+{
+  "title": "How platform subscriptions and neighboring products combine into annual revenue.",
+  "subtext": "Six separate revenue streams add to the same annual total, from the core platform through product and service additions.",
+  "totalLabel": "Total annual product revenue",
+  "prefix": "EUR",
+  "suffix": "million/year",
+  "segments": [
+    {
+      "label": "Recurring core subscriptions",
+      "value": 24
+    },
+    {
+      "label": "EU optional security modules",
+      "value": 20
+    },
+    {
+      "label": "Metered compute revenue plan",
+      "value": 17
+    },
+    {
+      "label": "Paid premium support renewal",
+      "value": 15
+    },
+    {
+      "label": "Partner marketplace revenues",
+      "value": 13
+    },
+    {
+      "label": "Managed integration services",
+      "value": 11
+    }
+  ]
+}

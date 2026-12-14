@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-folded-slat-banners",
+  "title": "Pyramid · folded diagonal slats · horizontal banner tracks · overview note",
+  "description": "Four to six overlapping diagonal folded ribbon slats climbing into a stepped pyramid with inter-slat cast shadows and apex icons, folding sharply at the crest into full-width horizontal numbered banner tracks with titles and descriptions, balanced by an executive overview note in the upper-left pocket.",
+  "usageNote": "Suits 4–6 tier hierarchical models, maturity ladders, capability stacks, or priority frameworks where each layer needs both a visual stacked-pyramid position and a scannable full-width horizontal description track, such as data maturity stacks, security defense layers, or product strategy tiers. Pyramid proportions are schematic; not for quantitative area charts.",
+  "categories": [
+    "pyramid",
+    "layers"
+  ],
+  "sourceFile": "pyramid-folded-slat-banners.jsx",
+  "publication": {
+    "runId": "20261201T221521613Z-23d2474fc697",
+    "reviewId": "20261201T222129942Z-20c059f9fbed",
+    "draftSha256": "ff8c886f98575067c88b5c41266e716b2f1101fc07f79ae4ee76120d9a822cc2",
+    "fontId": "inter"
+  }
+}

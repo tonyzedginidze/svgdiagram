@@ -1,0 +1,25 @@
+{
+  "title": "Keep every improvement stage in the same loop",
+  "subtext": "Illustrative service cycle \u00b7 stages retain clockwise order",
+  "stages": [
+    {
+      "title": "Listen"
+    },
+    {
+      "title": "Frame the need"
+    },
+    {
+      "title": "Try a change"
+    },
+    {
+      "title": "Review learning"
+    },
+    {
+      "title": "Refine the service"
+    }
+  ],
+  "subject": {
+    "title": "Useful service"
+  },
+  "relation": "Clockwise order is supplied; blade areas do not measure effort."
+}

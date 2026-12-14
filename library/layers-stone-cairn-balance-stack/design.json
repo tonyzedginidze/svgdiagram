@@ -1,0 +1,17 @@
+{
+  "id": "layers-stone-cairn-balance-stack",
+  "title": "Layers · cairn of rounded solid stones on a rock · stone area to scale with each layer's amount · each stone shifted by its supplied lean · plumb line from the derived load centre to a base-edge gauge",
+  "description": "Four to eight rounded flat stones with real thickness stand stacked on a boulder, the first layer at the bottom. Each stone's footprint area is to scale with its supplied amount, and each stone above the first sits shifted sideways from the stone beneath by its supplied lean, a percentage of that stone's half-width. A plumb line hangs from the derived weighted centre of every stone above the base down to a gauge between the base stone's edges, reading how far the load has drifted toward one named side and warning when it passes the edge. Each stone leads to its label, amount and lean.",
+  "usageNote": "Use to show how a stack of dependent layers balances: platform layers leaning toward vendors or in-house builds, a product portfolio stacked on one core offer leaning toward new or existing customers, commitments on a funding base leaning toward short or long term. Amounts must be positive and share one unit; leans are supplied, never estimated. Not for time series, flat lists without dependency, negative amounts, or more than eight layers.",
+  "categories": [
+    "layers",
+    "chart"
+  ],
+  "sourceFile": "layers-stone-cairn-balance-stack.jsx",
+  "publication": {
+    "runId": "20261210T204339967Z-56fb0841cfea",
+    "reviewId": "20261210T204654724Z-16dbbcb3d70c",
+    "draftSha256": "089d703f7d6d9f4fbcab9ef498472782f60daa3387d217739e2f2b6a70673013",
+    "fontId": "inter"
+  }
+}

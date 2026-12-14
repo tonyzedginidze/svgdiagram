@@ -1,0 +1,66 @@
+{
+  "title": "Ten supplied readiness tasks retain their full labels, details and confirmations",
+  "subtext": "Every task retains a supplied confirmation state, checking details and contiguous section membership without reordering.",
+  "tasks": [
+    {
+      "title": "Verify archived database backups before release.",
+      "checked": true,
+      "description": "Keep the supplied checking details and confirm the documented evidence before changing their status.",
+      "section": "Preparation and dependencies"
+    },
+    {
+      "title": "Confirm primary and secondary owners are covered",
+      "checked": false,
+      "description": "Keep the supplied checking details and confirm the documented evidence before changing their status.",
+      "section": "Preparation and dependencies"
+    },
+    {
+      "title": "Validate monitored service alerts and thresholds",
+      "checked": true,
+      "description": "Keep the supplied checking details and confirm the documented evidence before changing their status.",
+      "section": "Preparation and dependencies"
+    },
+    {
+      "title": "Review each required permission and access rules",
+      "checked": false,
+      "description": "Keep the supplied checking details and confirm the documented evidence before changing their status.",
+      "section": "Preparation and dependencies"
+    },
+    {
+      "title": "Check rollback procedures and retained snapshots",
+      "checked": true,
+      "description": "Keep the supplied checking details and confirm the documented evidence before changing their status.",
+      "section": "Verification and permissions"
+    },
+    {
+      "title": "Confirm data migrations and service dependencies",
+      "checked": false,
+      "description": "Keep the supplied checking details and confirm the documented evidence before changing their status.",
+      "section": "Verification and permissions"
+    },
+    {
+      "title": "Verify supplied customer notices and help guides",
+      "checked": true,
+      "description": "Keep the supplied checking details and confirm the documented evidence before changing their status.",
+      "section": "Verification and permissions"
+    },
+    {
+      "title": "Review regional access and full support coverage",
+      "checked": false,
+      "description": "Keep the supplied checking details and confirm the documented evidence before changing their status.",
+      "section": "Release and ongoing tracking"
+    },
+    {
+      "title": "Check recurring tasks and scheduled owner duties",
+      "checked": true,
+      "description": "Keep the supplied checking details and confirm the documented evidence before changing their status.",
+      "section": "Release and ongoing tracking"
+    },
+    {
+      "title": "Confirm final review notes and known open issues",
+      "checked": false,
+      "description": "Keep the supplied checking details and confirm the documented evidence before changing their status.",
+      "section": "Release and ongoing tracking"
+    }
+  ]
+}

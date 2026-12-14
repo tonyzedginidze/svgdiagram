@@ -1,0 +1,90 @@
+{
+  "title": "Engineering technology radar",
+  "subtext": "Spring edition: what we adopt, trial, assess and hold across the platform team",
+  "quadrants": [
+    "Techniques",
+    "Platforms",
+    "Tools",
+    "Languages & frameworks"
+  ],
+  "rings": [
+    "Adopt",
+    "Trial",
+    "Assess",
+    "Hold"
+  ],
+  "entries": [
+    {
+      "label": "Trunk-based development",
+      "quadrant": "Techniques",
+      "ring": 0
+    },
+    {
+      "label": "Decision records",
+      "quadrant": "Techniques",
+      "ring": 0
+    },
+    {
+      "label": "Feature flags",
+      "quadrant": "Techniques",
+      "ring": 0,
+      "kind": "moved-in"
+    },
+    {
+      "label": "Platform engineering",
+      "quadrant": "Techniques",
+      "ring": 0,
+      "kind": "new"
+    },
+    {
+      "label": "Kubernetes",
+      "quadrant": "Techniques",
+      "ring": 0
+    },
+    {
+      "label": "Cloudflare Workers",
+      "quadrant": "Platforms",
+      "ring": 0,
+      "kind": "new"
+    },
+    {
+      "label": "Self-hosted Jenkins",
+      "quadrant": "Platforms",
+      "ring": 0,
+      "kind": "moved-out"
+    },
+    {
+      "label": "Terraform",
+      "quadrant": "Platforms",
+      "ring": 0
+    },
+    {
+      "label": "OpenTelemetry",
+      "quadrant": "Platforms",
+      "ring": 0
+    },
+    {
+      "label": "Renovate",
+      "quadrant": "Platforms",
+      "ring": 0
+    }
+  ],
+  "kinds": [
+    {
+      "kind": "unchanged",
+      "name": "No change noted"
+    },
+    {
+      "kind": "new",
+      "name": "New"
+    },
+    {
+      "kind": "moved-in",
+      "name": "Moved in"
+    },
+    {
+      "kind": "moved-out",
+      "name": "Moved out"
+    }
+  ]
+}

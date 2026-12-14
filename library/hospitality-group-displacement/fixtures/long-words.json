@@ -1,0 +1,29 @@
+{
+  "title": "Room block for a telecommunications vendor conference",
+  "subtext": "Illustrative contribution estimates after variable costs and before ancillary sales",
+  "unit": "USD cents",
+  "capacity": 37,
+  "rows": [
+    {
+      "label": "Pre-registration",
+      "demand": 23,
+      "quantity": 8,
+      "transientRate": 9041.52,
+      "groupRate": 4210.45
+    },
+    {
+      "label": "Accommodations",
+      "demand": 43,
+      "quantity": 15,
+      "transientRate": 6900.012185,
+      "groupRate": 4400.00345
+    },
+    {
+      "label": "Final reception",
+      "demand": 25,
+      "quantity": 15,
+      "transientRate": 4880.35,
+      "groupRate": 4300.67
+    }
+  ]
+}

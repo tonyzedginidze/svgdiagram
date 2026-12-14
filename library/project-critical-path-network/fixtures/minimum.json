@@ -1,0 +1,30 @@
+{
+  "unit": "h",
+  "nodes": [
+    {
+      "id": "a",
+      "label": "A",
+      "duration": 0.01
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "duration": 0.01
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "duration": 0.01
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b"
+    },
+    {
+      "from": "b",
+      "to": "c"
+    }
+  ]
+}

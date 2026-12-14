@@ -1,0 +1,13 @@
+{
+  "title": "Annual recurring revenue at each milestone",
+  "subtext": "From first paying customers to international expansion, in US dollars",
+  "prefix": "$",
+  "suffix": "M",
+  "milestones": [
+    { "title": "Seed", "value": 2.6, "description": "First 40 customers on the self-serve plan" },
+    { "title": "Series A", "value": 5.1, "description": "Sales team opens mid-market accounts" },
+    { "title": "Enterprise tier", "value": 8.7, "description": "SSO, audit logs and annual contracts" },
+    { "title": "Series B", "value": 13.2, "description": "Partner channel adds 300 resellers" },
+    { "title": "EU launch", "value": 19.6, "description": "Frankfurt region and local billing go live" }
+  ]
+}

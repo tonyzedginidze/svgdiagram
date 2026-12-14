@@ -1,0 +1,56 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Ten progressive phases expanding from initial discovery to category platform",
+  "stages": [
+    {
+      "label": "Review results by region",
+      "description": "Identify where clear ownership would help teams complete the work on time.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Review partner readiness",
+      "description": "Document international expansion with the partner teams and regional leads",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "Review decision criteria",
+      "description": "Identify where clear ownership would help teams complete the work on time.",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Track outcomes by region",
+      "description": "Document international expansion with the partner teams and regional leads",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Track the plan by region",
+      "description": "Identify where clear ownership would help teams complete the work on time.",
+      "icon": "tabler:chart-arrows-vertical"
+    },
+    {
+      "label": "Track milestone evidence",
+      "description": "Document international expansion with the partner teams and regional leads",
+      "icon": "tabler:building-community"
+    },
+    {
+      "label": "Track service experience",
+      "description": "Identify where clear ownership would help teams complete the work on time.",
+      "icon": "tabler:plug-connected"
+    },
+    {
+      "label": "Record results by region",
+      "description": "Document international expansion with the partner teams and regional leads",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Record partner readiness",
+      "description": "Identify where clear ownership would help teams complete the work on time.",
+      "icon": "tabler:world"
+    },
+    {
+      "label": "Record decision criteria",
+      "description": "Document international expansion with the partner teams and regional leads",
+      "icon": "tabler:crown"
+    }
+  ]
+}

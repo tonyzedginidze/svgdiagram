@@ -1,0 +1,87 @@
+{
+  "title": "Comparison-of-annual-investment-across-customer-and-regional-business-operations",
+  "subtext": "Supplied-annual-planning-amounts-for-customer-programmes-and-regional-operations,-shown-per-original-reporting-sequences",
+  "xAxis": {
+    "label": "Customer-insight-reports",
+    "low": "Customer-acquisition",
+    "high": "Product-partnerships"
+  },
+  "yAxis": {
+    "label": "Strategic-partner-groups",
+    "low": "Regional-development",
+    "high": "Enterprise-expansion"
+  },
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "Customer-success-leaders"
+    },
+    {
+      "position": "top-right",
+      "title": "Enterprise-account-teams"
+    },
+    {
+      "position": "bottom-left",
+      "title": "Regional-sales-directors"
+    },
+    {
+      "position": "bottom-right",
+      "title": "Product-research-leaders"
+    }
+  ],
+  "valueLabel": "Quarterly-demand-reviews",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "nodes": [
+    {
+      "label": "Customer-success-leaders",
+      "quadrant": "top-left",
+      "value": 120
+    },
+    {
+      "label": "Enterprise-account-teams",
+      "quadrant": "top-left",
+      "value": 110
+    },
+    {
+      "label": "Regional-sales-directors",
+      "quadrant": "top-left",
+      "value": 100
+    },
+    {
+      "label": "Product-research-leaders",
+      "quadrant": "top-left",
+      "value": 90
+    },
+    {
+      "label": "Customer-insight-reports",
+      "quadrant": "top-left",
+      "value": 80
+    },
+    {
+      "label": "Strategic-partner-groups",
+      "quadrant": "bottom-right",
+      "value": 70
+    },
+    {
+      "label": "Quarterly-demand-reviews",
+      "quadrant": "bottom-right",
+      "value": 60
+    },
+    {
+      "label": "Marketing-support-groups",
+      "quadrant": "bottom-right",
+      "value": 50
+    },
+    {
+      "label": "Technical-product-owners",
+      "quadrant": "bottom-right",
+      "value": 40
+    },
+    {
+      "label": "Customer-service-leaders",
+      "quadrant": "bottom-right",
+      "value": 30
+    }
+  ]
+}

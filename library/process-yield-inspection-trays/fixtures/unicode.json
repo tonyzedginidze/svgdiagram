@@ -1,0 +1,19 @@
+{
+  "title": "Inspection fictive à Łódź",
+  "subtext": "Les rejets sont donnés à titre d’exemple.",
+  "startCount": 12,
+  "stages": [
+    {
+      "label": "Vérifier la rigidité",
+      "rejectedCount": 0
+    },
+    {
+      "label": "Contrôle à Zürich",
+      "rejectedCount": 3
+    },
+    {
+      "label": "Réviser l’étiquette",
+      "rejectedCount": 2
+    }
+  ]
+}

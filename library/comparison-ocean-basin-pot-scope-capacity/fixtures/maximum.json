@@ -1,0 +1,28 @@
+{
+  "title": "Scope of the source migration relative to the data integration team’s capacity",
+  "subtext": "The basin shows all sources awaiting integration, and the smaller vessel shows how many the team can handle in a cycle.",
+  "wholeLabel": "Central all data sources",
+  "total": 1000000000000,
+  "capacityLabel": "EU connected per quarter",
+  "capacity": 800000000000,
+  "periodLabel": "Global quarters at this pace",
+  "unit": "operational data sources",
+  "parts": [
+    {
+      "label": "Independent finance core",
+      "value": 100000000000
+    },
+    {
+      "label": "Local customer and sales",
+      "value": 200000000000
+    },
+    {
+      "label": "Operations consolidation",
+      "value": 300000000000
+    },
+    {
+      "label": "Customer support records",
+      "value": 400000000000
+    }
+  ]
+}

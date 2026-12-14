@@ -1,0 +1,27 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "levels": [
+    {
+      "label": "Qualitäts-sicherung",
+      "description": "Platform-modernization"
+    },
+    {
+      "label": "Produkt-entwicklung",
+      "description": "Sicherheitsüberprüfung"
+    },
+    {
+      "label": "Kunden-zufriedenheit",
+      "description": "Arbeitsplatzgestaltung"
+    },
+    {
+      "label": "Ressourcen-planung",
+      "description": "Service-level/targets"
+    },
+    {
+      "label": "Sicherheits-prüfung",
+      "description": "Zuständigkeitsbereich"
+    }
+  ],
+  "currentMarker": { "currentLevel": "Kunden-zufriedenheit", "currentLabel": "Under-representation" }
+}

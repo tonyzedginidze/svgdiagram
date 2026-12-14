@@ -1,0 +1,87 @@
+{
+  "title": "Cömpárísön öf ánnüál ínvéstmént ácröss cüstömér ánd régíönál büsínéss öpérátíöns",
+  "subtext": "Süpplíéd ánnüál plánníng ámöünts för cüstömér prögrámmés ánd régíönál öpérátíöns, shöwn pér örígínál répörtíng séqüéncés",
+  "xAxis": {
+    "label": "Cüstömér ínsíght répörts",
+    "low": "Cüstömér ácqüísítíön",
+    "high": "Prödüct pártnérshíps"
+  },
+  "yAxis": {
+    "label": "Strátégíc pártnér gröüps",
+    "low": "Régíönál dévélöpmént",
+    "high": "Entérprísé éxpánsíön"
+  },
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "Cüstömér süccéss léádérs"
+    },
+    {
+      "position": "top-right",
+      "title": "Entérprísé áccöünt téáms"
+    },
+    {
+      "position": "bottom-left",
+      "title": "Régíönál sálés díréctörs"
+    },
+    {
+      "position": "bottom-right",
+      "title": "Prödüct réséárch léádérs"
+    }
+  ],
+  "valueLabel": "Qüártérly démánd révíéws",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "nodes": [
+    {
+      "label": "Cüstömér süccéss léádérs",
+      "quadrant": "top-left",
+      "value": 120
+    },
+    {
+      "label": "Entérprísé áccöünt téáms",
+      "quadrant": "top-left",
+      "value": 110
+    },
+    {
+      "label": "Régíönál sálés díréctörs",
+      "quadrant": "top-left",
+      "value": 100
+    },
+    {
+      "label": "Prödüct réséárch léádérs",
+      "quadrant": "top-left",
+      "value": 90
+    },
+    {
+      "label": "Cüstömér ínsíght répörts",
+      "quadrant": "top-left",
+      "value": 80
+    },
+    {
+      "label": "Strátégíc pártnér gröüps",
+      "quadrant": "bottom-right",
+      "value": 70
+    },
+    {
+      "label": "Qüártérly démánd révíéws",
+      "quadrant": "bottom-right",
+      "value": 60
+    },
+    {
+      "label": "Márkétíng süppört gröüps",
+      "quadrant": "bottom-right",
+      "value": 50
+    },
+    {
+      "label": "Téchnícál prödüct öwnérs",
+      "quadrant": "bottom-right",
+      "value": 40
+    },
+    {
+      "label": "Cüstömér sérvícé léádérs",
+      "quadrant": "bottom-right",
+      "value": 30
+    }
+  ]
+}

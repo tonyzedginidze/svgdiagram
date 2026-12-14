@@ -1,0 +1,25 @@
+{
+  "title": "How regional teams plan customer service across a growing international business",
+  "subtext": "Illustrative planning data shows how teams coordinate delivery, review performance, and share services across the region",
+  "label": "Worldwide Net Promoter Score",
+  "responses": [
+    100000,
+    200000,
+    300000,
+    400000,
+    500000,
+    600000,
+    700000,
+    800000,
+    900000,
+    1000000,
+    1100000
+  ],
+  "question": "How likely are you to recommend our customer service team to a trusted coworker?",
+  "unit": "active customers",
+  "classLabels": {
+    "detractorsLabel": "Detractor scores",
+    "passivesLabel": "Passive feedback",
+    "promotersLabel": "Promoter scorers"
+  }
+}

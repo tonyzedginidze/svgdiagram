@@ -1,0 +1,16 @@
+{
+  "title": "Is our platform stack leaning on vendors?",
+  "subtext": "Engineering load per layer and how far each layer leans from the one beneath",
+  "valueLabel": "Engineering load",
+  "suffix": "FTE",
+  "leftLabel": "Built in-house",
+  "rightLabel": "Third-party vendors",
+  "layers": [
+    { "label": "Cloud infrastructure", "value": 34 },
+    { "label": "Data platform", "value": 24, "leanPercentage": 20 },
+    { "label": "Core services", "value": 18, "leanPercentage": -15 },
+    { "label": "Payments API", "value": 12, "leanPercentage": 45 },
+    { "label": "Partner integrations", "value": 8, "leanPercentage": 50 },
+    { "label": "Mobile app", "value": 5, "leanPercentage": 40 }
+  ]
+}

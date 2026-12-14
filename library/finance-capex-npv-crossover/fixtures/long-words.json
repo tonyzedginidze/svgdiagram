@@ -1,0 +1,58 @@
+{
+  "title": "Compare two telecommunications/electromechanical line upgrades",
+  "subtext": "Illustrative decision at a shared discount rate and common receipt schedule",
+  "unit": "USD cents",
+  "maximum": 45,
+  "projects": [
+    {
+      "label": "Telecommunications",
+      "investment": 150000.0125
+    },
+    {
+      "label": "Electromechanical",
+      "investment": 96000.006
+    }
+  ],
+  "cashFlows": [
+    {
+      "project": "Telecommunications",
+      "yearIndex": 1,
+      "value": 12000.125
+    },
+    {
+      "project": "Telecommunications",
+      "yearIndex": 2,
+      "value": 32000
+    },
+    {
+      "project": "Telecommunications",
+      "yearIndex": 3,
+      "value": 75000
+    },
+    {
+      "project": "Telecommunications",
+      "yearIndex": 4,
+      "value": 106000.046875
+    },
+    {
+      "project": "Electromechanical",
+      "yearIndex": 1,
+      "value": 48000.25
+    },
+    {
+      "project": "Electromechanical",
+      "yearIndex": 2,
+      "value": 45000
+    },
+    {
+      "project": "Electromechanical",
+      "yearIndex": 3,
+      "value": 28000
+    },
+    {
+      "project": "Electromechanical",
+      "yearIndex": 4,
+      "value": 12800
+    }
+  ]
+}

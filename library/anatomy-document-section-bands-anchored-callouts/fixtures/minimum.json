@@ -1,0 +1,19 @@
+{
+  "subject": {
+    "title": "A"
+  },
+  "sections": [
+    {
+      "label": "A",
+      "description": "A"
+    },
+    {
+      "label": "B",
+      "description": "B"
+    },
+    {
+      "label": "C",
+      "description": "C"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "insurance-claims-development",
+  "title": "Insurance · claims development triangle and reserve",
+  "description": "Separate observed cumulative paid claims from projected development. Volume-weighted age-to-age factors fill the outstanding triangle and reconcile each origin year to its estimated unpaid balance.",
+  "usageNote": "Supply a complete upper triangle of positive cumulative paid amounts, with oldest origin first. Use equally spaced development ages and assume the final observed development age is ultimate; no tail factor is included.",
+  "categories": [
+    "table",
+    "chart"
+  ],
+  "sourceFile": "insurance-claims-development.jsx",
+  "publication": {
+    "runId": "20261127T221701755Z-edd4b7cabdca",
+    "reviewId": "20261127T224605026Z-8fa027b0838f",
+    "draftSha256": "25e9b1e58f19f70e53ce6f8d1a1d5fd490e062aae4069a18e481ac94ab407357",
+    "fontId": "inter"
+  }
+}

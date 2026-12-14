@@ -1,0 +1,16 @@
+{
+  "id": "framework-cube-cutaway-core",
+  "title": "Framework · isometric cube with its near corner cut away · core cube in the notch · number on each core face · leadered icon labels in two columns",
+  "description": "One isometric cube stands for the whole, with its near top corner block cut away to the cube's half edge. The cut exposes three darker inside walls under the shared light, and a smaller core cube sits in the inner corner of the notch, its three visible faces carrying the numbers of three components. A leader runs from each core face to an icon label in a column on either side, and the whole's label sits on a leader from the outer shell.",
+  "usageNote": "Use for one whole and the three components inside it that make it work: a product and the capabilities behind it, a service and what powers it, a brand and its core values, a strategy and its three foundations. Exactly three components, one per visible core face. Proportions are schematic and carry no share or value; the drawing says so in a note. Not for quantities, sequences, rankings or more than three parts.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-cube-cutaway-core.jsx",
+  "publication": {
+    "runId": "20261128T211151169Z-78b6dae61529",
+    "reviewId": "20261128T212211825Z-2ad6f06d3bcd",
+    "draftSha256": "20c0056d799caf895b34dbdf6d89a7740cac4e15666a0bbc57f874602e2a8ad9",
+    "fontId": "inter"
+  }
+}

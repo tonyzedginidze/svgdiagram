@@ -1,0 +1,33 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "Profils fournis · été 2026",
+  "people": [
+    {
+      "name": "Élodie Noël",
+      "role": "Ingénieure systèmes",
+      "description": "Étudie les besoins de Zürich et prépare les revues de l’équipe.",
+      "tags": [
+        "Échanges",
+        "Qualité"
+      ]
+    },
+    {
+      "name": "Łukasz Żak",
+      "role": "Spécialiste réseau",
+      "description": "Coordonne les échanges à Łódź.",
+      "tags": [
+        "Réseaux",
+        "Łódź"
+      ]
+    },
+    {
+      "name": "İpek Özkan",
+      "role": "Responsable sécurité",
+      "description": "Révise les accès pour l’équipe d’İzmir.",
+      "tags": [
+        "Sécurité",
+        "İzmir"
+      ]
+    }
+  ]
+}

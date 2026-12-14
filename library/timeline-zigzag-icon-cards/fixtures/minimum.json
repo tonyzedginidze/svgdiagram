@@ -1,0 +1,16 @@
+{
+  "milestones": [
+    {
+      "title": "A",
+      "icon": "tabler:flag"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

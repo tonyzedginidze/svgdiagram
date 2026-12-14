@@ -1,0 +1,59 @@
+{
+  "title": "Plattform für Zürich und Łódź",
+  "subtext": "Rechenzentren in İzmir und Göteborg",
+  "layers": [
+    {
+      "name": "Endgeräte"
+    },
+    {
+      "name": "Dienste"
+    },
+    {
+      "name": "Datenbanken"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "app",
+      "label": "Kunden-App",
+      "description": "Für Zürich und Genève",
+      "icon": "tabler:device-mobile",
+      "layer": "Endgeräte"
+    },
+    {
+      "id": "api",
+      "label": "Buchungsdienst",
+      "description": "Läuft in Łódź",
+      "icon": "tabler:server",
+      "layer": "Dienste"
+    },
+    {
+      "id": "pg",
+      "label": "PostgreSQL",
+      "description": "Primärdaten in İzmir",
+      "icon": "thesvg-color:postgresql",
+      "layer": "Datenbanken"
+    },
+    {
+      "id": "s3",
+      "label": "Objektspeicher",
+      "description": "Sicherungen in Göteborg",
+      "icon": "tabler:bucket",
+      "layer": "Datenbanken"
+    }
+  ],
+  "edges": [
+    {
+      "from": "app",
+      "to": "api"
+    },
+    {
+      "from": "api",
+      "to": "pg"
+    },
+    {
+      "from": "api",
+      "to": "s3"
+    }
+  ]
+}

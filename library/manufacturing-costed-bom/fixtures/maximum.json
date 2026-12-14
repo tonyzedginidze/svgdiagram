@@ -1,0 +1,191 @@
+{
+  "title": "Materials for a production line rollout",
+  "subtext": "Illustrative procurement estimate in US cents per finished installation lot",
+  "unit": "USD cents",
+  "groups": [
+    {
+      "label": "Electrical drive frame",
+      "quantity": 1000
+    },
+    {
+      "label": "Hydraulic power module",
+      "quantity": 2
+    },
+    {
+      "label": "Material hopper module",
+      "quantity": 3
+    },
+    {
+      "label": "Left conveyor assembly",
+      "quantity": 4
+    },
+    {
+      "label": "Drive conveyor section",
+      "quantity": 6
+    }
+  ],
+  "components": [
+    {
+      "label": "Cable protection clips",
+      "price": 40
+    },
+    {
+      "label": "Belt tensioner bracket",
+      "price": 2200
+    },
+    {
+      "label": "Coolant reservoir hose",
+      "price": 12500
+    },
+    {
+      "label": "Stainless hopper panel",
+      "price": 1000000
+    },
+    {
+      "label": "Precision drive pulley",
+      "price": 49000
+    },
+    {
+      "label": "Mounting isolator pack",
+      "price": 18000
+    },
+    {
+      "label": "Thermal cutout harness",
+      "price": 2200
+    },
+    {
+      "label": "Metered lubricant line",
+      "price": 7500
+    },
+    {
+      "label": "Linear bearing carrier",
+      "price": 31000
+    },
+    {
+      "label": "Service connector plug",
+      "price": 450
+    }
+  ],
+  "allocations": [
+    {
+      "from": "Electrical drive frame",
+      "to": "Cable protection clips",
+      "quantity": 1000
+    },
+    {
+      "from": "Electrical drive frame",
+      "to": "Precision drive pulley",
+      "quantity": 6
+    },
+    {
+      "from": "Electrical drive frame",
+      "to": "Mounting isolator pack",
+      "quantity": 12
+    },
+    {
+      "from": "Electrical drive frame",
+      "to": "Thermal cutout harness",
+      "quantity": 2
+    },
+    {
+      "from": "Electrical drive frame",
+      "to": "Service connector plug",
+      "quantity": 4
+    },
+    {
+      "from": "Hydraulic power module",
+      "to": "Cable protection clips",
+      "quantity": 16
+    },
+    {
+      "from": "Hydraulic power module",
+      "to": "Coolant reservoir hose",
+      "quantity": 8
+    },
+    {
+      "from": "Hydraulic power module",
+      "to": "Mounting isolator pack",
+      "quantity": 4
+    },
+    {
+      "from": "Hydraulic power module",
+      "to": "Metered lubricant line",
+      "quantity": 10
+    },
+    {
+      "from": "Hydraulic power module",
+      "to": "Service connector plug",
+      "quantity": 4
+    },
+    {
+      "from": "Material hopper module",
+      "to": "Cable protection clips",
+      "quantity": 20
+    },
+    {
+      "from": "Material hopper module",
+      "to": "Stainless hopper panel",
+      "quantity": 18
+    },
+    {
+      "from": "Material hopper module",
+      "to": "Mounting isolator pack",
+      "quantity": 4
+    },
+    {
+      "from": "Material hopper module",
+      "to": "Thermal cutout harness",
+      "quantity": 2
+    },
+    {
+      "from": "Left conveyor assembly",
+      "to": "Cable protection clips",
+      "quantity": 42
+    },
+    {
+      "from": "Left conveyor assembly",
+      "to": "Belt tensioner bracket",
+      "quantity": 8
+    },
+    {
+      "from": "Left conveyor assembly",
+      "to": "Precision drive pulley",
+      "quantity": 6
+    },
+    {
+      "from": "Left conveyor assembly",
+      "to": "Thermal cutout harness",
+      "quantity": 2
+    },
+    {
+      "from": "Left conveyor assembly",
+      "to": "Linear bearing carrier",
+      "quantity": 12
+    },
+    {
+      "from": "Drive conveyor section",
+      "to": "Cable protection clips",
+      "quantity": 36
+    },
+    {
+      "from": "Drive conveyor section",
+      "to": "Belt tensioner bracket",
+      "quantity": 12
+    },
+    {
+      "from": "Drive conveyor section",
+      "to": "Precision drive pulley",
+      "quantity": 4
+    },
+    {
+      "from": "Drive conveyor section",
+      "to": "Mounting isolator pack",
+      "quantity": 6
+    },
+    {
+      "from": "Drive conveyor section",
+      "to": "Linear bearing carrier",
+      "quantity": 8
+    }
+  ]
+}

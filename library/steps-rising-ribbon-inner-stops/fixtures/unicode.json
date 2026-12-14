@@ -1,0 +1,26 @@
+{
+  "title": "Zürich",
+  "subtext": "Zürich",
+  "steps": [
+    {
+      "label": "Zürich",
+      "description": "Zürich"
+    },
+    {
+      "label": "Łódź",
+      "description": "Łódź"
+    },
+    {
+      "label": "İzmir",
+      "description": "İzmir"
+    },
+    {
+      "label": "Málaga",
+      "description": "Málaga"
+    },
+    {
+      "label": "Genève",
+      "description": "Genève"
+    }
+  ]
+}

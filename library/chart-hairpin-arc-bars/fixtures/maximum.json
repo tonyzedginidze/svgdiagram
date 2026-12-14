@@ -1,0 +1,37 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Percentage of active workspaces using each feature within 30 days; bars measure rightward from zero",
+  "unit": "%",
+  "bars": [
+    {
+      "label": "Review results by region",
+      "value": 88,
+      "description": "Record the decisions and evidence needed to make the next review productive."
+    },
+    {
+      "label": "Review partner readiness",
+      "value": 74,
+      "description": "Ask delivery teams to share recent examples and explain what made them work."
+    },
+    {
+      "label": "Review decision criteria",
+      "value": 62,
+      "description": "Show which activities contributed to the result and which still need review."
+    },
+    {
+      "label": "Track outcomes by region",
+      "value": 45,
+      "description": "Record the decisions and evidence needed to make the next review productive."
+    },
+    {
+      "label": "Track the plan by region",
+      "value": 28,
+      "description": "Ask delivery teams to share recent examples and explain what made them work."
+    },
+    {
+      "label": "Track milestone evidence",
+      "value": 88,
+      "description": "Show which activities contributed to the result and which still need review."
+    }
+  ]
+}

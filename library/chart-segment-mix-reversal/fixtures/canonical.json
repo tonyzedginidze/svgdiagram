@@ -1,0 +1,30 @@
+{
+  "title": "Express leads by channel. Standard leads overall.",
+  "subtext": "Illustrative storefront observations · the two options received different traffic mixes",
+  "leftLabel": "Express",
+  "rightLabel": "Standard",
+  "outcomeLabel": "Conversion",
+  "segments": [
+    {
+      "label": "Referrals",
+      "leftSampleCount": 25,
+      "rightSampleCount": 100,
+      "leftSuccessCount": 19,
+      "rightSuccessCount": 66
+    },
+    {
+      "label": "Search",
+      "leftSampleCount": 100,
+      "rightSampleCount": 55,
+      "leftSuccessCount": 45,
+      "rightSuccessCount": 20
+    },
+    {
+      "label": "Display",
+      "leftSampleCount": 120,
+      "rightSampleCount": 40,
+      "leftSuccessCount": 24,
+      "rightSuccessCount": 5
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Checkoutabschlüsse bei Direktzahlungsvorgängen",
+  "subtext": "Illustrative Kaufabschlusswahrscheinlichkeit across the same three traffic segments",
+  "leftLabel": "Direktzahlungsvorgang",
+  "rightLabel": "Standardwarenkorb",
+  "outcomeLabel": "Abschlussquote",
+  "segments": [
+    {
+      "label": "Suchmaschinenklick",
+      "leftSampleCount": 20,
+      "rightSampleCount": 14,
+      "leftSuccessCount": 2,
+      "rightSuccessCount": 10
+    },
+    {
+      "label": "Partnerempfehlung",
+      "leftSampleCount": 12,
+      "rightSampleCount": 17,
+      "leftSuccessCount": 6,
+      "rightSuccessCount": 4
+    },
+    {
+      "label": "Direkteingabe",
+      "leftSampleCount": 12,
+      "rightSampleCount": 10,
+      "leftSuccessCount": 8,
+      "rightSuccessCount": 7
+    }
+  ]
+}

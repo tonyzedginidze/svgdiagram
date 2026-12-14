@@ -1,0 +1,36 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "parts": [
+    {
+      "title": "Global access management",
+      "description": "Assigns least-privilege roles and traces service account changes at each renewal",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "Global container runtime",
+      "description": "Scales isolated application workers across three regions, for teams in the pilot",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "New regional data stores",
+      "description": "Keeps backups and verifies restores without slowing transactions at each renewal",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Regional usage reporting",
+      "description": "Shows infrastructure spend against the usage that caused it for active customers",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Core customer operations",
+      "description": "Routes workspace incidents to the engineer on call, throughout the current cycle",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Global recovery planning",
+      "description": "Rehearses failover before a regional outage affects customers during the rollout",
+      "icon": "tabler:lock"
+    }
+  ]
+}

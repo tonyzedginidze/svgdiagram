@@ -1,0 +1,27 @@
+{
+  "title": "Four pillars of platform resilience",
+  "subtext": "Combined engineering practices that sustain service availability",
+  "center": "Resilience",
+  "quadrants": [
+    {
+      "title": "Fault isolation",
+      "description": "Regional cells and circuit breakers contain failures before they cascade",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "title": "Observability",
+      "description": "Unified traces, metrics, and logs pinpoint root causes within minutes",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Automated recovery",
+      "description": "Self-healing rollbacks and failover playbooks restore traffic safely",
+      "icon": "tabler:refresh"
+    },
+    {
+      "title": "Capacity headroom",
+      "description": "Load testing and elastic quotas absorb traffic spikes without degradation",
+      "icon": "tabler:gauge"
+    }
+  ]
+}

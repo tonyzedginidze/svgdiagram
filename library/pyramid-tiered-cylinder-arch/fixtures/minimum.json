@@ -1,0 +1,19 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:cpu"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:target"
+    }
+  ]
+}

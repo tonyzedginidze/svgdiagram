@@ -1,0 +1,29 @@
+{
+  "title": "Illustrative example",
+  "groups": [
+    {
+      "name": "Évry"
+    },
+    {
+      "name": "İzmir"
+    }
+  ],
+  "segments": [
+    {
+      "label": "Téléphonie",
+      "value": 1,
+      "group": "Évry"
+    },
+    {
+      "label": "Étiquetage",
+      "value": 2,
+      "group": "Évry"
+    },
+    {
+      "label": "Dépôt rénové",
+      "value": 3,
+      "group": "İzmir"
+    }
+  ],
+  "suffix": "dépenses"
+}

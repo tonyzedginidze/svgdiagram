@@ -1,0 +1,30 @@
+{
+  "title": "Préparation d’une commande à Zürich",
+  "subtext": "Exemple fictif avec des retraits répétés",
+  "aisles": 4,
+  "bays": 3,
+  "aisleSpacing": 12,
+  "baySpacing": 0.2,
+  "stops": [
+    {
+      "label": "Étiquettes d’İzmir",
+      "aisle": 1,
+      "bay": 1
+    },
+    {
+      "label": "Pochettes de Łódź",
+      "aisle": 1,
+      "bay": 1
+    },
+    {
+      "label": "Film réutilisé",
+      "aisle": 4,
+      "bay": 2
+    },
+    {
+      "label": "Adhésif renforcé",
+      "aisle": 4,
+      "bay": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur",
+  "xAxis": {
+    "label": "Lieferantenkommunikation",
+    "low": "Vertriebscontrolling",
+    "high": "Kundenkommunikation"
+  },
+  "yAxis": {
+    "label": "Lieferantenkommunikation",
+    "low": "Vertriebscontrolling",
+    "high": "Kundenkommunikation"
+  },
+  "xReversed": true,
+  "attributes": [
+    "Bearbeitungszeit",
+    "Übertragbarkeit",
+    "Datenintegrität"
+  ],
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "Geschäftsanforderungen",
+      "description": "Rückverfolgbarkeitsanforderungen/Rückverfolgbarkeitsanforderungen",
+      "icon": "tabler:stars",
+      "values": [
+        "Geschäftsanforderungen",
+        "Wettbewerbsbeobachtung",
+        "Anwenderdokumentation"
+      ]
+    },
+    {
+      "position": "top-right",
+      "title": "Wettbewerbsbeobachtung",
+      "description": "Kundenbindungswahrscheinlichkeit/Kundenbindungswahrscheinlichkeit",
+      "icon": "tabler:help",
+      "values": [
+        "Geschäftsanforderungen",
+        "Wettbewerbsbeobachtung",
+        "Anwenderdokumentation"
+      ]
+    },
+    {
+      "position": "bottom-left",
+      "title": "Anwenderdokumentation",
+      "description": "Telekommunikationsinfrastruktur/Telekommunikationsinfrastruktur",
+      "icon": "tabler:cash",
+      "values": [
+        "Geschäftsanforderungen",
+        "Wettbewerbsbeobachtung",
+        "Anwenderdokumentation"
+      ]
+    },
+    {
+      "position": "bottom-right",
+      "title": "Kostenstellenrechnung",
+      "description": "Geschäftsprozessmodellierung/Geschäftsprozessmodellierung",
+      "icon": "tabler:paw",
+      "values": [
+        "Geschäftsanforderungen",
+        "Wettbewerbsbeobachtung",
+        "Anwenderdokumentation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lanes": [
+    {
+      "name": "A",
+      "icon": "tabler:user"
+    },
+    {
+      "name": "B",
+      "icon": "tabler:server"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s",
+      "label": "A",
+      "kind": "start",
+      "lane": "A"
+    },
+    {
+      "id": "p",
+      "label": "B",
+      "kind": "process",
+      "lane": "B"
+    },
+    {
+      "id": "e",
+      "label": "C",
+      "kind": "end",
+      "lane": "A"
+    }
+  ],
+  "edges": [
+    {
+      "from": "s",
+      "to": "p"
+    },
+    {
+      "from": "p",
+      "to": "e"
+    }
+  ]
+}

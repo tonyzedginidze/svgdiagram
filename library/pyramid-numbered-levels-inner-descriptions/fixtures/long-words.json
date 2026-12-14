@@ -1,0 +1,17 @@
+{
+  "title": "Informationssicherheit im Unternehmen",
+  "levels": [
+    {
+      "title": "Benutzerverwaltung",
+      "description": "Zugriffsberechtigungen werden zentral verwaltet und regelmäßig geprüft."
+    },
+    {
+      "title": "Datensicherungsverfahren",
+      "description": "Wiederherstellungsverfahren schützen die gespeicherten Informationen."
+    },
+    {
+      "title": "Sicherheitsverantwortung",
+      "description": "Informationssicherheitsregeln steuern Entscheidungen im Unternehmen."
+    }
+  ]
+}

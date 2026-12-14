@@ -1,0 +1,17 @@
+{
+  "title": "Review queue",
+  "stages": [
+    {
+      "title": "Submitted",
+      "value": "900"
+    },
+    {
+      "title": "Reviewed",
+      "value": "120"
+    },
+    {
+      "title": "Approved",
+      "value": "30"
+    }
+  ]
+}

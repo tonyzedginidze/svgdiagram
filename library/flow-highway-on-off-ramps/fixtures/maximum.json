@@ -1,0 +1,52 @@
+{
+  "title": "Customer gains and losses across subscription channels in North America in April",
+  "subtext": "Simulated figures for the quarterly review. The estimates are provided here for discussion at the next planning meeting.",
+  "startLabel": "Paying on 1 Jan approval",
+  "total": 1000000000000,
+  "endLabel": "Paying on 31 Dec records",
+  "unit": "customer records",
+  "inLabel": "EU joined implementation",
+  "outLabel": "Core left implementation",
+  "ramps": [
+    {
+      "label": "Core new sign-ups operations",
+      "value": 1000000000000,
+      "direction": "in"
+    },
+    {
+      "label": "New cancelled implementation",
+      "value": 1000000000000,
+      "direction": "out"
+    },
+    {
+      "label": "Pilot reactivated operations",
+      "value": 1000000000000,
+      "direction": "in"
+    },
+    {
+      "label": "Downgraded to free workforce",
+      "value": 1000000000000,
+      "direction": "out"
+    },
+    {
+      "label": "Upgraded from free workforce",
+      "value": 1000000000000,
+      "direction": "in"
+    },
+    {
+      "label": "EU payment failed operations",
+      "value": 1000000000000,
+      "direction": "out"
+    },
+    {
+      "label": "Validation New sign-ups desk",
+      "value": 1000000000000,
+      "direction": "in"
+    },
+    {
+      "label": "Reporting Cancelled approval",
+      "value": 1000000000000,
+      "direction": "out"
+    }
+  ]
+}

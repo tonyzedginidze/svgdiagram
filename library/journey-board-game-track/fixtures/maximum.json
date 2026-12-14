@@ -1,0 +1,58 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "From signed offer to the first performance review",
+  "goal": "Review results by region",
+  "flagLabel": "Under-representation",
+  "focusLabel": "Review results today",
+  "currentLabel": "Customer-journey",
+  "steps": [
+    {
+      "title": "Internationalization",
+      "flagged": false
+    },
+    {
+      "title": "Produktanforderungen",
+      "flagged": true
+    },
+    {
+      "title": "Nutzerfreundlichkeit",
+      "flagged": false
+    },
+    {
+      "title": "Operations Prototype",
+      "flagged": false
+    },
+    {
+      "title": "Review results today",
+      "flagged": false
+    },
+    {
+      "title": "Review team capacity",
+      "flagged": false
+    },
+    {
+      "title": "Track outcomes today",
+      "flagged": true
+    },
+    {
+      "title": "Track the plan today",
+      "flagged": false
+    },
+    {
+      "title": "Track delivery dates",
+      "flagged": false
+    },
+    {
+      "title": "Track customer needs",
+      "flagged": true
+    },
+    {
+      "title": "Record results today",
+      "flagged": false
+    },
+    {
+      "title": "Record team capacity",
+      "flagged": false
+    }
+  ]
+}

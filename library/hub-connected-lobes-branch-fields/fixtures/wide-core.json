@@ -1,0 +1,22 @@
+{
+  "title": "Make the employee support offer easy to understand",
+  "center": "Internationalization-framework",
+  "branches": [
+    {
+      "name": "Get started",
+      "description": "A clear welcome and useful first contacts."
+    },
+    {
+      "name": "Work well",
+      "description": "Practical tools and help for everyday work."
+    },
+    {
+      "name": "Grow skills",
+      "description": "Time, feedback and opportunities to learn."
+    },
+    {
+      "name": "Stay supported",
+      "description": "A trusted route for personal and work concerns."
+    }
+  ]
+}

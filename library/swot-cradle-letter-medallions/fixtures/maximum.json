@@ -1,0 +1,44 @@
+{
+  "title": "Should our platform team shift every production workload to a managed cloud now?",
+  "subtext": "Illustrative assessment for a fictional regional hospital group, drafted by its clinical innovation board for 2027 plans",
+  "strengths": {
+    "label": "Commercial workspace",
+    "points": [
+      "Reconcile pilot performance and record decisions for the next review",
+      "Reconcile customer progress and agree which next steps need an owner",
+      "Reconcile customer progress and record decisions for the next review",
+      "Reconcile customer readiness and flag any changes that need approval",
+      "Reconcile customer requests and agree which next steps need an owner"
+    ]
+  },
+  "weaknesses": {
+    "label": "Planning acquisition",
+    "points": [
+      "Track portfolio performance and record decisions for the next review",
+      "Track revenue plans and make the results available to delivery leads",
+      "Track revenue costs and make the results available to delivery leads",
+      "Track product plans and make the results available to delivery leads",
+      "Track product costs and make the results available to delivery leads"
+    ]
+  },
+  "opportunities": {
+    "label": "European performance",
+    "points": [
+      "Compare operations requests and agree which next steps need an owner",
+      "Compare operations requests and record decisions for the next review",
+      "Compare operations outcomes and agree which next steps need an owner",
+      "Compare operations outcomes and record decisions for the next review",
+      "Compare operations estimates and flag any changes that need approval"
+    ]
+  },
+  "threats": {
+    "label": "Process applications",
+    "points": [
+      "Measure delivery guidelines and record decisions for the next review",
+      "Measure delivery milestones and agree which next steps need an owner",
+      "Measure delivery milestones and record decisions for the next review",
+      "Measure delivery commitments and flag any changes that need approval",
+      "Measure delivery assumptions and flag any changes that need approval"
+    ]
+  }
+}

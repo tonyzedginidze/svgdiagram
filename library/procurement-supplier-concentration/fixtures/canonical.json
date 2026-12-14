@@ -1,0 +1,42 @@
+{
+  "title": "How much purchasing depends on one supplier?",
+  "subtext": "Illustrative procurement review · direct spend across three categories",
+  "unit": "$M",
+  "rows": [
+    {
+      "category": "Components",
+      "supplier": "Arden",
+      "value": 32
+    },
+    {
+      "category": "Components",
+      "supplier": "Keel",
+      "value": 17
+    },
+    {
+      "category": "Components",
+      "supplier": "Cora",
+      "value": 8
+    },
+    {
+      "category": "Packaging",
+      "supplier": "Foldwell",
+      "value": 16
+    },
+    {
+      "category": "Packaging",
+      "supplier": "Arden",
+      "value": 12
+    },
+    {
+      "category": "Facilities",
+      "supplier": "Moor",
+      "value": 10
+    },
+    {
+      "category": "Facilities",
+      "supplier": "Keel",
+      "value": 5
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "steps-isometric-block-staircase-owned-risers",
+  "title": "Steps · isometric block staircase · stacked level layers · tread titles and riser descriptions",
+  "description": "Three to five level layers stack into one solid isometric staircase rising from lower left to upper right; each layer extends under every level above it, with its title on its tread and its description on its riser.",
+  "usageNote": "Use for cumulative progressions where each level keeps what the previous ones established: maturity models, skill or career levels, service tiers, adoption stages. Step size is schematic, not measured effort or time. Not for independent options, repeating cycles or parallel tracks.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "steps-isometric-block-staircase-owned-risers.jsx",
+  "publication": {
+    "runId": "20261015T185623558Z-56df6b5b2869",
+    "reviewId": "20261015T214554060Z-d82eea6b327a",
+    "draftSha256": "a128dc8e1744297e9f6e5407c32219cb8aa65097fdc03969984c6222eed80273",
+    "fontId": "inter"
+  }
+}

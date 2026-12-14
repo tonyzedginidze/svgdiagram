@@ -1,0 +1,17 @@
+{
+  "id": "wheel-equal-segments-inner-labels-center-hub",
+  "title": "Wheel · equal segments · inner labels · center hub",
+  "description": "Three to eight equal annular sectors carry measured upright labels around a named center. Visible gaps separate peer dimensions; a schematic-area note makes clear that sizes do not encode quantities.",
+  "usageNote": "Use for dimensions, capabilities, values, or pillars around a shared subject: a wellbeing wheel, leadership competencies, service capabilities, or brand values. Peer segments have no direction, ranking or measured share. Not a cycle, percentage donut, radial hierarchy, or assessment with scores. Labels only; choose a card-based framework for explanations.",
+  "categories": [
+    "framework",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "wheel-equal-segments-inner-labels-center-hub.jsx",
+  "publication": {
+    "runId": "20261010T234133278Z-0ee5e7f55315",
+    "reviewId": "20261011T073307799Z-1a129310b7d3",
+    "draftSha256": "ff6b28f508883d9a23037e2ed644a8e2b33e4a57e169446f79993d8d6da1fc35",
+    "fontId": "inter"
+  }
+}

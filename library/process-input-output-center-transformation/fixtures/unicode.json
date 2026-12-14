@@ -1,0 +1,36 @@
+{
+  "title": "Préparer une exposition à Genève",
+  "subtext": "Exemple de préparation à partir des documents fournis",
+  "inputsLabel": "Éléments fournis",
+  "processLabel": "Préparation",
+  "outputsLabel": "Résultats",
+  "inputs": [
+    {
+      "title": "Photographies légendées",
+      "description": "Sélection fournie par les équipes locales",
+      "icon": "tabler:photo"
+    },
+    {
+      "title": "Témoignages écrits",
+      "description": "Récits recueillis auprès des participants",
+      "icon": "tabler:file-text"
+    }
+  ],
+  "process": {
+    "title": "Préparer le parcours de visite",
+    "description": "Rassembler les éléments fournis et organiser leur présentation dans les différentes salles.",
+    "icon": "tabler:layout"
+  },
+  "outputs": [
+    {
+      "title": "Parcours légendé",
+      "description": "Présentation des œuvres et des témoignages",
+      "icon": "tabler:map"
+    },
+    {
+      "title": "Livret de présentation",
+      "description": "Repères pour les visiteurs de l’exposition",
+      "icon": "tabler:book"
+    }
+  ]
+}

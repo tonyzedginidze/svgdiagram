@@ -1,0 +1,16 @@
+{
+  "id": "anatomy-center-subject-side-callouts-markers",
+  "title": "Anatomy · center subject · side callouts · part markers",
+  "description": "A measured central subject icon and caption with three to eight explanatory callouts on a shared annotation panel. Curved leaders reach distinct conceptual part markers beside the symbol.",
+  "usageNote": "Use to explain three to eight parts or features of one product, device, document, organism or concept. The central icon is symbolic and the part positions are schematic. Choose an illustrated anatomy for exact physical locations, and another design for ordered steps, comparisons or multi-level hierarchies.",
+  "categories": [
+    "anatomy"
+  ],
+  "sourceFile": "anatomy-center-subject-side-callouts-markers.jsx",
+  "publication": {
+    "runId": "20261005T105913728Z-f6b577d6929d",
+    "reviewId": "20261005T110513222Z-5643d9d88e1d",
+    "draftSha256": "83104df7f5725c09c7275d11e8563993033b29fc387e68ed8e18bf208b037a55",
+    "fontId": "inter"
+  }
+}

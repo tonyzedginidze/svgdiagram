@@ -1,0 +1,14 @@
+{
+  "title": "How a jacket's retail price is built",
+  "subtext": "Per unit, in US dollars",
+  "prefix": "$",
+  "totalLabel": "Retail price",
+  "segments": [
+    { "label": "Materials", "value": 31.5 },
+    { "label": "Manufacturing", "value": 14.2 },
+    { "label": "Freight and duties", "value": 8.3 },
+    { "label": "Brand overhead", "value": 22 },
+    { "label": "Brand margin", "value": 18.4 },
+    { "label": "Retailer margin", "value": 34.6 }
+  ]
+}

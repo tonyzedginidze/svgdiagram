@@ -1,0 +1,30 @@
+{
+  "title": "Illustrative example",
+  "stages": [
+    {
+      "title": "Inbound order validation",
+      "capacity": 1000000000
+    },
+    {
+      "title": "Regional inventory check",
+      "capacity": 500000000
+    },
+    {
+      "title": "Temperature-safe packing",
+      "capacity": 125000000
+    },
+    {
+      "title": "Carrier label generation",
+      "capacity": 400000000
+    },
+    {
+      "title": "Outbound dispatch review",
+      "capacity": 150000000
+    },
+    {
+      "title": "Distribution hub handoff",
+      "capacity": 600000000
+    }
+  ],
+  "unit": "shipments per minute"
+}

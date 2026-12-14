@@ -1,0 +1,19 @@
+{
+  "title": "Verantwortungsübergabe",
+  "subtext": "Verantwortungsübergabe",
+  "center": "Verantwortungsübergabe",
+  "groups": [
+    {
+      "name": "Interoperability",
+      "description": "Verantwortungsübergabe"
+    },
+    {
+      "name": "Cross-functional",
+      "description": "Kundenservice-Verantwortung"
+    },
+    {
+      "name": "Customer-support",
+      "description": "Organisationsentwicklung"
+    }
+  ]
+}

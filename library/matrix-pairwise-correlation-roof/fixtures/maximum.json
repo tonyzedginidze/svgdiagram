@@ -1,0 +1,129 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Pairwise synergies and tensions across four core platform requirements",
+  "characteristics": [
+    {
+      "name": "Review team capacity by region",
+      "description": "Review results with the partner teams and regional leads"
+    },
+    {
+      "name": "Review partner readiness today",
+      "description": "Review partner readiness with the customer research team"
+    },
+    {
+      "name": "Review decision criteria today",
+      "description": "Review decision criteria with the customer research team"
+    },
+    {
+      "name": "Review international expansion",
+      "description": "Review quarterly projections for the next funding review"
+    },
+    {
+      "name": "Track goals in the next review",
+      "description": "Review international expansion against the original plan"
+    },
+    {
+      "name": "Track goals before work begins",
+      "description": "Track outcomes with the partner teams and regional leads"
+    }
+  ],
+  "codes": [
+    {
+      "code": "S",
+      "label": "Review results by region",
+      "description": "Identify where clear ownership would help teams complete the work on time with the team."
+    },
+    {
+      "code": "P",
+      "label": "Review partner readiness",
+      "description": "Identify where clear ownership would help teams complete the work on time before launch."
+    },
+    {
+      "code": "T",
+      "label": "Review decision criteria",
+      "description": "Check whether planned improvements address the most common questions in the next review."
+    },
+    {
+      "code": "C",
+      "label": "Track outcomes by region",
+      "description": "Check whether planned improvements address the most common questions before work begins."
+    }
+  ],
+  "correlations": [
+    {
+      "from": "Review team capacity by region",
+      "to": "Review partner readiness today",
+      "code": "S"
+    },
+    {
+      "from": "Review team capacity by region",
+      "to": "Review decision criteria today",
+      "code": "P"
+    },
+    {
+      "from": "Review team capacity by region",
+      "to": "Review international expansion",
+      "code": "T"
+    },
+    {
+      "from": "Review team capacity by region",
+      "to": "Track goals in the next review",
+      "code": "C"
+    },
+    {
+      "from": "Review team capacity by region",
+      "to": "Track goals before work begins",
+      "code": "S"
+    },
+    {
+      "from": "Review partner readiness today",
+      "to": "Review decision criteria today",
+      "code": "P"
+    },
+    {
+      "from": "Review partner readiness today",
+      "to": "Review international expansion",
+      "code": "T"
+    },
+    {
+      "from": "Review partner readiness today",
+      "to": "Track goals in the next review",
+      "code": "C"
+    },
+    {
+      "from": "Review partner readiness today",
+      "to": "Track goals before work begins",
+      "code": "S"
+    },
+    {
+      "from": "Review decision criteria today",
+      "to": "Review international expansion",
+      "code": "T"
+    },
+    {
+      "from": "Review decision criteria today",
+      "to": "Track goals in the next review",
+      "code": "C"
+    },
+    {
+      "from": "Review decision criteria today",
+      "to": "Track goals before work begins",
+      "code": "S"
+    },
+    {
+      "from": "Review international expansion",
+      "to": "Track goals in the next review",
+      "code": "C"
+    },
+    {
+      "from": "Review international expansion",
+      "to": "Track goals before work begins",
+      "code": "S"
+    },
+    {
+      "from": "Track goals in the next review",
+      "to": "Track goals before work begins",
+      "code": "S"
+    }
+  ]
+}

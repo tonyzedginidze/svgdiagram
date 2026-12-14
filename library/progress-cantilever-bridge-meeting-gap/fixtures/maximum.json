@@ -1,0 +1,58 @@
+{
+  "title": "Two teams building toward the March integration assessment and verify the result",
+  "subtext": "Milestones delivered by each side of the new partner API requirements before presenting the result to the steering group",
+  "leftLabel": "Production platform team",
+  "rightLabel": "Partner team / Québec",
+  "milestones": [
+    {
+      "label": "Local auth service",
+      "side": "left",
+      "kind": "done"
+    },
+    {
+      "label": "Annual rate limits",
+      "side": "left",
+      "kind": "done"
+    },
+    {
+      "label": "Scheduled webhooks",
+      "side": "left",
+      "kind": "done"
+    },
+    {
+      "label": "Production sandbox",
+      "side": "left",
+      "kind": "done"
+    },
+    {
+      "label": "Revised sDK client",
+      "side": "left",
+      "kind": "planned"
+    },
+    {
+      "label": "Revised order sync",
+      "side": "right",
+      "kind": "done"
+    },
+    {
+      "label": "Annual refund flow",
+      "side": "right",
+      "kind": "done"
+    },
+    {
+      "label": "Auth service guide",
+      "side": "right",
+      "kind": "done"
+    },
+    {
+      "label": "Rate limits review",
+      "side": "right",
+      "kind": "done"
+    },
+    {
+      "label": "Operating webhooks",
+      "side": "right",
+      "kind": "planned"
+    }
+  ]
+}

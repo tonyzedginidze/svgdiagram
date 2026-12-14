@@ -1,0 +1,27 @@
+{
+  "title": "Continuous improvement cycle",
+  "subtext": "How the operations team runs every improvement project",
+  "center": "PDCA",
+  "stages": [
+    {
+      "title": "Plan",
+      "description": "Pick one problem, find its root cause, and set a measurable goal.",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Do",
+      "description": "Try the change on one line or team for a short, fixed period.",
+      "icon": "tabler:player-play"
+    },
+    {
+      "title": "Check",
+      "description": "Compare the results with the goal and note what surprised you.",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Act",
+      "description": "Make the change standard or adjust the plan and run it again.",
+      "icon": "tabler:adjustments"
+    }
+  ]
+}

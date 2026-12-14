@@ -1,0 +1,26 @@
+{
+  "title": "An illustrative vendor rollout and the checks that each delivery team completes.",
+  "subtext": "An example based on a phased nationwide rollout, with separate workstreams for account migration and customer enablement",
+  "stages": [
+    {
+      "title": "Workflow requirements review",
+      "description": "Interview clients and document the tasks they need to finish in the new customer platform before rollout."
+    },
+    {
+      "title": "Supplier risk and compliance",
+      "description": "Confirm supplier references, privacy terms and local support coverage before the regional rollouts begin."
+    },
+    {
+      "title": "Agree on renewal obligations",
+      "description": "Agree on migration costs, renewal terms and support obligations with the preferred vendor before signing."
+    },
+    {
+      "title": "Test customer account access",
+      "description": "Check identity, billing and reporting with representative customer records before the first pilot begins."
+    },
+    {
+      "title": "Regional migration pilot run",
+      "description": "Move a group of volunteer accounts and track elapsed time, downtime and rollback events during the pilot."
+    }
+  ]
+}

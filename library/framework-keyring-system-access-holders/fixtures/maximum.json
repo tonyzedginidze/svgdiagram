@@ -1,0 +1,46 @@
+{
+  "title": "Number of administrators able to modify key applications and production systems",
+  "subtext": "Each key stands for a production system and shows the number of active users able to change its administrative settings.",
+  "systems": [
+    {
+      "label": "Independent AWS root account",
+      "value": 9999
+    },
+    {
+      "label": "Independent payments gateway",
+      "value": 9299
+    },
+    {
+      "label": "Enterprise customer database",
+      "value": 8599
+    },
+    {
+      "label": "DNS registrar implementation",
+      "value": 7899
+    },
+    {
+      "label": "CI/CD pipeline consolidation",
+      "value": 7199
+    },
+    {
+      "label": "Quarterly kubernetes cluster",
+      "value": 6499
+    },
+    {
+      "label": "Data warehouse consolidation",
+      "value": 5799
+    },
+    {
+      "label": "Billing system consolidation",
+      "value": 5099
+    },
+    {
+      "label": "Network operations dashboard",
+      "value": 4399
+    },
+    {
+      "label": "Core retail customer support",
+      "value": 3699
+    }
+  ]
+}

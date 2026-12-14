@@ -1,0 +1,31 @@
+{
+  "title": "Beispielgerät für die Zürcher Außenstelle",
+  "subtext": "Illustrative Geräteeinstellungen zur Übertragung von Messwerten",
+  "subject": {
+    "name": "Zürcher Messstation",
+    "description": "Beispiel für eine Außenstation mit geschütztem Gehäuse.",
+    "icon": "tabler:antenna"
+  },
+  "rows": [
+    {
+      "group": "Gehäuse",
+      "label": "Außenmaße",
+      "value": "20 × 15 × 8 cm"
+    },
+    {
+      "group": "Gehäuse",
+      "label": "Gehäusematerial",
+      "value": "Verstärktes Aluminium"
+    },
+    {
+      "group": "Übertragung",
+      "label": "Netzwerkanschlüsse",
+      "value": "Ein äußerer Ethernet-Anschluss"
+    },
+    {
+      "group": "Übertragung",
+      "label": "Übertragungsintervall",
+      "value": "Täglich um 08:00 Uhr"
+    }
+  ]
+}

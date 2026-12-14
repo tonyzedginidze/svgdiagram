@@ -1,0 +1,20 @@
+{
+  "services": [
+    {
+      "name": "A",
+      "icon": "tabler:tool",
+      "points": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "name": "D",
+      "icon": "tabler:tool",
+      "points": [
+        "E",
+        "F"
+      ]
+    }
+  ]
+}

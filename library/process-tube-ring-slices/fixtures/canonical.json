@@ -1,0 +1,36 @@
+{
+  "title": "Product launch pipeline",
+  "subtext": "Illustrative six-stage sequence from market discovery to general release",
+  "steps": [
+    {
+      "title": "Market research",
+      "description": "Interview buyers and size addressable demand",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Positioning",
+      "description": "Define target segment, pricing, and core message",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Data architecture",
+      "description": "Instrument telemetry, billing, and customer records",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Build and QA",
+      "description": "Ship core workflow and verify reliability gates",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Beta rollout",
+      "description": "Onboard design partners and close feedback loops",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "title": "General release",
+      "description": "Launch campaign and scale self-serve adoption",
+      "icon": "tabler:bulb"
+    }
+  ]
+}

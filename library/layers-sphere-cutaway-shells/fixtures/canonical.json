@@ -1,0 +1,11 @@
+{
+  "title": "A meal kit is more than its box",
+  "subtext": "Illustrative product levels, from the core benefit outward",
+  "layers": [
+    { "title": "Core benefit", "description": "Dinner sorted on a busy weeknight" },
+    { "title": "Basic product", "description": "Portioned ingredients with a recipe card" },
+    { "title": "Expected product", "description": "Fresh on arrival, on the promised day" },
+    { "title": "Augmented product", "description": "Skip weeks, swap dishes, chef videos" },
+    { "title": "Potential product", "description": "Menus that learn the household's tastes" }
+  ]
+}

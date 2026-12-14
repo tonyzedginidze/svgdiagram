@@ -1,0 +1,115 @@
+{
+  "title": "Cross-functional/operations/A",
+  "subtext": "Cross-functional/operations/B",
+  "center": "Internationalization/C",
+  "rows": [
+    {
+      "name": "Interoperability/D"
+    },
+    {
+      "name": "Interoperability/E"
+    },
+    {
+      "name": "Interoperability/F"
+    },
+    {
+      "name": "Interoperability/G"
+    }
+  ],
+  "columns": [
+    {
+      "name": "Interoperability/H"
+    },
+    {
+      "name": "Interoperability/I"
+    },
+    {
+      "name": "Interoperability/J"
+    },
+    {
+      "name": "Interoperability/K"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "label": "Interoperability/L"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "label": "Interoperability/M"
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "label": "Interoperability/N"
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "label": "Interoperability/O"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "label": "Interoperability/P"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "label": "Interoperability/Q"
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "label": "Interoperability/R"
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "label": "Interoperability/S"
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "label": "Interoperability/T"
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "label": "Interoperability/U"
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "label": "Interoperability/V"
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "label": "Interoperability/W"
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "label": "Interoperability/X"
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "label": "Interoperability/Y"
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "label": "Interoperability/Z"
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "label": "Interoperability/A"
+    }
+  ]
+}

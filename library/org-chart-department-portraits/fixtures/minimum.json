@@ -1,0 +1,34 @@
+{
+  "leader": {
+    "role": "A",
+    "icon": "tabler:search"
+  },
+  "departments": [
+    {
+      "name": "A",
+      "leader": {
+        "role": "A",
+        "icon": "tabler:list-check"
+      }
+    },
+    {
+      "name": "B",
+      "leader": {
+        "role": "B",
+        "icon": "tabler:settings"
+      }
+    }
+  ],
+  "members": [
+    {
+      "department": "A",
+      "role": "A",
+      "icon": "tabler:users"
+    },
+    {
+      "department": "B",
+      "role": "B",
+      "icon": "tabler:package"
+    }
+  ]
+}

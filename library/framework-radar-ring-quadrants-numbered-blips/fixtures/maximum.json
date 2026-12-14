@@ -1,0 +1,154 @@
+{
+  "quadrants": [
+    "Engineering capabilities",
+    "Commercial opportunities",
+    "Operational improvements",
+    "Customer service changes"
+  ],
+  "rings": [
+    "Adopt at scale",
+    "Trial in teams",
+    "Assess the fit",
+    "Hold for later"
+  ],
+  "entries": [
+    {
+      "label": "Cloud platform migration",
+      "quadrant": "Engineering capabilities",
+      "ring": 0,
+      "kind": "new"
+    },
+    {
+      "label": "Customer support tooling",
+      "quadrant": "Engineering capabilities",
+      "ring": 1,
+      "kind": "moved-in"
+    },
+    {
+      "label": "Regional service rollout",
+      "quadrant": "Engineering capabilities",
+      "ring": 2,
+      "kind": "moved-out"
+    },
+    {
+      "label": "Customer data governance",
+      "quadrant": "Engineering capabilities",
+      "ring": 3,
+      "kind": "new"
+    },
+    {
+      "label": "Digital channel delivery",
+      "quadrant": "Engineering capabilities",
+      "ring": 0,
+      "kind": "moved-in"
+    },
+    {
+      "label": "Product discovery checks",
+      "quadrant": "Commercial opportunities",
+      "ring": 1,
+      "kind": "moved-out"
+    },
+    {
+      "label": "Platform capacity review",
+      "quadrant": "Commercial opportunities",
+      "ring": 2,
+      "kind": "new"
+    },
+    {
+      "label": "Sales pipeline ownership",
+      "quadrant": "Commercial opportunities",
+      "ring": 3,
+      "kind": "moved-in"
+    },
+    {
+      "label": "Marketing channel review",
+      "quadrant": "Commercial opportunities",
+      "ring": 0,
+      "kind": "moved-out"
+    },
+    {
+      "label": "Customer account renewal",
+      "quadrant": "Commercial opportunities",
+      "ring": 1,
+      "kind": "new"
+    },
+    {
+      "label": "Regional delivery models",
+      "quadrant": "Operational improvements",
+      "ring": 2,
+      "kind": "moved-in"
+    },
+    {
+      "label": "Internal service reviews",
+      "quadrant": "Operational improvements",
+      "ring": 3,
+      "kind": "moved-out"
+    },
+    {
+      "label": "Partner onboarding plans",
+      "quadrant": "Operational improvements",
+      "ring": 0,
+      "kind": "new"
+    },
+    {
+      "label": "Product portfolio review",
+      "quadrant": "Operational improvements",
+      "ring": 1,
+      "kind": "moved-in"
+    },
+    {
+      "label": "Customer journey mapping",
+      "quadrant": "Operational improvements",
+      "ring": 2,
+      "kind": "moved-out"
+    },
+    {
+      "label": "Regional support centers",
+      "quadrant": "Customer service changes",
+      "ring": 3,
+      "kind": "new"
+    },
+    {
+      "label": "Campaign delivery review",
+      "quadrant": "Customer service changes",
+      "ring": 0,
+      "kind": "moved-in"
+    },
+    {
+      "label": "Internal process renewal",
+      "quadrant": "Customer service changes",
+      "ring": 1,
+      "kind": "moved-out"
+    },
+    {
+      "label": "Supplier service reviews",
+      "quadrant": "Customer service changes",
+      "ring": 2,
+      "kind": "new"
+    },
+    {
+      "label": "Customer research panels",
+      "quadrant": "Customer service changes",
+      "ring": 3,
+      "kind": "moved-in"
+    }
+  ],
+  "kinds": [
+    {
+      "kind": "unchanged",
+      "name": "No recorded change noted"
+    },
+    {
+      "kind": "new",
+      "name": "New to this radar review"
+    },
+    {
+      "kind": "moved-in",
+      "name": "Moved toward full uptake"
+    },
+    {
+      "kind": "moved-out",
+      "name": "Moved away from adoption"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "capacity": 3,
+  "capacityLabel": "B",
+  "contenderLabel": "C",
+  "excessLabel": "D",
+  "contenders": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ]
+}

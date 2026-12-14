@@ -1,0 +1,16 @@
+{
+  "id": "venn-two-circles-exclusive-shared-lists",
+  "title": "Venn · two circles · exclusive and shared lists",
+  "description": "Two equal overlapping circles with set names and neutral element lists in each exclusive region, a named shared list in the lens, and a schematic-area note.",
+  "usageNote": "Use for two partially overlapping sets with at least one known exclusive element on each side and at least one shared element. Suits delivery versus collection features or two roles with distinct and common capabilities. Circle areas do not encode quantities. Disjoint, equal, subset or unknown memberships need another composition; not a general side-by-side comparison.",
+  "categories": [
+    "venn"
+  ],
+  "sourceFile": "venn-two-circles-exclusive-shared-lists.jsx",
+  "publication": {
+    "runId": "20261005T172943232Z-ea77b77afefc",
+    "reviewId": "20261005T183638858Z-6c8b01e07a4b",
+    "draftSha256": "f666a448ab4bdb9599a67dae8906b57c78fc0c6719479fb24ace455bc43f692b",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "label": "B"
+    },
+    {
+      "title": "C",
+      "label": "D"
+    },
+    {
+      "title": "E",
+      "label": "F"
+    }
+  ],
+  "relation": "Qualitative lifecycle profile; phase widths do not measure time."
+}

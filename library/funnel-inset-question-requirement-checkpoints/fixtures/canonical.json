@@ -1,0 +1,13 @@
+{
+  "title": "Give buyers a clear path to a decision",
+  "subtext": "Illustrative purchase journey; proposed requirements",
+  "stages": [
+    { "id": "explore", "title": "Explore", "description": "Define the problem worth solving." },
+    { "id": "evaluate", "title": "Evaluate", "description": "Compare the fit against the agreed use case." },
+    { "id": "select", "title": "Select", "description": "Choose the option and plan adoption." }
+  ],
+  "edges": [
+    { "from": "explore", "to": "evaluate", "label": "Can this solve our problem?", "description": "An agreed use case and success measures" },
+    { "from": "evaluate", "to": "select", "label": "Can our team make it work?", "description": "A rollout plan with a named owner" }
+  ]
+}

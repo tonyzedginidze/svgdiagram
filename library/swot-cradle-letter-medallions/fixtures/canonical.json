@@ -1,0 +1,32 @@
+{
+  "title": "Mid-market cloud ERP expansion",
+  "subtext": "Illustrative SWOT assessment ahead of European market entry",
+  "strengths": {
+    "points": [
+      "Fast 6-week implementation via prebuilt accounting templates",
+      "98% gross retention across existing North American customers",
+      "Native multi-currency ledger with automated tax rules"
+    ]
+  },
+  "weaknesses": {
+    "points": [
+      "No local implementation partners in DACH or Nordic markets",
+      "Limited localization for country-specific payroll compliance",
+      "Enterprise procurement cycle stretches cash conversion"
+    ]
+  },
+  "opportunities": {
+    "points": [
+      "Legacy on-premise ERP vendors phasing out maintenance support",
+      "Rising demand for real-time ESG and audit reporting modules",
+      "Co-selling alliances with regional advisory and CPA firms"
+    ]
+  },
+  "threats": {
+    "points": [
+      "Incumbent suites bundling discounted finance add-ons",
+      "Tightening EU data residency and sovereign cloud mandates",
+      "Longer CFO approval timelines during cautious IT budgets"
+    ]
+  }
+}

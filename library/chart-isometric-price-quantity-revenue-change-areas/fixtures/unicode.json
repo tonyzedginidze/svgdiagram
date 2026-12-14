@@ -1,0 +1,41 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "before": {
+    "quantity": 100,
+    "unitPrice": 20
+  },
+  "after": {
+    "quantity": 150,
+    "unitPrice": 30
+  },
+  "xAxis": {
+    "label": "İzmir Tickets sold"
+  },
+  "yAxis": {
+    "label": "Málaga Price per ticket"
+  },
+  "prefix": "€",
+  "callouts": [
+    {
+      "id": "original",
+      "label": "Genève Original revenue"
+    },
+    {
+      "id": "quantity",
+      "label": "Örebro More tickets"
+    },
+    {
+      "id": "price",
+      "label": "Zürich Higher price"
+    },
+    {
+      "id": "joint",
+      "label": "Łódź Both changes"
+    },
+    {
+      "id": "total",
+      "label": "İzmir New revenue"
+    }
+  ]
+}

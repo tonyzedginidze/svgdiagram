@@ -1,0 +1,29 @@
+{
+  "goal": "A",
+  "tracks": [
+    {
+      "name": "A",
+      "description": "A",
+      "icon": "tabler:search",
+      "progress": 0
+    },
+    {
+      "name": "B",
+      "description": "B",
+      "icon": "tabler:bulb",
+      "progress": 0
+    },
+    {
+      "name": "C",
+      "description": "C",
+      "icon": "tabler:tool",
+      "progress": 0
+    },
+    {
+      "name": "D",
+      "description": "D",
+      "icon": "tabler:settings",
+      "progress": 0
+    }
+  ]
+}

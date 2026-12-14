@@ -1,0 +1,17 @@
+{
+  "id": "chart-cylindrical-battery-levels",
+  "title": "Battery percentage chart · 3D cylindrical glass cells · exact meniscus datum · shared 0–100% scale",
+  "description": "Three to five 3D cylindrical glass-cased battery cells standing on a shared calibrated 0–100% vertical percentage scale. Each cell features metallic top and bottom caps, a positive terminal nub, etched quarter-scale glass graduations, an exact-height cylindrical charge column read at its lit elliptical meniscus center, a bold percentage readout above, and a caption card below.",
+  "usageNote": "Suits comparing 3–5 percentage readiness, capacity, completion, or charge metrics on a shared 0–100% scale: infrastructure readiness across regions, team capacity utilization, project completion milestones, system resilience scores, or battery/storage reserves. Percentages are supplied on a 0–100 scale (50 means 50%) and read at the center of each column's top ellipse; 0% renders a flat datum ring. Not for values outside 0–100%, multi-series breakdowns, or parts of a single whole.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-cylindrical-battery-levels.jsx",
+  "publication": {
+    "runId": "20261129T195155637Z-61d022e3ba2f",
+    "reviewId": "20261129T200226050Z-bb154204188e",
+    "draftSha256": "88ef3dfaeb887fe9c9b01661d36e7a2f605aeaa80584d11e1d51a80c2c7364dd",
+    "fontId": "inter"
+  }
+}

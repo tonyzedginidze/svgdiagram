@@ -1,0 +1,30 @@
+{
+  "title": "Moving the goalposts on the Q4 sales quota à Zürich",
+  "subtext": "Quota revisions this year against bookings to date à Łódź",
+  "revisions": [
+    {
+      "date": "01 août 2026",
+      "target": 120,
+      "description": "Set from the annual plan at kick-off à Québec"
+    },
+    {
+      "date": "02 août 2026",
+      "target": 135,
+      "description": "Équipe à Liège"
+    },
+    {
+      "date": "03 août 2026",
+      "target": 150,
+      "description": "Lifted to cover the delayed product launch à Bogotá"
+    },
+    {
+      "date": "04 août 2026",
+      "target": 145,
+      "description": "Équipe à São Paulo"
+    }
+  ],
+  "value": 128,
+  "currentLabel": "Équipe à Tromsø",
+  "prefix": "€",
+  "suffix": "millón"
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Our estimates miss in the same direction",
+  "subtext": "Illustrative delivery review · final cost and duration against the approved estimate",
+  "unit": "%",
+  "xAxis": { "label": "Cost", "low": "Under budget", "high": "Over budget" },
+  "yAxis": { "label": "Schedule", "low": "Early", "high": "Late" },
+  "rings": [5, 10, 20],
+  "observations": [
+    { "label": "CRM rollout", "x": 12, "y": 15 },
+    { "label": "Billing rebuild", "x": 6, "y": 9 },
+    { "label": "Data warehouse", "x": 11, "y": 3 },
+    { "label": "Mobile app", "x": 2, "y": 13 },
+    { "label": "Partner portal", "x": 16, "y": 8 },
+    { "label": "SSO migration", "x": -3, "y": 5 },
+    { "label": "Reporting suite", "x": 8, "y": 19 },
+    { "label": "Help centre", "x": 1, "y": -4 }
+  ]
+}

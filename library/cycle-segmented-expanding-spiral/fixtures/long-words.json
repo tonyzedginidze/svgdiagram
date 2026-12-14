@@ -1,0 +1,56 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "stages": [
+    {
+      "label": "Platform-modernization",
+      "description": "Platform-modernization",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Sicherheitsüberprüfung",
+      "description": "Sicherheitsüberprüfung",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "Arbeitsplatzgestaltung",
+      "description": "Arbeitsplatzgestaltung",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Service-level/targets",
+      "description": "Service-level/targets",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Zuständigkeitsbereich",
+      "description": "Zuständigkeitsbereich",
+      "icon": "tabler:chart-arrows-vertical"
+    },
+    {
+      "label": "Under-representation",
+      "description": "Under-representation",
+      "icon": "tabler:building-community"
+    },
+    {
+      "label": "Internationalization",
+      "description": "Internationalization",
+      "icon": "tabler:plug-connected"
+    },
+    {
+      "label": "Produktanforderungen",
+      "description": "Produktanforderungen",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Nutzerfreundlichkeit",
+      "description": "Nutzerfreundlichkeit",
+      "icon": "tabler:world"
+    },
+    {
+      "label": "Product-development",
+      "description": "Product-development",
+      "icon": "tabler:crown"
+    }
+  ]
+}

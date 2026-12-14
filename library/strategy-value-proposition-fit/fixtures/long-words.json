@@ -1,0 +1,32 @@
+{
+  "title": "Illustrative planning record",
+  "subtext": "The labels and values are fictional.",
+  "beforeLabel": "Werkstattorganisation",
+  "afterLabel": "Kundenkontaktmanagement",
+  "blocks": [
+    {
+      "block": "products",
+      "description": "Auftragsbearbeitungsprozess"
+    },
+    {
+      "block": "relievers",
+      "description": "Verfügbarkeitsbenachrichtigung"
+    },
+    {
+      "block": "creators",
+      "description": "Lagerbestandsverwaltung"
+    },
+    {
+      "block": "jobs",
+      "description": "Instandsetzungskoordination"
+    },
+    {
+      "block": "pains",
+      "description": "Terminverschiebungsbestätigung"
+    },
+    {
+      "block": "gains",
+      "description": "Auftragsverfolgungsaufwand"
+    }
+  ]
+}

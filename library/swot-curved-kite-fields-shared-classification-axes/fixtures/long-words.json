@@ -1,0 +1,38 @@
+{
+  "strengths": {
+    "label": "Stärken",
+    "points": [
+      "Erfahrungsaustausch",
+      "Kooperationsmöglichkeiten"
+    ]
+  },
+  "weaknesses": {
+    "label": "Schwächen",
+    "points": [
+      "Personalverfügbarkeit",
+      "Kooperationsmöglichkeiten"
+    ]
+  },
+  "opportunities": {
+    "label": "Chancen",
+    "points": [
+      "Weiterbildungsorganisation",
+      "Kooperationsmöglichkeiten"
+    ]
+  },
+  "threats": {
+    "label": "Risiken",
+    "points": [
+      "Veranstaltungskonkurrenz",
+      "Kooperationsmöglichkeiten"
+    ]
+  },
+  "rows": [
+    "Innerbetrieblich",
+    "Außerbetrieblich"
+  ],
+  "columns": [
+    "Förderlich",
+    "Hinderlich"
+  ]
+}

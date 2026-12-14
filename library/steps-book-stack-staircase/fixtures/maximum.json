@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative skills pathway for staff improving nationwide delivery data quality",
+  "subtext": "Each fictional stage builds on the previous one until the team can publish a weekly report and audit every source entry.",
+  "goal": "Accredited delivery reporting specialist",
+  "steps": [
+    {
+      "title": "Read the monthly reports",
+      "description": "Read the monthly dispatch report and find open orders missing a projected collection date."
+    },
+    {
+      "title": "Map the order exceptions",
+      "description": "Trace rejected requests from the original intake notes to the cancellations in the ledger."
+    },
+    {
+      "title": "Clean the invoice ledger",
+      "description": "Standardize dates and keep source values available for comparison during the report audit."
+    },
+    {
+      "title": "Reconcile the open items",
+      "description": "Reconcile each open invoice against its order number and flag entries with no valid match."
+    },
+    {
+      "title": "Write the finance report",
+      "description": "Write a weekly query comparing the planned collection date against the recorded departure."
+    },
+    {
+      "title": "Publish the review chart",
+      "description": "Publish a chart of late orders with links back to the original records behind every total."
+    }
+  ]
+}

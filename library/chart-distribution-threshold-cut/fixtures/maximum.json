@@ -1,0 +1,21 @@
+{
+  "title": "The threshold separates the final interval from the rest of the observed dataset",
+  "subtext": "Illustrative simulation log of ten equal-duration intervals with a defined upper threshold and no assumed in-bin values.",
+  "label": "Inspection cycle delay",
+  "unit": "microseconds",
+  "start": 1000000,
+  "binWidth": 1000000,
+  "threshold": 10000000,
+  "counts": [
+    100000000,
+    78100000,
+    46000000,
+    21000000,
+    9200000,
+    3300000,
+    200000,
+    10000,
+    1000,
+    95
+  ]
+}

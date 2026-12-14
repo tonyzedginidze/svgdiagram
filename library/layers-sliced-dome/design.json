@@ -1,0 +1,17 @@
+{
+  "id": "layers-sliced-dome",
+  "title": "Layers · solid dome with a wedge cut out · share-height strata on the two cut faces · total on the skin · side callouts",
+  "description": "A solid half-dome on a floor with a wedge cut out of its front, so its two flat cut faces show three to six horizontal strata from the base up, each as tall as its share of the whole. The total and its label sit upright on the skin, and a leader from each stratum on the broad cut face runs to a callout with its label, amount and share.",
+  "usageNote": "Use for three to six additive parts of one whole that build up from a base: revenue by layer from core subscriptions up, a cost stack from infrastructure up, a portfolio from its core holdings up, headcount from the founding team up. Each part is at least 6% of the whole. Not for nested market sizes (TAM, SAM, SOM), rankings or processes.",
+  "categories": [
+    "layers",
+    "chart"
+  ],
+  "sourceFile": "layers-sliced-dome.jsx",
+  "publication": {
+    "runId": "20261128T210049483Z-787b6138ac6d",
+    "reviewId": "20261128T212219069Z-d590c232ff69",
+    "draftSha256": "237fb8c3b06bab0b78770406c277dfc9904b1b81e70003487efe61b85ac1dd3c",
+    "fontId": "inter"
+  }
+}

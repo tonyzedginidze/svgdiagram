@@ -1,0 +1,198 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Shared fulfilment procedures",
+  "nodes": [
+    {
+      "id": "inbound-handling-leaders",
+      "name": "Inbound handling leads",
+      "group": "Warehouse stock intake"
+    },
+    {
+      "id": "returns-and-stock-owners",
+      "name": "Returns and stock crew",
+      "group": "Warehouse stock intake"
+    },
+    {
+      "id": "local-dispatch-lead-west",
+      "name": "Local dispatch leaders",
+      "group": "Warehouse stock intake"
+    },
+    {
+      "id": "warehouse-audit-officers",
+      "name": "Warehouse audit office",
+      "group": "Warehouse stock intake"
+    },
+    {
+      "id": "local-carrier-dispatcher",
+      "name": "Local carrier contacts",
+      "group": "Carrier route planning"
+    },
+    {
+      "id": "long-haul-route-planners",
+      "name": "Long haul route owners",
+      "group": "Carrier route planning"
+    },
+    {
+      "id": "line-capacity-management",
+      "name": "Line capacity planners",
+      "group": "Carrier route planning"
+    },
+    {
+      "id": "daily-transport-monitors",
+      "name": "Daily service monitors",
+      "group": "Carrier route planning"
+    },
+    {
+      "id": "helpdesk-inventory-leads",
+      "name": "Stock records helpdesk",
+      "group": "Information technology"
+    },
+    {
+      "id": "order-routing-maintainer",
+      "name": "Order routing services",
+      "group": "Information technology"
+    },
+    {
+      "id": "network-site-coordinator",
+      "name": "Network site operators",
+      "group": "Information technology"
+    },
+    {
+      "id": "seasonal-risk-specialist",
+      "name": "Seasonal risk advisers",
+      "group": "Corporate risk control"
+    },
+    {
+      "id": "continuity-plan-assigned",
+      "name": "Continuity plan owners",
+      "group": "Corporate risk control"
+    },
+    {
+      "id": "claims-response-officers",
+      "name": "Claims response agents",
+      "group": "Corporate risk control"
+    }
+  ],
+  "edges": [
+    {
+      "from": "inbound-handling-leaders",
+      "to": "returns-and-stock-owners",
+      "value": 6
+    },
+    {
+      "from": "returns-and-stock-owners",
+      "to": "local-dispatch-lead-west",
+      "value": 6
+    },
+    {
+      "from": "local-dispatch-lead-west",
+      "to": "warehouse-audit-officers",
+      "value": 6
+    },
+    {
+      "from": "warehouse-audit-officers",
+      "to": "local-carrier-dispatcher",
+      "value": 6
+    },
+    {
+      "from": "local-carrier-dispatcher",
+      "to": "long-haul-route-planners",
+      "value": 6
+    },
+    {
+      "from": "long-haul-route-planners",
+      "to": "line-capacity-management",
+      "value": 6
+    },
+    {
+      "from": "line-capacity-management",
+      "to": "daily-transport-monitors",
+      "value": 6
+    },
+    {
+      "from": "daily-transport-monitors",
+      "to": "helpdesk-inventory-leads",
+      "value": 6
+    },
+    {
+      "from": "helpdesk-inventory-leads",
+      "to": "order-routing-maintainer",
+      "value": 6
+    },
+    {
+      "from": "order-routing-maintainer",
+      "to": "network-site-coordinator",
+      "value": 6
+    },
+    {
+      "from": "network-site-coordinator",
+      "to": "seasonal-risk-specialist",
+      "value": 6
+    },
+    {
+      "from": "seasonal-risk-specialist",
+      "to": "continuity-plan-assigned",
+      "value": 6
+    },
+    {
+      "from": "continuity-plan-assigned",
+      "to": "claims-response-officers",
+      "value": 6
+    },
+    {
+      "from": "inbound-handling-leaders",
+      "to": "local-dispatch-lead-west",
+      "value": 6
+    },
+    {
+      "from": "returns-and-stock-owners",
+      "to": "warehouse-audit-officers",
+      "value": 6
+    },
+    {
+      "from": "local-dispatch-lead-west",
+      "to": "local-carrier-dispatcher",
+      "value": 6
+    },
+    {
+      "from": "warehouse-audit-officers",
+      "to": "long-haul-route-planners",
+      "value": 6
+    },
+    {
+      "from": "local-carrier-dispatcher",
+      "to": "line-capacity-management",
+      "value": 6
+    },
+    {
+      "from": "long-haul-route-planners",
+      "to": "daily-transport-monitors",
+      "value": 6
+    },
+    {
+      "from": "line-capacity-management",
+      "to": "helpdesk-inventory-leads",
+      "value": 6
+    },
+    {
+      "from": "daily-transport-monitors",
+      "to": "order-routing-maintainer",
+      "value": 6
+    },
+    {
+      "from": "helpdesk-inventory-leads",
+      "to": "network-site-coordinator",
+      "value": 6
+    },
+    {
+      "from": "order-routing-maintainer",
+      "to": "seasonal-risk-specialist",
+      "value": 6
+    },
+    {
+      "from": "network-site-coordinator",
+      "to": "continuity-plan-assigned",
+      "value": 6
+    }
+  ]
+}

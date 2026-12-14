@@ -1,0 +1,22 @@
+{
+  "pillars": [
+    {
+      "title": "A",
+      "description": "A",
+      "value": 0.006
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "value": 0.008
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "value": 0.01
+    }
+  ],
+  "scoreMax": 1,
+  "valueLabel": "A",
+  "goal": "A"
+}

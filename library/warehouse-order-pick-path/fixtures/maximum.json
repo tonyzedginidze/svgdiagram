@@ -1,0 +1,60 @@
+{
+  "title": "Ten picks cross a bulk storage yard with eight aisles",
+  "subtext": "Illustrative round trip through widely spaced aisle centers and storage stations, with no rear cross aisle",
+  "aisles": 8,
+  "bays": 12,
+  "aisleSpacing": 20,
+  "baySpacing": 20,
+  "stops": [
+    {
+      "label": "Extra strength mailers",
+      "aisle": 1,
+      "bay": 4
+    },
+    {
+      "label": "Recycled mailing boxes",
+      "aisle": 1,
+      "bay": 6
+    },
+    {
+      "label": "Thermal shipping rolls",
+      "aisle": 2,
+      "bay": 6
+    },
+    {
+      "label": "Cardboard edge corners",
+      "aisle": 2,
+      "bay": 12
+    },
+    {
+      "label": "Carbon transfer labels",
+      "aisle": 4,
+      "bay": 7
+    },
+    {
+      "label": "Folded packing inserts",
+      "aisle": 8,
+      "bay": 12
+    },
+    {
+      "label": "Corrugated carton pads",
+      "aisle": 3,
+      "bay": 1
+    },
+    {
+      "label": "Reinforced carton pads",
+      "aisle": 4,
+      "bay": 4
+    },
+    {
+      "label": "Heavy duty label rolls",
+      "aisle": 8,
+      "bay": 8
+    },
+    {
+      "label": "Large envelope sleeves",
+      "aisle": 8,
+      "bay": 3
+    }
+  ]
+}

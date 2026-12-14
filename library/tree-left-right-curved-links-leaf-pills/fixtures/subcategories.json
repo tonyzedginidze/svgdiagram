@@ -1,0 +1,84 @@
+{
+  "title": "Animal kingdom",
+  "nodes": [
+    {
+      "id": "root",
+      "label": "Vertebrates"
+    },
+    {
+      "id": "mammals",
+      "parent": "root",
+      "label": "Mammals"
+    },
+    {
+      "id": "carnivores",
+      "parent": "mammals",
+      "label": "Carnivores"
+    },
+    {
+      "id": "lion",
+      "parent": "carnivores",
+      "label": "Lion"
+    },
+    {
+      "id": "wolf",
+      "parent": "carnivores",
+      "label": "Gray wolf"
+    },
+    {
+      "id": "primates",
+      "parent": "mammals",
+      "label": "Primates"
+    },
+    {
+      "id": "chimp",
+      "parent": "primates",
+      "label": "Chimpanzee"
+    },
+    {
+      "id": "gorilla",
+      "parent": "primates",
+      "label": "Gorilla"
+    },
+    {
+      "id": "birds",
+      "parent": "root",
+      "label": "Birds"
+    },
+    {
+      "id": "raptors",
+      "parent": "birds",
+      "label": "Raptors"
+    },
+    {
+      "id": "eagle",
+      "parent": "raptors",
+      "label": "Golden eagle"
+    },
+    {
+      "id": "owl",
+      "parent": "raptors",
+      "label": "Barn owl"
+    },
+    {
+      "id": "penguin",
+      "parent": "birds",
+      "label": "Emperor penguin"
+    },
+    {
+      "id": "fish",
+      "parent": "root",
+      "label": "Fish"
+    },
+    {
+      "id": "salmon",
+      "parent": "fish",
+      "label": "Atlantic salmon"
+    },
+    {
+      "id": "shark",
+      "parent": "fish",
+      "label": "Great white shark"
+    }
+  ]
+}

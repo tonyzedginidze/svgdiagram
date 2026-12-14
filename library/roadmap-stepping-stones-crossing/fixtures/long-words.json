@@ -1,0 +1,46 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "startLabel": "Arbeitsablaufdokumentation",
+  "endLabel": "Vertragsfreigabeverfahren",
+  "timeUnit": "A",
+  "deadline": 14,
+  "valueLabel": "Kundenserviceportal",
+  "suffix": "Fallzahlen",
+  "doneLabel": "Nachweis",
+  "pendingLabel": "A",
+  "flagLabel": "Kundenserviceportal",
+  "milestones": [
+    {
+      "label": "Arbeitsablaufdokumentation",
+      "time": 2,
+      "value": 95,
+      "checked": true
+    },
+    {
+      "label": "Vertragsfreigabeverfahren",
+      "time": 4,
+      "value": 85,
+      "checked": true
+    },
+    {
+      "label": "Lieferantenqualifizierung",
+      "time": 7,
+      "value": 40,
+      "checked": false,
+      "flagged": true
+    },
+    {
+      "label": "Projektplanungsgrundlage",
+      "time": 9,
+      "value": 70,
+      "checked": false
+    },
+    {
+      "label": "Auftragsbearbeitungszeit",
+      "time": 12,
+      "value": 60,
+      "checked": false
+    }
+  ]
+}

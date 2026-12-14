@@ -1,0 +1,17 @@
+{
+  "id": "framework-traffic-light-signals",
+  "title": "Framework · vertical traffic-light signal housing · three recessed visored lamps · alternating numbered signal banners and bordered detail capsules",
+  "description": "A centered dimensional vertical traffic-signal housing with three deeply recessed circular lamps—red on top, amber in the middle, and green at the bottom—each topped by a curved sun-hood visor over a convex Fresnel-ring lens. Three equal-height horizontal banner pairs emerge from behind the casing on each lamp's centerline, alternating a semantic signal-colored title pill with an outer numbered disc against a quiet bordered description capsule on the opposite side.",
+  "usageNote": "Use for three-level traffic-light frameworks, go/no-go gates, RAG status rubrics, risk triage thresholds, compliance or investment screening criteria, and customer health tiers ordered strictly from stop or critical (top, red) through caution or review (middle, amber) to proceed or healthy (bottom, green). Not for fewer or more than three levels, proportional data charts, cycles, branching flows, or dated timelines.",
+  "categories": [
+    "framework",
+    "comparison"
+  ],
+  "sourceFile": "framework-traffic-light-signals.jsx",
+  "publication": {
+    "runId": "20261128T162008313Z-d4dbc94f8db4",
+    "reviewId": "20261128T163424489Z-2d4d598ff4c9",
+    "draftSha256": "dd1da5c84500b29294947446d27e37a62f31b3fad9c59426c24b91c58b50dc10",
+    "fontId": "inter"
+  }
+}

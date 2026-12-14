@@ -1,0 +1,32 @@
+{
+  "title": "Łódź Shared development",
+  "subtext": "Łódź Shared improvement",
+  "center": "Łódź Practical planning",
+  "groups": [
+    {
+      "id": "less",
+      "name": "Weniger für Łódź",
+      "description": "Statusbesprechungen ohne Entscheidungen reduzieren"
+    },
+    {
+      "id": "more",
+      "name": "Mehr für Łódź",
+      "description": "Kundenrückmeldungen bereichsübergreifend besprechen"
+    },
+    {
+      "id": "start",
+      "name": "Beginnen für Łódź",
+      "description": "Verantwortungsübergabe frühzeitig dokumentieren"
+    },
+    {
+      "id": "keep",
+      "name": "Beibehalten für Łódź",
+      "description": "Gemeinsame Qualitätsverbesserung weiterführen"
+    },
+    {
+      "id": "stop",
+      "name": "Beenden für Łódź",
+      "description": "Zusatzanforderungen ohne Prioritätsklärung aufnehmen"
+    }
+  ]
+}

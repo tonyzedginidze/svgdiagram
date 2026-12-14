@@ -1,0 +1,35 @@
+{
+  "title": "How a feature ships",
+  "events": [
+    {
+      "label": "Figma specs",
+      "icon": "thesvg-color:figma",
+      "date": "Week 1"
+    },
+    {
+      "label": "Linear issues",
+      "icon": "thesvg-color:linear",
+      "date": "Week 2"
+    },
+    {
+      "label": "GitHub PRs",
+      "icon": "thesvg-color:github-light",
+      "date": "Week 3"
+    },
+    {
+      "label": "Vercel preview",
+      "icon": "thesvg-color:vercel-light",
+      "date": "Week 4"
+    },
+    {
+      "label": "Sentry watch",
+      "icon": "thesvg-color:sentry",
+      "date": "Week 4"
+    },
+    {
+      "label": "Slack launch",
+      "icon": "thesvg-color:slack",
+      "date": "Week 5"
+    }
+  ]
+}

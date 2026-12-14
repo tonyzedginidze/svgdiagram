@@ -1,0 +1,17 @@
+{
+  "columns": [
+    "A",
+    "B"
+  ],
+  "rows": [
+    "X",
+    "Y"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 0
+    }
+  ]
+}

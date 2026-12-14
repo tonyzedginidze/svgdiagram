@@ -1,0 +1,46 @@
+{
+  "title": "Guide applicants from first enquiry to enrolment",
+  "subtext": "Illustrative admissions at Łódź Conservatoire · proposed requirements",
+  "stages": [
+    {
+      "id": "enquiry",
+      "title": "Enquiry from Zürich",
+      "description": "Answer questions about the Erasmus+ exchange"
+    },
+    {
+      "id": "audition",
+      "title": "Audition in İzmir",
+      "description": "Hear repertoire chosen by the candidate, with Ørsted Trio"
+    },
+    {
+      "id": "offer",
+      "title": "Offer from São Paulo",
+      "description": "Send the offer letter and confirm the start date"
+    },
+    {
+      "id": "enrolment",
+      "title": "Enrolment in Kraków",
+      "description": "Register the student and assign a tutor named Šimůnek"
+    }
+  ],
+  "edges": [
+    {
+      "from": "enquiry",
+      "to": "audition",
+      "label": "Is the applicant ready to audition?",
+      "description": "A recording reviewed by Professor Ñúñez"
+    },
+    {
+      "from": "audition",
+      "to": "offer",
+      "label": "Did the audition meet the standard?",
+      "description": "A panel recommendation signed by Dr Ångström"
+    },
+    {
+      "from": "offer",
+      "to": "enrolment",
+      "label": "Is the place accepted?",
+      "description": "A returned acceptance form and the deposit receipt"
+    }
+  ]
+}

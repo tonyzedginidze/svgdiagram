@@ -1,0 +1,31 @@
+{
+  "title": "Unified telemetry fan-out",
+  "subtext": "Illustrative five-way dispersion from one core event stream into operational tracks",
+  "branches": [
+    {
+      "title": "Workflow automation",
+      "description": "Trigger lifecycle alerts, SLA escalations, and provisioning hooks",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Product discovery",
+      "description": "Query funnel drop-offs, cohort retention, and feature adoption",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Account scoring",
+      "description": "Rank expansion readiness and renewal risk across active segments",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Customer messaging",
+      "description": "Personalize in-app guides and proactive success outreach",
+      "icon": "tabler:message"
+    },
+    {
+      "title": "Revenue attribution",
+      "description": "Connect usage milestones to pipeline influence and ARR expansion",
+      "icon": "tabler:coins"
+    }
+  ]
+}

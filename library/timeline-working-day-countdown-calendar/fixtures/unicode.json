@@ -1,0 +1,41 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les noms et les dates sont donnés à titre d’exemple.",
+  "receivedDate": "2027-11-25",
+  "workingDaysDue": 4,
+  "calendars": [
+    {
+      "name": "Équipe de Łódź",
+      "workingWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "Bureau de Zürich",
+      "workingWeekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "closures": [
+    {
+      "group": "Équipe de Łódź",
+      "date": "2027-11-26",
+      "label": "Réunion préparée"
+    },
+    {
+      "group": "Bureau de Zürich",
+      "date": "2027-11-27",
+      "label": "Révision à Genève"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "More premium kits outweighed the lower unit price",
+  "subtext": "Illustrative purchase review · matched quantities and prices before tax",
+  "unit": "kits",
+  "priceUnit": "USD",
+  "lineItems": [
+    {
+      "label": "Standard",
+      "quotedQuantity": 96,
+      "quotedUnitPrice": 26,
+      "billedQuantity": 78,
+      "billedUnitPrice": 30
+    },
+    {
+      "label": "Premium",
+      "quotedQuantity": 55,
+      "quotedUnitPrice": 57,
+      "billedQuantity": 88,
+      "billedUnitPrice": 51
+    },
+    {
+      "label": "Spare",
+      "quotedQuantity": 68,
+      "quotedUnitPrice": 16,
+      "billedQuantity": 68,
+      "billedUnitPrice": 20
+    }
+  ]
+}

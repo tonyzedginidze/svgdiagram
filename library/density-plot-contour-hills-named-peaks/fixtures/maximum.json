@@ -1,0 +1,54 @@
+{
+  "title": "Illustrative example",
+  "xAxis": {
+    "label": "Visits per active member",
+    "unit": "visits/month"
+  },
+  "yAxis": {
+    "label": "Monthly cafe expenditure",
+    "unit": "EUR per head"
+  },
+  "countLabel": "Enrolled members",
+  "groups": [
+    {
+      "name": "Occasional users",
+      "x": 2,
+      "y": 30,
+      "width": 1,
+      "height": 12,
+      "count": 1200
+    },
+    {
+      "name": "Weekend regulars",
+      "x": 4,
+      "y": 80,
+      "width": 1,
+      "height": 11,
+      "count": 880
+    },
+    {
+      "name": "Lunchtime buyers",
+      "x": 10,
+      "y": 105,
+      "width": 1.5,
+      "height": 18,
+      "count": 650
+    },
+    {
+      "name": "Routine visitors",
+      "x": 17,
+      "y": 130,
+      "width": 2,
+      "height": 13,
+      "count": 1100
+    },
+    {
+      "name": "Seasonal patrons",
+      "x": 22,
+      "y": 175,
+      "width": 1.5,
+      "height": 16,
+      "count": 240
+    }
+  ]
+}

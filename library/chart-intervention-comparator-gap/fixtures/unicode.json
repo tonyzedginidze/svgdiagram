@@ -1,0 +1,36 @@
+{
+  "title": "Écart de synchronisation à Łódź après le réglage",
+  "subtext": "Mesures hypothétiques comparées à celles de Zürich sur la même échelle",
+  "targetLabel": "Essai à Łódź",
+  "comparisonLabel": "Référence Zürich",
+  "eventLabel": "Réglage optique",
+  "eventDate": "2026-05-11",
+  "unit": "milliseconde",
+  "observations": [
+    {
+      "date": "2026-05-04",
+      "value": 2.1,
+      "comparisonValue": 2.8
+    },
+    {
+      "date": "2026-05-07",
+      "value": 2.2,
+      "comparisonValue": 2.9
+    },
+    {
+      "date": "2026-05-11",
+      "value": 2.3,
+      "comparisonValue": 2.4
+    },
+    {
+      "date": "2026-05-14",
+      "value": 2.5,
+      "comparisonValue": 2.8
+    },
+    {
+      "date": "2026-05-18",
+      "value": 2.6,
+      "comparisonValue": 2.9
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Illustrative infrastructure campaign",
+  "valueLabel": "Contributions",
+  "value": 60,
+  "targetLabel": "Goal",
+  "target": 100,
+  "milestones": [
+    {
+      "label": "Telecommunications",
+      "value": 20
+    },
+    {
+      "label": "Interconnectivity",
+      "value": 50
+    },
+    {
+      "label": "Electrification",
+      "value": 80
+    }
+  ]
+}

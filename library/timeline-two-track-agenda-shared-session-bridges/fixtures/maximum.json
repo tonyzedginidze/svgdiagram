@@ -1,0 +1,93 @@
+{
+  "title": "A complete view of the activities and relationships that guide our next decision",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "label": "Local workshop minutes",
+  "start": 1080,
+  "end": 1440,
+  "tracks": [
+    {
+      "id": "delivery-routine",
+      "title": "Gather useful evidence"
+    },
+    {
+      "id": "research-routine",
+      "title": "Consider every request"
+    }
+  ],
+  "events": [
+    {
+      "title": "Community learning teams",
+      "description": "Gather evidence from practical tests",
+      "start": 1080,
+      "end": 1170,
+      "tracks": [
+        "delivery-routine"
+      ]
+    },
+    {
+      "title": "Community learning teams",
+      "description": "Gather evidence from practical tests",
+      "start": 1080,
+      "end": 1170,
+      "tracks": [
+        "research-routine"
+      ]
+    },
+    {
+      "title": "Community learning teams",
+      "description": "Gather evidence from practical tests",
+      "start": 1170,
+      "end": 1260,
+      "tracks": [
+        "delivery-routine"
+      ]
+    },
+    {
+      "title": "Community learning teams",
+      "description": "Gather evidence from practical tests",
+      "start": 1170,
+      "end": 1260,
+      "tracks": [
+        "research-routine"
+      ]
+    },
+    {
+      "title": "Community learning teams",
+      "description": "Gather evidence from practical tests",
+      "start": 1260,
+      "end": 1350,
+      "tracks": [
+        "delivery-routine"
+      ]
+    },
+    {
+      "title": "Community learning teams",
+      "description": "Gather evidence from practical tests",
+      "start": 1260,
+      "end": 1350,
+      "tracks": [
+        "research-routine"
+      ]
+    },
+    {
+      "title": "Independent study groups",
+      "description": "Check the evidence before proceeding",
+      "start": 1350,
+      "end": 1395,
+      "tracks": [
+        "delivery-routine",
+        "research-routine"
+      ]
+    },
+    {
+      "title": "Independent study groups",
+      "description": "Check the evidence before proceeding",
+      "start": 1395,
+      "end": 1440,
+      "tracks": [
+        "delivery-routine",
+        "research-routine"
+      ]
+    }
+  ]
+}

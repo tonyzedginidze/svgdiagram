@@ -1,0 +1,92 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "hazard": {
+    "title": "Hazard in this venue",
+    "label": "A large crowd gathering around the main entrance"
+  },
+  "topEvent": {
+    "title": "Loss of safe control",
+    "label": "Venue occupancy exceeds the agreed safe capacity"
+  },
+  "groups": [
+    {
+      "id": "causes",
+      "name": "Possible threat causes"
+    },
+    {
+      "id": "prevention",
+      "name": "Proposed safety checks"
+    },
+    {
+      "id": "recovery",
+      "name": "Proposed recovery plan"
+    },
+    {
+      "id": "consequences",
+      "name": "Potential consequences"
+    }
+  ],
+  "status": "Not supplied or assessed",
+  "relation": "Proposed controls do not guarantee prevention or a safe recovery",
+  "causes": [
+    {
+      "id": "Shared knowledge",
+      "label": "An unstaffed door admits uncounted staff"
+    },
+    {
+      "id": "Shared ownership",
+      "label": "Entry counts omit some arriving visitors"
+    },
+    {
+      "id": "Shared questions",
+      "label": "Exit counts omit some departing visitors"
+    }
+  ],
+  "consequences": [
+    {
+      "id": "Shared decisions",
+      "label": "Restricted movement may delay evacuation"
+    },
+    {
+      "id": "Customer support",
+      "label": "Crowding near exits can obstruct escapes"
+    },
+    {
+      "id": "Customer choices",
+      "label": "Congestion may slow emergency evacuation"
+    }
+  ],
+  "barriers": [
+    {
+      "path": "Shared knowledge",
+      "kind": "prevention",
+      "label": "Assign trained staff to each public door"
+    },
+    {
+      "path": "Shared ownership",
+      "kind": "prevention",
+      "label": "Reconcile all entry and departure counts"
+    },
+    {
+      "path": "Shared questions",
+      "kind": "prevention",
+      "label": "Monitor departing visitors at every exit"
+    },
+    {
+      "path": "Shared decisions",
+      "kind": "recovery",
+      "label": "Pause admissions and clear blocked space"
+    },
+    {
+      "path": "Customer support",
+      "kind": "recovery",
+      "label": "Open all designated emergency exit doors"
+    },
+    {
+      "path": "Customer choices",
+      "kind": "recovery",
+      "label": "Activate a rehearsed evacuation plan now"
+    }
+  ]
+}

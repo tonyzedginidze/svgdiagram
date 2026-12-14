@@ -1,0 +1,17 @@
+{
+  "id": "hub-interlocking-puzzle-star",
+  "title": "Hub & spoke · interlocking 5-point jigsaw puzzle star · central pentagon core · flanking callouts",
+  "description": "A five-point interlocking puzzle star with a central pentagon core holding the unifying hub concept and five colored triangular star-point puzzle pieces locking onto its edges via matched jigsaw tabs and recessed sockets with uniform parallel gutters. Each star point carries an icon and faceted bevel shading, paired with five color-coded flanking callouts anchored by ring markers and horizontal leaders.",
+  "usageNote": "Use to present a central concept, strategy, or platform supported by exactly five interlocking pillars, capabilities, or principles—such as customer trust architecture, core values, product pillars, or strategic priorities. Not for ordered sequences, branching flows, or quantitative comparisons.",
+  "categories": [
+    "hub-and-spoke",
+    "framework"
+  ],
+  "sourceFile": "hub-interlocking-puzzle-star.jsx",
+  "publication": {
+    "runId": "20261205T165423718Z-1aec8709968c",
+    "reviewId": "20261205T173318503Z-0fe0a2c97405",
+    "draftSha256": "ed0aeac1d74f486e05c76bc6a0bc6940bc2c14ff3fd46878ec30086d0924484d",
+    "fontId": "inter"
+  }
+}

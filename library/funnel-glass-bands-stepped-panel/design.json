@@ -1,0 +1,17 @@
+{
+  "id": "funnel-glass-bands-stepped-panel",
+  "title": "Funnel · glass cone of stacked tiers · each tier runs out as a band · stepped panel of count bars to scale · computed conversion",
+  "description": "A projected glass funnel, point down, holding three to six stacked tiers with elliptical rims, a lit front wall and a gap between tiers. Each tier leaves the cone's right wall as a flat band at exactly the tier's height, so the funnel and the side panel share one row axis. In the panel each band carries the stage's count and title, then continues as a bar whose length is the count on one shared scale over a tinted track of the first stage's count, so the band ends descend as steps. A chip at each row gives the conversion from the previous stage.",
+  "usageNote": "Use for three to six ordered stages that narrow one counted cohort: trial and checkout journeys, sales pipelines, hiring, admissions, grant or vendor screening. Bar lengths are to scale and conversion is calculated from the supplied counts; the cone's taper is schematic. Not for uncounted conceptual stages, branching routes or stages that can grow.",
+  "categories": [
+    "funnel",
+    "chart"
+  ],
+  "sourceFile": "funnel-glass-bands-stepped-panel.jsx",
+  "publication": {
+    "runId": "20261212T100707396Z-c003591318c0",
+    "reviewId": "20261212T100944192Z-35812cd28bf6",
+    "draftSha256": "a3328f420b63a7b626e65fca4eb96744a7e86f4e679501d9da3c2596055c8bc9",
+    "fontId": "inter"
+  }
+}

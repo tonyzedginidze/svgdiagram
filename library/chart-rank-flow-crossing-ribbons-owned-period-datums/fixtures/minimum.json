@@ -1,0 +1,37 @@
+{
+  "valueLabel": "Rank · 1 is highest",
+  "periods": [
+    "B",
+    "C",
+    "D"
+  ],
+  "series": [
+    {
+      "id": "E",
+      "name": "F",
+      "values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "G",
+      "name": "H",
+      "values": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "I",
+      "name": "J",
+      "values": [
+        3,
+        3,
+        2
+      ]
+    }
+  ]
+}

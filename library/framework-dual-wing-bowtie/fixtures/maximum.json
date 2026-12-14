@@ -1,0 +1,55 @@
+{
+  "title": "Illustrative service operating model plan for a fictional local delivery network",
+  "subtext": "The fictional monthly team records service operating model results across the region before updating the operating plan.",
+  "hub": {
+    "title": "Weekly access plan",
+    "description": "Review existing handoff records with team leads.",
+    "icon": "tabler:arrows-exchange"
+  },
+  "rings": [
+    {
+      "title": "Weekly access assessment",
+      "description": "Review the current plan with the team before confirming launch readiness with the site managers."
+    },
+    {
+      "title": "Weekly service checklist",
+      "description": "Improve regional delivery requirements with the team before handing ownership to the local team."
+    }
+  ],
+  "left": {
+    "title": "Access procedure",
+    "description": "Review the service checklist with team leads before each launch.",
+    "branches": [
+      {
+        "label": "Weekly support reporting",
+        "icon": "tabler:database"
+      },
+      {
+        "label": "Weekly delivery proposal",
+        "icon": "tabler:gauge"
+      },
+      {
+        "label": "Weekly training forecast",
+        "icon": "tabler:rocket"
+      }
+    ]
+  },
+  "right": {
+    "title": "Access procedure",
+    "description": "Review the service checklist with team leads before each launch.",
+    "branches": [
+      {
+        "label": "Weekly support reporting",
+        "icon": "tabler:rotate-clockwise"
+      },
+      {
+        "label": "Weekly delivery proposal",
+        "icon": "tabler:route"
+      },
+      {
+        "label": "Weekly training forecast",
+        "icon": "tabler:rocket"
+      }
+    ]
+  }
+}

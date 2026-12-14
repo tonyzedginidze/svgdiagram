@@ -1,0 +1,87 @@
+{
+  "title": "Partially named team",
+  "leader": {
+    "name": "Maya Chen",
+    "role": "Studio Director"
+  },
+  "departments": [
+    {
+      "name": "Design",
+      "icon": "tabler:palette"
+    },
+    {
+      "name": "Engineering",
+      "icon": "tabler:code"
+    },
+    {
+      "name": "Marketing",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "name": "Operations",
+      "icon": "tabler:settings"
+    }
+  ],
+  "members": [
+    {
+      "department": "Design",
+      "role": "Design Lead",
+      "icon": "tabler:user"
+    },
+    {
+      "department": "Design",
+      "name": "Aisha Rahman",
+      "role": "Product Designer"
+    },
+    {
+      "department": "Design",
+      "role": "Brand Designer",
+      "icon": "tabler:user"
+    },
+    {
+      "department": "Engineering",
+      "name": "Daniel Okafor",
+      "role": "Tech Lead"
+    },
+    {
+      "department": "Engineering",
+      "role": "Frontend Engineer",
+      "icon": "tabler:user"
+    },
+    {
+      "department": "Engineering",
+      "name": "Tom Becker",
+      "role": "Backend Engineer"
+    },
+    {
+      "department": "Engineering",
+      "role": "QA Engineer",
+      "icon": "tabler:user"
+    },
+    {
+      "department": "Marketing",
+      "name": "Sofia Alvarez",
+      "role": "Marketing Lead"
+    },
+    {
+      "department": "Marketing",
+      "role": "Content Writer",
+      "icon": "tabler:user"
+    },
+    {
+      "department": "Operations",
+      "name": "Marcus Hill",
+      "role": "Operations Manager"
+    },
+    {
+      "department": "Operations",
+      "role": "Finance Lead",
+      "icon": "tabler:user"
+    },
+    {
+      "department": "Operations",
+      "name": "Elena Rossi",
+      "role": "People Partner"
+    }
+  ]
+}

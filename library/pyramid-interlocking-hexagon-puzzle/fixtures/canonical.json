@@ -1,0 +1,36 @@
+{
+  "title": "Enterprise AI readiness pyramid (illustrative)",
+  "subtext": "Six interlocking capabilities from foundational data infrastructure to executive value delivery",
+  "levels": [
+    {
+      "label": "Business Impact",
+      "description": "Tie every deployed model directly to measurable revenue, margin, or cycle-time targets.",
+      "icon": "tabler:award"
+    },
+    {
+      "label": "Model Governance",
+      "description": "Enforce human review gates, audit trails, and policy guardrails across production workflows.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Workflow Integration",
+      "description": "Embed AI copilots directly inside daily CRM, support, and engineering tools.",
+      "icon": "tabler:plug"
+    },
+    {
+      "label": "Data Pipelines",
+      "description": "Maintain clean, versioned, and permission-aware data feeds with low-latency refresh.",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Cloud Compute",
+      "description": "Provision elastic inference capacity with automated cost caps and regional failover.",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "Team Fluency",
+      "description": "Train domain operators to evaluate outputs, write crisp prompts, and flag edge cases.",
+      "icon": "tabler:users"
+    }
+  ]
+}

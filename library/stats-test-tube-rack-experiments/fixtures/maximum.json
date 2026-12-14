@@ -1,0 +1,91 @@
+{
+  "title": "Two growth tests have a read; four are still filling guide and verify the result",
+  "subtext": "Illustrative experiment programme, users enrolled to date Q1 and check the results against the previous reporting period",
+  "prefix": "USD",
+  "suffix": "per account",
+  "valueLabel": "Scheduled users enrolled",
+  "targetLabel": "Scheduled planned sample",
+  "concludedLabel": "Scheduled test concluded",
+  "tubes": [
+    {
+      "label": "International annual",
+      "value": 24000,
+      "target": 24000,
+      "status": "+6.2% requirements",
+      "tone": "positive",
+      "concluded": true
+    },
+    {
+      "label": "One-page checkout Q1",
+      "value": 23400,
+      "target": 36000,
+      "status": "Local +2.1% so far",
+      "tone": "positive",
+      "concluded": false
+    },
+    {
+      "label": "Trial length 14 days",
+      "value": 48000,
+      "target": 48000,
+      "status": "Core no difference",
+      "tone": "neutral",
+      "concluded": true
+    },
+    {
+      "label": "Onboarding checklist",
+      "value": 39000,
+      "target": 60000,
+      "status": "Regional too early",
+      "tone": "positive",
+      "concluded": false
+    },
+    {
+      "label": "Price implementation",
+      "value": 46800,
+      "target": 72000,
+      "status": "Local -1.8% so far",
+      "tone": "negative",
+      "concluded": false
+    },
+    {
+      "label": "Core referral reward",
+      "value": 54600,
+      "target": 84000,
+      "status": "Too early baseline",
+      "tone": "positive",
+      "concluded": false
+    },
+    {
+      "label": "Regional annual plan",
+      "value": 96000,
+      "target": 96000,
+      "status": "Revised conversion",
+      "tone": "positive",
+      "concluded": true
+    },
+    {
+      "label": "One-page checkout",
+      "value": 70200,
+      "target": 108000,
+      "status": "+2.1% so far guide",
+      "tone": "positive",
+      "concluded": false
+    },
+    {
+      "label": "Trial implementation",
+      "value": 120000,
+      "target": 120000,
+      "status": "No difference plan",
+      "tone": "neutral",
+      "concluded": true
+    },
+    {
+      "label": "Scheduled onboarding",
+      "value": 85800,
+      "target": 132000,
+      "status": "Too implementation",
+      "tone": "positive",
+      "concluded": false
+    }
+  ]
+}

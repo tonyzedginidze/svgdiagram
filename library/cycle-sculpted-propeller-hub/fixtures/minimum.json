@@ -1,0 +1,33 @@
+{
+  "hub": {
+    "label": "A",
+    "icon": "tabler:award"
+  },
+  "stages": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:flag"
+    },
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "D",
+      "description": "E",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "E",
+      "description": "F",
+      "icon": "tabler:settings"
+    }
+  ]
+}

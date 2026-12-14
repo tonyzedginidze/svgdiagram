@@ -1,0 +1,36 @@
+{
+  "title": "The addressable subset expands as the six ranked return causes enter each review",
+  "subtext": "Illustrative counts across six exclusive causes. Addressable cases have a documented process-amendment option available.",
+  "causes": [
+    {
+      "label": "Incorrect pallet code",
+      "count": 1000000,
+      "addressableCount": 1000000
+    },
+    {
+      "label": "Warehouse misdelivery",
+      "count": 500000,
+      "addressableCount": 498000
+    },
+    {
+      "label": "Unverified mode setup",
+      "count": 1000000,
+      "addressableCount": 520000
+    },
+    {
+      "label": "Quantity data entered",
+      "count": 300000,
+      "addressableCount": 0
+    },
+    {
+      "label": "Damaged freight crate",
+      "count": 445000,
+      "addressableCount": 300000
+    },
+    {
+      "label": "Duplicate return bill",
+      "count": 280000,
+      "addressableCount": 271000
+    }
+  ]
+}

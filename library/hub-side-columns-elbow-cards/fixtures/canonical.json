@@ -1,0 +1,41 @@
+{
+  "title": "What the platform team provides",
+  "subtext": "Shared services every product team builds on",
+  "hub": {
+    "title": "Platform team",
+    "description": "Paved roads so product teams ship safely and fast.",
+    "icon": "tabler:stack-2"
+  },
+  "satellites": [
+    {
+      "title": "CI/CD pipelines",
+      "description": "Templates that build, test, and deploy every service.",
+      "icon": "tabler:git-merge"
+    },
+    {
+      "title": "Observability",
+      "description": "Logs, metrics, and traces with ready-made dashboards.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Identity and access",
+      "description": "Single sign-on and roles for every internal tool.",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "title": "Managed databases",
+      "description": "Postgres and Redis with backups and failover.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Developer portal",
+      "description": "A catalog of services, owners, and docs in one place.",
+      "icon": "tabler:layout-dashboard"
+    },
+    {
+      "title": "Cloud cost reports",
+      "description": "Monthly spend per team with savings suggestions.",
+      "icon": "tabler:coin"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Donaudampfschifffahrtsgesellschaft",
+  "entries": [
+    {
+      "date": "May",
+      "label": "Internationalization",
+      "description": "Internationalization"
+    },
+    {
+      "date": "June",
+      "label": "Infrastructure",
+      "description": "Infrastructure"
+    },
+    {
+      "date": "July",
+      "label": "Multidisciplinary",
+      "description": "Multidisciplinary"
+    },
+    {
+      "date": "August",
+      "label": "Cross-functional-review",
+      "description": "Cross-functional-review"
+    }
+  ]
+}

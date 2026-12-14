@@ -1,0 +1,14 @@
+{
+  "title": "How a $4.0M security budget spreads across the layers of defense",
+  "subtext": "Illustrative allocation, from the data at the core out to the perimeter",
+  "prefix": "$",
+  "suffix": "M",
+  "layers": [
+    { "label": "Data protection", "value": 0.8, "description": "Encryption, key management and data loss prevention" },
+    { "label": "Application security", "value": 0.9, "description": "Code scanning, secrets management and a web firewall" },
+    { "label": "Endpoint protection", "value": 0.6, "description": "Detection and response agents on every laptop and server" },
+    { "label": "Network security", "value": 1.1, "description": "Segmentation, zero trust access and traffic monitoring" },
+    { "label": "Perimeter defense", "value": 0.6, "description": "Email filtering, DDoS protection and edge firewalls" }
+  ],
+  "totalLabel": "Security budget"
+}

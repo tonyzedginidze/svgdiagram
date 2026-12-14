@@ -1,0 +1,19 @@
+{
+  "title": "Harbor Coffee across three eras",
+  "subtext": "Fictional company history, 2009 to 2026",
+  "phases": [
+    { "title": "Founder roastery", "start": "2009", "end": "2013" },
+    { "title": "Regional expansion", "start": "2014", "end": "2020" },
+    { "title": "Direct to home", "start": "2021", "end": "2026" }
+  ],
+  "events": [
+    { "title": "First café opens", "year": "2009", "description": "Harbor Street, 40 seats" },
+    { "title": "Own roaster installed", "year": "2011" },
+    { "title": "Series A", "year": "2014", "description": "$8M to open new cities" },
+    { "title": "20th location", "year": "2017" },
+    { "title": "Wholesale to grocers", "year": "2019", "description": "Beans in 300 stores" },
+    { "title": "Subscription launch", "year": "2021", "description": "Monthly beans by mail" },
+    { "title": "100,000 subscribers", "year": "2024" },
+    { "title": "Carbon-neutral roasting", "year": "2025" }
+  ]
+}

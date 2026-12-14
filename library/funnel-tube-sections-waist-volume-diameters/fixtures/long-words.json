@@ -1,0 +1,31 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "suffix": "Kundenkonten",
+  "stages": [
+    {
+      "name": "Lieferantenqualifizierung",
+      "value": 42000
+    },
+    {
+      "name": "Projektplanungsgrundlage",
+      "value": 30500
+    },
+    {
+      "name": "Auftragsbearbeitungszeit",
+      "value": 18200
+    },
+    {
+      "name": "Geschäftsleitungssitzung",
+      "value": 15600
+    },
+    {
+      "name": "Anwendungsbereitstellung",
+      "value": 21400
+    },
+    {
+      "name": "Rückmeldungsverarbeitung",
+      "value": 33900
+    }
+  ]
+}

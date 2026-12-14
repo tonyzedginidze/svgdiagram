@@ -1,0 +1,92 @@
+{
+  "title": "Private services with shared data",
+  "boundary": {
+    "name": "Service network"
+  },
+  "groups": [
+    {
+      "name": "Gateway",
+      "description": "Inbound requests"
+    },
+    {
+      "name": "Services"
+    },
+    {
+      "name": "Storage",
+      "description": "Private database"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "gateway",
+      "label": "API gateway",
+      "icon": "tabler:world",
+      "group": "Gateway"
+    },
+    {
+      "id": "catalog",
+      "label": "Catalog",
+      "icon": "tabler:server",
+      "group": "Services"
+    },
+    {
+      "id": "orders",
+      "label": "Orders",
+      "icon": "tabler:server",
+      "group": "Services"
+    },
+    {
+      "id": "billing",
+      "label": "Billing",
+      "icon": "tabler:server",
+      "group": "Services"
+    },
+    {
+      "id": "audit",
+      "label": "Audit logs",
+      "icon": "tabler:server",
+      "group": "Services"
+    },
+    {
+      "id": "data",
+      "label": "PostgreSQL",
+      "description": "Shared application data",
+      "icon": "thesvg-color:postgresql",
+      "group": "Storage"
+    }
+  ],
+  "edges": [
+    {
+      "from": "gateway",
+      "to": "catalog"
+    },
+    {
+      "from": "gateway",
+      "to": "orders"
+    },
+    {
+      "from": "gateway",
+      "to": "billing"
+    },
+    {
+      "from": "catalog",
+      "to": "data"
+    },
+    {
+      "from": "orders",
+      "to": "data"
+    },
+    {
+      "from": "billing",
+      "to": "data"
+    },
+    {
+      "from": "catalog",
+      "to": "orders"
+    },
+    {
+      "from": "billing",
+      "to": "audit"
+    }
+  ]
+}

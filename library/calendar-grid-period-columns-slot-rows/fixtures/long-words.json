@@ -1,0 +1,26 @@
+{
+  "title": "Fortbildung zur Verwaltungsdigitalisierung",
+  "periods": [
+    "Montag",
+    "Dienstag"
+  ],
+  "slots": [
+    "Vormittag",
+    "Nachmittag",
+    "Abend"
+  ],
+  "events": [
+    {
+      "label": "Datenschutzfolgenabschätzung",
+      "column": 0,
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "Dokumentenverwaltung",
+      "column": 1,
+      "start": 1,
+      "end": 2
+    }
+  ]
+}

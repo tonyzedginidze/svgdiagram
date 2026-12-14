@@ -1,0 +1,55 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "valueLabel": "Zugriffsplanung",
+  "targetLabel": "Datenverarbeitung",
+  "concludedLabel": "Arbeitsverteilung",
+  "tubes": [
+    {
+      "label": "Betriebsplanung",
+      "value": 24000,
+      "target": 24000,
+      "status": "Betriebsplanung",
+      "tone": "positive",
+      "concluded": true
+    },
+    {
+      "label": "Qualitätskontrolle",
+      "value": 18400,
+      "target": 24000,
+      "status": "Qualitätskontrolle",
+      "tone": "positive",
+      "concluded": false
+    },
+    {
+      "label": "Anwendungsanalyse",
+      "value": 12000,
+      "target": 12000,
+      "status": "Anwendungsanalyse",
+      "tone": "neutral",
+      "concluded": true
+    },
+    {
+      "label": "Kundenbetreuung",
+      "value": 7300,
+      "target": 16000,
+      "status": "Kundenbetreuung",
+      "concluded": false
+    },
+    {
+      "label": "Zugriffsplanung",
+      "value": 9800,
+      "target": 14000,
+      "status": "Zugriffsplanung",
+      "tone": "negative",
+      "concluded": false
+    },
+    {
+      "label": "Datenverarbeitung",
+      "value": 2100,
+      "target": 20000,
+      "status": "Datenverarbeitung",
+      "concluded": false
+    }
+  ]
+}

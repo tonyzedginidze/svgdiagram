@@ -1,0 +1,93 @@
+{
+  "title": "Kubernetes platform and managed services",
+  "groups": [
+    {
+      "id": "cluster",
+      "name": "Kubernetes cluster",
+      "description": "Production"
+    },
+    {
+      "id": "web",
+      "name": "Web namespace",
+      "description": "Public traffic",
+      "parent": "cluster"
+    },
+    {
+      "id": "jobs",
+      "name": "Jobs namespace",
+      "description": "Batch workloads",
+      "parent": "cluster"
+    },
+    {
+      "id": "managed",
+      "name": "Managed services",
+      "description": "Outside the cluster"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ingress",
+      "label": "Ingress",
+      "description": "NGINX controller",
+      "icon": "thesvg-color:nginx",
+      "group": "web"
+    },
+    {
+      "id": "shop",
+      "label": "Storefront",
+      "description": "Next.js pods",
+      "icon": "thesvg-color:nextdotjs",
+      "group": "web"
+    },
+    {
+      "id": "cron",
+      "label": "Nightly jobs",
+      "description": "CronJobs",
+      "icon": "tabler:clock",
+      "group": "jobs"
+    },
+    {
+      "id": "exports",
+      "label": "Export worker",
+      "description": "Report builder",
+      "icon": "thesvg-color:python",
+      "group": "jobs"
+    },
+    {
+      "id": "db",
+      "label": "Postgres",
+      "description": "Orders database",
+      "icon": "thesvg-color:postgresql",
+      "group": "managed"
+    },
+    {
+      "id": "bucket",
+      "label": "Object storage",
+      "description": "Report archive",
+      "icon": "tabler:bucket",
+      "group": "managed"
+    }
+  ],
+  "edges": [
+    {
+      "from": "ingress",
+      "to": "shop"
+    },
+    {
+      "from": "shop",
+      "to": "db"
+    },
+    {
+      "from": "cron",
+      "to": "exports"
+    },
+    {
+      "from": "exports",
+      "to": "db"
+    },
+    {
+      "from": "exports",
+      "to": "bucket"
+    }
+  ]
+}

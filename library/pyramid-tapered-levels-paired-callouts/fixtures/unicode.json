@@ -1,0 +1,35 @@
+{
+  "title": "Deux parcours de développement",
+  "subtext": "Exemple de niveaux partagés, des bases à la réflexion",
+  "sides": [
+    {
+      "name": "Étude accompagnée"
+    },
+    {
+      "name": "Étude autonome"
+    }
+  ],
+  "levels": [
+    {
+      "title": "Connaissances élémentaires",
+      "values": [
+        "Ateliers guidés à Zürich",
+        "Lectures annotées à Łódź"
+      ]
+    },
+    {
+      "title": "Mise en œuvre",
+      "values": [
+        "Échanges après les exercices",
+        "Exercices corrigés et révisés"
+      ]
+    },
+    {
+      "title": "Réflexion et autonomie",
+      "values": [
+        "Évaluation discutée avec un tuteur",
+        "Évaluation personnelle et priorités"
+      ]
+    }
+  ]
+}

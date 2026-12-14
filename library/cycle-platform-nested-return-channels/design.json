@@ -1,0 +1,17 @@
+{
+  "id": "cycle-platform-nested-return-channels",
+  "title": "Cycle · thick round platform · straight inlet-to-outlet channel crossing nested return-loop channels cut into its top · channel widths to scale · labels on leaders",
+  "description": "A thick round platform with real volume, crossed by one straight channel that enters from a left arm and leaves through a right arm, and cut by three to five concentric recessed loop channels with visible inner walls that branch off the straight channel and return to its inlet side, innermost the tightest. Every channel's width is drawn to one shared scale from its amount, flow chevrons on each floor show the direction, and each loop, the inlet and the outlet lead on a leader to a label with its name, amount and description.",
+  "usageNote": "Use for a linear flow with nested loops that send part of it back: circular economy material loops (share, repair, refurbish, recycle) between extraction and disposal, customer retention loops between acquisition and churn, capital recycled through a fund, or water reused in a plant. All amounts share one unit and scale. Not for ordered stages without amounts, a single cycle without inflow and outflow, or more than five loops.",
+  "categories": [
+    "cycle",
+    "chart"
+  ],
+  "sourceFile": "cycle-platform-nested-return-channels.jsx",
+  "publication": {
+    "runId": "20261210T204244152Z-6f1369b8be39",
+    "reviewId": "20261210T204526540Z-25084af675f1",
+    "draftSha256": "d2af9b9f04740b0b966a863398f4776ea245a62de1d267bf89a2664ac7c2583e",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "center": "Collaborative coordination",
+  "groups": [
+    {
+      "name": "Practical coordination",
+      "description": "Review daily operations together"
+    },
+    {
+      "name": "Customer communication",
+      "description": "Clarify service choices together"
+    },
+    {
+      "name": "Customer relationships",
+      "description": "Compare service choices together"
+    },
+    {
+      "name": "Customer participation",
+      "description": "Explore service choices together"
+    }
+  ]
+}

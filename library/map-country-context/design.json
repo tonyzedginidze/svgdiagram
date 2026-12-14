@@ -1,0 +1,16 @@
+{
+  "id": "map-country-context",
+  "title": "Map · country detail and global locator",
+  "description": "Place one highlighted country in a detailed regional frame and a full-world locator. The same highlight links the two scales.",
+  "usageNote": "Use to introduce a national field site or market with one supplied annotation.",
+  "categories": [
+    "map"
+  ],
+  "sourceFile": "map-country-context.jsx",
+  "publication": {
+    "runId": "20261127T222000408Z-ae700aefc76e",
+    "reviewId": "20261127T224746288Z-3bcfd89d97a8",
+    "draftSha256": "a16180baac5733eb79febed399538199ab313907e0e102e811cea11708949a33",
+    "fontId": "inter"
+  }
+}

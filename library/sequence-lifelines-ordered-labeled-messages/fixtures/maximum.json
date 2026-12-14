@@ -1,0 +1,128 @@
+{
+  "title": "Customer sign-in sequence from an initial page request to the personal dashboard",
+  "subtext": "The browser returns to the storefront after the identity check, then receives its profile and the personalised dashboard",
+  "participants": [
+    {
+      "id": "customer-browser-session",
+      "label": "Customer browser session",
+      "description": "Returning customer opens tab",
+      "icon": "tabler:browser"
+    },
+    {
+      "id": "public-storefront-server",
+      "label": "Public storefront server",
+      "description": "Serves customer-facing pages",
+      "icon": "tabler:building-store"
+    },
+    {
+      "id": "customer-identity-server",
+      "label": "Customer identity server",
+      "description": "Verifies credentials and MFA",
+      "icon": "tabler:id"
+    },
+    {
+      "id": "shared-session-datastore",
+      "label": "Shared session datastore",
+      "description": "Stores short-lived user data",
+      "icon": "tabler:database"
+    },
+    {
+      "id": "customer-profile-service",
+      "label": "Customer profile service",
+      "description": "Loads preferences and orders",
+      "icon": "tabler:user-circle"
+    },
+    {
+      "id": "security-audit-collector",
+      "label": "Security audit collector",
+      "description": "Records security event trail",
+      "icon": "tabler:file-text"
+    }
+  ],
+  "messages": [
+    {
+      "from": "customer-browser-session",
+      "to": "public-storefront-server",
+      "label": "Request a personal dashboard",
+      "kind": "call"
+    },
+    {
+      "from": "public-storefront-server",
+      "to": "customer-identity-server",
+      "label": "Check current session cookie",
+      "kind": "call"
+    },
+    {
+      "from": "customer-identity-server",
+      "to": "shared-session-datastore",
+      "label": "Look up cached session token",
+      "kind": "call"
+    },
+    {
+      "from": "shared-session-datastore",
+      "to": "customer-identity-server",
+      "label": "Cached session token expired",
+      "kind": "reply"
+    },
+    {
+      "from": "customer-identity-server",
+      "to": "public-storefront-server",
+      "label": "Current session is not valid",
+      "kind": "reply"
+    },
+    {
+      "from": "public-storefront-server",
+      "to": "customer-browser-session",
+      "label": "Redirect to the sign-in page",
+      "kind": "reply"
+    },
+    {
+      "from": "customer-browser-session",
+      "to": "customer-identity-server",
+      "label": "Submit password and MFA code",
+      "kind": "call"
+    },
+    {
+      "from": "customer-identity-server",
+      "to": "shared-session-datastore",
+      "label": "Save the fresh session token",
+      "kind": "call"
+    },
+    {
+      "from": "customer-identity-server",
+      "to": "security-audit-collector",
+      "label": "Record successful user login",
+      "kind": "call"
+    },
+    {
+      "from": "customer-identity-server",
+      "to": "customer-browser-session",
+      "label": "Return signed identity claim",
+      "kind": "reply"
+    },
+    {
+      "from": "customer-browser-session",
+      "to": "public-storefront-server",
+      "label": "Return with signed assertion",
+      "kind": "call"
+    },
+    {
+      "from": "public-storefront-server",
+      "to": "customer-profile-service",
+      "label": "Load profile and preferences",
+      "kind": "call"
+    },
+    {
+      "from": "customer-profile-service",
+      "to": "public-storefront-server",
+      "label": "Return profile and purchases",
+      "kind": "reply"
+    },
+    {
+      "from": "public-storefront-server",
+      "to": "customer-browser-session",
+      "label": "Render the account dashboard",
+      "kind": "reply"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "chart-stacked-shares-hundred-percent-area-end-labels",
+  "title": "Stacked shares · 100% area over periods · direct end labels · amount ledger",
+  "description": "Two to seven series stacked as flat areas that fill each of four to twelve ordered periods to 100% of that period's total, on a 0–100% share axis, with each series named at the right end beside its first and last share, an optional highlighted series, and a ledger of every amount and period total aligned under the periods.",
+  "usageNote": "Suits how a whole divides over time: market or browser share by year, revenue mix by product line per quarter, traffic by channel per month, workforce by region over years, energy mix by source. Needs one nonnegative amount per series and period in one unit, with a positive total in every period. Shows shares, not absolute size: use stacked columns or an area chart when the total's growth matters, and a line chart for unrelated rates.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-stacked-shares-hundred-percent-area-end-labels.jsx",
+  "publication": {
+    "runId": "20261014T112127094Z-307fd363030e",
+    "reviewId": "20261014T112215609Z-f37cfabcfd2b",
+    "draftSha256": "5851b07c8bd7f375470028a50b523a2ca000696c1317344beafc63a39de23755",
+    "fontId": "inter"
+  }
+}

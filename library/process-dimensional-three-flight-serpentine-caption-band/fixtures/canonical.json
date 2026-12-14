@@ -1,0 +1,9 @@
+{
+  "title": "From brief to launch",
+  "subtext": "Illustrative service development process",
+  "stages": [
+    { "title": "Brief", "description": "Agree the goal" },
+    { "title": "Prototype", "description": "Test the approach" },
+    { "title": "Launch", "description": "Release the service" }
+  ]
+}

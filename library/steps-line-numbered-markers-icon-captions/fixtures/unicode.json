@@ -1,0 +1,21 @@
+{
+  "title": "Bestellung in Zürich, Łódź und İzmir",
+  "subtext": "Parcours client · été 2026",
+  "steps": [
+    {
+      "title": "Auswahl in Zürich",
+      "description": "Größe und Farbe wählen, Müller-Qualität prüfen.",
+      "icon": "tabler:shopping-bag"
+    },
+    {
+      "title": "Płatność w Łodzi",
+      "description": "Zahlung per Karte, bestätigt in Kraków.",
+      "icon": "tabler:credit-card"
+    },
+    {
+      "title": "Livraison à İzmir",
+      "description": "Expédition suivie jusqu'à l'Égée, reçu signé.",
+      "icon": "tabler:truck"
+    }
+  ]
+}

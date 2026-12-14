@@ -1,0 +1,28 @@
+{
+  "title": "Internationalization configuration",
+  "steps": [
+    {
+      "title": "Authentication/authorization middleware",
+      "description": "Prepare internationalization settings before enabling localized authentication.",
+      "icon": "tabler:world"
+    },
+    {
+      "title": "Translation-synchronization checks",
+      "description": "Review crowdsourced translation management and documentation/localization updates.",
+      "icon": "tabler:language",
+      "note": {
+        "text": "Use pseudolocalization to expose truncation in authentication/authorization labels.",
+        "tone": "tip"
+      }
+    },
+    {
+      "title": "Bidirectional-layout verification",
+      "description": "Review right-to-left layout rules in staging/production-like environments.",
+      "icon": "tabler:text-direction-rtl",
+      "note": {
+        "text": "Check mirrored navigation and punctuation before multilingual publishing.",
+        "tone": "warning"
+      }
+    }
+  ]
+}

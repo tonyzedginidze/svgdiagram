@@ -1,0 +1,35 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "categories": [
+    "Kundenkommunikation",
+    "Unternehmensplanung",
+    "Geschäftsentwicklung"
+  ],
+  "series": [
+    {
+      "name": "Dienstleistungsqualität",
+      "values": [
+        55,
+        35,
+        25
+      ]
+    },
+    {
+      "name": "Qualitätssicherung",
+      "values": [
+        30,
+        45,
+        50
+      ]
+    },
+    {
+      "name": "Zusammenarbeit",
+      "values": [
+        15,
+        20,
+        25
+      ]
+    }
+  ]
+}

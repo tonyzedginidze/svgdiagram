@@ -1,0 +1,18 @@
+{
+  "id": "layers-building-levels-unit-tokens-glass-ceiling",
+  "title": "Layers · cutaway building · one storey per level · two rows of unit tokens per storey · glass floor at the largest share fall",
+  "description": "A projected cutaway building with solid floor slabs and back walls, one storey per level from the entry level at the bottom to the most senior at the top. Each storey holds two rows of identical unit tokens, cylinders for the tracked group and cubes for everyone else, one token per stated number of members, counted in fives. The slab between the two levels where the tracked share falls the most is a translucent pane of glass. A ledger beside the building gives each level's name, both counts and the tracked share, with the glass floor's fall stated between its two levels, and a key gives the token value.",
+  "usageNote": "Use for two groups counted at each of four to six ordered levels where one group's share thins out going up: women or under-represented groups by seniority, promotion pipelines, customers from free to enterprise tiers, members from trial to top tier. Token counts are to scale; storey height is schematic. Not for more than two groups, unordered categories, shares that never fall, or rows that would need more than 20 tokens.",
+  "categories": [
+    "chart",
+    "layers",
+    "stats"
+  ],
+  "sourceFile": "layers-building-levels-unit-tokens-glass-ceiling.jsx",
+  "publication": {
+    "runId": "20261210T203940010Z-6a0f210f6e09",
+    "reviewId": "20261210T204252192Z-7c3dcc5ac63c",
+    "draftSha256": "f5acb6dc7d33ace1ef93535d31f4ec57233bb5b4b2f92ed6271bcd2bd9271ad3",
+    "fontId": "inter"
+  }
+}

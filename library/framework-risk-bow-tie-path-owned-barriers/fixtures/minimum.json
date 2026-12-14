@@ -1,0 +1,33 @@
+{
+  "hazard": {
+    "title": "Hazard",
+    "label": "B"
+  },
+  "topEvent": {
+    "title": "Loss of control",
+    "label": "D"
+  },
+  "groups": [
+    {
+      "id": "causes",
+      "name": "Threats"
+    },
+    {
+      "id": "prevention",
+      "name": "Prevention"
+    },
+    {
+      "id": "recovery",
+      "name": "Recovery"
+    },
+    {
+      "id": "consequences",
+      "name": "Consequences"
+    }
+  ],
+  "status": "Not supplied",
+  "relation": "Proposed controls do not guarantee prevention or recovery.",
+  "causes": [],
+  "consequences": [],
+  "barriers": []
+}

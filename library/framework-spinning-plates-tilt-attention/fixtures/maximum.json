@@ -1,0 +1,39 @@
+{
+  "title": "Work that needs attention across the six largest customer accounts this month",
+  "subtext": "Each plate shows the elapsed time since the account team took action. Accounts approaching the limit need another",
+  "plates": [
+    {
+      "name": "Northwind contract talks",
+      "value": 0,
+      "description": "Enterprise pricing agreed on Monday's call; contract out for"
+    },
+    {
+      "name": "Acme account activation",
+      "value": 20000,
+      "description": "Internal waiting on their IT team for single sign-on details"
+    },
+    {
+      "name": "Globex territory launch",
+      "value": 40000,
+      "description": "Internal our champion changed roles; new sponsor not yet met"
+    },
+    {
+      "name": "Initech support backlog",
+      "value": 60000,
+      "description": "Managed twelve tickets open, two escalated to their director"
+    },
+    {
+      "name": "Umbrella account pilot",
+      "value": 80000,
+      "description": "Pilot no contact since kickoff; usage has dropped every week"
+    },
+    {
+      "name": "Fabrikam reference calls",
+      "value": 100000,
+      "description": "Enterprise pricing agreed on Monday's call; contract out for"
+    }
+  ],
+  "maximum": 100000,
+  "unit": "elapsed days",
+  "valueLabel": "Days since last account contact"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Seed money burns a little faster every month as recorded before the next release",
+  "subtext": "Illustrative startup cash, January to June to inform the next review before the rollout reaches the rest of the company.",
+  "capacityLabel": "Key seed round operation",
+  "capacity": 48000000,
+  "unitValue": 1000000,
+  "prefix": "USD",
+  "suffix": "mill. units.",
+  "periods": [
+    "Shared jan",
+    "Shared feb",
+    "Shared mar",
+    "Shared apr",
+    "Shared may",
+    "Shared jun",
+    "Annual jan",
+    "Annual feb"
+  ],
+  "values": [
+    3000000,
+    3000000,
+    4000000,
+    4000000,
+    5000000,
+    5000000,
+    6000000,
+    6000000
+  ],
+  "timeUnit": "month",
+  "valueLabel": "Key burned group",
+  "remainingLabel": "Main left in the",
+  "depletionLabel": "Key runway group"
+}

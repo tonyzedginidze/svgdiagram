@@ -1,0 +1,39 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "center": "Accessible communication",
+  "left": {
+    "name": "Accessible relationships",
+    "segments": [
+      {
+        "label": "Practical coordination"
+      },
+      {
+        "label": "Customer communication"
+      },
+      {
+        "label": "Customer relationships"
+      },
+      {
+        "label": "Customer participation"
+      }
+    ]
+  },
+  "right": {
+    "name": "Accessible participation",
+    "segments": [
+      {
+        "label": "Regional communication"
+      },
+      {
+        "label": "Regional relationships"
+      },
+      {
+        "label": "Regional participation"
+      },
+      {
+        "label": "Reliable communication"
+      }
+    ]
+  }
+}

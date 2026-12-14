@@ -1,0 +1,44 @@
+{
+  "title": "Uneven detail across study areas",
+  "subtext": "Topics to review in the two weeks before the exam",
+  "topic": "Cell biology",
+  "branches": [
+    {
+      "label": "Structure",
+      "icon": "tabler:microscope",
+      "points": [
+        "Membrane and cytoplasm",
+        "Nucleus and nucleolus",
+        "Mitochondria and ribosomes",
+        "Endoplasmic reticulum",
+        "Golgi apparatus"
+      ]
+    },
+    {
+      "label": "Energy",
+      "icon": "tabler:bolt",
+      "points": []
+    },
+    {
+      "label": "Division",
+      "icon": "tabler:git-fork",
+      "points": [
+        "Mitosis phases"
+      ]
+    },
+    {
+      "label": "Genetics",
+      "icon": "tabler:dna",
+      "points": [
+        "DNA replication",
+        "Transcription to mRNA",
+        "Translation at ribosomes"
+      ]
+    },
+    {
+      "label": "Transport",
+      "icon": "tabler:arrows-exchange",
+      "points": []
+    }
+  ]
+}

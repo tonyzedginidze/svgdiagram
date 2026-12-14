@@ -1,0 +1,10 @@
+{
+  "title": "Our order fulfilment chain",
+  "subtext": "A delivery fails if any one link breaks",
+  "components": [
+    { "title": "Supplier sourcing", "description": "Two vetted suppliers for every key part keep stock flowing when one ships late", "icon": "tabler:building-factory-2" },
+    { "title": "Warehouse operations", "description": "Same-day pick and pack for every order placed before 2 pm", "icon": "tabler:building-warehouse" },
+    { "title": "Last-mile delivery", "description": "One regional courier carries 80% of orders, with no backup carrier", "icon": "tabler:truck-delivery" }
+  ],
+  "highlight": { "title": "Last-mile delivery", "label": "Weakest link" }
+}

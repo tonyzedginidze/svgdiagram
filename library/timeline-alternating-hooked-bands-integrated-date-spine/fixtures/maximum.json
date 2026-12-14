@@ -1,0 +1,21 @@
+{
+  "title": "A complete view of the activities and relationships that guide our next decision",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "milestones": [
+    {
+      "date": "9999-12-29",
+      "title": "Identify suitable topics",
+      "description": "Gather evidence to guide the next discussion"
+    },
+    {
+      "date": "9999-12-30",
+      "title": "Gather relevant evidence",
+      "description": "Gather evidence to guide the next discussion"
+    },
+    {
+      "date": "9999-12-31",
+      "title": "Review incoming requests",
+      "description": "Gather evidence to guide the next discussion"
+    }
+  ]
+}

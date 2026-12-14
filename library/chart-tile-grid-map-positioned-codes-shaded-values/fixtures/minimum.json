@@ -1,0 +1,35 @@
+{
+  "cells": [
+    {
+      "id": "R01",
+      "row": 0,
+      "column": 0,
+      "value": 0
+    },
+    {
+      "id": "R02",
+      "row": 0,
+      "column": 1
+    },
+    {
+      "id": "R03",
+      "row": 0,
+      "column": 2
+    },
+    {
+      "id": "R04",
+      "row": 1,
+      "column": 0
+    },
+    {
+      "id": "R05",
+      "row": 1,
+      "column": 1
+    },
+    {
+      "id": "R06",
+      "row": 1,
+      "column": 2
+    }
+  ]
+}

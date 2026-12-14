@@ -1,0 +1,17 @@
+{
+  "label": "A",
+  "unit": "B",
+  "countLabel": "C",
+  "start": -1000000,
+  "binWidth": 1,
+  "target": -999999,
+  "targetLabel": "D",
+  "markValue": 1,
+  "counts": [
+    0,
+    0,
+    1,
+    0,
+    0
+  ]
+}

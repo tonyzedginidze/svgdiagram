@@ -1,0 +1,58 @@
+{
+  "xAxis": {
+    "label": "A",
+    "low": "A",
+    "high": "B"
+  },
+  "yAxis": {
+    "label": "A",
+    "low": "A",
+    "high": "B"
+  },
+  "attributes": [
+    "A",
+    "B"
+  ],
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:stars",
+      "values": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": "top-right",
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:help",
+      "values": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": "bottom-left",
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:cash",
+      "values": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": "bottom-right",
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:paw",
+      "values": [
+        "A",
+        "B"
+      ]
+    }
+  ]
+}

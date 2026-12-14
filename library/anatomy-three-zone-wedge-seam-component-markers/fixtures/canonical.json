@@ -1,0 +1,41 @@
+{
+  "title": "Show what the service offer is made of",
+  "subtext": "Illustrative proposed offer \u00b7 arrangements remain plans, not guarantees",
+  "subjectLabel": "Shared offer promise",
+  "subject": {
+    "title": "Guided first project",
+    "description": "A clear starting point for a new client"
+  },
+  "nodes": [
+    {
+      "name": "Core",
+      "title": "Defined scope",
+      "description": "One bounded engagement with clear limits",
+      "icon": "tabler:focus-2",
+      "points": [
+        "Scope brief",
+        "Fit boundaries"
+      ]
+    },
+    {
+      "name": "Delivery",
+      "title": "Workshop and pilot",
+      "description": "A proposed way to put the scope to work",
+      "icon": "tabler:tool",
+      "points": [
+        "Workshop agenda",
+        "Pilot plan"
+      ]
+    },
+    {
+      "name": "Assurance",
+      "title": "Named owner and review",
+      "description": "Planned contact and review arrangements",
+      "icon": "tabler:clipboard-check",
+      "points": [
+        "Contact route",
+        "Review rhythm"
+      ]
+    }
+  ]
+}

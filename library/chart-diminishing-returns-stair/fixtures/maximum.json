@@ -1,0 +1,17 @@
+{
+  "title": "Operational review of incremental returns on advertising across the organization",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "unit": "U.S. dollars",
+  "spend": 1000000000,
+  "valueLabel": "Incremental revenue schedule",
+  "minimumReturn": 100,
+  "values": [
+    400000000,
+    640000000,
+    820000000,
+    930000000,
+    980000000,
+    999000000,
+    1000000000
+  ]
+}

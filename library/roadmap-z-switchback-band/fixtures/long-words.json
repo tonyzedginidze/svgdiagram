@@ -1,0 +1,41 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "milestones": [
+    {
+      "date": "January",
+      "title": "Platform-modernization",
+      "description": "Platform-modernization"
+    },
+    {
+      "date": "February",
+      "title": "Sicherheitsüberprüfung",
+      "description": "Sicherheitsüberprüfung"
+    },
+    {
+      "date": "September",
+      "title": "Arbeitsplatzgestaltung",
+      "description": "Arbeitsplatzgestaltung"
+    },
+    {
+      "date": "November",
+      "title": "Service-level/targets",
+      "description": "Service-level/targets"
+    },
+    {
+      "date": "January",
+      "title": "Zuständigkeitsbereich",
+      "description": "Zuständigkeitsbereich"
+    },
+    {
+      "date": "February",
+      "title": "Under-representation",
+      "description": "Under-representation"
+    },
+    {
+      "date": "September",
+      "title": "Internationalization",
+      "description": "Internationalization"
+    }
+  ]
+}

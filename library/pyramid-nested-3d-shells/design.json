@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-nested-3d-shells",
+  "title": "Pyramid · nested 3D chevron shells · solid apex · corner detail cards",
+  "description": "Three to five nested 3D chevron-arch shells receding diagonally into a final solid triangular pyramid apex, each shell rendered with a lit top-right roof facet, a medium front-left flank carrying a step badge and slope-aligned label, and a deeply shaded hollow interior framing the next inner shell, flanked by linked detail cards.",
+  "usageNote": "Suits 3–5 layer nested hierarchies, maturity stacks, narrowing focus models, or defense-in-depth architectures where each outer layer encloses the next down to a core apex, such as customer value hierarchies, strategic focus pyramids, security rings, or funnel-to-core models. Shell sizes are schematic; not for quantitative area charts.",
+  "categories": [
+    "pyramid",
+    "layers"
+  ],
+  "sourceFile": "pyramid-nested-3d-shells.jsx",
+  "publication": {
+    "runId": "20261201T222050319Z-d6366b9aee38",
+    "reviewId": "20261201T222632839Z-c6b57f29dcc3",
+    "draftSha256": "c830586d7dc85fc18c10792f3aa52d4048a364e3c618794d951662f4f82f33a3",
+    "fontId": "inter"
+  }
+}

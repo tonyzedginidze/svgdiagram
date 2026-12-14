@@ -1,0 +1,55 @@
+{
+  "title": "Keep customer and team routines aligned",
+  "center": "Service rhythm",
+  "tracks": [
+    {
+      "name": "Customer"
+    },
+    {
+      "name": "Team"
+    }
+  ],
+  "phases": [
+    {
+      "name": "Plan"
+    },
+    {
+      "name": "Use"
+    },
+    {
+      "name": "Review"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "label": "Set priorities"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "label": "Use the service"
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "label": "Share experience"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "label": "Prepare support"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "label": "Deliver useful help"
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "label": "Improve routines"
+    }
+  ]
+}

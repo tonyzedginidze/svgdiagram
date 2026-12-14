@@ -1,0 +1,248 @@
+{
+  "levelLabel": "Commercial portfolio",
+  "levelNames": [
+    "Customer service",
+    "Customer support",
+    "Customer account",
+    "Customer process"
+  ],
+  "groups": [
+    {
+      "name": "Customer service renewal"
+    },
+    {
+      "name": "Customer support renewal"
+    },
+    {
+      "name": "Customer account renewal"
+    },
+    {
+      "name": "Customer delivery review"
+    },
+    {
+      "name": "Customer process renewal"
+    },
+    {
+      "name": "Customer channel renewal"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Customer service development",
+      "group": "Customer service renewal",
+      "level": "Customer service",
+      "flagged": true
+    },
+    {
+      "name": "Customer support development",
+      "group": "Customer service renewal",
+      "level": "Customer support",
+      "flagged": true
+    },
+    {
+      "name": "Customer account development",
+      "group": "Customer service renewal",
+      "level": "Customer account",
+      "flagged": true
+    },
+    {
+      "name": "Customer delivery operations",
+      "group": "Customer service renewal",
+      "level": "Customer process",
+      "flagged": true
+    },
+    {
+      "name": "Customer delivery assessment",
+      "group": "Customer service renewal",
+      "level": "Customer service",
+      "flagged": true
+    },
+    {
+      "name": "Customer process development",
+      "group": "Customer service renewal",
+      "level": "Customer support",
+      "flagged": true
+    },
+    {
+      "name": "Customer channel development",
+      "group": "Customer support renewal",
+      "level": "Customer account",
+      "flagged": true
+    },
+    {
+      "name": "Customer capacity operations",
+      "group": "Customer support renewal",
+      "level": "Customer process",
+      "flagged": true
+    },
+    {
+      "name": "Customer capacity assessment",
+      "group": "Customer support renewal",
+      "level": "Customer service",
+      "flagged": true
+    },
+    {
+      "name": "Customer research operations",
+      "group": "Customer support renewal",
+      "level": "Customer support",
+      "flagged": true
+    },
+    {
+      "name": "Customer research assessment",
+      "group": "Customer support renewal",
+      "level": "Customer account",
+      "flagged": true
+    },
+    {
+      "name": "Customer governance delivery",
+      "group": "Customer support renewal",
+      "level": "Customer process",
+      "flagged": true
+    },
+    {
+      "name": "Customer governance planning",
+      "group": "Customer account renewal",
+      "level": "Customer service",
+      "flagged": true
+    },
+    {
+      "name": "Customer planning operations",
+      "group": "Customer account renewal",
+      "level": "Customer support",
+      "flagged": true
+    },
+    {
+      "name": "Customer planning assessment",
+      "group": "Customer account renewal",
+      "level": "Customer account",
+      "flagged": true
+    },
+    {
+      "name": "Customer management delivery",
+      "group": "Customer account renewal",
+      "level": "Customer process",
+      "flagged": true
+    },
+    {
+      "name": "Customer management planning",
+      "group": "Customer account renewal",
+      "level": "Customer service",
+      "flagged": true
+    },
+    {
+      "name": "Regional service development",
+      "group": "Customer account renewal",
+      "level": "Customer support",
+      "flagged": true
+    },
+    {
+      "name": "Regional support development",
+      "group": "Customer delivery review",
+      "level": "Customer account",
+      "flagged": true
+    },
+    {
+      "name": "Regional account development",
+      "group": "Customer delivery review",
+      "level": "Customer process",
+      "flagged": true
+    },
+    {
+      "name": "Regional delivery operations",
+      "group": "Customer delivery review",
+      "level": "Customer service",
+      "flagged": true
+    },
+    {
+      "name": "Regional delivery assessment",
+      "group": "Customer delivery review",
+      "level": "Customer support",
+      "flagged": true
+    },
+    {
+      "name": "Regional process development",
+      "group": "Customer delivery review",
+      "level": "Customer account",
+      "flagged": true
+    },
+    {
+      "name": "Regional channel development",
+      "group": "Customer delivery review",
+      "level": "Customer process",
+      "flagged": true
+    },
+    {
+      "name": "Regional capacity operations",
+      "group": "Customer process renewal",
+      "level": "Customer service",
+      "flagged": true
+    },
+    {
+      "name": "Regional capacity assessment",
+      "group": "Customer process renewal",
+      "level": "Customer support",
+      "flagged": true
+    },
+    {
+      "name": "Regional research operations",
+      "group": "Customer process renewal",
+      "level": "Customer account",
+      "flagged": true
+    },
+    {
+      "name": "Regional research assessment",
+      "group": "Customer process renewal",
+      "level": "Customer process",
+      "flagged": true
+    },
+    {
+      "name": "Regional governance delivery",
+      "group": "Customer process renewal",
+      "level": "Customer service",
+      "flagged": true
+    },
+    {
+      "name": "Regional governance planning",
+      "group": "Customer process renewal",
+      "level": "Customer support",
+      "flagged": true
+    },
+    {
+      "name": "Regional planning operations",
+      "group": "Customer channel renewal",
+      "level": "Customer account",
+      "flagged": true
+    },
+    {
+      "name": "Regional planning assessment",
+      "group": "Customer channel renewal",
+      "level": "Customer process",
+      "flagged": true
+    },
+    {
+      "name": "Regional management delivery",
+      "group": "Customer channel renewal",
+      "level": "Customer service",
+      "flagged": true
+    },
+    {
+      "name": "Regional management planning",
+      "group": "Customer channel renewal",
+      "level": "Customer support",
+      "flagged": true
+    },
+    {
+      "name": "Platform service development",
+      "group": "Customer channel renewal",
+      "level": "Customer account",
+      "flagged": true
+    },
+    {
+      "name": "Platform support development",
+      "group": "Customer channel renewal",
+      "level": "Customer process",
+      "flagged": true
+    }
+  ],
+  "flagLabel": "Platform account renewal"
+}

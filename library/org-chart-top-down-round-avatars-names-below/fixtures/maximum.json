@@ -1,0 +1,125 @@
+{
+  "title": "Global payments platform organization after the 2026 merger and team restructure",
+  "subtext": "Every vice president with their direct reports, as agreed by the leadership team for the first half of fiscal year 2027.",
+  "nodes": [
+    {
+      "id": "payments-team-employee01",
+      "name": "Alexandria Andres Richardson",
+      "role": "Chief Executive and Board Co-Founder"
+    },
+    {
+      "id": "payments-team-employee02",
+      "parent": "payments-team-employee01",
+      "name": "Alexandria Gabriel Kowalczyk",
+      "role": "Vice President of Global Engineering"
+    },
+    {
+      "id": "payments-team-employee03",
+      "parent": "payments-team-employee01",
+      "name": "Bartholomew Marie Richardson",
+      "role": "Vice President of Product and Design"
+    },
+    {
+      "id": "payments-team-employee04",
+      "parent": "payments-team-employee01",
+      "name": "Bartholomew Louise Lindqvist",
+      "role": "Vice President of Sales and Partners"
+    },
+    {
+      "id": "payments-team-employee05",
+      "parent": "payments-team-employee01",
+      "name": "Bartholomew Gabriel Martinez",
+      "role": "Vice President of Finance, Legal, IT"
+    },
+    {
+      "id": "payments-team-employee06",
+      "parent": "payments-team-employee01",
+      "name": "Bartholomew Isabel Rodriguez",
+      "role": "Vice President of People and Culture"
+    },
+    {
+      "id": "payments-team-employee07",
+      "parent": "payments-team-employee01",
+      "name": "Bartholomew Daniel Whitfield",
+      "role": "Vice President, Worldwide Operations"
+    },
+    {
+      "id": "payments-team-employee08",
+      "parent": "payments-team-employee02",
+      "name": "Maximiliano Marie Richardson",
+      "role": "Senior Engineer, Checkout Experience"
+    },
+    {
+      "id": "payments-team-employee09",
+      "parent": "payments-team-employee02",
+      "name": "Maximiliano Louise Lindqvist",
+      "role": "Senior Engineer, Mobile Payments SDK"
+    },
+    {
+      "id": "payments-team-employee10",
+      "parent": "payments-team-employee02",
+      "name": "Maximiliano Gabriel Martinez",
+      "role": "Senior Engineer, Merchant Onboarding"
+    },
+    {
+      "id": "payments-team-employee11",
+      "parent": "payments-team-employee02",
+      "name": "Maximiliano Isabel Rodriguez",
+      "role": "Site Reliability Engineer, Databases"
+    },
+    {
+      "id": "payments-team-employee12",
+      "parent": "payments-team-employee02",
+      "name": "Maximiliano Daniel Whitfield",
+      "role": "Senior Backend Engineer, Ledger APIs"
+    },
+    {
+      "id": "payments-team-employee13",
+      "parent": "payments-team-employee02",
+      "name": "Gabriella Gabriel Richardson",
+      "role": "Senior Application Security Engineer"
+    },
+    {
+      "id": "payments-team-employee14",
+      "parent": "payments-team-employee03",
+      "name": "Konstantin Olivia Richardson",
+      "role": "Senior Product Designer, Mobile Apps"
+    },
+    {
+      "id": "payments-team-employee15",
+      "parent": "payments-team-employee03",
+      "name": "Konstantin Claire Montgomery",
+      "role": "Lead Researcher, Merchant Experience"
+    },
+    {
+      "id": "payments-team-employee16",
+      "parent": "payments-team-employee03",
+      "name": "Christopher James Montgomery",
+      "role": "Product Manager, Global Payments API"
+    },
+    {
+      "id": "payments-team-employee17",
+      "parent": "payments-team-employee04",
+      "name": "Christopher Olivia Whitfield",
+      "role": "Senior Account Executive, Enterprise"
+    },
+    {
+      "id": "payments-team-employee18",
+      "parent": "payments-team-employee04",
+      "name": "Christopher Gabriel Oyelaran",
+      "role": "Partner Development Manager, EMEA HQ"
+    },
+    {
+      "id": "payments-team-employee19",
+      "parent": "payments-team-employee05",
+      "name": "Christopher David Richardson",
+      "role": "Senior Financial Analyst, FP&A Group"
+    },
+    {
+      "id": "payments-team-employee20",
+      "parent": "payments-team-employee06",
+      "name": "Christopher Daniel Rodriguez",
+      "role": "Senior Recruiter, Engineering Hiring"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Aufgaben in Zürich, Łódź und İzmir",
+  "subtext": "Stand: Août 2026 · équipe Opérations",
+  "columns": [
+    "Dringend",
+    "Nicht dringend"
+  ],
+  "rows": [
+    "Wichtig",
+    "Unwichtig"
+  ],
+  "quadrants": [
+    {
+      "position": "top-left",
+      "icon": "tabler:bolt",
+      "title": "Sofort erledigen"
+    },
+    {
+      "position": "top-right",
+      "icon": "tabler:calendar-event",
+      "title": "Einplanen"
+    },
+    {
+      "position": "bottom-left",
+      "icon": "tabler:users",
+      "title": "Delegieren"
+    },
+    {
+      "position": "bottom-right",
+      "icon": "tabler:trash",
+      "title": "Streichen"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Prüfung in Zürich",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Łódź · Lieferverzug",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Jahresplanung für 2027",
+      "quadrant": "top-right"
+    },
+    {
+      "title": "Genève · révision",
+      "quadrant": "bottom-left"
+    },
+    {
+      "title": "Çalışma saatleri",
+      "quadrant": "bottom-left"
+    },
+    {
+      "title": "Ölwechsel İzmir",
+      "quadrant": "bottom-right"
+    }
+  ]
+}

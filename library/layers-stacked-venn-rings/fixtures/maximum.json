@@ -1,0 +1,30 @@
+{
+  "title": "The seven protection layers around a public request and its stored customer data",
+  "subtext": "Illustrative planning data shows how teams coordinate delivery, review performance, and share services across the region",
+  "layers": [
+    {
+      "title": "Network segmentation",
+      "description": "Route public traffic through the regional cache, TLS edge and application firewall in production"
+    },
+    {
+      "title": "Security review pack",
+      "description": "Store transactions and hold a regional read replica for recovery and reporting before going live"
+    },
+    {
+      "title": "Cloud service models",
+      "description": "Execute product workflows and persist consistent state across regional services for the customer"
+    },
+    {
+      "title": "Data Cleaning & Sync",
+      "description": "Open with a customer’s explanation of the blockage and examine how it delayed the task that day."
+    },
+    {
+      "title": "Plan the next action",
+      "description": "Help the new workspace owner finish a first project in the setup session and share it with peers"
+    },
+    {
+      "title": "Prepare the response",
+      "description": "Resolve recurring blockers before they stall daily work and confirm the answer with the customer"
+    }
+  ]
+}

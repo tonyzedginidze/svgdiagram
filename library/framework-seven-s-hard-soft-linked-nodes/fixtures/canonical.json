@@ -1,0 +1,46 @@
+{
+  "title": "Post-merger alignment review",
+  "subtext": "Illustrative 7S findings for the fictional Northwind and Harbor Freight integration",
+  "blocks": [
+    {
+      "block": "shared-values",
+      "description": "Both firms prize reliability, but Harbor rewards speed over process",
+      "kind": "partial"
+    },
+    {
+      "block": "strategy",
+      "description": "One network plan agreed; regional pricing still differs",
+      "kind": "aligned"
+    },
+    {
+      "block": "structure",
+      "description": "Duplicate regional leads; spans of control above twelve",
+      "kind": "unaligned"
+    },
+    {
+      "block": "systems",
+      "description": "Two dispatch platforms until the Q3 cutover",
+      "kind": "partial"
+    },
+    {
+      "block": "style",
+      "description": "Consensus culture meets a top-down acquirer",
+      "kind": "unaligned"
+    },
+    {
+      "block": "staff",
+      "description": "Driver retention stable; planner roles overlap",
+      "kind": "partial"
+    },
+    {
+      "block": "skills",
+      "description": "Strong route optimization; weak data engineering",
+      "kind": "aligned"
+    }
+  ],
+  "hardLabel": "Hard elements",
+  "softLabel": "Soft elements",
+  "alignedLabel": "Aligned",
+  "partialLabel": "Partly aligned",
+  "unalignedLabel": "Misaligned"
+}

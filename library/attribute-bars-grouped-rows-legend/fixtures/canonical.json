@@ -1,0 +1,52 @@
+{
+  "title": "Build, buy, or partner for in-app payments",
+  "subtext": "How the three routes compare for a mid-size marketplace.",
+  "options": [
+    "Build in-house",
+    "Buy a platform",
+    "Partner"
+  ],
+  "scale": "levels",
+  "attributes": [
+    {
+      "name": "Upfront cost",
+      "values": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    {
+      "name": "Time to launch",
+      "values": [
+        "high",
+        "low",
+        "medium"
+      ]
+    },
+    {
+      "name": "Control over the flow",
+      "values": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    {
+      "name": "Compliance effort",
+      "values": [
+        "high",
+        "low",
+        "low"
+      ]
+    },
+    {
+      "name": "Revenue share kept",
+      "values": [
+        "high",
+        "medium",
+        "low"
+      ]
+    }
+  ]
+}

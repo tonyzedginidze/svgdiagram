@@ -1,0 +1,12 @@
+{
+  "title": "Where each problem sits",
+  "subtext": "Illustrative Cynefin sort for an online store's operations team",
+  "entries": [
+    { "kind": "complex", "points": ["Repeat purchases falling", "Launching in a new country"] },
+    { "kind": "complicated", "points": ["Slow checkout after a database upgrade", "Payment fee audit"] },
+    { "kind": "chaotic", "points": ["Site down during the spring sale"] },
+    { "kind": "clear", "points": ["Password reset requests", "Expired certificate renewal"] },
+    { "kind": "confusion", "points": ["Sudden rise in refund requests"] }
+  ],
+  "cliffLabel": "Complacency cliff"
+}

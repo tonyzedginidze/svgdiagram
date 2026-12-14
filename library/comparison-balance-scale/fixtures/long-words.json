@@ -1,0 +1,19 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "options": [
+    {
+      "name": "Eigenentwicklungsplan",
+      "description": "Eigenentwicklungsplan und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:code",
+      "value": 88.5
+    },
+    {
+      "name": "Dienstleistungsvertrag",
+      "description": "Dienstleistungsvertrag und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:shopping-cart",
+      "value": 74.25
+    }
+  ],
+  "unit": "score points"
+}

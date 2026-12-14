@@ -1,0 +1,19 @@
+{
+  "title": "Unplanned downtime by plant and line",
+  "subtext": "Hours lost in Q3; lines with no downtime are listed",
+  "suffix": "h",
+  "groups": [
+    { "name": "Plant North" },
+    { "name": "Plant South" },
+    { "name": "Plant East" }
+  ],
+  "tiles": [
+    { "label": "Line 1 stamping", "group": "Plant North", "value": 46 },
+    { "label": "Line 2 welding", "group": "Plant North", "value": 21 },
+    { "label": "Line 3 paint", "group": "Plant North", "value": 0 },
+    { "label": "Line 4 assembly", "group": "Plant South", "value": 33 },
+    { "label": "Line 5 testing", "group": "Plant South", "value": 12 },
+    { "label": "Line 6 molding", "group": "Plant East", "value": 0 },
+    { "label": "Line 7 packing", "group": "Plant East", "value": 0 }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "The two Pacific sites posted the largest gains over plan",
+  "subtext": "Illustrative fulfillment review · orders shipped versus the site plan",
+  "unit": "orders",
+  "sites": [
+    {
+      "label": "Seattle",
+      "latitude": 47.6,
+      "longitude": -122.33,
+      "plannedCount": 240,
+      "actualCount": 322
+    },
+    {
+      "label": "San Jose",
+      "latitude": 37.34,
+      "longitude": -121.89,
+      "plannedCount": 320,
+      "actualCount": 392
+    },
+    {
+      "label": "Denver",
+      "latitude": 39.74,
+      "longitude": -104.99,
+      "plannedCount": 210,
+      "actualCount": 185
+    },
+    {
+      "label": "Dallas",
+      "latitude": 32.78,
+      "longitude": -96.8,
+      "plannedCount": 330,
+      "actualCount": 357
+    },
+    {
+      "label": "Atlanta",
+      "latitude": 33.75,
+      "longitude": -84.39,
+      "plannedCount": 295,
+      "actualCount": 251
+    },
+    {
+      "label": "Newark",
+      "latitude": 40.73,
+      "longitude": -74.17,
+      "plannedCount": 350,
+      "actualCount": 296
+    }
+  ]
+}

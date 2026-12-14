@@ -1,0 +1,63 @@
+{
+  "title": "What does a sold-out main hall yield?",
+  "subtext": "Illustrative ticket plan · seat inventory at face value",
+  "unit": "USD",
+  "classes": [
+    {
+      "label": "Premium",
+      "price": 120
+    },
+    {
+      "label": "Standard",
+      "price": 80
+    },
+    {
+      "label": "Gallery",
+      "price": 55
+    }
+  ],
+  "rows": [
+    {
+      "label": "A",
+      "group": "Premium",
+      "sideSeats": 3,
+      "centerSeats": 6
+    },
+    {
+      "label": "B",
+      "group": "Premium",
+      "sideSeats": 3,
+      "centerSeats": 8
+    },
+    {
+      "label": "C",
+      "group": "Standard",
+      "sideSeats": 4,
+      "centerSeats": 8
+    },
+    {
+      "label": "D",
+      "group": "Standard",
+      "sideSeats": 4,
+      "centerSeats": 10
+    },
+    {
+      "label": "E",
+      "group": "Standard",
+      "sideSeats": 5,
+      "centerSeats": 10
+    },
+    {
+      "label": "F",
+      "group": "Gallery",
+      "sideSeats": 5,
+      "centerSeats": 12
+    },
+    {
+      "label": "G",
+      "group": "Gallery",
+      "sideSeats": 5,
+      "centerSeats": 12
+    }
+  ]
+}

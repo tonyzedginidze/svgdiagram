@@ -1,0 +1,106 @@
+{
+  "title": "Événements enregistrés à Zürich",
+  "subtext": "Données hypothétiques · heure locale · périmètre de collecte inchangé",
+  "measureLabel": "Événements enregistrés",
+  "weekdays": [
+    "Lun · Zürich",
+    "Mar · Zürich",
+    "Mer · Zürich",
+    "Jeu · Zürich",
+    "Ven · Zürich",
+    "Sam · Zürich",
+    "Dim · Zürich"
+  ],
+  "observations": [
+    {
+      "weekdayIndex": 0,
+      "minute": 430,
+      "count": 5
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 520,
+      "count": 11
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 915,
+      "count": 5
+    },
+    {
+      "weekdayIndex": 1,
+      "minute": 433,
+      "count": 8
+    },
+    {
+      "weekdayIndex": 1,
+      "minute": 492,
+      "count": 15
+    },
+    {
+      "weekdayIndex": 1,
+      "minute": 510,
+      "count": 19
+    },
+    {
+      "weekdayIndex": 2,
+      "minute": 408,
+      "count": 10
+    },
+    {
+      "weekdayIndex": 2,
+      "minute": 540,
+      "count": 23
+    },
+    {
+      "weekdayIndex": 2,
+      "minute": 662,
+      "count": 11
+    },
+    {
+      "weekdayIndex": 3,
+      "minute": 485,
+      "count": 11
+    },
+    {
+      "weekdayIndex": 3,
+      "minute": 617,
+      "count": 6
+    },
+    {
+      "weekdayIndex": 3,
+      "minute": 903,
+      "count": 4
+    },
+    {
+      "weekdayIndex": 4,
+      "minute": 476,
+      "count": 4
+    },
+    {
+      "weekdayIndex": 4,
+      "minute": 536,
+      "count": 9
+    },
+    {
+      "weekdayIndex": 5,
+      "minute": 555,
+      "count": 5
+    },
+    {
+      "weekdayIndex": 5,
+      "minute": 716,
+      "count": 7
+    },
+    {
+      "weekdayIndex": 6,
+      "minute": 550,
+      "count": 3
+    },
+    {
+      "weekdayIndex": 6,
+      "minute": 897,
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "parts": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:database"
+    }
+  ]
+}

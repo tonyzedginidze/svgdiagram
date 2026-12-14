@@ -1,0 +1,13 @@
+{
+  "title": "From first visit to closed deal",
+  "subtext": "Fictional B2B software company, prospects in Q3",
+  "stages": [
+    { "title": "Website visitors", "count": 48200, "icon": "tabler:world" },
+    { "title": "Leads", "count": 5784, "icon": "tabler:user-plus" },
+    { "title": "Sales qualified", "count": 1967, "icon": "tabler:filter" },
+    { "title": "Proposals sent", "count": 612, "icon": "tabler:file-text" },
+    { "title": "Deals won", "count": 171, "icon": "tabler:trophy" }
+  ],
+  "countLabel": "Prospects reaching each stage",
+  "rateLabel": "Kept from the previous stage, rounded"
+}

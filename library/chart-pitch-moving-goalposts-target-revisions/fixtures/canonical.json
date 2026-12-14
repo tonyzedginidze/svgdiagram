@@ -1,0 +1,14 @@
+{
+  "title": "Moving the goalposts on the Q4 sales quota",
+  "subtext": "Quota revisions this year against bookings to date",
+  "revisions": [
+    { "date": "Jul 2026", "target": 120, "description": "Set from the annual plan at kick-off" },
+    { "date": "Aug 2026", "target": 135, "description": "Raised after two EMEA territories joined the team" },
+    { "date": "Sep 2026", "target": 150, "description": "Lifted to cover the delayed product launch" },
+    { "date": "Oct 2026", "target": 145, "description": "Trimmed once the Acme renewal slipped to next year" }
+  ],
+  "value": 128,
+  "currentLabel": "Booked by 31 Oct",
+  "prefix": "$",
+  "suffix": "M"
+}

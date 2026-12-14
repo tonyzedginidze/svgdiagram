@@ -1,0 +1,21 @@
+{
+  "title": "Breaking down data silos",
+  "subtext": "Share of each department's records in the shared warehouse, Q3",
+  "valueLabel": "Records in shared warehouse",
+  "maximum": 100,
+  "suffix": "%",
+  "edgeLabel": "Integrated pipeline",
+  "nodes": [
+    { "name": "Sales", "value": 78, "description": "CRM synced nightly" },
+    { "name": "Marketing", "value": 64, "description": "Campaign data joined to CRM" },
+    { "name": "Support", "value": 52, "description": "Tickets linked to accounts" },
+    { "name": "Finance", "value": 21, "description": "Ledger kept in ERP only" },
+    { "name": "Product", "value": 45, "description": "Usage events streamed" },
+    { "name": "Operations", "value": 33, "description": "Shipments feed product data" }
+  ],
+  "edges": [
+    { "from": "Sales", "to": "Marketing" },
+    { "from": "Marketing", "to": "Support" },
+    { "from": "Product", "to": "Operations" }
+  ]
+}

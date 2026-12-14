@@ -1,0 +1,71 @@
+{
+  "title": "Enterprise AI operating compass",
+  "subtext": "Twelve strategic capabilities paired across six domains around a single value core",
+  "hub": {
+    "title": "Value core",
+    "description": "Customer & margin impact",
+    "icon": "tabler:compass"
+  },
+  "satellites": [
+    {
+      "title": "Executive mandate",
+      "description": "Clear ownership and board-level KPIs",
+      "icon": "tabler:flag"
+    },
+    {
+      "title": "Portfolio prioritization",
+      "description": "Rank use cases by payback and risk",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Data foundation",
+      "description": "Governed, lineage-tracked pipelines",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Model governance",
+      "description": "Audit trails, evals, and human sign-off",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Cloud infrastructure",
+      "description": "Elastic inference with cost guardrails",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "Security & privacy",
+      "description": "Zero-retention endpoints and redaction",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "Workflow integration",
+      "description": "Embed outputs into daily tools",
+      "icon": "tabler:plug"
+    },
+    {
+      "title": "Human-in-the-loop",
+      "description": "Fast review loops for edge cases",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Change enablement",
+      "description": "Role-based training and playbooks",
+      "icon": "tabler:school"
+    },
+    {
+      "title": "Talent & pods",
+      "description": "Cross-functional product and ML squads",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Unit economics",
+      "description": "Track token spend per completed task",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Continuous feedback",
+      "description": "Retrain and prune on live outcomes",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "nodes": [
+    {
+      "id": "s",
+      "label": "A",
+      "kind": "start",
+      "icon": "tabler:player-play"
+    },
+    {
+      "id": "d",
+      "label": "B",
+      "kind": "decision"
+    },
+    {
+      "id": "y",
+      "label": "C",
+      "kind": "end",
+      "icon": "tabler:check"
+    },
+    {
+      "id": "n",
+      "label": "D",
+      "kind": "end",
+      "icon": "tabler:x"
+    }
+  ],
+  "edges": [
+    {
+      "from": "s",
+      "to": "d"
+    },
+    {
+      "from": "d",
+      "to": "y",
+      "label": "Y"
+    },
+    {
+      "from": "d",
+      "to": "n",
+      "label": "N"
+    }
+  ]
+}

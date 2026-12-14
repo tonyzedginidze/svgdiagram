@@ -1,0 +1,27 @@
+{
+  "title": "Concentration of independent grain brokers across five commodity trading regions",
+  "subtext": "Illustrative register. The counts reflect brokers affiliated with the area’s network at the start of the reporting cycle",
+  "unit": "One independent grain broker",
+  "baskets": [
+    {
+      "label": "North American exchanges",
+      "count": 60
+    },
+    {
+      "label": "Southern European market",
+      "count": 43
+    },
+    {
+      "label": "Balkan commodities firms",
+      "count": 34
+    },
+    {
+      "label": "South African grain desk",
+      "count": 17
+    },
+    {
+      "label": "Pacific commodity co-ops",
+      "count": 0
+    }
+  ]
+}

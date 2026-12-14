@@ -1,0 +1,17 @@
+{
+  "id": "framework-woven-loop-cross",
+  "title": "Framework · four woven hairpin loops · locked cross around a central window · icon badge on each long leg · notes beside each loop",
+  "description": "Four equal hairpin bands pointing up, right, down and left, woven into one locked cross. Each loop's long leg forms one side of a square central window and passes over two leg ends before tucking under the next side; its short leg hooks under the previous side. Every tuck ends a thin ground-colored gap short of the band above it with a quiet contact shade, so each loop lies over and under both neighbours. Each loop carries its pillar's icon badge on its long leg, and each pillar's note sits beside its loop.",
+  "usageNote": "Use for exactly four interdependent parts that only hold as a set: people, process, technology and data in an operating model; marketing, sales, success and product handing work to each other; four capabilities a transformation builds together. The weave is a motif for mutual dependence; equal loops imply no size, rank, sequence or measured effect. Not for two, three or five or more parts, sequential processes or quantities.",
+  "categories": [
+    "framework",
+    "cycle"
+  ],
+  "sourceFile": "framework-woven-loop-cross.jsx",
+  "publication": {
+    "runId": "20261205T165146164Z-c36e736793dd",
+    "reviewId": "20261205T173306277Z-58c710ac67dc",
+    "draftSha256": "4fc123b6062201bcf41932095c680590d81001a8c67d540db1479e61afb54fc2",
+    "fontId": "inter"
+  }
+}

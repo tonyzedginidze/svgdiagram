@@ -1,0 +1,22 @@
+{
+  "unit": "m",
+  "opening": {
+    "minimum": 0.01,
+    "nominal": 0.01,
+    "maximum": 0.01
+  },
+  "parts": [
+    {
+      "label": "A",
+      "minimum": 0.01,
+      "nominal": 0.01,
+      "maximum": 0.01
+    },
+    {
+      "label": "B",
+      "minimum": 0.01,
+      "nominal": 0.01,
+      "maximum": 0.01
+    }
+  ]
+}

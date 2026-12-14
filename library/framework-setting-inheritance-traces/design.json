@@ -1,0 +1,17 @@
+{
+  "id": "framework-setting-inheritance-traces",
+  "title": "Setting inheritance · scope hierarchy · explicit override tracks",
+  "description": "Each setting has a continuous propagation track down the scope tree. Local value tabs break their incoming track and become the new source for descendants.",
+  "usageNote": "Use for regional policies, product configuration or team conventions with flat supplied values, one scope hierarchy and nearest-ancestor inheritance.",
+  "categories": [
+    "framework",
+    "architecture"
+  ],
+  "sourceFile": "framework-setting-inheritance-traces.jsx",
+  "publication": {
+    "runId": "20261127T214319267Z-c243fae0f2a2",
+    "reviewId": "20261127T221035066Z-c7de1575dd90",
+    "draftSha256": "d7dbb6f7345fde63e64dfc0b19c950357412230569448967a2752dcae1ce1a53",
+    "fontId": "inter"
+  }
+}

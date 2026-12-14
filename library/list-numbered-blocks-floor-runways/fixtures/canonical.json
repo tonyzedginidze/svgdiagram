@@ -1,0 +1,11 @@
+{
+  "title": "Five priorities for the next fiscal year",
+  "subtext": "Ordered by when each starts",
+  "steps": [
+    { "title": "Simplify pricing", "description": "Cut eleven plans to three and move every legacy account by the end of March" },
+    { "title": "Open the Berlin hub", "description": "Staff a support and sales team for German-speaking customers by midsummer" },
+    { "title": "Rebuild onboarding", "description": "Replace the setup call with a guided first week inside the product" },
+    { "title": "Launch partner program", "description": "Certify agencies to resell and implement the platform for larger clients" },
+    { "title": "Retire the old API", "description": "Migrate the remaining integrations and switch version one off in November" }
+  ]
+}

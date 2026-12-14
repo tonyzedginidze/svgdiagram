@@ -1,0 +1,99 @@
+{
+  "title": "Where morning trains wait and overtake on the Harbour line à Zürich",
+  "subtext": "Illustrative weekday timetable, southbound. L stopping services, X expresses à Łódź",
+  "distanceUnit": "İzmir",
+  "stations": [
+    {
+      "name": "Équipe à Québec",
+      "value": 0
+    },
+    {
+      "name": "Mill Lane à Genève",
+      "value": 7
+    },
+    {
+      "name": "Eastgate à Liège",
+      "value": 15
+    },
+    {
+      "name": "Fairfield à Malmö",
+      "value": 24
+    },
+    {
+      "name": "Oakridge à Bogotá",
+      "value": 33
+    },
+    {
+      "name": "Kingsbury à Kraków",
+      "value": 46
+    }
+  ],
+  "services": [
+    {
+      "name": "Süd10",
+      "stops": [
+        "07:00",
+        "07:08-07:09",
+        "07:17-07:18",
+        "07:27-07:33",
+        "07:42-07:43",
+        "07:56"
+      ]
+    },
+    {
+      "name": "Süd11",
+      "stops": [
+        "07:12",
+        "07:18",
+        "07:24-07:25",
+        "07:31",
+        "07:38-07:39",
+        "07:48"
+      ]
+    },
+    {
+      "name": "Süd12",
+      "stops": [
+        "07:20",
+        "07:28-07:29",
+        "07:37-07:38",
+        "07:47-07:48",
+        "07:57-07:58",
+        "08:11"
+      ]
+    },
+    {
+      "name": "Süd13",
+      "stops": [
+        "07:30",
+        "07:36",
+        "07:42-07:50",
+        "07:56",
+        "08:02-08:03",
+        "08:12"
+      ]
+    },
+    {
+      "name": "Süd14",
+      "stops": [
+        "07:40",
+        "07:48-07:49",
+        "07:57-07:58",
+        "08:07-08:12",
+        "08:21-08:22",
+        "08:35"
+      ]
+    },
+    {
+      "name": "Süd15",
+      "stops": [
+        "07:50",
+        "07:56",
+        "08:02-08:03",
+        "08:10",
+        "08:15-08:16",
+        "08:25"
+      ]
+    }
+  ]
+}

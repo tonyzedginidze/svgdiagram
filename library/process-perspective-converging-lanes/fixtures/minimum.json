@@ -1,0 +1,27 @@
+{
+  "inputs": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:world-search"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:bolt"
+    }
+  ],
+  "process": {
+    "title": "A",
+    "description": "B"
+  },
+  "outcome": {
+    "title": "A",
+    "description": "B"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "mind-map-radial-curved-branches-leaf-rails",
+  "title": "Mind map · radial curved branches · icon anchors and leaf rails",
+  "description": "A central topic fans outward to icon-marked branches around a radial field; each branch carries a directly attached rail of subtopics, retaining explicit parent membership.",
+  "usageNote": "Use for one topic with 3–6 unordered branches and up to 3 subtopics each in a radial composition. Branch positions do not imply sequence, ranking or quantitative shares. Not reporting trees, workflows or arbitrary cross-links.",
+  "categories": [
+    "mind-map"
+  ],
+  "sourceFile": "mind-map-radial-curved-branches-leaf-rails.jsx",
+  "publication": {
+    "runId": "20261011T171935821Z-65364ddd6da8",
+    "reviewId": "20261011T172614002Z-50b9392b6b0c",
+    "draftSha256": "abe338e2c9a6924111f9f797a12ce6695de450a1890e688aa41503a934ae8a0f",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Notes app context",
+  "system": {
+    "label": "Notes app",
+    "description": "Sync across devices",
+    "icon": "tabler:notes"
+  },
+  "actors": [
+    {
+      "label": "Writer",
+      "description": "Desktop and phone",
+      "icon": "tabler:pencil",
+      "relation": "Takes notes"
+    }
+  ],
+  "externals": [
+    {
+      "label": "Google Drive",
+      "description": "File storage",
+      "icon": "thesvg-color:google-drive",
+      "relation": "Stores attachments"
+    }
+  ]
+}

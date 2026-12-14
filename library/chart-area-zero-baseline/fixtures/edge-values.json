@@ -1,0 +1,34 @@
+{
+  "title": "Weekly support volume",
+  "subtext": "Supplied counts; equal weekly intervals",
+  "categories": [
+    "Week 1",
+    "Week 2",
+    "Week 3",
+    "Week 4",
+    "Week 5"
+  ],
+  "series": [
+    {
+      "name": "Email",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Chat",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "suffix": "Tickets"
+}

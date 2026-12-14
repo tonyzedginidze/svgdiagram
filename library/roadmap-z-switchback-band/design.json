@@ -1,0 +1,16 @@
+{
+  "id": "roadmap-z-switchback-band",
+  "title": "Roadmap · Z switchback road in true perspective · equal phase segments with seams · studs at each milestone · alternating leader labels",
+  "description": "One continuous road slab with real thickness lying on a ground plane seen by one perspective camera: a far run to the right, a hairpin turn toward the viewer, a slanted run back to the left, a second hairpin and a near run to the right, so the band widens steadily as it comes closer and its lit front wall shows most where it is nearest. A neutral lead-in is followed by five to nine equal phase segments in palette colors, each starting at a clean seam that carries a stud and a vertical leader to its milestone's date pill, title and note, placed above the far run, below the near run and in the two open corners of the Z.",
+  "usageNote": "Use for five to nine dated milestones along one plan that winds from where it starts to where it is heading: product roadmaps, transformation and migration programmes, multi-year strategies, hiring or expansion plans, certification and learning paths. Equal segments show order only, never elapsed time or effort. Not for parallel workstreams, Gantt-style overlaps or durations, branching plans, or fewer than five steps.",
+  "categories": [
+    "roadmap"
+  ],
+  "sourceFile": "roadmap-z-switchback-band.jsx",
+  "publication": {
+    "runId": "20261205T170631595Z-114ac8160834",
+    "reviewId": "20261205T173457986Z-b09738233a56",
+    "draftSha256": "b582e4c5a15629be6a05ba96bd9c40b5ae65da1f4b1a8939276fde17b1c24817",
+    "fontId": "inter"
+  }
+}

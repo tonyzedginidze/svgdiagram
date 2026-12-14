@@ -1,0 +1,38 @@
+{
+  "title": "Annual recurring revenue breakdown (illustrative)",
+  "subtext": "An illustrative breakdown of subscription and service revenue by product line and stream",
+  "totalLabel": "Total ARR",
+  "unit": "M USD",
+  "groups": [
+    {
+      "name": "Core Platform",
+      "description": "Enterprise workspace subscriptions."
+    },
+    {
+      "name": "Data Cloud",
+      "description": "Storage and pipeline compute."
+    },
+    {
+      "name": "Automation",
+      "description": "Workflow rules and API triggers."
+    },
+    {
+      "name": "Services",
+      "description": "Onboarding and advisory retainers."
+    }
+  ],
+  "segments": [
+    { "group": "Core Platform", "label": "Enterprise", "value": 5.4 },
+    { "group": "Core Platform", "label": "Mid-Market", "value": 2.8 },
+    { "group": "Core Platform", "label": "Self-Serve", "value": 1.4 },
+    { "group": "Data Cloud", "label": "Warehousing", "value": 3.6 },
+    { "group": "Data Cloud", "label": "Streaming", "value": 1.8 },
+    { "group": "Data Cloud", "label": "Connectors", "value": 1.2 },
+    { "group": "Automation", "label": "Orchestration", "value": 2.4 },
+    { "group": "Automation", "label": "Webhooks", "value": 1.5 },
+    { "group": "Automation", "label": "AI Agents", "value": 0.9 },
+    { "group": "Services", "label": "Implementation", "value": 1.6 },
+    { "group": "Services", "label": "Training", "value": 0.8 },
+    { "group": "Services", "label": "Support SLA", "value": 0.6 }
+  ]
+}

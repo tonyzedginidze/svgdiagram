@@ -1,0 +1,55 @@
+{
+  "title": "Spécialités régionales",
+  "subtext": "Plats de Suisse, de Pologne et de Türkiye",
+  "nodes": [
+    {
+      "id": "root",
+      "label": "Cuisine européenne"
+    },
+    {
+      "id": "ch",
+      "parent": "root",
+      "label": "Suisse"
+    },
+    {
+      "id": "rosti",
+      "parent": "ch",
+      "label": "Rösti"
+    },
+    {
+      "id": "geschn",
+      "parent": "ch",
+      "label": "Zürcher Geschnetzeltes"
+    },
+    {
+      "id": "pl",
+      "parent": "root",
+      "label": "Pologne"
+    },
+    {
+      "id": "pierogi",
+      "parent": "pl",
+      "label": "Pierogi ruskie"
+    },
+    {
+      "id": "zurek",
+      "parent": "pl",
+      "label": "Żurek"
+    },
+    {
+      "id": "tr",
+      "parent": "root",
+      "label": "Türkiye"
+    },
+    {
+      "id": "kofte",
+      "parent": "tr",
+      "label": "İzmir köfte"
+    },
+    {
+      "id": "borek",
+      "parent": "tr",
+      "label": "Su böreği"
+    }
+  ]
+}

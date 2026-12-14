@@ -1,0 +1,48 @@
+{
+  "title": "Repairs deferred during the platform expansion and their age on the backlog",
+  "subtext": "The maintenance team estimated repair time for each issue and recorded how many months elapsed since it was deferred.",
+  "valueLabel": "Estimated time to fix",
+  "unit": "engineering days",
+  "issues": [
+    {
+      "label": "Hard-coded regional tax rate",
+      "value": 155,
+      "ageMonths": 120
+    },
+    {
+      "label": "Authentication library patch",
+      "value": 88,
+      "ageMonths": 87
+    },
+    {
+      "label": "Checkout tests fail in CI",
+      "value": 100,
+      "ageMonths": 52
+    },
+    {
+      "label": "Manual month-end data export",
+      "value": 125,
+      "ageMonths": 29
+    },
+    {
+      "label": "Duplicate customer account",
+      "value": 105,
+      "ageMonths": 17
+    },
+    {
+      "label": "Backup restore never tested",
+      "value": 145,
+      "ageMonths": 40
+    },
+    {
+      "label": "Undocumented alert routing",
+      "value": 70,
+      "ageMonths": 32
+    },
+    {
+      "label": "Billing jobs without owners",
+      "value": 100,
+      "ageMonths": 49
+    }
+  ]
+}

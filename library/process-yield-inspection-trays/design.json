@@ -1,0 +1,17 @@
+{
+  "id": "process-yield-inspection-trays",
+  "title": "Inspection yield · projected unit trays · rejected units",
+  "description": "A sequence of identical trays marks individual units retained, removed at the current gate, or already absent.",
+  "usageNote": "Use for a single small cohort checked at consecutive gates, such as a production lot, a reviewed shipment, or an application shortlist. Counts refer to units, with no replacements added.",
+  "categories": [
+    "process",
+    "comparison"
+  ],
+  "sourceFile": "process-yield-inspection-trays.jsx",
+  "publication": {
+    "runId": "20261127T225309367Z-cdfce6029531",
+    "reviewId": "20261127T231946554Z-94fd18d5674d",
+    "draftSha256": "ebc9da676f7f8c64b5846b2c925260dbf3dff5611e4714b8dafb1c518bb5c747",
+    "fontId": "inter"
+  }
+}

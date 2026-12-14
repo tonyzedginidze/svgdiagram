@@ -1,0 +1,17 @@
+{
+  "id": "layers-traffic-cone-bands",
+  "title": "Layers · 3D banded traffic cone on a beveled square plinth · alternating colored and reflective bands with centered icon badges · alternating side callouts",
+  "description": "An upright 3D traffic cone drawn as a tapered conical frustum with a rounded top collar and beveled perspective square plinth base, divided into three to six curved horizontal bands that alternate rich palette hues with subtly tinted reflective collars. Each band carries a centered circular icon badge inside its curved seams and connects from a marker on the cone flank to its title and description, alternating left and right from top to bottom.",
+  "usageNote": "Use for three to six ordered layers, safeguards, priority tiers, or readiness checkpoints read from top to bottom—such as incident response safeguards, production launch readiness, safety compliance checks, risk mitigation layers, or quality assurance gates. Band heights and the cone's taper are schematic and carry no quantitative size. Not for proportional funnels, numeric comparisons, cycles, branching flows, or dated timelines.",
+  "categories": [
+    "layers",
+    "list"
+  ],
+  "sourceFile": "layers-traffic-cone-bands.jsx",
+  "publication": {
+    "runId": "20261128T161630225Z-c9af87d734f3",
+    "reviewId": "20261128T163419959Z-1206430ca15c",
+    "draftSha256": "d7d410438d36d223b38298038de0ce4e7ff90d96d6ddf7d12fe65f9bcd5f2af4",
+    "fontId": "inter"
+  }
+}

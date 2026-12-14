@@ -1,0 +1,74 @@
+{
+  "title": "Verantwortungsübergabe",
+  "subtext": "Verantwortungsübergabe",
+  "hazard": {
+    "title": "Gefährdung",
+    "label": "Eine große ankommende Menschenmenge"
+  },
+  "topEvent": {
+    "title": "Kontrollverlust",
+    "label": "Die zulässige Belegung wird überschritten"
+  },
+  "groups": [
+    {
+      "id": "causes",
+      "name": "Mögliche Ursachen"
+    },
+    {
+      "id": "prevention",
+      "name": "Präventionsmaßnahmen"
+    },
+    {
+      "id": "recovery",
+      "name": "Wiederherstellung"
+    },
+    {
+      "id": "consequences",
+      "name": "Mögliche Folgen"
+    }
+  ],
+  "status": "Ungeklärt",
+  "relation": "Vorgeschlagene Kontrollen garantieren keine wirksame Vorbeugung.",
+  "causes": [
+    {
+      "id": "Interoperability",
+      "label": "Fehlerhafte Besucherzählung"
+    },
+    {
+      "id": "Cross-functional",
+      "label": "Unbewachter Nebeneingang"
+    }
+  ],
+  "consequences": [
+    {
+      "id": "Customer-support",
+      "label": "Eingeschränkte Bewegungsfreiheit"
+    },
+    {
+      "id": "Wiederverwendung",
+      "label": "Verzögerte Evakuierung"
+    }
+  ],
+  "barriers": [
+    {
+      "path": "Interoperability",
+      "kind": "prevention",
+      "label": "Ein- und Ausgänge laufend abgleichen"
+    },
+    {
+      "path": "Cross-functional",
+      "kind": "prevention",
+      "label": "Alle öffentlichen Eingänge besetzen"
+    },
+    {
+      "path": "Customer-support",
+      "kind": "recovery",
+      "label": "Einlass stoppen und Engstellen räumen"
+    },
+    {
+      "path": "Wiederverwendung",
+      "kind": "recovery",
+      "label": "Geübten Evakuierungsplan aktivieren"
+    }
+  ]
+}

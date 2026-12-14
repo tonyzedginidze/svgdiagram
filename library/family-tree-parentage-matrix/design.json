@@ -1,0 +1,16 @@
+{
+  "id": "family-tree-parentage-matrix",
+  "title": "Family tree · parent and child matrix",
+  "description": "A row for each child intersects one column per recorded parent. Linked marks in a row identify co-parents.",
+  "usageNote": "Use to look up direct parentage across one extended family, with up to six parents and eight children. Each union needs a child.",
+  "categories": [
+    "tree"
+  ],
+  "sourceFile": "family-tree-parentage-matrix.jsx",
+  "publication": {
+    "runId": "20261127T211207213Z-0d741457ac90",
+    "reviewId": "20261127T211441203Z-6b2db98e04b9",
+    "draftSha256": "d0d5f7ca043e98447826c5edc129784249756676deb04b9abb636d757c62ebb4",
+    "fontId": "inter"
+  }
+}

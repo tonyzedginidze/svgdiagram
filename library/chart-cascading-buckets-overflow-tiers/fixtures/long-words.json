@@ -1,0 +1,26 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "sourceLabel": "Kapazitätsbedarfsberechnung",
+  "total": 340,
+  "unit": "Vermögensaufstellung",
+  "buckets": [
+    {
+      "label": "Kundenbestandsverwaltung",
+      "capacity": 12
+    },
+    {
+      "label": "Deckungsbeitragsrechnung",
+      "capacity": 180
+    },
+    {
+      "label": "Längsschnittuntersuchung",
+      "capacity": 110
+    },
+    {
+      "label": "Nutzungsdatenauswertung",
+      "capacity": 90
+    }
+  ],
+  "remainingLabel": "Jahresabschlussprüfung"
+}

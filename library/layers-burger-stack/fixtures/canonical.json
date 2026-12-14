@@ -1,0 +1,12 @@
+{
+  "title": "Inside our managed analytics offer",
+  "subtext": "Six layers delivered as one service",
+  "layers": [
+    { "title": "Customer success", "description": "A named analyst reviews results with each client every month", "icon": "tabler:users" },
+    { "title": "Self-serve dashboards", "description": "Ready-made views for sales, finance and operations teams", "icon": "tabler:chart-bar" },
+    { "title": "Governed metrics", "description": "One shared definition of revenue, churn and margin", "icon": "tabler:ruler-measure" },
+    { "title": "Data models", "description": "Clean, tested tables joined across every source system", "icon": "tabler:hierarchy-3" },
+    { "title": "Managed pipelines", "description": "Hourly syncs from CRM, billing and product databases", "icon": "tabler:arrows-exchange" },
+    { "title": "Cloud warehouse", "description": "Encrypted storage in the client's own region with daily backups", "icon": "tabler:database" }
+  ]
+}

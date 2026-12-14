@@ -1,0 +1,16 @@
+{
+  "id": "pyramid-split-faces-aligned-level-notes",
+  "title": "Pyramid · split faces · aligned perspective notes per level",
+  "description": "Each tapering level aligns two named perspectives beneath a shared level heading.",
+  "usageNote": "Use for strategy and delivery at each level, customer promise and operational evidence, or learning goals and practical activities. Taper is ordinal and never an amount scale.",
+  "categories": [
+    "pyramid"
+  ],
+  "sourceFile": "pyramid-split-faces-aligned-level-notes.jsx",
+  "publication": {
+    "runId": "20261015T210327368Z-4ee3e463c4f7",
+    "reviewId": "20261015T214515098Z-ea299d078770",
+    "draftSha256": "8abb22c1b95a1feb171c25c19bc9f8d43d6ced46b48158dd5eed3037a0be3faa",
+    "fontId": "inter"
+  }
+}

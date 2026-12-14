@@ -1,0 +1,28 @@
+{
+  "title": "Overnight temperatures, winter against summer",
+  "suffix": "°C",
+  "beforeLabel": "Winter",
+  "afterLabel": "Summer",
+  "changes": [
+    {
+      "aspect": "Oslo",
+      "before": -8.5,
+      "after": 11.2
+    },
+    {
+      "aspect": "Reykjavik",
+      "before": -3,
+      "after": 8.4
+    },
+    {
+      "aspect": "Madrid",
+      "before": 2.1,
+      "after": 19.6
+    },
+    {
+      "aspect": "Cairo",
+      "before": 8.7,
+      "after": 24.3
+    }
+  ]
+}

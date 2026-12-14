@@ -1,0 +1,23 @@
+{
+  "title": "Plan the launch around real calendar windows",
+  "start": "2100-12-30",
+  "end": "2100-12-31",
+  "footnote": "Date-only [start, end) windows; dashed right edges are exclusive.",
+  "stages": [
+    {
+      "label": "Team A",
+      "start": "2100-12-30",
+      "end": "2100-12-31"
+    },
+    {
+      "label": "Team B",
+      "start": "2100-12-30",
+      "end": "2100-12-31"
+    },
+    {
+      "label": "Team C",
+      "start": "2100-12-30",
+      "end": "2100-12-31"
+    }
+  ]
+}

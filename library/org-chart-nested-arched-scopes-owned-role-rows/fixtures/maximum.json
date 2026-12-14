@@ -1,0 +1,47 @@
+{
+  "title": "Illustrative example of our activities and relationship supporting key decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "nodes": [
+    {
+      "id": "record-000000001",
+      "title": "Programme service leader",
+      "description": "Coordinate workshop appointments"
+    },
+    {
+      "id": "record-000000002",
+      "parent": "record-000000001",
+      "title": "Service delivery adviser",
+      "description": "Coordinate workshop appointments"
+    },
+    {
+      "id": "record-000000003",
+      "parent": "record-000000001",
+      "title": "Customer service adviser",
+      "description": "Coordinate workshop appointments"
+    },
+    {
+      "id": "record-000000004",
+      "parent": "record-000000002",
+      "title": "Customer support manager",
+      "description": "Coordinate workshop appointments"
+    },
+    {
+      "id": "record-000000005",
+      "parent": "record-000000002",
+      "title": "Community events manager",
+      "description": "Coordinate workshop appointments"
+    },
+    {
+      "id": "record-000000006",
+      "parent": "record-000000003",
+      "title": "Identify suitable topics",
+      "description": "Coordinate workshop appointments"
+    },
+    {
+      "id": "record-000000007",
+      "parent": "record-000000003",
+      "title": "Review incoming requests",
+      "description": "Coordinate workshop appointments"
+    }
+  ]
+}

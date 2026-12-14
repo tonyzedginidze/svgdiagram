@@ -1,0 +1,24 @@
+{
+  "stages": [
+    {
+      "label": "Understand",
+      "description": "Listen for the work customers need to do"
+    },
+    {
+      "label": "Shape",
+      "description": "Frame a focused offer and its limits"
+    },
+    {
+      "label": "Propose",
+      "description": "Explain the value and the next step"
+    },
+    {
+      "label": "Discuss",
+      "description": "Review the proposed direction with the team"
+    },
+    {
+      "label": "Refine",
+      "description": "Carry the feedback into the next version"
+    }
+  ]
+}

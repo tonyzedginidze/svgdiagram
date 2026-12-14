@@ -1,0 +1,16 @@
+{
+  "id": "framework-three-horizons-overlapping-curves-initiatives",
+  "title": "Three horizons · overlapping schematic growth curves · labeled horizon markers · initiative cards",
+  "description": "McKinsey's three horizons of growth drawn as three fixed overlapping schematic value-over-time curves in one accent ramp, each marked and labeled above the middle of its own card, with a card per horizon holding its supplied focus and two to five initiatives.",
+  "usageNote": "Use to balance a portfolio across today's core, emerging and future opportunities: a bank's or retailer's growth strategy, an R&D or product portfolio, a public agency's modernization program, or a university's research agenda. Each horizon carries a short focus statement and its initiatives. Curves are schematic shapes of the model, not measured value or dates. Not for measured revenue over time, timelines with dates, roadmaps by quarter or more than three groups.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-three-horizons-overlapping-curves-initiatives.jsx",
+  "publication": {
+    "runId": "20261014T133805325Z-281e3ed780ff",
+    "reviewId": "20261014T135319620Z-142b7b65e286",
+    "draftSha256": "f58d2c21a5d876792af819a299c8457a38b4a8a9399fcb7c336e959d3ffe25e4",
+    "fontId": "inter"
+  }
+}

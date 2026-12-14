@@ -1,0 +1,18 @@
+{
+  "id": "framework-radar-ring-quadrants-numbered-blips",
+  "title": "Radar · four quadrants · concentric commitment rings · numbered blips · keyed corner lists",
+  "description": "A circle split into four named quadrants and three or four named rings, with each entry a numbered blip inside its quadrant and ring. Each quadrant's corner card keys the numbers to labels, grouped by ring; optional new marks and inward or outward arrows carry a translated key.",
+  "usageNote": "For sorting six to twenty named items into four categories and three or four ordered commitment levels: technology radars (adopt, trial, assess, hold), vendor and tool shortlists, initiative portfolios by readiness, market or channel bets by commitment, and practices by maturity. A position within a ring, the numbering and the circle's areas are schematic, not scores or ranks. Not for numeric measurements, two-axis scoring (use a quadrant matrix), or items without a ring level.",
+  "categories": [
+    "framework",
+    "matrix"
+  ],
+  "sourceFile": "framework-radar-ring-quadrants-numbered-blips.jsx",
+  "wet": "high",
+  "publication": {
+    "runId": "20261014T123553816Z-d8fabd2eedb4",
+    "reviewId": "20261014T135319197Z-8fc49f2e96f5",
+    "draftSha256": "a9fa19ddeb108a1c2dff9947e1e92a2b7fc844f35c8082df61c5f792525a62f4",
+    "fontId": "inter"
+  }
+}

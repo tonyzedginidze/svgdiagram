@@ -1,0 +1,17 @@
+{
+  "id": "matrix-triangular-adjacency-diamonds",
+  "title": "Matrix · triangular half-matrix of 45-degree diamond cells · pointed label tabs · kind-colored relation dots · optional strength sizes · optional focus ribbon",
+  "description": "Four to nine items listed as pointed tabs down the left; each tab's point opens into two 45-degree diagonals of diamond cells running up-right and down-right, so every pair of items meets in exactly one diamond to the right of and halfway between them, the whole lattice tiling a triangle like a mileage chart. A related pair's cell is a shallow faceted stud carrying a dot in its relation kind's color, sized by an optional three-level strength; unrelated pairs stay flat, quiet tiles. An optional focus item's tab and both diagonals are tinted and outlined as one chevron ribbon. A key beside the apex names every declared kind and the strength levels.",
+  "usageNote": "Use for undirected pairwise relationships among four to nine items with two to five kinds of relation: initiative or project interactions, risk correlations, team or stakeholder collaboration, feature or system dependencies without direction, ingredient or drug interactions, supplier overlaps. Strength is ordinal (three named levels), never a measured value. Not for directed dependencies (use a square dependency matrix), more than nine items, numeric correlation coefficients or weighted networks.",
+  "categories": [
+    "matrix",
+    "table"
+  ],
+  "sourceFile": "matrix-triangular-adjacency-diamonds.jsx",
+  "publication": {
+    "runId": "20261205T165746177Z-6ee92927d18b",
+    "reviewId": "20261205T173334947Z-56beb0bd0fbf",
+    "draftSha256": "38bad850c458bd71dc433f1902a422b14c603dca1d26d03dadde9de67b288be8",
+    "fontId": "inter"
+  }
+}

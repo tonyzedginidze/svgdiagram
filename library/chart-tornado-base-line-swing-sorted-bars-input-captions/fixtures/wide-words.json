@@ -1,0 +1,81 @@
+{
+  "title": "Rechtsschutzversicherungsgesellschaften",
+  "subtext": "Rechtsschutzversicherungsgesellschaften",
+  "valueLabel": "Geschäftsprozessoptimierung",
+  "baseLabel": "Datensicherung",
+  "base": 100,
+  "sensitivities": [
+    {
+      "label": "Geschäftsprozessoptimierung",
+      "lowInput": "Datensicherung",
+      "highInput": "Datensicherung",
+      "lowValue": 20,
+      "highValue": 190
+    },
+    {
+      "label": "Global operations management",
+      "lowInput": "Datensicherung",
+      "highInput": "Datensicherung",
+      "lowValue": 25,
+      "highValue": 185
+    },
+    {
+      "label": "Global onboarding operations",
+      "lowInput": "Datensicherung",
+      "highInput": "Datensicherung",
+      "lowValue": 30,
+      "highValue": 180
+    },
+    {
+      "label": "Global onboarding management",
+      "lowInput": "Datensicherung",
+      "highInput": "Datensicherung",
+      "lowValue": 35,
+      "highValue": 175
+    },
+    {
+      "label": "Global infrastructure groups",
+      "lowInput": "Datensicherung",
+      "highInput": "Datensicherung",
+      "lowValue": 40,
+      "highValue": 170
+    },
+    {
+      "label": "Global infrastructure office",
+      "lowInput": "Datensicherung",
+      "highInput": "Datensicherung",
+      "lowValue": 45,
+      "highValue": 165
+    },
+    {
+      "label": "Global infrastructure review",
+      "lowInput": "Datensicherung",
+      "highInput": "Datensicherung",
+      "lowValue": 50,
+      "highValue": 160
+    },
+    {
+      "label": "Regional support development",
+      "lowInput": "Datensicherung",
+      "highInput": "Datensicherung",
+      "lowValue": 55,
+      "highValue": 155
+    },
+    {
+      "label": "Regional service development",
+      "lowInput": "Datensicherung",
+      "highInput": "Datensicherung",
+      "lowValue": 60,
+      "highValue": 150
+    },
+    {
+      "label": "Regional research operations",
+      "lowInput": "Datensicherung",
+      "highInput": "Datensicherung",
+      "lowValue": 65,
+      "highValue": 145
+    }
+  ],
+  "prefix": "EUR",
+  "suffix": "quadrillions"
+}

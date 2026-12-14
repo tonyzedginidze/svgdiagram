@@ -1,0 +1,17 @@
+{
+  "id": "comparison-podium-ranked-blocks-value-heights",
+  "title": "Podium · three to five ranked solid blocks · first place in the middle · height by value · rank numerals on the blocks · names and values above",
+  "description": "The top three to five of a ranking as a winners' podium of solid blocks seen from the front and slightly above. First place stands in the middle with second to its left and third to its right, then fourth and fifth outside them. Each block is as tall as its supplied value on one scale from the floor and carries its rank numeral, with the name and value above it.",
+  "usageNote": "Suits announcing the leaders of a ranking with their scores: top sales reps or regions, best-selling products, fastest teams, most-used features, award results. Needs three to five entries in rank order with a positive value each, none far smaller than the first. Not for more than five entries, rankings without values, or values that should be compared precisely side by side: use a ranked list or a bar chart.",
+  "categories": [
+    "comparison",
+    "chart"
+  ],
+  "sourceFile": "comparison-podium-ranked-blocks-value-heights.jsx",
+  "publication": {
+    "runId": "20261118T173325652Z-a520639d7256",
+    "reviewId": "20261118T195235655Z-850ef9dbcc4a",
+    "draftSha256": "6527c3ebb637d8d542d31b23e66a7ca3ccbed5af4675426e836c5eaab9bd9f48",
+    "fontId": "inter"
+  }
+}

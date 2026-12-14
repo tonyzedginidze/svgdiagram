@@ -1,0 +1,31 @@
+{
+  "valueLabel": "A",
+  "start": 0,
+  "unit": "h",
+  "stages": [
+    {
+      "name": "B",
+      "duration": 1,
+      "label": "E",
+      "value": 0
+    },
+    {
+      "name": "C",
+      "duration": 1,
+      "label": "F",
+      "value": 0
+    },
+    {
+      "name": "D",
+      "duration": 1,
+      "label": "G",
+      "value": 0
+    },
+    {
+      "name": "H",
+      "duration": 1,
+      "label": "I",
+      "value": 1
+    }
+  ]
+}

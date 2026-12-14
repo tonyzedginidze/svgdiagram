@@ -1,0 +1,18 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "segments": [
+    {
+      "label": "İzmir Agree",
+      "count": 52
+    },
+    {
+      "label": "Málaga Neutral",
+      "count": 33
+    },
+    {
+      "label": "Genève Disagree",
+      "count": 15
+    }
+  ]
+}

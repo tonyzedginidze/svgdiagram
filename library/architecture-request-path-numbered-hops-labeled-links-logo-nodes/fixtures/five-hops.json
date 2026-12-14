@@ -1,0 +1,34 @@
+{
+  "title": "Sign-in request",
+  "hops": [
+    {
+      "label": "Mobile app",
+      "description": "Submits credentials",
+      "icon": "tabler:device-mobile"
+    },
+    {
+      "label": "Load balancer",
+      "description": "Terminates TLS",
+      "icon": "tabler:network",
+      "via": "HTTPS"
+    },
+    {
+      "label": "Auth service",
+      "description": "Checks the password",
+      "icon": "tabler:lock",
+      "via": "HTTP/2"
+    },
+    {
+      "label": "Redis",
+      "description": "Looks up the session",
+      "icon": "thesvg-color:redis",
+      "via": "TCP"
+    },
+    {
+      "label": "PostgreSQL",
+      "description": "Reads the user record",
+      "icon": "thesvg-color:postgresql",
+      "via": "TCP"
+    }
+  ]
+}

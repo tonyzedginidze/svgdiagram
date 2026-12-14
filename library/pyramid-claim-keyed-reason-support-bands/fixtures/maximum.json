@@ -1,0 +1,62 @@
+{
+  "title": "Make the case for a shared research data platform",
+  "subtext": "Illustrative proposal · supplied reasons and supporting items",
+  "subject": {
+    "title": "A shared data platform would let every lab reuse its own results now"
+  },
+  "groups": [
+    {
+      "id": "faster-reuse-of-data",
+      "title": "Faster reuse of past results",
+      "description": "Teams find earlier datasets instead of repeating the job"
+    },
+    {
+      "id": "lower-storage-spends",
+      "title": "Lower duplicated storage use",
+      "description": "One governed copy replaces scattered personal disk files"
+    },
+    {
+      "id": "clearer-data-sharing",
+      "title": "Clearer rules on data access",
+      "description": "Access requests follow one documented and agreed process"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "catalogue-pilot-note",
+      "group": "faster-reuse-of-data",
+      "title": "Catalogue pilot summary for labs",
+      "description": "Describes how two pilot labs searched one shared index"
+    },
+    {
+      "id": "reuse-example-sheet1",
+      "group": "faster-reuse-of-data",
+      "title": "Worked example of a reused study",
+      "description": "Shows an earlier survey reused for its follow-up study"
+    },
+    {
+      "id": "storage-inventory-01",
+      "group": "lower-storage-spends",
+      "title": "Current storage inventory report",
+      "description": "Lists the drives that hold copies of the same datasets"
+    },
+    {
+      "id": "retention-plan-draft",
+      "group": "lower-storage-spends",
+      "title": "Draft retention plan for archive",
+      "description": "Proposes which copies are archived and which are saved"
+    },
+    {
+      "id": "access-policy-draft1",
+      "group": "clearer-data-sharing",
+      "title": "Draft access policy for all labs",
+      "description": "Sets out who approves requests and how they are logged"
+    },
+    {
+      "id": "consent-review-notes",
+      "group": "clearer-data-sharing",
+      "title": "Consent review notes from ethics",
+      "description": "Records which consent terms allow sharing across teams"
+    }
+  ]
+}

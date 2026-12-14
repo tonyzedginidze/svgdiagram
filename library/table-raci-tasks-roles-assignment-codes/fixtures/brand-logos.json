@@ -1,0 +1,19 @@
+{
+  "title": "Checkout migration with platform partners",
+  "subtext": "Partner roles agreed for the spring release",
+  "itemLabel": "Workstream",
+  "roles": [
+    { "name": "Web team", "icon": "tabler:code" },
+    { "name": "Vercel", "icon": "thesvg-color:vercel-light" },
+    { "name": "Cloudflare", "icon": "thesvg-color:cloudflare" },
+    { "name": "Supabase", "icon": "thesvg-color:supabase" },
+    { "name": "Stripe", "icon": "thesvg-color:stripe" }
+  ],
+  "tasks": [
+    { "title": "Hosting and preview deployments", "assignments": ["A", "R", "C", "-", "-"] },
+    { "title": "DNS cutover and edge caching", "assignments": ["A", "C", "R", "-", "-"] },
+    { "title": "Order database migration", "assignments": ["A", "-", "-", "R", "I"] },
+    { "title": "Payment webhooks and refunds", "assignments": ["A", "I", "-", "C", "R"] },
+    { "title": "Launch monitoring", "assignments": ["RA", "C", "C", "C", "C"] }
+  ]
+}

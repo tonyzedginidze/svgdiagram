@@ -1,0 +1,38 @@
+{
+  "title": "Verantwortungsübergabe",
+  "subtext": "Verantwortungsübergabe",
+  "rowAxis": "Absatzmärkte",
+  "columnAxis": "Produktangebot",
+  "beforeLabel": "Bestehend",
+  "afterLabel": "Neu",
+  "unknownLabel": "Nicht angegeben",
+  "entries": [
+    {
+      "kind": "market-penetration",
+      "label": "Marktdurchdringung",
+      "points": [
+        "Verantwortungsübergabe",
+        "Kundenservice-Verantwortung"
+      ]
+    },
+    {
+      "kind": "product-development",
+      "label": "Produktentwicklung",
+      "points": [
+        "Organisationsentwicklung"
+      ]
+    },
+    {
+      "kind": "market-development",
+      "label": "Marktentwicklung",
+      "points": [
+        "Interoperability"
+      ]
+    },
+    {
+      "kind": "diversification",
+      "label": "Diversifikation",
+      "points": []
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Évaluation d’une règle à Łódź",
+  "subtext": "Cas hypothétiques · leur état a été confirmé séparément",
+  "threshold": 60,
+  "positiveLabel": "Anomalie détectée",
+  "negativeLabel": "Contrôle réussi",
+  "observations": [
+    {
+      "value": 10,
+      "positiveCount": 0,
+      "negativeCount": 14
+    },
+    {
+      "value": 25,
+      "positiveCount": 1,
+      "negativeCount": 24
+    },
+    {
+      "value": 40,
+      "positiveCount": 3,
+      "negativeCount": 22
+    },
+    {
+      "value": 60,
+      "positiveCount": 7,
+      "negativeCount": 5
+    },
+    {
+      "value": 66,
+      "positiveCount": 9,
+      "negativeCount": 2
+    },
+    {
+      "value": 80,
+      "positiveCount": 12,
+      "negativeCount": 4
+    },
+    {
+      "value": 99,
+      "positiveCount": 4,
+      "negativeCount": 0
+    }
+  ]
+}

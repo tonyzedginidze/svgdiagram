@@ -1,0 +1,16 @@
+{
+  "id": "flowchart-top-down-diamonds-side-branches",
+  "title": "Flowchart · top-down · decision diamonds · side branches that rejoin · labeled shapes",
+  "description": "A vertical main path from a start pill to an end pill through process boxes and tinted decision diamonds; each decision's second answer steps out to a side column and rejoins the main path from the side or ends in its own pill, with Yes/No pills on the arrows.",
+  "usageNote": "Use for a forward-moving process of four to twelve steps with one to three yes/no decisions, such as an order approval, a support triage, a signup check, or a refund policy. Not for loops that retry, flows without decisions, swimlanes of several actors, timelines, or hierarchies.",
+  "categories": [
+    "flowchart"
+  ],
+  "sourceFile": "flowchart-top-down-diamonds-side-branches.jsx",
+  "publication": {
+    "runId": "20261005T134111460Z-c637b4ab85a0",
+    "reviewId": "20261005T184355516Z-80d8c4d8c0b7",
+    "draftSha256": "f3caa7bc563b4932fd3a8b260d4656f26137524b61321c0c92a25d71c3a178c4",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Beschaffungsplaner"
+    },
+    {
+      "id": "b",
+      "label": "Warenwirtschaftsteam"
+    },
+    {
+      "id": "c",
+      "label": "Beschaffungskalender"
+    },
+    {
+      "id": "d",
+      "label": "Lieferantenbewertung"
+    },
+    {
+      "id": "e",
+      "label": "Wiederbeschaffungsplan"
+    },
+    {
+      "id": "f",
+      "label": "Wareneingangskontrolle"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "c",
+      "label": "berücksichtigt"
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "label": "synchronisiert"
+    },
+    {
+      "from": "a",
+      "to": "d",
+      "label": "mitverantwortet"
+    },
+    {
+      "from": "b",
+      "to": "d",
+      "label": "berücksichtigt"
+    },
+    {
+      "from": "a",
+      "to": "e",
+      "label": "mitverantwortet"
+    },
+    {
+      "from": "b",
+      "to": "e",
+      "label": "synchronisiert"
+    },
+    {
+      "from": "a",
+      "to": "f",
+      "label": "berücksichtigt"
+    },
+    {
+      "from": "b",
+      "to": "f",
+      "label": "mitverantwortet"
+    }
+  ]
+}

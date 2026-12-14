@@ -1,0 +1,76 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les valeurs et intitulés sont donnés à titre d’exemple.",
+  "criteria": [
+    {
+      "label": "Qualité mesurée",
+      "weight": 25
+    },
+    {
+      "label": "Équipe disponible",
+      "weight": 25
+    },
+    {
+      "label": "Réponse à Zürich",
+      "weight": 50
+    }
+  ],
+  "candidates": [
+    {
+      "label": "Bureau de Łódź"
+    },
+    {
+      "label": "Atelier de Genève"
+    },
+    {
+      "label": "Équipe de Montréal"
+    }
+  ],
+  "ratings": [
+    {
+      "from": "Bureau de Łódź",
+      "to": "Qualité mesurée",
+      "value": 60
+    },
+    {
+      "from": "Bureau de Łódź",
+      "to": "Équipe disponible",
+      "value": 70
+    },
+    {
+      "from": "Bureau de Łódź",
+      "to": "Réponse à Zürich",
+      "value": 70
+    },
+    {
+      "from": "Atelier de Genève",
+      "to": "Qualité mesurée",
+      "value": 80
+    },
+    {
+      "from": "Atelier de Genève",
+      "to": "Équipe disponible",
+      "value": 60
+    },
+    {
+      "from": "Atelier de Genève",
+      "to": "Réponse à Zürich",
+      "value": 65
+    },
+    {
+      "from": "Équipe de Montréal",
+      "to": "Qualité mesurée",
+      "value": 50
+    },
+    {
+      "from": "Équipe de Montréal",
+      "to": "Équipe disponible",
+      "value": 45
+    },
+    {
+      "from": "Équipe de Montréal",
+      "to": "Réponse à Zürich",
+      "value": 55
+    }
+  ]
+}

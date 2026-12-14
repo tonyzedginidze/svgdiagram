@@ -1,0 +1,104 @@
+{
+  "title": "How retail strategy connects to operations for growth teams in our latest review",
+  "layers": [
+    {
+      "label": "Cross-team strategic"
+    },
+    {
+      "label": "Regional operational"
+    }
+  ],
+  "nodes": [
+    {
+      "label": "Quarterly customer insight",
+      "description": "Research and loyalty data that shape every bet we make during the weekly review.",
+      "layer": "Cross-team strategic"
+    },
+    {
+      "label": "Regional category strategy",
+      "description": "Regional managers coordinate regional category strategy during the weekly review",
+      "layer": "Cross-team strategic"
+    },
+    {
+      "label": "Regional brand and pricing",
+      "description": "One promise and price position across every channel for the next planning cycle.",
+      "layer": "Cross-team strategic"
+    },
+    {
+      "label": "Quarterly channel strategy",
+      "description": "Regional managers coordinate quarterly channel strategy during the weekly review",
+      "layer": "Cross-team strategic"
+    },
+    {
+      "label": "Central analytics platform",
+      "description": "Sales, loyalty and web data in one model, refreshed hourly with the service team",
+      "layer": "Regional operational"
+    },
+    {
+      "label": "Annual sourcing and supply",
+      "description": "Supplier base, lead times and stock for each category at the end of the quarter.",
+      "layer": "Regional operational"
+    },
+    {
+      "label": "Merchandising coordination",
+      "description": "Regional managers coordinate merchandising coordination during the weekly review",
+      "layer": "Regional operational"
+    },
+    {
+      "label": "Daily store and online ops",
+      "description": "Regional managers coordinate daily store and online ops during the weekly review",
+      "layer": "Regional operational"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Quarterly customer insight",
+      "to": "Regional category strategy"
+    },
+    {
+      "from": "Regional category strategy",
+      "to": "Regional brand and pricing"
+    },
+    {
+      "from": "Regional brand and pricing",
+      "to": "Quarterly channel strategy"
+    },
+    {
+      "from": "Quarterly channel strategy",
+      "to": "Quarterly customer insight"
+    },
+    {
+      "from": "Central analytics platform",
+      "to": "Annual sourcing and supply"
+    },
+    {
+      "from": "Annual sourcing and supply",
+      "to": "Merchandising coordination"
+    },
+    {
+      "from": "Merchandising coordination",
+      "to": "Daily store and online ops"
+    },
+    {
+      "from": "Daily store and online ops",
+      "to": "Central analytics platform"
+    },
+    {
+      "from": "Quarterly customer insight",
+      "to": "Central analytics platform"
+    },
+    {
+      "from": "Regional category strategy",
+      "to": "Annual sourcing and supply"
+    },
+    {
+      "from": "Regional brand and pricing",
+      "to": "Merchandising coordination"
+    },
+    {
+      "from": "Quarterly channel strategy",
+      "to": "Daily store and online ops"
+    }
+  ],
+  "subtext": "Team leads review connects to operations with the service team. Sponsors see the same status information at each review."
+}

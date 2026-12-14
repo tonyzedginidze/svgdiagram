@@ -1,0 +1,52 @@
+{
+  "title": "How teachers phrase written feedback on pupil essays in year nine English groups",
+  "subtext": "Illustrative classroom guidance with fictional comments: each principle pairs one comment to use with a comment to avoid",
+  "subject": {
+    "title": "Feedback on year nine essays",
+    "description": "Written comments returned within one school week"
+  },
+  "doLabel": "Comments worth using",
+  "dontLabel": "Avoid these comments",
+  "rows": [
+    {
+      "id": "strength-cue",
+      "label": "Name the exact strength seen",
+      "left": {
+        "text": "Your second paragraph links this quote to the theme so well."
+      },
+      "right": {
+        "text": "Good job, this is a really lovely essay overall, well done!!"
+      }
+    },
+    {
+      "id": "next-actions",
+      "label": "Point to one concrete action",
+      "left": {
+        "text": "Next time, add one quote from the set text\nafter each claim."
+      },
+      "right": {
+        "text": "Needs more work. Try harder on the next essay you hand in..."
+      }
+    },
+    {
+      "id": "plain-phrase",
+      "label": "Pick words pupils can act on",
+      "left": {
+        "text": "Shorter sentences in your opening would make the point land."
+      },
+      "right": {
+        "text": "Syntactic cohesion is insufficient in the introductory unit."
+      }
+    },
+    {
+      "id": "calm-concise",
+      "label": "Keep the tone calm, specific",
+      "left": {
+        "text": "I could not find a source for this claim; please add one in."
+      },
+      "right": {
+        "text": "Where is your evidence??? Did you even read the set text?!?!"
+      }
+    }
+  ]
+}

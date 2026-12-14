@@ -1,0 +1,27 @@
+{
+  "title": "Illustrative net budget losses reduce the available funds across four categories",
+  "subtext": "Hypothetical operating funds allocated at the start of the year, with four categories of loss plus the remaining amount.",
+  "prefix": "USD",
+  "suffix": "million/year",
+  "capacityLabel": "Annual operating funds",
+  "capacity": 1000,
+  "remainingLabel": "Funds remaining unused",
+  "segments": [
+    {
+      "label": "Unrecoverable expenses",
+      "value": 100
+    },
+    {
+      "label": "Unplanned service fees",
+      "value": 150
+    },
+    {
+      "label": "Lost vendor incentives",
+      "value": 200
+    },
+    {
+      "label": "Unplanned support fees",
+      "value": 250
+    }
+  ]
+}

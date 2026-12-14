@@ -1,0 +1,22 @@
+{
+  "placedLabel": "A",
+  "missingLabel": "B",
+  "controls": [
+    {
+      "label": "A",
+      "placed": false
+    },
+    {
+      "label": "B",
+      "placed": false
+    },
+    {
+      "label": "C",
+      "placed": false
+    },
+    {
+      "label": "D",
+      "placed": false
+    }
+  ]
+}

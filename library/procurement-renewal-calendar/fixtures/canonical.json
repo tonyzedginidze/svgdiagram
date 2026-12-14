@@ -1,0 +1,32 @@
+{
+  "title": "When do vendor renewal decisions come due?",
+  "subtext": "Illustrative procurement calendar · each arc runs from notice deadline to renewal",
+  "year": "2027",
+  "contracts": [
+    {
+      "label": "Cloud hosting",
+      "start": "2027-01-20",
+      "end": "2027-04-20"
+    },
+    {
+      "label": "Contact center",
+      "start": "2027-03-15",
+      "end": "2027-05-15"
+    },
+    {
+      "label": "Facilities",
+      "start": "2027-05-31",
+      "end": "2027-08-31"
+    },
+    {
+      "label": "Travel services",
+      "start": "2027-07-10",
+      "end": "2027-10-10"
+    },
+    {
+      "label": "Data platform",
+      "start": "2027-08-30",
+      "end": "2027-11-30"
+    }
+  ]
+}

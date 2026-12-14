@@ -1,0 +1,27 @@
+{
+  "title": "Product operating model (illustrative)",
+  "subtext": "Four interlocking pillars framing a unified customer-value core",
+  "center": "Customer Value",
+  "pillars": [
+    {
+      "label": "Discovery",
+      "description": "Validate customer pain points through rapid interviews and live prototypes before committing capacity.",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "Architecture",
+      "description": "Build modular services with clear ownership boundaries so teams ship independently without regressions.",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "Delivery",
+      "description": "Release small increments weekly behind feature flags with automated telemetry and instant rollback.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Measurement",
+      "description": "Track activation, retention, and unit economics after each launch to guide the next cycle.",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

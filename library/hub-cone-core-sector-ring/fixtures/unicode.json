@@ -1,0 +1,44 @@
+{
+  "title": "Déploiement à Zürich, Łódź et İzmir",
+  "subtext": "Vérifier les activités à Gdańsk et partager les résultats avec l’équipe de São Paulo",
+  "hub": {
+    "title": "Genève",
+    "description": "Vérifier les écarts avec l’équipe de Zürich"
+  },
+  "satellites": [
+    {
+      "title": "Zürich",
+      "description": "Vérifier les écarts avec l’équipe de Zürich",
+      "value": 24
+    },
+    {
+      "title": "Łódź",
+      "description": "Valider les résultats avant le déploiement à Łódź",
+      "value": 20
+    },
+    {
+      "title": "İzmir",
+      "description": "Informer les équipes régionales de İzmir",
+      "value": 17
+    },
+    {
+      "title": "Gdańsk",
+      "description": "Préparer les données d’essai pour Gdańsk",
+      "value": 15
+    },
+    {
+      "title": "São Paulo",
+      "description": "Suivre les résultats et prévenir l’équipe à São Paulo",
+      "value": 13
+    },
+    {
+      "title": "München",
+      "description": "Présenter les mesures d’adoption à München",
+      "value": 11
+    }
+  ],
+  "measurement": {
+    "label": "Zürich",
+    "unit": "millions d’euros par an"
+  }
+}

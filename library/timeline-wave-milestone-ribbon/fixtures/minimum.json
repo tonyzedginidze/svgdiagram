@@ -1,0 +1,19 @@
+{
+  "milestones": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:package"
+    }
+  ]
+}

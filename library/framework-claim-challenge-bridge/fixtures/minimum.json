@@ -1,0 +1,21 @@
+{
+  "claim": "Run a trial",
+  "reasons": [
+    {
+      "id": "a",
+      "label": "A",
+      "evidence": "Log"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "evidence": "Survey"
+    }
+  ],
+  "challenges": [
+    {
+      "from": "a",
+      "label": "Cost?"
+    }
+  ]
+}

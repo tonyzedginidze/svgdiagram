@@ -1,0 +1,37 @@
+{
+  "title": "Illustrative enquiry routing",
+  "unit": "enquiries",
+  "sources": [
+    "Email",
+    "Telephone",
+    "Portal",
+    "Unassigned"
+  ],
+  "destinations": [
+    "Service desk",
+    "Specialist team",
+    "No known flow"
+  ],
+  "edges": [
+    {
+      "from": "Email",
+      "to": "Service desk",
+      "value": 40
+    },
+    {
+      "from": "Email",
+      "to": "Specialist team",
+      "value": 20
+    },
+    {
+      "from": "Telephone",
+      "to": "Service desk",
+      "value": 30
+    },
+    {
+      "from": "Portal",
+      "to": "Specialist team",
+      "value": 25
+    }
+  ]
+}

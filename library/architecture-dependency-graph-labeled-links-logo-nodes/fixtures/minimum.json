@@ -1,0 +1,29 @@
+{
+  "nodes": [
+    {
+      "id": "a",
+      "label": "A",
+      "icon": "tabler:server"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "icon": "tabler:database"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "icon": "tabler:cloud"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b"
+    },
+    {
+      "from": "b",
+      "to": "c"
+    }
+  ]
+}

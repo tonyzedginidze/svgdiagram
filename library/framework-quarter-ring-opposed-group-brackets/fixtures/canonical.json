@@ -1,0 +1,34 @@
+{
+  "title": "Connect the promise with its delivery",
+  "center": "Service offer",
+  "groups": [
+    {
+      "name": "Customer view"
+    },
+    {
+      "name": "Delivery view"
+    }
+  ],
+  "entries": [
+    {
+      "group": "Customer view",
+      "label": "Clear choice",
+      "description": "Make the offer easy to understand"
+    },
+    {
+      "group": "Customer view",
+      "label": "Useful support",
+      "description": "Help customers make progress"
+    },
+    {
+      "group": "Delivery view",
+      "label": "Shared knowledge",
+      "description": "Keep answers consistent"
+    },
+    {
+      "group": "Delivery view",
+      "label": "Reliable handoffs",
+      "description": "Carry context between teams"
+    }
+  ]
+}

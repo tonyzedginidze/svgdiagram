@@ -1,0 +1,13 @@
+{
+  "title": "What lifts net revenue retention",
+  "subtext": "Six levers the customer team owns this year",
+  "goal": "Net revenue retention above 115%",
+  "satellites": [
+    { "title": "Faster onboarding", "description": "Guided setup gets new accounts to their first live workflow within two weeks", "icon": "tabler:rocket" },
+    { "title": "Health scoring", "description": "Usage and support signals flag at-risk accounts before renewal talks start", "icon": "tabler:heart-rate-monitor" },
+    { "title": "Seat expansion", "description": "Team invites and admin reports make it easy to add colleagues mid-term", "icon": "tabler:users-plus" },
+    { "title": "Usage-based tiers", "description": "Plans grow with automation volume instead of forcing an early upgrade", "icon": "tabler:chart-arrows-vertical" },
+    { "title": "Executive reviews", "description": "Quarterly value reviews tie product outcomes to the buyer's own goals", "icon": "tabler:presentation-analytics" },
+    { "title": "Partner integrations", "description": "Connectors to CRM and billing tools embed the product in daily work", "icon": "tabler:plug-connected" }
+  ]
+}

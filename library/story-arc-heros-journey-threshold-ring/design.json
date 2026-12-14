@@ -1,0 +1,18 @@
+{
+  "id": "story-arc-heros-journey-threshold-ring",
+  "title": "Story arc · split-horizon threshold ring · clockwise narrative stages · radial callouts",
+  "description": "A circular narrative journey bisected by a horizontal threshold horizon into upper and lower worlds, with directional segmented ring arcs, crossing seams, a central hub, and numbered outer callouts arranged along both flanks.",
+  "usageNote": "Use for a circular narrative arc such as the Hero's Journey (monomyth), Dan Harmon's Story Circle, a customer transformation loop crossing from familiar to unfamiliar territory, or any cyclical story split between two worlds. Not for a linear timeline (use a timeline or Freytag ridge) or quantitative shares (use a donut chart).",
+  "categories": [
+    "cycle",
+    "journey",
+    "framework"
+  ],
+  "sourceFile": "story-arc-heros-journey-threshold-ring.jsx",
+  "publication": {
+    "runId": "20261123T174721628Z-42adfb76d3cd",
+    "reviewId": "20261123T175701573Z-f9c9e191fafa",
+    "draftSha256": "7e8e72369bae5dd457fd9cb519a4dd63f4d25692704a965e3013259011417737",
+    "fontId": "inter"
+  }
+}

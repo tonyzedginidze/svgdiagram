@@ -1,0 +1,34 @@
+{
+  "title": "Laptop price ladder by brand",
+  "subtext": "Illustrative list prices for fictional brands",
+  "valueLabel": "List price",
+  "prefix": "$",
+  "groups": [
+    { "name": "Corvane" },
+    { "name": "Lumetra" },
+    { "name": "Pixelon" },
+    { "name": "Arbora" }
+  ],
+  "entries": [
+    { "name": "Swift 13", "group": "Corvane", "price": 649, "tierName": "Good" },
+    { "name": "Swift 15", "group": "Corvane", "price": 899, "tierName": "Better" },
+    { "name": "Edge 14", "group": "Corvane", "price": 1349, "tierName": "Best" },
+    { "name": "Lumetra One", "group": "Lumetra", "price": 749, "tierName": "Good" },
+    { "name": "Lumetra Air", "group": "Lumetra", "price": 999, "tierName": "Better" },
+    { "name": "Lumetra Pro 14", "group": "Lumetra", "price": 1499, "tierName": "Best" },
+    { "name": "Lumetra Pro 16", "group": "Lumetra", "price": 1999, "tierName": "Best" },
+    { "name": "Pixel Go", "group": "Pixelon", "price": 549, "tierName": "Good" },
+    { "name": "Pixel Book", "group": "Pixelon", "price": 1049, "tierName": "Better" },
+    { "name": "Pixel Studio", "group": "Pixelon", "price": 1899, "tierName": "Best" },
+    { "name": "Arbora Lite", "group": "Arbora", "price": 699, "tierName": "Good" },
+    { "name": "Arbora 14", "group": "Arbora", "price": 1149, "tierName": "Better" },
+    { "name": "Arbora X", "group": "Arbora", "price": 1599, "tierName": "Best" },
+    { "name": "Arbora X Max", "group": "Arbora", "price": 2249, "tierName": "Best" }
+  ],
+  "zones": [
+    { "name": "Entry", "start": 500, "end": 900 },
+    { "name": "Mainstream", "start": 900, "end": 1400 },
+    { "name": "Premium", "start": 1400, "end": 2400 }
+  ],
+  "highlight": { "name": "Lumetra" }
+}

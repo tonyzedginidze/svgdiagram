@@ -1,0 +1,14 @@
+{
+  "title": "Recovery from the $340M asset sale",
+  "subtext": "Proceeds paid by seniority; each class is paid in full before the next receives anything",
+  "sourceLabel": "Sale proceeds",
+  "total": 340,
+  "unit": "USD millions",
+  "buckets": [
+    { "label": "Administrative claims", "capacity": 12 },
+    { "label": "Secured term loan", "capacity": 180 },
+    { "label": "Senior notes", "capacity": 110 },
+    { "label": "Subordinated notes", "capacity": 90 }
+  ],
+  "remainingLabel": "Shareholders"
+}

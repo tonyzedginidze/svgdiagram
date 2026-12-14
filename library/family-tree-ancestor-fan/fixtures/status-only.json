@@ -1,0 +1,30 @@
+{
+  "title": "Illustrative family records with known status",
+  "people": [
+    {
+      "id": "a",
+      "name": "Alice",
+      "vitalStatus": "living"
+    },
+    {
+      "id": "b",
+      "name": "Bruno",
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "c",
+      "name": "Clara"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "b",
+        "c"
+      ],
+      "children": [
+        "a"
+      ]
+    }
+  ]
+}

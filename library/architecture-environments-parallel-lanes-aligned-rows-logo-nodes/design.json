@@ -1,0 +1,16 @@
+{
+  "id": "architecture-environments-parallel-lanes-aligned-rows-logo-nodes",
+  "title": "Architecture · environments · parallel lanes · aligned rows · logo node cards",
+  "description": "The same components repeated in parallel lanes and aligned in rows across them, with links between neighboring lanes of a row and between neighboring rows of a lane.",
+  "usageNote": "Use for one system shown as two to four copies that are compared side by side: dev, staging, and production environments with promotion between them, region A, region B, and disaster recovery with replication, or blue and green stacks. Components of a row correspond across lanes, and a lane's rows read as its flow from top to bottom. Not for one-off networks of different components (the grouped panels design) or free-form dependencies between components.",
+  "categories": [
+    "architecture"
+  ],
+  "sourceFile": "architecture-environments-parallel-lanes-aligned-rows-logo-nodes.jsx",
+  "publication": {
+    "runId": "20261010T190031367Z-2e00674e047c",
+    "reviewId": "20261010T192852116Z-7b0641b9a810",
+    "draftSha256": "9d47c941956565f9a3d10c0a5a1092835cbc19111865d88570559ad07d06939a",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "threshold": 1,
+  "members": [
+    {
+      "label": "A",
+      "voteWeight": 1
+    },
+    {
+      "label": "B",
+      "voteWeight": 1
+    }
+  ]
+}

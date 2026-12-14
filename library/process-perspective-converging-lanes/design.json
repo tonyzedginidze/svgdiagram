@@ -1,0 +1,17 @@
+{
+  "id": "process-perspective-converging-lanes",
+  "title": "Converging perspective lanes · folded trapezoid compression · multi-stripe beveled arrow · synthesis callouts",
+  "description": "Three to five stacked horizontal input lanes that fold sharply inward via angle-shaded perspective trapezoids into a single unified multi-stripe arrow with a beveled chevron tip. Optional numeric values scale each arrow stripe's thickness proportionally and derive the combined outcome total. Process and note cards frame the narrow shaft above and below, with an outcome card anchored at the arrow tip.",
+  "usageNote": "Suits multi-stream convergence, synthesis, consolidation, or attribution flows of 3–5 inputs feeding into one unified outcome: multi-channel pipeline consolidation, customer feedback synthesis, revenue stream aggregation, or security signal convergence. When numeric values are supplied, arrow stripe thicknesses are proportional to share; otherwise lanes are schematic. Not for branching fan-outs or cyclic loops.",
+  "categories": [
+    "process",
+    "funnel"
+  ],
+  "sourceFile": "process-perspective-converging-lanes.jsx",
+  "publication": {
+    "runId": "20261201T213742486Z-bfadf37377db",
+    "reviewId": "20261201T214514163Z-6047ed69f953",
+    "draftSha256": "ed1bb9af63c4bdf42e2976bc805e5329640fd5e492b847f60fd0e84d2e1d72a8",
+    "fontId": "inter"
+  }
+}

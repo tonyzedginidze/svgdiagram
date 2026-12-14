@@ -1,0 +1,30 @@
+{
+  "title": "Enterprise accounts progressing from discovery to a signed purchase order",
+  "subtext": "The rings show the number of prospective accounts still active after each step in the same sales intake period this",
+  "stages": [
+    {
+      "title": "Discovery call complete",
+      "count": 10000000
+    },
+    {
+      "title": "Product demo delivered",
+      "count": 7510000
+    },
+    {
+      "title": "Proposal ready for buyer",
+      "count": 6150000
+    },
+    {
+      "title": "Commercial reviews held",
+      "count": 3480000
+    },
+    {
+      "title": "Final purchase approval",
+      "count": 2760000
+    },
+    {
+      "title": "Purchase order signed",
+      "count": 2000000
+    }
+  ]
+}

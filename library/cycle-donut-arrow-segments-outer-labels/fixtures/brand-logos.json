@@ -1,0 +1,26 @@
+{
+  "title": "Release loop",
+  "center": "Ship weekly",
+  "stages": [
+    {
+      "title": "Plan in Jira",
+      "description": "Stories sized and ranked for the next sprint.",
+      "icon": "thesvg-color:jira"
+    },
+    {
+      "title": "Build on GitHub",
+      "description": "Pull requests reviewed and merged behind a flag.",
+      "icon": "thesvg-color:github-light"
+    },
+    {
+      "title": "Deploy on Vercel",
+      "description": "Every merge ships to production after checks pass.",
+      "icon": "thesvg-color:vercel-light"
+    },
+    {
+      "title": "Listen in Slack",
+      "description": "Customer feedback is triaged into new stories.",
+      "icon": "thesvg-color:slack"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "center": "A",
+  "drivingLabel": "B",
+  "restrainingLabel": "C",
+  "driving": [
+    {
+      "label": "D",
+      "strength": 1
+    },
+    {
+      "label": "E",
+      "strength": 1
+    }
+  ],
+  "restraining": [
+    {
+      "label": "F",
+      "strength": 1
+    },
+    {
+      "label": "G",
+      "strength": 1
+    }
+  ]
+}

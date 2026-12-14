@@ -1,0 +1,19 @@
+{
+  "title": "Incident fictif à Zürich",
+  "threat": "Message frauduleux",
+  "loss": "Données exposées",
+  "layers": [
+    {
+      "name": "Filtrage",
+      "description": "Domaine inconnu"
+    },
+    {
+      "name": "Équipe de sécurité",
+      "description": "Formation périmée"
+    },
+    {
+      "name": "Vérification",
+      "description": "Contrôle désactivé"
+    }
+  ]
+}

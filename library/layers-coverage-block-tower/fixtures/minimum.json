@@ -1,0 +1,22 @@
+{
+  "layers": [
+    {
+      "label": "A",
+      "holders": [
+        "A"
+      ]
+    },
+    {
+      "label": "B",
+      "holders": [
+        "A"
+      ]
+    },
+    {
+      "label": "C",
+      "holders": [
+        "A"
+      ]
+    }
+  ]
+}

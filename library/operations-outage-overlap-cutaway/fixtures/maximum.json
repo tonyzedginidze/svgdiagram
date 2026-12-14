@@ -1,0 +1,84 @@
+{
+  "title": "A seven-day review contains twelve supplied service outages",
+  "subtext": "Illustrative incident report with five simultaneous outages, touching intervals and a one-minute final event",
+  "duration": 10080,
+  "services": [
+    {
+      "label": "Customer billing API"
+    },
+    {
+      "label": "Store inventory sync"
+    },
+    {
+      "label": "Warehouse dispatch A"
+    },
+    {
+      "label": "Regional support API"
+    },
+    {
+      "label": "Client status portal"
+    }
+  ],
+  "outages": [
+    {
+      "serviceId": "Customer billing API",
+      "start": 0,
+      "end": 180
+    },
+    {
+      "serviceId": "Customer billing API",
+      "start": 180,
+      "end": 320
+    },
+    {
+      "serviceId": "Customer billing API",
+      "start": 9820,
+      "end": 10079
+    },
+    {
+      "serviceId": "Store inventory sync",
+      "start": 48,
+      "end": 160
+    },
+    {
+      "serviceId": "Store inventory sync",
+      "start": 5300,
+      "end": 5700
+    },
+    {
+      "serviceId": "Store inventory sync",
+      "start": 7200,
+      "end": 7250
+    },
+    {
+      "serviceId": "Warehouse dispatch A",
+      "start": 80,
+      "end": 175
+    },
+    {
+      "serviceId": "Warehouse dispatch A",
+      "start": 630,
+      "end": 672
+    },
+    {
+      "serviceId": "Warehouse dispatch A",
+      "start": 9400,
+      "end": 9401
+    },
+    {
+      "serviceId": "Regional support API",
+      "start": 90,
+      "end": 144
+    },
+    {
+      "serviceId": "Regional support API",
+      "start": 10079,
+      "end": 10080
+    },
+    {
+      "serviceId": "Client status portal",
+      "start": 100,
+      "end": 160
+    }
+  ]
+}

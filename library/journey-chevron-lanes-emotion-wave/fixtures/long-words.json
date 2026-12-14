@@ -1,0 +1,83 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Rückverfolgbarkeitsanforderungen",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit",
+  "stages": [
+    {
+      "title": "Vertragsverwaltung",
+      "description": "Rückverfolgbarkeitsanforderungen/Geschäftsanforderungen",
+      "icon": "tabler:speakerphone",
+      "feeling": "negative",
+      "points": [
+        "Rückverfolgbarkeitsanforderungen/Kundenkommunikation",
+        "Kundenbindungswahrscheinlichkeit/Qualitätsmanagement"
+      ]
+    },
+    {
+      "title": "Produktentwicklung",
+      "description": "Kundenbindungswahrscheinlichkeit/Wettbewerbsbeobachtung",
+      "icon": "tabler:search",
+      "feeling": "neutral",
+      "points": [
+        "Rückverfolgbarkeitsanforderungen/Produktentwicklung",
+        "Kundenbindungswahrscheinlichkeit/Kundenkommunikation"
+      ]
+    },
+    {
+      "title": "Zielgruppenanalyse",
+      "description": "Telekommunikationsinfrastruktur/Wettbewerbsbeobachtung",
+      "icon": "tabler:shopping-cart",
+      "feeling": "negative",
+      "points": [
+        "Rückverfolgbarkeitsanforderungen/Vertragsverwaltung",
+        "Kundenbindungswahrscheinlichkeit/Produktentwicklung"
+      ]
+    },
+    {
+      "title": "Auftragsabwicklung",
+      "description": "Geschäftsprozessmodellierung/Schnittstellenkoordination",
+      "icon": "tabler:user-check",
+      "feeling": "positive",
+      "points": [
+        "Rückverfolgbarkeitsanforderungen/Qualitätsmanagement",
+        "Kundenbindungswahrscheinlichkeit/Vertragsverwaltung"
+      ]
+    },
+    {
+      "title": "Datenmodellierung",
+      "description": "Schnittstellenkoordination/Schnittstellenkoordination",
+      "icon": "tabler:heart",
+      "feeling": "very-positive",
+      "points": [
+        "Rückverfolgbarkeitsanforderungen/Kundenkommunikation",
+        "Kundenbindungswahrscheinlichkeit/Qualitätsmanagement"
+      ]
+    }
+  ],
+  "touchpoints": [
+    {
+      "stage": "Vertragsverwaltung",
+      "label": "Bearbeitungszeit",
+      "icon": "tabler:browser"
+    },
+    {
+      "stage": "Produktentwicklung",
+      "label": "Übertragbarkeit",
+      "icon": "tabler:search"
+    },
+    {
+      "stage": "Zielgruppenanalyse",
+      "label": "Datenintegrität",
+      "icon": "tabler:building-store"
+    },
+    {
+      "stage": "Auftragsabwicklung",
+      "label": "Echtzeitstatus",
+      "icon": "tabler:school"
+    },
+    {
+      "stage": "Datenmodellierung",
+      "label": "Datenimport",
+      "icon": "tabler:share"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "groups": [
+    {
+      "id": "A",
+      "name": "A",
+      "description": "x"
+    },
+    {
+      "id": "B",
+      "name": "B",
+      "description": "x"
+    }
+  ],
+  "subject": {
+    "title": "X",
+    "description": "x"
+  },
+  "nodes": [
+    {
+      "group": "A",
+      "title": "x"
+    },
+    {
+      "group": "A",
+      "title": "x"
+    },
+    {
+      "group": "A",
+      "title": "x"
+    },
+    {
+      "group": "B",
+      "title": "x"
+    },
+    {
+      "group": "B",
+      "title": "x"
+    },
+    {
+      "group": "B",
+      "title": "x"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Illustrative service maturity assessment for a fictional weekly delivery network",
+  "subtext": "The fictional weekly team records service maturity results across the region before handing ownership to the local team.",
+  "unit": "thousand credits",
+  "levels": [
+    {
+      "label": "Key foundation",
+      "title": "Weekly delivery briefing",
+      "description": "Improve the service procedures agreed with local staff with the team before each launch.",
+      "value": 300
+    },
+    {
+      "label": "Delivery board",
+      "title": "Weekly monitoring report",
+      "description": "Support service priorities with team leads before committing to the revised launch plan.",
+      "value": 272
+    },
+    {
+      "label": "Key monitoring",
+      "title": "Weekly recovery proposal",
+      "description": "Plan regional delivery requirements with local staff before updating the operating plan.",
+      "value": 244
+    },
+    {
+      "label": "Daily recovery",
+      "title": "Monthly governance board",
+      "description": "Monitor the service procedures agreed with local staff with team leads before the trial.",
+      "value": 216
+    },
+    {
+      "label": "Key governance",
+      "title": "Routine improvement plan",
+      "description": "Assess the operating plan with local staff before committing to the revised launch plan.",
+      "value": 188
+    }
+  ]
+}

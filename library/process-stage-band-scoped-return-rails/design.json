@@ -1,0 +1,16 @@
+{
+  "id": "process-stage-band-scoped-return-rails",
+  "title": "Process · continuous stage band · scoped return rails",
+  "description": "Exact earlier-stage returns occupy distinct reserved rails beneath a continuous ordered stage band, retaining each rework interval and its reason.",
+  "usageNote": "Editorial review, recruitment rework and proposal iteration. Explicit backward returns only; no inferred success conditions, elapsed time or automatic repeat count.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-stage-band-scoped-return-rails.jsx",
+  "publication": {
+    "runId": "20261015T212017211Z-4fbfdc117876",
+    "reviewId": "20261015T214411993Z-e5f193071464",
+    "draftSha256": "e05d1ede2dfdffd29383b6338ccabed952516feb9b79c4810056d28869d253de",
+    "fontId": "inter"
+  }
+}

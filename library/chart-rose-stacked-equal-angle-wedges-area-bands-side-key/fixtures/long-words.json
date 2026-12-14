@@ -1,0 +1,72 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "valueLabel": "Kundenkommunikation",
+  "categories": [
+    "Januar 2027",
+    "Februar 2027",
+    "März 2027",
+    "April 2027",
+    "Mai 2027",
+    "Juni 2027",
+    "Juli 2027",
+    "August 2027",
+    "September 2027",
+    "Oktober 2027",
+    "November 2027",
+    "Dezember 2027"
+  ],
+  "series": [
+    {
+      "name": "Global planning partnerships",
+      "values": [
+        310,
+        280,
+        260,
+        240,
+        220,
+        210,
+        200,
+        210,
+        230,
+        260,
+        380,
+        460
+      ]
+    },
+    {
+      "name": "Global coordination services",
+      "values": [
+        420,
+        390,
+        360,
+        330,
+        310,
+        300,
+        290,
+        300,
+        330,
+        380,
+        560,
+        690
+      ]
+    },
+    {
+      "name": "Global communications office",
+      "values": [
+        520,
+        500,
+        480,
+        470,
+        450,
+        440,
+        430,
+        450,
+        500,
+        600,
+        940,
+        1180
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "stages": [
+    {
+      "title": "Lieferantenqualifizierung",
+      "count": 48200
+    },
+    {
+      "title": "Projektplanungsgrundlage",
+      "count": 6750
+    },
+    {
+      "title": "Auftragsbearbeitungszeit",
+      "count": 3240
+    },
+    {
+      "title": "Geschäftsleitungssitzung",
+      "count": 1130
+    },
+    {
+      "title": "Anwendungsbereitstellung",
+      "count": 410
+    }
+  ]
+}

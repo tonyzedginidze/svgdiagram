@@ -1,0 +1,26 @@
+{
+  "title": "Continuous product discovery cycle (illustrative)",
+  "subtext": "Four repeating stages connecting customer signals, solution framing, delivery, and adoption",
+  "stages": [
+    {
+      "title": "Discover Signals",
+      "description": "Synthesize support tickets, churn interviews, and usage drop-offs to isolate high-value friction.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Frame Solutions",
+      "description": "Test low-cost prototypes with design partners to validate scope before committing sprint capacity.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Ship Increment",
+      "description": "Release behind progressive flags with telemetry hooks and clear rollback criteria for each cohort.",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "title": "Measure Impact",
+      "description": "Compare activation and retention lift against baseline cohorts to feed the next discovery pass.",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

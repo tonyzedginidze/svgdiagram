@@ -1,0 +1,37 @@
+{
+  "hub": {
+    "icon": "tabler:cloud"
+  },
+  "segments": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:activity",
+      "value": 240
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:shield-lock",
+      "value": 264
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:world",
+      "value": 288
+    },
+    {
+      "title": "D",
+      "description": "E",
+      "icon": "tabler:database",
+      "value": 312
+    },
+    {
+      "title": "E",
+      "description": "F",
+      "icon": "tabler:chart-bar",
+      "value": 336
+    }
+  ]
+}

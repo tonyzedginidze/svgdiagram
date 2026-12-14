@@ -1,0 +1,26 @@
+{
+  "title": "How we run internal APIs",
+  "subtext": "Four principles every platform team follows",
+  "takeaways": [
+    {
+      "title": "Contract first",
+      "description": "Agree on request and response shapes before writing code, so clients can build against a mock.",
+      "footnote": "Required"
+    },
+    {
+      "title": "Version breaking changes",
+      "description": "Additive changes ship any time; breaking ones get a new version and a migration guide.",
+      "footnote": "API council"
+    },
+    {
+      "title": "Observable by default",
+      "description": "Every endpoint emits latency, errors, and traces, so on-call can find a failing call fast.",
+      "footnote": "Checked in CI"
+    },
+    {
+      "title": "Retire on a schedule",
+      "description": "Old versions get a public sunset date and a dashboard of the clients still using them.",
+      "footnote": "Changelog"
+    }
+  ]
+}

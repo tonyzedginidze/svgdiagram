@@ -1,0 +1,22 @@
+{
+  "title": "Four clues from an illustrative opening return in reverse order at the story end",
+  "subtext": "Each arch links one of the supplied setups to its particular payoff. The first clue in the opening is the last one used.",
+  "rows": [
+    {
+      "label": "An unsigned inventory checklist.",
+      "description": "The porter recognizes the clerk’s shorthand."
+    },
+    {
+      "label": "A photograph of the loading dock",
+      "description": "The image locates the misplaced artwork box."
+    },
+    {
+      "label": "A scratched brass cabinet handle",
+      "description": "The marks reveal a cabinet was moved at noon"
+    },
+    {
+      "label": "An empty space on the tall shelf",
+      "description": "The curator finds where the case once stood."
+    }
+  ]
+}

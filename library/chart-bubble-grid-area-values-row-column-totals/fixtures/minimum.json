@@ -1,0 +1,19 @@
+{
+  "rowAxis": "A",
+  "columnAxis": "B",
+  "rows": [
+    "A",
+    "B"
+  ],
+  "columns": [
+    "A",
+    "B"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 0
+    }
+  ]
+}

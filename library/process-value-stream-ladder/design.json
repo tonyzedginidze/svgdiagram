@@ -1,0 +1,17 @@
+{
+  "id": "process-value-stream-ladder",
+  "title": "Process · value stream on an extruded lead-time ladder · raised steps exactly waiting time with stacked unit crates for the queue · low steps exactly processing time with a process block standing on each · one shared time axis · derived lead time, process time and flow efficiency",
+  "description": "An extruded stepped strip runs left to right on one time scale: for each of three to six ordered stages, a raised step exactly as long as the wait before the stage, carrying one stacked crate per item in its queue and the wait and queue on its front face, then a low step exactly as long as the stage's processing time, with an equally long process block standing on it under the stage's name and the processing time beneath the strip. A totals panel at the right end gives the derived lead time, process time and flow efficiency, and a key under the strip names the encodings.",
+  "usageNote": "For value stream maps and any ordered process where each stage has a known processing time, a known wait before it and a count of items queued there, all times in one unit: order fulfilment, manufacturing lines, loan or claim processing, hiring pipelines, software delivery. Step lengths share one time scale, so waiting and processing compare directly. Not for branching or parallel flows, missing durations, very uneven durations that cannot be labelled at one scale, or more than six stages.",
+  "categories": [
+    "process",
+    "chart"
+  ],
+  "sourceFile": "process-value-stream-ladder.jsx",
+  "publication": {
+    "runId": "20261212T101224076Z-3b05a7c5150f",
+    "reviewId": "20261212T101406689Z-66f966fb3097",
+    "draftSha256": "1f261f6c9d3a5c730720bf14b7a013068fba2201f60ba08f05abf2a8b6700552",
+    "fontId": "inter"
+  }
+}

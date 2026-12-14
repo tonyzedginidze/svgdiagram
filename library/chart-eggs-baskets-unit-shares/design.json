@@ -1,0 +1,17 @@
+{
+  "id": "chart-eggs-baskets-unit-shares",
+  "title": "Concentration · wire baskets · one egg per unit · fullest basket marked",
+  "description": "A row of equal wire baskets, each holding one egg for every unit it carries. The pile heights compare the baskets on one count scale, the fullest basket is marked, and each caption gives its count and share of all eggs.",
+  "usageNote": "Use to show how a whole is spread across two to five holders when the point is dependence on one of them: revenue by customer, spend by supplier, a portfolio by asset, traffic by channel. Each basket takes a whole count of up to 60 units. It does not suit fractional amounts or more than five parts.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-eggs-baskets-unit-shares.jsx",
+  "publication": {
+    "runId": "20261128T160404021Z-97e6b347a143",
+    "reviewId": "20261128T163333247Z-2942bc48205e",
+    "draftSha256": "ce93bb01edd5d124c6c964ce94de4590cfe3ac9e48443186a353969127e5987f",
+    "fontId": "inter"
+  }
+}

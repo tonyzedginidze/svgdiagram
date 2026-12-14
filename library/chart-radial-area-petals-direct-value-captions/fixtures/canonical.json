@@ -1,0 +1,23 @@
+{
+  "title": "Four ways people took part",
+  "subtext": "Illustrative counts \u00b7 coloured petal area shows relative size",
+  "unit": "sessions",
+  "nodes": [
+    {
+      "label": "Workshops",
+      "value": 64
+    },
+    {
+      "label": "Drop-ins",
+      "value": 40
+    },
+    {
+      "label": "Walks",
+      "value": 24
+    },
+    {
+      "label": "Meetups",
+      "value": 48
+    }
+  ]
+}

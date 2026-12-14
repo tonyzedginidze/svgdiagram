@@ -1,0 +1,13 @@
+{
+  "inflowLabel": "A",
+  "capacityLabel": "B",
+  "excessLabel": "C",
+  "unit": "D",
+  "periods": [
+    {
+      "label": "E",
+      "inflow": 1,
+      "capacity": 1
+    }
+  ]
+}

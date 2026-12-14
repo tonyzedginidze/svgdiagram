@@ -1,0 +1,50 @@
+{
+  "title": "GitHub vs. GitLab for our engineering team",
+  "sides": [
+    {
+      "name": "GitHub",
+      "icon": "thesvg-color:github-light"
+    },
+    {
+      "name": "GitLab",
+      "icon": "thesvg-color:gitlab"
+    }
+  ],
+  "attributes": [
+    {
+      "name": "CI/CD",
+      "values": [
+        "GitHub Actions marketplace",
+        "Built-in pipelines"
+      ]
+    },
+    {
+      "name": "Self-hosting",
+      "values": [
+        "Enterprise Server only",
+        "Free Community Edition"
+      ]
+    },
+    {
+      "name": "Community",
+      "values": [
+        "Largest open-source hub",
+        "Smaller but active"
+      ]
+    },
+    {
+      "name": "Planning",
+      "values": [
+        "Projects and issues",
+        "Epics, roadmaps, and boards"
+      ]
+    },
+    {
+      "name": "Security scans",
+      "values": [
+        "Advanced Security add-on",
+        "Included in Ultimate"
+      ]
+    }
+  ]
+}

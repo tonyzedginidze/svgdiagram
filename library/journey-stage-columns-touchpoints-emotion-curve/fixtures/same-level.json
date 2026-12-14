@@ -1,0 +1,57 @@
+{
+  "title": "The same reported feeling at each stage",
+  "stages": [
+    {
+      "title": "Discover",
+      "icon": "tabler:eye",
+      "touchpoints": [
+        "Instagram ad",
+        "Word of mouth"
+      ],
+      "feeling": "neutral",
+      "feelingLabel": "Uncertain"
+    },
+    {
+      "title": "Research",
+      "icon": "tabler:search",
+      "touchpoints": [
+        "Product pages",
+        "Customer reviews",
+        "Size guide"
+      ],
+      "feeling": "neutral",
+      "feelingLabel": "Uncertain"
+    },
+    {
+      "title": "Purchase",
+      "icon": "tabler:shopping-cart",
+      "touchpoints": [
+        "Checkout",
+        "Delivery options"
+      ],
+      "feeling": "neutral",
+      "feelingLabel": "Uncertain"
+    },
+    {
+      "title": "Delivery",
+      "icon": "tabler:truck",
+      "touchpoints": [
+        "Tracking emails",
+        "Delivery call",
+        "Assembly"
+      ],
+      "feeling": "neutral",
+      "feelingLabel": "Uncertain"
+    },
+    {
+      "title": "Enjoy",
+      "icon": "tabler:armchair",
+      "touchpoints": [
+        "Care guide",
+        "Review request"
+      ],
+      "feeling": "neutral",
+      "feelingLabel": "Uncertain"
+    }
+  ]
+}

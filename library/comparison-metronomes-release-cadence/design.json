@@ -1,0 +1,17 @@
+{
+  "id": "comparison-metronomes-release-cadence",
+  "title": "Comparison · pyramid metronomes in a row · sliding weight set to each item's rate on one shared tempo scale · ghost swing · optional target mark",
+  "description": "Three to five wooden pyramid metronomes stand side by side on plinths, each with a nameplate on its front and a printed scale plate behind its pendulum rod. The weight on each rod sits at the item's rate on one shared scale, higher for slower, as on a real metronome; the rod's swing shows as faint ghost positions at both extremes. An optional target draws a line across the scale, a dashed gap to the weight when they differ, and a pill above the case with the target and the difference.",
+  "usageNote": "Use to compare the pace of three to five teams, products or processes in one rate unit against optional targets: release cadence per team, deploys per week, publishing frequency per channel, sprint throughput, inspection rounds per month. Not for amounts that are not rates, mixed units, more than five items, or time series.",
+  "categories": [
+    "comparison",
+    "chart"
+  ],
+  "sourceFile": "comparison-metronomes-release-cadence.jsx",
+  "publication": {
+    "runId": "20261210T203731689Z-38bfdcaeefba",
+    "reviewId": "20261210T204208598Z-322d41660f2b",
+    "draftSha256": "e6cc9f3aa7367c1238a64874f4fd399bb50624eb9f284ea8add60ce13f9d2eea",
+    "fontId": "inter"
+  }
+}

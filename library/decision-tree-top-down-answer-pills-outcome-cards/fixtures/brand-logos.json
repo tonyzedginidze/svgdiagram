@@ -1,0 +1,28 @@
+{
+  "title": "Choose a data store",
+  "nodes": [
+    {
+      "id": "q",
+      "kind": "question",
+      "title": "Do records need relational joins?"
+    },
+    {
+      "id": "postgres",
+      "parent": "q",
+      "answer": "Yes",
+      "kind": "outcome",
+      "title": "PostgreSQL",
+      "description": "Use relational tables with constraints and SQL joins.",
+      "icon": "thesvg-color:postgresql"
+    },
+    {
+      "id": "mongo",
+      "parent": "q",
+      "answer": "No",
+      "kind": "outcome",
+      "title": "MongoDB",
+      "description": "Use flexible documents for nested application records.",
+      "icon": "thesvg-color:mongodb-light"
+    }
+  ]
+}

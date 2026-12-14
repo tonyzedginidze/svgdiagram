@@ -1,0 +1,36 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "valueLabel": "Kundenkommunikation",
+  "sources": [
+    "Geschäftsentwicklung",
+    "Qualitätssicherung"
+  ],
+  "destinations": [
+    "Zusammenarbeit",
+    "Kundenservice",
+    "Koordination"
+  ],
+  "edges": [
+    {
+      "from": "Geschäftsentwicklung",
+      "to": "Zusammenarbeit",
+      "value": 60
+    },
+    {
+      "from": "Geschäftsentwicklung",
+      "to": "Kundenservice",
+      "value": 30
+    },
+    {
+      "from": "Qualitätssicherung",
+      "to": "Kundenservice",
+      "value": 20
+    },
+    {
+      "from": "Qualitätssicherung",
+      "to": "Koordination",
+      "value": 40
+    }
+  ]
+}

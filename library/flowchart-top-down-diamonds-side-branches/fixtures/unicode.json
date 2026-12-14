@@ -1,0 +1,64 @@
+{
+  "title": "Überprüfung der Bestellung in Zürich",
+  "subtext": "Ablauf für Filialen in Łódź, İzmir und São Paulo",
+  "nodes": [
+    {
+      "id": "eingang",
+      "label": "Bestellung eingegangen",
+      "kind": "start"
+    },
+    {
+      "id": "prüfen",
+      "label": "Lagerbestand in Zürich prüfen",
+      "kind": "process"
+    },
+    {
+      "id": "verfügbar",
+      "label": "Artikel verfügbar?",
+      "kind": "decision"
+    },
+    {
+      "id": "łódź",
+      "label": "Aus dem Lager Łódź nachbestellen",
+      "kind": "process"
+    },
+    {
+      "id": "versand",
+      "label": "Versand über İzmir planen",
+      "kind": "process"
+    },
+    {
+      "id": "zugestellt",
+      "label": "Paket in Göteborg zugestellt",
+      "kind": "end"
+    }
+  ],
+  "edges": [
+    {
+      "from": "eingang",
+      "to": "prüfen"
+    },
+    {
+      "from": "prüfen",
+      "to": "verfügbar"
+    },
+    {
+      "from": "verfügbar",
+      "to": "versand",
+      "label": "Ja"
+    },
+    {
+      "from": "verfügbar",
+      "to": "łódź",
+      "label": "Nein"
+    },
+    {
+      "from": "łódź",
+      "to": "versand"
+    },
+    {
+      "from": "versand",
+      "to": "zugestellt"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "chart-cohort-layer-cake-staggered-stacked-areas-end-labels",
+  "title": "Chart · cohort layer cake · staggered stacked areas · oldest at the base · period totals · end labels",
+  "description": "Equal periods along a shared value axis from zero, with one stacked area per cohort that begins at its own starting period, oldest cohort at the base, so each new cohort adds a layer on top and the staggered edge shows when it arrived. Exact derived period totals sit above the stack, and every cohort is named at the right edge with its latest exact amount.",
+  "usageNote": "Use to show how groups acquired at different times keep contributing to one additive total: revenue by customer cohort, active users by signup year, donations by donor cohort, or orders by first-purchase quarter. Each cohort supplies an amount for its starting period and every later one, all in one unit. Not for retention shares (use a cohort triangle), for series that all span every period (use a stacked area or stacked columns), or for values that do not add up.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-cohort-layer-cake-staggered-stacked-areas-end-labels.jsx",
+  "publication": {
+    "runId": "20261017T133804039Z-ae5cb424f8c8",
+    "reviewId": "20261017T155808812Z-e52369759042",
+    "draftSha256": "5df1ec888a93293c5d1c01cc2fe56fc7e8f31cc03762b6d28d6ed8a070e175a0",
+    "fontId": "inter"
+  }
+}

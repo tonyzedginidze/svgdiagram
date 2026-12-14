@@ -1,0 +1,32 @@
+{
+  "title": "Informationssicherheit im Unternehmen",
+  "subtext": "SWOT der internen Sicherheitsplattform.",
+  "strengths": {
+    "label": "Stärken",
+    "points": [
+      "Zugriffsberechtigungen sind zentral verwaltet.",
+      "Datensicherungsverfahren sind dokumentiert."
+    ]
+  },
+  "weaknesses": {
+    "label": "Schwächen",
+    "points": [
+      "Wiederherstellungsübungen fehlen im Schulungsplan.",
+      "Benutzerverwaltung erfordert manuelle Freigaben."
+    ]
+  },
+  "opportunities": {
+    "label": "Chancen",
+    "points": [
+      "Kunden verlangen zunehmend Sicherheitszertifizierungen.",
+      "Branchenpartnerschaften erleichtern den Marktzugang."
+    ]
+  },
+  "threats": {
+    "label": "Risiken",
+    "points": [
+      "Lieferkettenabhängigkeiten erhöhen externe Ausfallrisiken.",
+      "Datenschutzanforderungen können sich verändern."
+    ]
+  }
+}

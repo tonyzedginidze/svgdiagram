@@ -1,0 +1,33 @@
+{
+  "title": "Revenue by product line after the expansion of the international sales territory",
+  "subtext": "Reported in millions of euros per year using the same accounting period and excluding transfers between regional offices",
+  "prefix": "EUR",
+  "suffix": "million/year",
+  "totalLabel": "Annual net sales",
+  "segments": [
+    {
+      "label": "Northern region key accounts",
+      "value": 412.5
+    },
+    {
+      "label": "Southern region key accounts",
+      "value": 206.25
+    },
+    {
+      "label": "Central region key customers",
+      "value": 137.5
+    },
+    {
+      "label": "Western region key customers",
+      "value": 103.125
+    },
+    {
+      "label": "Eastern region key customers",
+      "value": 82.5
+    },
+    {
+      "label": "Iberian region key customers",
+      "value": 68.75
+    }
+  ]
+}

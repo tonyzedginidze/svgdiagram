@@ -1,0 +1,112 @@
+{
+  "title": "Online shop data model",
+  "entities": [
+    {
+      "id": "customer",
+      "name": "Customer"
+    },
+    {
+      "id": "order",
+      "name": "Order"
+    },
+    {
+      "id": "order-line",
+      "name": "Order line"
+    },
+    {
+      "id": "product",
+      "name": "Product"
+    }
+  ],
+  "fields": [
+    {
+      "entity": "customer",
+      "name": "id",
+      "dataType": "uuid",
+      "kind": "primary"
+    },
+    {
+      "entity": "customer",
+      "name": "name",
+      "dataType": "text"
+    },
+    {
+      "entity": "customer",
+      "name": "email",
+      "dataType": "text"
+    },
+    {
+      "entity": "order",
+      "name": "id",
+      "dataType": "uuid",
+      "kind": "primary"
+    },
+    {
+      "entity": "order",
+      "name": "customer_id",
+      "dataType": "uuid",
+      "kind": "foreign"
+    },
+    {
+      "entity": "order",
+      "name": "placed_at",
+      "dataType": "timestamp"
+    },
+    {
+      "entity": "order-line",
+      "name": "order_id",
+      "dataType": "uuid",
+      "kind": "foreign"
+    },
+    {
+      "entity": "order-line",
+      "name": "product_id",
+      "dataType": "uuid",
+      "kind": "foreign"
+    },
+    {
+      "entity": "order-line",
+      "name": "quantity",
+      "dataType": "integer"
+    },
+    {
+      "entity": "product",
+      "name": "id",
+      "dataType": "uuid",
+      "kind": "primary"
+    },
+    {
+      "entity": "product",
+      "name": "name",
+      "dataType": "text"
+    },
+    {
+      "entity": "product",
+      "name": "price",
+      "dataType": "numeric"
+    }
+  ],
+  "edges": [
+    {
+      "from": "customer",
+      "to": "order",
+      "label": "places",
+      "fromCardinality": "one",
+      "toCardinality": "zero-or-many"
+    },
+    {
+      "from": "order",
+      "to": "order-line",
+      "label": "contains",
+      "fromCardinality": "one",
+      "toCardinality": "one-or-many"
+    },
+    {
+      "from": "product",
+      "to": "order-line",
+      "label": "listed in",
+      "fromCardinality": "one",
+      "toCardinality": "zero-or-many"
+    }
+  ]
+}

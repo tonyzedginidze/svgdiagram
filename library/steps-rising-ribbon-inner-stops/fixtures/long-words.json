@@ -1,0 +1,26 @@
+{
+  "title": "Informationssicherheitsmanagement",
+  "subtext": "Informationssicherheitsmanagement",
+  "steps": [
+    {
+      "label": "Qualitätsverbesserung",
+      "description": "Informationssicherheitsmanagement"
+    },
+    {
+      "label": "Veränderungsmanagement",
+      "description": "Verantwortungsübertragung"
+    },
+    {
+      "label": "Kundenrückgewinnung",
+      "description": "Qualitätsverbesserung"
+    },
+    {
+      "label": "Wissensmanagement",
+      "description": "Veränderungsmanagement"
+    },
+    {
+      "label": "Interoperability",
+      "description": "Kundenrückgewinnung"
+    }
+  ]
+}

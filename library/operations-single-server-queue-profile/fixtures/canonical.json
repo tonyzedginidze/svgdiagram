@@ -1,0 +1,37 @@
+{
+  "title": "Three orders are waiting at minute 12",
+  "subtext": "Illustrative packing desk · first come, first served",
+  "unit": "minutes",
+  "jobs": [
+    {
+      "label": "Order A",
+      "arrival": 0,
+      "duration": 7
+    },
+    {
+      "label": "Order B",
+      "arrival": 4,
+      "duration": 8
+    },
+    {
+      "label": "Order C",
+      "arrival": 8,
+      "duration": 4
+    },
+    {
+      "label": "Order D",
+      "arrival": 10,
+      "duration": 6
+    },
+    {
+      "label": "Order E",
+      "arrival": 12,
+      "duration": 3
+    },
+    {
+      "label": "Order F",
+      "arrival": 23,
+      "duration": 5
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Beispiel für Transportorganisation",
+  "subtext": "Die beschriebenen Vorgänge sind frei erfunden.",
+  "leftLabel": "Betriebsorganisation",
+  "rightLabel": "Transportsicherheit",
+  "steps": [
+    {
+      "title": "Anforderungsprüfung",
+      "description": "Die Warenwirtschaftssystemkonfiguration im Schichtbuch dokumentieren.",
+      "icon": "tabler:map-pin"
+    },
+    {
+      "title": "Warenwirtschaftssystem",
+      "description": "Die Lieferscheinkontrolle mit der Lagerverwaltung abstimmen.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Ladungssicherheitsprüfung",
+      "description": "Für die Transportsicherheitsprüfung den Prüftermin vereinbaren.",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "Betriebsunterbrechung",
+      "description": "Wiederanlaufbedingungen für die Verladung schriftlich festhalten.",
+      "icon": "tabler:checklist"
+    }
+  ]
+}

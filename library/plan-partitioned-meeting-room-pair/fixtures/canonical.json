@@ -1,0 +1,51 @@
+{
+  "title": "The open room seats 18 around three shared tables",
+  "subtext": "Illustrative furniture plan · the outside footprint stays the same",
+  "width": 10.4,
+  "depth": 6.2,
+  "partitionX": 5.2,
+  "beforeLabel": "Two breakout rooms",
+  "afterLabel": "Open training room",
+  "tables": [
+    {
+      "layout": "before",
+      "x": 0.95,
+      "y": 2.55,
+      "width": 3.2,
+      "depth": 1.1,
+      "seats": 8
+    },
+    {
+      "layout": "before",
+      "x": 6.25,
+      "y": 2.55,
+      "width": 3.2,
+      "depth": 1.1,
+      "seats": 8
+    },
+    {
+      "layout": "after",
+      "x": 0.85,
+      "y": 2.6,
+      "width": 2.36,
+      "depth": 1,
+      "seats": 6
+    },
+    {
+      "layout": "after",
+      "x": 4.02,
+      "y": 2.6,
+      "width": 2.36,
+      "depth": 1,
+      "seats": 6
+    },
+    {
+      "layout": "after",
+      "x": 7.19,
+      "y": 2.6,
+      "width": 2.36,
+      "depth": 1,
+      "seats": 6
+    }
+  ]
+}

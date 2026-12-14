@@ -1,0 +1,47 @@
+{
+  "title": "Wie unsere Grundschule Unterricht gestalten möchte",
+  "subtext": "Vorgeschlagene Ausrichtung des Kollegiums",
+  "subjectLabel": "Pädagogisches Leitbild",
+  "subject": {
+    "title": "Grundschule Öhringen",
+    "description": "Kollegium mit Partnerschulen in Łódź, İzmir und Zürich"
+  },
+  "rows": [
+    {
+      "label": "Lernweg",
+      "left": {
+        "title": "Selbstständiges Üben",
+        "description": "Kinder wählen Aufgaben und Tempo"
+      },
+      "right": {
+        "title": "Geführte Einheiten",
+        "description": "Lehrkraft gibt Schritte klar vor"
+      },
+      "kind": "balanced"
+    },
+    {
+      "label": "Rückmeldung",
+      "left": {
+        "title": "Mündlich & spontan",
+        "description": "Gespräche direkt während der Arbeit"
+      },
+      "right": {
+        "title": "Schriftlich geplant",
+        "description": "Wöchentliche Notizen für Eltern"
+      },
+      "kind": "left"
+    },
+    {
+      "label": "Sprache",
+      "left": {
+        "title": "Mehrsprachig",
+        "description": "Deutsch, Polski und Türkçe zulassen"
+      },
+      "right": {
+        "title": "Einsprachig",
+        "description": "Unterricht nur auf Deutsch führen"
+      },
+      "kind": "left"
+    }
+  ]
+}

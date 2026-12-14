@@ -1,0 +1,57 @@
+{
+  "title": "SaaS onboarding",
+  "tracks": [
+    "Customer",
+    "Our team"
+  ],
+  "steps": [
+    {
+      "left": {
+        "title": "Signs up",
+        "description": "Creates a workspace with a work email.",
+        "icon": "tabler:user-plus"
+      },
+      "right": {
+        "title": "Provisions the account",
+        "description": "Workspace, sample data, and admin role are ready in seconds.",
+        "icon": "tabler:server"
+      }
+    },
+    {
+      "left": {
+        "title": "Invites teammates",
+        "description": "Adds colleagues from Google Workspace or by link.",
+        "icon": "tabler:users"
+      },
+      "right": {
+        "title": "Sends a welcome series",
+        "description": "Three short emails, each with one next action.",
+        "icon": "tabler:mail"
+      }
+    },
+    {
+      "left": {
+        "title": "Connects tools",
+        "description": "Links Slack and GitHub to bring work in.",
+        "icon": "tabler:plug-connected"
+      },
+      "right": {
+        "title": "Checks integrations",
+        "description": "Flags failed syncs before the customer notices.",
+        "icon": "tabler:shield-check"
+      }
+    },
+    {
+      "left": {
+        "title": "Upgrades the plan",
+        "description": "Moves to Team when the trial ends.",
+        "icon": "tabler:credit-card"
+      },
+      "right": {
+        "title": "Hands off to success",
+        "description": "An account manager books a kickoff call.",
+        "icon": "tabler:headset"
+      }
+    }
+  ]
+}

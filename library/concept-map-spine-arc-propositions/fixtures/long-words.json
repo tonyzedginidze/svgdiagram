@@ -1,0 +1,84 @@
+{
+  "title": "Telekommunikationsnetz",
+  "nodes": [
+    {
+      "id": "bank",
+      "label": "Qualitätsmanagement"
+    },
+    {
+      "id": "rates",
+      "label": "Infrastrukturplanung"
+    },
+    {
+      "id": "borrowing",
+      "label": "Informationssystem"
+    },
+    {
+      "id": "spending",
+      "label": "Genehmigungsverfahren"
+    },
+    {
+      "id": "investment",
+      "label": "Zuständigkeitsbereich"
+    },
+    {
+      "id": "demand",
+      "label": "Telekommunikationsnetz"
+    },
+    {
+      "id": "prices",
+      "label": "Donaudampfschifffahrt"
+    },
+    {
+      "id": "inflation",
+      "label": "Öffentlichkeitsarbeit"
+    }
+  ],
+  "edges": [
+    {
+      "from": "bank",
+      "to": "rates",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "rates",
+      "to": "borrowing",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "borrowing",
+      "to": "spending",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "borrowing",
+      "to": "investment",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "spending",
+      "to": "demand",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "investment",
+      "to": "demand",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "demand",
+      "to": "prices",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "prices",
+      "to": "inflation",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "inflation",
+      "to": "bank",
+      "label": "Informationssystem"
+    }
+  ]
+}

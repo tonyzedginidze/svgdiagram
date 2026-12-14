@@ -1,0 +1,306 @@
+{
+  "title": "Twelve exclusive audience combinations reconcile the reach of six campaign lists",
+  "subtext": "Illustrative campaign counts. Each person appears in exactly one column, and each audience row shows all of its members.",
+  "sets": [
+    {
+      "id": "audience-a01",
+      "label": "Search advertisement list"
+    },
+    {
+      "id": "audience-a02",
+      "label": "Organic newsletter cohort"
+    },
+    {
+      "id": "audience-a03",
+      "label": "Registered product cohort"
+    },
+    {
+      "id": "audience-a04",
+      "label": "Direct mail signup cohort"
+    },
+    {
+      "id": "audience-a05",
+      "label": "Telephone campaign opt-in"
+    },
+    {
+      "id": "audience-a06",
+      "label": "Conference visitor cohort"
+    }
+  ],
+  "combinations": [
+    {
+      "id": "combo-grp-01",
+      "count": 100000000
+    },
+    {
+      "id": "combo-grp-02",
+      "count": 91000000
+    },
+    {
+      "id": "combo-grp-03",
+      "count": 83000000
+    },
+    {
+      "id": "combo-grp-04",
+      "count": 75000000
+    },
+    {
+      "id": "combo-grp-05",
+      "count": 74000000
+    },
+    {
+      "id": "combo-grp-06",
+      "count": 71500000
+    },
+    {
+      "id": "combo-grp-07",
+      "count": 68000000
+    },
+    {
+      "id": "combo-grp-08",
+      "count": 64000000
+    },
+    {
+      "id": "combo-grp-09",
+      "count": 61000000
+    },
+    {
+      "id": "combo-grp-10",
+      "count": 60000000
+    },
+    {
+      "id": "combo-grp-11",
+      "count": 57000000
+    },
+    {
+      "id": "combo-grp-12",
+      "count": 50000000
+    }
+  ],
+  "edges": [
+    {
+      "from": "combo-grp-01",
+      "to": "audience-a01"
+    },
+    {
+      "from": "combo-grp-01",
+      "to": "audience-a02"
+    },
+    {
+      "from": "combo-grp-01",
+      "to": "audience-a03"
+    },
+    {
+      "from": "combo-grp-01",
+      "to": "audience-a04"
+    },
+    {
+      "from": "combo-grp-01",
+      "to": "audience-a05"
+    },
+    {
+      "from": "combo-grp-01",
+      "to": "audience-a06"
+    },
+    {
+      "from": "combo-grp-02",
+      "to": "audience-a02"
+    },
+    {
+      "from": "combo-grp-02",
+      "to": "audience-a03"
+    },
+    {
+      "from": "combo-grp-02",
+      "to": "audience-a04"
+    },
+    {
+      "from": "combo-grp-02",
+      "to": "audience-a05"
+    },
+    {
+      "from": "combo-grp-02",
+      "to": "audience-a06"
+    },
+    {
+      "from": "combo-grp-03",
+      "to": "audience-a01"
+    },
+    {
+      "from": "combo-grp-03",
+      "to": "audience-a03"
+    },
+    {
+      "from": "combo-grp-03",
+      "to": "audience-a04"
+    },
+    {
+      "from": "combo-grp-03",
+      "to": "audience-a05"
+    },
+    {
+      "from": "combo-grp-03",
+      "to": "audience-a06"
+    },
+    {
+      "from": "combo-grp-04",
+      "to": "audience-a01"
+    },
+    {
+      "from": "combo-grp-04",
+      "to": "audience-a02"
+    },
+    {
+      "from": "combo-grp-04",
+      "to": "audience-a04"
+    },
+    {
+      "from": "combo-grp-04",
+      "to": "audience-a05"
+    },
+    {
+      "from": "combo-grp-04",
+      "to": "audience-a06"
+    },
+    {
+      "from": "combo-grp-05",
+      "to": "audience-a01"
+    },
+    {
+      "from": "combo-grp-05",
+      "to": "audience-a02"
+    },
+    {
+      "from": "combo-grp-05",
+      "to": "audience-a03"
+    },
+    {
+      "from": "combo-grp-05",
+      "to": "audience-a05"
+    },
+    {
+      "from": "combo-grp-05",
+      "to": "audience-a06"
+    },
+    {
+      "from": "combo-grp-06",
+      "to": "audience-a01"
+    },
+    {
+      "from": "combo-grp-06",
+      "to": "audience-a02"
+    },
+    {
+      "from": "combo-grp-06",
+      "to": "audience-a03"
+    },
+    {
+      "from": "combo-grp-06",
+      "to": "audience-a04"
+    },
+    {
+      "from": "combo-grp-06",
+      "to": "audience-a06"
+    },
+    {
+      "from": "combo-grp-07",
+      "to": "audience-a01"
+    },
+    {
+      "from": "combo-grp-07",
+      "to": "audience-a02"
+    },
+    {
+      "from": "combo-grp-07",
+      "to": "audience-a03"
+    },
+    {
+      "from": "combo-grp-07",
+      "to": "audience-a04"
+    },
+    {
+      "from": "combo-grp-07",
+      "to": "audience-a05"
+    },
+    {
+      "from": "combo-grp-08",
+      "to": "audience-a03"
+    },
+    {
+      "from": "combo-grp-08",
+      "to": "audience-a04"
+    },
+    {
+      "from": "combo-grp-08",
+      "to": "audience-a05"
+    },
+    {
+      "from": "combo-grp-08",
+      "to": "audience-a06"
+    },
+    {
+      "from": "combo-grp-09",
+      "to": "audience-a02"
+    },
+    {
+      "from": "combo-grp-09",
+      "to": "audience-a04"
+    },
+    {
+      "from": "combo-grp-09",
+      "to": "audience-a05"
+    },
+    {
+      "from": "combo-grp-09",
+      "to": "audience-a06"
+    },
+    {
+      "from": "combo-grp-10",
+      "to": "audience-a02"
+    },
+    {
+      "from": "combo-grp-10",
+      "to": "audience-a03"
+    },
+    {
+      "from": "combo-grp-10",
+      "to": "audience-a05"
+    },
+    {
+      "from": "combo-grp-10",
+      "to": "audience-a06"
+    },
+    {
+      "from": "combo-grp-11",
+      "to": "audience-a02"
+    },
+    {
+      "from": "combo-grp-11",
+      "to": "audience-a03"
+    },
+    {
+      "from": "combo-grp-11",
+      "to": "audience-a04"
+    },
+    {
+      "from": "combo-grp-11",
+      "to": "audience-a06"
+    },
+    {
+      "from": "combo-grp-12",
+      "to": "audience-a02"
+    },
+    {
+      "from": "combo-grp-12",
+      "to": "audience-a03"
+    },
+    {
+      "from": "combo-grp-12",
+      "to": "audience-a04"
+    },
+    {
+      "from": "combo-grp-12",
+      "to": "audience-a05"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Plattformmigration und Produktverantwortung",
+  "subtext": "Ein Beispiel für Schnittstellenkompatibilität und organisationsübergreifende Verantwortlichkeiten",
+  "stages": [
+    {
+      "title": "Anforderungsanalyse",
+      "description": "Schnittstellenkompatibilität zuerst prüfen.",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "Informationsschutz",
+      "description": "Überprüfen Sie Datenschutzanforderungen und Zugriffsbeschränkungen.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Vertragsverhandlung",
+      "description": "Prüfen Sie Vertragsverlängerungen und Gewährleistungsbedingungen.",
+      "icon": "tabler:receipt"
+    },
+    {
+      "title": "Integrationsprüfung",
+      "description": "Testen Sie Schnittstellenkompatibilität und Produktionsbereitschaft.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Datenübertragung",
+      "description": "Vergleichen Sie Datensicherungskopien vor der Systemumstellung.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Plattformumstellung",
+      "description": "Veröffentlichen Sie Wiederherstellungsanleitungen für den Kundendienst.",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

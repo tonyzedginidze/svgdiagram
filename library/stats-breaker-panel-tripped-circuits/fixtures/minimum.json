@@ -1,0 +1,26 @@
+{
+  "valueLabel": "C",
+  "flagLabel": "D",
+  "breakers": [
+    {
+      "label": "A",
+      "loadPercent": 0,
+      "flagged": false
+    },
+    {
+      "label": "B",
+      "loadPercent": 0,
+      "flagged": true
+    },
+    {
+      "label": "C",
+      "loadPercent": 0,
+      "flagged": true
+    },
+    {
+      "label": "D",
+      "loadPercent": 0,
+      "flagged": false
+    }
+  ]
+}

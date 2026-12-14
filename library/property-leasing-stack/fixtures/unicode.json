@@ -1,0 +1,32 @@
+{
+  "title": "Surfaces disponibles à Zürich",
+  "subtext": "Exemple fictif · répartition des baux par étage",
+  "floors": [
+    {
+      "label": "Étage Zürich",
+      "area": 154.5
+    },
+    {
+      "label": "Étage Łódź",
+      "area": 261
+    },
+    {
+      "label": "Étage d’İzmir",
+      "area": 332
+    }
+  ],
+  "leases": [
+    {
+      "label": "Caisse de Łódź",
+      "floor": "Étage Łódź",
+      "area": 261,
+      "expiryYear": 2029
+    },
+    {
+      "label": "Atelier à İzmir",
+      "floor": "Étage d’İzmir",
+      "area": 260,
+      "expiryYear": 2032
+    }
+  ]
+}

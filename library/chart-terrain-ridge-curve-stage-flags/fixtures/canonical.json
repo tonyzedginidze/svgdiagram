@@ -1,0 +1,20 @@
+{
+  "title": "Adopting a new analytics platform",
+  "subtext": "Team confidence through the first year, from first login to fluency",
+  "xAxis": { "label": "Experience" },
+  "yAxis": { "label": "Confidence" },
+  "stages": [
+    { "title": "First login", "description": "Guided tours make every report look one click away", "x": 0, "y": 22 },
+    { "title": "Early wins", "description": "Starter dashboards ship and the team feels it knows it all", "x": 12, "y": 86 },
+    { "title": "Reality check", "description": "Custom models break and data gaps surface everywhere", "x": 34, "y": 18 },
+    { "title": "Rebuilding", "description": "Training sessions and shared templates restore footing", "x": 55, "y": 46 },
+    { "title": "Fluent", "description": "Analysts build their own models and review each other's", "x": 78, "y": 74 },
+    { "title": "Expert", "description": "Knows the limits well and coaches new joiners", "x": 100, "y": 80 }
+  ],
+  "phases": [
+    { "title": "Enthusiasm", "end": 20 },
+    { "title": "Doubt", "end": 45 },
+    { "title": "Growth", "end": 80 },
+    { "title": "Mastery", "end": 100 }
+  ]
+}

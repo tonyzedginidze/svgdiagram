@@ -1,0 +1,21 @@
+{
+  "unit": "$",
+  "rows": [
+    {
+      "label": "A",
+      "value": 2
+    },
+    {
+      "label": "B",
+      "value": 1
+    },
+    {
+      "label": "C",
+      "value": 0
+    },
+    {
+      "label": "D",
+      "value": -1
+    }
+  ]
+}

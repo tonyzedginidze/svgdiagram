@@ -1,0 +1,38 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Approved work orders",
+  "remainingLabel": "Awaiting final check",
+  "rows": [
+    {
+      "label": "North Distribution Shift",
+      "value": 20,
+      "denominator": 20
+    },
+    {
+      "label": "South Distribution Shift",
+      "value": 19,
+      "denominator": 20
+    },
+    {
+      "label": "East Coast Dispatch Crew",
+      "value": 16,
+      "denominator": 20
+    },
+    {
+      "label": "West Coast Dispatch Crew",
+      "value": 10,
+      "denominator": 20
+    },
+    {
+      "label": "Central Warehouse Intake",
+      "value": 3,
+      "denominator": 20
+    },
+    {
+      "label": "Overnight Inventory Team",
+      "value": 0,
+      "denominator": 20
+    }
+  ],
+  "unit": "warehouse work items"
+}

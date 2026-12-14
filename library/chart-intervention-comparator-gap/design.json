@@ -1,0 +1,17 @@
+{
+  "id": "chart-intervention-comparator-gap",
+  "title": "Intervention monitoring · adjusted comparator · observed gap",
+  "description": "A date-aligned comparison extends the comparator at the mean pre-change gap. The observed post-change difference is drawn as an area and reconciled in a signed strip.",
+  "usageNote": "Use for product, workflow, or service changes with one observed group and one contemporaneous comparator. The extension is a supplied parallel-change scenario and the result is a descriptive difference.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-intervention-comparator-gap.jsx",
+  "publication": {
+    "runId": "20261127T203747965Z-6712e361c197",
+    "reviewId": "20261127T211345575Z-99d300a6462a",
+    "draftSha256": "80b2f39b2cdda64dded3ba82ae9a74879c5d033633659b2f14a383495333e426",
+    "fontId": "inter"
+  }
+}

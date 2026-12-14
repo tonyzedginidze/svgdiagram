@@ -1,0 +1,33 @@
+{
+  "title": "See where service demand differs",
+  "beforeLabel": "City region",
+  "afterLabel": "Coastal region",
+  "unit": "requests",
+  "changes": [
+    {
+      "aspect": "Account setup",
+      "before": 84,
+      "after": 62
+    },
+    {
+      "aspect": "Billing help",
+      "before": 56,
+      "after": 91
+    },
+    {
+      "aspect": "Product advice",
+      "before": 112,
+      "after": 78
+    },
+    {
+      "aspect": "Technical help",
+      "before": 41,
+      "after": 104
+    },
+    {
+      "aspect": "Other",
+      "before": 0,
+      "after": 18
+    }
+  ]
+}

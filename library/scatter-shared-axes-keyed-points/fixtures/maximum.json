@@ -1,0 +1,54 @@
+{
+  "title": "Illustrative district service measurements across eight regional enquiry centers",
+  "subtext": "Example observations across eight desks, preserving each reported duration and volume in the supplied measurement units.",
+  "xAxis": {
+    "label": "Average service duration",
+    "unit": "milliseconds"
+  },
+  "yAxis": {
+    "label": "Weekly handled enquiries",
+    "unit": "enquiries/wk"
+  },
+  "nodes": [
+    {
+      "label": "District 01 service desk",
+      "x": 1,
+      "y": 9
+    },
+    {
+      "label": "District 02 service desk",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "label": "District 03 service desk",
+      "x": 5,
+      "y": 6
+    },
+    {
+      "label": "District 04 service desk",
+      "x": 7,
+      "y": 1
+    },
+    {
+      "label": "District 05 service desk",
+      "x": 9,
+      "y": 8
+    },
+    {
+      "label": "District 06 service desk",
+      "x": 11,
+      "y": 3
+    },
+    {
+      "label": "District 07 service desk",
+      "x": 13,
+      "y": 5
+    },
+    {
+      "label": "District 08 service desk",
+      "x": 15,
+      "y": 7
+    }
+  ]
+}

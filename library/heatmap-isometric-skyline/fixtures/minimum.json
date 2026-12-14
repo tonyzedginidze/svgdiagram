@@ -1,0 +1,32 @@
+{
+  "rows": [
+    "A",
+    "B"
+  ],
+  "columns": [
+    "C",
+    "D"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 0
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 0
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 0
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Build in-house vs buy SaaS",
+  "subtext": "Core trade-offs converging on a platform architecture decision",
+  "center": "Platform decision",
+  "left": {
+    "icon": "tabler:tools",
+    "callouts": [
+      {
+        "title": "Full product control",
+        "description": "Own the roadmap, data model, and release cadence without waiting on vendor priorities."
+      },
+      {
+        "title": "Higher engineering load",
+        "description": "Requires dedicated staff for maintenance, security patching, and on-call reliability."
+      }
+    ]
+  },
+  "right": {
+    "icon": "tabler:cloud-check",
+    "callouts": [
+      {
+        "title": "Faster time to launch",
+        "description": "Deploy proven workflows in weeks with built-in compliance, uptime SLAs, and support."
+      },
+      {
+        "title": "Ongoing vendor lock-in",
+        "description": "Per-seat pricing scales steeply and custom integrations stay bounded by public APIs."
+      }
+    ]
+  }
+}

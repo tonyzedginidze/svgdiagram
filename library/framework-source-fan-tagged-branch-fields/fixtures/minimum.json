@@ -1,0 +1,27 @@
+{
+  "subjectLabel": "A",
+  "branchLabel": "B",
+  "detailLabel": "C",
+  "subject": {
+    "title": "D",
+    "description": "E",
+    "icon": "tabler:route"
+  },
+  "branches": [
+    {
+      "name": "F",
+      "title": "G",
+      "label": "H"
+    },
+    {
+      "name": "I",
+      "title": "J",
+      "label": "K"
+    },
+    {
+      "name": "L",
+      "title": "M",
+      "label": "N"
+    }
+  ]
+}

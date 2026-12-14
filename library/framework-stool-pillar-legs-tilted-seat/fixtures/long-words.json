@@ -1,0 +1,24 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "pillars": [
+    {
+      "title": "Projektplanungsgrundlage",
+      "description": "Datenschnittstellendokumentation/Fachprüfung",
+      "value": 8
+    },
+    {
+      "title": "Auftragsbearbeitungszeit",
+      "description": "Verkaufsgesprächsdokumentation/Fachprüfung",
+      "value": 7
+    },
+    {
+      "title": "Geschäftsleitungssitzung",
+      "description": "Wiederherstellungsstrategie/Fachprüfung",
+      "value": 5
+    }
+  ],
+  "scoreMax": 10,
+  "valueLabel": "Kundenserviceportal",
+  "goal": "Datenschnittstellendokumentation"
+}

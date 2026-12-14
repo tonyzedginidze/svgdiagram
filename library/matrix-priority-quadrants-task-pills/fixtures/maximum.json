@@ -1,0 +1,164 @@
+{
+  "title": "Engineering leadership tasks for the week of October 5 by urgency and importance",
+  "subtext": "Every open task from the leadership board, sorted by the chief of staff before Monday's weekly planning meeting at nine.",
+  "columns": [
+    "Urgent within a week",
+    "Not urgent this week"
+  ],
+  "rows": [
+    "Important to the org",
+    "Less important to us"
+  ],
+  "quadrants": [
+    {
+      "position": "top-left",
+      "icon": "tabler:bolt",
+      "title": "Do it now, before others"
+    },
+    {
+      "position": "top-right",
+      "icon": "tabler:calendar-event",
+      "title": "Schedule a slot for each"
+    },
+    {
+      "position": "bottom-left",
+      "icon": "tabler:users",
+      "title": "Delegate to the managers"
+    },
+    {
+      "position": "bottom-right",
+      "icon": "tabler:trash",
+      "title": "Drop or park for a month"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Fix the payment API outage today",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Reply to the legal notices today",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Ship the iOS 18.2 security patch",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Approve the payroll by 5 pm CEST",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Brief the CEO on the data breach",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Call the client at risk of churn",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Renew the expiring TLS certs now",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Submit the tax filing due Friday",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Draft the 2027 hiring plan early",
+      "quadrant": "top-right"
+    },
+    {
+      "title": "Mentor the two new product leads",
+      "quadrant": "top-right"
+    },
+    {
+      "title": "Refactor the billing module code",
+      "quadrant": "top-right"
+    },
+    {
+      "title": "Plan the customer research calls",
+      "quadrant": "top-right"
+    },
+    {
+      "title": "Write the architecture decisions",
+      "quadrant": "top-right"
+    },
+    {
+      "title": "Run the quarterly career reviews",
+      "quadrant": "top-right"
+    },
+    {
+      "title": "Design the pricing experiment v2",
+      "quadrant": "top-right"
+    },
+    {
+      "title": "Learn the new analytics platform",
+      "quadrant": "top-right"
+    },
+    {
+      "title": "Book the team offsite for Lisbon",
+      "quadrant": "bottom-left"
+    },
+    {
+      "title": "File this month's expense report",
+      "quadrant": "bottom-left"
+    },
+    {
+      "title": "Send the weekly status email out",
+      "quadrant": "bottom-left"
+    },
+    {
+      "title": "Order laptops for new team hires",
+      "quadrant": "bottom-left"
+    },
+    {
+      "title": "Schedule three vendor demo calls",
+      "quadrant": "bottom-left"
+    },
+    {
+      "title": "Update the on-call rota for June",
+      "quadrant": "bottom-left"
+    },
+    {
+      "title": "Collect the quotes for new desks",
+      "quadrant": "bottom-left"
+    },
+    {
+      "title": "Answer the survey from the board",
+      "quadrant": "bottom-left"
+    },
+    {
+      "title": "Reorganize the old wiki sections",
+      "quadrant": "bottom-right"
+    },
+    {
+      "title": "Attend the optional webinar talk",
+      "quadrant": "bottom-right"
+    },
+    {
+      "title": "Redesign the internal slide deck",
+      "quadrant": "bottom-right"
+    },
+    {
+      "title": "Tidy the shared drive folders up",
+      "quadrant": "bottom-right"
+    },
+    {
+      "title": "Rename the legacy Slack channels",
+      "quadrant": "bottom-right"
+    },
+    {
+      "title": "Review the unused SaaS contracts",
+      "quadrant": "bottom-right"
+    },
+    {
+      "title": "Polish the team page on intranet",
+      "quadrant": "bottom-right"
+    },
+    {
+      "title": "Read every weekly newsletter now",
+      "quadrant": "bottom-right"
+    }
+  ]
+}

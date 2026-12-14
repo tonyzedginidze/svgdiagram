@@ -1,0 +1,17 @@
+{
+  "id": "logistics-parcel-billed-mass",
+  "title": "Parcel billing · projected cartons · billed mass basis",
+  "description": "True relative carton dimensions sit beside aligned actual and dimensional readings. The interval between readings makes each higher billing basis visible.",
+  "usageNote": "Use for shipment planning when dimensions, measured mass and the carrier's dimensional divisor are explicitly supplied.",
+  "categories": [
+    "comparison",
+    "chart"
+  ],
+  "sourceFile": "logistics-parcel-billed-mass.jsx",
+  "publication": {
+    "runId": "20261127T221915551Z-06f5f9667ffc",
+    "reviewId": "20261127T224705770Z-a20925c1ba6b",
+    "draftSha256": "c4ba9ef9c8228280c0930ce2f509b14ad4757070635aa228397ac2f8d361031f",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "scoreMax": 5,
+  "segments": [
+    {
+      "label": "A",
+      "value": 0
+    },
+    {
+      "label": "B",
+      "value": 0
+    },
+    {
+      "label": "C",
+      "value": 0
+    },
+    {
+      "label": "D",
+      "value": 0
+    },
+    {
+      "label": "E",
+      "value": 0
+    }
+  ],
+  "currentLabel": "C"
+}

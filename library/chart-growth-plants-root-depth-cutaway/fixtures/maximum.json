@@ -1,0 +1,52 @@
+{
+  "title": "Revenue grows on the roots we invest for the teams in the current planning cycle",
+  "subtext": "Illustrative product line: annual revenue against capital invested to date · for the teams in the current planning cycle",
+  "stages": [
+    {
+      "label": "Key year 1 group",
+      "title": "Key prototype projection",
+      "description": "Independent two pilot customers test the beta while the core team builds",
+      "value": 100,
+      "rootValue": 400
+    },
+    {
+      "label": "Key year 2 group",
+      "title": "Key first customers East",
+      "description": "Paid launch with 40 accounts for the teams in the current planning cycle",
+      "value": 400,
+      "rootValue": 800
+    },
+    {
+      "label": "Key year 3 group",
+      "title": "Local product-market fit",
+      "description": "International renewals pass 90% and referrals bring a third of new deals",
+      "value": 900,
+      "rootValue": 1200
+    },
+    {
+      "label": "Key year 4 group",
+      "title": "Key scale sales estimate",
+      "description": "Scheduled regional teams open in Europe and the partner channel launches",
+      "value": 1600,
+      "rootValue": 1600
+    },
+    {
+      "label": "Key year 5 group",
+      "title": "Local category expansion",
+      "description": "A second product line sells for the teams in the current planning cycle.",
+      "value": 2500,
+      "rootValue": 2000
+    },
+    {
+      "label": "Key year 1 check",
+      "title": "Key prototype allocation",
+      "description": "Operational two pilot customers test the beta while the core team builds",
+      "value": 3600,
+      "rootValue": 2400
+    }
+  ],
+  "valueLabel": "Main annual revenue distribution",
+  "rootLabel": "Current capital invested to date",
+  "prefix": "USD",
+  "suffix": "mill. units."
+}

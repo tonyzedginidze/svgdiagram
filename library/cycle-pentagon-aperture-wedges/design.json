@@ -1,0 +1,17 @@
+{
+  "id": "cycle-pentagon-aperture-wedges",
+  "title": "Cycle · pentagon aperture blades · central hub · flanking callouts",
+  "description": "Four to six camera-shutter aperture blades rotating around a regular polygonal negative-space hub, each blade bounded by exact parallel edge gutters and a shared outer circle with directional bevel shading, corner stage numerals, centered icons, and ring-anchored flanking callouts on left and right.",
+  "usageNote": "Suits 4–6 part cyclic models, operating frameworks, product pillars, or recurring stages anchored to one central theme. Canonical 5-stage view forms a regular pentagon aperture. Not for proportional pie charts or branching flows.",
+  "categories": [
+    "cycle",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "cycle-pentagon-aperture-wedges.jsx",
+  "publication": {
+    "runId": "20261205T164413989Z-453c7d285347",
+    "reviewId": "20261205T173144188Z-695b548eba47",
+    "draftSha256": "28cd2b01acf9bde1124a45224c4871db7baadfc375df5907e25427430692097b",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "valueLabel": "A",
+  "nodes": [
+    {
+      "name": "B"
+    },
+    {
+      "name": "C"
+    },
+    {
+      "name": "D"
+    },
+    {
+      "name": "E"
+    }
+  ],
+  "merges": [
+    {
+      "id": "K",
+      "members": [
+        "B",
+        "C"
+      ],
+      "value": 0
+    },
+    {
+      "id": "L",
+      "members": [
+        "D",
+        "E"
+      ],
+      "value": 0
+    },
+    {
+      "id": "M",
+      "members": [
+        "K",
+        "L"
+      ],
+      "value": 1
+    }
+  ],
+  "groups": [
+    {
+      "name": "O",
+      "members": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "name": "Q",
+      "members": [
+        "D",
+        "E"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Internationalization-ready infrastructure-as-code for platform-engineering",
+  "subtext": "Observability-first/GitOps-native tooling for multi-region Kubernetes-orchestrated deployments",
+  "cards": [
+    { "title": "Internationalization-ready", "description": "Locale-aware formatting via packages/internationalization-localization-utilities.", "icon": "tabler:world" },
+    { "title": "Infrastructure-as-code", "description": "Terraform-compatible/Pulumi-compatible declarative-configuration pipelines.", "icon": "tabler:code" },
+    { "title": "Observability-first", "description": "OpenTelemetry-instrumented distributed-tracing across microservice-boundaries.", "icon": "tabler:eye" },
+    { "title": "Multi-region-failover", "description": "Automatically-orchestrated cross-availability-zone disaster-recovery.", "icon": "tabler:server" }
+  ]
+}

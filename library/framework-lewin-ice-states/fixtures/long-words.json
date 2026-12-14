@@ -1,0 +1,30 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "stages": [
+    {
+      "description": "Datenschnittstellendokumentation/Fachprüfung",
+      "points": [
+        "Verkaufsgesprächsdokumentation",
+        "Wiederherstellungsstrategie",
+        "Arbeitsablaufdokumentation"
+      ]
+    },
+    {
+      "description": "Verkaufsgesprächsdokumentation/Fachprüfung",
+      "points": [
+        "Verkaufsgesprächsdokumentation",
+        "Wiederherstellungsstrategie",
+        "Arbeitsablaufdokumentation"
+      ]
+    },
+    {
+      "description": "Wiederherstellungsstrategie/Fachprüfung",
+      "points": [
+        "Verkaufsgesprächsdokumentation",
+        "Wiederherstellungsstrategie",
+        "Arbeitsablaufdokumentation"
+      ]
+    }
+  ]
+}

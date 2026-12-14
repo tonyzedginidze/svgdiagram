@@ -1,0 +1,16 @@
+{
+  "id": "matrix-nine-box-graded-cells-placed-entries",
+  "title": "Nine-box grid · two three-level axes · cells graded toward high/high · named entries with initials",
+  "description": "A three-by-three grid of cells formed by two axes of three ordered levels, shaded in one accent that deepens as both levels rise. Each cell has an optional name and a count pill, and lists its entries as initials avatars with names and optional descriptions. Axis arrows, level labels and captions frame the grid.",
+  "usageNote": "Use to place named people, businesses, accounts, suppliers or products into the cell of two supplied three-level assessments: talent reviews (performance against potential), GE-McKinsey style portfolios (attractiveness against strength), account or supplier segmentation. Levels are categories, not scores. Not for numeric positions (use a scatter or quadrant plot), for two-by-two classifications or for more than four entries per cell.",
+  "categories": [
+    "matrix"
+  ],
+  "sourceFile": "matrix-nine-box-graded-cells-placed-entries.jsx",
+  "publication": {
+    "runId": "20261014T104217097Z-8dc46706200c",
+    "reviewId": "20261014T135339655Z-62341bc95be5",
+    "draftSha256": "21bf4108e099e6d57c2425ca3e92b39e488d0adedb690ec778ed89ffd4d2a20d",
+    "fontId": "inter"
+  }
+}

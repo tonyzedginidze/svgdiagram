@@ -1,0 +1,24 @@
+{
+  "title": "Illustrative losses dominated by one cause",
+  "capacityLabel": "Signups",
+  "capacity": 100,
+  "remainingLabel": "Retained",
+  "segments": [
+    {
+      "label": "Never activated",
+      "value": 91
+    },
+    {
+      "label": "Price",
+      "value": 3
+    },
+    {
+      "label": "Features",
+      "value": 3
+    },
+    {
+      "label": "Support",
+      "value": 3
+    }
+  ]
+}

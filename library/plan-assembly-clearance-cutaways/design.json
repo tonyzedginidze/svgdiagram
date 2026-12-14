@@ -1,0 +1,17 @@
+{
+  "id": "plan-assembly-clearance-cutaways",
+  "title": "Assembly tolerance · three cutaways · gap or interference",
+  "description": "A shared-scale slot is filled with the supplied parts at their tight, nominal, and loose dimensions. The visible clearance or interference follows from the same arithmetic as the ledger.",
+  "usageNote": "Use for a one-axis enclosure fit, equipment spacing, container packing, or shelving. Every part occupies one contiguous segment. The tighter and looser cases apply the supplied extremes together.",
+  "categories": [
+    "architecture",
+    "comparison"
+  ],
+  "sourceFile": "plan-assembly-clearance-cutaways.jsx",
+  "publication": {
+    "runId": "20261127T225357256Z-5d43addefab7",
+    "reviewId": "20261127T231946570Z-1cc7ed16e747",
+    "draftSha256": "efd7664a1141c6e352409dcadd9d62f2f1672be5651ad2e086feab669ac92071",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Refinancing wall peaks in 2028 à Zürich",
+  "subtext": "Illustrative debt maturities by year à Łódź",
+  "prefix": "€",
+  "suffix": "millón",
+  "unitValue": 50,
+  "categories": [
+    "2026 à Genève",
+    "2027 à Liège",
+    "2028 à Malmö",
+    "2029 à Bogotá",
+    "2030 à Kraków",
+    "2031 à São Paulo",
+    "2032 à Tromsø",
+    "2033 à Montréal"
+  ],
+  "series": [
+    {
+      "name": "Term loan à València",
+      "values": [
+        100,
+        150,
+        200,
+        100,
+        50,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Senior notes à Córdoba",
+      "values": [
+        0,
+        250,
+        500,
+        300,
+        350,
+        250,
+        400,
+        150
+      ]
+    },
+    {
+      "name": "Revolver à Düsseldorf",
+      "values": [
+        50,
+        0,
+        150,
+        0,
+        100,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "referenceLine": {
+    "value": 450,
+    "label": "Équipe à München"
+  }
+}

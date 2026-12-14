@@ -1,0 +1,34 @@
+{
+  "title": "Internationalization/localization",
+  "nodes": [
+    {
+      "id": "root",
+      "label": "Internationalization-workflows"
+    },
+    {
+      "id": "a",
+      "parent": "root",
+      "label": "Cross-functional collaboration"
+    },
+    {
+      "id": "a1",
+      "parent": "a",
+      "label": "Implementation-requirements"
+    },
+    {
+      "id": "b",
+      "parent": "root",
+      "label": "Language-independent tooling"
+    },
+    {
+      "id": "b1",
+      "parent": "b",
+      "label": "Configuration-management"
+    },
+    {
+      "id": "b2",
+      "parent": "b",
+      "label": "Backward-incompatible-migrations"
+    }
+  ]
+}

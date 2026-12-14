@@ -1,0 +1,36 @@
+{
+  "title": "Enterprise growth operating model",
+  "subtext": "Illustrative six-block pyramid from strategic north star to operational foundations",
+  "blocks": [
+    {
+      "title": "Revenue north star",
+      "description": "Align leadership around net retention and expansion targets",
+      "icon": "tabler:flag"
+    },
+    {
+      "title": "Demand engine",
+      "description": "Capture qualified pipeline via partner and inbound channels",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Customer advocacy",
+      "description": "Turn active champions into reference accounts and stories",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Delivery playbooks",
+      "description": "Standardize onboarding milestones and value review cadences",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "title": "Telemetry and health",
+      "description": "Track product adoption, renewal risk, and support latency",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Enablement and QA",
+      "description": "Certify field teams with repeatable demos and security kits",
+      "icon": "tabler:checklist"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Choose the level of support you need",
+  "label": "Each band spans every tier that includes it",
+  "tiers": [
+    {
+      "name": "Essential",
+      "price": "$12 / month",
+      "title": "Core workspace",
+      "description": "Projects and personal planning"
+    },
+    {
+      "name": "Team",
+      "price": "$24 / month",
+      "title": "Shared delivery",
+      "description": "Roles and collaborative reviews"
+    },
+    {
+      "name": "Scale",
+      "price": "$48 / month",
+      "title": "Oversight",
+      "description": "Audit history and controls"
+    }
+  ]
+}

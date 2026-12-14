@@ -1,0 +1,17 @@
+{
+  "id": "matrix-pairwise-correlation-roof",
+  "title": "Matrix · pairwise correlation roof · horizontal chevron lanes · 45-degree diamond grid · coded key",
+  "description": "Three to six horizontal rounded-chevron factor lanes on the left feeding seamlessly into a 45-degree triangular roof of rounded-diamond pairwise intersection cells on the right. Coded diamonds encode supplied qualitative relationships between exact factor pairs in distinct shaded colors with centered code letters, paired with a matching right-side relationship key.",
+  "usageNote": "Suits pairwise trade-off, synergy, dependency, and House-of-Quality correlation analyses across 3–6 factors, requirements, or initiatives: architecture trade-offs, product requirements, portfolio synergies, or strategic objectives. Uncoded pairs stay visibly open rather than implying neutrality. Not for directed flows, hierarchies, or numeric heatmaps.",
+  "categories": [
+    "matrix",
+    "framework"
+  ],
+  "sourceFile": "matrix-pairwise-correlation-roof.jsx",
+  "publication": {
+    "runId": "20261205T165647332Z-37c647546690",
+    "reviewId": "20261205T173331684Z-9a213aa9be28",
+    "draftSha256": "514f17e324dd7ff85fcc4c7ad5b53443c9264ccb21f48c25c37c69c9515cfc19",
+    "fontId": "inter"
+  }
+}

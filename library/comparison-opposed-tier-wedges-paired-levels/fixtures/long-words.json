@@ -1,0 +1,34 @@
+{
+  "title": "Cross-functional/operations/A",
+  "subtext": "Cross-functional/operations/B",
+  "beforeLabel": "Internationalization/C",
+  "afterLabel": "Internationalization/D",
+  "footnote": "Counterintelligence: schematic levels, not measured contributions or tradeoffs.",
+  "levels": [
+    {
+      "label": "Internationalization/F",
+      "before": "Cross-functional/operations/G",
+      "after": "Cross-functional/operations/H"
+    },
+    {
+      "label": "Internationalization/I",
+      "before": "Cross-functional/operations/G",
+      "after": "Cross-functional/operations/H"
+    },
+    {
+      "label": "Internationalization/J",
+      "before": "Cross-functional/operations/G",
+      "after": "Cross-functional/operations/H"
+    },
+    {
+      "label": "Internationalization/K",
+      "before": "Cross-functional/operations/G",
+      "after": "Cross-functional/operations/H"
+    },
+    {
+      "label": "Internationalization/L",
+      "before": "Cross-functional/operations/G",
+      "after": "Cross-functional/operations/H"
+    }
+  ]
+}

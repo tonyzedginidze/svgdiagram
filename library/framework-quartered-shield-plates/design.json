@@ -1,0 +1,17 @@
+{
+  "id": "framework-quartered-shield-plates",
+  "title": "Framework · solid heater shield with a beveled rim and visible thickness · four raised quarter plates split by a recessed cross channel · each plate filled to its percentage · icon badge and value on each plate · side callouts with leaders",
+  "description": "A front-on heater shield drawn as a solid: a beveled metal rim, a side wall showing its thickness and a cast shadow. Its field is a recessed tray split by a cross-shaped channel into four raised plates, one per pillar, each in its own color. Each plate is filled from its base so the filled area is exactly that pillar's percentage of the plate, with an icon badge and the value on the plate, and a leader from the plate to a callout with its title and description, two on each side.",
+  "usageNote": "Use for four parallel pillars of one protection or readiness model, each with a supplied percentage: security program functions by control coverage, compliance domains by audit readiness, business continuity areas by plan completion, brand safeguards by rollout. Pillars read top left, top right, bottom left, bottom right; position implies no rank or sequence. Each plate's fill area equals its own percentage; plate sizes and the shield outline are schematic. Not for more or fewer than four parts, amounts that are not percentages, or layered defenses in depth.",
+  "categories": [
+    "framework",
+    "layers"
+  ],
+  "sourceFile": "framework-quartered-shield-plates.jsx",
+  "publication": {
+    "runId": "20261128T210143767Z-7c22c45ea78a",
+    "reviewId": "20261128T212215792Z-dfe350fb925f",
+    "draftSha256": "9ed1426e70ba334bcaea37213a0372cbf0e5d36842403e3d83ec082d42d05e86",
+    "fontId": "inter"
+  }
+}

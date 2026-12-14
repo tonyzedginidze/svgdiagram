@@ -1,0 +1,53 @@
+{
+  "title": "Illustrative process records",
+  "subtext": "The names and quantities are supplied as a fictional example.",
+  "candidates": [
+    {
+      "name": "Fahrgastbefragung"
+    },
+    {
+      "name": "Anrufweiterleitung"
+    },
+    {
+      "name": "Selbstbedienung"
+    }
+  ],
+  "ballots": [
+    {
+      "ranking": [
+        "Fahrgastbefragung",
+        "Anrufweiterleitung"
+      ],
+      "count": 14
+    },
+    {
+      "ranking": [
+        "Anrufweiterleitung",
+        "Fahrgastbefragung"
+      ],
+      "count": 12
+    },
+    {
+      "ranking": [
+        "Selbstbedienung",
+        "Anrufweiterleitung",
+        "Fahrgastbefragung"
+      ],
+      "count": 4
+    },
+    {
+      "ranking": [
+        "Selbstbedienung",
+        "Fahrgastbefragung",
+        "Anrufweiterleitung"
+      ],
+      "count": 1
+    },
+    {
+      "ranking": [
+        "Selbstbedienung"
+      ],
+      "count": 2
+    }
+  ]
+}

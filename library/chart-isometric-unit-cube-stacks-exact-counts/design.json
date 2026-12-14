@@ -1,0 +1,17 @@
+{
+  "id": "chart-isometric-unit-cube-stacks-exact-counts",
+  "title": "Unit chart · isometric unit-cube blocks · ten per layer · exact counts on one floor",
+  "description": "Two to six projected blocks stand corner-on along one shared floor, each built from exactly as many unit cubes as its whole-number count, five by two per layer filled from the back row up, with the exact count above its block, its name on the floor face below and a one-cube key stating the unit.",
+  "usageNote": "Use to compare small whole-number counts of discrete things across categories, where one item is one countable unit, such as new hires by team, deals signed by channel, stores by region, open roles by department or incidents by service. Not for fractions, negative or very large counts, shares of one whole, several measures per category or amounts that need a scale where one cube stands for more than one unit.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-isometric-unit-cube-stacks-exact-counts.jsx",
+  "wet": "high",
+  "publication": {
+    "runId": "20261015T192801691Z-6677cfaca52c",
+    "reviewId": "20261015T213546355Z-b25f6702611c",
+    "draftSha256": "7b641ec32bc1eb6f305f8f697ab264e3dcb465e38e1e6abdd8ac23c565d4ee71",
+    "fontId": "inter"
+  }
+}

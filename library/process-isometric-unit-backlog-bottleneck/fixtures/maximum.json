@@ -1,0 +1,19 @@
+{
+  "title": "Tier-2 triage is holding up the support queue requirements and verify the result",
+  "subtext": "Open tickets at the end of March / Łódź",
+  "unit": "tickets",
+  "timeUnit": "week",
+  "markValue": 1000000000,
+  "backlog": {
+    "label": "Scheduled waiting for triage",
+    "count": 60000000000
+  },
+  "constraint": {
+    "label": "Tier-2 triage implementation",
+    "capacity": 6000000000
+  },
+  "passed": {
+    "label": "Scheduled triaged this month",
+    "count": 24000000000
+  }
+}

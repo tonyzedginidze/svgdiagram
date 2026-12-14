@@ -1,0 +1,32 @@
+{
+  "title": "Monolith or microservices",
+  "subtext": "What changes when one deployable becomes many.",
+  "sides": [
+    {
+      "name": "Single deployable monolith",
+      "icon": "tabler:box",
+      "traits": [
+        "Simple",
+        "Unified"
+      ],
+      "points": [
+        "One build, one deploy, and one place to debug.",
+        "Refactoring across modules stays a local change."
+      ]
+    },
+    {
+      "name": "Microservices",
+      "icon": "tabler:hierarchy-3",
+      "traits": [
+        "Independent",
+        "Distributed"
+      ],
+      "points": [
+        "Teams release their services on their own schedule.",
+        "Each service scales with its own load.",
+        "Network calls replace function calls, so failures need retries and timeouts.",
+        "Tracing and contracts become required infrastructure."
+      ]
+    }
+  ]
+}

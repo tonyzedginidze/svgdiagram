@@ -1,0 +1,18 @@
+{
+  "title": "Scènes fictives à Łódź",
+  "subtext": "Les scènes sont proposées à titre d’exemple.",
+  "stages": [
+    {
+      "label": "L’enveloppe est scellée",
+      "description": "La réceptionniste attend le comité de Łódź."
+    },
+    {
+      "label": "Ouvrir l’enveloppe",
+      "description": "Béatrice choisit de lire la décision à haute voix."
+    },
+    {
+      "label": "Le vote est avancé",
+      "description": "L’équipe de Zürich prépare la réunion dès le matin."
+    }
+  ]
+}

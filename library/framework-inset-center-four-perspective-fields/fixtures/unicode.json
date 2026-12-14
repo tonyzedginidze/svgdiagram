@@ -1,0 +1,26 @@
+{
+  "title": "Łódź Shared development",
+  "subtext": "Łódź Shared improvement",
+  "groups": [
+    {
+      "title": "Łódź Practical planning",
+      "description": "Łódź Practical delivery"
+    },
+    {
+      "title": "Łódź Practical practice",
+      "description": "Łódź Practical learning"
+    },
+    {
+      "title": "Łódź Practical guidance",
+      "description": "Łódź Practical feedback"
+    },
+    {
+      "title": "Łódź Practical research",
+      "description": "Łódź Practical capacity"
+    }
+  ],
+  "subject": {
+    "title": "Łódź Customer knowledge",
+    "description": "Łódź Customer ownership"
+  }
+}

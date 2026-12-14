@@ -1,0 +1,16 @@
+{
+  "id": "matrix-priority-quadrants-task-pills",
+  "title": "Priority matrix with counted task pills",
+  "description": "Four measured task groups under supplied binary criteria, with icon headers, derived counts and flowing task pills.",
+  "usageNote": "Use for tasks with supplied priority classifications under two binary criteria. Empty groups remain empty. Not for continuous coordinates, SWOT narratives or inferred urgency judgments.",
+  "categories": [
+    "matrix"
+  ],
+  "sourceFile": "matrix-priority-quadrants-task-pills.jsx",
+  "publication": {
+    "runId": "20261005T170034628Z-56084fe5ec15",
+    "reviewId": "20261005T183614889Z-52e0c739704a",
+    "draftSha256": "814c5e126968d5384c48a8b0523a07ff6257717a02b5ec29df2eac58e25bd5fc",
+    "fontId": "inter"
+  }
+}

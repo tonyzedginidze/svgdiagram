@@ -1,0 +1,52 @@
+{
+  "title": "Consolidating six work tools onto three",
+  "subtext": "Proposed plan for 2027, illustrative",
+  "beforeLabel": "Current tools",
+  "afterLabel": "After consolidation",
+  "removedLabel": "Retired",
+  "groups": [
+    {
+      "name": "Jira",
+      "icon": "thesvg-color:jira"
+    },
+    {
+      "name": "Confluence",
+      "icon": "thesvg-color:confluence"
+    },
+    {
+      "name": "Slack",
+      "icon": "thesvg-color:slack"
+    }
+  ],
+  "nodes": [
+    {
+      "label": "Trello",
+      "icon": "thesvg-color:trello",
+      "group": "Jira"
+    },
+    {
+      "label": "Notion",
+      "icon": "thesvg-color:notion",
+      "group": "Confluence"
+    },
+    {
+      "label": "Asana",
+      "icon": "thesvg-color:asana",
+      "group": "Jira"
+    },
+    {
+      "label": "Microsoft Teams",
+      "icon": "thesvg-color:microsoft-teams",
+      "group": "Slack"
+    },
+    {
+      "label": "Google Docs",
+      "icon": "thesvg-color:google-docs",
+      "group": "Confluence"
+    },
+    {
+      "label": "Basecamp",
+      "icon": "thesvg-color:basecamp"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Hypothetical open support requests at a single point in time, shown across six stages of this customer service workflow.",
+  "metrics": [
+    {
+      "label": "Customer service renewal",
+      "description": "Queue background work and expose event retries to the owning application team at the next review",
+      "count": 100
+    },
+    {
+      "label": "Customer account renewal",
+      "description": "Store transactions and hold a regional read replica for recovery and reporting before going live",
+      "count": 0
+    },
+    {
+      "label": "Order management service",
+      "description": "Resolve recurring blockers before they stall daily work and confirm the answer with the customer",
+      "count": 45
+    },
+    {
+      "label": "Multiyear plan migration",
+      "description": "Confirm that the example and every link work in the published article before you share the post.",
+      "count": 55
+    }
+  ]
+}

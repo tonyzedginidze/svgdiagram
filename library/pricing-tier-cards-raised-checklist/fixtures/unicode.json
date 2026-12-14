@@ -1,0 +1,44 @@
+{
+  "title": "Abonnements für Zürich, Łódź und İzmir",
+  "subtext": "Preise in Euro · TVA incluse · Jahresrabatt für Łódź & Kraków",
+  "tiers": [
+    {
+      "name": "Básico",
+      "description": "Für Einzelpersonen, die Tabellen und Berichte teilen.",
+      "price": "0 €",
+      "features": [
+        "Ein Arbeitsbereich",
+        "Exporte als CSV · PDF",
+        "Support per E-Mail"
+      ],
+      "cta": "Kostenlos starten"
+    },
+    {
+      "name": "Équipe",
+      "description": "Pour les équipes qui collaborent au quotidien.",
+      "price": "19 €",
+      "period": "pro Nutzer / Monat",
+      "features": [
+        "Espaces illimités",
+        "Rôles et accès fins",
+        "Chat prioritaire · Türkçe"
+      ],
+      "cta": "Essai gratuit"
+    },
+    {
+      "name": "Unternehmen",
+      "description": "Für Konzerne mit Datenschutz- und SSO-Anforderungen.",
+      "price": "Auf Anfrage",
+      "features": [
+        "SSO über SAML",
+        "Rechenzentrum in Frankfurt",
+        "Persönlicher Ansprechpartner"
+      ],
+      "cta": "Vertrieb anfragen"
+    }
+  ],
+  "highlight": {
+    "tier": 1,
+    "label": "Am beliebtesten"
+  }
+}

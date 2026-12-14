@@ -1,0 +1,54 @@
+{
+  "title": "Order events on Kafka",
+  "hub": {
+    "label": "Kafka cluster",
+    "description": "Three brokers, replicated",
+    "icon": "thesvg-color:apache-kafka-light"
+  },
+  "producers": [
+    {
+      "label": "Checkout service",
+      "description": "Places orders",
+      "icon": "tabler:shopping-cart",
+      "topic": "orders.created"
+    },
+    {
+      "label": "Payments service",
+      "description": "Card and wallet",
+      "icon": "tabler:credit-card",
+      "topic": "payments.settled"
+    },
+    {
+      "label": "Warehouse scanner",
+      "description": "Pick and pack",
+      "icon": "tabler:barcode",
+      "topic": "shipments.packed"
+    }
+  ],
+  "consumers": [
+    {
+      "label": "Billing worker",
+      "description": "Issues invoices",
+      "icon": "tabler:receipt",
+      "topic": "orders.created"
+    },
+    {
+      "label": "Search indexer",
+      "description": "Keeps catalog fresh",
+      "icon": "thesvg-color:elasticsearch",
+      "topic": "orders.created"
+    },
+    {
+      "label": "Notification service",
+      "description": "Email and push",
+      "icon": "tabler:bell",
+      "topic": "shipments.packed"
+    },
+    {
+      "label": "Data warehouse",
+      "description": "Nightly analytics",
+      "icon": "thesvg-color:snowflake",
+      "topic": "payments.settled"
+    }
+  ]
+}

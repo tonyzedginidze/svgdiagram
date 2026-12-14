@@ -1,0 +1,24 @@
+{
+  "title": "Services à Zürich",
+  "subtext": "Périmètre fourni · équipe à Łódź",
+  "services": [
+    {
+      "name": "Échanges à Zürich",
+      "icon": "tabler:messages",
+      "points": [
+        "Évaluation à Zürich",
+        "Révision de l’équipe"
+      ],
+      "description": "Étudie les éléments fournis."
+    },
+    {
+      "name": "Sécurité à Łódź",
+      "icon": "tabler:shield",
+      "points": [
+        "Révision à Łódź",
+        "Synthèse détaillée"
+      ],
+      "description": "Vérifie le périmètre défini."
+    }
+  ]
+}

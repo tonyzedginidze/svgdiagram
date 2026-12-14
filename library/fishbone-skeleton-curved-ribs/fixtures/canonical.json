@@ -1,0 +1,16 @@
+{
+  "title": "Why product releases slip",
+  "subtext": "Illustrative hypotheses to investigate; no cause is established",
+  "effect": {
+    "label": "Late releases",
+    "description": "Features ship after the committed date"
+  },
+  "groups": [
+    { "name": "Planning", "causes": ["Scope added mid-sprint", "Optimistic estimates", "Unclear priorities"] },
+    { "name": "People", "causes": ["Reviewers overloaded", "Time-zone handoffs"] },
+    { "name": "Process", "causes": ["Long approval chains", "Late QA involvement", "Manual release steps"] },
+    { "name": "Tooling", "causes": ["Slow build pipeline", "Flaky test suite"] },
+    { "name": "Dependencies", "causes": ["Vendor API changes", "Shared team backlogs", "Late design assets"] },
+    { "name": "Environment", "causes": ["Staging unlike live", "Limited test data"] }
+  ]
+}

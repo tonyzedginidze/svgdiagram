@@ -1,0 +1,42 @@
+{
+  "title": "Handing the new app from research to support assessment after the initial review",
+  "subtext": "Each team's leg is drawn to scale in days / Łódź",
+  "phases": [
+    {
+      "owner": "Production insights team",
+      "label": "Scheduled discovery research",
+      "start": "2026-01-01",
+      "end": "2026-02-15"
+    },
+    {
+      "owner": "Organization-wide studio",
+      "label": "International product design",
+      "start": "2026-02-01",
+      "end": "2026-03-15"
+    },
+    {
+      "owner": "Scheduled platform squad",
+      "label": "Build / İzmir",
+      "start": "2026-03-01",
+      "end": "2026-04-15"
+    },
+    {
+      "owner": "Release crew / Québec",
+      "label": "Beta and launch requirements",
+      "start": "2026-04-01",
+      "end": "2026-05-15"
+    },
+    {
+      "owner": "Production customer care",
+      "label": "Support takeover / Malmö",
+      "start": "2026-05-01",
+      "end": "2026-06-15"
+    },
+    {
+      "owner": "Insights team assessment",
+      "label": "Operating discovery research",
+      "start": "2026-06-01",
+      "end": "2026-07-15"
+    }
+  ]
+}

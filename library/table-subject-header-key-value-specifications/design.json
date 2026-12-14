@@ -1,0 +1,16 @@
+{
+  "id": "table-subject-header-key-value-specifications",
+  "title": "Table · subject header · key-value specifications",
+  "description": "A structured specification sheet for one subject: a subject header with name, optional icon, and description across the top, above measured key-value specification rows with optional section group headers.",
+  "usageNote": "Use for technical specifications, product data sheets, server configurations, vehicle attributes, device features, or model parameters for a single subject. Not for multi-record data tables, item-by-item comparison tables, or lists of items with per-row status pills.",
+  "categories": [
+    "table"
+  ],
+  "sourceFile": "table-subject-header-key-value-specifications.jsx",
+  "publication": {
+    "runId": "20261011T011948608Z-16a33a6b6415",
+    "reviewId": "20261011T073228994Z-7ce9f6612925",
+    "draftSha256": "4d86eb3bfa8b2de0b9d495784403320396b74d520ff5644c627abadbbfb00aa0",
+    "fontId": "inter"
+  }
+}

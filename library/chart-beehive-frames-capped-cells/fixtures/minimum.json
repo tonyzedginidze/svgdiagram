@@ -1,0 +1,17 @@
+{
+  "averageLabel": "A",
+  "frames": [
+    {
+      "label": "B",
+      "loadPercent": 0
+    },
+    {
+      "label": "C",
+      "loadPercent": 0
+    },
+    {
+      "label": "D",
+      "loadPercent": 0
+    }
+  ]
+}

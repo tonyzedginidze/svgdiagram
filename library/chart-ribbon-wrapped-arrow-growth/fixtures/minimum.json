@@ -1,0 +1,16 @@
+{
+  "milestones": [
+    {
+      "title": "A",
+      "value": 2
+    },
+    {
+      "title": "B",
+      "value": 1
+    },
+    {
+      "title": "C",
+      "value": 3
+    }
+  ]
+}

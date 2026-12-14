@@ -1,0 +1,37 @@
+{
+  "title": "International collaboration",
+  "subtext": "Illustrative operating cycle",
+  "center": "Verantwortungsübertragung",
+  "stages": [
+    {
+      "title": "Qualitätsverbesserung",
+      "description": "Informationssicherheitsmanagement",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Veränderungsmanagement",
+      "description": "Kundenrückgewinnungsstrategie",
+      "icon": "tabler:pencil"
+    },
+    {
+      "title": "Interoperabilitätsprüfung",
+      "description": "Geschäftsprozessoptimierung",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Betriebsbereitschaft",
+      "description": "Verantwortungsübertragung",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Leistungsbeurteilung",
+      "description": "Kundenzufriedenheitsmessung",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Wissensmanagement",
+      "description": "Unternehmenskommunikation",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

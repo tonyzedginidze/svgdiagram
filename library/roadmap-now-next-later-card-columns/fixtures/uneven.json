@@ -1,0 +1,36 @@
+{
+  "title": "Platform plan",
+  "items": [
+    {
+      "horizon": "now",
+      "title": "Postgres 17 upgrade",
+      "description": "All clusters, one region at a time",
+      "status": "Blocked",
+      "tone": "negative"
+    },
+    {
+      "horizon": "next",
+      "title": "Service mesh",
+      "description": "mTLS between every service"
+    },
+    {
+      "horizon": "next",
+      "title": "Cost dashboards",
+      "description": "Spend per team and per service"
+    },
+    {
+      "horizon": "next",
+      "title": "Faster CI",
+      "description": "Test sharding and remote caching"
+    },
+    {
+      "horizon": "next",
+      "title": "Secrets rotation",
+      "description": "Every credential rotated monthly"
+    },
+    {
+      "horizon": "later",
+      "title": "Multi-region writes"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "hub": {
+    "title": "A"
+  },
+  "stages": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:bell"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "D",
+      "description": "E",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "E",
+      "description": "F",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

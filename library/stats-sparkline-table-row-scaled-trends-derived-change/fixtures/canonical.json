@@ -1,0 +1,16 @@
+{
+  "title": "Fieldnote product health, August review",
+  "subtext": "Illustrative 2026 figures for a fictional scheduling app",
+  "itemLabel": "Metric",
+  "valueLabel": "August",
+  "changeLabel": "vs July",
+  "targetLabel": "Target",
+  "categories": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug"],
+  "metrics": [
+    { "label": "Monthly active users", "description": "Signed in at least once", "values": [18.2, 19.1, 19.8, 21.4, 22.9, 23.6, 24.8, 26.1], "suffix": "K", "better": "higher", "icon": "tabler:users" },
+    { "label": "Paid accounts", "description": "Clinics on a paid plan", "values": [612, 640, 655, 701, 738, 760, 794, 821], "better": "higher", "target": 800, "icon": "tabler:credit-card" },
+    { "label": "Activation rate", "description": "New clinics booking in week one", "values": [41.5, 40.8, 43.2, 44.1, 42.7, 45.3, 46.2, 44.9], "suffix": "%", "better": "higher", "target": 45, "icon": "tabler:rocket" },
+    { "label": "Monthly churn", "description": "Paid accounts cancelled", "values": [2.9, 3.1, 2.7, 2.6, 2.8, 2.4, 2.2, 2.3], "suffix": "%", "better": "lower", "target": 2.5, "icon": "tabler:door-exit" },
+    { "label": "First response time", "description": "Median support reply", "values": [5.8, 6.4, 5.1, 4.7, 4.9, 4.2, 3.8, 3.6], "suffix": "hrs", "better": "lower", "icon": "tabler:clock" }
+  ]
+}

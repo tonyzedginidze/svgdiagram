@@ -1,0 +1,45 @@
+{
+  "title": "Integration crosses the project’s escalation line",
+  "subtext": "Illustrative rollout · two supplied policy thresholds",
+  "unit": "days",
+  "buffer": 20,
+  "thresholds": [
+    {
+      "label": "Watch",
+      "startPercent": 15,
+      "endPercent": 68
+    },
+    {
+      "label": "Escalate",
+      "startPercent": 36,
+      "endPercent": 92
+    }
+  ],
+  "checkpoints": [
+    {
+      "label": "Kickoff",
+      "progressPercent": 5,
+      "bufferUsed": 1
+    },
+    {
+      "label": "Design lock",
+      "progressPercent": 26,
+      "bufferUsed": 5
+    },
+    {
+      "label": "Build review",
+      "progressPercent": 48,
+      "bufferUsed": 12
+    },
+    {
+      "label": "Test review",
+      "progressPercent": 67,
+      "bufferUsed": 11
+    },
+    {
+      "label": "Integration",
+      "progressPercent": 82,
+      "bufferUsed": 19
+    }
+  ]
+}

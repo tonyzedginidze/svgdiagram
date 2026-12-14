@@ -1,0 +1,22 @@
+{
+  "title": "Enterprise AI rollout",
+  "subtext": "Four progressive stages from safe sandbox use to scaled production",
+  "steps": [
+    {
+      "title": "Policy and sandbox",
+      "description": "Set data boundaries, approved models, and an isolated team sandbox"
+    },
+    {
+      "title": "Guided workflow pilots",
+      "description": "Embed assistants into support and engineering workflows with review"
+    },
+    {
+      "title": "Connected knowledge",
+      "description": "Link internal documents and tools with role-based access controls"
+    },
+    {
+      "title": "Governed automation",
+      "description": "Run audited multi-step workflows across core teams with live telemetry"
+    }
+  ]
+}

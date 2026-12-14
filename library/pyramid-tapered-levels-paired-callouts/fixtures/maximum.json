@@ -1,0 +1,56 @@
+{
+  "title": "Sample learning programs compared across a shared hierarchy of applied knowledge",
+  "subtext": "Illustrated programs with paired activities at each shared level, from foundational concepts to learning strategy review",
+  "sides": [
+    {
+      "name": "Mentored application studies"
+    },
+    {
+      "name": "Independent practice studies"
+    }
+  ],
+  "levels": [
+    {
+      "title": "Core terminology and context",
+      "values": [
+        "Explore key concepts through facilitated small group discussions",
+        "Study the basic concepts through annotated reading and exercises"
+      ]
+    },
+    {
+      "title": "Routine tasks and assistance",
+      "values": [
+        "Work through familiar tasks with feedback from a personal mentor",
+        "Practice familiar tasks using supplied exercises and self review"
+      ]
+    },
+    {
+      "title": "Independent working practice",
+      "values": [
+        "Complete an individual project with regular feedback from tutors",
+        "Build the individual project and compare it with worked examples"
+      ]
+    },
+    {
+      "title": "Collaborative problem review",
+      "values": [
+        "Review shared project choices in a facilitated workshop of peers",
+        "Compare solutions with peers through a structured written review"
+      ]
+    },
+    {
+      "title": "Advanced application methods",
+      "values": [
+        "Design a challenging application with focused specialist support",
+        "Plan a challenging application using published design references"
+      ]
+    },
+    {
+      "title": "Learning strategy and review",
+      "values": [
+        "Reflect on learning needs and plan the next cycle with the tutor",
+        "Assess your learning needs and specify the next study priorities"
+      ]
+    }
+  ]
+}

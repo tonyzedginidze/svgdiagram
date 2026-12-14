@@ -1,0 +1,41 @@
+{
+  "title": "Six parts of a product platform that helps customers finish their work reliably.",
+  "subtext": "Illustrative operating cycle with a common period and average inventory, receivable and payable durations in whole days.",
+  "hub": {
+    "icon": "tabler:refresh",
+    "title": "Product launch rollout",
+    "description": "Discuss pilot outcomes with the lead"
+  },
+  "stages": [
+    {
+      "icon": "tabler:compass",
+      "title": "Product innovation",
+      "description": "Before and after photos, customer signatures, and notes attach to each job so disputes are settled with proof."
+    },
+    {
+      "icon": "tabler:puzzle",
+      "title": "Product-Led Motion",
+      "description": "We learn the goals, the audience, and the constraints, and agree on who signs off on each part of the project."
+    },
+    {
+      "icon": "tabler:hammer",
+      "title": "Build the workshop",
+      "description": "Visitors download guides, join live demos or start a guided product tour with work email with the service team"
+    },
+    {
+      "icon": "tabler:checklist",
+      "title": "Product-led growth",
+      "description": "Staff sign in with the identity provider they already use, and access ends the moment someone leaves the team."
+    },
+    {
+      "icon": "tabler:trending-up",
+      "title": "Refine the service",
+      "description": "Technicians keep filling in forms and taking photos underground or in rural areas and sync when back in range."
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "title": "Community advocacy",
+      "description": "Confirm operations assumptions before next quarter’s operational planning meeting with the executive committee"
+    }
+  ]
+}

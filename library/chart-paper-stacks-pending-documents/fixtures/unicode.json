@@ -1,0 +1,34 @@
+{
+  "title": "Paperwork waiting for sign-off à Zürich",
+  "subtext": "Documents pending approval by department, end of Q3 à Łódź",
+  "unit": "Équipe à İzmir",
+  "unitValue": 10,
+  "referenceLine": {
+    "value": 60,
+    "label": "Équipe à Québec",
+    "belowLabel": "Équipe à Genève",
+    "aboveLabel": "Over limit à Liège"
+  },
+  "bars": [
+    {
+      "label": "Finance à Malmö",
+      "value": 84
+    },
+    {
+      "label": "Legal à Bogotá",
+      "value": 112
+    },
+    {
+      "label": "Procurement à Kraków",
+      "value": 47
+    },
+    {
+      "label": "HR à São Paulo",
+      "value": 23
+    },
+    {
+      "label": "Facilities à Tromsø",
+      "value": 65
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Informationssicherheitsmanagement",
+  "subtext": "Informationssicherheitsmanagement",
+  "stages": [
+    {
+      "id": "interoperability",
+      "title": "Qualitätsverbesserung",
+      "description": "Informationssicherheitsmanagement"
+    },
+    {
+      "id": "institutionalization",
+      "title": "Veränderungsmanagement",
+      "description": "Verantwortungsübertragung"
+    },
+    {
+      "id": "internationalization",
+      "title": "Kundenrückgewinnung",
+      "description": "Qualitätsverbesserung"
+    },
+    {
+      "id": "counterinterpretation",
+      "title": "Wissensmanagement",
+      "description": "Veränderungsmanagement"
+    },
+    {
+      "id": "cross-functional",
+      "title": "Interoperability",
+      "description": "Kundenrückgewinnung"
+    }
+  ],
+  "inputs": [
+    {
+      "stage": "interoperability",
+      "label": "Qualitätsverbesserung",
+      "description": "Informationssicherheitsmanagement"
+    },
+    {
+      "stage": "institutionalization",
+      "label": "Veränderungsmanagement",
+      "description": "Verantwortungsübertragung"
+    },
+    {
+      "stage": "internationalization",
+      "label": "Kundenrückgewinnung",
+      "description": "Qualitätsverbesserung"
+    },
+    {
+      "stage": "counterinterpretation",
+      "label": "Wissensmanagement",
+      "description": "Veränderungsmanagement"
+    },
+    {
+      "stage": "cross-functional",
+      "label": "Interoperability",
+      "description": "Kundenrückgewinnung"
+    }
+  ]
+}

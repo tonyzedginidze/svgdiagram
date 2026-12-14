@@ -1,0 +1,38 @@
+{
+  "title": "Explore the shape of a useful documentation site",
+  "topic": "Product documentation",
+  "branches": [
+    {
+      "label": "Find information",
+      "icon": "tabler:search",
+      "points": [
+        "Search relevant terms",
+        "Browse by topic"
+      ]
+    },
+    {
+      "label": "Learn concepts",
+      "icon": "tabler:bulb",
+      "points": [
+        "Explain mental models",
+        "Define key terms"
+      ]
+    },
+    {
+      "label": "Complete tasks",
+      "icon": "tabler:clipboard",
+      "points": [
+        "Follow worked examples",
+        "Resolve common errors"
+      ]
+    },
+    {
+      "label": "Trust the content",
+      "icon": "tabler:shield-check",
+      "points": [
+        "Identify current guidance",
+        "Show source references"
+      ]
+    }
+  ]
+}

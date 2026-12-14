@@ -1,0 +1,41 @@
+{
+  "title": "Workshop sessions",
+  "subtext": "Illustrative programme with adjacent sessions and an empty day",
+  "periods": [
+    "Mon",
+    "Tue",
+    "Wed"
+  ],
+  "slots": [
+    "Opening",
+    "Workshop",
+    "Discussion",
+    "Closing"
+  ],
+  "events": [
+    {
+      "label": "Introduction",
+      "column": 0,
+      "start": 0,
+      "end": 0
+    },
+    {
+      "label": "Hands-on practice",
+      "column": 0,
+      "start": 1,
+      "end": 2
+    },
+    {
+      "label": "Questions",
+      "column": 0,
+      "start": 3,
+      "end": 3
+    },
+    {
+      "label": "Facilitator training",
+      "column": 1,
+      "start": 0,
+      "end": 3
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "left": {
+    "title": "A",
+    "description": "B"
+  },
+  "right": {
+    "title": "A",
+    "description": "B"
+  },
+  "steps": [
+    {
+      "label": "A",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "B",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "label": "C",
+      "icon": "tabler:users-group"
+    },
+    {
+      "label": "D",
+      "icon": "tabler:search"
+    }
+  ]
+}

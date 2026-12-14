@@ -1,0 +1,51 @@
+{
+  "title": "The 20 March launch is 77.5% likely; 85% confidence needs 27 March à Zürich",
+  "subtext": "Illustrative forecast: 10,000 simulated runs of the remaining 64 checkout stories, from 26 weeks of throughput à Łódź",
+  "unit": "runs à İzmir",
+  "markValue": 250,
+  "label": "Équipe à Québec",
+  "periods": [
+    {
+      "date": "10 août",
+      "count": 250
+    },
+    {
+      "date": "11 août",
+      "count": 750
+    },
+    {
+      "date": "12 août",
+      "count": 1500
+    },
+    {
+      "date": "13 août",
+      "count": 2000
+    },
+    {
+      "date": "14 août",
+      "count": 1750
+    },
+    {
+      "date": "15 août",
+      "count": 1500
+    },
+    {
+      "date": "16 août",
+      "count": 1000
+    },
+    {
+      "date": "17 août",
+      "count": 750
+    },
+    {
+      "date": "18 août",
+      "count": 250
+    },
+    {
+      "date": "19 août",
+      "count": 250
+    }
+  ],
+  "targetDate": "15 août",
+  "targetLabel": "Équipe à München"
+}

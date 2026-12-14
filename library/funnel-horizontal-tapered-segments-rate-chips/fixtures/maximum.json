@@ -1,0 +1,41 @@
+{
+  "title": "Store checkout funnel, from product discovery to confirmed customer orders today",
+  "subtext": "Online store visitors during the summer campaign, following one cohort through these checkout stages to confirmed orders",
+  "stages": [
+    {
+      "title": "Product discovery page views",
+      "description": "Visitors who opened products in the online store catalog",
+      "value": "96,000 users"
+    },
+    {
+      "title": "Products added to the basket",
+      "description": "Visitors who saved products in a basket for later review",
+      "value": "48,000 users",
+      "rate": "50.00%"
+    },
+    {
+      "title": "Checkout contact form opened",
+      "description": "Visitors who began checkout and entered contact data now",
+      "value": "24,000 users",
+      "rate": "50.00%"
+    },
+    {
+      "title": "Delivery address form filled",
+      "description": "Visitors who supplied a valid address for their delivery",
+      "value": "12,000 users",
+      "rate": "50.00%"
+    },
+    {
+      "title": "Payment details sent for use",
+      "description": "Visitors who supplied payment details for authorizations",
+      "value": "10,800 users",
+      "rate": "90.00%"
+    },
+    {
+      "title": "Customer order now confirmed",
+      "description": "Visitors whose payments cleared and orders were accepted",
+      "value": "10,260 users",
+      "rate": "95.00%"
+    }
+  ]
+}

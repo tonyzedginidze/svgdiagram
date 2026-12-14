@@ -1,0 +1,27 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "center": "Collaborative coordination",
+  "branches": [
+    {
+      "label": "Accessible communication",
+      "description": "Review community feedback across the service"
+    },
+    {
+      "label": "Accessible relationships",
+      "description": "Clarify shared priorities across the service"
+    },
+    {
+      "label": "Accessible participation",
+      "description": "Clarify customer participation before launch"
+    },
+    {
+      "label": "Consistent communication",
+      "description": "Clarify customer participation with the team"
+    },
+    {
+      "label": "Consistent relationships",
+      "description": "Clarify customer participation in daily work"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "layers": [
+    {
+      "label": "S"
+    },
+    {
+      "label": "O"
+    }
+  ],
+  "nodes": [
+    {
+      "label": "C",
+      "description": "C",
+      "layer": "S"
+    },
+    {
+      "label": "A",
+      "description": "A",
+      "layer": "S"
+    },
+    {
+      "label": "B",
+      "description": "B",
+      "layer": "S"
+    },
+    {
+      "label": "H",
+      "description": "H",
+      "layer": "S"
+    },
+    {
+      "label": "N",
+      "description": "N",
+      "layer": "O"
+    },
+    {
+      "label": "S",
+      "description": "S",
+      "layer": "O"
+    },
+    {
+      "label": "M",
+      "description": "M",
+      "layer": "O"
+    },
+    {
+      "label": "T",
+      "description": "T",
+      "layer": "O"
+    }
+  ],
+  "edges": [
+    {
+      "from": "C",
+      "to": "A"
+    },
+    {
+      "from": "A",
+      "to": "B"
+    },
+    {
+      "from": "B",
+      "to": "H"
+    },
+    {
+      "from": "N",
+      "to": "S"
+    },
+    {
+      "from": "S",
+      "to": "M"
+    },
+    {
+      "from": "M",
+      "to": "T"
+    },
+    {
+      "from": "C",
+      "to": "N"
+    }
+  ]
+}

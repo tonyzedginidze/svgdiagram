@@ -1,0 +1,17 @@
+{
+  "id": "chart-well-cutaway-water-marks-drawdown",
+  "title": "Draw-down chart · stone well in vertical cutaway · dated water marks on the shaft wall · water at the latest level · red minimum line · derived periods left",
+  "description": "A stone well cut open down its axis: an earth block in section with a stone-lined shaft, a coursed stone rim, a roofed windlass frame and a bucket on its rope. The shaft depth is one value scale from zero at the floor to the top tick at the ground. Four to ten chronological levels are dated marks etched on the shaft wall at their exact heights, the latest is the water surface itself, and the drained span between the first mark and the water is stained. A red line crosses the section at the supplied minimum, and a label derives how many periods remain until it if the latest drop repeats.",
+  "usageNote": "Use to show a stock running down period by period toward a floor: cash reserve against a minimum balance, a talent bench against the hiring floor, a lead pool against the pipeline target, inventory against safety stock, budget left against a contingency line. Levels share one unit and fall at every period. Not for stocks that rise or recover, flows rather than levels, several series, or unequal period spacing.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-well-cutaway-water-marks-drawdown.jsx",
+  "publication": {
+    "runId": "20261210T203339086Z-110c6f9c1ae3",
+    "reviewId": "20261210T203732381Z-260c50ab2ecf",
+    "draftSha256": "a645bddaee18db56b8b2372447fae5d006949668c5a45a9b945ffb12909df617",
+    "fontId": "inter"
+  }
+}

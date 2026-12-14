@@ -1,0 +1,40 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "leftLabel": "Kapazitätsbedarfsberechnung",
+  "rightLabel": "Datenschnittstellenprüfung",
+  "valueLabel": "Infrastrukturverwaltungsrichtlinien",
+  "unit": "Zeitverlauf",
+  "bars": [
+    {
+      "label": "Projektfortschrittsüberprüfung",
+      "kind": "stick",
+      "value": 9.1
+    },
+    {
+      "label": "Zugangsberechtigungsverwaltung",
+      "kind": "carrot",
+      "value": 7.4
+    },
+    {
+      "label": "Produktentwicklungsplanung",
+      "kind": "carrot",
+      "value": 6.1
+    },
+    {
+      "label": "Wiederherstellungsprüfung",
+      "kind": "stick",
+      "value": 5.8
+    },
+    {
+      "label": "Verantwortungsübertragung",
+      "kind": "carrot",
+      "value": 3.2
+    },
+    {
+      "label": "Betriebskapazitätsplanung",
+      "kind": "stick",
+      "value": 1.6
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Keep each campaign learning from the last",
+  "center": "Campaign rhythm",
+  "stages": [
+    {
+      "title": "Listen",
+      "description": "Find audience needs"
+    },
+    {
+      "title": "Plan",
+      "description": "Choose one clear goal"
+    },
+    {
+      "title": "Create",
+      "description": "Build the message"
+    },
+    {
+      "title": "Launch",
+      "description": "Reach the audience"
+    },
+    {
+      "title": "Measure",
+      "description": "Read the response"
+    },
+    {
+      "title": "Improve",
+      "description": "Apply what worked"
+    }
+  ]
+}

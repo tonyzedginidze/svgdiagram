@@ -1,0 +1,17 @@
+{
+  "id": "process-ribbon-over-valued-hurdles",
+  "title": "Process · solid arrow ribbon draped over a row of solid hurdles · hurdle height on a stated score scale · goal at the arrowhead · titled values beside each hurdle",
+  "description": "Three to six solid hurdle beams stand in one row on the floor, each as tall as its supplied score on one stated scale. One continuous thick ribbon with lit top and shaded edge climbs over the front of every hurdle, lies across its top and drops behind it, then runs on to an arrowhead that points at the named goal. Each hurdle's title, score and description stand upright beside its end, with a note naming the scale.",
+  "usageNote": "Use for three to six obstacles met in order on the way to one goal, each scored on the same scale: product launch risks by severity, transformation obstacles by effort, hiring blockers by impact, adoption barriers by difficulty. Even spacing shows order only, never time. Not for unscored lists, mixed scales, branching plans or many obstacles.",
+  "categories": [
+    "process",
+    "chart"
+  ],
+  "sourceFile": "process-ribbon-over-valued-hurdles.jsx",
+  "publication": {
+    "runId": "20261210T203451237Z-5eede0f378aa",
+    "reviewId": "20261210T203758878Z-767dc4c487d9",
+    "draftSha256": "c665b1e0df28797648bf06238487e30f3b63f6aedf303d979b982fcb9299e4c3",
+    "fontId": "inter"
+  }
+}

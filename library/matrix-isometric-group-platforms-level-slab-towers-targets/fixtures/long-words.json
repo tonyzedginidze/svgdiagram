@@ -1,0 +1,84 @@
+{
+  "title": "Informationssicherheitsmanagement",
+  "subtext": "Illustrative Reifegrade für Geschäftsfunktionen",
+  "levelLabel": "Betriebsbereitschaft",
+  "levels": [
+    {
+      "name": "Ungeprüft"
+    },
+    {
+      "name": "Wiederholbar"
+    },
+    {
+      "name": "Standardisiert"
+    },
+    {
+      "name": "Messbar"
+    },
+    {
+      "name": "Optimiert"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Kundenbetreuung"
+    },
+    {
+      "name": "Qualitätsprüfung"
+    },
+    {
+      "name": "Betriebsführung"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Informationssicherheit",
+      "group": "Kundenbetreuung",
+      "currentLevel": "Wiederholbar",
+      "targetLevel": "Messbar"
+    },
+    {
+      "name": "Kundenrückgewinnung",
+      "group": "Kundenbetreuung",
+      "currentLevel": "Standardisiert",
+      "targetLevel": "Messbar"
+    },
+    {
+      "name": "Verantwortungsübergabe",
+      "group": "Kundenbetreuung",
+      "currentLevel": "Ungeprüft",
+      "targetLevel": "Standardisiert"
+    },
+    {
+      "name": "Geschäftsprozessprüfung",
+      "group": "Qualitätsprüfung",
+      "currentLevel": "Standardisiert",
+      "targetLevel": "Optimiert"
+    },
+    {
+      "name": "Qualitätsverbesserung",
+      "group": "Qualitätsprüfung",
+      "currentLevel": "Messbar"
+    },
+    {
+      "name": "Lieferantenbetreuung",
+      "group": "Betriebsführung",
+      "currentLevel": "Wiederholbar",
+      "targetLevel": "Messbar"
+    },
+    {
+      "name": "Produkt/Portfolio",
+      "group": "Betriebsführung",
+      "currentLevel": "Messbar",
+      "targetLevel": "Optimiert"
+    },
+    {
+      "name": "Unternehmensplanung",
+      "group": "Betriebsführung",
+      "currentLevel": "Standardisiert",
+      "targetLevel": "Messbar"
+    }
+  ],
+  "currentLabel": "Reifegrad",
+  "targetLabel": "Zielreifegrad"
+}

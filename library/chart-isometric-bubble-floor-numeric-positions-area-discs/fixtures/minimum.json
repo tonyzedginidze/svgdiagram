@@ -1,0 +1,23 @@
+{
+  "xAxis": {
+    "label": "A"
+  },
+  "yAxis": {
+    "label": "B"
+  },
+  "valueLabel": "C",
+  "nodes": [
+    {
+      "label": "D",
+      "x": 22,
+      "y": 3,
+      "value": 30
+    },
+    {
+      "label": "E",
+      "x": 42,
+      "y": 6,
+      "value": 80
+    }
+  ]
+}

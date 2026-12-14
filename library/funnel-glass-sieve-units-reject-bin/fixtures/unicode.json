@@ -1,0 +1,25 @@
+{
+  "title": "Inbound lead funnel, Q3 à Liège",
+  "subtext": "Illustrative B2B pipeline · losses collected by the stage they left à São Paulo",
+  "unit": "prospects",
+  "lostLabel": "Göteborg",
+  "markValue": 20,
+  "stages": [
+    {
+      "title": "Montréal",
+      "value": 1200
+    },
+    {
+      "title": "Zürich",
+      "value": 720
+    },
+    {
+      "title": "Prospects à Łódź",
+      "value": 380
+    },
+    {
+      "title": "Opportunities à İzmir",
+      "value": 140
+    }
+  ]
+}

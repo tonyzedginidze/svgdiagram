@@ -1,0 +1,18 @@
+{
+  "title": "Should we move to a four-day week?",
+  "subtext": "Illustrative force-field analysis, strengths judged by the leadership team",
+  "center": "Four-day working week",
+  "drivingLabel": "Driving forces",
+  "restrainingLabel": "Restraining forces",
+  "driving": [
+    { "label": "Easier hiring", "strength": 4 },
+    { "label": "Lower burnout", "strength": 5 },
+    { "label": "Fewer sick days", "strength": 2 },
+    { "label": "Sharper focus time", "strength": 3 }
+  ],
+  "restraining": [
+    { "label": "Customer support cover", "strength": 5 },
+    { "label": "Client meeting days", "strength": 3 },
+    { "label": "Payroll rework", "strength": 1 }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "stages": [
+    {
+      "label": "A",
+      "target": 0.01
+    },
+    {
+      "label": "B",
+      "target": 0.01
+    }
+  ],
+  "rows": [
+    {
+      "label": "P",
+      "stage": "A",
+      "days": 0
+    },
+    {
+      "label": "Q",
+      "stage": "A",
+      "days": 0
+    },
+    {
+      "label": "R",
+      "stage": "A",
+      "days": 0
+    },
+    {
+      "label": "S",
+      "stage": "A",
+      "days": 0
+    }
+  ]
+}

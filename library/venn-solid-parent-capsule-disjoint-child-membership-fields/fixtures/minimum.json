@@ -1,0 +1,47 @@
+{
+  "label": "x",
+  "sets": [
+    {
+      "id": "A",
+      "name": "A"
+    },
+    {
+      "id": "B",
+      "name": "B",
+      "parent": "A"
+    },
+    {
+      "id": "C",
+      "name": "C",
+      "parent": "A"
+    }
+  ],
+  "elements": [
+    {
+      "title": "x",
+      "sets": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "title": "x",
+      "sets": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "title": "x",
+      "sets": [
+        "A"
+      ]
+    },
+    {
+      "title": "x",
+      "sets": [
+        "A"
+      ]
+    }
+  ]
+}

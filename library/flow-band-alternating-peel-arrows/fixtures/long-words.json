@@ -1,0 +1,41 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "sourceLabel": "Customer-acquisition",
+  "total": 10000,
+  "upLabel": "Sicherheitsüberprüfung",
+  "downLabel": "Arbeitsplatzgestaltung",
+  "remainingLabel": "Remaining-capacity",
+  "streams": [
+    {
+      "label": "Platform-modernization",
+      "value": 2200,
+      "direction": "down"
+    },
+    {
+      "label": "Sicherheitsüberprüfung",
+      "value": 1800,
+      "direction": "up"
+    },
+    {
+      "label": "Arbeitsplatzgestaltung",
+      "value": 1300,
+      "direction": "down"
+    },
+    {
+      "label": "Service-level/targets",
+      "value": 1500,
+      "direction": "up"
+    },
+    {
+      "label": "Zuständigkeitsbereich",
+      "value": 700,
+      "direction": "down"
+    },
+    {
+      "label": "Under-representation",
+      "value": 600,
+      "direction": "up"
+    }
+  ]
+}

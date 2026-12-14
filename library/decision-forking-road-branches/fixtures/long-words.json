@@ -1,0 +1,32 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "options": [
+    {
+      "title": "Markterschließungsstrategie",
+      "description": "Markterschließungsstrategie und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:world"
+    },
+    {
+      "title": "Unternehmenssoftwarepaket",
+      "description": "Unternehmenssoftwarepaket und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:building-skyscraper"
+    },
+    {
+      "title": "Selbstbedienungsplattform",
+      "description": "Selbstbedienungsplattform und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Vertriebspartnerprogramm",
+      "description": "Vertriebspartnerprogramm und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:heart-handshake"
+    },
+    {
+      "title": "Branchenspezialisierung",
+      "description": "Branchenspezialisierung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:world"
+    }
+  ],
+  "currentLabel": "Unternehmenssoftware/Bestandskundenbetreuung"
+}

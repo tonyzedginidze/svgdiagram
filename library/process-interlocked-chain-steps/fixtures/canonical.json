@@ -1,0 +1,34 @@
+{
+  "title": "Order-to-cash fulfillment chain",
+  "subtext": "Seven linked handoffs from customer quote to settled revenue",
+  "steps": [
+    {
+      "title": "Quote approval",
+      "description": "Validate pricing tiers, discounts, and scope"
+    },
+    {
+      "title": "Order intake",
+      "description": "Capture signed agreement and billing terms"
+    },
+    {
+      "title": "Credit check",
+      "description": "Verify customer credit limit and tax profile"
+    },
+    {
+      "title": "Provisioning",
+      "description": "Activate workspace seats and usage quotas"
+    },
+    {
+      "title": "Invoicing",
+      "description": "Issue scheduled invoice with PO reference"
+    },
+    {
+      "title": "Collection",
+      "description": "Reconcile incoming payment and clear balance"
+    },
+    {
+      "title": "Revenue close",
+      "description": "Recognize revenue and update renewal record"
+    }
+  ]
+}

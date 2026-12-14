@@ -1,0 +1,17 @@
+{
+  "id": "chart-pitch-moving-goalposts-target-revisions",
+  "title": "Chart · solid pitch with yard lines as a value scale · goal frame at each revised target, earlier ones ghosted · arcs with the derived shift · ball at the actual value",
+  "description": "A solid turf pitch runs left to right with its yard lines as one value scale, numbered on the pitch's front wall. Each supplied target revision stands as a goal frame with posts, crossbar and net at its target value; earlier revisions are ghosted and the latest is solid. Curved arrows above the goals hop from each target to the next with the derived change, and a ball sits on the pitch at the actual value, with the stretch between it and the current goal shaded. Dated labels with the target and reason, and the actual with its derived gap, sit in a row under the pitch.",
+  "usageNote": "Use for one measure whose target was revised two to six times while results came in: a sales quota raised mid-quarter, a project's scope rebaselined, a KPI definition tightened, a fundraising goal lifted after a match pledge. Positions along the pitch are exact values; the order of revisions is supplied. Not for several measures, mixed units, targets without an actual value, or a plain plan-versus-actual series over many periods (use a line chart).",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-pitch-moving-goalposts-target-revisions.jsx",
+  "publication": {
+    "runId": "20261210T203019934Z-ee51c2503b00",
+    "reviewId": "20261210T203225175Z-0e3d763060ab",
+    "draftSha256": "dd9c31d5f498706df74f586a99659760a36f3bd9e58d5d71f77b024c3c488c87",
+    "fontId": "inter"
+  }
+}

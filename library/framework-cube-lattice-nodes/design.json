@@ -1,0 +1,16 @@
+{
+  "id": "framework-cube-lattice-nodes",
+  "title": "Framework · cube lattice of eight node cubes joined by edge rods · two layers colored by group · number on a free cube face · leadered labels in two columns",
+  "description": "Eight small solid cubes stand at the corners of a cube frame seen from a raised three-quarter view, four in a top layer and four in a bottom layer, each layer in its own color. Every supplied link is a square rod along a frame edge, running between two neighbouring cubes of one layer in the layer's color or between a cube and the cube directly under it in a neutral color, painted in true depth order so rods pass behind and in front of cubes. Each cube carries its number on the nearest face no rod or nearer cube covers, and a leader runs to its numbered label in a column on either side, top layer above bottom layer; a key names the two layers.",
+  "usageNote": "Use for two layers of four parts each, where each part works with its neighbours in its layer and with its counterpart in the other layer: four strategic capabilities over the four operational ones that deliver them, four leadership roles over their delivery teams, four product services over the data stores behind them, four regional hubs over their local partners. Only supplied links are drawn, and every link joins neighbours on the frame. Cube positions are schematic and carry no value or rank. Not for more or fewer than eight parts, links between non-neighbours, quantities, sequences or hierarchies.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-cube-lattice-nodes.jsx",
+  "publication": {
+    "runId": "20261128T205927485Z-a8a3a6db0b91",
+    "reviewId": "20261128T212211922Z-486e6e2cfbca",
+    "draftSha256": "eee49fab27b964fdf2b187380e97e8797da7b0c345096a9a21ca66210ea9059d",
+    "fontId": "inter"
+  }
+}

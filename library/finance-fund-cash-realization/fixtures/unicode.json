@@ -1,0 +1,25 @@
+{
+  "title": "Flux réalisés de l’investisseur à Zürich",
+  "subtext": "Exemple fictif · appels et distributions sur la même base",
+  "unit": "franç. CHF",
+  "periods": [
+    {
+      "label": "Clôture à Łódź",
+      "capitalCall": 75,
+      "distribution": 0,
+      "netAssetValue": 67
+    },
+    {
+      "label": "Bilan à İzmir",
+      "capitalCall": 42,
+      "distribution": 8,
+      "netAssetValue": 128
+    },
+    {
+      "label": "Cession à Brno",
+      "capitalCall": 0,
+      "distribution": 110,
+      "netAssetValue": 49
+    }
+  ]
+}

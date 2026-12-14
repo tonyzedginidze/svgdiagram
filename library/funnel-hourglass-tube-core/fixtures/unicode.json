@@ -1,0 +1,50 @@
+{
+  "title": "Zürich and Łódź: How a common customer platform serves many teams",
+  "subtext": "Teams in İzmir and Malmö review the plan with partners in Bogotá and Québec",
+  "inputsLabel": "Zürich Data sources",
+  "outputsLabel": "Łódź Uses",
+  "inputs": [
+    {
+      "title": "Zürich CRM records",
+      "description": "Zürich teams review weekly."
+    },
+    {
+      "title": "Łódź Product events",
+      "description": "Łódź teams review weekly."
+    },
+    {
+      "title": "İzmir Billing system",
+      "description": "İzmir teams review weekly."
+    },
+    {
+      "title": "České Budějovice Support",
+      "description": "České Budějovice teams review weekly."
+    }
+  ],
+  "process": {
+    "title": "Zürich Customer",
+    "description": "Zürich teams review weekly."
+  },
+  "outputs": [
+    {
+      "title": "Zürich Sales forecasts",
+      "description": "Zürich teams review weekly."
+    },
+    {
+      "title": "Łódź Churn alerts",
+      "description": "Łódź teams review weekly."
+    },
+    {
+      "title": "İzmir Product analytics",
+      "description": "İzmir teams review weekly."
+    },
+    {
+      "title": "České Budějovice",
+      "description": "České Budějovice teams review weekly."
+    },
+    {
+      "title": "Malmö Finance reports",
+      "description": "Malmö teams review weekly."
+    }
+  ]
+}

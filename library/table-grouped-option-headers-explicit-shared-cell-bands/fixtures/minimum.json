@@ -1,0 +1,95 @@
+{
+  "label": "x",
+  "groups": [
+    {
+      "id": "A",
+      "name": "A"
+    },
+    {
+      "id": "B",
+      "name": "B"
+    }
+  ],
+  "columns": [
+    {
+      "id": "C",
+      "label": "C",
+      "group": "A"
+    },
+    {
+      "id": "D",
+      "label": "D",
+      "group": "A"
+    },
+    {
+      "id": "E",
+      "label": "E",
+      "group": "B"
+    },
+    {
+      "id": "F",
+      "label": "F",
+      "group": "B"
+    }
+  ],
+  "rows": [
+    {
+      "id": "G",
+      "label": "G"
+    },
+    {
+      "id": "H",
+      "label": "H"
+    },
+    {
+      "id": "I",
+      "label": "I"
+    },
+    {
+      "id": "J",
+      "label": "J"
+    }
+  ],
+  "cells": [
+    {
+      "row": "G",
+      "columns": [
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "value": "x"
+    },
+    {
+      "row": "H",
+      "columns": [
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "value": "x"
+    },
+    {
+      "row": "I",
+      "columns": [
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "value": "x"
+    },
+    {
+      "row": "J",
+      "columns": [
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "value": "x"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "process-arrow-shaft-open-c-rings-scope",
+  "title": "Process · long solid arrow with open C-rings threaded on its shaft · ring diameter to scale with each stage's scope · alternating stage labels with leaders",
+  "description": "One long solid arrow, a round shaft with a cone head, runs left to right, and each stage is a thick open C-ring threaded on the shaft at equal steps, its opening facing up. Each ring's outer diameter is exactly proportional to its stage's supplied scope, the shaft passes behind the back of each ring and in front of nothing it should not, and stage names, scope figures and descriptions alternate above and below the arrow on leaders.",
+  "usageNote": "Use for three to six ordered stages that each carry one positive scope figure in a shared unit: programme phases with their headcount in scope, rollout waves by sites or users, onboarding stages by accounts. Ring diameter carries the scope; equal spacing and the arrow show order only, never time or effort. Not for stages without a figure, figures in different units, cycles, branching paths or scopes where the smallest is under a third of the largest.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "process-arrow-shaft-open-c-rings-scope.jsx",
+  "publication": {
+    "runId": "20261210T204452131Z-4f5790e243e6",
+    "reviewId": "20261210T204807219Z-fbf822e2eeaf",
+    "draftSha256": "7f1e464ebb1155617c7eb05a601402d1af7d4cacd59232cbd2a327da4dc80d3e",
+    "fontId": "inter"
+  }
+}

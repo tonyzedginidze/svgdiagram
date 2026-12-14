@@ -1,0 +1,45 @@
+{
+  "title": "Product roadmap and ARR targets readiness with the team responsible for delivery",
+  "subtext": "Planned releases with the annual recurring revenue each one targets, in US dollars requirements after the initial review",
+  "valueLabel": "International aRR target",
+  "prefix": "$",
+  "suffix": "M",
+  "milestones": [
+    {
+      "date": "1 September 2020",
+      "title": "Annual self-serve launch",
+      "description": "Regional free trial and card checkout open to every team",
+      "value": 4.5
+    },
+    {
+      "date": "17 February 2021",
+      "title": "International team plans",
+      "description": "Shared workspaces with seat-based billing implementation",
+      "value": 6.3
+    },
+    {
+      "date": "21 November 2022",
+      "title": "Regional enterprise tier",
+      "description": "SSO, requirements with the team responsible for delivery",
+      "value": 8.1
+    },
+    {
+      "date": "15 December 2023",
+      "title": "Regional partner channel",
+      "description": "Resellers in the UK, DACH and the Nordics implementation",
+      "value": 9.9
+    },
+    {
+      "date": "29 November 2024",
+      "title": "EU region implementation",
+      "description": "Frankfurt hosting and local billing go live requirements",
+      "value": 11.700000000000001
+    },
+    {
+      "date": "13 December 2025",
+      "title": "Self-serve launch review",
+      "description": "Free trial and card checkout open to every team baseline",
+      "value": 13.5
+    }
+  ]
+}

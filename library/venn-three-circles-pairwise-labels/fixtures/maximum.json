@@ -1,0 +1,24 @@
+{
+  "title": "Workshop eligibility across three requirements for the autumn training programme",
+  "subtext": "The supplied labels identify each pair-only region and the group meeting all three requirements for workshop attendance.",
+  "sets": [
+    {
+      "name": "Safety course passed",
+      "description": "People who passed the full safety course"
+    },
+    {
+      "name": "Certification active",
+      "description": "People with valid current certifications"
+    },
+    {
+      "name": "Approval from leader",
+      "description": "People approved by their direct manager."
+    }
+  ],
+  "overlaps": {
+    "ab": "Awaiting leader approval",
+    "bc": "Training is still needed",
+    "ac": "Certification is missing"
+  },
+  "center": "Ready for workshop"
+}

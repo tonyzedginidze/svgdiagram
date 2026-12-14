@@ -1,0 +1,27 @@
+{
+  "title": "Qualitätskreislauf in Zürich, Łódź und İzmir",
+  "subtext": "Amélioration continue · équipe Qualität 2026",
+  "center": "Plan · Do · Check · Act",
+  "stages": [
+    {
+      "title": "Planen in Zürich",
+      "description": "Ziele für das Quartal mit Frau Müller festlegen.",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Wdrożenie w Łodzi",
+      "description": "Paweł Wójcik testet die Änderung an einer Linie.",
+      "icon": "tabler:player-play"
+    },
+    {
+      "title": "Kontrol İzmir",
+      "description": "Çağla Öztürk prüft Ausschuss und Durchlaufzeit.",
+      "icon": "tabler:checklist"
+    },
+    {
+      "title": "Ajuster à Genève",
+      "description": "Ce qui marche devient le nouveau standard.",
+      "icon": "tabler:adjustments"
+    }
+  ]
+}

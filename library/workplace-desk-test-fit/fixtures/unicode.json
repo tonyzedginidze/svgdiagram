@@ -1,0 +1,32 @@
+{
+  "title": "Postes de travail pour l’équipe d’İzmir",
+  "subtext": "Exemple fictif de répartition dans une salle étroite",
+  "width": 4,
+  "height": 20,
+  "groups": [
+    {
+      "label": "Équipe de Łódź",
+      "x": 0,
+      "y": 0,
+      "bays": 3,
+      "assignedSeats": 6,
+      "orientation": "vertical"
+    },
+    {
+      "label": "Équipe de Łódź",
+      "x": 0,
+      "y": 5,
+      "bays": 2,
+      "assignedSeats": 2,
+      "orientation": "vertical"
+    },
+    {
+      "label": "Atelier de Zürich",
+      "x": 0,
+      "y": 15.8,
+      "bays": 3,
+      "assignedSeats": 0,
+      "orientation": "vertical"
+    }
+  ]
+}

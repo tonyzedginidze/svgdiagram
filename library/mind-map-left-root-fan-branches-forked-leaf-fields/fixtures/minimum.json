@@ -1,0 +1,29 @@
+{
+  "topic": "x",
+  "branches": [
+    {
+      "label": "A",
+      "icon": "tabler:target",
+      "points": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "label": "B",
+      "icon": "tabler:clipboard-list",
+      "points": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "label": "C",
+      "icon": "tabler:chart-line",
+      "points": [
+        "x",
+        "y"
+      ]
+    }
+  ]
+}

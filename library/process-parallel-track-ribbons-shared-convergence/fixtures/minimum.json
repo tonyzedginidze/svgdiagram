@@ -1,0 +1,60 @@
+{
+  "title": "Prepare the trip",
+  "subtext": "Proposed plan",
+  "tracks": [
+    {
+      "id": "a",
+      "title": "Food",
+      "icon": "tabler:tools-kitchen-2"
+    },
+    {
+      "id": "b",
+      "title": "Kit",
+      "icon": "tabler:backpack"
+    }
+  ],
+  "steps": [
+    {
+      "id": "a1",
+      "group": "a",
+      "title": "Plan",
+      "description": "List meals"
+    },
+    {
+      "id": "a2",
+      "group": "a",
+      "title": "Buy",
+      "description": "Shop once"
+    },
+    {
+      "id": "b1",
+      "group": "b",
+      "title": "Check",
+      "description": "Test gear"
+    },
+    {
+      "id": "b2",
+      "group": "b",
+      "title": "Pack",
+      "description": "Fill bags"
+    }
+  ],
+  "subject": {
+    "id": "go",
+    "title": "Departure",
+    "description": "Leave together",
+    "icon": "tabler:flag"
+  },
+  "edges": [
+    {
+      "from": "a2",
+      "to": "go",
+      "label": "Meals"
+    },
+    {
+      "from": "b2",
+      "to": "go",
+      "label": "Bags"
+    }
+  ]
+}

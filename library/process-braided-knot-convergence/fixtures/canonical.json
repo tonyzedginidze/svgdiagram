@@ -1,0 +1,38 @@
+{
+  "title": "Customer intelligence convergence",
+  "subtext": "Illustrative platform workflow · three source streams unified into three product outcomes",
+  "inputs": [
+    {
+      "title": "Usage telemetry",
+      "description": "Product events and session trails",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Support signals",
+      "description": "Tickets, escalations and CSAT notes",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Billing records",
+      "description": "Plan tiers, seats and renewal dates",
+      "icon": "tabler:receipt"
+    }
+  ],
+  "outputs": [
+    {
+      "title": "Health scoring",
+      "description": "Early churn alerts for account teams",
+      "icon": "tabler:heart-rate-monitor"
+    },
+    {
+      "title": "Roadmap priority",
+      "description": "Ranked gaps by revenue impact",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "Renewal playbook",
+      "description": "Tailored expansion and save offers",
+      "icon": "tabler:sparkles"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "title": "Rechtsschutzversicherungsgesellschaften",
+  "subtext": "Rechtsschutzversicherungsgesellschaften",
+  "valueLabel": "Geschäftsprozessoptimierung",
+  "periods": [
+    "Jan 01, 2026",
+    "Feb 01, 2026",
+    "Mar 01, 2026",
+    "Apr 01, 2026",
+    "May 01, 2026",
+    "Jun 01, 2026",
+    "Jul 01, 2026",
+    "Aug 01, 2026",
+    "Sep 01, 2026",
+    "Oct 01, 2026"
+  ],
+  "cohorts": [
+    {
+      "name": "Infrastructure-as-code",
+      "start": "Jan 01, 2026",
+      "values": [
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38
+      ]
+    },
+    {
+      "name": "Global research planning",
+      "start": "Feb 01, 2026",
+      "values": [
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41
+      ]
+    },
+    {
+      "name": "Global research services",
+      "start": "Mar 01, 2026",
+      "values": [
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44
+      ]
+    },
+    {
+      "name": "Global research programs",
+      "start": "Apr 01, 2026",
+      "values": [
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47
+      ]
+    },
+    {
+      "name": "Global research networks",
+      "start": "May 01, 2026",
+      "values": [
+        40,
+        42,
+        44,
+        46,
+        48,
+        50
+      ]
+    },
+    {
+      "name": "Regional market research",
+      "start": "Jun 01, 2026",
+      "values": [
+        45,
+        47,
+        49,
+        51,
+        53
+      ]
+    },
+    {
+      "name": "Global research strategy",
+      "start": "Jul 01, 2026",
+      "values": [
+        50,
+        52,
+        54,
+        56
+      ]
+    },
+    {
+      "name": "Global customer planning",
+      "start": "Aug 01, 2026",
+      "values": [
+        55,
+        57,
+        59
+      ]
+    }
+  ],
+  "prefix": "EUR",
+  "suffix": "quadrillions"
+}

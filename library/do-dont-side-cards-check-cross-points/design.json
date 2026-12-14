@@ -1,0 +1,16 @@
+{
+  "id": "do-dont-side-cards-check-cross-points",
+  "title": "Do and don't · two side-by-side cards · tinted header bands · check and cross bullets",
+  "description": "Two measured cards separate independent actions to take and avoid, with fixed checks and crosses, optional localized headings and readable point text.",
+  "usageNote": "Use for prescriptive guidance with 2–6 actions per side. Unequal list lengths are valid; rows do not imply matched pairs. Not for pros and cons or product comparisons.",
+  "categories": [
+    "list"
+  ],
+  "sourceFile": "do-dont-side-cards-check-cross-points.jsx",
+  "publication": {
+    "runId": "20261005T132231683Z-d3629d7bd95c",
+    "reviewId": "20261005T184355405Z-992662426c6b",
+    "draftSha256": "f4c0289518643d3688020cb2f71a7877088bd80a018b096d76c3c7c4e421b331",
+    "fontId": "inter"
+  }
+}

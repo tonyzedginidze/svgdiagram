@@ -1,0 +1,58 @@
+{
+  "title": "Rôles d’un dépôt à Łódź",
+  "subtext": "Les rôles sont proposés à titre d’exemple.",
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Répartiteur"
+    },
+    {
+      "id": "b",
+      "label": "Équipe de dépôt"
+    },
+    {
+      "id": "c",
+      "label": "Prévisions"
+    },
+    {
+      "id": "d",
+      "label": "Étiquettes"
+    },
+    {
+      "id": "e",
+      "label": "Inventář"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "c",
+      "label": "réévalue"
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "label": "prépare"
+    },
+    {
+      "from": "a",
+      "to": "d",
+      "label": "apprécie"
+    },
+    {
+      "from": "b",
+      "to": "d",
+      "label": "vérifie"
+    },
+    {
+      "from": "a",
+      "to": "e",
+      "label": "contrôle"
+    },
+    {
+      "from": "b",
+      "to": "e",
+      "label": "réconcilie"
+    }
+  ]
+}

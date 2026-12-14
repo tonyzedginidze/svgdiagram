@@ -1,0 +1,16 @@
+{
+  "id": "org-chart-radial-department-arcs-member-ring",
+  "title": "Org chart · radial · leader disc · department arc band sized by headcount · member avatar ring · outside name labels",
+  "description": "The leader sits in a central disc with an initials avatar, name and role. Around it, a ring of department bands sweeps an arc exactly proportional to each department's member count, with the department name set across its band. An outer band carries every member as an initials avatar inside their department's arc, with measured name and role labels placed radially outside the ring. Constant seams separate departments in both bands.",
+  "usageNote": "Use for one leader over two to six teams with one to six people each and three to sixteen people in total, when the relative size of each team matters as much as who belongs to it: company departments under a CEO, hospital teams under a ward lead, club committees under a chair, project workstreams under a lead. Names may be supplied independently; unnamed people use role icons. Not for reporting chains deeper than one level, for larger organisations, or for teams without people listed.",
+  "categories": [
+    "org-chart"
+  ],
+  "sourceFile": "org-chart-radial-department-arcs-member-ring.jsx",
+  "publication": {
+    "runId": "20261017T145342299Z-5570565fe108",
+    "reviewId": "20261017T160123186Z-705fc158c1d2",
+    "draftSha256": "b47b43e2283c834898a92506c12070f91f4264b857cb407bd71b9ad25279eb9e",
+    "fontId": "inter"
+  }
+}

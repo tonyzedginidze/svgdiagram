@@ -1,0 +1,57 @@
+{
+  "title": "Illustrative shared-scale capability profiles for three regional service systems",
+  "subtext": "Fictional scores compare comparable dimensions in supplied order; polygon area is not an overall score or final ranking.",
+  "categories": [
+    "Customer service support",
+    "Product development team",
+    "Administration functions",
+    "Data protection controls",
+    "Regional service quality",
+    "Technical document tools",
+    "Enquiry handling process",
+    "Delivery planning system"
+  ],
+  "scoreMax": 100,
+  "unit": "score points",
+  "series": [
+    {
+      "name": "Region 01 enquiry operations",
+      "values": [
+        100,
+        80,
+        60,
+        40,
+        20,
+        40,
+        60,
+        80
+      ]
+    },
+    {
+      "name": "Region 02 enquiry operations",
+      "values": [
+        20,
+        40,
+        60,
+        80,
+        100,
+        80,
+        60,
+        40
+      ]
+    },
+    {
+      "name": "Region 03 enquiry operations",
+      "values": [
+        50,
+        70,
+        50,
+        70,
+        50,
+        70,
+        50,
+        70
+      ]
+    }
+  ]
+}

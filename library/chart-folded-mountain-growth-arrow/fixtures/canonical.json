@@ -1,0 +1,38 @@
+{
+  "title": "Annual recurring revenue trajectory (illustrative)",
+  "subtext": "Five observed fiscal years on a shared zero baseline plus the supplied FY26 growth target",
+  "unit": "$M",
+  "target": 96,
+  "targetLabel": "FY26 Target",
+  "note": {
+    "title": "Compounding Expansion",
+    "description": "Multi-year enterprise contracts and self-serve upgrades lifted ARR 5.1x from FY21 through FY25, setting up the FY26 target."
+  },
+  "bars": [
+    {
+      "label": "FY21 Seed",
+      "value": 14,
+      "icon": "tabler:search"
+    },
+    {
+      "label": "FY22 Launch",
+      "value": 28,
+      "icon": "tabler:clock"
+    },
+    {
+      "label": "FY23 Scale",
+      "value": 44,
+      "icon": "tabler:database"
+    },
+    {
+      "label": "FY24 Expand",
+      "value": 58,
+      "icon": "tabler:target"
+    },
+    {
+      "label": "FY25 Platform",
+      "value": 72,
+      "icon": "tabler:settings"
+    }
+  ]
+}

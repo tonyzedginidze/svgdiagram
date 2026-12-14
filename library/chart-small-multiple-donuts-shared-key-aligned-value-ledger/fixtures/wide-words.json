@@ -1,0 +1,96 @@
+{
+  "title": "Rechtsschutzversicherungsgesellschaften",
+  "subtext": "Rechtsschutzversicherungsgesellschaften",
+  "segments": [
+    {
+      "label": "Infrastructure-as-code"
+    },
+    {
+      "label": "Global research planning"
+    },
+    {
+      "label": "Global research services"
+    },
+    {
+      "label": "Global research programs"
+    },
+    {
+      "label": "Global research networks"
+    },
+    {
+      "label": "Regional market research"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Infrastrukturplanung",
+      "values": [
+        0,
+        12,
+        14,
+        16,
+        18,
+        20
+      ]
+    },
+    {
+      "name": "Global sales reviews",
+      "values": [
+        0,
+        17,
+        19,
+        21,
+        23,
+        25
+      ]
+    },
+    {
+      "name": "Global sales program",
+      "values": [
+        0,
+        22,
+        24,
+        26,
+        28,
+        30
+      ]
+    },
+    {
+      "name": "Global sales network",
+      "values": [
+        0,
+        27,
+        29,
+        31,
+        33,
+        35
+      ]
+    },
+    {
+      "name": "Global support teams",
+      "values": [
+        0,
+        32,
+        34,
+        36,
+        38,
+        40
+      ]
+    },
+    {
+      "name": "Global support group",
+      "values": [
+        0,
+        37,
+        39,
+        41,
+        43,
+        45
+      ]
+    }
+  ],
+  "prefix": "EUR",
+  "suffix": "quadrillions",
+  "totalLabel": "Datensicherung",
+  "focus": "Infrastructure-as-code"
+}

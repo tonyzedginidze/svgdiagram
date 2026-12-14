@@ -1,0 +1,17 @@
+{
+  "id": "chart-pipe-manifold-proportional-feeds",
+  "title": "Chart · pipe manifold · hoppers on branch pipes as wide as each source · header pipe stepping wider at every join · open outlet with the total",
+  "description": "Three to six sources, each an open hopper on a vertical branch pipe whose diameter is drawn to scale with its amount. The branches drop into one horizontal header pipe that steps wider at a flanged joint before every join, so each section's diameter is the running total, and the header ends in an open outlet labeled with the derived total. Each hopper carries the source's name, amount and rounded share.",
+  "usageNote": "Use for three to six sources feeding one shared total in a common unit: lead sources filling a sales pipeline, data feeds loading a warehouse, hiring channels filling a candidate pool, donation channels funding a campaign. Pipe diameters are to scale; equal spacing and equal hoppers show order only. Not for percentages of an unknown whole, values that decrease along a process, losses, or sources under 4% of the total.",
+  "categories": [
+    "chart",
+    "funnel"
+  ],
+  "sourceFile": "chart-pipe-manifold-proportional-feeds.jsx",
+  "publication": {
+    "runId": "20261210T202755769Z-13b4bd9000a1",
+    "reviewId": "20261210T203138175Z-47c621bb7701",
+    "draftSha256": "be02a4267674111c5c4e9280d800e6a3f0b0086c2a39669285de3786abe619e9",
+    "fontId": "inter"
+  }
+}

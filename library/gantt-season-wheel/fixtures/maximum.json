@@ -1,0 +1,36 @@
+{
+  "title": "An illustrative annual schedule for a communal garden and its seasonal work plan",
+  "subtext": "The calendar starts at the top and moves clockwise. The ledger identifies the rings in the order from outside to inside.",
+  "tasks": [
+    {
+      "label": "Record greenhouse humidity",
+      "start": 1,
+      "end": 12
+    },
+    {
+      "label": "Inspect winter shade cloth",
+      "start": 1,
+      "end": 2
+    },
+    {
+      "label": "Review the seed order list",
+      "start": 2,
+      "end": 3
+    },
+    {
+      "label": "Plant spring bedding stock",
+      "start": 3,
+      "end": 5
+    },
+    {
+      "label": "Collect native flower seed",
+      "start": 8,
+      "end": 9
+    },
+    {
+      "label": "Review winter storage plan",
+      "start": 12,
+      "end": 12
+    }
+  ]
+}

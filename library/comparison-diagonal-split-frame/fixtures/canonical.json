@@ -1,0 +1,30 @@
+{
+  "title": "Dual go-to-market motion",
+  "subtext": "Pairing self-serve product adoption with enterprise account expansion around one platform",
+  "hub": {
+    "label": "Revenue Engine",
+    "icon": "tabler:bulb"
+  },
+  "sides": [
+    {
+      "title": "Product-Led Motion",
+      "description": "Captures bottom-up team adoption with instant onboarding and usage upgrades.",
+      "points": [
+        "Free workspace with self-serve credit card checkout",
+        "In-app usage triggers surface team expansion intent",
+        "Automated onboarding guides minimize support load"
+      ],
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Enterprise Sales Motion",
+      "description": "Converts multi-team usage into annual platform agreements with security governance.",
+      "points": [
+        "Dedicated solutions engineering for custom SSO and SLAs",
+        "Executive business reviews tied to department outcomes",
+        "Multi-year procurement with volume seat commitments"
+      ],
+      "icon": "tabler:building"
+    }
+  ]
+}

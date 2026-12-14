@@ -1,0 +1,20 @@
+{
+  "title": "Platform on-call rotation",
+  "subtext": "Primary pager, handed over every Monday at 10:00",
+  "members": [
+    { "name": "Priya Nair", "kind": "available" },
+    { "name": "Marcus Lee", "kind": "available" },
+    { "name": "Sofia Alvarez", "kind": "away" },
+    { "name": "Tom Becker", "kind": "available" },
+    { "name": "Aiko Tanaka", "kind": "available" },
+    { "name": "Daniel Okafor", "kind": "available" },
+    { "name": "Lena Hoffmann", "kind": "away" },
+    { "name": "Ravi Shah", "kind": "available" }
+  ],
+  "currentMember": "Tom Becker",
+  "duration": 1,
+  "durationUnit": "week",
+  "currentLabel": "On call now",
+  "availableLabel": "Available",
+  "awayLabel": "Away"
+}

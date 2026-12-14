@@ -1,0 +1,32 @@
+{
+  "title": "Illustrative assessment with partial targets",
+  "levels": [
+    {
+      "name": "Initial"
+    },
+    {
+      "name": "Defined"
+    },
+    {
+      "name": "Managed"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Governance",
+      "currentLevel": "Initial",
+      "targetLevel": "Defined"
+    },
+    {
+      "name": "Quality",
+      "currentLevel": "Defined"
+    },
+    {
+      "name": "Reporting",
+      "currentLevel": "Managed",
+      "targetLevel": "Managed"
+    }
+  ],
+  "currentLabel": "Current",
+  "targetLabel": "Target"
+}

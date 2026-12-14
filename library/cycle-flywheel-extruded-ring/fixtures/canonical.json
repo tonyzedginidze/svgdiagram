@@ -1,0 +1,11 @@
+{
+  "title": "Our growth flywheel",
+  "subtext": "Each happy customer brings in the next one",
+  "center": "Customers",
+  "stages": [
+    { "title": "Attract", "description": "Helpful guides and webinars bring qualified visitors to the site" },
+    { "title": "Engage", "description": "A free trial with guided setup turns visitors into active users" },
+    { "title": "Delight", "description": "Fast support and quarterly reviews keep paying teams succeeding" },
+    { "title": "Refer", "description": "Happy customers invite peers through referral credits and case studies" }
+  ]
+}

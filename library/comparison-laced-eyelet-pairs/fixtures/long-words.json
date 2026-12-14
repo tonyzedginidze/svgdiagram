@@ -1,0 +1,58 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "leftLabel": "Verantwortungsübergabe",
+  "rightLabel": "Beschaffungsorganisation",
+  "rows": [
+    {
+      "left": {
+        "title": "Arbeitsablaufplanung",
+        "description": "Bestandskundenbetreuung im Lieferantenbewertungsverfahren"
+      },
+      "right": {
+        "title": "Arbeitsablaufplanung",
+        "description": "Bestandskundenbetreuung im Lieferantenbewertungsverfahren"
+      }
+    },
+    {
+      "left": {
+        "title": "Bestandskundenbetreuung",
+        "description": "Verantwortungsübergabe im Lieferantenbewertungsverfahren"
+      },
+      "right": {
+        "title": "Bestandskundenbetreuung",
+        "description": "Verantwortungsübergabe im Lieferantenbewertungsverfahren"
+      }
+    },
+    {
+      "left": {
+        "title": "Verantwortungsübergabe",
+        "description": "Markterschließungsstrategie im Lieferantenbewertungsverfahren"
+      },
+      "right": {
+        "title": "Verantwortungsübergabe",
+        "description": "Markterschließungsstrategie im Lieferantenbewertungsverfahren"
+      }
+    },
+    {
+      "left": {
+        "title": "Markterschließungsstrategie",
+        "description": "Beschaffungsorganisation im Lieferantenbewertungsverfahren"
+      },
+      "right": {
+        "title": "Markterschließungsstrategie",
+        "description": "Beschaffungsorganisation im Lieferantenbewertungsverfahren"
+      }
+    },
+    {
+      "left": {
+        "title": "Beschaffungsorganisation",
+        "description": "Geschäftsprozessevaluierung im Lieferantenbewertungsverfahren"
+      },
+      "right": {
+        "title": "Beschaffungsorganisation",
+        "description": "Geschäftsprozessevaluierung im Lieferantenbewertungsverfahren"
+      }
+    }
+  ]
+}

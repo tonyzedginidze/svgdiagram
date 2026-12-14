@@ -1,0 +1,41 @@
+{
+  "tracks": [
+    {
+      "id": "A",
+      "title": "A"
+    },
+    {
+      "id": "B",
+      "title": "B"
+    }
+  ],
+  "periods": [
+    "2025",
+    "2026",
+    "2027"
+  ],
+  "milestones": [
+    {
+      "column": 0,
+      "title": "x",
+      "tracks": [
+        "A"
+      ]
+    },
+    {
+      "column": 0,
+      "title": "y",
+      "tracks": [
+        "B"
+      ]
+    },
+    {
+      "column": 2,
+      "title": "z",
+      "tracks": [
+        "A",
+        "B"
+      ]
+    }
+  ]
+}

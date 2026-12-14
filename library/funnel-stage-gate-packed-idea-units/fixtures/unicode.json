@@ -1,0 +1,68 @@
+{
+  "title": "Innovation pipeline this year à Liège",
+  "subtext": "Illustrative R&D portfolio · one circle per idea à São Paulo",
+  "unit": "idées",
+  "stages": [
+    {
+      "title": "Ideation à Montréal"
+    },
+    {
+      "title": "Concept à Zürich"
+    },
+    {
+      "title": "Feasibility à Łódź"
+    },
+    {
+      "title": "Development à İzmir"
+    },
+    {
+      "title": "Launch à Québec"
+    }
+  ],
+  "gates": [
+    {
+      "title": "Idea screen à Zürich"
+    },
+    {
+      "title": "Business case à Łódź"
+    },
+    {
+      "title": "İzmir"
+    },
+    {
+      "title": "Québec"
+    }
+  ],
+  "series": [
+    {
+      "name": "Product à Liège",
+      "values": [
+        24,
+        13,
+        7,
+        4,
+        2
+      ]
+    },
+    {
+      "name": "Process à Malmö",
+      "values": [
+        14,
+        8,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "name": "Genève",
+      "values": [
+        10,
+        5,
+        3,
+        1,
+        1
+      ]
+    }
+  ]
+}

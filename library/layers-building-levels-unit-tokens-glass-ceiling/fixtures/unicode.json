@@ -1,0 +1,40 @@
+{
+  "title": "Women thin out above manager level à Liège",
+  "subtext": "Illustrative headcount of one software company by level, 2026 à São Paulo",
+  "unit": "salariés",
+  "markValue": 5,
+  "trackedLabel": "Women à Liège",
+  "otherLabel": "Men à Córdoba",
+  "levels": [
+    {
+      "label": "Entry level à Québec",
+      "trackedCount": 55,
+      "otherCount": 45
+    },
+    {
+      "label": "Senior à Liège",
+      "trackedCount": 45,
+      "otherCount": 50
+    },
+    {
+      "label": "Manager à Malmö",
+      "trackedCount": 30,
+      "otherCount": 45
+    },
+    {
+      "label": "Director à Genève",
+      "trackedCount": 10,
+      "otherCount": 30
+    },
+    {
+      "label": "Vice president à Nîmes",
+      "trackedCount": 5,
+      "otherCount": 15
+    },
+    {
+      "label": "Executive à Kraków",
+      "trackedCount": 5,
+      "otherCount": 20
+    }
+  ]
+}

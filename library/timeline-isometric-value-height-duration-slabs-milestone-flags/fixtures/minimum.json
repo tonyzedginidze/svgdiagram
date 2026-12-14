@@ -1,0 +1,27 @@
+{
+  "valueLabel": "A",
+  "phases": [
+    {
+      "title": "A",
+      "start": "1986",
+      "end": "1994",
+      "value": 20
+    },
+    {
+      "title": "B",
+      "start": "1994",
+      "end": "2002",
+      "value": 40
+    }
+  ],
+  "milestones": [
+    {
+      "label": "A",
+      "year": "1986"
+    },
+    {
+      "label": "B",
+      "year": "1994"
+    }
+  ]
+}

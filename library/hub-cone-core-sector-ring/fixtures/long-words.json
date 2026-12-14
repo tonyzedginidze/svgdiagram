@@ -1,0 +1,44 @@
+{
+  "title": "Vertriebsunterstützung und Datenmigrationsprüfung",
+  "subtext": "Entscheidungsgrundlagen für die Ressourcenallokation und Qualitätsüberprüfung",
+  "hub": {
+    "title": "Wachstumsprogramm",
+    "description": "Datenqualitätsüberprüfung für Wachstumsprogramm"
+  },
+  "satellites": [
+    {
+      "title": "Vertriebsunterstützung",
+      "description": "Datenqualitätsüberprüfung für Vertriebsunterstützung",
+      "value": 24
+    },
+    {
+      "title": "Selbstbedienungsportal",
+      "description": "Einführungsdokumentation für Selbstbedienungsportal",
+      "value": 20
+    },
+    {
+      "title": "Vertriebspartnerschaft",
+      "description": "Kundenkommunikationsplan für Vertriebspartnerschaft",
+      "value": 17
+    },
+    {
+      "title": "Kundenerfolgsmessung",
+      "description": "Geschäftsprozessanalyse für Kundenerfolgsmessung",
+      "value": 15
+    },
+    {
+      "title": "Nutzungsabrechnung",
+      "description": "Produktivsystemüberwachung für Nutzungsabrechnung",
+      "value": 13
+    },
+    {
+      "title": "Nutzungsdatenanalyse",
+      "description": "Anforderungsdokumentation für Nutzungsdatenanalyse",
+      "value": 11
+    }
+  ],
+  "measurement": {
+    "label": "Investitionsschwerpunkte",
+    "unit": "Mio. EUR/Jahr"
+  }
+}

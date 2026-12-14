@@ -1,0 +1,24 @@
+{
+  "title": "Illustrative operations model",
+  "subtext": "The values and names are fictional.",
+  "products": [
+    {
+      "label": "Befestigungswinkel",
+      "quantity": 26,
+      "packRows": 2,
+      "packColumns": 4
+    },
+    {
+      "label": "Verbindungsbuchsen",
+      "quantity": 31,
+      "packRows": 3,
+      "packColumns": 4
+    },
+    {
+      "label": "Nachbestellmaterial",
+      "quantity": 45,
+      "packRows": 2,
+      "packColumns": 5
+    }
+  ]
+}

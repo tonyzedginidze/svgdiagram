@@ -1,0 +1,18 @@
+{
+  "id": "process-coiled-pillar-ribbon",
+  "title": "Process · coiled pillar ribbon · alternating U-bends · flanking step callouts",
+  "description": "A continuous colored ribbon coiling horizontally across a dark vertical monolith pillar and wrapping behind it via alternating semicircular U-bends, with stage titles on the front straps, stage summaries on the pillar bays, icons seated in each coil turn, and paired flanking left and right step callouts.",
+  "usageNote": "Suits 3–4 phase multi-step lifecycles, operational frameworks, and end-to-end delivery processes where each phase pairs a central governance or summary narrative with two concrete execution steps (6–8 steps total). Not for branching workflows, loose unordered lists, or quantitative charts.",
+  "categories": [
+    "process",
+    "timeline",
+    "framework"
+  ],
+  "sourceFile": "process-coiled-pillar-ribbon.jsx",
+  "publication": {
+    "runId": "20261205T165937893Z-3411956af6dc",
+    "reviewId": "20261205T173343521Z-cfe667be7f62",
+    "draftSha256": "6b8a8c200439042fa3406f6c7c99fe925246775ca10f34b00375f3ccaee99389",
+    "fontId": "inter"
+  }
+}

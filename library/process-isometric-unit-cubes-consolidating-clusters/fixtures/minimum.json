@@ -1,0 +1,15 @@
+{
+  "unit": "systems",
+  "stages": [
+    {
+      "label": "A",
+      "count": 2,
+      "description": "A"
+    },
+    {
+      "label": "B",
+      "count": 1,
+      "description": "B"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "title": "Services with optional implementation details",
+  "layers": [
+    {
+      "name": "Clients"
+    },
+    {
+      "name": "Edge"
+    },
+    {
+      "name": "Services"
+    },
+    {
+      "name": "Data"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "web",
+      "label": "Web app",
+      "description": "React single-page app",
+      "icon": "thesvg-color:react-light",
+      "layer": "Clients"
+    },
+    {
+      "id": "ios",
+      "label": "iOS app",
+      "icon": "thesvg-color:swift",
+      "layer": "Clients"
+    },
+    {
+      "id": "cdn",
+      "label": "Cloudflare",
+      "icon": "thesvg-color:cloudflare",
+      "layer": "Edge"
+    },
+    {
+      "id": "auth",
+      "label": "Auth0",
+      "description": "Login and SSO",
+      "icon": "thesvg-color:auth0",
+      "layer": "Services"
+    },
+    {
+      "id": "api",
+      "label": "API service",
+      "icon": "tabler:api",
+      "layer": "Services"
+    },
+    {
+      "id": "worker",
+      "label": "Job workers",
+      "icon": "tabler:server-cog",
+      "layer": "Services"
+    },
+    {
+      "id": "pg",
+      "label": "PostgreSQL",
+      "description": "Primary database",
+      "icon": "thesvg-color:postgresql",
+      "layer": "Data"
+    },
+    {
+      "id": "redis",
+      "label": "Redis",
+      "icon": "thesvg-color:redis",
+      "layer": "Data"
+    },
+    {
+      "id": "search",
+      "label": "Elasticsearch",
+      "icon": "thesvg-color:elasticsearch",
+      "layer": "Data"
+    }
+  ],
+  "edges": [
+    {
+      "from": "web",
+      "to": "cdn"
+    },
+    {
+      "from": "ios",
+      "to": "cdn"
+    },
+    {
+      "from": "cdn",
+      "to": "auth"
+    },
+    {
+      "from": "cdn",
+      "to": "api"
+    },
+    {
+      "from": "api",
+      "to": "pg"
+    },
+    {
+      "from": "api",
+      "to": "redis"
+    },
+    {
+      "from": "api",
+      "to": "search"
+    },
+    {
+      "from": "worker",
+      "to": "redis"
+    },
+    {
+      "from": "worker",
+      "to": "pg"
+    }
+  ]
+}

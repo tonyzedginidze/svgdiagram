@@ -1,0 +1,38 @@
+{
+  "title": "Response time distribution",
+  "subtext": "Illustrative counts in supplied 20 ms intervals",
+  "label": "Response time",
+  "suffix": "ms",
+  "bins": [
+    {
+      "start": 0,
+      "end": 20,
+      "count": 4
+    },
+    {
+      "start": 20,
+      "end": 40,
+      "count": 12
+    },
+    {
+      "start": 40,
+      "end": 60,
+      "count": 24
+    },
+    {
+      "start": 60,
+      "end": 80,
+      "count": 18
+    },
+    {
+      "start": 80,
+      "end": 100,
+      "count": 8
+    },
+    {
+      "start": 100,
+      "end": 120,
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "process-alternating-strands-crossed-handoffs",
+  "title": "Process · alternating strands · crossed handoffs",
+  "description": "Two named strands alternate ownership of the next contribution; attached handoff labels sit at each exact crossing.",
+  "usageNote": "Negotiation exchanges, mentor and learner feedback, or client and agency creative review. Shows ordered alternating contributions, not simultaneous actions or measured time.",
+  "categories": [
+    "process",
+    "framework"
+  ],
+  "sourceFile": "process-alternating-strands-crossed-handoffs.jsx",
+  "publication": {
+    "runId": "20261015T204951700Z-cd0efa1ac7b0",
+    "reviewId": "20261015T214222274Z-2b216bf1899d",
+    "draftSha256": "f6645dd5eddcde360b8967ac4101338d8bf86ab46f0e48b80d584a26cef5e271",
+    "fontId": "inter"
+  }
+}

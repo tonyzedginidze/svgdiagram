@@ -1,0 +1,22 @@
+{
+  "title": "Pyramide des besoins · Bedürfnispyramide",
+  "subtext": "Équipe Zürich, Łódź und İzmir",
+  "levels": [
+    {
+      "title": "Grundbedürfnisse",
+      "description": "Essen, Wasser, Schlaf und Wärme – die Basis für alles Weitere."
+    },
+    {
+      "title": "Sécurité",
+      "description": "Emploi stable, santé et logement sûr à Genève ou à Kraków."
+    },
+    {
+      "title": "Zugehörigkeit",
+      "description": "Freunde, Familie und Team; café partagé à Zürich."
+    },
+    {
+      "title": "Selbstverwirklichung",
+      "description": "Kreativität, Wachstum und Sinn – «devenir soi-même»."
+    }
+  ]
+}

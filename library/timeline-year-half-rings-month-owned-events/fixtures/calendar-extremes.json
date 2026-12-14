@@ -1,0 +1,70 @@
+{
+  "rings": [
+    {
+      "year": "0001"
+    },
+    {
+      "year": "9999"
+    }
+  ],
+  "months": [
+    {
+      "id": "01",
+      "name": "January"
+    },
+    {
+      "id": "02",
+      "name": "February"
+    },
+    {
+      "id": "03",
+      "name": "March"
+    },
+    {
+      "id": "04",
+      "name": "April"
+    },
+    {
+      "id": "05",
+      "name": "May"
+    },
+    {
+      "id": "06",
+      "name": "June"
+    },
+    {
+      "id": "07",
+      "name": "July"
+    },
+    {
+      "id": "08",
+      "name": "August"
+    },
+    {
+      "id": "09",
+      "name": "Sept."
+    },
+    {
+      "id": "10",
+      "name": "October"
+    },
+    {
+      "id": "11",
+      "name": "November"
+    },
+    {
+      "id": "12",
+      "name": "December"
+    }
+  ],
+  "events": [
+    {
+      "date": "0001-01",
+      "label": "Opening record"
+    },
+    {
+      "date": "9999-12",
+      "label": "Closing record"
+    }
+  ]
+}

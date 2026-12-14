@@ -1,0 +1,26 @@
+{
+  "title": "Causes de retour à Zürich et Łódź",
+  "subtext": "Exemple hypothétique · les interventions prévues sont explicites",
+  "causes": [
+    {
+      "label": "Étiquette illisible",
+      "count": 25,
+      "addressableCount": 23
+    },
+    {
+      "label": "Dépôt de Łódź",
+      "count": 19,
+      "addressableCount": 10
+    },
+    {
+      "label": "Quantité erronée",
+      "count": 19,
+      "addressableCount": 5
+    },
+    {
+      "label": "Référence Zürich",
+      "count": 12,
+      "addressableCount": 0
+    }
+  ]
+}

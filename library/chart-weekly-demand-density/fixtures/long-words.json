@@ -1,0 +1,106 @@
+{
+  "title": "Kundendienstanforderungen nach Servicezeitfenster",
+  "subtext": "Illustrative Kundendienstanfrageverteilung · recorded local timestamps",
+  "measureLabel": "Kundendienstanforderung",
+  "weekdays": [
+    "Montag Nord",
+    "Dienstag Süd",
+    "Mittwoch Ost",
+    "Donnerstag",
+    "Freitag Nord",
+    "Samstag West",
+    "Sonntag Süd"
+  ],
+  "observations": [
+    {
+      "weekdayIndex": 0,
+      "minute": 470,
+      "count": 13
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 500,
+      "count": 21
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 765,
+      "count": 7
+    },
+    {
+      "weekdayIndex": 1,
+      "minute": 460,
+      "count": 19
+    },
+    {
+      "weekdayIndex": 1,
+      "minute": 517,
+      "count": 29
+    },
+    {
+      "weekdayIndex": 1,
+      "minute": 553,
+      "count": 31
+    },
+    {
+      "weekdayIndex": 2,
+      "minute": 442,
+      "count": 14
+    },
+    {
+      "weekdayIndex": 2,
+      "minute": 485,
+      "count": 28
+    },
+    {
+      "weekdayIndex": 2,
+      "minute": 536,
+      "count": 32
+    },
+    {
+      "weekdayIndex": 3,
+      "minute": 501,
+      "count": 12
+    },
+    {
+      "weekdayIndex": 3,
+      "minute": 548,
+      "count": 18
+    },
+    {
+      "weekdayIndex": 3,
+      "minute": 853,
+      "count": 9
+    },
+    {
+      "weekdayIndex": 4,
+      "minute": 482,
+      "count": 9
+    },
+    {
+      "weekdayIndex": 4,
+      "minute": 683,
+      "count": 12
+    },
+    {
+      "weekdayIndex": 5,
+      "minute": 591,
+      "count": 6
+    },
+    {
+      "weekdayIndex": 5,
+      "minute": 792,
+      "count": 4
+    },
+    {
+      "weekdayIndex": 6,
+      "minute": 620,
+      "count": 2
+    },
+    {
+      "weekdayIndex": 6,
+      "minute": 905,
+      "count": 4
+    }
+  ]
+}

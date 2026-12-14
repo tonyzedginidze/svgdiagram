@@ -1,0 +1,17 @@
+{
+  "id": "journey-service-route-effort-profiles",
+  "title": "Service routes · active work and waits · paired time cutaways",
+  "description": "Two sequential routes share one elapsed-time ruler. Raised active sections and recessed waiting intervals show where elapsed time changes for the same journey.",
+  "usageNote": "Use for alternative onboarding, service, booking or pickup routes with supplied consecutive customer activity and waiting durations.",
+  "categories": [
+    "journey",
+    "comparison"
+  ],
+  "sourceFile": "journey-service-route-effort-profiles.jsx",
+  "publication": {
+    "runId": "20261127T221829579Z-880e9036b63f",
+    "reviewId": "20261127T224645850Z-78fc02350327",
+    "draftSha256": "4dde045b9b440a61facfa2f249c2bbb93c71f5ade73af4d39339e29b66fd480e",
+    "fontId": "inter"
+  }
+}

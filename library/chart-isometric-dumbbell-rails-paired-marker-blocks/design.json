@@ -1,0 +1,17 @@
+{
+  "id": "chart-isometric-dumbbell-rails-paired-marker-blocks",
+  "title": "Chart · isometric dumbbell rails · paired marker blocks",
+  "description": "Two or three front-facing solid span assemblies align their exact paired endpoint centers on one horizontal numeric scale. Broad connecting rails join substantial value-labeled endpoints; equal values share one coincident two-color block.",
+  "usageNote": "Use for two observations of one comparable nonnegative quantity across a few categories: handling times, customer counts or planned and actual units. The beam shows a gap without implying favorability or intermediate observations. Not for mixed units, negative values, rankings or more than two observations per item.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-isometric-dumbbell-rails-paired-marker-blocks.jsx",
+  "publication": {
+    "runId": "20261017T212956122Z-cf33057539a1",
+    "reviewId": "20261017T235155309Z-35bb3498e53e",
+    "draftSha256": "a154bfa772341269b5948a66f90a24cc51f115beddec3a876dd99710c6597bc1",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cycle-dual-ring-serpentine-eight",
+  "title": "Cycle · dual tangent serpentine rings · eight segmented stages · inner numbered dials · flanking callouts",
+  "description": "Twin tangent circular donut rings forming a continuous S-serpentine wave: the upper 180-degree arc of the left ring divides into four shaded icon segments (01–04) flowing flush through the center tangency into the lower 180-degree arc of the right ring (05–08), paired with recessed neutral complementary tracks, inner numbered mini-pie dials, and eight badged flanking callouts.",
+  "usageNote": "Suits eight-stage continuous lifecycles split into two coupled four-stage halves (such as discovery-to-delivery, acquisition-to-retention, planning-to-execution, or build-to-operate cycles). Not for variable-count lists, branching flowcharts, or proportional pie charts.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-dual-ring-serpentine-eight.jsx",
+  "publication": {
+    "runId": "20261205T163858697Z-63887a73097a",
+    "reviewId": "20261205T173112050Z-8111219dafa4",
+    "draftSha256": "6a41e226b8d60cb9375c78d09be42d5aa4ae48486ffc2d1cd5c466f54fce8fb6",
+    "fontId": "inter"
+  }
+}

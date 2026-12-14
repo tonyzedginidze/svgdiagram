@@ -1,0 +1,17 @@
+{
+  "id": "chart-wheel-sector-ring-cells-scores-targets",
+  "title": "Chart · wheel of equal sectors on a thick disc · one raised ring cell per scale point filled from the hub to each score · outlined target cells · rim labels",
+  "description": "Five to ten equal sectors of a tilted thick disc, the first at the top and the rest clockwise, each cut into one ring cell per point of a shared 5-to-10 scale. Each sector raises exactly as many cells as its score from the hub outward, in its own color, leaving the rest as flat ghost cells; an optional target outlines the cell at its ring. Each area's name, score and target sit upright outside the rim, with a key below.",
+  "usageNote": "Use for whole-number scores of five to ten peer areas on one shared scale when the balance of the whole matters: a personal wheel of life, a team capability self-assessment, a product maturity audit, a supplier scorecard. Targets are optional, for every area or none. Not for fractional or unbounded values, shares of one total, ordered stages or cycles, or more than ten areas.",
+  "categories": [
+    "chart",
+    "framework"
+  ],
+  "sourceFile": "chart-wheel-sector-ring-cells-scores-targets.jsx",
+  "publication": {
+    "runId": "20261210T203403306Z-6facb49f8747",
+    "reviewId": "20261210T203745101Z-7b624e9e547d",
+    "draftSha256": "0e20e6a67b1360519c2c205d66c73dcae313348458ef4ef722d2e8e51e0807d3",
+    "fontId": "inter"
+  }
+}

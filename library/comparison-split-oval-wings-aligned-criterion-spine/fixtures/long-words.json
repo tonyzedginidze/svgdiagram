@@ -1,0 +1,21 @@
+{
+  "beforeLabel": "Präsenzveranstaltung",
+  "afterLabel": "Fernstudienangebote",
+  "changes": [
+    {
+      "aspect": "Wochenendseminare",
+      "before": "Veranstaltungsplanung",
+      "after": "Unterrichtsmaterialien"
+    },
+    {
+      "aspect": "Fortbildungsangebote",
+      "before": "Mitarbeiterentwicklung",
+      "after": "Prüfungsvorbereitungen"
+    },
+    {
+      "aspect": "Wissensvermittlung",
+      "before": "Wissensmanagement",
+      "after": "Weiterbildungsangebote"
+    }
+  ]
+}

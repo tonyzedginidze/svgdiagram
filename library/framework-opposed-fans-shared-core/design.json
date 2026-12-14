@@ -1,0 +1,16 @@
+{
+  "id": "framework-opposed-fans-shared-core",
+  "title": "Framework · opposed fans · two perspectives on a shared core",
+  "description": "Two separately named perspectives form opposing segmented fans around one shared subject.",
+  "usageNote": "Use for offer demand and supply, decision benefits and costs, or programme enablers and outcomes. The two perspectives have independent membership; sectors encode no amount or ranking.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-opposed-fans-shared-core.jsx",
+  "publication": {
+    "runId": "20261015T202138024Z-60675d002525",
+    "reviewId": "20261015T213941223Z-6a65e80c8682",
+    "draftSha256": "0461c07a7c93dad13646dc30bc9c7ffa4201a1f7fa64d9a960e9c7c7809ae4b7",
+    "fontId": "inter"
+  }
+}

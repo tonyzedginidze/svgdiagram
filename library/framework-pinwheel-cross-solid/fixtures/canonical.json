@@ -1,0 +1,34 @@
+{
+  "title": "Digital transformation readiness",
+  "subtext": "Four pillars scored by the steering group, September 2026 assessment",
+  "pillars": [
+    {
+      "title": "People and skills",
+      "description": "Data literacy training reached 70% of managers; product roles hiring",
+      "icon": "tabler:users",
+      "value": 3.8
+    },
+    {
+      "title": "Data foundation",
+      "description": "Customer and order data unified; finance data still in legacy silos",
+      "icon": "tabler:database",
+      "value": 3.1
+    },
+    {
+      "title": "Technology platform",
+      "description": "Cloud migration 85% complete with automated deployment pipelines",
+      "icon": "tabler:server",
+      "value": 4.4
+    },
+    {
+      "title": "Operating model",
+      "description": "Funding still project-based; two pilot teams run as product teams",
+      "icon": "tabler:route",
+      "value": 2.6
+    }
+  ],
+  "axis": {
+    "label": "Maturity score",
+    "maximum": 5
+  }
+}

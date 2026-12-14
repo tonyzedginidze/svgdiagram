@@ -1,0 +1,30 @@
+{
+  "title": "Platform engineering capability matrix (illustrative)",
+  "subtext": "Four core pillars supporting reliable delivery, developer velocity, and operational scale",
+  "quadrants": [
+    {
+      "label": "Velocity",
+      "title": "Developer Velocity",
+      "description": "Standardize golden paths, CI templates, and self-serve preview environments.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Reliability",
+      "title": "Service Reliability",
+      "description": "Enforce SLO error budgets, automated rollbacks, and multi-region failover.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Observability",
+      "title": "Full Observability",
+      "description": "Unify traces, metrics, and structured logs for sub-minute incident triage.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Ecosystem",
+      "title": "Modular Ecosystem",
+      "description": "Expose versioned internal APIs and reusable platform primitives across teams.",
+      "icon": "tabler:puzzle"
+    }
+  ]
+}

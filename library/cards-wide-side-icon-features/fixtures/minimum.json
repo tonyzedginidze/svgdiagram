@@ -1,0 +1,14 @@
+{
+  "cards": [
+    {
+      "title": "A",
+      "description": "Save now",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "B",
+      "description": "Get help",
+      "icon": "tabler:headset"
+    }
+  ]
+}

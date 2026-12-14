@@ -1,0 +1,40 @@
+{
+  "valueLabel": "A",
+  "stages": [
+    {
+      "name": "B"
+    },
+    {
+      "name": "C"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "D",
+      "label": "E",
+      "stage": "B"
+    },
+    {
+      "id": "F",
+      "label": "G",
+      "stage": "C"
+    },
+    {
+      "id": "H",
+      "label": "I",
+      "stage": "C"
+    }
+  ],
+  "edges": [
+    {
+      "from": "D",
+      "to": "F",
+      "value": 20
+    },
+    {
+      "from": "D",
+      "to": "H",
+      "value": 10
+    }
+  ]
+}

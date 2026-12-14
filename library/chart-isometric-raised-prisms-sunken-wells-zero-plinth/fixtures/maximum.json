@@ -1,0 +1,49 @@
+{
+  "title": "Comparison of annual investment across customer and regional business operations",
+  "subtext": "Supplied annual planning amounts for customer programmes and regional operations, shown per original reporting sequences",
+  "better": "lower",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "bars": [
+    {
+      "label": "Customer success",
+      "value": 120
+    },
+    {
+      "label": "Account managers",
+      "value": -100
+    },
+    {
+      "label": "Regional leaders",
+      "value": 50
+    },
+    {
+      "label": "Product analysts",
+      "value": -40
+    },
+    {
+      "label": "Channel partners",
+      "value": 0
+    },
+    {
+      "label": "Customer support",
+      "value": 30
+    },
+    {
+      "label": "Platform leaders",
+      "value": -20
+    },
+    {
+      "label": "Regional markets",
+      "value": 10
+    },
+    {
+      "label": "Business leaders",
+      "value": -5
+    },
+    {
+      "label": "Research leaders",
+      "value": 1
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "beforeLabel": "Before",
+  "afterLabel": "After",
+  "changes": [
+    {
+      "aspect": "Equal amounts",
+      "before": 100,
+      "after": 100
+    },
+    {
+      "aspect": "Known zero",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "aspect": "Tiny supplied",
+      "before": 0.000001,
+      "after": 100
+    }
+  ]
+}

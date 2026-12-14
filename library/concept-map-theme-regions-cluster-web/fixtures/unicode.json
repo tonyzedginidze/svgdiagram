@@ -1,0 +1,107 @@
+{
+  "title": "Hów á sübscrïptïón büsïnëss gróws",
+  "nodes": [
+    {
+      "id": "marketing",
+      "label": "Márkëtïng",
+      "group": "Acqüïsïtïón"
+    },
+    {
+      "id": "trials",
+      "label": "Frëë trïáls",
+      "group": "Acqüïsïtïón"
+    },
+    {
+      "id": "referrals",
+      "label": "Rëfërráls",
+      "group": "Acqüïsïtïón"
+    },
+    {
+      "id": "onboarding",
+      "label": "Onbóárdïng",
+      "group": "Pródüct"
+    },
+    {
+      "id": "features",
+      "label": "Córë fëátürës",
+      "group": "Pródüct"
+    },
+    {
+      "id": "habit",
+      "label": "Dáïly hábït",
+      "group": "Pródüct"
+    },
+    {
+      "id": "subscribers",
+      "label": "Sübscrïbërs",
+      "group": "Rëvënüë"
+    },
+    {
+      "id": "revenue",
+      "label": "Rëcürrïng rëvënüë",
+      "group": "Rëvënüë"
+    },
+    {
+      "id": "churn",
+      "label": "Chürn",
+      "group": "Rëvënüë"
+    }
+  ],
+  "edges": [
+    {
+      "from": "marketing",
+      "to": "trials",
+      "label": "drïvës"
+    },
+    {
+      "from": "referrals",
+      "to": "trials",
+      "label": "brïng"
+    },
+    {
+      "from": "trials",
+      "to": "onboarding",
+      "label": "bëgïn wïth"
+    },
+    {
+      "from": "onboarding",
+      "to": "features",
+      "label": "rëvëáls"
+    },
+    {
+      "from": "features",
+      "to": "habit",
+      "label": "büïld"
+    },
+    {
+      "from": "habit",
+      "to": "subscribers",
+      "label": "cónvërts tó"
+    },
+    {
+      "from": "habit",
+      "to": "churn",
+      "label": "lówërs"
+    },
+    {
+      "from": "churn",
+      "to": "subscribers",
+      "label": "shrïnks"
+    },
+    {
+      "from": "subscribers",
+      "to": "revenue",
+      "label": "páy"
+    },
+    {
+      "from": "subscribers",
+      "to": "referrals",
+      "label": "sënd"
+    },
+    {
+      "from": "revenue",
+      "to": "marketing",
+      "label": "fünds"
+    }
+  ]
+}

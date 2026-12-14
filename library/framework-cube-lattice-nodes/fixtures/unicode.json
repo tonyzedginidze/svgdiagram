@@ -1,0 +1,104 @@
+{
+  "title": "Zürich and Łódź: How retail strategy connects to operations",
+  "layers": [
+    {
+      "label": "Zürich Strategic"
+    },
+    {
+      "label": "Łódź Operational"
+    }
+  ],
+  "nodes": [
+    {
+      "label": "Zürich Customer insight",
+      "description": "Zürich teams review zürich customer insight every Friday.",
+      "layer": "Zürich Strategic"
+    },
+    {
+      "label": "Łódź Category strategy",
+      "description": "Łódź teams review łódź category strategy every Friday.",
+      "layer": "Zürich Strategic"
+    },
+    {
+      "label": "İzmir Brand and pricing",
+      "description": "İzmir teams review izmir brand and pricing every Friday.",
+      "layer": "Zürich Strategic"
+    },
+    {
+      "label": "České Budějovice Channel",
+      "description": "České Budějovice teams review české budějovice channel every Friday.",
+      "layer": "Zürich Strategic"
+    },
+    {
+      "label": "Malmö Analytics platform",
+      "description": "Malmö teams review malmö analytics platform every Friday.",
+      "layer": "Łódź Operational"
+    },
+    {
+      "label": "Québec Sourcing and supply",
+      "description": "Québec teams review québec sourcing and supply every Friday.",
+      "layer": "Łódź Operational"
+    },
+    {
+      "label": "Bogotá Merchandising",
+      "description": "Bogotá teams review bogotá merchandising every Friday.",
+      "layer": "Łódź Operational"
+    },
+    {
+      "label": "Tromsø Store",
+      "description": "Tromsø teams review tromsø store every Friday.",
+      "layer": "Łódź Operational"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Zürich Customer insight",
+      "to": "Łódź Category strategy"
+    },
+    {
+      "from": "Łódź Category strategy",
+      "to": "İzmir Brand and pricing"
+    },
+    {
+      "from": "İzmir Brand and pricing",
+      "to": "České Budějovice Channel"
+    },
+    {
+      "from": "České Budějovice Channel",
+      "to": "Zürich Customer insight"
+    },
+    {
+      "from": "Malmö Analytics platform",
+      "to": "Québec Sourcing and supply"
+    },
+    {
+      "from": "Québec Sourcing and supply",
+      "to": "Bogotá Merchandising"
+    },
+    {
+      "from": "Bogotá Merchandising",
+      "to": "Tromsø Store"
+    },
+    {
+      "from": "Tromsø Store",
+      "to": "Malmö Analytics platform"
+    },
+    {
+      "from": "Zürich Customer insight",
+      "to": "Malmö Analytics platform"
+    },
+    {
+      "from": "Łódź Category strategy",
+      "to": "Québec Sourcing and supply"
+    },
+    {
+      "from": "İzmir Brand and pricing",
+      "to": "Bogotá Merchandising"
+    },
+    {
+      "from": "České Budějovice Channel",
+      "to": "Tromsø Store"
+    }
+  ],
+  "subtext": "Teams in İzmir and Malmö review the plan with partners in Bogotá and Québec"
+}

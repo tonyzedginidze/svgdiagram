@@ -1,0 +1,25 @@
+{
+  "title": "Keep exact participation shares visible",
+  "unknownLabel": "Not supplied",
+  "footnote": "One icon is one supplied unit; positions do not identify individuals.",
+  "metrics": [
+    {
+      "title": "New coordinators",
+      "description": "Training completion in the new intake.",
+      "numerator": 0,
+      "denominator": 12
+    },
+    {
+      "title": "Lead reviewers",
+      "description": "All named reviewers completed the briefing.",
+      "numerator": 12,
+      "denominator": 12
+    },
+    {
+      "title": "Support availability",
+      "description": "The next rotation has not been supplied.",
+      "numerator": null,
+      "denominator": null
+    }
+  ]
+}

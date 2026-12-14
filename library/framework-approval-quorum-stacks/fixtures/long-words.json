@@ -1,0 +1,22 @@
+{
+  "title": "Illustrative weighted approval",
+  "threshold": 1000,
+  "members": [
+    {
+      "label": "Anlagenverantwortliche",
+      "voteWeight": 1
+    },
+    {
+      "label": "Produktionsfreigabe",
+      "voteWeight": 333
+    },
+    {
+      "label": "Systemverantwortliche",
+      "voteWeight": 666
+    },
+    {
+      "label": "Qualitätsüberwachung",
+      "voteWeight": 998
+    }
+  ]
+}

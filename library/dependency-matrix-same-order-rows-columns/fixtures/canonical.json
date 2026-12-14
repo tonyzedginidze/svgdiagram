@@ -1,0 +1,23 @@
+{
+  "title": "Illustrative service dependencies",
+  "nodes": [
+    "Portal",
+    "Identity",
+    "Documents",
+    "Storage"
+  ],
+  "edges": [
+    {
+      "from": "Portal",
+      "to": "Identity"
+    },
+    {
+      "from": "Portal",
+      "to": "Documents"
+    },
+    {
+      "from": "Documents",
+      "to": "Storage"
+    }
+  ]
+}

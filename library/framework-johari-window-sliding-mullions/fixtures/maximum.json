@@ -1,0 +1,88 @@
+{
+  "title": "Where self-assessment differs from colleague feedback in North America in August",
+  "subtext": "Sample figures from the modeling exercise. The estimates are presented here for discussion at the next planning meeting.",
+  "traits": [
+    {
+      "label": "Calm under pressure approval",
+      "quadrant": "open",
+      "before": "hidden"
+    },
+    {
+      "label": "Clear about priorities owner",
+      "quadrant": "blind",
+      "before": "hidden"
+    },
+    {
+      "label": "Protects focus time approval",
+      "quadrant": "unknown",
+      "before": "hidden"
+    },
+    {
+      "label": "Interrupts in debates review",
+      "quadrant": "hidden",
+      "before": "hidden"
+    },
+    {
+      "label": "Operational slow to delegate",
+      "quadrant": "open",
+      "before": "hidden"
+    },
+    {
+      "label": "Generous with credit records",
+      "quadrant": "blind",
+      "before": "blind"
+    },
+    {
+      "label": "Overcommits the team records",
+      "quadrant": "unknown",
+      "before": "unknown"
+    },
+    {
+      "label": "Hard to read in 1:1s records",
+      "quadrant": "hidden",
+      "before": "hidden"
+    },
+    {
+      "label": "Short replies when busy desk",
+      "quadrant": "open",
+      "before": "open"
+    },
+    {
+      "label": "Doubts own estimates records",
+      "quadrant": "blind",
+      "before": "blind"
+    },
+    {
+      "label": "Wants to coach more approval",
+      "quadrant": "unknown",
+      "before": "unknown"
+    },
+    {
+      "label": "Natural presenter operations",
+      "quadrant": "hidden",
+      "before": "hidden"
+    },
+    {
+      "label": "Patient with ambiguity owner",
+      "quadrant": "open",
+      "before": "open"
+    },
+    {
+      "label": "Mediates conflict well owner",
+      "quadrant": "blind",
+      "before": "blind"
+    },
+    {
+      "label": "Escalation Calm under review",
+      "quadrant": "unknown",
+      "before": "unknown"
+    },
+    {
+      "label": "Assessment Clear about owner",
+      "quadrant": "hidden",
+      "before": "hidden"
+    }
+  ],
+  "beforeLabel": "Mullions at Q1 self-review owner",
+  "afterLabel": "Q3, after 360 feedback workforce"
+}

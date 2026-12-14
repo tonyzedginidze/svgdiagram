@@ -1,0 +1,17 @@
+{
+  "id": "scorecard-column-cards-dot-ratings",
+  "title": "Scorecard · option column cards · criteria rows · five-dot ratings · totals",
+  "description": "A measured criteria column aligns with icon-headed option cards, showing five-dot ratings and optional equal-weight totals.",
+  "usageNote": "Compare two or three options using supplied whole-number ratings from one to five across three to six criteria. Higher must mean better for every criterion. Not for invented ratings, weighted totals, raw measurements, or yes/no feature lists.",
+  "categories": [
+    "comparison",
+    "table"
+  ],
+  "sourceFile": "scorecard-column-cards-dot-ratings.jsx",
+  "publication": {
+    "runId": "20261005T151612177Z-bda94864de5c",
+    "reviewId": "20261005T184459300Z-334e6f1c1f51",
+    "draftSha256": "a718324947d72831c12d65b4346fbefa209f06e5733145ee481a9361eff828fc",
+    "fontId": "inter"
+  }
+}

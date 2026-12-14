@@ -1,0 +1,17 @@
+{
+  "title": "What rests on the legacy login server",
+  "subtext": "Checkout stack dependencies, from infrastructure up",
+  "components": [
+    { "name": "Cloud hosting", "description": "Managed containers and load balancers in two regions" },
+    { "name": "Billing database", "description": "Postgres cluster holding invoices and payment records" },
+    { "name": "Legacy login server", "description": "Single on-premise box issuing every customer session" },
+    { "name": "Email gateway", "description": "Third-party relay for receipts and account alerts" },
+    { "name": "Payments API", "description": "Charges cards and writes each payment to billing", "restsOn": ["Cloud hosting", "Billing database"] },
+    { "name": "Customer accounts", "description": "Profiles, saved cards and order history", "restsOn": ["Billing database", "Legacy login server"] },
+    { "name": "Notifications", "description": "Sends receipts and security alerts to signed-in users", "restsOn": ["Legacy login server", "Email gateway"] },
+    { "name": "Checkout", "description": "The flow every online order passes through", "restsOn": ["Payments API", "Customer accounts"] }
+  ],
+  "fragile": "Legacy login server",
+  "fragileLabel": "Single point of failure",
+  "atRiskLabel": "Falls with it"
+}

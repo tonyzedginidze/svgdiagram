@@ -1,0 +1,36 @@
+{
+  "title": "An illustrative vendor rollout and the checks that each delivery team completes.",
+  "subtext": "An example based on a phased nationwide rollout, with separate workstreams for account migration and customer enablement",
+  "unit": "consultant-hours",
+  "inputs": [
+    {
+      "title": "Product readiness review",
+      "description": "Validate provisioning and billing with the pilot cohort.",
+      "icon": "tabler:code",
+      "value": 800000000
+    },
+    {
+      "title": "Commercial launch review",
+      "description": "Verify pricing, procurement terms and partner contracts.",
+      "icon": "tabler:receipt",
+      "value": 1000000000
+    },
+    {
+      "title": "Customer enablement plan",
+      "description": "Write the migration guide and train all client managers.",
+      "icon": "tabler:lifebuoy",
+      "value": 800000000
+    },
+    {
+      "title": "Platform resilience test",
+      "description": "Load-test the live platform before opening registration.",
+      "icon": "tabler:shield-check",
+      "value": 800000000
+    }
+  ],
+  "outcome": {
+    "title": "Coordinated platform rollout",
+    "description": "Open signup and publish customer guides.",
+    "icon": "tabler:rocket"
+  }
+}

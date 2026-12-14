@@ -1,0 +1,17 @@
+{
+  "id": "steps-card-grid-numbered-icons",
+  "title": "Steps · card grid · numbered icon headers · optional descriptions",
+  "description": "Three to nine ordered step cards in a balanced grid, each with an icon, a legible two-digit sequence number, a title, and optional description. Equal card sizes and centered short final rows preserve reading order.",
+  "usageNote": "Use for three to nine steps of one process that each need a few lines of explanation, such as a getting-started guide, a method, or a service delivery process. Not for steps that need arrows or a path between them, dated milestones, parallel tracks, or unordered feature lists.",
+  "categories": [
+    "process",
+    "cards"
+  ],
+  "sourceFile": "steps-card-grid-numbered-icons.jsx",
+  "publication": {
+    "runId": "20261005T153325115Z-9e7e499bf0d0",
+    "reviewId": "20261005T184522422Z-c79d849dc9d6",
+    "draftSha256": "0c0da034ff0a0299503a8fba58e1f02b0f82b19c563f900699b7d50b42fa399d",
+    "fontId": "inter"
+  }
+}

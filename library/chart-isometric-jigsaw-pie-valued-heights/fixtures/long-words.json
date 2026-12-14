@@ -1,0 +1,33 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "heightLabel": "Vermögensaufstellung",
+  "heightUnit": "Sollwert",
+  "segments": [
+    {
+      "label": "Kundenbestandsverwaltung",
+      "value": 41,
+      "heightValue": 18
+    },
+    {
+      "label": "Deckungsbeitragsrechnung",
+      "value": 23,
+      "heightValue": 6
+    },
+    {
+      "label": "Längsschnittuntersuchung",
+      "value": 17,
+      "heightValue": 3.5
+    },
+    {
+      "label": "Nutzungsdatenauswertung",
+      "value": 12,
+      "heightValue": 31
+    },
+    {
+      "label": "Jahresabschlussprüfung",
+      "value": 7,
+      "heightValue": 9
+    }
+  ]
+}

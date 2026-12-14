@@ -1,0 +1,13 @@
+{
+  "title": "Big rocks first: my working week",
+  "subtext": "Hours planned against a 40-hour week, most important first",
+  "unit": "hours",
+  "capacity": 40,
+  "capacityLabel": "Working week",
+  "remainingLabel": "Unplanned",
+  "layers": [
+    { "label": "Big rocks", "value": 18, "description": "Product strategy, hiring the two senior engineers, the Q3 launch plan" },
+    { "label": "Pebbles", "value": 10, "description": "Weekly one-on-ones, design reviews and the customer advisory call" },
+    { "label": "Sand", "value": 6, "description": "Email, status updates, expense reports and ad hoc requests" }
+  ]
+}

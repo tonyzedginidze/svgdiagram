@@ -1,0 +1,29 @@
+{
+  "unit": "A",
+  "markValue": 1,
+  "upLabel": "U",
+  "inLabel": "I",
+  "outLabel": "O",
+  "levels": [
+    {
+      "label": "A",
+      "count": 0,
+      "inCount": 0,
+      "outCount": 0
+    },
+    {
+      "label": "B",
+      "count": 0,
+      "inCount": 0,
+      "outCount": 0,
+      "upCount": 0
+    },
+    {
+      "label": "C",
+      "count": 0,
+      "inCount": 0,
+      "outCount": 0,
+      "upCount": 0
+    }
+  ]
+}

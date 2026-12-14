@@ -1,0 +1,18 @@
+{
+  "itemLabel": "Week",
+  "targetLabel": "Plan",
+  "valueLabel": "Done",
+  "unit": "h",
+  "metrics": [
+    {
+      "label": "Mon",
+      "target": 4,
+      "value": 5
+    },
+    {
+      "label": "Tue",
+      "target": 4,
+      "value": 3
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "title": "How Nora and Rafael are related",
+  "subtext": "First cousins through the Vale family · illustrative genealogy",
+  "people": [
+    {
+      "id": "inez",
+      "name": "Inez Vale",
+      "birthYear": 1934,
+      "deathYear": 2016
+    },
+    {
+      "id": "leon",
+      "name": "Leon Vale",
+      "birthYear": 1932,
+      "deathYear": 2011
+    },
+    {
+      "id": "alma",
+      "name": "Alma Vale",
+      "birthYear": 1959
+    },
+    {
+      "id": "felix",
+      "name": "Felix Vale",
+      "birthYear": 1962
+    },
+    {
+      "id": "nora",
+      "name": "Nora Silva",
+      "birthYear": 1987
+    },
+    {
+      "id": "rafael",
+      "name": "Rafael Vale",
+      "birthYear": 1990
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "inez",
+        "leon"
+      ],
+      "children": [
+        "alma",
+        "felix"
+      ]
+    },
+    {
+      "parents": [
+        "alma"
+      ],
+      "children": [
+        "nora"
+      ]
+    },
+    {
+      "parents": [
+        "felix"
+      ],
+      "children": [
+        "rafael"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Infrastructure-provisioning-authorization",
+  "lanes": [
+    {
+      "name": "Platform-engineering",
+      "icon": "tabler:server"
+    },
+    {
+      "name": "Security-operations",
+      "icon": "tabler:shield"
+    }
+  ],
+  "steps": [
+    {
+      "id": "req",
+      "label": "Provisioning-request-submitted",
+      "kind": "start",
+      "lane": "Platform-engineering"
+    },
+    {
+      "id": "scan",
+      "label": "Vulnerability-assessment",
+      "kind": "process",
+      "lane": "Security-operations"
+    },
+    {
+      "id": "ok",
+      "label": "Compliance-confirmed?",
+      "kind": "decision",
+      "lane": "Security-operations"
+    },
+    {
+      "id": "deploy",
+      "label": "Infrastructure-deployed",
+      "kind": "end",
+      "lane": "Platform-engineering"
+    },
+    {
+      "id": "reject",
+      "label": "Request-permanently-declined",
+      "kind": "end",
+      "lane": "Security-operations"
+    }
+  ],
+  "edges": [
+    {
+      "from": "req",
+      "to": "scan"
+    },
+    {
+      "from": "scan",
+      "to": "ok"
+    },
+    {
+      "from": "ok",
+      "to": "deploy",
+      "label": "Compliant"
+    },
+    {
+      "from": "ok",
+      "to": "reject",
+      "label": "Noncompliant"
+    }
+  ]
+}

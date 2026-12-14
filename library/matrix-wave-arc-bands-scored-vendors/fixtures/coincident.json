@@ -1,0 +1,39 @@
+{
+  "title": "Analytics tool shortlist",
+  "subtext": "Two tools received identical panel scores",
+  "xAxis": {
+    "label": "Roadmap"
+  },
+  "yAxis": {
+    "label": "Current offering"
+  },
+  "scoreMax": 5,
+  "rings": [
+    "Niche",
+    "Contenders",
+    "Strong performers",
+    "Leaders"
+  ],
+  "nodes": [
+    {
+      "label": "Quarry BI",
+      "x": 3.5,
+      "y": 3.5
+    },
+    {
+      "label": "Lattice",
+      "x": 3.5,
+      "y": 3.5
+    },
+    {
+      "label": "Prism Analytics",
+      "x": 4.4,
+      "y": 4.2
+    },
+    {
+      "label": "Tally",
+      "x": 1.8,
+      "y": 2.4
+    }
+  ]
+}

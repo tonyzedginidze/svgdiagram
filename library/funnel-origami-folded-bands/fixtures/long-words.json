@@ -1,0 +1,33 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "stages": [
+    {
+      "title": "Platform-modernization",
+      "count": 48200,
+      "icon": "tabler:world"
+    },
+    {
+      "title": "Sicherheitsüberprüfung",
+      "count": 5784,
+      "icon": "tabler:user-plus"
+    },
+    {
+      "title": "Arbeitsplatzgestaltung",
+      "count": 1967,
+      "icon": "tabler:filter"
+    },
+    {
+      "title": "Service-level/targets",
+      "count": 612,
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Zuständigkeitsbereich",
+      "count": 171,
+      "icon": "tabler:trophy"
+    }
+  ],
+  "countLabel": "Platform-modernization",
+  "rateLabel": "Sicherheitsüberprüfung"
+}

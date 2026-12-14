@@ -1,0 +1,40 @@
+{
+  "title": "Committed funds and outstanding balance by workstream in the operating budget",
+  "subtext": "The outside rings indicate approved funds and the wound thread shows how much each team has available for its work.",
+  "prefix": "US$",
+  "suffix": "thousand USD",
+  "valueLabel": "Quarterly left",
+  "capacityLabel": "Central budget",
+  "spools": [
+    {
+      "label": "Enterprise paid search",
+      "capacity": 1000,
+      "value": 0
+    },
+    {
+      "label": "Global field marketing",
+      "capacity": 880,
+      "value": 528
+    },
+    {
+      "label": "Content implementation",
+      "capacity": 760,
+      "value": 456
+    },
+    {
+      "label": "Local events portfolio",
+      "capacity": 640,
+      "value": 384
+    },
+    {
+      "label": "Tooling implementation",
+      "capacity": 520,
+      "value": 312
+    },
+    {
+      "label": "Core customer research",
+      "capacity": 400,
+      "value": 400
+    }
+  ]
+}

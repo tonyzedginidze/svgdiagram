@@ -1,0 +1,31 @@
+{
+  "title": "An illustrative press queue shows the same jobs scheduled in two distinct orders",
+  "subtext": "Every job arrives together before the press starts. The chart compares wait times while keeping each run time unchanged.",
+  "timeUnit": "shop hours",
+  "jobs": [
+    {
+      "name": "Prepare catalog cover",
+      "duration": 10000
+    },
+    {
+      "name": "Publish outreach page",
+      "duration": 5.125
+    },
+    {
+      "name": "Review feature proofs",
+      "duration": 604.5
+    },
+    {
+      "name": "Review inventory tags",
+      "duration": 1650
+    },
+    {
+      "name": "Print regional labels",
+      "duration": 22.8
+    },
+    {
+      "name": "Prepare packing slips",
+      "duration": 9800
+    }
+  ]
+}

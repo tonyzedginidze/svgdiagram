@@ -1,0 +1,137 @@
+{
+  "title": "Illustrative example",
+  "itemLabel": "Migration work items",
+  "valueLabel": "Percent complete",
+  "periods": [
+    "Week 01 2027",
+    "Week 02 2027",
+    "Week 03 2027",
+    "Week 04 2027",
+    "Week 05 2027",
+    "Week 06 2027",
+    "Week 07 2027",
+    "Week 08 2027",
+    "Week 09 2027",
+    "Week 10 2027",
+    "Week 11 2027",
+    "Week 12 2027"
+  ],
+  "tasks": [
+    {
+      "group": "Assessment and discovery",
+      "label": "Confirm expected order count",
+      "start": "Week 01 2027",
+      "end": "Week 02 2027",
+      "value": 100
+    },
+    {
+      "group": "Assessment and discovery",
+      "label": "List every current user role",
+      "start": "Week 02 2027",
+      "end": "Week 02 2027",
+      "value": 100
+    },
+    {
+      "group": "Assessment and discovery",
+      "label": "Review local retention rules",
+      "start": "Week 02 2027",
+      "end": "Week 03 2027",
+      "value": 100
+    },
+    {
+      "group": "Assessment and discovery",
+      "label": "Approve the workflow to test",
+      "start": "Week 03 2027",
+      "end": "Week 04 2027",
+      "value": 100
+    },
+    {
+      "group": "System setup and testing",
+      "label": "Draw an updated location map",
+      "start": "Week 03 2027",
+      "end": "Week 05 2027",
+      "value": 100
+    },
+    {
+      "group": "System setup and testing",
+      "label": "Verify each assigned storage",
+      "start": "Week 04 2027",
+      "end": "Week 07 2027",
+      "value": 50
+    },
+    {
+      "group": "System setup and testing",
+      "label": "Update the dispatch overview",
+      "start": "Week 06 2027",
+      "end": "Week 08 2027",
+      "value": 100
+    },
+    {
+      "group": "System setup and testing",
+      "label": "Test heavy parcel shipments.",
+      "start": "Week 07 2027",
+      "end": "Week 08 2027",
+      "value": 100
+    },
+    {
+      "group": "Training and preparation",
+      "label": "Train incoming shift leaders",
+      "start": "Week 06 2027",
+      "end": "Week 09 2027",
+      "value": 40
+    },
+    {
+      "group": "Training and preparation",
+      "label": "Rehearse handling a returned",
+      "start": "Week 07 2027",
+      "end": "Week 08 2027",
+      "value": 50
+    },
+    {
+      "group": "Training and preparation",
+      "label": "Print the revised task cards",
+      "start": "Week 08 2027",
+      "end": "Week 09 2027",
+      "value": 25
+    },
+    {
+      "group": "Training and preparation",
+      "label": "Pair each hire with a mentor",
+      "start": "Week 09 2027",
+      "end": "Week 10 2027",
+      "value": 0
+    },
+    {
+      "group": "Readiness and deployment",
+      "label": "Send advance downtime notice",
+      "start": "Week 09 2027",
+      "end": "Week 10 2027",
+      "value": 0
+    },
+    {
+      "group": "Readiness and deployment",
+      "label": "Archive historic order files",
+      "start": "Week 10 2027",
+      "end": "Week 10 2027",
+      "value": 0
+    },
+    {
+      "group": "Readiness and deployment",
+      "label": "Verify the contracted routes",
+      "start": "Week 11 2027",
+      "end": "Week 11 2027",
+      "value": 0
+    },
+    {
+      "group": "Readiness and deployment",
+      "label": "Open the new dispatch screen",
+      "start": "Week 12 2027",
+      "end": "Week 12 2027",
+      "value": 0
+    }
+  ],
+  "highlight": {
+    "position": "Week 07 2027",
+    "label": "Current workweek"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "title": "From studio observations to proposed actions with precise TOWS factor references",
+  "subtext": "Fictional studio: all actions are proposals grounded in supplied local SWOT factors; none is evidence of future success.",
+  "factors": [
+    {
+      "id": "skill-access",
+      "group": "strengths",
+      "label": "Access expertise informs carefully scoped public tenders"
+    },
+    {
+      "id": "partner-base",
+      "group": "strengths",
+      "label": "Established studio partners support specialist delivery."
+    },
+    {
+      "id": "capacity-gap",
+      "group": "weaknesses",
+      "label": "Limited reviewer capacity constrains parallel contracts."
+    },
+    {
+      "id": "market-reach",
+      "group": "weaknesses",
+      "label": "Weak recognition outside the existing procurement niche."
+    },
+    {
+      "id": "demand-needs",
+      "group": "opportunities",
+      "label": "Public tenders seek independently reviewed accessibility"
+    },
+    {
+      "id": "buyer-skills",
+      "group": "opportunities",
+      "label": "Buyers want practical training for accessible purchasing"
+    },
+    {
+      "id": "rival-prices",
+      "group": "threats",
+      "label": "Generalist firms compete through lower advertised costs."
+    },
+    {
+      "id": "tender-cycle",
+      "group": "threats",
+      "label": "Procurement cycles delay commitments and strain planning"
+    }
+  ],
+  "strategies": [
+    {
+      "from": "skill-access",
+      "to": "demand-needs",
+      "description": "Offer specialist reviews to procurement teams that need documented accessibility evidence in their tender steps."
+    },
+    {
+      "from": "partner-base",
+      "to": "buyer-skills",
+      "description": "Pilot procurement training with a partner who can support delivery while the studio develops specialist lessons."
+    },
+    {
+      "from": "capacity-gap",
+      "to": "demand-needs",
+      "description": "Agree delivery partnerships to cover routine implementation while this studio retains specialist quality review."
+    },
+    {
+      "from": "market-reach",
+      "to": "buyer-skills",
+      "description": "Offer practical procurement training for buyers to introduce specialist expertise beyond the studio's own niche."
+    },
+    {
+      "from": "skill-access",
+      "to": "rival-prices",
+      "description": "Explain the value of specialist review to buyers comparing lower advertised fees from generalist service groups."
+    },
+    {
+      "from": "capacity-gap",
+      "to": "rival-prices",
+      "description": "Prioritize specialist work that fits reviewer availability instead of accepting every competing low-fee request."
+    }
+  ],
+  "groups": [
+    {
+      "group": "strengths",
+      "label": "Specialist strengths"
+    },
+    {
+      "group": "weaknesses",
+      "label": "Capacity constraints"
+    },
+    {
+      "group": "opportunities",
+      "label": "Demand opportunities"
+    },
+    {
+      "group": "threats",
+      "label": "Competitor pressures"
+    }
+  ]
+}

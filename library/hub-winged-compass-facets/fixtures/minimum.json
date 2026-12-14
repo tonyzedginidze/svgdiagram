@@ -1,0 +1,24 @@
+{
+  "hub": {
+    "title": "A",
+    "icon": "tabler:compass"
+  },
+  "satellites": [
+    {
+      "title": "A",
+      "icon": "tabler:flag"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "D",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

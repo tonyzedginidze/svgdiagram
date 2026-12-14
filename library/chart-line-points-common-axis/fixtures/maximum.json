@@ -1,0 +1,80 @@
+{
+  "title": "Stable service delivery supports teams with clear source data and shared reviews",
+  "subtext": "Stable service delivery supports teams with clear source data and shared review for customer planning and team capacity.",
+  "categories": [
+    "A Customer value reviews",
+    "B Customer value reviews",
+    "C Customer value reviews",
+    "D Customer value reviews",
+    "E Customer value reviews",
+    "F Customer value reviews",
+    "G Customer value reviews",
+    "H Customer value reviews",
+    "I Customer value reviews",
+    "J Customer value reviews"
+  ],
+  "series": [
+    {
+      "name": "A Data stewardship readiness",
+      "values": [
+        10,
+        21,
+        32,
+        43,
+        54,
+        15,
+        26,
+        37,
+        48,
+        59
+      ]
+    },
+    {
+      "name": "B Data stewardship readiness",
+      "values": [
+        20,
+        43,
+        66,
+        86,
+        109,
+        32,
+        52,
+        75,
+        98,
+        118
+      ]
+    },
+    {
+      "name": "C Data stewardship readiness",
+      "values": [
+        30,
+        65,
+        100,
+        129,
+        164,
+        49,
+        78,
+        113,
+        148,
+        177
+      ]
+    },
+    {
+      "name": "D Data stewardship readiness",
+      "values": [
+        40,
+        87,
+        134,
+        172,
+        219,
+        66,
+        104,
+        151,
+        198,
+        236
+      ]
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "net receipts"
+}

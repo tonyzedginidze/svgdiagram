@@ -1,0 +1,53 @@
+{
+  "title": "Two receiving points cover all six pickup locations",
+  "subtext": "Illustrative campus floor model with equal straight-line reach and a common coordinate unit",
+  "unit": "decimeter",
+  "width": 1000,
+  "depth": 1000,
+  "sites": [
+    {
+      "name": "West receiving point",
+      "x": 0,
+      "y": 0,
+      "reachRadius": 1000
+    },
+    {
+      "name": "East receiving point",
+      "x": 1000,
+      "y": 1000,
+      "reachRadius": 1000
+    }
+  ],
+  "waypoints": [
+    {
+      "name": "Central service desk",
+      "x": 500,
+      "y": 500
+    },
+    {
+      "name": "South gallery pickup",
+      "x": 800,
+      "y": 700
+    },
+    {
+      "name": "West security podium",
+      "x": 100,
+      "y": 550
+    },
+    {
+      "name": "North lobby entrance",
+      "x": 350,
+      "y": 0
+    },
+    {
+      "name": "East shuttle shelter",
+      "x": 1000,
+      "y": 400
+    },
+    {
+      "name": "South queue entrance",
+      "x": 500,
+      "y": 1000
+    }
+  ]
+}

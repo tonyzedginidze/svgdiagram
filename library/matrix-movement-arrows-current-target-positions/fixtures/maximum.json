@@ -1,0 +1,112 @@
+{
+  "xAxis": {
+    "label": "Customer service renewal",
+    "unit": "million sold"
+  },
+  "yAxis": {
+    "label": "Customer support renewal",
+    "unit": "million sold"
+  },
+  "xSplit": 50,
+  "ySplit": 50,
+  "quadrants": [
+    "Customer account renewal",
+    "Customer delivery review",
+    "Customer process renewal",
+    "Customer channel renewal"
+  ],
+  "currentLabel": "Customer service",
+  "targetLabel": "Customer support",
+  "nodes": [
+    {
+      "label": "Regional support renewal",
+      "x": 5,
+      "y": 15,
+      "destination": {
+        "x": 10,
+        "y": 20
+      }
+    },
+    {
+      "label": "Regional account renewal",
+      "x": 25,
+      "y": 15,
+      "destination": {
+        "x": 30,
+        "y": 20
+      }
+    },
+    {
+      "label": "Regional delivery review",
+      "x": 45,
+      "y": 15,
+      "destination": {
+        "x": 50,
+        "y": 20
+      }
+    },
+    {
+      "label": "Regional process renewal",
+      "x": 65,
+      "y": 15,
+      "destination": {
+        "x": 70,
+        "y": 20
+      }
+    },
+    {
+      "label": "Regional channel renewal",
+      "x": 85,
+      "y": 15,
+      "destination": {
+        "x": 90,
+        "y": 20
+      }
+    },
+    {
+      "label": "Regional capacity review",
+      "x": 5,
+      "y": 75,
+      "destination": {
+        "x": 10,
+        "y": 80
+      }
+    },
+    {
+      "label": "Regional research review",
+      "x": 25,
+      "y": 75,
+      "destination": {
+        "x": 30,
+        "y": 80
+      }
+    },
+    {
+      "label": "Regional planning review",
+      "x": 45,
+      "y": 75,
+      "destination": {
+        "x": 50,
+        "y": 80
+      }
+    },
+    {
+      "label": "Platform service renewal",
+      "x": 65,
+      "y": 75,
+      "destination": {
+        "x": 70,
+        "y": 80
+      }
+    },
+    {
+      "label": "Platform support renewal",
+      "x": 85,
+      "y": 75,
+      "destination": {
+        "x": 90,
+        "y": 80
+      }
+    }
+  ]
+}

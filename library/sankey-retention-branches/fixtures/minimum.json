@@ -1,0 +1,15 @@
+{
+  "unit": "u",
+  "count": 3,
+  "remainingLabel": "A",
+  "stages": [
+    {
+      "label": "B",
+      "count": 1
+    },
+    {
+      "label": "C",
+      "count": 1
+    }
+  ]
+}

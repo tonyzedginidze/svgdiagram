@@ -1,0 +1,17 @@
+{
+  "id": "comparison-harbor-tide-boats-market-growth",
+  "title": "Comparison · rising tide lifts all boats · harbor water at the reference growth · moored boats riding above or below it by their own growth · tide staff · flags",
+  "description": "A projected harbor basin behind a quay wall, its water standing at the reference growth on a graduated tide staff. Three to five moored boats float on that tide, each hull's painted load line set exactly at its own growth on the staff's scale, so a boat growing faster than the reference rides high with bottom paint showing and a slower one sits low, its topsides under water. Each mast flies a flag with the item's name, growth and difference from the reference.",
+  "usageNote": "Use for growth measured against a shared reference growth, a rising tide lifts all boats: product lines against their market, regions against national growth, funds against a benchmark index, stores against same-store sales, teams against company-wide productivity gains. Needs three to five items and one reference, all as percentage growth on the same basis. Not for absolute amounts, shares of a whole, or values without a common reference.",
+  "categories": [
+    "comparison",
+    "chart"
+  ],
+  "sourceFile": "comparison-harbor-tide-boats-market-growth.jsx",
+  "publication": {
+    "runId": "20261210T203619354Z-16a18deba4ca",
+    "reviewId": "20261210T203936239Z-2fd07e0a5715",
+    "draftSha256": "36faa3eced2957c2e3605b5fefc093f115d7c361912ee66f70ddc97acbaf5ebe",
+    "fontId": "inter"
+  }
+}

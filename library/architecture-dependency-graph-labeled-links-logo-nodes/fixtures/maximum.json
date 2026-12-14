@@ -1,0 +1,138 @@
+{
+  "title": "The Acme retail platform and every service call between its parts",
+  "subtext": "Service dependency map after the 2026 platform migration, with the protocol of each call",
+  "nodes": [
+    {
+      "id": "api-gateway",
+      "label": "Edge API gateway",
+      "description": "Routing and rate limits",
+      "icon": "tabler:api"
+    },
+    {
+      "id": "identity",
+      "label": "Identity service",
+      "description": "Sign-in and tokens",
+      "icon": "tabler:lock"
+    },
+    {
+      "id": "orders",
+      "label": "Order management",
+      "description": "Order lifecycle",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "id": "catalog",
+      "label": "Product catalog",
+      "description": "Products and prices",
+      "icon": "tabler:books"
+    },
+    {
+      "id": "cache",
+      "label": "Session cache",
+      "description": "Sessions and carts",
+      "icon": "thesvg-color:redis"
+    },
+    {
+      "id": "inventory",
+      "label": "Inventory service",
+      "description": "Stock reservations",
+      "icon": "tabler:packages"
+    },
+    {
+      "id": "payments",
+      "label": "Payment service",
+      "description": "Charges and refunds",
+      "icon": "tabler:credit-card"
+    },
+    {
+      "id": "orders-db",
+      "label": "Orders database",
+      "description": "Order records",
+      "icon": "thesvg-color:postgresql"
+    },
+    {
+      "id": "event-bus",
+      "label": "Event bus",
+      "description": "Domain events",
+      "icon": "thesvg-color:apache-kafka-light"
+    },
+    {
+      "id": "notify",
+      "label": "Notifications",
+      "description": "Email and push",
+      "icon": "tabler:bell"
+    }
+  ],
+  "edges": [
+    {
+      "from": "api-gateway",
+      "to": "identity",
+      "label": "gRPC"
+    },
+    {
+      "from": "api-gateway",
+      "to": "orders",
+      "label": "gRPC"
+    },
+    {
+      "from": "api-gateway",
+      "to": "catalog",
+      "label": "gRPC"
+    },
+    {
+      "from": "identity",
+      "to": "cache",
+      "label": "RESP"
+    },
+    {
+      "from": "orders",
+      "to": "inventory",
+      "label": "gRPC"
+    },
+    {
+      "from": "orders",
+      "to": "payments",
+      "label": "gRPC"
+    },
+    {
+      "from": "payments",
+      "to": "orders",
+      "label": "events"
+    },
+    {
+      "from": "orders",
+      "to": "orders-db",
+      "label": "SQL"
+    },
+    {
+      "from": "inventory",
+      "to": "event-bus",
+      "label": "events"
+    },
+    {
+      "from": "payments",
+      "to": "event-bus",
+      "label": "events"
+    },
+    {
+      "from": "event-bus",
+      "to": "notify",
+      "label": "events"
+    },
+    {
+      "from": "catalog",
+      "to": "inventory",
+      "label": "gRPC"
+    },
+    {
+      "from": "catalog",
+      "to": "cache",
+      "label": "RESP"
+    },
+    {
+      "from": "payments",
+      "to": "notify",
+      "label": "REST"
+    }
+  ]
+}

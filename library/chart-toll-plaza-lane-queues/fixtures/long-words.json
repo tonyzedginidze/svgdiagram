@@ -1,0 +1,39 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "unit": "Fallzahlen",
+  "timeUnit": "hour",
+  "markValue": 5,
+  "lanes": [
+    {
+      "name": "QA",
+      "icon": "tabler:phone",
+      "queue": 30,
+      "capacity": 40
+    },
+    {
+      "name": "A",
+      "icon": "tabler:message-circle",
+      "queue": 48,
+      "capacity": 120
+    },
+    {
+      "name": "Freigabestand",
+      "icon": "tabler:mail",
+      "queue": 35,
+      "capacity": 90
+    },
+    {
+      "name": "Prüfplan",
+      "icon": "tabler:at",
+      "queue": 12,
+      "capacity": 30
+    },
+    {
+      "name": "Nachweis",
+      "icon": "tabler:robot",
+      "queue": 22,
+      "capacity": 220
+    }
+  ]
+}

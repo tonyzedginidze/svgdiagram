@@ -1,0 +1,51 @@
+{
+  "title": "Illustrative operations record",
+  "subtext": "All categories and readings are fictional.",
+  "timeUnit": "min",
+  "routes": [
+    {
+      "name": "Werkstattregistrierung"
+    },
+    {
+      "name": "Onlineportalbuchung"
+    }
+  ],
+  "sections": [
+    {
+      "group": "Werkstattregistrierung",
+      "label": "Antragsvoraussetzungen",
+      "kind": "active",
+      "duration": 0.65
+    },
+    {
+      "group": "Werkstattregistrierung",
+      "label": "Terminverfügbarkeitscheck",
+      "kind": "waiting",
+      "duration": 22
+    },
+    {
+      "group": "Werkstattregistrierung",
+      "label": "Sicherheitsunterweisung",
+      "kind": "active",
+      "duration": 2.1
+    },
+    {
+      "group": "Onlineportalbuchung",
+      "label": "Onlineidentitätsprüfung",
+      "kind": "active",
+      "duration": 2
+    },
+    {
+      "group": "Onlineportalbuchung",
+      "label": "Bearbeitungsrückmeldung",
+      "kind": "waiting",
+      "duration": 12.25
+    },
+    {
+      "group": "Onlineportalbuchung",
+      "label": "Auftragsdokumentation",
+      "kind": "active",
+      "duration": 6.1
+    }
+  ]
+}

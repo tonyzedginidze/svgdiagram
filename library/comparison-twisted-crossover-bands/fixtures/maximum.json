@@ -1,0 +1,54 @@
+{
+  "title": "Illustrative service operating choices plan for a fictional key delivery network",
+  "subtext": "The fictional interdepartmental team records service operating choices results across the region before the next review.",
+  "left": {
+    "label": "Weekly current measurement",
+    "entries": [
+      {
+        "title": "Weekly proposed checks",
+        "description": "Assess the current service records with the team before each launch.",
+        "icon": "tabler:database"
+      },
+      {
+        "title": "Weekly manual handover",
+        "description": "Document the latest service feedback from all sites with team leads.",
+        "icon": "tabler:mail"
+      },
+      {
+        "title": "Automated requirements",
+        "description": "Plan staff coverage with team leads before approving the next phase.",
+        "icon": "tabler:server"
+      },
+      {
+        "title": "Weekly shared forecast",
+        "description": "Measure the current plan with the pilot team before the next review.",
+        "icon": "tabler:alert-triangle"
+      }
+    ]
+  },
+  "right": {
+    "label": "Weekly current measurement",
+    "entries": [
+      {
+        "title": "Weekly proposed checks",
+        "description": "Assess the current service records with the team before each launch.",
+        "icon": "tabler:chart-bar"
+      },
+      {
+        "title": "Weekly manual handover",
+        "description": "Document the latest service feedback from all sites with team leads.",
+        "icon": "tabler:lock"
+      },
+      {
+        "title": "Automated requirements",
+        "description": "Plan staff coverage with team leads before approving the next phase.",
+        "icon": "tabler:bolt"
+      },
+      {
+        "title": "Weekly shared forecast",
+        "description": "Measure the current plan with the pilot team before the next review.",
+        "icon": "tabler:rocket"
+      }
+    ]
+  }
+}

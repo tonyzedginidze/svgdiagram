@@ -1,0 +1,33 @@
+{
+  "title": "Developer docs coverage to inform the next review before the start of the pilot.",
+  "subtext": "Pages written and still missing per product area, Q3 audit · from the latest weekly report before the start of the pilot",
+  "groups": [
+    {
+      "label": "Key getting started East",
+      "placedCount": 16,
+      "missingCount": 0
+    },
+    {
+      "label": "Key aPI reference review",
+      "placedCount": 12,
+      "missingCount": 4
+    },
+    {
+      "label": "Key sDK guides operation",
+      "placedCount": 8,
+      "missingCount": 8
+    },
+    {
+      "label": "Key admin console review",
+      "placedCount": 4,
+      "missingCount": 12
+    },
+    {
+      "label": "Key migration projection",
+      "placedCount": 0,
+      "missingCount": 16
+    }
+  ],
+  "placedLabel": "Key written estimate",
+  "missingLabel": "Key missing estimate"
+}

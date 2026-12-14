@@ -1,0 +1,36 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "steps": [
+    {
+      "title": "Betriebsplanung",
+      "status": "Betriebsplanung",
+      "kind": "open",
+      "description": "Betriebsplanung/Betriebsplanung"
+    },
+    {
+      "title": "Qualitätskontrolle",
+      "status": "Qualitätskontrolle",
+      "kind": "open",
+      "description": "Qualitätskontrolle/Qualitätskontrolle"
+    },
+    {
+      "title": "Anwendungsanalyse",
+      "status": "Anwendungsanalyse",
+      "kind": "ajar",
+      "description": "Anwendungsanalyse/Anwendungsanalyse"
+    },
+    {
+      "title": "Kundenbetreuung",
+      "status": "Kundenbetreuung",
+      "kind": "closed",
+      "description": "Kundenbetreuung/Kundenbetreuung"
+    },
+    {
+      "title": "Zugriffsplanung",
+      "status": "Zugriffsplanung",
+      "kind": "closed",
+      "description": "Zugriffsplanung/Zugriffsplanung"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "milestones": [
+    {
+      "date": "Mär 27",
+      "title": "Zürich",
+      "description": "Review work in Zürich."
+    },
+    {
+      "date": "Mär 27",
+      "title": "Łódź",
+      "description": "Review work in Łódź."
+    },
+    {
+      "date": "Mär 27",
+      "title": "İzmir",
+      "description": "Review work in İzmir."
+    },
+    {
+      "date": "Mär 27",
+      "title": "Malmö",
+      "description": "Review work in Malmö."
+    },
+    {
+      "date": "Mär 27",
+      "title": "Genève",
+      "description": "Review work in Genève."
+    },
+    {
+      "date": "Mär 27",
+      "title": "Tromsø",
+      "description": "Review work in Tromsø."
+    },
+    {
+      "date": "Mär 27",
+      "title": "A Coruña",
+      "description": "Review work in A Coruña."
+    }
+  ]
+}

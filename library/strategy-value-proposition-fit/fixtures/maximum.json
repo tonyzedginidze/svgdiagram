@@ -1,0 +1,32 @@
+{
+  "title": "An illustrative value proposition matches a repair offer with a customer profile",
+  "subtext": "The two sides align an offer with one customer profile. The entries describe proposed fit using the documented examples.",
+  "beforeLabel": "Workshop coordination system",
+  "afterLabel": "Supervisors of local repairs",
+  "blocks": [
+    {
+      "block": "products",
+      "description": "A staffed booking and parts desk for workshop repairs."
+    },
+    {
+      "block": "relievers",
+      "description": "Keep practical repair options visible at every intake."
+    },
+    {
+      "block": "creators",
+      "description": "Send a status update when parts become available again"
+    },
+    {
+      "block": "jobs",
+      "description": "Coordinate all repair visits with the correct workshop"
+    },
+    {
+      "block": "pains",
+      "description": "Repeated visits to check whether the repair has begun."
+    },
+    {
+      "block": "gains",
+      "description": "Pickup dates free workshop staff for other assignments"
+    }
+  ]
+}

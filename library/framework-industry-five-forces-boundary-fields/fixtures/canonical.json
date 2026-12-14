@@ -1,0 +1,12 @@
+{
+  "title": "Discuss the competitive pressures around a market",
+  "subtext": "Fictional coworking hypotheses · supplied Five Forces roles, without strength scores",
+  "subject": { "title": "Local coworking spaces" },
+  "nodes": [
+    { "id": "E1", "kind": "entrants", "title": "Fitted offices can add shared desks" },
+    { "id": "S1", "kind": "suppliers", "title": "Few suitable buildings are available" },
+    { "id": "B1", "kind": "buyers", "title": "Members can compare nearby spaces" },
+    { "id": "T1", "kind": "substitutes", "title": "Working from home remains convenient" },
+    { "id": "R1", "kind": "rivalry", "title": "Local spaces advertise flexible plans" }
+  ]
+}

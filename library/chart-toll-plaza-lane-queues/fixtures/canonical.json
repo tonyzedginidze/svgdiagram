@@ -1,0 +1,14 @@
+{
+  "title": "Phone callers wait longest despite a shorter queue",
+  "subtext": "Support requests waiting at 10:00 by channel, illustrative",
+  "unit": "requests",
+  "timeUnit": "hour",
+  "markValue": 5,
+  "lanes": [
+    { "name": "Phone", "icon": "tabler:phone", "queue": 30, "capacity": 40 },
+    { "name": "Live chat", "icon": "tabler:message-circle", "queue": 48, "capacity": 120 },
+    { "name": "Email", "icon": "tabler:mail", "queue": 35, "capacity": 90 },
+    { "name": "Social DMs", "icon": "tabler:at", "queue": 12, "capacity": 30 },
+    { "name": "Chatbot", "icon": "tabler:robot", "queue": 22, "capacity": 220 }
+  ]
+}

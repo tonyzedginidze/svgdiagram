@@ -1,0 +1,11 @@
+{
+  "title": "Headcount by department and level",
+  "subtext": "Research is budgeted but not yet staffed; one principal role sits in Operations",
+  "categories": ["Engineering", "Sales", "Research", "Operations"],
+  "series": [
+    { "name": "Individual contributor", "values": [212, 84, 0, 1310] },
+    { "name": "Manager", "values": [28, 12, 0, 96] },
+    { "name": "Director", "values": [6, 0, 0, 14] },
+    { "name": "Principal", "values": [0, 0, 0, 1] }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "The quarterly product growth cycle",
+  "subtext": "Eight recurring stages that turn market signals into sustained retention",
+  "stages": [
+    { "title": "Discover", "description": "Interview customers and analyze usage data to uncover unmet needs", "icon": "tabler:compass" },
+    { "title": "Prioritize", "description": "Score opportunities by impact and effort to focus team capacity", "icon": "tabler:list-check" },
+    { "title": "Design", "description": "Prototype workflows and validate usability with target accounts", "icon": "tabler:pencil" },
+    { "title": "Build", "description": "Deliver incremental releases behind feature flags with automated checks", "icon": "tabler:code" },
+    { "title": "Launch", "description": "Coordinate enablement, messaging and rollout across customer segments", "icon": "tabler:rocket" },
+    { "title": "Adopt", "description": "Guide onboarding and in-product activation toward first value", "icon": "tabler:users" },
+    { "title": "Measure", "description": "Track retention, conversion and support volume against targets", "icon": "tabler:chart-line" },
+    { "title": "Refine", "description": "Synthesize learnings into backlog updates for the next cycle", "icon": "tabler:refresh" }
+  ]
+}

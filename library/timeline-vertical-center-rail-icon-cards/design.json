@@ -1,0 +1,16 @@
+{
+  "id": "timeline-vertical-center-rail-icon-cards",
+  "title": "Timeline · vertical center rail · cards alternating left and right · icon badges · dates on the rail",
+  "description": "A vertical rail down the middle with milestone cards alternating left and right; each card has an icon badge beside its title and description and joins its rail marker by a neutral connector, with an optional date beside the marker on the far side of the rail.",
+  "usageNote": "Use for three to eight milestones or phases in time order that read top to bottom, such as a project rollout, a product launch, a company history, or a migration plan, with or without dates. Not for comparisons, hierarchies, cycles that repeat, or items with no order in time.",
+  "categories": [
+    "timeline"
+  ],
+  "sourceFile": "timeline-vertical-center-rail-icon-cards.jsx",
+  "publication": {
+    "runId": "20261005T160056602Z-adf699e132ec",
+    "reviewId": "20261005T184603623Z-d794719e2d59",
+    "draftSha256": "34adcfb4fb2c2bfc592f93babb051f1540c41ca7459b4485f009e69fff1afa87",
+    "fontId": "inter"
+  }
+}

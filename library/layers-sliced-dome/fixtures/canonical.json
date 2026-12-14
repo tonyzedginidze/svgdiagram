@@ -1,0 +1,14 @@
+{
+  "title": "Core subscriptions carry almost half of recurring revenue",
+  "subtext": "Illustrative annual recurring revenue by layer, from the base up",
+  "totalLabel": "Annual recurring revenue",
+  "prefix": "$",
+  "suffix": "M",
+  "segments": [
+    { "label": "Core subscriptions", "value": 18.6 },
+    { "label": "Add-on modules", "value": 8.9 },
+    { "label": "Usage overage", "value": 5.4 },
+    { "label": "Professional services", "value": 4.1 },
+    { "label": "Partner marketplace", "value": 3.2 }
+  ]
+}

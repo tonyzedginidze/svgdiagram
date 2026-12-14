@@ -1,0 +1,17 @@
+{
+  "id": "journey-map-grid-stage-columns-lanes",
+  "title": "Journey map · stage columns · labeled perspective lanes",
+  "description": "Three to five chronological stage columns, each with an icon and title, cross labeled lanes of supplied actions, thoughts, pain points and opportunities. Missing perspectives are explicit; wholly absent lanes are omitted.",
+  "usageNote": "Use for customer or user journeys with stage-specific actions and observations, such as onboarding research or service design. Not for dated timelines, option comparisons or internal process charts without a user perspective.",
+  "categories": [
+    "journey",
+    "table"
+  ],
+  "sourceFile": "journey-map-grid-stage-columns-lanes.jsx",
+  "publication": {
+    "runId": "20261005T185211098Z-1e88d1ed84e9",
+    "reviewId": "20261005T191238354Z-2086a3cfb583",
+    "draftSha256": "810894b7b6316cc3ca05719a3c2e44286c066ccbfdc51b78fd2f43bca4d067a1",
+    "fontId": "inter"
+  }
+}

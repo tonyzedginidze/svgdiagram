@@ -1,0 +1,9 @@
+{
+  "title": "When should replenishment place the next order?",
+  "subtext": "Illustrative continuous-review policy · fixed demand and supplier lead time",
+  "unit": "units",
+  "demandRate": 20,
+  "quantity": 240,
+  "leadTime": 5,
+  "safetyStock": 60
+}

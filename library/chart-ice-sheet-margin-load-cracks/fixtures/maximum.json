@@ -1,0 +1,44 @@
+{
+  "title": "Two covenants crack under the downside · covering the first phase of the rollout",
+  "subtext": "EBITDA headroom per covenant against the board's downside scenario, FY2027 · for the teams in the current planning cycle",
+  "buffers": [
+    {
+      "label": "Key net leverage release",
+      "margin": 1000000000,
+      "exposure": 1000000000
+    },
+    {
+      "label": "Key interest cover group",
+      "margin": 900000000,
+      "exposure": 950000000
+    },
+    {
+      "label": "Shared minimum liquidity",
+      "margin": 800000000,
+      "exposure": 900000000
+    },
+    {
+      "label": "Local fixed charge cover",
+      "margin": 700000000,
+      "exposure": 850000000
+    },
+    {
+      "label": "Key capex basket release",
+      "margin": 600000000,
+      "exposure": 800000000
+    },
+    {
+      "label": "Key net leverage program",
+      "margin": 500000000,
+      "exposure": 750000000
+    },
+    {
+      "label": "Key interest cover check",
+      "margin": 400000000,
+      "exposure": 700000000
+    }
+  ],
+  "unit": "Key $M group",
+  "marginLabel": "Key eBITDA headroom estimate",
+  "exposureLabel": "Key downside EBITDA hit East"
+}

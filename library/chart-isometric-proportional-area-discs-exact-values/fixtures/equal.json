@@ -1,0 +1,17 @@
+{
+  "valueLabel": "Requests",
+  "nodes": [
+    {
+      "label": "A",
+      "value": 7
+    },
+    {
+      "label": "B",
+      "value": 7
+    },
+    {
+      "label": "C",
+      "value": 7
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "One shared capability, two distinct teams",
+  "subtext": "Illustrative team memberships",
+  "groups": [
+    {
+      "id": "customer",
+      "name": "Customer team",
+      "description": "Understand and support users"
+    },
+    {
+      "id": "delivery",
+      "name": "Delivery team",
+      "description": "Build and operate the service"
+    }
+  ],
+  "subject": {
+    "title": "Service design",
+    "description": "One capability shared by both"
+  },
+  "nodes": [
+    {
+      "group": "customer",
+      "title": "Research"
+    },
+    {
+      "group": "delivery",
+      "title": "Product"
+    },
+    {
+      "group": "customer",
+      "title": "Support"
+    },
+    {
+      "group": "delivery",
+      "title": "Engineering"
+    },
+    {
+      "group": "customer",
+      "title": "Success"
+    },
+    {
+      "group": "delivery",
+      "title": "Operations"
+    }
+  ]
+}

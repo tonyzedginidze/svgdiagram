@@ -1,0 +1,42 @@
+{
+  "title": "The platform layers that route requests from the public edge to managed compute.",
+  "subtext": "Each slab names a layer by its responsibility and the technology that performs it, with the request-facing layers first.",
+  "layers": [
+    {
+      "title": "EU traffic and edge delivery",
+      "label": "Edge-TLS-Endpunkte",
+      "value": "CDN und Firewall",
+      "description": "Route public traffic through the regional cache, TLS edge and application firewall in production"
+    },
+    {
+      "title": "EU gateway request mediation",
+      "label": "Anfragevermittlung",
+      "value": "OAuth-Richtlinie",
+      "description": "Authorize each client, validate the inbound payload and enforce its rate quota before going live"
+    },
+    {
+      "title": "EU application service logic",
+      "label": "Anwendungsservices",
+      "value": "Stateless Module",
+      "description": "Execute product workflows and persist consistent state across regional services for the customer"
+    },
+    {
+      "title": "Local event delivery control",
+      "label": "Ereignisverteilung",
+      "value": "Persistente Jobs",
+      "description": "Queue background work and expose event retries to the owning application team at the next review"
+    },
+    {
+      "title": "Transactional record storage",
+      "label": "Transaktions-Cache",
+      "value": "Replica clusters",
+      "description": "Store transactions and hold a regional read replica for recovery and reporting before going live"
+    },
+    {
+      "title": "Compute network architecture",
+      "label": "Systemorchestrator",
+      "value": "Private networks",
+      "description": "Provide task scheduling, network isolation, telemetry and hardware redundancy at the next review"
+    }
+  ]
+}

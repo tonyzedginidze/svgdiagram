@@ -1,0 +1,17 @@
+{
+  "id": "timeline-isometric-fortnight-calendar-marked-date-tiles",
+  "title": "Timeline · isometric fortnight calendar · marked date tiles",
+  "description": "Fourteen low date tiles form a familiar seven-weekday, two-week calendar. One to four equal milestone markers stand on their exact Gregorian dates and connect to short external dated captions; all unmarked days and weekends remain visible.",
+  "usageNote": "A dated fortnight overview for campaign releases, training programmes or office moves. The explicit start must be a real Monday; the frame contains that date and the following thirteen days without snapping. One to four distinct event dates, at most two per week, retain their supplied names and source order. Marker size carries no quantity or duration.",
+  "categories": [
+    "timeline",
+    "roadmap"
+  ],
+  "sourceFile": "timeline-isometric-fortnight-calendar-marked-date-tiles.jsx",
+  "publication": {
+    "runId": "20261017T225513670Z-df12ee56864c",
+    "reviewId": "20261017T235759245Z-c58ec8bedab6",
+    "draftSha256": "c22bcb5ef50a1fd4ba462715f676433c3d46647c32de6c7bb2e5aa2f59ae2a5e",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Map the work with the team. Review the requirements before choosing a direction.",
+  "subtext": "Review the shared context before choosing a direction. Document the practical requirements using the available evidence.",
+  "tracks": [
+    {
+      "id": "review-the-direction",
+      "title": "Review the customer work"
+    },
+    {
+      "id": "review-the-resources",
+      "title": "Review the service needs"
+    }
+  ],
+  "steps": [
+    {
+      "group": "review-the-direction",
+      "title": "Review the shared requirements"
+    },
+    {
+      "group": "review-the-direction",
+      "title": "Review the customer priorities"
+    },
+    {
+      "group": "review-the-direction",
+      "title": "Review the customer activities"
+    },
+    {
+      "group": "review-the-direction",
+      "title": "Review the customer boundaries"
+    },
+    {
+      "group": "review-the-resources",
+      "title": "Review the customer experience"
+    },
+    {
+      "group": "review-the-resources",
+      "title": "Review the service constraints"
+    },
+    {
+      "group": "review-the-resources",
+      "title": "Review the service assumptions"
+    },
+    {
+      "group": "review-the-resources",
+      "title": "Review the practical direction"
+    }
+  ],
+  "subject": {
+    "title": "Review the customer requirements",
+    "description": "Clarify the practical requirements using the available evidence."
+  }
+}

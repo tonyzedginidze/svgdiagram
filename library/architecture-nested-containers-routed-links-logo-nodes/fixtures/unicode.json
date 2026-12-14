@@ -1,0 +1,56 @@
+{
+  "title": "Système de réservation à Zürich",
+  "subtext": "Données hébergées à Łódź et İzmir",
+  "groups": [
+    {
+      "id": "société",
+      "name": "Société Générale",
+      "description": "Données à Zürich"
+    },
+    {
+      "id": "réseau",
+      "name": "Réseau privé",
+      "description": "Zone Łódź",
+      "parent": "société"
+    },
+    {
+      "id": "sécurité",
+      "name": "Sécurité İzmir",
+      "description": "Contrôle d'accès"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "passerelle",
+      "label": "Passerelle d'accès",
+      "description": "Vérification éphémère",
+      "icon": "tabler:lock",
+      "group": "sécurité"
+    },
+    {
+      "id": "réservation",
+      "label": "Service réservé",
+      "description": "Café à Kraków",
+      "icon": "tabler:calendar",
+      "group": "réseau"
+    },
+    {
+      "id": "données",
+      "label": "Base de données",
+      "description": "Sauvegarde à Gdańsk",
+      "icon": "thesvg-color:postgresql",
+      "group": "réseau"
+    }
+  ],
+  "edges": [
+    {
+      "from": "passerelle",
+      "to": "réservation",
+      "label": "Requête"
+    },
+    {
+      "from": "réservation",
+      "to": "données"
+    }
+  ]
+}

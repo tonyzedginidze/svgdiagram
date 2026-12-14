@@ -1,0 +1,30 @@
+{
+  "title": "Geschichte der Brücken in Zürich, Łódź und İzmir",
+  "subtext": "Chronologie · été 2026 · Ingénierie",
+  "milestones": [
+    {
+      "title": "Grundsteinlegung in Zürich",
+      "description": "Erste Pfeiler an der Limmat, geplant von Ingenieurin Müller.",
+      "icon": "tabler:building",
+      "date": "März 1871"
+    },
+    {
+      "title": "Most w Łodzi otwarty",
+      "description": "Stahlbrücke über die Bahnlinie, gebaut mit Kraków und Gdańsk.",
+      "icon": "tabler:tool",
+      "date": "1924"
+    },
+    {
+      "title": "İzmir körfez köprüsü",
+      "description": "Pont suspendu étudié à Genève, financé par la région Égée.",
+      "icon": "tabler:world",
+      "date": "Été 1998"
+    },
+    {
+      "title": "Rénovation achevée",
+      "description": "Façades et câbles révisés, réouverture fêtée à Zürich.",
+      "icon": "tabler:flag",
+      "date": "Août 2026"
+    }
+  ]
+}

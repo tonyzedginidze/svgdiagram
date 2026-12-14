@@ -1,0 +1,20 @@
+{
+  "stages": [
+    {
+      "title": "A"
+    },
+    {
+      "title": "B"
+    },
+    {
+      "title": "C"
+    },
+    {
+      "title": "D"
+    }
+  ],
+  "subject": {
+    "title": "A"
+  },
+  "relation": "A"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Product growth operating framework (illustrative)",
+  "subtext": "Four reinforcing disciplines balanced across acquisition, engagement, innovation, and ecosystem fit",
+  "quadrants": [
+    {
+      "label": "Market Velocity",
+      "description": "Accelerate self-serve onboarding, trial conversion, and time-to-value across core segments.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Team Adoption",
+      "description": "Deepen multi-seat collaboration, shared workflows, and role governance in active accounts.",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Product Insight",
+      "description": "Turn usage telemetry and discovery into focused experiments with clear retention impact.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Platform Ecosystem",
+      "description": "Connect with customer identity, data warehouses, and partner APIs to cut switching friction.",
+      "icon": "tabler:puzzle"
+    }
+  ]
+}

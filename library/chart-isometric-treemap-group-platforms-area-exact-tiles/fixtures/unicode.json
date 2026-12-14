@@ -1,0 +1,95 @@
+{
+  "title": "Cömpárísön öf ánnüál ínvéstmént ácröss cüstömér ánd régíönál büsínéss öpérátíöns",
+  "subtext": "Süpplíéd ánnüál plánníng ámöünts för cüstömér prögrámmés ánd régíönál öpérátíöns, shöwn pér örígínál répörtíng séqüéncés",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "groups": [
+    {
+      "name": "Cüstömér ácqüísítíön"
+    },
+    {
+      "name": "Prödüct pártnérshíps"
+    },
+    {
+      "name": "Régíönál dévélöpmént"
+    },
+    {
+      "name": "Entérprísé éxpánsíön"
+    },
+    {
+      "name": "Opérátíönál plánníng"
+    }
+  ],
+  "tiles": [
+    {
+      "label": "Cüstömér sérvícé ímprövémént",
+      "group": "Cüstömér ácqüísítíön",
+      "value": 200
+    },
+    {
+      "label": "Entérprísé áccöünt éxpánsíön",
+      "group": "Cüstömér ácqüísítíön",
+      "value": 190
+    },
+    {
+      "label": "Strátégíc pártnér áctívátíön",
+      "group": "Cüstömér ácqüísítíön",
+      "value": 180
+    },
+    {
+      "label": "Régíönál büsínéss öpérátíöns",
+      "group": "Cüstömér ácqüísítíön",
+      "value": 170
+    },
+    {
+      "label": "Cüstömér réséárch öpérátíöns",
+      "group": "Cüstömér ácqüísítíön",
+      "value": 160
+    },
+    {
+      "label": "Prödüct délívéry ímprövémént",
+      "group": "Cüstömér ácqüísítíön",
+      "value": 150
+    },
+    {
+      "label": "Intérnátíönál márkét süppört",
+      "group": "Prödüct pártnérshíps",
+      "value": 140
+    },
+    {
+      "label": "Cüstömér tráíníng ínvéstmént",
+      "group": "Prödüct pártnérshíps",
+      "value": 130
+    },
+    {
+      "label": "Qüártérly büsínéss förécásts",
+      "group": "Prödüct pártnérshíps",
+      "value": 120
+    },
+    {
+      "label": "Strátégíc áccöünt mánágémént",
+      "group": "Régíönál dévélöpmént",
+      "value": 110
+    },
+    {
+      "label": "Opérátíönál pröcéss rédésígn",
+      "group": "Régíönál dévélöpmént",
+      "value": 100
+    },
+    {
+      "label": "Régíönál pártnér dévélöpmént",
+      "group": "Entérprísé éxpánsíön",
+      "value": 90
+    },
+    {
+      "label": "Cüstömér süccéss ínvéstménts",
+      "group": "Entérprísé éxpánsíön",
+      "value": 80
+    },
+    {
+      "label": "Entérprísé sérvícé éxpánsíön",
+      "group": "Opérátíönál plánníng",
+      "value": 70
+    }
+  ]
+}

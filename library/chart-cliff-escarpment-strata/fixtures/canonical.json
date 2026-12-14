@@ -1,0 +1,18 @@
+{
+  "title": "Where the patent cliff hits",
+  "subtext": "Illustrative portfolio revenue by brand, $ billions",
+  "prefix": "$",
+  "suffix": "B",
+  "eventLabel": "Patent expiry",
+  "changeLabel": "vs prior year",
+  "afterLabel": "After patent expiry",
+  "totalLabel": "Total",
+  "categories": ["2025", "2026", "2027", "2028", "2029", "2030", "2031", "2032"],
+  "series": [
+    { "name": "New launches", "values": [0, 0, 0.8, 2.1, 3.6, 5, 6.2, 7.1] },
+    { "name": "Established brands", "values": [9, 9.2, 9.4, 9.6, 9.8, 10, 10.2, 10.4] },
+    { "name": "Veltrix", "values": [6, 6.8, 7.5, 8.1, 8.6, 9, 3.1, 2], "period": "2031" },
+    { "name": "Corvexa", "values": [7.2, 7.6, 7.9, 8, 2.6, 1.7, 1.3, 1.1], "period": "2029" },
+    { "name": "Lumora", "values": [12.4, 12.9, 4.3, 2.8, 2.1, 1.8, 1.6, 1.5], "period": "2027" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Product bets for the first half",
+  "subtext": "Where engineering time goes until the July review",
+  "frontLabel": "Front burner",
+  "backLabel": "Back burner",
+  "levelNames": ["Off", "Simmer", "Steady", "Full heat"],
+  "initiatives": [
+    { "name": "Checkout redesign", "kind": "front", "level": "Full heat", "description": "Two squads, launch before peak season" },
+    { "name": "Mobile offline mode", "kind": "front", "level": "Steady", "description": "One squad, beta with field sales" },
+    { "name": "Usage-based pricing", "kind": "front", "level": "Full heat", "description": "Finance and growth pairing weekly" },
+    { "name": "Partner marketplace", "kind": "back", "level": "Simmer", "description": "Discovery interviews only" },
+    { "name": "In-app assistant", "kind": "back", "level": "Simmer", "description": "One prototype engineer" },
+    { "name": "Desktop app", "kind": "back", "level": "Off", "description": "Paused until the July review" }
+  ]
+}

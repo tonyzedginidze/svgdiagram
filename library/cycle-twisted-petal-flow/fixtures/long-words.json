@@ -1,0 +1,52 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur",
+  "center": "Geschäftsanforderungen",
+  "stages": [
+    {
+      "title": "Lieferantenkommunikation",
+      "description": "Rückverfolgbarkeitsanforderungen/Rückverfolgbarkeitsanforderungen",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "Unternehmensentwicklung",
+      "description": "Kundenbindungswahrscheinlichkeit/Kundenbindungswahrscheinlichkeit",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Geschäftsanforderungen",
+      "description": "Telekommunikationsinfrastruktur/Telekommunikationsinfrastruktur",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Wettbewerbsbeobachtung",
+      "description": "Geschäftsprozessmodellierung/Geschäftsprozessmodellierung",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Anwenderdokumentation",
+      "description": "Schnittstellenkoordination/Rückverfolgbarkeitsanforderungen",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "title": "Kostenstellenrechnung",
+      "description": "Verfügbarkeitsüberwachung/Kundenbindungswahrscheinlichkeit",
+      "icon": "tabler:check"
+    },
+    {
+      "title": "Vertriebscontrolling",
+      "description": "Lieferantenkommunikation/Telekommunikationsinfrastruktur",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Kundenkommunikation",
+      "description": "Unternehmensentwicklung/Geschäftsprozessmodellierung",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Qualitätsmanagement",
+      "description": "Geschäftsanforderungen/Rückverfolgbarkeitsanforderungen",
+      "icon": "tabler:trophy"
+    }
+  ]
+}

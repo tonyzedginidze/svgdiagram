@@ -1,0 +1,8 @@
+{
+  "entries": [
+    { "label": "A", "stage": "trigger" },
+    { "label": "B", "stage": "peak" },
+    { "label": "C", "stage": "trough" },
+    { "label": "D", "stage": "plateau" }
+  ]
+}

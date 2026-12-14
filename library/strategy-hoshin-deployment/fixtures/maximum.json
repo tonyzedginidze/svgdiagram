@@ -1,0 +1,608 @@
+{
+  "title": "Illustrative deployment links operational goals and measures through four stages",
+  "subtext": "Each matrix cell reflects one supplied relationship. Filled and outlined marks distinguish primary and supporting links.",
+  "nodes": [
+    {
+      "id": "hoshin-00001",
+      "label": "Reduce warehouse queue time",
+      "kind": "goals"
+    },
+    {
+      "id": "hoshin-00002",
+      "label": "Improve monthly stock usage",
+      "kind": "goals"
+    },
+    {
+      "id": "hoshin-00003",
+      "label": "Maintain weekly ticket flow",
+      "kind": "goals"
+    },
+    {
+      "id": "hoshin-00004",
+      "label": "Increase local order volume",
+      "kind": "goals"
+    },
+    {
+      "id": "hoshin-00005",
+      "label": "Preserve daily return slots",
+      "kind": "goals"
+    },
+    {
+      "id": "hoshin-00011",
+      "label": "Check weekday dispatch rate",
+      "kind": "objectives"
+    },
+    {
+      "id": "hoshin-00012",
+      "label": "Audit monthly cash receipts",
+      "kind": "objectives"
+    },
+    {
+      "id": "hoshin-00013",
+      "label": "Pilot single shift staffing",
+      "kind": "objectives"
+    },
+    {
+      "id": "hoshin-00014",
+      "label": "Record call centre response",
+      "kind": "objectives"
+    },
+    {
+      "id": "hoshin-00015",
+      "label": "Review service lot coverage",
+      "kind": "objectives"
+    },
+    {
+      "id": "hoshin-00021",
+      "label": "Test inventory packet count",
+      "kind": "priorities"
+    },
+    {
+      "id": "hoshin-00022",
+      "label": "Design annual capacity plan",
+      "kind": "priorities"
+    },
+    {
+      "id": "hoshin-00023",
+      "label": "Verify client return volume",
+      "kind": "priorities"
+    },
+    {
+      "id": "hoshin-00024",
+      "label": "Deploy a desk coverage plan",
+      "kind": "priorities"
+    },
+    {
+      "id": "hoshin-00025",
+      "label": "Publish operating shift log",
+      "kind": "priorities"
+    },
+    {
+      "id": "hoshin-00031",
+      "label": "Track operator relief hours",
+      "kind": "measures"
+    },
+    {
+      "id": "hoshin-00032",
+      "label": "Count active service shifts",
+      "kind": "measures"
+    },
+    {
+      "id": "hoshin-00033",
+      "label": "Report ongoing support load",
+      "kind": "measures"
+    },
+    {
+      "id": "hoshin-00034",
+      "label": "Review regional pickup rate",
+      "kind": "measures"
+    },
+    {
+      "id": "hoshin-00035",
+      "label": "Measure scheduled handovers",
+      "kind": "measures"
+    }
+  ],
+  "edges": [
+    {
+      "from": "hoshin-00001",
+      "to": "hoshin-00011",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00001",
+      "to": "hoshin-00012",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00001",
+      "to": "hoshin-00013",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00001",
+      "to": "hoshin-00014",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00001",
+      "to": "hoshin-00015",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00002",
+      "to": "hoshin-00011",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00002",
+      "to": "hoshin-00012",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00002",
+      "to": "hoshin-00013",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00002",
+      "to": "hoshin-00014",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00002",
+      "to": "hoshin-00015",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00003",
+      "to": "hoshin-00011",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00003",
+      "to": "hoshin-00012",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00003",
+      "to": "hoshin-00013",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00003",
+      "to": "hoshin-00014",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00003",
+      "to": "hoshin-00015",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00004",
+      "to": "hoshin-00011",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00004",
+      "to": "hoshin-00012",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00004",
+      "to": "hoshin-00013",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00004",
+      "to": "hoshin-00014",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00004",
+      "to": "hoshin-00015",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00005",
+      "to": "hoshin-00011",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00005",
+      "to": "hoshin-00012",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00005",
+      "to": "hoshin-00013",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00005",
+      "to": "hoshin-00014",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00005",
+      "to": "hoshin-00015",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00011",
+      "to": "hoshin-00021",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00011",
+      "to": "hoshin-00022",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00011",
+      "to": "hoshin-00023",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00011",
+      "to": "hoshin-00024",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00011",
+      "to": "hoshin-00025",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00012",
+      "to": "hoshin-00021",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00012",
+      "to": "hoshin-00022",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00012",
+      "to": "hoshin-00023",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00012",
+      "to": "hoshin-00024",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00012",
+      "to": "hoshin-00025",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00013",
+      "to": "hoshin-00021",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00013",
+      "to": "hoshin-00022",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00013",
+      "to": "hoshin-00023",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00013",
+      "to": "hoshin-00024",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00013",
+      "to": "hoshin-00025",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00014",
+      "to": "hoshin-00021",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00014",
+      "to": "hoshin-00022",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00014",
+      "to": "hoshin-00023",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00014",
+      "to": "hoshin-00024",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00014",
+      "to": "hoshin-00025",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00015",
+      "to": "hoshin-00021",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00015",
+      "to": "hoshin-00022",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00015",
+      "to": "hoshin-00023",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00015",
+      "to": "hoshin-00024",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00015",
+      "to": "hoshin-00025",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00021",
+      "to": "hoshin-00031",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00021",
+      "to": "hoshin-00032",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00021",
+      "to": "hoshin-00033",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00021",
+      "to": "hoshin-00034",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00021",
+      "to": "hoshin-00035",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00022",
+      "to": "hoshin-00031",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00022",
+      "to": "hoshin-00032",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00022",
+      "to": "hoshin-00033",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00022",
+      "to": "hoshin-00034",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00022",
+      "to": "hoshin-00035",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00023",
+      "to": "hoshin-00031",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00023",
+      "to": "hoshin-00032",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00023",
+      "to": "hoshin-00033",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00023",
+      "to": "hoshin-00034",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00023",
+      "to": "hoshin-00035",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00024",
+      "to": "hoshin-00031",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00024",
+      "to": "hoshin-00032",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00024",
+      "to": "hoshin-00033",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00024",
+      "to": "hoshin-00034",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00024",
+      "to": "hoshin-00035",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00025",
+      "to": "hoshin-00031",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00025",
+      "to": "hoshin-00032",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00025",
+      "to": "hoshin-00033",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00025",
+      "to": "hoshin-00034",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00025",
+      "to": "hoshin-00035",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00031",
+      "to": "hoshin-00001",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00031",
+      "to": "hoshin-00002",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00031",
+      "to": "hoshin-00003",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00031",
+      "to": "hoshin-00004",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00031",
+      "to": "hoshin-00005",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00032",
+      "to": "hoshin-00001",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00032",
+      "to": "hoshin-00002",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00032",
+      "to": "hoshin-00003",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00032",
+      "to": "hoshin-00004",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00032",
+      "to": "hoshin-00005",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00033",
+      "to": "hoshin-00001",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00033",
+      "to": "hoshin-00002",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00033",
+      "to": "hoshin-00003",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00033",
+      "to": "hoshin-00004",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00033",
+      "to": "hoshin-00005",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00034",
+      "to": "hoshin-00001",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00034",
+      "to": "hoshin-00002",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00034",
+      "to": "hoshin-00003",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00034",
+      "to": "hoshin-00004",
+      "kind": "primary"
+    },
+    {
+      "from": "hoshin-00034",
+      "to": "hoshin-00005",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00035",
+      "to": "hoshin-00001",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00035",
+      "to": "hoshin-00002",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00035",
+      "to": "hoshin-00003",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00035",
+      "to": "hoshin-00004",
+      "kind": "supporting"
+    },
+    {
+      "from": "hoshin-00035",
+      "to": "hoshin-00005",
+      "kind": "primary"
+    }
+  ]
+}

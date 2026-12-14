@@ -1,0 +1,24 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "left": {
+    "title": "Kundenbedarfsanalyse",
+    "points": [
+      "Arbeitsablaufbeobachtung in Bestandskundenorganisationen",
+      "Kundenservice/Rückmeldungsverarbeitung",
+      "Einarbeitungszeitmessung im Qualitätsmanagement"
+    ]
+  },
+  "right": {
+    "title": "Komponentenentwicklung",
+    "points": [
+      "Datenschnittstellendokumentation im Produktentwicklungsteam",
+      "Wiederverwendungsstrategie im Produktbaukastensystem",
+      "Softwareintegrationsprüfung im Betriebsfreigabeprozess"
+    ]
+  },
+  "overlap": {
+    "title": "Bearbeitungszeitgewinn",
+    "description": "Arbeitsablaufunterstützung mit Kundenbestandsdatenverwaltung"
+  }
+}

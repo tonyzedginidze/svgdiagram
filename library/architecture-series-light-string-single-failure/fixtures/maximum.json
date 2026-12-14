@@ -1,0 +1,42 @@
+{
+  "title": "One failed service darkens checkout · after the regional teams reviewed the data",
+  "subtext": "Synchronous call chain behind a single checkout request with results measured against the approved goal during the pilot",
+  "startLabel": "Current checkout request",
+  "reachedLabel": "Key responding operation",
+  "fragileLabel": "Main down implementation",
+  "atRiskLabel": "Key never reached review",
+  "services": [
+    {
+      "name": "Key aPI gateway review",
+      "status": "up"
+    },
+    {
+      "name": "Key auth service group",
+      "status": "down"
+    },
+    {
+      "name": "Key cart service group",
+      "status": "up"
+    },
+    {
+      "name": "Current pricing engine",
+      "status": "up"
+    },
+    {
+      "name": "Key payments operation",
+      "status": "up"
+    },
+    {
+      "name": "Key inventory estimate",
+      "status": "down"
+    },
+    {
+      "name": "Key order ledger group",
+      "status": "up"
+    },
+    {
+      "name": "Key aPI gateway region",
+      "status": "up"
+    }
+  ]
+}

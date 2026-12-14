@@ -1,0 +1,21 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "changes": [
+    {
+      "aspect": "C",
+      "before": "A",
+      "after": "B"
+    },
+    {
+      "aspect": "D",
+      "before": "A",
+      "after": "B"
+    },
+    {
+      "aspect": "E",
+      "before": "A",
+      "after": "B"
+    }
+  ]
+}

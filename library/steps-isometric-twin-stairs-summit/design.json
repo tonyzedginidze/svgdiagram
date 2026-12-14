@@ -1,0 +1,17 @@
+{
+  "id": "steps-isometric-twin-stairs-summit",
+  "title": "Steps · two isometric stairs of solid blocks converging on one summit block · track name on each stair's side wall · number on each riser · leaders to step titles on both sides · goal above the summit",
+  "description": "Two flights of solid blocks in true isometric volume share one floor and climb from the left and the right front toward a summit block at the back, whose top carries the goal. Each flight has two to five steps of equal run, each one equal share of the climb from the floor to the summit, so both flights reach the same height. The track's name runs along its flight's side wall, each riser carries its step number, and leaders run from each riser's outer edge to the step's title and description: left-flight steps on the left, right-flight steps on the right. A contact shadow follows the joined footprint.",
+  "usageNote": "Use for two parallel tracks that converge on one shared outcome: product and go-to-market work meeting at a launch, two teams merging into one organization, research and regulatory approval meeting at a market entry, a buyer's and a seller's steps toward a closed deal. Equal steps show order within each track only, never duration, effort or timing across tracks. Not for one track, more than two tracks, tracks that never meet, or quantities.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "steps-isometric-twin-stairs-summit.jsx",
+  "publication": {
+    "runId": "20261128T210558189Z-12353e2e03a8",
+    "reviewId": "20261128T212223165Z-6f9076131b96",
+    "draftSha256": "70e44da62068e4fcedb02e0b19758c61ce863ad4b2751b3928992475df18e3a4",
+    "fontId": "inter"
+  }
+}

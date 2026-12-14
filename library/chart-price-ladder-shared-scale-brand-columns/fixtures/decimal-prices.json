@@ -1,0 +1,23 @@
+{
+  "title": "Project tool plans by vendor",
+  "subtext": "Illustrative per-user prices for fictional vendors, billed monthly",
+  "valueLabel": "Price per user",
+  "prefix": "$",
+  "suffix": "/mo",
+  "groups": [
+    { "name": "Taskbloom" },
+    { "name": "Planwise" },
+    { "name": "Boardly" }
+  ],
+  "entries": [
+    { "name": "Free", "group": "Taskbloom", "price": 0, "tierName": "Free" },
+    { "name": "Team", "group": "Taskbloom", "price": 9.99, "tierName": "Team" },
+    { "name": "Business", "group": "Taskbloom", "price": 24.99, "tierName": "Business" },
+    { "name": "Starter", "group": "Planwise", "price": 7.5, "tierName": "Team" },
+    { "name": "Growth", "group": "Planwise", "price": 15.25, "tierName": "Business" },
+    { "name": "Scale", "group": "Planwise", "price": 29, "tierName": "Enterprise" },
+    { "name": "Basic", "group": "Boardly", "price": 0, "tierName": "Free" },
+    { "name": "Pro", "group": "Boardly", "price": 12, "tierName": "Team" },
+    { "name": "Enterprise", "group": "Boardly", "price": 32.5, "tierName": "Enterprise" }
+  ]
+}

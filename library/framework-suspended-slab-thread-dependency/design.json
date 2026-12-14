@@ -1,0 +1,17 @@
+{
+  "id": "framework-suspended-slab-thread-dependency",
+  "title": "Framework · solid slab hanging from an I-beam · one thread per support as wide as its share · lost threads snapped and frayed · schematic tilt · concentration callout",
+  "description": "A heavy projected slab naming the subject hangs from an I-beam by three to eight round threads, one per support in the supplied order. Each thread is as wide as its support's share of the total; lost supports hang as snapped threads with frayed ends, supports at risk shed loose strands, and the slab tilts schematically toward the side its lost threads leave weaker. Columns above the beam give each support's name, amount, share and status, and mark the largest remaining support as the concentration risk.",
+  "usageNote": "Use for one subject that depends on a few named sources with amounts: revenue by customer, spend by single-source supplier, deals by key salesperson, traffic by acquisition channel, funding by donor. Widths are to scale; the tilt is schematic and depends on the supplied order. Not for more than eight sources, sources without amounts, flows between stages or trends over time.",
+  "categories": [
+    "framework",
+    "chart"
+  ],
+  "sourceFile": "framework-suspended-slab-thread-dependency.jsx",
+  "publication": {
+    "runId": "20261210T203410923Z-c083d8967865",
+    "reviewId": "20261210T203722844Z-36b64e69f543",
+    "draftSha256": "3b02ee215884814789a60edd354d008b7af582285788922743f086165065ff42",
+    "fontId": "inter"
+  }
+}

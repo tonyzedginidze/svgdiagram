@@ -1,0 +1,11 @@
+{
+  "title": "Summer drives the year, and each year is bigger",
+  "subtext": "Illustrative monthly orders for a seaside bike rental shop",
+  "valueLabel": "Orders per month",
+  "categories": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  "series": [
+    { "label": "2023", "values": [310, 340, 520, 880, 1450, 2100, 2650, 2480, 1520, 760, 380, 420] },
+    { "label": "2024", "values": [390, 430, 680, 1120, 1830, 2640, 3280, 3050, 1900, 940, 470, 540] },
+    { "label": "2025", "values": [480, 520, 810, 1360, 2240, 3180, 3900, 3610, 2290, 1130, 580, 650] }
+  ]
+}

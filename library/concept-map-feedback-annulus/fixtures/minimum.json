@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Sun"
+    },
+    {
+      "id": "b",
+      "label": "Air"
+    },
+    {
+      "id": "c",
+      "label": "Rain"
+    },
+    {
+      "id": "d",
+      "label": "Soil"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b",
+      "label": "heats"
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "label": "holds"
+    },
+    {
+      "from": "c",
+      "to": "d",
+      "label": "wets"
+    },
+    {
+      "from": "d",
+      "to": "a",
+      "label": "absorbs heat from"
+    }
+  ]
+}

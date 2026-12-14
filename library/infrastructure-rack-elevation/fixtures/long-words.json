@@ -1,0 +1,29 @@
+{
+  "title": "Belegung im Rechenzentrumsschrank",
+  "subtext": "Fiktive Planung für Netzwerksystem und Datensicherung",
+  "capacity": 16,
+  "powerBudget": 1150,
+  "devices": [
+    {
+      "label": "Rechenzentrumsknoten",
+      "kind": "server",
+      "start": 12,
+      "quantity": 5,
+      "watts": 615.25
+    },
+    {
+      "label": "Datensicherungssystem",
+      "kind": "storage",
+      "start": 3,
+      "quantity": 7,
+      "watts": 500.2
+    },
+    {
+      "label": "Netzwerkverteiler",
+      "kind": "switch",
+      "start": 1,
+      "quantity": 1,
+      "watts": 34.55
+    }
+  ]
+}

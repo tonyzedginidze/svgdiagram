@@ -1,0 +1,12 @@
+{
+  "milestones": [
+    {
+      "title": "First year",
+      "date": "0001-01-01"
+    },
+    {
+      "title": "Last year",
+      "date": "9999-12-31"
+    }
+  ]
+}

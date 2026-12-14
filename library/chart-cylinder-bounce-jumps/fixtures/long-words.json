@@ -1,0 +1,22 @@
+{
+  "title": "Geschäftsentwicklung",
+  "subtext": "Unternehmensfinanzierungsbericht",
+  "bars": [
+    {
+      "label": "Umsatzabschluss",
+      "value": 50
+    },
+    {
+      "label": "Jahresabschluss",
+      "value": 65
+    },
+    {
+      "label": "Geschäftsperiode",
+      "value": 58
+    },
+    {
+      "label": "Vorjahreswerte",
+      "value": 82
+    }
+  ]
+}

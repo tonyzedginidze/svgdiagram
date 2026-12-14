@@ -1,0 +1,19 @@
+{
+  "title": "Échéances de l’emprunt de Łódź",
+  "subtext": "Exemple fictif · le principal impayé diminue à chaque échéance",
+  "unit": "couronnes",
+  "periods": [
+    {
+      "label": "Échéance 2027",
+      "maturity": 19.25
+    },
+    {
+      "label": "Échéance 2028",
+      "maturity": 8.75
+    },
+    {
+      "label": "Échéance 2029",
+      "maturity": 13.125
+    }
+  ]
+}

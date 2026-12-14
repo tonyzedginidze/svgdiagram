@@ -1,0 +1,17 @@
+{
+  "id": "funnel-isometric-conical-frustum-tiers-stage-callouts",
+  "title": "Funnel · isometric conical tiers · continuous taper · stage callouts",
+  "description": "A continuous solid cone narrows through three or four touching frustum tiers, each with a readable stage title, an optional supplied display value and an independently optional explanatory callout.",
+  "usageNote": "Use for a compact overview of ordered narrowing stages: sales, hiring or idea screening. The cone is schematic, and supplied value strings do not determine its geometry. Not for quantitatively proportional cohort areas, exact retention rates or branching routes.",
+  "categories": [
+    "funnel",
+    "process"
+  ],
+  "sourceFile": "funnel-isometric-conical-frustum-tiers-stage-callouts.jsx",
+  "publication": {
+    "runId": "20261017T222924211Z-f79508111144",
+    "reviewId": "20261017T235545521Z-f0b27565b4ee",
+    "draftSha256": "acfb376f094e12c1206997fcab8449034fb7499897476f560998b00ab4ac62ef",
+    "fontId": "inter"
+  }
+}

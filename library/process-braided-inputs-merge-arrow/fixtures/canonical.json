@@ -1,0 +1,30 @@
+{
+  "title": "Three workstreams braided into one launch",
+  "subtext": "Illustrative plan · strand width shows each team's share of the effort",
+  "unit": "person-weeks",
+  "inputs": [
+    {
+      "title": "Product engineering",
+      "description": "Feature freeze, release builds and launch-day on-call",
+      "icon": "tabler:code",
+      "value": 48
+    },
+    {
+      "title": "Go-to-market",
+      "description": "Positioning, campaign assets and sales enablement",
+      "icon": "tabler:speakerphone",
+      "value": 30
+    },
+    {
+      "title": "Customer success",
+      "description": "Help center, onboarding flows and support playbooks",
+      "icon": "tabler:lifebuoy",
+      "value": 18
+    }
+  ],
+  "outcome": {
+    "title": "Version 4 launch",
+    "description": "One coordinated public release",
+    "icon": "tabler:rocket"
+  }
+}

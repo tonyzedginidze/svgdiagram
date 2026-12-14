@@ -1,0 +1,20 @@
+{
+  "beforeLabel": "Plan",
+  "afterLabel": "Proposed review",
+  "rows": [
+    {
+      "label": "Experience fit",
+      "before": "Audience needs",
+      "after": "Participant review"
+    },
+    {
+      "label": "Content fit",
+      "before": "Learning outcomes",
+      "after": "Practice assessment"
+    }
+  ],
+  "subject": {
+    "title": "Build the workshop",
+    "description": "Prepare material and practice activities"
+  }
+}

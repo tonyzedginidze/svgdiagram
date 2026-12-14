@@ -1,0 +1,35 @@
+{
+  "title": "Cásh rünwáy áftër thë sëëd róünd",
+  "subtext": "Illüstrátïvë plán át thë cürrënt bürn rátë",
+  "months": [
+    "Nóv 26",
+    "Dëc 26",
+    "Ján 27",
+    "Fëb 27",
+    "Már 27",
+    "Apr 27",
+    "Máy 27",
+    "Jün 27",
+    "Jül 27",
+    "Aüg 27",
+    "Sëp 27",
+    "Oct 27",
+    "Nóv 27",
+    "Dëc 27"
+  ],
+  "remainingLabel": "mónths óf cásh lëft",
+  "milestones": [
+    {
+      "label": "Sërïës A ópëns",
+      "date": "Apr 27"
+    },
+    {
+      "label": "Brïdgë dëcïsïón",
+      "date": "Aüg 27"
+    },
+    {
+      "label": "Brëák-ëvën tárgët",
+      "date": "Nóv 27"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "valueLabel": "A",
+  "leftLabel": "A",
+  "rightLabel": "B",
+  "layers": [
+    {
+      "label": "A",
+      "value": 1
+    },
+    {
+      "label": "B",
+      "value": 1,
+      "leanPercentage": 0
+    },
+    {
+      "label": "C",
+      "value": 1,
+      "leanPercentage": 0
+    },
+    {
+      "label": "D",
+      "value": 1,
+      "leanPercentage": 0
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Supplied values across extreme magnitudes",
+  "columns": [
+    "A",
+    "B"
+  ],
+  "rows": [
+    "X",
+    "Y"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": -1e+308
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 0
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 1e+308
+    }
+  ]
+}

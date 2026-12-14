@@ -1,0 +1,31 @@
+{
+  "title": "Product launch readiness timeline (illustrative)",
+  "subtext": "Five alternating milestones from private alpha through global general availability",
+  "milestones": [
+    {
+      "label": "Private Alpha",
+      "description": "Validate core workflows with design partners and capture feedback.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Beta Release",
+      "description": "Open self-serve onboarding and harden API reliability under load.",
+      "icon": "tabler:device-mobile"
+    },
+    {
+      "label": "Scale Audit",
+      "description": "Complete security review, compliance controls, and failover drills.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Launch Day",
+      "description": "Publish docs, pricing tiers, and coordinated partner announcements.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Post-Launch",
+      "description": "Track activation cohorts and prioritize top adoption gaps.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Illustrative allocation of working time",
+  "poles": [
+    "Service",
+    "Development",
+    "Administration"
+  ],
+  "nodes": [
+    {
+      "label": "Desk A",
+      "values": [
+        60,
+        25,
+        15
+      ]
+    },
+    {
+      "label": "Desk B",
+      "values": [
+        60,
+        25,
+        15
+      ]
+    }
+  ]
+}

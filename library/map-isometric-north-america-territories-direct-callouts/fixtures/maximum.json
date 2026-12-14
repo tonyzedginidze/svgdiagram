@@ -1,0 +1,18 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "entries": [
+    {
+      "id": "CAN",
+      "description": "Regional communications partnerships"
+    },
+    {
+      "id": "USA",
+      "description": "Regional communications coordination"
+    },
+    {
+      "id": "MEX",
+      "description": "Customer communications partnerships"
+    }
+  ]
+}

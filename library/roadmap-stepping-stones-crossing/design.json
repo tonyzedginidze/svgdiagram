@@ -1,0 +1,17 @@
+{
+  "id": "roadmap-stepping-stones-crossing",
+  "title": "Roadmap · stepping stones across a river · stone top area as value · stone spacing as elapsed time · reached and ahead stones · cracked flagged stone · banks as start and goal",
+  "description": "A projected river runs between two solid banks, the near bank naming the starting state and the far bank the goal with its deadline. Three to six milestones stand in the water as projected stepping stones on a gently rising diagonal: each stone's top area is exactly proportional to its supplied value, and its position across the river follows its supplied elapsed time on one scale, so the gaps between stones are the time jumps. Reached stones are filled in the accent and stones ahead in stone gray; a flagged stone carries a crack. Hop arcs join bank, stones and bank, each marked with the elapsed time it spans, and each milestone is named below the river with its time and value.",
+  "usageNote": "Suits a plan that crosses from a current state to a goal through a few milestones, each with a confidence, funding or readiness value: a market entry, a platform migration, a fundraising path, a certification programme or a hiring plan. Needs three to six milestones with elapsed times in one unit before a goal deadline, values in one unit, and which milestones are already reached. Not for many tasks, parallel workstreams, dependencies or a plan without dates: use a Gantt chart, a swimlane roadmap or a process diagram.",
+  "categories": [
+    "roadmap",
+    "timeline"
+  ],
+  "sourceFile": "roadmap-stepping-stones-crossing.jsx",
+  "publication": {
+    "runId": "20261212T101120549Z-89cb0a666f29",
+    "reviewId": "20261212T101321812Z-82ab3ece5c77",
+    "draftSha256": "ac852377868d5f651b6999db33bd0b99fc758a2200652f40a303dadd8aa7a1ca",
+    "fontId": "inter"
+  }
+}

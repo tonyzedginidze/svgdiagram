@@ -1,0 +1,66 @@
+{
+  "title": "Hów cóffëë rëáchës thë cüp",
+  "nodes": [
+    {
+      "id": "farms",
+      "label": "Cóffëë fárms"
+    },
+    {
+      "id": "beans",
+      "label": "Grëën bëáns"
+    },
+    {
+      "id": "importers",
+      "label": "Impórtërs"
+    },
+    {
+      "id": "roasters",
+      "label": "Róástërs"
+    },
+    {
+      "id": "cafes",
+      "label": "Cáfës"
+    },
+    {
+      "id": "shops",
+      "label": "Grócëry shëlvës"
+    }
+  ],
+  "edges": [
+    {
+      "from": "farms",
+      "to": "beans",
+      "label": "hárvëst"
+    },
+    {
+      "from": "farms",
+      "to": "importers",
+      "label": "sëll thróügh"
+    },
+    {
+      "from": "beans",
+      "to": "roasters",
+      "label": "árë róástëd by"
+    },
+    {
+      "from": "importers",
+      "to": "roasters",
+      "label": "süpply"
+    },
+    {
+      "from": "roasters",
+      "to": "cafes",
+      "label": "dëlïvër tó"
+    },
+    {
+      "from": "roasters",
+      "to": "shops",
+      "label": "páck fór"
+    },
+    {
+      "from": "cafes",
+      "to": "farms",
+      "label": "páy prëmïüms tó"
+    }
+  ]
+}

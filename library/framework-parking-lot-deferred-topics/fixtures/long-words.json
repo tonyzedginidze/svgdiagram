@@ -1,0 +1,66 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "durationLabel": "Geschäftsleitungssitzung",
+  "groups": [
+    {
+      "name": "Projektplanungsgrundlage",
+      "capacity": 5
+    },
+    {
+      "name": "Auftragsbearbeitungszeit",
+      "capacity": 4
+    },
+    {
+      "name": "Geschäftsleitungssitzung",
+      "capacity": 4
+    }
+  ],
+  "entries": [
+    {
+      "label": "Wiederherstellungsstrategie/Fachprüfung",
+      "group": "Projektplanungsgrundlage",
+      "duration": 9
+    },
+    {
+      "label": "Arbeitsablaufdokumentation/Fachprüfung",
+      "group": "Projektplanungsgrundlage",
+      "duration": 6
+    },
+    {
+      "label": "Vertragsfreigabeverfahren/Fachprüfung",
+      "group": "Projektplanungsgrundlage",
+      "duration": 2
+    },
+    {
+      "label": "Lieferantenqualifizierung/Fachprüfung",
+      "group": "Projektplanungsgrundlage",
+      "duration": 1
+    },
+    {
+      "label": "Projektplanungsgrundlage/Fachprüfung",
+      "group": "Projektplanungsgrundlage",
+      "duration": 7
+    },
+    {
+      "label": "Auftragsbearbeitungszeit/Fachprüfung",
+      "group": "Auftragsbearbeitungszeit",
+      "duration": 3
+    },
+    {
+      "label": "Geschäftsleitungssitzung/Fachprüfung",
+      "group": "Auftragsbearbeitungszeit",
+      "duration": 5
+    },
+    {
+      "label": "Anwendungsbereitstellung/Fachprüfung",
+      "group": "Geschäftsleitungssitzung",
+      "duration": 4
+    },
+    {
+      "label": "Rückmeldungsverarbeitung/Fachprüfung",
+      "group": "Geschäftsleitungssitzung",
+      "duration": 1
+    }
+  ]
+}

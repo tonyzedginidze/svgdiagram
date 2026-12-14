@@ -1,0 +1,51 @@
+{
+  "title": "The proposed hybrid work policy has both driving and restraining forces to weigh",
+  "subtext": "Illustrative scores assigned by a leadership team to factors supporting and opposing the proposed hybrid working policy.",
+  "center": "Proposed change to hybrid working policy",
+  "drivingLabel": "Benefits of the proposal",
+  "restrainingLabel": "Concerns on the proposal",
+  "driving": [
+    {
+      "label": "Greater staffing flexibility",
+      "strength": 5
+    },
+    {
+      "label": "Lower office operating costs",
+      "strength": 4
+    },
+    {
+      "label": "Wider access to skilled jobs",
+      "strength": 3
+    },
+    {
+      "label": "Reduced travel and commuting",
+      "strength": 2
+    },
+    {
+      "label": "Improved work life practices",
+      "strength": 1
+    }
+  ],
+  "restraining": [
+    {
+      "label": "Continuous customer coverage",
+      "strength": 1
+    },
+    {
+      "label": "Uneven access to office gear",
+      "strength": 2
+    },
+    {
+      "label": "Training for remote managers",
+      "strength": 3
+    },
+    {
+      "label": "Coordinating remote meetings",
+      "strength": 4
+    },
+    {
+      "label": "Security of remote equipment",
+      "strength": 5
+    }
+  ]
+}

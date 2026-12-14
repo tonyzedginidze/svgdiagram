@@ -1,0 +1,20 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "icon": "tabler:circle-check"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:circle-check"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:circle-check"
+    },
+    {
+      "title": "D",
+      "icon": "tabler:circle-check"
+    }
+  ]
+}

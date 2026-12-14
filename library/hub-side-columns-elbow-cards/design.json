@@ -1,0 +1,16 @@
+{
+  "id": "hub-side-columns-elbow-cards",
+  "title": "Hub & spoke · side columns · elbow links · icon cards",
+  "description": "One measured central icon card between two columns of icon cards, joined by a branching rail on each side. Every card has a title and an independently optional description.",
+  "usageNote": "Use for one product, platform, team or idea and two to eight directly related capabilities, stakeholders or parts. Connections express association without direction or sequence. Choose another design for directed data flow, ordered steps, comparisons or multi-level hierarchies.",
+  "categories": [
+    "hub-and-spoke"
+  ],
+  "sourceFile": "hub-side-columns-elbow-cards.jsx",
+  "publication": {
+    "runId": "20261005T140954930Z-26beb6306477",
+    "reviewId": "20261005T184414124Z-af4b0255a0de",
+    "draftSha256": "58331d0eae9db0d45868a083220b11847e3bee162d19e2fdde50c89244044e35",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hub-umbrella-canopy-panels",
+  "title": "Hub · open umbrella in front view · shaded canopy panels holding icon badges · scalloped rim · stepped leaders to labels beneath · optional sheltered plate on the shaft",
+  "description": "An open umbrella seen slightly from above: a domed canopy of three to eight curved panels between ribs that meet at a ferrule tip, each panel lit from the upper left so the dome reads round, with a scalloped lower edge rising between bead-tipped rib ends. Each panel holds one item's icon badge; a leader drops from it through the rim and steps outward to the item's title and description in two columns beneath the canopy, outermost panels on the top rows. A shaft runs down between the columns to a curved J handle, with an optional sheltered subject on a plate on the shaft.",
+  "usageNote": "Use for three to eight peer parts covered by one umbrella: brands under an umbrella brand, insurance coverages in one policy, services under one contract, programs under one initiative, teams under one function, protections over one group of people. Panels run left to right in supplied order; a panel's width or position implies no rank or size. Not for processes, quantities, hierarchies with more than one level or comparisons.",
+  "categories": [
+    "hub-and-spoke",
+    "framework"
+  ],
+  "sourceFile": "hub-umbrella-canopy-panels.jsx",
+  "publication": {
+    "runId": "20261128T162330652Z-010710cfb13b",
+    "reviewId": "20261128T163423281Z-159cf7d8f36e",
+    "draftSha256": "dd7851087cd7f38dec15b12642e666522f90f611ff8e70d95af1e303518068d2",
+    "fontId": "inter"
+  }
+}

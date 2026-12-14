@@ -1,0 +1,96 @@
+{
+  "title": "Informationssicherheitsmanagement",
+  "subtext": "Informationssicherheitsmanagement",
+  "flagLabel": "Verantwortungsübertragung",
+  "footnote": "Informationssicherheitsmanagement",
+  "stages": [
+    {
+      "id": "interoperability",
+      "name": "Qualitätsverbesserung"
+    },
+    {
+      "id": "institutionalization",
+      "name": "Veränderungsmanagement"
+    },
+    {
+      "id": "internationalization",
+      "name": "Kundenrückgewinnung"
+    },
+    {
+      "id": "counterinterpretation",
+      "name": "Wissensmanagement"
+    },
+    {
+      "id": "cross-functional",
+      "name": "Interoperability"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "N0",
+      "stage": "interoperability",
+      "label": "Verantwortungsübertragung",
+      "flagged": true
+    },
+    {
+      "id": "N1",
+      "stage": "interoperability",
+      "label": "Qualitätsverbesserung",
+      "flagged": false
+    },
+    {
+      "id": "N2",
+      "stage": "interoperability",
+      "label": "Veränderungsmanagement",
+      "flagged": false
+    },
+    {
+      "id": "N3",
+      "stage": "interoperability",
+      "label": "Kundenrückgewinnung",
+      "flagged": false
+    },
+    {
+      "id": "N4",
+      "stage": "institutionalization",
+      "label": "Verantwortungsübertragung",
+      "flagged": false
+    },
+    {
+      "id": "N5",
+      "stage": "institutionalization",
+      "label": "Qualitätsverbesserung",
+      "flagged": true
+    },
+    {
+      "id": "N6",
+      "stage": "institutionalization",
+      "label": "Veränderungsmanagement",
+      "flagged": false
+    },
+    {
+      "id": "N7",
+      "stage": "internationalization",
+      "label": "Verantwortungsübertragung",
+      "flagged": true
+    },
+    {
+      "id": "N8",
+      "stage": "internationalization",
+      "label": "Qualitätsverbesserung",
+      "flagged": false
+    },
+    {
+      "id": "N9",
+      "stage": "counterinterpretation",
+      "label": "Verantwortungsübertragung",
+      "flagged": true
+    },
+    {
+      "id": "N10",
+      "stage": "cross-functional",
+      "label": "Verantwortungsübertragung",
+      "flagged": true
+    }
+  ]
+}

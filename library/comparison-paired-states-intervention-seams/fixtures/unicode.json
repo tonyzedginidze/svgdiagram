@@ -1,0 +1,27 @@
+{
+  "title": "Proposed changes to the Łódź–Zürich choir rehearsal routine",
+  "subtext": "Illustrative proposal for a community choir · proposed states",
+  "beforeLabel": "Aktuelle Probe",
+  "center": "Vorgeschlagene Änderung",
+  "afterLabel": "Geplante Probe",
+  "rows": [
+    {
+      "aspect": "Aufwärmen",
+      "before": "Stimmübungen beginnen erst, wenn alle Sänger:innen da sind",
+      "title": "Feste Startzeit für Übungen",
+      "after": "Pünktlicher Beginn; Nachzügler steigen leise ein"
+    },
+    {
+      "aspect": "Noten",
+      "before": "Partituren für Dvořák und Fauré werden spontan kopiert",
+      "title": "Digitale Notenmappe",
+      "after": "Jede Stimme hat ihre Noten vor der Probe, auch Gäste aus İzmir"
+    },
+    {
+      "aspect": "Rückmeldung",
+      "before": "Kritik kommt am Ende, wenn die Hälfte schon gegangen ist",
+      "title": "Kurze Rückmeldung je Stück",
+      "after": "Hinweise folgen direkt nach jedem Durchgang"
+    }
+  ]
+}

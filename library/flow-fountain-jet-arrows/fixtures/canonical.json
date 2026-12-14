@@ -1,0 +1,30 @@
+{
+  "title": "Shared data platform outputs (illustrative)",
+  "subtext": "One governed event stream diverging into four real-time product and revenue workflows",
+  "hub": {
+    "label": "Unified Data Core",
+    "description": "Single governed event stream"
+  },
+  "branches": [
+    {
+      "label": "Live Analytics",
+      "description": "Feed self-serve executive dashboards with sub-minute freshness.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Customer Alerts",
+      "description": "Trigger automated lifecycle messages when usage milestones fire.",
+      "icon": "tabler:bell-ringing"
+    },
+    {
+      "label": "Billing Metering",
+      "description": "Aggregate exact usage counters for transparent invoice generation.",
+      "icon": "tabler:receipt"
+    },
+    {
+      "label": "ML Features",
+      "description": "Serve versioned behavioral signals to ranking and churn models.",
+      "icon": "tabler:cpu"
+    }
+  ]
+}

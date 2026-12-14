@@ -1,0 +1,17 @@
+{
+  "id": "chart-percentile-shift-bridge",
+  "title": "Percentile shift · paired profiles · signed distance strip",
+  "description": "Two quantile profiles hold the same rank axis. Five cross-profile bridges and an aligned signed strip show the size and direction of change at matched ranks.",
+  "usageNote": "Use for paired sample distributions of service time, order value, or observed scores. Each supplied sample group is measured on the same numeric basis.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-percentile-shift-bridge.jsx",
+  "publication": {
+    "runId": "20261127T211608853Z-9819ead56809",
+    "reviewId": "20261127T213305875Z-b9c33a496d1c",
+    "draftSha256": "4ff63e205922823a722285e4714f513c55303febba61ca40f9f011b2a8cf227d",
+    "fontId": "inter"
+  }
+}

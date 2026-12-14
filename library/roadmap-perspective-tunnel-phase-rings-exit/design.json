@@ -1,0 +1,17 @@
+{
+  "id": "roadmap-perspective-tunnel-phase-rings-exit",
+  "title": "Roadmap · tunnel in one-point perspective · phase rings as deep as their durations · lit behind, dim ahead · bright exit with the goal",
+  "description": "A tunnel seen from its mouth in true one-point perspective, lined with three to six consecutive rings, one per phase, each reaching as far into the tunnel as its duration, so equal durations shrink with distance. Every ring steps in at its joint, showing the lining's thickness. Rings already passed are lit in the accent and rings ahead stay dim, split exactly where a marker on the floor shows the elapsed time. The exit at the far end is a bright opening holding the goal and the share of planned time elapsed; numbered labels with leaders name each phase and its duration.",
+  "usageNote": "Use for a plan of three to six consecutive phases with known durations heading toward one goal, where it matters how far along the plan is: a turnaround or restructuring, a platform migration, a recovery program, a product rebuild, a long certification. Depth is planned duration and the lit part is elapsed time, never work completed, effort or confidence. Not for parallel workstreams, dated milestones without durations, cycles or comparisons.",
+  "categories": [
+    "roadmap",
+    "timeline"
+  ],
+  "sourceFile": "roadmap-perspective-tunnel-phase-rings-exit.jsx",
+  "publication": {
+    "runId": "20261210T203724051Z-6c5d47933183",
+    "reviewId": "20261210T204113855Z-960595389270",
+    "draftSha256": "a21a1ffc2aef34ffa442d714e5b9b3eb62eb02d9687bb7d91a14033e2afa8864",
+    "fontId": "inter"
+  }
+}

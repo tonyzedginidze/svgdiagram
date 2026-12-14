@@ -1,0 +1,55 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "dateLabel": "Zugriffsplanung",
+  "itemLabel": "Umsatzsteigerung",
+  "ownerLabel": "Betriebsplanung",
+  "statusLabel": "Kundenbetreuung",
+  "asOf": "09:40",
+  "entries": [
+    {
+      "date": "08 Jan",
+      "name": "Betriebsplanung",
+      "owner": "Vor",
+      "status": "departed"
+    },
+    {
+      "date": "15 Jan",
+      "name": "Kundenbetreuung",
+      "owner": "Nach",
+      "status": "boarding"
+    },
+    {
+      "date": "22 Jan",
+      "name": "Zugriffsplanung",
+      "owner": "Test",
+      "status": "onTime"
+    },
+    {
+      "date": "29 Jan",
+      "name": "Umsatzsteigerung",
+      "owner": "Plan",
+      "status": "delayed",
+      "delay": "2 wk"
+    },
+    {
+      "date": "05 Feb",
+      "name": "Betriebsplanung",
+      "owner": "Los",
+      "status": "onTime"
+    },
+    {
+      "date": "12 Feb",
+      "name": "Kundenbetreuung",
+      "owner": "Ziel",
+      "status": "cancelled"
+    },
+    {
+      "date": "19 Feb",
+      "name": "Zugriffsplanung",
+      "owner": "Lauf",
+      "status": "delayed",
+      "delay": "5 days"
+    }
+  ]
+}

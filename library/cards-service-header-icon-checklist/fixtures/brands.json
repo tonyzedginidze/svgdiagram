@@ -1,0 +1,21 @@
+{
+  "title": "Supplied tool support scope",
+  "services": [
+    {
+      "name": "Figma",
+      "icon": "thesvg-color:figma",
+      "points": [
+        "File organization",
+        "Design review"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "icon": "thesvg-color:github-light",
+      "points": [
+        "Repository orientation",
+        "Review workflow"
+      ]
+    }
+  ]
+}

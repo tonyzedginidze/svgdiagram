@@ -1,0 +1,16 @@
+{
+  "id": "process-receding-arch-shells",
+  "title": "Process · isometric arch shells receding along an arrow path · numbered front faces · optional duration-scaled depth · labels alternating below and above",
+  "description": "Three to six half-annulus arch shells with real thickness stand one behind another astride a projected path that recedes up and to the right and ends in an arrow solid. Each arch shows its numbered front face, its lit outer roof and, through the opening, its shaded inner wall, and casts its shadow on the path behind it. Arch depth along the path is drawn to scale from supplied durations, or equal when none are given. Stage titles and descriptions sit alternately below and above the path with leaders to their arch, and an optional goal sits at the arrow's tip.",
+  "usageNote": "Use for three to six sequential stages toward one goal: a product rollout, programme or migration phases, a customer adoption journey, a hiring or onboarding path. Supplied durations set each arch's depth on one shared scale; without them arch depths are equal and schematic. Not for cycles, branching processes, parallel tracks or more than six stages.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-receding-arch-shells.jsx",
+  "publication": {
+    "runId": "20261128T210745556Z-7e4f4a4eb35c",
+    "reviewId": "20261128T212222054Z-029c1e7340cb",
+    "draftSha256": "eda04335d20d1ea1345813fc4850a1231fc9682bd0ed2e9d88f8226ac07d098d",
+    "fontId": "inter"
+  }
+}

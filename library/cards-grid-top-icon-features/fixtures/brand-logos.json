@@ -1,0 +1,9 @@
+{
+  "title": "Works with the tools you already use",
+  "cards": [
+    { "title": "GitHub", "description": "Link pull requests to tasks and close them on merge.", "icon": "thesvg-color:github-light" },
+    { "title": "Slack", "description": "Get updates in channels and reply without switching apps.", "icon": "thesvg-color:slack" },
+    { "title": "Figma", "description": "Embed live frames so designs stay current in specs.", "icon": "thesvg-color:figma" },
+    { "title": "Stripe", "description": "Track billing events next to the customer's projects.", "icon": "thesvg-color:stripe" }
+  ]
+}

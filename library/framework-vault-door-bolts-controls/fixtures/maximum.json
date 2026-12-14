@@ -1,0 +1,48 @@
+{
+  "title": "Annual review of the ten controls required for customer payment records",
+  "subtext": "Each bolt shows whether the required control is in place based on the March review of policies, tests and service",
+  "placedLabel": "Control in place",
+  "missingLabel": "Still incomplete",
+  "controls": [
+    {
+      "label": "Multi-factor authentication",
+      "placed": true
+    },
+    {
+      "label": "Database encryption at rest",
+      "placed": true
+    },
+    {
+      "label": "Network access segmentation",
+      "placed": true
+    },
+    {
+      "label": "Privileged account reviews",
+      "placed": false
+    },
+    {
+      "label": "Database activity monitoring",
+      "placed": true
+    },
+    {
+      "label": "Payment key rotation policy",
+      "placed": false
+    },
+    {
+      "label": "Scheduled backup restore",
+      "placed": true
+    },
+    {
+      "label": "Emergency access audits",
+      "placed": true
+    },
+    {
+      "label": "Session duration controls",
+      "placed": true
+    },
+    {
+      "label": "Tamper-evident logging",
+      "placed": true
+    }
+  ]
+}

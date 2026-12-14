@@ -1,0 +1,84 @@
+{
+  "title": "Hype-Zyklus der Unternehmenstechnologien für die IT-Strategieklausur im Mai 2026",
+  "subtext": "Illustrative Einschätzung der IT-Leitung: Positionen sind qualitativ, Zeitangaben stammen aus internen Architekturrunden",
+  "entries": [
+    {
+      "label": "Quantensichere Verfahren",
+      "stage": "trigger",
+      "timeToPlateau": "5-10"
+    },
+    {
+      "label": "Neuromorphe Rechnerchips",
+      "stage": "trigger",
+      "timeToPlateau": "over-10"
+    },
+    {
+      "label": "Autonome KI-Agententeams",
+      "stage": "peak",
+      "timeToPlateau": "2-5"
+    },
+    {
+      "label": "Humanoide Serviceroboter",
+      "stage": "peak",
+      "timeToPlateau": "over-10"
+    },
+    {
+      "label": "Generative Designsysteme",
+      "stage": "peak",
+      "timeToPlateau": "2-5"
+    },
+    {
+      "label": "Souveräne Cloud-Regionen",
+      "stage": "peak",
+      "timeToPlateau": "under-2"
+    },
+    {
+      "label": "Metaverse-Konferenzräume",
+      "stage": "trough",
+      "timeToPlateau": "over-10"
+    },
+    {
+      "label": "Digitale Fabrikzwillinge",
+      "stage": "trough",
+      "timeToPlateau": "5-10"
+    },
+    {
+      "label": "Edge-KI in der Fertigung",
+      "stage": "trough",
+      "timeToPlateau": "2-5"
+    },
+    {
+      "label": "KI-basierte Belegprüfung",
+      "stage": "trough",
+      "timeToPlateau": "2-5"
+    },
+    {
+      "label": "Robotergestützte Abläufe",
+      "stage": "slope",
+      "timeToPlateau": "under-2"
+    },
+    {
+      "label": "Passwortlose Anmeldungen",
+      "stage": "slope",
+      "timeToPlateau": "under-2"
+    },
+    {
+      "label": "Cloudbasierte Datenlager",
+      "stage": "plateau",
+      "timeToPlateau": "under-2"
+    },
+    {
+      "label": "Elektronische Rechnungen",
+      "stage": "plateau",
+      "timeToPlateau": "under-2"
+    }
+  ],
+  "stageNames": [
+    "Auslöser durch neue Technologien",
+    "Gipfel der überzogenen Erwartung",
+    "Talsohle der Desillusionierung",
+    "Anstieg durch gereifte Erfahrung",
+    "Plateau der Produktivität"
+  ],
+  "timeToPlateauLabel": "Jahre bis zur Marktreife"
+}

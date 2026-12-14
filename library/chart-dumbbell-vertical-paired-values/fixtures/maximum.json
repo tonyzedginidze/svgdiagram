@@ -1,0 +1,50 @@
+{
+  "title": "Stable service delivery supports teams with clear source data and shared reviews",
+  "subtext": "Stable service delivery supports teams with clear source data and shared review for customer planning and team capacity.",
+  "changes": [
+    {
+      "aspect": "A Data stewardship readiness",
+      "before": 10,
+      "after": 10
+    },
+    {
+      "aspect": "B Data stewardship readiness",
+      "before": 27,
+      "after": 27
+    },
+    {
+      "aspect": "C Data stewardship readiness",
+      "before": 44,
+      "after": 44
+    },
+    {
+      "aspect": "D Data stewardship readiness",
+      "before": 61,
+      "after": 61
+    },
+    {
+      "aspect": "E Data stewardship readiness",
+      "before": 78,
+      "after": 78
+    },
+    {
+      "aspect": "F Data stewardship readiness",
+      "before": 25,
+      "after": 25
+    },
+    {
+      "aspect": "G Data stewardship readiness",
+      "before": 42,
+      "after": 42
+    },
+    {
+      "aspect": "H Data stewardship readiness",
+      "before": 59,
+      "after": 59
+    }
+  ],
+  "beforeLabel": "Previous quarter",
+  "afterLabel": "Upcoming quarter",
+  "prefix": "USD",
+  "suffix": "net receipts"
+}

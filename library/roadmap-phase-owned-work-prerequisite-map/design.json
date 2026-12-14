@@ -1,0 +1,17 @@
+{
+  "id": "roadmap-phase-owned-work-prerequisite-map",
+  "title": "Roadmap · phase-owned work fields · shared prerequisite routes",
+  "description": "Three named phase fields retain individual work records, supplied owners and exact keys. Explicit forward routes fork from shared prerequisites and join at work that requires multiple inputs, without inventing dependencies for unlinked work.",
+  "usageNote": "For compact proposed plans across three named phases, such as an event, a product launch, a system migration, a hiring onboarding or a course redesign, with three to six work records and explicit adjacent-phase prerequisites. Empty phases and unlinked records remain visible. Not for inferred dependencies, dated schedules, skipped-phase links, critical-path calculations or status dashboards.",
+  "categories": [
+    "roadmap",
+    "process"
+  ],
+  "sourceFile": "roadmap-phase-owned-work-prerequisite-map.jsx",
+  "publication": {
+    "runId": "20261014T081109661Z-840142029eec",
+    "reviewId": "20261014T081334569Z-c2d320126d27",
+    "draftSha256": "1e8153b88491a25b9b834fecbac4dff55477f819f31f90b40e010703f2a3955a",
+    "fontId": "inter"
+  }
+}

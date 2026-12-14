@@ -1,0 +1,16 @@
+{
+  "id": "matrix-concentric-sector-ring-owned-fields",
+  "title": "Matrix · concentric sectors and rings · owned intersection labels",
+  "description": "Equal categorical sectors cross named concentric rings; every intersection holds its own label.",
+  "usageNote": "Use for service offers by delivery layer, brand pillars by evidence level, or skills by practice context. Equal schematic cells do not encode amounts or hierarchy.",
+  "categories": [
+    "matrix"
+  ],
+  "sourceFile": "matrix-concentric-sector-ring-owned-fields.jsx",
+  "publication": {
+    "runId": "20261015T204438613Z-cef139f2d198",
+    "reviewId": "20261015T214150776Z-2b2604b0fa52",
+    "draftSha256": "b5123118f3e3d0cd8c1f11aa16a6ae1cf913dce49cb05ddd4175f3b60cd3d9de",
+    "fontId": "inter"
+  }
+}

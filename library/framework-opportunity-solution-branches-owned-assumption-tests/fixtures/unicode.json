@@ -1,0 +1,45 @@
+{
+  "title": "Łódź Shared development",
+  "subtext": "Łódź Shared improvement",
+  "subjectLabel": "Gewünschtes Ergebnis",
+  "goal": "Łódź Practical delivery",
+  "columns": [
+    "Kundenbedürfnisse",
+    "Lösungsvorschläge",
+    "Annahmenprüfungen"
+  ],
+  "opportunities": [
+    {
+      "id": "Łódź Practical feedback",
+      "title": "Ich brauche eine Verantwortungsübergabe"
+    },
+    {
+      "id": "Łódź Practical capacity",
+      "title": "Ich brauche bereichsübergreifende Hilfe"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "Łódź Inclusive capacity",
+      "group": "Łódź Practical feedback",
+      "title": "Verantwortungsübergabe-Vorlage"
+    },
+    {
+      "id": "Łódź Accessible choices",
+      "group": "Łódź Practical capacity",
+      "title": "Bereichsübergreifende Einführung"
+    }
+  ],
+  "experiments": [
+    {
+      "group": "Łódź Inclusive capacity",
+      "title": "Vorlagenverständnis prüfen",
+      "description": "Kunden erkennen ihre Verantwortungsübergabe in der Vorlage"
+    },
+    {
+      "group": "Łódź Accessible choices",
+      "title": "Einführungsdurchlauf",
+      "description": "Einführungshilfe klärt Unsicherheit beim Arbeitsbeginn"
+    }
+  ]
+}

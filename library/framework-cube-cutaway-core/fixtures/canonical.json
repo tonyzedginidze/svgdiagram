@@ -1,0 +1,10 @@
+{
+  "title": "What makes our payments platform work",
+  "subtext": "Illustrative: the three capabilities inside every transaction",
+  "subject": { "title": "Payments platform", "description": "One API for cards, wallets and bank transfers across every market we serve", "icon": "tabler:credit-card" },
+  "components": [
+    { "title": "Risk engine", "description": "Scores each payment for fraud in milliseconds, before it is authorized", "icon": "tabler:shield-check" },
+    { "title": "Smart routing", "description": "Sends each payment to the acquirer most likely to approve it", "icon": "tabler:route" },
+    { "title": "Unified ledger", "description": "Records every movement of money once, reconciled to the cent", "icon": "tabler:report-money" }
+  ]
+}

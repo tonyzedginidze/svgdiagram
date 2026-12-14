@@ -1,0 +1,57 @@
+{
+  "tracks": [
+    {
+      "id": "product",
+      "title": "Produktentwicklung"
+    },
+    {
+      "id": "company",
+      "title": "Unternehmensgeschichte"
+    }
+  ],
+  "periods": [
+    "Frühjahr 2023",
+    "Sommer 2023",
+    "Herbst 2023",
+    "Winter 2023"
+  ],
+  "milestones": [
+    {
+      "column": 0,
+      "title": "Produktveröffentlichung",
+      "tracks": [
+        "product"
+      ]
+    },
+    {
+      "column": 0,
+      "title": "Unternehmensgründung",
+      "tracks": [
+        "company"
+      ]
+    },
+    {
+      "column": 1,
+      "title": "Unternehmenszusammenschluss",
+      "tracks": [
+        "product",
+        "company"
+      ]
+    },
+    {
+      "column": 2,
+      "title": "Schnittstellenveröffentlichung",
+      "tracks": [
+        "product"
+      ]
+    },
+    {
+      "column": 3,
+      "title": "Internationalisierung",
+      "tracks": [
+        "product",
+        "company"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Höw Lüméñ Héálth wás füñdéd",
+  "subtext": "Fíçtíöñál çömpáñy, éqüíty röüñds síñçé föüñdíñg",
+  "valueLabel": "Ámöüñt ráíséd",
+  "totalLabel": "Tötál ráíséd",
+  "prefix": "$",
+  "suffix": "M",
+  "events": [
+    {
+      "label": "Pré-sééd",
+      "date": "2018-04-12",
+      "value": 1.5,
+      "description": "Föüñdérs áñd áñgéls"
+    },
+    {
+      "label": "Sééd",
+      "date": "2019-02-20",
+      "value": 6,
+      "description": "Léd by Ñörthlíñé"
+    },
+    {
+      "label": "Séríés Á",
+      "date": "2020-09-08",
+      "value": 22,
+      "description": "Léd by Hárbör Véñtürés"
+    },
+    {
+      "label": "Séríés B",
+      "date": "2022-03-15",
+      "value": 58,
+      "description": "Léd by Átlás Gröwth"
+    },
+    {
+      "label": "Véñtüré débt",
+      "date": "2023-06-01",
+      "value": 15
+    },
+    {
+      "label": "Séríés Ç",
+      "date": "2025-01-28",
+      "value": 110,
+      "description": "Léd by Mérídíáñ Çápítál"
+    }
+  ]
+}

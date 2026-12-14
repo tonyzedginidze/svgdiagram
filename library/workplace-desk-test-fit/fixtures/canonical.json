@@ -1,0 +1,40 @@
+{
+  "title": "Can the new teams share one floor?",
+  "subtext": "Illustrative workplace test fit · each chair is one workstation",
+  "width": 15,
+  "height": 10,
+  "groups": [
+    {
+      "label": "Customer success",
+      "x": 1,
+      "y": 1,
+      "bays": 4,
+      "assignedSeats": 7,
+      "orientation": "horizontal"
+    },
+    {
+      "label": "Operations",
+      "x": 8,
+      "y": 1,
+      "bays": 4,
+      "assignedSeats": 6,
+      "orientation": "horizontal"
+    },
+    {
+      "label": "Implementation",
+      "x": 1,
+      "y": 5.3,
+      "bays": 4,
+      "assignedSeats": 8,
+      "orientation": "horizontal"
+    },
+    {
+      "label": "Finance",
+      "x": 9,
+      "y": 5.3,
+      "bays": 3,
+      "assignedSeats": 4,
+      "orientation": "horizontal"
+    }
+  ]
+}

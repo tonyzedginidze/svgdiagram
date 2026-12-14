@@ -1,0 +1,56 @@
+{
+  "title": "Compare current capability with the agreed plan",
+  "subtext": "Illustrative ordinal assessment · one selected current cell per spoke",
+  "currentLabel": "Current",
+  "targetLabel": "Target",
+  "levelLabel": "Shared level scale",
+  "levels": [
+    {
+      "name": "Initial"
+    },
+    {
+      "name": "Developing"
+    },
+    {
+      "name": "Defined"
+    },
+    {
+      "name": "Managed"
+    },
+    {
+      "name": "Adaptive"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Support",
+      "currentLevel": "Developing",
+      "targetLevel": "Managed"
+    },
+    {
+      "name": "Data",
+      "currentLevel": "Defined",
+      "targetLevel": "Managed"
+    },
+    {
+      "name": "Training",
+      "currentLevel": "Developing",
+      "targetLevel": "Defined"
+    },
+    {
+      "name": "Operations",
+      "currentLevel": "Managed",
+      "targetLevel": "Managed"
+    },
+    {
+      "name": "Governance",
+      "currentLevel": "Defined",
+      "targetLevel": "Adaptive"
+    },
+    {
+      "name": "Access",
+      "currentLevel": "Developing",
+      "targetLevel": "Managed"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Zürich",
+  "itemLabel": "Łódź",
+  "valueLabel": "İzmir",
+  "unit": "person-days",
+  "capacity": 7,
+  "capacityLabel": "Málaga",
+  "aboveLabel": "Genève",
+  "periods": [
+    "Montréal",
+    "Düsseldorf",
+    "Évora",
+    "Århus",
+    "Tromsø",
+    "São Paulo"
+  ],
+  "tasks": [
+    {
+      "label": "Besançon",
+      "start": "Montréal",
+      "end": "Düsseldorf",
+      "values": [
+        3,
+        2
+      ]
+    },
+    {
+      "label": "Zürich 12",
+      "start": "Düsseldorf",
+      "end": "Århus",
+      "values": [
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "label": "Łódź 13",
+      "start": "Évora",
+      "end": "Tromsø",
+      "values": [
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "label": "İzmir 14",
+      "start": "Århus",
+      "end": "São Paulo",
+      "values": [
+        3,
+        4,
+        2
+      ]
+    }
+  ]
+}

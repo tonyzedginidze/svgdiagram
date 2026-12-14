@@ -1,0 +1,21 @@
+{
+  "title": "Explore paths to first value",
+  "subtext": "Illustrative opportunity solution tree · untested assumptions",
+  "subjectLabel": "Desired outcome",
+  "goal": "More teams reach first value",
+  "columns": ["Customer opportunities", "Proposed solutions", "Assumption tests"],
+  "opportunities": [
+    { "id": "start", "title": "I do not know where to start" },
+    { "id": "team", "title": "I cannot bring my team along" }
+  ],
+  "solutions": [
+    { "id": "templates", "group": "start", "title": "Role-based starting templates" },
+    { "id": "guide", "group": "start", "title": "Guided first workspace" },
+    { "id": "invite", "group": "team", "title": "Shared setup invitation" }
+  ],
+  "experiments": [
+    { "group": "templates", "title": "Template choice test", "description": "People recognize a relevant starting point" },
+    { "group": "guide", "title": "Concierge walkthrough", "description": "Guidance resolves uncertainty at setup" },
+    { "group": "invite", "title": "Invitation prototype", "description": "Colleagues understand why they are invited" }
+  ]
+}

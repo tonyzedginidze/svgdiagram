@@ -1,0 +1,35 @@
+{
+  "title": "Checkout team delivery flow requirements and share the results with stakeholders",
+  "subtext": "User stories at each stage of the current quarter assessment and check the results against the previous reporting period",
+  "unit": "stories",
+  "markValue": 1000000000,
+  "stages": [
+    {
+      "title": "Annual product backlog",
+      "count": 12000000000,
+      "description": "Regional ranked by the product owner and refined every Wednesday"
+    },
+    {
+      "title": "Revised sprint backlog",
+      "count": 8000000000,
+      "description": "International pulled in at sprint planning against team capacity"
+    },
+    {
+      "title": "In sprint requirements",
+      "count": 9000000000,
+      "description": "Annual built, reviewed and tested, checked at the daily stand-up"
+    },
+    {
+      "title": "Increment requirements",
+      "count": 6000000000,
+      "description": "International done and shown at the sprint review, ready to ship"
+    },
+    {
+      "title": "International released",
+      "count": 5000000000,
+      "description": "Scheduled live for every customer since the start of the quarter"
+    }
+  ],
+  "repeatStage": "In sprint requirements",
+  "repeatLabel": "Two-week sprints / Nîmes"
+}

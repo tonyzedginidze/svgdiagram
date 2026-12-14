@@ -1,0 +1,34 @@
+{
+  "title": "Beispiel einer Messwertaufbereitung",
+  "inputsLabel": "Eingangsdaten",
+  "processLabel": "Verarbeitung",
+  "outputsLabel": "Ergebnisse",
+  "inputs": [
+    {
+      "title": "Niederschlagsmessungen",
+      "description": "Messwerte der angeschlossenen Niederschlagsmesser"
+    },
+    {
+      "title": "Temperaturaufzeichnungen",
+      "description": "Aufzeichnungen aus den vorgesehenen Messstationen",
+      "icon": "tabler:temperature"
+    }
+  ],
+  "process": {
+    "title": "Messwertverarbeitung",
+    "description": "Die eingegangenen Messwerte prüfen, zusammenführen und für die vorgesehenen Auswertungen aufbereiten.",
+    "icon": "tabler:settings"
+  },
+  "outputs": [
+    {
+      "title": "Niederschlagsübersicht"
+    },
+    {
+      "title": "Temperaturzusammenfassung"
+    },
+    {
+      "title": "Datenqualitätsbericht",
+      "description": "Fehlende oder unplausible Messwerte zur Prüfung melden"
+    }
+  ]
+}

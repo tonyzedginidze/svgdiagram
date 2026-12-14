@@ -1,0 +1,16 @@
+{
+  "id": "comparison-seesaw-weighted-blocks",
+  "title": "Comparison · seesaw plank on a wedge fulcrum · one stacked block per unit on each end · tilt derived from the two counts · side names, counts and descriptions",
+  "description": "A projected seesaw: a long plank with real thickness rests on a wedge fulcrum and tilts toward the heavier side by an angle derived from the two whole counts, each end carrying that side's count as stacked cubes, one per unit, with a level line and angle mark at the raised end. Each side's name, count and description sit beneath its end, and a note states how the tilt is derived.",
+  "usageNote": "Use when two sides of one decision have whole-number counts in one unit, up to 12 each: votes for two proposals, open risks against mitigations, arguments for and against, headcount requests of two teams, defects found in two releases. One block is one unit; the tilt is the difference as a share of the heavier side, and the plank and block sizes are schematic. Not for more than two sides, fractional or large amounts, or values in different units.",
+  "categories": [
+    "comparison"
+  ],
+  "sourceFile": "comparison-seesaw-weighted-blocks.jsx",
+  "publication": {
+    "runId": "20261128T162139991Z-e93505b0afd2",
+    "reviewId": "20261128T163512246Z-f705cff435e2",
+    "draftSha256": "a9a4dcfc13ea3b2b7da81ad3ef1101e206c1122733b6753b7c30bbfde84c28b4",
+    "fontId": "inter"
+  }
+}

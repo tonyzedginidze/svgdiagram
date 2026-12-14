@@ -1,0 +1,18 @@
+{
+  "start": "A",
+  "end": "B",
+  "scenarios": [
+    {
+      "title": "A",
+      "description": "A"
+    },
+    {
+      "title": "B",
+      "description": "B"
+    },
+    {
+      "title": "C",
+      "description": "C"
+    }
+  ]
+}

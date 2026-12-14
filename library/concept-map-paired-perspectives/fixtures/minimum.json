@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Buyer"
+    },
+    {
+      "id": "b",
+      "label": "Seller"
+    },
+    {
+      "id": "c",
+      "label": "Price"
+    },
+    {
+      "id": "d",
+      "label": "Stock"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "c",
+      "label": "asks"
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "label": "quotes"
+    },
+    {
+      "from": "a",
+      "to": "d",
+      "label": "checks"
+    },
+    {
+      "from": "b",
+      "to": "d",
+      "label": "holds"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "levels": [
+    {
+      "name": "Customer service",
+      "description": "Review customer service across all teams"
+    },
+    {
+      "name": "Customer support",
+      "description": "Review customer service with local teams"
+    },
+    {
+      "name": "Customer account",
+      "description": "Review product delivery across all teams"
+    },
+    {
+      "name": "Customer process",
+      "description": "Review product delivery with local teams"
+    },
+    {
+      "name": "Customer channel",
+      "description": "Review partner support with clear owners"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Customer service development",
+      "icon": "tabler:chart-bar",
+      "currentLevel": "Customer service",
+      "targetLevel": "Customer channel"
+    },
+    {
+      "name": "Customer support development",
+      "icon": "tabler:chart-bar",
+      "currentLevel": "Customer support",
+      "targetLevel": "Customer channel"
+    },
+    {
+      "name": "Customer account development",
+      "icon": "tabler:chart-bar",
+      "currentLevel": "Customer account",
+      "targetLevel": "Customer channel"
+    },
+    {
+      "name": "Customer delivery operations",
+      "icon": "tabler:chart-bar",
+      "currentLevel": "Customer process",
+      "targetLevel": "Customer channel"
+    },
+    {
+      "name": "Customer delivery assessment",
+      "icon": "tabler:chart-bar",
+      "currentLevel": "Customer channel",
+      "targetLevel": "Customer channel"
+    },
+    {
+      "name": "Customer process development",
+      "icon": "tabler:chart-bar",
+      "currentLevel": "Customer service",
+      "targetLevel": "Customer channel"
+    },
+    {
+      "name": "Customer channel development",
+      "icon": "tabler:chart-bar",
+      "currentLevel": "Customer support",
+      "targetLevel": "Customer channel"
+    }
+  ],
+  "currentLabel": "Platform service",
+  "targetLabel": "Platform support"
+}

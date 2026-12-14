@@ -1,0 +1,36 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "levels": [
+    {
+      "label": "Platform-modernization",
+      "description": "Platform-modernization",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Sicherheitsüberprüfung",
+      "description": "Sicherheitsüberprüfung",
+      "icon": "tabler:bolt"
+    },
+    {
+      "label": "Arbeitsplatzgestaltung",
+      "description": "Arbeitsplatzgestaltung",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Service-level/targets",
+      "description": "Service-level/targets",
+      "icon": "tabler:trending-up"
+    },
+    {
+      "label": "Zuständigkeitsbereich",
+      "description": "Zuständigkeitsbereich",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Under-representation",
+      "description": "Under-representation",
+      "icon": "tabler:award"
+    }
+  ]
+}

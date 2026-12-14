@@ -1,0 +1,46 @@
+{
+  "title": "Cross-functional/operations/A",
+  "subtext": "Cross-functional/operations/B",
+  "left": {
+    "name": "Interoperability/C",
+    "traits": [
+      {
+        "label": "Internationalization/D",
+        "value": 5
+      },
+      {
+        "label": "Internationalization/E",
+        "value": 5
+      },
+      {
+        "label": "Internationalization/F",
+        "value": 5
+      },
+      {
+        "label": "Internationalization/G",
+        "value": 5
+      }
+    ]
+  },
+  "right": {
+    "name": "Interoperability/H",
+    "traits": [
+      {
+        "label": "Internationalization/I",
+        "value": 5
+      },
+      {
+        "label": "Internationalization/J",
+        "value": 5
+      },
+      {
+        "label": "Internationalization/K",
+        "value": 5
+      },
+      {
+        "label": "Internationalization/L",
+        "value": 5
+      }
+    ]
+  }
+}

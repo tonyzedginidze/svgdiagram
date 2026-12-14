@@ -1,0 +1,23 @@
+{
+  "title": "Illustrative planning record",
+  "subtext": "The labels and values are fictional.",
+  "timeUnit": "Tage",
+  "horizonLength": 48,
+  "routines": [
+    {
+      "name": "Wartungsdokumentation",
+      "firstDue": 6,
+      "repeatEvery": 6
+    },
+    {
+      "name": "Ressourcenüberprüfung",
+      "firstDue": 9,
+      "repeatEvery": 9
+    },
+    {
+      "name": "Dienstbesprechung",
+      "firstDue": 12,
+      "repeatEvery": 12
+    }
+  ]
+}

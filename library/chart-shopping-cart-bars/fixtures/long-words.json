@@ -1,0 +1,25 @@
+{
+  "title": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "subtext": "Ersatzteilbeschaffungsverfahren und Netzbetreiber/Betriebsführung",
+  "unit": "Stück/Warenkorb",
+  "bars": [
+    {
+      "label": "Wareneingangskontrolle",
+      "value": 13.5,
+      "description": "Lieferkettenplanung und Vorratsdatenauswertung",
+      "icon": "tabler:package"
+    },
+    {
+      "label": "Rückerstattungsanträge",
+      "value": 17.125,
+      "description": "Qualitätssicherung / Stichprobenkontrolle",
+      "icon": "tabler:receipt-refund"
+    },
+    {
+      "label": "Kundenzufriedenheitsmaß",
+      "value": 12.25,
+      "description": "Versorgungssicherheit und Ersatzteilbeschaffung",
+      "icon": "tabler:heart-handshake"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "platformLength": 30,
+  "platformDepth": 30,
+  "positionUnit": "m",
+  "unit": "g",
+  "appliedLoads": [
+    {
+      "label": "A",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "depth": 1,
+      "height": 1,
+      "loadAmount": 0.01
+    },
+    {
+      "label": "B",
+      "x": 3,
+      "y": 0,
+      "width": 1,
+      "depth": 1,
+      "height": 1,
+      "loadAmount": 0.01
+    },
+    {
+      "label": "C",
+      "x": 0,
+      "y": 3,
+      "width": 1,
+      "depth": 1,
+      "height": 1,
+      "loadAmount": 0.01
+    }
+  ]
+}

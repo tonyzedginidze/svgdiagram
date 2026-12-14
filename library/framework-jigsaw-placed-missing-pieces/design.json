@@ -1,0 +1,17 @@
+{
+  "id": "framework-jigsaw-placed-missing-pieces",
+  "title": "Jigsaw · interlocking labeled pieces · placed pieces seated in the tray · missing pieces lifted over their open slots · count key",
+  "description": "The parts of one whole drawn as the interlocking pieces of a jigsaw in a tray, each piece carrying its label. A part that is in place sits seated and filled; a part that is missing hovers tilted above its open slot, pale and casting a shadow into the empty recess, so the gaps in the whole are seen at once. A key names the two states with the derived count of pieces in place.",
+  "usageNote": "Suits showing which parts of one whole are in place and which are still missing: launch readiness, capabilities of a platform, roles hired for a team, documents collected for an application, steps of a checklist that has no order. Needs 6, 8, 9, 10 or 12 parts, each either in place or missing. Not for graded levels, ordered steps, dependencies between parts, or parts with amounts: use a maturity matrix, a process, a dependency map or a chart. Neighboring pieces imply no relationship.",
+  "categories": [
+    "framework",
+    "matrix"
+  ],
+  "sourceFile": "framework-jigsaw-placed-missing-pieces.jsx",
+  "publication": {
+    "runId": "20261118T184336516Z-fc33f57f10cf",
+    "reviewId": "20261118T195257219Z-ecca2685122b",
+    "draftSha256": "273c6462ff55eb142ab1d9367d4663fda6a7bd0daa83a16ddf0660ee87893ec9",
+    "fontId": "inter"
+  }
+}

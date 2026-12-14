@@ -1,0 +1,87 @@
+{
+  "title": "Who holds the knowledge in the checkout platform · from the latest weekly report",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "majorityLabel": "Knowledge owners",
+  "categories": [
+    "Payment processing group",
+    "Customer accounts review",
+    "Fraud prevention results",
+    "Product indexing results",
+    "Annual messaging results",
+    "Authentication inventory"
+  ],
+  "series": [
+    {
+      "id": "DEA",
+      "name": "Platform engineering results",
+      "values": [
+        345000,
+        32100,
+        32100,
+        32100,
+        32100,
+        32100
+      ]
+    },
+    {
+      "id": "DEB",
+      "name": "Quality assurance operations",
+      "values": [
+        64200,
+        345000,
+        64200,
+        64200,
+        64200,
+        64200
+      ]
+    },
+    {
+      "id": "DEC",
+      "name": "Product design by department",
+      "values": [
+        96300,
+        96300,
+        345000,
+        96300,
+        96300,
+        96300
+      ]
+    },
+    {
+      "id": "DED",
+      "name": "Release engineering schedule",
+      "values": [
+        128400,
+        128400,
+        128400,
+        345000,
+        128400,
+        128400
+      ]
+    },
+    {
+      "id": "DEE",
+      "name": "Security engineering results",
+      "values": [
+        160500,
+        160500,
+        160500,
+        160500,
+        345000,
+        160500
+      ]
+    },
+    {
+      "id": "DEF",
+      "name": "Site reliability development",
+      "values": [
+        192600,
+        192600,
+        192600,
+        192600,
+        192600,
+        345000
+      ]
+    }
+  ]
+}

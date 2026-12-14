@@ -1,0 +1,10 @@
+{
+  "title": "How we protect customer data",
+  "subtext": "Four layers between an attacker and the records we hold",
+  "layers": [
+    { "title": "Perimeter", "description": "Web firewall and rate limits filter traffic before it reaches any service", "icon": "tabler:wall" },
+    { "title": "Identity", "description": "Single sign-on with hardware keys for every staff account and API client", "icon": "tabler:fingerprint" },
+    { "title": "Encryption", "description": "Records encrypted at rest and in transit, with keys rotated every 90 days", "icon": "tabler:lock" },
+    { "title": "Monitoring", "description": "Round-the-clock alerting on unusual access, reviewed by the on-call team", "icon": "tabler:eye" }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Map the work with the team. Review the requirements before choosing a direction.",
+  "subtext": "Review the shared context before choosing a direction. Document the practical requirements using the available evidence.",
+  "stages": [
+    {
+      "title": "Review the direction"
+    },
+    {
+      "title": "Review the resources"
+    },
+    {
+      "title": "Review the questions"
+    },
+    {
+      "title": "Review the team work"
+    },
+    {
+      "title": "Clarify the evidence"
+    },
+    {
+      "title": "Clarify the feedback"
+    }
+  ],
+  "subject": {
+    "title": "Review the customer work"
+  },
+  "relation": "Clockwise stages keep supplied order; blade areas do not measure work or effort."
+}

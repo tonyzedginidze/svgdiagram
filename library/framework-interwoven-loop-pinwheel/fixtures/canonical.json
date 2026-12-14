@@ -1,0 +1,11 @@
+{
+  "title": "Four teams, one launch",
+  "subtext": "Illustrative product team · each function depends on its neighbours",
+  "center": "Ship a product people keep using",
+  "nodes": [
+    { "title": "Research", "description": "Finds the problems worth solving first", "icon": "tabler:search" },
+    { "title": "Design", "description": "Turns findings into flows people understand", "icon": "tabler:palette" },
+    { "title": "Engineering", "description": "Builds reliable releases on a steady cadence", "icon": "tabler:code" },
+    { "title": "Support", "description": "Hears where customers still struggle", "icon": "tabler:headset" }
+  ]
+}

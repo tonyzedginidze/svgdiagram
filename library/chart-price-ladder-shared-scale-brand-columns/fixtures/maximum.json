@@ -1,0 +1,171 @@
+{
+  "title": "Per-seat monthly charges of five fictional collaboration suite vendors in FY2026",
+  "subtext": "Illustrative list rates for fictional vendors; each plan sits exactly at its monthly per-seat price, on one shared scale",
+  "valueLabel": "Monthly per-seat charges",
+  "prefix": "US$",
+  "suffix": "per seat/mo.",
+  "groups": [
+    {
+      "name": "Northwind Workplace Apps Limited"
+    },
+    {
+      "name": "Brightlane Collaborative Systems"
+    },
+    {
+      "name": "Quillstone Team Software Company"
+    },
+    {
+      "name": "Harborview Cloud Office Holdings"
+    },
+    {
+      "name": "Meridian Productivity Group Inc."
+    }
+  ],
+  "entries": [
+    {
+      "name": "Workplace Apps Essential Monthly",
+      "group": "Northwind Workplace Apps Limited",
+      "price": 4.5,
+      "tierName": "Small businesses"
+    },
+    {
+      "name": "Workplace Apps Standards Monthly",
+      "group": "Northwind Workplace Apps Limited",
+      "price": 7.25,
+      "tierName": "Small businesses"
+    },
+    {
+      "name": "Workplace Apps Plus Pack Monthly",
+      "group": "Northwind Workplace Apps Limited",
+      "price": 9.75,
+      "tierName": "Mid-size company"
+    },
+    {
+      "name": "Workplace Apps Pro Suite Bundles",
+      "group": "Northwind Workplace Apps Limited",
+      "price": 12.5,
+      "tierName": "Mid-size company"
+    },
+    {
+      "name": "Workplace Apps Analytics Add-ons",
+      "group": "Northwind Workplace Apps Limited",
+      "price": 15.8,
+      "tierName": "Mid-size company"
+    },
+    {
+      "name": "Workplace Apps Corporate Licence",
+      "group": "Northwind Workplace Apps Limited",
+      "price": 19.99,
+      "tierName": "Large enterprise"
+    },
+    {
+      "name": "Workplace Apps Regulated Sectors",
+      "group": "Northwind Workplace Apps Limited",
+      "price": 24.6,
+      "tierName": "Regulated sector"
+    },
+    {
+      "name": "Workplace Apps Statewide Licence",
+      "group": "Northwind Workplace Apps Limited",
+      "price": 31.25,
+      "tierName": "Regulated sector"
+    },
+    {
+      "name": "Brightlane Starter Plans Monthly",
+      "group": "Brightlane Collaborative Systems",
+      "price": 5,
+      "tierName": "Small businesses"
+    },
+    {
+      "name": "Brightlane Business Plan Monthly",
+      "group": "Brightlane Collaborative Systems",
+      "price": 11.5,
+      "tierName": "Mid-size company"
+    },
+    {
+      "name": "Brightlane Unlimited Max Monthly",
+      "group": "Brightlane Collaborative Systems",
+      "price": 22.75,
+      "tierName": "Large enterprise"
+    },
+    {
+      "name": "Quillstone Teams Starter Edition",
+      "group": "Quillstone Team Software Company",
+      "price": 3.99,
+      "tierName": "Small businesses"
+    },
+    {
+      "name": "Quillstone Shared Drives Edition",
+      "group": "Quillstone Team Software Company",
+      "price": 13.4,
+      "tierName": "Mid-size company"
+    },
+    {
+      "name": "Quillstone Vault Archive Edition",
+      "group": "Quillstone Team Software Company",
+      "price": 27.9,
+      "tierName": "Regulated sector"
+    },
+    {
+      "name": "Harborview Office Basics Licence",
+      "group": "Harborview Cloud Office Holdings",
+      "price": 6.25,
+      "tierName": "Small businesses"
+    },
+    {
+      "name": "Harborview Office Growth Licence",
+      "group": "Harborview Cloud Office Holdings",
+      "price": 16,
+      "tierName": "Mid-size company"
+    },
+    {
+      "name": "Harborview Office Shield Licence",
+      "group": "Harborview Cloud Office Holdings",
+      "price": 29.5,
+      "tierName": "Regulated sector"
+    },
+    {
+      "name": "Meridian Hub Founder Kit Monthly",
+      "group": "Meridian Productivity Group Inc.",
+      "price": 8.5,
+      "tierName": "Small businesses"
+    },
+    {
+      "name": "Meridian Hub Scaleup Kit Monthly",
+      "group": "Meridian Productivity Group Inc.",
+      "price": 14.75,
+      "tierName": "Mid-size company"
+    },
+    {
+      "name": "Meridian Hub Company Kit Monthly",
+      "group": "Meridian Productivity Group Inc.",
+      "price": 23.2,
+      "tierName": "Large enterprise"
+    }
+  ],
+  "zones": [
+    {
+      "name": "Starter accounts",
+      "start": 0,
+      "end": 8
+    },
+    {
+      "name": "Professional use",
+      "start": 8,
+      "end": 16
+    },
+    {
+      "name": "Enterprise grade",
+      "start": 16,
+      "end": 26
+    },
+    {
+      "name": "Regulated sector",
+      "start": 26,
+      "end": 34
+    }
+  ],
+  "highlight": {
+    "name": "Brightlane Collaborative Systems"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "subtext": "Ersatzteilbeschaffungsverfahren und Netzbetreiber/Betriebsführung",
+  "suffix": "Arbeitszeit",
+  "segments": [
+    {
+      "label": "Lebensmittelüberwachung",
+      "value": 33.375
+    },
+    {
+      "label": "Gesundheitsberichterstattung",
+      "value": 37.5
+    },
+    {
+      "label": "Niederspannungsversorgung",
+      "value": 29.125
+    }
+  ]
+}

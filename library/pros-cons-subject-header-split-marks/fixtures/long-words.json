@@ -1,0 +1,20 @@
+{
+  "title": "Internationalization-and-localization-platform-migration considerations",
+  "subtext": "Infrastructure-as-code/GitOps pipelines versus continuous-integration/continuous-deployment",
+  "subject": {
+    "name": "Rechtsschutzversicherungsgesellschaft",
+    "icon": "tabler:hierarchy-3",
+    "description": "Splitting github.com/organization/monolithic-application-repository into services."
+  },
+  "prosLabel": "Advantages-list",
+  "consLabel": "Drawbacks-list",
+  "pros": [
+    "Datenschutzfolgenabschätzung clarifies privacy responsibilities.",
+    "Horizontally-scalable/stateless-workers absorb traffic-spikes."
+  ],
+  "cons": [
+    "Distributed-tracing/observability-infrastructure becomes mandatory.",
+    "Cross-service-transactions need saga-orchestration-frameworks."
+  ],
+  "verdict": "Migrate-incrementally: strangler-fig-pattern/domain-driven-boundaries first."
+}

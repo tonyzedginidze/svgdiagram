@@ -1,0 +1,26 @@
+{
+  "title": "Customer-first values at Northwind Freight",
+  "subtext": "The four habits behind every delivery promise",
+  "hub": {
+    "label": "Customer",
+    "description": "Every decision starts from the shipper waiting on the other end of the order"
+  },
+  "satellites": [
+    {
+      "label": "Trust",
+      "description": "Quote honest delivery windows and call before a delay, not after"
+    },
+    {
+      "label": "Speed",
+      "description": "Answer every booking request within one working hour"
+    },
+    {
+      "label": "Care",
+      "description": "Handle each pallet as if the goods were our own"
+    },
+    {
+      "label": "Listen",
+      "description": "Review complaints weekly and close each one with a fix"
+    }
+  ]
+}

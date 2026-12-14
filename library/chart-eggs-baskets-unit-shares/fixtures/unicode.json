@@ -1,0 +1,19 @@
+{
+  "title": "Relevés d’activité à Zürich, Łódź et İzmir",
+  "subtext": "Données fictives, vérifiées à Québec et à Göteborg.",
+  "unit": "Une caisse récupérée",
+  "baskets": [
+    {
+      "label": "Zürich",
+      "count": 12
+    },
+    {
+      "label": "Łódź",
+      "count": 12
+    },
+    {
+      "label": "İzmir",
+      "count": 8
+    }
+  ]
+}

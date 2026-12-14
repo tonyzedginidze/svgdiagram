@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {
+      "id": "q",
+      "kind": "question",
+      "title": "A"
+    },
+    {
+      "id": "a",
+      "parent": "q",
+      "answer": "Y",
+      "kind": "outcome",
+      "title": "B",
+      "icon": "tabler:umbrella"
+    },
+    {
+      "id": "b",
+      "parent": "q",
+      "answer": "N",
+      "kind": "outcome",
+      "title": "C",
+      "icon": "tabler:sunglasses"
+    }
+  ]
+}

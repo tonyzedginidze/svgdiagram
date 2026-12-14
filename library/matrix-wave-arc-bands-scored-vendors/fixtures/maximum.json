@@ -1,0 +1,95 @@
+{
+  "title": "Regional freight carrier assessments for every shortlisted 2027 logistics tender",
+  "subtext": "Panel scores from the October supplier workshops, sized by annual shipment revenue in each carrier's audited 2025 report",
+  "xAxis": {
+    "label": "Network coverage outlook",
+    "unit": "score of ten"
+  },
+  "yAxis": {
+    "label": "Service delivery quality",
+    "unit": "score of ten"
+  },
+  "scoreMax": 10,
+  "rings": [
+    "Watchlist candidates",
+    "Developing suppliers",
+    "Established partners",
+    "Top-tier carrier set"
+  ],
+  "valueLabel": "Annual shipment revenues",
+  "unit": "USD millions",
+  "nodes": [
+    {
+      "label": "Northwind Logistics Corp Nordics",
+      "x": 8.6,
+      "y": 8.1,
+      "value": 940
+    },
+    {
+      "label": "Bluepeak Freight Systems Benelux",
+      "x": 6.2,
+      "y": 9.1,
+      "value": 610
+    },
+    {
+      "label": "Harborline Supply Chains Hungary",
+      "x": 9.3,
+      "y": 5.4,
+      "value": 720
+    },
+    {
+      "label": "Granite Ridge Transports Austria",
+      "x": 5.1,
+      "y": 6.9,
+      "value": 380
+    },
+    {
+      "label": "Silverline Cargo Network Romania",
+      "x": 7.4,
+      "y": 4,
+      "value": 455
+    },
+    {
+      "label": "Meridian Parcel Services Ireland",
+      "x": 3.2,
+      "y": 7.9,
+      "value": 210
+    },
+    {
+      "label": "Coastal Route Operations Denmark",
+      "x": 6,
+      "y": 2.3,
+      "value": 160
+    },
+    {
+      "label": "Evergreen Fleet Partners Belgium",
+      "x": 2.4,
+      "y": 5.2,
+      "value": 95
+    },
+    {
+      "label": "Summit Haulage Solutions Czechia",
+      "x": 4.3,
+      "y": 3.9,
+      "value": 120
+    },
+    {
+      "label": "Pinewood Express Freight Finland",
+      "x": 8.2,
+      "y": 1.1,
+      "value": 260
+    },
+    {
+      "label": "Redstone Shipping Agency Croatia",
+      "x": 1,
+      "y": 2.8,
+      "value": 40
+    },
+    {
+      "label": "Lakeshore Delivery Group Estonia",
+      "x": 3,
+      "y": 0.8,
+      "value": 0
+    }
+  ]
+}

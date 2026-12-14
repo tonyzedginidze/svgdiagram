@@ -1,0 +1,15 @@
+{
+  "title": "What makes a clinic visit feel simple",
+  "subtext": "Illustrative proposed service blueprint",
+  "label": "Line of visibility",
+  "lanes": [
+    { "id": "action", "title": "Patient" },
+    { "id": "frontstage", "title": "Visible service" },
+    { "id": "backstage", "title": "Behind the scenes" }
+  ],
+  "stages": [
+    { "title": "Book", "action": "Choose a slot", "frontstage": "Confirm the visit", "backstage": "Reserve clinician time" },
+    { "title": "Arrive", "action": "Check in", "frontstage": "Welcome the patient", "backstage": "Prepare the record" },
+    { "title": "Continue", "action": "Review the care plan", "frontstage": "Explain the next step", "backstage": "Arrange follow-up care" }
+  ]
+}

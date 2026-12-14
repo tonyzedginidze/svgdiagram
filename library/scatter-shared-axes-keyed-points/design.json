@@ -1,0 +1,17 @@
+{
+  "id": "scatter-shared-axes-keyed-points",
+  "title": "Scatter · shared numeric axes · numbered observations · coordinate key",
+  "description": "Equal-sized observed points on two measured numeric axes, with numbered references and exact coordinate values beside the plot.",
+  "usageNote": "Use for two-variable observations, including signed, zero and coincident measurements. The bubble matrix encodes a third amount by area; this design has no size variable. Unlike horizontal bars it compares two measures. Not for inferred correlations, raw time trends or dense unlabelled datasets.",
+  "categories": [
+    "chart",
+    "matrix"
+  ],
+  "sourceFile": "scatter-shared-axes-keyed-points.jsx",
+  "publication": {
+    "runId": "20261011T071804623Z-13be0ccafab1",
+    "reviewId": "20261011T073200938Z-94da3fa18c24",
+    "draftSha256": "17b83eb37dc07709a9d5156a2ee13ca49c48ff0d7cb068bd93ccc6fc444fa46a",
+    "fontId": "inter"
+  }
+}

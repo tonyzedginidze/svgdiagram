@@ -1,0 +1,26 @@
+{
+  "valueLabel": "C",
+  "housings": [
+    {
+      "name": "A",
+      "value": 0,
+      "status": "A",
+      "tone": "positive",
+      "description": "A"
+    },
+    {
+      "name": "B",
+      "value": 1,
+      "status": "R",
+      "tone": "warning",
+      "description": "B"
+    },
+    {
+      "name": "C",
+      "value": 2,
+      "status": "O",
+      "tone": "positive",
+      "description": "C"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "target": 99.97,
+  "horizonLength": 7,
+  "elapsed": 1,
+  "markValue": 1,
+  "events": [
+    {
+      "label": "A",
+      "start": 1,
+      "value": 1
+    }
+  ]
+}

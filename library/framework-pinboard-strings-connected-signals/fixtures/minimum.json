@@ -1,0 +1,38 @@
+{
+  "nodes": [
+    {
+      "label": "A",
+      "description": "A"
+    },
+    {
+      "label": "B",
+      "description": "B"
+    },
+    {
+      "label": "C",
+      "description": "C"
+    },
+    {
+      "label": "D",
+      "description": "D"
+    },
+    {
+      "label": "E",
+      "description": "E"
+    }
+  ],
+  "edges": [
+    {
+      "from": "A",
+      "to": "D"
+    }
+  ],
+  "conclusion": {
+    "label": "A",
+    "members": [
+      "A",
+      "B",
+      "C"
+    ]
+  }
+}

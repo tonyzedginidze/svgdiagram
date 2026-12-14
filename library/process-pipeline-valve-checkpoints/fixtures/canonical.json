@@ -1,0 +1,11 @@
+{
+  "title": "Every order record clears four checkpoints",
+  "subtext": "Illustrative nightly data pipeline",
+  "stages": [
+    { "label": "Ingest", "description": "Pull raw orders from the web store and payment feeds", "icon": "tabler:database-import" },
+    { "label": "Validate", "description": "Hold back rows with missing ids or malformed dates", "icon": "tabler:shield-check" },
+    { "label": "Transform", "description": "Join, deduplicate and convert every amount to euros", "icon": "tabler:arrows-shuffle" },
+    { "label": "Publish", "description": "Load the clean tables into the reporting warehouse", "icon": "tabler:cloud-upload" }
+  ],
+  "outcome": { "label": "Trusted daily reports", "description": "Ready for the finance team each morning" }
+}

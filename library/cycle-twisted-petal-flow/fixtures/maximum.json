@@ -1,0 +1,52 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Illustrative renewal status for one hundred customers at the same milestone, grouped by the renewal plan or exit status.",
+  "center": "Process infrastructure",
+  "stages": [
+    {
+      "title": "Dual go-to-market motion",
+      "description": "Map current invoicing flows and the pain points of finance and sales",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "Regional operating model",
+      "description": "Bundle the product with consultancies that already serve our segment",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Set up tenant workspaces",
+      "description": "Files and mailboxes are backed up nightly and restore tested monthly",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Enterprise account teams",
+      "description": "Review updated pricing with business owners and procurement leaders.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Choose the winning scope",
+      "description": "Sign up with your work email and name the workspace after your team.",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "title": "Cross-regional readiness",
+      "description": "Enforce security, compliance controls, and financial accountability.",
+      "icon": "tabler:check"
+    },
+    {
+      "title": "European rollout go-live",
+      "description": "Team training, SOP rewrites, and support for legacy exception paths.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Regional research review",
+      "description": "Data residency and works council rules that shape hosting and hiring",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Customer support renewal",
+      "description": "Feed real usage outcomes straight back into the next planning cycle.",
+      "icon": "tabler:trophy"
+    }
+  ]
+}

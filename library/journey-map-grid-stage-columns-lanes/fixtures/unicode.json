@@ -1,0 +1,30 @@
+{
+  "title": "Patientenreise in Zürich, Łódź und İzmir",
+  "subtext": "Parcours patient · été 2026",
+  "stages": [
+    {
+      "title": "Termin in Zürich",
+      "icon": "tabler:calendar",
+      "action": "Bucht online bei Dr. Müller.",
+      "thought": "Könnte ich bald einen Termin bekommen?",
+      "painPoint": "Das Formular enthält nur deutsche Texte.",
+      "opportunity": "Formular auch auf Französisch anbieten."
+    },
+    {
+      "title": "Wizyta w Łodzi",
+      "icon": "tabler:stethoscope",
+      "action": "Untersuchung mit dem Team aus Kraków.",
+      "thought": "Czy wszystko będzie dobrze?",
+      "painPoint": "Die Räume im Wartebereich sind überfüllt.",
+      "opportunity": "Wartezeit per SMS ankündigen."
+    },
+    {
+      "title": "Suivi à İzmir",
+      "icon": "tabler:heart-rate-monitor",
+      "action": "Reçoit le résumé par e-mail.",
+      "thought": "Je comprends les résultats du traitement.",
+      "painPoint": "Résultats envoyés trop tard.",
+      "opportunity": "Partager les résultats dès qu'ils sont prêts."
+    }
+  ]
+}

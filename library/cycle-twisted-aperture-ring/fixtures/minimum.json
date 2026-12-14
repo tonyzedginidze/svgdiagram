@@ -1,0 +1,24 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "description": "B"
+    },
+    {
+      "title": "B",
+      "description": "C"
+    },
+    {
+      "title": "C",
+      "description": "D"
+    },
+    {
+      "title": "D",
+      "description": "E"
+    },
+    {
+      "title": "E",
+      "description": "F"
+    }
+  ]
+}

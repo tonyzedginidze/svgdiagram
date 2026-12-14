@@ -1,0 +1,52 @@
+{
+  "title": "Reorganization/1",
+  "subtext": "Interoperability/2",
+  "beforeLabel": "Decentralization/3",
+  "afterLabel": "Commercialization/4",
+  "removedLabel": "Reorganization/5",
+  "groups": [
+    {
+      "name": "Cross-functional/6",
+      "icon": "thesvg-color:jira"
+    },
+    {
+      "name": "Cross-functional/7",
+      "icon": "thesvg-color:confluence"
+    },
+    {
+      "name": "Cross-functional/8",
+      "icon": "thesvg-color:slack"
+    }
+  ],
+  "nodes": [
+    {
+      "label": "Reorganization/9",
+      "icon": "thesvg-color:trello",
+      "group": "Cross-functional/6"
+    },
+    {
+      "label": "Reorganization/10",
+      "icon": "thesvg-color:notion",
+      "group": "Cross-functional/7"
+    },
+    {
+      "label": "Reorganization/11",
+      "icon": "thesvg-color:asana",
+      "group": "Cross-functional/6"
+    },
+    {
+      "label": "Reorganization/12",
+      "icon": "thesvg-color:microsoft-teams",
+      "group": "Cross-functional/8"
+    },
+    {
+      "label": "Reorganization/13",
+      "icon": "thesvg-color:google-docs",
+      "group": "Cross-functional/7"
+    },
+    {
+      "label": "Reorganization/14",
+      "icon": "thesvg-color:basecamp"
+    }
+  ]
+}

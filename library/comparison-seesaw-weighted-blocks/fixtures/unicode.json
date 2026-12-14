@@ -1,0 +1,17 @@
+{
+  "title": "Décisions à Zürich, à Łódź et à İzmir",
+  "subtext": "Synthèse préparée à Montréal, révisée à Genève et complétée à Québec",
+  "sides": [
+    {
+      "name": "Semaine à Québec",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "value": 8
+    },
+    {
+      "name": "Relève à Liège",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "value": 6
+    }
+  ],
+  "unit": "score à Łódź"
+}

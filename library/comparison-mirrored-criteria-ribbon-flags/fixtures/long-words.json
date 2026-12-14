@@ -1,0 +1,38 @@
+{
+  "title": "Cross-functional/operations/A",
+  "subtext": "Cross-functional/operations/B",
+  "beforeLabel": "Internationalization/C",
+  "afterLabel": "Internationalization/D",
+  "changes": [
+    {
+      "aspect": "Internationalization/E",
+      "before": "Cross-functional/operations/F",
+      "after": "Cross-functional/operations/G"
+    },
+    {
+      "aspect": "Internationalization/H",
+      "before": "Cross-functional/operations/F",
+      "after": "Cross-functional/operations/G"
+    },
+    {
+      "aspect": "Internationalization/I",
+      "before": "Cross-functional/operations/F",
+      "after": "Cross-functional/operations/G"
+    },
+    {
+      "aspect": "Internationalization/J",
+      "before": "Cross-functional/operations/F",
+      "after": "Cross-functional/operations/G"
+    },
+    {
+      "aspect": "Internationalization/K",
+      "before": "Cross-functional/operations/F",
+      "after": "Cross-functional/operations/G"
+    },
+    {
+      "aspect": "Internationalization/L",
+      "before": "Cross-functional/operations/F",
+      "after": "Cross-functional/operations/G"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Ventes de café torréfié par ville et gamme",
+  "subtext": "Tonnes livrées à Zürich, Łódź, İzmir, São Paulo et Kraków",
+  "categories": ["Zürich", "Łódź", "İzmir", "São Paulo", "Kraków"],
+  "series": [
+    { "name": "Arabica sélection", "values": [42, 18, 25, 61, 22] },
+    { "name": "Robusta équitable", "values": [15, 21, 33, 40, 12] },
+    { "name": "Décaféiné doux", "values": [9, 6, 4, 11, 7] }
+  ],
+  "suffix": "t"
+}

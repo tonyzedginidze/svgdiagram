@@ -1,0 +1,17 @@
+{
+  "id": "org-chart-top-down-stacked-initials-cards",
+  "title": "Org chart · top-down · elbow links to a manager row · reports stacked on rails · initials cards",
+  "description": "One leader card connects through a shared hierarchy rail to a row of manager cards. Each manager’s direct reports stack on a separate side rail. Measured avatars show supplied initials or role icons, with names and roles in coordinated cards.",
+  "usageNote": "Use for three to fifteen people over up to three reporting levels, with two to five direct reports to the leader and up to five reports per manager. Useful for leadership teams and departments whose teams fit compact vertical stacks. Names may be supplied independently. Use a general tree layout for deeper hierarchies.",
+  "categories": [
+    "org-chart",
+    "tree"
+  ],
+  "sourceFile": "org-chart-top-down-stacked-initials-cards.jsx",
+  "publication": {
+    "runId": "20261005T145010488Z-139a683e7718",
+    "reviewId": "20261005T183615390Z-670e35c69287",
+    "draftSha256": "9eb535fc9533153c21ea7cd1e31d593cc929e7e5c14e3df30480d7a0cc2651e0",
+    "fontId": "inter"
+  }
+}

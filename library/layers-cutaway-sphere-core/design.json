@@ -1,0 +1,17 @@
+{
+  "id": "layers-cutaway-sphere-core",
+  "title": "Layers · cutaway sphere · concentric shells on three cut faces · numbered leader entries",
+  "description": "A shaded solid sphere with one octant removed, so its three flat cut faces show three to six concentric shell bands from the outer skin to the core, over a flat contact shadow. Each band carries a marker whose curved leader runs to a numbered entry with its title and description beside the sphere.",
+  "usageNote": "Use for three to six layers that wrap one another around a center: core values out to outer offerings, a platform from its foundation to its customer-facing layer, the onion model of culture, rings of protection or influence. Shell thicknesses are equal and schematic and carry no value. Not for quantities, rankings, sequential processes or cycles.",
+  "categories": [
+    "layers",
+    "list"
+  ],
+  "sourceFile": "layers-cutaway-sphere-core.jsx",
+  "publication": {
+    "runId": "20261128T162524753Z-47e64eefd2ba",
+    "reviewId": "20261128T163422266Z-45bff56b108b",
+    "draftSha256": "763d7ff590833cf1f32ce54054927810689c4b9ceaf23453626f077e7cd989f5",
+    "fontId": "inter"
+  }
+}

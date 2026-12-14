@@ -1,0 +1,41 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "groups": [
+    {
+      "kind": "political",
+      "title": "Political context review",
+      "points": []
+    },
+    {
+      "kind": "economic",
+      "title": "Economic context outlook",
+      "points": []
+    },
+    {
+      "kind": "social",
+      "title": "Social context questions",
+      "points": []
+    },
+    {
+      "kind": "technological",
+      "title": "Technology opportunities",
+      "points": []
+    },
+    {
+      "kind": "legal",
+      "title": "Legal context assessment",
+      "points": []
+    },
+    {
+      "kind": "environmental",
+      "title": "Environmental conditions",
+      "points": []
+    }
+  ],
+  "subject": {
+    "title": "Community learning programme",
+    "description": "External assumptions for the proposed community learning service"
+  },
+  "unknownLabel": "Not yet supplied or assessed"
+}

@@ -1,0 +1,25 @@
+{
+  "stages": [
+    {
+      "description": "A",
+      "points": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "description": "B",
+      "points": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "description": "C",
+      "points": [
+        "A",
+        "B"
+      ]
+    }
+  ]
+}

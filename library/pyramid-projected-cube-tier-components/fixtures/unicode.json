@@ -1,0 +1,26 @@
+{
+  "title": "Zürich",
+  "levels": [
+    {
+      "label": "Łódź",
+      "components": [
+        "İzmir"
+      ]
+    },
+    {
+      "label": "Málaga",
+      "components": [
+        "Genève",
+        "Montréal"
+      ]
+    },
+    {
+      "label": "Düsseldorf",
+      "components": [
+        "Évora",
+        "Århus",
+        "Tromsø"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "chart-snowball-slope-growing-area-values",
+  "title": "Snowball · one ball per period rolling down a slope · area by value · values above, periods on the slope · rolled track",
+  "description": "Three to six periods of a growing amount as one snowball seen at each period on its way down a snowy slope. Each ball's area is proportional to its supplied value, so growth is seen as the ball swelling from a small start at the top to a large one at the bottom. Balls rest on the slope along the track they rolled, with the value above each and its period on the slope below it.",
+  "usageNote": "Suits an amount that keeps growing period after period, where the build-up is the story: compounding savings or debt, recurring revenue, a user base, a backlog or a habit that adds up. Needs three to six periods in order with a positive value each that never falls and is large enough relative to the largest to remain visible. Not for values that go down, exact comparison of close values, or many periods: use a line or column chart.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-snowball-slope-growing-area-values.jsx",
+  "publication": {
+    "runId": "20261118T173547805Z-282f74524b83",
+    "reviewId": "20261118T195232551Z-aade7df7347b",
+    "draftSha256": "416e9dd762e05cc9594964235be7a4c771554acd44b313caebfffb2f59e42af1",
+    "fontId": "inter"
+  }
+}

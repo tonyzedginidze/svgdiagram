@@ -1,0 +1,52 @@
+{
+  "title": "Sensor alerts into one queue",
+  "hub": {
+    "label": "Alert queue",
+    "description": "Standard queue",
+    "icon": "thesvg-color:aws"
+  },
+  "producers": [
+    {
+      "label": "Temperature sensors",
+      "description": "Cold storage",
+      "icon": "tabler:temperature",
+      "topic": "alerts.temperature"
+    },
+    {
+      "label": "Door sensors",
+      "description": "Loading docks",
+      "icon": "tabler:door",
+      "topic": "alerts.door"
+    },
+    {
+      "label": "Humidity sensors",
+      "description": "Cold storage",
+      "icon": "tabler:droplet"
+    },
+    {
+      "label": "Power monitors",
+      "description": "Rack feeds",
+      "icon": "tabler:bolt",
+      "topic": "alerts.power"
+    },
+    {
+      "label": "Smoke detectors",
+      "description": "Server room",
+      "icon": "tabler:flame",
+      "topic": "alerts.smoke"
+    }
+  ],
+  "consumers": [
+    {
+      "label": "On-call pager",
+      "description": "Escalation policy",
+      "icon": "tabler:phone-call",
+      "topic": "alerts.critical"
+    },
+    {
+      "label": "Dashboard",
+      "description": "Facilities team",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

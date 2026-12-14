@@ -1,0 +1,36 @@
+{
+  "center": "Wissensmanagement",
+  "description": "Weiterbildungsorganisation",
+  "loops": [
+    {
+      "id": "delivery-routine",
+      "label": "Community learning teams"
+    },
+    {
+      "id": "research-routine",
+      "label": "Independent study groups"
+    }
+  ],
+  "stages": [
+    {
+      "loop": "delivery-routine",
+      "title": "Wissensmanagement",
+      "description": "Weiterbildungsorganisation"
+    },
+    {
+      "loop": "delivery-routine",
+      "title": "Veranstaltungsplanung",
+      "description": "Weiterbildungsorganisation"
+    },
+    {
+      "loop": "research-routine",
+      "title": "Mitarbeiterentwicklung",
+      "description": "Weiterbildungsorganisation"
+    },
+    {
+      "loop": "research-routine",
+      "title": "Fortbildungsangebote",
+      "description": "Weiterbildungsorganisation"
+    }
+  ]
+}

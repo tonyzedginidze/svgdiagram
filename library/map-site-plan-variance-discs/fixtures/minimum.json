@@ -1,0 +1,12 @@
+{
+  "unit": "n",
+  "sites": [
+    {
+      "label": "A",
+      "latitude": 24,
+      "longitude": -120,
+      "plannedCount": 0,
+      "actualCount": 0
+    }
+  ]
+}

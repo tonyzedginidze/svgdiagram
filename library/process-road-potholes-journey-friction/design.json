@@ -1,0 +1,17 @@
+{
+  "id": "process-road-potholes-journey-friction",
+  "title": "Process · solid asphalt road through ordered stages · signposts on the far verge · potholes cut in at friction points, area to scale of drop-off · square patches for fixed points",
+  "description": "A thick asphalt road with lane markings bends gently from left to right through four to seven evenly spaced stages, each named on a signpost standing on the far verge. At each supplied friction point a pothole is cut into the near lane, its area proportional to the share of arrivals lost there, with crumbled edges, a sunken floor and standing water; a friction point already fixed is a darker square patch of the same area. Under each one its drop-off and what causes it.",
+  "usageNote": "Use to show where a sequence of stages loses people or work and which losses are already fixed: customer journeys with drop-off points, onboarding funnels with friction, checkout flows, hiring pipelines with candidate withdrawal, support journeys with abandonment. Two to six friction points, at most one per stage. Stage spacing shows order only. Not for stage volumes or counts (use a funnel), durations, branching routes or more than seven stages.",
+  "categories": [
+    "process",
+    "journey"
+  ],
+  "sourceFile": "process-road-potholes-journey-friction.jsx",
+  "publication": {
+    "runId": "20261210T203315086Z-821a20719e33",
+    "reviewId": "20261210T203625748Z-f48605fe4e74",
+    "draftSha256": "0d695e6ff84946f027313021c32c57455d4eb1625a8cffc2fb9541827e5f4a4c",
+    "fontId": "inter"
+  }
+}

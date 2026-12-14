@@ -1,0 +1,24 @@
+{
+  "totalLabel": "A",
+  "segments": [
+    {
+      "label": "B",
+      "value": 120
+    },
+    {
+      "label": "C",
+      "value": 50
+    }
+  ],
+  "breakdownOf": "B",
+  "breakdown": [
+    {
+      "label": "E",
+      "value": 60
+    },
+    {
+      "label": "F",
+      "value": 60
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "How far our effort estimate can miss at each stage from the latest weekly report",
+  "subtext": "Illustrative ranges for a software delivery project with results tracked each working day before the start of the pilot.",
+  "valueLabel": "Effort estimate as a multiple of final effort implementation",
+  "milestones": [
+    {
+      "label": "Key initial concept estimate",
+      "upperMultiple": 16,
+      "lowerMultiple": 0.0625,
+      "estimateMultiple": 16
+    },
+    {
+      "label": "Key product approved release",
+      "upperMultiple": 8,
+      "lowerMultiple": 0.125,
+      "estimateMultiple": 1.25
+    },
+    {
+      "label": "Key requirements signed East",
+      "upperMultiple": 4,
+      "lowerMultiple": 0.25,
+      "estimateMultiple": 1.25
+    },
+    {
+      "label": "Key design complete estimate",
+      "upperMultiple": 2,
+      "lowerMultiple": 0.5,
+      "estimateMultiple": 1.25
+    },
+    {
+      "label": "Key code complete projection",
+      "upperMultiple": 1.5,
+      "lowerMultiple": 0.66,
+      "estimateMultiple": 1.25
+    },
+    {
+      "label": "Local release implementation",
+      "upperMultiple": 1.25,
+      "lowerMultiple": 0.8,
+      "estimateMultiple": 1.25
+    },
+    {
+      "label": "Key initial concept forecast",
+      "upperMultiple": 1,
+      "lowerMultiple": 1,
+      "estimateMultiple": 1
+    }
+  ],
+  "phases": [
+    "Key discovery projection",
+    "Key definition operation",
+    "Key requirements release",
+    "Main design distribution",
+    "Key build implementation",
+    "Key discovery allocation"
+  ]
+}

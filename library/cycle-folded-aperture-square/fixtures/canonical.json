@@ -1,0 +1,26 @@
+{
+  "title": "Quarterly product planning cycle (illustrative)",
+  "subtext": "Four continuous phases aligning customer insight, roadmap bets, delivery, and review",
+  "stages": [
+    {
+      "label": "Synthesize",
+      "description": "Distill customer interviews, support trends, and usage telemetry into themes.",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Prioritize",
+      "description": "Score candidate bets against strategic goals, effort, and revenue impact.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "label": "Deliver",
+      "description": "Ship scoped milestones in two-week sprints with automated quality gates.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Evaluate",
+      "description": "Measure adoption against baseline targets and feed lessons into next quarter.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "procurement-renewal-calendar",
+  "title": "Vendor renewals · notice deadlines and contract dates",
+  "description": "Put each notice deadline and renewal on one annual clock. A register preserves the exact dates while concentric tracks reveal overlapping notice periods.",
+  "usageNote": "Supply one calendar year and contracts with notice deadlines (start) before renewal dates (end). Dates use YYYY-MM-DD and both endpoints are in the indicated year.",
+  "categories": [
+    "timeline",
+    "cycle"
+  ],
+  "sourceFile": "procurement-renewal-calendar.jsx",
+  "publication": {
+    "runId": "20261127T225505894Z-81653f086fef",
+    "reviewId": "20261127T232006903Z-43a568feba6e",
+    "draftSha256": "c6175c7884a69fe6039962cae0b924aa564b4181043699cbb90d76d4de49e960",
+    "fontId": "inter"
+  }
+}

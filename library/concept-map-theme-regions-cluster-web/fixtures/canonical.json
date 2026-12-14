@@ -1,0 +1,27 @@
+{
+  "title": "How a subscription business grows",
+  "nodes": [
+    { "id": "marketing", "label": "Marketing", "group": "Acquisition" },
+    { "id": "trials", "label": "Free trials", "group": "Acquisition" },
+    { "id": "referrals", "label": "Referrals", "group": "Acquisition" },
+    { "id": "onboarding", "label": "Onboarding", "group": "Product" },
+    { "id": "features", "label": "Core features", "group": "Product" },
+    { "id": "habit", "label": "Daily habit", "group": "Product" },
+    { "id": "subscribers", "label": "Subscribers", "group": "Revenue" },
+    { "id": "revenue", "label": "Recurring revenue", "group": "Revenue" },
+    { "id": "churn", "label": "Churn", "group": "Revenue" }
+  ],
+  "edges": [
+    { "from": "marketing", "to": "trials", "label": "drives" },
+    { "from": "referrals", "to": "trials", "label": "bring" },
+    { "from": "trials", "to": "onboarding", "label": "begin with" },
+    { "from": "onboarding", "to": "features", "label": "reveals" },
+    { "from": "features", "to": "habit", "label": "build" },
+    { "from": "habit", "to": "subscribers", "label": "converts to" },
+    { "from": "habit", "to": "churn", "label": "lowers" },
+    { "from": "churn", "to": "subscribers", "label": "shrinks" },
+    { "from": "subscribers", "to": "revenue", "label": "pay" },
+    { "from": "subscribers", "to": "referrals", "label": "send" },
+    { "from": "revenue", "to": "marketing", "label": "funds" }
+  ]
+}

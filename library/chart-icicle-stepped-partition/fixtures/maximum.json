@@ -1,0 +1,138 @@
+{
+  "title": "Current estimates of cloud expenditure by service in the latest reporting period",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "nodes": [
+    {
+      "id": "cloud-resource-number-01",
+      "label": "Cloud spend improvements"
+    },
+    {
+      "id": "cloud-resource-number-02",
+      "parent": "cloud-resource-number-01",
+      "label": "Annual compute inventory"
+    },
+    {
+      "id": "cloud-resource-number-03",
+      "parent": "cloud-resource-number-02",
+      "label": "Virtual machines results",
+      "value": 950
+    },
+    {
+      "id": "cloud-resource-number-04",
+      "parent": "cloud-resource-number-02",
+      "label": "Annual functions results",
+      "value": 925
+    },
+    {
+      "id": "cloud-resource-number-05",
+      "parent": "cloud-resource-number-02",
+      "label": "Container hosts schedule",
+      "value": 900
+    },
+    {
+      "id": "cloud-resource-number-06",
+      "parent": "cloud-resource-number-01",
+      "label": "Annual databases results"
+    },
+    {
+      "id": "cloud-resource-number-07",
+      "parent": "cloud-resource-number-06",
+      "label": "Annual postgres schedule",
+      "value": 850
+    },
+    {
+      "id": "cloud-resource-number-08",
+      "parent": "cloud-resource-number-06",
+      "label": "Annual analytics results",
+      "value": 825
+    },
+    {
+      "id": "cloud-resource-number-09",
+      "parent": "cloud-resource-number-06",
+      "label": "Document database review",
+      "value": 800
+    },
+    {
+      "id": "cloud-resource-number-10",
+      "parent": "cloud-resource-number-01",
+      "label": "Annual storage inventory"
+    },
+    {
+      "id": "cloud-resource-number-11",
+      "parent": "cloud-resource-number-10",
+      "label": "Annual archive inventory",
+      "value": 750
+    },
+    {
+      "id": "cloud-resource-number-12",
+      "parent": "cloud-resource-number-10",
+      "label": "Block volumes operations",
+      "value": 725
+    },
+    {
+      "id": "cloud-resource-number-13",
+      "parent": "cloud-resource-number-10",
+      "label": "Object storage inventory",
+      "value": 700
+    },
+    {
+      "id": "cloud-resource-number-14",
+      "parent": "cloud-resource-number-01",
+      "label": "Networking by department"
+    },
+    {
+      "id": "cloud-resource-number-15",
+      "parent": "cloud-resource-number-14",
+      "label": "Annual ingress inventory",
+      "value": 650
+    },
+    {
+      "id": "cloud-resource-number-16",
+      "parent": "cloud-resource-number-14",
+      "label": "Annual egress operations",
+      "value": 625
+    },
+    {
+      "id": "cloud-resource-number-17",
+      "parent": "cloud-resource-number-14",
+      "label": "Load balancing inventory",
+      "value": 600
+    },
+    {
+      "id": "cloud-resource-number-18",
+      "parent": "cloud-resource-number-01",
+      "label": "Annual security schedule"
+    },
+    {
+      "id": "cloud-resource-number-19",
+      "parent": "cloud-resource-number-18",
+      "label": "Annual firewalls results",
+      "value": 550
+    },
+    {
+      "id": "cloud-resource-number-20",
+      "parent": "cloud-resource-number-18",
+      "label": "Annual identity schedule",
+      "value": 525
+    },
+    {
+      "id": "cloud-resource-number-21",
+      "parent": "cloud-resource-number-01",
+      "label": "Observability operations"
+    },
+    {
+      "id": "cloud-resource-number-22",
+      "parent": "cloud-resource-number-21",
+      "label": "Log retention operations",
+      "value": 475
+    },
+    {
+      "id": "cloud-resource-number-23",
+      "parent": "cloud-resource-number-21",
+      "label": "Annual metrics inventory",
+      "value": 450
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "mill. units."
+}

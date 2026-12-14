@@ -1,0 +1,30 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "blocks": [
+    {
+      "block": "products",
+      "description": "A"
+    },
+    {
+      "block": "relievers",
+      "description": "B"
+    },
+    {
+      "block": "creators",
+      "description": "C"
+    },
+    {
+      "block": "jobs",
+      "description": "D"
+    },
+    {
+      "block": "pains",
+      "description": "E"
+    },
+    {
+      "block": "gains",
+      "description": "F"
+    }
+  ]
+}

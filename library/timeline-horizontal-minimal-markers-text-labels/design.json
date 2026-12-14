@@ -1,0 +1,16 @@
+{
+  "id": "timeline-horizontal-minimal-markers-text-labels",
+  "title": "Timeline · horizontal line · markers · labels above and dates below",
+  "description": "A minimal horizontal timeline on one shared panel, with measured milestone titles and descriptions above connected markers and optional supplied dates below",
+  "usageNote": "Use for three to eight milestones in time order that need a clean, typographic look, such as a product history, a launch plan, a release schedule, or key dates in a project, with or without dates. Not for comparisons, hierarchies, cycles that repeat, or items with no order in time.",
+  "categories": [
+    "timeline"
+  ],
+  "sourceFile": "timeline-horizontal-minimal-markers-text-labels.jsx",
+  "publication": {
+    "runId": "20261005T155534956Z-7bb8fc5b2abf",
+    "reviewId": "20261005T184603287Z-bb9ae9d56b57",
+    "draftSha256": "49e4684dd0bf964260a9cad410971cb05b656d9dd8b13688c264dbeae8926dd2",
+    "fontId": "inter"
+  }
+}

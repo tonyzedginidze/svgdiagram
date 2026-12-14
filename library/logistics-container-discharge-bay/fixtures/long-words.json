@@ -1,0 +1,46 @@
+{
+  "title": "Umschlagfolge für die Nordseefracht",
+  "subtext": "Fiktiver Stauplan mit vier Zielhäfen",
+  "stacks": 4,
+  "tiersHigh": 4,
+  "ports": [
+    {
+      "label": "Nordseecontainerkai"
+    },
+    {
+      "label": "Fischereihafen-West"
+    },
+    {
+      "label": "Umschlagterminal-Ost"
+    },
+    {
+      "label": "Hochwasserschutzkai"
+    }
+  ],
+  "containers": [
+    {
+      "id": "Nordsee-A1",
+      "stack": 1,
+      "tier": 1,
+      "to": "Nordseecontainerkai"
+    },
+    {
+      "id": "Nordsee-A2",
+      "stack": 1,
+      "tier": 2,
+      "to": "Umschlagterminal-Ost"
+    },
+    {
+      "id": "Nordsee-A3",
+      "stack": 1,
+      "tier": 3,
+      "to": "Hochwasserschutzkai"
+    },
+    {
+      "id": "Nordsee-B1",
+      "stack": 3,
+      "tier": 1,
+      "to": "Fischereihafen-West"
+    }
+  ]
+}

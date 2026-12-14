@@ -1,0 +1,32 @@
+{
+  "title": "Why the offer fits independent clinics",
+  "subtext": "Illustrative value proposition · appointment administration",
+  "beforeLabel": "Scheduling service",
+  "afterLabel": "Clinic manager",
+  "blocks": [
+    {
+      "block": "products",
+      "description": "Shared booking desk"
+    },
+    {
+      "block": "creators",
+      "description": "Fill cancelled slots"
+    },
+    {
+      "block": "relievers",
+      "description": "Automate reminders"
+    },
+    {
+      "block": "jobs",
+      "description": "Keep clinics fully booked"
+    },
+    {
+      "block": "gains",
+      "description": "More time with patients"
+    },
+    {
+      "block": "pains",
+      "description": "Last-minute no-shows"
+    }
+  ]
+}

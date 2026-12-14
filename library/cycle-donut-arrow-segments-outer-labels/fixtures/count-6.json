@@ -1,0 +1,35 @@
+{
+  "title": "Software development lifecycle",
+  "stages": [
+    {
+      "title": "Requirements",
+      "description": "Gather needs from users and agree on scope.",
+      "icon": "tabler:clipboard-list"
+    },
+    {
+      "title": "Design",
+      "description": "Sketch the architecture, data model, and screens.",
+      "icon": "tabler:pencil"
+    },
+    {
+      "title": "Build",
+      "description": "Write the code in short, reviewed increments.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Test",
+      "description": "Automated and manual tests catch regressions.",
+      "icon": "tabler:test-pipe"
+    },
+    {
+      "title": "Deploy",
+      "description": "Release to production with a rollback plan.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Maintain",
+      "description": "Fix bugs and feed lessons into the next round.",
+      "icon": "tabler:tool"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Document authentication and internationalization",
+  "doLabel": "Do",
+  "dontLabel": "Avoid",
+  "dos": [
+    "Explain authentication requirements before implementation.",
+    "Describe internationalization responsibilities clearly."
+  ],
+  "donts": [
+    "Confuse authorization with authentication.",
+    "Hide interoperability assumptions in undocumented code."
+  ]
+}

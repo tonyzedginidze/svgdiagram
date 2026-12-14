@@ -1,0 +1,17 @@
+{
+  "id": "chart-golf-holes-par-strokes",
+  "title": "Chart · golf holes from above, fairway length and mowing stripes as par · one ball-flight tracer per stroke · aligned scorecard with golf notation and totals",
+  "description": "A strip of golf holes seen from above, tees on one baseline. Each hole's fairway is exactly as long as its planned count on one shared scale, mowed in one stripe per planned unit through to the green, with the flag in the cup. The ball's flight runs from the tee to the cup in one tracer per actual unit, the last as a putt, and a pill above the hole names the derived golf score. A scorecard aligned under the holes lists each hole's name, par, strokes (circled under par, boxed over par, doubled at two or more) and the derived score to par, with totals.",
+  "usageNote": "Use for three to six items each measured as a whole planned count against a whole actual count on the same basis: projects against planned sprints, deals against planned meetings, hires against planned interview rounds, releases against planned weeks. Hole lengths are exact; the bend of each fairway and the even spacing of shots are schematic. Not for fractional amounts, money, more than six items, or plan-versus-actual over time (use a line or variance chart).",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-golf-holes-par-strokes.jsx",
+  "publication": {
+    "runId": "20261212T100922937Z-e5fed102ce2c",
+    "reviewId": "20261212T101106394Z-213c10b35cd1",
+    "draftSha256": "3de3b30b2db6c19044cbd7fc7a65d6236c4a7e8e19552de1dbb03027c884ccdd",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "title": "Conditions for checkout continuity and how a failing login server affects them",
+  "subtext": "Each card above the base depends on its two neighbors underneath. An unavailable login server puts those services at",
+  "components": [
+    {
+      "name": "Managed compute and hosting",
+      "description": "Operational managed containers and load balancers in two regions"
+    },
+    {
+      "name": "Billing database and ledger",
+      "description": "Enterprise postgres cluster holding invoices and payment records"
+    },
+    {
+      "name": "Legacy customer login server",
+      "description": "Operational single on-premise box issuing every customer session"
+    },
+    {
+      "name": "Transactional email gateway",
+      "description": "Third-party relay for receipts and account alerts before rollout"
+    },
+    {
+      "name": "Payment processing API",
+      "description": "Charges cards and writes each payment to billing across the team",
+      "restsOn": [
+        "Managed compute and hosting",
+        "Billing database and ledger"
+      ]
+    },
+    {
+      "name": "Customer account directory",
+      "description": "Profiles, saved cards and order history each week before rollout",
+      "restsOn": [
+        "Billing database and ledger",
+        "Legacy customer login server"
+      ]
+    },
+    {
+      "name": "Receipt and alert dispatcher",
+      "description": "Enterprise sends receipts and security alerts to signed-in users",
+      "restsOn": [
+        "Legacy customer login server",
+        "Transactional email gateway"
+      ]
+    },
+    {
+      "name": "Checkout workflow service",
+      "description": "The flow every online order passes through after the next review",
+      "restsOn": [
+        "Payment processing API",
+        "Customer account directory"
+      ]
+    },
+    {
+      "name": "Customer self-service portal",
+      "description": "Operational managed containers and load balancers in two regions",
+      "restsOn": [
+        "Customer account directory",
+        "Receipt and alert dispatcher"
+      ]
+    },
+    {
+      "name": "Purchase confirmation flow",
+      "description": "Enterprise postgres cluster holding invoices and payment records",
+      "restsOn": [
+        "Checkout workflow service",
+        "Customer self-service portal"
+      ]
+    }
+  ],
+  "fragile": "Legacy customer login server",
+  "fragileLabel": "Single point of failure",
+  "atRiskLabel": "Dependent service at"
+}

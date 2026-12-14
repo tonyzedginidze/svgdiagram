@@ -1,0 +1,16 @@
+{
+  "id": "cycle-ring-icon-nodes-outer-labels",
+  "title": "Cycle · ring of icon nodes · clockwise arc arrows · labels outside · optional center",
+  "description": "Three to eight discrete icon badges joined by clockwise arc arrows, with measured radial caption cards and an optional central loop-name pill.",
+  "usageNote": "Use for three to eight stages that repeat in a loop, such as a product or customer lifecycle, a plan-do-check-act loop, a release cycle, or a feedback loop. Not for one-way processes with an end, timelines, comparisons, hierarchies, or funnels. Equal node spacing shows recurrence and sequence, never duration or quantitative shares.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-ring-icon-nodes-outer-labels.jsx",
+  "publication": {
+    "runId": "20261005T182605583Z-99dfc2e92429",
+    "reviewId": "20261005T183344116Z-902512475761",
+    "draftSha256": "ed449986faaf71e127bbb92cb2b26ae7d37d960915b93a3ae6c6a50bc36db4a2",
+    "fontId": "inter"
+  }
+}

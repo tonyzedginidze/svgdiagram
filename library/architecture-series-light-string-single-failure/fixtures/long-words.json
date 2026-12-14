@@ -1,0 +1,38 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "startLabel": "Kundenbestandsverwaltung",
+  "reachedLabel": "Deckungsbeitragsrechnung",
+  "fragileLabel": "Längsschnittuntersuchung",
+  "atRiskLabel": "Nutzungsdatenauswertung",
+  "services": [
+    {
+      "name": "Jahresabschlussprüfung",
+      "status": "up"
+    },
+    {
+      "name": "Instandhaltungsplanung",
+      "status": "up"
+    },
+    {
+      "name": "Lieferkettenmanagement",
+      "status": "up"
+    },
+    {
+      "name": "Entscheidungsgrundlage",
+      "status": "down"
+    },
+    {
+      "name": "Betriebsmittelplanung",
+      "status": "up"
+    },
+    {
+      "name": "Anwenderdokumentation",
+      "status": "up"
+    },
+    {
+      "name": "Vermögensaufstellung",
+      "status": "up"
+    }
+  ]
+}

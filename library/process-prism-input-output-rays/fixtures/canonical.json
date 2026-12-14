@@ -1,0 +1,21 @@
+{
+  "title": "One signal, three perspectives",
+  "subtext": "A conceptual decomposition of customer feedback",
+  "inputs": [
+    "Customer feedback"
+  ],
+  "outputs": [
+    {
+      "label": "Product",
+      "description": "What needs to change"
+    },
+    {
+      "label": "Service",
+      "description": "Where help breaks down"
+    },
+    {
+      "label": "Strategy",
+      "description": "Which needs matter most"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Exemple d’approvisionnement à Łódź",
+  "subtext": "Les tâches et les fournisseurs sont fictifs.",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Contrôler les pièces",
+      "supplierId": "A"
+    },
+    {
+      "id": "b",
+      "name": "Préparer le lot",
+      "supplierId": "B"
+    },
+    {
+      "id": "c",
+      "name": "Vérifier l’emballage",
+      "supplierId": "C"
+    },
+    {
+      "id": "d",
+      "name": "Expédier à Genève",
+      "supplierId": "D"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "A",
+      "name": "Atelier de Zürich"
+    },
+    {
+      "id": "B",
+      "name": "Équipe de Łódź"
+    },
+    {
+      "id": "C",
+      "name": "Atelier de São Paulo"
+    },
+    {
+      "id": "D",
+      "name": "Dépôt de Malmö"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "A"
+    },
+    {
+      "from": "a",
+      "to": "D"
+    },
+    {
+      "from": "b",
+      "to": "B"
+    },
+    {
+      "from": "c",
+      "to": "C"
+    },
+    {
+      "from": "d",
+      "to": "D"
+    },
+    {
+      "from": "d",
+      "to": "A"
+    }
+  ],
+  "failedSupplierId": "A"
+}

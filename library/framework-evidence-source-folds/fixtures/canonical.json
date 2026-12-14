@@ -1,0 +1,59 @@
+{
+  "title": "Six market reports trace to two original sources",
+  "subtext": "Illustrative evidence audit · arrows run from an artifact to its recorded reuse",
+  "evidenceRecords": [
+    {
+      "id": "study",
+      "label": "Peakline field study"
+    },
+    {
+      "id": "survey",
+      "label": "Urban access survey"
+    },
+    {
+      "id": "digest",
+      "label": "Trade digest",
+      "parent": "study"
+    },
+    {
+      "id": "brief",
+      "label": "Analyst note",
+      "parent": "study"
+    },
+    {
+      "id": "summary",
+      "label": "Research round-up",
+      "parent": "survey"
+    },
+    {
+      "id": "weekly",
+      "label": "Operations weekly",
+      "parent": "digest"
+    },
+    {
+      "id": "memo",
+      "label": "Sector memo",
+      "parent": "digest"
+    },
+    {
+      "id": "portfolio",
+      "label": "Portfolio brief",
+      "parent": "brief"
+    },
+    {
+      "id": "council",
+      "label": "Council update",
+      "parent": "summary"
+    },
+    {
+      "id": "delivery",
+      "label": "Delivery note",
+      "parent": "summary"
+    },
+    {
+      "id": "product",
+      "label": "Product brief",
+      "parent": "survey"
+    }
+  ]
+}

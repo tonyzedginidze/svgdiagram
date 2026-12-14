@@ -1,0 +1,83 @@
+{
+  "title": "The Marín descendants",
+  "subtext": "Each terrace holds one generation. Its span follows the family branches below. Illustrative genealogy.",
+  "people": [
+    {
+      "id": "rosa",
+      "name": "Rosa Marín",
+      "birthYear": 1931,
+      "deathYear": 2018
+    },
+    {
+      "id": "luis",
+      "name": "Luis Marín",
+      "birthYear": 1953
+    },
+    {
+      "id": "celia",
+      "name": "Celia Hart",
+      "birthYear": 1954
+    },
+    {
+      "id": "elena",
+      "name": "Elena Marín",
+      "birthYear": 1956
+    },
+    {
+      "id": "iris",
+      "name": "Iris Marín",
+      "birthYear": 1981
+    },
+    {
+      "id": "mateo",
+      "name": "Mateo Marín",
+      "birthYear": 1984
+    },
+    {
+      "id": "luca",
+      "name": "Luca Reed",
+      "birthYear": 1982
+    },
+    {
+      "id": "ada",
+      "name": "Ada Reed",
+      "birthYear": 1986
+    },
+    {
+      "id": "mira",
+      "name": "Mira Reed",
+      "birthYear": 1989
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "rosa"
+      ],
+      "children": [
+        "luis",
+        "elena"
+      ]
+    },
+    {
+      "parents": [
+        "luis",
+        "celia"
+      ],
+      "children": [
+        "iris",
+        "mateo"
+      ]
+    },
+    {
+      "parents": [
+        "elena"
+      ],
+      "children": [
+        "luca",
+        "ada",
+        "mira"
+      ]
+    }
+  ]
+}

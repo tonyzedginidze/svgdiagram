@@ -1,0 +1,75 @@
+{
+  "title": "Two illustrative service routes divide the elapsed clocks into work and waiting.",
+  "subtext": "Every route retains each supplied section and its duration. Raised spans show active work and recessed spans show waits.",
+  "timeUnit": "service days",
+  "routes": [
+    {
+      "name": "Manual dispatch intake"
+    },
+    {
+      "name": "Online dispatch intake"
+    }
+  ],
+  "sections": [
+    {
+      "group": "Manual dispatch intake",
+      "label": "Submit the intake request",
+      "kind": "active",
+      "duration": 0.01
+    },
+    {
+      "group": "Manual dispatch intake",
+      "label": "Wait for a service review",
+      "kind": "waiting",
+      "duration": 10000
+    },
+    {
+      "group": "Manual dispatch intake",
+      "label": "Confirm the required work",
+      "kind": "active",
+      "duration": 0.1
+    },
+    {
+      "group": "Manual dispatch intake",
+      "label": "Wait for a delivery slot.",
+      "kind": "waiting",
+      "duration": 5000
+    },
+    {
+      "group": "Manual dispatch intake",
+      "label": "Finish the document check",
+      "kind": "active",
+      "duration": 0.4
+    },
+    {
+      "group": "Online dispatch intake",
+      "label": "Start the online request.",
+      "kind": "active",
+      "duration": 0.1
+    },
+    {
+      "group": "Online dispatch intake",
+      "label": "Wait for the online check",
+      "kind": "waiting",
+      "duration": 2500
+    },
+    {
+      "group": "Online dispatch intake",
+      "label": "Provide the required form",
+      "kind": "active",
+      "duration": 0.05
+    },
+    {
+      "group": "Online dispatch intake",
+      "label": "Wait for a booking update",
+      "kind": "waiting",
+      "duration": 8000
+    },
+    {
+      "group": "Online dispatch intake",
+      "label": "Confirm the delivery date",
+      "kind": "active",
+      "duration": 0.2
+    }
+  ]
+}

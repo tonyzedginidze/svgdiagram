@@ -1,0 +1,34 @@
+{
+  "title": "The seven protection layers around a public request and its stored customer data",
+  "subtext": "Checks start at the network edge and continue through access policy, application checks, monitoring and service recovery",
+  "layers": [
+    {
+      "title": "EU open perimeter safeguards",
+      "description": "Filter hostile traffic at the edge and block repeated requests from known abusive sources."
+    },
+    {
+      "title": "Identity verification policy",
+      "description": "Require single sign-on & multi-factor confirmation before a new session is trusted on time"
+    },
+    {
+      "title": "EU fine-grained access roles",
+      "description": "Grant minimum role needed to perform each task and review elevated roles regularly on time"
+    },
+    {
+      "title": "Local app request safeguards",
+      "description": "Validate required fields and strip unsupported content from published intake forms on time"
+    },
+    {
+      "title": "Runtime incident supervision",
+      "description": "Route alerts to on-call staff and preserve the event timeline for incident review each day"
+    },
+    {
+      "title": "EU storage encryption checks",
+      "description": "Encrypt stored files and rotate their encryption keys on the approved schedule each month."
+    },
+    {
+      "title": "Business recovery procedures",
+      "description": "Test data restores and publish evidence of how long each critical service took to recover."
+    }
+  ]
+}

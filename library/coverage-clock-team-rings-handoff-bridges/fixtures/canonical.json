@@ -1,0 +1,13 @@
+{
+  "title": "Three sites cover all but half an hour of the day",
+  "subtext": "Illustrative staffed support hours, shown in UTC",
+  "timeReference": "UTC",
+  "overlapLabel": "Handoff",
+  "gapLabel": "No coverage",
+  "footnote": "Shaded track: 22:00 to 06:00 at that site. Each cell is one hour.",
+  "rings": [
+    { "name": "Manila", "start": "00:00", "end": "09:00", "offset": 480 },
+    { "name": "Lisbon", "start": "08:00", "end": "17:30", "offset": 0 },
+    { "name": "Denver", "start": "15:00", "end": "23:30", "offset": -420 }
+  ]
+}

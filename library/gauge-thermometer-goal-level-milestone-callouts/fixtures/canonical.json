@@ -1,0 +1,14 @@
+{
+  "title": "The playground fund is almost two-thirds of the way there",
+  "subtext": "Illustrative donations received by 14 March",
+  "prefix": "$",
+  "valueLabel": "Raised so far",
+  "value": 32400,
+  "targetLabel": "Goal",
+  "target": 50000,
+  "milestones": [
+    { "label": "Order the swings", "value": 12000 },
+    { "label": "Lay safety surface", "value": 27000 },
+    { "label": "Build climbing frame", "value": 40000 }
+  ]
+}

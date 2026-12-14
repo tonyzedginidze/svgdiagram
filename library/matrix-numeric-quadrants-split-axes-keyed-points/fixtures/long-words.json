@@ -1,0 +1,30 @@
+{
+  "xAxis": {
+    "label": "Bearbeitungszeit",
+    "unit": "Minuten"
+  },
+  "yAxis": {
+    "label": "Kundenanfragen",
+    "unit": "pro Woche"
+  },
+  "xSplit": 10,
+  "ySplit": 500,
+  "quadrants": [
+    "Dokumentationsverwaltung",
+    "Berechtigungsprüfung",
+    "Qualitätssicherung",
+    "Softwareentwicklung"
+  ],
+  "nodes": [
+    {
+      "label": "Dokumentation",
+      "x": 8,
+      "y": 800
+    },
+    {
+      "label": "Berechtigung",
+      "x": 15,
+      "y": 200
+    }
+  ]
+}

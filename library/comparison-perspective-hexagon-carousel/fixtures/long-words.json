@@ -1,0 +1,21 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "hero": {
+    "title": "Shared-Service Design",
+    "description": "Platform-modernization",
+    "icon": "tabler:users-group"
+  },
+  "cards": [
+    {
+      "title": "Product-modernization",
+      "description": "Platform-modernization",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Infrastructure-review",
+      "description": "Sicherheitsüberprüfung",
+      "icon": "tabler:puzzle"
+    }
+  ]
+}

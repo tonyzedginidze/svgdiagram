@@ -1,0 +1,36 @@
+{
+  "title": "Platform reliability hierarchy",
+  "subtext": "Illustrative six-level maturity pyramid from cloud foundation to autonomous resilience",
+  "levels": [
+    {
+      "title": "Autonomous recovery",
+      "description": "Self-healing workflows remediate faults without paging",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Chaos verification",
+      "description": "Continuous fault injection validates failover paths",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "SLO governance",
+      "description": "Error budgets align release velocity with uptime goals",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Incident response",
+      "description": "Automated runbooks and drills cut recovery time",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Full observability",
+      "description": "Unified traces, metrics, and logs span every service",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Cloud foundation",
+      "description": "Multi-region compute, immutable builds, and strict IAM",
+      "icon": "tabler:cloud"
+    }
+  ]
+}

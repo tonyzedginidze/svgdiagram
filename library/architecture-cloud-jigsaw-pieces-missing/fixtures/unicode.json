@@ -1,0 +1,38 @@
+{
+  "title": "Cloud landing zone: one piece still missing à Zürich",
+  "subtext": "Illustrative readiness review before the first migration wave à Łódź",
+  "placedLabel": "In place à İzmir",
+  "missingLabel": "Missing à Québec",
+  "components": [
+    {
+      "title": "Équipe à Genève",
+      "description": "Équipe à Liège",
+      "icon": "tabler:lock",
+      "placed": true
+    },
+    {
+      "title": "Équipe à Bogotá",
+      "description": "Hub-and-spoke VPCs, private links and a shared egress firewall à Kraków",
+      "icon": "tabler:network",
+      "placed": true
+    },
+    {
+      "title": "Cost controls à Tromsø",
+      "description": "Budgets, tagging rules and alerts per team and environment à Montréal",
+      "icon": "tabler:receipt",
+      "placed": true
+    },
+    {
+      "title": "Équipe à Córdoba",
+      "description": "Managed Kubernetes clusters with a golden deployment path à Düsseldorf",
+      "icon": "tabler:server",
+      "placed": true
+    },
+    {
+      "title": "Équipe à Zamość",
+      "description": "Cross-region backups and a tested failover runbook à Évora",
+      "icon": "tabler:refresh-alert",
+      "placed": false
+    }
+  ]
+}

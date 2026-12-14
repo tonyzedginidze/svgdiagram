@@ -1,0 +1,18 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "rows": [
+    {
+      "title": "İzmir Platform",
+      "value": 94
+    },
+    {
+      "title": "Málaga Enablement",
+      "value": 78
+    },
+    {
+      "title": "Genève Support",
+      "value": 52
+    }
+  ]
+}

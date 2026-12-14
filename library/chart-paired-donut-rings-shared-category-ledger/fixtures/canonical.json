@@ -1,0 +1,28 @@
+{
+  "title": "Compare how service demand is distributed",
+  "subtext": "Illustrative requests \u00b7 inner ring is earlier, outer ring is later",
+  "beforeLabel": "Earlier",
+  "afterLabel": "Later",
+  "totalLabel": "Total",
+  "unit": "Requests",
+  "rows": [
+    {
+      "id": "guidance",
+      "title": "Guidance",
+      "before": 45,
+      "after": 52
+    },
+    {
+      "id": "bookings",
+      "title": "Bookings",
+      "before": 30,
+      "after": 48
+    },
+    {
+      "id": "support",
+      "title": "Support",
+      "before": 25,
+      "after": 20
+    }
+  ]
+}

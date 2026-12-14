@@ -1,0 +1,28 @@
+{
+  "left": {
+    "name": "A",
+    "traits": [
+      {
+        "label": "C",
+        "value": 1
+      },
+      {
+        "label": "D",
+        "value": 1
+      }
+    ]
+  },
+  "right": {
+    "name": "B",
+    "traits": [
+      {
+        "label": "E",
+        "value": 1
+      },
+      {
+        "label": "F",
+        "value": 1
+      }
+    ]
+  }
+}

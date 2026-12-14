@@ -1,0 +1,88 @@
+{
+  "title": "Price jumped at the open of the busiest session",
+  "subtext": "Illustrative price and volume series · consecutive observed sessions",
+  "priceUnit": "USD",
+  "unit": "shares",
+  "observations": [
+    {
+      "date": "2026-11-02",
+      "openPrice": 95.8,
+      "highPrice": 98.4,
+      "lowPrice": 94.9,
+      "closePrice": 97.6,
+      "tradedUnits": 4300
+    },
+    {
+      "date": "2026-11-03",
+      "openPrice": 97.8,
+      "highPrice": 100.2,
+      "lowPrice": 96.7,
+      "closePrice": 99.5,
+      "tradedUnits": 5900
+    },
+    {
+      "date": "2026-11-04",
+      "openPrice": 99.3,
+      "highPrice": 101.1,
+      "lowPrice": 98.1,
+      "closePrice": 98.7,
+      "tradedUnits": 5200
+    },
+    {
+      "date": "2026-11-05",
+      "openPrice": 98.8,
+      "highPrice": 102.6,
+      "lowPrice": 98.2,
+      "closePrice": 101.9,
+      "tradedUnits": 6400
+    },
+    {
+      "date": "2026-11-06",
+      "openPrice": 102,
+      "highPrice": 104.2,
+      "lowPrice": 101.2,
+      "closePrice": 103.1,
+      "tradedUnits": 7200
+    },
+    {
+      "date": "2026-11-09",
+      "openPrice": 108.4,
+      "highPrice": 111.2,
+      "lowPrice": 106.8,
+      "closePrice": 109.6,
+      "tradedUnits": 15300
+    },
+    {
+      "date": "2026-11-10",
+      "openPrice": 109,
+      "highPrice": 109.8,
+      "lowPrice": 106.2,
+      "closePrice": 106.8,
+      "tradedUnits": 9100
+    },
+    {
+      "date": "2026-11-11",
+      "openPrice": 106.6,
+      "highPrice": 108.3,
+      "lowPrice": 105.1,
+      "closePrice": 107.9,
+      "tradedUnits": 6800
+    },
+    {
+      "date": "2026-11-12",
+      "openPrice": 108.2,
+      "highPrice": 110.1,
+      "lowPrice": 107.4,
+      "closePrice": 109.5,
+      "tradedUnits": 7900
+    },
+    {
+      "date": "2026-11-13",
+      "openPrice": 109.4,
+      "highPrice": 110.6,
+      "lowPrice": 107.6,
+      "closePrice": 108.4,
+      "tradedUnits": 6200
+    }
+  ]
+}

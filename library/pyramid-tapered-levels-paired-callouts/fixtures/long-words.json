@@ -1,0 +1,34 @@
+{
+  "title": "Beispiel einer Lernhierarchie",
+  "sides": [
+    {
+      "name": "Berufsbegleitendes Lernen"
+    },
+    {
+      "name": "Selbstorganisiertes Lernen"
+    }
+  ],
+  "levels": [
+    {
+      "title": "Grundlagenwissen",
+      "values": [
+        "Anwendungsdokumentation",
+        "Selbstlernmaterialien"
+      ]
+    },
+    {
+      "title": "Berechtigungsverwaltung",
+      "values": [
+        "Benutzerkontenverwaltung",
+        "Zugriffsberechtigungsprüfung"
+      ]
+    },
+    {
+      "title": "Wiederherstellungsverfahren",
+      "values": [
+        "Datensicherungsverfahren",
+        "Systemwiederherstellungsplan"
+      ]
+    }
+  ]
+}

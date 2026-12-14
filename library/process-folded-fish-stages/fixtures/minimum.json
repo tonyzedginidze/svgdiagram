@@ -1,0 +1,25 @@
+{
+  "subject": {
+    "label": "A"
+  },
+  "outcome": {
+    "label": "A"
+  },
+  "stages": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:bulb"
+    }
+  ]
+}

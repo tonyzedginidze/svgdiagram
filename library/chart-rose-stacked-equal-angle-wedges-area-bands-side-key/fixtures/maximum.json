@@ -1,0 +1,91 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "valueLabel": "International communications development",
+  "categories": [
+    "Reporting month 01, 2027",
+    "Reporting month 02, 2027",
+    "Reporting month 03, 2027",
+    "Reporting month 04, 2027",
+    "Reporting month 05, 2027",
+    "Reporting month 06, 2027",
+    "Reporting month 07, 2027",
+    "Reporting month 08, 2027",
+    "Reporting month 09, 2027",
+    "Reporting month 10, 2027",
+    "Reporting month 11, 2027",
+    "Reporting month 12, 2027"
+  ],
+  "series": [
+    {
+      "name": "Local operations development",
+      "values": [
+        310,
+        280,
+        260,
+        240,
+        220,
+        210,
+        200,
+        210,
+        230,
+        260,
+        380,
+        460
+      ]
+    },
+    {
+      "name": "Local development operations",
+      "values": [
+        420,
+        390,
+        360,
+        330,
+        310,
+        300,
+        290,
+        300,
+        330,
+        380,
+        560,
+        690
+      ]
+    },
+    {
+      "name": "Local development management",
+      "values": [
+        520,
+        500,
+        480,
+        470,
+        450,
+        440,
+        430,
+        450,
+        500,
+        600,
+        940,
+        1180
+      ]
+    },
+    {
+      "name": "Local coordination programme",
+      "values": [
+        100,
+        110,
+        120,
+        130,
+        140,
+        150,
+        160,
+        170,
+        180,
+        190,
+        200,
+        210
+      ]
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "per campaign"
+}

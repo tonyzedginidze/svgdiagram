@@ -1,0 +1,35 @@
+{
+  "title": "Anatomy of a smartwatch",
+  "subtext": "What each part does",
+  "subject": {
+    "title": "Smartwatch",
+    "icon": "tabler:device-watch",
+    "description": "A wrist-worn device for time, activity and notifications."
+  },
+  "callouts": [
+    {
+      "title": "Display",
+      "description": "Presents the time, app information and notifications."
+    },
+    {
+      "title": "Touch controls",
+      "description": "Let the wearer select apps and adjust settings."
+    },
+    {
+      "title": "Physical buttons",
+      "description": "Provide tactile shortcuts to supported functions."
+    },
+    {
+      "title": "Motion sensors",
+      "description": "Detect movement for activity and gesture features."
+    },
+    {
+      "title": "Rechargeable battery",
+      "description": "Supplies power to the device between charges."
+    },
+    {
+      "title": "Wrist strap",
+      "description": "Secures the device to the wrist."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "timeUnit": "s",
+  "jobs": [
+    {
+      "name": "A",
+      "duration": 0.01
+    },
+    {
+      "name": "B",
+      "duration": 0.01
+    }
+  ]
+}

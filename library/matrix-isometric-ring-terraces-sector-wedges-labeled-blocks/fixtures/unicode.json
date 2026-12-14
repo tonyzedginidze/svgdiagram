@@ -1,0 +1,65 @@
+{
+  "title": "Łódź 1",
+  "rings": [
+    "İzmir 2",
+    "Málaga 3",
+    "São Paulo 4"
+  ],
+  "groups": [
+    "Bogotá 5",
+    "Zürich 6",
+    "Łódź 7"
+  ],
+  "entries": [
+    {
+      "label": "İzmir 8",
+      "group": "Bogotá 5",
+      "ring": 0
+    },
+    {
+      "label": "Málaga 9",
+      "group": "Bogotá 5",
+      "ring": 0
+    },
+    {
+      "label": "São Paulo 10",
+      "group": "Zürich 6",
+      "ring": 0
+    },
+    {
+      "label": "Bogotá 11",
+      "group": "Łódź 7",
+      "ring": 0
+    },
+    {
+      "label": "Zürich 12",
+      "group": "Bogotá 5",
+      "ring": 1
+    },
+    {
+      "label": "Łódź 13",
+      "group": "Zürich 6",
+      "ring": 1
+    },
+    {
+      "label": "İzmir 14",
+      "group": "Łódź 7",
+      "ring": 1
+    },
+    {
+      "label": "Málaga 15",
+      "group": "Bogotá 5",
+      "ring": 2
+    },
+    {
+      "label": "São Paulo 16",
+      "group": "Zürich 6",
+      "ring": 2
+    },
+    {
+      "label": "Bogotá 17",
+      "group": "Łódź 7",
+      "ring": 2
+    }
+  ]
+}

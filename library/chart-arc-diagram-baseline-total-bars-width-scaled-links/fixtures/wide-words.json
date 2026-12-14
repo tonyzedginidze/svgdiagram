@@ -1,0 +1,111 @@
+{
+  "title": "Rechtsschutzversicherungsgesellschaften",
+  "subtext": "Rechtsschutzversicherungsgesellschaften",
+  "nodes": [
+    {
+      "id": "Global sales development",
+      "label": "Global support offices",
+      "icon": "tabler:users"
+    },
+    {
+      "id": "Global research planning",
+      "label": "Global support reviews",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "Global research services",
+      "label": "Global support program",
+      "icon": "tabler:palette"
+    },
+    {
+      "id": "Global research programs",
+      "label": "Global support network",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "id": "Global research networks",
+      "label": "Global service offices",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "id": "Regional market research",
+      "label": "Global service reviews",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "id": "Global research strategy",
+      "label": "Global service program",
+      "icon": "tabler:users"
+    },
+    {
+      "id": "Global customer planning",
+      "label": "Global service network",
+      "icon": "tabler:code"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Global sales development",
+      "to": "Global research planning",
+      "value": 10
+    },
+    {
+      "from": "Global research planning",
+      "to": "Global research services",
+      "value": 15
+    },
+    {
+      "from": "Global research services",
+      "to": "Global research programs",
+      "value": 20
+    },
+    {
+      "from": "Global research programs",
+      "to": "Global research networks",
+      "value": 25
+    },
+    {
+      "from": "Global research networks",
+      "to": "Regional market research",
+      "value": 30
+    },
+    {
+      "from": "Regional market research",
+      "to": "Global research strategy",
+      "value": 35
+    },
+    {
+      "from": "Global research strategy",
+      "to": "Global customer planning",
+      "value": 40
+    },
+    {
+      "from": "Global sales development",
+      "to": "Global research services",
+      "value": 45
+    },
+    {
+      "from": "Global research planning",
+      "to": "Global research programs",
+      "value": 50
+    },
+    {
+      "from": "Global research services",
+      "to": "Global research networks",
+      "value": 55
+    },
+    {
+      "from": "Global research programs",
+      "to": "Regional market research",
+      "value": 60
+    },
+    {
+      "from": "Global research networks",
+      "to": "Global research strategy",
+      "value": 65
+    }
+  ],
+  "valueLabel": "Rechtsschutzversicherungsgesellschaften",
+  "prefix": "EUR",
+  "suffix": "quadrillions"
+}

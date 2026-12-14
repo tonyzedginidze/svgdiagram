@@ -1,0 +1,24 @@
+{
+  "title": "Three supplied controls for protected access",
+  "subtext": "The pair-only labels identify the missing third control.",
+  "sets": [
+    {
+      "name": "Authentication",
+      "description": "Interorganizational identity checks"
+    },
+    {
+      "name": "Authorization",
+      "description": "Resource permissions for each identity"
+    },
+    {
+      "name": "Encryption",
+      "description": "Cryptographic protection in transit"
+    }
+  ],
+  "overlaps": {
+    "ab": "Unencrypted access",
+    "bc": "Unauthenticated access",
+    "ac": "Unauthorized access"
+  },
+  "center": "Protected access"
+}

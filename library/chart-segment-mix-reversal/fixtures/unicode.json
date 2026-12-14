@@ -1,0 +1,30 @@
+{
+  "title": "Commandes finalisées à Zürich et Łódź",
+  "subtext": "Exemple hypothétique · le succès est défini de la même façon pour chaque groupe",
+  "leftLabel": "Essai à Zürich",
+  "rightLabel": "Référence Łódź",
+  "outcomeLabel": "Achat confirmé",
+  "segments": [
+    {
+      "label": "Référencement",
+      "leftSampleCount": 19,
+      "rightSampleCount": 12,
+      "leftSuccessCount": 14,
+      "rightSuccessCount": 11
+    },
+    {
+      "label": "Publicité payée",
+      "leftSampleCount": 30,
+      "rightSampleCount": 34,
+      "leftSuccessCount": 5,
+      "rightSuccessCount": 6
+    },
+    {
+      "label": "Accès direct",
+      "leftSampleCount": 17,
+      "rightSampleCount": 18,
+      "leftSuccessCount": 8,
+      "rightSuccessCount": 2
+    }
+  ]
+}

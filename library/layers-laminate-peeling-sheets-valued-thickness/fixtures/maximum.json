@@ -1,0 +1,49 @@
+{
+  "title": "How the product platform budget is shared from the interface to operations",
+  "subtext": "The thickness of each sheet shows its share of total work, ordered from the product surface down to the shared",
+  "layers": [
+    {
+      "label": "Web and mobile interfaces",
+      "value": 12,
+      "description": "Web and mobile apps, design system and accessibility work in May"
+    },
+    {
+      "label": "Customer experience APIs",
+      "value": 14,
+      "description": "Gateway, auth and the APIs the apps call directly before rollout"
+    },
+    {
+      "label": "Business and billing logic",
+      "value": 16,
+      "description": "Pilot orders, billing, search and the business rules behind them"
+    },
+    {
+      "label": "Partner system integrations",
+      "value": 18,
+      "description": "Event bus, partner connectors and the ERP and CRM sync each week"
+    },
+    {
+      "label": "Analytics data platform",
+      "value": 20,
+      "description": "Warehouse, pipelines, governance and the analytics models in May"
+    },
+    {
+      "label": "Cloud infrastructure team",
+      "value": 22,
+      "description": "Enterprise cloud accounts, networking, observability and backups"
+    },
+    {
+      "label": "Internal administration",
+      "value": 24,
+      "description": "Web and mobile apps, design system and accessibility work in May"
+    },
+    {
+      "label": "Incident response tooling",
+      "value": 26,
+      "description": "Gateway, auth and the APIs the apps call directly before rollout"
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "millions",
+  "totalLabel": "Total platform budget"
+}

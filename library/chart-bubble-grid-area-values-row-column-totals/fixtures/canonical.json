@@ -1,0 +1,173 @@
+{
+  "title": "Qualified leads by channel",
+  "subtext": "Illustrative first half of 2026",
+  "rowAxis": "Channel",
+  "columnAxis": "Month, 2026",
+  "rows": [
+    "Organic search",
+    "Paid social",
+    "Webinars",
+    "Partner referrals",
+    "Events"
+  ],
+  "columns": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 142
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 156
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 171
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "value": 188
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "value": 204
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "value": 231
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 96
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 88
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "value": 74
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "value": 61
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "value": 58
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "value": 52
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "value": 18
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "value": 44
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "value": 22
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "value": 61
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "value": 30
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "value": 74
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "value": 12
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "value": 15
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "value": 21
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "value": 26
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "value": 34
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "value": 45
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "value": 0
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "value": 38
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "value": 6
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "value": 0
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "value": 52
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "value": 9
+    }
+  ]
+}

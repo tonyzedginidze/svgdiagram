@@ -1,0 +1,20 @@
+{
+  "layers": [
+    {
+      "label": "A",
+      "value": 1,
+      "description": "A"
+    },
+    {
+      "label": "B",
+      "value": 1,
+      "description": "B"
+    },
+    {
+      "label": "C",
+      "value": 1,
+      "description": "C"
+    }
+  ],
+  "totalLabel": "A"
+}

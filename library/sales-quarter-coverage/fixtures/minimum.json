@@ -1,0 +1,17 @@
+{
+  "unit": "$",
+  "rows": [
+    {
+      "label": "A",
+      "booked": 0,
+      "committed": 0,
+      "target": 0.001
+    },
+    {
+      "label": "B",
+      "booked": 0,
+      "committed": 0,
+      "target": 0.001
+    }
+  ]
+}

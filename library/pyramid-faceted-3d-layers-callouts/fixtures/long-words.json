@@ -1,0 +1,42 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+  "levels": [
+    {
+      "label": "Bearbeitungszeit",
+      "title": "Geschäftsprozessmodellierung",
+      "description": "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "label": "Übertragbarkeit",
+      "title": "Schnittstellenkoordination",
+      "description": "Kundenbindungswahrscheinlichkeit/Telekommunikationsinfrastruktur",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Datenintegrität",
+      "title": "Verfügbarkeitsüberwachung",
+      "description": "Telekommunikationsinfrastruktur/Geschäftsprozessmodellierung",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Echtzeitstatus",
+      "title": "Lieferantenkommunikation",
+      "description": "Geschäftsprozessmodellierung/Rückverfolgbarkeitsanforderungen",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Datenimport",
+      "title": "Unternehmensentwicklung",
+      "description": "Schnittstellenkoordination/Kundenbindungswahrscheinlichkeit",
+      "icon": "tabler:users-group"
+    },
+    {
+      "label": "Verträge",
+      "title": "Geschäftsanforderungen",
+      "description": "Verfügbarkeitsüberwachung/Telekommunikationsinfrastruktur",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

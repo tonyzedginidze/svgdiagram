@@ -1,0 +1,30 @@
+{
+  "inputs": [
+    {
+      "title": "A",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:receipt"
+    }
+  ],
+  "outputs": [
+    {
+      "title": "D",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "E",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "F",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

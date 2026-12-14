@@ -1,0 +1,29 @@
+{
+  "topic": "Veranstaltungskoordinationsplanung",
+  "branches": [
+    {
+      "label": "Anforderungsdokumentation",
+      "icon": "tabler:target",
+      "points": [
+        "Teilnahmevoraussetzungen",
+        "Unterrichtsmaterialien"
+      ]
+    },
+    {
+      "label": "Veranstaltungskoordination",
+      "icon": "tabler:clipboard-list",
+      "points": [
+        "Weiterbildungsangebote",
+        "Prüfungsvorbereitungen"
+      ]
+    },
+    {
+      "label": "Weiterbildungsorganisation",
+      "icon": "tabler:chart-line",
+      "points": [
+        "Gruppenbesprechungen",
+        "Projektentwicklung"
+      ]
+    }
+  ]
+}

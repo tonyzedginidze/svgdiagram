@@ -1,0 +1,36 @@
+{
+  "layers": [
+    {
+      "label": "A"
+    },
+    {
+      "label": "B"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "a",
+      "label": "A",
+      "icon": "tabler:building-community",
+      "layer": "A"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "icon": "tabler:building-community",
+      "layer": "B"
+    },
+    {
+      "id": "c",
+      "label": "C",
+      "icon": "tabler:building-community",
+      "layer": "B"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b"
+    }
+  ]
+}

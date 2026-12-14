@@ -1,0 +1,27 @@
+{
+  "title": "Illustrative example",
+  "timeReference": "Référent",
+  "overlapLabel": "Relève",
+  "gapLabel": "Sans équipe",
+  "footnote": "Zone ombrée : de 22 h à 6 h, heure du dépôt.",
+  "rings": [
+    {
+      "name": "Zürich",
+      "start": "07:00",
+      "end": "15:00",
+      "offset": 60
+    },
+    {
+      "name": "Łódź",
+      "start": "14:00",
+      "end": "22:00",
+      "offset": 60
+    },
+    {
+      "name": "İzmir",
+      "start": "01:00",
+      "end": "08:00",
+      "offset": 180
+    }
+  ]
+}

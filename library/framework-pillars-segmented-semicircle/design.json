@@ -1,0 +1,16 @@
+{
+  "id": "framework-pillars-segmented-semicircle",
+  "title": "Pillars · segmented half-circle foundation",
+  "description": "Show 2–5 distinct peer pillars as equal segments of a semicircle around one shared foundation. Pillars and foundation have labels up to 28 characters and independently optional specific descriptions up to 80. Preserve pillar order. Equal segment area expresses peer concepts, not numerical proportions or rank.",
+  "usageNote": "Show 2–5 distinct peer pillars as equal segments of a semicircle around one shared foundation. Pillars and foundation have labels up to 28 characters and independently optional specific descriptions up to 80. Preserve pillar order. Equal segment area expresses peer concepts, not numerical proportions or rank.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-pillars-segmented-semicircle.jsx",
+  "publication": {
+    "runId": "20261011T091427286Z-265dfd5201b1",
+    "reviewId": "20261011T172612884Z-5d75b1f12330",
+    "draftSha256": "c6c589e1aef8af2752535c34e27d483047c82293871781d2118b58f797b636c5",
+    "fontId": "inter"
+  }
+}

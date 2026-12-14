@@ -1,0 +1,311 @@
+{
+  "title": "Store relaunch risk register: inherent ratings and expected residual moves by Q2",
+  "subtext": "Assessed by the programme board on 12 March; expected positions assume all planned treatments are funded and run on time",
+  "yAxis": {
+    "label": "Likelihood within the year ahead",
+    "levelNames": [
+      "Rare in any one year",
+      "Improbable this year",
+      "Possible in the year",
+      "Likely in most years",
+      "Near certain in year"
+    ]
+  },
+  "xAxis": {
+    "label": "Consequence for delivery on time",
+    "levelNames": [
+      "Negligible slip only",
+      "Days of slip on plan",
+      "Weeks of overrunning",
+      "Go-live is postponed",
+      "Launch gets scrapped"
+    ]
+  },
+  "levelNames": [
+    "Low: accept and log risk",
+    "Medium: mitigate in plan",
+    "High: treat within weeks",
+    "Severe: escalate at once"
+  ],
+  "cells": [
+    {
+      "row": "Rare in any one year",
+      "column": "Negligible slip only",
+      "level": "Low: accept and log risk"
+    },
+    {
+      "row": "Rare in any one year",
+      "column": "Days of slip on plan",
+      "level": "Low: accept and log risk"
+    },
+    {
+      "row": "Rare in any one year",
+      "column": "Weeks of overrunning",
+      "level": "Low: accept and log risk"
+    },
+    {
+      "row": "Rare in any one year",
+      "column": "Go-live is postponed",
+      "level": "Medium: mitigate in plan"
+    },
+    {
+      "row": "Rare in any one year",
+      "column": "Launch gets scrapped",
+      "level": "Medium: mitigate in plan"
+    },
+    {
+      "row": "Improbable this year",
+      "column": "Negligible slip only",
+      "level": "Low: accept and log risk"
+    },
+    {
+      "row": "Improbable this year",
+      "column": "Days of slip on plan",
+      "level": "Low: accept and log risk"
+    },
+    {
+      "row": "Improbable this year",
+      "column": "Weeks of overrunning",
+      "level": "Medium: mitigate in plan"
+    },
+    {
+      "row": "Improbable this year",
+      "column": "Go-live is postponed",
+      "level": "Medium: mitigate in plan"
+    },
+    {
+      "row": "Improbable this year",
+      "column": "Launch gets scrapped",
+      "level": "High: treat within weeks"
+    },
+    {
+      "row": "Possible in the year",
+      "column": "Negligible slip only",
+      "level": "Low: accept and log risk"
+    },
+    {
+      "row": "Possible in the year",
+      "column": "Days of slip on plan",
+      "level": "Medium: mitigate in plan"
+    },
+    {
+      "row": "Possible in the year",
+      "column": "Weeks of overrunning",
+      "level": "Medium: mitigate in plan"
+    },
+    {
+      "row": "Possible in the year",
+      "column": "Go-live is postponed",
+      "level": "High: treat within weeks"
+    },
+    {
+      "row": "Possible in the year",
+      "column": "Launch gets scrapped",
+      "level": "High: treat within weeks"
+    },
+    {
+      "row": "Likely in most years",
+      "column": "Negligible slip only",
+      "level": "Medium: mitigate in plan"
+    },
+    {
+      "row": "Likely in most years",
+      "column": "Days of slip on plan",
+      "level": "Medium: mitigate in plan"
+    },
+    {
+      "row": "Likely in most years",
+      "column": "Weeks of overrunning",
+      "level": "High: treat within weeks"
+    },
+    {
+      "row": "Likely in most years",
+      "column": "Go-live is postponed",
+      "level": "High: treat within weeks"
+    },
+    {
+      "row": "Likely in most years",
+      "column": "Launch gets scrapped",
+      "level": "Severe: escalate at once"
+    },
+    {
+      "row": "Near certain in year",
+      "column": "Negligible slip only",
+      "level": "Medium: mitigate in plan"
+    },
+    {
+      "row": "Near certain in year",
+      "column": "Days of slip on plan",
+      "level": "High: treat within weeks"
+    },
+    {
+      "row": "Near certain in year",
+      "column": "Weeks of overrunning",
+      "level": "High: treat within weeks"
+    },
+    {
+      "row": "Near certain in year",
+      "column": "Go-live is postponed",
+      "level": "Severe: escalate at once"
+    },
+    {
+      "row": "Near certain in year",
+      "column": "Launch gets scrapped",
+      "level": "Severe: escalate at once"
+    }
+  ],
+  "entries": [
+    {
+      "id": "R01",
+      "label": "Payment provider certification runs late",
+      "row": "Near certain in year",
+      "column": "Go-live is postponed",
+      "residual": {
+        "row": "Possible in the year",
+        "column": "Weeks of overrunning"
+      }
+    },
+    {
+      "id": "R02",
+      "label": "Data centre move clashes with the launch",
+      "row": "Near certain in year",
+      "column": "Launch gets scrapped",
+      "residual": {
+        "row": "Possible in the year",
+        "column": "Launch gets scrapped"
+      }
+    },
+    {
+      "id": "R03",
+      "label": "Regulator orders a second privacy review",
+      "row": "Likely in most years",
+      "column": "Launch gets scrapped",
+      "residual": {
+        "row": "Improbable this year",
+        "column": "Go-live is postponed"
+      }
+    },
+    {
+      "id": "R04",
+      "label": "Load tests miss the peak checkout volume",
+      "row": "Likely in most years",
+      "column": "Go-live is postponed",
+      "residual": {
+        "row": "Improbable this year",
+        "column": "Days of slip on plan"
+      }
+    },
+    {
+      "id": "R05",
+      "label": "Store staff untrained before the go-live",
+      "row": "Likely in most years",
+      "column": "Weeks of overrunning",
+      "residual": {
+        "row": "Improbable this year",
+        "column": "Days of slip on plan"
+      }
+    },
+    {
+      "id": "R06",
+      "label": "The courier contract renewal is unsigned",
+      "row": "Near certain in year",
+      "column": "Weeks of overrunning",
+      "residual": {
+        "row": "Possible in the year",
+        "column": "Days of slip on plan"
+      }
+    },
+    {
+      "id": "R07",
+      "label": "Security audit finds two critical issues",
+      "row": "Possible in the year",
+      "column": "Launch gets scrapped",
+      "residual": {
+        "row": "Improbable this year",
+        "column": "Go-live is postponed"
+      }
+    },
+    {
+      "id": "R08",
+      "label": "Product data import fails for older SKUs",
+      "row": "Possible in the year",
+      "column": "Go-live is postponed",
+      "residual": {
+        "row": "Improbable this year",
+        "column": "Days of slip on plan"
+      }
+    },
+    {
+      "id": "R09",
+      "label": "Customer service scripts are not written",
+      "row": "Likely in most years",
+      "column": "Days of slip on plan",
+      "residual": {
+        "row": "Improbable this year",
+        "column": "Days of slip on plan"
+      }
+    },
+    {
+      "id": "R10",
+      "label": "Marketing assets are signed off too late",
+      "row": "Possible in the year",
+      "column": "Weeks of overrunning",
+      "residual": {
+        "row": "Rare in any one year",
+        "column": "Weeks of overrunning"
+      }
+    },
+    {
+      "id": "R11",
+      "label": "Mobile app review delayed by both stores",
+      "row": "Near certain in year",
+      "column": "Days of slip on plan",
+      "residual": {
+        "row": "Likely in most years",
+        "column": "Negligible slip only"
+      }
+    },
+    {
+      "id": "R12",
+      "label": "Lead architect leaves during the rollout",
+      "row": "Improbable this year",
+      "column": "Launch gets scrapped",
+      "residual": {
+        "row": "Rare in any one year",
+        "column": "Go-live is postponed"
+      }
+    },
+    {
+      "id": "R13",
+      "label": "Translations arrive late for two markets",
+      "row": "Possible in the year",
+      "column": "Days of slip on plan",
+      "residual": {
+        "row": "Improbable this year",
+        "column": "Days of slip on plan"
+      }
+    },
+    {
+      "id": "R14",
+      "label": "Loyalty points migrate with wrong totals",
+      "row": "Improbable this year",
+      "column": "Days of slip on plan",
+      "residual": {
+        "row": "Rare in any one year",
+        "column": "Negligible slip only"
+      }
+    },
+    {
+      "id": "R15",
+      "label": "Help centre articles still show old flow",
+      "row": "Likely in most years",
+      "column": "Negligible slip only",
+      "residual": {
+        "row": "Improbable this year",
+        "column": "Negligible slip only"
+      }
+    }
+  ],
+  "currentLabel": "Current position",
+  "targetLabel": "Expected by June"
+}

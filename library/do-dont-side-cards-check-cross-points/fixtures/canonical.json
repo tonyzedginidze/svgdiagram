@@ -1,0 +1,15 @@
+{
+  "title": "Write useful code review feedback",
+  "doLabel": "Do",
+  "dontLabel": "Avoid",
+  "dos": [
+    "Explain the user impact of the issue.",
+    "Suggest a concrete next step.",
+    "Separate required fixes from optional ideas."
+  ],
+  "donts": [
+    "Comment on the author instead of the code.",
+    "Request unrelated changes without context.",
+    "Treat personal preferences as team policy."
+  ]
+}

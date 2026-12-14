@@ -1,0 +1,27 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Four planning loops of widening scope around one set of goals",
+  "center": "Review results with the team",
+  "loops": [
+    {
+      "title": "Review goals with the team",
+      "description": "Review team capacity for the next funding review"
+    },
+    {
+      "title": "Review goals before launch",
+      "description": "Review partner readiness after the first release"
+    },
+    {
+      "title": "Review risks with the team",
+      "description": "Review decision criteria after the first release"
+    },
+    {
+      "title": "Review risks before launch",
+      "description": "Review operating costs against the original plan"
+    },
+    {
+      "title": "Review team capacity today",
+      "description": "Review quarterly projections with delivery leads"
+    }
+  ]
+}

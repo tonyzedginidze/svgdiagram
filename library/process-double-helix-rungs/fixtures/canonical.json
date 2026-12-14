@@ -1,0 +1,14 @@
+{
+  "title": "Modernizing claims handling",
+  "subtext": "Operations and IT deliver every step together",
+  "leftLabel": "Operations",
+  "rightLabel": "IT",
+  "steps": [
+    { "title": "Shared goals", "description": "Agree target cycle time and the customer promise for every claim type", "icon": "tabler:target-arrow" },
+    { "title": "Process mapping", "description": "Walk each claim path with adjusters and log the systems it touches", "icon": "tabler:route" },
+    { "title": "Data model", "description": "Define one claim record that intake, review and payment all share", "icon": "tabler:database" },
+    { "title": "Pilot workflow", "description": "Run motor claims in one region on the new workflow for six weeks", "icon": "tabler:flask" },
+    { "title": "Training", "description": "Coach adjusters on the new screens while IT tunes the rules engine", "icon": "tabler:school" },
+    { "title": "Full rollout", "description": "Move every region and claim type over and retire the legacy queue", "icon": "tabler:rocket" }
+  ]
+}

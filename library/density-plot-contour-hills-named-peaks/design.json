@@ -1,0 +1,16 @@
+{
+  "id": "density-plot-contour-hills-named-peaks",
+  "title": "Density plot · nested contour bands on two axes · one-hue elevation ramp · named peaks with shares · band key",
+  "description": "Two to five groups of observations on two numeric axes, drawn as a topographic map of where the observations sit: smooth nested contour bands traced from the summed density of the groups, tinted in one hue from pale lowland to deep summit. Each contour encloses a stated share of all observations, so hills that merge, stand apart or rise higher are read directly. Every group's center carries a marker with its name, derived share and count, and a stepped key gives the share enclosed by each band.",
+  "usageNote": "Suits many observations that cluster on two measures: customers by visits and spend, deals by size and cycle length, sessions by duration and pages, employees by tenure and pay. Needs each group's center, spread on both axes and count; the density is modelled from those summaries, not from raw points, and says so. It shows how many clusters there are, how big, how concentrated and how far apart; use a scatter plot for a handful of named observations, and a histogram or ridgeline for one measure.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "density-plot-contour-hills-named-peaks.jsx",
+  "publication": {
+    "runId": "20261114T191818264Z-30a9de8a2781",
+    "reviewId": "20261114T193447767Z-19fdbbdcf2ff",
+    "draftSha256": "1619c3f644047994b34594261ece731b7f7f49a8e4821afdbad1c4d3bf149845",
+    "fontId": "inter"
+  }
+}

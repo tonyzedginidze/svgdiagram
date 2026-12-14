@@ -1,0 +1,59 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "groups": [
+    {
+      "kind": "political",
+      "title": "Political context review",
+      "points": [
+        "Changing local priorities may influence programme funding routes",
+        "Local procurement rules may shape which partners can participate"
+      ]
+    },
+    {
+      "kind": "economic",
+      "title": "Economic context outlook",
+      "points": [
+        "Rising household costs may limit access to further paid learning",
+        "Local employment trends may affect demand for practical training"
+      ]
+    },
+    {
+      "kind": "social",
+      "title": "Social context questions",
+      "points": [
+        "Family responsibilities may affect times when people participate",
+        "Language preference may shape how communities access information"
+      ]
+    },
+    {
+      "kind": "technological",
+      "title": "Technology opportunities",
+      "points": [
+        "Uneven internet access can limit participation in online courses",
+        "Device availability may shape how people access digital learning"
+      ]
+    },
+    {
+      "kind": "legal",
+      "title": "Legal context assessment",
+      "points": [
+        "Accessibility duties may guide how providers shape public access",
+        "Privacy regulations may shape how participant records are stored"
+      ]
+    },
+    {
+      "kind": "environmental",
+      "title": "Environmental conditions",
+      "points": [
+        "Transport connections may shape the impact of participant travel",
+        "Seasonal weather may shape venues and travel routes for learning"
+      ]
+    }
+  ],
+  "subject": {
+    "title": "Community learning programme",
+    "description": "External assumptions for the proposed community learning service"
+  },
+  "unknownLabel": "Not yet supplied or assessed"
+}

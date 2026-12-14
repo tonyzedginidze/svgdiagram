@@ -1,0 +1,22 @@
+{
+  "title": "Team für Informationsverarbeitung",
+  "people": [
+    {
+      "name": "Anna Weber",
+      "role": "Informationssicherheitsbeauftragte",
+      "description": "Prüft Versicherungsnachweise und koordiniert die Dokumentenverarbeitung.",
+      "tags": [
+        "Datenschutz",
+        "Arbeitsplanung"
+      ]
+    },
+    {
+      "name": "Willem Worthmore",
+      "role": "Kundenbetreuungsorganisation",
+      "description": "Leitet Kundenzufriedenheitsbefragungen und begleitet die Antragsbearbeitung.",
+      "tags": [
+        "Kundenservice"
+      ]
+    }
+  ]
+}

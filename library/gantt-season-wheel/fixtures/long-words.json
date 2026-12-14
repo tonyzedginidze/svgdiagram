@@ -1,0 +1,19 @@
+{
+  "tasks": [
+    {
+      "label": "Saatgutvermehrungsplanung",
+      "start": 2,
+      "end": 6
+    },
+    {
+      "label": "Gewächshausüberwachung",
+      "start": 3,
+      "end": 10
+    },
+    {
+      "label": "Überwinterungsvorbereitung",
+      "start": 9,
+      "end": 12
+    }
+  ]
+}

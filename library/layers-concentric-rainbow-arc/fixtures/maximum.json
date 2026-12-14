@@ -1,0 +1,37 @@
+{
+  "title": "Illustrative service capability layers plan for a fictional key delivery network",
+  "subtext": "The fictional interdepartmental team records service capability layers results across the region before the next review.",
+  "unit": "service days",
+  "layers": [
+    {
+      "label": "Weekly storage",
+      "title": "Weekly network preparation",
+      "description": "Improve service priorities with the team before handing ownership to the local team.",
+      "value": 2704
+    },
+    {
+      "label": "Network review",
+      "title": "Monthly access measurement",
+      "description": "Support the service checklist with the team before confirming the next rollout date.",
+      "value": 5040
+    },
+    {
+      "label": "Access roadmap",
+      "title": "Weekly services monitoring",
+      "description": "Plan customer feedback with team leads before committing to the revised launch plan.",
+      "value": 7632
+    },
+    {
+      "label": "Daily services",
+      "title": "Weekly governance forecast",
+      "description": "Monitor the latest service feedback from all sites with the team before each launch.",
+      "value": 10224
+    },
+    {
+      "label": "Key governance",
+      "title": "Weekly monitoring baseline",
+      "description": "Assess customer feedback with team leads before handing ownership to the local team.",
+      "value": 12816
+    }
+  ]
+}

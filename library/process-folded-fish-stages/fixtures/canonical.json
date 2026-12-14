@@ -1,0 +1,32 @@
+{
+  "title": "Incident to resolution flow",
+  "subtext": "Illustrative four-stage progression from production alert to verified fix",
+  "subject": {
+    "label": "Alert signal"
+  },
+  "outcome": {
+    "label": "Verified fix"
+  },
+  "stages": [
+    {
+      "title": "Triage",
+      "description": "Classify impact and page on-call.",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "title": "Isolate cause",
+      "description": "Trace logs, metrics, and recent deploys to pinpoint failure.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Design patch",
+      "description": "Draft targeted fix and regression test coverage.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Roll out",
+      "description": "Deploy canary, verify telemetry, and close incident.",
+      "icon": "tabler:settings"
+    }
+  ]
+}

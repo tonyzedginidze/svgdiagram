@@ -1,0 +1,60 @@
+{
+  "title": "Prepare the Łódź music festival on two fronts",
+  "subtext": "Illustrative community festival · order within each track only",
+  "tracks": [
+    {
+      "id": "program",
+      "title": "Programme in Kraków",
+      "icon": "tabler:music"
+    },
+    {
+      "id": "logistics",
+      "title": "Logistics in Zürich",
+      "icon": "tabler:truck"
+    }
+  ],
+  "steps": [
+    {
+      "id": "pr1",
+      "group": "program",
+      "title": "Invite Ørsted Quartet",
+      "description": "Confirm dates with the São Paulo agent"
+    },
+    {
+      "id": "pr2",
+      "group": "program",
+      "title": "Publish the programme",
+      "description": "Print notes for İzmir and Malmö audiences"
+    },
+    {
+      "id": "lg1",
+      "group": "logistics",
+      "title": "Book stage in Kraków",
+      "description": "Agree hours with the Šimůnek venue team"
+    },
+    {
+      "id": "lg2",
+      "group": "logistics",
+      "title": "Ship the instruments",
+      "description": "Insure the Ångström piano for transport"
+    }
+  ],
+  "subject": {
+    "id": "opening",
+    "title": "Opening night in Łódź",
+    "description": "Both tracks come together for the première",
+    "icon": "tabler:confetti"
+  },
+  "edges": [
+    {
+      "from": "pr2",
+      "to": "opening",
+      "label": "Final programme"
+    },
+    {
+      "from": "lg2",
+      "to": "opening",
+      "label": "Stage and instruments"
+    }
+  ]
+}

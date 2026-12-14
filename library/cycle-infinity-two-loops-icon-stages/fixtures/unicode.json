@@ -1,0 +1,40 @@
+{
+  "title": "Entwicklung und Betrieb in Zürich, Łódź und İzmir",
+  "subtext": "Cycle continu · équipe Plattform 2026",
+  "loops": [
+    "Entwicklung",
+    "Işletme"
+  ],
+  "stages": [
+    {
+      "loop": "first",
+      "title": "Planung",
+      "description": "Frau Müller priorisiert das Backlog.",
+      "icon": "tabler:list-check"
+    },
+    {
+      "loop": "first",
+      "title": "Kodowanie w Łodzi",
+      "description": "Paweł Wójcik prüft jede Änderung.",
+      "icon": "tabler:code"
+    },
+    {
+      "loop": "first",
+      "title": "Tests à Genève",
+      "description": "Vérifications automatiques à chaque fusion.",
+      "icon": "tabler:test-pipe"
+    },
+    {
+      "loop": "second",
+      "title": "Dağıtım İzmir",
+      "description": "Çağla Öztürk rollt schrittweise aus.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "loop": "second",
+      "title": "Überwachung",
+      "description": "Alarme fließen in die nächste Planung.",
+      "icon": "tabler:activity"
+    }
+  ]
+}

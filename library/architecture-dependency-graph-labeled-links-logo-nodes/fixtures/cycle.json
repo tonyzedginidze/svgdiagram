@@ -1,0 +1,77 @@
+{
+  "title": "Billing service dependencies",
+  "nodes": [
+    {
+      "id": "web",
+      "label": "Web app",
+      "description": "Customer portal",
+      "icon": "tabler:world"
+    },
+    {
+      "id": "billing",
+      "label": "Billing service",
+      "description": "Invoices and plans",
+      "icon": "tabler:receipt"
+    },
+    {
+      "id": "accounts",
+      "label": "Accounts service",
+      "description": "Customer profiles",
+      "icon": "tabler:users"
+    },
+    {
+      "id": "usage",
+      "label": "Usage service",
+      "description": "Metered events",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "id": "quota",
+      "label": "Quota service",
+      "description": "Plan limits",
+      "icon": "tabler:gauge"
+    },
+    {
+      "id": "db",
+      "label": "Billing database",
+      "icon": "thesvg-color:postgresql"
+    }
+  ],
+  "edges": [
+    {
+      "from": "web",
+      "to": "billing",
+      "label": "REST"
+    },
+    {
+      "from": "billing",
+      "to": "accounts",
+      "label": "gRPC"
+    },
+    {
+      "from": "accounts",
+      "to": "billing",
+      "label": "gRPC"
+    },
+    {
+      "from": "billing",
+      "to": "usage",
+      "label": "gRPC"
+    },
+    {
+      "from": "usage",
+      "to": "quota",
+      "label": "events"
+    },
+    {
+      "from": "quota",
+      "to": "accounts",
+      "label": "gRPC"
+    },
+    {
+      "from": "billing",
+      "to": "db",
+      "label": "SQL"
+    }
+  ]
+}

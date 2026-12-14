@@ -1,0 +1,25 @@
+{
+  "title": "How a hire happens",
+  "milestones": [
+    {
+      "title": "Role opened",
+      "description": "Scorecard agreed with the hiring manager"
+    },
+    {
+      "title": "Screening",
+      "description": "Recruiter call and a short take-home"
+    },
+    {
+      "title": "Interviews",
+      "description": "Four sessions with the future team"
+    },
+    {
+      "title": "Offer",
+      "description": "Salary band and start date confirmed"
+    },
+    {
+      "title": "Onboarding",
+      "description": "Laptop, buddy, and a 30-day plan"
+    }
+  ]
+}

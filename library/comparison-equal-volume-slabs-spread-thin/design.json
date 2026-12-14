@@ -1,0 +1,17 @@
+{
+  "id": "comparison-equal-volume-slabs-spread-thin",
+  "title": "Comparison · one budget spread by two or three options · equal-footprint solid slabs as thick as each amount on one shared floor grid · minimum-effective height ghosted on thin slabs",
+  "description": "Two or three options share one plinth with a printed floor grid. Each option spreads the same total over its own allocations, drawn as solid slabs of equal footprint whose thickness is the amount, so every option holds the same volume: few allocations stand as thick blocks and many become thin films. A supplied minimum effective amount is drawn as a dashed waterline on slabs that reach it and as a dashed ghost of the missing thickness on slabs below it. The plinth's front edge names each option with its derived count, average and how many allocations fall below the minimum.",
+  "usageNote": "Use to argue focus versus spreading: an investment budget across few or many bets, a team's attention across projects, marketing spend across channels, a grant pool across recipients, R&D hours across prototypes. Every option must spread the same supplied total, and a minimum effective amount per allocation must be supplied. Slabs are sorted thickest to the back within each option, so it does not identify individual allocations; not for different totals, time series or named line items.",
+  "categories": [
+    "comparison",
+    "chart"
+  ],
+  "sourceFile": "comparison-equal-volume-slabs-spread-thin.jsx",
+  "publication": {
+    "runId": "20261210T203523603Z-35f9497d938f",
+    "reviewId": "20261210T203841930Z-a049a9671bc5",
+    "draftSha256": "e00fef0c7577c8cce2a1da0967ea0413d5dbbc2bfd8bce3e7fec5df7e57a4915",
+    "fontId": "inter"
+  }
+}

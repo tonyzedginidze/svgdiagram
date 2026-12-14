@@ -1,0 +1,17 @@
+{
+  "id": "layers-latte-glass-strata",
+  "title": "Layers · tapered glass on a saucer · liquid strata exact by volume · elbow leaders with value and share",
+  "description": "A tapered drinking glass with a handle, glass rim, thick floor and side highlight, standing on a flared saucer and filled with three to six stacked liquid layers. Each layer is a solid frustum whose volume is exactly its share of the liquid, so its boundaries follow the glass's taper and its surface ellipse, and layers thin out where the glass widens. Elbow leaders run from the glass's flank at each layer's middle to its label, value and share.",
+  "usageNote": "Use when one whole is built up from a base to a topping and each ingredient's share matters: the recipe of a product, the ingredients of a strategy, the mix of skills on a team, a marketing or budget mix, the cost layers of a price. Layer volumes are exact shares, so heights alone do not compare. Not for parts under 4% of the whole, more than six parts, values over time, rankings or processes.",
+  "categories": [
+    "layers",
+    "chart"
+  ],
+  "sourceFile": "layers-latte-glass-strata.jsx",
+  "publication": {
+    "runId": "20261128T161826202Z-4cf9971c1dfb",
+    "reviewId": "20261128T163421551Z-72b6aacad4ed",
+    "draftSha256": "573c7d6a29c29e94ff22ee0d472038789b27a93d7507c3e552e8c31cf058bc9e",
+    "fontId": "inter"
+  }
+}

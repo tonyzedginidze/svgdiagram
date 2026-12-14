@@ -1,0 +1,20 @@
+{
+  "title": "Connect the objectives behind a repair-service strategy",
+  "subtext": "Illustrative proposal · exact supplied objectives and influence links",
+  "nodes": [
+    { "id": "L1", "kind": "learning-growth", "title": "Improve diagnostic skills" },
+    { "id": "L2", "kind": "learning-growth", "title": "Improve job records" },
+    { "id": "P1", "kind": "internal-processes", "title": "Reduce repeat visits" },
+    { "id": "P2", "kind": "internal-processes", "title": "Improve visit scheduling" },
+    { "id": "C1", "kind": "customer", "title": "Build customer confidence" },
+    { "id": "F1", "kind": "financial", "title": "Grow repeat service revenue" }
+  ],
+  "edges": [
+    { "from": "L1", "to": "P1" },
+    { "from": "L2", "to": "P1" },
+    { "from": "L2", "to": "P2" },
+    { "from": "P1", "to": "C1" },
+    { "from": "P2", "to": "C1" },
+    { "from": "C1", "to": "F1" }
+  ]
+}

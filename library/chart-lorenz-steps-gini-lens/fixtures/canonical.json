@@ -1,0 +1,14 @@
+{
+  "title": "Where subscription revenue concentrates",
+  "subtext": "Illustrative SaaS company, annual recurring revenue by plan tier",
+  "countLabel": "customers",
+  "valueLabel": "revenue",
+  "groups": [
+    { "label": "Enterprise", "count": 150, "value": 6800000 },
+    { "label": "Premium", "count": 350, "value": 3400000 },
+    { "label": "Business", "count": 700, "value": 3100000 },
+    { "label": "Growth", "count": 1400, "value": 2600000 },
+    { "label": "Basic", "count": 2600, "value": 1900000 },
+    { "label": "Starter", "count": 4800, "value": 1200000 }
+  ]
+}

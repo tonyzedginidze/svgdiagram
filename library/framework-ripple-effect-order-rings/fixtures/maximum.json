@@ -1,0 +1,58 @@
+{
+  "title": "Illustrative planning scenario showing a complete supported set of relationships",
+  "subtext": "Fictional planning data exercises every supported field and count to verify labels, geometry and relationships at limits",
+  "center": "Customer support standards",
+  "rings": [
+    {
+      "label": "Product infrastructure"
+    },
+    {
+      "label": "Product communications"
+    },
+    {
+      "label": "Product implementation"
+    }
+  ],
+  "nodes": [
+    {
+      "label": "Customer support standards",
+      "ring": 1
+    },
+    {
+      "label": "Customer planning strategy",
+      "ring": 1
+    },
+    {
+      "label": "Customer operations review",
+      "ring": 1
+    },
+    {
+      "label": "Customer research strategy",
+      "ring": 1
+    },
+    {
+      "label": "Customer services strategy",
+      "ring": 2
+    },
+    {
+      "label": "Customer delivery strategy",
+      "ring": 2
+    },
+    {
+      "label": "Customer agreements review",
+      "ring": 2
+    },
+    {
+      "label": "Customer onboarding review",
+      "ring": 2
+    },
+    {
+      "label": "Customer engagement review",
+      "ring": 3
+    },
+    {
+      "label": "Customer coordination plan",
+      "ring": 3
+    }
+  ]
+}

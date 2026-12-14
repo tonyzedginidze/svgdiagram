@@ -1,0 +1,25 @@
+{
+  "title": "Enterprise has $0.8M left to cover in Q4",
+  "subtext": "Illustrative bookings review · committed pipeline excludes closed business",
+  "unit": "$M",
+  "rows": [
+    {
+      "label": "Q2",
+      "booked": 4.7,
+      "committed": 0,
+      "target": 4.5
+    },
+    {
+      "label": "Q3",
+      "booked": 3.8,
+      "committed": 0.9,
+      "target": 5
+    },
+    {
+      "label": "Q4",
+      "booked": 2.6,
+      "committed": 2.1,
+      "target": 5.5
+    }
+  ]
+}

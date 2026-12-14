@@ -1,0 +1,22 @@
+{
+  "roof": {
+    "title": "R"
+  },
+  "pillars": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:key"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

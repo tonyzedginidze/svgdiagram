@@ -1,0 +1,30 @@
+{
+  "unit": "s",
+  "jobs": [
+    {
+      "label": "A",
+      "arrival": 0,
+      "duration": 1
+    },
+    {
+      "label": "B",
+      "arrival": 0,
+      "duration": 1
+    },
+    {
+      "label": "C",
+      "arrival": 0,
+      "duration": 1
+    },
+    {
+      "label": "D",
+      "arrival": 0,
+      "duration": 1
+    },
+    {
+      "label": "E",
+      "arrival": 0,
+      "duration": 1
+    }
+  ]
+}

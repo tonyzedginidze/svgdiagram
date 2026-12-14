@@ -1,0 +1,16 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "icon": "tabler:droplet"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:bubble"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:wind"
+    }
+  ]
+}

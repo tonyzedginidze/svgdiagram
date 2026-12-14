@@ -1,0 +1,45 @@
+{
+  "title": "Laptop shortlist review scores",
+  "subtext": "Scores out of 10 from our hardware team's two-week trial.",
+  "options": [
+    "ThinkPad X1",
+    "MacBook Air",
+    "XPS 13"
+  ],
+  "scale": "scores",
+  "scoreMax": 10,
+  "attributes": [
+    {
+      "name": "Battery life",
+      "values": [
+        "7.5",
+        "9.5",
+        "7"
+      ]
+    },
+    {
+      "name": "Keyboard",
+      "values": [
+        "9",
+        "8",
+        "7.5"
+      ]
+    },
+    {
+      "name": "Display",
+      "values": [
+        "8",
+        "8.5",
+        "9"
+      ]
+    },
+    {
+      "name": "Linux support",
+      "values": [
+        "9",
+        "4",
+        "8.5"
+      ]
+    }
+  ]
+}

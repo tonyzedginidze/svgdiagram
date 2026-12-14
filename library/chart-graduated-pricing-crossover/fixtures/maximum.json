@@ -1,0 +1,82 @@
+{
+  "title": "The lowest charge moves across three plans as monthly rendering demand increases",
+  "subtext": "Illustrative charges under three graduated pricing schedules with separate fixed fees and one established usage horizon.",
+  "unit": "rendering hours",
+  "priceUnit": "eurocents/month",
+  "plans": [
+    {
+      "name": "Metered render hours",
+      "baseCharge": 0
+    },
+    {
+      "name": "Contract work volume",
+      "baseCharge": 400000
+    },
+    {
+      "name": "Reserved build hours",
+      "baseCharge": 1000000
+    }
+  ],
+  "bands": [
+    {
+      "group": "Metered render hours",
+      "end": 20000,
+      "unitPrice": 1000
+    },
+    {
+      "group": "Metered render hours",
+      "end": 45000,
+      "unitPrice": 800
+    },
+    {
+      "group": "Metered render hours",
+      "end": 72000,
+      "unitPrice": 500
+    },
+    {
+      "group": "Metered render hours",
+      "end": 100000,
+      "unitPrice": 10000
+    },
+    {
+      "group": "Contract work volume",
+      "end": 20000,
+      "unitPrice": 940
+    },
+    {
+      "group": "Contract work volume",
+      "end": 45000,
+      "unitPrice": 740
+    },
+    {
+      "group": "Contract work volume",
+      "end": 72000,
+      "unitPrice": 490
+    },
+    {
+      "group": "Contract work volume",
+      "end": 100000,
+      "unitPrice": 390
+    },
+    {
+      "group": "Reserved build hours",
+      "end": 20000,
+      "unitPrice": 890
+    },
+    {
+      "group": "Reserved build hours",
+      "end": 45000,
+      "unitPrice": 690
+    },
+    {
+      "group": "Reserved build hours",
+      "end": 72000,
+      "unitPrice": 470
+    },
+    {
+      "group": "Reserved build hours",
+      "end": 100000,
+      "unitPrice": 370
+    }
+  ]
+}

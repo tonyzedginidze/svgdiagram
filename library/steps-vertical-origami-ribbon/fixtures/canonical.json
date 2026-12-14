@@ -1,0 +1,44 @@
+{
+  "title": "Enterprise procurement approval workflow (illustrative)",
+  "subtext": "Six sequential review gates folded from initial purchase request to executed contract",
+  "subject": {
+    "title": "Purchase Request",
+    "description": "Department sponsor submits scope, vendor quote, and budget code."
+  },
+  "outcome": {
+    "title": "Contract Executed",
+    "description": "Signed MSA, active PO, and vendor onboarded into AP ledger."
+  },
+  "steps": [
+    {
+      "title": "Scope Intake",
+      "description": "Validate business need and budget owner",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "title": "Security Review",
+      "description": "Assess SOC 2, DPA, and data handling",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Legal Redlines",
+      "description": "Negotiate MSA liability and SLA terms",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Finance Sign-Off",
+      "description": "Confirm spend threshold and cost center",
+      "icon": "tabler:calculator"
+    },
+    {
+      "title": "Executive Approval",
+      "description": "Final sign-off for multi-year contracts",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "PO Issuance",
+      "description": "Generate purchase order and activate vendor",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

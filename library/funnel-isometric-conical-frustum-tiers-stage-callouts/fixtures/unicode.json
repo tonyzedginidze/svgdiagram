@@ -1,0 +1,21 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "stages": [
+    {
+      "title": "İzmir Discover",
+      "value": "Genève",
+      "description": "Örebro Reach teams with a clear business need"
+    },
+    {
+      "title": "Zürich Evaluate",
+      "value": "Århus",
+      "description": "Málaga Connect the solution to their workflow"
+    },
+    {
+      "title": "Genève Commit",
+      "value": "Lübeck",
+      "description": "Łódź Agree the scope and begin delivery"
+    }
+  ]
+}

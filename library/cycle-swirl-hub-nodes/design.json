@@ -1,0 +1,17 @@
+{
+  "id": "cycle-swirl-hub-nodes",
+  "title": "Cycle · swirl-tail hub nodes · paired stage ledger",
+  "description": "Circular stage medallions with tangentially swept swirl tails orbit a central hub in clockwise order, paired with an aligned numbered ledger of stage descriptions.",
+  "usageNote": "Repeating multi-stage workflows, product or service lifecycles, customer retention loops, and operational improvement cycles where each stage needs a concise explanation beside the visual loop. Schematic equal spacing; not for quantitative shares, elapsed durations, or branching workflows.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-swirl-hub-nodes.jsx",
+  "publication": {
+    "runId": "20261129T195442771Z-2f4628d7c92b",
+    "reviewId": "20261129T200345515Z-1722da7ff45a",
+    "draftSha256": "767ac8d6838ed54db7ccb028accb6f93f53d30dcfe6c61ed798afa3799db47e9",
+    "fontId": "inter"
+  }
+}

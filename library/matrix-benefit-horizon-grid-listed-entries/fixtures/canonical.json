@@ -1,0 +1,23 @@
+{
+  "title": "Retail technology priority matrix",
+  "subtext": "Illustrative assessment for a fictional grocery chain",
+  "yAxis": { "label": "Benefit", "levelNames": ["Low", "Moderate", "High", "Transformational"] },
+  "xAxis": { "label": "Years to mainstream adoption", "levelNames": ["Under 2 years", "2 to 5 years", "5 to 10 years", "Over 10 years"] },
+  "entries": [
+    { "name": "Demand forecasting AI", "x": "Under 2 years", "y": "Transformational", "icon": "tabler:chart-line" },
+    { "name": "Shopping assistants", "x": "2 to 5 years", "y": "Transformational", "icon": "tabler:message-chatbot" },
+    { "name": "Autonomous delivery", "x": "5 to 10 years", "y": "Transformational", "icon": "tabler:truck-delivery" },
+    { "name": "Electronic shelf labels", "x": "Under 2 years", "y": "High", "icon": "tabler:tag" },
+    { "name": "Dynamic pricing", "x": "Under 2 years", "y": "High", "icon": "tabler:currency-dollar" },
+    { "name": "Computer vision checkout", "x": "2 to 5 years", "y": "High", "icon": "tabler:scan" },
+    { "name": "Retail media networks", "x": "2 to 5 years", "y": "High", "icon": "tabler:ad-2" },
+    { "name": "Shelf-scanning robots", "x": "5 to 10 years", "y": "High", "icon": "tabler:robot" },
+    { "name": "Mobile self-checkout", "x": "Under 2 years", "y": "Moderate", "icon": "tabler:device-mobile" },
+    { "name": "Smart carts", "x": "2 to 5 years", "y": "Moderate", "icon": "tabler:shopping-cart" },
+    { "name": "Digital twins of stores", "x": "2 to 5 years", "y": "Moderate", "icon": "tabler:building-store" },
+    { "name": "Drone inventory counts", "x": "5 to 10 years", "y": "Moderate", "icon": "tabler:drone" },
+    { "name": "Virtual try-on", "x": "2 to 5 years", "y": "Low", "icon": "tabler:shirt" },
+    { "name": "Metaverse storefronts", "x": "Over 10 years", "y": "Low", "icon": "tabler:cube" },
+    { "name": "Holographic displays", "x": "Over 10 years", "y": "Moderate", "icon": "tabler:3d-cube-sphere" }
+  ]
+}

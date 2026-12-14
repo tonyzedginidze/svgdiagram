@@ -1,0 +1,23 @@
+{
+  "title": "Illustrative unanimous approval for a release with four equally weighted members",
+  "subtext": "The four members each have a thousand votes. The only minimal combination includes every member because all votes count.",
+  "threshold": 4000,
+  "members": [
+    {
+      "label": "Platform release owner",
+      "voteWeight": 1000
+    },
+    {
+      "label": "Implementation planner",
+      "voteWeight": 1000
+    },
+    {
+      "label": "Production engineering",
+      "voteWeight": 1000
+    },
+    {
+      "label": "External quality audit",
+      "voteWeight": 1000
+    }
+  ]
+}

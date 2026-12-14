@@ -1,0 +1,83 @@
+{
+  "title": "Postgres vs MongoDB for a SaaS backend",
+  "columns": [
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "MongoDB"
+    }
+  ],
+  "rows": [
+    {
+      "feature": "Schema"
+    },
+    {
+      "feature": "Joins across tables"
+    },
+    {
+      "feature": "Multi-document transactions"
+    },
+    {
+      "feature": "Horizontal sharding built in"
+    },
+    {
+      "feature": "Row-level security"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "kind": "text",
+      "text": "Strict, migrations"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "kind": "text",
+      "text": "Flexible documents"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "kind": "check"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "kind": "partial"
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "kind": "check"
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "kind": "check"
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "kind": "partial"
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "kind": "check"
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "kind": "check"
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "kind": "dash"
+    }
+  ],
+  "partialLabel": "Partial support"
+}

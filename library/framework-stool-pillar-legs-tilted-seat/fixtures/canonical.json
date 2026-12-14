@@ -1,0 +1,12 @@
+{
+  "title": "What holds up customer retention",
+  "subtext": "Strength of each support, scored by the account team in Q3",
+  "goal": "Keep every key account",
+  "valueLabel": "Strength",
+  "scoreMax": 10,
+  "pillars": [
+    { "title": "Product quality", "description": "Defects down by half since the spring platform rewrite", "value": 8 },
+    { "title": "Customer success", "description": "A named manager for every account above the top tier", "value": 7 },
+    { "title": "Pricing clarity", "description": "Renewal quotes still surprise one client in three", "value": 5 }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "title": "Expansion of the clinical scheduling business across neighbouring buyer groups",
+  "subtext": "Each pin is one segment in the sales plan, and links show which buyer relationships can lead to sales in later groups.",
+  "segments": [
+    {
+      "name": "Global radiology departments",
+      "kind": "won"
+    },
+    {
+      "name": "Quarterly cardiology clinics",
+      "kind": "won"
+    },
+    {
+      "name": "Independent oncology centers",
+      "kind": "targeted"
+    },
+    {
+      "name": "Quarterly outpatient surgery",
+      "kind": "targeted"
+    },
+    {
+      "name": "Independent physical therapy",
+      "kind": "targeted"
+    },
+    {
+      "name": "Dental groups implementation",
+      "kind": "later"
+    },
+    {
+      "name": "Central veterinary hospitals",
+      "kind": "later"
+    },
+    {
+      "name": "Imaging chains consolidation",
+      "kind": "later"
+    },
+    {
+      "name": "Quarterly paediatric surgery",
+      "kind": "later"
+    },
+    {
+      "name": "Regional regional laboratory",
+      "kind": "later"
+    }
+  ],
+  "kinds": [
+    {
+      "kind": "won",
+      "name": "Local won review"
+    },
+    {
+      "kind": "targeted",
+      "name": "New targeted now"
+    },
+    {
+      "kind": "later",
+      "name": "Enterprise later"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Global radiology departments",
+      "to": "Quarterly cardiology clinics"
+    },
+    {
+      "from": "Global radiology departments",
+      "to": "Independent oncology centers"
+    },
+    {
+      "from": "Global radiology departments",
+      "to": "Quarterly outpatient surgery"
+    },
+    {
+      "from": "Quarterly cardiology clinics",
+      "to": "Independent oncology centers"
+    },
+    {
+      "from": "Quarterly cardiology clinics",
+      "to": "Independent physical therapy"
+    },
+    {
+      "from": "Independent oncology centers",
+      "to": "Dental groups implementation"
+    },
+    {
+      "from": "Independent oncology centers",
+      "to": "Central veterinary hospitals"
+    },
+    {
+      "from": "Quarterly outpatient surgery",
+      "to": "Central veterinary hospitals"
+    },
+    {
+      "from": "Quarterly outpatient surgery",
+      "to": "Imaging chains consolidation"
+    },
+    {
+      "from": "Independent physical therapy",
+      "to": "Quarterly paediatric surgery"
+    },
+    {
+      "from": "Dental groups implementation",
+      "to": "Regional regional laboratory"
+    },
+    {
+      "from": "Imaging chains consolidation",
+      "to": "Regional regional laboratory"
+    }
+  ]
+}

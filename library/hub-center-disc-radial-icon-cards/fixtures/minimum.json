@@ -1,0 +1,20 @@
+{
+  "hub": {
+    "title": "A",
+    "icon": "tabler:star"
+  },
+  "satellites": [
+    {
+      "title": "B",
+      "icon": "tabler:message"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:palette"
+    },
+    {
+      "title": "D",
+      "icon": "tabler:heart"
+    }
+  ]
+}

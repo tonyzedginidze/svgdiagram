@@ -1,0 +1,42 @@
+{
+  "loops": [
+    {
+      "name": "A",
+      "icon": "tabler:bulb"
+    },
+    {
+      "name": "B",
+      "icon": "tabler:rocket"
+    }
+  ],
+  "stages": [
+    {
+      "loop": "A",
+      "label": "C"
+    },
+    {
+      "loop": "A",
+      "label": "D"
+    },
+    {
+      "loop": "B",
+      "label": "E"
+    },
+    {
+      "loop": "B",
+      "label": "F"
+    }
+  ],
+  "edges": [
+    {
+      "from": "A",
+      "to": "B",
+      "label": "G"
+    },
+    {
+      "from": "B",
+      "to": "A",
+      "label": "H"
+    }
+  ]
+}

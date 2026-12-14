@@ -1,0 +1,16 @@
+{
+  "id": "process-pipeline-valve-checkpoints",
+  "title": "Process · horizontal pipeline · one flanged valve per checkpoint with handwheel and icon face · flow arrows in the pipe · outlet elbow dripping into an outcome pool · numbered captions below",
+  "description": "Three to six stages drawn as valves set into one continuous lit pipe, read left to right from an open inlet. Each valve has a round bolted body with the stage icon in its face, flanged joints with bolts on both sides, and a bonnet, stem and spoked handwheel on top; a flow arrow runs inside the pipe between valves. After the last valve the pipe turns down through a constant-width elbow into a nozzle whose drops fall into a pool carrying the outcome. Number, label and description sit upright under each valve on one shared baseline, with the outcome's label on the same line under the pool.",
+  "usageNote": "Suits a fixed sequence of checks or controls that everything passes through before it is delivered: a data pipeline, a software release pipeline, an approval workflow, quality gates on a production line, a content review process, a hiring screen. Valves are equal in size and evenly spaced, so they say nothing about volume, duration or pass rates. Not for branching flows, loops back to an earlier stage, or stage values: use a funnel or capacity pipe for quantities and a flowchart for branches.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-pipeline-valve-checkpoints.jsx",
+  "publication": {
+    "runId": "20261128T210441899Z-7957134d603c",
+    "reviewId": "20261128T212222003Z-0a0e68c63b3e",
+    "draftSha256": "96e59aa7b9a3fd8b7ac9f6ba25c3c8545c5a0be96f71f4f5ea4585546b858722",
+    "fontId": "inter"
+  }
+}

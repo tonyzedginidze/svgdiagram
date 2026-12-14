@@ -1,0 +1,17 @@
+{
+  "hub": {
+    "title": "A",
+    "icon": "tabler:flag"
+  },
+  "drivers": [
+    {
+      "title": "A"
+    },
+    {
+      "title": "B"
+    },
+    {
+      "title": "C"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "process-paired-work-helix-shared-phase-fields",
+  "title": "Process · paired work helix · shared phase fields",
+  "description": "Two continuous named streams exchange sides through shared phases, with both streams owning exactly one supplied work item at every phase.",
+  "usageNote": "Research and delivery work, exhibition content and operations, or learner practice and coaching. Paired work at every phase, not alternating single-party contributions or measured concurrency.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-paired-work-helix-shared-phase-fields.jsx",
+  "publication": {
+    "runId": "20261015T205729894Z-e0ae86621b2e",
+    "reviewId": "20261015T214411996Z-bb9d88117696",
+    "draftSha256": "1caeece0fdb3115ed864e1b939e99ab1024c8324dd823c3be3d05d637d6fbf04",
+    "fontId": "inter"
+  }
+}

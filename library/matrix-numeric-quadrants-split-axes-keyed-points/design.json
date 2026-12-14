@@ -1,0 +1,17 @@
+{
+  "id": "matrix-numeric-quadrants-split-axes-keyed-points",
+  "title": "Numeric quadrant matrix · supplied split axes · keyed points",
+  "description": "Exact numeric observations separated by two supplied dividers, with named quadrant membership in the key.",
+  "usageNote": "Use for supplied numeric axes, thresholds and quadrant meanings. Unlike the published task buckets and ordinal 3×3 draft, positions are quantitative. No inferred priority labels or median thresholds.",
+  "categories": [
+    "matrix",
+    "chart"
+  ],
+  "sourceFile": "matrix-numeric-quadrants-split-axes-keyed-points.jsx",
+  "publication": {
+    "runId": "20261011T071257134Z-c3d29cb0a714",
+    "reviewId": "20261011T073132049Z-38955bfe27d0",
+    "draftSha256": "06102552daa6e73184844c4fbc0181e28db99c515541172c303869ddbc444807",
+    "fontId": "inter"
+  }
+}

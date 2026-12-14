@@ -1,0 +1,28 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "start": "2027-03-01",
+  "weekdays": [
+    "pon.",
+    "wt.",
+    "śr.",
+    "czw.",
+    "pt.",
+    "sob.",
+    "niedz."
+  ],
+  "events": [
+    {
+      "date": "2027-03-02",
+      "title": "Łódź Content lock"
+    },
+    {
+      "date": "2027-03-05",
+      "title": "İzmir Partner briefing"
+    },
+    {
+      "date": "2027-03-11",
+      "title": "Málaga Launch day"
+    }
+  ]
+}

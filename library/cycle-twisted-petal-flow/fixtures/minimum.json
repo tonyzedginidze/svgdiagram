@@ -1,0 +1,35 @@
+{
+  "center": "A",
+  "stages": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "E",
+      "description": "E",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "title": "F",
+      "description": "F",
+      "icon": "tabler:check"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "comparison-paired-states-intervention-seams",
+  "title": "Comparison · paired states · intervention seams",
+  "description": "Aligned current and proposed states connect through a named change seam for each aspect; continuous row silhouettes retain exact correspondence across the transition.",
+  "usageNote": "For proposals explaining which specific change connects each current condition to its proposed counterpart: a business process redesign, a product onboarding fix, a policy or classroom routine change, a team operating model, or a personal workflow. Each row owns its aspect, both states and proposed intervention. Geometry implies correspondence and intended transition, never observed success, causation or measured improvement. Not for independent before/after summaries or numeric comparisons.",
+  "categories": [
+    "comparison",
+    "process"
+  ],
+  "sourceFile": "comparison-paired-states-intervention-seams.jsx",
+  "publication": {
+    "runId": "20261014T070750040Z-95af450618fa",
+    "reviewId": "20261014T081203301Z-1ceb1a28a513",
+    "draftSha256": "1a096c8ee0f794cdab57c359d65428464c4656e91c7c3d01d9b87347aceeafbb",
+    "fontId": "inter"
+  }
+}

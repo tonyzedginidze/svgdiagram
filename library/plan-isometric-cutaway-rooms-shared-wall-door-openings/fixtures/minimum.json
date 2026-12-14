@@ -1,0 +1,72 @@
+{
+  "boundary": {
+    "id": "A",
+    "width": 4,
+    "height": 4
+  },
+  "groups": [
+    {
+      "id": "B",
+      "label": "C",
+      "x": 0,
+      "y": 0,
+      "width": 2.0,
+      "height": 4
+    },
+    {
+      "id": "D",
+      "label": "E",
+      "x": 2.0,
+      "y": 0,
+      "width": 2.0,
+      "height": 2.0
+    },
+    {
+      "id": "F",
+      "label": "G",
+      "x": 2.0,
+      "y": 2.0,
+      "width": 2.0,
+      "height": 2.0
+    }
+  ],
+  "edges": [
+    {
+      "id": "H",
+      "kind": "entrance",
+      "label": "I",
+      "from": "A",
+      "to": "B",
+      "endpoints": [
+        0.4,
+        4,
+        1.2,
+        4
+      ]
+    },
+    {
+      "id": "J",
+      "kind": "opening",
+      "from": "B",
+      "to": "D",
+      "endpoints": [
+        2.0,
+        0.4,
+        2.0,
+        1.2
+      ]
+    },
+    {
+      "id": "K",
+      "kind": "opening",
+      "from": "B",
+      "to": "F",
+      "endpoints": [
+        2.0,
+        2.4,
+        2.0,
+        3.2
+      ]
+    }
+  ]
+}

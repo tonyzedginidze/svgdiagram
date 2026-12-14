@@ -1,0 +1,14 @@
+{
+  "sourceLabel": "A",
+  "remainingLabel": "B",
+  "kinks": [
+    {
+      "label": "A",
+      "lossPercent": 1
+    },
+    {
+      "label": "B",
+      "lossPercent": 1
+    }
+  ]
+}

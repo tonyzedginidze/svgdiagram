@@ -1,0 +1,17 @@
+{
+  "id": "timeline-advent-calendar-doors-countdown",
+  "title": "Timeline · advent calendar box · numbered doors swung open on their hinges to reveal an icon when done · today's door outlined · late doors tinted · derived countdown band · numbered key",
+  "description": "A solid calendar box whose front holds eight to twenty-four numbered doors in reading order. A done door stands open on its hinge, a leaf with real thickness turned out toward the viewer, and reveals a recess holding the icon of the completed work; doors still to come stay closed and print their number. Today's door is outlined, earlier doors not done stay closed in the negative tint, and a band across the box counts the opened, late and remaining doors. A key beside the box lists the opened, late and current doors by number.",
+  "usageNote": "Use for a countdown of working days, weeks, sprints or milestones toward one goal, where each slot is either done or not: the days before a product launch, the weeks of an onboarding programme, the cutover steps of a migration, the sprints before a release. Equal doors show order only, never duration or effort; late is derived from today's door. Not for quantities, percentages, branching plans or tasks without a single order.",
+  "categories": [
+    "timeline",
+    "roadmap"
+  ],
+  "sourceFile": "timeline-advent-calendar-doors-countdown.jsx",
+  "publication": {
+    "runId": "20261210T204355928Z-039b227f9215",
+    "reviewId": "20261210T204749341Z-402fb086b9e8",
+    "draftSha256": "e33bfc23203a6c0184d4fb888a408f08c7817ac42f61111e84588709c2aeaf46",
+    "fontId": "inter"
+  }
+}

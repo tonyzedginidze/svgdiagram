@@ -1,0 +1,16 @@
+{
+  "id": "cycle-numbered-ring-side-cards",
+  "title": "Cycle · numbered ring · aligned side cards · optional center",
+  "description": "Three to eight numbered nodes form a closed clockwise cycle. Measured icon cards align with their nodes in side columns, joined by clear horizontal leaders; an optional center label names the loop.",
+  "usageNote": "Use for three to eight steps that repeat in a loop and need a sentence or two each, such as an operating rhythm, a sprint or release cycle, an incident management loop, or a budgeting cycle. Not for one-way processes with an end, timelines, comparisons, hierarchies, or funnels.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-numbered-ring-side-cards.jsx",
+  "publication": {
+    "runId": "20261005T131318623Z-b918e32bc116",
+    "reviewId": "20261005T184343430Z-1d2fd0fe2c05",
+    "draftSha256": "a2ff107765eb13357464f888d167dec21993b2a2606c42cbc33754b29df44645",
+    "fontId": "inter"
+  }
+}

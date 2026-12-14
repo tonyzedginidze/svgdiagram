@@ -1,0 +1,35 @@
+{
+  "sides": [
+    {
+      "name": "A",
+      "icon": "tabler:cup"
+    },
+    {
+      "name": "B",
+      "icon": "tabler:coffee"
+    }
+  ],
+  "attributes": [
+    {
+      "name": "P",
+      "values": [
+        "X",
+        "Y"
+      ]
+    },
+    {
+      "name": "Q",
+      "values": [
+        "X",
+        "Y"
+      ]
+    },
+    {
+      "name": "R",
+      "values": [
+        "X",
+        "Y"
+      ]
+    }
+  ]
+}

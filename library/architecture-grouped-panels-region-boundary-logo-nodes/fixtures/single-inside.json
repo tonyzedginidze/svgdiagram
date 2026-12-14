@@ -1,0 +1,50 @@
+{
+  "title": "Hosted checkout and browser redirect",
+  "boundary": {
+    "name": "Meridian online checkout account",
+    "description": "Production account boundary"
+  },
+  "groups": [
+    {
+      "name": "Customers",
+      "outside": true
+    },
+    {
+      "name": "Checkout"
+    },
+    {
+      "name": "Payment provider",
+      "outside": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "browser",
+      "label": "Browser",
+      "icon": "tabler:world",
+      "group": "Customers"
+    },
+    {
+      "id": "api",
+      "label": "Checkout API",
+      "icon": "tabler:server",
+      "group": "Checkout"
+    },
+    {
+      "id": "stripe",
+      "label": "Hosted payment page",
+      "icon": "thesvg-color:stripe",
+      "group": "Payment provider"
+    }
+  ],
+  "edges": [
+    {
+      "from": "browser",
+      "to": "api"
+    },
+    {
+      "from": "api",
+      "to": "stripe"
+    }
+  ]
+}

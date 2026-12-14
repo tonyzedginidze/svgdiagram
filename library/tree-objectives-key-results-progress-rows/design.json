@@ -1,0 +1,17 @@
+{
+  "id": "tree-objectives-key-results-progress-rows",
+  "title": "OKR tree · optional goal rail · objective cards with average progress · aligned key-result rows with start-to-target bars",
+  "description": "An optional goal card drops a rail to two to four objective cards; each objective branches by elbow links into two to four aligned key-result rows. Every row shows its measure, current value, a progress bar derived from start to target with both ends labeled, and an optional status pill. Objective cards show the average of their key results' progress.",
+  "usageNote": "Use for OKRs and other goal trees whose measures have a baseline, current value and target: a team's quarterly OKRs, a department's annual goals and KPIs, a program's outcomes and the metrics that track them, a sales plan's objectives and quotas. Progress is derived from the supplied numbers. Not for qualitative goals without measurements, for a single metric against target, for project task status, or for org charts.",
+  "categories": [
+    "tree",
+    "stats"
+  ],
+  "sourceFile": "tree-objectives-key-results-progress-rows.jsx",
+  "publication": {
+    "runId": "20261014T105821252Z-7477fb668575",
+    "reviewId": "20261014T110210647Z-61191498b527",
+    "draftSha256": "b7b61e13d2830c2e38cc8b5e05217c10ac91bc9ae73db0694316a04b89f91a32",
+    "fontId": "inter"
+  }
+}

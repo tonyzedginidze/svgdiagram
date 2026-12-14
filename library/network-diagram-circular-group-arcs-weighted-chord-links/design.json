@@ -1,0 +1,16 @@
+{
+  "id": "network-diagram-circular-group-arcs-weighted-chord-links",
+  "title": "Network diagram · nodes on one circle · group arcs · width-scaled chord links · link counts",
+  "description": "Six to fourteen named nodes placed on one circle in two to four named groups, each group marked by an outer arc, with undirected links drawn as curved chords through the interior whose width is a supplied whole-number value, each node disc showing its derived number of links, and a key of groups and link widths below.",
+  "usageNote": "Suits who works with whom and how strongly: stakeholder maps, partner ecosystems, collaboration between teams, dependencies between systems, trade between regions. Needs every node in one group and one whole-number value per link in a common unit. Not for hierarchies or reporting lines (use an org chart or tree), ordered flows (use a flowchart or Sankey), or one central hub with satellites (use a hub-and-spoke design).",
+  "categories": [
+    "hub-and-spoke"
+  ],
+  "sourceFile": "network-diagram-circular-group-arcs-weighted-chord-links.jsx",
+  "publication": {
+    "runId": "20261114T192423599Z-08834ea70bd2",
+    "reviewId": "20261114T193509585Z-434522232019",
+    "draftSha256": "90df7f43f925ca062fd85d82984c1f4970e5e6e843425830b65a616fe69a1799",
+    "fontId": "inter"
+  }
+}

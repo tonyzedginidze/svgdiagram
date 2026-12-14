@@ -1,0 +1,66 @@
+{
+  "title": "Coordinate the Bauantrag and Förderantrag before submission",
+  "subtext": "Illustrative renovation · order within each track only",
+  "tracks": [
+    {
+      "id": "planung",
+      "title": "Genehmigungsplanung",
+      "icon": "tabler:building"
+    },
+    {
+      "id": "foerderung",
+      "title": "Förderantragsstellung",
+      "icon": "tabler:coin"
+    }
+  ],
+  "steps": [
+    {
+      "id": "p1",
+      "group": "planung",
+      "title": "Bestandsaufnahme",
+      "description": "Survey the Dachgeschossausbau constraints"
+    },
+    {
+      "id": "p2",
+      "group": "planung",
+      "title": "Bauantragsunterlagen",
+      "description": "Prepare drawings at docs.example.org/bauantrag"
+    },
+    {
+      "id": "p3",
+      "group": "planung",
+      "title": "Brandschutznachweis",
+      "description": "Confirm the Rettungswegkonzept with the engineer"
+    },
+    {
+      "id": "f1",
+      "group": "foerderung",
+      "title": "Energieberatungsbericht",
+      "description": "Commission the Energieeffizienzexpertin report"
+    },
+    {
+      "id": "f2",
+      "group": "foerderung",
+      "title": "Antragsformulare",
+      "description": "Complete the KfW/BAFA application forms"
+    }
+  ],
+  "subject": {
+    "id": "einreichung",
+    "title": "Gemeinsame Einreichung",
+    "description": "Submit both applications to the Bauordnungsamt together",
+    "icon": "tabler:send"
+  },
+  "edges": [
+    {
+      "from": "p3",
+      "to": "einreichung",
+      "label": "Genehmigungsunterlagen"
+    },
+    {
+      "from": "f2",
+      "to": "einreichung",
+      "label": "Förderzusage-Unterlagen"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "process-bottleneck-narrow-throat",
+  "title": "Bottleneck · constricted process throat",
+  "description": "Show exactly three ordered conceptual stages: incoming work, the constraining stage, and outgoing work. Each has a distinct label up to 28 characters and independently optional specific description up to 80. The middle stage occupies the narrow throat. Widths are schematic, not supplied throughput amounts; do not infer numeric capacity.",
+  "usageNote": "Show exactly three ordered conceptual stages: incoming work, the constraining stage, and outgoing work. Each has a distinct label up to 28 characters and independently optional specific description up to 80. The middle stage occupies the narrow throat. Widths are schematic, not supplied throughput amounts; do not infer numeric capacity.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-bottleneck-narrow-throat.jsx",
+  "publication": {
+    "runId": "20261011T090800375Z-686e95aec0b2",
+    "reviewId": "20261011T172637173Z-a4266418d10e",
+    "draftSha256": "2a42d3f713f7293a31c571884012257cc908fe7329e02c787b3b19c216e101d7",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Order fulfillment across three teams",
+  "subtext": "Illustrative workflow · read left to right",
+  "lanes": [
+    { "id": "sales", "name": "Sales" },
+    { "id": "finance", "name": "Finance" },
+    { "id": "operations", "name": "Operations" }
+  ],
+  "steps": [
+    { "lane": "sales", "title": "Confirm order" },
+    { "lane": "finance", "title": "Approve payment" },
+    { "lane": "operations", "title": "Dispatch goods" },
+    { "lane": "sales", "title": "Notify customer" }
+  ]
+}

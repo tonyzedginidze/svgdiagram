@@ -1,0 +1,16 @@
+{
+  "id": "steps-book-stack-staircase",
+  "title": "Steps · hardcover books stacked into a rising staircase · numbered title on each spine · ruled page edges · optional graduation-cap goal · descriptions beside each book",
+  "description": "Three to six hardcover books lying flat, each resting a fixed step further right on the one below so the stack climbs as a staircase. Every book is a solid with two cover boards, a spine across its front carrying the step's number and title between raised bands, and a page block recessed between the boards with ruled page edges on its exposed end. An optional goal stands on the top book as a mortarboard with a tassel. Descriptions sit beside their books, alternating left and right, each on a leader from a marker on its book.",
+  "usageNote": "Use for three to six levels that each build on the one before: learning paths, curricula, certification or skill levels, onboarding programmes, knowledge building in a research or product team. Equal books show order and dependence only, never size, effort or time. Not for cycles, unrelated categories, quantities, parallel tracks or long step titles.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "steps-book-stack-staircase.jsx",
+  "publication": {
+    "runId": "20261128T162651254Z-c23737356bf2",
+    "reviewId": "20261128T163413765Z-d04267417ee2",
+    "draftSha256": "dba7255ae07241a83581cb08ba784cc5a5d3ecbd6bb1612fc64b1f57e81fc6eb",
+    "fontId": "inter"
+  }
+}

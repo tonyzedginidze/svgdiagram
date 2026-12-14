@@ -1,0 +1,39 @@
+{
+  "title": "Complete view of the activities and relationships that guide our next decisions.",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "unit": "Registered members",
+  "label": "Acquisition channel name",
+  "totalLabel": "Total active customers",
+  "categories": [
+    "Community learning teams",
+    "Independent study groups",
+    "Professional development",
+    "Workshop enrolment count",
+    "Shared learning sessions",
+    "Community project groups"
+  ],
+  "series": [
+    {
+      "name": "Previous registered learners",
+      "values": [
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000
+      ]
+    },
+    {
+      "name": "Currently enrolled audiences",
+      "values": [
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000
+      ]
+    }
+  ]
+}

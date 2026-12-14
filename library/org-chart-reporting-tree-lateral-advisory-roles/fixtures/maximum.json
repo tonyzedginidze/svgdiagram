@@ -1,0 +1,72 @@
+{
+  "title": "Illustrative example of our activities and relationship supporting key decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "label": "Service delivery adviser",
+  "valueLabel": "Programme service leader",
+  "leader": {
+    "id": "record-00000000000000001",
+    "role": "International customer research lead",
+    "icon": "tabler:briefcase",
+    "name": "Christopher Alexander Nelson"
+  },
+  "people": [
+    {
+      "id": "record-00000000000000002",
+      "parent": "record-00000000000000001",
+      "role": "International customer research lead",
+      "icon": "tabler:shield-check",
+      "name": "Christopher Alexander Martin"
+    },
+    {
+      "id": "record-00000000000000003",
+      "parent": "record-00000000000000001",
+      "role": "International customer research lead",
+      "icon": "tabler:coin",
+      "name": "Christopher Alexander Wilson"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "record-00000000000000004",
+      "parent": "record-00000000000000001",
+      "role": "International customer research lead",
+      "icon": "tabler:headset",
+      "name": "Christopher Alexander Parker"
+    },
+    {
+      "id": "record-00000000000000005",
+      "parent": "record-00000000000000001",
+      "role": "International customer research lead",
+      "icon": "tabler:code",
+      "name": "Christopher Alexander Taylor"
+    },
+    {
+      "id": "record-00000000000000006",
+      "parent": "record-00000000000000004",
+      "role": "International customer research lead",
+      "icon": "tabler:headset",
+      "name": "Christopher Alexander Jordan"
+    },
+    {
+      "id": "record-00000000000000007",
+      "parent": "record-00000000000000004",
+      "role": "International customer research lead",
+      "icon": "tabler:briefcase",
+      "name": "Christopher Alexander Foster"
+    },
+    {
+      "id": "record-00000000000000008",
+      "parent": "record-00000000000000005",
+      "role": "International customer research lead",
+      "icon": "tabler:code",
+      "name": "Christopher Alexander Cooper"
+    },
+    {
+      "id": "record-00000000000000009",
+      "parent": "record-00000000000000005",
+      "role": "International customer research lead",
+      "icon": "tabler:palette",
+      "name": "Christopher Alexander Turner"
+    }
+  ]
+}

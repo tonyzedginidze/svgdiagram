@@ -1,0 +1,17 @@
+{
+  "id": "architecture-request-path-numbered-hops-labeled-links-logo-nodes",
+  "title": "Architecture · request path · numbered hops · snake rows · labeled links · logo node cards",
+  "description": "The hops one request makes through a system in order, each a numbered logo card in rows that snake, with a pill on each link saying how the request got there.",
+  "usageNote": "Use for three to eight hops of one request in order, such as a request through CDN, gateway, services, and database, an auth or checkout request trace, or a webhook delivery path, optionally with the protocol or measured time of each link. Not for components grouped in networks, many-to-many dependencies, or staged data pipelines.",
+  "categories": [
+    "architecture",
+    "process"
+  ],
+  "sourceFile": "architecture-request-path-numbered-hops-labeled-links-logo-nodes.jsx",
+  "publication": {
+    "runId": "20261010T182002390Z-6289a76d9be0",
+    "reviewId": "20261010T182725956Z-782e5a03e458",
+    "draftSha256": "00c27a9316a2d9925351dfb052ff20260ced7139597ed7dc5fb9fd6ab01ce6f1",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "architecture-context-center-system-labeled-relations-logo-nodes",
+  "title": "Architecture · system context · actors above, externals below · labeled relations · logo node cards",
+  "description": "One system in a wide bar, the people or clients that use it in a row above and the external systems around it in a row below, each joined to it by a straight arrow carrying a labeled relation.",
+  "usageNote": "Use for a C4 system context diagram, a \"who uses it and what it depends on\" slide, or an integration overview: one system, one to four actors that use it, and one to five external systems it calls or that call it, each link saying what it does. Not for the internal structure of the system (the other architecture designs), flows with many steps, or links between the externals themselves.",
+  "categories": [
+    "architecture",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "architecture-context-center-system-labeled-relations-logo-nodes.jsx",
+  "publication": {
+    "runId": "20261010T181323967Z-51dc7ceef343",
+    "reviewId": "20261010T182718907Z-1a61193d668d",
+    "draftSha256": "d358d6d812e8867533f7a9d3ba369c26eaabf4b2d4e4c888e75a735eeb54272e",
+    "fontId": "inter"
+  }
+}

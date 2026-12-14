@@ -1,0 +1,16 @@
+{
+  "title": "One customer data platform behind every team",
+  "hub": {
+    "title": "Customer data platform",
+    "description": "One profile per customer, merged from every touchpoint",
+    "icon": "tabler:database"
+  },
+  "satellites": [
+    { "title": "Marketing", "description": "Builds segments from live behavior", "icon": "tabler:speakerphone" },
+    { "title": "Sales", "description": "Reads intent before each call", "icon": "tabler:briefcase" },
+    { "title": "Support", "description": "Sees every order and ticket", "icon": "tabler:headset" },
+    { "title": "Product", "description": "Tracks feature adoption", "icon": "tabler:layout-dashboard" },
+    { "title": "Finance", "description": "Reports revenue by segment", "icon": "tabler:coin" },
+    { "title": "Data science", "description": "Trains churn and upsell models", "icon": "tabler:chart-dots" }
+  ]
+}

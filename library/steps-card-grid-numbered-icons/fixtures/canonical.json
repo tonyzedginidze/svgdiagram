@@ -1,0 +1,35 @@
+{
+  "title": "Getting started with the platform",
+  "steps": [
+    {
+      "title": "Create your workspace",
+      "description": "Sign up with your work email and name the workspace after your team.",
+      "icon": "tabler:user-plus"
+    },
+    {
+      "title": "Invite your team",
+      "description": "Add teammates by email or share a link that joins them automatically.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Connect your tools",
+      "description": "Link Slack, GitHub, and Google Drive so work flows in on its own.",
+      "icon": "tabler:plug-connected"
+    },
+    {
+      "title": "Import a project",
+      "description": "Bring tasks over from a spreadsheet or another tracker in one step.",
+      "icon": "tabler:file-import"
+    },
+    {
+      "title": "Set up a dashboard",
+      "description": "Pick the charts that matter and share the view with stakeholders.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Automate the routine",
+      "description": "Add rules that assign, remind, and close tasks without anyone asking.",
+      "icon": "tabler:bolt"
+    }
+  ]
+}

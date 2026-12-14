@@ -1,0 +1,33 @@
+{
+  "title": "Developer docs coverage à Zürich",
+  "subtext": "Pages written and still missing per product area, Q3 audit à Łódź",
+  "groups": [
+    {
+      "label": "Getting started à İzmir",
+      "placedCount": 9,
+      "missingCount": 1
+    },
+    {
+      "label": "API reference à Québec",
+      "placedCount": 11,
+      "missingCount": 4
+    },
+    {
+      "label": "SDK guides à Genève",
+      "placedCount": 6,
+      "missingCount": 6
+    },
+    {
+      "label": "Admin console à Liège",
+      "placedCount": 4,
+      "missingCount": 3
+    },
+    {
+      "label": "Migration à Malmö",
+      "placedCount": 2,
+      "missingCount": 5
+    }
+  ],
+  "placedLabel": "Written à Bogotá",
+  "missingLabel": "Missing à Kraków"
+}

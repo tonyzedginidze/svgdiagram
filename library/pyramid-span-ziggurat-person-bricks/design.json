@@ -1,0 +1,18 @@
+{
+  "id": "pyramid-span-ziggurat-person-bricks",
+  "title": "Pyramid · stepped ziggurat of layer slabs · one projected brick per member, so each slab is as wide as its headcount · derived average span per layer on a shared gauge column with the target band",
+  "description": "Four to six layers stacked as a stepped ziggurat from the front line at the base to the top layer, seen front-on with depth. Each layer stands on its own thin slab and is built from identical projected bricks, one per member, laid in the same number of rows on every layer, so a layer's width is its headcount and every member can be counted. A column of gauges beside the ziggurat gives each managing layer its derived average span, the members one layer down divided by the layer's own, on one shared scale with the supplied target band; layers whose span falls outside the band are painted in the warning tone. Each layer's name and headcount stand beside its step.",
+  "usageNote": "Use for an ordered hierarchy whose levels fan out and whose fan-out has a target range: management layers and span of control, distribution tiers from one depot to hubs to stores, a franchise or partner network from master licensees to outlets, account teams from leads to representatives. Widths are exact counts; layer height is schematic. Not for hierarchies whose levels shrink going down, for more than 216 members in one level, or for org charts that name individual reporting lines.",
+  "categories": [
+    "pyramid",
+    "chart",
+    "layers"
+  ],
+  "sourceFile": "pyramid-span-ziggurat-person-bricks.jsx",
+  "publication": {
+    "runId": "20261212T101402758Z-93caf47c7fc4",
+    "reviewId": "20261212T101508623Z-a6705d633f50",
+    "draftSha256": "06dfee963bd5311bd536cd6bfa868f80aa721765972e484858c95b6ab4b1b655",
+    "fontId": "inter"
+  }
+}

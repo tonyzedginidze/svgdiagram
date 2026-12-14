@@ -1,0 +1,78 @@
+{
+  "title": "Reichweitenüberschneidungen der Werbekanäle",
+  "subtext": "Illustrative Kanalüberschneidungsanalyse · each combination is exclusive",
+  "sets": [
+    {
+      "id": "A",
+      "label": "Newsletterempfängerinnen"
+    },
+    {
+      "id": "B",
+      "label": "Produktdemoteilnehmende"
+    },
+    {
+      "id": "C",
+      "label": "Partnerveranstaltungen"
+    }
+  ],
+  "combinations": [
+    {
+      "id": "a",
+      "count": 150
+    },
+    {
+      "id": "b",
+      "count": 70
+    },
+    {
+      "id": "c",
+      "count": 29
+    },
+    {
+      "id": "d",
+      "count": 5
+    },
+    {
+      "id": "e",
+      "count": 1
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "A"
+    },
+    {
+      "from": "b",
+      "to": "A"
+    },
+    {
+      "from": "b",
+      "to": "B"
+    },
+    {
+      "from": "c",
+      "to": "B"
+    },
+    {
+      "from": "c",
+      "to": "C"
+    },
+    {
+      "from": "d",
+      "to": "C"
+    },
+    {
+      "from": "e",
+      "to": "A"
+    },
+    {
+      "from": "e",
+      "to": "B"
+    },
+    {
+      "from": "e",
+      "to": "C"
+    }
+  ]
+}

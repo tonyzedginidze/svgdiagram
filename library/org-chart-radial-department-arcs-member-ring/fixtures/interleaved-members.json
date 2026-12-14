@@ -1,0 +1,89 @@
+{
+  "title": "Fieldnote product team",
+  "subtext": "Who works where, by department",
+  "leader": {
+    "name": "Maya Chen",
+    "role": "Chief Executive"
+  },
+  "departments": [
+    {
+      "name": "Engineering"
+    },
+    {
+      "name": "Design"
+    },
+    {
+      "name": "Sales"
+    },
+    {
+      "name": "Operations"
+    }
+  ],
+  "members": [
+    {
+      "department": "Engineering",
+      "name": "Daniel Okafor",
+      "role": "Tech Lead"
+    },
+    {
+      "department": "Design",
+      "name": "Jonas Weber",
+      "role": "Design Lead"
+    },
+    {
+      "department": "Sales",
+      "name": "Sofia Alvarez",
+      "role": "Head of Sales"
+    },
+    {
+      "department": "Operations",
+      "name": "Marcus Hill",
+      "role": "Operations Manager"
+    },
+    {
+      "department": "Engineering",
+      "name": "Priya Nair",
+      "role": "Frontend Engineer"
+    },
+    {
+      "department": "Design",
+      "name": "Aisha Rahman",
+      "role": "Product Designer"
+    },
+    {
+      "department": "Sales",
+      "name": "Omar Haddad",
+      "role": "Account Executive"
+    },
+    {
+      "department": "Operations",
+      "name": "Elena Rossi",
+      "role": "People Partner"
+    },
+    {
+      "department": "Engineering",
+      "name": "Tom Becker",
+      "role": "Backend Engineer"
+    },
+    {
+      "department": "Sales",
+      "name": "Lena Fischer",
+      "role": "Customer Success"
+    },
+    {
+      "department": "Operations",
+      "name": "Ravi Kapoor",
+      "role": "Finance Lead"
+    },
+    {
+      "department": "Engineering",
+      "name": "Ines Duarte",
+      "role": "QA Engineer"
+    },
+    {
+      "department": "Engineering",
+      "name": "Kenji Sato",
+      "role": "Data Engineer"
+    }
+  ]
+}

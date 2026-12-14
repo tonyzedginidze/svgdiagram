@@ -1,0 +1,13 @@
+{
+  "title": "Guided setup activates the most pilot accounts",
+  "subtext": "Illustrative onboarding pilot, first 14 days",
+  "positiveLabel": "Activated",
+  "negativeLabel": "Not yet active",
+  "unit": "trial account",
+  "groups": [
+    { "name": "Current flow", "count": 24, "positiveCount": 11 },
+    { "name": "Checklist", "count": 24, "positiveCount": 15 },
+    { "name": "Guided setup", "count": 24, "positiveCount": 20 },
+    { "name": "Video tour", "count": 21, "positiveCount": 12 }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Savings we have locked in",
+  "subtext": "Run-rate procurement savings secured each quarter against the two-year program target (illustrative)",
+  "observations": [
+    {
+      "label": "Quarter 1/26",
+      "value": 125000000000
+    },
+    {
+      "label": "Quarter 2/26",
+      "value": 125000000000
+    },
+    {
+      "label": "Quarter 3/26",
+      "value": 125000000000
+    },
+    {
+      "label": "Quarter 4/26",
+      "value": 125000000000
+    },
+    {
+      "label": "Quarter 1/27",
+      "value": 125000000000
+    },
+    {
+      "label": "Quarter 2/27",
+      "value": 125000000000
+    },
+    {
+      "label": "Quarter 3/27",
+      "value": 125000000000
+    },
+    {
+      "label": "Quarter 4/27",
+      "value": 125000000000
+    }
+  ],
+  "target": 1000000000000,
+  "targetLabel": "Local program target",
+  "valueLabel": "Total savings secured",
+  "remainingLabel": "Savings still needed",
+  "prefix": "USD",
+  "suffix": "millions"
+}

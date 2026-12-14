@@ -1,0 +1,37 @@
+{
+  "title": "Cloud architect certification path · Zürich",
+  "subtext": "Study hours needed to climb to each certification level · Łódź",
+  "levels": [
+    {
+      "label": "Zürich",
+      "description": "Zürich",
+      "value": 40
+    },
+    {
+      "label": "Łódź",
+      "description": "Designs resilient, cost-aware workloads across regions and zones. · Łódź",
+      "value": 70
+    },
+    {
+      "label": "İzmir",
+      "description": "İzmir",
+      "value": 110
+    },
+    {
+      "label": "Québec",
+      "description": "Québec",
+      "value": 90
+    },
+    {
+      "label": "Malmö",
+      "description": "Malmö",
+      "value": 140
+    }
+  ],
+  "unit": "hours",
+  "valueLabel": "Study hours to reach each level · Malmö",
+  "currentMarker": {
+    "currentLevel": "Łódź",
+    "currentLabel": "You are here · Liège"
+  }
+}

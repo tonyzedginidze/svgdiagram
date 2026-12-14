@@ -1,0 +1,13 @@
+{
+  "title": "Revenue mix and growth by product line",
+  "subtext": "Fiscal 2026 share of revenue, with year-on-year growth",
+  "heightLabel": "Growth",
+  "heightUnit": "%",
+  "segments": [
+    { "label": "Subscriptions", "value": 41, "heightValue": 18 },
+    { "label": "Services", "value": 23, "heightValue": 6 },
+    { "label": "Hardware", "value": 17, "heightValue": 3.5 },
+    { "label": "Marketplace", "value": 12, "heightValue": 31 },
+    { "label": "Licensing", "value": 7, "heightValue": 9 }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Q3 goals progress",
+  "subtext": "Share of each goal reached by September 30",
+  "metrics": [
+    {
+      "value": 82,
+      "description": "$4.1M of $5M",
+      "title": "Revenue target"
+    },
+    {
+      "value": 64,
+      "description": "320 of 500 accounts",
+      "title": "Customer onboarding"
+    },
+    {
+      "value": 91,
+      "description": "Goal: 90%",
+      "title": "Support satisfaction"
+    },
+    {
+      "value": 45,
+      "description": "9 of 20 roles filled",
+      "title": "Hiring plan"
+    }
+  ]
+}

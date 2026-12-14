@@ -1,0 +1,50 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les valeurs sont données à titre d’exemple.",
+  "beforeLabel": "Horaires de Zürich",
+  "afterLabel": "Équipe de Łódź",
+  "priceUnit": "coût €",
+  "tariffPeriods": [
+    {
+      "start": 0,
+      "end": 8,
+      "unitPrice": 0.07
+    },
+    {
+      "start": 8,
+      "end": 19,
+      "unitPrice": 0.25
+    },
+    {
+      "start": 19,
+      "end": 24,
+      "unitPrice": 0.11
+    }
+  ],
+  "loadIntervals": [
+    {
+      "group": "Horaires de Zürich",
+      "start": 0,
+      "end": 8,
+      "power": 2
+    },
+    {
+      "group": "Horaires de Zürich",
+      "start": 20,
+      "end": 23,
+      "power": 1
+    },
+    {
+      "group": "Équipe de Łódź",
+      "start": 2,
+      "end": 4,
+      "power": 5
+    },
+    {
+      "group": "Équipe de Łódź",
+      "start": 14,
+      "end": 16,
+      "power": 4
+    }
+  ]
+}

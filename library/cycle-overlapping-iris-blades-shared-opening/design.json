@@ -1,0 +1,16 @@
+{
+  "id": "cycle-overlapping-iris-blades-shared-opening",
+  "title": "Cycle · overlapping iris blades · shared opening",
+  "description": "Swept overlapping stage blades form one clockwise loop around a shared purpose, retaining explicit stage order without physical optical claims.",
+  "usageNote": "Recurring service improvement, programme review and publication cycles. Schematic ordered repetition, without quantitative blade area or elapsed time.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-overlapping-iris-blades-shared-opening.jsx",
+  "publication": {
+    "runId": "20261015T201314943Z-f1530d2e424b",
+    "reviewId": "20261015T213735036Z-f647bc484fdf",
+    "draftSha256": "9d37dd3749c24836c617e63f66392f4285e85e04b0fd3996ca684435ef8fc2b7",
+    "fontId": "inter"
+  }
+}

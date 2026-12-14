@@ -1,0 +1,57 @@
+import React from "react";
+import {
+  DESIGN_STYLE_OPTIONS, STABLE_RESPONSE_PROPERTIES, presentationInstruction, presentationText, requireDistinctText, requireKnownFields, requireList, requiredText,
+} from "svgdiagram/kit";
+import { crosswordGrid } from "./crossword-grid.js";
+import { CrosswordTilesBody, layoutCrosswordTiles } from "./framework-isometric-crossword-keyword-tiles.jsx";
+
+export const id = "framework-isometric-crossword-keyword-tiles";
+
+const LIMITS = Object.freeze({ satellites: { min: 3, max: 6 }, hub: { min: 4, max: 10 }, word: { min: 3, max: 8 }, description: 80 });
+const WORD = /^[A-Za-z]+$/;
+
+export const systemInstruction = `Show one theme word and ${LIMITS.satellites.min} to ${LIMITS.satellites.max} related words as a crossword of solid letter tiles: the theme word across, each related word down through a letter it shares with it, with numbered clues beside the grid. Use for company values, campaign keywords, strategy themes or a program's pillars gathered around one word.
+Give hub.label as the theme word, ${LIMITS.hub.min} to ${LIMITS.hub.max} Latin letters A to Z with no spaces, digits or accents, and hub.description saying what the theme means for the request's subject. Give each satellite a label of ${LIMITS.word.min} to ${LIMITS.word.max} Latin letters A to Z that shares at least one letter with the hub label, and a description of 1 to ${LIMITS.description} characters saying specifically what that word stands for here. Prefer satellites that share different letters of the hub, so every word finds its own crossing; two satellites crossing neighboring hub letters must run to opposite sides of it. The grid shows how the words cross only, never rank, weight or order.
+${presentationInstruction("that names the theme and its subject")}`;
+
+const wordProperties = {
+  label: { type: "string", minLength: LIMITS.word.min, maxLength: LIMITS.word.max, pattern: "^[A-Za-z]+$" },
+  description: { type: "string", minLength: 1, maxLength: LIMITS.description },
+};
+const hubProperties = { ...wordProperties, label: { ...wordProperties.label, minLength: LIMITS.hub.min, maxLength: LIMITS.hub.max } };
+
+export const responseSchema = {
+  type: "object",
+  additionalProperties: false,
+  properties: {
+    ...STABLE_RESPONSE_PROPERTIES,
+    hub: { type: "object", additionalProperties: false, properties: hubProperties, required: ["label", "description"] },
+    satellites: { type: "array", minItems: LIMITS.satellites.min, maxItems: LIMITS.satellites.max, items: { type: "object", additionalProperties: false, properties: wordProperties, required: ["label", "description"] } },
+  },
+  required: ["hub", "satellites"],
+};
+
+export const options = Object.fromEntries(["typography", "spacing"].map((key) => [key, DESIGN_STYLE_OPTIONS[key]]));
+
+function validWord(value, path, { min, max }) {
+  requireKnownFields(value, path, wordProperties);
+  const label = requiredText(value.label, `${path}.label`, { min, max });
+  if (!WORD.test(label)) throw new TypeError(`${path}.label must be one word of Latin letters A to Z`);
+  return { label, description: requiredText(value.description, `${path}.description`, { max: LIMITS.description }) };
+}
+
+export function validate(value) {
+  requireKnownFields(value, "parameters", responseSchema.properties);
+  const hub = validWord(value.hub, "hub", LIMITS.hub);
+  const satellites = requireList(value.satellites, "satellites", { ...LIMITS.satellites, noun: "satellites" }).map((satellite, index) => validWord(satellite, `satellites[${index}]`, LIMITS.word));
+  requireDistinctText([hub, ...satellites].map((word) => word.label), "hub and satellite labels");
+  crosswordGrid(hub.label, satellites.map((satellite) => satellite.label));
+  return { ...presentationText(value), hub, satellites };
+}
+
+export function render(parameters, { measureText, options }) {
+  const layout = layoutCrosswordTiles(parameters, { measureText }, options);
+  return { body: React.createElement(CrosswordTilesBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
+}
+
+export default { id, systemInstruction, responseSchema, options, validate, render };

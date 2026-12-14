@@ -1,0 +1,17 @@
+{
+  "id": "steps-floating-ice-floes",
+  "title": "Steps · faceted 3D ice floes across calm water · icon badges on snow shelves · cliff numbers · aligned captions below",
+  "description": "Three to five angular multi-faceted 3D ice floes stepping across calm arctic water from left to right. Each floe rises gently higher than the last with a faceted snow-white top shelf carrying an icon badge, shaded vertical glacier cliff faces bearing its step number (01 to 05), a darker refracted ice keel visible beneath the wavy waterline, and concentric water ripples. Aligned step titles and descriptions sit cleanly below the keels in the water band.",
+  "usageNote": "Use for three to five ordered steps, phases or roadmap stages moving from one milestone to the next: a cloud migration, a product launch sequence, a customer onboarding flow, an incident recovery plan or a market expansion roadmap. Floe heights are schematic and show step order only, never duration, effort or quantity. Not for more than five steps, branching workflows, cycles, comparisons or numeric data.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "steps-floating-ice-floes.jsx",
+  "publication": {
+    "runId": "20261128T161330839Z-615c10c1c2e4",
+    "reviewId": "20261128T163413365Z-69cc3785c159",
+    "draftSha256": "47ea54b39542dfef24bd8f19b714d71fc07d3bbc0be321a16d3a68fa6478f018",
+    "fontId": "inter"
+  }
+}

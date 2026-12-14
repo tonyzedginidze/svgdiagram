@@ -1,0 +1,32 @@
+{
+  "title": "Who ate the platform budget from the latest weekly report before launch in July.",
+  "subtext": "Illustrative FY26 tooling budget, spend by team through Q3 · from the latest weekly report before the start of the pilot",
+  "prefix": "USD",
+  "suffix": "mill. units.",
+  "wholeLabel": "Shared fY26 tooling budget",
+  "total": 40000000,
+  "unitValue": 1000000,
+  "remainingLabel": "Local still on the",
+  "segments": [
+    {
+      "label": "Key data release",
+      "value": 12000000
+    },
+    {
+      "label": "Key mobile group",
+      "value": 10000000
+    },
+    {
+      "label": "Current security",
+      "value": 8000000
+    },
+    {
+      "label": "Key web estimate",
+      "value": 6000000
+    },
+    {
+      "label": "Key data program",
+      "value": 4000000
+    }
+  ]
+}

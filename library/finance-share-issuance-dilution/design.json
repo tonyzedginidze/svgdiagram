@@ -1,0 +1,17 @@
+{
+  "id": "finance-share-issuance-dilution",
+  "title": "Ownership dilution · paired proportional ownership discs",
+  "description": "Two ownership discs use one absolute area scale. Original sectors retain the same area and lose angle when new shares enlarge the total.",
+  "usageNote": "Use for one illustrative same-class share issuance, partnership unit admission, or cooperative membership expansion with no change in the original counts.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "finance-share-issuance-dilution.jsx",
+  "publication": {
+    "runId": "20261127T215218068Z-144a9cef1a00",
+    "reviewId": "20261127T220949673Z-6a7083803eba",
+    "draftSha256": "624e69da017f57b12e8bc23a70f918f043fdf566d555b9dccb0f9965d7f74a66",
+    "fontId": "inter"
+  }
+}

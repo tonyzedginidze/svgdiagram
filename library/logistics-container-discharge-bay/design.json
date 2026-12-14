@@ -1,0 +1,17 @@
+{
+  "id": "logistics-container-discharge-bay",
+  "title": "Port logistics · bay stowage and discharge conflicts",
+  "description": "Read the port rotation against a transverse container stack. Mark boxes that obstruct an earlier discharge below and reconcile the exposure by destination.",
+  "usageNote": "Supply one bay of identical dry containers, numbered stacks left-to-right and tiers bottom-up. Containers can only lift vertically. A flagged box obstructs at least one earlier port below; counts are obstructing boxes, not crane moves.",
+  "categories": [
+    "architecture",
+    "framework"
+  ],
+  "sourceFile": "logistics-container-discharge-bay.jsx",
+  "publication": {
+    "runId": "20261127T213905906Z-490fe5967e61",
+    "reviewId": "20261127T214417402Z-5cf63eb88c8b",
+    "draftSha256": "acbeb80998842d7cc28ebf26081f0f3fbb514160b7d85621c4752b0486b2fc87",
+    "fontId": "inter"
+  }
+}

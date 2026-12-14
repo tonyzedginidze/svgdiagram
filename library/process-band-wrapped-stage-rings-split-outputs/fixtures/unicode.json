@@ -1,0 +1,39 @@
+{
+  "title": "Inbound lead handoff à Liège",
+  "subtext": "How last quarter's inbound leads reached sales à São Paulo",
+  "sourceLabel": "Inbound leads à Montréal",
+  "total": 2400,
+  "unit": "prospects",
+  "stages": [
+    {
+      "title": "Enrichment à Montréal",
+      "description": "Firmographics and contact data appended à Québec"
+    },
+    {
+      "title": "Scoring à Zürich",
+      "description": "Liège"
+    },
+    {
+      "title": "Łódź",
+      "description": "Discovery call confirms need and budget à Malmö"
+    },
+    {
+      "title": "Routing à İzmir",
+      "description": "Assigned by territory and segment à Genève"
+    }
+  ],
+  "outputs": [
+    {
+      "label": "Genève",
+      "value": 1080
+    },
+    {
+      "label": "Nurture track à Nîmes",
+      "value": 840
+    },
+    {
+      "label": "Disqualified à Kraków",
+      "value": 480
+    }
+  ]
+}

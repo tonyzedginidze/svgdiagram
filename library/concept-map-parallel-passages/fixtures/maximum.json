@@ -1,0 +1,44 @@
+{
+  "title": "Two illustrative pathways for reducing sediment delivery along a restored stream",
+  "subtext": "Follow each independent proposition from the same restored buffer through an intermediate feature to the shared outcome.",
+  "nodes": [
+    {
+      "id": "concept-map-node-key-001",
+      "label": "Restored stream buffer"
+    },
+    {
+      "id": "concept-map-node-key-002",
+      "label": "Streambank plant cover"
+    },
+    {
+      "id": "concept-map-node-key-003",
+      "label": "Water-retaining basins"
+    },
+    {
+      "id": "concept-map-node-key-004",
+      "label": "Sediment delivery rate"
+    }
+  ],
+  "edges": [
+    {
+      "from": "concept-map-node-key-001",
+      "to": "concept-map-node-key-002",
+      "label": "can help establish"
+    },
+    {
+      "from": "concept-map-node-key-001",
+      "to": "concept-map-node-key-003",
+      "label": "can help establish"
+    },
+    {
+      "from": "concept-map-node-key-002",
+      "to": "concept-map-node-key-004",
+      "label": "can help to lessen"
+    },
+    {
+      "from": "concept-map-node-key-003",
+      "to": "concept-map-node-key-004",
+      "label": "can help to lessen"
+    }
+  ]
+}

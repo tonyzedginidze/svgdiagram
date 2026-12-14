@@ -1,0 +1,36 @@
+{
+  "leftLabel": "A",
+  "rightLabel": "B",
+  "rows": [
+    {
+      "left": {
+        "title": "A",
+        "description": "B"
+      },
+      "right": {
+        "title": "A",
+        "description": "B"
+      }
+    },
+    {
+      "left": {
+        "title": "B",
+        "description": "C"
+      },
+      "right": {
+        "title": "B",
+        "description": "C"
+      }
+    },
+    {
+      "left": {
+        "title": "C",
+        "description": "D"
+      },
+      "right": {
+        "title": "C",
+        "description": "D"
+      }
+    }
+  ]
+}

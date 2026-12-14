@@ -1,0 +1,19 @@
+{
+  "title": "Where print proofs are waiting",
+  "subtext": "One sheet represents one open proof.",
+  "unit": "proofs",
+  "rows": [
+    {
+      "label": "Copy desk",
+      "count": 4
+    },
+    {
+      "label": "Art desk",
+      "count": 9
+    },
+    {
+      "label": "Production",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "unit": "A",
+  "valueLabel": "A",
+  "zone": {
+    "label": "A",
+    "start": 1,
+    "end": 2
+  },
+  "layers": [
+    {
+      "label": "A",
+      "count": 1
+    },
+    {
+      "label": "B",
+      "count": 1
+    },
+    {
+      "label": "C",
+      "count": 1
+    },
+    {
+      "label": "D",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "unit": "m",
+  "height": 3,
+  "thickness": 1,
+  "before": 1,
+  "after": 1,
+  "products": [
+    {
+      "name": "A",
+      "height": 1
+    },
+    {
+      "name": "B",
+      "height": 1
+    }
+  ]
+}

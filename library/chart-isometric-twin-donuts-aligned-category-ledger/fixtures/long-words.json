@@ -1,0 +1,28 @@
+{
+  "unit": "Weiterbildung",
+  "label": "Internationalisierung",
+  "totalLabel": "Gesamtteilnehmerzahl",
+  "categories": [
+    "Veranstaltungsplanung",
+    "Mitarbeiterentwicklung",
+    "Wissensmanagement"
+  ],
+  "series": [
+    {
+      "name": "Fortbildungsorganisation",
+      "values": [
+        400,
+        300,
+        200
+      ]
+    },
+    {
+      "name": "Unternehmensentwicklung",
+      "values": [
+        400,
+        300,
+        200
+      ]
+    }
+  ]
+}

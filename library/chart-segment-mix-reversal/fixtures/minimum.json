@@ -1,0 +1,28 @@
+{
+  "leftLabel": "L",
+  "rightLabel": "R",
+  "outcomeLabel": "x",
+  "segments": [
+    {
+      "label": "A",
+      "leftSampleCount": 1,
+      "rightSampleCount": 1,
+      "leftSuccessCount": 0,
+      "rightSuccessCount": 0
+    },
+    {
+      "label": "B",
+      "leftSampleCount": 1,
+      "rightSampleCount": 1,
+      "leftSuccessCount": 0,
+      "rightSuccessCount": 0
+    },
+    {
+      "label": "C",
+      "leftSampleCount": 1,
+      "rightSampleCount": 1,
+      "leftSuccessCount": 0,
+      "rightSuccessCount": 0
+    }
+  ]
+}

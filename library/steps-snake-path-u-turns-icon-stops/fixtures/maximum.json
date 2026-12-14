@@ -1,0 +1,51 @@
+{
+  "title": "How we hire a senior backend engineer, from the open role to their signed offer.",
+  "subtext": "Nine steps that the recruiters and the hiring managers run together for every senior engineering role across the company",
+  "steps": [
+    {
+      "title": "Write the role and its scorecard",
+      "description": "The hiring manager lists the must-have skills and how every skill gets assessed.",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Post the job and find candidates",
+      "description": "Publish the role on the careers page and reach out to engineers who fit it well.",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "title": "Screen the resumes against a bar",
+      "description": "A recruiter checks every application against the scorecard within two work days.",
+      "icon": "tabler:filter"
+    },
+    {
+      "title": "Recruiter call about the details",
+      "description": "A short call covers motivation, salary expectations, location, and start timing.",
+      "icon": "tabler:phone"
+    },
+    {
+      "title": "Technical interview with pairing",
+      "description": "A senior engineer pairs with the candidate on a realistic problem from our code.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "System design session on a board",
+      "description": "The candidate designs a service end to end and explains the tradeoffs they made.",
+      "icon": "tabler:sitemap"
+    },
+    {
+      "title": "Conversations with the teammates",
+      "description": "Future teammates explain how they work, give feedback, and make their decisions.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Reference checks with past leads",
+      "description": "Two former managers describe the candidate's strengths and where they must grow.",
+      "icon": "tabler:user-check"
+    },
+    {
+      "title": "Offer, signature, and onboarding",
+      "description": "The manager calls with the offer, and onboarding starts as soon as it is signed.",
+      "icon": "tabler:signature"
+    }
+  ]
+}

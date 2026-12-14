@@ -1,0 +1,70 @@
+{
+  "title": "Leadership roles",
+  "nodes": [
+    {
+      "id": "ceo",
+      "role": "Chief Executive Officer",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "cto",
+      "parent": "ceo",
+      "role": "Chief Technology Officer",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "eng-manager",
+      "parent": "cto",
+      "role": "Engineering Manager",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "staff-eng",
+      "parent": "cto",
+      "role": "Staff Engineer",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "platform",
+      "parent": "cto",
+      "role": "Platform Lead",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "cpo",
+      "parent": "ceo",
+      "role": "Chief Product Officer",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "designer",
+      "parent": "cpo",
+      "role": "Product Designer",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "pm",
+      "parent": "cpo",
+      "role": "Product Manager",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "coo",
+      "parent": "ceo",
+      "role": "Chief Operating Officer",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "success",
+      "parent": "coo",
+      "role": "Head of Customer Success",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "finance",
+      "parent": "coo",
+      "role": "Finance Lead",
+      "icon": "tabler:briefcase"
+    }
+  ]
+}

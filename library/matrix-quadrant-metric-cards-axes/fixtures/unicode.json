@@ -1,0 +1,66 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "xAxis": {
+    "label": "Équipe de Zürich",
+    "low": "Équipe de Zürich",
+    "high": "Élevée"
+  },
+  "yAxis": {
+    "label": "Équipe de Zürich",
+    "low": "Équipe de Zürich",
+    "high": "Élevée"
+  },
+  "xReversed": true,
+  "attributes": [
+    "Équipe de Zürich",
+    "Équipe de Łódź",
+    "Équipe de İzmir"
+  ],
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "Équipe de Zürich",
+      "description": "L’équipe de Zürich vérifie les résultats.",
+      "icon": "tabler:stars",
+      "values": [
+        "Équipe de Zürich",
+        "Équipe de Łódź",
+        "Équipe de İzmir"
+      ]
+    },
+    {
+      "position": "top-right",
+      "title": "Équipe de Łódź",
+      "description": "L’équipe de Łódź vérifie les résultats.",
+      "icon": "tabler:help",
+      "values": [
+        "Équipe de Zürich",
+        "Équipe de Łódź",
+        "Équipe de İzmir"
+      ]
+    },
+    {
+      "position": "bottom-left",
+      "title": "Équipe de İzmir",
+      "description": "L’équipe de İzmir vérifie les résultats.",
+      "icon": "tabler:cash",
+      "values": [
+        "Équipe de Zürich",
+        "Équipe de Łódź",
+        "Équipe de İzmir"
+      ]
+    },
+    {
+      "position": "bottom-right",
+      "title": "Équipe de Montréal",
+      "description": "L’équipe de Montréal vérifie les résultats.",
+      "icon": "tabler:paw",
+      "values": [
+        "Équipe de Zürich",
+        "Équipe de Łódź",
+        "Équipe de İzmir"
+      ]
+    }
+  ]
+}

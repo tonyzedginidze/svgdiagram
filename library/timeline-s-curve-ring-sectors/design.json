@@ -1,0 +1,17 @@
+{
+  "id": "timeline-s-curve-ring-sectors",
+  "title": "Timeline · projected S-band of two tangent arcs · numbered ring-sector steps · raised phase hubs · notes on leaders",
+  "description": "A thick projected band shaped as an S: two arcs of equal radius and width meet tangentially on the line through their centers, so the band reverses its turn without a kink. Each arc wraps a raised two-tier disc that carries its phase's icon and name, and is cut by straight radial gaps into two to four ring sectors, one per step, numbered in order on their top faces. Each step's title and note stand outside its sector on a short leader from its outer rim.",
+  "usageNote": "Use for four to eight ordered steps split into two named phases, where the second phase picks up where the first ends: product build then growth, plan then execute, discovery then delivery, onboarding then expansion, pilot then rollout. Equal sectors show order and phase membership only, never duration, effort or dates. Not for more than two phases, dated schedules, cycles that loop back, or quantities.",
+  "categories": [
+    "timeline",
+    "process"
+  ],
+  "sourceFile": "timeline-s-curve-ring-sectors.jsx",
+  "publication": {
+    "runId": "20261205T171023389Z-78ff6eafe6cc",
+    "reviewId": "20261205T173519312Z-a9e82c78cf2d",
+    "draftSha256": "54f00b9a01d126e8a0b2ea895f0790620f3d89c9167a0604b18670bbe9cf78c5",
+    "fontId": "inter"
+  }
+}

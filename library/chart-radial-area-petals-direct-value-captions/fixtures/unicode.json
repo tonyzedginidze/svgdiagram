@@ -1,0 +1,21 @@
+{
+  "unit": "réunions",
+  "nodes": [
+    {
+      "label": "Zürich",
+      "value": 40
+    },
+    {
+      "label": "Łódź",
+      "value": 25
+    },
+    {
+      "label": "İzmir",
+      "value": 20
+    },
+    {
+      "label": "São Paulo",
+      "value": 35
+    }
+  ]
+}

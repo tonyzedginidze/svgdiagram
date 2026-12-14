@@ -1,0 +1,10 @@
+{
+  "title": "Getting a new customer live",
+  "subtext": "Four steps from signed contract to first value",
+  "steps": [
+    { "icon": "tabler:calendar-event", "title": "Kickoff", "description": "Agree goals, owners and the go-live date with the customer's project lead" },
+    { "icon": "tabler:database-import", "title": "Data import", "description": "Move contacts and order history from the old system and check every field" },
+    { "icon": "tabler:school", "title": "Team training", "description": "Run two hands-on sessions so each admin can set up users and reports" },
+    { "icon": "tabler:rocket", "title": "Go-live", "description": "Switch traffic over and review usage together after the first two weeks" }
+  ]
+}

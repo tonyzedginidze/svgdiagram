@@ -1,0 +1,48 @@
+{
+  "title": "SWOT analysis of Northwind Analytics before the Series C round and the EU launch",
+  "subtext": "Prepared by the strategy team for the board offsite in November, using the customer surveys and the market sizing study.",
+  "strengths": {
+    "label": "Strengths we rely on",
+    "points": [
+      "Self-serve onboarding lets most new teams build their first dashboard in one day",
+      "Net revenue retention stays high, since teams keep adding seats as usage expands",
+      "A connector library covers the forty data sources our customers ask for the most",
+      "The engineering team ships weekly releases with a very low rate of rollbacks now",
+      "An active community forum where power users answer most of the product questions",
+      "Brand is well known among data analysts thanks to our free courses and templates"
+    ]
+  },
+  "weaknesses": {
+    "label": "Weaknesses right now",
+    "points": [
+      "Enterprise features such as audit logs and custom roles still lag rival products",
+      "Our sales team is small and lacks experience with lengthy enterprise procurement",
+      "Query performance drops on very large tables unless a person models them by hand",
+      "Most revenue comes from North America, so one weak region can hurt the full year",
+      "Documentation for our API is thin and many of its examples are out of date today",
+      "Pricing page is confusing, and many trial users contact support to understand it"
+    ]
+  },
+  "opportunities": {
+    "label": "Opportunities we see",
+    "points": [
+      "EU companies want a vendor that stores their data only inside the European Union",
+      "AI assistants can write queries for the business users who never learned any SQL",
+      "Partnerships with cloud warehouses could get us listed in their marketplaces too",
+      "Mid-market firms are moving off legacy BI tools as their contracts reach the end",
+      "Embedded analytics for SaaS vendors is a new market with few strong products yet",
+      "Universities want low-cost licenses for their data courses and research projects"
+    ]
+  },
+  "threats": {
+    "label": "Threats to watch out",
+    "points": [
+      "The cloud warehouses are bundling free dashboards into their own platform offers",
+      "A larger rival cut its prices by a third for teams under fifty seats in mid-2026",
+      "New privacy rules could limit how we process customer data across the EU borders",
+      "Rising interest rates make the next funding round both harder and more expensive",
+      "Key engineers get frequent offers from AI startups with much higher salary bands",
+      "Open-source BI tools keep getting better and stay free for teams willing to host"
+    ]
+  }
+}

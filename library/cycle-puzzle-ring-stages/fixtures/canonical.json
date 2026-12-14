@@ -1,0 +1,37 @@
+{
+  "title": "Continuous product improvement cycle",
+  "subtext": "Six interlocking stages that turn user signals into shipped value",
+  "center": "Product loop",
+  "stages": [
+    {
+      "title": "Observe",
+      "description": "Gather usage telemetry and customer interview signals",
+      "icon": "tabler:eye"
+    },
+    {
+      "title": "Define",
+      "description": "Prioritize the highest-impact friction points to solve",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Ideate",
+      "description": "Explore solution paths with design and engineering",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Build",
+      "description": "Ship scoped increments behind feature flags",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Measure",
+      "description": "Track adoption, retention, and guardrail metrics",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Refine",
+      "description": "Fold learnings back into the next planning sprint",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

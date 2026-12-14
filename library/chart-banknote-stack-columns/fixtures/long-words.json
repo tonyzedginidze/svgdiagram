@@ -1,0 +1,23 @@
+{
+  "title": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "subtext": "Ersatzteilbeschaffungsverfahren und Netzbetreiber/Betriebsführung",
+  "prefix": "EUR",
+  "suffix": "Milliard",
+  "bars": [
+    {
+      "label": "Gesundheitsberichterstattung",
+      "value": 8.25,
+      "description": "Lieferkettenplanung und Vorratsdatenauswertung"
+    },
+    {
+      "label": "Qualitätssicherung",
+      "value": 17.5,
+      "description": "Qualitätssicherung / Stichprobenkontrolle"
+    },
+    {
+      "label": "Lieferkettenplanung",
+      "value": 0.125,
+      "description": "Versorgungssicherheit und Ersatzteilbeschaffung"
+    }
+  ]
+}

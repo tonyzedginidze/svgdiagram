@@ -1,0 +1,52 @@
+{
+  "title": "The cheapest processing plan changes twice as volume rises",
+  "subtext": "Illustrative monthly tariffs · every rate applies to incremental usage",
+  "unit": "jobs",
+  "priceUnit": "USD",
+  "plans": [
+    {
+      "name": "Metered",
+      "baseCharge": 0
+    },
+    {
+      "name": "Growth",
+      "baseCharge": 1200
+    },
+    {
+      "name": "Capacity",
+      "baseCharge": 2800
+    }
+  ],
+  "bands": [
+    {
+      "group": "Metered",
+      "end": 400,
+      "unitPrice": 9
+    },
+    {
+      "group": "Metered",
+      "end": 1000,
+      "unitPrice": 7
+    },
+    {
+      "group": "Growth",
+      "end": 600,
+      "unitPrice": 5
+    },
+    {
+      "group": "Growth",
+      "end": 1000,
+      "unitPrice": 4
+    },
+    {
+      "group": "Capacity",
+      "end": 800,
+      "unitPrice": 2
+    },
+    {
+      "group": "Capacity",
+      "end": 1000,
+      "unitPrice": 1
+    }
+  ]
+}

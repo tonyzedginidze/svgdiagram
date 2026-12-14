@@ -1,0 +1,28 @@
+{
+  "title": "Internationalization/localization",
+  "nodes": [
+    {
+      "id": "q",
+      "kind": "question",
+      "title": "Internationalization-requirements-applicable?"
+    },
+    {
+      "id": "a",
+      "parent": "q",
+      "answer": "Yes/affirmative",
+      "kind": "outcome",
+      "title": "Localization/internationalization",
+      "description": "Cross-functional implementation-requirements review",
+      "icon": "tabler:world"
+    },
+    {
+      "id": "b",
+      "parent": "q",
+      "answer": "Negative-answer",
+      "kind": "outcome",
+      "title": "Language-independent-implementation",
+      "description": "Backward-incompatible configuration-migration review",
+      "icon": "tabler:x"
+    }
+  ]
+}

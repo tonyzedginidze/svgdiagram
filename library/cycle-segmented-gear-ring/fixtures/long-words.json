@@ -1,0 +1,67 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "center": "Platform-modernization",
+  "stages": [
+    {
+      "title": "Platform-modernization",
+      "date": "January",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Sicherheitsüberprüfung",
+      "date": "February",
+      "icon": "tabler:plant-2"
+    },
+    {
+      "title": "Arbeitsplatzgestaltung",
+      "date": "September",
+      "icon": "tabler:egg"
+    },
+    {
+      "title": "Service-level/targets",
+      "date": "November",
+      "icon": "tabler:truck-delivery"
+    },
+    {
+      "title": "Zuständigkeitsbereich",
+      "date": "January",
+      "icon": "tabler:discount-2"
+    },
+    {
+      "title": "Under-representation",
+      "date": "February",
+      "icon": "tabler:packages"
+    },
+    {
+      "title": "Internationalization",
+      "date": "September",
+      "icon": "tabler:school"
+    },
+    {
+      "title": "Produktanforderungen",
+      "date": "November",
+      "icon": "tabler:leaf"
+    },
+    {
+      "title": "Nutzerfreundlichkeit",
+      "date": "January",
+      "icon": "tabler:users-plus"
+    },
+    {
+      "title": "Product-development",
+      "date": "February",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "title": "Resource-allocation",
+      "date": "September",
+      "icon": "tabler:gift"
+    },
+    {
+      "title": "Kundenzufriedenheit",
+      "date": "November",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

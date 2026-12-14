@@ -1,0 +1,26 @@
+{
+  "title": "Customer self-service adoption by workflow (illustrative)",
+  "subtext": "Share of support requests resolved without agent escalation across four workflows",
+  "metrics": [
+    {
+      "label": "Billing Disputes",
+      "description": "Complex invoice adjustments still require manual review and credit approval.",
+      "count": 20
+    },
+    {
+      "label": "Account Access",
+      "description": "Automated SSO resets and passkey recovery resolve two-thirds of sign-in issues.",
+      "count": 67
+    },
+    {
+      "label": "Order Tracking",
+      "description": "Live carrier webhooks and proactive alerts answer most shipment checks.",
+      "count": 77
+    },
+    {
+      "label": "Plan Changes",
+      "description": "Self-serve upgrades work well, while custom enterprise downgrades route to sales.",
+      "count": 54
+    }
+  ]
+}

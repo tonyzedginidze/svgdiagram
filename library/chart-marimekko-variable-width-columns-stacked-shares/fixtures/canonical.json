@@ -1,0 +1,14 @@
+{
+  "title": "Cloud infrastructure spend by region and provider",
+  "subtext": "Illustrative figures for fictional providers",
+  "categories": ["North America", "Europe", "Asia-Pacific", "Rest of world"],
+  "series": [
+    { "name": "Stratus", "values": [48, 22, 18, 6] },
+    { "name": "Nimbus", "values": [36, 20, 12, 5] },
+    { "name": "Cirrus", "values": [14, 8, 7, 2] },
+    { "name": "Altus", "values": [1, 1, 16, 1] },
+    { "name": "Others", "values": [21, 14, 17, 6] }
+  ],
+  "prefix": "$",
+  "suffix": "B"
+}

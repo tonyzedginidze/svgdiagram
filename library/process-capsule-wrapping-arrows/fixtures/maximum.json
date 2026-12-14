@@ -1,0 +1,36 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Each stage hands its work to the next team",
+  "steps": [
+    {
+      "label": "Proof-of-concept",
+      "description": "Review results before the team commits its resources",
+      "icon": "tabler:clipboard-text"
+    },
+    {
+      "label": "User-feedback",
+      "description": "Review team capacity with the customer research team",
+      "icon": "tabler:pencil"
+    },
+    {
+      "label": "Data-governance",
+      "description": "Review partner readiness for the next funding review",
+      "icon": "tabler:checklist"
+    },
+    {
+      "label": "Tool-release",
+      "description": "Review decision criteria for the next funding review",
+      "icon": "tabler:palette"
+    },
+    {
+      "label": "Quality-review",
+      "description": "Review quarterly projections after the first release",
+      "icon": "tabler:send"
+    },
+    {
+      "label": "Team-handoff",
+      "description": "Review international expansion with project sponsors",
+      "icon": "tabler:clipboard-text"
+    }
+  ]
+}

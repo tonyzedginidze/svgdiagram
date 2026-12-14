@@ -1,0 +1,19 @@
+{
+  "title": "Which growth ideas to pick first",
+  "subtext": "Illustrative estimates from the planning workshop",
+  "yAxis": { "label": "Effort", "unit": "weeks" },
+  "valueLabel": "Added monthly revenue",
+  "unit": "k EUR",
+  "entries": [
+    { "label": "Fix checkout errors", "y": 1, "value": 18 },
+    { "label": "Annual plan discount", "y": 2, "value": 26 },
+    { "label": "Onboarding emails", "y": 3.5, "value": 12 },
+    { "label": "New pricing page", "y": 5, "value": 22 },
+    { "label": "Referral program", "y": 8, "value": 30 },
+    { "label": "Enterprise sign-on", "y": 11, "value": 36 },
+    { "label": "Mobile app", "y": 15, "value": 44 },
+    { "label": "Partner marketplace", "y": 18, "value": 52 }
+  ],
+  "capacity": 6,
+  "capacityLabel": "Within reach this quarter"
+}

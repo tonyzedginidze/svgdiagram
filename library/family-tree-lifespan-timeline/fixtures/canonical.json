@@ -1,0 +1,112 @@
+{
+  "title": "The Hayes family",
+  "subtext": "Illustrative family over three generations",
+  "people": [
+    {
+      "id": "walter",
+      "name": "Walter Hayes",
+      "start": 1931,
+      "end": 2012
+    },
+    {
+      "id": "margaret",
+      "name": "Margaret Hayes",
+      "start": 1934,
+      "end": 2019
+    },
+    {
+      "id": "robert",
+      "name": "Robert Hayes",
+      "start": 1956,
+      "aliveThrough": 2025
+    },
+    {
+      "id": "linda",
+      "name": "Linda Ortiz",
+      "start": 1958,
+      "aliveThrough": 2025
+    },
+    {
+      "id": "susan",
+      "name": "Susan Brooks",
+      "start": 1959,
+      "end": 2020
+    },
+    {
+      "id": "david",
+      "name": "David Brooks",
+      "start": 1957,
+      "aliveThrough": 2025
+    },
+    {
+      "id": "james",
+      "name": "James Hayes",
+      "start": 1963,
+      "aliveThrough": 2025
+    },
+    {
+      "id": "emily",
+      "name": "Emily Hayes",
+      "start": 1984,
+      "aliveThrough": 2025
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel Hayes",
+      "start": 1987,
+      "aliveThrough": 2025
+    },
+    {
+      "id": "sophie",
+      "name": "Sophie Hayes",
+      "start": 1991,
+      "aliveThrough": 2025
+    },
+    {
+      "id": "michael",
+      "name": "Michael Brooks",
+      "start": 1985,
+      "aliveThrough": 2025
+    },
+    {
+      "id": "anna",
+      "name": "Anna Brooks",
+      "start": 1989,
+      "aliveThrough": 2025
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "walter",
+        "margaret"
+      ],
+      "children": [
+        "robert",
+        "susan",
+        "james"
+      ]
+    },
+    {
+      "parents": [
+        "robert",
+        "linda"
+      ],
+      "children": [
+        "emily",
+        "daniel",
+        "sophie"
+      ]
+    },
+    {
+      "parents": [
+        "susan",
+        "david"
+      ],
+      "children": [
+        "michael",
+        "anna"
+      ]
+    }
+  ]
+}

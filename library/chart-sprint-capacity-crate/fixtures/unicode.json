@@ -1,0 +1,99 @@
+{
+  "title": "Sprint 24: what the checkout team can commit à Zürich",
+  "subtext": "Ten working days, stories in priority order with estimates in person-days à Łódź",
+  "unit": "days à İzmir",
+  "capacity": 10,
+  "members": [
+    {
+      "name": "Priya à Québec",
+      "unavailable": 0
+    },
+    {
+      "name": "Marco à Genève",
+      "unavailable": 2
+    },
+    {
+      "name": "Aiko à Liège",
+      "unavailable": 0
+    },
+    {
+      "name": "Sam à Malmö",
+      "unavailable": 1
+    },
+    {
+      "name": "Lena à Bogotá",
+      "unavailable": 3
+    }
+  ],
+  "commitments": [
+    {
+      "label": "Zürich",
+      "owner": "Priya à Québec",
+      "value": 4
+    },
+    {
+      "label": "Łódź",
+      "owner": "Priya à Québec",
+      "value": 3
+    },
+    {
+      "label": "İzmir",
+      "owner": "Aiko à Liège",
+      "value": 5
+    },
+    {
+      "label": "Québec",
+      "owner": "Marco à Genève",
+      "value": 3
+    },
+    {
+      "label": "Liège",
+      "owner": "Sam à Malmö",
+      "value": 2
+    },
+    {
+      "label": "Malmö",
+      "owner": "Aiko à Liège",
+      "value": 3
+    },
+    {
+      "label": "Genève",
+      "owner": "Sam à Malmö",
+      "value": 4
+    },
+    {
+      "label": "Nîmes",
+      "owner": "Lena à Bogotá",
+      "value": 4
+    },
+    {
+      "label": "Kraków",
+      "owner": "Marco à Genève",
+      "value": 4
+    },
+    {
+      "label": "Tromsø",
+      "owner": "Priya à Québec",
+      "value": 2
+    },
+    {
+      "label": "Málaga",
+      "owner": "Lena à Bogotá",
+      "value": 3
+    },
+    {
+      "label": "Besançon",
+      "owner": "Marco à Genève",
+      "value": 3
+    },
+    {
+      "label": "Göteborg",
+      "owner": "Aiko à Liège",
+      "value": 3
+    }
+  ],
+  "capacityLabel": "Équipe à Düsseldorf",
+  "unavailableLabel": "Leave à München",
+  "remainingLabel": "Room left à Zamość",
+  "missedLabel": "Won't fit à Évora"
+}

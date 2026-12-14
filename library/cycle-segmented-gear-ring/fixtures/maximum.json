@@ -1,0 +1,67 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Twelve recurring moments of a February-to-January trading year",
+  "center": "Review results by region",
+  "stages": [
+    {
+      "title": "Platform-modernization",
+      "date": "September 2027",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Sicherheitsüberprüfung",
+      "date": "September 2027",
+      "icon": "tabler:plant-2"
+    },
+    {
+      "title": "Arbeitsplatzgestaltung",
+      "date": "September 2027",
+      "icon": "tabler:egg"
+    },
+    {
+      "title": "Review goals by region",
+      "date": "September 2027",
+      "icon": "tabler:truck-delivery"
+    },
+    {
+      "title": "Review risks by region",
+      "date": "September 2027",
+      "icon": "tabler:discount-2"
+    },
+    {
+      "title": "Review operating costs",
+      "date": "September 2027",
+      "icon": "tabler:packages"
+    },
+    {
+      "title": "Track next steps today",
+      "date": "September 2027",
+      "icon": "tabler:school"
+    },
+    {
+      "title": "Track project outcomes",
+      "date": "September 2027",
+      "icon": "tabler:leaf"
+    },
+    {
+      "title": "Track product feedback",
+      "date": "September 2027",
+      "icon": "tabler:users-plus"
+    },
+    {
+      "title": "Record goals by region",
+      "date": "September 2027",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "title": "Record risks by region",
+      "date": "September 2027",
+      "icon": "tabler:gift"
+    },
+    {
+      "title": "Record operating costs",
+      "date": "September 2027",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

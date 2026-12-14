@@ -1,0 +1,201 @@
+{
+  "title": "Residual timing errors before and after recalibration of the same optical sensor",
+  "subtext": "Illustrative signed residuals from two tests of an optical sensor, each with 24 samples on the shared measurement basis.",
+  "beforeLabel": "Baseline sensor offset",
+  "afterLabel": "Calibrated sensor bias",
+  "unit": "microseconds",
+  "samples": [
+    {
+      "group": "Baseline sensor offset",
+      "value": -1000000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": -920000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": -865000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": -90000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": -56000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": -53000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": -45000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": -32000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": -18000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": -14000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": -13000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": -7000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": 6000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": 13000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": 14000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": 18000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": 24000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": 32000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": 48000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": 53000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": 59000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": 72000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": 800000
+    },
+    {
+      "group": "Baseline sensor offset",
+      "value": 1000000
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": -45000
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": -26000
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": -19000
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": -17000
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": -14000
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": -7000
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": -6500
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": -4200
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": -4000
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": -2400
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": -1800
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": -700
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": 1200
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": 2200
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": 2400
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": 2900
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": 3000
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": 3200
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": 4600
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": 5500
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": 7700
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": 8800
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": 10000
+    },
+    {
+      "group": "Calibrated sensor bias",
+      "value": 40000
+    }
+  ]
+}

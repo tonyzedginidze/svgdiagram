@@ -1,0 +1,18 @@
+{
+  "title": "Where leads slip through the cracks",
+  "subtext": "Inbound leads in Q3, by team handoff",
+  "unit": "leads",
+  "markValue": 10,
+  "total": 420,
+  "stages": [
+    { "title": "Marketing" },
+    { "title": "Sales development" },
+    { "title": "Account executives" },
+    { "title": "Customer success" }
+  ],
+  "handoffs": [
+    { "label": "MQL to SDR", "value": 90 },
+    { "label": "Meeting to AE", "value": 110 },
+    { "label": "Closed to onboarding", "value": 40 }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "prefix": "$",
+  "suffix": "M",
+  "unitValue": 0.25,
+  "levelLabel": "Kontenabstimmung",
+  "levelNames": [
+    "Zusammenarbeit",
+    "Verfügbarkeit",
+    "Zeitverlauf"
+  ],
+  "groups": [
+    {
+      "name": "Vermögensaufstellung"
+    },
+    {
+      "name": "Kostenträgerrechnung"
+    },
+    {
+      "name": "Prozessdokumentation"
+    }
+  ],
+  "allocations": [
+    {
+      "label": "Jahresabschlussprüfung",
+      "group": "Vermögensaufstellung",
+      "level": "Zusammenarbeit",
+      "value": 3
+    },
+    {
+      "label": "Instandhaltungsplanung",
+      "group": "Vermögensaufstellung",
+      "level": "Zusammenarbeit",
+      "value": 2.5
+    },
+    {
+      "label": "Lieferkettenmanagement",
+      "group": "Vermögensaufstellung",
+      "level": "Verfügbarkeit",
+      "value": 1.5
+    },
+    {
+      "label": "Entscheidungsgrundlage",
+      "group": "Kostenträgerrechnung",
+      "level": "Verfügbarkeit",
+      "value": 1.25
+    },
+    {
+      "label": "Betriebsmittelplanung",
+      "group": "Kostenträgerrechnung",
+      "level": "Zeitverlauf",
+      "value": 0.75
+    },
+    {
+      "label": "Anwenderdokumentation",
+      "group": "Prozessdokumentation",
+      "level": "Zeitverlauf",
+      "value": 0.75
+    },
+    {
+      "label": "Vermögensaufstellung",
+      "group": "Prozessdokumentation",
+      "level": "Zeitverlauf",
+      "value": 0.25
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Cross-functional/operations/A",
+  "subtext": "Cross-functional/operations/B",
+  "rowAxis": "Internationalization/C",
+  "columnAxis": "Internationalization/D",
+  "rows": [
+    {
+      "name": "Interoperability/E"
+    },
+    {
+      "name": "Interoperability/F"
+    }
+  ],
+  "columns": [
+    {
+      "name": "Interoperability/G"
+    },
+    {
+      "name": "Interoperability/H"
+    }
+  ],
+  "entries": [
+    {
+      "row": 0,
+      "column": 0,
+      "label": "Internationalization/I"
+    },
+    {
+      "row": 0,
+      "column": 0,
+      "label": "Internationalization/J"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "label": "Internationalization/K"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "label": "Internationalization/L"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "label": "Internationalization/M"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "label": "Internationalization/N"
+    }
+  ]
+}

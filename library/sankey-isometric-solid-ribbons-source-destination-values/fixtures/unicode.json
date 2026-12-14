@@ -1,0 +1,36 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "valueLabel": "İzmir Reported allocation (€000)",
+  "sources": [
+    "Málaga Memberships",
+    "Genève Grants"
+  ],
+  "destinations": [
+    "Örebro Classes",
+    "Zürich Outreach",
+    "Łódź Administration"
+  ],
+  "edges": [
+    {
+      "from": "Málaga Memberships",
+      "to": "Örebro Classes",
+      "value": 60.5
+    },
+    {
+      "from": "Málaga Memberships",
+      "to": "Zürich Outreach",
+      "value": 0
+    },
+    {
+      "from": "Genève Grants",
+      "to": "Zürich Outreach",
+      "value": 20.25
+    },
+    {
+      "from": "Genève Grants",
+      "to": "Łódź Administration",
+      "value": 40.75
+    }
+  ]
+}

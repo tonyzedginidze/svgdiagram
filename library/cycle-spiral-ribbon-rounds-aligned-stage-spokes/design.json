@@ -1,0 +1,17 @@
+{
+  "id": "cycle-spiral-ribbon-rounds-aligned-stage-spokes",
+  "title": "Cycle · outward spiral ribbon · one turn per round · stages aligned on spokes · round ledger · optional outcome",
+  "description": "One continuous ribbon spirals outward from the center, one full turn per round, deepening in tone with each round and ending in an arrowhead. The same stages recur on every turn: each stage owns a spoke, so its markers line up from the inner round to the outer one, with the stage's icon badge and title outside the spiral. Numbered markers mark where each round starts at the top, keyed to a ledger of round titles and descriptions beside the spiral; an optional center names the loop and an optional pill names where the rounds lead.",
+  "usageNote": "Use for a loop of three to six stages that is run two to four times, each pass reaching further: product releases that repeat a build-and-learn loop at a growing scale, a curriculum that revisits the same skills at a deeper level, an account expansion that repeats the same sales motion, a research programme that reruns the same study design with larger samples. Not for a single loop with no successive rounds, a one-way process, stages that differ between rounds, or timelines with dates or durations; equal spacing shows order and recurrence, not time or size.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-spiral-ribbon-rounds-aligned-stage-spokes.jsx",
+  "publication": {
+    "runId": "20261017T142718471Z-68189abfe5d6",
+    "reviewId": "20261017T160013899Z-76e3fed00eae",
+    "draftSha256": "f2c55ef95e428fede1c7a5c4c623fa97d2b9539619bae03c7ddcd106360934ef",
+    "fontId": "inter"
+  }
+}

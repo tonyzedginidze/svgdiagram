@@ -1,0 +1,17 @@
+{
+  "id": "layers-cake-slice-strata",
+  "title": "Layers · one projected cake slice · stacked strata as thick as each part's share · curved crust and lit cut face · leader labels by the tip · height bracket for the whole",
+  "description": "A single wedge-shaped slice of layered cake as a true projected solid: its cut face toward the viewer, its curved crust round the left and its top lit from above. Three to six stacked layers, the first at the base, each exactly as thick as its share of the whole, so the slice's full height is the total. Each layer carries an upright label with its name, value and rounded share on a leader from a marker in its band near the tip, and a bracket along the crust names the whole with its derived total.",
+  "usageNote": "Use for three to six positive parts in one unit that build up one total from a base: the cost and margin layers of one product's price, the line items of one budget, the components of one project's hours or one site's emissions. The slice's angle and radius are fixed and carry no data; only layer thickness does. Not for comparing several wholes, trends over time, negative or zero parts, or parts below 4.5% of the whole.",
+  "categories": [
+    "layers",
+    "chart"
+  ],
+  "sourceFile": "layers-cake-slice-strata.jsx",
+  "publication": {
+    "runId": "20261128T210008926Z-11650721a222",
+    "reviewId": "20261128T212217782Z-28b57dfa8929",
+    "draftSha256": "d14aefe4fa173440a8ee63892300fece98f8d150ab20846d5370526d1e8179ab",
+    "fontId": "inter"
+  }
+}

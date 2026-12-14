@@ -1,0 +1,29 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "capacityLabel": "Kundenbestandsverwaltung",
+  "capacity": 3.6,
+  "unitValue": 0.1,
+  "prefix": "$",
+  "suffix": "M",
+  "periods": [
+    "Grenzwert",
+    "Kapazität",
+    "Messpunkt",
+    "Sollwert",
+    "Abstand",
+    "Stütze"
+  ],
+  "values": [
+    0.2,
+    0.2,
+    0.3,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "timeUnit": "month",
+  "valueLabel": "Kontenabstimmung",
+  "remainingLabel": "Vorhersagemodell",
+  "depletionLabel": "Vertriebsgebiet"
+}

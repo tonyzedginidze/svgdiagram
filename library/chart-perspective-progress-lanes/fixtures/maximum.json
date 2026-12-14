@@ -1,0 +1,43 @@
+{
+  "title": "A launch readiness checklist shows the completed and missing pieces of the plan.",
+  "subtext": "Illustrative hypotheses across six operational areas; each possible cause needs investigation before drawing conclusions",
+  "goal": "Resource Allocation applications",
+  "tracks": [
+    {
+      "name": "Launch preparation",
+      "description": "Standard terms, pricing approvals and a redline process legal trusts",
+      "icon": "tabler:search",
+      "progress": 100
+    },
+    {
+      "name": "Customer readiness",
+      "description": "Add SSO, audit logs and dedicated support to win enterprise accounts",
+      "icon": "tabler:bulb",
+      "progress": 0
+    },
+    {
+      "name": "Delivery readiness",
+      "description": "Map current invoicing flows and the pain points of finance and sales",
+      "icon": "tabler:tool",
+      "progress": 45
+    },
+    {
+      "name": "Service operations",
+      "description": "Team training, SOP rewrites, and support for legacy exception paths.",
+      "icon": "tabler:settings",
+      "progress": 55
+    },
+    {
+      "name": "Analytics platform",
+      "description": "Files and mailboxes are backed up nightly and restore tested monthly",
+      "icon": "tabler:chart-bar",
+      "progress": 65
+    },
+    {
+      "name": "Process automation",
+      "description": "Capture qualified requests from new customers and partner referrals.",
+      "icon": "tabler:trophy",
+      "progress": 75
+    }
+  ]
+}

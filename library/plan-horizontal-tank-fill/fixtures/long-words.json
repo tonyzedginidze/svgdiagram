@@ -1,0 +1,9 @@
+{
+  "title": "Counterpressure-maintenance tank inventory",
+  "subtext": "Illustrative inventory of a horizontal fermentation/conditioning vessel",
+  "unit": "decimetr",
+  "radius": 14,
+  "length": 36,
+  "before": 0.001,
+  "after": 27.999
+}

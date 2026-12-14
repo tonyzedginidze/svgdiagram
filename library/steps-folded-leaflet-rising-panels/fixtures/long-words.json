@@ -1,0 +1,26 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "steps": [
+    {
+      "icon": "tabler:calendar-event",
+      "title": "Betriebsplanung",
+      "description": "Betriebsplanung/Betriebsplanung"
+    },
+    {
+      "icon": "tabler:database-import",
+      "title": "Qualitätskontrolle",
+      "description": "Qualitätskontrolle/Qualitätskontrolle"
+    },
+    {
+      "icon": "tabler:school",
+      "title": "Anwendungsanalyse",
+      "description": "Anwendungsanalyse/Anwendungsanalyse"
+    },
+    {
+      "icon": "tabler:rocket",
+      "title": "Kundenbetreuung",
+      "description": "Kundenbetreuung/Kundenbetreuung"
+    }
+  ]
+}

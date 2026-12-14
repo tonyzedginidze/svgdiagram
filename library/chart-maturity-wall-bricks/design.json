@@ -1,0 +1,17 @@
+{
+  "id": "chart-maturity-wall-bricks",
+  "title": "Chart · brick maturity wall · one brick per unit stacked by series · liquidity water line · peak flag",
+  "description": "One column of projected bricks per period, laid flush on a shared concrete plinth with raked mortar joints, each brick exactly one stated unit and stacked from the bottom by series in a color per series, so column height is the period's total to scale. A translucent pool rises around the wall's foot to a supplied level, with a water line marked on every column that stands above it, the tallest column carries a flag with its total, period labels and totals sit on the plinth's front face, and a key of sample bricks gives each series' total and what one brick stands for.",
+  "usageNote": "Suits amounts falling due by period measured against one available level: debt maturities by year against liquidity, lease expiries against cash, contract renewals by quarter against sales capacity, capital calls against reserves. Needs four to eight periods, one to four series, values that are whole numbers of one brick unit and a tallest column of four to eighteen bricks. Not for negative amounts, values that do not divide into a common unit, or comparisons without a reference level.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-maturity-wall-bricks.jsx",
+  "publication": {
+    "runId": "20261212T101128997Z-0085cb549115",
+    "reviewId": "20261212T101309754Z-5b4dfd2b44f9",
+    "draftSha256": "4aa1ec57a80e6746b1d7d12c8305ed11156685436dd0b726427bf47be6e9b614",
+    "fontId": "inter"
+  }
+}

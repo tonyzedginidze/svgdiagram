@@ -1,0 +1,26 @@
+{
+  "title": "Illustrative service planning cycle plan for a fictional weekly delivery network",
+  "subtext": "The fictional regional team records service planning cycle results across the region before updating the operating plan.",
+  "stages": [
+    {
+      "title": "Weekly research guidance",
+      "description": "Plan readiness checks with the team before approving the next phase.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Weekly planning briefing",
+      "description": "Define the current service records with the team before each launch.",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Weekly priorities report",
+      "description": "Deliver the latest service feedback from all sites with local staff.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Weekly delivery proposal",
+      "description": "Measure readiness checks with the pilot team before the next review.",
+      "icon": "tabler:hourglass"
+    }
+  ]
+}

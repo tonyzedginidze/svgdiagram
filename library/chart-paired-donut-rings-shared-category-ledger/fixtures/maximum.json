@@ -1,0 +1,46 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "beforeLabel": "Channel coordination",
+  "afterLabel": "Quarterly operations",
+  "totalLabel": "Enterprise readiness",
+  "unit": "Enterprise assurance",
+  "rows": [
+    {
+      "id": "Partner coordination",
+      "title": "Cross-regional readiness",
+      "before": 100,
+      "after": 200
+    },
+    {
+      "id": "Central coordination",
+      "title": "North American readiness",
+      "before": 101,
+      "after": 201
+    },
+    {
+      "id": "Operational planning",
+      "title": "North regional readiness",
+      "before": 102,
+      "after": 202
+    },
+    {
+      "id": "Operational outreach",
+      "title": "North customer readiness",
+      "before": 103,
+      "after": 203
+    },
+    {
+      "id": "Operational research",
+      "title": "North service operations",
+      "before": 104,
+      "after": 204
+    },
+    {
+      "id": "Operational capacity",
+      "title": "North channel operations",
+      "before": 105,
+      "after": 205
+    }
+  ]
+}

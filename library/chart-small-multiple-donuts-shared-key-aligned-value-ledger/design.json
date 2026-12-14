@@ -1,0 +1,17 @@
+{
+  "id": "chart-small-multiple-donuts-shared-key-aligned-value-ledger",
+  "title": "Chart · small-multiple donuts · shared part key · exact amounts aligned under each donut · optional focus share in the centre",
+  "description": "A row of three to six equal donuts, one per group, each split into the same parts in the same order and colour. One key of the parts runs down the side as the row headers of a ledger whose columns sit under each donut with every exact amount and an optional derived total. Each centre shows one rounded share: a supplied focus part's in every donut, or each group's largest part, named.",
+  "usageNote": "Use to compare how several groups split into the same parts, such as channel mix by region, spend mix by department, device mix by year, or headcount mix by office. Amounts share one unit and may be zero; percentage inputs total 100 per group. Not for one whole on its own, for parts that differ between groups, for negative values, or for rates that do not add up to a whole.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-small-multiple-donuts-shared-key-aligned-value-ledger.jsx",
+  "publication": {
+    "runId": "20261017T153508041Z-cda51036e9a0",
+    "reviewId": "20261017T155935029Z-49b537bfd77f",
+    "draftSha256": "375deb977ad43a86d04adf81038277fc266d55d574be965546f242a545c585dc",
+    "fontId": "inter"
+  }
+}

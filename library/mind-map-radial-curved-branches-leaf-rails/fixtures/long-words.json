@@ -1,0 +1,55 @@
+{
+  "title": "Benutzerfreundlichkeitsuntersuchung in der Produktentwicklung",
+  "subtext": "Konzeptionelle Forschungsplanung mit Informationsarchitektur, Barrierefreiheit und Einwilligungsdokumentation.",
+  "topic": "Benutzerfreundlichkeitsuntersuchung",
+  "branches": [
+    {
+      "label": "Informationsarchitektur",
+      "icon": "tabler:sitemap",
+      "points": [
+        "Navigationsstrukturvergleich",
+        "Informationsauffindbarkeit"
+      ]
+    },
+    {
+      "label": "Barrierefreiheitsprüfung",
+      "icon": "tabler:accessible",
+      "points": [
+        "Screenreader-Kompatibilitätsprüfung",
+        "Tastaturbedienbarkeitsprüfung"
+      ]
+    },
+    {
+      "label": "Teilnehmerrekrutierung",
+      "icon": "tabler:users",
+      "points": [
+        "Zielgruppenzusammensetzung",
+        "Einwilligungsdokumentation"
+      ]
+    },
+    {
+      "label": "Ergebnisinterpretation",
+      "icon": "tabler:clipboard",
+      "points": [
+        "Beobachtungszusammenfassung",
+        "Benutzerfreundlichkeitsbewertung"
+      ]
+    },
+    {
+      "label": "Forschungsfragen",
+      "icon": "tabler:help",
+      "points": [
+        "Erwartungshaltungsuntersuchung",
+        "Produktnutzungszusammenhänge"
+      ]
+    },
+    {
+      "label": "Entscheidungsgrundlagen",
+      "icon": "tabler:target",
+      "points": [
+        "Produktentwicklungsschwerpunkte",
+        "Verbesserungsmöglichkeiten"
+      ]
+    }
+  ]
+}

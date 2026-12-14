@@ -1,0 +1,35 @@
+{
+  "title": "How our 2027 initiatives interact",
+  "subtext": "Illustrative planning view",
+  "nodes": [
+    { "label": "Self-serve onboarding" },
+    { "label": "Usage-based pricing" },
+    { "label": "Partner marketplace" },
+    { "label": "Mobile app rebuild" },
+    { "label": "Data platform migration" },
+    { "label": "Enterprise SSO" },
+    { "label": "AI support assistant" }
+  ],
+  "relationKinds": [
+    { "label": "Reinforces", "tone": "positive" },
+    { "label": "Shares a team", "tone": "neutral" },
+    { "label": "Competes for budget", "tone": "warning" },
+    { "label": "Conflicts", "tone": "negative" }
+  ],
+  "edges": [
+    { "from": "Self-serve onboarding", "to": "Usage-based pricing", "kind": "Reinforces", "strength": 3 },
+    { "from": "Self-serve onboarding", "to": "Mobile app rebuild", "kind": "Shares a team", "strength": 2 },
+    { "from": "Self-serve onboarding", "to": "AI support assistant", "kind": "Reinforces", "strength": 2 },
+    { "from": "Usage-based pricing", "to": "Data platform migration", "kind": "Conflicts", "strength": 3 },
+    { "from": "Usage-based pricing", "to": "Partner marketplace", "kind": "Reinforces", "strength": 1 },
+    { "from": "Partner marketplace", "to": "Enterprise SSO", "kind": "Competes for budget", "strength": 2 },
+    { "from": "Partner marketplace", "to": "Mobile app rebuild", "kind": "Competes for budget", "strength": 1 },
+    { "from": "Mobile app rebuild", "to": "AI support assistant", "kind": "Shares a team", "strength": 3 },
+    { "from": "Data platform migration", "to": "AI support assistant", "kind": "Reinforces", "strength": 3 },
+    { "from": "Data platform migration", "to": "Enterprise SSO", "kind": "Shares a team", "strength": 1 },
+    { "from": "Enterprise SSO", "to": "AI support assistant", "kind": "Competes for budget", "strength": 2 },
+    { "from": "Usage-based pricing", "to": "Enterprise SSO", "kind": "Conflicts", "strength": 1 }
+  ],
+  "strengthLevels": ["Weak", "Moderate", "Strong"],
+  "focus": "Data platform migration"
+}

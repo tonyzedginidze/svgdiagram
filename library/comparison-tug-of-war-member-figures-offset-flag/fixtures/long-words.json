@@ -1,0 +1,48 @@
+{
+  "title": "Telekommunikationsnetz",
+  "subtext": "Telekommunikationsnetz",
+  "sides": [
+    {
+      "name": "Qualitätsmanagement",
+      "description": "Telekommunikationsnetz"
+    },
+    {
+      "name": "Infrastrukturplanung",
+      "description": "Qualitätsmanagement"
+    }
+  ],
+  "members": [
+    {
+      "label": "CTO",
+      "group": "Qualitätsmanagement"
+    },
+    {
+      "label": "Finance lead",
+      "group": "Qualitätsmanagement"
+    },
+    {
+      "label": "Support lead",
+      "group": "Qualitätsmanagement"
+    },
+    {
+      "label": "Billing team",
+      "group": "Qualitätsmanagement"
+    },
+    {
+      "label": "Security lead",
+      "group": "Qualitätsmanagement"
+    },
+    {
+      "label": "Sales lead",
+      "group": "Infrastrukturplanung"
+    },
+    {
+      "label": "Product lead",
+      "group": "Infrastrukturplanung"
+    },
+    {
+      "label": "CEO",
+      "group": "Infrastrukturplanung"
+    }
+  ]
+}

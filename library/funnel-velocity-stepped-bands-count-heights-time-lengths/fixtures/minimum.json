@@ -1,0 +1,24 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "count": 100,
+      "duration": 1
+    },
+    {
+      "title": "B",
+      "count": 85,
+      "duration": 2
+    },
+    {
+      "title": "C",
+      "count": 70,
+      "duration": 3
+    }
+  ],
+  "unit": "h",
+  "countLabel": "A",
+  "durationLabel": "B",
+  "rateLabel": "C",
+  "totalLabel": "D"
+}

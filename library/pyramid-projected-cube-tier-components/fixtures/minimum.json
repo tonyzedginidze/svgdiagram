@@ -1,0 +1,25 @@
+{
+  "levels": [
+    {
+      "label": "A",
+      "components": [
+        "A"
+      ]
+    },
+    {
+      "label": "B",
+      "components": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "label": "C",
+      "components": [
+        "A",
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

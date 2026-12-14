@@ -1,0 +1,17 @@
+{
+  "id": "chart-dumbbell-vertical-paired-values",
+  "title": "Dumbbell · vertical paired values",
+  "description": "Compare 2–8 paired signed finite before and after amounts as linked vertical points on one common axis. Changes contain distinct aspect labels up to 28 characters and before/after amounts. Required distinct beforeLabel and afterLabel up to 16 characters identify the two states. Preserve equality and direction without inferring improvement.",
+  "usageNote": "Compare 2–8 paired signed finite before and after amounts as linked vertical points on one common axis. Changes contain distinct aspect labels up to 28 characters and before/after amounts. Required distinct beforeLabel and afterLabel up to 16 characters identify the two states. Preserve equality and direction without inferring improvement.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-dumbbell-vertical-paired-values.jsx",
+  "publication": {
+    "runId": "20261011T091116758Z-d861dcc8ec5d",
+    "reviewId": "20261011T172510749Z-0252ef821e52",
+    "draftSha256": "36b9c2ee89443ecc45e8efaba144282ac139d040f09da5bd383e997eb4330f7d",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Retail marketing channel hype cycle",
+  "subtext": "Where the growth team sees each channel today",
+  "entries": [
+    { "label": "AI shopping assistants", "stage": "trigger" },
+    { "label": "Shoppable livestreams", "stage": "peak" },
+    { "label": "Creator storefronts", "stage": "peak" },
+    { "label": "Retail media networks", "stage": "peak" },
+    { "label": "Metaverse showrooms", "stage": "trough" },
+    { "label": "Conversational SMS", "stage": "slope" },
+    { "label": "Loyalty apps", "stage": "plateau" },
+    { "label": "Paid search", "stage": "plateau" }
+  ]
+}

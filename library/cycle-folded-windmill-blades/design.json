@@ -1,0 +1,17 @@
+{
+  "id": "cycle-folded-windmill-blades",
+  "title": "Cycle · folded windmill turbine blades · central hub · split side callouts",
+  "description": "Five to eight curved folded-paper turbine blades wrapping cyclically around a machined circular hub, each blade sweeping outward to a sharp tip and tucking a darkened triangular fold pocket behind the neighboring blade, with contrast-checked blade icons and balanced left/right linked callout cards.",
+  "usageNote": "Use for a five-to-eight stage recurring cycle, operating flywheel, or holistic capability wheel centered on one unifying core theme. Not for linear timelines, branching workflows, or quantitative charts.",
+  "categories": [
+    "cycle",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "cycle-folded-windmill-blades.jsx",
+  "publication": {
+    "runId": "20261201T192156831Z-d5674b9f27b0",
+    "reviewId": "20261201T192749736Z-326e76f8bbf4",
+    "draftSha256": "bf640c4b64f7ee12381b3acb156cac24bdca2604ae24138e8b5762598f5b1efd",
+    "fontId": "inter"
+  }
+}

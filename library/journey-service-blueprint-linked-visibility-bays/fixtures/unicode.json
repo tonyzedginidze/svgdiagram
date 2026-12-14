@@ -1,0 +1,37 @@
+{
+  "label": "Ligne de visibilité",
+  "lanes": [
+    {
+      "id": "action",
+      "title": "Demandes du patient"
+    },
+    {
+      "id": "frontstage",
+      "title": "Activités visibles"
+    },
+    {
+      "id": "backstage",
+      "title": "Activités internes"
+    }
+  ],
+  "stages": [
+    {
+      "title": "Réserver",
+      "action": "Choisir une disponibilité",
+      "frontstage": "Confirmer le rendez-vous à Zürich",
+      "backstage": "Préparer le dossier à Zürich"
+    },
+    {
+      "title": "Arrivée",
+      "action": "Choisir une disponibilité",
+      "frontstage": "Confirmer le rendez-vous à Zürich",
+      "backstage": "Préparer le dossier à Zürich"
+    },
+    {
+      "title": "Réévaluer",
+      "action": "Choisir une disponibilité",
+      "frontstage": "Confirmer le rendez-vous à Zürich",
+      "backstage": "Préparer le dossier à Zürich"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "unit": "A",
+  "sections": [
+    {
+      "name": "B",
+      "kind": "stalls"
+    },
+    {
+      "name": "C",
+      "kind": "stalls"
+    }
+  ],
+  "classes": [
+    {
+      "label": "D",
+      "price": 0
+    },
+    {
+      "label": "E",
+      "price": 0
+    }
+  ],
+  "rows": [
+    {
+      "section": "B",
+      "group": "D",
+      "sideSeats": 0,
+      "centerSeats": 4,
+      "activeCount": 0
+    },
+    {
+      "section": "B",
+      "group": "E",
+      "sideSeats": 0,
+      "centerSeats": 4,
+      "activeCount": 0
+    },
+    {
+      "section": "B",
+      "group": "D",
+      "sideSeats": 0,
+      "centerSeats": 4,
+      "activeCount": 0
+    },
+    {
+      "section": "C",
+      "group": "E",
+      "sideSeats": 0,
+      "centerSeats": 4,
+      "activeCount": 0
+    },
+    {
+      "section": "C",
+      "group": "D",
+      "sideSeats": 0,
+      "centerSeats": 4,
+      "activeCount": 0
+    },
+    {
+      "section": "C",
+      "group": "E",
+      "sideSeats": 0,
+      "centerSeats": 4,
+      "activeCount": 0
+    }
+  ]
+}

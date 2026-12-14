@@ -1,0 +1,45 @@
+{
+  "levelLabel": "A",
+  "levels": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    },
+    {
+      "name": "C"
+    }
+  ],
+  "groups": [
+    {
+      "name": "D"
+    },
+    {
+      "name": "E"
+    }
+  ],
+  "currentLabel": "F",
+  "entries": [
+    {
+      "name": "G",
+      "group": "D",
+      "currentLevel": "A"
+    },
+    {
+      "name": "H",
+      "group": "D",
+      "currentLevel": "A"
+    },
+    {
+      "name": "I",
+      "group": "E",
+      "currentLevel": "A"
+    },
+    {
+      "name": "J",
+      "group": "E",
+      "currentLevel": "A"
+    }
+  ]
+}

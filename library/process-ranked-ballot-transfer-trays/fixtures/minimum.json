@@ -1,0 +1,34 @@
+{
+  "candidates": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    },
+    {
+      "name": "C"
+    }
+  ],
+  "ballots": [
+    {
+      "ranking": [
+        "A"
+      ],
+      "count": 2
+    },
+    {
+      "ranking": [
+        "B"
+      ],
+      "count": 1
+    },
+    {
+      "ranking": [
+        "B",
+        "A"
+      ],
+      "count": 1
+    }
+  ]
+}

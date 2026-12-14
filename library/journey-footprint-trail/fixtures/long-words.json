@@ -1,0 +1,30 @@
+{
+  "title": "Projektauftaktgespräch und Vertragsverlängerung",
+  "subtext": "Entscheidungsgrundlagen für die Ressourcenallokation und Qualitätsüberprüfung",
+  "steps": [
+    {
+      "title": "Projektauftaktgespräch",
+      "description": "Datenqualitätsüberprüfung für Projektauftaktgespräch"
+    },
+    {
+      "title": "Configure-Kontrolle",
+      "description": "Einführungsdokumentation für Arbeitsbereichseinrichtung"
+    },
+    {
+      "title": "Bestandsdatenmigration",
+      "description": "Kundenkommunikationsplan für Bestandsdatenmigration"
+    },
+    {
+      "title": "Anwendungsschulung",
+      "description": "Geschäftsprozessanalyse für Anwendungsschulung"
+    },
+    {
+      "title": "Produktivsystemstart",
+      "description": "Produktivsystemüberwachung für Produktivsystemstart"
+    },
+    {
+      "title": "Vertragsverlängerung",
+      "description": "Anforderungsdokumentation für Vertragsverlängerung"
+    }
+  ]
+}

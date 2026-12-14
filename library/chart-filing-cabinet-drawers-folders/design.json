@@ -1,0 +1,17 @@
+{
+  "id": "chart-filing-cabinet-drawers-folders",
+  "title": "Chart · filing cabinet · drawers pulled out as far as their folders reach · one hanging folder per counted unit",
+  "description": "A steel filing cabinet with one drawer per category, top first. Each drawer holds one hanging folder per unit of its supplied count and opens exactly as far as its folders reach, so fuller drawers stick out further; empty drawers stay shut.",
+  "usageNote": "Use for backlogs or piles of open work by category: unanswered requests by team, open audit findings by area, pending documents by type, unfiled claims by status. Needs three to five categories with a supplied whole count each, and how many units one folder stands for. Not for values that are not counts, or for trends over time.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-filing-cabinet-drawers-folders.jsx",
+  "publication": {
+    "runId": "20261210T202515195Z-dabb13908f67",
+    "reviewId": "20261210T202810919Z-9dd906762438",
+    "draftSha256": "339dbe4c827621f2604935e0bce457f2d565ede1b746177fab46cf23d9fcb8b9",
+    "fontId": "inter"
+  }
+}

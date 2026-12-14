@@ -1,0 +1,23 @@
+{
+  "budget": 1,
+  "referenceLine": {
+    "value": 1,
+    "label": "C",
+    "belowLabel": "D",
+    "aboveLabel": "E"
+  },
+  "options": [
+    {
+      "name": "A",
+      "values": [
+        1
+      ]
+    },
+    {
+      "name": "B",
+      "values": [
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "plan-drawer-extension-clearance",
+  "title": "Drawer travel · matched cutaways · clearance-plane intersection",
+  "description": "The same tray moves from fully stowed to its requested extension. A fixed clearance plane cuts through exactly the portion of the requested drawer that would overrun.",
+  "usageNote": "Use for sliding drawers, equipment trays or pull-out storage on a straight track in a nominal geometry study.",
+  "categories": [
+    "comparison",
+    "anatomy"
+  ],
+  "sourceFile": "plan-drawer-extension-clearance.jsx",
+  "publication": {
+    "runId": "20261127T224135945Z-20776ce7fd5b",
+    "reviewId": "20261127T231723565Z-cf33a8c8c176",
+    "draftSha256": "f8f02ef17c187a6cfd70d2c863556de6a71cd469d69f0509d91ed9c611973c15",
+    "fontId": "inter"
+  }
+}

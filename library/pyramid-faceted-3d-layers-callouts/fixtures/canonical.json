@@ -1,0 +1,42 @@
+{
+  "title": "Enterprise strategy pyramid (illustrative)",
+  "subtext": "Six aligned layers translating long-term vision into daily execution and governance",
+  "levels": [
+    {
+      "label": "Vision",
+      "title": "North-Star Vision",
+      "description": "Define the multi-year market position and enduring customer impact.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "label": "Strategy",
+      "title": "Competitive Strategy",
+      "description": "Choose target segments, product differentiation, and capital priorities.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Initiatives",
+      "title": "Strategic Initiatives",
+      "description": "Fund cross-functional bets with measurable quarterly milestones.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Operations",
+      "title": "Core Operations",
+      "description": "Standardize delivery workflows, tooling, and service reliability.",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Culture",
+      "title": "People & Culture",
+      "description": "Align incentives, team autonomy, and shared decision principles.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "label": "Governance",
+      "title": "Risk & Governance",
+      "description": "Enforce security, compliance controls, and financial accountability.",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

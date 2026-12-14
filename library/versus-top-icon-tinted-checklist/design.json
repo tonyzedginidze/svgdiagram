@@ -1,0 +1,16 @@
+{
+  "id": "versus-top-icon-tinted-checklist",
+  "title": "Versus · top-center icon · accent-tinted cards · checklist",
+  "description": "Two cards side by side, each tinted with its accent color, with the icon centered at the top, then the name, traits, and checked points, joined by a VS badge.",
+  "usageNote": "Use for a contrast between exactly two options, such as two products, approaches, or plans. Not for processes, timelines, or three or more options.",
+  "categories": [
+    "comparison"
+  ],
+  "sourceFile": "versus-top-icon-tinted-checklist.jsx",
+  "publication": {
+    "runId": "20261001T183252310Z-d9a97c067539",
+    "reviewId": "20261001T183327229Z-7792235c89a0",
+    "draftSha256": "0a16511496df3fb52b21f0e615a1a8b8eca67adab22971a16e16e415d6db170b",
+    "fontId": "inter"
+  }
+}

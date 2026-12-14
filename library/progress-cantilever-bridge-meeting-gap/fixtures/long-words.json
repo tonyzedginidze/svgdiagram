@@ -1,0 +1,43 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "leftLabel": "Anwendungsanalyse",
+  "rightLabel": "Kundenbetreuung",
+  "milestones": [
+    {
+      "label": "Betriebsplanung",
+      "side": "left",
+      "kind": "done"
+    },
+    {
+      "label": "Qualitätskontrolle",
+      "side": "left",
+      "kind": "done"
+    },
+    {
+      "label": "Anwendungsanalyse",
+      "side": "left",
+      "kind": "done"
+    },
+    {
+      "label": "Kundenbetreuung",
+      "side": "left",
+      "kind": "planned"
+    },
+    {
+      "label": "Zugriffsplanung",
+      "side": "right",
+      "kind": "done"
+    },
+    {
+      "label": "Datenverarbeitung",
+      "side": "right",
+      "kind": "done"
+    },
+    {
+      "label": "Arbeitsverteilung",
+      "side": "right",
+      "kind": "planned"
+    }
+  ]
+}

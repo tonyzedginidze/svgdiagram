@@ -1,0 +1,17 @@
+{
+  "id": "hub-orbit-rings-icon-satellites",
+  "title": "Hub orbit · labeled rings · icon satellites",
+  "description": "Three to ten named icon or logo satellites on one or two explicitly supplied group rings, with measured names and arcs segmented around badges and ring labels.",
+  "usageNote": "Use for one center and three to ten named ecosystem members, grouped into one or two supplied rings. Ring distance is schematic and does not encode closeness, strength or rank. Not for ordered steps, timelines, cycles, comparisons or multi-level hierarchies.",
+  "categories": [
+    "hub-and-spoke"
+  ],
+  "sourceFile": "hub-orbit-rings-icon-satellites.jsx",
+  "wet": "high",
+  "publication": {
+    "runId": "20261005T140417087Z-46e6d406e2e5",
+    "reviewId": "20261005T184414274Z-00adff054afb",
+    "draftSha256": "882da7f2b0535812b28db355ea68955bd8a8ae491b6477b8c8c21314af70bd6a",
+    "fontId": "inter"
+  }
+}

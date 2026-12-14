@@ -1,0 +1,75 @@
+{
+  "title": "Illustrative family records",
+  "subtext": "All names and relationships are fictional.",
+  "people": [
+    {
+      "id": "a",
+      "name": "Alexandria-Christopherson",
+      "birthYear": 1815,
+      "deathYear": 1886,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "b",
+      "name": "Maximilian-Willoughby",
+      "birthYear": 1816,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "c",
+      "name": "Evangeline-Montgomery",
+      "birthYear": 1842,
+      "deathYear": 1913,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "d",
+      "name": "Eleanor-Martínez-Ortega",
+      "birthYear": 1843,
+      "deathYear": 1914,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "e",
+      "name": "Christopher-Rutherford",
+      "birthYear": 1865,
+      "deathYear": 1936,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "f",
+      "name": "Konstantinos-Papadopoulos",
+      "birthYear": 1866,
+      "deathYear": 1937,
+      "vitalStatus": "deceased"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a",
+        "b"
+      ],
+      "children": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "parents": [
+        "c"
+      ],
+      "children": [
+        "e"
+      ]
+    },
+    {
+      "parents": [
+        "d"
+      ],
+      "children": [
+        "f"
+      ]
+    }
+  ]
+}

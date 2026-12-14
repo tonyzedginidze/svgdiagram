@@ -1,0 +1,11 @@
+{
+  "name": "A",
+  "branches": [
+    {
+      "label": "B"
+    },
+    {
+      "label": "C"
+    }
+  ]
+}

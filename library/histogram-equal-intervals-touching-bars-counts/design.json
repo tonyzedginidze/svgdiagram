@@ -1,0 +1,16 @@
+{
+  "id": "histogram-equal-intervals-touching-bars-counts",
+  "title": "Histogram · equal intervals · touching bars · counts",
+  "description": "Three to ten contiguous equal-width numeric intervals form touching bars from a zero baseline. Heights and end labels show supplied counts, with every boundary labeled and empty bins retained.",
+  "usageNote": "Show pre-binned response times, ages, dimensions or prices with supplied counts in equal numeric intervals. Not for unequal-width bins, open-ended intervals, raw samples needing binning, missing counts, cumulative distributions, multiple series or category comparisons. No endpoint-inclusion convention is inferred.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "histogram-equal-intervals-touching-bars-counts.jsx",
+  "publication": {
+    "runId": "20261011T021901911Z-53061063cbf1",
+    "reviewId": "20261011T073132134Z-fcf115615cd6",
+    "draftSha256": "ba3b37809af8ccad6c7c9f257d286eb188e270279bd70f405a8644ce650ee9ee",
+    "fontId": "inter"
+  }
+}

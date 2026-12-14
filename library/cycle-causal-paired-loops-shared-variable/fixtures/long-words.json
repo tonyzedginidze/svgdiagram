@@ -1,0 +1,66 @@
+{
+  "title": "Interdependent self-reinforcing and counterbalancing knowledge-sharing loops",
+  "subtext": "Illustrative organisational-learning hypotheses",
+  "subject": {
+    "id": "KN1",
+    "title": "Knowledge-base articles"
+  },
+  "left": {
+    "title": "Self-reinforcing-onboarding",
+    "nodes": [
+      {
+        "id": "SE1",
+        "title": "Search-success-rate"
+      },
+      {
+        "id": "CO1",
+        "title": "Contributor-motivation"
+      }
+    ]
+  },
+  "right": {
+    "title": "Counterbalancing-maintenance",
+    "nodes": [
+      {
+        "id": "ST1",
+        "title": "Outdated-documentation"
+      },
+      {
+        "id": "TR1",
+        "title": "Reader-trustworthiness"
+      }
+    ]
+  },
+  "edges": [
+    {
+      "from": "KN1",
+      "to": "SE1",
+      "polarity": "positive"
+    },
+    {
+      "from": "SE1",
+      "to": "CO1",
+      "polarity": "positive"
+    },
+    {
+      "from": "CO1",
+      "to": "KN1",
+      "polarity": "positive"
+    },
+    {
+      "from": "KN1",
+      "to": "ST1",
+      "polarity": "positive"
+    },
+    {
+      "from": "ST1",
+      "to": "TR1",
+      "polarity": "negative"
+    },
+    {
+      "from": "TR1",
+      "to": "KN1",
+      "polarity": "positive"
+    }
+  ]
+}

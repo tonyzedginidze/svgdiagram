@@ -1,0 +1,17 @@
+{
+  "title": "Learning to lead an engineering team",
+  "levels": [
+    {
+      "title": "Contribute",
+      "description": "Complete a scoped task."
+    },
+    {
+      "title": "Collaborate",
+      "description": "Coordinate the work of a small project team."
+    },
+    {
+      "title": "Lead",
+      "description": "Set direction, resolve trade-offs and help others make sound technical choices."
+    }
+  ]
+}

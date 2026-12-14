@@ -1,0 +1,35 @@
+{
+  "title": "Enterprise pipeline for the fiscal year, from marketing leads to signed contract",
+  "subtext": "Pipeline counts by stage across North America, Europe, and Asia Pacific, reported by the revenue operations team weekly.",
+  "stages": [
+    {
+      "title": "Marketing qualified leads in CRM",
+      "value": "18,640 leads"
+    },
+    {
+      "title": "Sales accepted after first calls",
+      "value": "9,544 people",
+      "rate": "51.20%"
+    },
+    {
+      "title": "Discovery calls with buyer teams",
+      "value": "5,231 buyers",
+      "rate": "54.81%"
+    },
+    {
+      "title": "Security reviews and pilots done",
+      "value": "2,713 trials",
+      "rate": "51.86%"
+    },
+    {
+      "title": "Proposals sent with annual terms",
+      "value": "1,482 offers",
+      "rate": "54.63%"
+    },
+    {
+      "title": "Contracts signed by the customer",
+      "value": "731 accounts",
+      "rate": "49.33%"
+    }
+  ]
+}

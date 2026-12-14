@@ -1,0 +1,48 @@
+{
+  "title": "Développement des réclamations à Zürich",
+  "subtext": "Exemple fictif · paiements cumulés, total estimé par année d’origine",
+  "unit": "franç. CHF",
+  "cohorts": [
+    {
+      "label": "Origine à Łódź"
+    },
+    {
+      "label": "Origine à İzmir"
+    },
+    {
+      "label": "Origine à Brno"
+    }
+  ],
+  "observations": [
+    {
+      "cohort": "Origine à Łódź",
+      "ageIndex": 1,
+      "value": 1.2
+    },
+    {
+      "cohort": "Origine à Łódź",
+      "ageIndex": 2,
+      "value": 2.4
+    },
+    {
+      "cohort": "Origine à Łódź",
+      "ageIndex": 3,
+      "value": 3.1
+    },
+    {
+      "cohort": "Origine à İzmir",
+      "ageIndex": 1,
+      "value": 2.1
+    },
+    {
+      "cohort": "Origine à İzmir",
+      "ageIndex": 2,
+      "value": 3.12
+    },
+    {
+      "cohort": "Origine à Brno",
+      "ageIndex": 1,
+      "value": 2.19
+    }
+  ]
+}

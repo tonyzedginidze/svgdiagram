@@ -1,0 +1,26 @@
+{
+  "title": "Unternehmensfinanzierungsschritte",
+  "subtext": "Umsatzsteigerung/Vertragsabschluss",
+  "milestones": [
+    {
+      "title": "Unternehmensberatung",
+      "value": 25,
+      "description": "Kapazitätsüberwachung/Umsatzentwicklung"
+    },
+    {
+      "title": "Versorgungsnetz",
+      "value": 27,
+      "description": "Datenqualitätsbericht/Umsatzentwicklung"
+    },
+    {
+      "title": "Kundenrückgewinnung",
+      "value": 51,
+      "description": "Auftragsverfolgung/Umsatzentwicklung"
+    },
+    {
+      "title": "Auftragsüberwachung",
+      "value": 81,
+      "description": "Vertragsverhandlungen/Umsatzentwicklung"
+    }
+  ]
+}

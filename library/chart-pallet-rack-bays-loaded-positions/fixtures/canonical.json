@@ -1,0 +1,13 @@
+{
+  "title": "Aisle C pallet positions in use",
+  "subtext": "Loaded positions against each zone's capacity at Monday's stock count",
+  "unit": "pallet positions",
+  "valueLabel": "Loaded",
+  "remainingLabel": "Free",
+  "resources": [
+    { "label": "Ambient grocery", "capacity": 10, "value": 9 },
+    { "label": "Household goods", "capacity": 8, "value": 5 },
+    { "label": "Seasonal stock", "capacity": 6, "value": 2 },
+    { "label": "Returns hold", "capacity": 4, "value": 4 }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "timeline-isometric-value-height-duration-slabs-milestone-flags",
+  "title": "Timeline · isometric stepped slabs end to end · length is phase duration · height is one shared value · milestone flags at exact years",
+  "description": "Two to five projected slabs stand end to end on one gently receding plinth, each slab's length exactly proportional to its phase's duration in years and its height exactly proportional to the phase's value of one shared measure from a common zero; each phase's value and name hang below the plinth, the plinth's front carries a tick and year at every phase boundary, two to seven milestones stand as flags on the slab tops at their exact years, and a key names what height and length show.",
+  "usageNote": "Use for a growth story told in consecutive multi-year phases where each phase has one supplied value of a shared measure, such as headcount or revenue by company era, users by product stage, population by city period or budget by programme phase, with a few dated milestones. Not when phases lack values, overlap, or need month-level dates, nor for several measures per phase or more than a handful of milestones.",
+  "categories": [
+    "timeline"
+  ],
+  "sourceFile": "timeline-isometric-value-height-duration-slabs-milestone-flags.jsx",
+  "publication": {
+    "runId": "20261017T152145938Z-1d1c31e5a910",
+    "reviewId": "20261017T160233415Z-db134864f840",
+    "draftSha256": "12e96c6b284c32d3c32e92155d36eb558e17fa3f4314130f3ddec8684f3f641a",
+    "fontId": "inter"
+  }
+}

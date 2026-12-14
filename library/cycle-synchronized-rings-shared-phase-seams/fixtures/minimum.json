@@ -1,0 +1,54 @@
+{
+  "center": "A",
+  "tracks": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "phases": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    },
+    {
+      "name": "C"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "label": "A"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "label": "B"
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "label": "C"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "label": "D"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "label": "E"
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "label": "F"
+    }
+  ]
+}

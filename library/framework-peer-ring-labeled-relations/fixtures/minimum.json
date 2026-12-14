@@ -1,0 +1,38 @@
+{
+  "footnote": "Pairs read sender / receiver; crossings are not additional nodes.",
+  "nodes": [
+    {
+      "id": "B",
+      "name": "C"
+    },
+    {
+      "id": "D",
+      "name": "E"
+    },
+    {
+      "id": "F",
+      "name": "G"
+    },
+    {
+      "id": "H",
+      "name": "I"
+    }
+  ],
+  "edges": [
+    {
+      "from": "B",
+      "to": "D",
+      "label": "L"
+    },
+    {
+      "from": "D",
+      "to": "F",
+      "label": "O"
+    },
+    {
+      "from": "F",
+      "to": "H",
+      "label": "R"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "A new idea earns funding only when it holds up on all three",
+  "center": "Value for the buyer",
+  "pillars": [
+    {
+      "label": "Evaluate market demand",
+      "description": "Record the decisions and evidence needed to make the next review productive with the team.",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Test new product ideas",
+      "description": "Record the decisions and evidence needed to make the next review productive before launch.",
+      "icon": "tabler:tools"
+    },
+    {
+      "label": "Review team experience",
+      "description": "Ask delivery teams to share recent examples and explain what made them work with the team.",
+      "icon": "tabler:coins"
+    }
+  ]
+}

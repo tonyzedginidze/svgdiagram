@@ -1,0 +1,15 @@
+{
+  "title": "Checkout team delivery flow",
+  "subtext": "User stories at each stage of the current quarter",
+  "unit": "stories",
+  "markValue": 4,
+  "stages": [
+    { "title": "Product backlog", "count": 46, "description": "Ranked by the product owner and refined every Wednesday" },
+    { "title": "Sprint backlog", "count": 14, "description": "Pulled in at sprint planning against team capacity" },
+    { "title": "In sprint", "count": 9, "description": "Built, reviewed and tested, checked at the daily stand-up" },
+    { "title": "Increment", "count": 5, "description": "Done and shown at the sprint review, ready to ship" },
+    { "title": "Released", "count": 30, "description": "Live for every customer since the start of the quarter" }
+  ],
+  "repeatStage": "In sprint",
+  "repeatLabel": "Two-week sprints"
+}

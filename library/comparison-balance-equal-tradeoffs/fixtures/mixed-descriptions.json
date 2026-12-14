@@ -1,0 +1,11 @@
+{
+  "title": "A deliberate product trade-off",
+  "subtext": "Illustrative balance; no numeric weights implied",
+  "left": {
+    "label": "Speed"
+  },
+  "right": {
+    "label": "Confidence",
+    "description": "Reduce costly mistakes"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Everything we need to plan before the company offsite in Lisbon this coming June",
+  "subtext": "Owners for each area are assigned in the planning doc, and each open question should be settled before the April review.",
+  "topic": "Company offsite for the whole team, June",
+  "branches": [
+    {
+      "label": "Agenda for the strategy days",
+      "icon": "tabler:calendar-event",
+      "points": [
+        "Book rooms near the venue by March 1",
+        "Confirm vegan and gluten-free menus.",
+        "Share the final agenda two weeks out",
+        "Collect travel receipts in one week.",
+        "Send the survey on the Monday after."
+      ]
+    },
+    {
+      "label": "Travel, hotel, and transfers",
+      "icon": "tabler:plane",
+      "points": [
+        "Book rooms near the venue by March 1",
+        "Confirm vegan and gluten-free menus.",
+        "Share the final agenda two weeks out",
+        "Collect travel receipts in one week.",
+        "Send the survey on the Monday after."
+      ]
+    },
+    {
+      "label": "Workshops and team exercises",
+      "icon": "tabler:users",
+      "points": [
+        "Book rooms near the venue by March 1",
+        "Confirm vegan and gluten-free menus.",
+        "Share the final agenda two weeks out",
+        "Collect travel receipts in one week.",
+        "Send the survey on the Monday after."
+      ]
+    },
+    {
+      "label": "Budget, approvals, and costs",
+      "icon": "tabler:coin",
+      "points": [
+        "Book rooms near the venue by March 1",
+        "Confirm vegan and gluten-free menus.",
+        "Share the final agenda two weeks out",
+        "Collect travel receipts in one week.",
+        "Send the survey on the Monday after."
+      ]
+    },
+    {
+      "label": "Catering and dietary choices",
+      "icon": "tabler:salad",
+      "points": [
+        "Book rooms near the venue by March 1",
+        "Confirm vegan and gluten-free menus.",
+        "Share the final agenda two weeks out",
+        "Collect travel receipts in one week.",
+        "Send the survey on the Monday after."
+      ]
+    },
+    {
+      "label": "Team emails before departure",
+      "icon": "tabler:mail",
+      "points": [
+        "Book rooms near the venue by March 1",
+        "Confirm vegan and gluten-free menus.",
+        "Share the final agenda two weeks out",
+        "Collect travel receipts in one week.",
+        "Send the survey on the Monday after."
+      ]
+    },
+    {
+      "label": "Accessibility and well-being",
+      "icon": "tabler:heart",
+      "points": [
+        "Book rooms near the venue by March 1",
+        "Confirm vegan and gluten-free menus.",
+        "Share the final agenda two weeks out",
+        "Collect travel receipts in one week.",
+        "Send the survey on the Monday after."
+      ]
+    },
+    {
+      "label": "Follow-ups after the offsite",
+      "icon": "tabler:checklist",
+      "points": [
+        "Book rooms near the venue by March 1",
+        "Confirm vegan and gluten-free menus.",
+        "Share the final agenda two weeks out",
+        "Collect travel receipts in one week.",
+        "Send the survey on the Monday after."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Éáçh réléásé réáçhés fürthér",
+  "subtext": "Höw thé sçhédülíñg ápp gréw fröm öñé çlíñíç tö á ñátíöñál röllöüt",
+  "center": "Réléásé lööp",
+  "stages": [
+    {
+      "title": "Lístéñ",
+      "icon": "tabler:message-circle"
+    },
+    {
+      "title": "Büíld",
+      "icon": "tabler:hammer"
+    },
+    {
+      "title": "Shíp",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Méásüré",
+      "icon": "tabler:chart-line"
+    }
+  ],
+  "rounds": [
+    {
+      "title": "Pílöt wíth öñé çlíñíç",
+      "description": "Twélvé stáff tést böökíñg áñd rémíñdérs by háñd"
+    },
+    {
+      "title": "Régíöñál bétá",
+      "description": "Éíght çlíñíçs ádd wáítlísts áñd sélf-sérvíçé résçhédülíñg"
+    },
+    {
+      "title": "Ñátíöñál röllöüt",
+      "description": "Áll sítés mövé övér wíth íñtégrátíöñs áñd süppört"
+    }
+  ],
+  "outcome": {
+    "title": "Öñé systém för évéry síté"
+  }
+}

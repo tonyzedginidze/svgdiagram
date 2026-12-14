@@ -1,0 +1,44 @@
+{
+  "title": "Quarterly enterprise pipeline sources (illustrative)",
+  "subtext": "Four demand channels normalized and scored into one committed sales pipeline",
+  "prefix": "$",
+  "suffix": "M",
+  "inputs": [
+    {
+      "title": "Inbound Organic",
+      "description": "High-intent search and technical documentation signups.",
+      "icon": "tabler:world-search",
+      "value": 6.4
+    },
+    {
+      "title": "Partner Ecosystem",
+      "description": "Co-sell referrals from cloud and systems integrators.",
+      "icon": "tabler:users-group",
+      "value": 4.8
+    },
+    {
+      "title": "Product-Led Trials",
+      "description": "Self-serve workspaces crossing enterprise seat thresholds.",
+      "icon": "tabler:bolt",
+      "value": 3.2
+    },
+    {
+      "title": "Outbound Strategic",
+      "description": "Targeted executive outreach into named enterprise accounts.",
+      "icon": "tabler:target-arrow",
+      "value": 1.6
+    }
+  ],
+  "process": {
+    "title": "Qualification & Routing",
+    "description": "Deduplicate accounts, enrich firmographics, and assign high-intent buyers to regional reps within 15 minutes."
+  },
+  "note": {
+    "title": "Attribution Basis",
+    "description": "First-touch sourced credit tracked across 90-day enterprise sales cycles with shared CRM definitions."
+  },
+  "outcome": {
+    "title": "Qualified Pipeline",
+    "description": "Unified quarterly forecast committed to regional account teams."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Moving support to regional pods à Liège",
+  "subtext": "Illustrative change plan for a customer support reorganisation à São Paulo",
+  "stages": [
+    {
+      "description": "Québec",
+      "points": [
+        "Liège",
+        "Malmö",
+        "Hold listening sessions à Genève"
+      ]
+    },
+    {
+      "description": "Liège",
+      "points": [
+        "Liège",
+        "Malmö",
+        "Genève"
+      ]
+    },
+    {
+      "description": "Lock the pod model into everyday work à Malmö",
+      "points": [
+        "Liège",
+        "Retire the central queue à Malmö",
+        "Genève"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "org-chart-nested-arched-scopes-owned-role-rows",
+  "title": "Org chart · nested arched scopes · owned role rows",
+  "description": "One outer leadership enclosure contains two smaller manager arches. Each manager owns two full role rows inside the same boundary, expressing the reporting tree through nested space.",
+  "usageNote": "A programme team, a workshop operation or a small venue with one lead, two managers and two reports per manager. Every immediate enclosure means reports to its heading. No matrix reporting, functional-only grouping or numerical headcount scale.",
+  "categories": [
+    "org-chart",
+    "tree"
+  ],
+  "sourceFile": "org-chart-nested-arched-scopes-owned-role-rows.jsx",
+  "publication": {
+    "runId": "20261101T115539804Z-362c27174927",
+    "reviewId": "20261101T120048537Z-1b2f92401942",
+    "draftSha256": "3b45094ef839e7828ae2fd5fce88864b59da54415b1ba2b3ae803d56eef49be1",
+    "fontId": "inter"
+  }
+}

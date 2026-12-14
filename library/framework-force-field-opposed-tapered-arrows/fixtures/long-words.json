@@ -1,0 +1,26 @@
+{
+  "title": "Illustrative technology migration",
+  "center": "Telecommunications infrastructure",
+  "drivingLabel": "Advantages",
+  "restrainingLabel": "Concerns",
+  "driving": [
+    {
+      "label": "Interoperability",
+      "strength": 4
+    },
+    {
+      "label": "Internationalization",
+      "strength": 2
+    }
+  ],
+  "restraining": [
+    {
+      "label": "Interdependencies",
+      "strength": 3
+    },
+    {
+      "label": "Cybersecurity",
+      "strength": 5
+    }
+  ]
+}

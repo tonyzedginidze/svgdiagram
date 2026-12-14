@@ -1,0 +1,15 @@
+{
+  "name": "A",
+  "description": "A",
+  "durationLabel": "A",
+  "entries": [
+    {
+      "label": "A",
+      "value": 0
+    },
+    {
+      "label": "B",
+      "value": 0
+    }
+  ]
+}

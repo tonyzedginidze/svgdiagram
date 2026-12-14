@@ -1,0 +1,85 @@
+{
+  "quadrants": [
+    "Techniques",
+    "Platforms",
+    "Tools",
+    "Languages & frameworks"
+  ],
+  "rings": [
+    "Adopt",
+    "Trial",
+    "Assess"
+  ],
+  "entries": [
+    {
+      "label": "Trunk-based development",
+      "quadrant": "Techniques",
+      "ring": 0
+    },
+    {
+      "label": "Decision records",
+      "quadrant": "Techniques",
+      "ring": 0
+    },
+    {
+      "label": "Feature flags",
+      "quadrant": "Techniques",
+      "ring": 1
+    },
+    {
+      "label": "Platform engineering",
+      "quadrant": "Techniques",
+      "ring": 2
+    },
+    {
+      "label": "Kubernetes",
+      "quadrant": "Platforms",
+      "ring": 0
+    },
+    {
+      "label": "Cloudflare Workers",
+      "quadrant": "Platforms",
+      "ring": 1
+    },
+    {
+      "label": "Self-hosted Jenkins",
+      "quadrant": "Platforms",
+      "ring": 2
+    },
+    {
+      "label": "Terraform",
+      "quadrant": "Tools",
+      "ring": 0
+    },
+    {
+      "label": "OpenTelemetry",
+      "quadrant": "Tools",
+      "ring": 1
+    },
+    {
+      "label": "Renovate",
+      "quadrant": "Tools",
+      "ring": 1
+    },
+    {
+      "label": "AI code review",
+      "quadrant": "Tools",
+      "ring": 2
+    },
+    {
+      "label": "TypeScript",
+      "quadrant": "Languages & frameworks",
+      "ring": 0
+    },
+    {
+      "label": "Bun",
+      "quadrant": "Languages & frameworks",
+      "ring": 2
+    },
+    {
+      "label": "AngularJS",
+      "quadrant": "Languages & frameworks",
+      "ring": 2
+    }
+  ]
+}

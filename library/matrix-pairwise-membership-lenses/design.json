@@ -1,0 +1,17 @@
+{
+  "id": "matrix-pairwise-membership-lenses",
+  "title": "Pairwise membership · triangular matrix · scaled overlap lenses",
+  "description": "Each crossing redraws two sets on the same area scale. Intersections come from shared member IDs, so a small lens, an empty gap and complete containment have distinct meanings.",
+  "usageNote": "Use for four named lists on one identity basis, such as pilot audiences, service entitlements or event participation. Each circle's size stays constant across the matrix.",
+  "categories": [
+    "matrix",
+    "venn"
+  ],
+  "sourceFile": "matrix-pairwise-membership-lenses.jsx",
+  "publication": {
+    "runId": "20261127T222721802Z-64c9ca20000e",
+    "reviewId": "20261127T225213676Z-a2ee64feb9eb",
+    "draftSha256": "2a639968fdafa1b95ccc228a3b2c0973fdcec30a66d106fc41145aae1769ef4a",
+    "fontId": "inter"
+  }
+}

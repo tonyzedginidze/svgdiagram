@@ -1,0 +1,9 @@
+{
+  "title": "Three onboarding routes, one shared start",
+  "subtext": "First month for new hires by team",
+  "routes": [
+    { "name": "Sales", "stations": ["Welcome day", "Product tour", "CRM training", "Pitch practice", "First customer call"] },
+    { "name": "Support", "stations": ["Welcome day", "Product tour", "Help desk tools", "Security basics", "Shadow shifts", "Solo ticket queue"] },
+    { "name": "Engineering", "stations": ["Welcome day", "Dev environment", "Security basics", "Codebase tour", "First release"] }
+  ]
+}

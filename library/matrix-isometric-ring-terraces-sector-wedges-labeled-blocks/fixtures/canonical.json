@@ -1,0 +1,17 @@
+{
+  "title": "Growth portfolio by ambition",
+  "rings": ["Core", "Adjacent", "Transformational"],
+  "groups": ["Consumer", "Small business", "Enterprise"],
+  "entries": [
+    { "label": "One-tap checkout", "group": "Consumer", "ring": 0 },
+    { "label": "Loyalty refresh", "group": "Consumer", "ring": 0 },
+    { "label": "Self-serve invoicing", "group": "Small business", "ring": 0 },
+    { "label": "SSO and audit logs", "group": "Enterprise", "ring": 0 },
+    { "label": "Buy now, pay later", "group": "Consumer", "ring": 1 },
+    { "label": "Payroll add-on", "group": "Small business", "ring": 1 },
+    { "label": "Partner marketplace", "group": "Enterprise", "ring": 1 },
+    { "label": "AI shopping assistant", "group": "Consumer", "ring": 2 },
+    { "label": "Cash-flow forecasting", "group": "Small business", "ring": 2 },
+    { "label": "Embedded finance API", "group": "Enterprise", "ring": 2 }
+  ]
+}

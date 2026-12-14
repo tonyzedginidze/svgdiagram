@@ -1,0 +1,55 @@
+{
+  "unit": "A",
+  "xAxis": {
+    "label": "A",
+    "low": "A",
+    "high": "A"
+  },
+  "yAxis": {
+    "label": "A",
+    "low": "A",
+    "high": "A"
+  },
+  "accurateWithin": 2,
+  "preciseWithin": 3,
+  "groups": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "observations": [
+    {
+      "group": "A",
+      "x": -1,
+      "y": -1
+    },
+    {
+      "group": "A",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "group": "A",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "group": "B",
+      "x": 9,
+      "y": -1
+    },
+    {
+      "group": "B",
+      "x": 10,
+      "y": 0
+    },
+    {
+      "group": "B",
+      "x": 11,
+      "y": 1
+    }
+  ]
+}

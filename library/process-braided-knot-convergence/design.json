@@ -1,0 +1,16 @@
+{
+  "id": "process-braided-knot-convergence",
+  "title": "Process · six-point convergence · bent capsule arms · three-coil braided center knot",
+  "description": "Three input capsule arms on the left and three output capsule arms on the right converge through a central three-coil diagonal rope knot. Each arm carries a circular icon badge in its rounded outer cap alongside a bold title and optional short description in high-contrast ink. The upper and lower arms bend smoothly with circular-arc elbows into the central horizontal spine, where three tilted capsule coils bind the junction with directional cast shadows and subtle cylindrical shading.",
+  "usageNote": "Use when three distinct inputs, sources, or pillars converge through a shared core to produce three distinct outputs, deliverables, or outcomes: three data streams powering three analytics products, three strategic inputs driving three customer outcomes, or three resource streams funding three deliverables. The central knot expresses tight convergence and binding rather than sequential order or quantitative flow share. Not for timelines, branching decisions, quantitative Sankey proportions, or counts other than three inputs and three outputs.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-braided-knot-convergence.jsx",
+  "publication": {
+    "runId": "20261128T210333248Z-d4748dbc1098",
+    "reviewId": "20261128T212221501Z-c1e671b436c6",
+    "draftSha256": "b3a97c28c0e04b397fd503bd4d11de2dd8e62ae72401267a49b630cd764e91b8",
+    "fontId": "inter"
+  }
+}

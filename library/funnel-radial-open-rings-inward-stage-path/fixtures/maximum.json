@@ -1,0 +1,26 @@
+{
+  "stages": [
+    {
+      "title": "Identify suitable topics",
+      "description": "Compare each proposal with the agreed objectives"
+    },
+    {
+      "title": "Gather relevant evidence",
+      "description": "Gather practical evidence before the next review"
+    },
+    {
+      "title": "Compare feasible options",
+      "description": "Check every proposed change against the criteria"
+    },
+    {
+      "title": "Review incoming requests",
+      "description": "Compare each proposal with the agreed objectives"
+    },
+    {
+      "title": "Prepare suitable answers",
+      "description": "Gather practical evidence before the next review"
+    }
+  ],
+  "title": "Our complete view of the activities and relationships guiding our next decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps"
+}

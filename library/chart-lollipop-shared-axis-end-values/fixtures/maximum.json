@@ -1,0 +1,48 @@
+{
+  "title": "Annual change in training investment per employee across 10 business departments",
+  "subtext": "The change from last year is shown in US dollars per employee, with negative values indicating lower training investment",
+  "prefix": "USD",
+  "suffix": "per employee",
+  "bars": [
+    {
+      "label": "Enterprise cloud storage service",
+      "value": -300
+    },
+    {
+      "label": "Managed database hosting service",
+      "value": -200
+    },
+    {
+      "label": "Regional customer support groups",
+      "value": -100
+    },
+    {
+      "label": "Application security review team",
+      "value": 0
+    },
+    {
+      "label": "Enterprise account renewal teams",
+      "value": 100
+    },
+    {
+      "label": "Product analytics reporting team",
+      "value": 200
+    },
+    {
+      "label": "Internal infrastructure services",
+      "value": 300
+    },
+    {
+      "label": "International partnership groups",
+      "value": 400
+    },
+    {
+      "label": "Customer implementation services",
+      "value": 500
+    },
+    {
+      "label": "Developer productivity resources",
+      "value": 600
+    }
+  ]
+}

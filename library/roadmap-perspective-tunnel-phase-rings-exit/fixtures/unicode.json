@@ -1,0 +1,29 @@
+{
+  "title": "Turnaround plan · Zürich",
+  "subtext": "Two years from cash crisis to a profitable business · Łódź",
+  "goal": "İzmir",
+  "durationUnit": "months",
+  "elapsed": 11,
+  "phases": [
+    {
+      "title": "Stabilise cash · Zürich",
+      "duration": 3
+    },
+    {
+      "title": "Cut fixed costs · Łódź",
+      "duration": 5
+    },
+    {
+      "title": "İzmir",
+      "duration": 6
+    },
+    {
+      "title": "Québec",
+      "duration": 6
+    },
+    {
+      "title": "Grow margins · Malmö",
+      "duration": 4
+    }
+  ]
+}

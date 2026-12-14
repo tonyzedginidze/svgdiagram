@@ -1,0 +1,56 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Ten diverging execution streams linking shared platform foundations with market reach",
+  "groups": [
+    {
+      "title": "Review results with the team",
+      "description": "Shared data, automation, and reliability foundations that power every outward product and engineering stream."
+    },
+    {
+      "title": "Review results before launch",
+      "description": "Coordinated acquisition, partner operations, and retention channels turning capability into lasting growth."
+    }
+  ],
+  "branches": [
+    {
+      "label": "Review results by region",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Review partner readiness",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Review decision criteria",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "label": "Track outcomes by region",
+      "icon": "tabler:brain"
+    },
+    {
+      "label": "Track the plan by region",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Track milestone evidence",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Track service experience",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Record results by region",
+      "icon": "tabler:eye"
+    },
+    {
+      "label": "Record partner readiness",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "label": "Record decision criteria",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

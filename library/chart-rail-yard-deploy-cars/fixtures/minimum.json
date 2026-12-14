@@ -1,0 +1,19 @@
+{
+  "periods": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "lanes": [
+    "F",
+    "G",
+    "H"
+  ],
+  "positiveLabel": "I",
+  "negativeLabel": "J",
+  "countLabel": "K",
+  "totalLabel": "L",
+  "events": []
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Why customers stay",
+  "cards": [
+    {
+      "title": "Speed",
+      "description": "Pages load fast.",
+      "icon": "tabler:bolt"
+    },
+    {
+      "title": "Compliance without the paperwork",
+      "description": "Evidence for SOC 2 and ISO 27001 audits is collected continuously from every connected system, so audits take days instead of weeks.",
+      "icon": "tabler:file-certificate"
+    },
+    {
+      "title": "Support",
+      "description": "Real people answer within an hour, around the clock.",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Pricing",
+      "description": "One plan.",
+      "icon": "tabler:receipt"
+    },
+    {
+      "title": "Uptime",
+      "description": "Multi-region failover keeps the service up during outages.",
+      "icon": "tabler:server"
+    }
+  ]
+}

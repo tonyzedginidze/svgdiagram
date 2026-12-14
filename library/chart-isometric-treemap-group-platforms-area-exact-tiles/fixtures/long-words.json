@@ -1,0 +1,95 @@
+{
+  "title": "Comparison-of-annual-investment-across-customer-and-regional-business-operations",
+  "subtext": "Supplied-annual-planning-amounts-for-customer-programmes-and-regional-operations,-shown-per-original-reporting-sequences",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "groups": [
+    {
+      "name": "Customer-acquisition"
+    },
+    {
+      "name": "Product-partnerships"
+    },
+    {
+      "name": "Regional-development"
+    },
+    {
+      "name": "Enterprise-expansion"
+    },
+    {
+      "name": "Operational-planning"
+    }
+  ],
+  "tiles": [
+    {
+      "label": "Customer-service-improvement",
+      "group": "Customer-acquisition",
+      "value": 200
+    },
+    {
+      "label": "Enterprise-account-expansion",
+      "group": "Customer-acquisition",
+      "value": 190
+    },
+    {
+      "label": "Strategic-partner-activation",
+      "group": "Customer-acquisition",
+      "value": 180
+    },
+    {
+      "label": "Regional-business-operations",
+      "group": "Customer-acquisition",
+      "value": 170
+    },
+    {
+      "label": "Customer-research-operations",
+      "group": "Customer-acquisition",
+      "value": 160
+    },
+    {
+      "label": "Product-delivery-improvement",
+      "group": "Customer-acquisition",
+      "value": 150
+    },
+    {
+      "label": "International-market-support",
+      "group": "Product-partnerships",
+      "value": 140
+    },
+    {
+      "label": "Customer-training-investment",
+      "group": "Product-partnerships",
+      "value": 130
+    },
+    {
+      "label": "Quarterly-business-forecasts",
+      "group": "Product-partnerships",
+      "value": 120
+    },
+    {
+      "label": "Strategic-account-management",
+      "group": "Regional-development",
+      "value": 110
+    },
+    {
+      "label": "Operational-process-redesign",
+      "group": "Regional-development",
+      "value": 100
+    },
+    {
+      "label": "Regional-partner-development",
+      "group": "Enterprise-expansion",
+      "value": 90
+    },
+    {
+      "label": "Customer-success-investments",
+      "group": "Enterprise-expansion",
+      "value": 80
+    },
+    {
+      "label": "Enterprise-service-expansion",
+      "group": "Operational-planning",
+      "value": 70
+    }
+  ]
+}

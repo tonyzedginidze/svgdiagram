@@ -1,0 +1,16 @@
+{
+  "options": [
+    {
+      "name": "A",
+      "description": "A",
+      "icon": "tabler:code",
+      "value": 1
+    },
+    {
+      "name": "B",
+      "description": "B",
+      "icon": "tabler:shopping-cart",
+      "value": 0
+    }
+  ]
+}

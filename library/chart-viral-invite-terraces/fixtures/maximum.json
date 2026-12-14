@@ -1,0 +1,29 @@
+{
+  "title": "Referral invitations and signups across five rounds in North America in December",
+  "subtext": "Sample figures from the modeling exercise. The estimates are presented here for discussion at the next planning meeting.",
+  "unit": "customer records",
+  "markValue": 1000000000,
+  "total": 10000000000,
+  "rounds": [
+    {
+      "value": 10000000000,
+      "inviteCount": 20000000000
+    },
+    {
+      "value": 9000000000,
+      "inviteCount": 18000000000
+    },
+    {
+      "value": 8000000000,
+      "inviteCount": 16000000000
+    },
+    {
+      "value": 7000000000,
+      "inviteCount": 14000000000
+    },
+    {
+      "value": 6000000000,
+      "inviteCount": 12000000000
+    }
+  ]
+}

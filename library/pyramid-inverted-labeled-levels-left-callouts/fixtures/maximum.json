@@ -1,0 +1,30 @@
+{
+  "title": "Mobile app relaunch priorities, from the launch blockers down to the experiments",
+  "subtext": "Ranked by the product council after forty customer interviews and a review of support tickets from the last two quarters",
+  "levels": [
+    {
+      "title": "Launch blockers to fix first",
+      "description": "Sign-in, payments, and data sync must work on every supported phone before the relaunch can go live."
+    },
+    {
+      "title": "Core flows customers rely on",
+      "description": "Search, checkout, and order history cover most sessions, so they are redesigned and tested early on."
+    },
+    {
+      "title": "Improvements to the basic UX",
+      "description": "Clearer onboarding, better empty states, and saved filters remove the most common support questions."
+    },
+    {
+      "title": "Quality and performance work",
+      "description": "Faster cold starts, smaller downloads, and fewer crashes on old Android phones keep ratings healthy."
+    },
+    {
+      "title": "Delightful polishing touches",
+      "description": "Motion, haptics, and small illustrations make the app feel finished, but they can ship after launch."
+    },
+    {
+      "title": "Experiments for later rounds",
+      "description": "Widgets, a watch app, and voice ordering stay in the backlog until the key metrics are stable again."
+    }
+  ]
+}

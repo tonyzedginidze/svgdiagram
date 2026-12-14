@@ -1,0 +1,16 @@
+{
+  "id": "chart-isometric-stacked-prism-columns-segment-values",
+  "title": "Stacked columns · isometric square prisms · exact segment heights · values on segment faces · total above",
+  "description": "Three to eight projected square prisms of equal footprint stand corner-on in one row on a shared floor plinth, each split into two to four touching segments whose heights are exactly proportional to each series value on one common scale. Every segment's exact value sits on its lit face when the segment is tall enough, otherwise beside the column with a leader and a series swatch; the column total stands above it, category names sit on the plinth's front face and a series key follows below.",
+  "usageNote": "Use for two to four additive parts of one nonnegative measure across three to eight categories, such as revenue by region split by product line, headcount by department split by level, support tickets by month split by channel or spend by quarter split by cost type, when a solid presentation look suits the slide. Not for negative amounts, parts that do not add up to a meaningful total, shares of one whole, more than four series, long category names or precise reading against gridlines.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-isometric-stacked-prism-columns-segment-values.jsx",
+  "publication": {
+    "runId": "20261016T203448828Z-43ad0ddefc91",
+    "reviewId": "20261016T220021069Z-93ac70850863",
+    "draftSha256": "ef96f8f03fd97862b52cfe2386b2f0956616933272fe1239c029c8f5fea547e3",
+    "fontId": "inter"
+  }
+}

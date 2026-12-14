@@ -1,0 +1,17 @@
+{
+  "center": "Product strategy",
+  "segments": [
+    {
+      "label": "Customer needs"
+    },
+    {
+      "label": "Business model"
+    },
+    {
+      "label": "Technology"
+    },
+    {
+      "label": "Distribution"
+    }
+  ]
+}

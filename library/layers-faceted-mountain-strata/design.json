@@ -1,0 +1,17 @@
+{
+  "id": "layers-faceted-mountain-strata",
+  "title": "Layers · low-poly mountain massif · equal altitude strata with faceted seams · icon in each stratum · goal pennant on the summit · alternating side labels with leaders",
+  "description": "A low-poly mountain massif with stepped shoulders, its facets lit from the left and shaded right of a winding ridge, cut into three to five equal altitude strata whose seams run along the facet edges. The strata pale with altitude to a snow cap, each carries an icon badge and is labelled beside the mountain, alternately left and right, with a leader from its flank to its title and description. A pennant on the summit carries the goal.",
+  "usageNote": "Use for ordered levels climbed toward one goal: a maturity model from ad-hoc to optimized, a skills path from novice to expert, a growth plan from launch to market leadership, a sustainability programme from compliance to net zero. The first level is the base, the last the snow-capped peak below the goal. Strata are equal in height and the mountain's outline is schematic; neither carries a value. Not for quantities, timelines with dates, cycles or a hidden-versus-visible split.",
+  "categories": [
+    "layers",
+    "framework"
+  ],
+  "sourceFile": "layers-faceted-mountain-strata.jsx",
+  "publication": {
+    "runId": "20261128T210007676Z-2748c0c7997f",
+    "reviewId": "20261128T212218969Z-510e294214d4",
+    "draftSha256": "d85f1c6e2db8d4e6ba0629c3c61f085b9b0c9fad7a2e4f3044ecd51ff489b79e",
+    "fontId": "inter"
+  }
+}

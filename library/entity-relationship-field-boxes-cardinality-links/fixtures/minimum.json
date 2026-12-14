@@ -1,0 +1,30 @@
+{
+  "entities": [
+    {
+      "id": "a",
+      "name": "A"
+    },
+    {
+      "id": "b",
+      "name": "B"
+    }
+  ],
+  "fields": [
+    {
+      "entity": "a",
+      "name": "x"
+    },
+    {
+      "entity": "b",
+      "name": "x"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b",
+      "fromCardinality": "one",
+      "toCardinality": "zero-or-many"
+    }
+  ]
+}

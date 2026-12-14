@@ -1,0 +1,68 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "placedLabel": "Anwendungsanalyse",
+  "missingLabel": "Kundenbetreuung",
+  "components": [
+    {
+      "row": 0,
+      "title": "Betriebsplanung",
+      "description": "Betriebsplanung/Betriebsplanung",
+      "placed": false
+    },
+    {
+      "row": 1,
+      "title": "Qualitätskontrolle",
+      "description": "Qualitätskontrolle/Qualitätskontrolle",
+      "placed": true
+    },
+    {
+      "row": 1,
+      "title": "Anwendungsanalyse",
+      "description": "Anwendungsanalyse/Anwendungsanalyse",
+      "placed": true
+    },
+    {
+      "row": 2,
+      "title": "Kundenbetreuung",
+      "description": "Kundenbetreuung/Kundenbetreuung",
+      "placed": true
+    },
+    {
+      "row": 2,
+      "title": "Zugriffsplanung",
+      "description": "Zugriffsplanung/Zugriffsplanung",
+      "placed": true
+    },
+    {
+      "row": 2,
+      "title": "Datenverarbeitung",
+      "description": "Datenverarbeitung/Datenverarbeitung",
+      "placed": false
+    },
+    {
+      "row": 3,
+      "title": "Arbeitsverteilung",
+      "description": "Arbeitsverteilung/Arbeitsverteilung",
+      "placed": true
+    },
+    {
+      "row": 3,
+      "title": "Lieferverzögerung",
+      "description": "Lieferverzögerung/Lieferverzögerung",
+      "placed": true
+    },
+    {
+      "row": 3,
+      "title": "Kapazitätsplanung",
+      "description": "Kapazitätsplanung/Kapazitätsplanung",
+      "placed": true
+    },
+    {
+      "row": 3,
+      "title": "Einsatzbereitschaft",
+      "description": "Einsatzbereitschaft/Einsatzbereitschaft",
+      "placed": true
+    }
+  ]
+}

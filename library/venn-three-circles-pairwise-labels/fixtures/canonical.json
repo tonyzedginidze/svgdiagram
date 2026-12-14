@@ -1,0 +1,23 @@
+{
+  "title": "Workshop eligibility by three supplied requirements",
+  "sets": [
+    {
+      "name": "Completed training",
+      "description": "People who completed the safety course"
+    },
+    {
+      "name": "Valid certification",
+      "description": "People with a current certification"
+    },
+    {
+      "name": "Manager approval",
+      "description": "People whose manager approved attendance"
+    }
+  ],
+  "overlaps": {
+    "ab": "Awaiting approval",
+    "bc": "Training still needed",
+    "ac": "Certification needed"
+  },
+  "center": "Ready to attend"
+}

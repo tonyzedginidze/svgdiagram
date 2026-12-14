@@ -1,0 +1,27 @@
+{
+  "title": "Twenty working days to the mobile app launch",
+  "subtext": "Day 14 of the release countdown",
+  "todayDoor": 14,
+  "doors": [
+    { "checked": true, "title": "Release branch cut", "icon": "tabler:git-branch" },
+    { "checked": true, "title": "Feature freeze signed off", "icon": "tabler:lock" },
+    { "checked": true, "title": "Crash reporting wired in", "icon": "tabler:bug" },
+    { "checked": true, "title": "Store listing drafted", "icon": "tabler:file-text" },
+    { "checked": true, "title": "Load test passed", "icon": "tabler:gauge" },
+    { "checked": true, "title": "Privacy review approved", "icon": "tabler:shield-check" },
+    { "checked": true, "title": "Beta opened to 500 users", "icon": "tabler:users" },
+    { "checked": true, "title": "Payments certified", "icon": "tabler:credit-card" },
+    { "checked": false, "title": "Accessibility audit" },
+    { "checked": true, "title": "Push service scaled", "icon": "tabler:server" },
+    { "checked": true, "title": "Support macros written", "icon": "tabler:message-circle" },
+    { "checked": false, "title": "Localized screenshots" },
+    { "checked": true, "title": "Press kit shared", "icon": "tabler:news" },
+    { "checked": false, "title": "App Store submission" },
+    { "checked": false },
+    { "checked": false },
+    { "checked": false },
+    { "checked": false },
+    { "checked": false },
+    { "checked": false }
+  ]
+}

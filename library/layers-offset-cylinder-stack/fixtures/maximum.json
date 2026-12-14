@@ -1,0 +1,43 @@
+{
+  "title": "Illustrative service capability layers plan for a fictional key delivery network",
+  "subtext": "The fictional interdepartmental team records service capability layers results across the region before the next review.",
+  "unit": "thousand credits",
+  "layers": [
+    {
+      "label": "Storage rollout coordination",
+      "description": "Review existing handoff records with the team to identify adjustments for the next regional service rollout.",
+      "icon": "tabler:world",
+      "value": 1000000000000
+    },
+    {
+      "label": "Network readiness assessment",
+      "description": "Improve the latest service feedback from all sites with the team before handing ownership to the local team.",
+      "icon": "tabler:shield-lock",
+      "value": 1000000000000
+    },
+    {
+      "label": "Cross-functional access plan",
+      "description": "Support service records with team leads before the group confirms responsibilities for the regional rollout.",
+      "icon": "tabler:cpu",
+      "value": 1000000000000
+    },
+    {
+      "label": "Monthly services preparation",
+      "description": "Plan support responsibilities with team leads to identify adjustments for the next regional service rollout.",
+      "icon": "tabler:database",
+      "value": 1000000000000
+    },
+    {
+      "label": "Weekly governance validation",
+      "description": "Monitor the service checklist with team leads to identify adjustments for the next regional service rollout.",
+      "icon": "tabler:shield-check",
+      "value": 1000000000000
+    },
+    {
+      "label": "Monthly monitoring procedure",
+      "description": "Assess the current plan with team leads before the group confirms responsibilities for the regional rollout.",
+      "icon": "tabler:users",
+      "value": 1000000000000
+    }
+  ]
+}

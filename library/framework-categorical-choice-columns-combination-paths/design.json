@@ -1,0 +1,16 @@
+{
+  "id": "framework-categorical-choice-columns-combination-paths",
+  "title": "Framework · categorical choice columns · combination paths",
+  "description": "Named categorical alternatives fill factor columns. Distinct keyed paths select exactly one alternative in every column, and repeated selection keys preserve combination identity where paths meet.",
+  "usageNote": "For morphological exploration of explicitly selected combinations: an event format combining audience, experience and delivery; a meal concept combining base, flavor and service; or a training offer combining cohort, format and pace. Unlike numeric parallel coordinates, positions are categorical alternatives with no magnitude, score or rank. A path states a supplied combination, never compatibility, feasibility or a preferred option. Not for inferred selections, weighted scoring or measured profiles.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-categorical-choice-columns-combination-paths.jsx",
+  "publication": {
+    "runId": "20261015T185957128Z-90501f022e77",
+    "reviewId": "20261015T213801871Z-21b5657bdf6b",
+    "draftSha256": "c30102b1871ac5bb053ade6f3d9b46bdca9e177bf06e61a3ae5f16191cba9531",
+    "fontId": "inter"
+  }
+}

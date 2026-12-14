@@ -1,0 +1,17 @@
+{
+  "id": "inventory-fifo-lot-cutaway",
+  "title": "FIFO inventory · receipt layers · issued-stock cutaway",
+  "description": "Two aligned projected stock trays show receipt lots before a withdrawal and the exact portions left after earliest receipts are issued first.",
+  "usageNote": "Use for first-in-first-out stock or queue depletion among supply bins, packaging lots, or other interchangeable units. Supply the full available receipt order and one pooled issue against it.",
+  "categories": [
+    "process",
+    "comparison"
+  ],
+  "sourceFile": "inventory-fifo-lot-cutaway.jsx",
+  "publication": {
+    "runId": "20261127T221744489Z-ee36ef1647c3",
+    "reviewId": "20261127T224623801Z-ae9d1938676a",
+    "draftSha256": "c48d7e99f0bbeb80eb661d5903ed74ea766d77ebffeae452e58976cd90d8dc75",
+    "fontId": "inter"
+  }
+}

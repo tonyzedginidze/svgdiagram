@@ -1,0 +1,16 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "icon": "tabler:flame"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:eye"
+    }
+  ]
+}

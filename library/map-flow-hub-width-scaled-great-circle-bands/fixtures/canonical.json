@@ -1,0 +1,15 @@
+{
+  "title": "Where Rotterdam's containers go",
+  "subtext": "Illustrative yearly exports by destination port",
+  "valueLabel": "Containers shipped",
+  "unit": "k TEU",
+  "hub": { "label": "Rotterdam", "latitude": 51.92, "longitude": 4.48 },
+  "nodes": [
+    { "label": "New York", "latitude": 40.71, "longitude": -74.01, "value": 410 },
+    { "label": "Santos", "latitude": -23.96, "longitude": -46.33, "value": 180 },
+    { "label": "Durban", "latitude": -29.86, "longitude": 31.02, "value": 95 },
+    { "label": "Dubai", "latitude": 25.27, "longitude": 55.29, "value": 220 },
+    { "label": "Singapore", "latitude": 1.35, "longitude": 103.82, "value": 520 },
+    { "label": "Shanghai", "latitude": 31.23, "longitude": 121.47, "value": 640 }
+  ]
+}

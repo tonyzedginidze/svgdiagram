@@ -1,0 +1,36 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Five sequential milestones from initial kickoff through full account expansion",
+  "steps": [
+    {
+      "label": "Review results by region",
+      "description": "Confirm whether the revised approach fits the team's capacity and timeline during the trial.",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Review partner readiness",
+      "description": "Use the operating data to decide where the group should focus its effort in the next review.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Review decision criteria",
+      "description": "Use the operating data to decide where the group should focus its effort before work begins.",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Track outcomes by region",
+      "description": "List the evidence required before the team commits additional resources with delivery leads.",
+      "icon": "tabler:activity"
+    },
+    {
+      "label": "Track the plan by region",
+      "description": "Share the result of the trial with the teams responsible for later work with delivery leads.",
+      "icon": "tabler:trophy"
+    },
+    {
+      "label": "Track milestone evidence",
+      "description": "Confirm whether the revised approach fits the team's capacity and timeline during the trial.",
+      "icon": "tabler:target"
+    }
+  ]
+}

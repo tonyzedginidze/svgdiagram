@@ -1,0 +1,29 @@
+{
+  "unit": "A",
+  "markValue": 1,
+  "inLabel": "C",
+  "outLabel": "D",
+  "totalLabel": "E",
+  "periods": [
+    {
+      "label": "A",
+      "inCount": 0,
+      "outCount": 1
+    },
+    {
+      "label": "B",
+      "inCount": 1,
+      "outCount": 0
+    },
+    {
+      "label": "C",
+      "inCount": 0,
+      "outCount": 1
+    },
+    {
+      "label": "D",
+      "inCount": 1,
+      "outCount": 0
+    }
+  ]
+}

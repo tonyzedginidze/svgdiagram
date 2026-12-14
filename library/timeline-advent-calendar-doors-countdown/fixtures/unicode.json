@@ -1,0 +1,92 @@
+{
+  "title": "Twenty working days to the mobile app launch · Zürich",
+  "subtext": "Day 14 of the release countdown · Łódź",
+  "doors": [
+    {
+      "title": "Release branch cut · Zürich",
+      "icon": "tabler:git-branch",
+      "checked": true
+    },
+    {
+      "title": "Łódź",
+      "icon": "tabler:lock",
+      "checked": true
+    },
+    {
+      "title": "İzmir",
+      "icon": "tabler:bug",
+      "checked": true
+    },
+    {
+      "title": "Québec",
+      "icon": "tabler:file-text",
+      "checked": true
+    },
+    {
+      "title": "Load test passed · Malmö",
+      "icon": "tabler:gauge",
+      "checked": true
+    },
+    {
+      "title": "Liège",
+      "icon": "tabler:shield-check",
+      "checked": true
+    },
+    {
+      "title": "Nîmes",
+      "icon": "tabler:users",
+      "checked": true
+    },
+    {
+      "title": "Payments certified · Genève",
+      "icon": "tabler:credit-card",
+      "checked": true
+    },
+    {
+      "title": "A Coruña",
+      "checked": false
+    },
+    {
+      "title": "São Paulo",
+      "icon": "tabler:server",
+      "checked": true
+    },
+    {
+      "title": "Zürich",
+      "icon": "tabler:message-circle",
+      "checked": true
+    },
+    {
+      "title": "Localized screenshots · Łódź",
+      "checked": false
+    },
+    {
+      "title": "Press kit shared · İzmir",
+      "icon": "tabler:news",
+      "checked": true
+    },
+    {
+      "title": "Québec",
+      "checked": false
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    },
+    {
+      "checked": false
+    }
+  ],
+  "todayDoor": 14
+}

@@ -1,0 +1,24 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:palette"
+    }
+  ],
+  "rounds": [
+    {
+      "title": "A"
+    },
+    {
+      "title": "B"
+    }
+  ]
+}

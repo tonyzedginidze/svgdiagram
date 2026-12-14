@@ -1,0 +1,28 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "start": "Relève à İzmir",
+  "end": "Entrepôt à Malmö",
+  "scenarios": [
+    {
+      "title": "Équipe de Zürich",
+      "description": "Équipe de Zürich : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "title": "Dépôt à Łódź",
+      "description": "Dépôt à Łódź : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "title": "Relève à İzmir",
+      "description": "Relève à İzmir : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "title": "Entrepôt à Malmö",
+      "description": "Entrepôt à Malmö : vérifié auprès de l’équipe chargée du dossier"
+    }
+  ],
+  "preferred": {
+    "title": "Clôture à Genève",
+    "description": "Soutien à Liège : vérifié auprès de l’équipe chargée du dossier"
+  }
+}

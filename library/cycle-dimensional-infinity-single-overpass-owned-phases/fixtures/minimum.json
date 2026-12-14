@@ -1,0 +1,24 @@
+{
+  "loops": [
+    "A",
+    "B"
+  ],
+  "stages": [
+    {
+      "loop": "A",
+      "title": "C"
+    },
+    {
+      "loop": "A",
+      "title": "D"
+    },
+    {
+      "loop": "B",
+      "title": "E"
+    },
+    {
+      "loop": "B",
+      "title": "F"
+    }
+  ]
+}

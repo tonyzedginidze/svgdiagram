@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "id": "new",
+      "name": "Veranstaltungsplanung"
+    },
+    {
+      "id": "returning",
+      "name": "Mitarbeiterentwicklung"
+    }
+  ],
+  "columns": [
+    {
+      "id": "online",
+      "name": "Veranstaltungsplanung"
+    },
+    {
+      "id": "venue",
+      "name": "Mitarbeiterentwicklung"
+    }
+  ],
+  "cells": [
+    {
+      "row": "new",
+      "column": "online",
+      "label": "Veranstaltungskoordination"
+    },
+    {
+      "row": "new",
+      "column": "venue",
+      "label": "Teilnahmevoraussetzungen"
+    },
+    {
+      "row": "returning",
+      "column": "online",
+      "label": "Dienstleistungsentwicklung"
+    },
+    {
+      "row": "returning",
+      "column": "venue",
+      "label": "Weiterbildungsorganisation"
+    }
+  ]
+}

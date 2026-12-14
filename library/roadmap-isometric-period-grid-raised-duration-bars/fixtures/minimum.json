@@ -1,0 +1,19 @@
+{
+  "periods": [
+    "A",
+    "B",
+    "C"
+  ],
+  "initiatives": [
+    {
+      "title": "D",
+      "start": "A",
+      "end": "A"
+    },
+    {
+      "title": "E",
+      "start": "B",
+      "end": "C"
+    }
+  ]
+}

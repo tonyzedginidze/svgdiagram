@@ -1,0 +1,27 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "stages": [
+    {
+      "name": "Haushaltsmittelplanung",
+      "value": 22
+    },
+    {
+      "name": "Voreinstellungsauswahl",
+      "value": 14
+    },
+    {
+      "name": "Einführungsbegleitung",
+      "value": 9
+    },
+    {
+      "name": "Kundennachweisführung",
+      "value": 25
+    },
+    {
+      "name": "Servicebereitstellung",
+      "value": 50
+    }
+  ],
+  "prefix": "$"
+}

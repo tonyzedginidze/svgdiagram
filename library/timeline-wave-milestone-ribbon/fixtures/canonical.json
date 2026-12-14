@@ -1,0 +1,42 @@
+{
+  "title": "Platform expansion roadmap",
+  "subtext": "Six major commercial and infrastructure milestones from launch to global scale",
+  "milestones": [
+    {
+      "date": "2022",
+      "title": "Core Product Launch",
+      "description": "Shipped the initial analytics workspace to early design partners.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "date": "2023",
+      "title": "Enterprise Team Roles",
+      "description": "Added SSO, role-based permissions, and dedicated onboarding support.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "date": "2024",
+      "title": "Modular API Suite",
+      "description": "Released webhook pipelines and packaged connectors for ERP tools.",
+      "icon": "tabler:package"
+    },
+    {
+      "date": "2025",
+      "title": "Revenue Scale-Up",
+      "description": "Crossed 500 enterprise accounts with automated usage billing.",
+      "icon": "tabler:trending-up"
+    },
+    {
+      "date": "2026",
+      "title": "Global Regions",
+      "description": "Opened EU and APAC data residency clusters with active failover.",
+      "icon": "tabler:world"
+    },
+    {
+      "date": "2027",
+      "title": "Partner Ecosystem",
+      "description": "Launched certified solutions marketplace and regional SI alliances.",
+      "icon": "tabler:flag"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "center": "A",
+  "groups": [
+    {
+      "name": "B",
+      "description": "C"
+    },
+    {
+      "name": "D",
+      "description": "E"
+    },
+    {
+      "name": "F",
+      "description": "G"
+    }
+  ]
+}

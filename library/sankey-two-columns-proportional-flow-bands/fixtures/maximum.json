@@ -1,0 +1,59 @@
+{
+  "title": "Illustrative supplied enquiry flows among four source and four destination teams",
+  "subtext": "Example quantities preserve source and destination membership; any visible total derives from the supplied flow amounts.",
+  "unit": "enquiries/wk",
+  "sources": [
+    "Customer service support",
+    "Product development team",
+    "Administration functions",
+    "Data protection controls"
+  ],
+  "destinations": [
+    "Regional service quality",
+    "Technical document tools",
+    "Enquiry handling process",
+    "Delivery planning system"
+  ],
+  "edges": [
+    {
+      "from": "Customer service support",
+      "to": "Regional service quality",
+      "value": 40
+    },
+    {
+      "from": "Customer service support",
+      "to": "Technical document tools",
+      "value": 20
+    },
+    {
+      "from": "Product development team",
+      "to": "Regional service quality",
+      "value": 10
+    },
+    {
+      "from": "Product development team",
+      "to": "Technical document tools",
+      "value": 30
+    },
+    {
+      "from": "Administration functions",
+      "to": "Enquiry handling process",
+      "value": 50
+    },
+    {
+      "from": "Administration functions",
+      "to": "Delivery planning system",
+      "value": 10
+    },
+    {
+      "from": "Data protection controls",
+      "to": "Enquiry handling process",
+      "value": 15
+    },
+    {
+      "from": "Data protection controls",
+      "to": "Delivery planning system",
+      "value": 25
+    }
+  ]
+}

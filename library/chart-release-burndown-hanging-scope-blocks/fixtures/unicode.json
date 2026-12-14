@@ -1,0 +1,43 @@
+{
+  "title": "Checkout 2.0 release burndown à Zürich",
+  "subtext": "Story points remaining after each two-week sprint à Łódź",
+  "suffix": "millón",
+  "total": 120,
+  "openingLabel": "Plan à Québec",
+  "doneLabel": "Équipe à Genève",
+  "introducedLabel": "Équipe à Liège",
+  "remainingLabel": "Équipe à Malmö",
+  "projectionLabel": "Équipe à Bogotá",
+  "periods": [
+    {
+      "label": "Kraków",
+      "completed": 16,
+      "added": 6
+    },
+    {
+      "label": "São Paulo",
+      "completed": 19,
+      "added": 0
+    },
+    {
+      "label": "Tromsø",
+      "completed": 21,
+      "added": 10
+    },
+    {
+      "label": "Montréal",
+      "completed": 18,
+      "added": 8
+    },
+    {
+      "label": "València",
+      "completed": 22,
+      "added": 0
+    },
+    {
+      "label": "Córdoba",
+      "completed": 20,
+      "added": 4
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "layers-jenga-tower-pulled-blocks",
+  "title": "Layers · Jenga tower · named blocks per layer · pulled blocks dropped in front · at-risk blocks sliding out",
+  "description": "A wooden block tower built from three named blocks per layer, each layer turned across the one below. Blocks cut from a layer leave a gap and lie on the floor in front, blocks under review slide halfway out in the accent color, and each layer's label lists what still holds it and what was pulled.",
+  "usageNote": "Use to show how removing supports weakens a layered system: cost cuts across functions, controls dropped from a security stack, roles cut from teams, checks skipped in a release process. Needs three to six layers of exactly three named blocks, each kept, removed or at risk; every layer below the top must keep its middle block or both side blocks. Not for values or trends.",
+  "categories": [
+    "layers",
+    "framework"
+  ],
+  "sourceFile": "layers-jenga-tower-pulled-blocks.jsx",
+  "publication": {
+    "runId": "20261210T204148484Z-f558e0bb8bd3",
+    "reviewId": "20261210T204501607Z-4f650493f27d",
+    "draftSha256": "628f4aba360410f6e9de65cef3b355aeb0de4845f6eefa7f9d05c682d73b65b0",
+    "fontId": "inter"
+  }
+}

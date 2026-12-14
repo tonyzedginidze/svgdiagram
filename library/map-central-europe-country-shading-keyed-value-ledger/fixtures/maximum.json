@@ -1,0 +1,41 @@
+{
+  "title": "Illustrative example of our activities and relationship supporting key decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "valueLabel": "Number of active customers",
+  "unit": "Registered members",
+  "label": "Observation not provided",
+  "nodes": [
+    {
+      "id": "DEU",
+      "value": 1000000000
+    },
+    {
+      "id": "POL",
+      "value": 1000000000
+    },
+    {
+      "id": "CZE",
+      "value": 1000000000
+    },
+    {
+      "id": "SVK",
+      "value": 1000000000
+    },
+    {
+      "id": "AUT",
+      "value": 1000000000
+    },
+    {
+      "id": "HUN",
+      "value": 1000000000
+    },
+    {
+      "id": "CHE",
+      "value": 1000000000
+    },
+    {
+      "id": "SVN",
+      "value": 1000000000
+    }
+  ]
+}

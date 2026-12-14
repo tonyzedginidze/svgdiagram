@@ -1,0 +1,29 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "positiveLabel": "Kundenbestandsverwaltung",
+  "negativeLabel": "Deckungsbeitragsrechnung",
+  "unit": "Vermögensaufstellung",
+  "groups": [
+    {
+      "name": "Kostenträgerrechnung",
+      "count": 24,
+      "positiveCount": 11
+    },
+    {
+      "name": "Prozessdokumentation",
+      "count": 24,
+      "positiveCount": 15
+    },
+    {
+      "name": "Kundenbedarfsanalyse",
+      "count": 24,
+      "positiveCount": 20
+    },
+    {
+      "name": "Leistungsbeurteilung",
+      "count": 21,
+      "positiveCount": 12
+    }
+  ]
+}

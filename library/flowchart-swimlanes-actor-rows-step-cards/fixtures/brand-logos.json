@@ -1,0 +1,83 @@
+{
+  "title": "Incident response",
+  "lanes": [
+    {
+      "name": "Datadog",
+      "icon": "thesvg-color:datadog"
+    },
+    {
+      "name": "On-call engineer",
+      "icon": "tabler:user-bolt"
+    },
+    {
+      "name": "Slack #incidents",
+      "icon": "thesvg-color:slack"
+    }
+  ],
+  "steps": [
+    {
+      "id": "alert",
+      "label": "Latency alert fires",
+      "kind": "start",
+      "lane": "Datadog"
+    },
+    {
+      "id": "ack",
+      "label": "Acknowledge the page",
+      "kind": "process",
+      "lane": "On-call engineer"
+    },
+    {
+      "id": "sev",
+      "label": "Customer impact?",
+      "kind": "decision",
+      "lane": "On-call engineer"
+    },
+    {
+      "id": "announce",
+      "label": "Post a status update",
+      "kind": "process",
+      "lane": "Slack #incidents"
+    },
+    {
+      "id": "fix",
+      "label": "Roll back the deploy",
+      "kind": "process",
+      "lane": "On-call engineer"
+    },
+    {
+      "id": "resolved",
+      "label": "Incident resolved",
+      "kind": "end",
+      "lane": "Datadog"
+    }
+  ],
+  "edges": [
+    {
+      "from": "alert",
+      "to": "ack"
+    },
+    {
+      "from": "ack",
+      "to": "sev"
+    },
+    {
+      "from": "sev",
+      "to": "announce",
+      "label": "Yes"
+    },
+    {
+      "from": "sev",
+      "to": "fix",
+      "label": "No"
+    },
+    {
+      "from": "announce",
+      "to": "fix"
+    },
+    {
+      "from": "fix",
+      "to": "resolved"
+    }
+  ]
+}

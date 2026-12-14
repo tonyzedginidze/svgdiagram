@@ -1,0 +1,48 @@
+{
+  "title": "Whéré 2026 révéñüé çámé fröm",
+  "subtext": "Áññüál réçürríñg révéñüé by régíöñ, íñ ÜS döllárs",
+  "prefix": "$",
+  "suffix": "M",
+  "totalLabel": "Tötál révéñüé",
+  "segments": [
+    {
+      "label": "Ñörth Áméríçá",
+      "value": 18.4
+    },
+    {
+      "label": "Éüröpé",
+      "value": 9.6
+    },
+    {
+      "label": "Ásíá Páçífíç",
+      "value": 5.2
+    },
+    {
+      "label": "Látíñ Áméríçá",
+      "value": 2.3
+    }
+  ],
+  "breakdownOf": "Éüröpé",
+  "breakdown": [
+    {
+      "label": "Gérmáñy",
+      "value": 3.4
+    },
+    {
+      "label": "Üñítéd Kíñgdöm",
+      "value": 2.8
+    },
+    {
+      "label": "Fráñçé",
+      "value": 1.9
+    },
+    {
+      "label": "Ñördíçs",
+      "value": 1
+    },
+    {
+      "label": "Rést öf Éüröpé",
+      "value": 0.5
+    }
+  ]
+}

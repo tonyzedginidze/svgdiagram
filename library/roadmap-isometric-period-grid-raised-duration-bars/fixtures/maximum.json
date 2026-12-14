@@ -1,0 +1,40 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "periods": [
+    "Sprint 01–02",
+    "Sprint 03–04",
+    "Sprint 05–06",
+    "Sprint 07–08",
+    "Sprint 09–10",
+    "Sprint 11–12",
+    "Sprint 13–14"
+  ],
+  "initiatives": [
+    {
+      "title": "Local communications development",
+      "start": "Sprint 01–02",
+      "end": "Sprint 03–04"
+    },
+    {
+      "title": "Global coordination partnerships",
+      "start": "Sprint 03–04",
+      "end": "Sprint 09–10"
+    },
+    {
+      "title": "Global communications operations",
+      "start": "Sprint 07–08",
+      "end": "Sprint 11–12"
+    },
+    {
+      "title": "Global communications management",
+      "start": "Sprint 05–06",
+      "end": "Sprint 09–10"
+    },
+    {
+      "title": "Global partnerships coordination",
+      "start": "Sprint 11–12",
+      "end": "Sprint 13–14"
+    }
+  ]
+}

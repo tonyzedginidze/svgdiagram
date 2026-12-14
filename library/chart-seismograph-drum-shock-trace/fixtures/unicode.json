@@ -1,0 +1,78 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "categories": [
+    "Période 01",
+    "Période 02",
+    "Période 03",
+    "Période 04",
+    "Période 05",
+    "Période 06",
+    "Période 07",
+    "Période 08",
+    "Période 09",
+    "Période 10",
+    "Période 11",
+    "Période 12",
+    "Période 13",
+    "Période 14",
+    "Période 15",
+    "Période 16",
+    "Période 17",
+    "Période 18",
+    "Période 19",
+    "Période 20",
+    "Période 21",
+    "Période 22",
+    "Période 23",
+    "Période 24",
+    "Période 25",
+    "Période 26"
+  ],
+  "values": [
+    1.2,
+    0.8,
+    1.5,
+    1,
+    2.1,
+    1.4,
+    7.8,
+    3.2,
+    1.6,
+    1.1,
+    0.9,
+    1.3,
+    2.4,
+    1.8,
+    1.2,
+    9.4,
+    4.1,
+    2,
+    1.5,
+    1.1,
+    1.7,
+    5.6,
+    2.3,
+    1.4,
+    1,
+    1.2
+  ],
+  "valueLabel": "Agence à Québec",
+  "events": [
+    {
+      "position": "Période 07",
+      "label": "Équipe de Zürich",
+      "description": "Équipe de Zürich"
+    },
+    {
+      "position": "Période 16",
+      "label": "Dépôt à Łódź",
+      "description": "Dépôt à Łódź"
+    },
+    {
+      "position": "Période 22",
+      "label": "Relève à İzmir",
+      "description": "Relève à İzmir"
+    }
+  ]
+}

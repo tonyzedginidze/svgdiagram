@@ -1,0 +1,75 @@
+{
+  "groups": [
+    {
+      "name": "P"
+    },
+    {
+      "name": "E"
+    },
+    {
+      "name": "T"
+    }
+  ],
+  "components": [
+    {
+      "group": "P",
+      "title": "I",
+      "description": "I"
+    },
+    {
+      "group": "P",
+      "title": "E",
+      "description": "E"
+    },
+    {
+      "group": "P",
+      "title": "Q",
+      "description": "Q"
+    },
+    {
+      "group": "P",
+      "title": "K",
+      "description": "K"
+    },
+    {
+      "group": "E",
+      "title": "T",
+      "description": "T"
+    },
+    {
+      "group": "E",
+      "title": "O",
+      "description": "O"
+    },
+    {
+      "group": "E",
+      "title": "C",
+      "description": "C"
+    },
+    {
+      "group": "E",
+      "title": "A",
+      "description": "A"
+    },
+    {
+      "group": "T",
+      "title": "N",
+      "description": "N"
+    },
+    {
+      "group": "T",
+      "title": "S",
+      "description": "S"
+    },
+    {
+      "group": "T",
+      "title": "R",
+      "description": "R"
+    },
+    {
+      "group": "T",
+      "title": "U",
+      "description": "U"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "title": "Analytics pipeline",
+  "stages": [
+    {
+      "name": "Sources"
+    },
+    {
+      "name": "Ingestion"
+    },
+    {
+      "name": "Warehouse"
+    },
+    {
+      "name": "Consumers"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "shopify",
+      "label": "Shopify",
+      "description": "Orders and refunds",
+      "icon": "thesvg-color:shopify",
+      "stage": "Sources"
+    },
+    {
+      "id": "pg",
+      "label": "PostgreSQL",
+      "description": "Product database",
+      "icon": "thesvg-color:postgresql",
+      "stage": "Sources"
+    },
+    {
+      "id": "hubspot",
+      "label": "HubSpot",
+      "description": "Deals and contacts",
+      "icon": "thesvg-color:hubspot",
+      "stage": "Sources"
+    },
+    {
+      "id": "airbyte",
+      "label": "Airbyte",
+      "description": "Syncs every hour",
+      "icon": "thesvg-color:airbyte",
+      "stage": "Ingestion"
+    },
+    {
+      "id": "snowflake",
+      "label": "Snowflake",
+      "description": "Raw and modeled tables",
+      "icon": "thesvg-color:snowflake",
+      "stage": "Warehouse"
+    },
+    {
+      "id": "looker",
+      "label": "Looker",
+      "description": "Revenue dashboards",
+      "icon": "thesvg-color:looker",
+      "stage": "Consumers"
+    },
+    {
+      "id": "churn",
+      "label": "Churn model",
+      "description": "Weekly Python scoring",
+      "icon": "tabler:brain",
+      "stage": "Consumers"
+    }
+  ],
+  "edges": [
+    {
+      "from": "shopify",
+      "to": "airbyte",
+      "label": "REST API"
+    },
+    {
+      "from": "pg",
+      "to": "airbyte",
+      "label": "CDC events"
+    },
+    {
+      "from": "hubspot",
+      "to": "airbyte",
+      "label": "API sync"
+    },
+    {
+      "from": "airbyte",
+      "to": "snowflake",
+      "label": "Hourly loads"
+    },
+    {
+      "from": "snowflake",
+      "to": "looker",
+      "label": "SQL queries"
+    },
+    {
+      "from": "snowflake",
+      "to": "churn",
+      "label": "Feature tables"
+    }
+  ]
+}

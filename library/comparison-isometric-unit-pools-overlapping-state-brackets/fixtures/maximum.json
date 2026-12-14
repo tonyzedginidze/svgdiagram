@@ -1,0 +1,24 @@
+{
+  "title": "Complete view of the activities and relationships that guide our next decisions.",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "beforeLabel": "Previous registered learners",
+  "afterLabel": "Current registered user base",
+  "unit": "Registered learner",
+  "groups": [
+    {
+      "kind": "removed",
+      "name": "Departing participants",
+      "value": 24
+    },
+    {
+      "kind": "retained",
+      "name": "Continuing subscribers",
+      "value": 24
+    },
+    {
+      "kind": "added",
+      "name": "Joining new colleagues",
+      "value": 24
+    }
+  ]
+}

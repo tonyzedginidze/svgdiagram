@@ -1,0 +1,67 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "center": "Zürich",
+  "stages": [
+    {
+      "title": "Zürich",
+      "date": "Mär 27",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Łódź",
+      "date": "Mär 27",
+      "icon": "tabler:plant-2"
+    },
+    {
+      "title": "İzmir",
+      "date": "Mär 27",
+      "icon": "tabler:egg"
+    },
+    {
+      "title": "Malmö",
+      "date": "Mär 27",
+      "icon": "tabler:truck-delivery"
+    },
+    {
+      "title": "Genève",
+      "date": "Mär 27",
+      "icon": "tabler:discount-2"
+    },
+    {
+      "title": "Tromsø",
+      "date": "Mär 27",
+      "icon": "tabler:packages"
+    },
+    {
+      "title": "A Coruña",
+      "date": "Mär 27",
+      "icon": "tabler:school"
+    },
+    {
+      "title": "Kraków",
+      "date": "Mär 27",
+      "icon": "tabler:leaf"
+    },
+    {
+      "title": "Šiauliai",
+      "date": "Mär 27",
+      "icon": "tabler:users-plus"
+    },
+    {
+      "title": "Évora",
+      "date": "Mär 27",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "title": "Pécs",
+      "date": "Mär 27",
+      "icon": "tabler:gift"
+    },
+    {
+      "title": "Gdańsk",
+      "date": "Mär 27",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

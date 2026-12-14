@@ -1,0 +1,16 @@
+{
+  "title": "What drives enterprise renewals",
+  "subtext": "Eight factors rated by the account team, illustrative scores",
+  "center": "Enterprise renewal",
+  "valueLabel": "Importance",
+  "satellites": [
+    { "title": "Executive sponsor", "description": "A named champion who reviews delivered value with us every quarter", "icon": "tabler:user-star", "value": 5 },
+    { "title": "Product adoption", "description": "Weekly active use across at least three core workflows", "icon": "tabler:chart-line", "value": 5 },
+    { "title": "Support quality", "description": "Tickets resolved within one business day", "icon": "tabler:headset", "value": 4 },
+    { "title": "Integrations", "description": "Connected to the customer's CRM and data warehouse", "icon": "tabler:plug-connected", "value": 3 },
+    { "title": "Pricing fit", "description": "Seat count and tier match how the team actually works", "icon": "tabler:coin", "value": 4 },
+    { "title": "Onboarding", "description": "First workflow live within 30 days of signing", "icon": "tabler:rocket", "value": 2 },
+    { "title": "Roadmap trust", "description": "Requested features delivered on the dates we shared", "icon": "tabler:map", "value": 3 },
+    { "title": "Community", "description": "Admins active in the user forum and at annual events", "icon": "tabler:users", "value": 1 }
+  ]
+}

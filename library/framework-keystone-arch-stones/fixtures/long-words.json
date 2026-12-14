@@ -1,0 +1,37 @@
+{
+  "title": "Illustrative example",
+  "roof": {
+    "title": "Interdepartmental operations continue"
+  },
+  "hub": {
+    "title": "Accountability"
+  },
+  "left": {
+    "foundation": {
+      "title": "Interoperability",
+      "description": "Assess electromagnetic interference"
+    },
+    "components": [
+      {
+        "title": "Electromechanical"
+      },
+      {
+        "title": "Telecommunications"
+      }
+    ]
+  },
+  "right": {
+    "foundation": {
+      "title": "Accessibility",
+      "description": "Review authentication responsibilities"
+    },
+    "components": [
+      {
+        "title": "Authorization"
+      },
+      {
+        "title": "Documentation"
+      }
+    ]
+  }
+}

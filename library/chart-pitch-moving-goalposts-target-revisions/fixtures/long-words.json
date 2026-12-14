@@ -1,0 +1,30 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "revisions": [
+    {
+      "date": "1 September",
+      "target": 120,
+      "description": "Kapazitätsbedarfsberechnung/Produktentwicklungsplanung"
+    },
+    {
+      "date": "2 September",
+      "target": 135,
+      "description": "Datenschnittstellenprüfung/Wiederherstellungsprüfung"
+    },
+    {
+      "date": "3 September",
+      "target": 150,
+      "description": "Produktentwicklungsplanung/Verantwortungsübertragung"
+    },
+    {
+      "date": "4 September",
+      "target": 145,
+      "description": "Wiederherstellungsprüfung/Betriebskapazitätsplanung"
+    }
+  ],
+  "value": 128,
+  "currentLabel": "Kundenbestandsverwaltung",
+  "prefix": "$",
+  "suffix": "M"
+}

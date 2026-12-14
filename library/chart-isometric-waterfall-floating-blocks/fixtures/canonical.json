@@ -1,0 +1,15 @@
+{
+  "title": "From opening to closing cash",
+  "subtext": "Fiscal 2025, in thousands of US dollars",
+  "value": 120,
+  "changes": [
+    { "label": "Sales", "value": 80 },
+    { "label": "Payroll", "value": -55 },
+    { "label": "Other costs", "value": -25 },
+    { "label": "Interest", "value": 12 }
+  ],
+  "prefix": "$",
+  "suffix": "k",
+  "beforeLabel": "Opening",
+  "afterLabel": "Closing"
+}

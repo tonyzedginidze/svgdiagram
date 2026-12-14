@@ -1,0 +1,26 @@
+{
+  "title": "Enterprise deal conversion flow",
+  "subtext": "Four alternating commercial stages from discovery through signed deployment",
+  "steps": [
+    {
+      "label": "Qualify Need",
+      "description": "Validate pain points, executive sponsor alignment, and target launch timeline.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Scope Solution",
+      "description": "Run technical architecture workshops and map integration requirements together.",
+      "icon": "tabler:layers-subtract"
+    },
+    {
+      "label": "Prove Value",
+      "description": "Complete a bounded pilot against agreed success criteria and security reviews.",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "label": "Close & Launch",
+      "description": "Finalize commercial terms, provision production workspaces, and hand off to success.",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

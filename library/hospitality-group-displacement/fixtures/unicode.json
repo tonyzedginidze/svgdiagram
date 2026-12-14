@@ -1,0 +1,29 @@
+{
+  "title": "Disponibilité hôtelière à Zürich",
+  "subtext": "Exemple fictif · la contribution comprend le coût variable",
+  "unit": "CHF net",
+  "capacity": 32,
+  "rows": [
+    {
+      "label": "Jeudi à Zürich",
+      "demand": 19,
+      "quantity": 7,
+      "transientRate": 110.3,
+      "groupRate": 89.2
+    },
+    {
+      "label": "Vendredi à Łódź",
+      "demand": 31,
+      "quantity": 8,
+      "transientRate": 132.51,
+      "groupRate": 89.2
+    },
+    {
+      "label": "Samedi à İzmir",
+      "demand": 36,
+      "quantity": 8,
+      "transientRate": 151.3,
+      "groupRate": 89.2
+    }
+  ]
+}

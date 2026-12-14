@@ -1,0 +1,16 @@
+{
+  "id": "timeline-pennant-faces-date-owned-notes",
+  "title": "Timeline · pennant faces · dates and owned milestone notes",
+  "description": "Dated triangular pennants share a baseline and anchor a measured milestone ledger above and below each face.",
+  "usageNote": "Use for a product release calendar, a school programme or a hiring plan. Pennant spacing is schematic and does not measure elapsed time.",
+  "categories": [
+    "timeline"
+  ],
+  "sourceFile": "timeline-pennant-faces-date-owned-notes.jsx",
+  "publication": {
+    "runId": "20261015T211020304Z-07b80e094d3d",
+    "reviewId": "20261015T214653666Z-05363a800d4d",
+    "draftSha256": "cae92d6b9c86359bc7936502526ce80a0547163d9c04808345040e0d0c6996cb",
+    "fontId": "inter"
+  }
+}

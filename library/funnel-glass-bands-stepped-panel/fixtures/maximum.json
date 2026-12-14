@@ -1,0 +1,30 @@
+{
+  "title": "From a first site visit to a renewed subscription in the Netherlands in December",
+  "subtext": "Hypothetical figures for the quarterly review. The values are provided here for discussion at the next planning meeting.",
+  "stages": [
+    {
+      "title": "EU site visitors workforce",
+      "count": 100000
+    },
+    {
+      "title": "Operational trial sign-ups",
+      "count": 50000
+    },
+    {
+      "title": "Activated in week one desk",
+      "count": 33333
+    },
+    {
+      "title": "Converted to paid approval",
+      "count": 25000
+    },
+    {
+      "title": "Annual plan implementation",
+      "count": 20000
+    },
+    {
+      "title": "Support Site visitors desk",
+      "count": 16666
+    }
+  ]
+}

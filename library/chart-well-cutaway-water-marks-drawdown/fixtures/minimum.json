@@ -1,0 +1,24 @@
+{
+  "observations": [
+    {
+      "label": "A",
+      "value": 3
+    },
+    {
+      "label": "B",
+      "value": 2
+    },
+    {
+      "label": "C",
+      "value": 1
+    },
+    {
+      "label": "D",
+      "value": 0
+    }
+  ],
+  "minimum": 0,
+  "minimumLabel": "C",
+  "valueLabel": "D",
+  "timeUnit": "E"
+}

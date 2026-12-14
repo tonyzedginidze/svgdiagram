@@ -1,0 +1,16 @@
+{
+  "id": "chart-folded-ribbon-columns-floor-labels",
+  "title": "Column chart · folded ribbon solids · exact heights from one shared floor · fanned floor strips · label plates",
+  "description": "Three to five projected ribbons of one thickness stand in a row, each rising as a column whose height above the shared floor is exactly proportional to its amount with the exact value above its lit top, then folding at its foot into a strip that runs forward across the plinth, widening and fanning out from its neighbours, to a front plate that carries its category label upright.",
+  "usageNote": "Use for one nonnegative measure across three to five categories when a solid presentation look suits the slide, such as revenue by product, headcount by department, survey responses by channel or budget by program. Not for negative amounts, more than five categories, several measures, shares of one whole, long category names or precise reading against gridlines.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-folded-ribbon-columns-floor-labels.jsx",
+  "publication": {
+    "runId": "20261128T204833941Z-17b7456415e4",
+    "reviewId": "20261128T211934389Z-654521f6b6f5",
+    "draftSha256": "e6c930ede0f47f77f2a74e5c625af772518fece84078f55fd07ff2bd19c4351b",
+    "fontId": "inter"
+  }
+}

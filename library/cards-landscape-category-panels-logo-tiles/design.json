@@ -1,0 +1,17 @@
+{
+  "id": "cards-landscape-category-panels-logo-tiles",
+  "title": "Landscape · packed category panels · member counts · logo tiles",
+  "description": "Three to eight ordered category panels packed into rows of equal width and height, each with a header naming the category and its member count, holding uniform logo or icon tiles with the member name below on one shared pitch.",
+  "usageNote": "Suits a market or vendor landscape, a partner or integration ecosystem, an investment portfolio by sector, a tool stack by function, or suppliers by capability: who belongs where, at a glance, with real logos. Membership only: a tile's position, panel size and count do not rank members, measure market share or imply relationships between them. Not for flows, dependencies, quantities or descriptions of each member.",
+  "categories": [
+    "cards"
+  ],
+  "sourceFile": "cards-landscape-category-panels-logo-tiles.jsx",
+  "wet": "high",
+  "publication": {
+    "runId": "20261014T124746982Z-ddec3ae64a04",
+    "reviewId": "20261014T135201889Z-e503911f0f3f",
+    "draftSha256": "803546fccea4eb56a39bf50566e84b412d36a7a689ea914ce1038bd19cbaab10",
+    "fontId": "inter"
+  }
+}

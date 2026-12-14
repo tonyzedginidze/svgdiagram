@@ -1,0 +1,17 @@
+{
+  "id": "framework-veined-leaf-regions",
+  "title": "Framework · angled veined botanical leaf partitioned into organic lobe regions · icon badges inside regions · perimeter callouts",
+  "description": "Four to five parts of one interdependent system drawn as shaded organic lobe regions of a broad angled botanical leaf with a curved stem on the bottom-left, separated by a tapering pale negative-space central midrib and arching secondary veins. Each lobe carries directional botanical shading and a centered circular icon badge clear of veins and edges, linked from an outer-rim marker by a clean leader to its measured perimeter callout around the leaf.",
+  "usageNote": "Use for four to five interdependent pillars, capabilities, principles, or growth drivers that form one living whole—such as product-led growth pillars, sustainability initiatives, ecosystem capabilities, customer value drivers, or organizational health dimensions. Lobe areas are schematic and carry no numeric weight. Not for quantitative shares, timelines, rankings, hierarchies, or directed flows.",
+  "categories": [
+    "framework",
+    "list"
+  ],
+  "sourceFile": "framework-veined-leaf-regions.jsx",
+  "publication": {
+    "runId": "20261128T160924992Z-469804d866aa",
+    "reviewId": "20261128T163424290Z-00c7bf7158d6",
+    "draftSha256": "72016d7eea7cd6425c7ce95a2d66dc78e7f65403e9b1540ef2775f955e6e0e31",
+    "fontId": "inter"
+  }
+}

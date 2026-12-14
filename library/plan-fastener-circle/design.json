@@ -1,0 +1,16 @@
+{
+  "id": "plan-fastener-circle",
+  "title": "Mounting layout · equally spaced holes on a pitch circle",
+  "description": "Locate a supplied number of equal holes around a circular mounting plate. Hole positions derive from a common pitch radius and an explicit starting angle.",
+  "usageNote": "Use for a circular mounting pattern. Supply plate radius, pitch radius, hole radius and count. Rotation is measured clockwise from twelve o’clock in degrees.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "plan-fastener-circle.jsx",
+  "publication": {
+    "runId": "20261127T224309675Z-a96a79e407d1",
+    "reviewId": "20261127T231723493Z-4f198ba17385",
+    "draftSha256": "1fb8e3a390e73fea029c685912fbf8a7948bc06924f8912ae0c0361f2470d520",
+    "fontId": "inter"
+  }
+}

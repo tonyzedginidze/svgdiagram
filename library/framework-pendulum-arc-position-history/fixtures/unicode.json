@@ -1,0 +1,41 @@
+{
+  "title": "Where work happens keeps swinging à Liège",
+  "subtext": "Illustrative history of one company's workplace policy à São Paulo",
+  "axis": {
+    "label": "Québec",
+    "low": "Office first à Malmö",
+    "high": "Düsseldorf"
+  },
+  "entries": [
+    {
+      "label": "2015 à Wrocław",
+      "description": "Córdoba",
+      "value": -75
+    },
+    {
+      "label": "São Paulo",
+      "description": "Hot desks, two home days à Montréal",
+      "value": -30
+    },
+    {
+      "label": "2020 à Córdoba",
+      "description": "Lockdown, everyone remote à Zürich",
+      "value": 100
+    },
+    {
+      "label": "Montréal",
+      "description": "Remote by default à Łódź",
+      "value": 65
+    },
+    {
+      "label": "2023 à Zürich",
+      "description": "Hybrid, three office days à İzmir",
+      "value": -5
+    },
+    {
+      "label": "2025 à Łódź",
+      "description": "Return-to-office mandate à Québec",
+      "value": -55
+    }
+  ]
+}

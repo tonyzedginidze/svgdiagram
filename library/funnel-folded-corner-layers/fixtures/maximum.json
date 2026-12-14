@@ -1,0 +1,36 @@
+{
+  "title": "Enterprise pipeline for the fiscal year, from marketing leads to signed contract",
+  "subtext": "Illustrative signed residuals from two tests of an optical sensor, each with 24 samples on the shared measurement basis.",
+  "stages": [
+    {
+      "title": "Regional market reach review",
+      "description": "Campaigns and events bring in new accounts that match the target profile",
+      "icon": "tabler:speakerphone",
+      "value": "843,729 sold"
+    },
+    {
+      "title": "Audit our dispatch log trail",
+      "description": "Linters and type checks run on every build and block known bad practices",
+      "icon": "tabler:search",
+      "value": "327,195 sold"
+    },
+    {
+      "title": "Regional proposal and review",
+      "description": "Review supplier references, privacy requirements and terms for the pilot",
+      "icon": "tabler:clipboard-check",
+      "value": "248,935 sold"
+    },
+    {
+      "title": "Closed customer coordination",
+      "description": "Open the workspace and hand the account to the onboarding lead each week",
+      "icon": "tabler:target-arrow",
+      "value": "127,025 sold"
+    },
+    {
+      "title": "Enterprise seller enablement",
+      "description": "Inspect revenue volumes and make the results available to delivery leads",
+      "icon": "tabler:package",
+      "value": "102,024 sold"
+    }
+  ]
+}

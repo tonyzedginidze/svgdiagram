@@ -1,0 +1,23 @@
+{
+  "title": "Prix d’adjudication des titres à Zürich",
+  "subtext": "Exemple fictif · le dernier prix accepté s’applique à chaque titre adjugé",
+  "unit": "franç. CHF",
+  "quantity": 138,
+  "bids": [
+    {
+      "label": "Caisse de Łódź",
+      "price": 10.4,
+      "quantity": 70
+    },
+    {
+      "label": "Actions d’İzmir",
+      "price": 10.06,
+      "quantity": 90
+    },
+    {
+      "label": "Portefeuille Rhône",
+      "price": 9.9,
+      "quantity": 62
+    }
+  ]
+}

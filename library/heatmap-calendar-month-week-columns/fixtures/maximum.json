@@ -1,0 +1,198 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "start": "2026-02-02",
+  "end": "2026-03-15",
+  "weekdays": [
+    "Monday / Mon",
+    "Tuesday / Tu",
+    "Wednesday/Wd",
+    "Thursday/Thu",
+    "Friday / Fri",
+    "Saturday/Sat",
+    "Sunday / Sun"
+  ],
+  "months": [
+    {
+      "id": "2026-02",
+      "name": "February / février"
+    },
+    {
+      "id": "2026-03",
+      "name": "March / März / Mar"
+    }
+  ],
+  "entries": [
+    {
+      "date": "2026-02-02",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-03",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-04",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-05",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-06",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-07",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-08",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-09",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-10",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-11",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-12",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-13",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-14",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-15",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-16",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-17",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-18",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-19",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-20",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-21",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-22",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-23",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-24",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-25",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-26",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-27",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-02-28",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-03-01",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-03-02",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-03-03",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-03-04",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-03-05",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-03-06",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-03-07",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-03-08",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-03-09",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-03-10",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-03-11",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-03-12",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-03-13",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-03-14",
+      "value": 1000000000
+    },
+    {
+      "date": "2026-03-15",
+      "value": 1000000000
+    }
+  ],
+  "countLabel": "Daily confirmed customer order count",
+  "unknownLabel": "No observation available",
+  "footnote": "? means unknown; 0 is known inactivity; blank slots fall outside the displayed month or a supplied date range."
+}

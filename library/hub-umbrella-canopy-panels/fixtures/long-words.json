@@ -1,0 +1,50 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "satellites": [
+    {
+      "title": "Prozessüberwachung",
+      "description": "Arbeitsplatzunterstützung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Gerätebereitstellung",
+      "description": "Gerätebereitstellung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:device-laptop"
+    },
+    {
+      "title": "Bedrohungsüberwachung",
+      "description": "Bedrohungsüberwachung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Datensicherungslösung",
+      "description": "Datensicherungslösung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Anwendungsbereitstellung",
+      "description": "Anwendungsbereitstellung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:cloud"
+    },
+    {
+      "title": "Lizenzbestandsverwaltung",
+      "description": "Lizenzbestandsverwaltung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:license"
+    },
+    {
+      "title": "Netzwerküberwachung",
+      "description": "Netzwerküberwachung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Wiederanlaufüberprüfung",
+      "description": "Wiederanlaufüberprüfung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:device-laptop"
+    }
+  ],
+  "hub": {
+    "title": "Unternehmensarbeitsplatzservice",
+    "icon": "tabler:building-community"
+  }
+}

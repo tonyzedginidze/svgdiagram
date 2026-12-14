@@ -1,0 +1,35 @@
+{
+  "title": "How a feature ships",
+  "milestones": [
+    {
+      "title": "Designed in Figma",
+      "description": "Flows and specs reviewed with the product trio.",
+      "icon": "thesvg-color:figma",
+      "date": "Week 1"
+    },
+    {
+      "title": "Planned in Linear",
+      "description": "Scope split into issues for one cycle.",
+      "icon": "thesvg-color:linear",
+      "date": "Week 2"
+    },
+    {
+      "title": "Built on GitHub",
+      "description": "Pull requests reviewed and merged behind a flag.",
+      "icon": "thesvg-color:github-light",
+      "date": "Weeks 3–4"
+    },
+    {
+      "title": "Previewed on Vercel",
+      "description": "Every branch deployed for design review.",
+      "icon": "thesvg-color:vercel-light",
+      "date": "Week 4"
+    },
+    {
+      "title": "Announced in Slack",
+      "description": "Release notes posted to the customer community.",
+      "icon": "thesvg-color:slack",
+      "date": "Week 5"
+    }
+  ]
+}

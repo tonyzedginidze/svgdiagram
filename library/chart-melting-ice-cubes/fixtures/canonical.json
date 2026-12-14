@@ -1,0 +1,15 @@
+{
+  "title": "Legacy licence revenue is a melting ice cube",
+  "subtext": "Illustrative on-premise licence revenue per fiscal year",
+  "prefix": "$",
+  "suffix": "M",
+  "valueLabel": "Licence revenue",
+  "lostLabel": "Revenue lost",
+  "periods": [
+    { "label": "FY2021", "value": 48 },
+    { "label": "FY2022", "value": 41 },
+    { "label": "FY2023", "value": 32 },
+    { "label": "FY2024", "value": 22 },
+    { "label": "FY2025", "value": 13 }
+  ]
+}

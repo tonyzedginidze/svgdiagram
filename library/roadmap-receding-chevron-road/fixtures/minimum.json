@@ -1,0 +1,21 @@
+{
+  "goal": "A",
+  "icon": "tabler:rocket",
+  "milestones": [
+    {
+      "date": "B",
+      "title": "C",
+      "description": "D"
+    },
+    {
+      "date": "E",
+      "title": "F",
+      "description": "G"
+    },
+    {
+      "date": "H",
+      "title": "I",
+      "description": "J"
+    }
+  ]
+}

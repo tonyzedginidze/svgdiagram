@@ -1,0 +1,19 @@
+{
+  "unit": "A",
+  "lostLabel": "A",
+  "markValue": 1,
+  "stages": [
+    {
+      "title": "A",
+      "value": 1
+    },
+    {
+      "title": "B",
+      "value": 1
+    },
+    {
+      "title": "C",
+      "value": 1
+    }
+  ]
+}

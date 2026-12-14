@@ -1,0 +1,61 @@
+{
+  "label": "Relation de conseil",
+  "valueLabel": "Responsabilité directe",
+  "leader": {
+    "id": "director",
+    "role": "Direction générale",
+    "icon": "tabler:briefcase"
+  },
+  "people": [
+    {
+      "id": "legal",
+      "parent": "director",
+      "role": "Conseil juridique",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "id": "finance",
+      "parent": "director",
+      "role": "Conseil financier",
+      "icon": "tabler:coin"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "customer",
+      "parent": "director",
+      "role": "Coordination clientèle",
+      "icon": "tabler:headset"
+    },
+    {
+      "id": "delivery",
+      "parent": "director",
+      "role": "Coordination réalisation",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "support",
+      "parent": "customer",
+      "role": "Suivi des réclamations",
+      "icon": "tabler:headset"
+    },
+    {
+      "id": "success",
+      "parent": "customer",
+      "role": "Fidélisation clientèle",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "engineering",
+      "parent": "delivery",
+      "role": "Développement",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "design",
+      "parent": "delivery",
+      "role": "Création",
+      "icon": "tabler:palette"
+    }
+  ]
+}

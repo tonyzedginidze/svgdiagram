@@ -1,0 +1,21 @@
+{
+  "unit": "u",
+  "label": "A",
+  "rows": [
+    {
+      "label": "A",
+      "group": "X",
+      "value": 1
+    },
+    {
+      "label": "B",
+      "group": "X",
+      "value": 1
+    },
+    {
+      "label": "C",
+      "group": "Y",
+      "value": 1
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Illustrative authority limits",
+  "unit": "EUR",
+  "maximum": 125000,
+  "roles": [
+    {
+      "name": "Genehmigungsberechtigung",
+      "maximum": 15000
+    },
+    {
+      "name": "Investitionsverantwortung",
+      "maximum": 70000
+    },
+    {
+      "name": "Vertragsangelegenheiten",
+      "maximum": 98000
+    }
+  ]
+}

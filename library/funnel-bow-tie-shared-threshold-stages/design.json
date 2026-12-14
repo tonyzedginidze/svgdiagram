@@ -1,0 +1,17 @@
+{
+  "id": "funnel-bow-tie-shared-threshold-stages",
+  "title": "Funnel · bow-tie · shared threshold · stage bands",
+  "description": "Two narrowing stage bands pass through one shared threshold and continue into two widening stage bands, with forward direction and short phase headings.",
+  "usageNote": "For a qualitative sequence that first selects or focuses, crosses a shared decision or commitment, then broadens its activity or reach. Suits winning and growing a customer relationship, recruiting and developing an employee, or screening and scaling an idea. Two stages on each side retain supplied phase membership and order. Widths express narrowing and expansion conceptually, never population, conversion, revenue, duration or measured strength. Not for two independent funnels, flows that both enter the center, numeric funnels, branching paths or cycles.",
+  "categories": [
+    "funnel",
+    "process"
+  ],
+  "sourceFile": "funnel-bow-tie-shared-threshold-stages.jsx",
+  "publication": {
+    "runId": "20261015T203212846Z-78df35764340",
+    "reviewId": "20261015T214057414Z-53ec4113d8d5",
+    "draftSha256": "3af9d210410cef4ce776a1cd1c06c1198af21acca399c97f96d76707855fed36",
+    "fontId": "inter"
+  }
+}

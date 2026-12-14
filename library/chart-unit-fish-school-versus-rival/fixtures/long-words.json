@@ -1,0 +1,15 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "left": {
+    "name": "Verantwortungsübergabe",
+    "count": 2000,
+    "unit": "Marktanalyse",
+    "markValue": 25,
+    "description": "Qualitätssicherung im Lieferantenbewertungsverfahren"
+  },
+  "right": {
+    "name": "Markterschließungsstrategie",
+    "description": "Beschaffungsorganisation im Lieferantenbewertungsverfahren"
+  }
+}

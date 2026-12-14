@@ -1,0 +1,16 @@
+{
+  "id": "layers-sphere-cutaway-shells",
+  "title": "Layers · cutaway sphere · concentric shells on three cut faces around a core ball · leader-linked titles and descriptions in one column",
+  "description": "Three to six nested layers drawn as one shaded ball with an eighth cut out. The three flat cut faces, two upright and one floor, meet at the centre and show every layer as a concentric band under one projection, deepening from the pale outer skin to the core, which stays whole as a small ball in the corner. Each layer's title and description sit upright in one column beside the ball, outermost at the top, joined to its shell by a leader. Shells have equal thickness by rule, stated in a note.",
+  "usageNote": "Suits a subject whose parts wrap one another around a core: a product's core benefit out to its augmented offer, a brand from purpose to expression, security in depth, a platform from kernel to ecosystem, a culture from values to visible behaviour. Needs an order from innermost to outermost. Thickness carries no value, so it is not for layers with sizes or shares, and not for stacked levels that sit on one another without enclosing: use a stack or pyramid for those.",
+  "categories": [
+    "layers"
+  ],
+  "sourceFile": "layers-sphere-cutaway-shells.jsx",
+  "publication": {
+    "runId": "20261114T191036768Z-904d46bcf3af",
+    "reviewId": "20261114T193507458Z-e82c39a7f295",
+    "draftSha256": "8445461c49fdfaabc9b40597ed3bf64c923f1adf4d5939418eeb95bb387a25cc",
+    "fontId": "inter"
+  }
+}

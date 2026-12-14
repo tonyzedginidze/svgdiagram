@@ -1,0 +1,12 @@
+{
+  "title": "New enterprise customers by channel",
+  "subtext": "Contracts signed in Q3 2026",
+  "unit": "signed customer",
+  "bars": [
+    { "label": "Partner referral", "value": 38 },
+    { "label": "Outbound sales", "value": 27 },
+    { "label": "Inbound demo", "value": 52 },
+    { "label": "Events", "value": 14 },
+    { "label": "Marketplace", "value": 9 }
+  ]
+}

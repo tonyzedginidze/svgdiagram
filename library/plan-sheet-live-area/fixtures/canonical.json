@@ -1,0 +1,8 @@
+{
+  "title": "Trim and safe area for a square invite",
+  "unit": "mm",
+  "width": 140,
+  "height": 140,
+  "bleed": 3,
+  "inset": 10
+}

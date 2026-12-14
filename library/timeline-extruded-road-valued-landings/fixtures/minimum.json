@@ -1,0 +1,29 @@
+{
+  "milestones": [
+    {
+      "date": "2020",
+      "title": "A",
+      "description": "A",
+      "value": 1
+    },
+    {
+      "date": "2021",
+      "title": "B",
+      "description": "B",
+      "value": 1
+    },
+    {
+      "date": "2022",
+      "title": "C",
+      "description": "C",
+      "value": 1
+    },
+    {
+      "date": "2023",
+      "title": "D",
+      "description": "D",
+      "value": 1
+    }
+  ],
+  "valueLabel": "D"
+}

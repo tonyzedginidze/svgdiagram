@@ -1,0 +1,67 @@
+{
+  "title": "Internationalization-localization-comparison",
+  "subtext": "packages/authentication-authorization-middleware",
+  "columns": [
+    {
+      "name": "Datenbankverwaltung",
+      "description": "Datenschutzfolgenabschätzung"
+    },
+    {
+      "name": "Zugriffsberechtigung",
+      "description": "https://example.com/plans"
+    }
+  ],
+  "highlight": {
+    "column": 0,
+    "label": "Empfehlung"
+  },
+  "rows": [
+    {
+      "feature": "Softwareentwicklungsprozessdokumentation",
+      "group": "Softwarearchitektur"
+    },
+    {
+      "feature": "https://example.com/very/long/path/to/feature",
+      "group": "Softwarearchitektur"
+    },
+    {
+      "feature": "Rechtsschutzversicherungsgesellschaft",
+      "group": "Vertragsbedingungen"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "kind": "text",
+      "text": "Vertragsbedingungen"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "kind": "check"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "kind": "dash"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "kind": "text",
+      "text": "Datenbanksicherung"
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "kind": "partial"
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "kind": "check"
+    }
+  ],
+  "partialLabel": "Funktionseinschränkungen"
+}

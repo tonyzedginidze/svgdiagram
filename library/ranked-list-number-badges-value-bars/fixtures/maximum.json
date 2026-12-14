@@ -1,0 +1,68 @@
+{
+  "title": "Annual shortlist ranks for customer platforms and their supplied monthly pricing",
+  "subtext": "Ranks are supplied positions in a larger review; prices use yearly contracts before taxes, discounts or referral credits",
+  "prefix": "US$",
+  "suffix": "a seat/month",
+  "entries": [
+    {
+      "rank": 999,
+      "label": "Enterprise analytics and reporting tools",
+      "icon": "tabler:building-store",
+      "value": 84.5
+    },
+    {
+      "rank": 999,
+      "label": "Customer data platforms for global sales",
+      "icon": "tabler:building-store",
+      "value": 62
+    },
+    {
+      "rank": 999,
+      "label": "Security audits and compliance platforms",
+      "icon": "tabler:building-store",
+      "value": 48.75
+    },
+    {
+      "rank": 999,
+      "label": "Workflow automation for operations teams",
+      "icon": "tabler:building-store",
+      "value": 36
+    },
+    {
+      "rank": 999,
+      "label": "Design collaboration for product studios",
+      "icon": "tabler:building-store",
+      "value": 24.5
+    },
+    {
+      "rank": 999,
+      "label": "Help desk with live chat and email tools",
+      "icon": "tabler:building-store",
+      "value": 19
+    },
+    {
+      "rank": 999,
+      "label": "Project planning for remote agency teams",
+      "icon": "tabler:building-store",
+      "value": 14.25
+    },
+    {
+      "rank": 999,
+      "label": "Video meetings and transcription service",
+      "icon": "tabler:building-store",
+      "value": 12
+    },
+    {
+      "rank": 999,
+      "label": "Password management for enterprise teams",
+      "icon": "tabler:building-store",
+      "value": 6.5
+    },
+    {
+      "rank": 999,
+      "label": "Survey and feedback collection platforms",
+      "icon": "tabler:building-store",
+      "value": 4
+    }
+  ]
+}

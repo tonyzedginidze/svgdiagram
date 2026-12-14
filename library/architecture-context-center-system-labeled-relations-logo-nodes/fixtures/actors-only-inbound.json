@@ -1,0 +1,39 @@
+{
+  "title": "Inbound partner integrations",
+  "system": {
+    "label": "Order management API",
+    "description": "Public REST interface",
+    "icon": "tabler:api"
+  },
+  "actors": [
+    {
+      "label": "Operations team",
+      "description": "Back office",
+      "icon": "tabler:users",
+      "relation": "Reviews orders"
+    }
+  ],
+  "externals": [
+    {
+      "label": "Shopify",
+      "description": "Storefront",
+      "icon": "thesvg-color:shopify",
+      "relation": "Pushes new orders",
+      "inbound": true
+    },
+    {
+      "label": "Amazon",
+      "description": "Marketplace",
+      "icon": "thesvg-color:amazon",
+      "relation": "Syncs marketplace sales",
+      "inbound": true
+    },
+    {
+      "label": "Stripe",
+      "description": "Webhooks",
+      "icon": "thesvg-color:stripe",
+      "relation": "Sends payment events",
+      "inbound": true
+    }
+  ]
+}

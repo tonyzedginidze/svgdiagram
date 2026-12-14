@@ -1,0 +1,81 @@
+{
+  "title": "A complete view of the activities and relationships that guide our next decision",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "tracks": [
+    {
+      "id": "delivery-routine",
+      "title": "Gather useful evidence"
+    },
+    {
+      "id": "research-routine",
+      "title": "Consider every request"
+    }
+  ],
+  "periods": [
+    "First half, 2025",
+    "Second half 2025",
+    "First half, 2026",
+    "Second half 2026",
+    "First half, 2027"
+  ],
+  "milestones": [
+    {
+      "column": 0,
+      "title": "Trusted local teaching network",
+      "tracks": [
+        "delivery-routine"
+      ]
+    },
+    {
+      "column": 0,
+      "title": "Trusted local teaching network",
+      "tracks": [
+        "research-routine"
+      ]
+    },
+    {
+      "column": 1,
+      "title": "Trusted local teaching network",
+      "tracks": [
+        "delivery-routine"
+      ]
+    },
+    {
+      "column": 1,
+      "title": "Trusted local teaching network",
+      "tracks": [
+        "research-routine"
+      ]
+    },
+    {
+      "column": 2,
+      "title": "Trusted local teaching network",
+      "tracks": [
+        "delivery-routine"
+      ]
+    },
+    {
+      "column": 2,
+      "title": "Trusted local teaching network",
+      "tracks": [
+        "research-routine"
+      ]
+    },
+    {
+      "column": 3,
+      "title": "Trusted local teaching network",
+      "tracks": [
+        "delivery-routine",
+        "research-routine"
+      ]
+    },
+    {
+      "column": 4,
+      "title": "Trusted local teaching network",
+      "tracks": [
+        "delivery-routine",
+        "research-routine"
+      ]
+    }
+  ]
+}

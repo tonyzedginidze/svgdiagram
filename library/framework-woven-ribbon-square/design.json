@@ -1,0 +1,17 @@
+{
+  "id": "framework-woven-ribbon-square",
+  "title": "Woven ribbon framework · 4-strand diagonal basketweave · folded corner pockets · aligned callout cards",
+  "description": "Four diagonal folded ribbons woven in a true alternating over-and-under basketweave inside a rounded square with mid-side V-notches. Each ribbon folds from a shaded corner pocket carrying a centered icon, crosses over one neighboring strand with cast shadows and a rotated diagonal label, and pairs with an aligned outer detail card linked by a short leader.",
+  "usageNote": "Suits four-part interdependent frameworks where four pillars reinforce one another rather than forming a linear sequence: operating models, growth engines, platform capabilities, brand pillars, or balanced scorecards. All four strands are equal schematic areas. Not for sequential timelines, hierarchies, or quantitative comparisons.",
+  "categories": [
+    "framework",
+    "matrix"
+  ],
+  "sourceFile": "framework-woven-ribbon-square.jsx",
+  "publication": {
+    "runId": "20261201T195713967Z-813a4bc22bcf",
+    "reviewId": "20261201T200301288Z-7f22cbfeb844",
+    "draftSha256": "266147041e371ab1213e1687f227326cb1ad2a928d37c84ba38d7c0b44131196",
+    "fontId": "inter"
+  }
+}

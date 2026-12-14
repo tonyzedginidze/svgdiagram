@@ -1,0 +1,10 @@
+{
+  "title": "Tier-2 triage is holding up the support queue",
+  "subtext": "Open tickets at the end of March",
+  "unit": "tickets",
+  "timeUnit": "week",
+  "markValue": 10,
+  "backlog": { "label": "Waiting for triage", "count": 365 },
+  "constraint": { "label": "Tier-2 triage", "capacity": 40 },
+  "passed": { "label": "Triaged this month", "count": 160 }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Gemeinsame Bereitschaft über Mitternacht",
+  "subtext": "Fiktiver Schichtplan mit zwei Teams am selben Standort",
+  "sites": [
+    {
+      "label": "Versandbetreuungsteam",
+      "latitude": 48.1,
+      "longitude": 11.57,
+      "offsetMinutes": 60,
+      "startMinute": 1380,
+      "endMinute": 180
+    },
+    {
+      "label": "Schichtplanungsgruppe",
+      "latitude": 48.1,
+      "longitude": 11.57,
+      "offsetMinutes": 60,
+      "startMinute": 1380,
+      "endMinute": 180
+    },
+    {
+      "label": "Bereitschaftsdienst",
+      "latitude": 53.55,
+      "longitude": 9.99,
+      "offsetMinutes": 60,
+      "startMinute": 0,
+      "endMinute": 1440
+    }
+  ]
+}

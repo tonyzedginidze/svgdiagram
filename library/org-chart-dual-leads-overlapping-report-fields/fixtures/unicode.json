@@ -1,0 +1,39 @@
+{
+  "center": "Responsabilité partagée",
+  "people": [
+    {
+      "id": "engineering",
+      "role": "Direction ingénierie",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "product",
+      "role": "Direction création",
+      "icon": "tabler:briefcase"
+    }
+  ],
+  "members": [
+    {
+      "role": "Ingénieur plateforme",
+      "icon": "tabler:server",
+      "parents": [
+        "engineering"
+      ]
+    },
+    {
+      "role": "Développeur polyvalent",
+      "icon": "tabler:code",
+      "parents": [
+        "engineering",
+        "product"
+      ]
+    },
+    {
+      "role": "Concepteur expérience",
+      "icon": "tabler:palette",
+      "parents": [
+        "product"
+      ]
+    }
+  ]
+}

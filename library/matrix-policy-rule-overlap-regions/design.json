@@ -1,0 +1,17 @@
+{
+  "id": "matrix-policy-rule-overlap-regions",
+  "title": "Policy rules · exact rectangular coverage · overlap and gaps",
+  "description": "A two-axis policy map partitions the supplied input space into exact coverage cells. Hatched intersections show where more than one independently matching rule applies.",
+  "usageNote": "Use to audit three range rules for approval routing, product eligibility or service tiers where two measured inputs determine a match.",
+  "categories": [
+    "matrix",
+    "comparison"
+  ],
+  "sourceFile": "matrix-policy-rule-overlap-regions.jsx",
+  "publication": {
+    "runId": "20261127T222805103Z-baf2e5c6421d",
+    "reviewId": "20261127T225236055Z-0904acd28d0e",
+    "draftSha256": "b90c4d14ebe85bb212b0e9baeefb19c7323eebf1342b7a0f98e65b3ba2f052e6",
+    "fontId": "inter"
+  }
+}

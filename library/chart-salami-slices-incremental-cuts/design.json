@@ -1,0 +1,17 @@
+{
+  "id": "chart-salami-slices-incremental-cuts",
+  "title": "Chart · salami log on a cutting board · slices as thick as each cut, set out in order · log as long as what is left · knife at the cut end",
+  "description": "A whole cut down in two to five successive cuts, drawn as a sausage log lying on a cutting board. Each cut is a slice standing beside the knife, its thickness to scale with the amount cut; the log that is left is as long as the derived remainder on the same scale, so log and slices together are the original length. Each slice carries its period, amount and share of the original, the log its remainder and share, a bracket over the slices the derived total cut, and the board's front edge names the original whole.",
+  "usageNote": "Use for a whole worn down in successive small cuts in one unit: a budget trimmed quarter by quarter, scope cut release by release, headcount reduced in rounds, a margin or discount eroded step by step, a reserve drawn down month by month. Slice thickness and log length share one scale; equal gaps between slices show order only. Not for growth, additions, cuts under 2.5% of the whole, more than five cuts or parts of a whole with no order.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-salami-slices-incremental-cuts.jsx",
+  "publication": {
+    "runId": "20261210T202827962Z-36e4719ecdc7",
+    "reviewId": "20261210T203029662Z-009a80c7e428",
+    "draftSha256": "efcdc141531f9d5806e9ba82bc9e1daa4958eadda658ca889900a96b72348e6c",
+    "fontId": "inter"
+  }
+}

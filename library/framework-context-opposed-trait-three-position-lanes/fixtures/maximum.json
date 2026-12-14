@@ -1,0 +1,59 @@
+{
+  "title": "How the platform team chooses to work together across the coming planning cycles",
+  "subtext": "Proposed working agreement drafted by the team; positions are supplied qualitative choices, not survey scores or ratings",
+  "subjectLabel": "Platform team charter v2",
+  "subject": {
+    "title": "Platform reliability engineering",
+    "description": "Eight engineers who run shared services for every internal squad"
+  },
+  "rows": [
+    {
+      "label": "Decision making flow",
+      "left": {
+        "title": "Consensus before merging",
+        "description": "Everyone affected agrees before work moves"
+      },
+      "right": {
+        "title": "Single accountable owner",
+        "description": "One named person decides after input given"
+      },
+      "kind": "right"
+    },
+    {
+      "label": "Planning rhythm flow",
+      "left": {
+        "title": "Detailed quarterly plans",
+        "description": "Commit to a whole quarter with fixed scope"
+      },
+      "right": {
+        "title": "Short adaptive time span",
+        "description": "Replan every two weeks using what we learn"
+      },
+      "kind": "balanced"
+    },
+    {
+      "label": "How we discuss ideas",
+      "left": {
+        "title": "Structured written notes",
+        "description": "Reason in shared documents before meetings"
+      },
+      "right": {
+        "title": "Fast synchronous meeting",
+        "description": "Settle questions live in short daily calls"
+      },
+      "kind": "left"
+    },
+    {
+      "label": "Incident cover model",
+      "left": {
+        "title": "Shared on-call rotations",
+        "description": "Everyone takes turns covering out of hours"
+      },
+      "right": {
+        "title": "Dedicated incident group",
+        "description": "A small group handles every incident alone"
+      },
+      "kind": "left"
+    }
+  ]
+}

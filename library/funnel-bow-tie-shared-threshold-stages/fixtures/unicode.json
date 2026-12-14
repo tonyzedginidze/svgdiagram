@@ -1,0 +1,42 @@
+{
+  "title": "Zürich",
+  "subtext": "Łódź",
+  "groups": [
+    {
+      "id": "acquire",
+      "title": "İzmir"
+    },
+    {
+      "id": "expand",
+      "title": "Málaga"
+    }
+  ],
+  "stages": [
+    {
+      "group": "acquire",
+      "title": "Genève",
+      "description": "Montréal"
+    },
+    {
+      "group": "acquire",
+      "title": "Düsseldorf",
+      "description": "Évora"
+    },
+    {
+      "group": "expand",
+      "title": "Århus",
+      "description": "Tromsø"
+    },
+    {
+      "group": "expand",
+      "title": "São Paulo",
+      "description": "Besançon"
+    }
+  ],
+  "subject": {
+    "title": "Zürich 12",
+    "description": "Łódź 13",
+    "icon": "tabler:signature"
+  },
+  "footnote": "İzmir 14"
+}

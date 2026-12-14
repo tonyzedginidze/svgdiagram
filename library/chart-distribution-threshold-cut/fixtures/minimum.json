@@ -1,0 +1,14 @@
+{
+  "label": "t",
+  "unit": "s",
+  "start": -1000000,
+  "binWidth": 1,
+  "threshold": -999999,
+  "counts": [
+    0,
+    0,
+    0,
+    1,
+    0
+  ]
+}

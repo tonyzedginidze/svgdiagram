@@ -1,0 +1,62 @@
+{
+  "title": "Shared warehouse coverage and direct connections across operating departments",
+  "subtext": "Cylinder levels show how much of each department’s data is integrated, with bridges marking direct links between teams.",
+  "valueLabel": "Core records in shared warehouse",
+  "maximum": 100,
+  "suffix": "% of records",
+  "edgeLabel": "Core integrated pipeline",
+  "nodes": [
+    {
+      "name": "Sales implementation",
+      "value": 0,
+      "description": "CRM synced nightly in the quarterly plan"
+    },
+    {
+      "name": "Enterprise marketing",
+      "value": 20,
+      "description": "Campaign data joined to CRM"
+    },
+    {
+      "name": "Local support review",
+      "value": 40,
+      "description": "Tickets linked to accounts for the pilot"
+    },
+    {
+      "name": "Local finance review",
+      "value": 60,
+      "description": "Ledger kept in ERP only"
+    },
+    {
+      "name": "Local product review",
+      "value": 80,
+      "description": "Usage events streamed after each review."
+    },
+    {
+      "name": "Quarterly operations",
+      "value": 100,
+      "description": "Shipments feed product data"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Sales implementation",
+      "to": "Enterprise marketing"
+    },
+    {
+      "from": "Enterprise marketing",
+      "to": "Local support review"
+    },
+    {
+      "from": "Local support review",
+      "to": "Local finance review"
+    },
+    {
+      "from": "Local finance review",
+      "to": "Local product review"
+    },
+    {
+      "from": "Local product review",
+      "to": "Quarterly operations"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "observations": [
+    {
+      "label": "W01",
+      "value": 6.1
+    },
+    {
+      "label": "W02",
+      "value": 5.8
+    },
+    {
+      "label": "W03",
+      "value": 6.3
+    },
+    {
+      "label": "W04",
+      "value": 5.9
+    },
+    {
+      "label": "W05",
+      "value": 6
+    },
+    {
+      "label": "W06",
+      "value": 6.2
+    },
+    {
+      "label": "W07",
+      "value": 7.6
+    },
+    {
+      "label": "W08",
+      "value": 6
+    },
+    {
+      "label": "W09",
+      "value": 5.7
+    },
+    {
+      "label": "W10",
+      "value": 6.1
+    },
+    {
+      "label": "W11",
+      "value": 5.9
+    },
+    {
+      "label": "W12",
+      "value": 6.2
+    },
+    {
+      "label": "W13",
+      "value": 5.8
+    },
+    {
+      "label": "W14",
+      "value": 6
+    },
+    {
+      "label": "W15",
+      "value": 6.1
+    },
+    {
+      "label": "W16",
+      "value": 5.9
+    },
+    {
+      "label": "W17",
+      "value": 6.4
+    },
+    {
+      "label": "W18",
+      "value": 6.6
+    },
+    {
+      "label": "W19",
+      "value": 6.3
+    },
+    {
+      "label": "W20",
+      "value": 6.7
+    },
+    {
+      "label": "W21",
+      "value": 6.5
+    },
+    {
+      "label": "W22",
+      "value": 6.4
+    },
+    {
+      "label": "W23",
+      "value": 6.8
+    },
+    {
+      "label": "W24",
+      "value": 6.6
+    },
+    {
+      "label": "W25",
+      "value": 6.5
+    }
+  ],
+  "periodLabel": "Kapazitätsbedarfsberechnung",
+  "valueLabel": "Datenschnittstellenprüfung",
+  "unit": "Zeitverlauf"
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Straßengüterverkehrskapazität",
+  "subtext": "Ladekapazität/Auslastungskennzahlen",
+  "unit": "Frachtcontainer",
+  "metrics": [
+    {
+      "title": "Unternehmensberatung",
+      "description": "Kapazitätsüberwachung/Frachtauftragsabwicklung",
+      "capacity": 30,
+      "value": 20
+    },
+    {
+      "title": "Versorgungsnetz",
+      "description": "Datenqualitätsbericht/Frachtauftragsabwicklung",
+      "capacity": 41,
+      "value": 24
+    },
+    {
+      "title": "Kundenrückgewinnung",
+      "description": "Auftragsverfolgung/Frachtauftragsabwicklung",
+      "capacity": 52,
+      "value": 28
+    },
+    {
+      "title": "Auftragsüberwachung",
+      "description": "Vertragsverhandlungen/Frachtauftragsabwicklung",
+      "capacity": 63,
+      "value": 32
+    }
+  ]
+}

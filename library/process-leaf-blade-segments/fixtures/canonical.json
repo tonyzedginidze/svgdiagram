@@ -1,0 +1,12 @@
+{
+  "title": "Our path to net-zero operations",
+  "subtext": "Six stages the sustainability program moves through by 2030",
+  "stages": [
+    { "title": "Measure footprint", "description": "Baseline scope 1, 2 and 3 emissions across all sites and suppliers", "icon": "tabler:chart-dots" },
+    { "title": "Set targets", "description": "Commit to science-based reduction targets approved by the board", "icon": "tabler:target-arrow" },
+    { "title": "Switch energy", "description": "Move offices and plants to renewable power contracts", "icon": "tabler:bolt" },
+    { "title": "Engage suppliers", "description": "Ask top suppliers to report emissions and share reduction plans", "icon": "tabler:truck" },
+    { "title": "Circular products", "description": "Redesign packaging for reuse and take back used products", "icon": "tabler:recycle" },
+    { "title": "Report progress", "description": "Publish audited results each year alongside the annual report", "icon": "tabler:report-analytics" }
+  ]
+}

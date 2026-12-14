@@ -1,0 +1,14 @@
+{
+  "title": "Where the 2027 marketing budget goes",
+  "subtext": "Illustrative plan",
+  "sourceLabel": "Marketing budget",
+  "total": 2400,
+  "unit": "USD K",
+  "parts": [
+    { "label": "Events", "value": 480, "description": "Two flagship trade shows and a spring customer summit" },
+    { "label": "Content", "value": 420, "description": "Guides, case studies and a monthly webinar series" },
+    { "label": "Paid search", "value": 720, "description": "Always-on campaigns on the highest-intent keywords" },
+    { "label": "Partner programs", "value": 360, "description": "Co-marketing funds for the top reseller partners" },
+    { "label": "Social ads", "value": 420, "description": "Retargeting and launch pushes on LinkedIn and YouTube" }
+  ]
+}

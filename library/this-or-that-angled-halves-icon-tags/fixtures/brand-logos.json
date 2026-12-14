@@ -1,0 +1,21 @@
+{
+  "title": "React or Vue for the new admin panel?",
+  "left": {
+    "name": "React",
+    "icon": "thesvg-color:react-light",
+    "tags": [
+      "Huge ecosystem",
+      "JSX",
+      "Meta-backed"
+    ]
+  },
+  "right": {
+    "name": "Vue",
+    "icon": "thesvg-color:vue",
+    "tags": [
+      "Gentle learning",
+      "Single-file",
+      "Batteries included"
+    ]
+  }
+}

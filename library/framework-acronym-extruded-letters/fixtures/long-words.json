@@ -1,0 +1,30 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "letters": [
+    {
+      "title": "Politikberatung",
+      "description": "Arbeitsablaufplanung im Lieferantenbewertungsverfahren"
+    },
+    {
+      "title": "Energiewirtschaf",
+      "description": "Bestandskundenbetreuung im Lieferantenbewertungsverfahren"
+    },
+    {
+      "title": "Sozialforschung",
+      "description": "Verantwortungsübergabe im Lieferantenbewertungsverfahren"
+    },
+    {
+      "title": "Technologiepfad",
+      "description": "Markterschließungsstrategie im Lieferantenbewertungsverfahren"
+    },
+    {
+      "title": "Lizenzverwaltung",
+      "description": "Beschaffungsorganisation im Lieferantenbewertungsverfahren"
+    },
+    {
+      "title": "Emissionstrends",
+      "description": "Geschäftsprozessevaluierung im Lieferantenbewertungsverfahren"
+    }
+  ]
+}

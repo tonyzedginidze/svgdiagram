@@ -1,0 +1,21 @@
+{
+  "title": "Cost per lead",
+  "terms": [
+    {
+      "label": "Campaign spend",
+      "icon": "tabler:wallet"
+    },
+    {
+      "label": "Leads generated",
+      "icon": "tabler:users"
+    }
+  ],
+  "operators": [
+    "divide"
+  ],
+  "result": {
+    "label": "Cost per lead",
+    "icon": "tabler:calculator",
+    "description": "Spend for each lead won"
+  }
+}

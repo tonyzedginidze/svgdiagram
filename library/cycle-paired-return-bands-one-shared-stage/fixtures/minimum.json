@@ -1,0 +1,36 @@
+{
+  "center": "x",
+  "description": "x",
+  "loops": [
+    {
+      "id": "A",
+      "label": "A"
+    },
+    {
+      "id": "B",
+      "label": "B"
+    }
+  ],
+  "stages": [
+    {
+      "loop": "A",
+      "title": "A",
+      "description": "x"
+    },
+    {
+      "loop": "A",
+      "title": "B",
+      "description": "x"
+    },
+    {
+      "loop": "B",
+      "title": "C",
+      "description": "x"
+    },
+    {
+      "loop": "B",
+      "title": "D",
+      "description": "x"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "venn-three-sets-lettered-membership-legend",
+  "title": "Venn · three sets · lettered membership points · item legend",
+  "description": "Three schematic circles classify supplied items by exact set membership. Items with identical membership share one point with grouped letter keys; outside-all items keep an external point, and a measured side legend holds each item's full wording.",
+  "usageNote": "For one to six items classified by explicitly supplied membership in three named sets: initiatives against fit criteria, candidate features against customer needs, vendors against requirements, skills across roles, or ideas across goals. Positions encode only supplied membership, including exclusive, pairwise, triple and outside-all cases. Circle areas are schematic, not measured importance or population. Not for rankings, proportional Venn areas, weighted scores, more than six items or inferred classifications.",
+  "categories": [
+    "venn",
+    "framework"
+  ],
+  "sourceFile": "venn-three-sets-lettered-membership-legend.jsx",
+  "publication": {
+    "runId": "20261014T070508333Z-819aecb67b22",
+    "reviewId": "20261014T081350118Z-c7c5a7585dab",
+    "draftSha256": "9d58b9243750c35a2c8de5b28c4a0ff9b1d9887b972cea90edd13c7ef777c586",
+    "fontId": "inter"
+  }
+}

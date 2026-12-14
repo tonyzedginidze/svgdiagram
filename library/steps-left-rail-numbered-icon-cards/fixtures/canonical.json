@@ -1,0 +1,10 @@
+{
+  "title": "Set up the developer environment",
+  "steps": [
+    { "title": "Install the toolchain", "description": "Install Git, Docker Desktop, and Bun, then clone the monorepo.", "icon": "tabler:download" },
+    { "title": "Request access", "description": "Ask IT for the staging VPN and a GitHub team invite on day one.", "icon": "tabler:key" },
+    { "title": "Start the services", "description": "Run the compose file to bring up Postgres, Redis, and the API locally.", "icon": "tabler:server" },
+    { "title": "Seed test data", "description": "Load the sample workspace so every screen has realistic content.", "icon": "tabler:database" },
+    { "title": "Ship a first change", "description": "Pick a starter issue, open a pull request, and pair on the review.", "icon": "tabler:git-pull-request" }
+  ]
+}

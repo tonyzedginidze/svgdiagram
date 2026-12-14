@@ -1,0 +1,123 @@
+{
+  "title": "Too many balls in the air",
+  "subtext": "Illustrative sprint snapshot: work in progress per team against its WIP limit",
+  "unit": "engineering workload",
+  "sizeUnit": "estimated points",
+  "groups": [
+    {
+      "name": "Platform infrastructure",
+      "capacity": 10,
+      "active": [
+        9999,
+        9199,
+        8399,
+        7599,
+        6799,
+        5999,
+        5199,
+        4399,
+        3599,
+        2799
+      ],
+      "dropped": [
+        9999,
+        9999,
+        9999,
+        9999,
+        9999
+      ]
+    },
+    {
+      "name": "Mobile application team",
+      "capacity": 10,
+      "active": [
+        9999,
+        9199,
+        8399,
+        7599,
+        6799,
+        5999,
+        5199,
+        4399,
+        3599,
+        2799
+      ],
+      "dropped": [
+        9999,
+        9999,
+        9999,
+        9999,
+        9999
+      ]
+    },
+    {
+      "name": "Online payments services",
+      "capacity": 10,
+      "active": [
+        9999,
+        9199,
+        8399,
+        7599,
+        6799,
+        5999,
+        5199,
+        4399,
+        3599,
+        2799
+      ],
+      "dropped": [
+        9999,
+        9999,
+        9999,
+        9999,
+        9999
+      ]
+    },
+    {
+      "name": "Customer data management",
+      "capacity": 10,
+      "active": [
+        9999,
+        9199,
+        8399,
+        7599,
+        6799,
+        5999,
+        5199,
+        4399,
+        3599,
+        2799
+      ],
+      "dropped": [
+        9999,
+        9999,
+        9999,
+        9999,
+        9999
+      ]
+    },
+    {
+      "name": "Infrastructure migration",
+      "capacity": 10,
+      "active": [
+        9999,
+        9199,
+        8399,
+        7599,
+        6799,
+        5999,
+        5199,
+        4399,
+        3599,
+        2799
+      ],
+      "dropped": [
+        9999,
+        9999,
+        9999,
+        9999,
+        9999
+      ]
+    }
+  ]
+}

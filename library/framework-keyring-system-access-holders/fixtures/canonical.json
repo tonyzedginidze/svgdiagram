@@ -1,0 +1,14 @@
+{
+  "title": "Who holds the keys to production",
+  "subtext": "People with admin access per system, March review",
+  "systems": [
+    { "label": "AWS root account", "value": 1 },
+    { "label": "Payments gateway", "value": 2 },
+    { "label": "Customer database", "value": 3 },
+    { "label": "DNS registrar", "value": 1 },
+    { "label": "CI/CD pipeline", "value": 6 },
+    { "label": "Kubernetes cluster", "value": 4 },
+    { "label": "Data warehouse", "value": 2 },
+    { "label": "Billing system", "value": 1 }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Anatomy of a policy memo",
+  "subtext": "Fictional example · examples are present only where supplied",
+  "subject": {
+    "title": "Access policy memo",
+    "description": "A proposed internal policy for contractor accounts"
+  },
+  "sections": [
+    {
+      "label": "Purpose",
+      "description": "Names the risk and the intended audience before the policy details."
+    },
+    {
+      "label": "Scope",
+      "description": "Identifies the accounts and systems the policy actually covers.",
+      "points": [
+        "Contractor accounts"
+      ]
+    },
+    {
+      "label": "Access rules",
+      "description": "Separates required controls from discretionary exceptions.",
+      "points": [
+        "Named sponsor",
+        "Least-privilege role",
+        "Approved exception record"
+      ]
+    },
+    {
+      "label": "Review and exceptions",
+      "description": "Explains how the policy is revisited and who can approve exceptions."
+    }
+  ]
+}

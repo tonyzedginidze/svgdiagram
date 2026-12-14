@@ -1,0 +1,21 @@
+{
+  "groups": [
+    {
+      "label": "A",
+      "placedCount": 1,
+      "missingCount": 0
+    },
+    {
+      "label": "B",
+      "placedCount": 0,
+      "missingCount": 1
+    },
+    {
+      "label": "C",
+      "placedCount": 1,
+      "missingCount": 0
+    }
+  ],
+  "placedLabel": "D",
+  "missingLabel": "E"
+}

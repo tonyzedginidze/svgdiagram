@@ -1,0 +1,36 @@
+{
+  "title": "How our teams launch a shared product for the national team in our latest review",
+  "subtext": "Six stages from the first ad to the renewal, and how owners told us they felt at each stage in our latest customer study",
+  "steps": [
+    {
+      "title": "Product launch rollout",
+      "description": "The vendor controls the pricing and the availability of integration APIs across participating customer teams",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Research primary facts",
+      "description": "Use a proven service and let the vendor manage common security checks, operational updates and user support.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Local support planning",
+      "description": "Assign a named team to maintain the service and respond to unexpected security and service reliability risks",
+      "icon": "tabler:checklist"
+    },
+    {
+      "title": "Guided workflow pilots",
+      "description": "Retain control of the product roadmap and manage customer records inside our own managed hosting environment",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Launch enterprise tier",
+      "description": "Evaluate operations requests before next quarter’s operational planning meeting with the executive committee",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Review the launch post",
+      "description": "Summarize program milestones before next quarter’s operational planning meeting with the executive committee",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

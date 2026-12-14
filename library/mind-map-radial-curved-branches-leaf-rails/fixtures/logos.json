@@ -1,0 +1,39 @@
+{
+  "title": "Group the tools used in a web project",
+  "subtext": "Illustrative tool roles; shared points retain membership in each relevant branch.",
+  "topic": "Web project tools",
+  "branches": [
+    {
+      "label": "Figma",
+      "icon": "thesvg-color:figma",
+      "points": [
+        "Interface exploration",
+        "Design review"
+      ]
+    },
+    {
+      "label": "GitHub",
+      "icon": "thesvg-color:github-light",
+      "points": [
+        "Source review",
+        "Design review"
+      ]
+    },
+    {
+      "label": "PostgreSQL",
+      "icon": "thesvg-color:postgresql",
+      "points": [
+        "Persistent project data",
+        "Query analysis"
+      ]
+    },
+    {
+      "label": "Cloudflare",
+      "icon": "thesvg-color:cloudflare",
+      "points": [
+        "Application hosting",
+        "Network delivery"
+      ]
+    }
+  ]
+}

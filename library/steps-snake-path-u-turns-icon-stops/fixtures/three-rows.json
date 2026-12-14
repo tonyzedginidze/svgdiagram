@@ -1,0 +1,50 @@
+{
+  "title": "Buying a home",
+  "steps": [
+    {
+      "title": "Set a budget",
+      "description": "Work out a price range from savings and income.",
+      "icon": "tabler:calculator"
+    },
+    {
+      "title": "Get preapproved",
+      "description": "A lender confirms how much you can borrow.",
+      "icon": "tabler:building-bank"
+    },
+    {
+      "title": "Find an agent",
+      "description": "Pick a local agent who knows the neighborhoods.",
+      "icon": "tabler:user-search"
+    },
+    {
+      "title": "Tour homes",
+      "description": "Visit shortlisted homes and compare them.",
+      "icon": "tabler:home-search"
+    },
+    {
+      "title": "Make an offer",
+      "description": "Your agent submits a price and conditions.",
+      "icon": "tabler:file-dollar"
+    },
+    {
+      "title": "Inspect",
+      "description": "An inspector checks the roof, wiring, and pipes.",
+      "icon": "tabler:clipboard-check"
+    },
+    {
+      "title": "Appraise",
+      "description": "The lender confirms the home's value.",
+      "icon": "tabler:scale"
+    },
+    {
+      "title": "Close",
+      "description": "Sign the papers and pay the closing costs.",
+      "icon": "tabler:signature"
+    },
+    {
+      "title": "Move in",
+      "description": "Get the keys and set up the utilities.",
+      "icon": "tabler:key"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Anatomy of a Stripe checkout",
+  "subject": {
+    "title": "Stripe Checkout",
+    "icon": "thesvg-color:stripe",
+    "description": "A hosted payment page."
+  },
+  "callouts": [
+    {
+      "title": "Order summary",
+      "description": "Line items, quantities, and totals."
+    },
+    {
+      "title": "Express wallets",
+      "description": "Offers supported wallet methods when available."
+    },
+    {
+      "title": "Card form",
+      "description": "Validates numbers as the buyer types."
+    },
+    {
+      "title": "Pay button",
+      "description": "Shows the exact amount to be charged."
+    }
+  ]
+}

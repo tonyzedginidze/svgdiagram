@@ -1,0 +1,40 @@
+{
+  "blocks": [
+    {
+      "block": "key-partners",
+      "points": []
+    },
+    {
+      "block": "key-activities",
+      "points": []
+    },
+    {
+      "block": "key-resources",
+      "points": []
+    },
+    {
+      "block": "value-propositions",
+      "points": []
+    },
+    {
+      "block": "customer-relationships",
+      "points": []
+    },
+    {
+      "block": "channels",
+      "points": []
+    },
+    {
+      "block": "customer-segments",
+      "points": []
+    },
+    {
+      "block": "cost-structure",
+      "points": []
+    },
+    {
+      "block": "revenue-streams",
+      "points": []
+    }
+  ]
+}

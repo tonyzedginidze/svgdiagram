@@ -1,0 +1,24 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les valeurs et intitulés sont donnés à titre d’exemple.",
+  "products": [
+    {
+      "label": "Écrous de Zürich",
+      "quantity": 23,
+      "packRows": 2,
+      "packColumns": 3
+    },
+    {
+      "label": "Poignées de Łódź",
+      "quantity": 29,
+      "packRows": 3,
+      "packColumns": 4
+    },
+    {
+      "label": "Clés de Genève",
+      "quantity": 34,
+      "packRows": 2,
+      "packColumns": 5
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les valeurs et intitulés sont donnés à titre d’exemple.",
+  "unit": "heures",
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Préparer à Łódź",
+      "duration": 2
+    },
+    {
+      "id": "b",
+      "label": "Vérifier à Zürich",
+      "duration": 5
+    },
+    {
+      "id": "c",
+      "label": "Réviser à São Paulo",
+      "duration": 3
+    },
+    {
+      "id": "d",
+      "label": "Relais à Genève",
+      "duration": 2
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b"
+    },
+    {
+      "from": "a",
+      "to": "c"
+    },
+    {
+      "from": "b",
+      "to": "d"
+    },
+    {
+      "from": "c",
+      "to": "d"
+    }
+  ]
+}

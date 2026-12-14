@@ -1,0 +1,22 @@
+{
+  "effect": {
+    "label": "R"
+  },
+  "unit": "R",
+  "categories": [
+    "A",
+    "B"
+  ],
+  "causes": [
+    {
+      "category": "A",
+      "label": "X",
+      "count": 1
+    },
+    {
+      "category": "B",
+      "label": "Y",
+      "count": 1
+    }
+  ]
+}

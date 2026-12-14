@@ -1,0 +1,19 @@
+{
+  "title": "Vertriebsquartal mit Vorabzusagen und Rechnungsbasis",
+  "subtext": "Illustrative Umsatzabschlussplanung · amounts use a common monetary unit",
+  "unit": "Vertragseuro",
+  "rows": [
+    {
+      "label": "Vertriebsquartal",
+      "booked": 0.1234567890123456,
+      "committed": 0.2345678901234567,
+      "target": 0.3580246791358024
+    },
+    {
+      "label": "Planungsquartal",
+      "booked": 0.4123456789012345,
+      "committed": 0,
+      "target": 0.4123456789012345
+    }
+  ]
+}

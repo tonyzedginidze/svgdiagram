@@ -1,0 +1,26 @@
+{
+  "title": "Donaudampfschifffahrtsgesellschaft",
+  "levels": [
+    {
+      "label": "Internationalization",
+      "components": [
+        "Interoperability"
+      ]
+    },
+    {
+      "label": "Infrastructure",
+      "components": [
+        "Implementation",
+        "Multidisciplinary"
+      ]
+    },
+    {
+      "label": "Commercialization",
+      "components": [
+        "Cross-functional-review",
+        "Reorganization",
+        "Responsibilities"
+      ]
+    }
+  ]
+}

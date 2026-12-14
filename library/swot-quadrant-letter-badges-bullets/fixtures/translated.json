@@ -1,0 +1,31 @@
+{
+  "title": "Analyse de la bibliothèque municipale",
+  "strengths": {
+    "label": "Atouts",
+    "points": [
+      "Équipe expérimentée et accueillante.",
+      "Collections locales bien documentées."
+    ]
+  },
+  "weaknesses": {
+    "label": "Faiblesses",
+    "points": [
+      "Horaires limités en soirée.",
+      "Catalogue numérique difficile à utiliser."
+    ]
+  },
+  "opportunities": {
+    "label": "Opportunités",
+    "points": [
+      "Les écoles recherchent des partenariats.",
+      "La demande de formation numérique augmente."
+    ]
+  },
+  "threats": {
+    "label": "Menaces",
+    "points": [
+      "Les coûts énergétiques augmentent.",
+      "Les financements publics restent incertains."
+    ]
+  }
+}

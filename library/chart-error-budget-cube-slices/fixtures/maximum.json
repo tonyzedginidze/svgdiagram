@@ -1,0 +1,40 @@
+{
+  "title": "Operational review of error budget for checkout services across the organization",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "target": 99.99,
+  "horizonLength": 31,
+  "elapsed": 31,
+  "markValue": 1,
+  "events": [
+    {
+      "label": "Config push plan",
+      "start": 1,
+      "value": 0.6
+    },
+    {
+      "label": "Database results",
+      "start": 7,
+      "value": 0.6
+    },
+    {
+      "label": "New cache outage",
+      "start": 13,
+      "value": 0.6
+    },
+    {
+      "label": "New network loss",
+      "start": 19,
+      "value": 0.6
+    },
+    {
+      "label": "Restart of nodes",
+      "start": 25,
+      "value": 0.6
+    },
+    {
+      "label": "New routing fail",
+      "start": 31,
+      "value": 0.6
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Place work where ownership and reach meet",
+  "rowAxis": "Ownership",
+  "columnAxis": "Customer reach",
+  "rows": [
+    {
+      "name": "Central team"
+    },
+    {
+      "name": "Local teams"
+    }
+  ],
+  "columns": [
+    {
+      "name": "Existing customers"
+    },
+    {
+      "name": "New customers"
+    }
+  ],
+  "entries": [
+    {
+      "row": 0,
+      "column": 0,
+      "label": "Service standards"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "label": "Partner proposition"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "label": "Account care"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "label": "Regional events"
+    }
+  ]
+}

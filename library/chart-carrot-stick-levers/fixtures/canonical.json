@@ -1,0 +1,16 @@
+{
+  "title": "Carrots or sticks: what moved expense-app adoption?",
+  "subtext": "Illustrative pilot · lift over a control group after eight weeks",
+  "leftLabel": "Sticks · mandates",
+  "rightLabel": "Carrots · incentives",
+  "valueLabel": "Lift in active users vs control",
+  "unit": "pp",
+  "bars": [
+    { "label": "Paper claims no longer accepted", "kind": "stick", "value": 9.1 },
+    { "label": "Gift card after five claims", "kind": "carrot", "value": 7.4 },
+    { "label": "Reimbursed within two days", "kind": "carrot", "value": 6.1 },
+    { "label": "Approvals only in the app", "kind": "stick", "value": 5.8 },
+    { "label": "Team leaderboard", "kind": "carrot", "value": 3.2 },
+    { "label": "Late-claim penalty", "kind": "stick", "value": 1.6 }
+  ]
+}

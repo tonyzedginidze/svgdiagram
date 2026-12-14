@@ -1,0 +1,39 @@
+{
+  "title": "Illustrative planning record",
+  "subtext": "The labels and values are fictional.",
+  "unit": "EUR",
+  "choices": [
+    {
+      "label": "Werkstattmodernisierung"
+    },
+    {
+      "label": "Investitionsplanung"
+    }
+  ],
+  "outcomes": [
+    {
+      "choice": "Werkstattmodernisierung",
+      "label": "Kapazitätsverbesserung",
+      "probability": 33.33,
+      "value": 1.25
+    },
+    {
+      "choice": "Werkstattmodernisierung",
+      "label": "Vertragsverlängerung",
+      "probability": 66.67,
+      "value": 1.1
+    },
+    {
+      "choice": "Investitionsplanung",
+      "label": "Systemimplementierung",
+      "probability": 33.33,
+      "value": 1.125
+    },
+    {
+      "choice": "Investitionsplanung",
+      "label": "Ressourcenbereitstellung",
+      "probability": 66.67,
+      "value": 1.35
+    }
+  ]
+}

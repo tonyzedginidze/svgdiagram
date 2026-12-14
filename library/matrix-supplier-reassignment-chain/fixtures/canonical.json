@@ -1,0 +1,87 @@
+{
+  "title": "Replacing one supplier requires three reassignments",
+  "subtext": "Illustrative sourcing plan · each available vendor can take one product line",
+  "tasks": [
+    {
+      "id": "print",
+      "name": "Printed labels",
+      "supplierId": "press"
+    },
+    {
+      "id": "box",
+      "name": "Shipping cartons",
+      "supplierId": "pack"
+    },
+    {
+      "id": "insert",
+      "name": "Protective inserts",
+      "supplierId": "core"
+    },
+    {
+      "id": "seal",
+      "name": "Closure strips",
+      "supplierId": "seal"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "press",
+      "name": "North Press"
+    },
+    {
+      "id": "pack",
+      "name": "Union Pack"
+    },
+    {
+      "id": "core",
+      "name": "Core Supply"
+    },
+    {
+      "id": "seal",
+      "name": "Trim Works"
+    },
+    {
+      "id": "spare",
+      "name": "Reserve Co."
+    }
+  ],
+  "failedSupplierId": "press",
+  "edges": [
+    {
+      "from": "print",
+      "to": "press"
+    },
+    {
+      "from": "print",
+      "to": "pack"
+    },
+    {
+      "from": "box",
+      "to": "pack"
+    },
+    {
+      "from": "box",
+      "to": "core"
+    },
+    {
+      "from": "insert",
+      "to": "core"
+    },
+    {
+      "from": "insert",
+      "to": "spare"
+    },
+    {
+      "from": "seal",
+      "to": "seal"
+    },
+    {
+      "from": "seal",
+      "to": "pack"
+    },
+    {
+      "from": "seal",
+      "to": "spare"
+    }
+  ]
+}

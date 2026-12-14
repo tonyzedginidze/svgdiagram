@@ -1,0 +1,33 @@
+{
+  "nodes": [
+    {
+      "id": "A",
+      "label": "A",
+      "operator": "plus"
+    },
+    {
+      "id": "B",
+      "parent": "A",
+      "label": "B",
+      "operator": "times"
+    },
+    {
+      "id": "C",
+      "parent": "A",
+      "label": "C",
+      "operator": "none"
+    },
+    {
+      "id": "D",
+      "parent": "B",
+      "label": "D",
+      "operator": "none"
+    },
+    {
+      "id": "E",
+      "parent": "B",
+      "label": "E",
+      "operator": "none"
+    }
+  ]
+}

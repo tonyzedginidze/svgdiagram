@@ -1,0 +1,20 @@
+{
+  "title": "Vorschlag zur Antragsbearbeitung",
+  "subtext": "Beispielentwurf; die neue Bearbeitung ist noch nicht eingeführt",
+  "before": {
+    "title": "Papierformularbearbeitung",
+    "icon": "tabler:file",
+    "points": [
+      "Freigabeverantwortlichkeiten stehen auf dem Begleitblatt",
+      "Datenschutzbeauftragte prüfen die Antragsunterlagen"
+    ]
+  },
+  "after": {
+    "title": "Antragsdigitalisierung",
+    "icon": "tabler:device-desktop",
+    "points": [
+      "Freigabeverantwortlichkeiten sollen im Formular stehen",
+      "Datenschutzbeauftragte sollen weiterhin die Unterlagen prüfen"
+    ]
+  }
+}

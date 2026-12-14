@@ -1,0 +1,42 @@
+{
+  "title": "Verkehrsweiterleitung und Netzwerkinfrastruktur",
+  "subtext": "Entscheidungsgrundlagen für die Ressourcenallokation und Qualitätsüberprüfung",
+  "layers": [
+    {
+      "title": "Verkehrsweiterleitung",
+      "label": "Zugangskontrolle",
+      "value": "Netzwerkregeln",
+      "description": "Datenqualitätsüberprüfung für Verkehrsweiterleitung"
+    },
+    {
+      "title": "Schnittstellenschutz",
+      "label": "Gateway-Schutz",
+      "value": "Applikationen",
+      "description": "Einführungsdokumentation für Schnittstellenschutz"
+    },
+    {
+      "title": "Anwendungsdienstlogik",
+      "label": "Anwendungsdienste",
+      "value": "Mandantentests",
+      "description": "Kundenkommunikationsplan für Anwendungsdienstlogik"
+    },
+    {
+      "title": "Ereignisverarbeitung",
+      "label": "Ereignisverteilung",
+      "value": "Wartungsfenster",
+      "description": "Geschäftsprozessanalyse für Ereignisverarbeitung"
+    },
+    {
+      "title": "Transaktionsspeicher",
+      "label": "Transaktionsdaten",
+      "value": "Dienstreplikat",
+      "description": "Produktivsystemüberwachung für Transaktionsspeicher"
+    },
+    {
+      "title": "Netzwerkinfrastruktur",
+      "label": "Netzwerkbetrieb",
+      "value": "Sicherungsnetz",
+      "description": "Anforderungsdokumentation für Netzwerkinfrastruktur"
+    }
+  ]
+}

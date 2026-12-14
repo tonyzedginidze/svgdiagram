@@ -1,0 +1,53 @@
+{
+  "title": "Members retained during the fixed contract term",
+  "subtext": "Illustrative annual-plan cohorts, each still complete in every month of its term so far",
+  "periods": [
+    "Month 0",
+    "Month 1",
+    "Month 2",
+    "Month 3",
+    "Month 4"
+  ],
+  "countLabel": "Contracts",
+  "averageLabel": "Weighted average",
+  "cohorts": [
+    {
+      "name": "Jan 2026",
+      "count": 120,
+      "values": [
+        120,
+        120,
+        120,
+        120,
+        120
+      ]
+    },
+    {
+      "name": "Feb 2026",
+      "count": 134,
+      "values": [
+        134,
+        134,
+        134,
+        134
+      ]
+    },
+    {
+      "name": "Mar 2026",
+      "count": 98,
+      "values": [
+        98,
+        98,
+        98
+      ]
+    },
+    {
+      "name": "Apr 2026",
+      "count": 151,
+      "values": [
+        151,
+        151
+      ]
+    }
+  ]
+}

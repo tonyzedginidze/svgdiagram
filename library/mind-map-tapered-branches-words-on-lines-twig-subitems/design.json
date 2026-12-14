@@ -1,0 +1,16 @@
+{
+  "id": "mind-map-tapered-branches-words-on-lines-twig-subitems",
+  "title": "Mind map · tapered branch strokes · words riding on their lines · thinner twigs to sub-items",
+  "description": "A central topic grows three to six smooth tapered branch strokes, thick at the topic and thinning outward, split between both sides. Each branch's icon and label ride on the straight end of its own stroke, and each branch splits into thinner, paler twigs whose sub-items ride on their own short lines.",
+  "usageNote": "Use for one topic broken into three to six themes with up to four short sub-items each, such as brainstorming a product launch, study notes on a subject, planning an event, or the areas of a strategy. Not for ordered processes, timelines, reporting hierarchies, quantities or yes/no decisions.",
+  "categories": [
+    "mind-map"
+  ],
+  "sourceFile": "mind-map-tapered-branches-words-on-lines-twig-subitems.jsx",
+  "publication": {
+    "runId": "20261017T144839326Z-1123344d6585",
+    "reviewId": "20261017T160109101Z-7c767817fd16",
+    "draftSha256": "7fbb23963fc1497d870d0f83fa3c841d999d68e5b79a53d3e2820c9208a973eb",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "itemLabel": "A",
+  "valueLabel": "B",
+  "periods": [
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "tasks": [
+    {
+      "group": "G",
+      "label": "I",
+      "start": "C",
+      "end": "C",
+      "value": 0
+    },
+    {
+      "group": "G",
+      "label": "J",
+      "start": "C",
+      "end": "D",
+      "value": 0
+    },
+    {
+      "group": "H",
+      "label": "K",
+      "start": "E",
+      "end": "F",
+      "value": 0
+    },
+    {
+      "group": "H",
+      "label": "L",
+      "start": "F",
+      "end": "F",
+      "value": 0
+    }
+  ]
+}

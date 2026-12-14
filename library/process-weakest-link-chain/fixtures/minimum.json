@@ -1,0 +1,17 @@
+{
+  "valueLabel": "V",
+  "stages": [
+    {
+      "label": "A",
+      "value": 5e-324
+    },
+    {
+      "label": "B",
+      "value": 5e-324
+    },
+    {
+      "label": "C",
+      "value": 5e-324
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Which business units are firing on all cylinders à Zürich",
+  "subtext": "Operating profit as a share of plan, first half à Łódź",
+  "valueLabel": "Équipe à İzmir",
+  "targetLabel": "Plan à Québec",
+  "referenceLine": {
+    "value": 80,
+    "label": "Équipe à Genève",
+    "belowLabel": "Misfiring à Liège",
+    "aboveLabel": "Firing à Malmö"
+  },
+  "bars": [
+    {
+      "label": "Retail à Bogotá",
+      "value": 112,
+      "description": "Équipe à Kraków"
+    },
+    {
+      "label": "São Paulo",
+      "value": 96,
+      "description": "Équipe à Tromsø"
+    },
+    {
+      "label": "Montréal",
+      "value": 104,
+      "description": "Équipe à València"
+    },
+    {
+      "label": "Équipe à Córdoba",
+      "value": 71,
+      "description": "Équipe à Düsseldorf"
+    },
+    {
+      "label": "Équipe à München",
+      "value": 88,
+      "description": "Équipe à Zamość"
+    },
+    {
+      "label": "Équipe à Évora",
+      "value": 58,
+      "description": "Brand deal slipped to Q3 à Nîmes"
+    }
+  ]
+}

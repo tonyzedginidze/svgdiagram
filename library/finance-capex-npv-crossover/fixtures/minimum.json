@@ -1,0 +1,36 @@
+{
+  "unit": "$",
+  "maximum": 1,
+  "projects": [
+    {
+      "label": "A",
+      "investment": 0.02
+    },
+    {
+      "label": "B",
+      "investment": 0.01
+    }
+  ],
+  "cashFlows": [
+    {
+      "project": "A",
+      "yearIndex": 1,
+      "value": 0
+    },
+    {
+      "project": "A",
+      "yearIndex": 2,
+      "value": 0.0101
+    },
+    {
+      "project": "B",
+      "yearIndex": 1,
+      "value": 0
+    },
+    {
+      "project": "B",
+      "yearIndex": 2,
+      "value": 0
+    }
+  ]
+}

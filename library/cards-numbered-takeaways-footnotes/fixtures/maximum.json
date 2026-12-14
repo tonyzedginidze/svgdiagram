@@ -1,0 +1,36 @@
+{
+  "title": "Six principles the platform team uses to design, ship, and run all internal APIs",
+  "subtext": "How the platform team designs, ships, and supports every internal API that the product and data teams depend on each day",
+  "takeaways": [
+    {
+      "title": "Design each contract before the code",
+      "description": "Teams agree on the request and response shapes in a short design review, so clients can build against a mock on day one.",
+      "footnote": "Required on each API"
+    },
+    {
+      "title": "Give every breaking change a version",
+      "description": "Additive changes ship at any time, while breaking ones get a new version and a migration guide clients can follow alone.",
+      "footnote": "Owned by API council"
+    },
+    {
+      "title": "Make endpoints observable by default",
+      "description": "Every endpoint emits latency, error, and traffic metrics with trace IDs, so an on-call engineer can find a failing call.",
+      "footnote": "Checked in CI builds"
+    },
+    {
+      "title": "Fail clearly, and degrade gracefully",
+      "description": "Clients get clear error codes the moment a call fails, while the parts that still work keep answering with partial data.",
+      "footnote": "Paged to SRE on-call"
+    },
+    {
+      "title": "Document examples for every endpoint",
+      "description": "Every endpoint gets a copyable request and response in the docs, generated from the same tests that run in the pipeline.",
+      "footnote": "Reviewed every month"
+    },
+    {
+      "title": "Retire versions on a public schedule",
+      "description": "Deprecated versions carry a sunset date announced six months ahead, with a usage dashboard showing which clients remain.",
+      "footnote": "Tracked in changelog"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-container-ship-loaded-bays",
+  "title": "Chart · container ship in projection · one container per unit stowed bay by bay from the bridge · empty slots drawn as open frames · key with counts and capacity",
+  "description": "A container ship in parallel projection, its hull lofted from a raked bow to a transom stern with a waterline band, a forecastle and mast at the bow, and a stepped superstructure with bridge wings and funnel at the stern. The deck carries one hatch cover per bay; each bay holds twelve slots, three rows across and four tiers high. One container per supplied unit is stowed in category order bay by bay from the bridge, each bay filled from the bottom tier up, and every slot of the capacity left unused stands as a dashed open frame, so the loaded share and the empty room read along the ship. A key below gives each category's count, the unused slots, and the loaded total against capacity.",
+  "usageNote": "Use to show how one fixed capacity counted in whole units is taken up by categories, with the room still free: developer-weeks of a quarter by kind of work, seats of a programme by cohort, warehouse pallet positions by client, ad slots sold by advertiser, hospital beds by ward. Needs two to five categories with supplied whole counts and a supplied whole capacity of 24 to 96 units, at least as large as their total. Not for amounts that are not whole units, loads above capacity, comparisons of several capacities, or trends over time.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-container-ship-loaded-bays.jsx",
+  "publication": {
+    "runId": "20261212T100609239Z-6f5200ee291b",
+    "reviewId": "20261212T100817456Z-91c4efbb081f",
+    "draftSha256": "ed527420e58af70b3fc2e02d0a972aacd7fa16016f867dbcd86e42d285214e29",
+    "fontId": "inter"
+  }
+}

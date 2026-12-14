@@ -1,0 +1,9 @@
+{
+  "title": "Should we enter the German market next year?",
+  "subtext": "Three dimensions the go or no-go decision rests on",
+  "pillars": [
+    { "title": "Customer demand", "description": "Mid-size retailers asking for local invoicing and German-language support", "icon": "tabler:users" },
+    { "title": "Unit economics", "description": "Payback under 14 months once partner reseller margins are included", "icon": "tabler:coins" },
+    { "title": "Regulatory exposure", "description": "Data residency and works council rules that shape hosting and hiring", "icon": "tabler:scale" }
+  ]
+}

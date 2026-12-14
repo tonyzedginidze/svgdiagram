@@ -1,0 +1,476 @@
+{
+  "title": "Server cabinet occupancy and projected energy demand in the Netherlands in April",
+  "subtext": "Illustrative figures for the quarterly review. The values are provided here for discussion at the next planning meeting.",
+  "racks": [
+    {
+      "name": "Cabinet C-01",
+      "capacity": 48,
+      "powerBudget": 1000000
+    },
+    {
+      "name": "Cabinet C-02",
+      "capacity": 48,
+      "powerBudget": 1000000
+    },
+    {
+      "name": "Cabinet C-03",
+      "capacity": 48,
+      "powerBudget": 1000000
+    },
+    {
+      "name": "Cabinet C-04",
+      "capacity": 48,
+      "powerBudget": 1000000
+    }
+  ],
+  "devices": [
+    {
+      "group": "Cabinet C-01",
+      "kind": "patch-panel",
+      "start": 1,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-01",
+      "kind": "switch",
+      "start": 4,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-01",
+      "kind": "switch",
+      "start": 7,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-01",
+      "kind": "server",
+      "start": 10,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-01",
+      "kind": "server",
+      "start": 13,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-01",
+      "kind": "server",
+      "start": 16,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-01",
+      "kind": "server",
+      "start": 19,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-01",
+      "kind": "server",
+      "start": 22,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-01",
+      "kind": "storage",
+      "start": 25,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-01",
+      "kind": "storage",
+      "start": 28,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-01",
+      "kind": "server",
+      "start": 31,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-01",
+      "kind": "server",
+      "start": 34,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-01",
+      "kind": "pdu",
+      "start": 37,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-01",
+      "kind": "patch-panel",
+      "start": 40,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-01",
+      "kind": "switch",
+      "start": 43,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-01",
+      "kind": "switch",
+      "start": 46,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "server",
+      "start": 1,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "server",
+      "start": 4,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "server",
+      "start": 7,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "server",
+      "start": 10,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "server",
+      "start": 13,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "server",
+      "start": 16,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "server",
+      "start": 19,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "storage",
+      "start": 22,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "server",
+      "start": 25,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "server",
+      "start": 28,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "storage",
+      "start": 31,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "pdu",
+      "start": 34,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "patch-panel",
+      "start": 37,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "switch",
+      "start": 40,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "switch",
+      "start": 43,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-02",
+      "kind": "server",
+      "start": 46,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "server",
+      "start": 1,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "server",
+      "start": 4,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "storage",
+      "start": 7,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "server",
+      "start": 10,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "server",
+      "start": 13,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "server",
+      "start": 16,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "server",
+      "start": 19,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "storage",
+      "start": 22,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "pdu",
+      "start": 25,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "patch-panel",
+      "start": 28,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "switch",
+      "start": 31,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "switch",
+      "start": 34,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "server",
+      "start": 37,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "server",
+      "start": 40,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "server",
+      "start": 43,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-03",
+      "kind": "server",
+      "start": 46,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "server",
+      "start": 1,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "storage",
+      "start": 4,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "storage",
+      "start": 7,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "server",
+      "start": 10,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "server",
+      "start": 13,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "pdu",
+      "start": 16,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "patch-panel",
+      "start": 19,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "switch",
+      "start": 22,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "switch",
+      "start": 25,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "server",
+      "start": 28,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "server",
+      "start": 31,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "server",
+      "start": 34,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "server",
+      "start": 37,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "server",
+      "start": 40,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "server",
+      "start": 43,
+      "quantity": 3,
+      "watts": 100000
+    },
+    {
+      "group": "Cabinet C-04",
+      "kind": "server",
+      "start": 46,
+      "quantity": 3,
+      "watts": 100000
+    }
+  ]
+}

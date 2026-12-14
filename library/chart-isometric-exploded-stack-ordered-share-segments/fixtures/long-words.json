@@ -1,0 +1,20 @@
+{
+  "title": "Kundenbetreuungsorganisation",
+  "subtext": "Vertragsverlängerungen",
+  "suffix": "transactions",
+  "totalLabel": "Gesamtumsatz",
+  "segments": [
+    {
+      "label": "Unternehmensdienstleistungen",
+      "value": 42
+    },
+    {
+      "label": "Vertriebsorganisationsbudget",
+      "value": 28
+    },
+    {
+      "label": "Kundenentwicklungsprogramme",
+      "value": 18
+    }
+  ]
+}

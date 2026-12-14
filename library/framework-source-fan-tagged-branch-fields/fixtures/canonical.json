@@ -1,0 +1,13 @@
+{
+  "title": "Keep one offer, change the conversation",
+  "subtext": "Illustrative business outreach plan",
+  "subjectLabel": "Shared offer",
+  "branchLabel": "Audience · channel",
+  "detailLabel": "Tailored message",
+  "subject": { "title": "Guided first-project service", "description": "A defined start for business improvement", "icon": "tabler:route" },
+  "branches": [
+    { "name": "Business owners", "title": "Start with a useful first project", "description": "Scope one business problem before committing", "label": "Personal email" },
+    { "name": "Operations leads", "title": "Make the first handoff clear", "description": "Show how work starts and who owns it", "label": "LinkedIn guide" },
+    { "name": "Referral partners", "title": "Give clients a clear introduction", "description": "Explain the fit and the starting offer", "label": "Partner briefing" }
+  ]
+}

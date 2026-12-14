@@ -1,0 +1,40 @@
+{
+  "title": "Data platform maturity layers (illustrative)",
+  "subtext": "Six folded capability tiers building from core infrastructure up to executive decisions",
+  "note": {
+    "title": "Layered Stack",
+    "description": "Each tier builds directly on the reliability and governance of the foundations below it."
+  },
+  "levels": [
+    {
+      "title": "Decision Intelligence",
+      "description": "Automated forecasts and executive scenario modeling.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Self-Serve Analytics",
+      "description": "Governed dashboards and shared metric definitions.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Semantic Models",
+      "description": "Versioned business entities and curated data marts.",
+      "icon": "tabler:layers-linked"
+    },
+    {
+      "title": "Quality & Governance",
+      "description": "Lineage tracking, schema contracts, and access policies.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Data Pipelines",
+      "description": "Incremental ingestion and resilient stream processing.",
+      "icon": "tabler:arrows-split"
+    },
+    {
+      "title": "Cloud Infrastructure",
+      "description": "Elastic compute clusters and encrypted object storage.",
+      "icon": "tabler:database"
+    }
+  ]
+}

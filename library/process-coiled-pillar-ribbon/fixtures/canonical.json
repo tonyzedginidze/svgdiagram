@@ -1,0 +1,56 @@
+{
+  "title": "Product release lifecycle (illustrative)",
+  "subtext": "Three continuous phases coiled around shared platform governance from discovery to adoption",
+  "stages": [
+    {
+      "name": "Discover & Scope",
+      "description": "Align customer pain points, technical feasibility, and success metrics before committing engineering capacity."
+    },
+    {
+      "name": "Build & Harden",
+      "description": "Deliver iterative increments with automated quality gates, security checks, and staged telemetry."
+    },
+    {
+      "name": "Launch & Scale",
+      "description": "Roll out progressively to cohorts, monitor live adoption signals, and feed learnings back into planning."
+    }
+  ],
+  "steps": [
+    {
+      "stage": "Discover & Scope",
+      "label": "Problem Framing",
+      "description": "Synthesize customer interviews and support logs into clear opportunity briefs.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "stage": "Discover & Scope",
+      "label": "Data & Feasibility",
+      "description": "Validate schema impacts, API dependencies, and baseline usage metrics.",
+      "icon": "tabler:database"
+    },
+    {
+      "stage": "Build & Harden",
+      "label": "Milestone Targets",
+      "description": "Break work into testable weekly slices with explicit acceptance criteria.",
+      "icon": "tabler:target"
+    },
+    {
+      "stage": "Build & Harden",
+      "label": "Automated QA",
+      "description": "Run regression suites, load tests, and rollout dry runs in staging.",
+      "icon": "tabler:settings"
+    },
+    {
+      "stage": "Launch & Scale",
+      "label": "Phased Rollout",
+      "description": "Enable feature flags by cohort while watching latency and error budgets.",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "stage": "Launch & Scale",
+      "label": "Adoption Tracking",
+      "description": "Measure activation lift, retention cohorts, and top workflow friction.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

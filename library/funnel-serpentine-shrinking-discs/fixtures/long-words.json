@@ -1,0 +1,28 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "valueLabel": "Platform-modernization",
+  "dropLabel": "Sicherheitsüberprüfung",
+  "stages": [
+    {
+      "label": "Platform-modernization",
+      "value": 24800
+    },
+    {
+      "label": "Sicherheitsüberprüfung",
+      "value": 11900
+    },
+    {
+      "label": "Arbeitsplatzgestaltung",
+      "value": 6420
+    },
+    {
+      "label": "Service-level/targets",
+      "value": 2310
+    },
+    {
+      "label": "Zuständigkeitsbereich",
+      "value": 1780
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Turn growth ambitions into specific actions",
+  "subtext": "Illustrative strategy · proposed actions grouped by growth lever",
+  "subjectLabel": "Goal",
+  "subject": { "title": "Grow a stronger client base", "description": "Build demand and lasting relationships", "icon": "tabler:target" },
+  "groups": [
+    { "id": "reach", "name": "Reach the right buyers", "description": "Create relevant conversations", "icon": "tabler:users" },
+    { "id": "start", "name": "Make starting easier", "description": "Reduce uncertainty at entry", "icon": "tabler:door-enter" },
+    { "id": "stay", "name": "Earn repeat business", "description": "Keep value visible", "icon": "tabler:refresh" }
+  ],
+  "nodes": [
+    { "id": "intro", "group": "reach", "title": "Intro sessions", "description": "Meet buyers through partners" },
+    { "id": "review", "group": "stay", "title": "Renewal reviews", "description": "Discuss the next client need" },
+    { "id": "first", "group": "start", "title": "Guided first project", "description": "Offer a clear starting scope" },
+    { "id": "brief", "group": "reach", "title": "Referral briefs", "description": "Explain who the offer fits" }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cycle-twisted-aperture-ring",
+  "title": "Cycle · twisted polygonal aperture ring · over-under fold shadows · numbered cards",
+  "description": "A 5–7 stage cyclic twisted ribbon ring forming a sculptural polygonal aperture at the center, where each curved strap sweeps over the preceding strap and tucks crisply beneath the next with dark fold-crease shadows, bold step indices on each shoulder, and balanced left/right detail cards linked by non-crossing leaders.",
+  "usageNote": "Suits 5–7 recurring phases in a closed continuous loop where each stage feeds smoothly into the next: continuous delivery cycles, quality management loops, customer lifecycle flywheels, operational improvement cycles, and recurring planning cadences. Not for linear timelines with an end state, hierarchies, or quantitative proportions.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-twisted-aperture-ring.jsx",
+  "publication": {
+    "runId": "20261201T193636550Z-f1c942055bba",
+    "reviewId": "20261201T194222938Z-1c31a1e3b1a0",
+    "draftSha256": "a1033d9732c9ec30c230a468218d064cee81dab81de64bdb282514d79f883d81",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "decision-signpost-arrow-boards",
+  "title": "List · signpost with stacked arrow boards · solid boards with thickness and bolts · numbered descriptions beside each tip",
+  "description": "A metal post planted in an earth mound carries three to six arrow-shaped boards stacked top to bottom, each a solid with a lit top edge, a shaded end edge, a notched tail, two bolts into the post and a shadow on the post below it. Each board carries its title and points left or right; its number and description sit beside its tip.",
+  "usageNote": "Use for three to six ordered options or directions: the options of a decision, next steps, destinations of a strategy, career paths, market-entry routes. Order runs top to bottom; left and right show only the way a board points, never favourability or rank. Not for quantities, timelines with dates, hierarchies or comparisons scored on criteria.",
+  "categories": [
+    "list",
+    "process"
+  ],
+  "sourceFile": "decision-signpost-arrow-boards.jsx",
+  "publication": {
+    "runId": "20261128T162243943Z-b28a5d4a6085",
+    "reviewId": "20261128T163427906Z-b520ea8f44f2",
+    "draftSha256": "cb681dd629fa622625af2f72e81621d52cf2d17648e9868c4d471d8fa1a009c3",
+    "fontId": "inter"
+  }
+}

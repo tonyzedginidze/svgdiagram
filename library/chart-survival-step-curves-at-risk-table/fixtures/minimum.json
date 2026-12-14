@@ -1,0 +1,34 @@
+{
+  "timeUnit": "A",
+  "valueLabel": "B",
+  "countLabel": "C",
+  "atRiskTimes": [
+    0,
+    1,
+    2
+  ],
+  "groups": [
+    {
+      "name": "D",
+      "count": 1
+    },
+    {
+      "name": "E",
+      "count": 1
+    }
+  ],
+  "observations": [
+    {
+      "group": "D",
+      "time": 1,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "E",
+      "time": 2,
+      "eventCount": 1,
+      "censored": 0
+    }
+  ]
+}

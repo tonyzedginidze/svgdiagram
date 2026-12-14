@@ -1,0 +1,30 @@
+{
+  "groups": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "a",
+      "label": "App",
+      "icon": "tabler:device-mobile",
+      "group": "A"
+    },
+    {
+      "id": "b",
+      "label": "DB",
+      "icon": "tabler:database",
+      "group": "B"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Zürich",
+  "subtext": "Zürich",
+  "flagLabel": "Zürich",
+  "footnote": "Zürich",
+  "stages": [
+    {
+      "id": "Zürich",
+      "name": "Zürich"
+    },
+    {
+      "id": "Łódź",
+      "name": "Łódź"
+    },
+    {
+      "id": "İzmir",
+      "name": "İzmir"
+    },
+    {
+      "id": "Málaga",
+      "name": "Málaga"
+    },
+    {
+      "id": "Genève",
+      "name": "Genève"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "N0",
+      "stage": "Zürich",
+      "label": "Zürich",
+      "flagged": true
+    },
+    {
+      "id": "N1",
+      "stage": "Zürich",
+      "label": "Łódź",
+      "flagged": false
+    },
+    {
+      "id": "N2",
+      "stage": "Zürich",
+      "label": "İzmir",
+      "flagged": false
+    },
+    {
+      "id": "N3",
+      "stage": "Zürich",
+      "label": "Málaga",
+      "flagged": false
+    },
+    {
+      "id": "N4",
+      "stage": "Łódź",
+      "label": "Zürich",
+      "flagged": false
+    },
+    {
+      "id": "N5",
+      "stage": "Łódź",
+      "label": "Łódź",
+      "flagged": true
+    },
+    {
+      "id": "N6",
+      "stage": "Łódź",
+      "label": "İzmir",
+      "flagged": false
+    },
+    {
+      "id": "N7",
+      "stage": "İzmir",
+      "label": "Zürich",
+      "flagged": true
+    },
+    {
+      "id": "N8",
+      "stage": "İzmir",
+      "label": "Łódź",
+      "flagged": false
+    },
+    {
+      "id": "N9",
+      "stage": "Málaga",
+      "label": "Zürich",
+      "flagged": true
+    },
+    {
+      "id": "N10",
+      "stage": "Genève",
+      "label": "Zürich",
+      "flagged": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "groups": [
+    {
+      "label": "Kundenbestandsverwaltung",
+      "placedCount": 9,
+      "missingCount": 1
+    },
+    {
+      "label": "Deckungsbeitragsrechnung",
+      "placedCount": 11,
+      "missingCount": 4
+    },
+    {
+      "label": "Längsschnittuntersuchung",
+      "placedCount": 6,
+      "missingCount": 6
+    },
+    {
+      "label": "Nutzungsdatenauswertung",
+      "placedCount": 4,
+      "missingCount": 3
+    },
+    {
+      "label": "Jahresabschlussprüfung",
+      "placedCount": 2,
+      "missingCount": 5
+    }
+  ],
+  "placedLabel": "Vermögensaufstellung",
+  "missingLabel": "Kostenträgerrechnung"
+}

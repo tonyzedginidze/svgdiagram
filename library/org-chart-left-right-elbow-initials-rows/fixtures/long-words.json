@@ -1,0 +1,35 @@
+{
+  "title": "Internationalization engineering",
+  "subtext": "Cross-functional reporting across distributed teams",
+  "nodes": [
+    {
+      "id": "ceo",
+      "name": "Alexandra Worthington",
+      "role": "Chief Executive and Cofounder"
+    },
+    {
+      "id": "cto",
+      "parent": "ceo",
+      "name": "Srinivasan Balasubramanian",
+      "role": "Internationalization Engineering"
+    },
+    {
+      "id": "eng",
+      "parent": "cto",
+      "name": "Katherine Montgomery",
+      "role": "Infrastructure Engineering Manager"
+    },
+    {
+      "id": "coo",
+      "parent": "ceo",
+      "name": "Maximilian Winterbottom",
+      "role": "Operations and Customer Success"
+    },
+    {
+      "id": "ops",
+      "parent": "coo",
+      "name": "Anastasia Papadopoulos",
+      "role": "Authentication and Authorization"
+    }
+  ]
+}

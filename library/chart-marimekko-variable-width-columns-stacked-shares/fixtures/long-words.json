@@ -1,0 +1,13 @@
+{
+  "title": "Versicherungsbeitragsaufkommen nach Vertriebsweg und Sparte",
+  "subtext": "Bruttobeitragseinnahmen der Lebensversicherungs-, Krankenversicherungs- und Schadenversicherungssparten",
+  "categories": ["Versicherungsvermittler", "Maklerunternehmen", "Bankenkooperationen", "Direktabschluss/Internet"],
+  "series": [
+    { "name": "Lebensversicherungssparte", "values": [412, 268, 305, 94] },
+    { "name": "Krankenversicherungssparte", "values": [188, 141, 62, 57] },
+    { "name": "Schaden-/Unfallversicherung", "values": [236, 173, 88, 121] },
+    { "name": "Rückversicherungsgeschäft", "values": [41, 96, 12, 8] }
+  ],
+  "prefix": "€",
+  "suffix": "Mio."
+}

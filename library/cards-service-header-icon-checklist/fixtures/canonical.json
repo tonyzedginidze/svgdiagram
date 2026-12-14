@@ -1,0 +1,36 @@
+{
+  "title": "Studio service inclusions",
+  "subtext": "Supplied scope for three parallel offerings",
+  "services": [
+    {
+      "name": "Brand strategy",
+      "icon": "tabler:palette",
+      "points": [
+        "Positioning workshop",
+        "Messaging framework",
+        "Visual identity review"
+      ],
+      "description": "Define the supplied brand direction."
+    },
+    {
+      "name": "Web design",
+      "icon": "tabler:code",
+      "points": [
+        "Interface design",
+        "Component library",
+        "Accessibility review"
+      ],
+      "description": "Design the supplied website scope."
+    },
+    {
+      "name": "Campaign reporting",
+      "icon": "tabler:chart-line",
+      "points": [
+        "Channel report",
+        "Attribution review",
+        "Monthly presentation"
+      ],
+      "description": "Report the supplied campaign results."
+    }
+  ]
+}

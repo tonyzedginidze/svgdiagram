@@ -1,0 +1,17 @@
+{
+  "topic": "UX",
+  "branches": [
+    {
+      "label": "Users",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Goals",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Tasks",
+      "icon": "tabler:clipboard"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Profitable segments cover the losses elsewhere and still leave net contribution.",
+  "subtext": "Illustrative contribution mix with six segments. Revenue and contribution use one reporting period and accounting basis.",
+  "unit": "pounds (GBP)",
+  "segments": [
+    {
+      "label": "Connectivity equipment",
+      "revenue": 1000000000,
+      "contribution": 620000000
+    },
+    {
+      "label": "Telecommunications hub",
+      "revenue": 900000000,
+      "contribution": 420000000
+    },
+    {
+      "label": "Counterbalance cabinet",
+      "revenue": 550000000,
+      "contribution": -320000000
+    },
+    {
+      "label": "Quality inspection kit",
+      "revenue": 620000000,
+      "contribution": 0
+    },
+    {
+      "label": "Replacement components",
+      "revenue": 700000000,
+      "contribution": 413000000
+    },
+    {
+      "label": "Calibration instrument",
+      "revenue": 330000000,
+      "contribution": -211000000
+    }
+  ]
+}

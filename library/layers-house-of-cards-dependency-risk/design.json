@@ -1,0 +1,17 @@
+{
+  "id": "layers-house-of-cards-dependency-risk",
+  "title": "Layers · house of cards of leaning card pairs · flat cards bridging each level · fragile card and everything resting on it marked at risk · numbered side labels",
+  "description": "Three to ten components drawn as a projected house of cards: each component is a leaning pair of thin cards with real thickness, the base pairs standing on the floor and every pair above standing on a flat card that bridges the two neighbouring pairs it rests on. One fragile pair is drawn in the negative tone and every pair resting on it, directly or through others, in the warning tone, with a key. Each pair carries a number in its opening, matched to a name and description in columns beside the house.",
+  "usageNote": "Use to show what stacks on what and what falls if one piece fails: services on shared infrastructure, a plan on its assumptions, revenue on a few customers, a team on key people, leverage on borrowed money. Each component rests on exactly two neighbours below, at most four levels. Not for quantities, many-to-many dependency graphs, sequences or org charts.",
+  "categories": [
+    "layers",
+    "architecture"
+  ],
+  "sourceFile": "layers-house-of-cards-dependency-risk.jsx",
+  "publication": {
+    "runId": "20261210T204044250Z-10edda2a77a2",
+    "reviewId": "20261210T204334539Z-14201f5f7b2d",
+    "draftSha256": "5329e10bcd3abba0e4648b0c34ab377da349d3979fdf4fdb5c75a3dc43763f39",
+    "fontId": "inter"
+  }
+}

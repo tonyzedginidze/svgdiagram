@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative values with full decimal precision",
+  "subtext": "Fictional reporting averages; each supplied value retains its own precision",
+  "suffix": "microseconds",
+  "stages": [
+    {
+      "label": "Application",
+      "duration": 0.06172839450617284
+    },
+    {
+      "label": "Document check",
+      "duration": 0.1851851835185185,
+      "wait": 0.370370367037037
+    },
+    {
+      "label": "Credit review",
+      "duration": 0.3086419725308642,
+      "wait": 0.6172839450617283
+    },
+    {
+      "label": "Underwriting",
+      "duration": 0.370370367037037,
+      "wait": 0.9876543120987654
+    },
+    {
+      "label": "Offer issued",
+      "duration": 0.06172839450617284,
+      "wait": 0.24691357802469135
+    }
+  ]
+}

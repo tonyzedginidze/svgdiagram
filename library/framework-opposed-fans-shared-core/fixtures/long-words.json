@@ -1,0 +1,33 @@
+{
+  "title": "Verantwortungsübergabe",
+  "subtext": "Verantwortungsübergabe",
+  "center": "Verantwortungsübergabe",
+  "left": {
+    "name": "Organisationsentwicklung",
+    "segments": [
+      {
+        "label": "Verantwortungsübergabe"
+      },
+      {
+        "label": "Interoperability"
+      },
+      {
+        "label": "Internationalization"
+      }
+    ]
+  },
+  "right": {
+    "name": "Interoperability",
+    "segments": [
+      {
+        "label": "Counterrevolutionaries"
+      },
+      {
+        "label": "Cross-functional"
+      },
+      {
+        "label": "Customer-support"
+      }
+    ]
+  }
+}

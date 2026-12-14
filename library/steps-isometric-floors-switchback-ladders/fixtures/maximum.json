@@ -1,0 +1,42 @@
+{
+  "title": "Cloud architect certification path review with the team responsible for delivery",
+  "subtext": "Study hours needed to climb to each certification level plan and check the results against the previous reporting period",
+  "levels": [
+    {
+      "label": "Local cloud Practitioner",
+      "description": "Annual explains core services, pricing models and shared responsibility.",
+      "value": 600000
+    },
+    {
+      "label": "Core associate Architect",
+      "description": "Annual designs resilient, cost-aware workloads across regions and zones.",
+      "value": 700000
+    },
+    {
+      "label": "Architect implementation",
+      "description": "Plans review and check the results against the previous reporting period",
+      "value": 750000
+    },
+    {
+      "label": "Core security Specialist",
+      "description": "Core hardens identity, encryption keys and logging across every account.",
+      "value": 850000
+    },
+    {
+      "label": "Core principal Architect",
+      "description": "Sets rollout and check the results against the previous reporting period",
+      "value": 900000
+    },
+    {
+      "label": "Cloud Practitioner guide",
+      "description": "Explains core services, pricing models and shared responsibility. review",
+      "value": 1000000
+    }
+  ],
+  "unit": "hours",
+  "valueLabel": "Regional study hours to reach each level",
+  "currentMarker": {
+    "currentLevel": "Core associate Architect",
+    "currentLabel": "You are here / Liège"
+  }
+}

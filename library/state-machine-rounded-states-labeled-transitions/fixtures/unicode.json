@@ -1,0 +1,57 @@
+{
+  "title": "Zürich–Łódź–İzmir ticket stages",
+  "states": [
+    {
+      "id": "start",
+      "kind": "start"
+    },
+    {
+      "id": "zurich",
+      "kind": "state",
+      "name": "Zürich intake",
+      "description": "Façade Überprüfung läuft"
+    },
+    {
+      "id": "lodz",
+      "kind": "state",
+      "name": "Łódź review",
+      "description": "Żółć – prüfen"
+    },
+    {
+      "id": "izmir",
+      "kind": "state",
+      "name": "İzmir release",
+      "description": "Çağrı tamamlandı"
+    },
+    {
+      "id": "end",
+      "kind": "end"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "start",
+      "to": "zurich"
+    },
+    {
+      "from": "zurich",
+      "to": "lodz",
+      "label": "überprüft"
+    },
+    {
+      "from": "lodz",
+      "to": "izmir",
+      "label": "zatwierdzone"
+    },
+    {
+      "from": "izmir",
+      "to": "zurich",
+      "label": "gelişmiş yeniden"
+    },
+    {
+      "from": "izmir",
+      "to": "end",
+      "label": "tamamlandı"
+    }
+  ]
+}

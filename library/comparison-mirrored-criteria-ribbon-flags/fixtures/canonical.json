@@ -1,0 +1,27 @@
+{
+  "title": "Choose the support model that fits the work",
+  "beforeLabel": "Shared support team",
+  "afterLabel": "Dedicated partner",
+  "changes": [
+    {
+      "aspect": "First contact",
+      "before": "One shared route for every request",
+      "after": "A named person who knows the account"
+    },
+    {
+      "aspect": "Day-to-day help",
+      "before": "A pooled team handles the queue",
+      "after": "A partner follows work across teams"
+    },
+    {
+      "aspect": "Planning",
+      "before": "Requests are planned as they arrive",
+      "after": "Regular reviews shape the next priorities"
+    },
+    {
+      "aspect": "Best fit",
+      "before": "A steady stream of standard requests",
+      "after": "Work with changing, interdependent needs"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "key-points-two-columns-tinted-icons",
+  "title": "Key points · two balanced columns · tinted icon tiles · title and optional description",
+  "description": "Equal-weight points flow independently in two measured columns, with identifying icon tiles, titles and independently optional descriptions.",
+  "usageNote": "Use for 4–12 equal-weight points. Preserve source order down the left column, then the right; the left takes the extra point for odd counts. No paired rows, rankings or process order are implied.",
+  "categories": [
+    "list"
+  ],
+  "sourceFile": "key-points-two-columns-tinted-icons.jsx",
+  "publication": {
+    "runId": "20261005T141642803Z-af5379af3821",
+    "reviewId": "20261005T183602632Z-329f15024a05",
+    "draftSha256": "1e3492488c7b4383dd336b0b3c83dfb6ea8ac58025b29b51f84523ac41f2678c",
+    "fontId": "inter"
+  }
+}

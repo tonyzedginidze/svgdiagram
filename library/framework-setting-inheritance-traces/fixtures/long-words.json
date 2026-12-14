@@ -1,0 +1,53 @@
+{
+  "title": "Illustrative configuration traces",
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Serviceleitung"
+    },
+    {
+      "id": "b",
+      "label": "Benutzerverwaltung",
+      "parent": "a"
+    },
+    {
+      "id": "c",
+      "label": "Vertragsorganisation",
+      "parent": "a"
+    },
+    {
+      "id": "d",
+      "label": "Zuständigkeitsbereich",
+      "parent": "b"
+    }
+  ],
+  "settings": [
+    {
+      "id": "x",
+      "label": "Berechtigungsprüfung",
+      "value": "Verfahrensdokumentation"
+    },
+    {
+      "id": "y",
+      "label": "Entscheidungszeitraum",
+      "value": "Zuständigkeitsnachweis"
+    },
+    {
+      "id": "z",
+      "label": "Wartungsvereinbarung",
+      "value": "Bereitschaftsdienst"
+    }
+  ],
+  "overrides": [
+    {
+      "scopeId": "b",
+      "settingId": "x",
+      "value": "Verfahrensdokumentation"
+    },
+    {
+      "scopeId": "d",
+      "settingId": "z",
+      "value": "Verantwortungsbereich"
+    }
+  ]
+}

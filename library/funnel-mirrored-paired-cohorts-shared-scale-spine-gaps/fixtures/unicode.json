@@ -1,0 +1,35 @@
+{
+  "title": "Çhéçköüt tést: çürréñt vs öñé-págé",
+  "subtext": "Íllüstrátívé föür-wéék Á/B tést, séssíöñs pér váríáñt",
+  "unit": "Séssíöñs",
+  "sides": [
+    {
+      "title": "Çürréñt çhéçköüt"
+    },
+    {
+      "title": "Öñé-págé çhéçköüt"
+    }
+  ],
+  "stages": [
+    {
+      "title": "Víéwéd çárt",
+      "left": 12480,
+      "right": 12310
+    },
+    {
+      "title": "Stártéd çhéçköüt",
+      "left": 6240,
+      "right": 7020
+    },
+    {
+      "title": "Éñtéréd páyméñt",
+      "left": 3870,
+      "right": 4980
+    },
+    {
+      "title": "Pláçéd ördér",
+      "left": 2910,
+      "right": 3940
+    }
+  ]
+}

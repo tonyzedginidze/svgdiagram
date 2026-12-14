@@ -1,0 +1,20 @@
+{
+  "heightLabel": "A",
+  "segments": [
+    {
+      "label": "B",
+      "value": 5,
+      "heightValue": 0
+    },
+    {
+      "label": "C",
+      "value": 5,
+      "heightValue": 0
+    },
+    {
+      "label": "D",
+      "value": 90,
+      "heightValue": 1
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "groups": [
+    {
+      "id": "customer",
+      "name": "Équipe clientèle",
+      "description": "Échanges avec les usagers"
+    },
+    {
+      "id": "delivery",
+      "name": "Équipe de réalisation",
+      "description": "Échanges avec les usagers"
+    }
+  ],
+  "subject": {
+    "title": "Conception partagée",
+    "description": "Réunir les compétences des deux équipes"
+  },
+  "nodes": [
+    {
+      "group": "customer",
+      "title": "Études"
+    },
+    {
+      "group": "customer",
+      "title": "Réclamations"
+    },
+    {
+      "group": "customer",
+      "title": "Fidélisation"
+    },
+    {
+      "group": "delivery",
+      "title": "Création"
+    },
+    {
+      "group": "delivery",
+      "title": "Développement"
+    },
+    {
+      "group": "delivery",
+      "title": "Opérations"
+    }
+  ]
+}

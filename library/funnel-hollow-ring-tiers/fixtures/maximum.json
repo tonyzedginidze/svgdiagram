@@ -1,0 +1,30 @@
+{
+  "title": "How B2B demand is qualified and converted into customers before the next release",
+  "subtext": "Team leads review converted into customers before each release. Sponsors see the same status information at each review.",
+  "stages": [
+    {
+      "title": "Regional market reach review",
+      "description": "Targeted campaigns, search content and partner events introduce the product to qualified buyers before launch."
+    },
+    {
+      "title": "Cross-team captured interest",
+      "description": "Visitors download guides, join live demos or start a guided product tour with work email with the service team"
+    },
+    {
+      "title": "Quarterly qualified pipeline",
+      "description": "Discovery calls confirm budget, timeline, technical fit and an active internal champion with the service team."
+    },
+    {
+      "title": "Regional proposal and review",
+      "description": "Tailored pricing, security review and pilot success criteria move through legal approval with the service team"
+    },
+    {
+      "title": "Closed customer coordination",
+      "description": "Signed annual agreements hand off to onboarding with clear 90-day adoption milestones during the weekly review"
+    },
+    {
+      "title": "Quarterly first value review",
+      "description": "Sponsors evaluate adoption and agree first-quarter measures alongside the success team with the customer team."
+    }
+  ]
+}

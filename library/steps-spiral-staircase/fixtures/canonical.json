@@ -1,0 +1,14 @@
+{
+  "title": "Our path to a mature design system",
+  "subtext": "Eight stages, each building on the last",
+  "steps": [
+    { "title": "Audit", "description": "Inventory every color, type style and component in production" },
+    { "title": "Foundations", "description": "Agree tokens for color, spacing, type and motion" },
+    { "title": "Core components", "description": "Build buttons, inputs and menus with full states" },
+    { "title": "Documentation", "description": "Usage guidance and examples next to every component" },
+    { "title": "Adoption", "description": "Migrate the two busiest product areas first" },
+    { "title": "Contribution", "description": "A clear process for teams to propose new components" },
+    { "title": "Governance", "description": "Release notes, versioning and a review council" },
+    { "title": "Measurement", "description": "Track coverage and design debt across every product" }
+  ]
+}

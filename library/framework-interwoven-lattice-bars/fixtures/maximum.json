@@ -1,0 +1,26 @@
+{
+  "title": "How product-led growth depends on four shared practices during the weekly review",
+  "subtext": "Team leads review four shared practices during the weekly review. Open exceptions are assigned to their regional owners.",
+  "pillars": [
+    {
+      "label": "Core self-serve onboarding",
+      "description": "Guided workspaces help new teams reach first value in minutes without a sales call before launch",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Core in-product activation",
+      "description": "Contextual prompts and templates turn first-time signups into recurring weekly users every week.",
+      "icon": "tabler:sparkles"
+    },
+    {
+      "label": "Core usage-based expansion",
+      "description": "Seat sharing and transparent tier limits convert active teams into multi-team accounts at launch",
+      "icon": "tabler:trending-up"
+    },
+    {
+      "label": "Annual lifecycle telemetry",
+      "description": "New staff learn annual lifecycle telemetry at launch. The lead sends a summary to the next team.",
+      "icon": "tabler:chart-dots-3"
+    }
+  ]
+}

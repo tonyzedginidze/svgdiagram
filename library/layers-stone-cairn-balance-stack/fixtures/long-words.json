@@ -1,0 +1,39 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "valueLabel": "Geschäftsleitungssitzung",
+  "suffix": "Stellen",
+  "leftLabel": "Kundenserviceportal",
+  "rightLabel": "Lagerbestandsführung",
+  "layers": [
+    {
+      "label": "Arbeitsablaufdokumentation",
+      "value": 34
+    },
+    {
+      "label": "Vertragsfreigabeverfahren",
+      "value": 24,
+      "leanPercentage": 20
+    },
+    {
+      "label": "Lieferantenqualifizierung",
+      "value": 18,
+      "leanPercentage": -15
+    },
+    {
+      "label": "Projektplanungsgrundlage",
+      "value": 12,
+      "leanPercentage": 45
+    },
+    {
+      "label": "Auftragsbearbeitungszeit",
+      "value": 8,
+      "leanPercentage": 50
+    },
+    {
+      "label": "Geschäftsleitungssitzung",
+      "value": 5,
+      "leanPercentage": 40
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "retail-shelf-planogram",
+  "title": "Retail planogram · facings and shelf occupancy",
+  "description": "Place a row of pack silhouettes at their real facing widths on each shelf. Shelf tags identify each product run and the register reconciles its linear space.",
+  "usageNote": "Use a front shelf elevation with equal shelf widths. Supply shelf labels and product runs in left-to-right order per shelf. Use bottle, carton, or can; widths and shelf capacity use centimeters. Pack heights are schematic.",
+  "categories": [
+    "framework",
+    "comparison"
+  ],
+  "sourceFile": "retail-shelf-planogram.jsx",
+  "publication": {
+    "runId": "20261127T225935098Z-2b5de9dc847e",
+    "reviewId": "20261127T232105167Z-0ae664f903b8",
+    "draftSha256": "49972ee05184ea1ac2082af7867732b79af75076294943e1d0b3441ace0eb9b8",
+    "fontId": "inter"
+  }
+}

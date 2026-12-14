@@ -1,0 +1,36 @@
+{
+  "title": "Continuous-integration-platform-evaluation for the monorepo-infrastructure",
+  "subtext": "Self-hosted-runners/ephemeral-containers versus managed-cloud-execution",
+  "options": [
+    "Self-hosted-Jenkins",
+    "GitHub-Actions-hosted",
+    "Buildkite-agents"
+  ],
+  "scale": "levels",
+  "attributes": [
+    {
+      "name": "Maintenance-overhead/upgrades",
+      "values": [
+        "high",
+        "low",
+        "medium"
+      ]
+    },
+    {
+      "name": "Parallelization-capabilities",
+      "values": [
+        "medium",
+        "medium",
+        "high"
+      ]
+    },
+    {
+      "name": "Security-isolation/sandboxing",
+      "values": [
+        "medium",
+        "high",
+        "high"
+      ]
+    }
+  ]
+}

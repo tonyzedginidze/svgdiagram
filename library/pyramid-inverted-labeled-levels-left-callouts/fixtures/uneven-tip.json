@@ -1,0 +1,17 @@
+{
+  "title": "From a regional plan to a local service",
+  "levels": [
+    {
+      "title": "Region",
+      "description": "Set the service area."
+    },
+    {
+      "title": "City",
+      "description": "Identify the cities covered by the regional plan."
+    },
+    {
+      "title": "Neighborhood service centers",
+      "description": "Describe the individual centers, the local area they serve and the support each center provides."
+    }
+  ]
+}

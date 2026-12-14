@@ -1,0 +1,17 @@
+{
+  "id": "chart-sushi-belt-wip-plates",
+  "title": "Chart · projected conveyor-belt sushi counter · oval belt with one plate slot per unit of the WIP limit · one plate per item in progress shaded by age · stale plates over a threshold · stack of empty plates for items finished today · derived readouts on the counter front",
+  "description": "A projected sushi counter with an oval conveyor belt seen from the front and above. The belt is divided by crescent seams into exactly as many plate slots as the supplied WIP limit; each item in progress rides one slot as a plate with two rolls, shaded from pale to full accent by its days in progress up to the stale threshold, and rose past it, while open slots stay visible as empty recesses. Items finished today stand as stacks of empty plates at the right end of the counter, one plate each. The counter front carries the derived slots filled, stale count, average age and finished count, and a key below gives the age scale.",
+  "usageNote": "Use for work in progress against one WIP limit where ageing matters: tickets on a support team's board, pull requests awaiting review, claims with an adjuster, orders in a workshop, candidates in an interview loop. Needs a whole-number WIP limit from 4 to 20, a stale threshold in days, each item's whole days in progress and the count finished today. Not for WIP above its limit, several stages or teams at once, durations in hours, or trends over time: use a stage conveyor, a cumulative flow chart or an ageing scatter.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-sushi-belt-wip-plates.jsx",
+  "publication": {
+    "runId": "20261212T100431097Z-b09ccc11fcc7",
+    "reviewId": "20261212T100613787Z-0475d4531b44",
+    "draftSha256": "b8a8475f543eafcd22ff3a1739dd53203954db573b2b015c5a78033788fda7bd",
+    "fontId": "inter"
+  }
+}

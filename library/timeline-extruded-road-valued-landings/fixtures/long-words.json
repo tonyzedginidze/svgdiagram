@@ -1,0 +1,45 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "milestones": [
+    {
+      "date": "FY2021",
+      "title": "Betriebsplanung",
+      "description": "Betriebsplanung/Betriebsplanung",
+      "value": 12.4
+    },
+    {
+      "date": "FY2022",
+      "title": "Qualitätskontrolle",
+      "description": "Qualitätskontrolle/Qualitätskontrolle",
+      "value": 4.1
+    },
+    {
+      "date": "FY2023",
+      "title": "Anwendungsanalyse",
+      "description": "Anwendungsanalyse/Anwendungsanalyse",
+      "value": -7.6
+    },
+    {
+      "date": "FY2024",
+      "title": "Kundenbetreuung",
+      "description": "Kundenbetreuung/Kundenbetreuung",
+      "value": -2.3
+    },
+    {
+      "date": "FY2025",
+      "title": "Zugriffsplanung",
+      "description": "Zugriffsplanung/Zugriffsplanung",
+      "value": 9.8
+    },
+    {
+      "date": "FY2026",
+      "title": "Datenverarbeitung",
+      "description": "Datenverarbeitung/Datenverarbeitung",
+      "value": 18.5
+    }
+  ],
+  "valueLabel": "Umsatzsteigerung/Kundenbetreuung",
+  "prefix": "$",
+  "suffix": "M"
+}

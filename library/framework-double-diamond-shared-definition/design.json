@@ -1,0 +1,17 @@
+{
+  "id": "framework-double-diamond-shared-definition",
+  "title": "Double Diamond · exploration and convergence · shared definition",
+  "description": "Discover and Define occupy the expanding and narrowing halves of the first diamond; Develop and Deliver occupy the second. Exact challenge, definition and outcome anchors attach to the three shared endpoints.",
+  "usageNote": "For a Design Council Double Diamond view of one discovery effort: a booking experience, public service, classroom activity or product proposition. Distinguishes understanding the problem from exploring solutions, without implying elapsed time, effort, automatic approval or a guaranteed final solution. Not a four-step execution checklist or measured funnel.",
+  "categories": [
+    "framework",
+    "process"
+  ],
+  "sourceFile": "framework-double-diamond-shared-definition.jsx",
+  "publication": {
+    "runId": "20261015T201725993Z-bb6d8ba0bdd5",
+    "reviewId": "20261015T213828398Z-12a831d372a5",
+    "draftSha256": "23656a558db78babed9d48ce1b952350426ea0ecfa47b3bcd30dba94e9b2e394",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+  "blocks": [
+    {
+      "block": "key-partners",
+      "points": [
+        "Rückverfolgbarkeitsanforderungen/Geschäftsanforderungen",
+        "Kundenbindungswahrscheinlichkeit/Wettbewerbsbeobachtung",
+        "Telekommunikationsinfrastruktur/Wettbewerbsbeobachtung",
+        "Geschäftsprozessmodellierung/Schnittstellenkoordination"
+      ]
+    },
+    {
+      "block": "key-activities",
+      "points": [
+        "Rückverfolgbarkeitsanforderungen/Unternehmensentwicklung",
+        "Kundenbindungswahrscheinlichkeit/Geschäftsanforderungen",
+        "Telekommunikationsinfrastruktur/Geschäftsanforderungen"
+      ]
+    },
+    {
+      "block": "key-resources",
+      "points": [
+        "Rückverfolgbarkeitsanforderungen/Anwenderdokumentation",
+        "Kundenbindungswahrscheinlichkeit/Unternehmensentwicklung",
+        "Telekommunikationsinfrastruktur/Unternehmensentwicklung"
+      ]
+    },
+    {
+      "block": "value-propositions",
+      "points": [
+        "Rückverfolgbarkeitsanforderungen/Wettbewerbsbeobachtung",
+        "Kundenbindungswahrscheinlichkeit/Anwenderdokumentation",
+        "Telekommunikationsinfrastruktur/Lieferantenkommunikation",
+        "Geschäftsprozessmodellierung/Verfügbarkeitsüberwachung"
+      ]
+    },
+    {
+      "block": "customer-relationships",
+      "points": [
+        "Rückverfolgbarkeitsanforderungen/Geschäftsanforderungen",
+        "Kundenbindungswahrscheinlichkeit/Wettbewerbsbeobachtung",
+        "Telekommunikationsinfrastruktur/Wettbewerbsbeobachtung"
+      ]
+    },
+    {
+      "block": "channels",
+      "points": [
+        "Rückverfolgbarkeitsanforderungen/Unternehmensentwicklung",
+        "Kundenbindungswahrscheinlichkeit/Geschäftsanforderungen",
+        "Telekommunikationsinfrastruktur/Geschäftsanforderungen"
+      ]
+    },
+    {
+      "block": "customer-segments",
+      "points": [
+        "Rückverfolgbarkeitsanforderungen/Anwenderdokumentation",
+        "Kundenbindungswahrscheinlichkeit/Unternehmensentwicklung",
+        "Telekommunikationsinfrastruktur/Unternehmensentwicklung",
+        "Geschäftsprozessmodellierung/Lieferantenkommunikation"
+      ]
+    },
+    {
+      "block": "cost-structure",
+      "points": [
+        "Rückverfolgbarkeitsanforderungen/Wettbewerbsbeobachtung",
+        "Kundenbindungswahrscheinlichkeit/Anwenderdokumentation",
+        "Telekommunikationsinfrastruktur/Lieferantenkommunikation",
+        "Geschäftsprozessmodellierung/Verfügbarkeitsüberwachung"
+      ]
+    },
+    {
+      "block": "revenue-streams",
+      "points": [
+        "Rückverfolgbarkeitsanforderungen/Geschäftsanforderungen",
+        "Kundenbindungswahrscheinlichkeit/Wettbewerbsbeobachtung",
+        "Telekommunikationsinfrastruktur/Wettbewerbsbeobachtung",
+        "Geschäftsprozessmodellierung/Schnittstellenkoordination"
+      ]
+    }
+  ]
+}

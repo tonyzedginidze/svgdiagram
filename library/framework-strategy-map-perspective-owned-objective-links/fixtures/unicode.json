@@ -1,0 +1,53 @@
+{
+  "title": "Connect the objectives of the Łódź theatre strategy",
+  "subtext": "Illustrative proposal · supplied influence hypotheses",
+  "nodes": [
+    {
+      "id": "Ł1",
+      "kind": "learning-growth",
+      "title": "Train staff in Kraków"
+    },
+    {
+      "id": "P1",
+      "kind": "internal-processes",
+      "title": "Tour to Zürich and İzmir"
+    },
+    {
+      "id": "C1",
+      "kind": "customer",
+      "title": "Win audiences in São Paulo"
+    },
+    {
+      "id": "C2",
+      "kind": "customer",
+      "title": "Partner with Malmö schools"
+    },
+    {
+      "id": "F1",
+      "kind": "financial",
+      "title": "Grow Ørsted Fund income"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Ł1",
+      "to": "P1"
+    },
+    {
+      "from": "P1",
+      "to": "C1"
+    },
+    {
+      "from": "P1",
+      "to": "C2"
+    },
+    {
+      "from": "C1",
+      "to": "F1"
+    },
+    {
+      "from": "C2",
+      "to": "F1"
+    }
+  ]
+}

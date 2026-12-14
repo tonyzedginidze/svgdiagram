@@ -1,0 +1,19 @@
+{
+  "title": "Northwind's first fifteen years",
+  "subtext": "Fictional company history, 2011 to 2026",
+  "valueLabel": "Team size at phase end",
+  "suffix": "people",
+  "phases": [
+    { "title": "Garage startup", "start": "2011", "end": "2014", "value": 12 },
+    { "title": "Regional growth", "start": "2014", "end": "2019", "value": 85 },
+    { "title": "National scale", "start": "2019", "end": "2023", "value": 240 },
+    { "title": "Platform era", "start": "2023", "end": "2026", "value": 410 }
+  ],
+  "milestones": [
+    { "year": "2012", "label": "First 100 paying customers" },
+    { "year": "2014", "label": "Series A raises $12M" },
+    { "year": "2017", "label": "Opens Chicago and Denver offices" },
+    { "year": "2021", "label": "Crosses 1 million users" },
+    { "year": "2024", "label": "Launches partner API" }
+  ]
+}

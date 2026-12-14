@@ -1,0 +1,34 @@
+{
+  "title": "Wettbewerbsdruck im Zürcher Fahrradverleih",
+  "subtext": "Fiktive Diskussionshypothesen ohne Stärkebewertung",
+  "subject": {
+    "title": "Fahrradverleih in Zürich"
+  },
+  "nodes": [
+    {
+      "id": "E-1",
+      "kind": "entrants",
+      "title": "E-Scooter-Anbieter aus Łódź starten Leihräder"
+    },
+    {
+      "id": "L-1",
+      "kind": "suppliers",
+      "title": "Wenige Werkstätten für Cargobikes"
+    },
+    {
+      "id": "K-1",
+      "kind": "buyers",
+      "title": "Hotels verhandeln Gruppenpreise für Gäste"
+    },
+    {
+      "id": "K-2",
+      "kind": "buyers",
+      "title": "Studierende vergleichen Monatsabos"
+    },
+    {
+      "id": "R-1",
+      "kind": "rivalry",
+      "title": "Drei Verleiher kämpfen um Standorte am See"
+    }
+  ]
+}

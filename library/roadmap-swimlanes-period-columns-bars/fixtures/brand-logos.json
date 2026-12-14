@@ -1,0 +1,55 @@
+{
+  "title": "Integrations roadmap",
+  "periods": [
+    "H1 2026",
+    "H2 2026",
+    "H1 2027"
+  ],
+  "laneLabel": "Product",
+  "lanes": [
+    {
+      "name": "Slack",
+      "icon": "thesvg-color:slack"
+    },
+    {
+      "name": "GitHub",
+      "icon": "thesvg-color:github-light"
+    },
+    {
+      "name": "Stripe",
+      "icon": "thesvg-color:stripe"
+    }
+  ],
+  "initiatives": [
+    {
+      "lane": "Slack",
+      "title": "Alerts in channels",
+      "start": "H1 2026",
+      "end": "H1 2026"
+    },
+    {
+      "lane": "Slack",
+      "title": "Slash commands",
+      "start": "H2 2026",
+      "end": "H1 2027"
+    },
+    {
+      "lane": "GitHub",
+      "title": "PR status checks",
+      "start": "H1 2026",
+      "end": "H2 2026"
+    },
+    {
+      "lane": "Stripe",
+      "title": "Usage-based billing",
+      "start": "H2 2026",
+      "end": "H2 2026"
+    },
+    {
+      "lane": "Stripe",
+      "title": "Tax reports",
+      "start": "H1 2027",
+      "end": "H1 2027"
+    }
+  ]
+}

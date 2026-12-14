@@ -1,0 +1,15 @@
+{
+  "title": "Where the 2026 data budget goes, by maturity level",
+  "subtext": "Illustrative plan: $6.0M across six levels of analytics maturity",
+  "valueLabel": "2026 budget",
+  "prefix": "$",
+  "suffix": "M",
+  "levels": [
+    { "title": "Data platform", "value": 1.8, "description": "Warehouse, pipelines and access control every team builds on" },
+    { "title": "Data quality", "value": 0.9, "description": "Tests, ownership and lineage for the forty core tables" },
+    { "title": "Reporting", "value": 1.1, "description": "Certified finance, sales and operations dashboards" },
+    { "title": "Self-service", "value": 1.3, "description": "Semantic layer and training so teams answer their own questions" },
+    { "title": "Predictive models", "value": 0.6, "description": "Demand and churn forecasts reviewed with each business owner" },
+    { "title": "Automated decisions", "value": 0.3, "description": "Pricing and stock rules that act on forecasts without a ticket" }
+  ]
+}

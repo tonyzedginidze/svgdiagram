@@ -1,0 +1,36 @@
+{
+  "title": "Customer maturity pyramid (illustrative)",
+  "subtext": "Six progressive capability tiers from foundational onboarding to strategic advocacy",
+  "levels": [
+    {
+      "label": "Onboarding",
+      "description": "Complete workspace setup, core integrations, and initial data import.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Activation",
+      "description": "Deliver first measurable workflow outcome for primary team users.",
+      "icon": "tabler:bolt"
+    },
+    {
+      "label": "Adoption",
+      "description": "Establish daily cross-team habits with shared templates and dashboards.",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Expansion",
+      "description": "Roll out advanced automation modules across adjacent business units.",
+      "icon": "tabler:trending-up"
+    },
+    {
+      "label": "Governance",
+      "description": "Enforce role controls, audit logging, and automated compliance checks.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Advocacy",
+      "description": "Turn executive champions into referenceable partners and co-innovators.",
+      "icon": "tabler:award"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Illustrative project delivery unfolds across six phases from discovery to launch",
+  "subtext": "A hypothetical roadmap describes these planned phases, from initial discovery through delivery and operational handover.",
+  "phases": [
+    {
+      "name": "Discovery and assessment",
+      "description": "Interview stakeholders and document the needs that shape the scope of the planned project.",
+      "date": "2021 Jan–March"
+    },
+    {
+      "name": "Requirements and scoping",
+      "description": "Agree on priorities and document boundaries before the project team starts implementation.",
+      "date": "2022 Jan–March"
+    },
+    {
+      "name": "Architecture and designs",
+      "description": "Create architecture and review the design with the team that will operate the new service.",
+      "date": "2023 Jan–March"
+    },
+    {
+      "name": "Development and delivery",
+      "description": "Build agreed capabilities and demonstrate working increments to stakeholders for feedback.",
+      "date": "2024 Jan–March"
+    },
+    {
+      "name": "Validation and readiness",
+      "description": "Test the service against agreed requirements and prepare operational teams for the launch.",
+      "date": "2025 Jan–March"
+    },
+    {
+      "name": "Transition and operation",
+      "description": "Transfer ownership to operations and monitor the service after the planned team handovers.",
+      "date": "2026 Jan–March"
+    }
+  ]
+}

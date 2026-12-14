@@ -1,0 +1,31 @@
+{
+  "title": "Q3 average order value by sales channel",
+  "subtext": "Gross merchandise value per completed checkout across four storefronts",
+  "unit": "$",
+  "bars": [
+    {
+      "label": "Direct web",
+      "value": 186,
+      "icon": "tabler:world",
+      "description": "Full-catalog web checkout with multi-item bundle promos"
+    },
+    {
+      "label": "Social shop",
+      "value": 114,
+      "icon": "tabler:sparkles",
+      "description": "Single-item impulse orders from creator video links"
+    },
+    {
+      "label": "Mobile app",
+      "value": 158,
+      "icon": "tabler:device-mobile",
+      "description": "Saved-card repeat orders from loyalty members"
+    },
+    {
+      "label": "Marketplace",
+      "value": 132,
+      "icon": "tabler:building-store",
+      "description": "Discovery purchases completed on partner storefronts"
+    }
+  ]
+}

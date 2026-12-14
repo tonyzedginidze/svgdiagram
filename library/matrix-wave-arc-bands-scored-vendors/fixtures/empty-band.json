@@ -1,0 +1,50 @@
+{
+  "title": "Partner programme review",
+  "subtext": "Illustrative scores; Brightwell sits exactly on an arc and counts in the outer band",
+  "xAxis": {
+    "label": "Sales capability"
+  },
+  "yAxis": {
+    "label": "Technical depth"
+  },
+  "scoreMax": 10,
+  "rings": [
+    "Registered",
+    "Select",
+    "Premier",
+    "Elite"
+  ],
+  "nodes": [
+    {
+      "label": "Arbor Systems",
+      "x": 6,
+      "y": 8,
+      "value": 12
+    },
+    {
+      "label": "Brightwell",
+      "x": 5,
+      "y": 5,
+      "value": 9
+    },
+    {
+      "label": "Keystone IT",
+      "x": 4.4,
+      "y": 3.9,
+      "value": 7
+    },
+    {
+      "label": "Northgate",
+      "x": 2.8,
+      "y": 4.1,
+      "value": 5
+    },
+    {
+      "label": "Vantage Labs",
+      "x": 5.2,
+      "y": 2.6,
+      "value": 4
+    }
+  ],
+  "valueLabel": "Certified staff"
+}

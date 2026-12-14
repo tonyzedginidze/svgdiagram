@@ -1,0 +1,26 @@
+{
+  "title": "Share of laboratory test runs meeting the protocol across four laboratory assays",
+  "subtext": "Fictional acceptance rates show how much of each laboratory test group yielded a result that met the diagnostic protocol",
+  "metrics": [
+    {
+      "title": "Chromium assay standards",
+      "value": 100,
+      "description": "All standards passed the calibration check before technicians started work for the new day"
+    },
+    {
+      "title": "Residual solvent samples",
+      "value": 67.5,
+      "description": "The protocol returned usable results on most of the samples sent to the test chemistry lab"
+    },
+    {
+      "title": "Microbiology test plates",
+      "value": 19.25,
+      "description": "Only a small share of plates met the incubation protocol for provisional positive results."
+    },
+    {
+      "title": "Airborne particle counts",
+      "value": 0,
+      "description": "The monitoring station completed its cleaning cycle before any airborne samples were taken"
+    }
+  ]
+}

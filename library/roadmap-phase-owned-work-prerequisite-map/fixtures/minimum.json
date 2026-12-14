@@ -1,0 +1,37 @@
+{
+  "groups": [
+    {
+      "id": "a",
+      "name": "A"
+    },
+    {
+      "id": "b",
+      "name": "B"
+    },
+    {
+      "id": "c",
+      "name": "C"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "D",
+      "group": "a",
+      "title": "E",
+      "owner": "F"
+    },
+    {
+      "id": "G",
+      "group": "b",
+      "title": "H",
+      "owner": "I"
+    },
+    {
+      "id": "J",
+      "group": "c",
+      "title": "K",
+      "owner": "L"
+    }
+  ],
+  "edges": []
+}

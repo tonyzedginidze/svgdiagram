@@ -1,0 +1,27 @@
+{
+  "title": "Vertriebsleistungskennzahl",
+  "subtext": "Auftragseingangsüberwachung/Vertragsabschluss",
+  "unit": "Terminen",
+  "metrics": [
+    {
+      "label": "Unternehmensberatung",
+      "value": 41,
+      "description": "Kapazitätsüberwachung/Unternehmensentwicklungsbericht"
+    },
+    {
+      "label": "Versorgungsnetz",
+      "value": 57,
+      "description": "Datenqualitätsbericht/Unternehmensentwicklungsbericht"
+    },
+    {
+      "label": "Kundenrückgewinnung",
+      "value": 32,
+      "description": "Auftragsverfolgung/Unternehmensentwicklungsbericht"
+    },
+    {
+      "label": "Auftragsüberwachung",
+      "value": 61,
+      "description": "Vertragsverhandlungen/Unternehmensentwicklungsbericht"
+    }
+  ]
+}

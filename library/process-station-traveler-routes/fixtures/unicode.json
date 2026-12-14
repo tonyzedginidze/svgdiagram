@@ -1,0 +1,32 @@
+{
+  "title": "Exemple de parcours à Łódź",
+  "subtext": "Les deux ordres de visite sont fictifs.",
+  "stations": [
+    "Réception à Zürich",
+    "Rinçage",
+    "Contrôle qualité",
+    "Expédition"
+  ],
+  "routes": [
+    {
+      "name": "Réparation à Genève",
+      "stops": [
+        "Réception à Zürich",
+        "Rinçage",
+        "Contrôle qualité",
+        "Contrôle qualité",
+        "Expédition"
+      ]
+    },
+    {
+      "name": "Essai à São Paulo",
+      "stops": [
+        "Réception à Zürich",
+        "Contrôle qualité",
+        "Rinçage",
+        "Contrôle qualité",
+        "Expédition"
+      ]
+    }
+  ]
+}

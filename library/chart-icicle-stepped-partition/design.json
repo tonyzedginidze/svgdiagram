@@ -1,0 +1,16 @@
+{
+  "id": "chart-icicle-stepped-partition",
+  "title": "Icicle chart · three projected rows stepping down toward the viewer · width-exact blocks · parts span their group · labels on exposed fronts",
+  "description": "A three-level icicle (partition) chart drawn as a projected stair on a neutral plinth: the whole is one tall block across the back, its groups a lower row in front of it and their parts the lowest row at the front. Every block's width is exactly proportional to its amount and each group's parts exactly span their group, separated by fine seams. Each block's name, amount and share sit on its exposed front; narrow parts turn their label to read upward, and blocks too narrow for text take a key number. Zero amounts are keyed, not drawn. Heights only step the levels and carry no data.",
+  "usageNote": "Use to show how one whole breaks down two levels deep, with every level readable at once: cloud spend by service and resource, revenue by region and product, a budget by department and program, headcount by function and team, or emissions by scope and source. Suits 2–6 groups and 3–16 nonnegative parts in one unit. Not for deeper or uneven hierarchies, negative values, change over time, or amounts that do not add up to one whole.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-icicle-stepped-partition.jsx",
+  "publication": {
+    "runId": "20261212T101306170Z-e01639c501b9",
+    "reviewId": "20261212T101439586Z-6edc5af95683",
+    "draftSha256": "d1d49b6b5c48e9ebbbac6e0d9aa78946f1a410e6ff1c9a3fc38fea996ba0792a",
+    "fontId": "inter"
+  }
+}

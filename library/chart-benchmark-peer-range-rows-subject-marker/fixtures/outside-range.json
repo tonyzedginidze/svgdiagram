@@ -1,0 +1,12 @@
+{
+  "title": "Senior data engineer offer against the market",
+  "subtext": "Illustrative pay survey for a fictional offer; the offer sits outside the market range on three metrics",
+  "subjectLabel": "Our offer",
+  "peerLabel": "Market survey, 42 employers",
+  "metrics": [
+    {"label": "Base salary", "start": 128, "median": 152, "end": 181, "value": 196, "better": "higher", "prefix": "$", "suffix": "k"},
+    {"label": "Bonus target, share of base", "start": 8, "median": 12, "end": 20, "value": 5, "better": "higher", "suffix": "%"},
+    {"label": "Equity grant per year", "start": 0, "median": 18, "end": 45, "value": 140, "better": "higher", "prefix": "$", "suffix": "k"},
+    {"label": "Paid time off", "start": 20, "median": 25, "end": 30, "value": 25, "better": "higher", "suffix": "days"}
+  ]
+}

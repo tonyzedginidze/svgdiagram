@@ -1,0 +1,36 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "parts": [
+    {
+      "title": "Zugriffsverwaltung",
+      "description": "Zugriffsverwaltung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "Containerbereitstellung",
+      "description": "Containerbereitstellung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "Wiederherstellungstest",
+      "description": "Wiederherstellungstest und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Verbrauchsabrechnung",
+      "description": "Verbrauchsabrechnung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Rufbereitschaftsdienst",
+      "description": "Rufbereitschaftsdienst und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Notfallwiederherstellung",
+      "description": "Notfallwiederherstellung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:lock"
+    }
+  ]
+}

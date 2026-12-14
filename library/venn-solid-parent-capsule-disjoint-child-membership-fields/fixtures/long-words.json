@@ -1,0 +1,47 @@
+{
+  "label": "Schematische Flächen",
+  "sets": [
+    {
+      "id": "covered",
+      "name": "Weiterbildungsangebote"
+    },
+    {
+      "id": "staff",
+      "name": "Weiterbildungsangebote",
+      "parent": "covered"
+    },
+    {
+      "id": "learners",
+      "name": "Weiterbildungsangebote",
+      "parent": "covered"
+    }
+  ],
+  "elements": [
+    {
+      "title": "Wissensmanagement",
+      "sets": [
+        "covered",
+        "staff"
+      ]
+    },
+    {
+      "title": "Wissensmanagement",
+      "sets": [
+        "covered",
+        "learners"
+      ]
+    },
+    {
+      "title": "Wissensmanagement",
+      "sets": [
+        "covered"
+      ]
+    },
+    {
+      "title": "Wissensmanagement",
+      "sets": [
+        "covered"
+      ]
+    }
+  ]
+}

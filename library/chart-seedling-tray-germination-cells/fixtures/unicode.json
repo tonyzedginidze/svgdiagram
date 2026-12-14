@@ -1,0 +1,29 @@
+{
+  "title": "Guided setup activates the most pilot accounts à Zürich",
+  "subtext": "Illustrative onboarding pilot, first 14 days à Łódź",
+  "positiveLabel": "Activated à İzmir",
+  "negativeLabel": "Not yet active à Québec",
+  "unit": "Équipe à Genève",
+  "groups": [
+    {
+      "name": "Current flow à Liège",
+      "count": 24,
+      "positiveCount": 11
+    },
+    {
+      "name": "Checklist à Malmö",
+      "count": 24,
+      "positiveCount": 15
+    },
+    {
+      "name": "Équipe à Bogotá",
+      "count": 24,
+      "positiveCount": 20
+    },
+    {
+      "name": "Video tour à Kraków",
+      "count": 21,
+      "positiveCount": 12
+    }
+  ]
+}

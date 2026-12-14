@@ -1,0 +1,48 @@
+{
+  "title": "Erneuerbare-Energien-Einspeisevergütungsprognose",
+  "subtext": "Netzbetreiberverbund Nordrhein-Westfalen, Halbjahresauswertung mit Planungsszenarien",
+  "categories": [
+    "Halbjahr1/23",
+    "Halbjahr2/23",
+    "Halbjahr1/24",
+    "Halbjahr2/24",
+    "Halbjahr1/25",
+    "Halbjahr2/25",
+    "Halbjahr1/26"
+  ],
+  "values": [
+    412,
+    438,
+    451,
+    476
+  ],
+  "valueLabel": "Ist-Entwicklung",
+  "forecastLabel": "Planungsszenario",
+  "scenarios": [
+    {
+      "name": "Rezessionsrisiko",
+      "values": [
+        470,
+        468,
+        471
+      ]
+    },
+    {
+      "name": "Basisplanung",
+      "values": [
+        489,
+        503,
+        518
+      ]
+    },
+    {
+      "name": "Wärmenetzausbauoffensive",
+      "values": [
+        502,
+        531,
+        560
+      ]
+    }
+  ],
+  "suffix": "Gigawattstd."
+}

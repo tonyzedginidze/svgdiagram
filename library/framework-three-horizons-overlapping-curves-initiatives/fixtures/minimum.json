@@ -1,0 +1,25 @@
+{
+  "horizons": [
+    {
+      "description": "A",
+      "points": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "description": "A",
+      "points": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "description": "A",
+      "points": [
+        "A",
+        "B"
+      ]
+    }
+  ]
+}

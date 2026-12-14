@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "id": "A",
+      "name": "A"
+    },
+    {
+      "id": "B",
+      "name": "B"
+    }
+  ],
+  "columns": [
+    {
+      "id": "C",
+      "name": "A"
+    },
+    {
+      "id": "D",
+      "name": "B"
+    }
+  ],
+  "cells": [
+    {
+      "row": "A",
+      "column": "C",
+      "label": "x"
+    },
+    {
+      "row": "A",
+      "column": "D",
+      "label": "x"
+    },
+    {
+      "row": "B",
+      "column": "C",
+      "label": "x"
+    },
+    {
+      "row": "B",
+      "column": "D",
+      "label": "x"
+    }
+  ]
+}

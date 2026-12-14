@@ -1,0 +1,31 @@
+{
+  "title": "Zürich",
+  "subtext": "Zürich",
+  "center": "Zürich",
+  "stages": [
+    {
+      "title": "Zürich",
+      "description": "Zürich"
+    },
+    {
+      "title": "Łódź",
+      "description": "Łódź"
+    },
+    {
+      "title": "İzmir",
+      "description": "İzmir"
+    },
+    {
+      "title": "Málaga",
+      "description": "Málaga"
+    },
+    {
+      "title": "Genève",
+      "description": "Genève"
+    },
+    {
+      "title": "Tromsø",
+      "description": "Tromsø"
+    }
+  ]
+}

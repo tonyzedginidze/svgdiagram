@@ -1,0 +1,31 @@
+{
+  "title": "How our retail strategy connects to operations",
+  "layers": [
+    { "label": "Strategic" },
+    { "label": "Operational" }
+  ],
+  "nodes": [
+    { "label": "Customer insight", "description": "Research and loyalty data that shape every bet we make", "layer": "Strategic" },
+    { "label": "Category strategy", "description": "Which categories we grow, hold or exit each year", "layer": "Strategic" },
+    { "label": "Brand and pricing", "description": "One promise and price position across every channel", "layer": "Strategic" },
+    { "label": "Channel strategy", "description": "How stores, web and marketplaces divide the work", "layer": "Strategic" },
+    { "label": "Analytics platform", "description": "Sales, loyalty and web data in one model, refreshed hourly", "layer": "Operational" },
+    { "label": "Sourcing and supply", "description": "Supplier base, lead times and stock for each category", "layer": "Operational" },
+    { "label": "Merchandising", "description": "Assortment, promotions and in-store presentation", "layer": "Operational" },
+    { "label": "Store and online ops", "description": "Fulfilment, staffing and service in every channel", "layer": "Operational" }
+  ],
+  "edges": [
+    { "from": "Customer insight", "to": "Category strategy" },
+    { "from": "Category strategy", "to": "Brand and pricing" },
+    { "from": "Brand and pricing", "to": "Channel strategy" },
+    { "from": "Channel strategy", "to": "Customer insight" },
+    { "from": "Analytics platform", "to": "Sourcing and supply" },
+    { "from": "Sourcing and supply", "to": "Merchandising" },
+    { "from": "Merchandising", "to": "Store and online ops" },
+    { "from": "Store and online ops", "to": "Analytics platform" },
+    { "from": "Customer insight", "to": "Analytics platform" },
+    { "from": "Category strategy", "to": "Sourcing and supply" },
+    { "from": "Brand and pricing", "to": "Merchandising" },
+    { "from": "Channel strategy", "to": "Store and online ops" }
+  ]
+}

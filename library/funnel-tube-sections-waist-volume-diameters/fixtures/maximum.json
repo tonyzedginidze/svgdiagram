@@ -1,0 +1,35 @@
+{
+  "title": "Active accounts fell at first login before they recovered after migration",
+  "subtext": "The narrowest section shows the account low point. Monthly follow-up shows how many accounts were active later that",
+  "suffix": "user",
+  "stages": [
+    {
+      "name": "On the legacy platform",
+      "value": 48
+    },
+    {
+      "name": "Opened migration notices",
+      "value": 32
+    },
+    {
+      "name": "Completed data migration",
+      "value": 12
+    },
+    {
+      "name": "Logged in for first time",
+      "value": 5
+    },
+    {
+      "name": "Active after one month",
+      "value": 18
+    },
+    {
+      "name": "Active after three months",
+      "value": 35
+    },
+    {
+      "name": "Active after six months",
+      "value": 48
+    }
+  ]
+}

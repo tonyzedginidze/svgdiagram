@@ -1,0 +1,23 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "beforeLabel": "Kundenkommunikation",
+  "afterLabel": "Unternehmensplanung",
+  "levels": [
+    {
+      "label": "Geschäftsentwicklung",
+      "before": "Dienstleistungsqualität",
+      "after": "Qualitätssicherung"
+    },
+    {
+      "label": "Kundenservice",
+      "before": "Regional coordination operations",
+      "after": "Planung"
+    },
+    {
+      "label": "Local programmes group",
+      "before": "Regional programmes coordination",
+      "after": "Regional partnerships management"
+    }
+  ]
+}

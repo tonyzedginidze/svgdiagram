@@ -1,0 +1,35 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "xAxis": {
+    "label": "İzmir Cost per lead",
+    "unit": "€"
+  },
+  "yAxis": {
+    "label": "Málaga Conversion",
+    "unit": "%"
+  },
+  "valueLabel": "Dépenses à Genève",
+  "prefix": "€",
+  "suffix": "k",
+  "nodes": [
+    {
+      "label": "Örebro Organic",
+      "x": 22,
+      "y": 3,
+      "value": 30
+    },
+    {
+      "label": "Zürich Search",
+      "x": 42,
+      "y": 6,
+      "value": 80
+    },
+    {
+      "label": "Łódź Partners",
+      "x": 65,
+      "y": 8,
+      "value": 50
+    }
+  ]
+}

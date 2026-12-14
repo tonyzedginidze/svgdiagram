@@ -1,0 +1,78 @@
+{
+  "title": "Compare the four club walks on effort and views",
+  "subtext": "Illustrative walking club guide · supplied qualitative choices",
+  "options": [
+    {
+      "id": "ridge-trails",
+      "name": "Northern Ridge Coastal Trail"
+    },
+    {
+      "id": "mill-to-weir",
+      "name": "Old Mill and River Loop Walk"
+    },
+    {
+      "id": "quarry-climb",
+      "name": "Summit Path via the Quarries"
+    },
+    {
+      "id": "lake-circuit",
+      "name": "Lakeside Family Circuit Walk"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "effort-level",
+      "name": "Physical effort required",
+      "low": "Gentle and even path",
+      "high": "Steep and rocky path"
+    },
+    {
+      "id": "view-variety",
+      "name": "Main views along a route",
+      "low": "Mostly woodland view",
+      "high": "Open coast panoramas"
+    }
+  ],
+  "nodes": [
+    {
+      "group": "ridge-trails",
+      "from": "effort-level",
+      "kind": "high"
+    },
+    {
+      "group": "ridge-trails",
+      "from": "view-variety",
+      "kind": "high"
+    },
+    {
+      "group": "mill-to-weir",
+      "from": "effort-level",
+      "kind": "low"
+    },
+    {
+      "group": "mill-to-weir",
+      "from": "view-variety",
+      "kind": "low"
+    },
+    {
+      "group": "quarry-climb",
+      "from": "effort-level",
+      "kind": "high"
+    },
+    {
+      "group": "quarry-climb",
+      "from": "view-variety",
+      "kind": "high"
+    },
+    {
+      "group": "lake-circuit",
+      "from": "effort-level",
+      "kind": "balanced"
+    },
+    {
+      "group": "lake-circuit",
+      "from": "view-variety",
+      "kind": "unknown"
+    }
+  ]
+}

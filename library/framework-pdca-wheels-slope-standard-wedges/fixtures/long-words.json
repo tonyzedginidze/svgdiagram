@@ -1,0 +1,30 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "valueLabel": "Vertragsfreigabeverfahren",
+  "unit": "Vorgänge",
+  "minimum": 60,
+  "maximum": 100,
+  "cycles": [
+    {
+      "period": "Nachweis",
+      "value": 71,
+      "standard": "Wiederherstellungsstrategie/Fachprüfung"
+    },
+    {
+      "period": "Vertrieb",
+      "value": 79,
+      "standard": "Arbeitsablaufdokumentation/Fachprüfung"
+    },
+    {
+      "period": "Pilotbetrieb",
+      "value": 86,
+      "standard": "Vertragsfreigabeverfahren/Fachprüfung"
+    },
+    {
+      "period": "Vorbereitung",
+      "value": 93,
+      "standard": "Lieferantenqualifizierung/Fachprüfung"
+    }
+  ]
+}

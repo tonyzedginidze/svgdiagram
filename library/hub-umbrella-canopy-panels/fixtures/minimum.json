@@ -1,0 +1,23 @@
+{
+  "satellites": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:device-laptop"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:shield-check"
+    }
+  ],
+  "hub": {
+    "title": "A",
+    "icon": "tabler:building-community"
+  }
+}

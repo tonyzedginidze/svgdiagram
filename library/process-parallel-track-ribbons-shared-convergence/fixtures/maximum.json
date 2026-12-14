@@ -1,0 +1,72 @@
+{
+  "title": "Bring the household survey and water testing together",
+  "subtext": "Illustrative public-health study · order within each track only",
+  "tracks": [
+    {
+      "id": "household-interviews",
+      "title": "Household survey of families",
+      "icon": "tabler:clipboard-list"
+    },
+    {
+      "id": "water-sampling-crews",
+      "title": "Water sampling in every town",
+      "icon": "tabler:droplet"
+    }
+  ],
+  "steps": [
+    {
+      "id": "survey-question-test",
+      "group": "household-interviews",
+      "title": "Draft and test the questions at home",
+      "description": "Pilot the wording with twelve families in two separate towns"
+    },
+    {
+      "id": "survey-home-visiting",
+      "group": "household-interviews",
+      "title": "Interview the families in every town",
+      "description": "Visit every chosen home twice before marking it as unreached"
+    },
+    {
+      "id": "survey-answer-coding",
+      "group": "household-interviews",
+      "title": "Code every open answer by a set rule",
+      "description": "Two coders agree on each theme before the answers are shared"
+    },
+    {
+      "id": "sampling-site-choice",
+      "group": "water-sampling-crews",
+      "title": "Map all sampling points in each town",
+      "description": "Agree the taps and wells to test with the local water office"
+    },
+    {
+      "id": "sampling-field-round",
+      "group": "water-sampling-crews",
+      "title": "Collect water from each point weekly",
+      "description": "Keep samples cold and log the collection time of each bottle"
+    },
+    {
+      "id": "sampling-lab-results",
+      "group": "water-sampling-crews",
+      "title": "Check the lab results for every town",
+      "description": "Repeat any test that falls outside the expected range limits"
+    }
+  ],
+  "subject": {
+    "id": "joint-water-findings",
+    "title": "Joint report on water use and safety",
+    "description": "Link what families say about their water with what the samples show in each town",
+    "icon": "tabler:report-analytics"
+  },
+  "edges": [
+    {
+      "from": "survey-answer-coding",
+      "to": "joint-water-findings",
+      "label": "Coded answers for each household"
+    },
+    {
+      "from": "sampling-lab-results",
+      "to": "joint-water-findings",
+      "label": "Validated results for each point"
+    }
+  ]
+}

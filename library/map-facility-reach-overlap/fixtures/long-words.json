@@ -1,0 +1,38 @@
+{
+  "title": "Reichweiten im Veranstaltungsfoyer",
+  "subtext": "Fiktiver Lageplan mit eng beieinander liegenden Kontrollpunkten",
+  "unit": "m",
+  "width": 100,
+  "depth": 3,
+  "sites": [
+    {
+      "name": "Empfangsschalterzone",
+      "x": 25,
+      "y": 1,
+      "reachRadius": 7.5
+    },
+    {
+      "name": "Veranstaltungsfoyer",
+      "x": 75,
+      "y": 1,
+      "reachRadius": 10
+    }
+  ],
+  "waypoints": [
+    {
+      "name": "Garderobenschränke",
+      "x": 25.1,
+      "y": 0.2
+    },
+    {
+      "name": "Schutzbereichsgrenze",
+      "x": 32.5,
+      "y": 1
+    },
+    {
+      "name": "Warenannahmestelle",
+      "x": 80,
+      "y": 2
+    }
+  ]
+}

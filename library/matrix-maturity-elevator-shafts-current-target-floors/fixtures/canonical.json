@@ -1,0 +1,20 @@
+{
+  "title": "Data maturity: analytics still waits on the ground floor",
+  "subtext": "Illustrative assessed levels and agreed 2027 targets",
+  "levels": [
+    { "name": "Initial" },
+    { "name": "Developing" },
+    { "name": "Defined" },
+    { "name": "Managed" },
+    { "name": "Optimized" }
+  ],
+  "rows": [
+    { "name": "Data governance", "currentLevel": "Developing", "targetLevel": "Managed" },
+    { "name": "Data quality", "currentLevel": "Defined", "targetLevel": "Managed" },
+    { "name": "Reporting", "currentLevel": "Managed", "targetLevel": "Optimized" },
+    { "name": "Data platform", "currentLevel": "Defined", "targetLevel": "Defined" },
+    { "name": "Advanced analytics", "currentLevel": "Initial", "targetLevel": "Defined" }
+  ],
+  "currentLabel": "Current level",
+  "targetLabel": "2027 target"
+}

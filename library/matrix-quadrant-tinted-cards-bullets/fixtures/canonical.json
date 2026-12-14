@@ -1,0 +1,56 @@
+{
+  "title": "Product portfolio by market growth and share",
+  "xAxis": {
+    "label": "Market share",
+    "low": "Low share",
+    "high": "High share"
+  },
+  "yAxis": {
+    "label": "Market growth",
+    "low": "Slow growth",
+    "high": "Fast growth"
+  },
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "Question marks",
+      "description": "Growing markets where we are still small and must choose where to bet.",
+      "icon": "tabler:help",
+      "points": [
+        "Small share in a growing market",
+        "Potential requires assessment"
+      ]
+    },
+    {
+      "position": "top-right",
+      "title": "Stars",
+      "description": "Leaders in fast markets that need cash to keep their lead.",
+      "icon": "tabler:star",
+      "points": [
+        "High share in a growing market",
+        "Growth requires continued investment",
+        "Strong competitive position"
+      ]
+    },
+    {
+      "position": "bottom-left",
+      "title": "Dogs",
+      "description": "Small positions in slow markets that tie up people and budget.",
+      "icon": "tabler:trash",
+      "points": [
+        "Small share in a slow market",
+        "Limited growth prospects"
+      ]
+    },
+    {
+      "position": "bottom-right",
+      "title": "Cash cows",
+      "description": "Mature leaders that fund the rest of the portfolio.",
+      "icon": "tabler:coin",
+      "points": [
+        "High share in a mature market",
+        "Established revenue position"
+      ]
+    }
+  ]
+}

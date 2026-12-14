@@ -1,0 +1,29 @@
+{
+  "title": "The retention absorbs all five modeled event losses under the per-event coverage",
+  "subtext": "Illustrative per-event policy example. Each of five losses uses the same retention and the same maximum eligible amount.",
+  "unit": "Swiss francs",
+  "retention": 1000000000,
+  "limit": 1000000000,
+  "claims": [
+    {
+      "label": "Workshop rebuild",
+      "lossAmount": 100000000
+    },
+    {
+      "label": "Loading bay loss",
+      "lossAmount": 250000000
+    },
+    {
+      "label": "Freezer overhaul",
+      "lossAmount": 500000000
+    },
+    {
+      "label": "Machine shutdown",
+      "lossAmount": 750000000
+    },
+    {
+      "label": "Unplanned repair",
+      "lossAmount": 1000000000
+    }
+  ]
+}

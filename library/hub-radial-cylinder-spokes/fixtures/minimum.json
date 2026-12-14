@@ -1,0 +1,28 @@
+{
+  "hub": {
+    "label": "A",
+    "icon": "tabler:shield-check"
+  },
+  "satellites": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:api"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "D",
+      "description": "E",
+      "icon": "tabler:git-branch"
+    }
+  ]
+}

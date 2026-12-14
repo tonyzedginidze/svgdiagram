@@ -1,0 +1,51 @@
+{
+  "groups": [
+    {
+      "name": "Internet-facing",
+      "description": "Cross-organization"
+    },
+    {
+      "name": "Demilitarized zone",
+      "description": "Perimeter"
+    },
+    {
+      "name": "Telecommunications",
+      "description": "Infrastructure"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "infrastructure-as-code",
+      "label": "Infrastructure-as-code",
+      "description": "Version-controlled",
+      "icon": "tabler:git-branch",
+      "group": "Internet-facing"
+    },
+    {
+      "id": "authentication-proxy",
+      "label": "Authentication-gateway",
+      "description": "Reverse-proxy",
+      "icon": "tabler:shield-lock",
+      "group": "Demilitarized zone"
+    },
+    {
+      "id": "telecommunications-db",
+      "label": "Telecom-subscriber-DB",
+      "description": "Pseudonymization",
+      "icon": "thesvg-color:postgresql",
+      "group": "Telecommunications"
+    }
+  ],
+  "edges": [
+    {
+      "from": "infrastructure-as-code",
+      "to": "authentication-proxy",
+      "label": "Application FW"
+    },
+    {
+      "from": "authentication-proxy",
+      "to": "telecommunications-db",
+      "label": "IPsec/mTLS VPN"
+    }
+  ]
+}

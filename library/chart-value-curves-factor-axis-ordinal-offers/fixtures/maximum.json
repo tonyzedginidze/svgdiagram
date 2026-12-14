@@ -1,0 +1,88 @@
+{
+  "title": "Illustrative strategy canvas placing a proposed managed cloud offer among rivals",
+  "subtext": "Fictional ordinal judgments of ten buying factors; levels run in order from barely-offered up to the market-leading tier",
+  "categories": [
+    "Total subscription price",
+    "Onboarding and migration",
+    "Hours of live phone help",
+    "Third-party integrations",
+    "Reporting and dashboards",
+    "Mobile app functionality",
+    "Data residency selection",
+    "Admin and access control",
+    "Uptime commitment levels",
+    "Staff training programme"
+  ],
+  "levelNames": [
+    "Barely offered",
+    "Below standard",
+    "Matches market",
+    "Above standard",
+    "Market leading"
+  ],
+  "series": [
+    {
+      "name": "Established enterprise suite",
+      "values": [
+        "Market leading",
+        "Above standard",
+        "Market leading",
+        "Market leading",
+        "Market leading",
+        "Matches market",
+        "Above standard",
+        "Market leading",
+        "Above standard",
+        "Market leading"
+      ]
+    },
+    {
+      "name": "Low-cost self-service bundle",
+      "values": [
+        "Barely offered",
+        "Barely offered",
+        "Barely offered",
+        "Below standard",
+        "Below standard",
+        "Above standard",
+        "Barely offered",
+        "Below standard",
+        "Below standard",
+        "Barely offered"
+      ]
+    },
+    {
+      "name": "Specialist regional provider",
+      "values": [
+        "Matches market",
+        "Market leading",
+        "Market leading",
+        "Below standard",
+        "Matches market",
+        "Below standard",
+        "Market leading",
+        "Matches market",
+        "Above standard",
+        "Matches market"
+      ]
+    },
+    {
+      "name": "Proposed managed cloud offer",
+      "values": [
+        "Matches market",
+        "Market leading",
+        "Above standard",
+        "Above standard",
+        "Matches market",
+        "Matches market",
+        "Market leading",
+        "Above standard",
+        "Market leading",
+        "Above standard"
+      ]
+    }
+  ],
+  "highlight": {
+    "name": "Proposed managed cloud offer"
+  }
+}

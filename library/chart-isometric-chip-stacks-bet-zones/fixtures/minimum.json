@@ -1,0 +1,37 @@
+{
+  "unitValue": 1,
+  "levelLabel": "A",
+  "levelNames": [
+    "B",
+    "C",
+    "D"
+  ],
+  "groups": [
+    {
+      "name": "E"
+    },
+    {
+      "name": "F"
+    }
+  ],
+  "allocations": [
+    {
+      "label": "G",
+      "group": "E",
+      "level": "B",
+      "value": 1
+    },
+    {
+      "label": "J",
+      "group": "F",
+      "level": "C",
+      "value": 1
+    },
+    {
+      "label": "M",
+      "group": "E",
+      "level": "D",
+      "value": 1
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Exemple de contrôle qualité",
+  "subtext": "Les quatre relations forment une boucle.",
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Análise técnica"
+    },
+    {
+      "id": "b",
+      "label": "Réglage"
+    },
+    {
+      "id": "c",
+      "label": "Précision"
+    },
+    {
+      "id": "d",
+      "label": "Bénéfice démontré"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b",
+      "label": "prépare le"
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "label": "améliore la"
+    },
+    {
+      "from": "c",
+      "to": "d",
+      "label": "génère un"
+    },
+    {
+      "from": "d",
+      "to": "a",
+      "label": "motive une"
+    }
+  ]
+}

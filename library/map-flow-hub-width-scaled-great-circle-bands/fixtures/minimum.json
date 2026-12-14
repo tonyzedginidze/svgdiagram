@@ -1,0 +1,23 @@
+{
+  "valueLabel": "Value",
+  "unit": "units",
+  "nodes": [
+    {
+      "label": "New York",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "value": 410
+    },
+    {
+      "label": "Santos",
+      "latitude": -23.96,
+      "longitude": -46.33,
+      "value": 180
+    }
+  ],
+  "hub": {
+    "label": "Rotterdam",
+    "latitude": 51.92,
+    "longitude": 4.48
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "metrics": [
+    {
+      "label": "A",
+      "description": "A",
+      "count": 0
+    },
+    {
+      "label": "B",
+      "description": "B",
+      "count": 0
+    },
+    {
+      "label": "C",
+      "description": "C",
+      "count": 0
+    }
+  ]
+}

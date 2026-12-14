@@ -1,0 +1,16 @@
+{
+  "revisions": [
+    {
+      "date": "1",
+      "target": 1,
+      "description": "B"
+    },
+    {
+      "date": "2",
+      "target": 2,
+      "description": "D"
+    }
+  ],
+  "value": 1,
+  "currentLabel": "E"
+}

@@ -1,0 +1,25 @@
+{
+  "title": "How checkout works",
+  "steps": [
+    {
+      "title": "Add to cart",
+      "description": "Shoppers pick a size and color and keep browsing.",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "title": "Enter details",
+      "description": "Address and delivery speed on one short form.",
+      "icon": "tabler:forms"
+    },
+    {
+      "title": "Pay securely",
+      "description": "Cards and wallets, confirmed with 3-D Secure.",
+      "icon": "tabler:credit-card"
+    },
+    {
+      "title": "Track delivery",
+      "description": "A tracking link arrives by email and text.",
+      "icon": "tabler:truck-delivery"
+    }
+  ]
+}

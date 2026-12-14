@@ -1,0 +1,16 @@
+{
+  "milestones": [
+    {
+      "title": "Later supplied first",
+      "date": "2026-02-01"
+    },
+    {
+      "title": "Early A",
+      "date": "2026-01-01"
+    },
+    {
+      "title": "Early B",
+      "date": "2026-01-01"
+    }
+  ]
+}

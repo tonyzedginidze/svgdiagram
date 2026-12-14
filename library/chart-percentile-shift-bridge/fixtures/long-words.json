@@ -1,0 +1,89 @@
+{
+  "title": "Wiederholgenauigkeitsprüfung nach Neuausrichtung",
+  "subtext": "Illustrative Positionsabweichungsverteilung · exact supplied measurements",
+  "beforeLabel": "Warenumschlagleitung",
+  "afterLabel": "Vorserienvermessung",
+  "unit": "Mikrosekunde",
+  "samples": [
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.1
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.11
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.12
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.13
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.14
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.2
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.22
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.27
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.36
+    },
+    {
+      "group": "Warenumschlagleitung",
+      "value": 0.399999999925
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.1
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.11
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.12
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.13
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.14
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.199999999995
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.22
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.2699999999
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.360000000001
+    },
+    {
+      "group": "Vorserienvermessung",
+      "value": 0.4
+    }
+  ]
+}

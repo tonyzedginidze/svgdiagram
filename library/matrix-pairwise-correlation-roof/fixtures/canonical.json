@@ -1,0 +1,66 @@
+{
+  "title": "Cloud platform architecture trade-offs (illustrative)",
+  "subtext": "Pairwise synergies and tensions across four core platform requirements",
+  "characteristics": [
+    {
+      "name": "Multi-Region Active-Active",
+      "description": "Serve live writes concurrently from three regions"
+    },
+    {
+      "name": "Sub-50ms Read Latency",
+      "description": "Keep p99 API responses under fifty milliseconds"
+    },
+    {
+      "name": "Strict Data Residency",
+      "description": "Pin customer records inside regional boundaries"
+    },
+    {
+      "name": "Unit Compute Efficiency",
+      "description": "Minimize idle reserve capacity per tenant"
+    }
+  ],
+  "codes": [
+    {
+      "code": "S",
+      "label": "Strong Synergy",
+      "description": "Investing in one factor directly reinforces the other."
+    },
+    {
+      "code": "P",
+      "label": "Moderate Support",
+      "description": "Shared architecture reduces effort across both goals."
+    },
+    {
+      "code": "T",
+      "label": "Design Trade-Off",
+      "description": "Improving one raises cost or complexity in the other."
+    },
+    {
+      "code": "C",
+      "label": "Direct Conflict",
+      "description": "Constraints oppose each other without strict isolation."
+    }
+  ],
+  "correlations": [
+    {
+      "from": "Multi-Region Active-Active",
+      "to": "Sub-50ms Read Latency",
+      "code": "S"
+    },
+    {
+      "from": "Sub-50ms Read Latency",
+      "to": "Strict Data Residency",
+      "code": "P"
+    },
+    {
+      "from": "Multi-Region Active-Active",
+      "to": "Strict Data Residency",
+      "code": "C"
+    },
+    {
+      "from": "Multi-Region Active-Active",
+      "to": "Unit Compute Efficiency",
+      "code": "T"
+    }
+  ]
+}

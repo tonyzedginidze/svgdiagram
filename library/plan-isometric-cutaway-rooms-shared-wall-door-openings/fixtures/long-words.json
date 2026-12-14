@@ -1,0 +1,74 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "boundary": {
+    "id": "venue",
+    "width": 10,
+    "height": 8
+  },
+  "groups": [
+    {
+      "id": "reception",
+      "label": "Kundenservice",
+      "x": 0,
+      "y": 0,
+      "width": 4,
+      "height": 8
+    },
+    {
+      "id": "meeting",
+      "label": "Koordination",
+      "x": 4,
+      "y": 0,
+      "width": 6,
+      "height": 3.5
+    },
+    {
+      "id": "workshop",
+      "label": "Planung",
+      "x": 4,
+      "y": 3.5,
+      "width": 6,
+      "height": 4.5
+    }
+  ],
+  "edges": [
+    {
+      "id": "entry",
+      "kind": "entrance",
+      "label": "Prüfung",
+      "from": "venue",
+      "to": "reception",
+      "endpoints": [
+        1.1,
+        8,
+        2.6,
+        8
+      ]
+    },
+    {
+      "id": "meeting-door",
+      "kind": "opening",
+      "from": "reception",
+      "to": "meeting",
+      "endpoints": [
+        4,
+        1,
+        4,
+        2.3
+      ]
+    },
+    {
+      "id": "workshop-door",
+      "kind": "opening",
+      "from": "reception",
+      "to": "workshop",
+      "endpoints": [
+        4,
+        5.1,
+        4,
+        6.6
+      ]
+    }
+  ]
+}

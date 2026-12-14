@@ -1,0 +1,30 @@
+{
+  "title": "How a candidate progresses from first contact to hire for growth teams this year",
+  "subtext": "Recruiters and hiring managers use six filters to move each candidate toward a signed offer for the next planning cycle.",
+  "stages": [
+    {
+      "title": "Central application intake",
+      "description": "Inbound profiles, referrals and sourced candidates enter a shared role queue for review with the service team."
+    },
+    {
+      "title": "Quarterly resume screening",
+      "description": "Recruiters verify core domain experience, location eligibility and role alignment for the next planning cycle."
+    },
+    {
+      "title": "Hiring screen coordination",
+      "description": "Team leads review hiring screen coordination at launch. Open exceptions are assigned to their regional owners."
+    },
+    {
+      "title": "Central technical exercise",
+      "description": "Team leads review central technical exercise at launch. Open exceptions are assigned to their regional owners."
+    },
+    {
+      "title": "Quarterly panel interviews",
+      "description": "Team leads review quarterly panel interviews at launch. Open exceptions are assigned to their regional owners."
+    },
+    {
+      "title": "Cross-team offer and close",
+      "description": "Compensation, references and start date finalize into a signed employment agreement at the end of the quarter."
+    }
+  ]
+}

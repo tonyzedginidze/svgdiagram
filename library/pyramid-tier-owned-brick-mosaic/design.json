@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-tier-owned-brick-mosaic",
+  "title": "Pyramid · tier-owned bricks · flat triangular mosaic",
+  "description": "Individually named bricks form ordered triangular tiers with exact tier membership and no invented cross-tier links.",
+  "usageNote": "For strategy components, support models or learning pathways. A useful flat visual alternative to tier lists; triangle width is schematic and does not measure importance or prove parent-child dependencies.",
+  "categories": [
+    "pyramid",
+    "framework"
+  ],
+  "sourceFile": "pyramid-tier-owned-brick-mosaic.jsx",
+  "publication": {
+    "runId": "20261015T210441062Z-f1713cdef9a1",
+    "reviewId": "20261015T214514819Z-733fd6199bfd",
+    "draftSha256": "8a1c75e7573a9035ed0a109a2161773e2ac7c546947437b2b7ab3a1da23113db",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-beehive-frames-capped-cells",
+  "title": "Chart · open hive box · honeycomb frames lifted out in a staggered column · one hundred hex cells per frame, capped as far as its load fills",
+  "description": "An open wooden hive box with one frame per item lifted out above it, each frame higher and further back than the one before. Every frame holds a fixed comb of one hundred hexagonal cells; the cells capped with honey are its supplied load as a percentage of its own capacity, filled row by row from the top, and the rest stay empty wax. Each frame's name and percentage sit on its top bar, and the box front carries the derived unweighted average.",
+  "usageNote": "Use for how busy several teams or resources are against their own capacity: team utilization in a quarter, booked hours per consultant, warehouse bays in use per site, sprint capacity committed per squad. Needs three to six items, each with a whole percentage from 0 to 100. Not for loads above capacity, absolute amounts, or trends over time.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-beehive-frames-capped-cells.jsx",
+  "publication": {
+    "runId": "20261210T202211389Z-c75ffd111978",
+    "reviewId": "20261210T202636622Z-50abec4fde06",
+    "draftSha256": "4562cf4d4877f6e8f56e881b54c883cbddc0efc31dd8a2326e47c21c65d15022",
+    "fontId": "inter"
+  }
+}

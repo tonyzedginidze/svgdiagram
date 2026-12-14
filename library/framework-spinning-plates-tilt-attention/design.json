@@ -1,0 +1,17 @@
+{
+  "id": "framework-spinning-plates-tilt-attention",
+  "title": "Framework · solid plates spinning on equal flexible poles · tilt to scale against a guide arc · speed strokes shrinking with tilt · name, value and note under each pole",
+  "description": "Three to six solid plates, each with a raised rim and a recessed well, spin on equal-length poles standing in weighted feet. Each pole bends near its tip so its plate tilts in proportion to the plate's value, from level at 0 to steepest at the supplied maximum, read against a dotted guide arc with level and full-tilt ticks. Speed strokes around each plate shrink as it tilts and vanish near the maximum. Each pole's name, value out of the maximum and a short note sit beneath it.",
+  "usageNote": "Use for three to six concurrent things whose neglect or risk is measured on one scale: days since each client account was contacted, weeks since each project was reviewed, a risk score per workstream, hours since each system was checked. Equal spacing and pole height show order only. Not for steps in sequence, shares of a whole, or values without a stated maximum.",
+  "categories": [
+    "framework",
+    "chart"
+  ],
+  "sourceFile": "framework-spinning-plates-tilt-attention.jsx",
+  "publication": {
+    "runId": "20261210T203651676Z-e7b4d96fc37c",
+    "reviewId": "20261210T204010071Z-b01f8a2ea672",
+    "draftSha256": "fb8636f2927a3b2a8923c291f8bf617a7e31aa9e67d0399f810a3c2e8609b277",
+    "fontId": "inter"
+  }
+}

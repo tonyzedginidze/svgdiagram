@@ -1,0 +1,20 @@
+{
+  "title": "How coffee reaches the cup",
+  "nodes": [
+    { "id": "farms", "label": "Coffee farms" },
+    { "id": "beans", "label": "Green beans" },
+    { "id": "importers", "label": "Importers" },
+    { "id": "roasters", "label": "Roasters" },
+    { "id": "cafes", "label": "Cafes" },
+    { "id": "shops", "label": "Grocery shelves" }
+  ],
+  "edges": [
+    { "from": "farms", "to": "beans", "label": "harvest" },
+    { "from": "farms", "to": "importers", "label": "sell through" },
+    { "from": "beans", "to": "roasters", "label": "are roasted by" },
+    { "from": "importers", "to": "roasters", "label": "supply" },
+    { "from": "roasters", "to": "cafes", "label": "deliver to" },
+    { "from": "roasters", "to": "shops", "label": "pack for" },
+    { "from": "cafes", "to": "farms", "label": "pay premiums to" }
+  ]
+}

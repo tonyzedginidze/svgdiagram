@@ -1,0 +1,53 @@
+{
+  "title": "Évaluation des plateformes logistiques",
+  "subtext": "Scores illustratifs · Zürich, Łódź, İzmir",
+  "xAxis": {
+    "label": "Stratégie",
+    "unit": "note"
+  },
+  "yAxis": {
+    "label": "Qualité de l'offre",
+    "unit": "note"
+  },
+  "scoreMax": 5,
+  "rings": [
+    "Émergents",
+    "Prétendants",
+    "Performants",
+    "Leaders établis"
+  ],
+  "valueLabel": "Présence sur le marché",
+  "unit": "M€",
+  "nodes": [
+    {
+      "label": "Zürich Fracht AG",
+      "x": 4.2,
+      "y": 4.1,
+      "value": 820
+    },
+    {
+      "label": "Łódź Logistyka",
+      "x": 3.1,
+      "y": 3.7,
+      "value": 410
+    },
+    {
+      "label": "İzmir Lojistik",
+      "x": 3.8,
+      "y": 2.1,
+      "value": 260
+    },
+    {
+      "label": "Ærøskøbing Søfart",
+      "x": 1.9,
+      "y": 2.6,
+      "value": 140
+    },
+    {
+      "label": "Čačak Prevoz",
+      "x": 1.2,
+      "y": 0.9,
+      "value": 60
+    }
+  ]
+}

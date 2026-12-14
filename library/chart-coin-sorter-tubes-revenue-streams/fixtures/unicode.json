@@ -1,0 +1,29 @@
+{
+  "title": "Revenue by stream, fiscal 2026 à Zürich",
+  "subtext": "Annual revenue of a software company à Łódź",
+  "prefix": "€",
+  "suffix": "millón",
+  "unitValue": 1,
+  "parts": [
+    {
+      "label": "Subscriptions à Genève",
+      "value": 18.5
+    },
+    {
+      "label": "Équipe à Liège",
+      "value": 9
+    },
+    {
+      "label": "Marketplace fees à Malmö",
+      "value": 6.25
+    },
+    {
+      "label": "Hardware à Bogotá",
+      "value": 4
+    },
+    {
+      "label": "Licensing à Kraków",
+      "value": 2.75
+    }
+  ]
+}

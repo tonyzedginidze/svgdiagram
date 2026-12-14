@@ -1,0 +1,60 @@
+{
+  "title": "East receives the largest net stock transfer",
+  "subtext": "Illustrative warehouse transfers · every band follows its shipment direction",
+  "unit": "crates",
+  "nodes": [
+    {
+      "id": "north",
+      "label": "North warehouse"
+    },
+    {
+      "id": "central",
+      "label": "Central warehouse"
+    },
+    {
+      "id": "east",
+      "label": "East warehouse"
+    },
+    {
+      "id": "south",
+      "label": "South warehouse"
+    }
+  ],
+  "edges": [
+    {
+      "from": "north",
+      "to": "central",
+      "count": 24
+    },
+    {
+      "from": "central",
+      "to": "north",
+      "count": 8
+    },
+    {
+      "from": "central",
+      "to": "east",
+      "count": 19
+    },
+    {
+      "from": "east",
+      "to": "south",
+      "count": 11
+    },
+    {
+      "from": "south",
+      "to": "central",
+      "count": 7
+    },
+    {
+      "from": "north",
+      "to": "east",
+      "count": 9
+    },
+    {
+      "from": "south",
+      "to": "east",
+      "count": 5
+    }
+  ]
+}

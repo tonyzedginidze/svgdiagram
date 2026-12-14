@@ -1,0 +1,97 @@
+{
+  "title": "Illustrative procurement spend shows six category territories and supply shares.",
+  "subtext": "A supplier can appear in more than one category. Its ledger share combines all the reported amounts for that exact name.",
+  "unit": "budget EUR",
+  "rows": [
+    {
+      "category": "Workshop consumables",
+      "supplier": "Apex distribution team",
+      "value": 1000000000
+    },
+    {
+      "category": "Workshop consumables",
+      "supplier": "Cedar materials office",
+      "value": 980000000
+    },
+    {
+      "category": "Workshop consumables",
+      "supplier": "North dock supply unit",
+      "value": 960000000
+    },
+    {
+      "category": "Warehouse operations",
+      "supplier": "Apex distribution team",
+      "value": 994000000
+    },
+    {
+      "category": "Warehouse operations",
+      "supplier": "Cedar materials office",
+      "value": 974000000
+    },
+    {
+      "category": "Warehouse operations",
+      "supplier": "North dock supply unit",
+      "value": 954000000
+    },
+    {
+      "category": "Electronic inventory",
+      "supplier": "Apex distribution team",
+      "value": 988000000
+    },
+    {
+      "category": "Electronic inventory",
+      "supplier": "Cedar materials office",
+      "value": 968000000
+    },
+    {
+      "category": "Electronic inventory",
+      "supplier": "North dock supply unit",
+      "value": 948000000
+    },
+    {
+      "category": "Field equipment hire",
+      "supplier": "Apex distribution team",
+      "value": 982000000
+    },
+    {
+      "category": "Field equipment hire",
+      "supplier": "Cedar materials office",
+      "value": 962000000
+    },
+    {
+      "category": "Field equipment hire",
+      "supplier": "North dock supply unit",
+      "value": 942000000
+    },
+    {
+      "category": "Maintenance contract",
+      "supplier": "Apex distribution team",
+      "value": 976000000
+    },
+    {
+      "category": "Maintenance contract",
+      "supplier": "Cedar materials office",
+      "value": 956000000
+    },
+    {
+      "category": "Maintenance contract",
+      "supplier": "North dock supply unit",
+      "value": 936000000
+    },
+    {
+      "category": "Access services desk",
+      "supplier": "Apex distribution team",
+      "value": 970000000
+    },
+    {
+      "category": "Access services desk",
+      "supplier": "Cedar materials office",
+      "value": 950000000
+    },
+    {
+      "category": "Access services desk",
+      "supplier": "North dock supply unit",
+      "value": 930000000
+    }
+  ]
+}

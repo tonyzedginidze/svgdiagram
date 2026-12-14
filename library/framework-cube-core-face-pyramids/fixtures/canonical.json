@@ -1,0 +1,12 @@
+{
+  "title": "Five products built on one data platform",
+  "subtext": "Each product draws on the same customer profiles, events and consent records",
+  "hub": { "title": "Customer data platform", "description": "Unified profiles, live events and consent for every product", "icon": "tabler:database" },
+  "components": [
+    { "title": "Analytics", "description": "Funnels and cohorts read straight from the shared event stream", "icon": "tabler:chart-line" },
+    { "title": "Journey messaging", "description": "Email, push and SMS triggered by real customer behaviour", "icon": "tabler:send" },
+    { "title": "Personalization", "description": "Recommendations ranked on each visitor's live profile", "icon": "tabler:sparkles" },
+    { "title": "Ad audiences", "description": "Consented segments synced to ad networks every hour", "icon": "tabler:target-arrow" },
+    { "title": "Support console", "description": "Agents see orders, tickets and preferences in one view", "icon": "tabler:headset" }
+  ]
+}

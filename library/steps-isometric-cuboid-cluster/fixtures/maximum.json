@@ -1,0 +1,30 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Illustrative path for a B2B analytics product",
+  "steps": [
+    {
+      "title": "Review results by region",
+      "description": "Review operating costs with the partner teams and regional leads"
+    },
+    {
+      "title": "Review partner readiness",
+      "description": "Track project outcomes with the partner teams and regional leads"
+    },
+    {
+      "title": "Review decision criteria",
+      "description": "Track product feedback with the partner teams and regional leads"
+    },
+    {
+      "title": "Track outcomes by region",
+      "description": "Track quality requirements before the team commits its resources"
+    },
+    {
+      "title": "Track the plan by region",
+      "description": "Record operating costs with the partner teams and regional leads"
+    },
+    {
+      "title": "Track milestone evidence",
+      "description": "Confirm delivery dates with the partner teams and regional leads"
+    }
+  ]
+}

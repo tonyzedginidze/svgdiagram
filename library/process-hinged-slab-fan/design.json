@@ -1,0 +1,17 @@
+{
+  "id": "process-hinged-slab-fan",
+  "title": "Process · solid slabs fanning on one hinge from lying flat to standing upright · numbered titles beside each slab's free end",
+  "description": "Three to six solid slabs with real thickness share one hinge at the floor and fan open in order, the first lying flat and the last standing upright, like pages turning or blocks being raised. Each slab's free end leads to its numbered title and description, on the left for slabs still low and on the right for those nearly upright.",
+  "usageNote": "Use for three to six ordered stages that bring something up from nothing to standing: an idea raised to launch, a policy drafted to adopted, a team set up to self-running, a product built to scale. Equal angles show order only, never duration, effort or progress amounts. Not for cycles, branching paths, quantities or comparisons.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "process-hinged-slab-fan.jsx",
+  "publication": {
+    "runId": "20261210T203107410Z-8834a6917dac",
+    "reviewId": "20261210T203333511Z-0d11208969fa",
+    "draftSha256": "e801edc7cabc0a0f5661f0e1520f3d47cee8114dfe0bc1629463bbcf55d7782a",
+    "fontId": "inter"
+  }
+}

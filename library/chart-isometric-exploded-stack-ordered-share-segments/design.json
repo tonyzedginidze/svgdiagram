@@ -1,0 +1,16 @@
+{
+  "id": "chart-isometric-exploded-stack-ordered-share-segments",
+  "title": "Stacked shares · isometric exploded tower on a plinth · segment heights exactly proportional · ordered from the floor up · side label column with leaders · optional total above",
+  "description": "A single square projected tower split into two to seven floating segments with small even gaps on a low square plinth; the first part sits at the bottom and each next part stacks above it, every segment's height exactly proportional to its supplied positive amount on one scale, and an upright label column beside the tower names each part with its exact value and rounded share on a leader to its own segment, with an optional derived total and its label above the tower.",
+  "usageNote": "Use for one whole built up from two to seven ordered parts in one common unit, where the stacking order means something: a price built up from cost, margin and tax, the cost of a product from materials to shipping, the time budget of a process from intake to delivery, a revenue build from base to expansion, or a complete percentage breakdown in a meaningful order. The tower's footprint and the gaps between segments carry no data; only segment heights do. Not for unordered mixes (use a donut), unrelated rates, partial percentage totals, zero or negative parts, mixed quantities, changes over time or more than seven parts. Very small parts keep their exact values in their labels even when their segment is barely visible.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-isometric-exploded-stack-ordered-share-segments.jsx",
+  "publication": {
+    "runId": "20261016T193255549Z-99ab474834c1",
+    "reviewId": "20261016T215833408Z-7b6bce9864dd",
+    "draftSha256": "e9acc8df8ae9e093fc7ad3a6c364fcc77a895d1ccac66d270b858d044a90f968",
+    "fontId": "inter"
+  }
+}

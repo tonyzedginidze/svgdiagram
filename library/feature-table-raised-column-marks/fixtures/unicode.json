@@ -1,0 +1,109 @@
+{
+  "title": "Tarife für Zürich, Łódź und İzmir",
+  "subtext": "Preise in Euro · été 2026",
+  "columns": [
+    {
+      "name": "Basis",
+      "description": "Für Einzelpersonen"
+    },
+    {
+      "name": "Équipe",
+      "description": "12 € pro Nutzer"
+    },
+    {
+      "name": "Unternehmen",
+      "description": "Auf Anfrage"
+    }
+  ],
+  "highlight": {
+    "column": 1,
+    "label": "Empfohlen"
+  },
+  "rows": [
+    {
+      "group": "Arbeitsbereich",
+      "feature": "Nutzer pro Büro in Zürich"
+    },
+    {
+      "group": "Arbeitsbereich",
+      "feature": "Speicher für Łódź und Kraków"
+    },
+    {
+      "group": "Sicherheit",
+      "feature": "Anmeldung über İzmir-Verzeichnis"
+    },
+    {
+      "group": "Sicherheit",
+      "feature": "Protokolle für Genève (Prüfung)"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "kind": "text",
+      "text": "1"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "kind": "text",
+      "text": "Unbegrenzt"
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "kind": "text",
+      "text": "Unbegrenzt"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "kind": "text",
+      "text": "5 GB"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "kind": "text",
+      "text": "100 GB"
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "kind": "text",
+      "text": "1 TB"
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "kind": "dash"
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "kind": "partial"
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "kind": "check"
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "kind": "dash"
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "kind": "dash"
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "kind": "check"
+    }
+  ],
+  "partialLabel": "Eingeschränkt"
+}

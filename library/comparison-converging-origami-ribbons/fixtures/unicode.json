@@ -1,0 +1,23 @@
+{
+  "title": "Acheter ou développer en interne",
+  "subtext": "Décision étudiée par les équipes à Zürich et Łódź",
+  "center": "Décision à Zürich",
+  "left": {
+    "icon": "tabler:tools",
+    "callouts": [
+      {
+        "title": "Étudier à Zürich",
+        "description": "L’équipe de Zürich présente le résultat à l’étape suivante."
+      }
+    ]
+  },
+  "right": {
+    "icon": "tabler:cloud",
+    "callouts": [
+      {
+        "title": "Évaluer à Łódź",
+        "description": "L’équipe de Łódź présente le résultat à l’étape suivante."
+      }
+    ]
+  }
+}

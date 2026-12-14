@@ -1,0 +1,17 @@
+{
+  "id": "hub-radial-cylinder-spokes",
+  "title": "Hub & spoke · radial 3D foreshortened cylinder spokes · recessed socket hub · split detail cards",
+  "description": "A central circular hub with recessed elliptical sockets and 4–8 projected 3D tapered cylinders radiating outward at even angles, each with a specular-shaded barrel, bevel-rimmed front cap carrying an upright icon, and a linked detail card in split left and right columns.",
+  "usageNote": "Suits a central core, standard, or platform surrounded by 4–8 equal-weight capabilities, pillars, workstreams, or ecosystem components: platform engineering pillars, security control domains, customer touchpoints, operational capabilities, and product suite hubs. Not for sequential processes, hierarchies, or quantitative comparisons.",
+  "categories": [
+    "hub-and-spoke",
+    "framework"
+  ],
+  "sourceFile": "hub-radial-cylinder-spokes.jsx",
+  "publication": {
+    "runId": "20261201T203437985Z-2390953662e2",
+    "reviewId": "20261201T204027564Z-6efff9aa272c",
+    "draftSha256": "5a80a04c72769eab2c0078d88435a10fd18ecf2e13dc7aadf4e4f92bc60ca084",
+    "fontId": "inter"
+  }
+}

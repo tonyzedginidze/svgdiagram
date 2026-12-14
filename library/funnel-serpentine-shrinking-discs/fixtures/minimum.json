@@ -1,0 +1,18 @@
+{
+  "valueLabel": "A",
+  "dropLabel": "B",
+  "stages": [
+    {
+      "label": "C",
+      "value": 24800
+    },
+    {
+      "label": "D",
+      "value": 11900
+    },
+    {
+      "label": "E",
+      "value": 6420
+    }
+  ]
+}

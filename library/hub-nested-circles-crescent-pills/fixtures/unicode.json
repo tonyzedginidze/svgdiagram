@@ -1,0 +1,34 @@
+{
+  "title": "Einflusskreise in Zürich, Łódź und İzmir",
+  "subtext": "Cercles autour de l’équipe de Zürich, Łódź et İzmir",
+  "hub": {
+    "title": "Führungsteam",
+    "icon": "tabler:users"
+  },
+  "rings": [
+    {
+      "name": "Kontrolle · Kontrola",
+      "points": [
+        "Prioritäten",
+        "Budżet zespołu",
+        "Öğrenme"
+      ]
+    },
+    {
+      "name": "Einfluss · Wpływ",
+      "points": [
+        "Kunden in Genève",
+        "Partner in Łódź",
+        "Tedarikçi İzmir"
+      ]
+    },
+    {
+      "name": "Sorge · Préoccupation",
+      "points": [
+        "Wirtschaftslage",
+        "Réglementation",
+        "Döviz kuru"
+      ]
+    }
+  ]
+}

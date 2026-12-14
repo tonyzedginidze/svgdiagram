@@ -1,0 +1,16 @@
+{
+  "id": "transformation-two-panels-arrow",
+  "title": "Transformation · two panels joined by an arrow · state summaries",
+  "description": "A starting-state panel on the left and an accent resulting-state panel on the right, each with an icon, a title, and one to four neutral bullet points, joined by an arrow badge.",
+  "usageNote": "Use for one observed or proposed change from one state to another, such as before and after, current and proposed, or old and new, with one to four independent points per side. Preserve proposed status and tradeoffs; the arrow shows change, not confirmed success. Not for contrasting competing options (use a versus design), paired attribute rows, steps in order, or more than two states.",
+  "categories": [
+    "comparison"
+  ],
+  "sourceFile": "transformation-two-panels-arrow.jsx",
+  "publication": {
+    "runId": "20261011T041721250Z-0c3e8b515314",
+    "reviewId": "20261011T073300295Z-30c8f4f1e019",
+    "draftSha256": "0b5cf0b1dc766126e94a2e9acec63e10a1a62a61826e523f5a7ace0afbef790b",
+    "fontId": "inter"
+  }
+}

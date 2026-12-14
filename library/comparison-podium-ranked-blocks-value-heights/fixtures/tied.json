@@ -1,0 +1,17 @@
+{
+  "title": "Illustrative tied leaders",
+  "entries": [
+    {
+      "name": "North",
+      "value": 10
+    },
+    {
+      "name": "South",
+      "value": 10
+    },
+    {
+      "name": "West",
+      "value": 8
+    }
+  ]
+}

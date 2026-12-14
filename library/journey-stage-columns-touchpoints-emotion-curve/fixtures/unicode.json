@@ -1,0 +1,36 @@
+{
+  "title": "Reise durch Zürich, Łódź und İzmir",
+  "subtext": "Parcours voyageur · été 2026",
+  "stages": [
+    {
+      "title": "Buchung für Zürich",
+      "icon": "tabler:calendar",
+      "touchpoints": [
+        "Website Zürich",
+        "Bestätigung"
+      ],
+      "feeling": "positive",
+      "feelingLabel": "Überrascht"
+    },
+    {
+      "title": "Przyjazd do Łodzi",
+      "icon": "tabler:plane-arrival",
+      "touchpoints": [
+        "Lotnisko Łódź",
+        "Przejazd do Łodzi"
+      ],
+      "feeling": "negative",
+      "feelingLabel": "Müde"
+    },
+    {
+      "title": "Séjour à İzmir",
+      "icon": "tabler:bed",
+      "touchpoints": [
+        "Réception",
+        "Petit-déjeuner"
+      ],
+      "feeling": "very-positive",
+      "feelingLabel": "Enchanté"
+    }
+  ]
+}

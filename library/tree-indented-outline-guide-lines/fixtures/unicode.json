@@ -1,0 +1,40 @@
+{
+  "title": "Répertoire des antennes régionales",
+  "subtext": "Exemple de classement des dossiers par région et par ville",
+  "nodes": [
+    {
+      "id": "racine",
+      "label": "Répertoire des antennes"
+    },
+    {
+      "id": "europe",
+      "parent": "racine",
+      "label": "Dossiers européens",
+      "description": "Classement des dossiers des antennes européennes"
+    },
+    {
+      "id": "zurich",
+      "parent": "europe",
+      "label": "Zürich",
+      "description": "Documents de l’équipe locale"
+    },
+    {
+      "id": "lodz",
+      "parent": "europe",
+      "label": "Łódź",
+      "description": "Documents de l’équipe locale"
+    },
+    {
+      "id": "amerique",
+      "parent": "racine",
+      "label": "Dossiers américains",
+      "description": "Classement des dossiers des antennes américaines"
+    },
+    {
+      "id": "saopaulo",
+      "parent": "amerique",
+      "label": "São Paulo",
+      "description": "Documents de l’équipe locale"
+    }
+  ]
+}

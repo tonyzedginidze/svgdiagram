@@ -1,0 +1,17 @@
+{
+  "id": "list-lightbulb-band-rows",
+  "title": "List · lightbulb glass sliced into numbered bands · each band runs out of the bulb as a row · title and description in the rows · threaded screw base",
+  "description": "A lightbulb whose glass is cut into three to six horizontal colored bands from the top of the globe down to the neck, each band numbered inside the glass. A narrow channel follows the glass's right outline, and past it every band continues as a row holding its point's title and description. Below the neck sits a screw base with a collar, threaded shell, insulator ring and contact tip.",
+  "usageNote": "Use for three to six short ordered points about ideas and bringing them to life: idea-to-launch steps, the ingredients of a good idea, innovation principles, workshop stages, creative briefs. Order runs from the top of the bulb down; equal bands imply no size, weight or duration. Not for quantities, hierarchies, cycles or long titles.",
+  "categories": [
+    "list",
+    "process"
+  ],
+  "sourceFile": "list-lightbulb-band-rows.jsx",
+  "publication": {
+    "runId": "20261128T210131907Z-1ccd651c5d1b",
+    "reviewId": "20261128T212220075Z-3b812a5d987b",
+    "draftSha256": "72a6c70d379bebba32e5359d2c414555cbdef7473ca637e95ea98ab3a06120f7",
+    "fontId": "inter"
+  }
+}

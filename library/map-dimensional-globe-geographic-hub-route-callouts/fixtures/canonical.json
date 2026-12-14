@@ -1,0 +1,13 @@
+{
+  "title": "One hub connects two regional teams",
+  "subtext": "Illustrative office support connections",
+  "nodes": [
+    { "id": "1159151577", "description": "Support hub" },
+    { "id": "1159151597", "description": "East Africa team" },
+    { "id": "1159151541", "description": "South Asia team" }
+  ],
+  "edges": [
+    { "from": "1159151577", "to": "1159151597" },
+    { "from": "1159151577", "to": "1159151541" }
+  ]
+}

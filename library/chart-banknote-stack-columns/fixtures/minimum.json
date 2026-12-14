@@ -1,0 +1,19 @@
+{
+  "bars": [
+    {
+      "label": "A",
+      "value": 0.01,
+      "description": "X"
+    },
+    {
+      "label": "B",
+      "value": 0.125,
+      "description": "Y"
+    },
+    {
+      "label": "C",
+      "value": 1,
+      "description": "Z"
+    }
+  ]
+}

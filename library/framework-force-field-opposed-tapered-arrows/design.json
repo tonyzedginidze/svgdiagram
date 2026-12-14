@@ -1,0 +1,17 @@
+{
+  "id": "framework-force-field-opposed-tapered-arrows",
+  "title": "Force field · central change wall · opposed solid tapered arrows · length by supplied strength · staggered sides",
+  "description": "A force-field analysis drawn as two sets of solid tapered arrows pressing on one central wall that carries the proposed change. Driving forces push from the left and restraining forces from the right, each arrow as long as its supplied strength on one shared scale of one to five, with the score on its shaft and faint unit lines behind. The two sides sit on staggered rows so no force is paired with an opposing one. Each side has its own heading.",
+  "usageNote": "Suits weighing what pushes for and against one proposed change when each force has a judged strength: adopting a tool, a reorganization, a policy or pricing change, a migration. Needs two to five driving and two to five restraining forces, each scored from one to five. Not for comparing two options, pros and cons without strengths, or customer switching forces with their four fixed roles: use a comparison, a pros and cons list, or the switching-forces framework.",
+  "categories": [
+    "framework",
+    "comparison"
+  ],
+  "sourceFile": "framework-force-field-opposed-tapered-arrows.jsx",
+  "publication": {
+    "runId": "20261118T174150613Z-b346a1b9e48b",
+    "reviewId": "20261118T195253867Z-ed541cfc034e",
+    "draftSha256": "89170a7ed8c7edca637137ab5c6cef95815367d6048fc320e1f8b93cc52c6197",
+    "fontId": "inter"
+  }
+}

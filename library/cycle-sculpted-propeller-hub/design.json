@@ -1,0 +1,17 @@
+{
+  "id": "cycle-sculpted-propeller-hub",
+  "title": "Cycle · sculpted propeller blades · central hub medallion · side cards",
+  "description": "A ringed central hub medallion surrounded by 5–7 sculpted curved propeller blades with smooth concave-to-convex Bezier contours, root step numbers, outer paddle icons, and balanced left-and-right linked detail cards.",
+  "usageNote": "Suits continuous 5–7 stage operating cycles, capability wheels, or recurring improvement loops anchored around one unifying core goal, such as continuous improvement cycles, customer lifecycle wheels, security operations loops, or brand-growth engines. Not for linear timelines, branching workflows, or quantitative charts.",
+  "categories": [
+    "cycle",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "cycle-sculpted-propeller-hub.jsx",
+  "publication": {
+    "runId": "20261201T193158622Z-a43136914a48",
+    "reviewId": "20261201T193712362Z-41c0bd71b30f",
+    "draftSha256": "a00fd8e727dda52653d2d1da1e031e7d30e2246db8a48e44c242290f65bad4be",
+    "fontId": "inter"
+  }
+}

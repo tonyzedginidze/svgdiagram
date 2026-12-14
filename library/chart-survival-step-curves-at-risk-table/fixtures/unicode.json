@@ -1,0 +1,462 @@
+{
+  "title": "Subscriber survival by plan à Zürich",
+  "subtext": "Illustrative figures for a fictional software company à Łódź",
+  "timeUnit": "Months à İzmir",
+  "valueLabel": "Équipe à Québec",
+  "countLabel": "At risk à Genève",
+  "atRiskTimes": [
+    0,
+    6,
+    12,
+    18,
+    24
+  ],
+  "groups": [
+    {
+      "name": "Monthly à Liège",
+      "count": 640
+    },
+    {
+      "name": "Annual à Malmö",
+      "count": 420
+    },
+    {
+      "name": "Team à Bogotá",
+      "count": 180
+    }
+  ],
+  "observations": [
+    {
+      "group": "Monthly à Liège",
+      "time": 1,
+      "eventCount": 47,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 2,
+      "eventCount": 43,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 3,
+      "eventCount": 39,
+      "censored": 14
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 4,
+      "eventCount": 35,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 5,
+      "eventCount": 32,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 6,
+      "eventCount": 29,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 7,
+      "eventCount": 27,
+      "censored": 12
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 8,
+      "eventCount": 24,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 9,
+      "eventCount": 22,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 10,
+      "eventCount": 20,
+      "censored": 11
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 11,
+      "eventCount": 18,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 12,
+      "eventCount": 16,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 13,
+      "eventCount": 15,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 14,
+      "eventCount": 14,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 15,
+      "eventCount": 13,
+      "censored": 9
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 16,
+      "eventCount": 11,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 17,
+      "eventCount": 10,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 18,
+      "eventCount": 10,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 19,
+      "eventCount": 9,
+      "censored": 8
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 20,
+      "eventCount": 8,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 21,
+      "eventCount": 7,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 22,
+      "eventCount": 7,
+      "censored": 6
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 23,
+      "eventCount": 6,
+      "censored": 0
+    },
+    {
+      "group": "Monthly à Liège",
+      "time": 24,
+      "eventCount": 5,
+      "censored": 113
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 1,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 2,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 3,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 4,
+      "eventCount": 2,
+      "censored": 10
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 5,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 6,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 7,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 8,
+      "eventCount": 2,
+      "censored": 9
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 9,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 10,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 11,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 12,
+      "eventCount": 110,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 13,
+      "eventCount": 1,
+      "censored": 8
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 14,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 15,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 16,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 17,
+      "eventCount": 1,
+      "censored": 7
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 18,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 19,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 20,
+      "eventCount": 1,
+      "censored": 6
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 21,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 22,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 23,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Annual à Malmö",
+      "time": 24,
+      "eventCount": 64,
+      "censored": 173
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 1,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 2,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 3,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 4,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 5,
+      "eventCount": 2,
+      "censored": 6
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 6,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 7,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 8,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 9,
+      "eventCount": 2,
+      "censored": 5
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 10,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 11,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 12,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 13,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 14,
+      "eventCount": 2,
+      "censored": 5
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 15,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 16,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 17,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 18,
+      "eventCount": 1,
+      "censored": 4
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 19,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 20,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 21,
+      "eventCount": 1,
+      "censored": 4
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 22,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 23,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Team à Bogotá",
+      "time": 24,
+      "eventCount": 1,
+      "censored": 118
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "strengths": {
+    "label": "Stärken",
+    "points": [
+      "Erfahrungsaustausch",
+      "Zusammenarbeitsmöglichkeiten"
+    ]
+  },
+  "weaknesses": {
+    "label": "Schwächen",
+    "points": [
+      "Personalverfügbarkeit",
+      "Zusammenarbeitsmöglichkeiten"
+    ]
+  },
+  "opportunities": {
+    "label": "Chancen",
+    "points": [
+      "Weiterbildungsorganisation",
+      "Zusammenarbeitsmöglichkeiten"
+    ]
+  },
+  "threats": {
+    "label": "Risiken",
+    "points": [
+      "Veranstaltungskonkurrenz",
+      "Zusammenarbeitsmöglichkeiten"
+    ]
+  },
+  "center": "Wissensmanagement"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-lollipop-shared-axis-end-values",
+  "title": "Chart · horizontal lollipop · shared numeric axis · end values",
+  "description": "Three to ten named categories along the vertical axis with horizontal thin stems extending from an explicit zero baseline on a shared numeric axis to endpoint markers, formatted values placed outside the dots, and support for signed, positive, or mixed numeric observations.",
+  "usageNote": "Use for compact, low-ink comparison of 3–10 signed, positive, or zero numeric observations across named categories on a single quantitative scale. Not for progress/completion rates, paired before/after values, or multiple series.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-lollipop-shared-axis-end-values.jsx",
+  "publication": {
+    "runId": "20261010T235306254Z-62eae3fbf80b",
+    "reviewId": "20261011T073054464Z-9ce882aff65f",
+    "draftSha256": "1290e493712790eed84254e839886be1460a1ae5c0f15e6cd614fa495a745c34",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Flux documentaires à Łódź",
+  "subtext": "Une cellule remplie indique une relation déclarée.",
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Préposée"
+    },
+    {
+      "id": "b",
+      "label": "Répartiteur"
+    },
+    {
+      "id": "c",
+      "label": "Étiquettes"
+    },
+    {
+      "id": "d",
+      "label": "Inventář"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "c",
+      "label": "prépare"
+    },
+    {
+      "from": "a",
+      "to": "d",
+      "label": "réconcilie"
+    },
+    {
+      "from": "b",
+      "to": "d",
+      "label": "vérifie"
+    }
+  ]
+}

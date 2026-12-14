@@ -1,0 +1,16 @@
+{
+  "id": "framework-business-model-canvas",
+  "title": "Framework · Business Model Canvas · keystone value core · bracketed financial base",
+  "description": "Nine canonical Osterwalder Business Model Canvas blocks arranged in five upper operating columns around an elevated Value Propositions keystone, linked by paired structural brackets to a two-column Cost Structure and Revenue Streams financial base.",
+  "usageNote": "Mapping, reviewing, or comparing a business model across Alexander Osterwalder's nine building blocks: Key Partners, Key Activities, Key Resources, Value Propositions, Customer Relationships, Channels, Customer Segments, Cost Structure, and Revenue Streams. Not for quantitative financial statements, process sequences, or arbitrary custom block grids.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-business-model-canvas.jsx",
+  "publication": {
+    "runId": "20261129T195604230Z-42997596b2fe",
+    "reviewId": "20261129T200346450Z-0bced4132d80",
+    "draftSha256": "a6ec5ff9e819041ad57222405e3181a547cf970b44d070b28a23be1fb45639ab",
+    "fontId": "inter"
+  }
+}

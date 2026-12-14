@@ -1,0 +1,30 @@
+{
+  "title": "New hires absorb more each week, so less covering the first phase of the rollout",
+  "subtext": "Illustrative onboarding plan: material delivered against what a new hire can absorb as recorded before the next release.",
+  "inflowLabel": "Shared delivered",
+  "capacityLabel": "Local can absorb",
+  "excessLabel": "Current overflow",
+  "unit": "Shared hours of material",
+  "periods": [
+    {
+      "label": "Current week 1",
+      "inflow": 1000000000000,
+      "capacity": 500000000000
+    },
+    {
+      "label": "Current week 2",
+      "inflow": 900000000000,
+      "capacity": 700000000000
+    },
+    {
+      "label": "Current week 3",
+      "inflow": 700000000000,
+      "capacity": 1000000000000
+    },
+    {
+      "label": "Current week 4",
+      "inflow": 300000000000,
+      "capacity": 800000000000
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "strengths": {
+    "points": [
+      "Équipes expérimentées",
+      "Réputation établie à Zürich"
+    ],
+    "label": "Forces éprouvées"
+  },
+  "weaknesses": {
+    "points": [
+      "Équipement vieillissant",
+      "Réserves limitées à Łódź"
+    ],
+    "label": "Faiblesses repérées"
+  },
+  "opportunities": {
+    "points": [
+      "Échanges avec İzmir",
+      "Événements communautaires"
+    ],
+    "label": "Occasions à saisir"
+  },
+  "threats": {
+    "points": [
+      "Coûts accrus",
+      "Évolution des goûts"
+    ],
+    "label": "Menaces extérieures"
+  },
+  "title": "Évaluation de Zürich, Łódź et İzmir",
+  "subtext": "Écoute locale · responsabilité partagée",
+  "groups": [
+    "Facteurs maîtrisés",
+    "Éléments extérieurs"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "funnel-isometric-studded-bricks",
+  "title": "Funnel · isometric studded building blocks · stepped callouts · descending guide arrow",
+  "description": "A modular 3–5 tier V-shaped funnel built from true 3D isometric studded building blocks narrowing from wide outer pairs down to a single bottom output block. Each tier carries three lit faces, exposed cylindrical top studs, a face-aligned icon on its front-right wall, and a stepped left-side callout card linked by a color-matched connector over a descending vertical guide arrow.",
+  "usageNote": "Suits 3–5 stage qualitative or structural funnels where broad inputs narrow into a single focused outcome: B2B sales pipelines, hiring funnels, product discovery filtering, or customer conversion stages. Not for quantitative area-proportional charts or branching workflows.",
+  "categories": [
+    "funnel",
+    "process"
+  ],
+  "sourceFile": "funnel-isometric-studded-bricks.jsx",
+  "publication": {
+    "runId": "20261205T171203683Z-3f440dab6bb8",
+    "reviewId": "20261205T173308495Z-37fe8a90850e",
+    "draftSha256": "f40ae783d7ba87b1debd47a6a27f839cbeacf2320d03cb485acd00f7a80e80f0",
+    "fontId": "inter"
+  }
+}

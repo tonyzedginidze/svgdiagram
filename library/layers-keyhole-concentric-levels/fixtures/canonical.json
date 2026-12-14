@@ -1,0 +1,12 @@
+{
+  "title": "Defense in depth around customer data",
+  "subtext": "Every ring an attacker must pass before reaching the core",
+  "hub": { "label": "Customer data", "description": "Encrypted records, backups and keys", "icon": "tabler:database" },
+  "rings": [
+    { "label": "Application", "description": "Input validation and reviewed, signed code" },
+    { "label": "Identity", "description": "Single sign-on, MFA and least privilege" },
+    { "label": "Endpoint", "description": "Managed laptops with full-disk encryption" },
+    { "label": "Network", "description": "Segmented subnets and zero-trust access" },
+    { "label": "Perimeter", "description": "Firewalls, WAF and DDoS protection" }
+  ]
+}

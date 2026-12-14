@@ -1,0 +1,37 @@
+{
+  "title": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "subtext": "Ersatzteilbeschaffungsverfahren und Netzbetreiber/Betriebsführung",
+  "unit": "km/h",
+  "xAxis": {
+    "label": "Lieferverzug",
+    "low": "Frühabfahrt",
+    "high": "Spätabfahrt"
+  },
+  "yAxis": {
+    "label": "Schubrichtung",
+    "low": "Gegenrichtung",
+    "high": "Fahrtrichtung"
+  },
+  "rings": [
+    2,
+    4.5,
+    6
+  ],
+  "observations": [
+    {
+      "label": "Messgeschwindigkeit",
+      "x": 4,
+      "y": 4.125
+    },
+    {
+      "label": "Netzinstandhaltung",
+      "x": -4.5,
+      "y": 3.125
+    },
+    {
+      "label": "Nachttransportkette",
+      "x": -5.125,
+      "y": -3.25
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Where our product data comes from",
+  "hub": {
+    "title": "Snowflake warehouse",
+    "description": "One copy of every source, refreshed hourly.",
+    "icon": "thesvg-color:snowflake"
+  },
+  "satellites": [
+    {
+      "title": "Stripe",
+      "description": "Subscriptions, invoices, and refunds.",
+      "icon": "thesvg-color:stripe"
+    },
+    {
+      "title": "PostgreSQL",
+      "description": "Accounts and usage from the app database.",
+      "icon": "thesvg-color:postgresql"
+    },
+    {
+      "title": "HubSpot",
+      "description": "Leads, campaigns, and email engagement.",
+      "icon": "thesvg-color:hubspot"
+    },
+    {
+      "title": "Zendesk",
+      "description": "Tickets and satisfaction scores.",
+      "icon": "thesvg-color:zendesk"
+    },
+    {
+      "title": "Google Analytics",
+      "description": "Website sessions and conversions.",
+      "icon": "thesvg-color:google-analytics"
+    }
+  ]
+}

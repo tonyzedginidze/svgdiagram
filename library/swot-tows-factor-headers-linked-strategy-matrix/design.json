@@ -1,0 +1,16 @@
+{
+  "id": "swot-tows-factor-headers-linked-strategy-matrix",
+  "title": "SWOT · TOWS strategy matrix · icon factor headers and referenced actions",
+  "description": "Icon-marked internal strengths and weaknesses head two columns, external opportunities and threats head two rows, and each intersection contains proposed strategies with visible references to the factors they combine.",
+  "usageNote": "Use to connect supplied internal and external SWOT factors to proposed TOWS actions in their fixed intersections. Supports 1–2 factors per group, 0–6 actions with one exact internal/external pair each and at most two per intersection, and optional translated factor headers. Empty intersections remain visibly without an action. Use another composition for strategies combining multiple factors in one action, more source factors, scoring, ownership or timelines. This diagram does not establish evidence or predict success.",
+  "categories": [
+    "swot"
+  ],
+  "sourceFile": "swot-tows-factor-headers-linked-strategy-matrix.jsx",
+  "publication": {
+    "runId": "20261011T170128381Z-6bdc1ce7c53a",
+    "reviewId": "20261011T172638716Z-f54c6f207bff",
+    "draftSha256": "c981598e74855dc8c7fe97528b34fbf5a05366b43a40f3ebe522f09cae520c92",
+    "fontId": "inter"
+  }
+}

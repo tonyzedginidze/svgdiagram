@@ -1,0 +1,17 @@
+{
+  "id": "market-audience-intersections",
+  "title": "Audience overlap · exclusive membership combinations",
+  "description": "Read the size of each exclusive audience combination and the total reach of each channel from a single aligned intersection plot.",
+  "usageNote": "Supply named audiences, mutually exclusive combinations with whole-person counts and membership edges from a combination id to each included audience id. Omit the outside-all-audiences population.",
+  "categories": [
+    "chart",
+    "matrix"
+  ],
+  "sourceFile": "market-audience-intersections.jsx",
+  "publication": {
+    "runId": "20261127T222400028Z-209f7a55553e",
+    "reviewId": "20261127T225047481Z-d866fc724ac5",
+    "draftSha256": "48efbf1f30a4c5797f13b54c267d83a16e202fa473e75a0218957ad349b1ae35",
+    "fontId": "inter"
+  }
+}

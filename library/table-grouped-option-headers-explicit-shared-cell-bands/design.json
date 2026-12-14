@@ -1,0 +1,17 @@
+{
+  "id": "table-grouped-option-headers-explicit-shared-cell-bands",
+  "title": "Table · grouped option headers · explicit shared cell bands",
+  "description": "Two column-group headers span four option columns. Each row is a complete partition of explicitly supplied contiguous cells, so shared terms visibly bridge the precise options they apply to.",
+  "usageNote": "Compare service packages by delivery mode, learning formats by provider group, or equipment variants by product family. Shared cells must be supplied as exact contiguous column memberships. Not inferred equivalence, automatic text merging, numeric ranking or a generic spreadsheet.",
+  "categories": [
+    "table",
+    "comparison"
+  ],
+  "sourceFile": "table-grouped-option-headers-explicit-shared-cell-bands.jsx",
+  "publication": {
+    "runId": "20261101T123615517Z-d398519f4e38",
+    "reviewId": "20261101T124114618Z-c8de4f9a0538",
+    "draftSha256": "774f67e5708c43382cf00cc4fa34d6e844dafde1404b8c53a166bee3c7ca2a13",
+    "fontId": "inter"
+  }
+}

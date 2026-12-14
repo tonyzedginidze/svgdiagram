@@ -1,0 +1,20 @@
+{
+  "plans": [
+    {
+      "name": "A",
+      "icon": "tabler:user",
+      "features": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "name": "D",
+      "icon": "tabler:users",
+      "features": [
+        "E",
+        "F"
+      ]
+    }
+  ]
+}

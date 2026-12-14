@@ -1,0 +1,9 @@
+{
+  "title": "Protect the core through surrounding layers",
+  "subtext": "Illustrative nested scopes",
+  "layers": [
+    { "title": "Customer data", "description": "Records and backups" },
+    { "title": "Applications", "description": "APIs and validation" },
+    { "title": "Identity", "description": "Access and policy" }
+  ]
+}

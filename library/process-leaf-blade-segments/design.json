@@ -1,0 +1,17 @@
+{
+  "id": "process-leaf-blade-segments",
+  "title": "Process · tilted leaf blade sliced across its midrib · equal-area tapered segments with clipped veins · numbered segments holding icon badges · leaders to labels alternating above and below",
+  "description": "A large leaf, tilted slightly upward toward its pointed tip, with a curving stem and a tapered midrib. The blade is sliced by curved cuts that sweep toward the tip, parallel to its secondary veins, into three to six segments of equal area separated by hairline gaps, from the stem to the tip. Each segment carries vein lines clipped to the blade, a fold shade below the midrib, its step number in one half and its icon badge in the other; a leader runs from the badge across the blade edge to the step's title and description, alternating above and below the leaf.",
+  "usageNote": "Use for three to six ordered stages of something that grows or matures: sustainability or ESG pillars in order of rollout, product maturity stages, organic growth phases, talent development steps, crop or customer lifecycle stages. Segments run from stem to tip in supplied order and share the blade equally; segment size implies no weight, duration or value. Not for quantities, unordered peer lists, hierarchies or comparisons.",
+  "categories": [
+    "process",
+    "framework"
+  ],
+  "sourceFile": "process-leaf-blade-segments.jsx",
+  "publication": {
+    "runId": "20261128T161918782Z-572be7bb3cdb",
+    "reviewId": "20261128T163415638Z-c1981f440d73",
+    "draftSha256": "fa33d991c557979c1806bbde7d802ed4469427200c345143f833ce27c0a28f0c",
+    "fontId": "inter"
+  }
+}

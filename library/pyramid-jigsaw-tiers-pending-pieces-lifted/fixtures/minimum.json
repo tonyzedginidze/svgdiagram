@@ -1,0 +1,42 @@
+{
+  "placedLabel": "C",
+  "missingLabel": "D",
+  "components": [
+    {
+      "row": 0,
+      "title": "A",
+      "description": "A",
+      "placed": false
+    },
+    {
+      "row": 1,
+      "title": "B",
+      "description": "B",
+      "placed": true
+    },
+    {
+      "row": 1,
+      "title": "C",
+      "description": "C",
+      "placed": true
+    },
+    {
+      "row": 2,
+      "title": "D",
+      "description": "D",
+      "placed": true
+    },
+    {
+      "row": 2,
+      "title": "E",
+      "description": "E",
+      "placed": true
+    },
+    {
+      "row": 2,
+      "title": "F",
+      "description": "F",
+      "placed": false
+    }
+  ]
+}

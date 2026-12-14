@@ -1,0 +1,25 @@
+{
+  "footnote": "Schematic assembly; sizes do not measure volume or contribution.",
+  "groups": [
+    {
+      "id": "upper-a",
+      "name": "B",
+      "description": "C"
+    },
+    {
+      "id": "upper-b",
+      "name": "D",
+      "description": "E"
+    },
+    {
+      "id": "lower-a",
+      "name": "F",
+      "description": "G"
+    },
+    {
+      "id": "lower-b",
+      "name": "H",
+      "description": "I"
+    }
+  ]
+}

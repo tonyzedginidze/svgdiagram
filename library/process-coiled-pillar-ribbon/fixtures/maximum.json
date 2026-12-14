@@ -1,0 +1,72 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Three continuous phases coiled around shared platform governance from discovery to adoption",
+  "stages": [
+    {
+      "name": "Review goals with the team",
+      "description": "Align customer pain points, technical feasibility, and success metrics before committing engineering capacity."
+    },
+    {
+      "name": "Review goals before launch",
+      "description": "Deliver iterative increments with automated quality gates, security checks, and staged telemetry."
+    },
+    {
+      "name": "Review risks with the team",
+      "description": "Roll out progressively to cohorts, monitor live adoption signals, and feed learnings back into planning."
+    },
+    {
+      "name": "Review risks before launch",
+      "description": "Align customer pain points, technical feasibility, and success metrics before committing engineering capacity."
+    }
+  ],
+  "steps": [
+    {
+      "stage": "Review goals with the team",
+      "label": "Review results by region",
+      "description": "Identify where clear ownership would help teams complete the work on time with project sponsors.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "stage": "Review goals with the team",
+      "label": "Review partner readiness",
+      "description": "Identify where clear ownership would help teams complete the work on time using recent examples.",
+      "icon": "tabler:database"
+    },
+    {
+      "stage": "Review goals before launch",
+      "label": "Review decision criteria",
+      "description": "Record the decisions and evidence needed to make the next review productive with delivery leads.",
+      "icon": "tabler:target"
+    },
+    {
+      "stage": "Review goals before launch",
+      "label": "Track outcomes by region",
+      "description": "Ask delivery teams to share recent examples and explain what made them work with delivery leads.",
+      "icon": "tabler:settings"
+    },
+    {
+      "stage": "Review risks with the team",
+      "label": "Track the plan by region",
+      "description": "Show which activities contributed to the result and which still need review with delivery leads.",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "stage": "Review risks with the team",
+      "label": "Track milestone evidence",
+      "description": "List the evidence required before the team commits additional resources after the first release.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "stage": "Review risks before launch",
+      "label": "Track service experience",
+      "description": "Share the result of the trial with the teams responsible for later work after the first release.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "stage": "Review risks before launch",
+      "label": "Record results by region",
+      "description": "Identify where clear ownership would help teams complete the work on time with project sponsors.",
+      "icon": "tabler:database"
+    }
+  ]
+}

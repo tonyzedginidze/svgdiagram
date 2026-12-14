@@ -1,0 +1,10 @@
+{
+  "title": "How supplier preferences changed across reviews",
+  "subtext": "Illustrative shortlist ranks · 1 is highest",
+  "periods": ["Initial review", "Site visits", "Final review"],
+  "series": [
+    { "id": "A", "name": "Northline", "values": [1, 3, 2] },
+    { "id": "B", "name": "Fieldworks", "values": [2, 1, 3] },
+    { "id": "C", "name": "Harbor Supply", "values": [3, 2, 1] }
+  ]
+}

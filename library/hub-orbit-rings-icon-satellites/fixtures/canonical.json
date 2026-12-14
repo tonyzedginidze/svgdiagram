@@ -1,0 +1,53 @@
+{
+  "title": "Our product's integrations",
+  "subtext": "Connect the tools your team already uses",
+  "hub": {
+    "title": "Acme Workspace",
+    "icon": "tabler:layout-grid"
+  },
+  "satellites": [
+    {
+      "title": "Slack",
+      "icon": "thesvg-color:slack",
+      "ring": 0
+    },
+    {
+      "title": "GitHub",
+      "icon": "thesvg-color:github-light",
+      "ring": 0
+    },
+    {
+      "title": "Figma",
+      "icon": "thesvg-color:figma",
+      "ring": 0
+    },
+    {
+      "title": "Notion",
+      "icon": "thesvg-color:notion",
+      "ring": 0
+    },
+    {
+      "title": "Google Drive",
+      "icon": "thesvg-color:google-drive",
+      "ring": 0
+    },
+    {
+      "title": "Jira",
+      "icon": "thesvg-color:jira",
+      "ring": 0
+    },
+    {
+      "title": "Zoom",
+      "icon": "thesvg-color:zoom",
+      "ring": 0
+    },
+    {
+      "title": "Salesforce",
+      "icon": "thesvg-color:salesforce",
+      "ring": 0
+    }
+  ],
+  "rings": [
+    "Integrations"
+  ]
+}

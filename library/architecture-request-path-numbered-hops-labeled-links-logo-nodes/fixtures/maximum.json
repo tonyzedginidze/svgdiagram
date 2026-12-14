@@ -1,0 +1,53 @@
+{
+  "title": "A paid order from the storefront to the data warehouse",
+  "subtext": "Every hop one checkout request makes, with the protocol or time of each link",
+  "hops": [
+    {
+      "label": "Customer web browser app",
+      "description": "Shopper presses Pay button",
+      "icon": "tabler:world"
+    },
+    {
+      "label": "Cloudflare edge network",
+      "description": "Caching and bot filtering",
+      "icon": "thesvg-color:cloudflare",
+      "via": "HTTPS 1.2 ms"
+    },
+    {
+      "label": "Ingress controller",
+      "description": "Routes to the right pod",
+      "icon": "thesvg-color:kubernetes",
+      "via": "HTTP/2"
+    },
+    {
+      "label": "API gateway service",
+      "description": "Verifies tokens and quotas",
+      "icon": "tabler:route",
+      "via": "HTTP/2 4 ms"
+    },
+    {
+      "label": "Checkout orchestrator",
+      "description": "Coordinates the payment flow",
+      "icon": "thesvg-color:nodedotjs",
+      "via": "gRPC over HTTP/2"
+    },
+    {
+      "label": "Payments provider API",
+      "description": "Authorizes the card",
+      "icon": "thesvg-color:stripe",
+      "via": "HTTPS 180 ms"
+    },
+    {
+      "label": "Order database cluster",
+      "description": "Stores the paid order",
+      "icon": "thesvg-color:postgresql",
+      "via": "TCP 6 ms"
+    },
+    {
+      "label": "Analytics event stream",
+      "description": "Feeds the data warehouse",
+      "icon": "thesvg-color:apache-kafka-light",
+      "via": "Kafka publish"
+    }
+  ]
+}

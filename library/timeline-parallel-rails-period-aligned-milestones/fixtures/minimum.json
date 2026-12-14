@@ -1,0 +1,24 @@
+{
+  "laneLabel": "Track",
+  "lanes": [
+    "A",
+    "B"
+  ],
+  "periods": [
+    "X",
+    "Y",
+    "Z"
+  ],
+  "milestones": [
+    {
+      "lane": "A",
+      "period": "X",
+      "title": "M"
+    },
+    {
+      "lane": "B",
+      "period": "Z",
+      "title": "N"
+    }
+  ]
+}

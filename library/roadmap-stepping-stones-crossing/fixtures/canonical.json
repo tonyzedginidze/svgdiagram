@@ -1,0 +1,20 @@
+{
+  "title": "Crossing to an EU launch in 14 months",
+  "subtext": "Illustrative plan: stone size shows the team's confidence in each milestone",
+  "startLabel": "US-only today",
+  "endLabel": "Live in the EU",
+  "timeUnit": "Month",
+  "deadline": 14,
+  "valueLabel": "Confidence",
+  "suffix": "%",
+  "doneLabel": "Reached",
+  "pendingLabel": "Ahead",
+  "flagLabel": "Weak footing",
+  "milestones": [
+    { "label": "EU entity registered", "time": 2, "value": 95, "checked": true },
+    { "label": "Payments partner signed", "time": 4, "value": 85, "checked": true },
+    { "label": "GDPR audit passed", "time": 7, "value": 40, "checked": false, "flagged": true },
+    { "label": "Pilot customers live", "time": 9, "value": 70, "checked": false },
+    { "label": "Local support team", "time": 12, "value": 60, "checked": false }
+  ]
+}

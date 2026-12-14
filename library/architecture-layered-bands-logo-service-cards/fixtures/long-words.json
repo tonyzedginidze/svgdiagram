@@ -1,0 +1,33 @@
+{
+  "title": "Datenschutz und Zugriffsverwaltung",
+  "layers": [
+    {
+      "name": "Authentifizierung"
+    },
+    {
+      "name": "Datenverarbeitung"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "auth",
+      "label": "Authentifizierungsdienst",
+      "description": "Benutzerauthentifizierung",
+      "icon": "tabler:lock",
+      "layer": "Authentifizierung"
+    },
+    {
+      "id": "storage",
+      "label": "Zugriffsberechtigungen",
+      "description": "Datenschutzfolgenabschätzung",
+      "icon": "tabler:database",
+      "layer": "Datenverarbeitung"
+    }
+  ],
+  "edges": [
+    {
+      "from": "auth",
+      "to": "storage"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hub-nested-circles-crescent-pills",
+  "title": "Hub · nested enclosing circles · core icon · crescent detail pills",
+  "description": "A named icon core with one to three larger enclosing circles, separated by an inset at the bottom. Each upper crescent contains a level name and measured detail pills. Circle sizes and positions are schematic.",
+  "usageNote": "Use for successive enclosing contexts around one core, such as core, actual and augmented product benefits or named application layers. Each detail belongs to its own named level. Nesting does not imply cumulative set membership, dependency direction or measured areas. Not for quantitative markets, intersecting sets, branching hierarchies or ordered steps.",
+  "categories": [
+    "hub-and-spoke"
+  ],
+  "sourceFile": "hub-nested-circles-crescent-pills.jsx",
+  "publication": {
+    "runId": "20261005T165734881Z-f4f9935c3df5",
+    "reviewId": "20261005T184403625Z-1b218ec33bbf",
+    "draftSha256": "30999cc5ac7093559961e50ad6acc1cdc6f612b684cc0b19df920d02c5c3364e",
+    "fontId": "inter"
+  }
+}

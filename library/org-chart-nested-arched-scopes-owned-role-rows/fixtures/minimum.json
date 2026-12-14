@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "A",
+      "title": "A",
+      "description": "x"
+    },
+    {
+      "id": "B",
+      "parent": "A",
+      "title": "B",
+      "description": "x"
+    },
+    {
+      "id": "C",
+      "parent": "A",
+      "title": "C",
+      "description": "x"
+    },
+    {
+      "id": "D",
+      "parent": "B",
+      "title": "D",
+      "description": "x"
+    },
+    {
+      "id": "E",
+      "parent": "B",
+      "title": "E",
+      "description": "x"
+    },
+    {
+      "id": "F",
+      "parent": "C",
+      "title": "F",
+      "description": "x"
+    },
+    {
+      "id": "G",
+      "parent": "C",
+      "title": "G",
+      "description": "x"
+    }
+  ]
+}

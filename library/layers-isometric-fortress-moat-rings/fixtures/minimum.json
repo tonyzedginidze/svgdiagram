@@ -1,0 +1,20 @@
+{
+  "hub": {
+    "title": "D",
+    "description": "A"
+  },
+  "rings": [
+    {
+      "title": "A",
+      "description": "A"
+    },
+    {
+      "title": "B",
+      "description": "B"
+    },
+    {
+      "title": "C",
+      "description": "C"
+    }
+  ]
+}

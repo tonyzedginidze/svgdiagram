@@ -1,0 +1,16 @@
+{
+  "title": "Winning a customer is the midpoint",
+  "subtext": "Illustrative relationship plan: focus before agreement, broader value after it.",
+  "groups": [
+    { "id": "acquire", "title": "Win the relationship" },
+    { "id": "expand", "title": "Grow the relationship" }
+  ],
+  "stages": [
+    { "group": "acquire", "title": "Attract", "description": "Reach the right audience" },
+    { "group": "acquire", "title": "Align", "description": "Agree on the problem" },
+    { "group": "expand", "title": "Activate", "description": "Deliver the first useful result" },
+    { "group": "expand", "title": "Extend", "description": "Bring value to more teams" }
+  ],
+  "subject": { "title": "Commit", "description": "A shared success plan", "icon": "tabler:signature" },
+  "footnote": "Qualitative sequence · widths are not quantities"
+}

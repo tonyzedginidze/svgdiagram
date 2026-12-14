@@ -1,0 +1,36 @@
+{
+  "subjectLabel": "A",
+  "subject": {
+    "title": "B",
+    "description": "C",
+    "icon": "tabler:target"
+  },
+  "groups": [
+    {
+      "id": "d",
+      "name": "E",
+      "description": "F",
+      "icon": "tabler:users"
+    },
+    {
+      "id": "g",
+      "name": "H",
+      "description": "I",
+      "icon": "tabler:refresh"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "j",
+      "group": "d",
+      "title": "K",
+      "description": "L"
+    },
+    {
+      "id": "m",
+      "group": "g",
+      "title": "N",
+      "description": "O"
+    }
+  ]
+}

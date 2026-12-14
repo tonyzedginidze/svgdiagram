@@ -1,0 +1,36 @@
+{
+  "title": "The five supplied forces put a larger reaction on the right support of the beam.",
+  "subtext": "Illustrative force diagram with five applied forces at measured positions. Only supplied forces count towards this load.",
+  "platformLength": 100000,
+  "leftSupport": 1000,
+  "rightSupport": 97500,
+  "positionUnit": "millimeter",
+  "unit": "kilonewton",
+  "appliedLoads": [
+    {
+      "label": "Electrical test rig",
+      "loadPosition": 10000,
+      "loadAmount": 220
+    },
+    {
+      "label": "Motor control crate",
+      "loadPosition": 27500,
+      "loadAmount": 265
+    },
+    {
+      "label": "Emergency tool rack",
+      "loadPosition": 49500,
+      "loadAmount": 207
+    },
+    {
+      "label": "Tripod support pack",
+      "loadPosition": 70000,
+      "loadAmount": 320
+    },
+    {
+      "label": "Compressed air skid",
+      "loadPosition": 95000,
+      "loadAmount": 670
+    }
+  ]
+}

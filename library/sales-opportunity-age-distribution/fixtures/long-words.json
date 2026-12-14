@@ -1,0 +1,41 @@
+{
+  "title": "Vertragsüberprüfung und Beschaffungsvereinbarung",
+  "subtext": "Illustrative Vertragsabschlussdurchlaufzeit · check strict boundaries",
+  "stages": [
+    {
+      "label": "Vertragsüberprüfung",
+      "target": 2.123456789012345
+    },
+    {
+      "label": "Vertragsverhandlung",
+      "target": 3.25
+    }
+  ],
+  "rows": [
+    {
+      "label": "Beschaffungsvereinbarung",
+      "stage": "Vertragsüberprüfung",
+      "days": 2.123456789012344
+    },
+    {
+      "label": "Angebotsauftragsprüfung",
+      "stage": "Vertragsüberprüfung",
+      "days": 2.123456789012345
+    },
+    {
+      "label": "Ersatzteilbestätigung",
+      "stage": "Vertragsüberprüfung",
+      "days": 2.123456789012346
+    },
+    {
+      "label": "Rahmenvertragsplanung",
+      "stage": "Vertragsverhandlung",
+      "days": 0.1234567890123456
+    },
+    {
+      "label": "Produktfreigabeprozess",
+      "stage": "Vertragsverhandlung",
+      "days": 3.25
+    }
+  ]
+}

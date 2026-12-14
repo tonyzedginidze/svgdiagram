@@ -1,0 +1,33 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "valueLabel": "Vertragsfreigabeverfahren",
+  "unit": "Belegschaft",
+  "stages": [
+    {
+      "title": "Geschäftsleitungssitzung",
+      "value": 1400,
+      "description": "Datenschnittstellendokumentation/Fachprüfung"
+    },
+    {
+      "title": "Anwendungsbereitstellung",
+      "value": 2900,
+      "description": "Verkaufsgesprächsdokumentation/Fachprüfung"
+    },
+    {
+      "title": "Rückmeldungsverarbeitung",
+      "value": 4200,
+      "description": "Wiederherstellungsstrategie/Fachprüfung"
+    },
+    {
+      "title": "Bestandskundenbetreuung",
+      "value": 3100,
+      "description": "Arbeitsablaufdokumentation/Fachprüfung"
+    },
+    {
+      "title": "Wiederanlaufüberprüfung",
+      "value": 1800,
+      "description": "Vertragsfreigabeverfahren/Fachprüfung"
+    }
+  ]
+}

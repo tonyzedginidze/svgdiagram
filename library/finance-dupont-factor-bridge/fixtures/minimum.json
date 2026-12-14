@@ -1,0 +1,18 @@
+{
+  "periods": [
+    {
+      "label": "A",
+      "netIncome": 0,
+      "revenue": 0.001,
+      "averageAssets": 0.001,
+      "averageEquity": 0.001
+    },
+    {
+      "label": "B",
+      "netIncome": 0,
+      "revenue": 0.001,
+      "averageAssets": 0.001,
+      "averageEquity": 0.001
+    }
+  ]
+}

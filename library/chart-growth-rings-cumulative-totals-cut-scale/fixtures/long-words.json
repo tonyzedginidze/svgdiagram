@@ -1,0 +1,19 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Telecommunications customers",
+  "changeLabel": "New subscriptions",
+  "periods": [
+    {
+      "label": "Prelaunch",
+      "value": 200
+    },
+    {
+      "label": "Introductory",
+      "value": 240
+    },
+    {
+      "label": "Postlaunch",
+      "value": 480
+    }
+  ]
+}

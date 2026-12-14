@@ -1,0 +1,25 @@
+{
+  "itemLabel": "A",
+  "sets": [
+    {
+      "id": "b",
+      "name": "B"
+    },
+    {
+      "id": "c",
+      "name": "C"
+    },
+    {
+      "id": "d",
+      "name": "D"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "A",
+      "title": "E",
+      "description": "F",
+      "sets": []
+    }
+  ]
+}

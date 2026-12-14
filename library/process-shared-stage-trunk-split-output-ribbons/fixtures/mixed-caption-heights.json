@@ -1,0 +1,11 @@
+{
+  "title": "Route equipment requests",
+  "stages": [
+    { "title": "Review urgent needs", "description": "Assess" },
+    { "title": "Route", "description": "Assign" }
+  ],
+  "outputs": [
+    { "title": "Repair", "description": "Fix faults" },
+    { "title": "Replace", "description": "Retire equipment" }
+  ]
+}

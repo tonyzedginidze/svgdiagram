@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "rowAxis": "Markets considered",
+  "columnAxis": "Products available",
+  "beforeLabel": "Existing today",
+  "afterLabel": "Newly proposed",
+  "unknownLabel": "Not supplied or assessed",
+  "entries": [
+    {
+      "kind": "market-penetration",
+      "label": "Market penetration initiatives",
+      "points": []
+    },
+    {
+      "kind": "product-development",
+      "label": "Product development strategies",
+      "points": []
+    },
+    {
+      "kind": "market-development",
+      "label": "Market development initiatives",
+      "points": []
+    },
+    {
+      "kind": "diversification",
+      "label": "Diversification strategy ideas",
+      "points": []
+    }
+  ]
+}

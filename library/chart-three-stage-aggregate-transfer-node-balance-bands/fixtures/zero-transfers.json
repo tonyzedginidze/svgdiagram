@@ -1,0 +1,94 @@
+{
+  "title": "Patients by referral, pathway and setting",
+  "subtext": "Illustrative closed cohort · zero pairs are supplied known zeros",
+  "kind": "complete-adjacent-counts",
+  "unit": "patients",
+  "stages": [
+    {
+      "id": "referral",
+      "name": "Referral"
+    },
+    {
+      "id": "pathway",
+      "name": "Pathway"
+    },
+    {
+      "id": "setting",
+      "name": "Care setting"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "gp",
+      "stage": "referral",
+      "name": "GP referral"
+    },
+    {
+      "id": "self",
+      "stage": "referral",
+      "name": "Self-referral"
+    },
+    {
+      "id": "fast",
+      "stage": "pathway",
+      "name": "Fast track"
+    },
+    {
+      "id": "routine",
+      "stage": "pathway",
+      "name": "Routine"
+    },
+    {
+      "id": "clinic",
+      "stage": "setting",
+      "name": "Clinic"
+    },
+    {
+      "id": "home",
+      "stage": "setting",
+      "name": "Home visit"
+    }
+  ],
+  "edges": [
+    {
+      "from": "gp",
+      "to": "fast",
+      "value": 40
+    },
+    {
+      "from": "gp",
+      "to": "routine",
+      "value": 0
+    },
+    {
+      "from": "self",
+      "to": "fast",
+      "value": 10
+    },
+    {
+      "from": "self",
+      "to": "routine",
+      "value": 30
+    },
+    {
+      "from": "fast",
+      "to": "clinic",
+      "value": 50
+    },
+    {
+      "from": "fast",
+      "to": "home",
+      "value": 0
+    },
+    {
+      "from": "routine",
+      "to": "clinic",
+      "value": 5
+    },
+    {
+      "from": "routine",
+      "to": "home",
+      "value": 25
+    }
+  ]
+}

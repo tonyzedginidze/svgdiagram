@@ -1,0 +1,22 @@
+{
+  "title": "Prioritäten für den Relaunch · Priorités",
+  "subtext": "Équipe produit à Zürich, Łódź und İzmir",
+  "levels": [
+    {
+      "title": "Unverzichtbar",
+      "description": "Anmeldung, Zahlung und Synchronisierung – ohne sie kein Start."
+    },
+    {
+      "title": "Très important",
+      "description": "Recherche et commande, testées à Genève et à Kraków."
+    },
+    {
+      "title": "Wünschenswert",
+      "description": "Gespeicherte Filter und bessere Leerzustände für Nutzer."
+    },
+    {
+      "title": "Plus tard",
+      "description": "Widgets et commande vocale « après le lancement »."
+    }
+  ]
+}

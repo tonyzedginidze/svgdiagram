@@ -1,0 +1,16 @@
+{
+  "id": "architecture-grouped-panels-region-boundary-logo-nodes",
+  "title": "Architecture · grouped panels left to right · tinted region boundary · outside groups · logo node cards",
+  "description": "Measured component cards grouped into hosting locations, with an optional explicit containing boundary and independent directed links between components.",
+  "usageNote": "Use for two to fourteen components placed in two to five networks, clusters, subnets, or accounts, such as an AWS VPC with public and private subnets or a Kubernetes cluster with namespaces, optionally inside one region with users or third-party services outside. Not for data pipelines from sources to dashboards, plain layer stacks, process flows, org charts, or comparisons.",
+  "categories": [
+    "architecture"
+  ],
+  "sourceFile": "architecture-grouped-panels-region-boundary-logo-nodes.jsx",
+  "publication": {
+    "runId": "20261010T184659128Z-7bf242b0a146",
+    "reviewId": "20261010T192853522Z-e91da581f1ff",
+    "draftSha256": "6ce3adac830b887563d39b36206830a4a079266bdd3e268bdd9f4f5bbaa8253f",
+    "fontId": "inter"
+  }
+}

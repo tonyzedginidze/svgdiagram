@@ -1,0 +1,119 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "unit": "Sollwert",
+  "sections": [
+    {
+      "name": "Kontenabstimmung",
+      "kind": "stalls"
+    },
+    {
+      "name": "Vorhersagemodell",
+      "kind": "stalls"
+    },
+    {
+      "name": "Vertriebsgebiet",
+      "kind": "balcony"
+    }
+  ],
+  "classes": [
+    {
+      "label": "Zusammenarbeit",
+      "price": 95
+    },
+    {
+      "label": "Verfügbarkeit",
+      "price": 68
+    },
+    {
+      "label": "Zeitverlauf",
+      "price": 42
+    }
+  ],
+  "rows": [
+    {
+      "section": "Kontenabstimmung",
+      "group": "Zusammenarbeit",
+      "sideSeats": 3,
+      "centerSeats": 8,
+      "activeCount": 14
+    },
+    {
+      "section": "Kontenabstimmung",
+      "group": "Zusammenarbeit",
+      "sideSeats": 3,
+      "centerSeats": 9,
+      "activeCount": 15
+    },
+    {
+      "section": "Kontenabstimmung",
+      "group": "Zusammenarbeit",
+      "sideSeats": 3,
+      "centerSeats": 10,
+      "activeCount": 15
+    },
+    {
+      "section": "Kontenabstimmung",
+      "group": "Verfügbarkeit",
+      "sideSeats": 4,
+      "centerSeats": 10,
+      "activeCount": 16
+    },
+    {
+      "section": "Kontenabstimmung",
+      "group": "Verfügbarkeit",
+      "sideSeats": 4,
+      "centerSeats": 11,
+      "activeCount": 14
+    },
+    {
+      "section": "Vorhersagemodell",
+      "group": "Verfügbarkeit",
+      "sideSeats": 4,
+      "centerSeats": 11,
+      "activeCount": 15
+    },
+    {
+      "section": "Vorhersagemodell",
+      "group": "Verfügbarkeit",
+      "sideSeats": 4,
+      "centerSeats": 12,
+      "activeCount": 13
+    },
+    {
+      "section": "Vorhersagemodell",
+      "group": "Zeitverlauf",
+      "sideSeats": 5,
+      "centerSeats": 12,
+      "activeCount": 10
+    },
+    {
+      "section": "Vorhersagemodell",
+      "group": "Zeitverlauf",
+      "sideSeats": 5,
+      "centerSeats": 12,
+      "activeCount": 6
+    },
+    {
+      "section": "Vertriebsgebiet",
+      "group": "Verfügbarkeit",
+      "sideSeats": 5,
+      "centerSeats": 12,
+      "activeCount": 17
+    },
+    {
+      "section": "Vertriebsgebiet",
+      "group": "Zeitverlauf",
+      "sideSeats": 5,
+      "centerSeats": 13,
+      "activeCount": 12
+    },
+    {
+      "section": "Vertriebsgebiet",
+      "group": "Zeitverlauf",
+      "sideSeats": 5,
+      "centerSeats": 13,
+      "activeCount": 7
+    }
+  ]
+}

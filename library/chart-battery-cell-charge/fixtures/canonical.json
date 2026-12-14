@@ -1,0 +1,10 @@
+{
+  "title": "Annual budget spent by the end of the third quarter",
+  "subtext": "Share of each department's approved 2026 budget, as of 30 September",
+  "metrics": [
+    { "title": "Engineering", "description": "Cloud infrastructure, tooling licences and two contractor teams", "value": 67 },
+    { "title": "Marketing", "description": "Spring launch campaign, trade shows and paid search", "value": 82 },
+    { "title": "Customer support", "description": "Help desk seats, onboarding staff and translation", "value": 45 },
+    { "title": "People operations", "description": "Hiring fees, training programme and the autumn offsite", "value": 23 }
+  ]
+}

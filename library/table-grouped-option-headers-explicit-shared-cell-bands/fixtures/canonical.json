@@ -1,0 +1,127 @@
+{
+  "title": "Compare grouped options and shared terms",
+  "subtext": "Illustrative service packages \u00b7 joined cells state one common term",
+  "label": "Service terms",
+  "groups": [
+    {
+      "id": "self",
+      "name": "Self-serve"
+    },
+    {
+      "id": "assisted",
+      "name": "Assisted"
+    }
+  ],
+  "columns": [
+    {
+      "id": "starter",
+      "group": "self",
+      "label": "Starter"
+    },
+    {
+      "id": "team",
+      "group": "self",
+      "label": "Team"
+    },
+    {
+      "id": "guided",
+      "group": "assisted",
+      "label": "Guided"
+    },
+    {
+      "id": "managed",
+      "group": "assisted",
+      "label": "Managed"
+    }
+  ],
+  "rows": [
+    {
+      "id": "hosting",
+      "label": "Hosting"
+    },
+    {
+      "id": "support",
+      "label": "Support"
+    },
+    {
+      "id": "onboarding",
+      "label": "Onboarding"
+    },
+    {
+      "id": "governance",
+      "label": "Governance"
+    }
+  ],
+  "cells": [
+    {
+      "row": "hosting",
+      "columns": [
+        "starter",
+        "team"
+      ],
+      "value": "Shared cloud"
+    },
+    {
+      "row": "hosting",
+      "columns": [
+        "guided",
+        "managed"
+      ],
+      "value": "Private region"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "starter"
+      ],
+      "value": "Email"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "team"
+      ],
+      "value": "Team queue"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "guided"
+      ],
+      "value": "Named advisor"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "managed"
+      ],
+      "value": "Priority desk"
+    },
+    {
+      "row": "onboarding",
+      "columns": [
+        "starter",
+        "team",
+        "guided",
+        "managed"
+      ],
+      "value": "One shared onboarding workspace"
+    },
+    {
+      "row": "governance",
+      "columns": [
+        "starter",
+        "team"
+      ],
+      "value": "Self-managed"
+    },
+    {
+      "row": "governance",
+      "columns": [
+        "guided",
+        "managed"
+      ],
+      "value": "Managed review"
+    }
+  ]
+}

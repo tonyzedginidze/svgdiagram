@@ -1,0 +1,17 @@
+{
+  "id": "progress-pill-organizer-weekly-adherence",
+  "title": "Progress · stepped weekly pill organizer · one compartment per day and routine · open empty lids for done, shut full ones for missed or upcoming · derived adherence",
+  "description": "A stepped pill organizer with a column of compartments per period and one tier per routine. A done compartment stands open and empty with its translucent lid upright; a missed one is shut on its pills under a rose lid; an upcoming one is shut and full under a neutral lid. Each lid carries its period's short name, each tier its routine name, and the front face the share of due compartments done, derived from the statuses.",
+  "usageNote": "Use for a week of recurring check-ins and whether each was kept: medication or supplement doses, daily workouts or practice sessions, stand-ups and check-in calls, daily backups or safety checks. Needs five to seven short period names and one to three routines, each with a done, missed or upcoming status per period. Not for amounts, durations, partial completion or more than three routines a day.",
+  "categories": [
+    "stats",
+    "timeline"
+  ],
+  "sourceFile": "progress-pill-organizer-weekly-adherence.jsx",
+  "publication": {
+    "runId": "20261210T203410923Z-3c3aa7af07cf",
+    "reviewId": "20261210T203810367Z-c67faf9227f5",
+    "draftSha256": "7796df9d43eb6b2971a02c0b5cb7006f6040309097a9174e2f05914150911821",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "What is driving revenue growth?",
+  "subtext": "Illustrative quarterly revenue by product line",
+  "prefix": "$",
+  "suffix": "m",
+  "categories": ["Q1", "Q2", "Q3", "Q4"],
+  "series": [
+    { "name": "Subscriptions", "values": [40, 48, 56, 64] },
+    { "name": "Services", "values": [20, 24, 28, 34] },
+    { "name": "Usage", "values": [12, 18, 24, 30] }
+  ]
+}

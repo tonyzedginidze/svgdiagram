@@ -1,0 +1,17 @@
+{
+  "id": "project-critical-path-network",
+  "title": "Project controls · critical path and float",
+  "description": "Compute early and late dates on a finish-to-start activity network. Critical activities and the dependency links that bind them share a single visual emphasis.",
+  "usageNote": "Supply activities with durations in one time unit and directed prerequisite edges. No lags, date constraints or resource leveling. The project begins at time zero.",
+  "categories": [
+    "process",
+    "framework"
+  ],
+  "sourceFile": "project-critical-path-network.jsx",
+  "publication": {
+    "runId": "20261127T231142759Z-0efacc118439",
+    "reviewId": "20261127T233026375Z-0181538ad20f",
+    "draftSha256": "9670833027c5def680a242504469661e6e633077bbfad3dcdf03e6249f07c4e0",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "steps-ascending-staircase-icon-captions",
+  "title": "Steps · ascending staircase · numbered blocks · icon captions on each tread",
+  "description": "Three to six ordered stages rise from left to right on numbered blocks sharing one baseline, with an icon, title, and optional description above each tread.",
+  "usageNote": "Use for three to six stages that build on each other toward a goal, such as a maturity model, a career ladder, a growth plan, or levels of adoption. Not for steps that stay at the same level, cycles that repeat, parallel tracks, or items with no order.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "steps-ascending-staircase-icon-captions.jsx",
+  "publication": {
+    "runId": "20261005T153202082Z-4363953be556",
+    "reviewId": "20261005T184522269Z-6025b624ab14",
+    "draftSha256": "b021aca9848271e037bfdaddef34934280bd1dd013871d9efbbdf60205c53ad4",
+    "fontId": "inter"
+  }
+}

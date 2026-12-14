@@ -1,0 +1,245 @@
+{
+  "categories": [
+    "Customer service renewal",
+    "Customer support renewal",
+    "Customer account renewal",
+    "Customer delivery review",
+    "Customer process renewal",
+    "Customer channel renewal",
+    "Customer capacity review",
+    "Customer research review",
+    "Customer planning review",
+    "Regional service renewal",
+    "Regional support renewal",
+    "Regional account renewal"
+  ],
+  "series": [
+    {
+      "name": "Customer service development",
+      "values": [
+        -60,
+        -55,
+        -50,
+        -45,
+        -40,
+        -35,
+        -30,
+        -25,
+        -20,
+        -15,
+        -10,
+        -5
+      ]
+    },
+    {
+      "name": "Customer support development",
+      "values": [
+        -50,
+        -45,
+        -40,
+        -35,
+        -30,
+        -25,
+        -20,
+        -15,
+        -10,
+        -5,
+        0,
+        5
+      ]
+    },
+    {
+      "name": "Customer account development",
+      "values": [
+        -40,
+        -35,
+        -30,
+        -25,
+        -20,
+        -15,
+        -10,
+        -5,
+        0,
+        5,
+        10,
+        15
+      ]
+    },
+    {
+      "name": "Customer delivery operations",
+      "values": [
+        -30,
+        -25,
+        -20,
+        -15,
+        -10,
+        -5,
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ]
+    },
+    {
+      "name": "Customer delivery assessment",
+      "values": [
+        -20,
+        -15,
+        -10,
+        -5,
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35
+      ]
+    },
+    {
+      "name": "Customer process development",
+      "values": [
+        -10,
+        -5,
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45
+      ]
+    },
+    {
+      "name": "Customer channel development",
+      "values": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55
+      ]
+    },
+    {
+      "name": "Customer capacity operations",
+      "values": [
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65
+      ]
+    },
+    {
+      "name": "Customer capacity assessment",
+      "values": [
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        75
+      ]
+    },
+    {
+      "name": "Customer research operations",
+      "values": [
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        75,
+        80,
+        85
+      ]
+    },
+    {
+      "name": "Customer research assessment",
+      "values": [
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        75,
+        80,
+        85,
+        90,
+        95
+      ]
+    },
+    {
+      "name": "Customer governance delivery",
+      "values": [
+        50,
+        55,
+        60,
+        65,
+        70,
+        75,
+        80,
+        85,
+        90,
+        95,
+        100,
+        105
+      ]
+    }
+  ],
+  "valueLabel": "Customer planning assessment",
+  "reference": {
+    "name": "Customer planning operations",
+    "values": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      44
+    ]
+  },
+  "highlight": {
+    "name": "Customer service development"
+  },
+  "prefix": "USD",
+  "suffix": "million sold"
+}

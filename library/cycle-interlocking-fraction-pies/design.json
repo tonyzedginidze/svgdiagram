@@ -1,0 +1,17 @@
+{
+  "id": "cycle-interlocking-fraction-pies",
+  "title": "Cycle · interlocking 3/4-pie pinwheel · folded quarter-wedges · corner callouts",
+  "description": "Four interlocking 3/4-circle fraction-pie units locked in 90-degree rotational symmetry around a central vertex, each pairing a lit semicircle (carrying an upright icon and title) with a darker folded-under quarter-wedge (carrying 01–04 and crease shading), linked by horizontal leaders to four staggered corner callouts.",
+  "usageNote": "Suits 4-stage repeating business cycles, closed-loop frameworks, and continuous improvement processes where four equal phases interlock seamlessly—such as product discovery loops, PDCA quality cycles, quarterly revenue planning, or customer retention flywheels. Fixed to exactly 4 stages; not for linear timelines, branching workflows, or quantitative proportions.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-interlocking-fraction-pies.jsx",
+  "publication": {
+    "runId": "20261205T164322640Z-c203608d9a6c",
+    "reviewId": "20261205T173138763Z-7f3b2634ebf5",
+    "draftSha256": "e5472b1d8c0d2748ad25939def55f1ca253dd68effa1fd25fbd88fe2a68eb38a",
+    "fontId": "inter"
+  }
+}

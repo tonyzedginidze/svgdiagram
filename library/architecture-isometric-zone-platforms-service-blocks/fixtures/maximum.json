@@ -1,0 +1,150 @@
+{
+  "title": "Review customer service across all teams during rollout, using the supplied plan",
+  "subtext": "Illustrative planning example: preserve each supplied role, relationship and amount without implying a completed outcome",
+  "groups": [
+    {
+      "name": "Customer portfolio"
+    },
+    {
+      "name": "Customer readiness"
+    },
+    {
+      "name": "Customer standards"
+    },
+    {
+      "name": "Regional portfolio"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "Customer service renewal",
+      "label": "Regional readiness",
+      "description": "Operational governance",
+      "icon": "tabler:server",
+      "group": "Customer portfolio",
+      "kind": "service"
+    },
+    {
+      "id": "Customer support renewal",
+      "label": "Regional standards",
+      "description": "Operational management",
+      "icon": "tabler:server",
+      "group": "Customer portfolio",
+      "kind": "service"
+    },
+    {
+      "id": "Customer delivery review",
+      "label": "Platform readiness",
+      "description": "Digital service review",
+      "icon": "tabler:server",
+      "group": "Customer readiness",
+      "kind": "service"
+    },
+    {
+      "id": "Customer process renewal",
+      "label": "Platform standards",
+      "description": "Digital support review",
+      "icon": "tabler:server",
+      "group": "Customer readiness",
+      "kind": "service"
+    },
+    {
+      "id": "Customer channel renewal",
+      "label": "Internal portfolio",
+      "description": "Digital account review",
+      "icon": "tabler:server",
+      "group": "Customer readiness",
+      "kind": "service"
+    },
+    {
+      "id": "Customer capacity review",
+      "label": "Internal readiness",
+      "description": "Digital process review",
+      "icon": "tabler:server",
+      "group": "Customer standards",
+      "kind": "service"
+    },
+    {
+      "id": "Customer research review",
+      "label": "Internal standards",
+      "description": "Digital channel review",
+      "icon": "tabler:server",
+      "group": "Customer standards",
+      "kind": "service"
+    },
+    {
+      "id": "Customer planning review",
+      "label": "Commercial service",
+      "description": "Product service review",
+      "icon": "tabler:server",
+      "group": "Customer standards",
+      "kind": "service"
+    },
+    {
+      "id": "Customer coverage review",
+      "label": "Commercial support",
+      "description": "Product support review",
+      "icon": "tabler:database",
+      "group": "Regional portfolio",
+      "kind": "store"
+    },
+    {
+      "id": "Customer maturity review",
+      "label": "Commercial account",
+      "description": "Product account review",
+      "icon": "tabler:database",
+      "group": "Regional portfolio",
+      "kind": "store"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Customer service renewal",
+      "to": "Customer delivery review"
+    },
+    {
+      "from": "Customer support renewal",
+      "to": "Customer delivery review"
+    },
+    {
+      "from": "Customer support renewal",
+      "to": "Customer process renewal"
+    },
+    {
+      "from": "Customer support renewal",
+      "to": "Customer channel renewal"
+    },
+    {
+      "from": "Customer process renewal",
+      "to": "Customer capacity review"
+    },
+    {
+      "from": "Customer process renewal",
+      "to": "Customer research review"
+    },
+    {
+      "from": "Customer channel renewal",
+      "to": "Customer research review"
+    },
+    {
+      "from": "Customer channel renewal",
+      "to": "Customer planning review"
+    },
+    {
+      "from": "Customer capacity review",
+      "to": "Customer coverage review"
+    },
+    {
+      "from": "Customer research review",
+      "to": "Customer coverage review"
+    },
+    {
+      "from": "Customer research review",
+      "to": "Customer maturity review"
+    },
+    {
+      "from": "Customer planning review",
+      "to": "Customer maturity review"
+    }
+  ]
+}

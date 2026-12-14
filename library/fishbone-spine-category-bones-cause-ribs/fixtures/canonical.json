@@ -1,0 +1,49 @@
+{
+  "title": "Why customer orders arrive late",
+  "subtext": "Illustrative hypotheses to investigate; no cause is established",
+  "effect": {
+    "label": "Late deliveries",
+    "description": "Orders reaching customers after the promised date"
+  },
+  "groups": [
+    {
+      "name": "People",
+      "causes": [
+        "Staff shortages on night shifts",
+        "Unclear handover between teams",
+        "Peak-season training gaps"
+      ]
+    },
+    {
+      "name": "Process",
+      "causes": [
+        "Order cutoff times change often",
+        "Manual address checks",
+        "No owner for escalations"
+      ]
+    },
+    {
+      "name": "Equipment",
+      "causes": [
+        "Label printers fail at peak",
+        "Too few loading bays",
+        "Scanners need recalibration"
+      ]
+    },
+    {
+      "name": "Materials",
+      "causes": [
+        "Packaging runs out before restock",
+        "Supplier deliveries arrive late"
+      ]
+    },
+    {
+      "name": "Environment",
+      "causes": [
+        "Winter road closures",
+        "City traffic on morning rounds",
+        "Port congestion"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "hub": {
+    "title": "Unternehmensdatenarchitektur",
+    "description": "Datenschnittstellendokumentation/Fachprüfung"
+  },
+  "rings": [
+    {
+      "title": "Arbeitsablaufdokumentation",
+      "description": "Wiederherstellungsstrategie/Fachprüfung"
+    },
+    {
+      "title": "Vertragsfreigabeverfahren",
+      "description": "Arbeitsablaufdokumentation/Fachprüfung"
+    },
+    {
+      "title": "Lieferantenqualifizierung",
+      "description": "Vertragsfreigabeverfahren/Fachprüfung"
+    },
+    {
+      "title": "Projektplanungsgrundlage",
+      "description": "Lieferantenqualifizierung/Fachprüfung"
+    },
+    {
+      "title": "Auftragsbearbeitungszeit",
+      "description": "Projektplanungsgrundlage/Fachprüfung"
+    }
+  ]
+}

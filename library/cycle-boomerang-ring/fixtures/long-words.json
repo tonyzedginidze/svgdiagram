@@ -1,0 +1,37 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+  "center": "Geschäftsprozessmodellierung",
+  "stages": [
+    {
+      "title": "Lieferantenkommunikation",
+      "description": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Unternehmensentwicklung",
+      "description": "Kundenbindungswahrscheinlichkeit/Rückverfolgbarkeitsanforderungen",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Geschäftsanforderungen",
+      "description": "Telekommunikationsinfrastruktur/Kundenbindungswahrscheinlichkeit",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Wettbewerbsbeobachtung",
+      "description": "Geschäftsprozessmodellierung/Telekommunikationsinfrastruktur",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Anwenderdokumentation",
+      "description": "Schnittstellenkoordination/Geschäftsprozessmodellierung",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Kostenstellenrechnung",
+      "description": "Verfügbarkeitsüberwachung/Rückverfolgbarkeitsanforderungen",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

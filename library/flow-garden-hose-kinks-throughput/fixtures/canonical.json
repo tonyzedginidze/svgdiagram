@@ -1,0 +1,12 @@
+{
+  "title": "What slows our deals from first call to signature",
+  "subtext": "Illustrative share of qualified deals lost at each blocker, last two quarters",
+  "sourceLabel": "Qualified opportunities",
+  "remainingLabel": "Signed contracts",
+  "kinks": [
+    { "label": "Discount approval", "lossPercent": 15 },
+    { "label": "Security review", "lossPercent": 25 },
+    { "label": "Legal redlines", "lossPercent": 20 },
+    { "label": "Procurement queue", "lossPercent": 10 }
+  ]
+}

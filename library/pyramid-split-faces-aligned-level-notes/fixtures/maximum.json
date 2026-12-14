@@ -1,0 +1,57 @@
+{
+  "title": "Review customer service across all teams during rollout, using the supplied plan",
+  "subtext": "Illustrative planning example: preserve each supplied role, relationship and amount without implying a completed outcome",
+  "left": {
+    "name": "Commercial portfolio"
+  },
+  "right": {
+    "name": "Commercial readiness"
+  },
+  "levels": [
+    {
+      "label": "Commercial standards",
+      "left": {
+        "description": "Customer coordination coordination"
+      },
+      "right": {
+        "description": "Regional coordination capabilities"
+      }
+    },
+    {
+      "label": "Operational delivery",
+      "left": {
+        "description": "Customer coordination improvements"
+      },
+      "right": {
+        "description": "Platform coordination coordination"
+      }
+    },
+    {
+      "label": "Operational capacity",
+      "left": {
+        "description": "Customer coordination capabilities"
+      },
+      "right": {
+        "description": "Platform coordination improvements"
+      }
+    },
+    {
+      "label": "Operational research",
+      "left": {
+        "description": "Regional coordination coordination"
+      },
+      "right": {
+        "description": "Platform coordination capabilities"
+      }
+    },
+    {
+      "label": "Operational planning",
+      "left": {
+        "description": "Regional coordination improvements"
+      },
+      "right": {
+        "description": "Internal coordination coordination"
+      }
+    }
+  ]
+}

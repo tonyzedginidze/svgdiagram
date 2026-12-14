@@ -1,0 +1,11 @@
+import React from "react";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, requireDistinctText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { LinkedRingsBody, layoutLinkedRings } from "./framework-interlocked-rings-owned-role-captions.jsx";
+export const id="framework-interlocked-rings-owned-role-captions";
+const text=maxLength=>({type:'string',minLength:1,maxLength}),nodeFields={title:text(22),description:text(36)};
+export const responseSchema={type:'object',additionalProperties:false,properties:{...STABLE_RESPONSE_PROPERTIES,nodes:{type:'array',minItems:3,maxItems:3,items:{type:'object',additionalProperties:false,properties:nodeFields,required:Object.keys(nodeFields)}}},required:['nodes']};
+export const systemInstruction="Show three linked roles in supplied left-to-right order. Useful for community services, learning partnerships or distribution relationships. nodes has exactly three distinct titles up to 22 and contributions in description up to 36. Only adjacent roles are associated; there is no direct link between the ends. Connections are undirected, never flow, sequence, causation or subset overlap. Each caption is owned by its ring opening. Equal sizes imply neither equal quantities nor measured overlap. Do not invent partners or links. "+presentationInstruction("that names the partnership");
+export function validate(value){requireKnownFields(value,'parameters',responseSchema.properties);const nodes=requireList(value.nodes,'nodes',{min:3,max:3}).map((node,i)=>{const field=`nodes[${i}]`;requireKnownFields(node,field,nodeFields);return{title:requiredText(node.title,`${field}.title`,{max:22}),description:requiredText(node.description,`${field}.description`,{max:36})};});requireDistinctText(nodes.map(node=>node.title),'Role names');return{...presentationText(value),nodes};}
+export const options = { typography: DESIGN_STYLE_OPTIONS.typography };
+export function render(parameters, { measureText, options }){const layout=layoutLinkedRings(parameters, measureText, options);return{body:React.createElement(LinkedRingsBody,{layout}),width:layout.width,height:layout.height,text:presentationText(parameters)};}
+export default{id,responseSchema,systemInstruction,options, validate,render};

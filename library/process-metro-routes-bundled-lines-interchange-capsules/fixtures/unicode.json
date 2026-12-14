@@ -1,0 +1,37 @@
+{
+  "title": "Thréé öñböárdíñg röütés, öñé sháréd stárt",
+  "subtext": "Fírst möñth för ñéw hírés by téám",
+  "routes": [
+    {
+      "name": "Sálés",
+      "stations": [
+        "Wélçömé dáy",
+        "Prödüçt töür",
+        "ÇRM tráíñíñg",
+        "Pítçh práçtíçé",
+        "Fírst çüstömér çáll"
+      ]
+    },
+    {
+      "name": "Süppört",
+      "stations": [
+        "Wélçömé dáy",
+        "Prödüçt töür",
+        "Hélp désk tööls",
+        "Séçüríty básíçs",
+        "Shádöw shífts",
+        "Sölö tíçkét qüéüé"
+      ]
+    },
+    {
+      "name": "Éñgíñééríñg",
+      "stations": [
+        "Wélçömé dáy",
+        "Dév éñvíröñméñt",
+        "Séçüríty básíçs",
+        "Çödébásé töür",
+        "Fírst réléásé"
+      ]
+    }
+  ]
+}

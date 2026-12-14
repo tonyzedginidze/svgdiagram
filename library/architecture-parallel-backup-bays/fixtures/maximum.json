@@ -1,0 +1,80 @@
+{
+  "title": "Four dispatch stages combine independent routes to alert fire crews",
+  "subtext": "Illustrative emergency response circuit with separately supplied route availabilities over a shared period",
+  "stages": [
+    {
+      "label": "Emergency call capture"
+    },
+    {
+      "label": "Caller location lookup"
+    },
+    {
+      "label": "Dispatch authorization"
+    },
+    {
+      "label": "Unit alert publication"
+    }
+  ],
+  "routes": [
+    {
+      "label": "Main regional trunk",
+      "stage": "Emergency call capture",
+      "probability": 99.8
+    },
+    {
+      "label": "Satellite link east",
+      "stage": "Emergency call capture",
+      "probability": 100
+    },
+    {
+      "label": "Mutual aid operator",
+      "stage": "Emergency call capture",
+      "probability": 76.5
+    },
+    {
+      "label": "Address query relay",
+      "stage": "Caller location lookup",
+      "probability": 98.25
+    },
+    {
+      "label": "Regional data cache",
+      "stage": "Caller location lookup",
+      "probability": 89
+    },
+    {
+      "label": "Offline street book",
+      "stage": "Caller location lookup",
+      "probability": 65
+    },
+    {
+      "label": "Shift commander app",
+      "stage": "Dispatch authorization",
+      "probability": 98.01
+    },
+    {
+      "label": "Duty supervisor app",
+      "stage": "Dispatch authorization",
+      "probability": 91.5
+    },
+    {
+      "label": "Satellite call desk",
+      "stage": "Dispatch authorization",
+      "probability": 35
+    },
+    {
+      "label": "Station radio relay",
+      "stage": "Unit alert publication",
+      "probability": 99.99
+    },
+    {
+      "label": "Mobile data channel",
+      "stage": "Unit alert publication",
+      "probability": 92
+    },
+    {
+      "label": "Fire station screen",
+      "stage": "Unit alert publication",
+      "probability": 50
+    }
+  ]
+}

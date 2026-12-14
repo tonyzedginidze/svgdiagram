@@ -1,0 +1,101 @@
+{
+  "title": "Sample platform documentation outline with apps, services and operational topics",
+  "subtext": "Illustrative documentation sections grouped by the supplied parent links, retaining the order of sections at each level.",
+  "nodes": [
+    {
+      "id": "documentation-section-01",
+      "label": "Documentation for a working platform",
+      "description": "An illustrated documentation outline for a collaborative web application"
+    },
+    {
+      "id": "documentation-section-02",
+      "label": "Browser application reference guides",
+      "description": "Reference material for the browser client and its user-facing interface.",
+      "parent": "documentation-section-01"
+    },
+    {
+      "id": "documentation-section-03",
+      "label": "Browser navigation and route layouts",
+      "description": "How the application organizes routes, route entry points and navigation.",
+      "parent": "documentation-section-02"
+    },
+    {
+      "id": "documentation-section-04",
+      "label": "Route parameter and query references",
+      "description": "The accepted parameters and query values for each documented browser URL",
+      "parent": "documentation-section-03"
+    },
+    {
+      "id": "documentation-section-05",
+      "label": "Workspace document revision controls",
+      "description": "How users create documents, edit their content and review saved changes.",
+      "parent": "documentation-section-02"
+    },
+    {
+      "id": "documentation-section-06",
+      "label": "Access permission management screens",
+      "description": "The screens for reviewing access rights and assigning staff permissions.",
+      "parent": "documentation-section-02"
+    },
+    {
+      "id": "documentation-section-07",
+      "label": "Local data storage and cache details",
+      "description": "How the browser stores local data and refreshes cached server responses.",
+      "parent": "documentation-section-02"
+    },
+    {
+      "id": "documentation-section-08",
+      "label": "Keyboard navigation and focus policy",
+      "description": "The expected keyboard paths and focus behavior across interface controls",
+      "parent": "documentation-section-02"
+    },
+    {
+      "id": "documentation-section-09",
+      "label": "User preference management interface",
+      "description": "Where users configure their display, notifications and language choices.",
+      "parent": "documentation-section-02"
+    },
+    {
+      "id": "documentation-section-10",
+      "label": "Application interface specifications",
+      "description": "The supported request formats, responses and errors for external callers",
+      "parent": "documentation-section-01"
+    },
+    {
+      "id": "documentation-section-11",
+      "label": "Data storage and retention standards",
+      "description": "Where application values are stored and how the retention settings apply",
+      "parent": "documentation-section-01"
+    },
+    {
+      "id": "documentation-section-12",
+      "label": "Identity and access control services",
+      "description": "How users sign in, recover accounts and obtain the workspace permissions",
+      "parent": "documentation-section-01"
+    },
+    {
+      "id": "documentation-section-13",
+      "label": "Deployment and environment reference",
+      "description": "The configuration required to deploy the application in each environment",
+      "parent": "documentation-section-01"
+    },
+    {
+      "id": "documentation-section-14",
+      "label": "Operational monitoring alert details",
+      "description": "The signals used to describe service behaviors and investigate failures.",
+      "parent": "documentation-section-01"
+    },
+    {
+      "id": "documentation-section-15",
+      "label": "External services integration guides",
+      "description": "Reference material for external services connected to the basic platform",
+      "parent": "documentation-section-01"
+    },
+    {
+      "id": "documentation-section-16",
+      "label": "System maintenance and data recovery",
+      "description": "The documented routines for maintaining services and restoring user data",
+      "parent": "documentation-section-01"
+    }
+  ]
+}

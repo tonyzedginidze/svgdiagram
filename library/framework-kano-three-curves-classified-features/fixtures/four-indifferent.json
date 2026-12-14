@@ -1,0 +1,26 @@
+{
+  "title": "Mobile banking app features by Kano class",
+  "subtext": "Illustrative classification for a fictional retail bank",
+  "features": [
+    { "label": "Instant transfer speed", "kind": "performance" },
+    { "label": "Savings interest rate", "kind": "performance" },
+    { "label": "Card delivery time", "kind": "performance" },
+    { "label": "Number of free ATMs", "kind": "performance" },
+    { "label": "Spending insights", "kind": "attractive" },
+    { "label": "Round-up savings jars", "kind": "attractive" },
+    { "label": "Virtual cards for trials", "kind": "attractive" },
+    { "label": "Shared bill splitting", "kind": "attractive" },
+    { "label": "Animated splash screen", "kind": "indifferent" },
+    { "label": "App icon color choices", "kind": "indifferent" },
+    { "label": "Branch photo gallery", "kind": "indifferent" },
+    { "label": "Seasonal card designs", "kind": "indifferent" }
+  ],
+  "xAxis": { "label": "Implementation", "low": "Absent", "high": "Fully implemented" },
+  "yAxis": { "label": "Satisfaction", "low": "Dissatisfied", "high": "Delighted" },
+  "kinds": [
+    { "kind": "must-be", "name": "Must-be", "description": "Expected; absence dissatisfies" },
+    { "kind": "performance", "name": "Performance", "description": "More is better" },
+    { "kind": "attractive", "name": "Attractive", "description": "Unexpected; presence delights" },
+    { "kind": "indifferent", "name": "Indifferent", "description": "No effect on satisfaction" }
+  ]
+}

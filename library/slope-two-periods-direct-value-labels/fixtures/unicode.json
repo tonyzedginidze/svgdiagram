@@ -1,0 +1,22 @@
+{
+  "axis": {
+    "label": "Durée",
+    "unit": "minutes"
+  },
+  "beforeLabel": "Début",
+  "afterLabel": "Fin",
+  "changes": [
+    {
+      "aspect": "Zürich",
+      "before": 12,
+      "after": 8
+    },
+    {
+      "aspect": "Łódź",
+      "before": 8,
+      "after": 12
+    }
+  ],
+  "title": "Exemple illustratif à Zürich et Łódź",
+  "subtext": "Données fictives; conserver les libellés, valeurs et règles fournis"
+}

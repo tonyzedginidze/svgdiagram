@@ -1,0 +1,69 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+  "hub": {
+    "title": "Lieferantenkommunikation",
+    "description": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+    "icon": "tabler:brain"
+  },
+  "stages": [
+    {
+      "title": "Schnittstellenkoordination",
+      "description": "Rückverfolgbarkeitsanforderungen/Datenimport",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Verfügbarkeitsüberwachung",
+      "description": "Kundenbindungswahrscheinlichkeit/Übertragbarkeit",
+      "icon": "tabler:filter"
+    },
+    {
+      "title": "Lieferantenkommunikation",
+      "description": "Telekommunikationsinfrastruktur/Übertragbarkeit",
+      "icon": "tabler:sitemap"
+    },
+    {
+      "title": "Unternehmensentwicklung",
+      "description": "Geschäftsprozessmodellierung/Vertragsverwaltung",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Geschäftsanforderungen",
+      "description": "Schnittstellenkoordination/Kundenkommunikation",
+      "icon": "tabler:user-check"
+    },
+    {
+      "title": "Wettbewerbsbeobachtung",
+      "description": "Verfügbarkeitsüberwachung/Geschäftsanforderungen",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Anwenderdokumentation",
+      "description": "Lieferantenkommunikation/Geschäftsanforderungen",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "Kostenstellenrechnung",
+      "description": "Unternehmensentwicklung/Geschäftsanforderungen",
+      "icon": "tabler:refresh"
+    }
+  ],
+  "foundation": {
+    "label": "Bearbeitungszeit",
+    "title": "Rückverfolgbarkeitsanforderungen/Ü",
+    "components": [
+      {
+        "label": "Vertriebscontrolling",
+        "icon": "tabler:cpu"
+      },
+      {
+        "label": "Kundenkommunikation",
+        "icon": "tabler:cloud"
+      },
+      {
+        "label": "Qualitätsmanagement",
+        "icon": "tabler:server-2"
+      }
+    ]
+  }
+}

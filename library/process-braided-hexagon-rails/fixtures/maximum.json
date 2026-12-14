@@ -1,0 +1,42 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Five sequential delivery stages woven along alternating braided milestone rails",
+  "steps": [
+    {
+      "label": "Customer-journey",
+      "title": "Review results by region",
+      "description": "Identify where clear ownership would help teams complete the work on time with the team.",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Cross-functional",
+      "title": "Review partner readiness",
+      "description": "Identify where clear ownership would help teams complete the work on time before launch.",
+      "icon": "tabler:sitemap"
+    },
+    {
+      "label": "Customer Qualify",
+      "title": "Review decision criteria",
+      "description": "Check whether planned improvements address the most common questions in the next review.",
+      "icon": "tabler:code"
+    },
+    {
+      "label": "Customer Prepare",
+      "title": "Track outcomes by region",
+      "description": "Check whether planned improvements address the most common questions before work begins.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Customer Measure",
+      "title": "Track the plan by region",
+      "description": "Bring the right people together to agree on the work that comes next in the next review.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Customer Support",
+      "title": "Track milestone evidence",
+      "description": "Bring the right people together to agree on the work that comes next before work begins.",
+      "icon": "tabler:search"
+    }
+  ]
+}

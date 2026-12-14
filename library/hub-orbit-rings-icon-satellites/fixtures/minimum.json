@@ -1,0 +1,26 @@
+{
+  "hub": {
+    "title": "Brand",
+    "icon": "tabler:star"
+  },
+  "satellites": [
+    {
+      "title": "Web",
+      "icon": "tabler:world",
+      "ring": 0
+    },
+    {
+      "title": "Email",
+      "icon": "tabler:mail",
+      "ring": 0
+    },
+    {
+      "title": "Social",
+      "icon": "tabler:share",
+      "ring": 0
+    }
+  ],
+  "rings": [
+    "Channels"
+  ]
+}

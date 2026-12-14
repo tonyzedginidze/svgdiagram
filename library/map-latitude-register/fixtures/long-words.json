@@ -1,0 +1,32 @@
+{
+  "title": "Messstationen auf demselben Breitengrad",
+  "subtext": "Fiktives Beobachtungsregister mit zwei gemeinsamen Koordinaten",
+  "valueLabel": "Wasserqualitätsmessungen",
+  "unit": "Messvorgänge",
+  "nodes": [
+    {
+      "label": "Partikelzählmessstation",
+      "latitude": 52.11,
+      "longitude": 8.03,
+      "value": 5816
+    },
+    {
+      "label": "Niederschlagsmessstation",
+      "latitude": 52.11,
+      "longitude": 8.03,
+      "value": 3454
+    },
+    {
+      "label": "Küstenniederschlagslabor",
+      "latitude": 55.9,
+      "longitude": 18.4,
+      "value": 2421
+    },
+    {
+      "label": "Trinkwasserlabor",
+      "latitude": 46.21,
+      "longitude": -28.53,
+      "value": 520
+    }
+  ]
+}

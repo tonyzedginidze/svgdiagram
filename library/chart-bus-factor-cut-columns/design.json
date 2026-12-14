@@ -1,0 +1,17 @@
+{
+  "id": "chart-bus-factor-cut-columns",
+  "title": "Chart · isometric hundred-percent prisms · holders stacked largest first · exploded at the derived majority cut · shared fifty-percent wire · one color and key per holder across columns",
+  "description": "Four to six projected square prisms of equal height stand corner-on on a shared floor plinth, one per category, each split into touching segments whose heights are exactly each holder's share of that category's whole, stacked largest first. Each prism is split apart at its derived majority cut, the fewest largest holders whose combined share exceeds half, leaving those holders on the plinth and lifting the rest by a gap that carries no data. A level wire at exactly 50% runs through every prism, a pill above each prism names the derived count and flags a single majority holder, and every holder keeps one color and display key in every prism, with names on the plinth and a holder key below.",
+  "usageNote": "Use to show how concentrated ownership of each whole is among the same set of holders: changes per code module by contributor (bus factor), revenue per product line by customer, spend per category by supplier, on-call incidents per service by engineer. Not for negative amounts, values that do not add up to a whole, more than six holders, or comparing absolute totals across categories.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-bus-factor-cut-columns.jsx",
+  "publication": {
+    "runId": "20261212T100455028Z-15b26472e735",
+    "reviewId": "20261212T100649087Z-07a7d2a0a5f1",
+    "draftSha256": "faad55c0ebb5ffd5cdcd6bb3039c345558905a47c980cb990a1b28def37d94ab",
+    "fontId": "inter"
+  }
+}

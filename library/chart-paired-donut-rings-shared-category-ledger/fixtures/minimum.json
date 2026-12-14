@@ -1,0 +1,20 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "totalLabel": "C",
+  "unit": "D",
+  "rows": [
+    {
+      "id": "E",
+      "title": "G",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "id": "F",
+      "title": "H",
+      "before": 0,
+      "after": 0
+    }
+  ]
+}

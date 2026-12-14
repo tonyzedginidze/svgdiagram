@@ -1,0 +1,23 @@
+{
+  "start": "2026-01-05",
+  "end": "2026-01-18",
+  "weekdays": [
+    "M",
+    "T",
+    "W",
+    "R",
+    "F",
+    "S",
+    "U"
+  ],
+  "months": [
+    {
+      "id": "2026-01",
+      "name": "A"
+    }
+  ],
+  "entries": [],
+  "countLabel": "A",
+  "unknownLabel": "?",
+  "footnote": "A"
+}

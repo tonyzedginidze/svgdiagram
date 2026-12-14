@@ -1,0 +1,25 @@
+{
+  "title": "An illustrative retained cohort shows four named exits and its remaining balance",
+  "subtext": "Each exit reduces the ongoing count. The last branch carries exactly the remainder on the same exact shared count scale.",
+  "unit": "recorded units",
+  "count": 1000000,
+  "remainingLabel": "Retained for review II",
+  "stages": [
+    {
+      "label": "Transferred to archive",
+      "count": 280000
+    },
+    {
+      "label": "Sent for manual review",
+      "count": 190000
+    },
+    {
+      "label": "Left the intake cohort",
+      "count": 143000
+    },
+    {
+      "label": "Duplicate forms culled",
+      "count": 85000
+    }
+  ]
+}

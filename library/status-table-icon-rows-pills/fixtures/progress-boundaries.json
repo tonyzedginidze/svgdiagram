@@ -1,0 +1,40 @@
+{
+  "title": "Release completion boundaries",
+  "itemLabel": "Release",
+  "columns": [
+    {
+      "label": "Completion",
+      "kind": "progress"
+    }
+  ],
+  "rows": [
+    {
+      "title": "Not started",
+      "icon": "tabler:package",
+      "values": [
+        "0%"
+      ]
+    },
+    {
+      "title": "Small first step",
+      "icon": "tabler:package",
+      "values": [
+        "0.125%"
+      ]
+    },
+    {
+      "title": "Half finished",
+      "icon": "tabler:package",
+      "values": [
+        "50%"
+      ]
+    },
+    {
+      "title": "Finished",
+      "icon": "tabler:package",
+      "values": [
+        "100%"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cards-service-header-icon-checklist",
+  "title": "Cards · service icon headers · divided inclusion checklists",
+  "description": "Two to four service cards in one row, with measured icon headers, independent optional descriptions, aligned dividers and checklists of supplied inclusions.",
+  "usageNote": "Use for parallel services, offerings, practice areas or modules with explicit included points. Not for prices, feature-by-feature comparisons, ordered steps or inferred benefits.",
+  "categories": [
+    "cards",
+    "list"
+  ],
+  "sourceFile": "cards-service-header-icon-checklist.jsx",
+  "publication": {
+    "runId": "20261005T125338069Z-dd4d642394dc",
+    "reviewId": "20261005T184316209Z-82bf74fc67dc",
+    "draftSha256": "5f0899660a03dace1ae6acdbd93c14aef00fbfa19d067ed3504de3243c0648a0",
+    "fontId": "inter"
+  }
+}

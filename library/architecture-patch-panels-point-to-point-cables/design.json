@@ -1,0 +1,17 @@
+{
+  "id": "architecture-patch-panels-point-to-point-cables",
+  "title": "Architecture · two upright patch panels facing each other · one sagging cable per link plugged port to port · link count on every port · derived crossing count",
+  "description": "Two solid patch panels stand apart, each with a column of labelled ports, one per named node on that side. Every supplied link is a thick cable plugged into its two ports and sagging between the panels, painted in the order given so crossings read over and under. Each port shows how many links it carries, and a note states the total links and the number of cable crossings derived from the port order.",
+  "usageNote": "Use to show how tangled the point-to-point links between two groups are: applications wired to back-office systems, data feeds between producers and consumers, staff with dotted-line reporting to managers in another unit, suppliers serving plants. Each link joins one node on each side; ports keep the order supplied, and the crossing count describes that order. Not for links within one side, directed sequences, hub-and-spoke designs or link volumes.",
+  "categories": [
+    "architecture",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "architecture-patch-panels-point-to-point-cables.jsx",
+  "publication": {
+    "runId": "20261210T202323267Z-44a035cce17d",
+    "reviewId": "20261210T202557354Z-3751d971ace7",
+    "draftSha256": "bc178a9c9c5499849b82314cd3ae9bc81dd8be88c29a19c10718fae7381cd8a8",
+    "fontId": "inter"
+  }
+}

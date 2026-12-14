@@ -1,0 +1,9 @@
+{
+  "title": "Deploy the app",
+  "steps": [
+    { "title": "Build the image", "description": "Package the service and its dependencies with the Dockerfile.", "icon": "thesvg-color:docker" },
+    { "title": "Push to the registry", "description": "Tag the image with the commit and push it from GitHub Actions.", "icon": "thesvg-color:github-actions" },
+    { "title": "Roll out on Kubernetes", "description": "Apply the manifests and wait for every pod to pass its checks.", "icon": "thesvg-color:kubernetes" },
+    { "title": "Announce the release", "description": "Post the changelog to the team channel with a link to the build.", "icon": "thesvg-color:slack" }
+  ]
+}

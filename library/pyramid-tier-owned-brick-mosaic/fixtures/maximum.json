@@ -1,0 +1,103 @@
+{
+  "title": "Review customer service across all teams during rollout, using the supplied plan",
+  "subtext": "Illustrative planning example: preserve each supplied role, relationship and amount without implying a completed outcome",
+  "levels": [
+    {
+      "id": "Customer service renewal",
+      "name": "Operational governance"
+    },
+    {
+      "id": "Customer support renewal",
+      "name": "Operational management"
+    },
+    {
+      "id": "Customer account renewal",
+      "name": "Operational operations"
+    },
+    {
+      "id": "Customer delivery review",
+      "name": "Digital service review"
+    },
+    {
+      "id": "Customer process renewal",
+      "name": "Digital support review"
+    }
+  ],
+  "entries": [
+    {
+      "group": "Customer service renewal",
+      "label": "Customer channel renewal",
+      "description": "Review regional operations in every region"
+    },
+    {
+      "group": "Customer support renewal",
+      "label": "Customer maturity review",
+      "description": "Review regional operations in every region"
+    },
+    {
+      "group": "Customer support renewal",
+      "label": "Regional service renewal",
+      "description": "Review team capacity with shared standards"
+    },
+    {
+      "group": "Customer account renewal",
+      "label": "Regional process renewal",
+      "description": "Review regional operations in every region"
+    },
+    {
+      "group": "Customer account renewal",
+      "label": "Regional channel renewal",
+      "description": "Review team capacity with shared standards"
+    },
+    {
+      "group": "Customer account renewal",
+      "label": "Regional capacity review",
+      "description": "Improve customer service with clear owners"
+    },
+    {
+      "group": "Customer delivery review",
+      "label": "Regional coverage review",
+      "description": "Review regional operations in every region"
+    },
+    {
+      "group": "Customer delivery review",
+      "label": "Regional maturity review",
+      "description": "Review team capacity with shared standards"
+    },
+    {
+      "group": "Customer delivery review",
+      "label": "Platform service renewal",
+      "description": "Improve customer service with clear owners"
+    },
+    {
+      "group": "Customer delivery review",
+      "label": "Platform support renewal",
+      "description": "Improve customer service for new customers"
+    },
+    {
+      "group": "Customer process renewal",
+      "label": "Platform delivery review",
+      "description": "Review regional operations in every region"
+    },
+    {
+      "group": "Customer process renewal",
+      "label": "Platform process renewal",
+      "description": "Review team capacity with shared standards"
+    },
+    {
+      "group": "Customer process renewal",
+      "label": "Platform channel renewal",
+      "description": "Improve customer service with clear owners"
+    },
+    {
+      "group": "Customer process renewal",
+      "label": "Platform capacity review",
+      "description": "Improve customer service for new customers"
+    },
+    {
+      "group": "Customer process renewal",
+      "label": "Platform research review",
+      "description": "Improve product delivery with clear owners"
+    }
+  ]
+}

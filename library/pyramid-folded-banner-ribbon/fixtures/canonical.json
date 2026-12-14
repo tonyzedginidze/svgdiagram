@@ -1,0 +1,11 @@
+{
+  "title": "Cloud security maturity model",
+  "subtext": "Read upward · five stages from baseline hygiene to autonomous resilience",
+  "levels": [
+    { "title": "Foundational hygiene", "description": "Enforce MFA, least-privilege IAM roles, and encrypted storage across all cloud accounts" },
+    { "title": "Centralized visibility", "description": "Stream audit logs, asset inventory, and posture alerts into one unified security lake" },
+    { "title": "Automated guardrails", "description": "Block misconfigured workloads in CI/CD pipelines with policy-as-code checks" },
+    { "title": "Proactive detection", "description": "Correlate runtime telemetry to isolate anomalies and contain threats in minutes" },
+    { "title": "Autonomous resilience", "description": "Self-healing infrastructure verified continuously through automated chaos drills" }
+  ]
+}

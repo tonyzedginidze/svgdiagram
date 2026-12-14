@@ -1,0 +1,16 @@
+{
+  "id": "steps-rolled-paper-ascent-arrow",
+  "title": "Steps · rolled paper strip climbing in oblique depth · half-cylinder rolls with shaded insides · numbered icon panels · arrowhead outcome panel",
+  "description": "One paper strip of constant height drawn in oblique depth, standing on a shared floor and stepping back and up to the right. Each step is a flat front-facing panel in its own palette colour; its right edge rolls back over a half-cylinder into a short grey run of the paper's back, which rolls again over a second half-cylinder onto the next, higher panel. Every roll is shaded by its surface normal under one light: the outer surfaces turn from lit to shaded, the insides darken toward the curl and lighten toward the lip, and earlier panels and rolls cover later ones. A contact shadow follows the strip along the floor. Each panel carries its two-digit step number, an icon, its title and a description; the last panel ends in an arrowhead and carries the outcome.",
+  "usageNote": "Use for three to six ordered steps that build toward one outcome: a product launch, a sales team's path to a target, a learning programme, a career ladder, a transformation plan or a fundraising sequence. Rise and spacing are schematic and show order only. Not for cycles, branching processes, dated timelines or numeric comparisons.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "steps-rolled-paper-ascent-arrow.jsx",
+  "publication": {
+    "runId": "20261205T170929606Z-5e587e7e61f9",
+    "reviewId": "20261205T173514100Z-ff35f54c2cfa",
+    "draftSha256": "f3a7acda33b63d135e29df854fcdee1dd77d7b7810bb0f42a69a0f0f468ab7f8",
+    "fontId": "inter"
+  }
+}

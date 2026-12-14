@@ -1,0 +1,17 @@
+{
+  "id": "comparison-ocean-basin-pot-scope-capacity",
+  "title": "Comparison · wide shallow basin holding the whole scope · small pot on a burner holding one period's capacity · one volume scale · nested part rings in the basin · front quarter cut away",
+  "description": "A wide, shallow projected basin whose water volume is the supplied total, and beside it a small pot on a gas burner whose water volume is the capacity of one period, both drawn to one volume scale. The front quarter of both vessels is cut away to show the water's depth. Optional parts of the total sit in the basin as nested rings from its centre outwards, each ring's water as much as its part, with leaders to their names and amounts. Under the vessels, the total and the capacity are named with their derived ratio and the number of periods the total takes at that capacity.",
+  "usageNote": "Use to show that a scope is far larger than what can be delivered in one period, and how it can be cut into phases: data sources against a team's quarterly throughput, every market against one launch wave, a full migration against a sprint, a programme's backlog against annual budget. The total and capacity share one unit and the capacity is held constant. Not for capacities that change over time, for comparing several capacities, or for parts that do not belong to one total.",
+  "categories": [
+    "comparison",
+    "chart"
+  ],
+  "sourceFile": "comparison-ocean-basin-pot-scope-capacity.jsx",
+  "publication": {
+    "runId": "20261210T203739645Z-d766393ff5b5",
+    "reviewId": "20261210T204220817Z-cc2e7e87db6b",
+    "draftSha256": "a4f6e7385ebb5ff8aa0e29a7d938dc7bc0ff649c481b356f89f89ab5b7a6c2d8",
+    "fontId": "inter"
+  }
+}

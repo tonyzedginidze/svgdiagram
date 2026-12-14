@@ -1,0 +1,17 @@
+{
+  "id": "map-flow-hub-width-scaled-great-circle-bands",
+  "title": "Flow map · world centered on one hub · great-circle bands as wide as their amounts · direct labels · width key",
+  "description": "A world map in the Equal Earth projection, turned so the hub sits clear of the map's edges. From the hub, one translucent band follows the great circle to each destination, exactly as wide as the supplied amount and ending in an arrowhead at the destination's marker, so overlapping bands deepen where they share the first stretch. Each destination is named beside its marker with its amount, and a key shows the widest and narrowest bands.",
+  "usageNote": "Use for two to eight amounts sent from one origin to places around the world: exports from a port, shipments from a plant, flights from a hub, remittances or traffic from one country's capital. Not for flows between many origins, amounts per country without direction (use a choropleth), places without amounts (use a point map), or routes within one city.",
+  "categories": [
+    "map",
+    "chart"
+  ],
+  "sourceFile": "map-flow-hub-width-scaled-great-circle-bands.jsx",
+  "publication": {
+    "runId": "20261123T174436833Z-a7d6715e5f1d",
+    "reviewId": "20261123T175619834Z-3d78c6ec3a13",
+    "draftSha256": "0ba18db2789ee196a0730f949755c52a86e5df37799031672a37bc1c1e3d5d1c",
+    "fontId": "inter"
+  }
+}

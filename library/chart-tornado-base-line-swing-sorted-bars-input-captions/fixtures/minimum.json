@@ -1,0 +1,35 @@
+{
+  "valueLabel": "A",
+  "baseLabel": "A",
+  "base": 100,
+  "sensitivities": [
+    {
+      "label": "A",
+      "lowInput": "A",
+      "highInput": "K",
+      "lowValue": 20,
+      "highValue": 190
+    },
+    {
+      "label": "B",
+      "lowInput": "B",
+      "highInput": "L",
+      "lowValue": 25,
+      "highValue": 185
+    },
+    {
+      "label": "C",
+      "lowInput": "C",
+      "highInput": "M",
+      "lowValue": 30,
+      "highValue": 180
+    },
+    {
+      "label": "D",
+      "lowInput": "D",
+      "highInput": "N",
+      "lowValue": 35,
+      "highValue": 175
+    }
+  ]
+}

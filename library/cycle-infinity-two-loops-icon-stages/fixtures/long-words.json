@@ -1,0 +1,34 @@
+{
+  "title": "Internationalization-localization-lifecycle",
+  "subtext": "packages/authentication-authorization-middleware",
+  "loops": [
+    "Internationalization",
+    "Institutionalization"
+  ],
+  "stages": [
+    {
+      "loop": "first",
+      "title": "Electroencephalography",
+      "description": "Pneumonoultramicroscopicsilicovolcanoconiosis-electroencephalography",
+      "icon": "tabler:tools"
+    },
+    {
+      "loop": "first",
+      "title": "Internationalization",
+      "description": "https://example.com/authentication/authorization/middleware",
+      "icon": "tabler:rocket"
+    },
+    {
+      "loop": "second",
+      "title": "Institutionalization",
+      "description": "Hippopotomonstrosesquippedaliophobia",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "loop": "second",
+      "title": "Interoperability",
+      "description": "Pseudopseudohypoparathyroidism",
+      "icon": "tabler:bulb"
+    }
+  ]
+}

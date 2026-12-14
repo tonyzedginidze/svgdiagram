@@ -1,0 +1,53 @@
+{
+  "title": "Connect the Digitalisierungsstrategie objectives",
+  "subtext": "Illustrative proposal · supplied influence hypotheses",
+  "nodes": [
+    {
+      "id": "L1",
+      "kind": "learning-growth",
+      "title": "Weiterbildungsprogramme"
+    },
+    {
+      "id": "P1",
+      "kind": "internal-processes",
+      "title": "Prozessautomatisierung"
+    },
+    {
+      "id": "P2",
+      "kind": "internal-processes",
+      "title": "Self-service/e-invoicing"
+    },
+    {
+      "id": "C1",
+      "kind": "customer",
+      "title": "Kundenzufriedenheitsindex"
+    },
+    {
+      "id": "F1",
+      "kind": "financial",
+      "title": "Kostenwirtschaftlichkeit"
+    }
+  ],
+  "edges": [
+    {
+      "from": "L1",
+      "to": "P1"
+    },
+    {
+      "from": "L1",
+      "to": "P2"
+    },
+    {
+      "from": "P1",
+      "to": "C1"
+    },
+    {
+      "from": "P2",
+      "to": "C1"
+    },
+    {
+      "from": "C1",
+      "to": "F1"
+    }
+  ]
+}

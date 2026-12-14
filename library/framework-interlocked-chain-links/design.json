@@ -1,0 +1,16 @@
+{
+  "id": "framework-interlocked-chain-links",
+  "title": "Framework · three interlocked square chain links · flat outer links threaded by an upright middle link · leadered icon labels · optional highlighted link",
+  "description": "Three square chain links drawn as projected solids with real thickness: the outer two lie flat and the middle one stands upright, threaded through the openings of both, so each crossing passes over on one side and under on the other. A leader runs from each link to an icon label with its title and description, left, above and right of the chain; an optional highlight marks one supplied link in the negative tone with a short label.",
+  "usageNote": "Use for three components that only work together, where one failure breaks the whole: stages of an order fulfilment chain, controls of a security posture, handoffs of a release process, partners of a joint offering. The highlight marks only a weakest or limiting link the request names. Link sizes are equal and schematic and carry no value or rank. Not for sequences with direction, cycles, quantities, or more or fewer than three parts.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-interlocked-chain-links.jsx",
+  "publication": {
+    "runId": "20261128T205927491Z-427ff11c529a",
+    "reviewId": "20261128T212212950Z-32f4a4df9c62",
+    "draftSha256": "92c3db20221fe774eee1da9f262ae2dd2a2a46131d984ed48d07477f6d5bd89e",
+    "fontId": "inter"
+  }
+}

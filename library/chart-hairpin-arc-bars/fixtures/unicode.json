@@ -1,0 +1,32 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "unit": "R$",
+  "bars": [
+    {
+      "label": "Zürich",
+      "value": 88,
+      "description": "Review work in Zürich."
+    },
+    {
+      "label": "Łódź",
+      "value": 74,
+      "description": "Review work in Łódź."
+    },
+    {
+      "label": "İzmir",
+      "value": 62,
+      "description": "Review work in İzmir."
+    },
+    {
+      "label": "Malmö",
+      "value": 45,
+      "description": "Review work in Malmö."
+    },
+    {
+      "label": "Genève",
+      "value": 28,
+      "description": "Review work in Genève."
+    }
+  ]
+}

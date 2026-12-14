@@ -1,0 +1,38 @@
+{
+  "title": "Six regional sales territories compared on one consistent quarterly sales scale.",
+  "subtext": "Illustrative quarterly bookings by territory, shown on the same axis so that each regional result can easily be compared",
+  "unit": "bookings",
+  "maximum": 100,
+  "metrics": [
+    {
+      "label": "Northern European region",
+      "value": 0,
+      "description": "The local team reviews the current reports before agreeing where to focus future delivery effort"
+    },
+    {
+      "label": "North American resellers",
+      "value": 51,
+      "description": "The regional team records any problems and allocates a named person to investigate before launch"
+    },
+    {
+      "label": "Southeast Asian accounts",
+      "value": 100,
+      "description": "Confirm the revised plan with the delivery managers before they start work on the next milestone"
+    },
+    {
+      "label": "South European portfolio",
+      "value": 70,
+      "description": "The local team monitors the latest results and reports each major change at the quarterly review"
+    },
+    {
+      "label": "Australian Public Sector",
+      "value": 61,
+      "description": "Keep the local team informed of changes while reviewing the current reports for the next release"
+    },
+    {
+      "label": "Middle Eastern territory",
+      "value": 72,
+      "description": "The regional team updates a revised plan after discussing the latest reports with delivery leads"
+    }
+  ]
+}

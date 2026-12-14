@@ -1,0 +1,39 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "valueLabel": "Kundenpräferenz · Rang 1 ist am höchsten",
+  "periods": [
+    "Januar 2027",
+    "Februar 2027",
+    "März 2027"
+  ],
+  "series": [
+    {
+      "id": "northline",
+      "name": "Qualitätssicherung",
+      "values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "fieldworks",
+      "name": "Zusammenarbeit",
+      "values": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "harbor",
+      "name": "Kundenservice",
+      "values": [
+        3,
+        3,
+        2
+      ]
+    }
+  ]
+}

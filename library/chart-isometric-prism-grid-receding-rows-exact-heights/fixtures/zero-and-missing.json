@@ -1,0 +1,28 @@
+{
+  "rows": [
+    "Observed",
+    "Unobserved"
+  ],
+  "columns": [
+    "Q1",
+    "Q2",
+    "Q3"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 0
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 0
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 0
+    }
+  ]
+}

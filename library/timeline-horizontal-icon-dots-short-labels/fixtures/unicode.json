@@ -1,0 +1,26 @@
+{
+  "title": "Brückentour durch Zürich, Łódź und İzmir",
+  "subtext": "Chronologie · été 2026 · Ingénierie",
+  "events": [
+    {
+      "label": "Ankunft in Zürich",
+      "icon": "tabler:plane-arrival",
+      "date": "Mär 3"
+    },
+    {
+      "label": "Brücke in Łódź",
+      "icon": "tabler:building",
+      "date": "Mär 5"
+    },
+    {
+      "label": "Fähre nach İzmir",
+      "icon": "tabler:world",
+      "date": "Mär 8"
+    },
+    {
+      "label": "Rückflug über Genève",
+      "icon": "tabler:plane-departure",
+      "date": "Mär 12"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "org-chart-reporting-tree-lateral-advisory-roles",
+  "title": "Org chart · reporting tree · lateral advisory roles",
+  "description": "A centered three-level reporting tree retains two managers and their paired reports. Two lateral staff roles advise the leader through a separately keyed dashed relationship.",
+  "usageNote": "A service business with legal and finance advice, a school leadership team with specialist advisors, or a programme office with independent advisory roles. Staff advice is not line authority. Exact supplied reporting and advisory memberships only.",
+  "categories": [
+    "org-chart",
+    "tree"
+  ],
+  "sourceFile": "org-chart-reporting-tree-lateral-advisory-roles.jsx",
+  "publication": {
+    "runId": "20261101T115926406Z-894aad1c4078",
+    "reviewId": "20261101T120444988Z-d4ea9a4ea529",
+    "draftSha256": "47d2d8027e8a7536c6b11a69e4cbe787822c6006412f3e80e15c8ef305162d69",
+    "fontId": "inter"
+  }
+}

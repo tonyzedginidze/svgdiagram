@@ -1,0 +1,50 @@
+{
+  "title": "How far our effort estimate can miss at each stage à Zürich",
+  "subtext": "Illustrative ranges for a software delivery project à Łódź",
+  "valueLabel": "Effort estimate as a multiple of final effort à İzmir",
+  "milestones": [
+    {
+      "label": "Initial concept à Québec",
+      "upperMultiple": 4,
+      "lowerMultiple": 0.25,
+      "estimateMultiple": 0.6
+    },
+    {
+      "label": "Product approved à Genève",
+      "upperMultiple": 2,
+      "lowerMultiple": 0.5,
+      "estimateMultiple": 0.7
+    },
+    {
+      "label": "Requirements signed à Liège",
+      "upperMultiple": 1.5,
+      "lowerMultiple": 0.67,
+      "estimateMultiple": 1.3
+    },
+    {
+      "label": "Design complete à Malmö",
+      "upperMultiple": 1.25,
+      "lowerMultiple": 0.8,
+      "estimateMultiple": 1.15
+    },
+    {
+      "label": "Code complete à Bogotá",
+      "upperMultiple": 1.1,
+      "lowerMultiple": 0.9,
+      "estimateMultiple": 0.95
+    },
+    {
+      "label": "Release à Kraków",
+      "upperMultiple": 1,
+      "lowerMultiple": 1,
+      "estimateMultiple": 1
+    }
+  ],
+  "phases": [
+    "Discovery à São Paulo",
+    "Definition à Tromsø",
+    "Requirements à Montréal",
+    "Design à València",
+    "Build à Córdoba"
+  ]
+}

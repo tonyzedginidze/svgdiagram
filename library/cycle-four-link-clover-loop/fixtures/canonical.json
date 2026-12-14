@@ -1,0 +1,26 @@
+{
+  "title": "Continuous product improvement cycle (illustrative)",
+  "subtext": "Four recurring stages linking live telemetry, experiment design, validation, and operational rollout",
+  "stages": [
+    {
+      "title": "Measure",
+      "description": "Track activation funnels, retention cohorts, and support volume across live releases.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Hypothesize",
+      "description": "Translate usage drop-offs and user interviews into prioritized experiment bets.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Validate",
+      "description": "Ship scoped changes behind feature flags and compare variant outcomes against baselines.",
+      "icon": "tabler:clipboard-check"
+    },
+    {
+      "title": "Operationalize",
+      "description": "Roll winning changes to all customers, update playbooks, and feed results into the next cycle.",
+      "icon": "tabler:settings"
+    }
+  ]
+}

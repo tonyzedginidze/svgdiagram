@@ -1,0 +1,35 @@
+{
+  "title": "Reconfiguring the telecommunications workshop",
+  "subtext": "Illustrative multipurpose room with two observed meeting configurations",
+  "width": 10.6,
+  "depth": 7.4,
+  "partitionX": 5.25,
+  "beforeLabel": "Telecommunications room",
+  "afterLabel": "Interdepartmental forum",
+  "tables": [
+    {
+      "layout": "before",
+      "x": 1.2,
+      "y": 2.8,
+      "width": 2.4,
+      "depth": 1.15,
+      "seats": 8
+    },
+    {
+      "layout": "before",
+      "x": 6.7,
+      "y": 2.8,
+      "width": 2.4,
+      "depth": 1.15,
+      "seats": 8
+    },
+    {
+      "layout": "after",
+      "x": 2.1,
+      "y": 2.4,
+      "width": 6.4,
+      "depth": 2.3,
+      "seats": 12
+    }
+  ]
+}

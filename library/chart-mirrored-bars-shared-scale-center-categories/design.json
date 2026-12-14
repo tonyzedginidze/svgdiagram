@@ -1,0 +1,17 @@
+{
+  "id": "chart-mirrored-bars-shared-scale-center-categories",
+  "title": "Chart · mirrored bars · shared scale · center categories",
+  "description": "Two nonnegative series extend outward from an aligned category spine on one shared scale with exact value labels.",
+  "usageNote": "For regional channel demand, workforce profiles or measured feature comparisons. Uses supplied nonnegative values in one common unit; zero remains unpainted. Not for mixed units, signed values or qualitative ratings.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-mirrored-bars-shared-scale-center-categories.jsx",
+  "publication": {
+    "runId": "20261015T193154983Z-02fc8f41cd3f",
+    "reviewId": "20261015T213609372Z-b244b0e37fd5",
+    "draftSha256": "d59bea3cf8136922c7587ca45cfaf35eb270c67c514839c08b3c6e9488423d1e",
+    "fontId": "inter"
+  }
+}

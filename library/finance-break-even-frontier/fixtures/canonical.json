@@ -1,0 +1,9 @@
+{
+  "title": "The workshop breaks even at 120 seats",
+  "subtext": "Illustrative event economics · constant ticket price and cost per seat",
+  "unit": "USD",
+  "fixedCost": 7200,
+  "variableCost": 40,
+  "price": 100,
+  "quantity": 200
+}

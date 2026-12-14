@@ -1,0 +1,25 @@
+{
+  "title": "Preparing for a job interview",
+  "steps": [
+    {
+      "title": "Research the company",
+      "description": "Read the product pages, recent news, and the team's engineering blog.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Map your stories",
+      "description": "Pick three projects that show the skills the job description asks for.",
+      "icon": "tabler:notebook"
+    },
+    {
+      "title": "Practice out loud",
+      "description": "Rehearse answers with a friend and time each one to about two minutes.",
+      "icon": "tabler:microphone"
+    },
+    {
+      "title": "Prepare questions",
+      "description": "Ask about the team's goals, how success is measured, and what's next.",
+      "icon": "tabler:help"
+    }
+  ]
+}

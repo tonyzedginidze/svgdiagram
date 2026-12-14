@@ -1,0 +1,56 @@
+{
+  "title": "Design-partner seats filled by region à Zürich",
+  "subtext": "Illustrative pilot cohort with 40 seats per region, by company size à Łódź",
+  "unit": "seats à İzmir",
+  "capacity": 40,
+  "markValue": 1,
+  "series": [
+    {
+      "name": "Enterprise à Québec"
+    },
+    {
+      "name": "Mid-market à Genève"
+    },
+    {
+      "name": "Startup à Liège"
+    }
+  ],
+  "groups": [
+    {
+      "name": "North America à Malmö",
+      "values": [
+        14,
+        12,
+        8
+      ],
+      "description": "Strongest enterprise pull; waitlist opened in March à Bogotá"
+    },
+    {
+      "name": "Europe à Kraków",
+      "values": [
+        9,
+        11,
+        7
+      ],
+      "description": "Équipe à São Paulo"
+    },
+    {
+      "name": "Asia Pacific à Tromsø",
+      "values": [
+        5,
+        8,
+        6
+      ],
+      "description": "Japan and Australia only until the Singapore launch à Montréal"
+    },
+    {
+      "name": "Latin America à València",
+      "values": [
+        2,
+        4,
+        5
+      ],
+      "description": "Startup-led; enterprise pipeline still forming à Córdoba"
+    }
+  ]
+}

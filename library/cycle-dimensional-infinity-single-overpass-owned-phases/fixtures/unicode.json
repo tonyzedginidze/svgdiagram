@@ -1,0 +1,26 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "loops": [
+    "İzmir Prepare",
+    "Málaga Operate"
+  ],
+  "stages": [
+    {
+      "loop": "İzmir Prepare",
+      "title": "Genève Design"
+    },
+    {
+      "loop": "İzmir Prepare",
+      "title": "Örebro Test"
+    },
+    {
+      "loop": "Málaga Operate",
+      "title": "Zürich Deliver"
+    },
+    {
+      "loop": "Málaga Operate",
+      "title": "Łódź Learn"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Analytics platform roadmap implementation with the team responsible for delivery",
+  "subtext": "Horizons drawn to scale from today / Łódź",
+  "durationUnit": "months",
+  "horizons": [
+    {
+      "name": "Now requirements",
+      "duration": 24,
+      "points": [
+        "Self-serve dashboards requirements",
+        "Warehouse cost alerts requirements",
+        "SSO baseline and verify the result",
+        "Self-serve dashboards requirements"
+      ]
+    },
+    {
+      "name": "Next / Łódź",
+      "duration": 45,
+      "points": [
+        "Semantic run and verify the result",
+        "Organization-wide embedded reports",
+        "Row-level permissions requirements",
+        "Semantic run and verify the result"
+      ]
+    },
+    {
+      "name": "Production later",
+      "duration": 72,
+      "points": [
+        "Scheduled natural-language queries",
+        "models guide and verify the result",
+        "Scheduled natural-language queries",
+        "models guide and verify the result"
+      ]
+    },
+    {
+      "name": "Scheduled vision",
+      "duration": 120,
+      "points": [
+        "Production real-time event streams",
+        "Scheduled partner data marketplace",
+        "Production real-time event streams",
+        "Scheduled partner data marketplace"
+      ]
+    },
+    {
+      "name": "Now / Malmö",
+      "duration": 240,
+      "points": [
+        "Self-serve dashboards requirements",
+        "Warehouse cost alerts requirements",
+        "SSO baseline and verify the result",
+        "Self-serve dashboards requirements"
+      ]
+    }
+  ]
+}

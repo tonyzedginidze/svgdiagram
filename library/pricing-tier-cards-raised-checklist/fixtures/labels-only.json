@@ -1,0 +1,30 @@
+{
+  "title": "Support packages",
+  "tiers": [
+    {
+      "name": "Standard",
+      "features": [
+        "Email support",
+        "Help center",
+        "Two-day response"
+      ]
+    },
+    {
+      "name": "Priority",
+      "features": [
+        "Chat and email",
+        "Four-hour response",
+        "Quarterly check-in"
+      ]
+    },
+    {
+      "name": "Premier",
+      "features": [
+        "Phone, chat, and email",
+        "One-hour response",
+        "Named engineer",
+        "Onboarding workshop"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Geräteüberholung und Wiederbeschaffungskosten",
+  "subtext": "Illustrative Schadensersatzberechnung with the same retention for every event",
+  "unit": "EUR",
+  "retention": 18.12345678901234,
+  "limit": 35.123456789012344,
+  "claims": [
+    {
+      "label": "Geräteüberholung",
+      "lossAmount": 15.8
+    },
+    {
+      "label": "Lieferausfall",
+      "lossAmount": 45.82345678901235
+    },
+    {
+      "label": "Ersatzmaschinen",
+      "lossAmount": 70.21
+    }
+  ]
+}

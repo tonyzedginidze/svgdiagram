@@ -1,0 +1,130 @@
+{
+  "title": "Consumer loan review from application to payout, with identity and credit checks",
+  "subtext": "How the lending team at Harbor Credit Union handles a personal loan request from the moment it arrives until money moves",
+  "nodes": [
+    {
+      "id": "receive-loan-application",
+      "label": "Loan application arrives from the portal",
+      "kind": "start"
+    },
+    {
+      "id": "verify-borrower-identity",
+      "label": "Verify identity against the ID documents",
+      "kind": "process"
+    },
+    {
+      "id": "check-loan-amount-limits",
+      "label": "Is the loan amount under the review cap?",
+      "kind": "decision"
+    },
+    {
+      "id": "collect-credit-histories",
+      "label": "Pull the credit reports from two bureaus",
+      "kind": "process"
+    },
+    {
+      "id": "check-credit-score-limit",
+      "label": "Is the applicant score above 680 points?",
+      "kind": "decision"
+    },
+    {
+      "id": "prepare-repayment-tables",
+      "label": "Draft the loan terms and repayment table",
+      "kind": "process"
+    },
+    {
+      "id": "confirm-borrower-consent",
+      "label": "Does the borrower accept the loan terms?",
+      "kind": "decision"
+    },
+    {
+      "id": "send-approved-loan-funds",
+      "label": "Disburse funds to the borrower's account",
+      "kind": "process"
+    },
+    {
+      "id": "complete-loan-settlement",
+      "label": "Loan funded and the first payment is due",
+      "kind": "end"
+    },
+    {
+      "id": "review-large-application",
+      "label": "Send the file on to a senior underwriter",
+      "kind": "process"
+    },
+    {
+      "id": "request-a-loan-guarantor",
+      "label": "Ask the applicant to provide a co-signer",
+      "kind": "process"
+    },
+    {
+      "id": "revise-borrower-contract",
+      "label": "Sign revised terms with the loan officer",
+      "kind": "process"
+    }
+  ],
+  "edges": [
+    {
+      "from": "receive-loan-application",
+      "to": "verify-borrower-identity"
+    },
+    {
+      "from": "verify-borrower-identity",
+      "to": "check-loan-amount-limits"
+    },
+    {
+      "from": "check-loan-amount-limits",
+      "to": "collect-credit-histories",
+      "label": "Below loan cap"
+    },
+    {
+      "from": "check-loan-amount-limits",
+      "to": "review-large-application",
+      "label": "At or over cap"
+    },
+    {
+      "from": "collect-credit-histories",
+      "to": "check-credit-score-limit"
+    },
+    {
+      "from": "check-credit-score-limit",
+      "to": "prepare-repayment-tables",
+      "label": "Score over 680"
+    },
+    {
+      "from": "check-credit-score-limit",
+      "to": "request-a-loan-guarantor",
+      "label": "680 points max"
+    },
+    {
+      "from": "review-large-application",
+      "to": "prepare-repayment-tables"
+    },
+    {
+      "from": "request-a-loan-guarantor",
+      "to": "prepare-repayment-tables"
+    },
+    {
+      "from": "prepare-repayment-tables",
+      "to": "confirm-borrower-consent"
+    },
+    {
+      "from": "confirm-borrower-consent",
+      "to": "send-approved-loan-funds",
+      "label": "Terms accepted"
+    },
+    {
+      "from": "confirm-borrower-consent",
+      "to": "revise-borrower-contract",
+      "label": "Needs revision"
+    },
+    {
+      "from": "revise-borrower-contract",
+      "to": "send-approved-loan-funds"
+    },
+    {
+      "from": "send-approved-loan-funds",
+      "to": "complete-loan-settlement"
+    }
+  ]
+}

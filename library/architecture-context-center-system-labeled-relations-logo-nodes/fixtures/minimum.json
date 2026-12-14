@@ -1,0 +1,20 @@
+{
+  "system": {
+    "label": "App",
+    "icon": "tabler:app-window"
+  },
+  "actors": [
+    {
+      "label": "User",
+      "icon": "tabler:user",
+      "relation": "Uses"
+    }
+  ],
+  "externals": [
+    {
+      "label": "DB",
+      "icon": "tabler:database",
+      "relation": "Stores"
+    }
+  ]
+}

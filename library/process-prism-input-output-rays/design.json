@@ -1,0 +1,17 @@
+{
+  "id": "process-prism-input-output-rays",
+  "title": "Prism · one input into output perspectives",
+  "description": "Decompose one supplied input into 2–5 distinct output perspectives through a triangular prism. Inputs contains exactly one label up to 28 characters. Outputs have distinct labels up to 28 and independently optional specific descriptions up to 80. Rays express conceptual decomposition, not optical measurements or quantitative shares.",
+  "usageNote": "Decompose one supplied input into 2–5 distinct output perspectives through a triangular prism. Inputs contains exactly one label up to 28 characters. Outputs have distinct labels up to 28 and independently optional specific descriptions up to 80. Rays express conceptual decomposition, not optical measurements or quantitative shares.",
+  "categories": [
+    "process",
+    "framework"
+  ],
+  "sourceFile": "process-prism-input-output-rays.jsx",
+  "publication": {
+    "runId": "20261011T090812974Z-acf05242b2e1",
+    "reviewId": "20261011T172637173Z-d14d3f56e24b",
+    "draftSha256": "eba89cbe315af612446fbaf446ee7839d5e431bdcba33ee98928d68d6afb7db0",
+    "fontId": "inter"
+  }
+}

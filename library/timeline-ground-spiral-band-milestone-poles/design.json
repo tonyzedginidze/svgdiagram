@@ -1,0 +1,17 @@
+{
+  "id": "timeline-ground-spiral-band-milestone-poles",
+  "title": "Timeline · solid road spiralling out across the floor from the first date to the last · numbered flag poles at their exact elapsed time along the road · numbered dated labels in two columns",
+  "description": "A thick solid road lies on the floor in a widening spiral, starting tight at the centre on the first date and curling outward to the foreground on the last. Four to eight milestones stand on it as solid poles with numbered flags, each placed along the road's length in proportion to the time elapsed since the first date. Matching numbered labels with month and year, title and description read in date order, the earlier half in a column left of the spiral and the later half on the right.",
+  "usageNote": "Use for four to eight exactly dated milestones of something that grew over time: a company history, a product's evolution, a programme expanding, a research lab's discoveries. Distance along the road is elapsed time; the widening road is schematic and shows no amount. Not for undated or merely ordered steps, many events, durations or values (use a chart).",
+  "categories": [
+    "timeline",
+    "roadmap"
+  ],
+  "sourceFile": "timeline-ground-spiral-band-milestone-poles.jsx",
+  "publication": {
+    "runId": "20261210T204532142Z-42346de9453e",
+    "reviewId": "20261210T204818275Z-445dbbc077b2",
+    "draftSha256": "29a06bc96dff0164612da2d055b3acfc1ba2643829ce61ce785a4937c56029a8",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Growth portfolio across three horizons",
+  "subtext": "Fictional regional bank, illustrative strategy review",
+  "horizons": [
+    {
+      "description": "Évolution du marché",
+      "points": [
+        "Développer Zürich et Łódź",
+        "Étudier les besoins à İzmir"
+      ],
+      "name": "Présent"
+    },
+    {
+      "description": "Évolution du marché",
+      "points": [
+        "Développer Zürich et Łódź",
+        "Étudier les besoins à İzmir"
+      ],
+      "name": "Émergent"
+    },
+    {
+      "description": "Évolution du marché",
+      "points": [
+        "Développer Zürich et Łódź",
+        "Étudier les besoins à İzmir"
+      ],
+      "name": "À venir"
+    }
+  ]
+}

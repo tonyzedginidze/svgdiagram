@@ -1,0 +1,32 @@
+{
+  "hub": {
+    "label": "A",
+    "icon": "tabler:layers-linked"
+  },
+  "rings": [
+    {
+      "label": "A",
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "B",
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "C",
+      "title": "D",
+      "description": "E",
+      "icon": "tabler:users-group"
+    },
+    {
+      "label": "D",
+      "title": "E",
+      "description": "F",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

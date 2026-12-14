@@ -1,0 +1,16 @@
+{
+  "id": "framework-petal-lobes-owned-note-fields",
+  "title": "Framework · peer contribution petals · owned notes",
+  "description": "Equal peer contribution lobes meet at one shared subject, retaining short descriptions inside each full lobe.",
+  "usageNote": "Use for service contributions, shared programme principles or brand promises. Petals are peer fields with no cycle, chronology, parent-child hierarchy or measured share.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-petal-lobes-owned-note-fields.jsx",
+  "publication": {
+    "runId": "20261015T202325832Z-05147f346069",
+    "reviewId": "20261015T214007035Z-db51325b3cf3",
+    "draftSha256": "83abaf938661d4a8d84e837f4bc4ac3918c65a0353967fa75639ac8658cc61a3",
+    "fontId": "inter"
+  }
+}

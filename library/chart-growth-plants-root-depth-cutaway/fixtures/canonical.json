@@ -1,0 +1,15 @@
+{
+  "title": "Revenue grows on the roots we invest",
+  "subtext": "Illustrative product line: annual revenue against capital invested to date",
+  "valueLabel": "Annual revenue",
+  "rootLabel": "Capital invested to date",
+  "prefix": "$",
+  "suffix": "M",
+  "stages": [
+    { "label": "Year 1", "title": "Prototype", "description": "Two pilot customers test the beta while the core team builds", "value": 0.6, "rootValue": 2.5 },
+    { "label": "Year 2", "title": "First customers", "description": "Paid launch with 40 accounts and a two-person sales team", "value": 2.4, "rootValue": 5.5 },
+    { "label": "Year 3", "title": "Product-market fit", "description": "Renewals pass 90% and referrals bring a third of new deals", "value": 6.8, "rootValue": 9 },
+    { "label": "Year 4", "title": "Scale sales", "description": "Regional teams open in Europe and the partner channel launches", "value": 12.5, "rootValue": 12 },
+    { "label": "Year 5", "title": "Category expansion", "description": "A second product line sells into the installed base", "value": 19, "rootValue": 14 }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "title": "Zuständigkeitsprüfung",
+  "subtext": "Zuständigkeitsprüfung mit dem örtlichen Team abstimmen.",
+  "totalLabel": "Vertragsverlängerung",
+  "unit": "réservations",
+  "groups": [
+    {
+      "name": "Vertragsverlängerung",
+      "description": "Berechtigungsverwaltung vor der Freigabe prüfen."
+    },
+    {
+      "name": "Lieferantenauswahl",
+      "description": "Qualitätssicherungsplan vor der Freigabe prüfen."
+    },
+    {
+      "name": "Kapazitätsplanung",
+      "description": "Anforderungsmanagement mit dem örtlichen Team abstimmen."
+    },
+    {
+      "name": "Sicherheitsprüfung",
+      "description": "Bestandskundenbetreuung vor der Freigabe prüfen."
+    },
+    {
+      "name": "Ressourcenverteilung",
+      "description": "Vertragsverlängerung mit dem örtlichen Team abstimmen."
+    }
+  ],
+  "segments": [
+    {
+      "group": "Vertragsverlängerung",
+      "label": "Lieferantenauswahl",
+      "value": 5
+    },
+    {
+      "group": "Vertragsverlängerung",
+      "label": "Kapazitätsplanung",
+      "value": 5.25
+    },
+    {
+      "group": "Vertragsverlängerung",
+      "label": "Sicherheitsprüfung",
+      "value": 5.5
+    },
+    {
+      "group": "Vertragsverlängerung",
+      "label": "Kostenaufteilung",
+      "value": 5.75
+    },
+    {
+      "group": "Lieferantenauswahl",
+      "label": "Machbarkeitsstudie",
+      "value": 10
+    },
+    {
+      "group": "Lieferantenauswahl",
+      "label": "Einführungsphase",
+      "value": 10.25
+    },
+    {
+      "group": "Lieferantenauswahl",
+      "label": "Einsatzplanung",
+      "value": 10.5
+    },
+    {
+      "group": "Lieferantenauswahl",
+      "label": "Lieferantenauswahl",
+      "value": 10.75
+    },
+    {
+      "group": "Kapazitätsplanung",
+      "label": "Kapazitätsplanung",
+      "value": 15
+    },
+    {
+      "group": "Kapazitätsplanung",
+      "label": "Sicherheitsprüfung",
+      "value": 15.25
+    },
+    {
+      "group": "Kapazitätsplanung",
+      "label": "Kostenaufteilung",
+      "value": 15.5
+    },
+    {
+      "group": "Kapazitätsplanung",
+      "label": "Machbarkeitsstudie",
+      "value": 15.75
+    },
+    {
+      "group": "Sicherheitsprüfung",
+      "label": "Einführungsphase",
+      "value": 20
+    },
+    {
+      "group": "Sicherheitsprüfung",
+      "label": "Einsatzplanung",
+      "value": 20.25
+    },
+    {
+      "group": "Sicherheitsprüfung",
+      "label": "Lieferantenauswahl",
+      "value": 20.5
+    },
+    {
+      "group": "Sicherheitsprüfung",
+      "label": "Kapazitätsplanung",
+      "value": 20.75
+    },
+    {
+      "group": "Ressourcenverteilung",
+      "label": "Sicherheitsprüfung",
+      "value": 25
+    },
+    {
+      "group": "Ressourcenverteilung",
+      "label": "Kostenaufteilung",
+      "value": 25.25
+    },
+    {
+      "group": "Ressourcenverteilung",
+      "label": "Machbarkeitsstudie",
+      "value": 25.5
+    },
+    {
+      "group": "Ressourcenverteilung",
+      "label": "Einführungsphase",
+      "value": 25.75
+    }
+  ]
+}

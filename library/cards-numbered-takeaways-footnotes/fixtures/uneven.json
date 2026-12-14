@@ -1,0 +1,27 @@
+{
+  "title": "Principles for fair hiring",
+  "takeaways": [
+    {
+      "title": "Clear expectations",
+      "description": "Explain the role."
+    },
+    {
+      "title": "Exercises grounded in the real work",
+      "description": "Use a small realistic problem and explain how the team evaluates the response, so candidates understand the task.",
+      "footnote": "Hiring guide"
+    },
+    {
+      "title": "Consistent evaluation",
+      "description": "Use the same relevant criteria when reviewing candidates."
+    },
+    {
+      "title": "Accessible conversations",
+      "description": "Offer suitable adjustments.",
+      "footnote": "Candidate support"
+    },
+    {
+      "title": "Useful feedback",
+      "description": "Explain the decision with specific observations about the work rather than vague impressions."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Illustrative operations model",
+  "subtext": "The values and names are fictional.",
+  "target": 42,
+  "rows": [
+    {
+      "label": "Energiespeicherüberwachung",
+      "value": 42
+    },
+    {
+      "label": "Notstromversorgungseinheit",
+      "value": 52.57
+    },
+    {
+      "label": "Unterbrechungsüberbrückung",
+      "value": 33.12
+    }
+  ]
+}

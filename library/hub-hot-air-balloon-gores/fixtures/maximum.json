@@ -1,0 +1,37 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "satellites": [
+    {
+      "title": "Accelerate account setup",
+      "description": "Lead new customers from signup to a saved workflow they can run again with their own team.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Forecast renewal revenue",
+      "description": "Use renewal dates and fresh account activity to forecast renewals before owners reach out.",
+      "icon": "tabler:heart-rate-monitor"
+    },
+    {
+      "title": "Prompt adoption by teams",
+      "description": "Invite collaborators as soon as a project needs a reviewer and give each one a clear role.",
+      "icon": "tabler:users-plus"
+    },
+    {
+      "title": "Usage-based subscription",
+      "description": "Base subscription prices on automation runs and show pending charges as usage accumulates.",
+      "icon": "tabler:chart-arrows-vertical"
+    },
+    {
+      "title": "Review executive targets",
+      "description": "Review how product usage supports each buyer’s stated commercial goals at the next review.",
+      "icon": "tabler:presentation-analytics"
+    },
+    {
+      "title": "Connect CRM and invoices",
+      "description": "Sync CRM and invoice records so operators keep the same workflow for the accounts in scope",
+      "icon": "tabler:plug-connected"
+    }
+  ],
+  "goal": "Raise regional net revenue retention"
+}

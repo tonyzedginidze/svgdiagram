@@ -1,0 +1,18 @@
+{
+  "title": "Beispiel für Berichtsschulung",
+  "subtext": "Die beschriebenen Vorgänge sind frei erfunden.",
+  "steps": [
+    {
+      "title": "Anforderungsprüfung",
+      "description": "Erst die Qualitätsanforderungen für Eingangsbelege dokumentieren."
+    },
+    {
+      "title": "Betriebskostenrechnung",
+      "description": "Die Jahresabschlussberichterstattung im Team erläutern."
+    },
+    {
+      "title": "Vollständigkeitscheck",
+      "description": "Die Rechnungsprüfungsdokumentation mit der Buchhaltung abgleichen."
+    }
+  ]
+}

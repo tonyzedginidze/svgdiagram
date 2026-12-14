@@ -1,0 +1,58 @@
+{
+  "title": "How design and engineering collaborate",
+  "subtext": "Three shared concerns, with each discipline’s contribution on its own side.",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Designer"
+    },
+    {
+      "id": "n2",
+      "label": "Engineer"
+    },
+    {
+      "id": "n3",
+      "label": "Prototype"
+    },
+    {
+      "id": "n4",
+      "label": "Requirements"
+    },
+    {
+      "id": "n5",
+      "label": "User feedback"
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n3",
+      "label": "sketches"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "label": "implements"
+    },
+    {
+      "from": "n1",
+      "to": "n4",
+      "label": "clarifies"
+    },
+    {
+      "from": "n2",
+      "to": "n4",
+      "label": "tests"
+    },
+    {
+      "from": "n1",
+      "to": "n5",
+      "label": "interprets"
+    },
+    {
+      "from": "n2",
+      "to": "n5",
+      "label": "investigates"
+    }
+  ]
+}

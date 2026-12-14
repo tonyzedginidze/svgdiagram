@@ -1,0 +1,17 @@
+{
+  "id": "matrix-scenario-regret-relief",
+  "title": "Scenario regret · projected cost differences · worst-case comparison",
+  "description": "Each scenario has its own zero-regret baseline at the cheapest supplied option. Projected heights show extra cost and the top rail compares each option’s worst case.",
+  "usageNote": "Use for a closed comparison of three options under three scenarios on one cost basis. Every option–scenario pair needs a supplied cost.",
+  "categories": [
+    "matrix",
+    "comparison"
+  ],
+  "sourceFile": "matrix-scenario-regret-relief.jsx",
+  "publication": {
+    "runId": "20261127T222848268Z-321b0f90de50",
+    "reviewId": "20261127T225258805Z-96d354424cde",
+    "draftSha256": "b0584b877ea6817d8d04af48bc65d7ab0e52a6e1c4c5b1e142085d3748fa43c1",
+    "fontId": "inter"
+  }
+}

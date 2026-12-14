@@ -1,0 +1,12 @@
+{
+  "title": "From addressable users to the pilot segment",
+  "subtext": "Fictional fitness app, monthly active users",
+  "valueLabel": "Monthly active users",
+  "suffix": "M",
+  "layers": [
+    { "label": "Smartphone owners", "value": 48, "description": "Adults in the five launch countries" },
+    { "label": "Fitness app users", "value": 15.5, "description": "Opened any fitness app in the last month" },
+    { "label": "Paying subscribers", "value": 2.1, "description": "Pay for at least one fitness subscription" },
+    { "label": "Pilot segment", "value": 0.012, "description": "Subscribers in the three pilot cities" }
+  ]
+}

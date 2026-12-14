@@ -1,0 +1,17 @@
+{
+  "id": "chart-mirrored-age-pyramid",
+  "title": "Chart · mirrored age pyramid · central label spine with total callout · stepped earlier-period silhouette · gain and shortfall segments",
+  "description": "Two nonnegative series per ordered band extend left and right from a central spine that carries the band labels, a derived total callout and the unit, on one shared symmetric scale. The current period is drawn as tinted bars with accent edges and rounded outer ends; the earlier period is a continuous stepped silhouette over both halves, with the gain beyond it filled solid and the shortfall inside it left as a dotted empty slot. Side headers carry derived side totals and changes.",
+  "usageNote": "For age or tenure structure compared across two periods: workforce or customer base by age band and gender or business unit, population pyramids, membership by tenure band and plan, patient mix by age and sex. Values share one unit and basis on both sides and in both periods; totals and changes are computed. Not for signed values, unrelated categories without an order, more than two periods, or mixed units.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-mirrored-age-pyramid.jsx",
+  "publication": {
+    "runId": "20261205T163646071Z-93d42eb9e977",
+    "reviewId": "20261205T173105854Z-4d8770405c7e",
+    "draftSha256": "aa84377f9a71ed415a15492943f0d99d04fe1a2e103c7694cfd1a336c506b842",
+    "fontId": "inter"
+  }
+}

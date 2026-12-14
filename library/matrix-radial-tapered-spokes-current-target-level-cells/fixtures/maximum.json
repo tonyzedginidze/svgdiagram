@@ -1,0 +1,56 @@
+{
+  "title": "Illustrative example of our activities and relationship supporting key decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "currentLabel": "Current position",
+  "targetLabel": "Planned position",
+  "levelLabel": "Shared capability levels",
+  "levels": [
+    {
+      "name": "Initial assessment"
+    },
+    {
+      "name": "Locally maintained"
+    },
+    {
+      "name": "Formally evaluated"
+    },
+    {
+      "name": "Fully standardized"
+    },
+    {
+      "name": "Continuously owned"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Identify suitable topics",
+      "currentLevel": "Initial assessment",
+      "targetLevel": "Continuously owned"
+    },
+    {
+      "name": "Gather relevant evidence",
+      "currentLevel": "Locally maintained",
+      "targetLevel": "Continuously owned"
+    },
+    {
+      "name": "Compare feasible options",
+      "currentLevel": "Formally evaluated",
+      "targetLevel": "Continuously owned"
+    },
+    {
+      "name": "Review incoming requests",
+      "currentLevel": "Fully standardized",
+      "targetLevel": "Continuously owned"
+    },
+    {
+      "name": "Community learning teams",
+      "currentLevel": "Continuously owned",
+      "targetLevel": "Continuously owned"
+    },
+    {
+      "name": "Independent study groups",
+      "currentLevel": "Initial assessment",
+      "targetLevel": "Continuously owned"
+    }
+  ]
+}

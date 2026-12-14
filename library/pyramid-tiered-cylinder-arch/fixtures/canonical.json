@@ -1,0 +1,31 @@
+{
+  "title": "Enterprise AI rollout arc",
+  "subtext": "Illustrative five-stage progression from baseline readiness to sustained governance",
+  "stages": [
+    {
+      "title": "Baseline readiness",
+      "description": "Audit data quality, access controls, and target workflows",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Capability design",
+      "description": "Select models, guardrails, and human review checkpoints",
+      "icon": "tabler:cpu"
+    },
+    {
+      "title": "Production launch",
+      "description": "Deploy core assistant across priority business teams",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Workflow integration",
+      "description": "Embed prompts and telemetry into daily operating tools",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Sustained governance",
+      "description": "Monitor drift, measure ROI, and refresh model policies",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

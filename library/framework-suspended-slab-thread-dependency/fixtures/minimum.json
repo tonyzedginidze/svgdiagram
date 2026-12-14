@@ -1,0 +1,23 @@
+{
+  "subject": {
+    "title": "A"
+  },
+  "supports": [
+    {
+      "label": "A",
+      "value": 0.01,
+      "status": "held"
+    },
+    {
+      "label": "B",
+      "value": 0.01,
+      "status": "held"
+    },
+    {
+      "label": "C",
+      "value": 0.01,
+      "status": "at risk"
+    }
+  ],
+  "valueLabel": "A"
+}

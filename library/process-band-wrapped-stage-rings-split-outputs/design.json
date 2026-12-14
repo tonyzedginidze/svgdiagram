@@ -1,0 +1,17 @@
+{
+  "id": "process-band-wrapped-stage-rings-split-outputs",
+  "title": "Process · one thick band threaded through solid stage rings · splits into output ribbons as wide as their shares · stage and output labels",
+  "description": "One thick band, as wide as the supplied total, runs left to right through two to five solid rings wrapped around it, one per stage in order, each ring passing in front of the band and behind it. After the last ring the band splits into two to five output ribbons whose widths are exactly the outputs' shares of the band, each ending in a tapered tip beside its name, amount and share.",
+  "usageNote": "Use for a whole that passes through ordered stages and then divides into supplied outputs that add up to it: leads through qualification into accepted, nurture and disqualified, records through a data pipeline into loaded, quarantined and rejected, a production batch through checks into product grades, a budget through approvals into allocations. Ring spacing shows order only, never time or loss; ribbon widths carry the amounts. Not for stages that each lose volume (use a funnel), outputs that do not add up to the total, or outputs under a twentieth of it.",
+  "categories": [
+    "process",
+    "funnel"
+  ],
+  "sourceFile": "process-band-wrapped-stage-rings-split-outputs.jsx",
+  "publication": {
+    "runId": "20261210T204532143Z-d5ac79844212",
+    "reviewId": "20261210T204840616Z-782f56921828",
+    "draftSha256": "f28846aec6db8f275e16b42f5d4dc81dc034a9979b08a518bae2b25058da7139",
+    "fontId": "inter"
+  }
+}

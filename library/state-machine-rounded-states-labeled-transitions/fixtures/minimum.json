@@ -1,0 +1,32 @@
+{
+  "states": [
+    {
+      "id": "a",
+      "kind": "start"
+    },
+    {
+      "id": "b",
+      "kind": "state",
+      "name": "B"
+    },
+    {
+      "id": "c",
+      "kind": "state",
+      "name": "C"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "a",
+      "to": "b"
+    },
+    {
+      "from": "b",
+      "to": "c"
+    },
+    {
+      "from": "c",
+      "to": "b"
+    }
+  ]
+}

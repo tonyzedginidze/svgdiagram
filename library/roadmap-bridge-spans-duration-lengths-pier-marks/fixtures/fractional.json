@@ -1,0 +1,18 @@
+{
+  "title": "Illustrative fractional durations",
+  "unit": "days",
+  "phases": [
+    {
+      "name": "Prepare",
+      "duration": 0.5
+    },
+    {
+      "name": "Build",
+      "duration": 1.25
+    },
+    {
+      "name": "Review",
+      "duration": 0.75
+    }
+  ]
+}

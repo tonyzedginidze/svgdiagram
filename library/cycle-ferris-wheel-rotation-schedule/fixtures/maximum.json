@@ -1,0 +1,60 @@
+{
+  "title": "Service ownership, member availability, and the current on-call rotation",
+  "subtext": "The wheel shows the handover order for the pager and identifies the people covering or temporarily leaving the rota.",
+  "members": [
+    {
+      "name": "Priya Raman Becker",
+      "kind": "available"
+    },
+    {
+      "name": "Marcus James Locke",
+      "kind": "available"
+    },
+    {
+      "name": "Clara Jeanne Baird",
+      "kind": "away"
+    },
+    {
+      "name": "Daniel Owen Parker",
+      "kind": "available"
+    },
+    {
+      "name": "Aiko Noelle Becker",
+      "kind": "available"
+    },
+    {
+      "name": "Lena Miriam Walker",
+      "kind": "available"
+    },
+    {
+      "name": "Sofia Ellen Parker",
+      "kind": "away"
+    },
+    {
+      "name": "Ravi Joseph Miller",
+      "kind": "available"
+    },
+    {
+      "name": "Elise Renee Parker",
+      "kind": "available"
+    },
+    {
+      "name": "Elena Marie Miller",
+      "kind": "available"
+    },
+    {
+      "name": "David Jason Parker",
+      "kind": "away"
+    },
+    {
+      "name": "Mallory Jean Baker",
+      "kind": "available"
+    }
+  ],
+  "currentMember": "Daniel Owen Parker",
+  "duration": 999,
+  "durationUnit": "working days",
+  "currentLabel": "Core on call now",
+  "availableLabel": "Global available",
+  "awayLabel": "Independent away"
+}

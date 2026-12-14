@@ -1,0 +1,16 @@
+{
+  "id": "process-loop-the-loop-track",
+  "title": "Process · thick track running left to right · repeated steps as full vertical loops crossing over themselves · icon and repeat rule on a disc in each loop · markers for single steps · labels below",
+  "description": "One constant-width track with real thickness runs left to right and ends in an arrowhead: its front face carries the band, lit top walls run along every upward edge and shaded side walls along every edge facing right. At each repeated step the track climbs into a full vertical loop like a roller coaster's and comes back down onto the base line, shifted toward the viewer so its exit passes over its entry; between loops it eases back. Each loop is painted in its step's color, with a disc in its centre holding the step's icon badge and its supplied repeat rule. Single steps are markers on the flat track, and every step's label and description sit below the track under its loop or marker.",
+  "usageNote": "Use for a linear process with two to four steps that repeat before the process moves on: product discovery and delivery with prototype rounds and sprints, hiring with interview rounds, content production with review cycles, manufacturing with test-and-fix runs, sales with negotiation rounds. The repeat rule is shown as supplied (a count or an until-condition); loop size is the same for every loop and says nothing about how many times it repeats. Not for a whole cycle with no start and end, branching flows, dated timelines or quantities.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-loop-the-loop-track.jsx",
+  "publication": {
+    "runId": "20261205T170211674Z-7f6eac055b48",
+    "reviewId": "20261205T173356058Z-84dbf2894f93",
+    "draftSha256": "5b63b6a7e5fb1730b431a1f67ab4c5f0709402b6e619eefbbffb0efc32eda93a",
+    "fontId": "inter"
+  }
+}

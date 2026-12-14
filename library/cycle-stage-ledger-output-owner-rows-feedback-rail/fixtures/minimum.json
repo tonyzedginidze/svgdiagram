@@ -1,0 +1,53 @@
+{
+  "title": null,
+  "subtext": null,
+  "center": "Ship",
+  "centerLabel": "Goal",
+  "stages": [
+    {
+      "id": "a",
+      "title": "Plan",
+      "description": "Pick",
+      "owner": "Ana"
+    },
+    {
+      "id": "b",
+      "title": "Build",
+      "description": "Make",
+      "owner": "Bo"
+    },
+    {
+      "id": "c",
+      "title": "Check",
+      "description": "Test",
+      "owner": "Cy"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "x",
+      "stage": "a",
+      "title": "List",
+      "description": "Tasks"
+    },
+    {
+      "id": "y",
+      "stage": "b",
+      "title": "Build",
+      "description": "Code"
+    },
+    {
+      "id": "z",
+      "stage": "c",
+      "title": "Notes",
+      "description": "Gaps"
+    }
+  ],
+  "edges": [
+    {
+      "from": "z",
+      "to": "a",
+      "label": "Next"
+    }
+  ]
+}

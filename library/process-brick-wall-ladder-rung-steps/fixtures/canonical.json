@@ -1,0 +1,18 @@
+{
+  "title": "Getting over the EU market entry wall",
+  "subtext": "Four blockers stand between our device and its first EU sale",
+  "blockersLabel": "EU market entry",
+  "blockers": [
+    { "label": "No local distributor" },
+    { "label": "CE marking not yet granted" },
+    { "label": "Labels only in English" },
+    { "label": "Unknown brand with buyers" }
+  ],
+  "steps": [
+    { "title": "Map the rules", "description": "List every directive and standard that applies to the device class" },
+    { "title": "Certify", "description": "Run conformity tests with a notified body and file the CE technical file" },
+    { "title": "Localize", "description": "Translate labels and manuals into German, French and Italian" },
+    { "title": "Sign a distributor", "description": "Agree terms with one importer covering the DACH region" },
+    { "title": "Win reference sites", "description": "Place pilot units in three clinics that buyers already trust" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Speed vs. reliability trade-off",
+  "subtext": "Two counterbalancing engineering forces shaping every release cycle",
+  "sides": [
+    {
+      "label": "Delivery Velocity",
+      "description": "Shipping smaller, frequent changes to validate customer value early and sustain product momentum.",
+      "icon": "tabler:rocket",
+      "points": [
+        "Daily trunk deployments behind feature flags",
+        "Shortened feedback loops with design partners",
+        "Higher exposure to edge-case regressions"
+      ]
+    },
+    {
+      "label": "System Stability",
+      "description": "Protecting uptime, latency budgets, and data integrity across high-volume production traffic.",
+      "icon": "tabler:shield-check",
+      "points": [
+        "Automated soak tests and canary rollbacks",
+        "Strict error-budget gates before release",
+        "Longer lead time for architectural changes"
+      ]
+    }
+  ]
+}

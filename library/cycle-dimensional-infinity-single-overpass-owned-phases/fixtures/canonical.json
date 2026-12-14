@@ -1,0 +1,11 @@
+{
+  "title": "Design, deliver, and keep learning",
+  "subtext": "Illustrative continuous improvement cycle",
+  "loops": ["Prepare", "Operate"],
+  "stages": [
+    { "loop": "Prepare", "title": "Design" },
+    { "loop": "Prepare", "title": "Test" },
+    { "loop": "Operate", "title": "Deliver" },
+    { "loop": "Operate", "title": "Learn" }
+  ]
+}

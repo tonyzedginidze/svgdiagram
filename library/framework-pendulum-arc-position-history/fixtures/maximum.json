@@ -1,0 +1,51 @@
+{
+  "title": "How workplace policy swung from permanent desks to hybrid schedules and back",
+  "subtext": "Positions show management policy from office first to remote first. The same scale applies to every observation shown.",
+  "axis": {
+    "label": "Workplace policy stance",
+    "low": "Office-led schedules",
+    "high": "Remote-led schedules"
+  },
+  "entries": [
+    {
+      "label": "Open-plan move",
+      "description": "Every employee gets a permanent desk",
+      "value": -100
+    },
+    {
+      "label": "Hot desks open",
+      "description": "Desk share starts for regional staff",
+      "value": -62
+    },
+    {
+      "label": "Offices closed",
+      "description": "Lockdown sends the whole team home",
+      "value": -8
+    },
+    {
+      "label": "Remote default",
+      "description": "Home is now the primary workplace",
+      "value": 100
+    },
+    {
+      "label": "First new rota",
+      "description": "Booked desks return for group work",
+      "value": 75
+    },
+    {
+      "label": "Three-day week",
+      "description": "Three office days are now required",
+      "value": -12
+    },
+    {
+      "label": "Mandate issued",
+      "description": "Attendance monitored every quarter",
+      "value": -81
+    },
+    {
+      "label": "Regional pilot",
+      "description": "Regional leads choose a single day",
+      "value": -45
+    }
+  ]
+}

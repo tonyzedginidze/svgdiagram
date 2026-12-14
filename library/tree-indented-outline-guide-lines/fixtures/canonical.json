@@ -1,0 +1,53 @@
+{
+  "title": "Example platform documentation",
+  "subtext": "Sections organized by subject, with client details nested beneath their parent",
+  "nodes": [
+    {
+      "id": "guide",
+      "label": "Platform guide",
+      "description": "Reference documentation for a sample web application"
+    },
+    {
+      "id": "client",
+      "parent": "guide",
+      "label": "Browser application",
+      "description": "Pages, editing tools and local preferences"
+    },
+    {
+      "id": "navigation",
+      "parent": "client",
+      "label": "Navigation",
+      "description": "Routes and page entry points"
+    },
+    {
+      "id": "editing",
+      "parent": "client",
+      "label": "Document editing",
+      "description": "Creating documents and reviewing changes"
+    },
+    {
+      "id": "api",
+      "parent": "guide",
+      "label": "API reference",
+      "description": "Requests, responses and error formats"
+    },
+    {
+      "id": "operations",
+      "parent": "guide",
+      "label": "Operations",
+      "description": "Deployment and routine maintenance"
+    },
+    {
+      "id": "deployment",
+      "parent": "operations",
+      "label": "Deployment",
+      "description": "Environment configuration and release steps"
+    },
+    {
+      "id": "recovery",
+      "parent": "operations",
+      "label": "Recovery",
+      "description": "Restoring data from a recorded backup"
+    }
+  ]
+}

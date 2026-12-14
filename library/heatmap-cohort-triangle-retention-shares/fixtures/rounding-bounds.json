@@ -1,0 +1,48 @@
+{
+  "title": "Repeat buyers by first-order week",
+  "subtext": "Illustrative counts at the rounding limits of the share labels",
+  "periods": [
+    "Week 0",
+    "Week 1",
+    "Week 2",
+    "Week 3"
+  ],
+  "countLabel": "Buyers",
+  "averageLabel": "Weighted average",
+  "cohorts": [
+    {
+      "name": "Week of Mar 2",
+      "count": 250000,
+      "values": [
+        250000,
+        1900,
+        1200,
+        0
+      ]
+    },
+    {
+      "name": "Week of Mar 9",
+      "count": 12000,
+      "values": [
+        11990,
+        11900,
+        6000
+      ]
+    },
+    {
+      "name": "Week of Mar 16",
+      "count": 9007199254740991,
+      "values": [
+        9007199254740990,
+        4503599627370495
+      ]
+    },
+    {
+      "name": "Week of Mar 23",
+      "count": 1,
+      "values": [
+        0
+      ]
+    }
+  ]
+}

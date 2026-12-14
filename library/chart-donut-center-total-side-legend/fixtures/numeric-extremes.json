@@ -1,0 +1,13 @@
+{
+  "title": "Positive amounts at numeric limits",
+  "segments": [
+    {
+      "label": "Subnormal",
+      "value": 5e-324
+    },
+    {
+      "label": "Large",
+      "value": 1e+308
+    }
+  ]
+}

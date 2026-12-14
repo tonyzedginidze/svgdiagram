@@ -1,0 +1,17 @@
+{
+  "id": "journey-chevron-lanes-emotion-wave",
+  "title": "Customer journey · interlocking chevron stages · ordinal emotion wave · touchpoint and opportunity lanes",
+  "description": "A columnar journey map headed by numbered, interlocking directional stage chevrons and short stage summaries, above a three-lane matrix pairing an ordinal emotional journey wave (named feeling medallions linked by smooth gradient S-curves) with icon-grid touchpoints and bulleted opportunities per stage.",
+  "usageNote": "Suits end-to-end experience maps of 3–5 sequential stages where each stage combines an observed ordinal feeling, 1–3 touchpoint channels with icons, and 1–3 actionable opportunities: customer journeys, patient care pathways, employee onboarding experiences, B2B buyer journeys, and support escalation journeys. Emotional levels are named ordinal categories (never numeric scores); stages without an observed feeling stay visibly unrecorded. Not for branching flows or quantitative charts.",
+  "categories": [
+    "journey",
+    "process"
+  ],
+  "sourceFile": "journey-chevron-lanes-emotion-wave.jsx",
+  "publication": {
+    "runId": "20261129T195550737Z-2be203fb3014",
+    "reviewId": "20261129T200349283Z-50263a69477b",
+    "draftSha256": "b4f7203bc5e783f2ab3c4950d844d9a205a269496ec7120df1a4445add5a22ec",
+    "fontId": "inter"
+  }
+}

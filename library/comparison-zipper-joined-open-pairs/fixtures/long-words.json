@@ -1,0 +1,50 @@
+{
+  "title": "Illustrative example",
+  "sides": [
+    {
+      "name": "Telecommunications"
+    },
+    {
+      "name": "Electromechanical"
+    }
+  ],
+  "remainingLabel": "Still independent",
+  "rows": [
+    {
+      "left": {
+        "label": "Configuration-management"
+      },
+      "right": {
+        "label": "Interdepartmental scheduling"
+      },
+      "checked": true
+    },
+    {
+      "left": {
+        "label": "Documentation"
+      },
+      "right": {
+        "label": "Authentication"
+      },
+      "checked": true
+    },
+    {
+      "left": {
+        "label": "Internationalization"
+      },
+      "right": {
+        "label": "Industrialization"
+      },
+      "checked": false
+    },
+    {
+      "left": {
+        "label": "Acknowledgement"
+      },
+      "right": {
+        "label": "Authorization"
+      },
+      "checked": false
+    }
+  ]
+}

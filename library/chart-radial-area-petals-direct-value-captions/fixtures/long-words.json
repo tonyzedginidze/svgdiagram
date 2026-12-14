@@ -1,0 +1,21 @@
+{
+  "unit": "Weiterbildung",
+  "nodes": [
+    {
+      "label": "Internationalisierung",
+      "value": 400
+    },
+    {
+      "label": "Veranstaltungsplanung",
+      "value": 300
+    },
+    {
+      "label": "Mitarbeiterentwicklung",
+      "value": 200
+    },
+    {
+      "label": "Wissensmanagement",
+      "value": 400
+    }
+  ]
+}

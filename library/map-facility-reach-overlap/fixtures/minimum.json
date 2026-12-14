@@ -1,0 +1,20 @@
+{
+  "unit": "m",
+  "width": 1,
+  "depth": 1,
+  "sites": [
+    {
+      "name": "A",
+      "x": 0,
+      "y": 0,
+      "reachRadius": 1
+    },
+    {
+      "name": "B",
+      "x": 1,
+      "y": 1,
+      "reachRadius": 1
+    }
+  ],
+  "waypoints": []
+}

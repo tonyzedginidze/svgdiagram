@@ -1,0 +1,31 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "steps": [
+    {
+      "label": "Kunden-zufriedenheit",
+      "description": "Platform-modernization",
+      "date": "January"
+    },
+    {
+      "label": "Release-management",
+      "description": "Sicherheitsüberprüfung",
+      "date": "February"
+    },
+    {
+      "label": "Sicherheits-prüfung",
+      "description": "Arbeitsplatzgestaltung",
+      "date": "September"
+    },
+    {
+      "label": "Nutzer-forschung",
+      "description": "Service-level/targets",
+      "date": "November"
+    },
+    {
+      "label": "Betriebs-bereitschaft",
+      "description": "Zuständigkeitsbereich",
+      "date": "January"
+    }
+  ]
+}

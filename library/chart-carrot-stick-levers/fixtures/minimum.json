@@ -1,0 +1,22 @@
+{
+  "leftLabel": "A",
+  "rightLabel": "B",
+  "valueLabel": "C",
+  "bars": [
+    {
+      "label": "D",
+      "kind": "stick",
+      "value": 1
+    },
+    {
+      "label": "E",
+      "kind": "carrot",
+      "value": 1
+    },
+    {
+      "label": "F",
+      "kind": "stick",
+      "value": 1
+    }
+  ]
+}

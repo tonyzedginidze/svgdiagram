@@ -1,0 +1,143 @@
+{
+  "groups": [
+    {
+      "name": "Foundation models"
+    },
+    {
+      "name": "Coding assistants"
+    },
+    {
+      "name": "Writing and language"
+    },
+    {
+      "name": "Image, video and voice"
+    },
+    {
+      "name": "Search and answers"
+    },
+    {
+      "name": "Agents and automation"
+    },
+    {
+      "name": "Sales and support"
+    }
+  ],
+  "entries": [
+    {
+      "name": "OpenAI",
+      "group": "Foundation models"
+    },
+    {
+      "name": "Anthropic",
+      "group": "Foundation models"
+    },
+    {
+      "name": "Google Gemini",
+      "group": "Foundation models"
+    },
+    {
+      "name": "Mistral AI",
+      "group": "Foundation models"
+    },
+    {
+      "name": "Meta Llama",
+      "group": "Foundation models"
+    },
+    {
+      "name": "DeepSeek",
+      "group": "Foundation models"
+    },
+    {
+      "name": "GitHub Copilot",
+      "group": "Coding assistants"
+    },
+    {
+      "name": "Cursor",
+      "group": "Coding assistants"
+    },
+    {
+      "name": "Windsurf",
+      "group": "Coding assistants"
+    },
+    {
+      "name": "Replit",
+      "group": "Coding assistants"
+    },
+    {
+      "name": "Notion AI",
+      "group": "Writing and language"
+    },
+    {
+      "name": "Grammarly",
+      "group": "Writing and language"
+    },
+    {
+      "name": "DeepL",
+      "group": "Writing and language"
+    },
+    {
+      "name": "Midjourney",
+      "group": "Image, video and voice"
+    },
+    {
+      "name": "Runway",
+      "group": "Image, video and voice"
+    },
+    {
+      "name": "Stability AI",
+      "group": "Image, video and voice"
+    },
+    {
+      "name": "Adobe Firefly",
+      "group": "Image, video and voice"
+    },
+    {
+      "name": "Canva",
+      "group": "Image, video and voice"
+    },
+    {
+      "name": "ElevenLabs",
+      "group": "Image, video and voice"
+    },
+    {
+      "name": "Perplexity",
+      "group": "Search and answers"
+    },
+    {
+      "name": "Grok",
+      "group": "Search and answers"
+    },
+    {
+      "name": "Zapier",
+      "group": "Agents and automation"
+    },
+    {
+      "name": "n8n",
+      "group": "Agents and automation"
+    },
+    {
+      "name": "Make",
+      "group": "Agents and automation"
+    },
+    {
+      "name": "LangChain",
+      "group": "Agents and automation"
+    },
+    {
+      "name": "LlamaIndex",
+      "group": "Agents and automation"
+    },
+    {
+      "name": "Salesforce",
+      "group": "Sales and support"
+    },
+    {
+      "name": "Gong",
+      "group": "Sales and support"
+    },
+    {
+      "name": "Intercom",
+      "group": "Sales and support"
+    }
+  ]
+}

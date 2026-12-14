@@ -1,0 +1,31 @@
+{
+  "strengths": {
+    "label": "A",
+    "points": [
+      "x",
+      "y"
+    ]
+  },
+  "weaknesses": {
+    "label": "B",
+    "points": [
+      "x",
+      "y"
+    ]
+  },
+  "opportunities": {
+    "label": "C",
+    "points": [
+      "x",
+      "y"
+    ]
+  },
+  "threats": {
+    "label": "D",
+    "points": [
+      "x",
+      "y"
+    ]
+  },
+  "center": "x"
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Service availability outlook",
+  "subtext": "Monthly uptime with supplied capacity-plan scenarios",
+  "categories": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep"
+  ],
+  "values": [
+    99.71,
+    99.82,
+    99.64,
+    99.88,
+    99.9,
+    99.86
+  ],
+  "valueLabel": "Measured",
+  "forecastLabel": "Projected",
+  "scenarios": [
+    {
+      "name": "Without upgrade",
+      "values": [
+        99.8,
+        99.75,
+        99.7
+      ]
+    },
+    {
+      "name": "Phased upgrade",
+      "values": [
+        99.9,
+        99.92,
+        99.94
+      ]
+    },
+    {
+      "name": "Full upgrade",
+      "values": [
+        99.93,
+        99.96,
+        99.98
+      ]
+    }
+  ],
+  "suffix": "%"
+}

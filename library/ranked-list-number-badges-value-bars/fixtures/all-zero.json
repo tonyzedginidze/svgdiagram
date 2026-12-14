@@ -1,0 +1,21 @@
+{
+  "title": "Teams tied on zero unresolved incidents",
+  "suffix": "incidents",
+  "entries": [
+    {
+      "rank": 1,
+      "label": "Core services",
+      "value": 0
+    },
+    {
+      "rank": 1,
+      "label": "Customer support",
+      "value": 0
+    },
+    {
+      "rank": 1,
+      "label": "Infrastructure",
+      "value": 0
+    }
+  ]
+}

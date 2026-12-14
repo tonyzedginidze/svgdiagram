@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative regional rollout assessment for a fictional weekly delivery network",
+  "subtext": "The fictional weekly team records regional rollout results across the region before handing ownership to the local team.",
+  "steps": [
+    {
+      "title": "Scope rollout coordination",
+      "description": "Define staff coverage with the team before approving the next phase.",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "title": "Weekly design requirements",
+      "description": "Plan the current plan with the team before approving the next phase.",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Monthly prepare assessment",
+      "description": "Test site readiness with team leads before approving the next phase.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Monthly pilot requirements",
+      "description": "Measure readiness checks with the pilot team before the next review.",
+      "icon": "tabler:clock"
+    },
+    {
+      "title": "Weekly validate validation",
+      "description": "Launch the service checklist with team leads before the next review.",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

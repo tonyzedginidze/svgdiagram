@@ -1,0 +1,17 @@
+{
+  "title": "Délai d’arrivée à l’entrepôt de Zürich",
+  "subtext": "Échantillon hypothétique · livraisons depuis Łódź et İzmir",
+  "label": "Délai d’arrivée",
+  "unit": "journées",
+  "start": 0,
+  "binWidth": 2,
+  "threshold": 4,
+  "counts": [
+    3,
+    8,
+    13,
+    11,
+    3,
+    1
+  ]
+}

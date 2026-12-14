@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Chiffre d’affaires",
+  "categories": [
+    "Févr.",
+    "Août",
+    "Déc.",
+    "Noël"
+  ],
+  "series": [
+    {
+      "label": "Été",
+      "values": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "label": "Année",
+      "values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "suffix": "en euros"
+}

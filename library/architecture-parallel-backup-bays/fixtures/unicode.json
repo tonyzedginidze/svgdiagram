@@ -1,0 +1,34 @@
+{
+  "title": "Deux équipes peuvent déclencher l’alerte",
+  "subtext": "Exemple fictif avec pannes indépendantes et période commune",
+  "stages": [
+    {
+      "label": "Réception d’alerte"
+    },
+    {
+      "label": "Déclenchement"
+    }
+  ],
+  "routes": [
+    {
+      "label": "Hôtel de Zürich",
+      "stage": "Réception d’alerte",
+      "probability": 97
+    },
+    {
+      "label": "Ligne de Łódź",
+      "stage": "Réception d’alerte",
+      "probability": 80
+    },
+    {
+      "label": "Équipe de sûreté",
+      "stage": "Déclenchement",
+      "probability": 99.999999
+    },
+    {
+      "label": "Équipe médicale",
+      "stage": "Déclenchement",
+      "probability": 0.9
+    }
+  ]
+}

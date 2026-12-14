@@ -1,0 +1,36 @@
+{
+  "title": "Onion architecture",
+  "hub": {
+    "title": "Domain model",
+    "icon": "tabler:box"
+  },
+  "rings": [
+    {
+      "name": "Domain services",
+      "points": [
+        "Pricing rules",
+        "Order policies"
+      ]
+    },
+    {
+      "name": "Application services",
+      "points": [
+        "Use cases",
+        "Commands",
+        "Queries",
+        "Validation"
+      ]
+    },
+    {
+      "name": "Infrastructure and UI",
+      "points": [
+        "Database",
+        "Web API",
+        "Message queue",
+        "Email",
+        "Admin UI",
+        "Tests"
+      ]
+    }
+  ]
+}

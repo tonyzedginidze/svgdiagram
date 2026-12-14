@@ -1,0 +1,16 @@
+{
+  "id": "chart-prism-split-proportional-beams",
+  "title": "Chart · one beam entering a solid glass prism · fan of beams each as thick as its share · labels at each beam's end",
+  "description": "A neutral beam as thick as the whole enters a projected triangular glass prism, shows through it, and leaves its far face as three to seven colored slab beams fanning apart. Each beam's thickness is exactly its value's share of the whole, so together they match the entering beam; each ends level with its label, value, share and description.",
+  "usageNote": "Use for one whole split into three to seven parts that add up to it exactly: a budget into allocations, a market into segments, revenue by source, survey responses by theme, a team's hours across work. Fan angles show order only. Not for flows that lose or gain along the way, multistage flows, change over time or parts below 4% of the whole.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-prism-split-proportional-beams.jsx",
+  "publication": {
+    "runId": "20261210T202819732Z-70f4582386b8",
+    "reviewId": "20261210T203020346Z-9f3a5310ec09",
+    "draftSha256": "21e8d00c6de9b25784ac6e43f9fa18a88d1aa20061ad3eb98a80ebc51b6af156",
+    "fontId": "inter"
+  }
+}

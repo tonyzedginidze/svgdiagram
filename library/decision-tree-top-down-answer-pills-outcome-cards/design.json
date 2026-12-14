@@ -1,0 +1,17 @@
+{
+  "id": "decision-tree-top-down-answer-pills-outcome-cards",
+  "title": "Decision tree · top-down · question diamonds · answer pills · outcome icon cards",
+  "description": "A top-down decision tree with measured question diamonds, answer pills on separate child drops, and outcome cards holding an icon, title, and optional description. A flat panel keeps the graph readable across supported materials and border choices.",
+  "usageNote": "Use for one to four questions with two or three answers each that lead to two to six outcomes over up to four levels, such as choosing a plan, approving a request, triaging a ticket, or picking a tool. Not for linear processes, timelines, org charts, taxonomies, or comparison tables.",
+  "categories": [
+    "tree",
+    "flowchart"
+  ],
+  "sourceFile": "decision-tree-top-down-answer-pills-outcome-cards.jsx",
+  "publication": {
+    "runId": "20261005T132026153Z-5fcd9d0bf222",
+    "reviewId": "20261005T184343473Z-2ccc4d565a83",
+    "draftSha256": "812fda9fcd536b8b2c79e81ec68c412d91b6b30178151d9c845fe0ce76986a7a",
+    "fontId": "inter"
+  }
+}

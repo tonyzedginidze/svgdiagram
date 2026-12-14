@@ -1,0 +1,17 @@
+{
+  "id": "process-extruded-perspective-chevrons",
+  "title": "Extruded perspective chevrons · 3D beveled arrow slabs · progressive depth scale · flanked callout cards",
+  "description": "Three to five thick 3D extruded chevron slabs advancing left-to-right in progressive perspective height, each featuring a lit front face with step index and icon, two shaded outer bevel flanks meeting at a crisp horizontal nose crease, specular front edge highlights, and grounded floor shadow. Balanced left and right detail cards with numbered pills link directly to each chevron via non-crossing orthogonal leaders.",
+  "usageNote": "Suits sequential workflows, stage-gate processes, operational lifecycles, or progressive execution phases of 3–5 steps advancing toward a clear outcome: incident response, product launch phases, sales execution stages, or customer onboarding. Perspective height progression is schematic. Not for branching decisions, cyclic loops, or quantitative charts.",
+  "categories": [
+    "process",
+    "timeline"
+  ],
+  "sourceFile": "process-extruded-perspective-chevrons.jsx",
+  "publication": {
+    "runId": "20261201T212038082Z-219e20cadbd1",
+    "reviewId": "20261201T213201932Z-01b7b09dabb6",
+    "draftSha256": "8513fd6362ce48798ec6141680ea260240d4974ba1ebd92637cf90c200841cac",
+    "fontId": "inter"
+  }
+}

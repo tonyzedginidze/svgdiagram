@@ -1,0 +1,31 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "unit": "tickets",
+  "segments": [
+    {
+      "label": "Betriebsplanung",
+      "value": 21
+    },
+    {
+      "label": "Qualitätskontrolle",
+      "value": 16
+    },
+    {
+      "label": "Anwendungsanalyse",
+      "value": 13
+    },
+    {
+      "label": "Kundenbetreuung",
+      "value": 9
+    },
+    {
+      "label": "Zugriffsplanung",
+      "value": 7
+    }
+  ],
+  "newest": {
+    "group": "Anwendungsanalyse",
+    "label": "Zugriffsplanung/Zugriffsplanung"
+  }
+}

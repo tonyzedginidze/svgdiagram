@@ -1,0 +1,16 @@
+{
+  "steps": [
+    {
+      "leftLabel": "A",
+      "rightLabel": "D"
+    },
+    {
+      "leftLabel": "B",
+      "rightLabel": "E"
+    },
+    {
+      "leftLabel": "C",
+      "rightLabel": "F"
+    }
+  ]
+}

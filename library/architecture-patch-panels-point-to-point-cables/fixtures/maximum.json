@@ -1,0 +1,94 @@
+{
+  "title": "Point-to-point integrations in the order covering the first phase of the rollout",
+  "subtext": "Every customer channel is wired straight into the back office · covering the first phase of the rollout during the pilot",
+  "left": {
+    "name": "Shared customer channels",
+    "nodes": [
+      "Key web store estimate",
+      "Key mobile app release",
+      "Key call center review",
+      "Current partner portal",
+      "Local marketplace feed",
+      "Key web store forecast",
+      "Key mobile app program"
+    ]
+  },
+  "right": {
+    "name": "Main back-office systems",
+    "nodes": [
+      "Key eRP implementation",
+      "Key cRM implementation",
+      "Key billing projection",
+      "Key warehouse estimate",
+      "Key loyalty projection",
+      "Current data warehouse",
+      "New eRP implementation"
+    ]
+  },
+  "edges": [
+    {
+      "from": "Key web store estimate",
+      "to": "Key eRP implementation"
+    },
+    {
+      "from": "Key mobile app release",
+      "to": "Key cRM implementation"
+    },
+    {
+      "from": "Key call center review",
+      "to": "Key billing projection"
+    },
+    {
+      "from": "Current partner portal",
+      "to": "Key warehouse estimate"
+    },
+    {
+      "from": "Local marketplace feed",
+      "to": "Key loyalty projection"
+    },
+    {
+      "from": "Key web store forecast",
+      "to": "Current data warehouse"
+    },
+    {
+      "from": "Key mobile app program",
+      "to": "New eRP implementation"
+    },
+    {
+      "from": "Key web store estimate",
+      "to": "Key cRM implementation"
+    },
+    {
+      "from": "Key mobile app release",
+      "to": "Key billing projection"
+    },
+    {
+      "from": "Key call center review",
+      "to": "Key warehouse estimate"
+    },
+    {
+      "from": "Current partner portal",
+      "to": "Key loyalty projection"
+    },
+    {
+      "from": "Local marketplace feed",
+      "to": "Current data warehouse"
+    },
+    {
+      "from": "Key web store forecast",
+      "to": "New eRP implementation"
+    },
+    {
+      "from": "Key mobile app program",
+      "to": "Key eRP implementation"
+    },
+    {
+      "from": "Key web store estimate",
+      "to": "Key billing projection"
+    },
+    {
+      "from": "Key mobile app release",
+      "to": "Key warehouse estimate"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Überschneidung in der Betriebsüberwachung",
+  "subtext": "Fiktiver Bericht mit Ausfällen und einem unbetroffenen Dienst",
+  "duration": 450,
+  "services": [
+    {
+      "label": "Verfügbarkeitsdienst"
+    },
+    {
+      "label": "Bestellannahmedienst"
+    },
+    {
+      "label": "Betriebsüberwachung"
+    }
+  ],
+  "outages": [
+    {
+      "serviceId": "Verfügbarkeitsdienst",
+      "start": 0,
+      "end": 55
+    },
+    {
+      "serviceId": "Bestellannahmedienst",
+      "start": 55,
+      "end": 90
+    },
+    {
+      "serviceId": "Bestellannahmedienst",
+      "start": 110,
+      "end": 150
+    },
+    {
+      "serviceId": "Verfügbarkeitsdienst",
+      "start": 135,
+      "end": 165
+    },
+    {
+      "serviceId": "Verfügbarkeitsdienst",
+      "start": 320,
+      "end": 333
+    }
+  ]
+}

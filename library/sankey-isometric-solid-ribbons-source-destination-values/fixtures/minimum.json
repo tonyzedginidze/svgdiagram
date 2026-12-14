@@ -1,0 +1,19 @@
+{
+  "valueLabel": "A",
+  "sources": [
+    "B",
+    "C"
+  ],
+  "destinations": [
+    "D",
+    "E",
+    "F"
+  ],
+  "edges": [
+    {
+      "from": "B",
+      "to": "D",
+      "value": 60
+    }
+  ]
+}

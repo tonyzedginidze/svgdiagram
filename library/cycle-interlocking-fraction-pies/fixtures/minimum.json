@@ -1,0 +1,24 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "E",
+      "description": "F",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "title": "G",
+      "description": "H",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

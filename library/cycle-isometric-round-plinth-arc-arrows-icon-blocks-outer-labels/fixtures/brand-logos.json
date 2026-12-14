@@ -1,0 +1,16 @@
+{
+  "stages": [
+    {
+      "title": "Draft",
+      "icon": "thesvg-color:figma"
+    },
+    {
+      "title": "Discuss",
+      "icon": "thesvg-color:slack"
+    },
+    {
+      "title": "Deliver",
+      "icon": "thesvg-color:github-light"
+    }
+  ]
+}

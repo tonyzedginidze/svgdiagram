@@ -1,0 +1,17 @@
+{
+  "id": "steps-isometric-l-stair-landing",
+  "title": "Steps · isometric L-shaped stair of solid blocks · first flight, larger corner landing, second flight at a right angle · number on each tread · leaders to titles on both sides",
+  "description": "Four to eight solid blocks in true isometric volume, each standing from the floor to its tread one rise above the last. The first flight climbs to a square corner landing twice as deep as a step, which is the supplied turning step; the second flight leaves the landing's side at a right angle and climbs on. Each tread carries its number, and a leader runs from a tread corner to the step's title and description: first-flight steps on the left, the landing and the second flight on the right. A contact shadow follows the L-shaped footprint.",
+  "usageNote": "Use for four to eight ordered steps with one change of direction partway: a pivot after a pilot, a two-phase roadmap, a migration from preparation to rollout, a career move between two tracks, a treatment plan that changes after an assessment. Equal steps and rises show order only, never duration or effort. Not for straight climbs without a turn, more than one pivot, cycles, branching paths or quantities.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "steps-isometric-l-stair-landing.jsx",
+  "publication": {
+    "runId": "20261128T161559413Z-5a84dcd8b613",
+    "reviewId": "20261128T163412233Z-c6ec2dda8a24",
+    "draftSha256": "01f733f28e96a5fb03cbe86dc813635503a3367b0784330b52092fb4c153fc3e",
+    "fontId": "inter"
+  }
+}

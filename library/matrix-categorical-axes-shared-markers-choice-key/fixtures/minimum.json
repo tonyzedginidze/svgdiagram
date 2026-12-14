@@ -1,0 +1,64 @@
+{
+  "title": "Compare tools",
+  "subtext": "Illustrative",
+  "options": [
+    {
+      "id": "a",
+      "name": "Pen"
+    },
+    {
+      "id": "b",
+      "name": "App"
+    },
+    {
+      "id": "c",
+      "name": "Board"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "x",
+      "name": "Cost",
+      "low": "Low",
+      "high": "High"
+    },
+    {
+      "id": "y",
+      "name": "Speed",
+      "low": "Slow",
+      "high": "Fast"
+    }
+  ],
+  "nodes": [
+    {
+      "group": "a",
+      "from": "x",
+      "kind": "low"
+    },
+    {
+      "group": "a",
+      "from": "y",
+      "kind": "low"
+    },
+    {
+      "group": "b",
+      "from": "x",
+      "kind": "high"
+    },
+    {
+      "group": "b",
+      "from": "y",
+      "kind": "high"
+    },
+    {
+      "group": "c",
+      "from": "x",
+      "kind": "balanced"
+    },
+    {
+      "group": "c",
+      "from": "y",
+      "kind": "balanced"
+    }
+  ]
+}

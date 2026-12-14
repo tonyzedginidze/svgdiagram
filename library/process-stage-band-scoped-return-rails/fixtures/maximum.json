@@ -1,0 +1,48 @@
+{
+  "title": "Map the work with the team. Review the requirements before choosing a direction.",
+  "subtext": "Review the shared context before choosing a direction. Document the practical requirements using the available evidence.",
+  "stages": [
+    {
+      "id": "review-the-direction",
+      "title": "Review the customer work",
+      "description": "Clarify the practical requirements using the available evidence."
+    },
+    {
+      "id": "review-the-resources",
+      "title": "Review the service needs",
+      "description": "Clarify the available requirements using the available evidence."
+    },
+    {
+      "id": "review-the-questions",
+      "title": "Review the service plans",
+      "description": "Clarify the community requirements using the available evidence."
+    },
+    {
+      "id": "review-the-team-work",
+      "title": "Review the proposed work",
+      "description": "Explore the practical requirements using the available evidence."
+    },
+    {
+      "id": "clarify-the-evidence",
+      "title": "Review the local context",
+      "description": "Explore the available requirements using the available evidence."
+    }
+  ],
+  "edges": [
+    {
+      "from": "clarify-the-evidence",
+      "to": "review-the-direction",
+      "label": "Review the context using the available evidence."
+    },
+    {
+      "from": "review-the-team-work",
+      "to": "review-the-direction",
+      "label": "Review the evidence before choosing a direction."
+    },
+    {
+      "from": "review-the-questions",
+      "to": "review-the-direction",
+      "label": "Review the feedback before choosing a direction."
+    }
+  ]
+}

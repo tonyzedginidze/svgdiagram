@@ -1,0 +1,15 @@
+{
+  "title": "Five projects holding for architecture review",
+  "subtext": "Illustrative queue · the lowest level lands next",
+  "name": "Architecture review board",
+  "description": "2 review slots per week",
+  "inService": "Payments ledger split",
+  "durationLabel": "Weeks holding",
+  "entries": [
+    { "label": "Checkout API v3", "value": 11 },
+    { "label": "Search reindex", "value": 8 },
+    { "label": "Partner single sign-on", "value": 6 },
+    { "label": "Mobile offline mode", "value": 3 },
+    { "label": "Data retention policy", "value": 1 }
+  ]
+}

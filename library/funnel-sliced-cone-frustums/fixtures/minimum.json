@@ -1,0 +1,19 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "count": 2400,
+      "description": "B"
+    },
+    {
+      "title": "C",
+      "count": 960,
+      "description": "D"
+    },
+    {
+      "title": "E",
+      "count": 312,
+      "description": "F"
+    }
+  ]
+}

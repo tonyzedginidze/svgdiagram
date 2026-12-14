@@ -1,0 +1,62 @@
+{
+  "title": "Filialen in Zürich, Łódź und İzmir",
+  "subtext": "Stand: Août 2026 · équipe Opérations",
+  "itemLabel": "Filiale",
+  "columns": [
+    {
+      "label": "Leitung",
+      "kind": "text"
+    },
+    {
+      "label": "Umsatz",
+      "kind": "number"
+    }
+  ],
+  "statusLabel": "Zustand",
+  "rows": [
+    {
+      "title": "Zürich Hauptbahnhof",
+      "description": "Schweiz · Deutsch",
+      "icon": "tabler:building",
+      "values": [
+        "Jürg Müller",
+        "1 240 000 €"
+      ],
+      "status": "Stabil",
+      "tone": "positive"
+    },
+    {
+      "title": "Łódź Piotrkowska",
+      "description": "Polska · Polski",
+      "icon": "tabler:building",
+      "values": [
+        "Łucja Wójcik",
+        "640 000 €"
+      ],
+      "status": "Prüfung läuft",
+      "tone": "warning"
+    },
+    {
+      "title": "İzmir Alsancak",
+      "description": "Türkiye · Türkçe",
+      "icon": "tabler:building",
+      "values": [
+        "Ayşe Yılmaz",
+        "910 000 €"
+      ],
+      "status": "Geöffnet",
+      "tone": "positive"
+    },
+    {
+      "title": "Genève Plainpalais",
+      "description": "Suisse · Français",
+      "icon": "tabler:building",
+      "values": [
+        "Hélène Dubois",
+        "0 €"
+      ],
+      "status": "Fermé",
+      "tone": "neutral"
+    }
+  ]
+}

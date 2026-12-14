@@ -1,0 +1,94 @@
+{
+  "title": "Whéré öür téáms wörk tögéthér",
+  "subtext": "Pröjéçts shíppéd jöíñtly íñ 2026",
+  "valueLabel": "Jöíñt pröjéçts",
+  "nodes": [
+    {
+      "id": "design",
+      "label": "Désígñ",
+      "icon": "tabler:palette"
+    },
+    {
+      "id": "product",
+      "label": "Prödüçt",
+      "icon": "tabler:bulb"
+    },
+    {
+      "id": "engineering",
+      "label": "Éñgíñééríñg",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "data",
+      "label": "Dátá",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "id": "marketing",
+      "label": "Márkétíñg",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "id": "sales",
+      "label": "Sálés",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "support",
+      "label": "Süppört",
+      "icon": "tabler:headset"
+    }
+  ],
+  "edges": [
+    {
+      "from": "design",
+      "to": "product",
+      "value": 14
+    },
+    {
+      "from": "product",
+      "to": "engineering",
+      "value": 22
+    },
+    {
+      "from": "design",
+      "to": "engineering",
+      "value": 11
+    },
+    {
+      "from": "engineering",
+      "to": "data",
+      "value": 9
+    },
+    {
+      "from": "product",
+      "to": "data",
+      "value": 6
+    },
+    {
+      "from": "data",
+      "to": "marketing",
+      "value": 7
+    },
+    {
+      "from": "marketing",
+      "to": "sales",
+      "value": 12
+    },
+    {
+      "from": "sales",
+      "to": "support",
+      "value": 8
+    },
+    {
+      "from": "product",
+      "to": "sales",
+      "value": 5
+    },
+    {
+      "from": "engineering",
+      "to": "support",
+      "value": 4
+    }
+  ]
+}

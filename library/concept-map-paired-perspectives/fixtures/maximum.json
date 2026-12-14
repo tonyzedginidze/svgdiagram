@@ -1,0 +1,72 @@
+{
+  "title": "How procurement and supply planning share one set of essential operating records",
+  "subtext": "Read each row from its outer heading toward the shared record to see how the two fictional roles use that same document.",
+  "nodes": [
+    {
+      "id": "concept-map-node-key-001",
+      "label": "Procurement specialist"
+    },
+    {
+      "id": "concept-map-node-key-002",
+      "label": "Supply network planner"
+    },
+    {
+      "id": "concept-map-node-key-003",
+      "label": "Vendor performance log"
+    },
+    {
+      "id": "concept-map-node-key-004",
+      "label": "Sourcing strategy memo"
+    },
+    {
+      "id": "concept-map-node-key-005",
+      "label": "Inventory release plan"
+    },
+    {
+      "id": "concept-map-node-key-006",
+      "label": "Alternate supplier map"
+    }
+  ],
+  "edges": [
+    {
+      "from": "concept-map-node-key-001",
+      "to": "concept-map-node-key-003",
+      "label": "edits and verifies"
+    },
+    {
+      "from": "concept-map-node-key-002",
+      "to": "concept-map-node-key-003",
+      "label": "uses for decisions"
+    },
+    {
+      "from": "concept-map-node-key-001",
+      "to": "concept-map-node-key-004",
+      "label": "builds and reviews"
+    },
+    {
+      "from": "concept-map-node-key-002",
+      "to": "concept-map-node-key-004",
+      "label": "validates and uses"
+    },
+    {
+      "from": "concept-map-node-key-001",
+      "to": "concept-map-node-key-005",
+      "label": "checks and adjusts"
+    },
+    {
+      "from": "concept-map-node-key-002",
+      "to": "concept-map-node-key-005",
+      "label": "maintains and uses"
+    },
+    {
+      "from": "concept-map-node-key-001",
+      "to": "concept-map-node-key-006",
+      "label": "reviews and tracks"
+    },
+    {
+      "from": "concept-map-node-key-002",
+      "to": "concept-map-node-key-006",
+      "label": "uses to coordinate"
+    }
+  ]
+}

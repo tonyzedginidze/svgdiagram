@@ -1,0 +1,52 @@
+{
+  "title": "Łódź 1",
+  "subtext": "İzmir 2",
+  "beforeLabel": "Málaga 3",
+  "afterLabel": "São Paulo 4",
+  "removedLabel": "Bogotá 5",
+  "groups": [
+    {
+      "name": "Zürich 6",
+      "icon": "thesvg-color:jira"
+    },
+    {
+      "name": "Łódź 7",
+      "icon": "thesvg-color:confluence"
+    },
+    {
+      "name": "İzmir 8",
+      "icon": "thesvg-color:slack"
+    }
+  ],
+  "nodes": [
+    {
+      "label": "Málaga 9",
+      "icon": "thesvg-color:trello",
+      "group": "Zürich 6"
+    },
+    {
+      "label": "São Paulo 10",
+      "icon": "thesvg-color:notion",
+      "group": "Łódź 7"
+    },
+    {
+      "label": "Bogotá 11",
+      "icon": "thesvg-color:asana",
+      "group": "Zürich 6"
+    },
+    {
+      "label": "Zürich 12",
+      "icon": "thesvg-color:microsoft-teams",
+      "group": "İzmir 8"
+    },
+    {
+      "label": "Łódź 13",
+      "icon": "thesvg-color:google-docs",
+      "group": "Łódź 7"
+    },
+    {
+      "label": "İzmir 14",
+      "icon": "thesvg-color:basecamp"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Two growth tests have a read; four are still filling",
+  "subtext": "Illustrative experiment programme, users enrolled to date",
+  "valueLabel": "Users enrolled",
+  "targetLabel": "Planned sample",
+  "concludedLabel": "Test concluded",
+  "tubes": [
+    { "label": "Annual plan default", "value": 24000, "target": 24000, "status": "+6.2% conversion", "tone": "positive", "concluded": true },
+    { "label": "One-page checkout", "value": 18400, "target": 24000, "status": "+2.1% so far", "tone": "positive", "concluded": false },
+    { "label": "Trial length 14 days", "value": 12000, "target": 12000, "status": "No difference", "tone": "neutral", "concluded": true },
+    { "label": "Onboarding checklist", "value": 7300, "target": 16000, "status": "Too early", "concluded": false },
+    { "label": "Price anchor badge", "value": 9800, "target": 14000, "status": "-1.8% so far", "tone": "negative", "concluded": false },
+    { "label": "Referral reward", "value": 2100, "target": 20000, "status": "Too early", "concluded": false }
+  ]
+}

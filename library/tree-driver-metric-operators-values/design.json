@@ -1,0 +1,17 @@
+{
+  "id": "tree-driver-metric-operators-values",
+  "title": "Driver tree · left to right · operator badges on elbow brackets · metric cards with values and change pills",
+  "description": "A headline metric card on the left branches by elbow brackets into two to four driver cards per level, over two to four levels. Operator badges (times, plus, minus, divide) sit on each bracket between consecutive drivers, so each branch reads as an expression top to bottom. Every card shows the metric's name, an optional displayed value and an optional change pill colored only by a supplied favorability.",
+  "usageNote": "Use for metrics that decompose into factors or parts: a profit tree (revenue minus costs), revenue as traffic times conversion times basket, unit economics, sales capacity as reps times quota times attainment, cost-to-serve breakdowns, or a productivity metric. Values are shown as supplied, not recomputed. Not for org charts, taxonomies without arithmetic, OKR progress, or causal hypotheses without a combining operation.",
+  "categories": [
+    "tree",
+    "framework"
+  ],
+  "sourceFile": "tree-driver-metric-operators-values.jsx",
+  "publication": {
+    "runId": "20261014T131752955Z-6dc9d20b3b23",
+    "reviewId": "20261014T135356007Z-888d84d2d540",
+    "draftSha256": "81d5bff9b747733595ff1526c797734cb2f1abc87ef924a35eed706cc58a0a8c",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Illustrative planning record",
+  "subtext": "The labels and values are fictional.",
+  "nodes": [
+    {
+      "id": "00",
+      "label": "Verfügbarkeitsplanung",
+      "kind": "goals"
+    },
+    {
+      "id": "01",
+      "label": "Serviceverbesserung",
+      "kind": "goals"
+    },
+    {
+      "id": "10",
+      "label": "Instandsetzungsplanung",
+      "kind": "objectives"
+    },
+    {
+      "id": "11",
+      "label": "Materialflussprüfung",
+      "kind": "objectives"
+    },
+    {
+      "id": "20",
+      "label": "Qualitätssicherungsplanung",
+      "kind": "priorities"
+    },
+    {
+      "id": "21",
+      "label": "Verantwortungsabstimmung",
+      "kind": "priorities"
+    },
+    {
+      "id": "30",
+      "label": "Wiederbeschaffungslaufzeit",
+      "kind": "measures"
+    },
+    {
+      "id": "31",
+      "label": "Lagerbestandskontrolle",
+      "kind": "measures"
+    }
+  ],
+  "edges": [
+    {
+      "from": "00",
+      "to": "10",
+      "kind": "primary"
+    },
+    {
+      "from": "10",
+      "to": "20",
+      "kind": "supporting"
+    },
+    {
+      "from": "20",
+      "to": "30",
+      "kind": "primary"
+    },
+    {
+      "from": "30",
+      "to": "00",
+      "kind": "supporting"
+    }
+  ]
+}

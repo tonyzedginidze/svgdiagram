@@ -1,0 +1,17 @@
+{
+  "id": "process-arrow-shaft-pennants",
+  "title": "Process · arrow flying into a small target · swallow-tail pennants hung from the shaft · numbered waving flags · step labels alternating above and below · goal at the target",
+  "description": "A fletched arrow with a round shaded shaft and a broadhead flies left to right into a small drum target, the goal named beside it. Three to six swallow-tailed pennants hang from sleeves wrapped round the shaft, each a waving cloth with a lit and shaded ripple, a fold shadow under its sleeve and its step number; leaders run from the sleeve up, or from the tail notch down, to the step's title and description, alternately above and below.",
+  "usageNote": "Use for three to six ordered steps toward one goal: milestones toward a target, marketing campaign or launch steps, sales or onboarding plans, change programmes, fundraising stages. Equal pennant spacing shows order only, never duration, effort or progress. Not for cycles, branching processes, dated timelines that need a time scale, quantities or comparisons.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "process-arrow-shaft-pennants.jsx",
+  "publication": {
+    "runId": "20261128T162323967Z-3bcf5d6b8dfa",
+    "reviewId": "20261128T163416770Z-2476b020c0d5",
+    "draftSha256": "cf6c16d9f27c7bb5f389eec580da2e344119a45eccea64583e65e26376404cd1",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "framework-pinwheel-cross-solid",
+  "title": "Framework · solid plus-shaped cross split into four interlocking L pieces like a pinwheel · center post at the full score · optional piece heights to an exact score · number laid in each top · leadered icon labels two per side",
+  "description": "A plus-shaped cross drawn as a true isometric solid, divided by four offset seams into four congruent L-shaped pieces that interlock like a pinwheel around a square center post. Each piece has a wide and a narrow leg, real thickness and three lit faces, with its number laid flat in its top. With scores, each piece stands exactly as tall as its score on one shared scale and the center post stands at the maximum; without them every piece shares one schematic height. A leader runs from each arm tip to an icon label with its title, optional score pill and description, two labels on each side.",
+  "usageNote": "Use for exactly four parts that together make one framework around a shared core, optionally each with a supplied score on a common scale: the four pillars of a strategy with maturity scores, the dimensions of a readiness assessment, the focus areas of an operating model, the commitments of a sustainability program. Pieces read clockwise from top left; position implies no rank or sequence. Piece footprints are schematic and only height carries a score. Not for more or fewer than four parts, sequences, cycles, or scores on different scales.",
+  "categories": [
+    "framework",
+    "list"
+  ],
+  "sourceFile": "framework-pinwheel-cross-solid.jsx",
+  "publication": {
+    "runId": "20261128T210209908Z-d0896c25f156",
+    "reviewId": "20261128T212215329Z-44fc56c13c46",
+    "draftSha256": "869d9e63639c97819a766fda8d219e5dd283876d5e4db1ea77cf3f993face47c",
+    "fontId": "inter"
+  }
+}

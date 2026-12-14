@@ -1,0 +1,54 @@
+{
+  "currentLabel": "État observé",
+  "targetLabel": "État proposé",
+  "levelLabel": "Échelle partagée",
+  "levels": [
+    {
+      "name": "Initial"
+    },
+    {
+      "name": "Émergent"
+    },
+    {
+      "name": "Défini"
+    },
+    {
+      "name": "Maîtrisé"
+    },
+    {
+      "name": "Adapté"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Réclamations",
+      "currentLevel": "Initial",
+      "targetLevel": "Défini"
+    },
+    {
+      "name": "Données",
+      "currentLevel": "Émergent",
+      "targetLevel": "Maîtrisé"
+    },
+    {
+      "name": "Formation",
+      "currentLevel": "Défini",
+      "targetLevel": "Adapté"
+    },
+    {
+      "name": "Opérations",
+      "currentLevel": "Maîtrisé",
+      "targetLevel": "Initial"
+    },
+    {
+      "name": "Gouvernance",
+      "currentLevel": "Adapté",
+      "targetLevel": "Émergent"
+    },
+    {
+      "name": "Accès",
+      "currentLevel": "Initial",
+      "targetLevel": "Défini"
+    }
+  ]
+}

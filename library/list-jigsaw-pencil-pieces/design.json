@@ -1,0 +1,17 @@
+{
+  "id": "list-jigsaw-pencil-pieces",
+  "title": "List · upright pencil of interlocking jigsaw pieces · icon in each piece · titles and descriptions alternating on leaders",
+  "description": "A pencil standing upright whose painted body is a stack of jigsaw pieces, consecutive pieces locked together by a tab and its matching blank, under an eraser with a metal ferrule and above a sharpened wooden cone and graphite tip. Each piece holds an icon badge; its title and description sit beside the pencil on a leader, alternating right and left.",
+  "usageNote": "Use for three to six parts that together make one piece of work: the components of a proposal, a brief, a lesson plan, a writing guide, a content strategy or a hiring scorecard. Pieces read top to bottom, but equal heights imply no size, weight or duration. Not for quantities, long titles, hierarchies or cycles.",
+  "categories": [
+    "list",
+    "framework"
+  ],
+  "sourceFile": "list-jigsaw-pencil-pieces.jsx",
+  "publication": {
+    "runId": "20261128T162202659Z-3dc19595be25",
+    "reviewId": "20261128T163419686Z-b16c95906a2f",
+    "draftSha256": "835999748f9a3100f6d089fdb0f4f97ad1c8440045aee8c7c0fd62e2583629e6",
+    "fontId": "inter"
+  }
+}

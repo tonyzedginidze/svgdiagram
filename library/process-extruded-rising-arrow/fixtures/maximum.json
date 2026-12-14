@@ -1,0 +1,41 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Six steps from signed contract to the first value review",
+  "steps": [
+    {
+      "title": "Review results by region",
+      "description": "Review operating costs with the partner teams and regional leads",
+      "icon": "tabler:signature"
+    },
+    {
+      "title": "Review partner readiness",
+      "description": "Track project outcomes with the partner teams and regional leads",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Review decision criteria",
+      "description": "Track product feedback with the partner teams and regional leads",
+      "icon": "tabler:database-import"
+    },
+    {
+      "title": "Track outcomes by region",
+      "description": "Track quality requirements before the team commits its resources",
+      "icon": "tabler:school"
+    },
+    {
+      "title": "Track the plan by region",
+      "description": "Record operating costs with the partner teams and regional leads",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Track milestone evidence",
+      "description": "Confirm delivery dates with the partner teams and regional leads",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Track service experience",
+      "description": "Confirm customer needs with the partner teams and regional leads",
+      "icon": "tabler:signature"
+    }
+  ]
+}

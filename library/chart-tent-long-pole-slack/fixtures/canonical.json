@@ -1,0 +1,32 @@
+{
+  "title": "Data migration sets the launch date",
+  "subtext": "Parallel workstreams for the new billing platform, in working days from kickoff",
+  "unit": "days",
+  "tasks": [
+    {
+      "label": "Pricing rules",
+      "duration": 34
+    },
+    {
+      "label": "Data migration",
+      "duration": 58
+    },
+    {
+      "label": "Invoice templates",
+      "duration": 21
+    },
+    {
+      "label": "Tax integration",
+      "duration": 47
+    },
+    {
+      "label": "Support training",
+      "duration": 16
+    },
+    {
+      "label": "Payment gateway",
+      "duration": 40
+    }
+  ],
+  "slackLabel": "Slack"
+}

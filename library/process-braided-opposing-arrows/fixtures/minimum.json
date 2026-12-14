@@ -1,0 +1,24 @@
+{
+  "strands": [
+    {
+      "leftLabel": "A",
+      "rightLabel": "D"
+    },
+    {
+      "leftLabel": "B",
+      "rightLabel": "E"
+    }
+  ],
+  "stages": [
+    {
+      "title": "A",
+      "description": "I",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "B",
+      "description": "O",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

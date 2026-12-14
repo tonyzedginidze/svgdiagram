@@ -1,0 +1,20 @@
+{
+  "levels": [
+    {
+      "title": "Shared service expectations",
+      "description": "Explain the organization-wide service expectations, ownership and review responsibilities."
+    },
+    {
+      "title": "Team agreements",
+      "description": "Set expectations within each team."
+    },
+    {
+      "title": "Work instructions",
+      "description": "Describe the local task."
+    },
+    {
+      "title": "Checklist",
+      "description": "List the final checks."
+    }
+  ]
+}

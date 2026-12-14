@@ -1,0 +1,23 @@
+{
+  "title": "How our support operating model fits together",
+  "subtext": "Illustrative model for a customer support organization",
+  "groups": [
+    { "name": "Process" },
+    { "name": "People" },
+    { "name": "Technology" }
+  ],
+  "components": [
+    { "group": "Process", "title": "Intake and triage", "description": "Each request is tagged by urgency and product within ten minutes" },
+    { "group": "Process", "title": "Escalation paths", "description": "Clear handoffs to engineering with agreed response targets" },
+    { "group": "Process", "title": "Quality reviews", "description": "Weekly sampling of closed tickets against a shared rubric" },
+    { "group": "Process", "title": "Knowledge upkeep", "description": "Articles updated whenever a fix or policy changes" },
+    { "group": "People", "title": "Tiered support roles", "description": "Generalists handle common issues, specialists the complex ones" },
+    { "group": "People", "title": "Onboarding program", "description": "Four weeks of shadowing before agents take live queues" },
+    { "group": "People", "title": "Coaching and feedback", "description": "Team leads review calls and set goals every two weeks" },
+    { "group": "People", "title": "Capacity planning", "description": "Shifts sized from forecast volume by hour and channel" },
+    { "group": "Technology", "title": "Ticketing platform", "description": "One queue for email, chat and phone with full history" },
+    { "group": "Technology", "title": "Self-service portal", "description": "Searchable help center that deflects routine questions" },
+    { "group": "Technology", "title": "Routing automation", "description": "Rules send each ticket to the right skill group" },
+    { "group": "Technology", "title": "Support analytics", "description": "Dashboards for backlog, resolution time and satisfaction" }
+  ]
+}

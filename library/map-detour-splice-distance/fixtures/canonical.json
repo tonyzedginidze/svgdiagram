@@ -1,0 +1,66 @@
+{
+  "title": "What does the courtyard detour add to the pickup walk?",
+  "subtext": "Illustrative venue plan \u00b7 only the stretch between the two gates changes",
+  "unit": "m",
+  "width": 80,
+  "depth": 44,
+  "waypoints": [
+    {
+      "id": "desk",
+      "name": "Welcome desk",
+      "x": 5,
+      "y": 30
+    },
+    {
+      "id": "west",
+      "name": "West gate",
+      "x": 21,
+      "y": 30
+    },
+    {
+      "id": "walk",
+      "name": "Central walkway",
+      "x": 39,
+      "y": 30
+    },
+    {
+      "id": "east",
+      "name": "East gate",
+      "x": 58,
+      "y": 30
+    },
+    {
+      "id": "pickup",
+      "name": "Pickup point",
+      "x": 75,
+      "y": 30
+    },
+    {
+      "id": "court",
+      "name": "Courtyard turn",
+      "x": 27,
+      "y": 12
+    },
+    {
+      "id": "arch",
+      "name": "North arcade",
+      "x": 53,
+      "y": 12
+    }
+  ],
+  "referencePath": [
+    "desk",
+    "west",
+    "walk",
+    "east",
+    "pickup"
+  ],
+  "alternatePath": [
+    "desk",
+    "west",
+    "court",
+    "arch",
+    "east",
+    "pickup"
+  ]
+}

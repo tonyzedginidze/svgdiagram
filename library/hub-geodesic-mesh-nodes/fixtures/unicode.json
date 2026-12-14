@@ -1,0 +1,38 @@
+{
+  "title": "Access à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "hub": {
+    "label": "Access à Zürich",
+    "icon": "tabler:network"
+  },
+  "nodes": [
+    {
+      "title": "Access à Zürich",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Łódź."
+    },
+    {
+      "title": "Service à Łódź",
+      "description": "Le scénario fictif prévoit une phase de contrôle à İzmir."
+    },
+    {
+      "title": "Support à İzmir",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Malmö."
+    },
+    {
+      "title": "Delivery à Malmö",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Gdańsk."
+    },
+    {
+      "title": "Training à Gdańsk",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Québec."
+    },
+    {
+      "title": "Security à Québec",
+      "description": "Le scénario fictif prévoit une phase de contrôle à São Paulo."
+    },
+    {
+      "title": "Recovery à São Paulo",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Sevilla."
+    }
+  ]
+}

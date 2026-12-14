@@ -1,0 +1,24 @@
+{
+  "yAxis": {
+    "label": "Effort"
+  },
+  "valueLabel": "Payoff",
+  "unit": "EUR",
+  "entries": [
+    {
+      "label": "A",
+      "y": 0,
+      "value": 1
+    },
+    {
+      "label": "B",
+      "y": 1,
+      "value": 2
+    },
+    {
+      "label": "C",
+      "y": 2,
+      "value": 3
+    }
+  ]
+}

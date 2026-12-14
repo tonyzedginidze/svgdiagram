@@ -1,0 +1,22 @@
+{
+  "title": "From interest to investment",
+  "subtext": "Four stages of a buying decision",
+  "stages": [
+    {
+      "title": "Discover",
+      "description": "Frame the opportunity"
+    },
+    {
+      "title": "Evaluate",
+      "description": "Compare the shortlist"
+    },
+    {
+      "title": "Validate",
+      "description": "Prove the business case"
+    },
+    {
+      "title": "Commit",
+      "description": "Approve the investment"
+    }
+  ]
+}

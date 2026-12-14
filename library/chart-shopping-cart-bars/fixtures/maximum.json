@@ -1,0 +1,37 @@
+{
+  "title": "Illustrative average order values for five channels in a regional retail network",
+  "subtext": "Five channels use the same order total definition across a fictional sample featuring direct, partner and local vendors.",
+  "unit": "US dollars/order",
+  "bars": [
+    {
+      "label": "Local retail marketplace",
+      "value": 0,
+      "description": "No orders were recorded while their sellers moved to a new gateway site.",
+      "icon": "tabler:building-store"
+    },
+    {
+      "label": "Regional seller partners",
+      "value": 62.5,
+      "description": "The sample mixes repeat orders and purchases by first time site visitors",
+      "icon": "tabler:map-pin"
+    },
+    {
+      "label": "International store site",
+      "value": 117.25,
+      "description": "Duties and currency conversion are included in the recorded order totals",
+      "icon": "tabler:world"
+    },
+    {
+      "label": "Direct retail storefront",
+      "value": 148.5,
+      "description": "The physical storefront charged less to members who picked up in person.",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "label": "Managed ordering channel",
+      "value": 195.75,
+      "description": "Scheduled replenishment orders had the highest invoices in the pilot run",
+      "icon": "thesvg-color:microsoft-dynamics-365-intelligent-order-management"
+    }
+  ]
+}

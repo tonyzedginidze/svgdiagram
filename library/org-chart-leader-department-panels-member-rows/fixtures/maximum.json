@@ -1,0 +1,132 @@
+{
+  "title": "Global payments platform organization after the 2026 merger and team restructure",
+  "subtext": "People grouped by department with one leader. Member rows indicate team membership and preserve the supplied list order.",
+  "leader": {
+    "name": "Alexandria Andres Richardson",
+    "role": "Chief Executive and Board Co-Founder"
+  },
+  "departments": [
+    {
+      "name": "Platform Engineering and SRE",
+      "icon": "tabler:server"
+    },
+    {
+      "name": "Product Design and Analytics",
+      "icon": "tabler:palette"
+    },
+    {
+      "name": "Revenue and Partner Programs",
+      "icon": "tabler:coin"
+    },
+    {
+      "name": "Customer Success and Support",
+      "icon": "tabler:headset"
+    },
+    {
+      "name": "People, Legal, and Workplace",
+      "icon": "tabler:scale"
+    }
+  ],
+  "members": [
+    {
+      "department": "Platform Engineering and SRE",
+      "name": "Alexandria Gabriel Kowalczyk",
+      "role": "Senior Engineer, Checkout Experience"
+    },
+    {
+      "department": "Platform Engineering and SRE",
+      "name": "Bartholomew Marie Richardson",
+      "role": "Senior Engineer, Mobile Payments SDK"
+    },
+    {
+      "department": "Platform Engineering and SRE",
+      "name": "Bartholomew Louise Lindqvist",
+      "role": "Senior Engineer, Merchant Onboarding"
+    },
+    {
+      "department": "Platform Engineering and SRE",
+      "name": "Bartholomew Gabriel Martinez",
+      "role": "Site Reliability Engineer, Databases"
+    },
+    {
+      "department": "Platform Engineering and SRE",
+      "name": "Bartholomew Isabel Rodriguez",
+      "role": "Senior Backend Engineer, Ledger APIs"
+    },
+    {
+      "department": "Platform Engineering and SRE",
+      "name": "Bartholomew Daniel Whitfield",
+      "role": "Vice President of Global Engineering"
+    },
+    {
+      "department": "Product Design and Analytics",
+      "name": "Maximiliano Marie Richardson",
+      "role": "Vice President of Product and Design"
+    },
+    {
+      "department": "Product Design and Analytics",
+      "name": "Maximiliano Louise Lindqvist",
+      "role": "Senior Product Designer, Mobile Apps"
+    },
+    {
+      "department": "Revenue and Partner Programs",
+      "name": "Maximiliano Gabriel Martinez",
+      "role": "Vice President of Sales and Partners"
+    },
+    {
+      "department": "Revenue and Partner Programs",
+      "name": "Maximiliano Isabel Rodriguez",
+      "role": "Senior Account Executive, Enterprise"
+    },
+    {
+      "department": "Customer Success and Support",
+      "name": "Maximiliano Daniel Whitfield",
+      "role": "Customer Success Manager, Enterprise"
+    },
+    {
+      "department": "Customer Success and Support",
+      "name": "Gabriella Gabriel Richardson",
+      "role": "Technical Support Lead, Integrations"
+    },
+    {
+      "department": "Customer Success and Support",
+      "name": "Konstantin Olivia Richardson",
+      "role": "Onboarding Manager, Mid-Market Teams"
+    },
+    {
+      "department": "Customer Success and Support",
+      "name": "Konstantin Claire Montgomery",
+      "role": "Customer Success Lead, Enterprise EU"
+    },
+    {
+      "department": "People, Legal, and Workplace",
+      "name": "Christopher James Montgomery",
+      "role": "Vice President of People and Culture"
+    },
+    {
+      "department": "People, Legal, and Workplace",
+      "name": "Christopher Olivia Whitfield",
+      "role": "Senior Recruiter, Engineering Hiring"
+    },
+    {
+      "department": "People, Legal, and Workplace",
+      "name": "Christopher Gabriel Oyelaran",
+      "role": "Vice President of Finance, Legal, IT"
+    },
+    {
+      "department": "People, Legal, and Workplace",
+      "name": "Christopher David Richardson",
+      "role": "Senior Financial Analyst, FP&A Group"
+    },
+    {
+      "department": "People, Legal, and Workplace",
+      "name": "Christopher Daniel Rodriguez",
+      "role": "Senior Counsel, Commercial Contracts"
+    },
+    {
+      "department": "People, Legal, and Workplace",
+      "name": "Valentina Gabriel Montgomery",
+      "role": "Payroll Specialist, Global Workforce"
+    }
+  ]
+}

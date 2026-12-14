@@ -1,0 +1,21 @@
+{
+  "valueLabel": "A",
+  "capacityLabel": "B",
+  "spools": [
+    {
+      "label": "A",
+      "capacity": 1,
+      "value": 0
+    },
+    {
+      "label": "B",
+      "capacity": 1,
+      "value": 1
+    },
+    {
+      "label": "C",
+      "capacity": 1,
+      "value": 1
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Planificación de Expansión Global en América Latina y Europa",
+  "subtext": "Hitos clave para las sedes de Madrid, Zürich, Łódź e İzmir",
+  "laneLabel": "Región",
+  "lanes": [
+    "Operaciones en España",
+    "Región Central · Zürich",
+    "Expansión Europa Este"
+  ],
+  "periods": [
+    "Trimestre 1",
+    "Trimestre 2",
+    "Trimestre 3"
+  ],
+  "milestones": [
+    {
+      "lane": "Operaciones en España",
+      "period": "Trimestre 1",
+      "title": "Inauguración Madrid & Lisboa",
+      "description": "Lanzamiento oficial del centro de innovación",
+      "icon": "tabler:building"
+    },
+    {
+      "lane": "Región Central · Zürich",
+      "period": "Trimestre 2",
+      "title": "Sede de Zürich & Data Center",
+      "description": "Certificación de seguridad bancaria local",
+      "icon": "tabler:server"
+    },
+    {
+      "lane": "Expansión Europa Este",
+      "period": "Trimestre 3",
+      "title": "Oficinas en Łódź e İzmir",
+      "description": "Alianzas estratégicas y soporte multilingüe",
+      "icon": "tabler:globe"
+    }
+  ]
+}

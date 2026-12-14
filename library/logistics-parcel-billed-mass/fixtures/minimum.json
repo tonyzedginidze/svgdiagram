@@ -1,0 +1,14 @@
+{
+  "dimensionUnit": "cm",
+  "massUnit": "g",
+  "volumeDivisor": 0.1,
+  "parcels": [
+    {
+      "name": "A",
+      "length": 0.1,
+      "width": 0.1,
+      "height": 0.1,
+      "actualMass": 0.001
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Roadmap bets by impact and effort",
+  "subtext": "2027 roadmap candidates, estimated build cost in US dollars",
+  "xAxis": { "label": "Effort", "low": "Low effort", "high": "High effort" },
+  "yAxis": { "label": "Customer impact", "low": "Low impact", "high": "High impact" },
+  "quadrants": [
+    { "position": "top-left", "title": "Quick wins" },
+    { "position": "top-right", "title": "Big bets" },
+    { "position": "bottom-left", "title": "Fill-ins" },
+    { "position": "bottom-right", "title": "Money pits" }
+  ],
+  "valueLabel": "Estimated cost",
+  "prefix": "$",
+  "suffix": "k",
+  "nodes": [
+    { "label": "Saved searches", "quadrant": "top-left", "value": 120 },
+    { "label": "Usage alerts", "quadrant": "top-left", "value": 85 },
+    { "label": "Self-serve billing", "quadrant": "top-right", "value": 480 },
+    { "label": "Mobile app", "quadrant": "top-right", "value": 620 },
+    { "label": "AI summaries", "quadrant": "top-right", "value": 350 },
+    { "label": "Dark mode", "quadrant": "bottom-left", "value": 40 },
+    { "label": "CSV export", "quadrant": "bottom-left", "value": 25 },
+    { "label": "Custom themes", "quadrant": "bottom-right", "value": 260 }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Support queues and hourly capacity across six channels in North America in April",
+  "subtext": "Illustrative figures for the quarterly review. The values are provided here for discussion at the next planning meeting.",
+  "unit": "case referrals",
+  "timeUnit": "hour",
+  "markValue": 1000000000,
+  "lanes": [
+    {
+      "name": "Telephone desk",
+      "icon": "tabler:phone",
+      "queue": 10000000000,
+      "capacity": 1000000000
+    },
+    {
+      "name": "Live chat team",
+      "icon": "tabler:message-circle",
+      "queue": 9000000000,
+      "capacity": 2000000000
+    },
+    {
+      "name": "Email requests",
+      "icon": "tabler:mail",
+      "queue": 8000000000,
+      "capacity": 3000000000
+    },
+    {
+      "name": "Social inboxes",
+      "icon": "tabler:at",
+      "queue": 7000000000,
+      "capacity": 4000000000
+    },
+    {
+      "name": "Chat assistant",
+      "icon": "tabler:robot",
+      "queue": 6000000000,
+      "capacity": 5000000000
+    },
+    {
+      "name": "Partner portal",
+      "icon": "tabler:mail",
+      "queue": 5000000000,
+      "capacity": 6000000000
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Points clés · équipe Zürich",
+  "subtext": "Synthèse éditoriale · Łódź et İzmir",
+  "points": [
+    {
+      "title": "Équipe dédiée",
+      "icon": "tabler:users",
+      "description": "Nommer le rôle chargé de la prochaine action."
+    },
+    {
+      "title": "Réponses précises",
+      "icon": "tabler:message-circle",
+      "description": "Décrire une étape claire et vérifiable."
+    },
+    {
+      "title": "Décisions partagées",
+      "icon": "tabler:file-text",
+      "description": "Conserver les raisons déjà établies par l’équipe."
+    },
+    {
+      "title": "Historique lisible",
+      "icon": "tabler:search",
+      "description": "Retrouver les échanges liés à la même demande."
+    }
+  ]
+}

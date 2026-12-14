@@ -1,0 +1,28 @@
+{
+  "title": "Where the contract backlog is piling for the teams in the current planning cycle",
+  "subtext": "Contracts waiting for legal review, by type, at the end of November from the latest weekly report before launch in July.",
+  "drawers": [
+    {
+      "label": "Shared vendor agreements",
+      "value": 1000000000
+    },
+    {
+      "label": "Shared customer renewals",
+      "value": 800000000
+    },
+    {
+      "label": "Main nDAs implementation",
+      "value": 600000000
+    },
+    {
+      "label": "Key employment operation",
+      "value": 400000000
+    },
+    {
+      "label": "Key partnerships release",
+      "value": 200000000
+    }
+  ],
+  "unit": "Key contracts projection",
+  "markValue": 100000000
+}

@@ -1,0 +1,46 @@
+{
+  "title": "An illustrative view of how customer services connect across the operating model",
+  "subtext": "Eight phases of the offline field apps across twelve two-week sprints, from product discovery to the public store launch",
+  "steps": [
+    {
+      "title": "Create the nullable replacement columns.",
+      "icon": "tabler:flame",
+      "group": "Regional supplier enablement"
+    },
+    {
+      "title": "Build the proposal from the right inputs",
+      "icon": "tabler:users-group",
+      "group": "Regional supplier enablement"
+    },
+    {
+      "title": "Capabilities form a connected foundation",
+      "icon": "tabler:eye",
+      "group": "Regional supplier enablement"
+    },
+    {
+      "title": "Where to take the analytics product next",
+      "icon": "tabler:speakerphone",
+      "group": "European resource allocation"
+    },
+    {
+      "title": "Confirm recovery, then close the channel",
+      "icon": "tabler:lock-open",
+      "group": "European resource allocation"
+    },
+    {
+      "title": "Proposals sent with pricing and the term",
+      "icon": "tabler:trophy",
+      "group": "European resource allocation"
+    },
+    {
+      "title": "Private beta with three hundred testers.",
+      "icon": "tabler:chevrons-right",
+      "group": "European commercial strategy"
+    },
+    {
+      "title": "Tell customers on the public status page",
+      "icon": "tabler:dna",
+      "group": "European commercial strategy"
+    }
+  ]
+}

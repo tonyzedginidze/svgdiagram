@@ -1,0 +1,29 @@
+{
+  "participants": [
+    {
+      "id": "A",
+      "title": "A"
+    },
+    {
+      "id": "B",
+      "title": "B"
+    }
+  ],
+  "steps": [
+    {
+      "owner": "A",
+      "title": "A",
+      "label": "A"
+    },
+    {
+      "owner": "B",
+      "title": "B",
+      "label": "B"
+    },
+    {
+      "owner": "A",
+      "title": "C",
+      "label": "C"
+    }
+  ]
+}

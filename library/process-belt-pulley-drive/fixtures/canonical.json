@@ -1,0 +1,12 @@
+{
+  "title": "Each sales stage powers the next",
+  "subtext": "Illustrative B2B pipeline · six linked stages",
+  "stages": [
+    { "label": "Generate demand", "description": "Campaigns and events bring in new accounts that match the target profile", "icon": "tabler:speakerphone" },
+    { "label": "Qualify leads", "description": "Short discovery calls confirm budget, need and a realistic timeline", "icon": "tabler:filter" },
+    { "label": "Run the demo", "description": "A tailored walkthrough shows how the product solves the buyer's case", "icon": "tabler:presentation" },
+    { "label": "Send the proposal", "description": "Pricing, scope and rollout plan are agreed with the buying group", "icon": "tabler:file-dollar" },
+    { "label": "Close the deal", "description": "Legal review and signature turn the agreed proposal into a contract", "icon": "tabler:signature" },
+    { "label": "Onboard the customer", "description": "A guided launch gets the first team live and sets success goals", "icon": "tabler:rocket" }
+  ]
+}

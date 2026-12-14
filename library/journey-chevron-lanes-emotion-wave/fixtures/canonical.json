@@ -1,0 +1,73 @@
+{
+  "title": "Customer journey map (illustrative)",
+  "subtext": "Five buyer stages pairing ordinal sentiment, key touchpoints, and improvement opportunities",
+  "stages": [
+    {
+      "title": "Awareness",
+      "description": "Customer discovers a problem and encounters the brand.",
+      "icon": "tabler:speakerphone",
+      "feeling": "negative",
+      "points": [
+        "Increase organic brand visibility",
+        "Target high-intent audiences"
+      ]
+    },
+    {
+      "title": "Consideration",
+      "description": "Customer compares options and evaluates social proof.",
+      "icon": "tabler:search",
+      "feeling": "neutral",
+      "points": [
+        "Publish clear comparison guides",
+        "Highlight verified buyer reviews"
+      ]
+    },
+    {
+      "title": "Purchase",
+      "description": "Customer selects a plan and completes checkout.",
+      "icon": "tabler:shopping-cart",
+      "feeling": "negative",
+      "points": [
+        "Simplify checkout form steps",
+        "Clarify billing and security"
+      ]
+    },
+    {
+      "title": "Retention",
+      "description": "Customer adopts the product and reaches first value.",
+      "icon": "tabler:user-check",
+      "feeling": "positive",
+      "points": [
+        "Streamline guided onboarding",
+        "Respond faster in live support"
+      ]
+    },
+    {
+      "title": "Advocacy",
+      "description": "Loyal customer shares outcomes and refers peers.",
+      "icon": "tabler:heart",
+      "feeling": "very-positive",
+      "points": [
+        "Prompt reviews after milestones",
+        "Reward customer referrals"
+      ]
+    }
+  ],
+  "touchpoints": [
+    { "stage": "Awareness", "label": "Website", "icon": "tabler:browser" },
+    { "stage": "Awareness", "label": "Social", "icon": "tabler:users" },
+    { "stage": "Awareness", "label": "Ads", "icon": "tabler:ad" },
+    { "stage": "Consideration", "label": "Search", "icon": "tabler:search" },
+    { "stage": "Consideration", "label": "Reviews", "icon": "tabler:star" },
+    { "stage": "Consideration", "label": "Email", "icon": "tabler:mail" },
+    { "stage": "Purchase", "label": "Store", "icon": "tabler:building-store" },
+    { "stage": "Purchase", "label": "Checkout", "icon": "tabler:credit-card" },
+    { "stage": "Purchase", "label": "Payment", "icon": "tabler:shield-check" },
+    { "stage": "Retention", "label": "Onboarding", "icon": "tabler:school" },
+    { "stage": "Retention", "label": "Support", "icon": "tabler:headset" },
+    { "stage": "Retention", "label": "Product", "icon": "tabler:box" },
+    { "stage": "Advocacy", "label": "Share", "icon": "tabler:share" },
+    { "stage": "Advocacy", "label": "Reviews", "icon": "tabler:message-star" },
+    { "stage": "Advocacy", "label": "Referral", "icon": "tabler:gift" }
+  ]
+}

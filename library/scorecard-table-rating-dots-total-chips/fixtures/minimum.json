@@ -1,0 +1,24 @@
+{
+  "candidateLabel": "Candidate",
+  "scoreMax": 3,
+  "criteria": [
+    "A",
+    "B"
+  ],
+  "candidates": [
+    {
+      "name": "C",
+      "scores": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "D",
+      "scores": [
+        0,
+        0
+      ]
+    }
+  ]
+}

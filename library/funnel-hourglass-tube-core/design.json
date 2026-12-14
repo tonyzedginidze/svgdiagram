@@ -1,0 +1,17 @@
+{
+  "id": "funnel-hourglass-tube-core",
+  "title": "Funnel · two-sided hourglass tube · open input mouth · core collar · lane-sized mouths · lead-line labels",
+  "description": "A hollow surface of revolution lies along the horizontal axis: a flared cone narrows from an open left mouth, whose darker interior shows, into a throat clamped by a projected core collar carrying the core's title and description, then widens to a right mouth. Each mouth is exactly as tall as its side's lanes and the throat one lane; straight lead lines run from right-aligned input labels into the left mouth and from the right lip out to left-aligned output labels.",
+  "usageNote": "Use for many inputs converging through one shared core and fanning out to many outputs: data sources, a platform and its uses; intake channels, one service desk and its services; suppliers, one plant and its markets. Two to six items per side; mouth height counts the items exactly, and flow is collective with no input-to-output pairing. Not for ordered stages, conversion counts, quantities per item or several cores.",
+  "categories": [
+    "funnel",
+    "process"
+  ],
+  "sourceFile": "funnel-hourglass-tube-core.jsx",
+  "publication": {
+    "runId": "20261128T210246480Z-679f3bfdc04f",
+    "reviewId": "20261128T212216900Z-698eef6cab0c",
+    "draftSha256": "4c3f379ca119cb59fca5b16c063370537a3f99bd6458c286c3102de43737d55e",
+    "fontId": "inter"
+  }
+}

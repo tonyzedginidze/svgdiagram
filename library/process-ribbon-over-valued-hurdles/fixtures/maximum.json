@@ -1,0 +1,39 @@
+{
+  "title": "Clearing the hurdles to a European launch with the team responsible for delivery",
+  "subtext": "Launch risks in the order we meet them, scored by severity assessment before presenting the result to the steering group",
+  "hurdles": [
+    {
+      "title": "Scheduled data residency",
+      "description": "Move plan before presenting the result to the steering group",
+      "value": 1000
+    },
+    {
+      "title": "Revised cE certification",
+      "description": "Hardware needs a notified-body test; slots book 10 weeks out",
+      "value": 620
+    },
+    {
+      "title": "Scheduled local payments",
+      "description": "Add SEPA debit and iDEAL so checkout matches local habits Q1",
+      "value": 740
+    },
+    {
+      "title": "Revised support coverage",
+      "description": "Annual hire German and French agents to cover business hours",
+      "value": 810
+    },
+    {
+      "title": "Revised pricing in euros",
+      "description": "Set VAT-inclusive prices and update every channel listing Q1",
+      "value": 970
+    },
+    {
+      "title": "Operating data residency",
+      "description": "Move customer rollout with the team responsible for delivery",
+      "value": 430
+    }
+  ],
+  "scoreMax": 1000,
+  "valueLabel": "Severity / Malmö",
+  "goal": "Local launch in 6 EU markets"
+}

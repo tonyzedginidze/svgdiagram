@@ -1,0 +1,59 @@
+{
+  "title": "Clics enregistrés sur la page de réservation à Zürich",
+  "subtext": "Exemple hypothétique · positions des clics dans une fenêtre commune",
+  "regions": [
+    {
+      "label": "Détails du séjour",
+      "x": 2,
+      "y": 4,
+      "width": 48,
+      "height": 35
+    },
+    {
+      "label": "Sélection à Łódź",
+      "x": 53,
+      "y": 6,
+      "width": 44,
+      "height": 32
+    },
+    {
+      "label": "Réserver à İzmir",
+      "x": 53,
+      "y": 40,
+      "width": 44,
+      "height": 18
+    }
+  ],
+  "points": [
+    {
+      "x": 18,
+      "y": 18,
+      "count": 15
+    },
+    {
+      "x": 40,
+      "y": 31,
+      "count": 22
+    },
+    {
+      "x": 67,
+      "y": 30,
+      "count": 23
+    },
+    {
+      "x": 75,
+      "y": 51,
+      "count": 51
+    },
+    {
+      "x": 82,
+      "y": 53,
+      "count": 47
+    },
+    {
+      "x": 92,
+      "y": 62,
+      "count": 2
+    }
+  ]
+}

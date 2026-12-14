@@ -1,0 +1,22 @@
+{
+  "title": "Internationalization release cycle",
+  "subtext": "Prepare, publish, and improve multilingual product content",
+  "center": "Localization release workflow",
+  "stages": [
+    {
+      "title": "Authentication/authorization",
+      "description": "Review internationalization interfaces before translating product labels.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Multilingual-publishing",
+      "description": "Test localized content in staging/production-like environments.",
+      "icon": "tabler:checklist"
+    },
+    {
+      "title": "Documentation-localization",
+      "description": "Feed release feedback into the documentation/localization backlog.",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

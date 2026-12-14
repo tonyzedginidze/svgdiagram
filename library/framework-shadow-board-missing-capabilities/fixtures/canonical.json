@@ -1,0 +1,22 @@
+{
+  "title": "Data platform capability inventory",
+  "subtext": "What the platform team can run today, by area, ahead of the 2027 migration",
+  "placedLabel": "In place",
+  "missingLabel": "Missing",
+  "groups": [
+    { "name": "Ingestion" },
+    { "name": "Governance" },
+    { "name": "Analytics" }
+  ],
+  "parts": [
+    { "label": "Batch loads", "group": "Ingestion", "placed": true },
+    { "label": "Event streaming", "group": "Ingestion", "placed": false },
+    { "label": "Change data capture", "group": "Ingestion", "placed": true },
+    { "label": "Data catalog", "group": "Governance", "placed": true },
+    { "label": "Column lineage", "group": "Governance", "placed": false },
+    { "label": "Access policies", "group": "Governance", "placed": true },
+    { "label": "Retention rules", "group": "Governance", "placed": true },
+    { "label": "Self-serve dashboards", "group": "Analytics", "placed": true },
+    { "label": "Demand forecasting", "group": "Analytics", "placed": false }
+  ]
+}

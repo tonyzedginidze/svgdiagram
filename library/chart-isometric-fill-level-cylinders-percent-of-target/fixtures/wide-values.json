@@ -1,0 +1,42 @@
+{
+  "title": "Illustrative values with full decimal precision",
+  "subtext": "Fictional reporting averages; each supplied value retains its own precision",
+  "targetLabel": "Quota",
+  "metrics": [
+    {
+      "label": "North America",
+      "value": 0.5679012294567901,
+      "target": 0.6172839450617283,
+      "prefix": "USD",
+      "suffix": "million USDs"
+    },
+    {
+      "label": "Europe",
+      "value": 0.38271604593827163,
+      "target": 0.4938271560493827,
+      "prefix": "USD",
+      "suffix": "million USDs"
+    },
+    {
+      "label": "Asia Pacific",
+      "value": 0.33333333033333334,
+      "target": 0.3086419725308642,
+      "prefix": "USD",
+      "suffix": "million USDs"
+    },
+    {
+      "label": "Latin America",
+      "value": 0.1111111101111111,
+      "target": 0.1851851835185185,
+      "prefix": "USD",
+      "suffix": "million USDs"
+    },
+    {
+      "label": "Partner channel",
+      "value": 0.049382715604938274,
+      "target": 0.1481481468148148,
+      "prefix": "USD",
+      "suffix": "million USDs"
+    }
+  ]
+}

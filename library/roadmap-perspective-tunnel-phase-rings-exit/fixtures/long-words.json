@@ -1,0 +1,29 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "goal": "Anwendungsanalyse",
+  "durationUnit": "months",
+  "elapsed": 11,
+  "phases": [
+    {
+      "title": "Betriebsplanung",
+      "duration": 3
+    },
+    {
+      "title": "Qualitätskontrolle",
+      "duration": 5
+    },
+    {
+      "title": "Anwendungsanalyse",
+      "duration": 6
+    },
+    {
+      "title": "Kundenbetreuung",
+      "duration": 6
+    },
+    {
+      "title": "Zugriffsplanung",
+      "duration": 4
+    }
+  ]
+}

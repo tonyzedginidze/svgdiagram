@@ -1,0 +1,31 @@
+{
+  "periods": [
+    "1",
+    "2"
+  ],
+  "laneLabel": "Team",
+  "lanes": [
+    {
+      "name": "A",
+      "icon": "tabler:flag"
+    },
+    {
+      "name": "B",
+      "icon": "tabler:rocket"
+    }
+  ],
+  "initiatives": [
+    {
+      "lane": "A",
+      "title": "C",
+      "start": "1",
+      "end": "1"
+    },
+    {
+      "lane": "B",
+      "title": "D",
+      "start": "2",
+      "end": "2"
+    }
+  ]
+}

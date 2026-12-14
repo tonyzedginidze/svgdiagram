@@ -1,0 +1,27 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "levels": [
+    {
+      "label": "Zürich",
+      "description": "Review work in Zürich."
+    },
+    {
+      "label": "Łódź",
+      "description": "Review work in Łódź."
+    },
+    {
+      "label": "İzmir",
+      "description": "Review work in İzmir."
+    },
+    {
+      "label": "Malmö",
+      "description": "Review work in Malmö."
+    },
+    {
+      "label": "Genève",
+      "description": "Review work in Genève."
+    }
+  ],
+  "currentMarker": { "currentLevel": "İzmir", "currentLabel": "Tromsø" }
+}

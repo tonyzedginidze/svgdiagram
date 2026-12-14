@@ -1,0 +1,48 @@
+{
+  "title": "Review customer service across all teams during rollout, using the supplied plan",
+  "subtext": "Illustrative planning example: preserve each supplied role, relationship and amount without implying a completed outcome",
+  "itemLabel": "Customer channel renewal",
+  "selectedLabel": "Customer capacity review",
+  "sections": [
+    {
+      "id": "Commercial portfolio",
+      "title": "Customer service renewal"
+    },
+    {
+      "id": "Commercial readiness",
+      "title": "Customer support renewal"
+    },
+    {
+      "id": "Commercial standards",
+      "title": "Customer account renewal"
+    },
+    {
+      "id": "Operational delivery",
+      "title": "Customer delivery review"
+    },
+    {
+      "id": "Operational capacity",
+      "title": "Customer process renewal"
+    }
+  ],
+  "selectedId": "Operational capacity",
+  "entries": [
+    {
+      "title": "Customer research review",
+      "description": "Review regional operations with shared standards"
+    },
+    {
+      "title": "Customer planning review",
+      "description": "Review team capacity across all teams each month"
+    },
+    {
+      "title": "Customer coverage review",
+      "description": "Review team capacity with local teams each month"
+    },
+    {
+      "title": "Customer maturity review",
+      "description": "Improve team capacity in every region each month"
+    }
+  ],
+  "relation": "This expanded detail belongs to the selected section; overview order is retained"
+}

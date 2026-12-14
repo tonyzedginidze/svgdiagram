@@ -1,0 +1,139 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "effect": {
+    "label": "Global returned customer merchandise",
+    "description": "Orders returned within thirty days of delivery this week"
+  },
+  "unit": "returned order lines",
+  "categories": [
+    "Warehouse distribution",
+    "Specialist merchandise",
+    "New last-mile delivery",
+    "Customer choice shifts",
+    "Returns administration",
+    "Regional fulfilment QA"
+  ],
+  "causes": [
+    {
+      "category": "Warehouse distribution",
+      "label": "Group picking label conflict",
+      "count": 1000000
+    },
+    {
+      "category": "Warehouse distribution",
+      "label": "Warehouse scanner failure QA",
+      "count": 1000000
+    },
+    {
+      "category": "Warehouse distribution",
+      "label": "Unsealed shipping package QA",
+      "count": 1000000
+    },
+    {
+      "category": "Warehouse distribution",
+      "label": "New short component shipment",
+      "count": 1000000
+    },
+    {
+      "category": "Warehouse distribution",
+      "label": "Core stock-location mismatch",
+      "count": 1000000
+    },
+    {
+      "category": "Specialist merchandise",
+      "label": "Core size and width mismatch",
+      "count": 1000000
+    },
+    {
+      "category": "Specialist merchandise",
+      "label": "New factory finish deviation",
+      "count": 1000000
+    },
+    {
+      "category": "Specialist merchandise",
+      "label": "Group unlisted assembly step",
+      "count": 1000000
+    },
+    {
+      "category": "Specialist merchandise",
+      "label": "Core discontinued spare part",
+      "count": 1000000
+    },
+    {
+      "category": "New last-mile delivery",
+      "label": "New missed collection window",
+      "count": 1000000
+    },
+    {
+      "category": "New last-mile delivery",
+      "label": "Core water damaged packaging",
+      "count": 1000000
+    },
+    {
+      "category": "New last-mile delivery",
+      "label": "Quarterly incorrect delivery",
+      "count": 1000000
+    },
+    {
+      "category": "New last-mile delivery",
+      "label": "Current parcel locker access",
+      "count": 1000000
+    },
+    {
+      "category": "Customer choice shifts",
+      "label": "Operational changed delivery",
+      "count": 1000000
+    },
+    {
+      "category": "Customer choice shifts",
+      "label": "Unavailable parcel recipient",
+      "count": 1000000
+    },
+    {
+      "category": "Customer choice shifts",
+      "label": "Incorrect product dimensions",
+      "count": 1000000
+    },
+    {
+      "category": "Customer choice shifts",
+      "label": "New repeat customer purchase",
+      "count": 1000000
+    },
+    {
+      "category": "Returns administration",
+      "label": "Operational duplicate return",
+      "count": 1000000
+    },
+    {
+      "category": "Returns administration",
+      "label": "Unmatched customer record QA",
+      "count": 1000000
+    },
+    {
+      "category": "Returns administration",
+      "label": "New order cancellation delay",
+      "count": 1000000
+    },
+    {
+      "category": "Returns administration",
+      "label": "Global expired courier label",
+      "count": 1000000
+    },
+    {
+      "category": "Regional fulfilment QA",
+      "label": "Mismatch local specification",
+      "count": 1000000
+    },
+    {
+      "category": "Regional fulfilment QA",
+      "label": "Global address transcription",
+      "count": 1000000
+    },
+    {
+      "category": "Regional fulfilment QA",
+      "label": "Operational import paperwork",
+      "count": 1000000
+    }
+  ]
+}

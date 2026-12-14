@@ -1,0 +1,22 @@
+{
+  "title": "Independently measured completion",
+  "metrics": [
+    {
+      "value": 5e-324,
+      "title": "Initial transfer",
+      "description": "First measurable portion reported"
+    },
+    {
+      "value": 1e-07,
+      "title": "Archive transfer"
+    },
+    {
+      "value": 33.333333333333336,
+      "title": "Validation checks"
+    },
+    {
+      "value": 99.99999999999999,
+      "title": "Replication progress"
+    }
+  ]
+}

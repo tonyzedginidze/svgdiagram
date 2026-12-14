@@ -1,0 +1,42 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "goal": "Platform-modernization",
+  "flagLabel": "Under-representation",
+  "focusLabel": "Stakeholder-review",
+  "currentLabel": "Customer-journey",
+  "steps": [
+    {
+      "title": "Proof-of-concept"
+    },
+    {
+      "title": "Support-readiness"
+    },
+    {
+      "title": "Feature-discovery"
+    },
+    {
+      "title": "Release-planning"
+    },
+    {
+      "title": "Stakeholder-review"
+    },
+    {
+      "title": "Data-validation"
+    },
+    {
+      "title": "Launch-preparation",
+      "flagged": true
+    },
+    {
+      "title": "Product-discovery"
+    },
+    {
+      "title": "Customer-readiness"
+    },
+    {
+      "title": "Post-launch-review",
+      "flagged": true
+    }
+  ]
+}

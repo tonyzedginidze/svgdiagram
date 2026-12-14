@@ -1,0 +1,13 @@
+{
+  "title": "Free trial conversion, spring cohort (illustrative)",
+  "subtext": "Accounts that reached each stage of the trial-to-renewal journey",
+  "valueLabel": "Accounts reaching each stage",
+  "dropLabel": "Lost vs previous stage, rounded",
+  "stages": [
+    { "label": "Trial sign-ups", "value": 24800 },
+    { "label": "Activated workspace", "value": 11900 },
+    { "label": "Invited a teammate", "value": 6420 },
+    { "label": "Converted to paid", "value": 2310 },
+    { "label": "Renewed after a year", "value": 1780 }
+  ]
+}

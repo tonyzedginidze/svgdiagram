@@ -1,0 +1,50 @@
+{
+  "title": "Kundenbeziehungsmanagement and Dienstleistungskoordination",
+  "subtext": "The Unternehmensarchitektur review also tracks quality-assurance/customer-relationship-management work",
+  "inputsLabel": "Zugriffsberechtigungen",
+  "outputsLabel": "Prozessautomatisierung",
+  "inputs": [
+    {
+      "title": "Ressourcenbedarfsplanung",
+      "description": "Dienstleistungskoordination-Review"
+    },
+    {
+      "title": "Vertragsänderungsprozess",
+      "description": "Dienstleistungskoordination-Review"
+    },
+    {
+      "title": "Wissensmanagement-Review",
+      "description": "Dienstleistungskoordination-Review"
+    },
+    {
+      "title": "Beschaffungsplanung/Plan",
+      "description": "Dienstleistungskoordination-Review"
+    }
+  ],
+  "process": {
+    "title": "Finanzberichterstattung/Plan",
+    "description": "Dienstleistungskoordination-Review"
+  },
+  "outputs": [
+    {
+      "title": "Ressourcenbedarfsplanung",
+      "description": "Dienstleistungskoordination-Review"
+    },
+    {
+      "title": "Vertragsänderungsprozess",
+      "description": "Dienstleistungskoordination-Review"
+    },
+    {
+      "title": "Wissensmanagement-Review",
+      "description": "Dienstleistungskoordination-Review"
+    },
+    {
+      "title": "Beschaffungsplanung/Plan",
+      "description": "Dienstleistungskoordination-Review"
+    },
+    {
+      "title": "Finanzberichterstattung",
+      "description": "Dienstleistungskoordination-Review"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Verantwortungsübergabe",
+  "subtext": "Verantwortungsübergabe",
+  "subjectLabel": "Gewünschtes Ergebnis",
+  "goal": "Verantwortungsübergabe",
+  "columns": [
+    "Kundenbedürfnisse",
+    "Lösungsvorschläge",
+    "Annahmenprüfungen"
+  ],
+  "opportunities": [
+    {
+      "id": "Counterrevolutionaries",
+      "title": "Ich brauche eine Verantwortungsübergabe"
+    },
+    {
+      "id": "Cross-functional",
+      "title": "Ich brauche bereichsübergreifende Hilfe"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "Support",
+      "group": "Counterrevolutionaries",
+      "title": "Verantwortungsübergabe-Vorlage"
+    },
+    {
+      "id": "Team",
+      "group": "Cross-functional",
+      "title": "Bereichsübergreifende Einführung"
+    }
+  ],
+  "experiments": [
+    {
+      "group": "Support",
+      "title": "Vorlagenverständnis prüfen",
+      "description": "Kunden erkennen ihre Verantwortungsübergabe in der Vorlage"
+    },
+    {
+      "group": "Team",
+      "title": "Einführungsdurchlauf",
+      "description": "Einführungshilfe klärt Unsicherheit beim Arbeitsbeginn"
+    }
+  ]
+}

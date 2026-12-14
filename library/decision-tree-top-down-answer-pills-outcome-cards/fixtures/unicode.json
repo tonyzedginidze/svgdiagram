@@ -1,0 +1,45 @@
+{
+  "title": "Faut-il réserver à Zürich ?",
+  "subtext": "Choisir un hébergement pour un séjour à Łódź, İzmir ou São Paulo",
+  "nodes": [
+    {
+      "id": "q1",
+      "kind": "question",
+      "title": "Séjour de plus d'une semaine ?"
+    },
+    {
+      "id": "appart",
+      "parent": "q1",
+      "answer": "Oui",
+      "kind": "outcome",
+      "title": "Appartement meublé",
+      "description": "Cuisine équipée, idéal pour Łódź ou São Paulo.",
+      "icon": "tabler:home"
+    },
+    {
+      "id": "q2",
+      "parent": "q1",
+      "answer": "Non",
+      "kind": "question",
+      "title": "Budget supérieur à 150 € ?"
+    },
+    {
+      "id": "hotel",
+      "parent": "q2",
+      "answer": "Oui",
+      "kind": "outcome",
+      "title": "Hôtel en centre-ville",
+      "description": "Près de la gare de Zürich, petit-déjeuner compris.",
+      "icon": "tabler:building"
+    },
+    {
+      "id": "pension",
+      "parent": "q2",
+      "answer": "Non",
+      "kind": "outcome",
+      "title": "Pension de famille",
+      "description": "Accueil chaleureux à İzmir, prix très abordable.",
+      "icon": "tabler:bed"
+    }
+  ]
+}

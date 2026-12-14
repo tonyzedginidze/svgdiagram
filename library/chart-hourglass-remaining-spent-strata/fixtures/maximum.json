@@ -1,0 +1,32 @@
+{
+  "title": "The annual operating budget shows how much remains after five categories of use.",
+  "subtext": "Illustrative planning figures show the allocation across five workstreams and the amount remaining for the rest of year.",
+  "prefix": "USD",
+  "suffix": "million/year",
+  "capacityLabel": "Annual operating cap",
+  "capacity": 1000,
+  "valueLabel": "Total used allowance",
+  "remainingLabel": "Amount still on hand",
+  "segments": [
+    {
+      "label": "Research and development",
+      "value": 110
+    },
+    {
+      "label": "Customer success program",
+      "value": 125
+    },
+    {
+      "label": "Regional sales operation",
+      "value": 140
+    },
+    {
+      "label": "Marketing communications",
+      "value": 155
+    },
+    {
+      "label": "Technology subscriptions",
+      "value": 170
+    }
+  ]
+}

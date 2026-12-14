@@ -1,0 +1,11 @@
+{
+  "title": "Where 20 days go in a custom kitchen order",
+  "subtext": "Illustrative value stream, average working days per order",
+  "suffix": "days",
+  "stages": [
+    { "label": "Design", "wait": 3, "queue": 6, "duration": 1.5 },
+    { "label": "CNC cutting", "wait": 4, "queue": 9, "duration": 0.5 },
+    { "label": "Assembly", "wait": 2.5, "queue": 5, "duration": 2 },
+    { "label": "Finishing", "wait": 5, "queue": 11, "duration": 1.5 }
+  ]
+}

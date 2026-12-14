@@ -1,0 +1,21 @@
+{
+  "valueLabel": "Amount",
+  "layers": [
+    {
+      "label": "A",
+      "value": 1
+    },
+    {
+      "label": "B",
+      "value": 0.1
+    },
+    {
+      "label": "C",
+      "value": 1e-08
+    },
+    {
+      "label": "D",
+      "value": 1e-20
+    }
+  ]
+}

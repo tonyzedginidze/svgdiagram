@@ -1,0 +1,36 @@
+{
+  "title": "Shared product platform",
+  "roof": {
+    "title": "Consistent tools for product teams"
+  },
+  "pillars": [
+    {
+      "title": "Design",
+      "icon": "thesvg-color:figma",
+      "points": [
+        "Shared components",
+        "Reusable patterns"
+      ]
+    },
+    {
+      "title": "Source",
+      "icon": "thesvg-color:github-light",
+      "points": [
+        "Code review",
+        "Release workflows"
+      ]
+    },
+    {
+      "title": "Data",
+      "icon": "thesvg-color:postgresql",
+      "points": [
+        "Relational records",
+        "Schema ownership"
+      ]
+    }
+  ],
+  "foundation": {
+    "title": "Clear ownership and shared documentation",
+    "description": "Each team contributes to a common product platform."
+  }
+}

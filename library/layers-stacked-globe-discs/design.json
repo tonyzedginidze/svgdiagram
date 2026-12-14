@@ -1,0 +1,17 @@
+{
+  "id": "layers-stacked-globe-discs",
+  "title": "Layers · solid discs stacked into a globe outline · icon on each disc front · numbered entries along an arc",
+  "description": "Three to seven solid discs with real thickness, stacked with small gaps so their widths trace a globe, each with its icon on its rounded front and a contact shadow under the stack. An arc curves around the globe's right side with a numbered disc for each layer, its title and description beside it.",
+  "usageNote": "Use for three to seven layers that together make one whole: a capability or platform model, the layers of a strategy, levels of a framework, the parts of a complete offering. Disc widths follow the globe outline only and carry no value. Not for quantities, rankings, processes or cycles.",
+  "categories": [
+    "layers",
+    "list"
+  ],
+  "sourceFile": "layers-stacked-globe-discs.jsx",
+  "publication": {
+    "runId": "20261128T162108518Z-4ffc58977291",
+    "reviewId": "20261128T163420595Z-deea974eb565",
+    "draftSha256": "77da6f2f2ff99d68c00b987405024c8612c0aca79b762b4d3b52ae1d72e104ca",
+    "fontId": "inter"
+  }
+}

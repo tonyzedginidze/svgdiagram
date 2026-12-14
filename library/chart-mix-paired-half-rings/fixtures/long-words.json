@@ -1,0 +1,24 @@
+{
+  "title": "Rahmenvertragswerte nach Erneuerungsentscheidung",
+  "subtext": "Illustrative Vertragsverlängerungsverfahren with the same starting population",
+  "countLabel": "Kundenbestandszahl",
+  "valueLabel": "Bestellungsvolumen",
+  "unit": "Vertragseuro",
+  "segments": [
+    {
+      "label": "Rahmenvertragswerte",
+      "count": 41,
+      "value": 101.12345678901234
+    },
+    {
+      "label": "Vertragsrücktritte",
+      "count": 6,
+      "value": 0
+    },
+    {
+      "label": "Bestandserneuerung",
+      "count": 10,
+      "value": 16.123456789012344
+    }
+  ]
+}

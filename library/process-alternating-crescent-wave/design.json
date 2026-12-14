@@ -1,0 +1,17 @@
+{
+  "id": "process-alternating-crescent-wave",
+  "title": "Process · alternating crescent wave · eccentric numbered medallions · staggered cards",
+  "description": "Three to five alternating lower and upper crescent-lune stages joined tangentially in a continuous sinusoidal wave, each cradling an eccentric circular step medallion with bold numeral, a circular icon badge in the crescent belly, and an alternating top/bottom callout card linked by a straight vertical stem.",
+  "usageNote": "Use for three to five sequential workflow stages, commercial pipelines, or phased delivery steps that benefit from a flowing alternating horizontal rhythm with generous room for descriptions above and below. Works across deal conversion flows, product launches, onboarding journeys, and research phases. Not for branching decisions, hierarchical trees, or quantitative comparisons.",
+  "categories": [
+    "process",
+    "timeline"
+  ],
+  "sourceFile": "process-alternating-crescent-wave.jsx",
+  "publication": {
+    "runId": "20261201T183236764Z-fd138f1e369e",
+    "reviewId": "20261201T183719992Z-715fa4cce048",
+    "draftSha256": "8fec018899958e35dda6fc1b1b910683e63ccfa9656fa1cb154d4af591ba64f5",
+    "fontId": "inter"
+  }
+}

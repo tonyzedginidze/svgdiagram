@@ -1,0 +1,44 @@
+{
+  "title": "Cross-functional/operations/A",
+  "subtext": "Cross-functional/operations/B",
+  "beforeLabel": "Internationalization/C",
+  "afterLabel": "Internationalization/D",
+  "unit": "Workforce/E",
+  "changes": [
+    {
+      "aspect": "Internationalization/F",
+      "before": 1000000000,
+      "after": 1000000000
+    },
+    {
+      "aspect": "Internationalization/G",
+      "before": 1000000000,
+      "after": 1000000000
+    },
+    {
+      "aspect": "Internationalization/H",
+      "before": 1000000000,
+      "after": 1000000000
+    },
+    {
+      "aspect": "Internationalization/I",
+      "before": 1000000000,
+      "after": 1000000000
+    },
+    {
+      "aspect": "Internationalization/J",
+      "before": 1000000000,
+      "after": 1000000000
+    },
+    {
+      "aspect": "Internationalization/K",
+      "before": 1000000000,
+      "after": 1000000000
+    },
+    {
+      "aspect": "Internationalization/L",
+      "before": 1000000000,
+      "after": 1000000000
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "How far our effort estimate can miss at each stage",
+  "subtext": "Illustrative ranges for a software delivery project",
+  "valueLabel": "Effort estimate as a multiple of final effort",
+  "milestones": [
+    { "label": "Initial concept", "upperMultiple": 4, "lowerMultiple": 0.25, "estimateMultiple": 0.6 },
+    { "label": "Product approved", "upperMultiple": 2, "lowerMultiple": 0.5, "estimateMultiple": 0.7 },
+    { "label": "Requirements signed", "upperMultiple": 1.5, "lowerMultiple": 0.67, "estimateMultiple": 1.3 },
+    { "label": "Design complete", "upperMultiple": 1.25, "lowerMultiple": 0.8, "estimateMultiple": 1.15 },
+    { "label": "Code complete", "upperMultiple": 1.1, "lowerMultiple": 0.9, "estimateMultiple": 0.95 },
+    { "label": "Release", "upperMultiple": 1, "lowerMultiple": 1, "estimateMultiple": 1 }
+  ],
+  "phases": ["Discovery", "Definition", "Requirements", "Design", "Build"]
+}

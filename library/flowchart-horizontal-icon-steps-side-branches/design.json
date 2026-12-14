@@ -1,0 +1,16 @@
+{
+  "id": "flowchart-horizontal-icon-steps-side-branches",
+  "title": "Flowchart · horizontal icon steps · side branches",
+  "description": "A forward main path with icon steps, capsule endpoints and one or two decision diamonds; labeled side branches rejoin later or end separately.",
+  "usageNote": "Use for a forward process with one or two binary decisions and short side branches. The first listed decision edge continues the main path. Branches may rejoin later or terminate separately; overlapping spans use opposite sides. Not for loops, parallel work, swimlanes, or arbitrary networks.",
+  "categories": [
+    "flowchart"
+  ],
+  "sourceFile": "flowchart-horizontal-icon-steps-side-branches.jsx",
+  "publication": {
+    "runId": "20261005T133017096Z-1b82457d6634",
+    "reviewId": "20261005T183550814Z-d528a57b00f0",
+    "draftSha256": "418f8a1d046f47f36207ea249fcc9b87e0effd824ede8cfa08384a1bc83be052",
+    "fontId": "inter"
+  }
+}

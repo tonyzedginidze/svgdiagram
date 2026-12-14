@@ -1,0 +1,32 @@
+{
+  "dateLabel": "C",
+  "itemLabel": "D",
+  "ownerLabel": "E",
+  "statusLabel": "F",
+  "entries": [
+    {
+      "date": "1",
+      "name": "A",
+      "owner": "A",
+      "status": "departed"
+    },
+    {
+      "date": "2",
+      "name": "B",
+      "owner": "B",
+      "status": "boarding"
+    },
+    {
+      "date": "3",
+      "name": "C",
+      "owner": "C",
+      "status": "onTime"
+    },
+    {
+      "date": "4",
+      "name": "D",
+      "owner": "D",
+      "status": "cancelled"
+    }
+  ]
+}

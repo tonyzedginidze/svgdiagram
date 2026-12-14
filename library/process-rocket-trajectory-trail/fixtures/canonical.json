@@ -1,0 +1,12 @@
+{
+  "title": "Launching the mobile banking app",
+  "subtext": "Six stages from market research to scale-up",
+  "steps": [
+    { "title": "Market research", "description": "Interview 40 small-business owners about how they bank today" },
+    { "title": "Prototype", "description": "Build clickable flows for payments, invoices and cash forecasts" },
+    { "title": "Private beta", "description": "Open the app to 500 existing customers and fix what they report" },
+    { "title": "Compliance review", "description": "Clear security, privacy and payments audits in every market" },
+    { "title": "Public launch", "description": "Release on both app stores with a press and partner campaign" },
+    { "title": "Scale-up", "description": "Add lending and multi-currency accounts as usage grows" }
+  ]
+}

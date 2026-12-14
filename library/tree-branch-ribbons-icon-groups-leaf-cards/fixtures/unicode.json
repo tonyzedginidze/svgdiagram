@@ -1,0 +1,44 @@
+{
+  "title": "Rozwój zespołu w Łodzi",
+  "subtext": "Przykładowy plan · proponowane działania",
+  "subjectLabel": "Cel zespołu",
+  "subject": {
+    "title": "Silniejszy zespół w Łódź i Zürich",
+    "description": "Współpraca między biurami w Polsce i Szwajcarii",
+    "icon": "tabler:users-group"
+  },
+  "groups": [
+    {
+      "id": "komunikacja",
+      "name": "Lepsza komunikacja",
+      "description": "Wspólne spotkania i jasne zasady",
+      "icon": "tabler:messages"
+    },
+    {
+      "id": "rozwój",
+      "name": "Rozwój umiejętności",
+      "description": "Szkolenia w Łódź, Zürich i İzmir",
+      "icon": "tabler:school"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "spotkania",
+      "group": "komunikacja",
+      "title": "Cotygodniowe spotkania",
+      "description": "Krótkie omówienie postępów"
+    },
+    {
+      "id": "mentoring",
+      "group": "rozwój",
+      "title": "Program mentoringu",
+      "description": "Pary mentorów z różnych biur"
+    },
+    {
+      "id": "języki",
+      "group": "rozwój",
+      "title": "Kursy językowe",
+      "description": "Niemiecki, polski i turecki"
+    }
+  ]
+}

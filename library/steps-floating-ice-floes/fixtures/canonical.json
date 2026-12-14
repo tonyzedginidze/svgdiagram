@@ -1,0 +1,26 @@
+{
+  "title": "Enterprise cloud migration",
+  "subtext": "Four staged phases to move legacy workloads onto managed infrastructure",
+  "steps": [
+    {
+      "title": "Discovery audit",
+      "description": "Map active workloads, database links, and compliance rules before moving code",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Pilot migration",
+      "description": "Transfer one non-critical service to test latency and automated rollback steps",
+      "icon": "tabler:flask"
+    },
+    {
+      "title": "Core cutover",
+      "description": "Shift production traffic in staged waves with real-time health monitoring",
+      "icon": "tabler:arrows-exchange"
+    },
+    {
+      "title": "Legacy retire",
+      "description": "Decommission idle servers and lock in automated cloud budget guardrails",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

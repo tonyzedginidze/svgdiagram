@@ -1,0 +1,48 @@
+{
+  "title": "Investissements proposés à Zürich et Łódź",
+  "subtext": "Budget hypothétique en zł · une seule base d’évaluation",
+  "unit": "zł prévus",
+  "groups": [
+    {
+      "label": "Atelier Zürich"
+    },
+    {
+      "label": "Dépôt de Łódź"
+    },
+    {
+      "label": "Relais d’İzmir"
+    }
+  ],
+  "allocations": [
+    {
+      "group": "Atelier Zürich",
+      "label": "Réparation d’équipement",
+      "value": 1200.25
+    },
+    {
+      "group": "Atelier Zürich",
+      "label": "Préparation numérique",
+      "value": 650.5
+    },
+    {
+      "group": "Dépôt de Łódź",
+      "label": "Contrôle qualité",
+      "value": 1000
+    },
+    {
+      "group": "Dépôt de Łódź",
+      "label": "Révision d’inventaire",
+      "value": 770.25
+    },
+    {
+      "group": "Relais d’İzmir",
+      "label": "Réfection du dépôt",
+      "value": 802
+    },
+    {
+      "group": "Relais d’İzmir",
+      "label": "Étalonnage optique",
+      "value": 537
+    }
+  ]
+}

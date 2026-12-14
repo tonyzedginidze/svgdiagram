@@ -1,0 +1,21 @@
+{
+  "title": "The 20 March launch is 77.5% likely; 85% confidence needs 27 March",
+  "subtext": "Illustrative forecast: 10,000 simulated runs of the remaining 64 checkout stories, from 26 weeks of throughput",
+  "unit": "runs",
+  "markValue": 250,
+  "label": "Week the backlog finishes",
+  "periods": [
+    { "date": "13 Feb", "count": 250 },
+    { "date": "20 Feb", "count": 750 },
+    { "date": "27 Feb", "count": 1500 },
+    { "date": "6 Mar", "count": 2000 },
+    { "date": "13 Mar", "count": 1750 },
+    { "date": "20 Mar", "count": 1500 },
+    { "date": "27 Mar", "count": 1000 },
+    { "date": "3 Apr", "count": 750 },
+    { "date": "10 Apr", "count": 250 },
+    { "date": "17 Apr", "count": 250 }
+  ],
+  "targetDate": "20 Mar",
+  "targetLabel": "Committed"
+}

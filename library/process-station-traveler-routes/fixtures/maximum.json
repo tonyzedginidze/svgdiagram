@@ -1,0 +1,38 @@
+{
+  "title": "Illustrative repair travelers record repeated visits to the same set of stations",
+  "subtext": "Every lane identifies a station, and left-to-right position gives the visit order. A double ring marks a repeated visit.",
+  "stations": [
+    "Component intake desk",
+    "Surface finishing bay",
+    "Terminal pressure lab",
+    "Mechanical rework bay",
+    "Hydraulic testing bay",
+    "Packing dispatch desk"
+  ],
+  "routes": [
+    {
+      "name": "Controller board unit",
+      "stops": [
+        "Component intake desk",
+        "Surface finishing bay",
+        "Terminal pressure lab",
+        "Terminal pressure lab",
+        "Hydraulic testing bay",
+        "Mechanical rework bay",
+        "Packing dispatch desk"
+      ]
+    },
+    {
+      "name": "Hydraulic fitting set",
+      "stops": [
+        "Component intake desk",
+        "Hydraulic testing bay",
+        "Surface finishing bay",
+        "Mechanical rework bay",
+        "Terminal pressure lab",
+        "Mechanical rework bay",
+        "Packing dispatch desk"
+      ]
+    }
+  ]
+}

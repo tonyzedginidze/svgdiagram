@@ -1,0 +1,17 @@
+{
+  "id": "chart-raft-floats-hanging-weights",
+  "title": "Chart · raft in cross-section · pontoons as long as each float · iron weights as wide as each commitment hanging on chains · waterline at the commitments' share of buoyancy · draft staff · derived totals plate",
+  "description": "A projected raft floating in a water basin in cross-section. Two to five pontoon cylinders under a planked deck are each as long as one float's amount, named with their amount on the deck's front edge above them. One to five chamfered iron weights hang on chains below, each as wide as one commitment's amount on the same scale and named on its face. The water stands on the pontoons at the commitments' total as a share of the floats' total, read on a draft staff marked from 0% to 100% of the buoyancy; past 100% the deck goes under. A plate at the waterline gives the derived floats' total, commitments' total and the room left or the excess.",
+  "usageNote": "Use for what keeps something afloat against what drags it down, on one basis: a company's runway sources against committed burn, a project's funding against committed costs, a team's capacity against its commitments, a household's income against fixed obligations. Needs two to five positive floats and one to five positive commitments in the same unit, each float at least 1/8 and each commitment at least 1/6 of the floats' total, with commitments at most a quarter above the floats. Not for signed values, many small items, or flows over time.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-raft-floats-hanging-weights.jsx",
+  "publication": {
+    "runId": "20261212T101202449Z-f4ee86ac078e",
+    "reviewId": "20261212T101349234Z-34c8bcda05e4",
+    "draftSha256": "3b738a50cd0cd91c6d9d7b789109807a354a376c2abca552ff09b8c7a496096e",
+    "fontId": "inter"
+  }
+}

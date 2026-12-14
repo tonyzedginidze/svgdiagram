@@ -1,0 +1,17 @@
+{
+  "id": "framework-chair-ring-slots-contenders",
+  "title": "Framework · musical chairs · isometric ring of solid chairs facing outward, one per slot · one token per contender on a dashed walking loop · seated tokens on chairs, surplus left standing · slot, contender and shortfall counts with the unseated names",
+  "description": "A ring of projected chairs, each with a seat, a back and four legs of real thickness, facing outward around a dashed walking loop. There is one chair per supplied slot and one solid token per named contender: the first contenders sit on the chairs, named beside their chair, and the surplus tokens stand on the loop between the chairs in a warning tone. A column beside the ring counts the slots, the contenders and the derived shortfall, and lists the names left standing.",
+  "usageNote": "Use when more named contenders compete for a fixed number of slots and the request says who gets one: candidates for open roles in a reorganisation, products for shelf space, projects for budget slots, teams for launch windows, vendors for a shortlist. Chair spacing around the ring shows order only. Not for quantities, partial allocations, rankings by score, or cases where every contender is placed.",
+  "categories": [
+    "framework",
+    "chart"
+  ],
+  "sourceFile": "framework-chair-ring-slots-contenders.jsx",
+  "publication": {
+    "runId": "20261210T204348062Z-2c9c466c0524",
+    "reviewId": "20261210T204736569Z-1fb9925e1502",
+    "draftSha256": "d762bbf62d8f466d417cfcfdbffb82bd9cf7513c2ad62c4e3d62468cf5be357a",
+    "fontId": "inter"
+  }
+}

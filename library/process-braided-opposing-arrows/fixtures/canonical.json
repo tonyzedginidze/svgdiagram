@@ -1,0 +1,31 @@
+{
+  "title": "Product delivery and customer feedback",
+  "subtext": "Illustrative dual-stream workflow · three shared stages",
+  "strands": [
+    {
+      "leftLabel": "Market signals",
+      "rightLabel": "Adoption insights"
+    },
+    {
+      "leftLabel": "Product backlog",
+      "rightLabel": "Shipped value"
+    }
+  ],
+  "stages": [
+    {
+      "title": "Discover",
+      "icon": "tabler:compass",
+      "description": "Pair user pain points with strategic bets before committing build capacity."
+    },
+    {
+      "title": "Build",
+      "icon": "tabler:code",
+      "description": "Ship tight iterations while testing working prototypes with real workflows."
+    },
+    {
+      "title": "Release",
+      "icon": "tabler:rocket",
+      "description": "Roll out gradually and route live telemetry straight into the next cycle."
+    }
+  ]
+}

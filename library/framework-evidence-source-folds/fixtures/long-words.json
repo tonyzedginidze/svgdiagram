@@ -1,0 +1,38 @@
+{
+  "title": "Illustrative research record paths",
+  "evidenceRecords": [
+    {
+      "id": "a",
+      "label": "Wirtschaftlichkeitsprüfung"
+    },
+    {
+      "id": "b",
+      "label": "Infrastrukturprüfbericht"
+    },
+    {
+      "id": "c",
+      "label": "Öffentlichkeitsbefragung",
+      "parent": "a"
+    },
+    {
+      "id": "d",
+      "label": "Qualitätssicherungsbericht",
+      "parent": "b"
+    },
+    {
+      "id": "e",
+      "label": "Wirkungsabschätzungsstudie",
+      "parent": "c"
+    },
+    {
+      "id": "f",
+      "label": "Verkehrsentwicklungsbericht",
+      "parent": "c"
+    },
+    {
+      "id": "g",
+      "label": "Veröffentlichungskonzept",
+      "parent": "d"
+    }
+  ]
+}

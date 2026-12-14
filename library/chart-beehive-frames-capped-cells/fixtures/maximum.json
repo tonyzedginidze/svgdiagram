@@ -1,0 +1,31 @@
+{
+  "title": "How busy each team is this quarter · for the teams in the current planning cycle",
+  "subtext": "Committed hours as a share of each team's available capacity, Q3 to inform the next review before the start of the pilot",
+  "averageLabel": "Shared average team load",
+  "frames": [
+    {
+      "label": "Key platform measurement",
+      "loadPercent": 100
+    },
+    {
+      "label": "Key mobile apps estimate",
+      "loadPercent": 100
+    },
+    {
+      "label": "Local data and analytics",
+      "loadPercent": 100
+    },
+    {
+      "label": "Current customer support",
+      "loadPercent": 100
+    },
+    {
+      "label": "Key design system review",
+      "loadPercent": 100
+    },
+    {
+      "label": "New platform measurement",
+      "loadPercent": 100
+    }
+  ]
+}

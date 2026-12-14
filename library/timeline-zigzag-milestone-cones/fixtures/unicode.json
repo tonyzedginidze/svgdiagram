@@ -1,0 +1,43 @@
+{
+  "title": "Scope à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "unit": "réservations",
+  "milestones": [
+    {
+      "label": "Scope à Zürich",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Łódź.",
+      "icon": "tabler:bulb",
+      "value": 240
+    },
+    {
+      "label": "Design à Łódź",
+      "description": "Le scénario fictif prévoit une phase de contrôle à İzmir.",
+      "icon": "tabler:device-mobile",
+      "value": 264
+    },
+    {
+      "label": "Prepare à İzmir",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Malmö.",
+      "icon": "tabler:shield-check",
+      "value": 288
+    },
+    {
+      "label": "Pilot à Malmö",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Gdańsk.",
+      "icon": "tabler:rocket",
+      "value": 312
+    },
+    {
+      "label": "Validate à Gdańsk",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Québec.",
+      "icon": "tabler:chart-bar",
+      "value": 336
+    },
+    {
+      "label": "Launch à Québec",
+      "description": "Le scénario fictif prévoit une phase de contrôle à São Paulo.",
+      "icon": "tabler:users",
+      "value": 360
+    }
+  ]
+}

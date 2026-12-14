@@ -1,0 +1,74 @@
+{
+  "title": "Exemple de coûts à Łódź",
+  "subtext": "Les chiffres de ce tableau sont fictifs.",
+  "unit": "coût €",
+  "options": [
+    {
+      "name": "Mandat à Zürich"
+    },
+    {
+      "name": "Marché à Genève"
+    },
+    {
+      "name": "Atelier à Montréal"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Été chargé"
+    },
+    {
+      "name": "Hiver prolongé"
+    },
+    {
+      "name": "Météo normale"
+    }
+  ],
+  "costCells": [
+    {
+      "optionName": "Mandat à Zürich",
+      "scenarioName": "Été chargé",
+      "cost": 220
+    },
+    {
+      "optionName": "Mandat à Zürich",
+      "scenarioName": "Hiver prolongé",
+      "cost": 130
+    },
+    {
+      "optionName": "Mandat à Zürich",
+      "scenarioName": "Météo normale",
+      "cost": 60
+    },
+    {
+      "optionName": "Marché à Genève",
+      "scenarioName": "Été chargé",
+      "cost": 210
+    },
+    {
+      "optionName": "Marché à Genève",
+      "scenarioName": "Hiver prolongé",
+      "cost": 200
+    },
+    {
+      "optionName": "Marché à Genève",
+      "scenarioName": "Météo normale",
+      "cost": 69
+    },
+    {
+      "optionName": "Atelier à Montréal",
+      "scenarioName": "Été chargé",
+      "cost": 250
+    },
+    {
+      "optionName": "Atelier à Montréal",
+      "scenarioName": "Hiver prolongé",
+      "cost": 185
+    },
+    {
+      "optionName": "Atelier à Montréal",
+      "scenarioName": "Météo normale",
+      "cost": 55
+    }
+  ]
+}

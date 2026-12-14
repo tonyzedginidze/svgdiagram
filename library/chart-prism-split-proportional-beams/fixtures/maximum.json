@@ -1,0 +1,44 @@
+{
+  "title": "Distribution of the annual marketing budget across seven operating workstreams",
+  "subtext": "The width of each beam shows its share of total committed funding for the marketing programmes in the annual plan.",
+  "sourceLabel": "Central marketing budget",
+  "total": 1000000000000,
+  "unit": "thousand dollars",
+  "parts": [
+    {
+      "label": "Paid search programme update",
+      "value": 142857142857,
+      "description": "Regional managers review demand and delivery constraints at quarter end."
+    },
+    {
+      "label": "Global events implementation",
+      "value": 142857142857,
+      "description": "Two flagship trade shows and a spring customer summit after each review."
+    },
+    {
+      "label": "Local content implementation",
+      "value": 142857142857,
+      "description": "Guides, case studies and a monthly webinar series in the quarterly plan."
+    },
+    {
+      "label": "Independent partner programs",
+      "value": 142857142857,
+      "description": "Co-marketing funds for the eight top reseller partners after each review"
+    },
+    {
+      "label": "Local social ads integration",
+      "value": 142857142857,
+      "description": "Retargeting and launch pushes on LinkedIn and YouTube after each review."
+    },
+    {
+      "label": "Quarterly research and tools",
+      "value": 142857142857,
+      "description": "Analytics licences and two customer surveys at quarter end for the pilot"
+    },
+    {
+      "label": "Customer research programme.",
+      "value": 142857142858,
+      "description": "Customer interviews and usage analysis guide improvements to the product"
+    }
+  ]
+}

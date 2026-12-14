@@ -1,0 +1,54 @@
+{
+  "currentLabel": "Ausgangszustand",
+  "targetLabel": "Zielvorstellung",
+  "levelLabel": "Bewertungsmaßstab",
+  "levels": [
+    {
+      "name": "Anfangszustand"
+    },
+    {
+      "name": "Eigenverantwortung"
+    },
+    {
+      "name": "Standardisierung"
+    },
+    {
+      "name": "Qualitätsprüfung"
+    },
+    {
+      "name": "Weiterentwicklung"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Wissensmanagement",
+      "currentLevel": "Anfangszustand",
+      "targetLevel": "Weiterentwicklung"
+    },
+    {
+      "name": "Veranstaltungsplanung",
+      "currentLevel": "Eigenverantwortung",
+      "targetLevel": "Weiterentwicklung"
+    },
+    {
+      "name": "Mitarbeiterentwicklung",
+      "currentLevel": "Standardisierung",
+      "targetLevel": "Weiterentwicklung"
+    },
+    {
+      "name": "Fortbildungsangebote",
+      "currentLevel": "Qualitätsprüfung",
+      "targetLevel": "Weiterentwicklung"
+    },
+    {
+      "name": "Unterrichtsmaterial",
+      "currentLevel": "Weiterentwicklung",
+      "targetLevel": "Weiterentwicklung"
+    },
+    {
+      "name": "Projektentwicklung",
+      "currentLevel": "Anfangszustand",
+      "targetLevel": "Weiterentwicklung"
+    }
+  ]
+}

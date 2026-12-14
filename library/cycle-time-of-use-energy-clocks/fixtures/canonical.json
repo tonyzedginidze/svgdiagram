@@ -1,0 +1,85 @@
+{
+  "title": "Moving the high-load block cuts the energy charge",
+  "subtext": "Illustrative daily equipment schedule · 57 kWh under each plan",
+  "beforeLabel": "Afternoon run",
+  "afterLabel": "Overnight run",
+  "priceUnit": "USD",
+  "tariffPeriods": [
+    {
+      "start": 0,
+      "end": 6,
+      "unitPrice": 0.11
+    },
+    {
+      "start": 6,
+      "end": 16,
+      "unitPrice": 0.2
+    },
+    {
+      "start": 16,
+      "end": 20,
+      "unitPrice": 0.39
+    },
+    {
+      "start": 20,
+      "end": 24,
+      "unitPrice": 0.13
+    }
+  ],
+  "loadIntervals": [
+    {
+      "group": "Afternoon run",
+      "start": 0,
+      "end": 6,
+      "power": 1.2
+    },
+    {
+      "group": "Afternoon run",
+      "start": 6,
+      "end": 16,
+      "power": 2.5
+    },
+    {
+      "group": "Afternoon run",
+      "start": 16,
+      "end": 20,
+      "power": 5
+    },
+    {
+      "group": "Afternoon run",
+      "start": 20,
+      "end": 24,
+      "power": 1.2
+    },
+    {
+      "group": "Overnight run",
+      "start": 0,
+      "end": 4,
+      "power": 5
+    },
+    {
+      "group": "Overnight run",
+      "start": 4,
+      "end": 6,
+      "power": 1.2
+    },
+    {
+      "group": "Overnight run",
+      "start": 6,
+      "end": 16,
+      "power": 2.5
+    },
+    {
+      "group": "Overnight run",
+      "start": 16,
+      "end": 20,
+      "power": 1.2
+    },
+    {
+      "group": "Overnight run",
+      "start": 20,
+      "end": 24,
+      "power": 1.2
+    }
+  ]
+}

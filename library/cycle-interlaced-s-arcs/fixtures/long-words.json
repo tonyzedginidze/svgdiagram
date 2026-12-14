@@ -1,0 +1,26 @@
+{
+  "title": "Unternehmensentwicklungsprozess",
+  "subtext": "Verantwortlichkeiten/Weiterbildungsprogramm",
+  "stages": [
+    {
+      "title": "Unternehmensberatung",
+      "description": "Kapazitätsüberwachung/Wirkungsgradüberwachung",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Versorgungsnetz",
+      "description": "Datenqualitätsbericht/Wirkungsgradüberwachung",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Kundenrückgewinnung",
+      "description": "Auftragsverfolgung/Wirkungsgradüberwachung",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Auftragsüberwachung",
+      "description": "Vertragsverhandlungen/Wirkungsgradüberwachung",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

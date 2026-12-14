@@ -1,0 +1,170 @@
+{
+  "title": "Each missing claims cell is projected from the weighted historical link factors.",
+  "subtext": "Illustrative cumulative claims triangle. The modeled ultimate age is the oldest cohort's final observed development age.",
+  "unit": "US dollars",
+  "cohorts": [
+    {
+      "label": "Origin yr. 2021"
+    },
+    {
+      "label": "Origin yr. 2022"
+    },
+    {
+      "label": "Origin yr. 2023"
+    },
+    {
+      "label": "Origin yr. 2024"
+    },
+    {
+      "label": "Origin yr. 2025"
+    },
+    {
+      "label": "Origin yr. 2026"
+    },
+    {
+      "label": "Origin yr. 2027"
+    }
+  ],
+  "observations": [
+    {
+      "cohort": "Origin yr. 2021",
+      "ageIndex": 1,
+      "value": 220000000
+    },
+    {
+      "cohort": "Origin yr. 2021",
+      "ageIndex": 2,
+      "value": 390000000
+    },
+    {
+      "cohort": "Origin yr. 2021",
+      "ageIndex": 3,
+      "value": 528000000
+    },
+    {
+      "cohort": "Origin yr. 2021",
+      "ageIndex": 4,
+      "value": 686000000
+    },
+    {
+      "cohort": "Origin yr. 2021",
+      "ageIndex": 5,
+      "value": 792000000
+    },
+    {
+      "cohort": "Origin yr. 2021",
+      "ageIndex": 6,
+      "value": 884000000
+    },
+    {
+      "cohort": "Origin yr. 2021",
+      "ageIndex": 7,
+      "value": 1000000000
+    },
+    {
+      "cohort": "Origin yr. 2022",
+      "ageIndex": 1,
+      "value": 225000000
+    },
+    {
+      "cohort": "Origin yr. 2022",
+      "ageIndex": 2,
+      "value": 405000000
+    },
+    {
+      "cohort": "Origin yr. 2022",
+      "ageIndex": 3,
+      "value": 558000000
+    },
+    {
+      "cohort": "Origin yr. 2022",
+      "ageIndex": 4,
+      "value": 699000000
+    },
+    {
+      "cohort": "Origin yr. 2022",
+      "ageIndex": 5,
+      "value": 811000000
+    },
+    {
+      "cohort": "Origin yr. 2022",
+      "ageIndex": 6,
+      "value": 936000000
+    },
+    {
+      "cohort": "Origin yr. 2023",
+      "ageIndex": 1,
+      "value": 242000000
+    },
+    {
+      "cohort": "Origin yr. 2023",
+      "ageIndex": 2,
+      "value": 420000000
+    },
+    {
+      "cohort": "Origin yr. 2023",
+      "ageIndex": 3,
+      "value": 587000000
+    },
+    {
+      "cohort": "Origin yr. 2023",
+      "ageIndex": 4,
+      "value": 727000000
+    },
+    {
+      "cohort": "Origin yr. 2023",
+      "ageIndex": 5,
+      "value": 845000000
+    },
+    {
+      "cohort": "Origin yr. 2024",
+      "ageIndex": 1,
+      "value": 270000000
+    },
+    {
+      "cohort": "Origin yr. 2024",
+      "ageIndex": 2,
+      "value": 430000000
+    },
+    {
+      "cohort": "Origin yr. 2024",
+      "ageIndex": 3,
+      "value": 610000000
+    },
+    {
+      "cohort": "Origin yr. 2024",
+      "ageIndex": 4,
+      "value": 761000000
+    },
+    {
+      "cohort": "Origin yr. 2025",
+      "ageIndex": 1,
+      "value": 292000000
+    },
+    {
+      "cohort": "Origin yr. 2025",
+      "ageIndex": 2,
+      "value": 452000000
+    },
+    {
+      "cohort": "Origin yr. 2025",
+      "ageIndex": 3,
+      "value": 634000000
+    },
+    {
+      "cohort": "Origin yr. 2026",
+      "ageIndex": 1,
+      "value": 315000000
+    },
+    {
+      "cohort": "Origin yr. 2026",
+      "ageIndex": 2,
+      "value": 481000000
+    },
+    {
+      "cohort": "Origin yr. 2027",
+      "ageIndex": 1,
+      "value": 337000000
+    }
+  ]
+}

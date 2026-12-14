@@ -1,0 +1,24 @@
+{
+  "title": "Verantwortungsübergabe",
+  "subtext": "Verantwortungsübergabe",
+  "beforeLabel": "Zielvorgaben nach unten",
+  "afterLabel": "Rückmeldung nach oben",
+  "rows": [
+    {
+      "title": "Übergeordnete Leitung",
+      "before": "Gemeinsame Dienstleistungsziele klären",
+      "after": "Rückmeldung zur Verantwortungsübergabe"
+    },
+    {
+      "title": "Regionale Führung",
+      "before": "Prioritäten in Arbeitspläne übersetzen",
+      "after": "Erfahrungen aus der Kundenbetreuung"
+    },
+    {
+      "title": "Örtliche Fachteams",
+      "before": "Vereinbarte Mindeststandards anwenden",
+      "after": "Abweichungen bei der Zusammenarbeit"
+    }
+  ],
+  "relation": "Vorgegebene Ebenen: Ziele abwärts, Erkenntnisse aufwärts; keine Erfolgsgarantie."
+}

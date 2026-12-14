@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "A",
+      "label": "A",
+      "icon": "tabler:users"
+    },
+    {
+      "id": "B",
+      "label": "B",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "C",
+      "label": "C",
+      "icon": "tabler:palette"
+    },
+    {
+      "id": "D",
+      "label": "D",
+      "icon": "tabler:chart-bar"
+    }
+  ],
+  "edges": [
+    {
+      "from": "A",
+      "to": "B",
+      "value": 10
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "value": 15
+    },
+    {
+      "from": "C",
+      "to": "D",
+      "value": 20
+    }
+  ],
+  "valueLabel": "A"
+}

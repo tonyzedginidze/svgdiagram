@@ -1,0 +1,21 @@
+{
+  "title": "Supplied confirmed tasks",
+  "tasks": [
+    {
+      "title": "Verify archived backups",
+      "checked": true
+    },
+    {
+      "title": "Review service permissions",
+      "checked": true
+    },
+    {
+      "title": "Confirm rollback ownership",
+      "checked": true
+    },
+    {
+      "title": "Review customer notices",
+      "checked": true
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "label": "Weiterbildungsorganisation",
+  "groups": [
+    {
+      "id": "self",
+      "name": "Selbstorganisation"
+    },
+    {
+      "id": "assisted",
+      "name": "Unterrichtsbegleitung"
+    }
+  ],
+  "columns": [
+    {
+      "id": "starter",
+      "group": "self",
+      "label": "Grundausstattung"
+    },
+    {
+      "id": "team",
+      "group": "self",
+      "label": "Gruppenunterricht"
+    },
+    {
+      "id": "guided",
+      "group": "assisted",
+      "label": "Prüfungsvorbereitung"
+    },
+    {
+      "id": "managed",
+      "group": "assisted",
+      "label": "Unternehmenspaket"
+    }
+  ],
+  "rows": [
+    {
+      "id": "hosting",
+      "label": "Wissensmanagement"
+    },
+    {
+      "id": "support",
+      "label": "Mitarbeiterentwicklung"
+    },
+    {
+      "id": "onboarding",
+      "label": "Veranstaltungsplanung"
+    },
+    {
+      "id": "governance",
+      "label": "Unterrichtsmaterialien"
+    }
+  ],
+  "cells": [
+    {
+      "row": "hosting",
+      "columns": [
+        "starter",
+        "team"
+      ],
+      "value": "Weiterbildungsorganisation"
+    },
+    {
+      "row": "hosting",
+      "columns": [
+        "guided",
+        "managed"
+      ],
+      "value": "Weiterbildungsorganisation"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "starter"
+      ],
+      "value": "Weiterbildungsorganisation"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "team"
+      ],
+      "value": "Weiterbildungsorganisation"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "guided"
+      ],
+      "value": "Weiterbildungsorganisation"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "managed"
+      ],
+      "value": "Weiterbildungsorganisation"
+    },
+    {
+      "row": "onboarding",
+      "columns": [
+        "starter",
+        "team",
+        "guided",
+        "managed"
+      ],
+      "value": "Weiterbildungsorganisation"
+    },
+    {
+      "row": "governance",
+      "columns": [
+        "starter",
+        "team"
+      ],
+      "value": "Weiterbildungsorganisation"
+    },
+    {
+      "row": "governance",
+      "columns": [
+        "guided",
+        "managed"
+      ],
+      "value": "Weiterbildungsorganisation"
+    }
+  ]
+}

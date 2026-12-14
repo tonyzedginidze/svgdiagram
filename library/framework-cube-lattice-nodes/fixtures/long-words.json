@@ -1,0 +1,104 @@
+{
+  "title": "Kundenbeziehungsmanagement and Dienstleistungskoordination",
+  "layers": [
+    {
+      "label": "Leistungsüberwachung"
+    },
+    {
+      "label": "Beschaffungsplanung"
+    }
+  ],
+  "nodes": [
+    {
+      "label": "Kundenbeziehungsmanagement",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "layer": "Leistungsüberwachung"
+    },
+    {
+      "label": "Qualitätssicherungsplanung",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "layer": "Leistungsüberwachung"
+    },
+    {
+      "label": "Vertriebsgebietsverwaltung",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "layer": "Leistungsüberwachung"
+    },
+    {
+      "label": "Produktentwicklungsplanung",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "layer": "Leistungsüberwachung"
+    },
+    {
+      "label": "Datensicherheitsrichtlinie",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "layer": "Beschaffungsplanung"
+    },
+    {
+      "label": "Auftragsabwicklungsplanung",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "layer": "Beschaffungsplanung"
+    },
+    {
+      "label": "Beschaffungsplanung-Review",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "layer": "Beschaffungsplanung"
+    },
+    {
+      "label": "Qualitätskontrolle-Review",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "layer": "Beschaffungsplanung"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Kundenbeziehungsmanagement",
+      "to": "Qualitätssicherungsplanung"
+    },
+    {
+      "from": "Qualitätssicherungsplanung",
+      "to": "Vertriebsgebietsverwaltung"
+    },
+    {
+      "from": "Vertriebsgebietsverwaltung",
+      "to": "Produktentwicklungsplanung"
+    },
+    {
+      "from": "Produktentwicklungsplanung",
+      "to": "Kundenbeziehungsmanagement"
+    },
+    {
+      "from": "Datensicherheitsrichtlinie",
+      "to": "Auftragsabwicklungsplanung"
+    },
+    {
+      "from": "Auftragsabwicklungsplanung",
+      "to": "Beschaffungsplanung-Review"
+    },
+    {
+      "from": "Beschaffungsplanung-Review",
+      "to": "Qualitätskontrolle-Review"
+    },
+    {
+      "from": "Qualitätskontrolle-Review",
+      "to": "Datensicherheitsrichtlinie"
+    },
+    {
+      "from": "Kundenbeziehungsmanagement",
+      "to": "Datensicherheitsrichtlinie"
+    },
+    {
+      "from": "Qualitätssicherungsplanung",
+      "to": "Auftragsabwicklungsplanung"
+    },
+    {
+      "from": "Vertriebsgebietsverwaltung",
+      "to": "Beschaffungsplanung-Review"
+    },
+    {
+      "from": "Produktentwicklungsplanung",
+      "to": "Qualitätskontrolle-Review"
+    }
+  ],
+  "subtext": "The Unternehmensarchitektur review also tracks quality-assurance/customer-relationship-management work"
+}

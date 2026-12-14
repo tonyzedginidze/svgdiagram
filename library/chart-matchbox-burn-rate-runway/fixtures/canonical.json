@@ -1,0 +1,15 @@
+{
+  "title": "Seed money burns a little faster every month",
+  "subtext": "Illustrative startup cash, January to June",
+  "capacityLabel": "Seed round",
+  "capacity": 3.6,
+  "unitValue": 0.1,
+  "prefix": "$",
+  "suffix": "M",
+  "periods": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+  "values": [0.2, 0.2, 0.3, 0.3, 0.4, 0.5],
+  "timeUnit": "month",
+  "valueLabel": "Burned",
+  "remainingLabel": "Left in the box",
+  "depletionLabel": "Runway"
+}

@@ -1,0 +1,11 @@
+{
+  "left": {
+    "name": "A",
+    "count": 20,
+    "unit": "C",
+    "markValue": 1
+  },
+  "right": {
+    "name": "B"
+  }
+}

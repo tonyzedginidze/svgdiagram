@@ -1,0 +1,171 @@
+{
+  "title": "Support tickets by weekday and time of day",
+  "subtext": "Average new tickets per four-hour slot, Q3 2026",
+  "rows": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "columns": [
+    "00–04",
+    "04–08",
+    "08–12",
+    "12–16",
+    "16–20",
+    "20–24"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 6
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 14
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 64
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "value": 52
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "value": 31
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "value": 12
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 4
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 12
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "value": 58
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "value": 49
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "value": 28
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "value": 11
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "value": 5
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "value": 11
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "value": 51
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "value": 47
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "value": 27
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "value": 9
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "value": 3
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "value": 10
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "value": 46
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "value": 44
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "value": 24
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "value": 10
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "value": 4
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "value": 9
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "value": 38
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "value": 33
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "value": 18
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "value": 7
+    }
+  ]
+}

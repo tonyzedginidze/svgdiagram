@@ -1,0 +1,31 @@
+{
+  "title": "Coverage of planned controls by security function for growth teams for the pilot",
+  "subtext": "Team leads review by security function during the weekly review. Each owner records the source and date of every change.",
+  "valueLabel": "Share of planned controls deployed today",
+  "pillars": [
+    {
+      "title": "Regional identify review",
+      "description": "Asset inventory and risk register cover every production system before each release.",
+      "icon": "tabler:radar",
+      "value": 100
+    },
+    {
+      "title": "Regional protect program",
+      "description": "Hardware keys, disk encryption and least-privilege roles for all staff before launch",
+      "icon": "tabler:lock",
+      "value": 100
+    },
+    {
+      "title": "Regional detect function",
+      "description": "Central logging live; endpoint alerts still rolling out to laptops during the pilot.",
+      "icon": "tabler:eye",
+      "value": 100
+    },
+    {
+      "title": "Regional respond program",
+      "description": "Incident runbooks drafted, first tabletop exercise booked for November before launch",
+      "icon": "tabler:urgent",
+      "value": 100
+    }
+  ]
+}

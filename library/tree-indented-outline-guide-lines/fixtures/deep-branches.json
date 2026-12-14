@@ -1,0 +1,48 @@
+{
+  "title": "Example application source outline",
+  "subtext": "A source outline with four files under one nested component folder",
+  "nodes": [
+    {
+      "id": "project",
+      "label": "Application"
+    },
+    {
+      "id": "client",
+      "parent": "project",
+      "label": "Client"
+    },
+    {
+      "id": "components",
+      "parent": "client",
+      "label": "Components"
+    },
+    {
+      "id": "button",
+      "parent": "components",
+      "label": "Button",
+      "description": "Shared action control"
+    },
+    {
+      "id": "field",
+      "parent": "components",
+      "label": "Input field"
+    },
+    {
+      "id": "dialog",
+      "parent": "components",
+      "label": "Dialog",
+      "description": "Modal content container"
+    },
+    {
+      "id": "menu",
+      "parent": "components",
+      "label": "Navigation menu"
+    },
+    {
+      "id": "server",
+      "parent": "project",
+      "label": "Server",
+      "description": "Request handlers and application services"
+    }
+  ]
+}

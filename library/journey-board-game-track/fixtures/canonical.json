@@ -1,0 +1,20 @@
+{
+  "title": "New-hire onboarding",
+  "subtext": "From signed offer to the first performance review",
+  "goal": "Fully ramped",
+  "flagLabel": "Checkpoint",
+  "focusLabel": "Shadow a teammate",
+  "currentLabel": "You are here",
+  "steps": [
+    { "title": "Paperwork and IT" },
+    { "title": "Welcome day" },
+    { "title": "Meet the team" },
+    { "title": "Tools and access" },
+    { "title": "Shadow a teammate" },
+    { "title": "First small task" },
+    { "title": "30-day check-in", "flagged": true },
+    { "title": "Own a project" },
+    { "title": "Set 90-day goals" },
+    { "title": "First review", "flagged": true }
+  ]
+}

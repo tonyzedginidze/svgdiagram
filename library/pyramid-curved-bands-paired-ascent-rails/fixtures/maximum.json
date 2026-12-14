@@ -1,0 +1,32 @@
+{
+  "title": "Review customer service across all teams during rollout, using the supplied plan",
+  "subtext": "Illustrative planning example: preserve each supplied role, relationship and amount without implying a completed outcome",
+  "left": {
+    "name": "Commercial portfolio"
+  },
+  "right": {
+    "name": "Commercial readiness"
+  },
+  "levels": [
+    {
+      "label": "Customer service renewal",
+      "description": "Review customer service across all teams"
+    },
+    {
+      "label": "Customer support renewal",
+      "description": "Review customer service with local teams"
+    },
+    {
+      "label": "Customer account renewal",
+      "description": "Review product delivery across all teams"
+    },
+    {
+      "label": "Customer delivery review",
+      "description": "Review product delivery with local teams"
+    },
+    {
+      "label": "Customer process renewal",
+      "description": "Review partner support with clear owners"
+    }
+  ]
+}

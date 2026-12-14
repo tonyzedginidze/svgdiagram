@@ -1,0 +1,27 @@
+{
+  "title": "Forces pour et contre le changement",
+  "subtext": "Scores fictifs attribués par l’équipe",
+  "center": "Nouvelle politique à Zürich",
+  "drivingLabel": "Avantages",
+  "restrainingLabel": "Difficultés",
+  "driving": [
+    {
+      "label": "Mobilité accrue",
+      "strength": 4
+    },
+    {
+      "label": "Équipe élargie",
+      "strength": 2
+    }
+  ],
+  "restraining": [
+    {
+      "label": "Coûts élevés",
+      "strength": 3
+    },
+    {
+      "label": "Réunions à Łódź",
+      "strength": 5
+    }
+  ]
+}

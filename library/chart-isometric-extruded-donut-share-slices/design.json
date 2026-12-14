@@ -1,0 +1,16 @@
+{
+  "id": "chart-isometric-extruded-donut-share-slices",
+  "title": "Donut chart · isometric extruded ring on a round plinth · slice angles exactly proportional · upright outside labels with leaders · optional total in the hole",
+  "description": "A shallow projected ring of two to six slices on a low round plinth, each slice's angle exactly proportional to its supplied positive amount, clockwise from the back with even seams; every slice carries an upright outside label with its name, exact value and rounded share on a leader to its marker, and an optional derived total with its label stands in the hole.",
+  "usageNote": "Use for one meaningful whole split into two to six supplied positive amounts in one common unit, or a complete percentage distribution, when a solid presentation look suits the slide, such as revenue mix by product, budget allocation, traffic sources or market share. The ring's height and width are uniform and carry no data. Not for unrelated rates, partial percentage totals, zero or negative parts, mixed quantities, trends over time, more than six parts or precise comparison of near-equal parts. Very small parts keep their exact values in their labels even when their slice is imperceptible.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-isometric-extruded-donut-share-slices.jsx",
+  "publication": {
+    "runId": "20261016T213838919Z-8baacb92bb45",
+    "reviewId": "20261016T215848855Z-4c4f79596686",
+    "draftSha256": "a1d550d524ff43ebf3705b76770115b3fe2faf70ee50be46a4cf5c0e858e2da3",
+    "fontId": "inter"
+  }
+}

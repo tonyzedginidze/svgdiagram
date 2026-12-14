@@ -1,0 +1,42 @@
+{
+  "title": "Partner program tiers rollout before presenting the result to the steering group",
+  "subtext": "Where our agency stands on the path to a strategic alliance readiness before presenting the result to the steering group",
+  "steps": [
+    {
+      "title": "Registered / Zürich",
+      "status": "Scheduled unlocked",
+      "kind": "open",
+      "description": "Regional signed the partner agreement and listed in the public directory"
+    },
+    {
+      "title": "Certified / Łódź",
+      "status": "Operating unlocked",
+      "kind": "open",
+      "description": "Four rollout and check the results against the previous reporting period"
+    },
+    {
+      "title": "Silver partner / İzmir",
+      "status": "Regional in review",
+      "kind": "ajar",
+      "description": "Revised ten client launches submitted; the partner team is checking them"
+    },
+    {
+      "title": "International gold partner",
+      "status": "Locked / Québec",
+      "kind": "closed",
+      "description": "Needs review and check the results against the previous reporting period"
+    },
+    {
+      "title": "Revised strategic alliance",
+      "status": "Core by invitation",
+      "kind": "closed",
+      "description": "Annual joint roadmap and co-selling, offered to a few partners each year"
+    },
+    {
+      "title": "Registered / Liège",
+      "status": "Quarterly unlocked",
+      "kind": "open",
+      "description": "Signed the partner agreement and listed in the public directory baseline"
+    }
+  ]
+}

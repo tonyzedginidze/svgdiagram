@@ -1,0 +1,45 @@
+{
+  "title": "Exemple de vote à Zürich",
+  "subtext": "Les suffrages fictifs suivent les préférences enregistrées.",
+  "candidates": [
+    {
+      "name": "Équipe de Łódź"
+    },
+    {
+      "name": "Bureau de Genève"
+    },
+    {
+      "name": "Atelier de Montréal"
+    }
+  ],
+  "ballots": [
+    {
+      "ranking": [
+        "Équipe de Łódź",
+        "Bureau de Genève"
+      ],
+      "count": 10
+    },
+    {
+      "ranking": [
+        "Bureau de Genève",
+        "Équipe de Łódź"
+      ],
+      "count": 9
+    },
+    {
+      "ranking": [
+        "Atelier de Montréal",
+        "Bureau de Genève",
+        "Équipe de Łódź"
+      ],
+      "count": 4
+    },
+    {
+      "ranking": [
+        "Atelier de Montréal"
+      ],
+      "count": 1
+    }
+  ]
+}

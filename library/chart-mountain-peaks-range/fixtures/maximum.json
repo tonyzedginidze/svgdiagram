@@ -1,0 +1,37 @@
+{
+  "title": "Illustrative warehouse inventories for six distribution sites across the network",
+  "subtext": "Stock at the six network sites includes goods in transit or held over for the next set of scheduled wholesale deliveries",
+  "unit": "million tons",
+  "bars": [
+    {
+      "label": "Stock: eastern warehouse",
+      "value": 1.75,
+      "description": "Inventory was set aside for the next batch of domestic wholesale orders."
+    },
+    {
+      "label": "Northern warehouse stock",
+      "value": 12.8,
+      "description": "Incoming suppliers are due to take the new inbound route later next week"
+    },
+    {
+      "label": "Stock: western warehouse",
+      "value": 10.76,
+      "description": "Several transfers shifted merchandise into regional partner storage lots"
+    },
+    {
+      "label": "Stock: central warehouse",
+      "value": 15.32,
+      "description": "A longer delivery window helped contain costs at the main central depot."
+    },
+    {
+      "label": "Stock: foreign warehouse",
+      "value": 4.9,
+      "description": "Border crossings held a share of stock in bonded facilities for the week"
+    },
+    {
+      "label": "Stock: coastal warehouse",
+      "value": 22.17,
+      "description": "The coastal depot has buffer stock for several large ocean freight lines"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cycle-quatrefoil-ribbon-rings",
+  "title": "Cycle · fourfold quatrefoil ribbon rings · woven S-loops · teardrop icon medallions",
+  "description": "Four thick circular ribbon loops woven in a 2x2 rotational quatrefoil knot with C1-tangent S-inflections passing over one adjacent loop and under the next across crisp separation gutters, each loop cradling a sculpted teardrop icon medallion and linking to an outer corner callout card.",
+  "usageNote": "Use for a four-stage closed cycle, continuous improvement loop, or four-pillar operating model where stages interlock seamlessly into a single recurring system. Not for linear timelines, branching flows, or quantitative charts.",
+  "categories": [
+    "cycle",
+    "framework"
+  ],
+  "sourceFile": "cycle-quatrefoil-ribbon-rings.jsx",
+  "publication": {
+    "runId": "20261201T192717796Z-af43a8df5e9c",
+    "reviewId": "20261201T193320465Z-07acd6a17019",
+    "draftSha256": "9c25d326e33168a873065dcd31233c9c4ce70894c8794e97b07bbaf136c324d3",
+    "fontId": "inter"
+  }
+}

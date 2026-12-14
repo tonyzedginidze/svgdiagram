@@ -1,0 +1,23 @@
+{
+  "title": "Contribution des clients de la région de Zürich",
+  "subtext": "Exemple fictif · résultats après coût de service, sur la même période",
+  "unit": "franç. CHF",
+  "rows": [
+    {
+      "label": "Établi de Łódź",
+      "value": 8.3
+    },
+    {
+      "label": "Réserve d’İzmir",
+      "value": 6.2
+    },
+    {
+      "label": "Métaux du Rhône",
+      "value": -7.45
+    },
+    {
+      "label": "Châssis de Brno",
+      "value": 0.6
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "beforeLabel": "Koordination",
+  "afterLabel": "Planung",
+  "axis": {
+    "label": "Geschäftsentwicklung",
+    "unit": "hours"
+  },
+  "changes": [
+    {
+      "aspect": "Dienstleistungsqualität",
+      "before": 42,
+      "after": 24
+    },
+    {
+      "aspect": "Qualitätssicherung",
+      "before": 32,
+      "after": 18
+    },
+    {
+      "aspect": "Zusammenarbeit",
+      "before": 16,
+      "after": 22
+    }
+  ]
+}

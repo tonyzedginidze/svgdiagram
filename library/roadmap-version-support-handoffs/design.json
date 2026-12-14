@@ -1,0 +1,17 @@
+{
+  "id": "roadmap-version-support-handoffs",
+  "title": "Version support · folded lifecycle tracks · migration overlaps",
+  "description": "A shared date scale aligns full and maintenance support for each version. Bridges mark the exact simultaneous coverage of each consecutive pair.",
+  "usageNote": "Use for software releases, equipment generations, or product service agreements with real date boundaries. Support and overlap use exclusive end dates.",
+  "categories": [
+    "roadmap",
+    "timeline"
+  ],
+  "sourceFile": "roadmap-version-support-handoffs.jsx",
+  "publication": {
+    "runId": "20261127T230446513Z-ad62c2fd3eff",
+    "reviewId": "20261127T232157175Z-c09ed01b2766",
+    "draftSha256": "38212ade88f7db2f3afec7314d85c89ef70715d66effc8df740acf4c4f52c5ae",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "sources": [
+    "Dokumentenverwaltung",
+    "Berechtigungsprüfung"
+  ],
+  "destinations": [
+    "Qualitätssicherung",
+    "Softwareentwicklung"
+  ],
+  "edges": [
+    {
+      "from": "Dokumentenverwaltung",
+      "to": "Qualitätssicherung",
+      "value": 30
+    },
+    {
+      "from": "Berechtigungsprüfung",
+      "to": "Softwareentwicklung",
+      "value": 20
+    }
+  ],
+  "title": "Fiktive Dokumentationsübersicht",
+  "subtext": "Illustrative Beispieldaten zur Dokumentenverwaltung und Berechtigungsprüfung"
+}

@@ -1,0 +1,24 @@
+{
+  "platformLength": 2,
+  "leftSupport": 0,
+  "rightSupport": 2,
+  "positionUnit": "m",
+  "unit": "N",
+  "appliedLoads": [
+    {
+      "label": "A",
+      "loadPosition": 0,
+      "loadAmount": 0.01
+    },
+    {
+      "label": "B",
+      "loadPosition": 1,
+      "loadAmount": 0.01
+    },
+    {
+      "label": "C",
+      "loadPosition": 2,
+      "loadAmount": 0.01
+    }
+  ]
+}

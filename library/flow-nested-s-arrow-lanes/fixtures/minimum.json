@@ -1,0 +1,25 @@
+{
+  "hub": {
+    "icon": "tabler:building-store"
+  },
+  "left": {
+    "name": "A",
+    "lanes": [
+      {
+        "label": "B",
+        "description": "C",
+        "icon": "tabler:search"
+      }
+    ]
+  },
+  "right": {
+    "name": "D",
+    "lanes": [
+      {
+        "label": "E",
+        "description": "F",
+        "icon": "tabler:package"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Struktura zatrudnienia według oddziału: Zürich, Łódź, İzmir",
+  "subtext": "Udział pracowników w każdym miesiącu, dane z działu kadr w Kraków i São Paulo",
+  "categories": [
+    "Styczeń 2026",
+    "Luty 2026",
+    "Marzec 2026",
+    "Kwiecień 2026",
+    "Maj 2026"
+  ],
+  "series": [
+    {
+      "name": "Łódź",
+      "values": [
+        38.5,
+        37.9,
+        36.4,
+        35.8,
+        34.6
+      ]
+    },
+    {
+      "name": "Zürich",
+      "values": [
+        24.1,
+        24.6,
+        25.2,
+        25.9,
+        26.3
+      ]
+    },
+    {
+      "name": "İzmir",
+      "values": [
+        17.3,
+        17.8,
+        18.6,
+        19.1,
+        20.2
+      ]
+    },
+    {
+      "name": "São Paulo",
+      "values": [
+        12.6,
+        12.4,
+        12.5,
+        12.2,
+        12.0
+      ]
+    },
+    {
+      "name": "Kraków (biuro główne)",
+      "values": [
+        7.5,
+        7.3,
+        7.3,
+        7.0,
+        6.9
+      ]
+    }
+  ],
+  "unit": "% załogi"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "nodes": [
+    {
+      "id": "1159151577",
+      "description": "Local support operations"
+    },
+    {
+      "id": "1159151597",
+      "description": "Local support management"
+    },
+    {
+      "id": "1159151541",
+      "description": "Local operations support"
+    },
+    {
+      "id": "1159150661",
+      "description": "Regional delivery office"
+    },
+    {
+      "id": "1159151627",
+      "description": "Regional support network"
+    }
+  ],
+  "edges": [
+    {
+      "from": "1159151577",
+      "to": "1159151597"
+    },
+    {
+      "from": "1159151577",
+      "to": "1159151541"
+    },
+    {
+      "from": "1159151577",
+      "to": "1159150661"
+    },
+    {
+      "from": "1159151577",
+      "to": "1159151627"
+    }
+  ]
+}

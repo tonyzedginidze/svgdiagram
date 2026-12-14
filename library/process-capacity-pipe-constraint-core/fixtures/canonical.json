@@ -1,0 +1,12 @@
+{
+  "title": "Packing sets the pace of fulfilment",
+  "subtext": "Illustrative weekly capacity of each stage",
+  "unit": "orders per week",
+  "stages": [
+    { "title": "Order intake", "capacity": 420 },
+    { "title": "Picking", "capacity": 300 },
+    { "title": "Packing", "capacity": 180 },
+    { "title": "Labelling", "capacity": 340 },
+    { "title": "Dispatch", "capacity": 260 }
+  ]
+}

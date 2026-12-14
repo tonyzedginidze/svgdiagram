@@ -1,0 +1,30 @@
+{
+  "stages": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    },
+    {
+      "name": "C"
+    },
+    {
+      "name": "D"
+    }
+  ],
+  "frictions": [
+    {
+      "stage": "A",
+      "label": "A",
+      "lossPercent": 1,
+      "kind": "fixed"
+    },
+    {
+      "stage": "B",
+      "label": "B",
+      "lossPercent": 1,
+      "kind": "open"
+    }
+  ]
+}

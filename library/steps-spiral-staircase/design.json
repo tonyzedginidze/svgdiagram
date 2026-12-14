@@ -1,0 +1,17 @@
+{
+  "id": "steps-spiral-staircase",
+  "title": "Steps · spiral staircase of solid wedge treads climbing around a curve · numbered treads · titles beside the stair on the side each tread turns",
+  "description": "Four to eight solid wedge-shaped treads, each a ring sector with real thickness, climbing around a hidden newel from the front of the stair to its back. Each tread carries its number on its top, and a leader runs from it to the step's numbered title and description, on the left for treads that turn left of the stair and on the right for the rest.",
+  "usageNote": "Use for four to eight ordered stages climbed one after another: maturity models, career or learning ladders, product growth stages, long implementation plans. Equal treads show order only, never duration or effort. Not for cycles, branching paths, quantities or comparisons.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "steps-spiral-staircase.jsx",
+  "publication": {
+    "runId": "20261128T161739397Z-f7efeaf827c1",
+    "reviewId": "20261128T163411523Z-a73093cbfcee",
+    "draftSha256": "12123e714b7013c1e5913f3554673dd9208597c941d0f6a2befe6a53a481f3a6",
+    "fontId": "inter"
+  }
+}

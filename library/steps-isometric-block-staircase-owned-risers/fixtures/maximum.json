@@ -1,0 +1,26 @@
+{
+  "title": "Map the work with the team. Review the requirements before choosing a direction.",
+  "subtext": "Review the shared context before choosing a direction. Document the practical requirements using the available evidence.",
+  "levels": [
+    {
+      "title": "Review the constraints",
+      "description": "Clarify the practical requirements using the available evidence."
+    },
+    {
+      "title": "Review the assumptions",
+      "description": "Clarify the available requirements using the available evidence."
+    },
+    {
+      "title": "Review the shared work",
+      "description": "Clarify the community requirements using the available evidence."
+    },
+    {
+      "title": "Review the local needs",
+      "description": "Explore the practical requirements using the available evidence."
+    },
+    {
+      "title": "Review the local plans",
+      "description": "Explore the available requirements using the available evidence."
+    }
+  ]
+}

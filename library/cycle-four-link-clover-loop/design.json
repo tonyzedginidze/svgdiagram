@@ -1,0 +1,17 @@
+{
+  "id": "cycle-four-link-clover-loop",
+  "title": "Cycle · four-link clover loop · interlocking annular lobes · flanking callouts",
+  "description": "Four interlocking 270-degree circular annular lobes arranged in a 2x2 clover ring with a true cyclic over-under weave and curved cast shadows at each underlap seam. Each lobe frames a recessed circular icon well and step numeral around a central cross-shaped negative space, paired with four aligned callout cards flanking left and right.",
+  "usageNote": "Suits continuous four-stage cycles, iterative loops, and recurring operating cadences where each stage feeds into the next: PDCA continuous improvement, product discovery loops, quarterly business reviews, or customer lifecycle management. Not for linear step lists with more or fewer than four stages, branching workflows, or quantitative charts.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-four-link-clover-loop.jsx",
+  "publication": {
+    "runId": "20261205T164251697Z-5d125a5f37b7",
+    "reviewId": "20261205T173136954Z-ee8f8d8cb68d",
+    "draftSha256": "00235aafc99273386df11e7b4d8a189ec11164db2ee10aed020d751faf3c422b",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "Exemple fictif de coopération",
+  "center": "Amélioration à Łódź",
+  "stages": [
+    {
+      "title": "Écouter à Zürich",
+      "description": "L’équipe récolte les idées et décrit les besoins de chaque région.",
+      "icon": "tabler:ear"
+    },
+    {
+      "title": "Préparer à Łódź",
+      "description": "Les équipes établissent une méthode précise pour la prochaine étape.",
+      "icon": "tabler:pencil"
+    },
+    {
+      "title": "Agir à İzmir",
+      "description": "L’équipe déploie le projet et consigne les difficultés observées.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Évaluer à Malmö",
+      "description": "Le comité compare les résultats et présente les idées retenues.",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Internationalization-framework-selection for the multi-region-storefront",
+  "subtext": "Server-side-rendering/static-site-generation compatibility requirements",
+  "options": [
+    {
+      "name": "Message-format-libraries",
+      "icon": "tabler:language",
+      "description": "ICU-message-syntax/pluralization-rules",
+      "points": [
+        "Runtime-interpolation/gender-selection",
+        "Translation-management-integrations"
+      ],
+      "bestFor": "Best-for-component-libraries"
+    },
+    {
+      "name": "Framework-native-routing",
+      "icon": "tabler:route",
+      "description": "Locale-prefixed-paths/domain-routing",
+      "points": [
+        "Automatic-hreflang/alternate-links",
+        "Static-generation-per-locale"
+      ],
+      "bestFor": "Best-for-marketing-websites"
+    },
+    {
+      "name": "Headless-localization-CMS",
+      "icon": "tabler:world",
+      "description": "Translator-workflows/review-queues",
+      "points": [
+        "Over-the-air-string-updates",
+        "Machine-translation-suggestions"
+      ],
+      "bestFor": "Best-for-content-heavy-teams"
+    }
+  ]
+}

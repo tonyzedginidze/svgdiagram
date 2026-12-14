@@ -1,0 +1,16 @@
+{
+  "title": "Women thin out above manager level",
+  "subtext": "Illustrative headcount of one software company by level, 2026",
+  "unit": "people",
+  "markValue": 5,
+  "trackedLabel": "Women",
+  "otherLabel": "Men",
+  "levels": [
+    { "label": "Entry level", "trackedCount": 55, "otherCount": 45 },
+    { "label": "Senior", "trackedCount": 45, "otherCount": 50 },
+    { "label": "Manager", "trackedCount": 30, "otherCount": 45 },
+    { "label": "Director", "trackedCount": 10, "otherCount": 30 },
+    { "label": "Vice president", "trackedCount": 5, "otherCount": 15 },
+    { "label": "Executive", "trackedCount": 5, "otherCount": 20 }
+  ]
+}

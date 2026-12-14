@@ -1,0 +1,22 @@
+{
+  "title": "Keep the editorial rhythm moving",
+  "center": "Useful content",
+  "stages": [
+    {
+      "title": "Plan",
+      "description": "Choose the reader questions worth answering."
+    },
+    {
+      "title": "Create",
+      "description": "Develop a clear story with useful evidence."
+    },
+    {
+      "title": "Share",
+      "description": "Put the story where the right readers find it."
+    },
+    {
+      "title": "Learn",
+      "description": "Use reader questions to shape the next plan."
+    }
+  ]
+}

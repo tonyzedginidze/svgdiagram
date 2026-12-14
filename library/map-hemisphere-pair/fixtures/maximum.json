@@ -1,0 +1,44 @@
+{
+  "title": "Ocean instrument reads across six monitoring sites",
+  "subtext": "Illustrative annual read counts at supplied positions on opposing hemispheres",
+  "valueLabel": "Annual instrument read count",
+  "unit": "instrument reads",
+  "nodes": [
+    {
+      "label": "Northern ocean station A",
+      "latitude": 90,
+      "longitude": 180,
+      "value": 1000000000
+    },
+    {
+      "label": "Northern ocean station B",
+      "latitude": 89.7,
+      "longitude": 179.9,
+      "value": 845000000
+    },
+    {
+      "label": "Southern ocean station A",
+      "latitude": -59.2,
+      "longitude": -142.3,
+      "value": 21000000
+    },
+    {
+      "label": "Pacific reef observatory",
+      "latitude": 8.2,
+      "longitude": 165.5,
+      "value": 10752.5
+    },
+    {
+      "label": "Gulf current observatory",
+      "latitude": 26.1,
+      "longitude": -89.2,
+      "value": 1181
+    },
+    {
+      "label": "Deep ocean receiver east",
+      "latitude": -31.5,
+      "longitude": 154.3,
+      "value": 30000019
+    }
+  ]
+}

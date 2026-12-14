@@ -1,0 +1,20 @@
+{
+  "title": "Markenantwortkurven für die Kampagnenumverteilung",
+  "subtext": "Illustrative Budgetmittelverteilung · both channels are nearly saturated at the supplied budget",
+  "unit": "Werbe-Euro",
+  "outcomeLabel": "Kaufabschlüsse",
+  "channels": [
+    {
+      "label": "Markenantwortkurve",
+      "spend": 6400.123456789012,
+      "ceiling": 1000,
+      "responseScale": 0.01
+    },
+    {
+      "label": "Suchmaschinenwerbung",
+      "spend": 3599.876543210988,
+      "ceiling": 800,
+      "responseScale": 0.02
+    }
+  ]
+}

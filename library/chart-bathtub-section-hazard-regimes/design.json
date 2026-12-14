@@ -1,0 +1,16 @@
+{
+  "id": "chart-bathtub-section-hazard-regimes",
+  "title": "Bathtub curve · tub cut through its length · inner floor traced through each period's rate · interior banded by phase · clawfoot shell on the period axis",
+  "description": "A bathtub cut along its length and seen square to the cut, with real wall thickness, rolled rims, a back wall and claw feet standing on the period axis. The inner floor of the cut is a smooth no-overshoot curve through each period's rate on a value scale from zero at the left; the interior behind the cut is tinted in three bands, one per supplied phase, bracketed and captioned above. Period labels and their exact values run in two rows under the feet.",
+  "usageNote": "Use for a rate that falls, settles and then rises with age or tenure, the bathtub curve: equipment failure rate by years in service, customer churn by months since signup, employee attrition by tenure, warranty claims by product age. Needs 6 to 20 consecutive equal-length periods and three phases with supplied boundaries. Not for cumulative totals, unordered categories, several series, or a rate without a falling, flat and rising phase.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-bathtub-section-hazard-regimes.jsx",
+  "publication": {
+    "runId": "20261210T202323285Z-e80a530eadfd",
+    "reviewId": "20261210T202626793Z-3231cc686943",
+    "draftSha256": "d747304aa95fd991f90939afcbf0abc5e3922cbdff599cebd772e40860d848a2",
+    "fontId": "inter"
+  }
+}

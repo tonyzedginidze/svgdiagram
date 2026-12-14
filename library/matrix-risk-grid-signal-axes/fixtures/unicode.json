@@ -1,0 +1,82 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "xAxis": {
+    "label": "Équipe de Zürich",
+    "levelNames": [
+      "Équipe de Zürich",
+      "Équipe de Łódź",
+      "Équipe de İzmir"
+    ]
+  },
+  "yAxis": {
+    "label": "Équipe de Zürich",
+    "levelNames": [
+      "Équipe de Zürich",
+      "Équipe de Łódź",
+      "Équipe de İzmir"
+    ]
+  },
+  "levelNames": [
+    "Équipe de Zürich",
+    "Équipe de Łódź",
+    "Équipe de İzmir",
+    "Équipe de Montréal"
+  ],
+  "cells": [
+    {
+      "row": "Équipe de Zürich",
+      "column": "Équipe de Zürich",
+      "level": "Équipe de Zürich",
+      "description": "L’équipe de Zürich vérifie les résultats."
+    },
+    {
+      "row": "Équipe de Zürich",
+      "column": "Équipe de Łódź",
+      "level": "Équipe de Łódź",
+      "description": "L’équipe de Łódź vérifie les résultats."
+    },
+    {
+      "row": "Équipe de Zürich",
+      "column": "Équipe de İzmir",
+      "level": "Équipe de İzmir",
+      "description": "L’équipe de İzmir vérifie les résultats."
+    },
+    {
+      "row": "Équipe de Łódź",
+      "column": "Équipe de Zürich",
+      "level": "Équipe de Łódź",
+      "description": "L’équipe de Montréal vérifie les résultats."
+    },
+    {
+      "row": "Équipe de Łódź",
+      "column": "Équipe de Łódź",
+      "level": "Équipe de İzmir",
+      "description": "L’équipe de Gdańsk vérifie les résultats."
+    },
+    {
+      "row": "Équipe de Łódź",
+      "column": "Équipe de İzmir",
+      "level": "Équipe de İzmir",
+      "description": "L’équipe de München vérifie les résultats."
+    },
+    {
+      "row": "Équipe de İzmir",
+      "column": "Équipe de Zürich",
+      "level": "Équipe de İzmir",
+      "description": "L’équipe de Düsseldorf vérifie les résultats."
+    },
+    {
+      "row": "Équipe de İzmir",
+      "column": "Équipe de Łódź",
+      "level": "Équipe de İzmir",
+      "description": "L’équipe de São Paulo vérifie les résultats."
+    },
+    {
+      "row": "Équipe de İzmir",
+      "column": "Équipe de İzmir",
+      "level": "Équipe de Montréal",
+      "description": "L’équipe de Göteborg vérifie les résultats."
+    }
+  ]
+}

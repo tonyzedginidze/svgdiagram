@@ -1,0 +1,285 @@
+{
+  "title": "Six regional branches divide a large service district",
+  "subtext": "Illustrative network with weekly stop allocations derived strictly from the supplied nearest-site rule",
+  "width": 1000,
+  "nodes": [
+    {
+      "id": "branch-001",
+      "label": "Northern service depot",
+      "x": 400,
+      "y": 1000
+    },
+    {
+      "id": "branch-002",
+      "label": "Eastern dispatch point",
+      "x": 1000,
+      "y": 575
+    },
+    {
+      "id": "branch-003",
+      "label": "Western dispatch point",
+      "x": 0,
+      "y": 510
+    },
+    {
+      "id": "branch-004",
+      "label": "Central service branch",
+      "x": 498,
+      "y": 550
+    },
+    {
+      "id": "branch-005",
+      "label": "Southern support depot",
+      "x": 520,
+      "y": 0
+    },
+    {
+      "id": "branch-006",
+      "label": "Northwest depot branch",
+      "x": 160,
+      "y": 845
+    }
+  ],
+  "locations": [
+    {
+      "label": "District drop point 01",
+      "x": 650,
+      "y": 980,
+      "count": 10000
+    },
+    {
+      "label": "District drop point 02",
+      "x": 850,
+      "y": 980,
+      "count": 137
+    },
+    {
+      "label": "District drop point 03",
+      "x": 925,
+      "y": 800,
+      "count": 174
+    },
+    {
+      "label": "District drop point 04",
+      "x": 990,
+      "y": 700,
+      "count": 211
+    },
+    {
+      "label": "District drop point 05",
+      "x": 845,
+      "y": 635,
+      "count": 248
+    },
+    {
+      "label": "District drop point 06",
+      "x": 775,
+      "y": 674,
+      "count": 285
+    },
+    {
+      "label": "District drop point 07",
+      "x": 835,
+      "y": 470,
+      "count": 322
+    },
+    {
+      "label": "District drop point 08",
+      "x": 950,
+      "y": 430,
+      "count": 359
+    },
+    {
+      "label": "District drop point 09",
+      "x": 60,
+      "y": 610,
+      "count": 396
+    },
+    {
+      "label": "District drop point 10",
+      "x": 185,
+      "y": 592,
+      "count": 433
+    },
+    {
+      "label": "District drop point 11",
+      "x": 90,
+      "y": 420,
+      "count": 470
+    },
+    {
+      "label": "District drop point 12",
+      "x": 158,
+      "y": 585,
+      "count": 507
+    },
+    {
+      "label": "District drop point 13",
+      "x": 200,
+      "y": 398,
+      "count": 544
+    },
+    {
+      "label": "District drop point 14",
+      "x": 240,
+      "y": 447,
+      "count": 581
+    },
+    {
+      "label": "District drop point 15",
+      "x": 290,
+      "y": 580,
+      "count": 618
+    },
+    {
+      "label": "District drop point 16",
+      "x": 205,
+      "y": 495,
+      "count": 655
+    },
+    {
+      "label": "District drop point 17",
+      "x": 315,
+      "y": 830,
+      "count": 692
+    },
+    {
+      "label": "District drop point 18",
+      "x": 205,
+      "y": 838,
+      "count": 729
+    },
+    {
+      "label": "District drop point 19",
+      "x": 290,
+      "y": 947,
+      "count": 766
+    },
+    {
+      "label": "District drop point 20",
+      "x": 238,
+      "y": 735,
+      "count": 803
+    },
+    {
+      "label": "District drop point 21",
+      "x": 186,
+      "y": 935,
+      "count": 840
+    },
+    {
+      "label": "District drop point 22",
+      "x": 176,
+      "y": 956,
+      "count": 877
+    },
+    {
+      "label": "District drop point 23",
+      "x": 674,
+      "y": 814,
+      "count": 914
+    },
+    {
+      "label": "District drop point 24",
+      "x": 586,
+      "y": 876,
+      "count": 951
+    },
+    {
+      "label": "District drop point 25",
+      "x": 653,
+      "y": 164,
+      "count": 988
+    },
+    {
+      "label": "District drop point 26",
+      "x": 711,
+      "y": 115,
+      "count": 1025
+    },
+    {
+      "label": "District drop point 27",
+      "x": 584,
+      "y": 90,
+      "count": 1062
+    },
+    {
+      "label": "District drop point 28",
+      "x": 475,
+      "y": 133,
+      "count": 1099
+    },
+    {
+      "label": "District drop point 29",
+      "x": 436,
+      "y": 76,
+      "count": 1136
+    },
+    {
+      "label": "District drop point 30",
+      "x": 345,
+      "y": 130,
+      "count": 1173
+    },
+    {
+      "label": "District drop point 31",
+      "x": 113,
+      "y": 60,
+      "count": 1210
+    },
+    {
+      "label": "District drop point 32",
+      "x": 95,
+      "y": 118,
+      "count": 1247
+    },
+    {
+      "label": "District drop point 33",
+      "x": 600,
+      "y": 432,
+      "count": 1284
+    },
+    {
+      "label": "District drop point 34",
+      "x": 583,
+      "y": 686,
+      "count": 1321
+    },
+    {
+      "label": "District drop point 35",
+      "x": 670,
+      "y": 536,
+      "count": 1358
+    },
+    {
+      "label": "District drop point 36",
+      "x": 410,
+      "y": 727,
+      "count": 1395
+    },
+    {
+      "label": "District drop point 37",
+      "x": 350,
+      "y": 578,
+      "count": 1432
+    },
+    {
+      "label": "District drop point 38",
+      "x": 402,
+      "y": 468,
+      "count": 1469
+    },
+    {
+      "label": "District drop point 39",
+      "x": 512,
+      "y": 437,
+      "count": 1506
+    },
+    {
+      "label": "District drop point 40",
+      "x": 628,
+      "y": 570,
+      "count": 1543
+    }
+  ]
+}

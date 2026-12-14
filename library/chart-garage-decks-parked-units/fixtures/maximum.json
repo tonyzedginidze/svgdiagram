@@ -1,0 +1,27 @@
+{
+  "title": "Current estimates of reserved instances by region in the latest reporting period",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "unit": "Server instances",
+  "groups": [
+    {
+      "name": "Asia Pacific development",
+      "capacity": 12,
+      "activeCount": 0
+    },
+    {
+      "name": "Western Europe inventory",
+      "capacity": 12,
+      "activeCount": 5
+    },
+    {
+      "name": "Central Europe inventory",
+      "capacity": 12,
+      "activeCount": 11
+    },
+    {
+      "name": "North America operations",
+      "capacity": 12,
+      "activeCount": 12
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-investment-voronoi-portfolio",
+  "title": "Investment mix · nested Voronoi cells · portfolio ledger",
+  "description": "A shared convex field is cut into portfolio groups and initiatives by funding, with exact values keyed beside the allocation.",
+  "usageNote": "Use for a complete allocation of one additive amount among initiatives grouped by program, funding source, or business line. An individual initiative must account for at least 4% of the total.",
+  "categories": [
+    "chart",
+    "framework"
+  ],
+  "sourceFile": "chart-investment-voronoi-portfolio.jsx",
+  "publication": {
+    "runId": "20261127T203830932Z-6bf3594ce9f8",
+    "reviewId": "20261127T213415167Z-8ae896c04c92",
+    "draftSha256": "9f313bc707e88611a590e00971bf62e76d6fbecc609c6b8a82bf115089dd413f",
+    "fontId": "inter"
+  }
+}

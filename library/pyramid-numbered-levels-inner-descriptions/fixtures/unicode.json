@@ -1,0 +1,22 @@
+{
+  "title": "Reifegradmodell · Modèle de maturité",
+  "subtext": "Équipes à Zürich, Łódź und İzmir",
+  "levels": [
+    {
+      "title": "Grundlagen",
+      "description": "Daten werden gesammelt – noch verstreut über viele Tools."
+    },
+    {
+      "title": "Tableaux de bord",
+      "description": "Rapports hebdomadaires pour Genève et Kraków."
+    },
+    {
+      "title": "Vorhersage",
+      "description": "Modelle schätzen Nachfrage und Abwanderung (Churn) früh."
+    },
+    {
+      "title": "Automatisé",
+      "description": "Décisions « pilotées par les données », sans délai."
+    }
+  ]
+}

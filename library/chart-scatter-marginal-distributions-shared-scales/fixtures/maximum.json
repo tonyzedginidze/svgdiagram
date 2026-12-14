@@ -1,0 +1,320 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "xAxis": {
+    "label": "Enterprise participation",
+    "unit": "New services"
+  },
+  "yAxis": {
+    "label": "Strategic communications",
+    "unit": "New programs"
+  },
+  "groups": [
+    "Partner coordination",
+    "Client participation",
+    "Central coordination",
+    "Shared participation"
+  ],
+  "nodes": [
+    {
+      "x": 0,
+      "y": 0,
+      "group": "Partner coordination"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "group": "Client participation"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "group": "Central coordination"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "group": "Shared participation"
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "group": "Partner coordination"
+    },
+    {
+      "x": 5,
+      "y": 2,
+      "group": "Client participation"
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "group": "Central coordination"
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "group": "Shared participation"
+    },
+    {
+      "x": 8,
+      "y": 2,
+      "group": "Partner coordination"
+    },
+    {
+      "x": 9,
+      "y": 0,
+      "group": "Client participation"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "group": "Central coordination"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "group": "Shared participation"
+    },
+    {
+      "x": 2,
+      "y": 3,
+      "group": "Partner coordination"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "group": "Client participation"
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "group": "Central coordination"
+    },
+    {
+      "x": 5,
+      "y": 3,
+      "group": "Shared participation"
+    },
+    {
+      "x": 6,
+      "y": 4,
+      "group": "Partner coordination"
+    },
+    {
+      "x": 7,
+      "y": 5,
+      "group": "Client participation"
+    },
+    {
+      "x": 8,
+      "y": 3,
+      "group": "Central coordination"
+    },
+    {
+      "x": 9,
+      "y": 4,
+      "group": "Shared participation"
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "group": "Partner coordination"
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "group": "Client participation"
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "group": "Central coordination"
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "group": "Shared participation"
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "group": "Partner coordination"
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "group": "Client participation"
+    },
+    {
+      "x": 6,
+      "y": 8,
+      "group": "Central coordination"
+    },
+    {
+      "x": 7,
+      "y": 6,
+      "group": "Shared participation"
+    },
+    {
+      "x": 8,
+      "y": 7,
+      "group": "Partner coordination"
+    },
+    {
+      "x": 9,
+      "y": 8,
+      "group": "Client participation"
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "group": "Central coordination"
+    },
+    {
+      "x": 1,
+      "y": 10,
+      "group": "Shared participation"
+    },
+    {
+      "x": 2,
+      "y": 11,
+      "group": "Partner coordination"
+    },
+    {
+      "x": 3,
+      "y": 9,
+      "group": "Client participation"
+    },
+    {
+      "x": 4,
+      "y": 10,
+      "group": "Central coordination"
+    },
+    {
+      "x": 5,
+      "y": 11,
+      "group": "Shared participation"
+    },
+    {
+      "x": 6,
+      "y": 9,
+      "group": "Partner coordination"
+    },
+    {
+      "x": 7,
+      "y": 10,
+      "group": "Client participation"
+    },
+    {
+      "x": 8,
+      "y": 11,
+      "group": "Central coordination"
+    },
+    {
+      "x": 9,
+      "y": 9,
+      "group": "Shared participation"
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "group": "Partner coordination"
+    },
+    {
+      "x": 1,
+      "y": 14,
+      "group": "Client participation"
+    },
+    {
+      "x": 2,
+      "y": 12,
+      "group": "Central coordination"
+    },
+    {
+      "x": 3,
+      "y": 13,
+      "group": "Shared participation"
+    },
+    {
+      "x": 4,
+      "y": 14,
+      "group": "Partner coordination"
+    },
+    {
+      "x": 5,
+      "y": 12,
+      "group": "Client participation"
+    },
+    {
+      "x": 6,
+      "y": 13,
+      "group": "Central coordination"
+    },
+    {
+      "x": 7,
+      "y": 14,
+      "group": "Shared participation"
+    },
+    {
+      "x": 8,
+      "y": 12,
+      "group": "Partner coordination"
+    },
+    {
+      "x": 9,
+      "y": 13,
+      "group": "Client participation"
+    },
+    {
+      "x": 0,
+      "y": 17,
+      "group": "Central coordination"
+    },
+    {
+      "x": 1,
+      "y": 15,
+      "group": "Shared participation"
+    },
+    {
+      "x": 2,
+      "y": 16,
+      "group": "Partner coordination"
+    },
+    {
+      "x": 3,
+      "y": 17,
+      "group": "Client participation"
+    },
+    {
+      "x": 4,
+      "y": 15,
+      "group": "Central coordination"
+    },
+    {
+      "x": 5,
+      "y": 16,
+      "group": "Shared participation"
+    },
+    {
+      "x": 6,
+      "y": 17,
+      "group": "Partner coordination"
+    },
+    {
+      "x": 7,
+      "y": 15,
+      "group": "Client participation"
+    },
+    {
+      "x": 8,
+      "y": 16,
+      "group": "Central coordination"
+    },
+    {
+      "x": 9,
+      "y": 17,
+      "group": "Shared participation"
+    }
+  ]
+}

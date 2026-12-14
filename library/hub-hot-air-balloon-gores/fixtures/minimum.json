@@ -1,0 +1,19 @@
+{
+  "satellites": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:heart-rate-monitor"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:users-plus"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les valeurs et intitulés sont donnés à titre d’exemple.",
+  "year": "2028",
+  "contracts": [
+    {
+      "label": "Soutien à Zürich",
+      "start": "2028-02-29",
+      "end": "2028-04-11"
+    },
+    {
+      "label": "Équipement de Łódź",
+      "start": "2028-04-10",
+      "end": "2028-07-31"
+    },
+    {
+      "label": "Atelier de Göteborg",
+      "start": "2028-07-02",
+      "end": "2028-10-25"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Eight paired execution steps across four serpentine milestones from launch trigger to sustained growth",
+  "subject": {
+    "title": "Review results by region",
+    "description": "List the evidence required before the team commits additional resources before the team commits its resources."
+  },
+  "outcome": {
+    "title": "Review partner readiness",
+    "description": "Share the result of the trial with the teams responsible for later work before the team commits its resources."
+  },
+  "steps": [
+    {
+      "label": "Release-plan",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Market scope",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Feature-fit",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "Partner test",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Support setup",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Regional pilot",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Growth review",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Renewal plan",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

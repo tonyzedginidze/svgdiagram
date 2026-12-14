@@ -1,0 +1,50 @@
+{
+  "title": "Telekommunikationsnetz",
+  "subtext": "Telekommunikationsnetz",
+  "center": "Telekommunikationsnetz",
+  "rings": [
+    {
+      "label": "Qualitätsmanagement"
+    },
+    {
+      "label": "Infrastrukturplanung"
+    },
+    {
+      "label": "Informationssystem"
+    }
+  ],
+  "nodes": [
+    {
+      "label": "Qualitätsmanagement",
+      "ring": 1
+    },
+    {
+      "label": "Infrastrukturplanung",
+      "ring": 1
+    },
+    {
+      "label": "Informationssystem",
+      "ring": 1
+    },
+    {
+      "label": "Genehmigungsverfahren",
+      "ring": 2
+    },
+    {
+      "label": "Zuständigkeitsbereich",
+      "ring": 2
+    },
+    {
+      "label": "Telekommunikationsnetz",
+      "ring": 2
+    },
+    {
+      "label": "Donaudampfschifffahrt",
+      "ring": 3
+    },
+    {
+      "label": "Öffentlichkeitsarbeit",
+      "ring": 3
+    }
+  ]
+}

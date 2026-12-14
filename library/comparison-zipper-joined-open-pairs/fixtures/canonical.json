@@ -1,0 +1,15 @@
+{
+  "title": "Harbor and Lumen: four of seven workstreams combined",
+  "subtext": "Illustrative integration status for two fictional freight companies",
+  "sides": [{ "name": "Harbor Logistics" }, { "name": "Lumen Freight" }],
+  "remainingLabel": "still run separately",
+  "rows": [
+    { "left": { "label": "Email and calendar" }, "right": { "label": "Mail and chat" }, "checked": true },
+    { "left": { "label": "Payroll and benefits" }, "right": { "label": "Pay and pensions" }, "checked": true },
+    { "left": { "label": "General ledger" }, "right": { "label": "Finance books" }, "checked": true },
+    { "left": { "label": "Customer accounts" }, "right": { "label": "Client records" }, "checked": true },
+    { "left": { "label": "Dispatch planning" }, "right": { "label": "Route scheduling" }, "checked": false },
+    { "left": { "label": "Driver app" }, "right": { "label": "Courier app" }, "checked": false },
+    { "left": { "label": "Warehouse stock" }, "right": { "label": "Depot inventory" }, "checked": false }
+  ]
+}

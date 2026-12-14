@@ -1,0 +1,19 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "axis": {
+    "label": "C"
+  },
+  "changes": [
+    {
+      "aspect": "D",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "aspect": "E",
+      "before": 32,
+      "after": 18
+    }
+  ]
+}

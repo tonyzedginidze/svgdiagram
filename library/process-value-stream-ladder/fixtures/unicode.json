@@ -1,0 +1,31 @@
+{
+  "title": "Where 20 days go in a custom kitchen order à Liège",
+  "subtext": "Illustrative value stream, average working days per order à São Paulo",
+  "stages": [
+    {
+      "label": "Design à Łódź",
+      "wait": 8,
+      "queue": 6,
+      "duration": 1
+    },
+    {
+      "label": "İzmir",
+      "wait": 8,
+      "queue": 9,
+      "duration": 1
+    },
+    {
+      "label": "Québec",
+      "wait": 8,
+      "queue": 5,
+      "duration": 1
+    },
+    {
+      "label": "Liège",
+      "wait": 8,
+      "queue": 11,
+      "duration": 1
+    }
+  ],
+  "suffix": "journées"
+}

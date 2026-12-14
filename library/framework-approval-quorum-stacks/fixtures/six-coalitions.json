@@ -1,0 +1,23 @@
+{
+  "title": "Six sufficient pairs for the training committee",
+  "subtext": "Fictional example with one vote per member and two required.",
+  "threshold": 2,
+  "members": [
+    {
+      "label": "Training",
+      "voteWeight": 1
+    },
+    {
+      "label": "Operations",
+      "voteWeight": 1
+    },
+    {
+      "label": "Quality",
+      "voteWeight": 1
+    },
+    {
+      "label": "Support",
+      "voteWeight": 1
+    }
+  ]
+}

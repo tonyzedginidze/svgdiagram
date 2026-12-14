@@ -1,0 +1,31 @@
+{
+  "title": "Four illustrative release gates gather confirmed and unresolved readiness checks",
+  "subtext": "Illustrative annual delivery volumes and route capacities using one shared scale across all five scheduled freight lanes",
+  "bars": [
+    {
+      "label": "Northern ocean station A",
+      "description": "Assign a named team to maintain the service and respond to unexpected security and service reliability risks",
+      "progressPercent": 100
+    },
+    {
+      "label": "Central warehouse intake",
+      "description": "Evaluate product assumptions before next quarter’s operational planning meeting with the executive committee",
+      "progressPercent": 0
+    },
+    {
+      "label": "Coastal Solar Farm Phase",
+      "description": "Summarize support priorities before next quarter’s operational planning meeting with the executive committee",
+      "progressPercent": 45
+    },
+    {
+      "label": "Teams account management",
+      "description": "Discuss customer commitments before next quarter’s operational planning meeting with the executive committee",
+      "progressPercent": 55
+    },
+    {
+      "label": "Revenue employee support",
+      "description": "Refresh investment proposals before next quarter’s operational planning meeting with the executive committee",
+      "progressPercent": 65
+    }
+  ]
+}

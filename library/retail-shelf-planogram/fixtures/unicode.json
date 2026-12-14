@@ -1,0 +1,26 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les rôles et mesures sont donnés à titre d’exemple.",
+  "width": 15,
+  "shelves": [
+    {
+      "label": "Étagère de Zürich"
+    }
+  ],
+  "products": [
+    {
+      "label": "Boîte de São Paulo",
+      "shelf": "Étagère de Zürich",
+      "kind": "can",
+      "facings": 1,
+      "width": 7.98
+    },
+    {
+      "label": "Bouteille de Łódź",
+      "shelf": "Étagère de Zürich",
+      "kind": "bottle",
+      "facings": 3,
+      "width": 2.34
+    }
+  ]
+}

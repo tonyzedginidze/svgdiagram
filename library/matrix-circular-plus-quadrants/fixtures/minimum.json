@@ -1,0 +1,25 @@
+{
+  "center": "A",
+  "quadrants": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:refresh"
+    },
+    {
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:gauge"
+    }
+  ]
+}

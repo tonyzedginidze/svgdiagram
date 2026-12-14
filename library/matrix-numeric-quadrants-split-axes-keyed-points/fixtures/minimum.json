@@ -1,0 +1,23 @@
+{
+  "xAxis": {
+    "label": "A"
+  },
+  "yAxis": {
+    "label": "B"
+  },
+  "xSplit": 0,
+  "ySplit": 0,
+  "quadrants": [
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "nodes": [
+    {
+      "label": "G",
+      "x": 0,
+      "y": 0
+    }
+  ]
+}

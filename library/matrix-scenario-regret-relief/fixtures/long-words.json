@@ -1,0 +1,74 @@
+{
+  "title": "Illustrative model",
+  "subtext": "The inputs and labels are fictional.",
+  "unit": "EUR",
+  "options": [
+    {
+      "name": "Beschaffungsauftrag"
+    },
+    {
+      "name": "Ressourcenplanung"
+    },
+    {
+      "name": "Dienstleistungsplan"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Einsatzbereitschaft"
+    },
+    {
+      "name": "Angebotsverzögerung"
+    },
+    {
+      "name": "Kapazitätsplanung"
+    }
+  ],
+  "costCells": [
+    {
+      "optionName": "Beschaffungsauftrag",
+      "scenarioName": "Einsatzbereitschaft",
+      "cost": 700
+    },
+    {
+      "optionName": "Beschaffungsauftrag",
+      "scenarioName": "Angebotsverzögerung",
+      "cost": 80
+    },
+    {
+      "optionName": "Beschaffungsauftrag",
+      "scenarioName": "Kapazitätsplanung",
+      "cost": 65
+    },
+    {
+      "optionName": "Ressourcenplanung",
+      "scenarioName": "Einsatzbereitschaft",
+      "cost": 470
+    },
+    {
+      "optionName": "Ressourcenplanung",
+      "scenarioName": "Angebotsverzögerung",
+      "cost": 145
+    },
+    {
+      "optionName": "Ressourcenplanung",
+      "scenarioName": "Kapazitätsplanung",
+      "cost": 200
+    },
+    {
+      "optionName": "Dienstleistungsplan",
+      "scenarioName": "Einsatzbereitschaft",
+      "cost": 640
+    },
+    {
+      "optionName": "Dienstleistungsplan",
+      "scenarioName": "Angebotsverzögerung",
+      "cost": 204
+    },
+    {
+      "optionName": "Dienstleistungsplan",
+      "scenarioName": "Kapazitätsplanung",
+      "cost": 35
+    }
+  ]
+}

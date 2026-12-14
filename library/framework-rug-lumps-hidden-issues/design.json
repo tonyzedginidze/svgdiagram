@@ -1,0 +1,17 @@
+{
+  "id": "framework-rug-lumps-hidden-issues",
+  "title": "Framework · rug on an isometric floor with one shaded lump per hidden issue · height by size, footprint by age · folded corner · leader labels",
+  "description": "An isometric floor carries a rug with a woven border, fringed ends and one corner folded back. Three to eight hidden issues each raise a lump in one continuous shaded surface: lump height is the supplied size on one linear scale and footprint area is the supplied age in months, so old issues spread wide. A leader runs from each crest to the issue's name, size and age.",
+  "usageNote": "Use for problems kept out of sight that grow with time: technical debt, open audit findings, deferred maintenance, unresolved customer complaints, postponed compliance work. Every issue needs a numeric size in one common unit and an age in whole months. Placement shows list order only, never priority, location or relationship. Not for flows, timelines, rankings or signed values.",
+  "categories": [
+    "framework",
+    "chart"
+  ],
+  "sourceFile": "framework-rug-lumps-hidden-issues.jsx",
+  "publication": {
+    "runId": "20261210T203211290Z-44999b001600",
+    "reviewId": "20261210T203523527Z-7b4f61b39514",
+    "draftSha256": "26d2b14c6699a4a6dff13cf2f759436b903c809ecf424a7f0289ba466f68ced6",
+    "fontId": "inter"
+  }
+}

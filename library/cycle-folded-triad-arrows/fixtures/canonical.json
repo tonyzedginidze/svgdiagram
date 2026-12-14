@@ -1,0 +1,21 @@
+{
+  "title": "Continuous product discovery loop",
+  "subtext": "Three interlocking phases turning live customer signals into shipped improvements",
+  "stages": [
+    {
+      "label": "Sense & Diagnose",
+      "description": "Combine funnel drop-offs, support themes, and user interviews to pinpoint high-leverage friction.",
+      "icon": "tabler:radar"
+    },
+    {
+      "label": "Build & Validate",
+      "description": "Ship scoped experiments behind feature flags and verify adoption against target cohort metrics.",
+      "icon": "tabler:code"
+    },
+    {
+      "label": "Scale & Standardize",
+      "description": "Roll winning changes to all customers, update playbooks, and feed new telemetry back into discovery.",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

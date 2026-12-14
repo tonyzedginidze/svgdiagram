@@ -1,0 +1,26 @@
+{
+  "title": "Map the work with the team. Review the requirements before choosing a direction.",
+  "subtext": "Review the shared context before choosing a direction. Document the practical requirements using the available evidence.",
+  "steps": [
+    {
+      "label": "Review the constraints",
+      "description": "Review the needs using the available evidence."
+    },
+    {
+      "label": "Review the assumptions",
+      "description": "Review the direction against the agreed brief."
+    },
+    {
+      "label": "Review the shared work",
+      "description": "Review the direction with the people affected."
+    },
+    {
+      "label": "Review the local needs",
+      "description": "Review the priorities before sharing the plan."
+    },
+    {
+      "label": "Review the local plans",
+      "description": "Review the priorities within the agreed scope."
+    }
+  ]
+}

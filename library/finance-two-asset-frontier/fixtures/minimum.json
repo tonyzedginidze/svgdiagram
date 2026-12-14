@@ -1,0 +1,15 @@
+{
+  "assets": [
+    {
+      "label": "A",
+      "expectedReturn": -99,
+      "volatility": 0.01
+    },
+    {
+      "label": "B",
+      "expectedReturn": -98.99,
+      "volatility": 0.01
+    }
+  ],
+  "correlation": -0.999
+}

@@ -1,0 +1,105 @@
+{
+  "title": "Which cloud data platform suits our analytics team best over the next few years?",
+  "subtext": "Illustrative fit for five independent channels. The model moves only the supplied budget and displays rounded proposals.",
+  "blocks": [
+    {
+      "block": "key-partners",
+      "title": "Accessible platform features",
+      "points": [
+        "Validate operations guidelines with the review committee",
+        "Remove them from all outbound campaigns and field events",
+        "Validate operations commitments with the leadership team",
+        "Validate operations commitments with regional leadership",
+        "Validate operations commitments with the operating teams"
+      ]
+    },
+    {
+      "block": "key-activities",
+      "title": "Shared account data platform",
+      "points": [
+        "Reconcile portfolio performance with the leadership team",
+        "Reconcile portfolio performance with regional leadership",
+        "Reconcile portfolio performance with the operating teams",
+        "Reconcile revenue requirements with the review committee",
+        "Reconcile product requirements with the review committee"
+      ]
+    },
+    {
+      "block": "key-resources",
+      "title": "Unified retail data platform",
+      "points": [
+        "Reconcile operations milestones with regional leadership",
+        "Reconcile operations milestones with the operating teams",
+        "Ask the product team to review every custom requirement.",
+        "Reconcile operations assumptions with the service owners",
+        "Reconcile operations priorities with the leadership team"
+      ]
+    },
+    {
+      "block": "value-propositions",
+      "title": "Order platform service calls",
+      "points": [
+        "Move them to self-serve plans at their next renewal date",
+        "Summarize commercial guidelines with regional leadership",
+        "Summarize commercial guidelines with the operating teams",
+        "Summarize commercial milestones with the leadership team",
+        "Summarize commercial milestones with regional leadership"
+      ]
+    },
+    {
+      "block": "customer-relationships",
+      "title": "Daily customer data platform",
+      "points": [
+        "Staff each account with an executive sponsor this month.",
+        "Present commercial assumptions with the review committee",
+        "Invite their architects to our customer advisory boards.",
+        "Present portfolio requirements with the review committee",
+        "Summarize delivery commitments with the review committee"
+      ]
+    },
+    {
+      "block": "channels",
+      "title": "Reusable platform operations",
+      "points": [
+        "Share quarterly product roadmap briefings with sponsors.",
+        "Review the pipeline each week with the regional sales VP",
+        "Document regional requirements with the review committee",
+        "Document portfolio commitments with the review committee",
+        "Document portfolio requirements with the leadership team"
+      ]
+    },
+    {
+      "block": "customer-segments",
+      "title": "Kotter's 8-step change model",
+      "points": [
+        "Evaluate investment performance with the leadership team",
+        "Evaluate investment performance with regional leadership",
+        "Evaluate investment performance with the operating teams",
+        "Evaluate supplier requirements with the review committee",
+        "Evaluate commercial guidelines with the review committee"
+      ]
+    },
+    {
+      "block": "cost-structure",
+      "title": "Coordinated platform rollout",
+      "points": [
+        "Confirm investment requirements with the leadership team",
+        "Confirm investment requirements with regional leadership",
+        "Confirm investment requirements with the operating teams",
+        "Route all their support requests through the help center",
+        "Confirm investment performance with the review committee"
+      ]
+    },
+    {
+      "block": "revenue-streams",
+      "title": "Customer analytics reporting",
+      "points": [
+        "Revisit the expansion plans at the next annual planning.",
+        "Check their usage twice a year for signals of an upgrade",
+        "Map pilot costs and agree which next steps need an owner",
+        "Review the supplied project scope with the delivery team",
+        "Map sales plans and agree which next steps need an owner"
+      ]
+    }
+  ]
+}

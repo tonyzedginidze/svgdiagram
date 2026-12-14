@@ -1,0 +1,46 @@
+{
+  "title": "Customer growth flywheel (illustrative)",
+  "subtext": "Eight compounding lifecycle motions spinning around recurring account value",
+  "stages": [
+    {
+      "title": "Market Research",
+      "description": "Track buyer intent, category trends, and competitive positioning.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Value Ideation",
+      "description": "Shape differentiated offers tailored to priority customer segments.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Pipeline Velocity",
+      "description": "Convert qualified demand through structured discovery and demos.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Usage Visibility",
+      "description": "Surface product adoption signals across active user cohorts.",
+      "icon": "tabler:eye"
+    },
+    {
+      "title": "Goal Alignment",
+      "description": "Anchor executive sponsors to measurable quarterly business outcomes.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Workflow Scale",
+      "description": "Automate integrations and role-based governance across teams.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Champion Advocacy",
+      "description": "Turn power users into internal sponsors and reference stories.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "Renewal Cadence",
+      "description": "Prepare multi-year expansion proposals ahead of contract dates.",
+      "icon": "tabler:hourglass"
+    }
+  ]
+}

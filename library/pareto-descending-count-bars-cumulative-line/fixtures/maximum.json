@@ -1,0 +1,39 @@
+{
+  "title": "Illustrative exact enquiry counts and cumulative share among eight service desks",
+  "subtext": "Fictional counts preserve all supplied category and amount; the descending order and cumulative percentages are derived.",
+  "unit": "enquiries/wk",
+  "bars": [
+    {
+      "label": "Region 01 enquiry operations",
+      "count": 4
+    },
+    {
+      "label": "Region 02 enquiry operations",
+      "count": 20
+    },
+    {
+      "label": "Region 03 enquiry operations",
+      "count": 14
+    },
+    {
+      "label": "Region 04 enquiry operations",
+      "count": 10
+    },
+    {
+      "label": "Region 05 enquiry operations",
+      "count": 18
+    },
+    {
+      "label": "Region 06 enquiry operations",
+      "count": 6
+    },
+    {
+      "label": "Region 07 enquiry operations",
+      "count": 12
+    },
+    {
+      "label": "Region 08 enquiry operations",
+      "count": 16
+    }
+  ]
+}

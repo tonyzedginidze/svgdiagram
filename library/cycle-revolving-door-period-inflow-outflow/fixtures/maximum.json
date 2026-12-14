@@ -1,0 +1,31 @@
+{
+  "title": "Engineering hires and departures across the four reporting periods of the year",
+  "subtext": "Each figure represents a fixed number of people, and the summary shows the net change across the reporting periods.",
+  "unit": "full-time employees",
+  "markValue": 1000000000,
+  "inLabel": "Enterprise hires",
+  "outLabel": "Regional leavers",
+  "totalLabel": "Quarterly net change in 2026",
+  "periods": [
+    {
+      "label": "Quarterly Q1",
+      "inCount": 12000000000,
+      "outCount": 0
+    },
+    {
+      "label": "Quarterly Q2",
+      "inCount": 12000000000,
+      "outCount": 12000000000
+    },
+    {
+      "label": "Quarterly Q3",
+      "inCount": 12000000000,
+      "outCount": 12000000000
+    },
+    {
+      "label": "Quarterly Q4",
+      "inCount": 0,
+      "outCount": 12000000000
+    }
+  ]
+}

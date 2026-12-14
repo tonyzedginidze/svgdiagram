@@ -1,0 +1,176 @@
+{
+  "title": "A fictional ancestry fan traces a person through three generations of ancestors.",
+  "subtext": "The illustrative family history shows parents, grandparents and great-grandparents in the complete three-generation fan.",
+  "people": [
+    {
+      "id": "individual-0000000000001",
+      "name": "Alexandra Catherine Hamilton",
+      "start": 1940,
+      "end": 2015,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000002",
+      "name": "Catherine Elizabeth Anderson",
+      "start": 1910,
+      "end": 1985,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000003",
+      "name": "Theodore Alexander Nicholson",
+      "start": 1910,
+      "end": 1985,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000004",
+      "name": "Margaret Christine Henderson",
+      "start": 1880,
+      "end": 1955,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000005",
+      "name": "Elizabeth Victoria Robertson",
+      "start": 1880,
+      "end": 1955,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000006",
+      "name": "Benjamin Christopher Johnson",
+      "start": 1880,
+      "end": 1955,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000007",
+      "name": "Katherine Elizabeth Phillips",
+      "start": 1880,
+      "end": 1955,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000008",
+      "name": "Christopher Jonathan Edwards",
+      "start": 1850,
+      "end": 1925,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000009",
+      "name": "Caroline Elizabeth Patterson",
+      "start": 1850,
+      "end": 1925,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000010",
+      "name": "Frederick Alexander Richards",
+      "start": 1850,
+      "end": 1925,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000011",
+      "name": "Charlotte Katherine Morrison",
+      "start": 1850,
+      "end": 1925,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000012",
+      "name": "Josephine Margaret Henderson",
+      "start": 1850,
+      "end": 1925,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000013",
+      "name": "Jonathan Christopher Bennett",
+      "start": 1850,
+      "end": 1925,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000014",
+      "name": "Eleanor Alexandra Richardson",
+      "start": 1850,
+      "end": 1925,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000015",
+      "name": "Nathaniel Alexander Morrison",
+      "start": 1850,
+      "end": 1925,
+      "vitalStatus": "deceased"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "individual-0000000000002",
+        "individual-0000000000003"
+      ],
+      "children": [
+        "individual-0000000000001"
+      ]
+    },
+    {
+      "parents": [
+        "individual-0000000000004",
+        "individual-0000000000005"
+      ],
+      "children": [
+        "individual-0000000000002"
+      ]
+    },
+    {
+      "parents": [
+        "individual-0000000000006",
+        "individual-0000000000007"
+      ],
+      "children": [
+        "individual-0000000000003"
+      ]
+    },
+    {
+      "parents": [
+        "individual-0000000000008",
+        "individual-0000000000009"
+      ],
+      "children": [
+        "individual-0000000000004"
+      ]
+    },
+    {
+      "parents": [
+        "individual-0000000000010",
+        "individual-0000000000011"
+      ],
+      "children": [
+        "individual-0000000000005"
+      ]
+    },
+    {
+      "parents": [
+        "individual-0000000000012",
+        "individual-0000000000013"
+      ],
+      "children": [
+        "individual-0000000000006"
+      ]
+    },
+    {
+      "parents": [
+        "individual-0000000000014",
+        "individual-0000000000015"
+      ],
+      "children": [
+        "individual-0000000000007"
+      ]
+    }
+  ]
+}

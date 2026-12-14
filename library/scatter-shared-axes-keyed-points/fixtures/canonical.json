@@ -1,0 +1,34 @@
+{
+  "title": "Illustrative service desk measurements",
+  "subtext": "Example observations; position shows duration and weekly volume",
+  "xAxis": {
+    "label": "Average service duration",
+    "unit": "minutes"
+  },
+  "yAxis": {
+    "label": "Weekly enquiry volume",
+    "unit": "enquiries"
+  },
+  "nodes": [
+    {
+      "label": "Riverside",
+      "x": 4,
+      "y": 320
+    },
+    {
+      "label": "Central",
+      "x": 7,
+      "y": 680
+    },
+    {
+      "label": "Hilltop",
+      "x": 10,
+      "y": 420
+    },
+    {
+      "label": "Station",
+      "x": 14,
+      "y": 840
+    }
+  ]
+}

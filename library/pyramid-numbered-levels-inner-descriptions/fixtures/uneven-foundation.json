@@ -1,0 +1,20 @@
+{
+  "levels": [
+    {
+      "title": "Build reliable foundations",
+      "description": "Collect records, assign ownership and resolve gaps before interpreting results."
+    },
+    {
+      "title": "Explain",
+      "description": "Connect evidence to causes."
+    },
+    {
+      "title": "Decide",
+      "description": "Choose a course of action."
+    },
+    {
+      "title": "Learn",
+      "description": "Review outcomes."
+    }
+  ]
+}

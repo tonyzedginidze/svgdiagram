@@ -1,0 +1,60 @@
+{
+  "title": "Rechtsschutzversicherungsgesellschaften",
+  "subtext": "Rechtsschutzversicherungsgesellschaften",
+  "segments": [
+    {
+      "label": "Geschäftsprozessoptimierung",
+      "value": 30
+    },
+    {
+      "label": "Global operations management",
+      "value": 40
+    },
+    {
+      "label": "Global onboarding operations",
+      "value": 40
+    },
+    {
+      "label": "Global onboarding management",
+      "value": 40
+    },
+    {
+      "label": "Global infrastructure groups",
+      "value": 40
+    },
+    {
+      "label": "Global infrastructure office",
+      "value": 40
+    }
+  ],
+  "breakdownOf": "Geschäftsprozessoptimierung",
+  "breakdown": [
+    {
+      "label": "Geschäftsprozessoptimierung",
+      "value": 5
+    },
+    {
+      "label": "Global operations management",
+      "value": 5
+    },
+    {
+      "label": "Global onboarding operations",
+      "value": 5
+    },
+    {
+      "label": "Global onboarding management",
+      "value": 5
+    },
+    {
+      "label": "Global infrastructure groups",
+      "value": 5
+    },
+    {
+      "label": "Global infrastructure office",
+      "value": 5
+    }
+  ],
+  "prefix": "EUR",
+  "suffix": "quadrillions",
+  "totalLabel": "Datensicherung"
+}

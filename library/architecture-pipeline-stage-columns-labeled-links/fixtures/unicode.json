@@ -1,0 +1,62 @@
+{
+  "title": "Datenstrecke für Zürich und Łódź",
+  "subtext": "Nächtliche Verarbeitung in İzmir",
+  "stages": [
+    {
+      "name": "Quellen"
+    },
+    {
+      "name": "Verarbeitung"
+    },
+    {
+      "name": "Auswertung"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "kasse",
+      "label": "Kassensystem Zürich",
+      "description": "Verkäufe der Filialen",
+      "icon": "tabler:cash-register",
+      "stage": "Quellen"
+    },
+    {
+      "id": "lager",
+      "label": "Lager Łódź",
+      "description": "Bestände täglich",
+      "icon": "tabler:building-warehouse",
+      "stage": "Quellen"
+    },
+    {
+      "id": "etl",
+      "label": "Nächtlicher Import",
+      "description": "Läuft in İzmir",
+      "icon": "tabler:refresh",
+      "stage": "Verarbeitung"
+    },
+    {
+      "id": "bericht",
+      "label": "Berichte für Göteborg",
+      "description": "Umsätze je Filiale",
+      "icon": "tabler:chart-bar",
+      "stage": "Auswertung"
+    }
+  ],
+  "edges": [
+    {
+      "from": "kasse",
+      "to": "etl",
+      "label": "Tägliche Exporte"
+    },
+    {
+      "from": "lager",
+      "to": "etl",
+      "label": "Bestandsdaten"
+    },
+    {
+      "from": "etl",
+      "to": "bericht",
+      "label": "Bereinigte Daten"
+    }
+  ]
+}

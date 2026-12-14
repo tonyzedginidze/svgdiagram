@@ -1,0 +1,28 @@
+{
+  "hub": {
+    "label": "A",
+    "icon": "tabler:trophy"
+  },
+  "stages": [
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "D",
+      "description": "E",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "F",
+      "description": "G",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "label": "H",
+      "description": "I",
+      "icon": "tabler:target"
+    }
+  ]
+}

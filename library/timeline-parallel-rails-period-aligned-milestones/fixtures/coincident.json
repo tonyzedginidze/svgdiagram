@@ -1,0 +1,51 @@
+{
+  "title": "Example platform release milestones",
+  "subtext": "Three platform events share one sprint; other supplied positions stay empty",
+  "laneLabel": "Track",
+  "lanes": [
+    "Core Platform",
+    "Developer Ecosystem"
+  ],
+  "periods": [
+    "Sprint 1",
+    "Sprint 2",
+    "Sprint 3"
+  ],
+  "milestones": [
+    {
+      "lane": "Core Platform",
+      "period": "Sprint 2",
+      "title": "DB Schema Migration",
+      "description": "Partitioned tables reviewed in staging",
+      "icon": "thesvg-color:postgresql"
+    },
+    {
+      "lane": "Core Platform",
+      "period": "Sprint 2",
+      "title": "Auth Token Rotation",
+      "description": "OAuth2 refresh token security upgrade",
+      "icon": "tabler:shield"
+    },
+    {
+      "lane": "Core Platform",
+      "period": "Sprint 2",
+      "title": "API Rate Limiting",
+      "description": "Redis bucket rate limiter deployment",
+      "icon": "tabler:clock"
+    },
+    {
+      "lane": "Developer Ecosystem",
+      "period": "Sprint 1",
+      "title": "TypeScript SDK v3",
+      "description": "Initial developer preview library",
+      "icon": "tabler:code"
+    },
+    {
+      "lane": "Developer Ecosystem",
+      "period": "Sprint 3",
+      "title": "CLI Tooling Release",
+      "description": "Command-line deployment helper",
+      "icon": "tabler:terminal"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hub-radial-chevron-star",
+  "title": "Radial chevron star hub · faceted inward star-chevrons · V-notch icon cradles · balanced side cards",
+  "description": "Six to eight faceted 3D inward-pointing star-chevron wedges radiating symmetrically around a layered dark central hub icon. Each chevron splits along its radial spine into a lit facet and a shaded facet with a specular ridge highlight, carries a bold step index near its inner point, and cradles a circular icon badge cleanly inside its outer V-notch. Balanced left and right detail cards with numbered pills link to each chevron via non-crossing orthogonal leaders.",
+  "usageNote": "Suits multi-pillar frameworks, capability compasses, assessment dimensions, or balanced operating models with 6–8 equal-weight spokes converging on one central theme: operational excellence pillars, maturity dimensions, governance principles, or strategic competencies. Not for linear timelines, hierarchies, or quantitative charts.",
+  "categories": [
+    "hub-and-spoke",
+    "framework"
+  ],
+  "sourceFile": "hub-radial-chevron-star.jsx",
+  "publication": {
+    "runId": "20261201T202937933Z-ee8314812d8b",
+    "reviewId": "20261201T203533503Z-0e5a94fc6c46",
+    "draftSha256": "37377246617b96e5720a34779fdf99c3c252ab631d2693f0c168861d145d5d39",
+    "fontId": "inter"
+  }
+}

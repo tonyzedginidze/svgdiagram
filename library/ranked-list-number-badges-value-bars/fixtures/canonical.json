@@ -1,0 +1,31 @@
+{
+  "title": "Support channels ranked by satisfaction",
+  "subtext": "Supplied customer survey ranks; monthly resolved cases shown in the bars.",
+  "suffix": "cases",
+  "entries": [
+    {
+      "rank": 1,
+      "label": "Live chat",
+      "icon": "tabler:message-circle",
+      "value": 4200
+    },
+    {
+      "rank": 2,
+      "label": "Phone support",
+      "icon": "tabler:phone",
+      "value": 2600
+    },
+    {
+      "rank": 2,
+      "label": "Email support",
+      "icon": "tabler:mail",
+      "value": 5100
+    },
+    {
+      "rank": 4,
+      "label": "Help center",
+      "icon": "tabler:book",
+      "value": 1800
+    }
+  ]
+}

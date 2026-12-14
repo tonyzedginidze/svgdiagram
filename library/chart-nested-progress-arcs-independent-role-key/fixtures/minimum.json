@@ -1,0 +1,17 @@
+{
+  "rows": [
+    {
+      "title": "A",
+      "value": 0
+    },
+    {
+      "title": "B",
+      "value": 0
+    },
+    {
+      "title": "C",
+      "value": 0
+    }
+  ],
+  "relation": "A"
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "sourceLabel": "Verantwortungsübergabe",
+  "remainingLabel": "Markterschließungsstrategie",
+  "kinks": [
+    {
+      "label": "Arbeitsablaufplanung",
+      "lossPercent": 15
+    },
+    {
+      "label": "Bestandskundenbetreuung",
+      "lossPercent": 25
+    },
+    {
+      "label": "Verantwortungsübergabe",
+      "lossPercent": 20
+    },
+    {
+      "label": "Beschaffungsorganisation",
+      "lossPercent": 10
+    }
+  ]
+}

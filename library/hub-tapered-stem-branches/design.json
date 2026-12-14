@@ -1,0 +1,17 @@
+{
+  "id": "hub-tapered-stem-branches",
+  "title": "Hub · source disc pouring tapered stems · layered overlap with contact shadows · drop-end icon discs · optional share-scaled roots · side text",
+  "description": "A source disc at the top whose lower rim is split into one colored arc per branch. From each arc a stem leaves radially, gathers with its neighbors into a loose overlapping bundle under the source and then fans out, its width growing smoothly from the root into a round end disc that it meets tangentially, like a poured drop. Stems are layered from the outside in, each casting a flat contact shadow and a fine seam on the stems beneath it. Each end disc holds an icon badge, with the branch's title, optional amount and share, and description beside it. With values, each stem's root width and rim arc are its exact share of the total, and the source shows the derived total.",
+  "usageNote": "Use for one whole distributed into three to six outcomes: a budget split across channels, headcount across teams, traffic across sources, revenue across product lines, time across workstreams. Supplied positive amounts (for every branch or none) set each stem's root to its exact share; without them stems are equal and schematic. Not for sequences, cycles, multi-level hierarchies, flows that merge again, or shares under 4% of the total.",
+  "categories": [
+    "hub-and-spoke",
+    "chart"
+  ],
+  "sourceFile": "hub-tapered-stem-branches.jsx",
+  "publication": {
+    "runId": "20261205T165520827Z-3c78292cb7ed",
+    "reviewId": "20261205T173323794Z-d5a9d2fd9094",
+    "draftSha256": "463bf11ec0d8b6f3543a6e9d073cd780a653e12fdea0812eab381aed789602fa",
+    "fontId": "inter"
+  }
+}

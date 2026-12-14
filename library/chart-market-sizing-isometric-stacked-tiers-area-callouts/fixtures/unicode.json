@@ -1,0 +1,29 @@
+{
+  "title": "Cömpárísön öf ánnüál ínvéstmént ácröss cüstömér ánd régíönál büsínéss öpérátíöns",
+  "subtext": "Süpplíéd ánnüál plánníng ámöünts för cüstömér prögrámmés ánd régíönál öpérátíöns, shöwn pér örígínál répörtíng séqüéncés",
+  "valueLabel": "Annüál cüstömér ínvéstmént tötál",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "layers": [
+    {
+      "label": "Cüstömér süccéss léádérs",
+      "value": 100,
+      "description": "All cüstömérs ín thé süpplíéd márkét béföré élígíbílíty, cövérágé ánd sálés cápácíty límíts áré üséd"
+    },
+    {
+      "label": "Entérprísé áccöünt téáms",
+      "value": 70,
+      "description": "All cüstömérs ín thé süpplíéd márkét béföré élígíbílíty, cövérágé ánd sálés cápácíty límíts áré üséd"
+    },
+    {
+      "label": "Régíönál sálés díréctörs",
+      "value": 30,
+      "description": "All cüstömérs ín thé süpplíéd márkét béföré élígíbílíty, cövérágé ánd sálés cápácíty límíts áré üséd"
+    },
+    {
+      "label": "Prödüct réséárch léádérs",
+      "value": 5,
+      "description": "All cüstömérs ín thé süpplíéd márkét béföré élígíbílíty, cövérágé ánd sálés cápácíty límíts áré üséd"
+    }
+  ]
+}

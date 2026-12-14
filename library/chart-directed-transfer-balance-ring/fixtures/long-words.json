@@ -1,0 +1,46 @@
+{
+  "title": "Warenumschlagleitung für Lagerbestandsbewegungen",
+  "subtext": "Illustrative Versandsteuerungsdokumentation · each transfer is recorded once",
+  "unit": "Palettenware",
+  "nodes": [
+    {
+      "id": "Warehouse-A",
+      "label": "Warenumschlagleitung"
+    },
+    {
+      "id": "Dock-Z",
+      "label": "Versandsteuerstelle"
+    },
+    {
+      "id": "Checks-South",
+      "label": "Lieferkettenprüfung"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Warehouse-A",
+      "to": "Dock-Z",
+      "count": 10
+    },
+    {
+      "from": "Dock-Z",
+      "to": "Warehouse-A",
+      "count": 11
+    },
+    {
+      "from": "Warehouse-A",
+      "to": "Checks-South",
+      "count": 6
+    },
+    {
+      "from": "Dock-Z",
+      "to": "Checks-South",
+      "count": 3
+    },
+    {
+      "from": "Checks-South",
+      "to": "Warehouse-A",
+      "count": 71
+    }
+  ]
+}

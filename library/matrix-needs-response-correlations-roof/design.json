@@ -1,0 +1,18 @@
+{
+  "id": "matrix-needs-response-correlations-roof",
+  "title": "Matrix · contributions · shared-column compatibility roof",
+  "description": "A contribution grid and triangular response-pair roof share one exact set of response columns.",
+  "usageNote": "For customer needs and product features, event objectives and program choices, or workplace needs and site provisions. Shows supplied proposed relationships without scores, importance weights or inferred absences.",
+  "categories": [
+    "matrix",
+    "framework"
+  ],
+  "sourceFile": "matrix-needs-response-correlations-roof.jsx",
+  "wet": "high",
+  "publication": {
+    "runId": "20261015T195035177Z-7f2797b2aff7",
+    "reviewId": "20261015T214155313Z-52b3565fbb35",
+    "draftSha256": "c6e8162dd17c556ae3a821413c217f6556bef6caf2ad7d1da5a0cad383bf5723",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "drawers": [
+    {
+      "label": "A",
+      "value": 1
+    },
+    {
+      "label": "B",
+      "value": 0
+    },
+    {
+      "label": "C",
+      "value": 0
+    }
+  ],
+  "unit": "D",
+  "markValue": 1
+}

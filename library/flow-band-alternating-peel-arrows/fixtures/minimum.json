@@ -1,0 +1,28 @@
+{
+  "sourceLabel": "A",
+  "total": 6800,
+  "upLabel": "B",
+  "downLabel": "C",
+  "streams": [
+    {
+      "label": "D",
+      "value": 2200,
+      "direction": "down"
+    },
+    {
+      "label": "E",
+      "value": 1800,
+      "direction": "up"
+    },
+    {
+      "label": "F",
+      "value": 1300,
+      "direction": "down"
+    },
+    {
+      "label": "G",
+      "value": 1500,
+      "direction": "up"
+    }
+  ]
+}

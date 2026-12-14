@@ -1,0 +1,28 @@
+{
+  "title": "Roles and named committee members",
+  "nodes": [
+    {
+      "id": "chair",
+      "name": "Maya Chen",
+      "role": "Chair"
+    },
+    {
+      "id": "treasurer",
+      "parent": "chair",
+      "role": "Treasurer",
+      "icon": "tabler:coin"
+    },
+    {
+      "id": "secretary",
+      "parent": "chair",
+      "name": "Sofia Alvarez",
+      "role": "Secretary"
+    },
+    {
+      "id": "events",
+      "parent": "chair",
+      "role": "Events coordinator",
+      "icon": "tabler:calendar"
+    }
+  ]
+}

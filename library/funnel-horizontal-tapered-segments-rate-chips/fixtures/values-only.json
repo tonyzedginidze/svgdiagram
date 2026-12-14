@@ -1,0 +1,17 @@
+{
+  "title": "Newsletter funnel",
+  "stages": [
+    {
+      "title": "Subscribers",
+      "value": "52,000"
+    },
+    {
+      "title": "Opened",
+      "value": "21,300"
+    },
+    {
+      "title": "Clicked",
+      "value": "3,420"
+    }
+  ]
+}

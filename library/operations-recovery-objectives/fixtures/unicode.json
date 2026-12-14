@@ -1,0 +1,33 @@
+{
+  "title": "Reprise de l’atelier à Zürich",
+  "subtext": "Exemple fictif · mêmes unités avant et après l’incident",
+  "recoveryPointTarget": 2.1,
+  "recoveryTimeTarget": 4.7,
+  "checkpoints": [
+    {
+      "label": "Sauvegarde de Łódź",
+      "time": -3.4
+    },
+    {
+      "label": "Copie de Zürich",
+      "time": -1.9
+    }
+  ],
+  "steps": [
+    {
+      "label": "Accès rétabli",
+      "time": 1.8,
+      "value": 31
+    },
+    {
+      "label": "Contrôle à İzmir",
+      "time": 3.4,
+      "value": 70
+    },
+    {
+      "label": "Rétablissement total",
+      "time": 4.7,
+      "value": 100
+    }
+  ]
+}

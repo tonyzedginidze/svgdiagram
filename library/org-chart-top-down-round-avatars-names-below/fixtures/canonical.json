@@ -1,0 +1,77 @@
+{
+  "title": "Lumen Labs team",
+  "subtext": "Everyone at the company, grouped by who they report to",
+  "nodes": [
+    {
+      "id": "ceo",
+      "name": "Maya Chen",
+      "role": "CEO"
+    },
+    {
+      "id": "cto",
+      "parent": "ceo",
+      "name": "Daniel Okafor",
+      "role": "CTO"
+    },
+    {
+      "id": "be",
+      "parent": "cto",
+      "name": "Priya Nair",
+      "role": "Backend Engineer"
+    },
+    {
+      "id": "fe",
+      "parent": "cto",
+      "name": "Tom Becker",
+      "role": "Frontend Engineer"
+    },
+    {
+      "id": "ml",
+      "parent": "cto",
+      "name": "Lena Park",
+      "role": "ML Engineer"
+    },
+    {
+      "id": "design",
+      "parent": "ceo",
+      "name": "Sofia Alvarez",
+      "role": "Head of Design"
+    },
+    {
+      "id": "ux",
+      "parent": "design",
+      "name": "Jonas Weber",
+      "role": "UX Designer"
+    },
+    {
+      "id": "brand",
+      "parent": "design",
+      "name": "Aisha Rahman",
+      "role": "Brand Designer"
+    },
+    {
+      "id": "growth",
+      "parent": "ceo",
+      "name": "Marcus Hill",
+      "role": "Head of Growth"
+    },
+    {
+      "id": "content",
+      "parent": "growth",
+      "name": "Elena Rossi",
+      "role": "Content Lead"
+    },
+    {
+      "id": "sales",
+      "parent": "growth",
+      "name": "Kenji Sato",
+      "role": "Account Executive"
+    },
+    {
+      "id": "support",
+      "parent": "growth",
+      "name": "Omar Haddad",
+      "role": "Support Specialist"
+    }
+  ]
+}

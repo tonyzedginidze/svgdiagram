@@ -1,0 +1,16 @@
+{
+  "id": "versus-center-spine-mirrored-values",
+  "title": "Versus · center attribute spine · mirrored values · inline icon headers",
+  "description": "Two options face each other across a centered spine of attribute chips. Icon headers identify the sides, with short values mirrored toward the spine in aligned card rows.",
+  "usageNote": "Use to contrast exactly two options attribute by attribute, with three to seven attributes that each have a short value on both sides, such as price, speed, or support. Not for three or more options, yes-or-no feature lists, pros and cons, processes, or timelines.",
+  "categories": [
+    "comparison"
+  ],
+  "sourceFile": "versus-center-spine-mirrored-values.jsx",
+  "publication": {
+    "runId": "20261005T160951639Z-afa4dc7165c9",
+    "reviewId": "20261005T184612933Z-bef5bcb03c51",
+    "draftSha256": "d2fa4786dccba5ef612b731379b1b579b3df280078b95e08094d2230d7a9c9cd",
+    "fontId": "inter"
+  }
+}

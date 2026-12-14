@@ -1,0 +1,50 @@
+{
+  "title": "Illustrative regional service network plan for a fictional team delivery network",
+  "subtext": "The fictional weekly team records regional service network results across the region before updating the operating plan.",
+  "hub": {
+    "label": "Weekly access assessment",
+    "icon": "tabler:cpu"
+  },
+  "branches": [
+    {
+      "label": "Weekly access assessment",
+      "description": "Review the current service records with the team before handing ownership to the local team.",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "label": "Weekly service checklist",
+      "description": "Improve existing handoff records with the team before committing to the revised launch plan.",
+      "icon": "tabler:git-branch"
+    },
+    {
+      "label": "Weekly support reporting",
+      "description": "Support support responsibilities with the team before committing to the revised launch plan.",
+      "icon": "tabler:activity"
+    },
+    {
+      "label": "Weekly delivery proposal",
+      "description": "Plan the current service records with team leads before handing ownership to the local team.",
+      "icon": "tabler:coin"
+    },
+    {
+      "label": "Weekly training forecast",
+      "description": "Monitor the pilot with team leads before confirming launch readiness with the site managers.",
+      "icon": "tabler:world"
+    },
+    {
+      "label": "Weekly security baseline",
+      "description": "Assess site readiness with local staff before the team reports results to the project board.",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Weekly recovery approval",
+      "description": "Revise staff coverage with local staff before the team reports results to the project board.",
+      "icon": "tabler:bell-ringing"
+    },
+    {
+      "label": "Weekly planning workshop",
+      "description": "Maintain customer feedback with the pilot team before committing to the revised launch plan.",
+      "icon": "tabler:code"
+    }
+  ]
+}

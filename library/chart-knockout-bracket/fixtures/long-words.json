@@ -1,0 +1,123 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "entrants": [
+    {
+      "name": "Platform-modernization"
+    },
+    {
+      "name": "Sicherheitsüberprüfung"
+    },
+    {
+      "name": "Arbeitsplatzgestaltung"
+    },
+    {
+      "name": "Service-level/targets"
+    },
+    {
+      "name": "Zuständigkeitsbereich"
+    },
+    {
+      "name": "Under-representation"
+    },
+    {
+      "name": "Internationalization"
+    },
+    {
+      "name": "Produktanforderungen"
+    },
+    {
+      "name": "Nutzerfreundlichkeit"
+    },
+    {
+      "name": "Product-development"
+    },
+    {
+      "name": "Resource-allocation"
+    },
+    {
+      "name": "Kundenzufriedenheit"
+    },
+    {
+      "name": "Leistungsfähigkeit"
+    },
+    {
+      "name": "Produktentwicklung"
+    },
+    {
+      "name": "Qualitätssicherung"
+    },
+    {
+      "name": "Quality-assurance"
+    }
+  ],
+  "matches": [
+    {
+      "winner": "Platform-modernization",
+      "matchScores": { "winnerScore": "412", "loserScore": "288" }
+    },
+    {
+      "winner": "Arbeitsplatzgestaltung",
+      "matchScores": { "winnerScore": "356", "loserScore": "301" }
+    },
+    {
+      "winner": "Under-representation",
+      "matchScores": { "winnerScore": "391", "loserScore": "274" }
+    },
+    {
+      "winner": "Internationalization",
+      "matchScores": { "winnerScore": "448", "loserScore": "207" }
+    },
+    {
+      "winner": "Nutzerfreundlichkeit",
+      "matchScores": { "winnerScore": "502", "loserScore": "163" }
+    },
+    {
+      "winner": "Kundenzufriedenheit",
+      "matchScores": { "winnerScore": "337", "loserScore": "329" }
+    },
+    {
+      "winner": "Produktentwicklung",
+      "matchScores": { "winnerScore": "381", "loserScore": "245" }
+    },
+    {
+      "winner": "Quality-assurance",
+      "matchScores": { "winnerScore": "296", "loserScore": "284" }
+    },
+    {
+      "winner": "Platform-modernization",
+      "matchScores": { "winnerScore": "389", "loserScore": "342" }
+    },
+    {
+      "winner": "Internationalization",
+      "matchScores": { "winnerScore": "421", "loserScore": "317" }
+    },
+    {
+      "winner": "Nutzerfreundlichkeit",
+      "matchScores": { "winnerScore": "455", "loserScore": "268" }
+    },
+    {
+      "winner": "Produktentwicklung",
+      "matchScores": { "winnerScore": "312", "loserScore": "301" }
+    },
+    {
+      "winner": "Internationalization",
+      "matchScores": { "winnerScore": "436", "loserScore": "371" }
+    },
+    {
+      "winner": "Nutzerfreundlichkeit",
+      "matchScores": { "winnerScore": "474", "loserScore": "290" }
+    },
+    {
+      "winner": "Nutzerfreundlichkeit",
+      "matchScores": { "winnerScore": "518", "loserScore": "466" }
+    }
+  ],
+  "roundLabels": [
+    "Platform-modernization",
+    "Sicherheitsüberprüfung",
+    "Arbeitsplatzgestaltung",
+    "Service-level/targets"
+  ],
+  "championLabel": "Zuständigkeitsbereich"
+}

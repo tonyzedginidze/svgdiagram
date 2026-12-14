@@ -1,0 +1,56 @@
+{
+  "title": "The illustrative dispatch schedule sorts eight orders into three collection runs",
+  "subtext": "Each order joins the first dispatch with a cutoff at or after readiness. Orders beyond the final cutoff stay unassigned.",
+  "timeUnit": "shop hours",
+  "dispatches": [
+    {
+      "name": "North loading route",
+      "cutoff": 4000,
+      "departure": 4300.5
+    },
+    {
+      "name": "South loading route",
+      "cutoff": 8000,
+      "departure": 8430
+    },
+    {
+      "name": "Last transfer route",
+      "cutoff": 9900,
+      "departure": 10000
+    }
+  ],
+  "orders": [
+    {
+      "name": "Cabinet panel order",
+      "arrival": 0
+    },
+    {
+      "name": "Window frame pickup",
+      "arrival": 3999.99
+    },
+    {
+      "name": "Signage crate batch",
+      "arrival": 4000
+    },
+    {
+      "name": "Packaging tray kits",
+      "arrival": 4000.1
+    },
+    {
+      "name": "Polished rail order",
+      "arrival": 8000
+    },
+    {
+      "name": "Safety plate orders",
+      "arrival": 8000.1
+    },
+    {
+      "name": "Storage hook pickup",
+      "arrival": 9900
+    },
+    {
+      "name": "Customer crate load",
+      "arrival": 10000
+    }
+  ]
+}

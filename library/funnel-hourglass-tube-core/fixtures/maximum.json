@@ -1,0 +1,62 @@
+{
+  "title": "How a common customer platform serves many teams for the national team this year",
+  "subtext": "Six sources feed a shared customer data platform, giving downstream teams one record to work from with the service team.",
+  "inputsLabel": "Operational data feeds",
+  "outputsLabel": "Reporting applications",
+  "inputs": [
+    {
+      "title": "CRM records coordination",
+      "description": "Accounts, contacts and deals every week."
+    },
+    {
+      "title": "Quarterly product events",
+      "description": "New staff learn quarterly product events"
+    },
+    {
+      "title": "Quarterly billing system",
+      "description": "Invoices, plans and renewals every week."
+    },
+    {
+      "title": "Regional support tickets",
+      "description": "Requests and resolution notes at launch."
+    },
+    {
+      "title": "Central campaign records",
+      "description": "New staff learn central campaign records"
+    },
+    {
+      "title": "Annual partner referrals",
+      "description": "New staff learn annual partner referrals"
+    }
+  ],
+  "process": {
+    "title": "Daily customer data platform",
+    "description": "Joins every source into one profile every month."
+  },
+  "outputs": [
+    {
+      "title": "Regional sales forecasts",
+      "description": "Pipeline by region and quarter at launch"
+    },
+    {
+      "title": "Operational churn alerts",
+      "description": "Accounts showing risk signals at launch."
+    },
+    {
+      "title": "Annual product analytics",
+      "description": "Adoption of each feature across regions."
+    },
+    {
+      "title": "Daily marketing segments",
+      "description": "Audiences for campaigns during the pilot"
+    },
+    {
+      "title": "Regional finance reports",
+      "description": "Revenue and renewal outlook every month."
+    },
+    {
+      "title": "Daily service dashboards",
+      "description": "New staff learn daily service dashboards"
+    }
+  ]
+}

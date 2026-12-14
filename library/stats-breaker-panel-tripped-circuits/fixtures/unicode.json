@@ -1,0 +1,48 @@
+{
+  "title": "What tripped during the Black Friday peak · Zürich",
+  "subtext": "Peak load on each production service as a share of its provisioned capacity, 29 November · Łódź",
+  "valueLabel": "Peak load · İzmir",
+  "flagLabel": "Tripped · Québec",
+  "breakers": [
+    {
+      "label": "Checkout API · Zürich",
+      "loadPercent": 92,
+      "flagged": false
+    },
+    {
+      "label": "Payments gateway · Łódź",
+      "loadPercent": 131,
+      "flagged": true
+    },
+    {
+      "label": "Product search · İzmir",
+      "loadPercent": 118,
+      "flagged": true
+    },
+    {
+      "label": "Inventory sync · Québec",
+      "loadPercent": 64,
+      "flagged": false
+    },
+    {
+      "label": "Order emails · Malmö",
+      "loadPercent": 47,
+      "flagged": false
+    },
+    {
+      "label": "Recommendations · Liège",
+      "loadPercent": 104,
+      "flagged": true
+    },
+    {
+      "label": "Image CDN · Nîmes",
+      "loadPercent": 78,
+      "flagged": false
+    },
+    {
+      "label": "Genève",
+      "loadPercent": 85,
+      "flagged": false
+    }
+  ]
+}

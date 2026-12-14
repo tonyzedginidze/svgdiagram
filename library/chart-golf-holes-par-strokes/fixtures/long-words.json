@@ -1,0 +1,32 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "holes": [
+    {
+      "name": "Kapazitätsbedarfsberechnung",
+      "plannedCount": 4,
+      "actualCount": 5
+    },
+    {
+      "name": "Datenschnittstellenprüfung",
+      "plannedCount": 6,
+      "actualCount": 8
+    },
+    {
+      "name": "Produktentwicklungsplanung",
+      "plannedCount": 3,
+      "actualCount": 3
+    },
+    {
+      "name": "Wiederherstellungsprüfung",
+      "plannedCount": 5,
+      "actualCount": 4
+    },
+    {
+      "name": "Verantwortungsübertragung",
+      "plannedCount": 4,
+      "actualCount": 2
+    }
+  ],
+  "unit": "Kontenabstimmung"
+}

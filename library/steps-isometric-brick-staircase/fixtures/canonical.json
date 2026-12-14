@@ -1,0 +1,10 @@
+{
+  "title": "Building our data capability",
+  "subtext": "Each step relies on the one below it",
+  "steps": [
+    { "title": "Reliable tracking", "description": "One event plan across web and app, checked automatically on every release" },
+    { "title": "Trusted metrics", "description": "Shared definitions for revenue, activation and retention in one place" },
+    { "title": "Self-serve insight", "description": "Every team answers its own questions with dashboards and saved queries" },
+    { "title": "Predictive models", "description": "Churn and expansion scores feed the success and sales workflows" }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Illustrative operations record",
+  "subtext": "All categories and readings are fictional.",
+  "roles": [
+    {
+      "label": "Werkstattverwaltung"
+    },
+    {
+      "label": "Personalbedarfsplan"
+    },
+    {
+      "label": "Einsatzkoordination"
+    }
+  ],
+  "candidates": [
+    {
+      "label": "Betriebsteamexpertin"
+    },
+    {
+      "label": "Ressourcenspezialist"
+    },
+    {
+      "label": "Regionalverantwortung"
+    }
+  ],
+  "assessments": [
+    {
+      "from": "Werkstattverwaltung",
+      "to": "Betriebsteamexpertin",
+      "kind": "now"
+    },
+    {
+      "from": "Werkstattverwaltung",
+      "to": "Ressourcenspezialist",
+      "kind": "now"
+    },
+    {
+      "from": "Personalbedarfsplan",
+      "to": "Betriebsteamexpertin",
+      "kind": "now"
+    },
+    {
+      "from": "Einsatzkoordination",
+      "to": "Regionalverantwortung",
+      "kind": "developing"
+    }
+  ]
+}

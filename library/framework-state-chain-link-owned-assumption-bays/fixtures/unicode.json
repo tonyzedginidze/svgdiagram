@@ -1,0 +1,32 @@
+{
+  "title": "Warum mehr Kinder in Łódź und Zürich lesen sollen",
+  "subtext": "Vorgeschlagene Wirkungskette der Stadtbibliothek",
+  "nodes": [
+    {
+      "id": "angebot",
+      "title": "Lesestunden in Schulen",
+      "description": "Bibliothekarinnen besuchen jede Grundschule"
+    },
+    {
+      "id": "neugier",
+      "title": "Kinder entdecken Bücher",
+      "description": "Geschichten auf Deutsch, Polski und Türkçe"
+    },
+    {
+      "id": "ausleihe",
+      "title": "Mehr Ausleihen pro Monat"
+    }
+  ],
+  "edges": [
+    {
+      "from": "angebot",
+      "to": "neugier",
+      "label": "Kinder fühlen sich in ihrer Muttersprache willkommen"
+    },
+    {
+      "from": "neugier",
+      "to": "ausleihe",
+      "label": "Familien erreichen die Bibliothek ohne lange Wege"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Field recorder specifications",
+  "subtext": "Illustrative configuration for a portable audio recorder",
+  "subject": {
+    "name": "Portable field recorder",
+    "description": "Example device for recording interviews and location sound.",
+    "icon": "tabler:microphone"
+  },
+  "rows": [
+    {
+      "group": "Audio",
+      "label": "Input channels",
+      "value": "4 balanced inputs"
+    },
+    {
+      "group": "Audio",
+      "label": "Recording format",
+      "value": "24-bit PCM"
+    },
+    {
+      "group": "Audio",
+      "label": "Sample rate",
+      "value": "48 kHz"
+    },
+    {
+      "group": "Storage",
+      "label": "Recording media",
+      "value": "SDXC card"
+    },
+    {
+      "group": "Storage",
+      "label": "File format",
+      "value": "WAV"
+    },
+    {
+      "group": "Power",
+      "label": "External supply",
+      "value": "12 V DC"
+    },
+    {
+      "group": "Power",
+      "label": "Battery pack",
+      "value": "4 × AA cells"
+    }
+  ]
+}

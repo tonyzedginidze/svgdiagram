@@ -1,0 +1,217 @@
+{
+  "title": "Checkout platform on Google Cloud",
+  "subtext": "Production layout for the checkout service, from the shopper's request to the finance dashboards.",
+  "groups": [
+    {
+      "id": "gcp-project-acme-prod",
+      "name": "Checkout project",
+      "description": "Production, europe-west1"
+    },
+    {
+      "id": "checkout-vpc-network-eu",
+      "name": "Checkout VPC network",
+      "description": "Private Google access",
+      "parent": "gcp-project-acme-prod"
+    },
+    {
+      "id": "edge-subnet-ingress",
+      "name": "Edge subnet",
+      "description": "10.10.1.0/24",
+      "parent": "checkout-vpc-network-eu"
+    },
+    {
+      "id": "gke-autopilot-cluster",
+      "name": "GKE Autopilot cluster",
+      "description": "Namespace checkout",
+      "parent": "checkout-vpc-network-eu"
+    },
+    {
+      "id": "managed-data-services",
+      "name": "Managed data services",
+      "description": "Private service access",
+      "parent": "gcp-project-acme-prod"
+    },
+    {
+      "id": "partner-payment-network",
+      "name": "Payment partners",
+      "description": "Outside the project"
+    },
+    {
+      "id": "warehouse-analytics",
+      "name": "Analytics platform",
+      "description": "Separate billing account"
+    },
+    {
+      "id": "shopper-devices-apps",
+      "name": "Shoppers"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "shopper-web-and-mobile-1",
+      "label": "Shoppers on web and apps",
+      "description": "Around 40,000 orders a day",
+      "icon": "tabler:device-mobile",
+      "group": "shopper-devices-apps"
+    },
+    {
+      "id": "cloud-armor-edge-gateway",
+      "label": "Cloud Armor gateway",
+      "description": "Bot rules and rate limits",
+      "icon": "thesvg-color:googlecloud",
+      "group": "edge-subnet-ingress"
+    },
+    {
+      "id": "global-l7-load-balancer",
+      "label": "Global load balancer",
+      "description": "HTTPS with managed certs",
+      "icon": "tabler:arrows-split",
+      "group": "edge-subnet-ingress"
+    },
+    {
+      "id": "checkout-api-service-001",
+      "label": "Checkout API",
+      "description": "Node.js in six replicas",
+      "icon": "thesvg-color:nodedotjs",
+      "group": "gke-autopilot-cluster"
+    },
+    {
+      "id": "pricing-rules-engine-001",
+      "label": "Pricing engine",
+      "description": "Go service with caching",
+      "icon": "thesvg-color:go-light",
+      "group": "gke-autopilot-cluster"
+    },
+    {
+      "id": "fraud-scoring-model-0001",
+      "label": "Fraud scoring",
+      "description": "gRPC model server",
+      "icon": "thesvg-color:python",
+      "group": "gke-autopilot-cluster"
+    },
+    {
+      "id": "order-events-worker-0001",
+      "label": "Order events worker",
+      "description": "Consumes Pub/Sub orders",
+      "icon": "tabler:server-cog",
+      "group": "gke-autopilot-cluster"
+    },
+    {
+      "id": "cloud-sql-postgres-00001",
+      "label": "Cloud SQL Postgres",
+      "description": "Orders and refund ledger",
+      "icon": "thesvg-color:postgresql",
+      "group": "managed-data-services"
+    },
+    {
+      "id": "memorystore-redis-cache1",
+      "label": "Memorystore Redis",
+      "description": "Carts and session tokens",
+      "icon": "thesvg-color:redis",
+      "group": "managed-data-services"
+    },
+    {
+      "id": "pubsub-order-topic-00001",
+      "label": "Pub/Sub order topic",
+      "description": "Order created events",
+      "icon": "tabler:message",
+      "group": "managed-data-services"
+    },
+    {
+      "id": "payment-provider-gateway",
+      "label": "Payment gateway",
+      "description": "Card authorisation",
+      "icon": "tabler:credit-card",
+      "group": "partner-payment-network"
+    },
+    {
+      "id": "tax-calculation-service1",
+      "label": "Tax service",
+      "description": "Rates per destination",
+      "icon": "tabler:receipt-tax",
+      "group": "partner-payment-network"
+    },
+    {
+      "id": "bigquery-order-analytics",
+      "label": "BigQuery warehouse",
+      "description": "Daily revenue reports",
+      "icon": "tabler:chart-bar",
+      "group": "warehouse-analytics"
+    },
+    {
+      "id": "looker-revenue-dashboard",
+      "label": "Looker dashboards",
+      "description": "Finance and ops views",
+      "icon": "tabler:layout-dashboard",
+      "group": "warehouse-analytics"
+    }
+  ],
+  "edges": [
+    {
+      "from": "shopper-web-and-mobile-1",
+      "to": "cloud-armor-edge-gateway",
+      "label": "HTTPS"
+    },
+    {
+      "from": "cloud-armor-edge-gateway",
+      "to": "global-l7-load-balancer"
+    },
+    {
+      "from": "global-l7-load-balancer",
+      "to": "checkout-api-service-001",
+      "label": "HTTP/2"
+    },
+    {
+      "from": "checkout-api-service-001",
+      "to": "pricing-rules-engine-001",
+      "label": "gRPC"
+    },
+    {
+      "from": "checkout-api-service-001",
+      "to": "fraud-scoring-model-0001",
+      "label": "gRPC"
+    },
+    {
+      "from": "checkout-api-service-001",
+      "to": "cloud-sql-postgres-00001",
+      "label": "SQL"
+    },
+    {
+      "from": "checkout-api-service-001",
+      "to": "memorystore-redis-cache1"
+    },
+    {
+      "from": "checkout-api-service-001",
+      "to": "order-events-worker-0001",
+      "label": "Enqueue"
+    },
+    {
+      "from": "order-events-worker-0001",
+      "to": "pubsub-order-topic-00001",
+      "label": "Publish"
+    },
+    {
+      "from": "order-events-worker-0001",
+      "to": "cloud-sql-postgres-00001"
+    },
+    {
+      "from": "checkout-api-service-001",
+      "to": "payment-provider-gateway",
+      "label": "HTTPS"
+    },
+    {
+      "from": "pricing-rules-engine-001",
+      "to": "tax-calculation-service1",
+      "label": "REST"
+    },
+    {
+      "from": "cloud-sql-postgres-00001",
+      "to": "bigquery-order-analytics",
+      "label": "Daily export"
+    },
+    {
+      "from": "bigquery-order-analytics",
+      "to": "looker-revenue-dashboard"
+    }
+  ]
+}

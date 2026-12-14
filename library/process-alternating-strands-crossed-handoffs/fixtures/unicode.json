@@ -1,0 +1,46 @@
+{
+  "title": "Zürich",
+  "subtext": "Zürich",
+  "participants": [
+    {
+      "id": "Zürich",
+      "title": "Zürich"
+    },
+    {
+      "id": "Łódź",
+      "title": "Łódź"
+    }
+  ],
+  "steps": [
+    {
+      "owner": "Zürich",
+      "title": "Zürich",
+      "label": "Zürich"
+    },
+    {
+      "owner": "Łódź",
+      "title": "Łódź",
+      "label": "Łódź"
+    },
+    {
+      "owner": "Zürich",
+      "title": "İzmir",
+      "label": "İzmir"
+    },
+    {
+      "owner": "Łódź",
+      "title": "Málaga",
+      "label": "Málaga"
+    },
+    {
+      "owner": "Zürich",
+      "title": "Genève",
+      "label": "Genève"
+    },
+    {
+      "owner": "Łódź",
+      "title": "Tromsø",
+      "label": "Tromsø"
+    }
+  ]
+}

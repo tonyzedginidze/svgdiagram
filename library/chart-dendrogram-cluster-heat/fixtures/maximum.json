@@ -1,0 +1,255 @@
+{
+  "title": "Current estimates of product clusters by shopping habits across the organization",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "valueLabel": "Basket dissimilarity development",
+  "columns": [
+    "Basket size review",
+    "Repeat rate review",
+    "Margin development",
+    "Unit price results"
+  ],
+  "nodes": [
+    {
+      "name": "Annual coffee operations",
+      "values": [
+        30,
+        50,
+        60,
+        4
+      ]
+    },
+    {
+      "name": "Annual tea by department",
+      "values": [
+        30.5,
+        48,
+        61,
+        5
+      ]
+    },
+    {
+      "name": "Annual pastries schedule",
+      "values": [
+        31,
+        46,
+        62,
+        6
+      ]
+    },
+    {
+      "name": "Annual cake improvements",
+      "values": [
+        31.5,
+        44,
+        63,
+        7
+      ]
+    },
+    {
+      "name": "Annual cereal operations",
+      "values": [
+        32,
+        42,
+        64,
+        8
+      ]
+    },
+    {
+      "name": "Annual granola inventory",
+      "values": [
+        32.5,
+        40,
+        65,
+        9
+      ]
+    },
+    {
+      "name": "Annual milk improvements",
+      "values": [
+        33,
+        38,
+        66,
+        10
+      ]
+    },
+    {
+      "name": "Annual yogurt operations",
+      "values": [
+        33.5,
+        36,
+        67,
+        11
+      ]
+    },
+    {
+      "name": "Annual beer improvements",
+      "values": [
+        34,
+        34,
+        68,
+        12
+      ]
+    },
+    {
+      "name": "Annual wine improvements",
+      "values": [
+        34.5,
+        32,
+        69,
+        13
+      ]
+    },
+    {
+      "name": "Annual cheese operations",
+      "values": [
+        35,
+        30,
+        70,
+        14
+      ]
+    },
+    {
+      "name": "Annual crackers schedule",
+      "values": [
+        35.5,
+        28,
+        71,
+        15
+      ]
+    }
+  ],
+  "merges": [
+    {
+      "id": "Cluster #001",
+      "members": [
+        "Annual coffee operations",
+        "Annual tea by department"
+      ],
+      "value": 80000000000
+    },
+    {
+      "id": "Cluster #002",
+      "members": [
+        "Annual pastries schedule",
+        "Annual cake improvements"
+      ],
+      "value": 160000000000
+    },
+    {
+      "id": "Cluster #003",
+      "members": [
+        "Annual cereal operations",
+        "Annual granola inventory"
+      ],
+      "value": 240000000000
+    },
+    {
+      "id": "Cluster #004",
+      "members": [
+        "Annual milk improvements",
+        "Annual yogurt operations"
+      ],
+      "value": 320000000000
+    },
+    {
+      "id": "Cluster #005",
+      "members": [
+        "Annual beer improvements",
+        "Annual wine improvements"
+      ],
+      "value": 400000000000
+    },
+    {
+      "id": "Cluster #006",
+      "members": [
+        "Annual cheese operations",
+        "Annual crackers schedule"
+      ],
+      "value": 480000000000
+    },
+    {
+      "id": "Cluster #007",
+      "members": [
+        "Cluster #001",
+        "Cluster #002"
+      ],
+      "value": 560000000000
+    },
+    {
+      "id": "Cluster #008",
+      "members": [
+        "Cluster #003",
+        "Cluster #004"
+      ],
+      "value": 640000000000
+    },
+    {
+      "id": "Cluster #009",
+      "members": [
+        "Cluster #005",
+        "Cluster #006"
+      ],
+      "value": 720000000000
+    },
+    {
+      "id": "Cluster #010",
+      "members": [
+        "Cluster #007",
+        "Cluster #008"
+      ],
+      "value": 800000000000
+    },
+    {
+      "id": "Cluster #011",
+      "members": [
+        "Cluster #009",
+        "Cluster #010"
+      ],
+      "value": 1000000000000
+    }
+  ],
+  "groups": [
+    {
+      "name": "Hot drinks by department",
+      "members": [
+        "Annual coffee operations",
+        "Annual tea by department"
+      ]
+    },
+    {
+      "name": "Baked treats development",
+      "members": [
+        "Annual pastries schedule",
+        "Annual cake improvements"
+      ]
+    },
+    {
+      "name": "Annual breakfast results",
+      "members": [
+        "Annual cereal operations",
+        "Annual granola inventory"
+      ]
+    },
+    {
+      "name": "Dairy across all regions",
+      "members": [
+        "Annual milk improvements",
+        "Annual yogurt operations"
+      ]
+    },
+    {
+      "name": "Evening drinks inventory",
+      "members": [
+        "Annual beer improvements",
+        "Annual wine improvements"
+      ]
+    },
+    {
+      "name": "Annual snacks operations",
+      "members": [
+        "Annual cheese operations",
+        "Annual crackers schedule"
+      ]
+    }
+  ]
+}

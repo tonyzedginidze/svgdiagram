@@ -1,0 +1,37 @@
+{
+  "title": "Illustrative regional rollout assessment for a fictional weekly delivery network",
+  "subtext": "The fictional weekly team records regional rollout results across the region before handing ownership to the local team.",
+  "unit": "thousand credits",
+  "steps": [
+    {
+      "title": "Weekly scope signoff",
+      "description": "Define operating rules with the team before each launch.",
+      "icon": "tabler:hourglass",
+      "value": 240
+    },
+    {
+      "title": "Weekly design checks",
+      "description": "Plan service records with team leads before each launch.",
+      "icon": "tabler:target",
+      "value": 264
+    },
+    {
+      "title": "Prepare coordination",
+      "description": "Test operating rules with team leads before each launch.",
+      "icon": "tabler:bulb",
+      "value": 288
+    },
+    {
+      "title": "Monthly pilot review",
+      "description": "Measure site readiness with team leads before the trial.",
+      "icon": "tabler:activity",
+      "value": 312
+    },
+    {
+      "title": "Local validate board",
+      "description": "Launch handoff risks with team leads before each launch.",
+      "icon": "tabler:settings",
+      "value": 336
+    }
+  ]
+}

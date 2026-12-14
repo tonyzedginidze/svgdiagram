@@ -1,0 +1,17 @@
+{
+  "title": "Launch readiness: two pieces still missing",
+  "subtext": "Illustrative checklist for the spring product launch",
+  "placedLabel": "In place",
+  "missingLabel": "Missing",
+  "components": [
+    { "label": "Pricing", "placed": true },
+    { "label": "Landing page", "placed": true },
+    { "label": "Help center", "placed": false },
+    { "label": "Sales deck", "placed": true },
+    { "label": "Billing setup", "placed": true },
+    { "label": "Press kit", "placed": true },
+    { "label": "Support training", "placed": true },
+    { "label": "Legal review", "placed": false },
+    { "label": "Launch email", "placed": true }
+  ]
+}

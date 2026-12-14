@@ -1,0 +1,11 @@
+{
+  "title": "Cash runway after the seed round",
+  "subtext": "Illustrative plan at the current burn rate",
+  "months": ["Nov 26", "Dec 26", "Jan 27", "Feb 27", "Mar 27", "Apr 27", "May 27", "Jun 27", "Jul 27", "Aug 27", "Sep 27", "Oct 27", "Nov 27", "Dec 27"],
+  "remainingLabel": "months of cash left",
+  "milestones": [
+    { "label": "Series A opens", "date": "Apr 27" },
+    { "label": "Bridge decision", "date": "Aug 27" },
+    { "label": "Break-even target", "date": "Nov 27" }
+  ]
+}

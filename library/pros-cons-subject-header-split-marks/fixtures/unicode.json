@@ -1,0 +1,22 @@
+{
+  "title": "Umzug nach Zürich: Vor- und Nachteile",
+  "subtext": "Für eine Familie aus Łódź mit zwei Kindern – geprüft im Frühjahr.",
+  "subject": {
+    "name": "Umzug nach Zürich",
+    "icon": "tabler:building",
+    "description": "Neue Stelle bei einer Bank am Paradeplatz, Start im März."
+  },
+  "prosLabel": "Vorteile",
+  "consLabel": "Nachteile",
+  "pros": [
+    "Höhere Löhne und niedrige Steuern im Kanton Zürich.",
+    "Exzellente Schulen und ÖV bis ins kleinste Dorf.",
+    "Seen, Berge und Skigebiete in weniger als einer Stunde."
+  ],
+  "cons": [
+    "Mieten gehören zu den höchsten Europas.",
+    "Krankenkasse muss selbst bezahlt werden – pro Kopf.",
+    "Weit weg von Familie in Łódź und Freunden in İzmir."
+  ],
+  "verdict": "Lohnt sich, wenn die Firma den Umzug und die ersten Monate Miete übernimmt."
+}

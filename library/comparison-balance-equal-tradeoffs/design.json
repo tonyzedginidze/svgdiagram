@@ -1,0 +1,16 @@
+{
+  "id": "comparison-balance-equal-tradeoffs",
+  "title": "Balance · two-sided trade-off scale",
+  "description": "Show exactly two competing considerations on a level balance scale. Left and right each have a distinct label up to 28 characters and an independently optional specific description up to 80. The balance is an illustrative trade-off; it does not imply measured equality, weights, or an objectively preferred side.",
+  "usageNote": "Show exactly two competing considerations on a level balance scale. Left and right each have a distinct label up to 28 characters and an independently optional specific description up to 80. The balance is an illustrative trade-off; it does not imply measured equality, weights, or an objectively preferred side.",
+  "categories": [
+    "comparison"
+  ],
+  "sourceFile": "comparison-balance-equal-tradeoffs.jsx",
+  "publication": {
+    "runId": "20261011T091404370Z-84556b8024ae",
+    "reviewId": "20261011T172551338Z-f2718aab47ad",
+    "draftSha256": "248d6857858c2706b2f7d6a2b120f37823545fc4391216daf56fa2e9ae676d6e",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "levels": [
+    {
+      "title": "Wissensmanagement",
+      "description": "Weiterbildungsorganisation"
+    },
+    {
+      "title": "Veranstaltungsplanung",
+      "description": "Weiterbildungsorganisation"
+    },
+    {
+      "title": "Mitarbeiterentwicklung",
+      "description": "Weiterbildungsorganisation"
+    }
+  ]
+}

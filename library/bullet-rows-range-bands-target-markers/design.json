@@ -1,0 +1,17 @@
+{
+  "id": "bullet-rows-range-bands-target-markers",
+  "title": "Bullet · measured rows · common range bands · actual bars and target ticks",
+  "description": "Thin actual bars against supplied neutral range bands, with perpendicular target markers and exact comparison labels.",
+  "usageNote": "Use for actual-versus-target values sharing one nonnegative scale and explicitly supplied range boundaries. Published progress rings require percentages; horizontal bars lack target and range semantics. Not for invented goals, unrelated measures, negative ranges or an inferred good/bad rating.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "bullet-rows-range-bands-target-markers.jsx",
+  "publication": {
+    "runId": "20261011T062628775Z-07c5c198d527",
+    "reviewId": "20261011T073044351Z-8bce0e8e518b",
+    "draftSha256": "b7c4a9a64b332da33c8d10fafcf7f3d2bd4bbeee19092d7194c3777856c09cf9",
+    "fontId": "inter"
+  }
+}

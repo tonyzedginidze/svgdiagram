@@ -1,0 +1,98 @@
+{
+  "title": "How much of the audience is shared?",
+  "subtext": "Illustrative campaign reach · each person appears in exactly one column",
+  "sets": [
+    {
+      "id": "e",
+      "label": "Email"
+    },
+    {
+      "id": "w",
+      "label": "Webinars"
+    },
+    {
+      "id": "c",
+      "label": "Community"
+    }
+  ],
+  "combinations": [
+    {
+      "id": "a",
+      "count": 420
+    },
+    {
+      "id": "b",
+      "count": 280
+    },
+    {
+      "id": "c2",
+      "count": 190
+    },
+    {
+      "id": "d",
+      "count": 126
+    },
+    {
+      "id": "e2",
+      "count": 98
+    },
+    {
+      "id": "f",
+      "count": 82
+    },
+    {
+      "id": "g",
+      "count": 64
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "e"
+    },
+    {
+      "from": "b",
+      "to": "e"
+    },
+    {
+      "from": "b",
+      "to": "w"
+    },
+    {
+      "from": "c2",
+      "to": "w"
+    },
+    {
+      "from": "d",
+      "to": "e"
+    },
+    {
+      "from": "d",
+      "to": "c"
+    },
+    {
+      "from": "e2",
+      "to": "e"
+    },
+    {
+      "from": "e2",
+      "to": "w"
+    },
+    {
+      "from": "e2",
+      "to": "c"
+    },
+    {
+      "from": "f",
+      "to": "c"
+    },
+    {
+      "from": "g",
+      "to": "w"
+    },
+    {
+      "from": "g",
+      "to": "c"
+    }
+  ]
+}

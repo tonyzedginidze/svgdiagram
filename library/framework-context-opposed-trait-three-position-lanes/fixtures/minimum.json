@@ -1,0 +1,33 @@
+{
+  "subjectLabel": "A",
+  "subject": {
+    "title": "B",
+    "description": "C"
+  },
+  "rows": [
+    {
+      "label": "D",
+      "left": {
+        "title": "E",
+        "description": "F"
+      },
+      "right": {
+        "title": "G",
+        "description": "H"
+      },
+      "kind": "left"
+    },
+    {
+      "label": "I",
+      "left": {
+        "title": "J",
+        "description": "K"
+      },
+      "right": {
+        "title": "M",
+        "description": "N"
+      },
+      "kind": "right"
+    }
+  ]
+}

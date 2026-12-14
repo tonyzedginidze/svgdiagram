@@ -1,0 +1,36 @@
+{
+  "title": "Whéré déáls slöw döwñ áñd dröp öüt",
+  "subtext": "Fíçtíöñál B2B pípélíñé, déáls thát éñtéréd éáçh stágé íñ Q3",
+  "stages": [
+    {
+      "title": "Léád",
+      "count": 1200,
+      "duration": 6
+    },
+    {
+      "title": "Qüálífíéd",
+      "count": 480,
+      "duration": 9
+    },
+    {
+      "title": "Démö héld",
+      "count": 260,
+      "duration": 14
+    },
+    {
+      "title": "Pröpösál séñt",
+      "count": 140,
+      "duration": 21
+    },
+    {
+      "title": "Çlöséd wöñ",
+      "count": 52,
+      "duration": 12
+    }
+  ],
+  "unit": "dáys",
+  "countLabel": "Déáls éñtéríñg éáçh stágé",
+  "durationLabel": "Ávérágé dáys íñ stágé",
+  "rateLabel": "Képt fröm thé prévíöüs stágé, röüñdéd",
+  "totalLabel": "Léád tö çlösé"
+}

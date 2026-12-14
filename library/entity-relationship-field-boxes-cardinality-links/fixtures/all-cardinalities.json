@@ -1,0 +1,77 @@
+{
+  "title": "Relationship symbols",
+  "entities": [
+    {
+      "id": "a",
+      "name": "Passport"
+    },
+    {
+      "id": "b",
+      "name": "Citizen"
+    },
+    {
+      "id": "c",
+      "name": "Visa"
+    },
+    {
+      "id": "d",
+      "name": "Country"
+    }
+  ],
+  "fields": [
+    {
+      "entity": "a",
+      "name": "number",
+      "dataType": "text",
+      "kind": "primary"
+    },
+    {
+      "entity": "b",
+      "name": "name",
+      "dataType": "text",
+      "kind": "primary"
+    },
+    {
+      "entity": "c",
+      "name": "code",
+      "dataType": "text",
+      "kind": "primary"
+    },
+    {
+      "entity": "d",
+      "name": "iso",
+      "dataType": "text",
+      "kind": "primary"
+    }
+  ],
+  "edges": [
+    {
+      "from": "b",
+      "to": "a",
+      "label": "holds",
+      "fromCardinality": "one",
+      "toCardinality": "zero-or-one"
+    },
+    {
+      "from": "d",
+      "to": "b",
+      "label": "registers",
+      "fromCardinality": "one",
+      "toCardinality": "one-or-many"
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "label": "applies",
+      "fromCardinality": "zero-or-many",
+      "toCardinality": "one"
+    },
+    {
+      "from": "d",
+      "to": "c",
+      "label": "issues",
+      "fromCardinality": "zero-or-one",
+      "toCardinality": "zero-or-many"
+    }
+  ]
+}

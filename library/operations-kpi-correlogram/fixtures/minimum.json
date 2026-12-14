@@ -1,0 +1,53 @@
+{
+  "metrics": [
+    {
+      "label": "A"
+    },
+    {
+      "label": "B"
+    }
+  ],
+  "periods": [
+    {
+      "label": "1"
+    },
+    {
+      "label": "2"
+    },
+    {
+      "label": "3"
+    }
+  ],
+  "observations": [
+    {
+      "metric": "A",
+      "period": "1",
+      "value": 1
+    },
+    {
+      "metric": "A",
+      "period": "2",
+      "value": 3
+    },
+    {
+      "metric": "A",
+      "period": "3",
+      "value": 5
+    },
+    {
+      "metric": "B",
+      "period": "1",
+      "value": 5
+    },
+    {
+      "metric": "B",
+      "period": "2",
+      "value": 3
+    },
+    {
+      "metric": "B",
+      "period": "3",
+      "value": 1
+    }
+  ]
+}

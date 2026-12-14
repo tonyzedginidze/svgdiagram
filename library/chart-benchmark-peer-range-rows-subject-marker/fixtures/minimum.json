@@ -1,0 +1,8 @@
+{
+  "subjectLabel": "A",
+  "peerLabel": "B",
+  "metrics": [
+    {"label": "X", "start": 1, "median": 2, "end": 3, "value": 2},
+    {"label": "Y", "start": 10, "median": 15, "end": 20, "value": 12}
+  ]
+}

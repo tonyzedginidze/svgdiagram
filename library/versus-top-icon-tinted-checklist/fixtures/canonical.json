@@ -1,0 +1,25 @@
+{
+  "title": "Renting vs. Buying a Home",
+  "sides": [
+    {
+      "name": "Renting",
+      "icon": "tabler:key",
+      "traits": ["Flexibility", "Low upfront"],
+      "points": [
+        "Move after a lease ends without selling, closing costs, or a long search for a buyer.",
+        "Upfront cost is a deposit and first month, leaving savings free for other goals.",
+        "The landlord pays for repairs, property tax, and big-ticket fixes like a new roof."
+      ]
+    },
+    {
+      "name": "Buying",
+      "icon": "tabler:home",
+      "traits": ["Equity", "Stability", "Control"],
+      "points": [
+        "Each mortgage payment builds equity, and the home can gain value over the years.",
+        "A fixed-rate loan keeps the monthly payment steady while rents in the area rise.",
+        "Renovate, paint, or keep pets without asking anyone for permission first."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "flagLabel": "A",
+  "footnote": "A",
+  "stages": [
+    {
+      "id": "A",
+      "name": "A"
+    },
+    {
+      "id": "B",
+      "name": "B"
+    },
+    {
+      "id": "C",
+      "name": "C"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "N0",
+      "stage": "A",
+      "label": "A",
+      "flagged": true
+    },
+    {
+      "id": "N1",
+      "stage": "B",
+      "label": "A",
+      "flagged": true
+    },
+    {
+      "id": "N2",
+      "stage": "C",
+      "label": "A",
+      "flagged": true
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "unit": "m",
+  "roomWidth": 25,
+  "roomDepth": 25,
+  "swingLength": 1,
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "obstacles": [
+    {
+      "id": "A",
+      "label": "A",
+      "width": 1,
+      "depth": 1
+    }
+  ],
+  "placements": [
+    {
+      "obstacleId": "A",
+      "layout": "A",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "obstacleId": "A",
+      "layout": "B",
+      "x": 1,
+      "y": 0
+    }
+  ]
+}

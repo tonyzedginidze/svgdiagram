@@ -1,0 +1,34 @@
+{
+  "title": "Page load time before and after the upgrade",
+  "subtext": "Median load time per flow, measured over seven days of real visits",
+  "suffix": "ms",
+  "beforeLabel": "Before",
+  "afterLabel": "After",
+  "changes": [
+    {
+      "aspect": "Checkout",
+      "before": 3480,
+      "after": 2210
+    },
+    {
+      "aspect": "Search results",
+      "before": 2740,
+      "after": 1650
+    },
+    {
+      "aspect": "Product page",
+      "before": 3910,
+      "after": 2480
+    },
+    {
+      "aspect": "Sign-in",
+      "before": 1860,
+      "after": 1240
+    },
+    {
+      "aspect": "Order history",
+      "before": 2230,
+      "after": 2410
+    }
+  ]
+}

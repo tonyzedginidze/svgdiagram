@@ -1,0 +1,17 @@
+{
+  "id": "chart-shopping-cart-bars",
+  "title": "Chart · pictorial wire-frame shopping cart columns · shared zero-based scale · icon badges and exact values · labels beneath",
+  "description": "Three to five realistic steel-wire shopping carts standing along one horizontal floor, each holding an exact zero-based vertical column that rises from the basket deck to its supplied value on a shared elevation scale. Quiet left ticks and horizontal guidelines mark the scale, the front wire mesh overlaps the lower bar with cast wire shadows, an icon badge and formatted value mark each column, and aligned labels and optional descriptions sit beneath each cart.",
+  "usageNote": "Use to compare three to five nonnegative quantities on one shared scale where purchasing, baskets, storefronts, checkout, inventory, or customer spend is a fitting theme: average order value by channel, monthly spend by category, cart volume by region, fulfillment units by warehouse, or marketplace revenue by segment. Not for negative values, percentages of a whole that need a pie or stacked share chart, more than five items, or time-series trends.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-shopping-cart-bars.jsx",
+  "publication": {
+    "runId": "20261128T160515167Z-ed1abbea3ea9",
+    "reviewId": "20261128T163436932Z-0fbaa2e4b97c",
+    "draftSha256": "f7834bdbe60f96f002b2178a8d2a9b6e09ee0558adc7e539a3f59c57d1f00a37",
+    "fontId": "inter"
+  }
+}

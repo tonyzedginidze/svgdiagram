@@ -1,0 +1,27 @@
+{
+  "title": "Quarterly operating margin change",
+  "subtext": "Basis point shift compared to previous year",
+  "suffix": "bps",
+  "bars": [
+    {
+      "label": "North America",
+      "value": 240
+    },
+    {
+      "label": "Europe & UK",
+      "value": -110
+    },
+    {
+      "label": "Asia Pacific",
+      "value": 180
+    },
+    {
+      "label": "Latin America",
+      "value": -65
+    },
+    {
+      "label": "Middle East",
+      "value": 0
+    }
+  ]
+}

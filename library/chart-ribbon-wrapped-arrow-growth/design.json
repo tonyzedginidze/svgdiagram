@@ -1,0 +1,16 @@
+{
+  "id": "chart-ribbon-wrapped-arrow-growth",
+  "title": "Growth chart · ribbon wrapped around an arrow · one turn per milestone · turn height to scale · values on front bands · alternating labels",
+  "description": "A long shaded arrow runs left to right and one ribbon winds around it as a helix, one turn per milestone. Each turn's front band climbs over the shaft from its bottom tip to its top tip, both tips standing exactly as far from the shaft's center line as the milestone's value on one shared scale, and carries that value where it crosses the shaft; its back half passes behind the shaft in the ribbon's darker reverse shade, easing into the next turn. Every band thins to an edge-on tip where the ribbon turns over. Milestone titles and optional descriptions stand upright beyond each turn's tip, alternating above and below.",
+  "usageNote": "Use for one measure at three to six successive milestones when growth is the story: annual recurring revenue at each funding round, users at each product launch, customers per year, output after each plant expansion, members at each programme stage. Turn heights are to scale; the even spacing of turns shows order, not elapsed time. Not for negative or zero values, values in different units, a smallest value under an eighth of the largest, more than six milestones, or reading precise differences between close values.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-ribbon-wrapped-arrow-growth.jsx",
+  "publication": {
+    "runId": "20261128T211219863Z-9a1b175e2c52",
+    "reviewId": "20261128T212028140Z-eafed3d9a692",
+    "draftSha256": "0b493d4b5fab5e322aab948ed01285709c78ad1dbd59e7a48a0ee6ec129013c8",
+    "fontId": "inter"
+  }
+}

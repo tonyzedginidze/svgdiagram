@@ -1,0 +1,17 @@
+{
+  "id": "cycle-four-step-infinity-loop",
+  "title": "Cycle · four-step infinity loop · directional ribbon · numbered stage cards",
+  "description": "A continuous four-quadrant figure-8 infinity ribbon with centerline flow arrows, outer numbered shoulder medallions, a central crossover hub, and four aligned summary cards below.",
+  "usageNote": "Explaining a continuous four-stage repeating loop across two connected halves (such as Plan-Build-Observe-Calibrate, Acquire-Activate-Retain-Expand, or Research-Design-Ship-Learn). Fixed four-stage schematic loop; not for branching workflows, variable counts, or quantitative shares.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-four-step-infinity-loop.jsx",
+  "publication": {
+    "runId": "20261129T195155658Z-c3d9e015555b",
+    "reviewId": "20261129T200343926Z-9eae92537309",
+    "draftSha256": "7059752b7d8bd3a0eac1466cb20f923260c514ada074f30f6e3c6dd48fd3cd76",
+    "fontId": "inter"
+  }
+}

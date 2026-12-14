@@ -1,0 +1,17 @@
+{
+  "id": "strategy-investment-rollback",
+  "title": "Investment appraisal · expected-value decision tree",
+  "description": "Fold mutually exclusive outcomes back into a probability-weighted value for each option. The split at a chance node matches the probabilities on its terminal branches.",
+  "usageNote": "Supply decision alternatives, outcome labels, their probabilities in percent and net payoffs using one monetary unit. All branches of an option must be exhaustive. The highlighted choice maximizes expected monetary value.",
+  "categories": [
+    "tree",
+    "framework"
+  ],
+  "sourceFile": "strategy-investment-rollback.jsx",
+  "publication": {
+    "runId": "20261127T230651615Z-d97cefc3d303",
+    "reviewId": "20261127T232047548Z-04bc31bad9d2",
+    "draftSha256": "f6ca14a593c6e49c02f8548c1bf33a9369521b94ec3e50aba535dc9fc9a9da39",
+    "fontId": "inter"
+  }
+}

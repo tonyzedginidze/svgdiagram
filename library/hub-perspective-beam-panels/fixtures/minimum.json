@@ -1,0 +1,38 @@
+{
+  "hub": {
+    "label": "A",
+    "icon": "tabler:cpu"
+  },
+  "branches": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:git-branch"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:activity"
+    },
+    {
+      "label": "D",
+      "description": "E",
+      "icon": "tabler:coin"
+    },
+    {
+      "label": "E",
+      "description": "F",
+      "icon": "tabler:world"
+    },
+    {
+      "label": "F",
+      "description": "G",
+      "icon": "tabler:database"
+    }
+  ]
+}

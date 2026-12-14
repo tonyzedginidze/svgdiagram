@@ -1,0 +1,39 @@
+{
+  "categories": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "values": [
+    12,
+    15,
+    14
+  ],
+  "valueLabel": "A",
+  "forecastLabel": "F",
+  "scenarios": [
+    {
+      "name": "L",
+      "values": [
+        13,
+        12
+      ]
+    },
+    {
+      "name": "B",
+      "values": [
+        16,
+        18
+      ]
+    },
+    {
+      "name": "H",
+      "values": [
+        18,
+        22
+      ]
+    }
+  ]
+}

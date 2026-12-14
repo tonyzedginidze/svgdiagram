@@ -1,0 +1,31 @@
+{
+  "title": "How our teams launch a shared product for the national team in our latest review",
+  "subtext": "A fictional policy moves from team to team; the first four have completed handovers and four still await their briefing.",
+  "steps": [
+    {
+      "title": "Approve the planned launch",
+      "description": "Rank candidate bets by expected retention lift, reach, and engineering effort.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "What propels a SaaS launch",
+      "description": "How each aim is reached: design, sample, partners and the timeline of the work",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Enterprise launch workflow",
+      "description": "Lock technical architecture, milestone owners, and release readiness criteria.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Expand product access plan",
+      "description": "Compare observed adoption and qualitative feedback against the target outcome.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Quarterly escalation paths",
+      "description": "Log growth performance and share any material changes with the leadership team",
+      "icon": "tabler:package"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Carrots or sticks: what moved expense-app adoption? à Zürich",
+  "subtext": "Illustrative pilot · lift over a control group after eight weeks à Łódź",
+  "leftLabel": "Sticks · mandates à İzmir",
+  "rightLabel": "Équipe à Québec",
+  "valueLabel": "Lift in active users vs control à Genève",
+  "unit": "pp à Liège",
+  "bars": [
+    {
+      "label": "Équipe à Malmö",
+      "kind": "stick",
+      "value": 9.1
+    },
+    {
+      "label": "Équipe à Bogotá",
+      "kind": "carrot",
+      "value": 7.4
+    },
+    {
+      "label": "Équipe à Kraków",
+      "kind": "carrot",
+      "value": 6.1
+    },
+    {
+      "label": "Équipe à São Paulo",
+      "kind": "stick",
+      "value": 5.8
+    },
+    {
+      "label": "Team leaderboard à Tromsø",
+      "kind": "carrot",
+      "value": 3.2
+    },
+    {
+      "label": "Late-claim penalty à Montréal",
+      "kind": "stick",
+      "value": 1.6
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative example of our activities and relationship supporting key decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "topic": "Collect evidence from practical sessions",
+  "branches": [
+    {
+      "label": "Research programme framework",
+      "icon": "tabler:target",
+      "points": [
+        "Gather evidence from practical tests",
+        "Check the evidence before proceeding"
+      ]
+    },
+    {
+      "label": "Customer experience division",
+      "icon": "tabler:clipboard-list",
+      "points": [
+        "Present the results to all reviewers",
+        "Explore useful options with everyone"
+      ]
+    },
+    {
+      "label": "Customer research specialist",
+      "icon": "tabler:chart-line",
+      "points": [
+        "Gather evidence from practical tests",
+        "Check the evidence before proceeding"
+      ]
+    }
+  ]
+}

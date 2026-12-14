@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-semicircular-step-tiers-owned-front-captions",
+  "title": "Pyramid · semicircular step tiers · owned front captions",
+  "description": "Three increasingly broad semicircular tiers form a compact stepped hierarchy. Each upright front face owns its level title and explanation.",
+  "usageNote": "Strategy from purpose to daily action, learning from mastery to foundations, or ordered service tiers. Qualitative top-to-bottom hierarchy, not numerical sizes or conversion rates.",
+  "categories": [
+    "pyramid",
+    "layers"
+  ],
+  "sourceFile": "pyramid-semicircular-step-tiers-owned-front-captions.jsx",
+  "publication": {
+    "runId": "20261101T122538625Z-7911193479da",
+    "reviewId": "20261101T122949755Z-067b64d2aca1",
+    "draftSha256": "ba030b3606ce9502bc59fa0b1ce867bb366f57eb4e50f413db6a1f36e20608ab",
+    "fontId": "inter"
+  }
+}

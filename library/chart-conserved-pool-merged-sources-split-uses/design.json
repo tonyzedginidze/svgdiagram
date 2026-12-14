@@ -1,0 +1,17 @@
+{
+  "id": "chart-conserved-pool-merged-sources-split-uses",
+  "title": "Conserved whole · merged source arms · independent split-use arms",
+  "description": "Two to four front-thickness-scaled arms physically merge into one substantial named total body, which splits into two to four independently classified arms. One uninterrupted front and coordinated material preserve a common amount scale without tracing unreported pairwise allocations.",
+  "usageNote": "Use for two complete nonnegative marginal breakdowns of one positive common-unit total: funding sources and uses, staffing hours and work allocations, or energy supply and end uses. Each side has two to four distinct named parts and must sum exactly to the other. No pairwise input-to-output allocation is asserted. Uniform depth and horizontal reach carry no data; front vertical thickness alone represents amount. Zero parts retain explicit captions without solid arms; unrepresentable positive distinctions reject without inflation. Not for incomplete breakdowns, differing totals, losses, inventory changes, matched trajectories or a reported allocation matrix.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-conserved-pool-merged-sources-split-uses.jsx",
+  "publication": {
+    "runId": "20261017T225859541Z-e98d10b7791d",
+    "reviewId": "20261017T235039948Z-67f70fc55905",
+    "draftSha256": "536a69906ad1bc7a744799eeb87315d1e1cdec6a2a17708b80c7de71fe4b5b5d",
+    "fontId": "inter"
+  }
+}

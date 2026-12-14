@@ -1,0 +1,33 @@
+{
+  "columns": [
+    "A",
+    "B"
+  ],
+  "rows": [
+    "C",
+    "D"
+  ],
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "E",
+      "icon": "tabler:bolt"
+    },
+    {
+      "position": "top-right",
+      "title": "F",
+      "icon": "tabler:calendar-event"
+    },
+    {
+      "position": "bottom-left",
+      "title": "G",
+      "icon": "tabler:users"
+    },
+    {
+      "position": "bottom-right",
+      "title": "H",
+      "icon": "tabler:trash"
+    }
+  ],
+  "tasks": []
+}

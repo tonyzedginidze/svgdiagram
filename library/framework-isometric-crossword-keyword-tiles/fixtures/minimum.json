@@ -1,0 +1,20 @@
+{
+  "hub": {
+    "label": "Care",
+    "description": "B"
+  },
+  "satellites": [
+    {
+      "label": "Cap",
+      "description": "A"
+    },
+    {
+      "label": "Sea",
+      "description": "B"
+    },
+    {
+      "label": "End",
+      "description": "C"
+    }
+  ]
+}

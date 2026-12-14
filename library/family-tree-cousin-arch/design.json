@@ -1,0 +1,16 @@
+{
+  "id": "family-tree-cousin-arch",
+  "title": "Family tree · cousins on a shared arch",
+  "description": "Two descent paths meet at a common grandparent or couple at the crown of an arch.",
+  "usageNote": "Use for two first cousins. Show the common grandparents, their two children, and one cousin below each child. Include only people on those paths.",
+  "categories": [
+    "tree"
+  ],
+  "sourceFile": "family-tree-cousin-arch.jsx",
+  "publication": {
+    "runId": "20261127T211203193Z-a1ac4f4f5b67",
+    "reviewId": "20261127T211432087Z-d7862386622d",
+    "draftSha256": "f8d89043df85d86b1388b03c0cff879b27ee5931b3578df577ee60c681afcce7",
+    "fontId": "inter"
+  }
+}

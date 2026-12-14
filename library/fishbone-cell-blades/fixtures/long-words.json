@@ -1,0 +1,51 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "effect": {
+    "label": "Warenrücksendungsstatistik",
+    "description": "Rücksendungsgrunddokumentation nach Bestellpositionen"
+  },
+  "unit": "Bestellpositionen",
+  "categories": [
+    "Auftragsbearbeitung",
+    "Warenqualitätsprüfung",
+    "Versandabwicklung"
+  ],
+  "causes": [
+    {
+      "category": "Auftragsbearbeitung",
+      "label": "Artikelkennzeichnung",
+      "count": 86
+    },
+    {
+      "category": "Auftragsbearbeitung",
+      "label": "Kommissionierabweichungen",
+      "count": 44
+    },
+    {
+      "category": "Auftragsbearbeitung",
+      "label": "Bestandsbuchungsdifferenz",
+      "count": 23
+    },
+    {
+      "category": "Warenqualitätsprüfung",
+      "label": "Materialbeschaffenheit",
+      "count": 111
+    },
+    {
+      "category": "Warenqualitätsprüfung",
+      "label": "Produktbeschreibungslücke",
+      "count": 66
+    },
+    {
+      "category": "Versandabwicklung",
+      "label": "Transportverpackungsschaden",
+      "count": 64
+    },
+    {
+      "category": "Versandabwicklung",
+      "label": "Lieferanschriftenabgleich",
+      "count": 9
+    }
+  ]
+}

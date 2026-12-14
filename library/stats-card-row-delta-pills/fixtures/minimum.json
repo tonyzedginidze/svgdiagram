@@ -1,0 +1,14 @@
+{
+  "cards": [
+    {
+      "label": "A",
+      "value": "1",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "B",
+      "value": "2",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

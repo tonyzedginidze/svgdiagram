@@ -1,0 +1,20 @@
+{
+  "title": "Where a shift's 480 minutes go on Line 3",
+  "subtext": "Overall equipment effectiveness, average 8-hour shift, illustrative week",
+  "suffix": "min",
+  "overallLabel": "OEE",
+  "stages": [
+    { "label": "Planned production time", "value": 480 },
+    { "label": "Run time", "rateLabel": "Availability" },
+    { "label": "Net run time", "rateLabel": "Performance" },
+    { "label": "Fully productive time", "rateLabel": "Quality" }
+  ],
+  "losses": [
+    { "label": "Breakdowns", "stage": "Run time", "value": 47 },
+    { "label": "Changeovers", "stage": "Run time", "value": 25 },
+    { "label": "Slow cycles", "stage": "Net run time", "value": 34 },
+    { "label": "Small stops", "stage": "Net run time", "value": 22 },
+    { "label": "Scrap", "stage": "Fully productive time", "value": 19 },
+    { "label": "Rework", "stage": "Fully productive time", "value": 11 }
+  ]
+}

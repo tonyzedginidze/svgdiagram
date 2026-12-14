@@ -1,0 +1,17 @@
+{
+  "id": "chart-price-ladder-shared-scale-brand-columns",
+  "title": "Price ladder · shared vertical price scale · one column per seller · attached offer labels · optional shaded zones",
+  "description": "Two to five seller columns share one vertical price scale. Six to twenty offers sit at their exact prices on their seller's rail, each with an attached name and price label that slides along a leader when neighbors crowd it. Optional named price zones shade across every column with brackets on the right, and one optional highlighted seller stands out in the accent while the others stay quiet.",
+  "usageNote": "Suits competitive price ladders and lineup comparisons: laptops or phones across brands, SaaS plans across vendors, agency packages, insurance tiers across providers, or one product's price across retail channels. Prices sit at their exact positions; zones are supplied ranges. For a single seller's plans with features use a pricing design, and for prices over time use a line chart.",
+  "categories": [
+    "chart",
+    "pricing"
+  ],
+  "sourceFile": "chart-price-ladder-shared-scale-brand-columns.jsx",
+  "publication": {
+    "runId": "20261014T114121461Z-17cb1e468822",
+    "reviewId": "20261014T135201895Z-25c49433e329",
+    "draftSha256": "8c8914f7e4d31fbb719d5f5bc6c70eb6525f58b946b96a65aaca72bd25e9e21a",
+    "fontId": "inter"
+  }
+}

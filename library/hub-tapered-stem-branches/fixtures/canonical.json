@@ -1,0 +1,14 @@
+{
+  "title": "Where the 2027 marketing budget goes",
+  "subtext": "Illustrative plan for a B2B software company",
+  "hub": { "title": "Marketing budget", "icon": "tabler:coins" },
+  "prefix": "$",
+  "unit": "M",
+  "branches": [
+    { "title": "Paid search", "description": "High-intent keywords for the core product and competitor terms", "icon": "tabler:search", "value": 1.25 },
+    { "title": "Social ads", "description": "LinkedIn campaigns aimed at operations and finance leaders", "icon": "tabler:brand-linkedin", "value": 0.9 },
+    { "title": "Events", "description": "Two flagship trade shows and a regional roadshow", "icon": "tabler:calendar-event", "value": 0.7 },
+    { "title": "Partners", "description": "Co-marketing funds for resellers and integration partners", "icon": "tabler:heart-handshake", "value": 0.6 },
+    { "title": "Content", "description": "Guides, benchmark reports and customer case studies", "icon": "tabler:article", "value": 0.6 }
+  ]
+}

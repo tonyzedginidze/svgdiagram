@@ -1,0 +1,17 @@
+{
+  "id": "matrix-isometric-group-platforms-level-slab-towers-targets",
+  "title": "Level assessment · isometric group platforms on one plinth · towers of equal separated level slabs · outlined target slabs · scale tower key",
+  "description": "Two to four touching pastel platforms on one neutral plinth, one per group and named on its front face, hold two to five corner-on towers each; every tower stacks equal separated slabs on one shared level pitch, solid up to its current level and dashed outline slabs up to an optional target level, with its name above. A neutral scale tower at the left stacks every level with its name beside its slab, and a key names the solid and outlined slabs. Levels above an item's target, or above its current level when it has none, are not drawn.",
+  "usageNote": "Use to show where several capabilities, practices or controls stand on one ordered scale of three to five named levels, grouped into two to four domains, and how far each must climb to its target: a digital or data maturity assessment by domain, a security controls audit by control family, sales enablement skill levels by team, process or readiness reviews by function. Levels are ordered steps, not measured scores; tower spacing and platform size carry no data. Not for numeric KPIs or percentages, more than twelve items, ungrouped lists, timelines or comparing options on criteria.",
+  "categories": [
+    "matrix",
+    "framework"
+  ],
+  "sourceFile": "matrix-isometric-group-platforms-level-slab-towers-targets.jsx",
+  "publication": {
+    "runId": "20261016T190656530Z-fb6058a0c6b6",
+    "reviewId": "20261016T220141076Z-a0a62314d1b9",
+    "draftSha256": "bde33156264a9c8259cd4d04efe9a09c91e9716523e22cab63cb721dbdf8f054",
+    "fontId": "inter"
+  }
+}

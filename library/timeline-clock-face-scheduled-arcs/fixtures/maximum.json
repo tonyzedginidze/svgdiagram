@@ -1,0 +1,44 @@
+{
+  "title": "Review customer service across all teams during rollout, using the supplied plan",
+  "subtext": "Illustrative planning example: preserve each supplied role, relationship and amount without implying a completed outcome",
+  "center": "Customer service development",
+  "footnote": "Illustrative local-time schedule; intervals are planned and gaps remain unallocated time",
+  "stages": [
+    {
+      "title": "Customer service renewal",
+      "description": "Review regional operations with shared standards",
+      "start": "00:00",
+      "end": "04:00"
+    },
+    {
+      "title": "Customer support renewal",
+      "description": "Review team capacity across all teams each month",
+      "start": "04:00",
+      "end": "08:00"
+    },
+    {
+      "title": "Customer account renewal",
+      "description": "Review team capacity with local teams each month",
+      "start": "08:00",
+      "end": "12:00"
+    },
+    {
+      "title": "Customer delivery review",
+      "description": "Improve team capacity in every region each month",
+      "start": "12:00",
+      "end": "16:00"
+    },
+    {
+      "title": "Customer process renewal",
+      "description": "Develop team capacity in every region each month",
+      "start": "16:00",
+      "end": "20:00"
+    },
+    {
+      "title": "Customer channel renewal",
+      "description": "Assess regional operations with shared standards",
+      "start": "20:00",
+      "end": "24:00"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "prefix": "É",
+  "suffix": "Pläne",
+  "budget": 12,
+  "referenceLine": {
+    "value": 1,
+    "label": "Qualitätssicherung",
+    "belowLabel": "Lagerverwaltung",
+    "aboveLabel": "Rollenverteilung"
+  },
+  "options": [
+    {
+      "name": "Arbeitsablaufplanung",
+      "values": [
+        7,
+        5
+      ]
+    },
+    {
+      "name": "Bestandskundenbetreuung",
+      "values": [
+        4,
+        3,
+        2,
+        1.5,
+        1,
+        0.5
+      ]
+    },
+    {
+      "name": "Verantwortungsübergabe",
+      "values": [
+        2,
+        1.5,
+        1.5,
+        1,
+        1,
+        1,
+        0.75,
+        0.75,
+        0.75,
+        0.75,
+        0.5,
+        0.5
+      ]
+    }
+  ]
+}

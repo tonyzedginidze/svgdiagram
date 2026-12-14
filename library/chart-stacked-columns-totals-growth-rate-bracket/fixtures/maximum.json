@@ -1,0 +1,101 @@
+{
+  "categories": [
+    "Customer service renewal",
+    "Customer support renewal",
+    "Customer account renewal",
+    "Customer delivery review",
+    "Customer process renewal",
+    "Customer channel renewal",
+    "Customer capacity review",
+    "Customer research review",
+    "Customer planning review",
+    "Regional service renewal"
+  ],
+  "series": [
+    {
+      "name": "Customer service development",
+      "values": [
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28
+      ]
+    },
+    {
+      "name": "Customer support development",
+      "values": [
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29
+      ]
+    },
+    {
+      "name": "Customer account development",
+      "values": [
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30
+      ]
+    },
+    {
+      "name": "Customer delivery operations",
+      "values": [
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ]
+    },
+    {
+      "name": "Customer delivery assessment",
+      "values": [
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32
+      ]
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "million sold",
+  "span": {
+    "start": "Customer account renewal",
+    "end": "Customer planning review"
+  },
+  "forecast": {
+    "start": "Customer channel renewal",
+    "label": "Customer service"
+  }
+}

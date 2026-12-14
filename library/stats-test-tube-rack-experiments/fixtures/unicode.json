@@ -1,0 +1,55 @@
+{
+  "title": "Two growth tests have a read; four are still filling · Zürich",
+  "subtext": "Illustrative experiment programme, users enrolled to date · Łódź",
+  "valueLabel": "Users enrolled · Malmö",
+  "targetLabel": "Planned sample · Liège",
+  "concludedLabel": "Test concluded · Nîmes",
+  "tubes": [
+    {
+      "label": "Zürich",
+      "value": 24000,
+      "target": 24000,
+      "status": "Zürich",
+      "tone": "positive",
+      "concluded": true
+    },
+    {
+      "label": "Łódź",
+      "value": 18400,
+      "target": 24000,
+      "status": "Łódź",
+      "tone": "positive",
+      "concluded": false
+    },
+    {
+      "label": "İzmir",
+      "value": 12000,
+      "target": 12000,
+      "status": "İzmir",
+      "tone": "neutral",
+      "concluded": true
+    },
+    {
+      "label": "Québec",
+      "value": 7300,
+      "target": 16000,
+      "status": "Too early · Québec",
+      "concluded": false
+    },
+    {
+      "label": "Malmö",
+      "value": 9800,
+      "target": 14000,
+      "status": "Malmö",
+      "tone": "negative",
+      "concluded": false
+    },
+    {
+      "label": "Liège",
+      "value": 2100,
+      "target": 20000,
+      "status": "Too early · Liège",
+      "concluded": false
+    }
+  ]
+}

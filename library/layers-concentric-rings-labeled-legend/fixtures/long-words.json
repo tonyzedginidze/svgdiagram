@@ -1,0 +1,22 @@
+{
+  "title": "Software boundaries",
+  "subtext": "Schematic levels from internal rules to external connections",
+  "layers": [
+    {
+      "title": "Internationalization",
+      "description": "Localized rules for formatting and interpreting customer information."
+    },
+    {
+      "title": "Responsibilities",
+      "description": "Application responsibilities for coordinating work across domain objects."
+    },
+    {
+      "title": "Interoperability",
+      "description": "Interfaces for exchanging information with independently deployed services."
+    },
+    {
+      "title": "Infrastructure",
+      "description": "Storage, networks and deployment systems around the application."
+    }
+  ]
+}

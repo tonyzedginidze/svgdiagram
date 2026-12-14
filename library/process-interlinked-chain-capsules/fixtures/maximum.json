@@ -1,0 +1,30 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Each step locks into the one before it",
+  "steps": [
+    {
+      "title": "Review results by region",
+      "description": "Record the decisions and evidence needed to make the next review productive with the team."
+    },
+    {
+      "title": "Review partner readiness",
+      "description": "Record the decisions and evidence needed to make the next review productive before launch."
+    },
+    {
+      "title": "Review decision criteria",
+      "description": "Ask delivery teams to share recent examples and explain what made them work with the team."
+    },
+    {
+      "title": "Track outcomes by region",
+      "description": "Ask delivery teams to share recent examples and explain what made them work before launch."
+    },
+    {
+      "title": "Track the plan by region",
+      "description": "Show which activities contributed to the result and which still need review with the team."
+    },
+    {
+      "title": "Track milestone evidence",
+      "description": "Show which activities contributed to the result and which still need review before launch."
+    }
+  ]
+}

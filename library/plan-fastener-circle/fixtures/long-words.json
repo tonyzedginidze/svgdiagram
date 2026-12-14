@@ -1,0 +1,10 @@
+{
+  "title": "Instrument flange for spectrophotometer mounting",
+  "subtext": "Illustrative concentric ring · countersink measurements excluded",
+  "unit": "millimeters",
+  "radius": 75,
+  "pitchRadius": 62,
+  "holeRadius": 1.5,
+  "count": 7,
+  "rotation": 22.5
+}

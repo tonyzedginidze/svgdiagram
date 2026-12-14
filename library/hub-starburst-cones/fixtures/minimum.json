@@ -1,0 +1,24 @@
+{
+  "satellites": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

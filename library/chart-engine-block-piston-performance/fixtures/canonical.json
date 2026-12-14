@@ -1,0 +1,15 @@
+{
+  "title": "Which business units are firing on all cylinders",
+  "subtext": "Operating profit as a share of plan, first half",
+  "valueLabel": "Operating profit, % of plan",
+  "targetLabel": "Plan",
+  "referenceLine": { "value": 80, "label": "Misfire line", "belowLabel": "Misfiring", "aboveLabel": "Firing" },
+  "bars": [
+    { "label": "Retail", "value": 112, "description": "Store refits paid back early" },
+    { "label": "Wholesale", "value": 96, "description": "Two key accounts renewed" },
+    { "label": "Online", "value": 104, "description": "Mobile checkout lifted orders" },
+    { "label": "Logistics", "value": 71, "description": "Fuel costs above budget" },
+    { "label": "Services", "value": 88, "description": "Installer hiring caught up" },
+    { "label": "Licensing", "value": 58, "description": "Brand deal slipped to Q3" }
+  ]
+}

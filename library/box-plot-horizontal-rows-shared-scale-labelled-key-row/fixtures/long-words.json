@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Telecommunications lead time",
+  "groups": [
+    {
+      "name": "Interdepartmental escalation",
+      "start": 1,
+      "lowerQuartile": 3,
+      "median": 4,
+      "upperQuartile": 6,
+      "end": 9
+    },
+    {
+      "name": "Telecommunications approvals",
+      "start": 0,
+      "lowerQuartile": 4,
+      "median": 5,
+      "upperQuartile": 8,
+      "end": 14
+    },
+    {
+      "name": "Electromechanical inspection",
+      "start": 2,
+      "lowerQuartile": 2,
+      "median": 2,
+      "upperQuartile": 2,
+      "end": 2
+    }
+  ],
+  "suffix": "working days"
+}

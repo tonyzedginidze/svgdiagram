@@ -1,0 +1,35 @@
+{
+  "xAxis": {
+    "label": "X",
+    "minimum": 0,
+    "maximum": 1
+  },
+  "yAxis": {
+    "label": "Y",
+    "minimum": 0,
+    "maximum": 1
+  },
+  "ruleRegions": [
+    {
+      "label": "A",
+      "xLower": 0,
+      "xUpper": 1,
+      "yLower": 0,
+      "yUpper": 1
+    },
+    {
+      "label": "B",
+      "xLower": 0,
+      "xUpper": 1,
+      "yLower": 0,
+      "yUpper": 1
+    },
+    {
+      "label": "C",
+      "xLower": 0,
+      "xUpper": 1,
+      "yLower": 0,
+      "yUpper": 1
+    }
+  ]
+}

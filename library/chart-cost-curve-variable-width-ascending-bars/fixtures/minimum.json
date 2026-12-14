@@ -1,0 +1,30 @@
+{
+  "xAxis": {
+    "label": "Q"
+  },
+  "yAxis": {
+    "label": "C"
+  },
+  "bars": [
+    {
+      "label": "A",
+      "width": 1,
+      "value": 1
+    },
+    {
+      "label": "B",
+      "width": 2,
+      "value": 2
+    },
+    {
+      "label": "C",
+      "width": 3,
+      "value": 3
+    },
+    {
+      "label": "D",
+      "width": 4,
+      "value": 4
+    }
+  ]
+}

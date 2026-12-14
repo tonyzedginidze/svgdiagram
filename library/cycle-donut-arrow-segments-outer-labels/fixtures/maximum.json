@@ -1,0 +1,37 @@
+{
+  "title": "Software development lifecycle for the payments platform, from intake to support",
+  "subtext": "How a change to the payments platform moves from a request to production and back into planning, owned by the core team.",
+  "center": "Lifecycle of each payment change",
+  "stages": [
+    {
+      "title": "Requirements from product owners",
+      "description": "Product owners write stories with acceptance criteria and agree what done means.",
+      "icon": "tabler:clipboard-list"
+    },
+    {
+      "title": "Architecture and API design work",
+      "description": "Engineers sketch the services, data model, and API contracts, then review those.",
+      "icon": "tabler:pencil"
+    },
+    {
+      "title": "Implementation in small releases",
+      "description": "Code lands in small pull requests with two reviewers and a unit test per branch.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Testing in a staging environment",
+      "description": "Automated and manual checks run on staging against anonymized production traces.",
+      "icon": "tabler:test-pipe"
+    },
+    {
+      "title": "Release to merchants with a flag",
+      "description": "Changes ship to one percent of merchants first, then to all if errors stay flat.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Monitoring and on-call rotations",
+      "description": "On-call engineers watch dashboards and turn incident reviews into fresh stories.",
+      "icon": "tabler:activity"
+    }
+  ]
+}

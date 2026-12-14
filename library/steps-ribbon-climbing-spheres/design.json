@@ -1,0 +1,16 @@
+{
+  "id": "steps-ribbon-climbing-spheres",
+  "title": "Steps · shaded spheres climbing above a shared floor · height-encoded levels · shrinking floor shadows · ribbon wrapped round each sphere · icon on sphere · captions above or below",
+  "description": "Three to six lit spheres rising from left to right above one shared floor, each sphere's height above the floor its step's value to scale (or equal rises for order only), with a dashed drop line to a floor shadow that shrinks and fades as the sphere rises. A constant-width ribbon climbs through the set: each step's segment, in that step's color, arrives over the previous sphere, wraps round the front of its own sphere and tucks behind it, so the ribbon passes in front of and behind every sphere. Each sphere carries its icon; its number, label, optional value and description sit above it or below the floor.",
+  "usageNote": "Use for three to six steps of an ascent where each step reaches a higher level: maturity levels with a score, cumulative savings or adoption at each stage, career or certification levels, growth milestones, funding rounds. Supplied non-negative values (for every step or none) set each sphere's height to scale; without them the rises are equal and show order only. Not for cycles, branching processes, dated timelines, independent categories, or more than six steps.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "steps-ribbon-climbing-spheres.jsx",
+  "publication": {
+    "runId": "20261205T170916867Z-d8a7ef65a424",
+    "reviewId": "20261205T173512152Z-117f3bccea8d",
+    "draftSha256": "46d809f90d17f34c36ca574541317a6a9861519c9cfb2c0eb50ab8613ca311a2",
+    "fontId": "inter"
+  }
+}

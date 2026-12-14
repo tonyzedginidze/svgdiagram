@@ -1,0 +1,16 @@
+{
+  "sourceLabel": "A",
+  "total": 1,
+  "unit": "B",
+  "buckets": [
+    {
+      "label": "C",
+      "capacity": 0.5
+    },
+    {
+      "label": "D",
+      "capacity": 0.5
+    }
+  ],
+  "remainingLabel": "E"
+}

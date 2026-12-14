@@ -1,0 +1,136 @@
+{
+  "title": "Illustrative planning scenario showing a complete supported set of relationships",
+  "subtext": "Fictional planning data exercises every supported field and count to verify labels, geometry and relationships at limits",
+  "nodes": [
+    {
+      "id": "concept-reference-000001",
+      "label": "Product infrastructure"
+    },
+    {
+      "id": "concept-reference-000002",
+      "label": "Product communications"
+    },
+    {
+      "id": "concept-reference-000003",
+      "label": "Product implementation"
+    },
+    {
+      "id": "concept-reference-000004",
+      "label": "Product transformation"
+    },
+    {
+      "id": "concept-reference-000005",
+      "label": "Product administration"
+    },
+    {
+      "id": "concept-reference-000006",
+      "label": "Partner infrastructure"
+    },
+    {
+      "id": "concept-reference-000007",
+      "label": "Partner communications"
+    },
+    {
+      "id": "concept-reference-000008",
+      "label": "Partner implementation"
+    },
+    {
+      "id": "concept-reference-000009",
+      "label": "Partner transformation"
+    },
+    {
+      "id": "concept-reference-000010",
+      "label": "Partner administration"
+    },
+    {
+      "id": "concept-reference-000011",
+      "label": "Service infrastructure"
+    },
+    {
+      "id": "concept-reference-000012",
+      "label": "Service communications"
+    }
+  ],
+  "edges": [
+    {
+      "from": "concept-reference-000001",
+      "to": "concept-reference-000002",
+      "label": "Product operations"
+    },
+    {
+      "from": "concept-reference-000001",
+      "to": "concept-reference-000003",
+      "label": "Product agreements"
+    },
+    {
+      "from": "concept-reference-000001",
+      "to": "concept-reference-000004",
+      "label": "Product onboarding"
+    },
+    {
+      "from": "concept-reference-000002",
+      "to": "concept-reference-000005",
+      "label": "Product engagement"
+    },
+    {
+      "from": "concept-reference-000002",
+      "to": "concept-reference-000006",
+      "label": "Partner operations"
+    },
+    {
+      "from": "concept-reference-000002",
+      "to": "concept-reference-000007",
+      "label": "Partner agreements"
+    },
+    {
+      "from": "concept-reference-000003",
+      "to": "concept-reference-000008",
+      "label": "Partner onboarding"
+    },
+    {
+      "from": "concept-reference-000003",
+      "to": "concept-reference-000009",
+      "label": "Partner engagement"
+    },
+    {
+      "from": "concept-reference-000003",
+      "to": "concept-reference-000010",
+      "label": "Service operations"
+    },
+    {
+      "from": "concept-reference-000004",
+      "to": "concept-reference-000011",
+      "label": "Service agreements"
+    },
+    {
+      "from": "concept-reference-000004",
+      "to": "concept-reference-000012",
+      "label": "Service onboarding"
+    },
+    {
+      "from": "concept-reference-000002",
+      "to": "concept-reference-000004",
+      "label": "Service engagement"
+    },
+    {
+      "from": "concept-reference-000003",
+      "to": "concept-reference-000005",
+      "label": "Community planning"
+    },
+    {
+      "from": "concept-reference-000004",
+      "to": "concept-reference-000006",
+      "label": "Community research"
+    },
+    {
+      "from": "concept-reference-000005",
+      "to": "concept-reference-000007",
+      "label": "Community services"
+    },
+    {
+      "from": "concept-reference-000006",
+      "to": "concept-reference-000008",
+      "label": "Community delivery"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "process-handoff-seams-falling-unit-cubes",
+  "title": "Process · stage pedestals in a row · open seams between them · unit cubes stacked on each stage · lost cubes piled in each seam",
+  "description": "Three to five projected stage pedestals stand in a row on a shared floor slab with an open seam between each pair. Unit cubes stacked on each pedestal's platform stand for the items the stage handles, and the items lost at each handoff lie as a pile of the same unit cubes on the floor inside the seam they fell through. Every cube stands for the same supplied number of items; stage counts are derived from the supplied starting total and handoff losses. Stage names and counts sit above the pedestals, handoff names and losses below the seams, with a key for the cube.",
+  "usageNote": "Use to show where items slip between teams or stages at each handoff, with supplied counts: marketing leads lost on the way to sales, support tickets dropped at escalation, patient referrals lost between clinics, candidates lost between recruiter and hiring manager. Cube counts are to scale; pedestal height, platform size and seam width are schematic. Not for losses inside one stage, growing counts, rates without counts, or volumes that no whole cube value divides.",
+  "categories": [
+    "process",
+    "funnel",
+    "chart"
+  ],
+  "sourceFile": "process-handoff-seams-falling-unit-cubes.jsx",
+  "publication": {
+    "runId": "20261210T204628049Z-526125fc23f4",
+    "reviewId": "20261210T204857056Z-3df41fc36be2",
+    "draftSha256": "2224e6b68017fd4a2e6993975a2c50850b685a8d80fb1a6066277f752cfb22a9",
+    "fontId": "inter"
+  }
+}

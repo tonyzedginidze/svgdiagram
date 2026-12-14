@@ -1,0 +1,44 @@
+{
+  "title": "Enterprise pipeline for the fiscal year, from marketing leads to signed contract",
+  "subtext": "Each part of the page and the job it does, from the first screen to the footer, as reviewed by the growth marketing team",
+  "aboveLabel": "Monitoring acquisition",
+  "belowLabel": "Enterprise engineering",
+  "cards": [
+    {
+      "layer": "above",
+      "title": "Enterprise cloud migration",
+      "description": "Publish stable APIs and reusable interface patterns for all teams and delivery partners.",
+      "icon": "tabler:coin"
+    },
+    {
+      "layer": "above",
+      "title": "Apply learned user choices",
+      "description": "Give all product teams tested identity, billing and catalog search services to build on.",
+      "icon": "tabler:layout-dashboard"
+    },
+    {
+      "layer": "below",
+      "title": "Customer data verification",
+      "description": "Keep reliable user records so every platform team starts from the same operational data.",
+      "icon": "tabler:database"
+    },
+    {
+      "layer": "below",
+      "title": "Expand product access plan",
+      "description": "Run account reviews and flag renewal risks before the due date at the next launch review",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "layer": "below",
+      "title": "Unlocking enterprise deals",
+      "description": "Release product features after usability tests, security checks and accessibility review",
+      "icon": "tabler:activity"
+    },
+    {
+      "layer": "below",
+      "title": "Global research management",
+      "description": "Give support teams a routing guide and owners for live incidents for the current quarter",
+      "icon": "tabler:users-group"
+    }
+  ]
+}

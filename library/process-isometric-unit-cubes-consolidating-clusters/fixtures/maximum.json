@@ -1,0 +1,27 @@
+{
+  "title": "Consolidating review and check the results against the previous reporting period",
+  "subtext": "Illustrative three-year plan for a mid-size retailer rollout and check the results against the previous reporting period",
+  "unit": "systems",
+  "stages": [
+    {
+      "label": "Today plan and verify the result",
+      "count": 64,
+      "description": "Core regional ledgers, billing tools and spreadsheets kept apart"
+    },
+    {
+      "label": "Shared run and verify the result",
+      "count": 32,
+      "description": "Billing guide before presenting the result to the steering group"
+    },
+    {
+      "label": "hubs guide and verify the result",
+      "count": 8,
+      "description": "One readiness before presenting the result to the steering group"
+    },
+    {
+      "label": "Single ERP and verify the result",
+      "count": 1,
+      "description": "Organization-wide one ledger and one close process for the group"
+    }
+  ]
+}

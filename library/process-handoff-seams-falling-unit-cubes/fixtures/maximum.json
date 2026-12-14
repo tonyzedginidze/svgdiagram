@@ -1,0 +1,42 @@
+{
+  "title": "Lead losses between the first contact and adoption during the third quarter",
+  "subtext": "The cube piles record the leads lost before reaching the next team. The upper runs keep the leads passed through each",
+  "unit": "qualified leads",
+  "markValue": 1000000000,
+  "total": 45000000000,
+  "stages": [
+    {
+      "title": "Inbound marketing"
+    },
+    {
+      "title": "Sales development"
+    },
+    {
+      "title": "Account executive team"
+    },
+    {
+      "title": "Customer success group"
+    },
+    {
+      "title": "Adoption support team"
+    }
+  ],
+  "handoffs": [
+    {
+      "label": "Lead to sales intake",
+      "value": 24000000000
+    },
+    {
+      "label": "Discovery to sales",
+      "value": 10000000000
+    },
+    {
+      "label": "Purchase to onboarding",
+      "value": 7000000000
+    },
+    {
+      "label": "Onboarding to adoption",
+      "value": 3000000000
+    }
+  ]
+}

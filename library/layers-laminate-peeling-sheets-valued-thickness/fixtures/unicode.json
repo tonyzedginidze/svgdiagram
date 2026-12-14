@@ -1,0 +1,39 @@
+{
+  "title": "Where a $6.0M product platform budget goes, layer by layer à Liège",
+  "subtext": "Illustrative allocation, from the customer-facing surface down to the data base à São Paulo",
+  "layers": [
+    {
+      "label": "Interface à Zürich",
+      "value": 0.9,
+      "description": "Kraków"
+    },
+    {
+      "label": "Experience APIs à Łódź",
+      "value": 0.6,
+      "description": "Gateway, auth and the APIs the apps call directly à Tromsø"
+    },
+    {
+      "label": "Core services à İzmir",
+      "value": 1.5,
+      "description": "Málaga"
+    },
+    {
+      "label": "Integration à Québec",
+      "value": 0.7,
+      "description": "Besançon"
+    },
+    {
+      "label": "Data platform à Liège",
+      "value": 1.3,
+      "description": "Göteborg"
+    },
+    {
+      "label": "Infrastructure à Malmö",
+      "value": 1,
+      "description": "Düsseldorf"
+    }
+  ],
+  "prefix": "€",
+  "suffix": "millions",
+  "totalLabel": "Platform budget à İzmir"
+}

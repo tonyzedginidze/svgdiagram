@@ -1,0 +1,17 @@
+{
+  "id": "journey-board-game-track",
+  "title": "Journey · raised board-game track snaking in rows · curved U-turn tiles · start and finish pads · optional milestone flags · optional you-are-here token",
+  "description": "A board plate seen from the front and above carrying a raised track of six to twelve tiles with real thickness, snaking in two or three rows from a round start pad to a round finish pad. Straight tiles share one pitch along the centerline, and each U-turn is two ring-sector tiles concentric with the turn at the same pitch, so every step takes the same room. Each tile carries its number and title upright on its top face; flagged steps stand taller with a flag mark and a key, the finish pad names the goal, and an optional pawn token with a pill marks the step someone is on.",
+  "usageNote": "Use for six to twelve ordered steps that people move through: new-hire onboarding, certification or training programmes, customer adoption paths, implementation plans, career progressions, patient or student pathways. Equal tiles show order only, never duration or effort. Not for branching or parallel work, cycles, dated schedules, or quantities.",
+  "categories": [
+    "process",
+    "journey"
+  ],
+  "sourceFile": "journey-board-game-track.jsx",
+  "publication": {
+    "runId": "20261205T165553372Z-882ec051498f",
+    "reviewId": "20261205T173326486Z-bda84f9eac94",
+    "draftSha256": "cdd866d147f7357eee46145bad929ff76a20b255d0b37f5ba7b75ce5391e8ca7",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "unit": "$",
+  "periods": [
+    {
+      "label": "A",
+      "capitalCall": 0.01,
+      "distribution": 0,
+      "netAssetValue": 0
+    },
+    {
+      "label": "B",
+      "capitalCall": 0,
+      "distribution": 0,
+      "netAssetValue": 0
+    },
+    {
+      "label": "C",
+      "capitalCall": 0,
+      "distribution": 0,
+      "netAssetValue": 0
+    }
+  ]
+}

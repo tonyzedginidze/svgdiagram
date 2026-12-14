@@ -1,0 +1,33 @@
+{
+  "title": "Features shipped by product teams and commitments that missed the release date",
+  "subtext": "The ship groups features released on schedule, and the pier groups commitments each team deferred to a later release.",
+  "groups": [
+    {
+      "label": "Quarterly payments",
+      "shipped": 8,
+      "missed": 3
+    },
+    {
+      "label": "Independent search",
+      "shipped": 5,
+      "missed": 5
+    },
+    {
+      "label": "Independent mobile",
+      "shipped": 4,
+      "missed": 0
+    },
+    {
+      "label": "Global admin tools",
+      "shipped": 4,
+      "missed": 2
+    },
+    {
+      "label": "Account management",
+      "shipped": 3,
+      "missed": 2
+    }
+  ],
+  "shippedLabel": "Central in the release",
+  "missedLabel": "Global missed the boat"
+}

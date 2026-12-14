@@ -1,0 +1,310 @@
+{
+  "title": "Which rack can take the new 4U GPU server?",
+  "subtext": "Illustrative capacity review of row C \u00b7 42U cabinets, planned load against each rack's power budget",
+  "racks": [
+    {
+      "name": "C01",
+      "capacity": 42,
+      "powerBudget": 6000
+    },
+    {
+      "name": "C02",
+      "capacity": 42,
+      "powerBudget": 8000
+    },
+    {
+      "name": "C03",
+      "capacity": 42,
+      "powerBudget": 8000
+    }
+  ],
+  "devices": [
+    {
+      "group": "C01",
+      "kind": "patch-panel",
+      "start": 42,
+      "quantity": 1,
+      "watts": 0
+    },
+    {
+      "group": "C01",
+      "kind": "switch",
+      "start": 41,
+      "quantity": 1,
+      "watts": 180
+    },
+    {
+      "group": "C01",
+      "kind": "switch",
+      "start": 40,
+      "quantity": 1,
+      "watts": 180
+    },
+    {
+      "group": "C01",
+      "kind": "server",
+      "start": 37,
+      "quantity": 2,
+      "watts": 620
+    },
+    {
+      "group": "C01",
+      "kind": "server",
+      "start": 35,
+      "quantity": 2,
+      "watts": 620
+    },
+    {
+      "group": "C01",
+      "kind": "server",
+      "start": 33,
+      "quantity": 2,
+      "watts": 620
+    },
+    {
+      "group": "C01",
+      "kind": "server",
+      "start": 30,
+      "quantity": 2,
+      "watts": 620
+    },
+    {
+      "group": "C01",
+      "kind": "server",
+      "start": 28,
+      "quantity": 2,
+      "watts": 620
+    },
+    {
+      "group": "C01",
+      "kind": "storage",
+      "start": 22,
+      "quantity": 4,
+      "watts": 780
+    },
+    {
+      "group": "C01",
+      "kind": "storage",
+      "start": 18,
+      "quantity": 4,
+      "watts": 780
+    },
+    {
+      "group": "C01",
+      "kind": "server",
+      "start": 12,
+      "quantity": 2,
+      "watts": 520
+    },
+    {
+      "group": "C01",
+      "kind": "server",
+      "start": 10,
+      "quantity": 2,
+      "watts": 520
+    },
+    {
+      "group": "C01",
+      "kind": "pdu",
+      "start": 1,
+      "quantity": 1,
+      "watts": 0
+    },
+    {
+      "group": "C02",
+      "kind": "patch-panel",
+      "start": 42,
+      "quantity": 1,
+      "watts": 0
+    },
+    {
+      "group": "C02",
+      "kind": "switch",
+      "start": 41,
+      "quantity": 1,
+      "watts": 160
+    },
+    {
+      "group": "C02",
+      "kind": "switch",
+      "start": 40,
+      "quantity": 1,
+      "watts": 160
+    },
+    {
+      "group": "C02",
+      "kind": "server",
+      "start": 37,
+      "quantity": 1,
+      "watts": 350
+    },
+    {
+      "group": "C02",
+      "kind": "server",
+      "start": 35,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C02",
+      "kind": "server",
+      "start": 32,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C02",
+      "kind": "server",
+      "start": 30,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C02",
+      "kind": "server",
+      "start": 25,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C02",
+      "kind": "server",
+      "start": 23,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C02",
+      "kind": "server",
+      "start": 20,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C02",
+      "kind": "storage",
+      "start": 16,
+      "quantity": 4,
+      "watts": 760
+    },
+    {
+      "group": "C02",
+      "kind": "server",
+      "start": 12,
+      "quantity": 1,
+      "watts": 350
+    },
+    {
+      "group": "C02",
+      "kind": "server",
+      "start": 10,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C02",
+      "kind": "storage",
+      "start": 4,
+      "quantity": 4,
+      "watts": 760
+    },
+    {
+      "group": "C02",
+      "kind": "pdu",
+      "start": 1,
+      "quantity": 1,
+      "watts": 0
+    },
+    {
+      "group": "C03",
+      "kind": "patch-panel",
+      "start": 42,
+      "quantity": 1,
+      "watts": 0
+    },
+    {
+      "group": "C03",
+      "kind": "switch",
+      "start": 41,
+      "quantity": 1,
+      "watts": 160
+    },
+    {
+      "group": "C03",
+      "kind": "switch",
+      "start": 40,
+      "quantity": 1,
+      "watts": 160
+    },
+    {
+      "group": "C03",
+      "kind": "server",
+      "start": 36,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C03",
+      "kind": "server",
+      "start": 34,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C03",
+      "kind": "server",
+      "start": 30,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C03",
+      "kind": "storage",
+      "start": 26,
+      "quantity": 4,
+      "watts": 760
+    },
+    {
+      "group": "C03",
+      "kind": "server",
+      "start": 20,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C03",
+      "kind": "server",
+      "start": 18,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C03",
+      "kind": "server",
+      "start": 8,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C03",
+      "kind": "server",
+      "start": 6,
+      "quantity": 2,
+      "watts": 600
+    },
+    {
+      "group": "C03",
+      "kind": "storage",
+      "start": 2,
+      "quantity": 4,
+      "watts": 760
+    },
+    {
+      "group": "C03",
+      "kind": "pdu",
+      "start": 1,
+      "quantity": 1,
+      "watts": 0
+    }
+  ]
+}

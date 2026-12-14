@@ -1,0 +1,17 @@
+{
+  "id": "process-ribbon-figure-eight-loops",
+  "title": "Process · one ribbon tied into alternating loops · real over-under crossings · reverse face shaded where the ribbon turns back · icon in each loop's eye · numbered step labels above and below",
+  "description": "A single ribbon runs from a notched tail to an arrowhead, tying itself into one loop per step, the loops alternately above and below the line so neighbouring loops pair into figure-eights. At each loop's crossing the later pass runs over the earlier one with a gap edge and a contact shadow, and the ribbon darkens to its reverse face where it travels back over the loop's crown. Each step's color blends into the next along the ribbon, each loop's eye holds the step's icon, and a short stem leads from each crown to a numbered pill, the step's title and its description.",
+  "usageNote": "Use for three to six connected steps that each carry on from the last: interlinked delivery phases, customer onboarding, handovers between teams, a continuous improvement plan, a supply chain from sourcing to delivery. Equal loops show order only, never duration or effort. Not for cycles that return to the start, branching processes, dated timelines that need a time scale, or comparisons.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "process-ribbon-figure-eight-loops.jsx",
+  "publication": {
+    "runId": "20261128T160841741Z-a202a5f1e8e6",
+    "reviewId": "20261128T163415342Z-b1f0dbb90250",
+    "draftSha256": "1e66066783dc0f5a52304bcb113c77c99c9d69d73b61eaa1d75d6c056b8d366f",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "stages": [
+    {
+      "title": "Received",
+      "count": 9007199254740991
+    },
+    {
+      "title": "Reviewed",
+      "count": 9007199254740991
+    },
+    {
+      "title": "Completed",
+      "count": 9007199254740991
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "How hard learners found the statistics module",
+  "subtext": "Illustrative end-of-module survey counts · neutral answers centered",
+  "categories": [
+    "Year-two engineering set",
+    "Taught masters in design",
+    "Part-time evening course"
+  ],
+  "unit": "learners (n)",
+  "series": [
+    {
+      "name": "Much harder than I had hoped",
+      "kind": "lowest",
+      "values": [
+        1250,
+        40,
+        7
+      ]
+    },
+    {
+      "name": "Rather harder than I'd hoped",
+      "kind": "lower",
+      "values": [
+        3480,
+        120,
+        19
+      ]
+    },
+    {
+      "name": "About as hard as I'd thought",
+      "kind": "neutral",
+      "values": [
+        5021,
+        95,
+        33
+      ]
+    },
+    {
+      "name": "Rather easier than I'd hoped",
+      "kind": "higher",
+      "values": [
+        2210,
+        61,
+        12
+      ]
+    },
+    {
+      "name": "Much easier than I had hoped",
+      "kind": "highest",
+      "values": [
+        999,
+        14,
+        3
+      ]
+    }
+  ]
+}

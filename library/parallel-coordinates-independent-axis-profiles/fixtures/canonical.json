@@ -1,0 +1,41 @@
+{
+  "title": "Illustrative service profiles on independent scales",
+  "axes": [
+    {
+      "label": "Duration",
+      "unit": "minutes",
+      "start": 0,
+      "end": 60
+    },
+    {
+      "label": "Handled enquiries",
+      "unit": "per week",
+      "start": 0,
+      "end": 1000
+    },
+    {
+      "label": "Cost",
+      "unit": "EUR",
+      "start": 0,
+      "end": 100
+    }
+  ],
+  "series": [
+    {
+      "name": "Current service",
+      "values": [
+        30,
+        600,
+        60
+      ]
+    },
+    {
+      "name": "Proposed service",
+      "values": [
+        20,
+        800,
+        45
+      ]
+    }
+  ]
+}

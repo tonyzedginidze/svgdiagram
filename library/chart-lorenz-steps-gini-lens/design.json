@@ -1,0 +1,16 @@
+{
+  "id": "chart-lorenz-steps-gini-lens",
+  "title": "Chart · Lorenz curve of solid columns, width population share, sloped tops at cumulative amount share · raised inequality lens under the equality line · derived Gini and top-group share",
+  "description": "Four to ten groups, sorted from lowest to highest amount per member, stand as front-view solid columns on a square percent plot: each column is as wide as its share of the population and its lit sloped top climbs from the previous cumulative amount share to its own, so the tops trace the Lorenz curve. The lens between that curve and the crisp equality diagonal stands on the columns as its own raised solid. A headline in the empty triangle gives the derived Gini coefficient and the top group's population and amount shares; a numbered ruler under the axis ties each column to a key of exact rounded shares.",
+  "usageNote": "Use for how unevenly one amount is spread over a population in groups: revenue across customer tiers, income or wealth across deciles, usage across user segments, sales across stores. Groups are sorted by amount per member and the Gini coefficient is computed from the grouped data, so it understates inequality within groups. Not for amounts that can be negative, for comparing several populations, or for time series.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-lorenz-steps-gini-lens.jsx",
+  "publication": {
+    "runId": "20261210T202723813Z-66de23eb36c7",
+    "reviewId": "20261210T203011214Z-14ab2d83654c",
+    "draftSha256": "17fdfd1bad818f99db32e167b61b515f2b4fea3a310e57cb3d765c2fcb35e0a3",
+    "fontId": "inter"
+  }
+}

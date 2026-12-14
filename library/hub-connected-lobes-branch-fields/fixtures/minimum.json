@@ -1,0 +1,21 @@
+{
+  "center": "A",
+  "branches": [
+    {
+      "name": "A",
+      "description": "A"
+    },
+    {
+      "name": "B",
+      "description": "A"
+    },
+    {
+      "name": "C",
+      "description": "A"
+    },
+    {
+      "name": "D",
+      "description": "A"
+    }
+  ]
+}

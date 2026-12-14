@@ -1,0 +1,37 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "suffix": "Étude",
+  "inlet": {
+    "label": "Entrée à Montréal",
+    "value": 64,
+    "description": "Clôture à Genève : vérifié auprès de l’équipe chargée du dossier"
+  },
+  "loops": [
+    {
+      "label": "Équipe de Zürich",
+      "value": 14,
+      "description": "Équipe de Zürich : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "label": "Dépôt à Łódź",
+      "value": 22,
+      "description": "Dépôt à Łódź : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "label": "Relève à İzmir",
+      "value": 18,
+      "description": "Relève à İzmir : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "label": "Entrepôt à Malmö",
+      "value": 30,
+      "description": "Entrepôt à Malmö : vérifié auprès de l’équipe chargée du dossier"
+    }
+  ],
+  "outlet": {
+    "label": "Déchets à Liège",
+    "value": 26,
+    "description": "Comptes à Montréal : vérifié auprès de l’équipe chargée du dossier"
+  }
+}

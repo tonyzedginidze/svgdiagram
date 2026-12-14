@@ -1,0 +1,17 @@
+{
+  "id": "process-triple-loop-arrows",
+  "title": "Process · triple braided circular arrows · central core loop · alternating captions",
+  "description": "Three connected circular arrow loops woven through a larger central ring with braided overpasses, inner icon medallions, and alternating top-bottom-top stage captions.",
+  "usageNote": "Use for a three-stage iterative process or continuous cycle where two outer loops feed into and out of a central core stage, such as discovery-build-measure, plan-execute-review, or attract-convert-retain. Not for linear timelines with more than three stages, hierarchies, or quantitative charts.",
+  "categories": [
+    "process",
+    "cycle"
+  ],
+  "sourceFile": "process-triple-loop-arrows.jsx",
+  "publication": {
+    "runId": "20261129T194808997Z-b797ecab3480",
+    "reviewId": "20261129T200353903Z-205242b5f683",
+    "draftSha256": "3abd6784c65933b62225ec1b7625c1e94b206b3b086cc5eebba564ab0e14c67d",
+    "fontId": "inter"
+  }
+}

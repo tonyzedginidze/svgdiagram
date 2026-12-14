@@ -1,0 +1,36 @@
+{
+  "title": "Where each franc goes across seven services in the illustrative municipal budget",
+  "subtext": "A fictional municipal budget allocates each franc among maintenance, local services and capital investment in the region",
+  "center": "CHF1.–",
+  "unit": "centime(s)",
+  "segments": [
+    {
+      "label": "Safe drinking water services",
+      "value": 25
+    },
+    {
+      "label": "Municipal street maintenance",
+      "value": 24
+    },
+    {
+      "label": "Environmental health reviews",
+      "value": 18
+    },
+    {
+      "label": "Seasonal settlement services",
+      "value": 12
+    },
+    {
+      "label": "Public open space operations",
+      "value": 9
+    },
+    {
+      "label": "Local public health services",
+      "value": 7
+    },
+    {
+      "label": "Infrastructure capital costs",
+      "value": 5
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "subject": {
+    "title": "A",
+    "description": "B"
+  },
+  "outcome": {
+    "title": "A",
+    "description": "B"
+  },
+  "steps": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "D",
+      "description": "E",
+      "icon": "tabler:calculator"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Business needs and the specific commitments from the fulfilment partner",
+  "subtext": "Each strap joins a service requirement to the promised change in how the partner handles those customer orders.",
+  "leftLabel": "Our needs implementation",
+  "rightLabel": "Core partner commitments",
+  "rows": [
+    {
+      "left": {
+        "title": "Local faster delivery review",
+        "description": "Customers expect next-day delivery in every major city during the spring rollout"
+      },
+      "right": {
+        "title": "Regional hubs implementation",
+        "description": "Twelve fulfilment hubs within two hours of each city across the partner network."
+      }
+    },
+    {
+      "left": {
+        "title": "Independent stock visibility",
+        "description": "Store teams cannot see warehouse stock in real time at quarter end for the pilot"
+      },
+      "right": {
+        "title": "Global shared inventory feed",
+        "description": "Live stock levels pushed to our store app every minute during the spring rollout"
+      }
+    },
+    {
+      "left": {
+        "title": "Easier returns consolidation",
+        "description": "Returns take nine days to reach a shelf again after the end of the pilot period."
+      },
+      "right": {
+        "title": "Enterprise reverse logistics",
+        "description": "Courier pickup at the door and grading at the nearest hub in the quarterly plan."
+      }
+    },
+    {
+      "left": {
+        "title": "Seasonal peaks consolidation",
+        "description": "Order volume triples from November to January after the end of the pilot period."
+      },
+      "right": {
+        "title": "Enterprise flexible capacity",
+        "description": "Temporary staff and extra vans booked six weeks ahead during the spring rollout."
+      }
+    },
+    {
+      "left": {
+        "title": "Local lower carbon portfolio",
+        "description": "Board target to halve delivery emissions before the next partner accounts renew."
+      },
+      "right": {
+        "title": "Electric fleet consolidation",
+        "description": "Electric vans on all urban routes, reported quarterly during the spring rollout."
+      }
+    },
+    {
+      "left": {
+        "title": "Retail partner notifications",
+        "description": "Teams need to alert customers promptly when a delivery changes after each review"
+      },
+      "right": {
+        "title": "EU delivery exception alerts",
+        "description": "Regional managers review demand and delivery constraints before the next release"
+      }
+    }
+  ]
+}

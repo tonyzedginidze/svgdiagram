@@ -1,0 +1,19 @@
+{
+  "suffix": "days",
+  "stages": [
+    {
+      "label": "Receive",
+      "duration": 0
+    },
+    {
+      "label": "Approve",
+      "duration": 0,
+      "wait": 2
+    },
+    {
+      "label": "Release",
+      "duration": 0,
+      "wait": 3
+    }
+  ]
+}

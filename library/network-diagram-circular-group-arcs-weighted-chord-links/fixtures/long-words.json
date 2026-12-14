@@ -1,0 +1,63 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Interdepartmental requests",
+  "nodes": [
+    {
+      "id": "telecommunications",
+      "name": "Telecommunications",
+      "group": "Telecommunications"
+    },
+    {
+      "id": "electromechanical",
+      "name": "Electromechanical",
+      "group": "Telecommunications"
+    },
+    {
+      "id": "instrumentation",
+      "name": "Instrumentation",
+      "group": "Telecommunications"
+    },
+    {
+      "id": "configuration-management",
+      "name": "Configuration controls",
+      "group": "Configuration services"
+    },
+    {
+      "id": "industrial-inspections",
+      "name": "Industrial inspections",
+      "group": "Configuration services"
+    },
+    {
+      "id": "authentication",
+      "name": "Authentication",
+      "group": "Configuration services"
+    }
+  ],
+  "edges": [
+    {
+      "from": "telecommunications",
+      "to": "electromechanical",
+      "value": 1
+    },
+    {
+      "from": "electromechanical",
+      "to": "instrumentation",
+      "value": 1
+    },
+    {
+      "from": "instrumentation",
+      "to": "configuration-management",
+      "value": 1
+    },
+    {
+      "from": "configuration-management",
+      "to": "industrial-inspections",
+      "value": 1
+    },
+    {
+      "from": "industrial-inspections",
+      "to": "authentication",
+      "value": 1
+    }
+  ]
+}

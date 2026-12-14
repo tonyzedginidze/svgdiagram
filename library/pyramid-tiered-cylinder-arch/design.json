@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-tiered-cylinder-arch",
+  "title": "Pyramid · symmetric 3D cylinder arch · shoulder-stacked discs · linked callouts",
+  "description": "Three or five overlapping 3D cylindrical discs rising symmetrically from outer base tiers to an elevated central apex, with lit elliptical top decks carrying icons, shaded curved walls carrying step indices, shoulder-clipped cast shadows, and balanced callout cards linked to each disc.",
+  "usageNote": "Use for a three- or five-stage symmetric arc, buildup-peak-delivery progression, or tiered pyramid where outer foundations support an elevated central climax or core goal. Not for branching workflows, even-numbered lists, or quantitative charts.",
+  "categories": [
+    "pyramid",
+    "process"
+  ],
+  "sourceFile": "pyramid-tiered-cylinder-arch.jsx",
+  "publication": {
+    "runId": "20261201T223512135Z-c70067909bf1",
+    "reviewId": "20261201T224051674Z-69c3281edd71",
+    "draftSha256": "44455766f6282217d0e1112f5c4581a4a70a9ef48a4bb3d82fc3dc188b8af99a",
+    "fontId": "inter"
+  }
+}

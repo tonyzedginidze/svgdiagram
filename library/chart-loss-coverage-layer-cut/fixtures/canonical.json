@@ -1,0 +1,25 @@
+{
+  "title": "Coverage caps at 60 even as the loss increases",
+  "subtext": "Illustrative per-event reimbursement · USD thousands",
+  "unit": "USD K",
+  "retention": 20,
+  "limit": 60,
+  "claims": [
+    {
+      "label": "Minor repair",
+      "lossAmount": 12
+    },
+    {
+      "label": "Parts damage",
+      "lossAmount": 56
+    },
+    {
+      "label": "Replacement",
+      "lossAmount": 82
+    },
+    {
+      "label": "Full rebuild",
+      "lossAmount": 116
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Illustrative ancestry with missing records",
+  "people": [
+    {
+      "id": "p",
+      "name": "Clara"
+    },
+    {
+      "id": "a",
+      "name": "Erik"
+    },
+    {
+      "id": "b",
+      "name": "Maria"
+    },
+    {
+      "id": "c",
+      "name": "Johan"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a",
+        "b"
+      ],
+      "children": [
+        "p"
+      ]
+    },
+    {
+      "parents": [
+        "c"
+      ],
+      "children": [
+        "a"
+      ]
+    }
+  ]
+}

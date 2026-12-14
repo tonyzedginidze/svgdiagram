@@ -1,0 +1,16 @@
+{
+  "id": "chart-stacked-bars-horizontal",
+  "title": "Stacked bars · horizontal segments",
+  "description": "Compare 2–4 additive nonnegative series over 2–6 distinct supplied categories as horizontal stacked bars. Each series has a distinct name up to 28 characters, each category up to 24, with exactly one finite nonnegative value per category. Segments must share a unit and form a meaningful sum. Preserve zero segments and category and series order.",
+  "usageNote": "Compare 2–4 additive nonnegative series over 2–6 distinct supplied categories as horizontal stacked bars. Each series has a distinct name up to 28 characters, each category up to 24, with exactly one finite nonnegative value per category. Segments must share a unit and form a meaningful sum. Preserve zero segments and category and series order.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-stacked-bars-horizontal.jsx",
+  "publication": {
+    "runId": "20261011T091245049Z-a13da126c2ee",
+    "reviewId": "20261011T172541680Z-8630746feedc",
+    "draftSha256": "1d9062d4c9528194fdf33329edf1d96a84c41a2fb90ef7ec0a1891226a643e55",
+    "fontId": "inter"
+  }
+}

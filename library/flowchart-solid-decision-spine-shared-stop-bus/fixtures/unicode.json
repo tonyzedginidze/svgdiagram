@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "scope",
+      "kind": "decision",
+      "title": "Demande recevable ?"
+    },
+    {
+      "id": "brief",
+      "kind": "decision",
+      "title": "Dossier complété ?"
+    },
+    {
+      "id": "owner",
+      "kind": "decision",
+      "title": "Référent désigné ?"
+    },
+    {
+      "id": "ready",
+      "kind": "complete",
+      "title": "Démarrer le projet"
+    },
+    {
+      "id": "hold",
+      "kind": "halt",
+      "title": "Réviser la demande"
+    }
+  ],
+  "edges": [
+    {
+      "from": "scope",
+      "to": "brief",
+      "label": "Confirmé"
+    },
+    {
+      "from": "scope",
+      "to": "hold",
+      "label": "À revoir"
+    },
+    {
+      "from": "brief",
+      "to": "owner",
+      "label": "Confirmé"
+    },
+    {
+      "from": "brief",
+      "to": "hold",
+      "label": "À revoir"
+    },
+    {
+      "from": "owner",
+      "to": "ready",
+      "label": "Confirmé"
+    },
+    {
+      "from": "owner",
+      "to": "hold",
+      "label": "À revoir"
+    }
+  ]
+}

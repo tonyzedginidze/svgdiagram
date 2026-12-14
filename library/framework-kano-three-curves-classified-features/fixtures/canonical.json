@@ -1,0 +1,24 @@
+{
+  "title": "Food delivery app features by Kano class",
+  "subtext": "Illustrative classification from customer interviews",
+  "features": [
+    { "label": "Accurate orders", "kind": "must-be" },
+    { "label": "Secure payment", "kind": "must-be" },
+    { "label": "Hot food on arrival", "kind": "must-be" },
+    { "label": "Delivery speed", "kind": "performance" },
+    { "label": "Restaurant choice", "kind": "performance" },
+    { "label": "Low delivery fee", "kind": "performance" },
+    { "label": "Live courier map", "kind": "attractive" },
+    { "label": "Group ordering", "kind": "attractive" },
+    { "label": "Surprise rewards", "kind": "attractive" },
+    { "label": "App color themes", "kind": "indifferent" }
+  ],
+  "xAxis": { "label": "Implementation", "low": "Absent", "high": "Fully implemented" },
+  "yAxis": { "label": "Satisfaction", "low": "Dissatisfied", "high": "Delighted" },
+  "kinds": [
+    { "kind": "must-be", "name": "Must-be", "description": "Expected; absence dissatisfies" },
+    { "kind": "performance", "name": "Performance", "description": "More is better" },
+    { "kind": "attractive", "name": "Attractive", "description": "Unexpected; presence delights" },
+    { "kind": "indifferent", "name": "Indifferent", "description": "No effect on satisfaction" }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "unit": "$",
+  "cohorts": [
+    {
+      "label": "A"
+    },
+    {
+      "label": "B"
+    },
+    {
+      "label": "C"
+    }
+  ],
+  "observations": [
+    {
+      "cohort": "A",
+      "ageIndex": 1,
+      "value": 0.001
+    },
+    {
+      "cohort": "A",
+      "ageIndex": 2,
+      "value": 0.001
+    },
+    {
+      "cohort": "A",
+      "ageIndex": 3,
+      "value": 0.001
+    },
+    {
+      "cohort": "B",
+      "ageIndex": 1,
+      "value": 0.001
+    },
+    {
+      "cohort": "B",
+      "ageIndex": 2,
+      "value": 0.001
+    },
+    {
+      "cohort": "C",
+      "ageIndex": 1,
+      "value": 0.001
+    }
+  ]
+}

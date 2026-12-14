@@ -1,0 +1,46 @@
+{
+  "title": "Five fixed-offset schedules share no staffed interval",
+  "subtext": "Illustrative support schedule with independently declared offsets and working windows for all sites",
+  "sites": [
+    {
+      "label": "North Atlantic desk A",
+      "latitude": 85,
+      "longitude": -66,
+      "offsetMinutes": -240,
+      "startMinute": 540,
+      "endMinute": 660
+    },
+    {
+      "label": "Support desk Auckland",
+      "latitude": -36.85,
+      "longitude": 174.76,
+      "offsetMinutes": 780,
+      "startMinute": 600,
+      "endMinute": 990
+    },
+    {
+      "label": "Central dispatch desk",
+      "latitude": 39.1,
+      "longitude": -94.58,
+      "offsetMinutes": -360,
+      "startMinute": 0,
+      "endMinute": 1440
+    },
+    {
+      "label": "Remote monitoring hub",
+      "latitude": -85,
+      "longitude": 180,
+      "offsetMinutes": 840,
+      "startMinute": 1439,
+      "endMinute": 0
+    },
+    {
+      "label": "Southern weather desk",
+      "latitude": -24,
+      "longitude": -180,
+      "offsetMinutes": -720,
+      "startMinute": 1020,
+      "endMinute": 1320
+    }
+  ]
+}

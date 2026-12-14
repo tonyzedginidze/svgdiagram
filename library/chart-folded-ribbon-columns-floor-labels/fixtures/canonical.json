@@ -1,0 +1,12 @@
+{
+  "title": "Annual recurring revenue by product",
+  "subtext": "Fiscal 2025, in US dollars",
+  "prefix": "$",
+  "suffix": "M",
+  "bars": [
+    { "label": "Analytics", "value": 4.2 },
+    { "label": "Payments", "value": 6.8 },
+    { "label": "Identity", "value": 2.9 },
+    { "label": "Messaging", "value": 5.1 }
+  ]
+}

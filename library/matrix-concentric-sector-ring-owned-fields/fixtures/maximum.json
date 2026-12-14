@@ -1,0 +1,115 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "center": "Enterprise participation",
+  "rows": [
+    {
+      "name": "Customer assurance"
+    },
+    {
+      "name": "Service operations"
+    },
+    {
+      "name": "Account operations"
+    },
+    {
+      "name": "Channel operations"
+    }
+  ],
+  "columns": [
+    {
+      "name": "Delivery readiness"
+    },
+    {
+      "name": "Delivery assurance"
+    },
+    {
+      "name": "Quarterly planning"
+    },
+    {
+      "name": "Quarterly services"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "label": "Operational services"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "label": "Operational outreach"
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "label": "Operational programs"
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "label": "Operational research"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "label": "Operational response"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "label": "Operational capacity"
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "label": "Strategic operations"
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "label": "International review"
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "label": "Cross-regional teams"
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "label": "North American teams"
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "label": "Local communications"
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "label": "Local implementation"
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "label": "Urban communications"
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "label": "Urban implementation"
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "label": "Rural communications"
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "label": "Rural implementation"
+    }
+  ]
+}

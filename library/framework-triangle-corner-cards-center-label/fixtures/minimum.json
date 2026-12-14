@@ -1,0 +1,17 @@
+{
+  "center": "X",
+  "poles": [
+    {
+      "title": "A",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:bulb"
+    }
+  ]
+}

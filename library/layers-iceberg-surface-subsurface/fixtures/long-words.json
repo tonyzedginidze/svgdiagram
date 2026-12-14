@@ -1,0 +1,44 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+  "aboveLabel": "Geschäftsanforderungen",
+  "belowLabel": "Wettbewerbsbeobachtung",
+  "cards": [
+    {
+      "layer": "above",
+      "title": "Schnittstellenkoordination",
+      "description": "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit",
+      "icon": "tabler:coin"
+    },
+    {
+      "layer": "above",
+      "title": "Verfügbarkeitsüberwachung",
+      "description": "Kundenbindungswahrscheinlichkeit/Telekommunikationsinfrastruktur",
+      "icon": "tabler:layout-dashboard"
+    },
+    {
+      "layer": "below",
+      "title": "Lieferantenkommunikation",
+      "description": "Telekommunikationsinfrastruktur/Geschäftsprozessmodellierung",
+      "icon": "tabler:database"
+    },
+    {
+      "layer": "below",
+      "title": "Unternehmensentwicklung",
+      "description": "Geschäftsprozessmodellierung/Rückverfolgbarkeitsanforderungen",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "layer": "below",
+      "title": "Geschäftsanforderungen",
+      "description": "Schnittstellenkoordination/Kundenbindungswahrscheinlichkeit",
+      "icon": "tabler:activity"
+    },
+    {
+      "layer": "below",
+      "title": "Wettbewerbsbeobachtung",
+      "description": "Verfügbarkeitsüberwachung/Telekommunikationsinfrastruktur",
+      "icon": "tabler:users-group"
+    }
+  ]
+}

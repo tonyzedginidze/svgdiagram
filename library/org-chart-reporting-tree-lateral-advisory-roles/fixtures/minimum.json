@@ -1,0 +1,61 @@
+{
+  "label": "x",
+  "valueLabel": "x",
+  "leader": {
+    "id": "A",
+    "role": "x",
+    "icon": "tabler:briefcase"
+  },
+  "people": [
+    {
+      "id": "B",
+      "parent": "A",
+      "role": "x",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "id": "C",
+      "parent": "A",
+      "role": "x",
+      "icon": "tabler:coin"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "D",
+      "parent": "A",
+      "role": "x",
+      "icon": "tabler:headset"
+    },
+    {
+      "id": "E",
+      "parent": "A",
+      "role": "x",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "F",
+      "parent": "D",
+      "role": "x",
+      "icon": "tabler:headset"
+    },
+    {
+      "id": "G",
+      "parent": "D",
+      "role": "x",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "H",
+      "parent": "E",
+      "role": "x",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "I",
+      "parent": "E",
+      "role": "x",
+      "icon": "tabler:palette"
+    }
+  ]
+}

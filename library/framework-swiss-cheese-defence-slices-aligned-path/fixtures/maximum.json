@@ -1,0 +1,28 @@
+{
+  "title": "Illustrative controls failed to stop a phishing email before customer data leaks",
+  "subtext": "A hypothetical incident traces each malicious email through five separate safeguards and the weaknesses in each of them.",
+  "threat": "Suspicious incoming messages",
+  "loss": "Unauthorized data disclosure",
+  "layers": [
+    {
+      "name": "Inbound message filter",
+      "description": "The new sender domain was not yet included on the block list"
+    },
+    {
+      "name": "Staff security lessons",
+      "description": "The latest training session did not cover this type of email"
+    },
+    {
+      "name": "Two-factor login check",
+      "description": "The legacy app was exempt from two-factor login requirements"
+    },
+    {
+      "name": "Account access control",
+      "description": "The shared account could read every customer record in store"
+    },
+    {
+      "name": "Monitoring and replies",
+      "description": "Alerts on unusual downloads were not enabled for the account"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "One data literacy course adapted so each learner group practises on its own work",
+  "subtext": "Illustrative training plan: the shared basis stays the same, while the format, focus and practice tasks change per group",
+  "subjectLabel": "Shared course foundation",
+  "branchLabel": "Learner group and its format",
+  "detailLabel": "Tailored focus and practice task",
+  "subject": {
+    "title": "Data literacy course for all employees",
+    "description": "Core ideas every learner group shares before applying them in daily work",
+    "icon": "tabler:chart-dots"
+  },
+  "branches": [
+    {
+      "name": "Frontline customer service teams",
+      "title": "Read a dashboard before each customer call and explain one trend",
+      "description": "Practice with real support metrics and a short weekly reflection on what changed",
+      "label": "Weekly 45-minute lunch class"
+    },
+    {
+      "name": "Finance and procurement analysts",
+      "title": "Reconcile two reports and explain where their totals diverge now",
+      "description": "Use last quarter's spend extracts and compare the totals across two ledger views",
+      "label": "Self-paced modules + clinics"
+    },
+    {
+      "name": "Regional operation team managers",
+      "title": "Turn one weekly metric into a decision with a clear owner for it",
+      "description": "Take a live team metric and agree one action with a named owner before next week",
+      "label": "Monthly cohorts with mentors"
+    },
+    {
+      "name": "People and culture team partners",
+      "title": "Explain survey results to the team without overstating any shift",
+      "description": "Work from anonymised survey samples and rehearse short and careful team briefing",
+      "label": "Paired coaching over 6 weeks"
+    }
+  ]
+}

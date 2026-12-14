@@ -1,0 +1,52 @@
+{
+  "title": "Rechtsschutzversicherungsgesellschaften",
+  "subtext": "Rechtsschutzversicherungsgesellschaften",
+  "stages": [
+    {
+      "title": "Produktentwicklung",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Global sales group",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Local sales groups",
+      "icon": "tabler:palette"
+    },
+    {
+      "title": "Local sales office",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Local sales review",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "title": "Local support team",
+      "icon": "tabler:shield-check"
+    }
+  ],
+  "rounds": [
+    {
+      "title": "Kundenbetreuungsstrategie",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    },
+    {
+      "title": "Global service development",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    },
+    {
+      "title": "Global research operations",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    },
+    {
+      "title": "Global research management",
+      "description": "Rechtsschutzversicherungsgesellschaften"
+    }
+  ],
+  "center": "Infrastructure-as-code",
+  "outcome": {
+    "title": "Geschäftsprozessoptimierung"
+  }
+}

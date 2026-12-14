@@ -1,0 +1,21 @@
+{
+  "beforeLabel": "Before",
+  "afterLabel": "After",
+  "totalLabel": "Total",
+  "unit": "orders",
+  "rows": [
+    {
+      "id": "a",
+      "title": "Direct",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "id": "b",
+      "title": "Partner",
+      "before": 0,
+      "after": 3
+    }
+  ],
+  "subtext": "Illustrative boundary observations; preserve the supplied values."
+}

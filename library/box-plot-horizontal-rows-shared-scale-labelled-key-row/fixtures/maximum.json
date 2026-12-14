@@ -1,0 +1,64 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Annual base pay by role tier",
+  "groups": [
+    {
+      "name": "Junior Customer Account Lead",
+      "start": 40,
+      "lowerQuartile": 45,
+      "median": 50,
+      "upperQuartile": 65,
+      "end": 80
+    },
+    {
+      "name": "Senior Customer Account Lead",
+      "start": 50,
+      "lowerQuartile": 65,
+      "median": 70,
+      "upperQuartile": 80,
+      "end": 105
+    },
+    {
+      "name": "Junior Product Research Lead",
+      "start": 45,
+      "lowerQuartile": 55,
+      "median": 60,
+      "upperQuartile": 75,
+      "end": 100
+    },
+    {
+      "name": "Senior Product Research Lead",
+      "start": 55,
+      "lowerQuartile": 60,
+      "median": 75,
+      "upperQuartile": 90,
+      "end": 115
+    },
+    {
+      "name": "Regional Field Services Lead",
+      "start": 50,
+      "lowerQuartile": 70,
+      "median": 80,
+      "upperQuartile": 95,
+      "end": 110
+    },
+    {
+      "name": "Global Field Operations Lead",
+      "start": 65,
+      "lowerQuartile": 80,
+      "median": 95,
+      "upperQuartile": 115,
+      "end": 150
+    },
+    {
+      "name": "Enterprise Pricing Team Lead",
+      "start": 60,
+      "lowerQuartile": 77,
+      "median": 95,
+      "upperQuartile": 110,
+      "end": 140
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "K per person"
+}

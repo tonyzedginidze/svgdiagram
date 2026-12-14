@@ -1,0 +1,36 @@
+{
+  "title": "Small leaks add up à Zürich",
+  "subtext": "Monthly revenue leakage from billing errors, against the year's write-off tolerance à Łódź",
+  "observations": [
+    {
+      "label": "Jan à İzmir",
+      "value": 18
+    },
+    {
+      "label": "Feb à Québec",
+      "value": 22
+    },
+    {
+      "label": "Mar à Genève",
+      "value": 17
+    },
+    {
+      "label": "Apr à Liège",
+      "value": 26
+    },
+    {
+      "label": "May à Malmö",
+      "value": 24
+    },
+    {
+      "label": "Jun à Bogotá",
+      "value": 31
+    }
+  ],
+  "capacity": 250,
+  "capacityLabel": "Write-off tolerance à Kraków",
+  "valueLabel": "Revenue leaked à São Paulo",
+  "timeUnit": "Tromsø",
+  "prefix": "€",
+  "suffix": "millón"
+}

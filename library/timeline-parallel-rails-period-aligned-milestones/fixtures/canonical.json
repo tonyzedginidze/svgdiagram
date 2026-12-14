@@ -1,0 +1,60 @@
+{
+  "title": "Example product delivery milestones",
+  "subtext": "Illustrative milestone placements across client, platform and partner teams",
+  "laneLabel": "Tracks",
+  "lanes": [
+    "Product & Mobile",
+    "Platform & Infra",
+    "Growth & Marketing"
+  ],
+  "periods": [
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026"
+  ],
+  "milestones": [
+    {
+      "lane": "Product & Mobile",
+      "period": "Q1 2026",
+      "title": "iOS Beta Release",
+      "description": "Internal testing for core workspace features",
+      "icon": "tabler:device-mobile"
+    },
+    {
+      "lane": "Product & Mobile",
+      "period": "Q2 2026",
+      "title": "Android Public Launch",
+      "description": "Full release on Play Store with push notifications",
+      "icon": "tabler:brand-android"
+    },
+    {
+      "lane": "Platform & Infra",
+      "period": "Q1 2026",
+      "title": "Multi-Region DB",
+      "description": "PostgreSQL replication across global edge clusters",
+      "icon": "thesvg-color:postgresql"
+    },
+    {
+      "lane": "Platform & Infra",
+      "period": "Q3 2026",
+      "title": "API Gateway v2",
+      "description": "Rate limiting, OAuth2 security, and gRPC routing",
+      "icon": "tabler:server"
+    },
+    {
+      "lane": "Growth & Marketing",
+      "period": "Q2 2026",
+      "title": "Self-Serve Billing",
+      "description": "Stripe integration for automated subscription tier upgrades",
+      "icon": "thesvg-color:stripe"
+    },
+    {
+      "lane": "Growth & Marketing",
+      "period": "Q4 2026",
+      "title": "Partner Program",
+      "description": "Affiliate network and enterprise co-marketing campaign",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

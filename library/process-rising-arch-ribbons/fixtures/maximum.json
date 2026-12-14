@@ -1,0 +1,31 @@
+{
+  "title": "An illustrative value proposition matches a repair offer with a customer profile",
+  "subtext": "Illustrative annual revenues for five regional teams, ranked from highest to lowest for the current full reporting year.",
+  "steps": [
+    {
+      "title": "Build regular engagement",
+      "description": "Train administrators and open the first live customer workspace each day",
+      "icon": "tabler:shield"
+    },
+    {
+      "title": "Prompt adoption by teams",
+      "description": "Guided setup helps new teams reach first value within their opening week",
+      "icon": "tabler:heart"
+    },
+    {
+      "title": "Customer customer skills",
+      "description": "Revise growth proposals and make the results available to delivery leads",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Connect CRM and invoices",
+      "description": "The expected keyboard paths and focus behavior across interface controls",
+      "icon": "tabler:link"
+    },
+    {
+      "title": "Forecast renewal revenue",
+      "description": "Per-token inference invoices and seat licenses shown on monthly budgets.",
+      "icon": "tabler:currency-dollar"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Internationalization-localization-pipeline",
+  "subtext": "packages/authentication-authorization-middleware",
+  "steps": [
+    {
+      "title": "Datenschutzfolgenabschätzungen",
+      "description": "Rechtsschutzversicherungsgesellschaften prüfen den Zugriff auf Kundendaten",
+      "icon": "tabler:flag"
+    },
+    {
+      "title": "Zugriffsberechtigungsverwaltung",
+      "description": "https://example.com/access-control/authorization/audit-log/export",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Softwareentwicklungsprozesse",
+      "description": "Verantwortungsbewusstsein bei der Freigabe von Softwareänderungen",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Sicherheitsüberprüfungen",
+      "description": "Dokumentationsanforderungen für nachvollziehbare Systemänderungen",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

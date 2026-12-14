@@ -1,0 +1,54 @@
+{
+  "title": "Show where each capability is intended to move",
+  "subtext": "Illustrative scores · flat marks retain exact positions on a 0–100 floor",
+  "xAxis": {
+    "label": "Delivery readiness",
+    "unit": "score"
+  },
+  "yAxis": {
+    "label": "Customer value",
+    "unit": "score"
+  },
+  "xSplit": 50,
+  "ySplit": 50,
+  "quadrants": [
+    "Prepare",
+    "Prioritize",
+    "Reconsider",
+    "Sequence"
+  ],
+  "currentLabel": "Today",
+  "targetLabel": "Next state",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Service portal",
+      "x": 0,
+      "y": 100,
+      "destination": {
+        "x": 30,
+        "y": 100
+      }
+    },
+    {
+      "id": "B",
+      "label": "Shared knowledge",
+      "x": 0,
+      "y": 0,
+      "destination": {
+        "x": 40,
+        "y": 0
+      }
+    },
+    {
+      "id": "C",
+      "label": "Case routing",
+      "x": 100,
+      "y": 0,
+      "destination": {
+        "x": 100,
+        "y": 60
+      }
+    }
+  ]
+}

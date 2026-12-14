@@ -1,0 +1,32 @@
+{
+  "title": "Datenkreislauf für Zürich, Łódź und İzmir",
+  "subtext": "Cycle de vie des données · équipe Analytique 2026",
+  "center": "Données · Daten",
+  "stages": [
+    {
+      "title": "Erfassen in Zürich",
+      "description": "Sensoren in der Fabrik von Frau Müller senden Messwerte.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Przetwarzanie w Łodzi",
+      "description": "Paweł Wójcik bereinigt die Daten und prüft Ausreißer.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Analiz İzmir",
+      "description": "Çağla Öztürk erstellt Berichte für die Werksleitung.",
+      "icon": "tabler:chart-dots"
+    },
+    {
+      "title": "Décision à Genève",
+      "description": "Les résultats orientent la prochaine série de mesures.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Archivieren",
+      "description": "Rohdaten werden nach zwölf Monaten verschlüsselt archiviert.",
+      "icon": "tabler:archive"
+    }
+  ]
+}

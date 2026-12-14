@@ -1,0 +1,68 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "prefix": "USD",
+  "suffix": "New planning",
+  "bars": [
+    {
+      "label": "Service services",
+      "group": "Enterprise readiness",
+      "value": 1000
+    },
+    {
+      "label": "Service programs",
+      "group": "Enterprise readiness",
+      "value": 1001
+    },
+    {
+      "label": "Service research",
+      "group": "Enterprise readiness",
+      "value": 1002
+    },
+    {
+      "label": "Service response",
+      "group": "Enterprise readiness",
+      "value": 1003
+    },
+    {
+      "label": "Service capacity",
+      "group": "Enterprise readiness",
+      "value": 1004
+    },
+    {
+      "label": "Account planning",
+      "group": "Enterprise readiness",
+      "value": 1005
+    },
+    {
+      "label": "Service services",
+      "group": "Operational planning",
+      "value": 1006
+    },
+    {
+      "label": "Service programs",
+      "group": "Operational planning",
+      "value": 1007
+    },
+    {
+      "label": "Service research",
+      "group": "Operational planning",
+      "value": 1008
+    },
+    {
+      "label": "Service response",
+      "group": "Operational planning",
+      "value": 1009
+    },
+    {
+      "label": "Service capacity",
+      "group": "Operational planning",
+      "value": 1010
+    },
+    {
+      "label": "Account planning",
+      "group": "Operational planning",
+      "value": 1011
+    }
+  ]
+}

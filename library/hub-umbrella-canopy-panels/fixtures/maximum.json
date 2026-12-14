@@ -1,0 +1,50 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "satellites": [
+    {
+      "title": "Core workplace help desk",
+      "description": "Route staff calls to an engineer who stays responsible until the request closes.",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Set up employee handsets",
+      "description": "Install updates and erase lost devices after confirming ownership of the device.",
+      "icon": "tabler:device-laptop"
+    },
+    {
+      "title": "Endpoint threat response",
+      "description": "Review endpoint alerts and isolate compromised laptops before they cause damage.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Nightly file backup jobs",
+      "description": "Save shared files and show each month that the backup can restore a full folder.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Host business dashboards",
+      "description": "Run business applications under agreed uptime and support for teams in the pilot",
+      "icon": "tabler:cloud"
+    },
+    {
+      "title": "Software license control",
+      "description": "Assign software seats and reconcile unused subscriptions at renewal each quarter",
+      "icon": "tabler:license"
+    },
+    {
+      "title": "Office network telemetry",
+      "description": "Watch office switches and investigate drops on the wireless network each quarter",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Disaster recovery drills",
+      "description": "Rehearse moving local services to the standby instance during a quarterly drill.",
+      "icon": "tabler:device-laptop"
+    }
+  ],
+  "hub": {
+    "title": "Managed offices and remote teams",
+    "icon": "tabler:building-community"
+  }
+}

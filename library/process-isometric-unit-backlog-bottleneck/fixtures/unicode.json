@@ -1,0 +1,19 @@
+{
+  "title": "Tier-2 triage is holding up the support queue · Zürich",
+  "subtext": "Open tickets at the end of March · Łódź",
+  "unit": "tickets",
+  "timeUnit": "week",
+  "markValue": 10,
+  "backlog": {
+    "label": "Tickets à Zürich",
+    "count": 365
+  },
+  "constraint": {
+    "label": "Équipe à Łódź",
+    "capacity": 40
+  },
+  "passed": {
+    "label": "Traités à İzmir",
+    "count": 160
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Cash available to cover our commitments this year",
+  "subtext": "Runway sources against committed spend for the next 12 months",
+  "floats": [
+    {
+      "label": "Operating cash balance",
+      "value": 100
+    },
+    {
+      "label": "Contracted renewals",
+      "value": 98
+    },
+    {
+      "label": "Revolving credit line",
+      "value": 96
+    },
+    {
+      "label": "Liquid reserve account",
+      "value": 94
+    },
+    {
+      "label": "Short-term receivables",
+      "value": 92
+    }
+  ],
+  "commitments": [
+    {
+      "label": "Payroll and benefits",
+      "value": 90
+    },
+    {
+      "label": "Cloud hosting services",
+      "value": 88
+    },
+    {
+      "label": "Scheduled debt service",
+      "value": 86
+    },
+    {
+      "label": "Equipment lease costs",
+      "value": 84
+    },
+    {
+      "label": "Client care and sales",
+      "value": 82
+    }
+  ],
+  "capacityLabel": "Local runway sources",
+  "totalLabel": "Local committed burn",
+  "remainingLabel": "Uncommitted reserves",
+  "excessLabel": "Unfunded commitments",
+  "prefix": "USD",
+  "unit": "M"
+}

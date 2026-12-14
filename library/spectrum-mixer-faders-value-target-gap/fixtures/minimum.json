@@ -1,0 +1,27 @@
+{
+  "valueLabel": "A",
+  "targetLabel": "B",
+  "rows": [
+    {
+      "label": "C",
+      "low": "L",
+      "high": "H",
+      "value": 0,
+      "target": 0
+    },
+    {
+      "label": "D",
+      "low": "L",
+      "high": "H",
+      "value": 0,
+      "target": 0
+    },
+    {
+      "label": "E",
+      "low": "L",
+      "high": "H",
+      "value": 0,
+      "target": 0
+    }
+  ]
+}

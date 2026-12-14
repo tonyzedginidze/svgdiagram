@@ -1,0 +1,41 @@
+{
+  "title": "Illustrative business services",
+  "hub": {
+    "title": "Unternehmenssteuerung",
+    "description": "Informationssicherheitsmanagement und Verantwortungsübergabe",
+    "icon": "tabler:database"
+  },
+  "satellites": [
+    {
+      "title": "Kundenbetreuung",
+      "description": "Informationssicherheitsmanagement",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "title": "Produkt/Portfolio",
+      "description": "Unternehmenskommunikation",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "title": "Lieferketten",
+      "description": "Verantwortungsübertragung",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Dienstleistungen",
+      "description": "Kundenzufriedenheitsmessung",
+      "icon": "tabler:layout-dashboard"
+    },
+    {
+      "title": "Vertriebskanäle",
+      "description": "Qualitätsverbesserung",
+      "icon": "tabler:coin"
+    },
+    {
+      "title": "Betriebsführung",
+      "description": "Geschäftsprozessoptimierung",
+      "icon": "tabler:chart-dots"
+    }
+  ],
+  "subtext": "Measured long words remain complete"
+}

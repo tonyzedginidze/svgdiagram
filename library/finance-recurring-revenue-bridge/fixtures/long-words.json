@@ -1,0 +1,22 @@
+{
+  "title": "Reconcile telecommunications subscriptions after reclassification",
+  "subtext": "Illustrative reactivation/reclassification adjustments on a common basis",
+  "unit": "US dollars (USD)",
+  "beforeLabel": "Electromechanical tier",
+  "afterLabel": "Telecommunications tier",
+  "start": 21.123456789,
+  "rows": [
+    {
+      "label": "Electrophotometry expansion",
+      "delta": 2.01234567
+    },
+    {
+      "label": "Telecommunications upgrades",
+      "delta": 0.6182
+    },
+    {
+      "label": "Compatibility reactivation",
+      "delta": -5.2
+    }
+  ]
+}

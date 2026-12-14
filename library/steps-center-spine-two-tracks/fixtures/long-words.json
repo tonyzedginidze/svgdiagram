@@ -1,0 +1,34 @@
+{
+  "title": "Internationalization-configuration rollout: authentication-authorization",
+  "subtext": "github.com/organization/platform-infrastructure-configuration/continuous-deployment",
+  "tracks": [
+    "Datenschutzbeauftragte",
+    "Betriebsverantwortliche"
+  ],
+  "steps": [
+    {
+      "left": {
+        "title": "Datenschutzfolgenabschätzung",
+        "description": "Prüft Informationssicherheitsmanagementsysteme.",
+        "icon": "tabler:lock"
+      },
+      "right": {
+        "title": "Betriebssystemkonfiguration",
+        "description": "Dokumentiert Verantwortlichkeitszuordnungen.",
+        "icon": "tabler:git-merge"
+      }
+    },
+    {
+      "left": {
+        "title": "Internationalization-ready",
+        "description": "Verifies localization-resource-bundles.internationalization.json.",
+        "icon": "tabler:world"
+      },
+      "right": {
+        "title": "Observability-first-tooling",
+        "description": "Publishes dashboards at grafana.example.com/observability-overview.",
+        "icon": "tabler:chart-dots"
+      }
+    }
+  ]
+}

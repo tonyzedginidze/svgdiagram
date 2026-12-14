@@ -1,0 +1,26 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "hub": {
+    "label": "Leadership",
+    "description": "Markterschließungsstrategie im Lieferantenbewertungsverfahren"
+  },
+  "satellites": [
+    {
+      "label": "Learning",
+      "description": "Arbeitsablaufplanung im Lieferantenbewertungsverfahren"
+    },
+    {
+      "label": "Advising",
+      "description": "Bestandskundenbetreuung im Lieferantenbewertungsverfahren"
+    },
+    {
+      "label": "Decisive",
+      "description": "Verantwortungsübergabe im Lieferantenbewertungsverfahren"
+    },
+    {
+      "label": "Feedback",
+      "description": "Markterschließungsstrategie im Lieferantenbewertungsverfahren"
+    }
+  ]
+}

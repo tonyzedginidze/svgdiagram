@@ -1,0 +1,33 @@
+{
+  "title": "Every lost-time injury sat on 75 reported unsafe acts plan and verify the result",
+  "subtext": "Illustrative safety reports from one distribution centre, 2026 review before presenting the result to the steering group",
+  "unit": "reports",
+  "markValue": 1000000000,
+  "levels": [
+    {
+      "label": "International lost-time injuries",
+      "count": 3000000000,
+      "description": "Regional injuries that kept someone off work for a shift or more"
+    },
+    {
+      "label": "Medical treatment implementation",
+      "count": 12000000000,
+      "description": "Injuries plan before presenting the result to the steering group"
+    },
+    {
+      "label": "cases plan and verify the result",
+      "count": 25000000000,
+      "description": "Minor rollout before presenting the result to the steering group"
+    },
+    {
+      "label": "Near guide and verify the result",
+      "count": 40000000000,
+      "description": "Events review before presenting the result to the steering group"
+    },
+    {
+      "label": "Local unsafe acts and conditions",
+      "count": 100000000000,
+      "description": "Hazards and risky behaviour logged by floor teams implementation"
+    }
+  ]
+}

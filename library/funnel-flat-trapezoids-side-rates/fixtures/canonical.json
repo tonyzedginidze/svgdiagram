@@ -1,0 +1,30 @@
+{
+  "title": "B2B sales funnel",
+  "subtext": "Pipeline for the second quarter",
+  "stages": [
+    {
+      "title": "Website visitors",
+      "value": "48,200"
+    },
+    {
+      "title": "Leads",
+      "value": "3,860",
+      "rate": "8.0%"
+    },
+    {
+      "title": "Qualified leads",
+      "value": "1,240",
+      "rate": "32%"
+    },
+    {
+      "title": "Proposals",
+      "value": "412",
+      "rate": "33%"
+    },
+    {
+      "title": "Closed won",
+      "value": "96",
+      "rate": "23%"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Moving from central support to regional service desks in North America in August",
+  "subtext": "Example figures from the modeling exercise. The estimates are provided here for discussion at the next planning meeting.",
+  "stages": [
+    {
+      "description": "Core make the case for leaving the central queue",
+      "points": [
+        "Share backlog and churn data log",
+        "Name a pod lead per region owner",
+        "Hold listening sessions approval"
+      ]
+    },
+    {
+      "description": "Pilot move agents and tickets into regional pods",
+      "points": [
+        "Pilot two pods for six weeks log",
+        "Retrain on regional products log",
+        "Daily stand-ups on blockers desk"
+      ]
+    },
+    {
+      "description": "Enterprise lock the pod model into everyday work",
+      "points": [
+        "Rewrite targets around pods desk",
+        "Retire the central queue records",
+        "Recognise early adopters records"
+      ]
+    }
+  ],
+  "stageNames": [
+    "Unfreeze now",
+    "Change phase",
+    "Refreeze now"
+  ]
+}

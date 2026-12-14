@@ -1,0 +1,77 @@
+{
+  "title": "Kundenbeziehungsmanagement and Dienstleistungskoordination",
+  "subtext": "The Unternehmensarchitektur review also tracks quality-assurance/customer-relationship-management work",
+  "groups": [
+    {
+      "name": "Ressourcenbedarfsplanung"
+    },
+    {
+      "name": "Vertragsänderungsprozess"
+    },
+    {
+      "name": "Wissensmanagement-Review"
+    }
+  ],
+  "components": [
+    {
+      "group": "Ressourcenbedarfsplanung",
+      "title": "Kundenbeziehungsmanagement",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "group": "Ressourcenbedarfsplanung",
+      "title": "Qualitätssicherungsplanung",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "group": "Ressourcenbedarfsplanung",
+      "title": "Vertriebsgebietsverwaltung",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "group": "Ressourcenbedarfsplanung",
+      "title": "Produktentwicklungsplanung",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "group": "Vertragsänderungsprozess",
+      "title": "Datensicherheitsrichtlinie",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "group": "Vertragsänderungsprozess",
+      "title": "Auftragsabwicklungsplanung",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "group": "Vertragsänderungsprozess",
+      "title": "Beschaffungsplanung-Review",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "group": "Vertragsänderungsprozess",
+      "title": "Qualitätskontrolle-Review",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "group": "Wissensmanagement-Review",
+      "title": "Leistungsüberwachung/Plan",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "group": "Wissensmanagement-Review",
+      "title": "Vertragsänderungsprozess",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "group": "Wissensmanagement-Review",
+      "title": "Ressourcenbedarfsplanung",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    },
+    {
+      "group": "Wissensmanagement-Review",
+      "title": "Wissensmanagement-Review",
+      "description": "Dienstleistungskoordination-Review is updated weekly."
+    }
+  ]
+}

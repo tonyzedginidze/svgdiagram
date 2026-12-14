@@ -1,0 +1,25 @@
+{
+  "title": "Clinic staffing against rota",
+  "subtext": "Illustrative ward rota",
+  "itemLabel": "Ward",
+  "targetLabel": "Rostered",
+  "valueLabel": "On shift",
+  "unit": "nurses",
+  "metrics": [
+    {
+      "label": "Maternity",
+      "target": 14,
+      "value": 12
+    },
+    {
+      "label": "Emergency",
+      "target": 22,
+      "value": 19
+    },
+    {
+      "label": "Paediatrics",
+      "target": 9,
+      "value": 8
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "The playground project is advancing toward its annual fundraising pledge target.",
+  "subtext": "Hypothetical annual pledges toward a new playground, with 4 milestones and the goal set by the project organizing teams.",
+  "prefix": "USD",
+  "suffix": "million/year",
+  "valueLabel": "Annual donation rate",
+  "value": 75,
+  "targetLabel": "Annual pledge target",
+  "target": 100,
+  "milestones": [
+    {
+      "label": "Install the safety fence",
+      "value": 20
+    },
+    {
+      "label": "Complete the play garden",
+      "value": 40
+    },
+    {
+      "label": "Build the covered gazebo",
+      "value": 60
+    },
+    {
+      "label": "Open community play area",
+      "value": 80
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Platform migration progress by workstream in the second half of fiscal year 2026",
+  "subtext": "Share of each workstream finished as of November 14, from the migration tracker the program office updates every Friday.",
+  "metrics": [
+    {
+      "value": 87.5,
+      "description": "210 of 240 services now run on the new clusters, in every region",
+      "title": "Services moved to Kubernetes"
+    },
+    {
+      "value": 62.3,
+      "description": "33 of 53 databases migrated, the largest ones are planned for Q1",
+      "title": "Databases now on Postgres 16"
+    },
+    {
+      "value": 99.5,
+      "description": "All regions except the São Paulo edge, which switches on Monday.",
+      "title": "Traffic moved to the new CDN"
+    },
+    {
+      "value": 12,
+      "description": "6 of 50 scheduled jobs retired so far, the rest await new queues",
+      "title": "Legacy cron jobs now retired"
+    }
+  ]
+}

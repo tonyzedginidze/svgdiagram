@@ -1,0 +1,33 @@
+{
+  "title": "Shared profile with uneven supporting detail",
+  "subtext": "Every team works from the same customer profile",
+  "hub": {
+    "title": "Customer profile",
+    "icon": "tabler:user-circle"
+  },
+  "satellites": [
+    {
+      "title": "Marketing",
+      "description": "Segments and campaigns built on live behavior.",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "title": "Sales",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "title": "Support",
+      "description": "Every past ticket and order in one view.",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Product",
+      "icon": "tabler:layout-dashboard"
+    },
+    {
+      "title": "Finance",
+      "description": "Revenue and churn by segment and plan.",
+      "icon": "tabler:coin"
+    }
+  ]
+}

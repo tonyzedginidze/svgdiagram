@@ -1,0 +1,44 @@
+{
+  "xAxis": {
+    "label": "A"
+  },
+  "yAxis": {
+    "label": "B"
+  },
+  "stages": [
+    {
+      "title": "A",
+      "description": "A",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "x": 33.333333333333336,
+      "y": 20
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "x": 66.66666666666667,
+      "y": 40
+    },
+    {
+      "title": "D",
+      "description": "D",
+      "x": 100,
+      "y": 60
+    }
+  ],
+  "phases": [
+    {
+      "title": "A",
+      "end": 50
+    },
+    {
+      "title": "B",
+      "end": 100
+    }
+  ]
+}

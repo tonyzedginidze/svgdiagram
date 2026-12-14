@@ -1,0 +1,17 @@
+{
+  "id": "cycle-isometric-arrow-ring-phase-owned-segments",
+  "title": "Cycle · isometric arrow ring · phase-owned segments",
+  "description": "Broad shallow arrow solids form a clockwise annular cycle. Each phase owns a readable upright caption directly on its arrow's roof, with an open center and no satellite nodes.",
+  "usageNote": "For a recurring plan-do-check-act routine, editorial cycle or customer renewal cycle. Three to five equal schematic segments preserve phase order. Segment size is not duration, effort, volume or a guarantee of improvement.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-isometric-arrow-ring-phase-owned-segments.jsx",
+  "publication": {
+    "runId": "20261017T221240423Z-28ce1fcec412",
+    "reviewId": "20261017T235445391Z-562b9bbf9bdb",
+    "draftSha256": "14d5afd4945633c2cef8fac97c6904901a0a3e80c53a36c62efc5b44a8585d04",
+    "fontId": "inter"
+  }
+}

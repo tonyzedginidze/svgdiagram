@@ -1,0 +1,54 @@
+{
+  "title": "Which business units are firing on all cylinders · from the latest weekly report",
+  "subtext": "Operating profit as a share of plan, first half after the regional teams reviewed the data before the start of the pilot",
+  "valueLabel": "Main operating profit, % of plan",
+  "targetLabel": "Key plan release",
+  "referenceLine": {
+    "value": 99,
+    "label": "Key misfire line",
+    "belowLabel": "Key misfiring projection",
+    "aboveLabel": "Main firing distribution"
+  },
+  "bars": [
+    {
+      "label": "Key retail group",
+      "value": 120,
+      "description": "Key store refits paid back early"
+    },
+    {
+      "label": "Shared wholesale",
+      "value": 108,
+      "description": "Current two key accounts renewed"
+    },
+    {
+      "label": "Key online group",
+      "value": 96,
+      "description": "Key mobile checkout lifted group"
+    },
+    {
+      "label": "Shared logistics",
+      "value": 84,
+      "description": "Key fuel costs above budget East"
+    },
+    {
+      "label": "Current services",
+      "value": 72,
+      "description": "Local installer hiring caught up"
+    },
+    {
+      "label": "Shared licensing",
+      "value": 60,
+      "description": "Current brand deal slipped to Q3"
+    },
+    {
+      "label": "Key retail check",
+      "value": 48,
+      "description": "New store refits paid back early"
+    },
+    {
+      "label": "Annual wholesale",
+      "value": 36,
+      "description": "Central two key accounts renewed"
+    }
+  ]
+}

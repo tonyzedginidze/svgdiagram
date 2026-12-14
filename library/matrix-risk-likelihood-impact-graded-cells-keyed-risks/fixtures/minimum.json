@@ -1,0 +1,89 @@
+{
+  "yAxis": {
+    "label": "I",
+    "levelNames": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "xAxis": {
+    "label": "J",
+    "levelNames": [
+      "D",
+      "E",
+      "F"
+    ]
+  },
+  "levelNames": [
+    "G",
+    "H"
+  ],
+  "cells": [
+    {
+      "row": "A",
+      "column": "D",
+      "level": "G"
+    },
+    {
+      "row": "A",
+      "column": "E",
+      "level": "G"
+    },
+    {
+      "row": "A",
+      "column": "F",
+      "level": "G"
+    },
+    {
+      "row": "B",
+      "column": "D",
+      "level": "G"
+    },
+    {
+      "row": "B",
+      "column": "E",
+      "level": "G"
+    },
+    {
+      "row": "B",
+      "column": "F",
+      "level": "H"
+    },
+    {
+      "row": "C",
+      "column": "D",
+      "level": "G"
+    },
+    {
+      "row": "C",
+      "column": "E",
+      "level": "H"
+    },
+    {
+      "row": "C",
+      "column": "F",
+      "level": "H"
+    }
+  ],
+  "entries": [
+    {
+      "id": "K",
+      "label": "L",
+      "row": "A",
+      "column": "D"
+    },
+    {
+      "id": "M",
+      "label": "N",
+      "row": "B",
+      "column": "E"
+    },
+    {
+      "id": "O",
+      "label": "P",
+      "row": "C",
+      "column": "F"
+    }
+  ]
+}

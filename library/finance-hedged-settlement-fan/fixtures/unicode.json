@@ -1,0 +1,27 @@
+{
+  "title": "Paiement couvert pour l’atelier à Łódź",
+  "subtext": "Exemple fictif · quatre cours au comptant autour du taux fixe",
+  "foreignUnit": "yens",
+  "settlementUnit": "centimes",
+  "foreignAmount": 600000,
+  "hedgedAmount": 300000,
+  "forwardRate": 0.54,
+  "scenarios": [
+    {
+      "name": "Cours inférieur",
+      "spotRate": 0.48
+    },
+    {
+      "name": "Proche du taux",
+      "spotRate": 0.51
+    },
+    {
+      "name": "Montée à Zürich",
+      "spotRate": 0.58
+    },
+    {
+      "name": "Cours supérieur",
+      "spotRate": 0.66
+    }
+  ]
+}

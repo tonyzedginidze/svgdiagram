@@ -1,0 +1,48 @@
+{
+  "title": "Checkout 2.0 release burndown",
+  "subtext": "Story points remaining after each two-week sprint",
+  "suffix": "story pt",
+  "total": 99999,
+  "openingLabel": "Original work plan",
+  "doneLabel": "Completed in cycle",
+  "introducedLabel": "Added to the scope",
+  "remainingLabel": "Outstanding points",
+  "projectionLabel": "Projected workload",
+  "periods": [
+    {
+      "label": "Sprint 100",
+      "completed": 99999,
+      "added": 99999
+    },
+    {
+      "label": "Sprint 101",
+      "completed": 94999,
+      "added": 94799
+    },
+    {
+      "label": "Sprint 102",
+      "completed": 89999,
+      "added": 89599
+    },
+    {
+      "label": "Sprint 103",
+      "completed": 84999,
+      "added": 84399
+    },
+    {
+      "label": "Sprint 104",
+      "completed": 79999,
+      "added": 79199
+    },
+    {
+      "label": "Sprint 105",
+      "completed": 74999,
+      "added": 73999
+    },
+    {
+      "label": "Sprint 106",
+      "completed": 69999,
+      "added": 68799
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Wachstumsschwungrad für Zürich, Łódź und İzmir",
+  "subtext": "Croissance régionale · équipe Marché 2026",
+  "hub": {
+    "title": "Kundenzufriedenheit",
+    "icon": "tabler:heart"
+  },
+  "drivers": [
+    {
+      "title": "Bessere Beratung",
+      "description": "Frau Müller schult das Team in Zürich für schnellere Antworten."
+    },
+    {
+      "title": "Więcej poleceń",
+      "description": "Zufriedene Kunden in Łódź empfehlen uns an Kollegen weiter."
+    },
+    {
+      "title": "Daha fazla gelir",
+      "description": "Çağla Öztürk investiert den Umsatz in İzmir in neue Services."
+    },
+    {
+      "title": "Qualité à Genève",
+      "description": "De meilleurs services rendent la prochaine visite plus agréable."
+    }
+  ]
+}

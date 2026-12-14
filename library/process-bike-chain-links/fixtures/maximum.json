@@ -1,0 +1,36 @@
+{
+  "title": "How the warehouse moves a customer's paid order from checkout to delivery proof.",
+  "subtext": "Each handoff transfers the verified order to the next team from scheduling picking waves through final carrier delivery.",
+  "steps": [
+    {
+      "label": "Accept a paid client order",
+      "description": "Verify payment and reserve the ordered units before issuing confirmation",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "label": "Schedule the picking waves",
+      "description": "Group orders by storage zone, promised arrival & carrier cutoff each day",
+      "icon": "tabler:clipboard-list"
+    },
+    {
+      "label": "Pick the reserved products",
+      "description": "Scan each item against order, then send the tote to the packer each week",
+      "icon": "tabler:package"
+    },
+    {
+      "label": "Pack and weigh each parcel",
+      "description": "Use the right carton, weigh it and confirm the printed address each week",
+      "icon": "tabler:box"
+    },
+    {
+      "label": "Release the outbound truck",
+      "description": "Check the manifest and scan all outbound pallets before the truck leaves",
+      "icon": "tabler:truck-delivery"
+    },
+    {
+      "label": "Record proof of deliveries",
+      "description": "Capture proof of delivery and notify the customer through their account.",
+      "icon": "tabler:circle-check"
+    }
+  ]
+}

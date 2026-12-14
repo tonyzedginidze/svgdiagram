@@ -1,0 +1,16 @@
+{
+  "id": "transformation-isometric-merge-lanes-spanning-successor-slabs",
+  "title": "Transformation · two touching isometric platforms · small current blocks in front · straight floor lanes · successor slabs spanning the blocks they replace · optional retired run",
+  "description": "Two touching isometric platforms, each named on its end cap: the front one carries a row of small solid blocks for the current items, grouped by successor, and the back one a solid slab per successor, exactly as long as the run of blocks it replaces; each block sends one straight floor lane with an arrow into its slab's front face, and retired blocks are neutral with a dashed lane to a pill naming their outcome. Titles stand on front faces and optional icons lie on roofs.",
+  "usageNote": "Use for a many-to-one consolidation or replacement of three to eight current items into one to four successors, optionally retiring some: SaaS tool consolidation, vendor rationalization, squads regrouped into tribes, legacy systems decommissioned onto a platform, a product line simplified into fewer offers. Slab length counts only the items replaced; heights are schematic. Not for one item splitting into several, items that move into more than one successor, new successors with no predecessor, process steps, or measured quantities.",
+  "categories": [
+    "comparison"
+  ],
+  "sourceFile": "transformation-isometric-merge-lanes-spanning-successor-slabs.jsx",
+  "publication": {
+    "runId": "20261016T212932934Z-d3985c224a37",
+    "reviewId": "20261016T220312241Z-dea9841b80f6",
+    "draftSha256": "181b768b4ea0d6efb4c832fe16b1c1cad3b933eb734840b55c0c485dd9818af7",
+    "fontId": "inter"
+  }
+}

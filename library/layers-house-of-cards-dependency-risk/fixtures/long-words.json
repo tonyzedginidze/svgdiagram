@@ -1,0 +1,57 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "components": [
+    {
+      "name": "Vertragsfreigabeverfahren",
+      "description": "Verkaufsgesprächsdokumentation/Fachprüfung"
+    },
+    {
+      "name": "Lieferantenqualifizierung",
+      "description": "Wiederherstellungsstrategie/Fachprüfung"
+    },
+    {
+      "name": "Projektplanungsgrundlage",
+      "description": "Arbeitsablaufdokumentation/Fachprüfung"
+    },
+    {
+      "name": "Auftragsbearbeitungszeit",
+      "description": "Vertragsfreigabeverfahren/Fachprüfung"
+    },
+    {
+      "name": "Geschäftsleitungssitzung",
+      "description": "Lieferantenqualifizierung/Fachprüfung",
+      "restsOn": [
+        "Vertragsfreigabeverfahren",
+        "Lieferantenqualifizierung"
+      ]
+    },
+    {
+      "name": "Anwendungsbereitstellung",
+      "description": "Projektplanungsgrundlage/Fachprüfung",
+      "restsOn": [
+        "Lieferantenqualifizierung",
+        "Projektplanungsgrundlage"
+      ]
+    },
+    {
+      "name": "Rückmeldungsverarbeitung",
+      "description": "Auftragsbearbeitungszeit/Fachprüfung",
+      "restsOn": [
+        "Projektplanungsgrundlage",
+        "Auftragsbearbeitungszeit"
+      ]
+    },
+    {
+      "name": "Bestandskundenbetreuung",
+      "description": "Geschäftsleitungssitzung/Fachprüfung",
+      "restsOn": [
+        "Geschäftsleitungssitzung",
+        "Anwendungsbereitstellung"
+      ]
+    }
+  ],
+  "fragile": "Projektplanungsgrundlage",
+  "fragileLabel": "Geschäftsleitungssitzung",
+  "atRiskLabel": "Auftragsbearbeitungszeit"
+}

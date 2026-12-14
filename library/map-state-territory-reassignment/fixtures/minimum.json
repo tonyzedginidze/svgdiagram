@@ -1,0 +1,17 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "groups": [
+    {
+      "id": "c",
+      "label": "C"
+    }
+  ],
+  "regions": [
+    {
+      "stateCode": "DC",
+      "before": "c",
+      "after": "c"
+    }
+  ]
+}

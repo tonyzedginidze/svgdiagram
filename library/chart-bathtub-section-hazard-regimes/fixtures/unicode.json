@@ -1,0 +1,73 @@
+{
+  "title": "Pump failures follow the bathtub curve à Zürich",
+  "subtext": "Field failures per 1,000 installed pumps per year, 2014 to 2025 fleet à Łódź",
+  "periods": [
+    {
+      "label": "İzmir",
+      "value": 42
+    },
+    {
+      "label": "Québec",
+      "value": 21
+    },
+    {
+      "label": "Genève",
+      "value": 11
+    },
+    {
+      "label": "Liège",
+      "value": 7
+    },
+    {
+      "label": "Malmö",
+      "value": 6
+    },
+    {
+      "label": "Bogotá",
+      "value": 6
+    },
+    {
+      "label": "Kraków",
+      "value": 5
+    },
+    {
+      "label": "É10",
+      "value": 6
+    },
+    {
+      "label": "Tromsø",
+      "value": 8
+    },
+    {
+      "label": "Montréal",
+      "value": 13
+    },
+    {
+      "label": "València",
+      "value": 22
+    },
+    {
+      "label": "Córdoba",
+      "value": 36
+    }
+  ],
+  "phases": [
+    {
+      "label": "Équipe à Düsseldorf",
+      "description": "Assembly and installation defects surface à München",
+      "start": "İzmir"
+    },
+    {
+      "label": "Useful life à Évora",
+      "description": "Random failures at a low, steady rate à Nîmes",
+      "start": "Liège"
+    },
+    {
+      "label": "Wear-out à Zürich",
+      "description": "Bearing and seal wear drives failures up à Łódź",
+      "start": "Montréal"
+    }
+  ],
+  "periodLabel": "Years in service à Québec",
+  "valueLabel": "Failures per 1,000 à Genève"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "matrix-isometric-current-target-floor-linked-markers",
+  "title": "Matrix · isometric current–target floor · linked markers",
+  "description": "A shallow four-quadrant floor retains exact current and target coordinates on fixed zero-to-one-hundred axes. Direct arrows and matching letter keys connect positions to a complete coordinate ledger.",
+  "usageNote": "Three capability shifts, service priorities or portfolio moves on supplied zero-to-one-hundred scores. Thresholds and destinations must be supplied. Sparse positions are required; collisions fail visibly instead of moving data.",
+  "categories": [
+    "matrix",
+    "chart"
+  ],
+  "sourceFile": "matrix-isometric-current-target-floor-linked-markers.jsx",
+  "publication": {
+    "runId": "20261101T113155458Z-86718fc0c497",
+    "reviewId": "20261101T113840829Z-c1489f416bc6",
+    "draftSha256": "7eb2888ba67139f6dedd49d361d2defb1deef33cf37cdf0a1ddc49976d1448c7",
+    "fontId": "inter"
+  }
+}

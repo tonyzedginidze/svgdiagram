@@ -1,0 +1,177 @@
+{
+  "title": "Illustrative example",
+  "groups": [
+    {
+      "name": "European dispatch HQ"
+    },
+    {
+      "name": "Pacific freight team"
+    },
+    {
+      "name": "North America depots"
+    },
+    {
+      "name": "South America depots"
+    },
+    {
+      "name": "Asian carrier routes"
+    },
+    {
+      "name": "Emergency fleet team"
+    }
+  ],
+  "parts": [
+    {
+      "label": "Domestic courier service",
+      "value": 32,
+      "group": "European dispatch HQ"
+    },
+    {
+      "label": "Regional freight network",
+      "value": 33,
+      "group": "European dispatch HQ"
+    },
+    {
+      "label": "Automated label printing",
+      "value": 6,
+      "group": "European dispatch HQ"
+    },
+    {
+      "label": "Claims review department",
+      "value": 6,
+      "group": "European dispatch HQ"
+    },
+    {
+      "label": "Dispatch centre training",
+      "value": 6,
+      "group": "European dispatch HQ"
+    },
+    {
+      "label": "Terminal network support",
+      "value": 22,
+      "group": "Pacific freight team"
+    },
+    {
+      "label": "Scheduled carrier routes",
+      "value": 15,
+      "group": "Pacific freight team"
+    },
+    {
+      "label": "Overnight delivery lanes",
+      "value": 8,
+      "group": "Pacific freight team"
+    },
+    {
+      "label": "Pickup point maintenance",
+      "value": 6,
+      "group": "Pacific freight team"
+    },
+    {
+      "label": "Warehouse stock licences",
+      "value": 6,
+      "group": "Pacific freight team"
+    },
+    {
+      "label": "Northern regional depots",
+      "value": 31,
+      "group": "North America depots"
+    },
+    {
+      "label": "Cold chain transport ops",
+      "value": 19,
+      "group": "North America depots"
+    },
+    {
+      "label": "Priority parcel dispatch",
+      "value": 6,
+      "group": "North America depots"
+    },
+    {
+      "label": "Fleet safety inspections",
+      "value": 6,
+      "group": "North America depots"
+    },
+    {
+      "label": "Outgoing barcode service",
+      "value": 6,
+      "group": "North America depots"
+    },
+    {
+      "label": "Regional delivery routes",
+      "value": 22,
+      "group": "South America depots"
+    },
+    {
+      "label": "Weather risk assessments",
+      "value": 12,
+      "group": "South America depots"
+    },
+    {
+      "label": "Temperature safe storage",
+      "value": 6,
+      "group": "South America depots"
+    },
+    {
+      "label": "Rural collection service",
+      "value": 6,
+      "group": "South America depots"
+    },
+    {
+      "label": "Distribution site leases",
+      "value": 6,
+      "group": "South America depots"
+    },
+    {
+      "label": "Evening route scheduling",
+      "value": 22,
+      "group": "Asian carrier routes"
+    },
+    {
+      "label": "Weekend depot operations",
+      "value": 8,
+      "group": "Asian carrier routes"
+    },
+    {
+      "label": "Cross-dock booking slots",
+      "value": 6,
+      "group": "Asian carrier routes"
+    },
+    {
+      "label": "Terminal supplies budget",
+      "value": 6,
+      "group": "Asian carrier routes"
+    },
+    {
+      "label": "Dispatch staff equipment",
+      "value": 6,
+      "group": "Asian carrier routes"
+    },
+    {
+      "label": "Replacement vehicle pool",
+      "value": 13,
+      "group": "Emergency fleet team"
+    },
+    {
+      "label": "Emergency courier shifts",
+      "value": 7,
+      "group": "Emergency fleet team"
+    },
+    {
+      "label": "Scheduled carrier audits",
+      "value": 6,
+      "group": "Emergency fleet team"
+    },
+    {
+      "label": "Approved service credits",
+      "value": 6,
+      "group": "Emergency fleet team"
+    },
+    {
+      "label": "Package insurance policy",
+      "value": 6,
+      "group": "Emergency fleet team"
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "in thousands"
+}

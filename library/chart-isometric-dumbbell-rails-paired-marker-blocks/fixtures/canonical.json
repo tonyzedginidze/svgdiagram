@@ -1,0 +1,12 @@
+{
+  "title": "How order handling time changed",
+  "subtext": "Illustrative fulfillment review",
+  "beforeLabel": "Previous",
+  "afterLabel": "Current",
+  "axis": { "label": "Handling time", "unit": "hours" },
+  "changes": [
+    { "aspect": "Standard orders", "before": 42, "after": 24 },
+    { "aspect": "Bulk orders", "before": 32, "after": 18 },
+    { "aspect": "Custom orders", "before": 16, "after": 22 }
+  ]
+}

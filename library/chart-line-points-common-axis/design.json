@@ -1,0 +1,16 @@
+{
+  "id": "chart-line-points-common-axis",
+  "title": "Line chart · points on a common axis",
+  "description": "Compare 1–4 complete series over 3–10 supplied equally spaced ordered categories with points and straight line segments. Each series has a distinct name up to 28 characters and exactly one finite value per category. Category labels up to 24 characters are distinct. Negative and zero values are valid. Do not imply observation at missing periods or invent dates or values.",
+  "usageNote": "Compare 1–4 complete series over 3–10 supplied equally spaced ordered categories with points and straight line segments. Each series has a distinct name up to 28 characters and exactly one finite value per category. Category labels up to 24 characters are distinct. Negative and zero values are valid. Do not imply observation at missing periods or invent dates or values.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-line-points-common-axis.jsx",
+  "publication": {
+    "runId": "20261011T091141090Z-584bef6355fa",
+    "reviewId": "20261011T172532041Z-bec927669901",
+    "draftSha256": "b2eafdcd8de7ab6a9eb5a4a35824ae6fc460b8bf475ed7d13bd8665892f283e8",
+    "fontId": "inter"
+  }
+}

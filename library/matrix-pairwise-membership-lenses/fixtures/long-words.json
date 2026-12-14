@@ -1,0 +1,34 @@
+{
+  "title": "Illustrative model",
+  "subtext": "The inputs and labels are fictional.",
+  "sets": [
+    {
+      "name": "Förderberechtigung",
+      "members": [
+        "Versicherungskennzeichnung",
+        "Förderbescheinigungsnummer"
+      ]
+    },
+    {
+      "name": "Bestandsverwaltung",
+      "members": [
+        "Versicherungskennzeichnung",
+        "Bestandskennzeichnungsnummer",
+        "Zuteilungsidentifikation"
+      ]
+    },
+    {
+      "name": "Wahlberechtigte",
+      "members": [
+        "Fordernachverfolgungsnummer",
+        "Förderbescheinigungsnummer"
+      ]
+    },
+    {
+      "name": "Inventarnachweise",
+      "members": [
+        "Bestandskennzeichnungsnummer"
+      ]
+    }
+  ]
+}

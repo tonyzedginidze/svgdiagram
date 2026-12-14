@@ -1,0 +1,103 @@
+{
+  "title": "Online order handoffs",
+  "lanes": [
+    {
+      "name": "Customer",
+      "icon": "tabler:user"
+    },
+    {
+      "name": "Store",
+      "icon": "tabler:building-store"
+    },
+    {
+      "name": "Warehouse",
+      "icon": "tabler:building-warehouse"
+    },
+    {
+      "name": "Courier",
+      "icon": "tabler:truck-delivery"
+    }
+  ],
+  "steps": [
+    {
+      "id": "place",
+      "label": "Place an order",
+      "kind": "start",
+      "lane": "Customer"
+    },
+    {
+      "id": "charge",
+      "label": "Charge the card",
+      "kind": "process",
+      "lane": "Store"
+    },
+    {
+      "id": "approved",
+      "label": "Payment approved?",
+      "kind": "decision",
+      "lane": "Store"
+    },
+    {
+      "id": "pick",
+      "label": "Pick and pack items",
+      "kind": "process",
+      "lane": "Warehouse"
+    },
+    {
+      "id": "deliver",
+      "label": "Deliver the parcel",
+      "kind": "process",
+      "lane": "Courier"
+    },
+    {
+      "id": "received",
+      "label": "Order received",
+      "kind": "end",
+      "lane": "Customer"
+    },
+    {
+      "id": "update-card",
+      "label": "Update card details",
+      "kind": "process",
+      "lane": "Customer"
+    },
+    {
+      "id": "on-hold",
+      "label": "Order on hold",
+      "kind": "end",
+      "lane": "Store"
+    }
+  ],
+  "edges": [
+    {
+      "from": "place",
+      "to": "charge"
+    },
+    {
+      "from": "charge",
+      "to": "approved"
+    },
+    {
+      "from": "approved",
+      "to": "pick",
+      "label": "Yes"
+    },
+    {
+      "from": "approved",
+      "to": "update-card",
+      "label": "No"
+    },
+    {
+      "from": "pick",
+      "to": "deliver"
+    },
+    {
+      "from": "deliver",
+      "to": "received"
+    },
+    {
+      "from": "update-card",
+      "to": "on-hold"
+    }
+  ]
+}

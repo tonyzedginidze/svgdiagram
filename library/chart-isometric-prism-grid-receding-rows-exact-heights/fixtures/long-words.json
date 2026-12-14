@@ -1,0 +1,31 @@
+{
+  "title": "Vertragsverlängerungen",
+  "subtext": "Kundenbetreuungsorganisation",
+  "suffix": "transactions",
+  "rows": [
+    "Kundenentwicklung",
+    "Kundengewinnung"
+  ],
+  "columns": [
+    "Bestandsware",
+    "Vertragswert",
+    "Umsatzzahlen"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 1
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 100
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 40
+    }
+  ]
+}

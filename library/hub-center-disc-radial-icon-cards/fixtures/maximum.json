@@ -1,0 +1,50 @@
+{
+  "title": "Modules of the retail operations platform and how every one uses the shared data",
+  "subtext": "Every module reads and writes the same product, order, and customer records, so the stores and the website always agree.",
+  "hub": {
+    "title": "Unified retail data platform",
+    "icon": "tabler:database"
+  },
+  "satellites": [
+    {
+      "title": "Point of sale in every store",
+      "description": "Checkout on tablets and fixed tills, with an offline mode for when the shop network drops.",
+      "icon": "tabler:cash-register"
+    },
+    {
+      "title": "Inventory and stock transfer",
+      "description": "Live stock counts per store, with transfers between stores suggested ahead of any sellout.",
+      "icon": "tabler:packages"
+    },
+    {
+      "title": "Online store and marketplace",
+      "description": "The web shop and both marketplaces share one catalog, one price list, and live stock data.",
+      "icon": "tabler:world"
+    },
+    {
+      "title": "Order management and returns",
+      "description": "Orders from any channel ship from the closest shop, and returns are accepted at any store.",
+      "icon": "tabler:truck-return"
+    },
+    {
+      "title": "Customer loyalty and rewards",
+      "description": "Points, tiers, and personal offers follow each member across the app, the web, and stores.",
+      "icon": "tabler:gift"
+    },
+    {
+      "title": "Workforce and shift planning",
+      "description": "Shift plans follow forecast footfall, and staff swap shifts with each other in the HR app.",
+      "icon": "tabler:calendar-user"
+    },
+    {
+      "title": "Purchase orders to suppliers",
+      "description": "Purchase orders go out automatically when stock falls below every product's reorder point.",
+      "icon": "tabler:file-invoice"
+    },
+    {
+      "title": "Sales reports and dashboards",
+      "description": "Daily sales, margins, and stock reports for every store, every region, and every category.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

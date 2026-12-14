@@ -1,0 +1,33 @@
+{
+  "title": "Complete view of the activities and relationships that guide our next decisions.",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "beforeLabel": "Instructor-led workshops",
+  "afterLabel": "Self-directed study mode",
+  "changes": [
+    {
+      "aspect": "Learning accessibility",
+      "before": "Attend sessions in the shared venues",
+      "after": "Study at your preferred study centre"
+    },
+    {
+      "aspect": "Practical study guides",
+      "before": "Discuss questions with teaching team",
+      "after": "Consult the supplied worked examples"
+    },
+    {
+      "aspect": "Individual lesson pace",
+      "before": "Follow the lesson plan with the team",
+      "after": "Revisit each lesson at your own pace"
+    },
+    {
+      "aspect": "Group study scheduling",
+      "before": "Join weekly meetings at agreed times",
+      "after": "Choose convenient learning schedules"
+    },
+    {
+      "aspect": "Learning session costs",
+      "before": "Pay for planned group study sessions",
+      "after": "Pay once for the complete study pack"
+    }
+  ]
+}

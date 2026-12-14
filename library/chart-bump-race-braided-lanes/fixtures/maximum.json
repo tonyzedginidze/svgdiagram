@@ -1,0 +1,84 @@
+{
+  "title": "Illustrative ranking of six regional cargo lanes by transport cost in pilot runs",
+  "subtext": "Each pilot is ranked by the stated cost per kilometre. Crossing lanes show where the order changed between adjacent runs",
+  "valueLabel": "Ranked by service cost in the six pilot runs",
+  "better": "lower",
+  "periods": [
+    "January 2026",
+    "February '26",
+    "Early Mar 26",
+    "Late Mar '26",
+    "Early Apr 26",
+    "Late Apr '26"
+  ],
+  "series": [
+    {
+      "name": "Express north lane",
+      "values": [
+        29,
+        34,
+        37,
+        39,
+        31,
+        38
+      ]
+    },
+    {
+      "name": "Central cargo lane",
+      "values": [
+        31,
+        29,
+        34,
+        32,
+        38,
+        28
+      ]
+    },
+    {
+      "name": "Coastal cargo lane",
+      "values": [
+        35,
+        54,
+        31,
+        44,
+        32,
+        26
+      ]
+    },
+    {
+      "name": "Western cargo lane",
+      "values": [
+        37,
+        35,
+        29,
+        48,
+        36,
+        24
+      ]
+    },
+    {
+      "name": "Harbour depot lane",
+      "values": [
+        46,
+        41,
+        40,
+        30,
+        34,
+        32
+      ]
+    },
+    {
+      "name": "Eastern depot lane",
+      "values": [
+        52,
+        46,
+        50,
+        28,
+        35,
+        34
+      ]
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "per km"
+}

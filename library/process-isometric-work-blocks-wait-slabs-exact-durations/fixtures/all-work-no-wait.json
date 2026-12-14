@@ -1,0 +1,19 @@
+{
+  "suffix": "h",
+  "stages": [
+    {
+      "label": "Assess",
+      "duration": 1
+    },
+    {
+      "label": "Prepare",
+      "duration": 2,
+      "wait": 0
+    },
+    {
+      "label": "Deliver",
+      "duration": 1,
+      "wait": 0
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "title": "Line 2 work balance against takt à Liège",
+  "subtext": "Seconds of work per unit at each station, e-bike assembly à São Paulo",
+  "target": 60,
+  "targetLabel": "Montréal",
+  "suffix": "pièces",
+  "stages": [
+    "São Paulo",
+    "Wiring à Córdoba",
+    "Motor fit à Montréal",
+    "Panels à Zürich",
+    "Final test à Łódź"
+  ],
+  "tasks": [
+    {
+      "stage": "São Paulo",
+      "label": "Load frame à Zürich",
+      "kind": "required",
+      "duration": 10
+    },
+    {
+      "stage": "São Paulo",
+      "label": "Drill mounts à Łódź",
+      "kind": "value",
+      "duration": 22
+    },
+    {
+      "stage": "São Paulo",
+      "label": "Deburr holes à İzmir",
+      "kind": "value",
+      "duration": 9
+    },
+    {
+      "stage": "São Paulo",
+      "label": "Québec",
+      "kind": "waste",
+      "duration": 7
+    },
+    {
+      "stage": "Wiring à Córdoba",
+      "label": "Fetch harness à Liège",
+      "kind": "waste",
+      "duration": 11
+    },
+    {
+      "stage": "Wiring à Córdoba",
+      "label": "Route harness à Malmö",
+      "kind": "value",
+      "duration": 26
+    },
+    {
+      "stage": "Wiring à Córdoba",
+      "label": "Genève",
+      "kind": "required",
+      "duration": 9
+    },
+    {
+      "stage": "Wiring à Córdoba",
+      "label": "Nîmes",
+      "kind": "value",
+      "duration": 18
+    },
+    {
+      "stage": "Motor fit à Montréal",
+      "label": "Seat motor à Kraków",
+      "kind": "value",
+      "duration": 24
+    },
+    {
+      "stage": "Motor fit à Montréal",
+      "label": "Torque bolts à Tromsø",
+      "kind": "value",
+      "duration": 16
+    },
+    {
+      "stage": "Motor fit à Montréal",
+      "label": "Málaga",
+      "kind": "waste",
+      "duration": 14
+    },
+    {
+      "stage": "Motor fit à Montréal",
+      "label": "Besançon",
+      "kind": "required",
+      "duration": 13
+    },
+    {
+      "stage": "Panels à Zürich",
+      "label": "Göteborg",
+      "kind": "value",
+      "duration": 21
+    },
+    {
+      "stage": "Panels à Zürich",
+      "label": "Düsseldorf",
+      "kind": "value",
+      "duration": 12
+    },
+    {
+      "stage": "Panels à Zürich",
+      "label": "Peel film à Wrocław",
+      "kind": "required",
+      "duration": 7
+    },
+    {
+      "stage": "Final test à Łódź",
+      "label": "São Paulo",
+      "kind": "value",
+      "duration": 15
+    },
+    {
+      "stage": "Final test à Łódź",
+      "label": "Córdoba",
+      "kind": "required",
+      "duration": 18
+    },
+    {
+      "stage": "Final test à Łódź",
+      "label": "Montréal",
+      "kind": "waste",
+      "duration": 10
+    },
+    {
+      "stage": "Final test à Łódź",
+      "label": "Label unit à Zürich",
+      "kind": "required",
+      "duration": 6
+    }
+  ]
+}

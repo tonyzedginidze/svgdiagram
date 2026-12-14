@@ -1,0 +1,40 @@
+{
+  "title": "Whéré éáçh pröblém síts",
+  "subtext": "Íllüstrátívé Çyñéfíñ sört för áñ öñlíñé störé's öpérátíöñs téám",
+  "entries": [
+    {
+      "kind": "complex",
+      "points": [
+        "Répéát pürçhásés fállíñg",
+        "Láüñçhíñg íñ á ñéw çöüñtry"
+      ]
+    },
+    {
+      "kind": "complicated",
+      "points": [
+        "Slöw çhéçköüt áftér á dátábásé üpgrádé",
+        "Páyméñt féé áüdít"
+      ]
+    },
+    {
+      "kind": "chaotic",
+      "points": [
+        "Síté döwñ düríñg thé spríñg sálé"
+      ]
+    },
+    {
+      "kind": "clear",
+      "points": [
+        "Pásswörd rését réqüésts",
+        "Éxpíréd çértífíçáté réñéwál"
+      ]
+    },
+    {
+      "kind": "confusion",
+      "points": [
+        "Süddéñ rísé íñ réfüñd réqüésts"
+      ]
+    }
+  ],
+  "cliffLabel": "Çömpláçéñçy çlíff"
+}

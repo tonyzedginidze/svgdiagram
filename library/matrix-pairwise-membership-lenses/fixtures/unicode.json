@@ -1,0 +1,36 @@
+{
+  "title": "Exemple d’adhésion à Łódź",
+  "subtext": "Les identifiants fictifs gardent leur graphie.",
+  "sets": [
+    {
+      "name": "Réunion à Zürich",
+      "members": [
+        "Émile",
+        "Zoë",
+        "Ágata"
+      ]
+    },
+    {
+      "name": "Équipe de Łódź",
+      "members": [
+        "Zoë",
+        "Käthe"
+      ]
+    },
+    {
+      "name": "Bureau de Genève",
+      "members": [
+        "Émile",
+        "émile"
+      ]
+    },
+    {
+      "name": "Comité de Malmö",
+      "members": [
+        "Émile",
+        "Käthe",
+        "Íñigo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "process-station-traveler-routes",
+  "title": "Station traveler · paired visit routes · repeated stops",
+  "description": "Two job travelers trace ordered visits through a common bank of stations. The chart shows backtracking and repeats at the stop where they occurred.",
+  "usageNote": "Use to compare manufacturing travelers, editorial production paths, or service escalations that revisit a known station in a supplied sequence.",
+  "categories": [
+    "process",
+    "comparison"
+  ],
+  "sourceFile": "process-station-traveler-routes.jsx",
+  "publication": {
+    "runId": "20261127T230350939Z-c10ab8cc98b3",
+    "reviewId": "20261127T232140105Z-d037792e10b5",
+    "draftSha256": "770f07f61bdc11481a2f67d2a967020c02bbe3faaa975e098e717f2992803de5",
+    "fontId": "inter"
+  }
+}

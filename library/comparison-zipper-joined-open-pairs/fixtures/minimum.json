@@ -1,0 +1,49 @@
+{
+  "sides": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "remainingLabel": "C",
+  "rows": [
+    {
+      "left": {
+        "label": "D"
+      },
+      "right": {
+        "label": "E"
+      },
+      "checked": true
+    },
+    {
+      "left": {
+        "label": "H"
+      },
+      "right": {
+        "label": "I"
+      },
+      "checked": true
+    },
+    {
+      "left": {
+        "label": "F"
+      },
+      "right": {
+        "label": "G"
+      },
+      "checked": false
+    },
+    {
+      "left": {
+        "label": "J"
+      },
+      "right": {
+        "label": "K"
+      },
+      "checked": false
+    }
+  ]
+}

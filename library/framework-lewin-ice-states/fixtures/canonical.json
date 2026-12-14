@@ -1,0 +1,18 @@
+{
+  "title": "Moving support to regional pods",
+  "subtext": "Illustrative change plan for a customer support reorganisation",
+  "stages": [
+    {
+      "description": "Make the case for leaving the central queue",
+      "points": ["Share backlog and churn data", "Name a pod lead per region", "Hold listening sessions"]
+    },
+    {
+      "description": "Move agents and tickets into regional pods",
+      "points": ["Pilot two pods for six weeks", "Retrain on regional products", "Daily stand-ups on blockers"]
+    },
+    {
+      "description": "Lock the pod model into everyday work",
+      "points": ["Rewrite targets around pods", "Retire the central queue", "Recognise early adopters"]
+    }
+  ]
+}

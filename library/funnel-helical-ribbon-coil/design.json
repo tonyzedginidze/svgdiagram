@@ -1,0 +1,16 @@
+{
+  "id": "funnel-helical-ribbon-coil",
+  "title": "Funnel · helical ribbon coil · front bands to scale · inner back turns · alternating side callouts",
+  "description": "One continuous ribbon coils down a vertical axis, one turn per stage. Each turn's front band is as wide as its stage's count on one shared scale and carries that count; the turn's back half shows its darker inner face behind and between the fronts as it narrows into the next stage. Callouts with each stage's title and its conversion from the previous stage alternate left and right, joined to their band's flank by short leaders.",
+  "usageNote": "Use for four to seven ordered, non-increasing counts of one cohort: a sales pipeline, a sign-up or checkout journey, a hiring pipeline, a campaign from reach to purchase. Front band widths are to scale; the coil's turns and depth are schematic. Not for qualitative stages without counts, growing values, or counts whose last stage is under a fifth of the first.",
+  "categories": [
+    "funnel"
+  ],
+  "sourceFile": "funnel-helical-ribbon-coil.jsx",
+  "publication": {
+    "runId": "20261128T210255263Z-22043fb1fe95",
+    "reviewId": "20261128T212215655Z-f4b74236f299",
+    "draftSha256": "edc484252111ab6d4be970b5cd593e5d700ccd5da1d5960721526954fcf74c29",
+    "fontId": "inter"
+  }
+}

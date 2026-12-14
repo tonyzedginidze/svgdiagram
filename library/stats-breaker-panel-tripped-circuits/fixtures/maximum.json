@@ -1,0 +1,58 @@
+{
+  "title": "What tripped during the Black Friday peak with the team responsible for delivery",
+  "subtext": "Peak load on each production service as a share of its provisioned capacity, 29 November readiness and verify the result",
+  "valueLabel": "Production peak load",
+  "flagLabel": "Regional tripped",
+  "breakers": [
+    {
+      "label": "Checkout API / Zürich",
+      "loadPercent": 200,
+      "flagged": false
+    },
+    {
+      "label": "Revised payments gateway",
+      "loadPercent": 131,
+      "flagged": true
+    },
+    {
+      "label": "Scheduled product search",
+      "loadPercent": 118,
+      "flagged": true
+    },
+    {
+      "label": "Scheduled inventory sync",
+      "loadPercent": 64,
+      "flagged": false
+    },
+    {
+      "label": "Organization-wide emails",
+      "loadPercent": 47,
+      "flagged": false
+    },
+    {
+      "label": "Regional recommendations",
+      "loadPercent": 104,
+      "flagged": true
+    },
+    {
+      "label": "Image CDN implementation",
+      "loadPercent": 78,
+      "flagged": false
+    },
+    {
+      "label": "Revised analytics events",
+      "loadPercent": 85,
+      "flagged": false
+    },
+    {
+      "label": "Checkout API / A Coruña",
+      "loadPercent": 32,
+      "flagged": false
+    },
+    {
+      "label": "Current payments gateway",
+      "loadPercent": 41,
+      "flagged": true
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "subjectLabel": "Desired customer outcome",
+  "goal": "More teams start with confidence and clear roles",
+  "columns": [
+    "Customer needs to review",
+    "Proposed solution routes",
+    "Tests of key assumptions"
+  ],
+  "opportunities": [
+    {
+      "id": "Consistent relationships",
+      "title": "I need a useful example before I can start"
+    },
+    {
+      "id": "Consistent participation",
+      "title": "I need guidance before starting a new task"
+    },
+    {
+      "id": "Responsive communication",
+      "title": "I need colleagues to understand my purpose"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "Plan access requirements",
+      "group": "Consistent relationships",
+      "title": "Collaborative setup guidance for new teams"
+    },
+    {
+      "id": "Plan proposed approaches",
+      "group": "Consistent relationships",
+      "title": "Interactive team orientation for new teams"
+    },
+    {
+      "id": "Test access requirements",
+      "group": "Consistent participation",
+      "title": "Practical starting templates for new teams"
+    },
+    {
+      "id": "Test proposed approaches",
+      "group": "Consistent participation",
+      "title": "Practical setup guidance for initial setup"
+    },
+    {
+      "id": "Map handoff expectations",
+      "group": "Responsive communication",
+      "title": "Practical setup guidance during onboarding"
+    },
+    {
+      "id": "Shared support and needs",
+      "group": "Responsive communication",
+      "title": "Practical workspace examples for new teams"
+    }
+  ],
+  "experiments": [
+    {
+      "group": "Plan access requirements",
+      "title": "Moderated prototype walkthroughs",
+      "description": "People can recognize the next step before starting a new project"
+    },
+    {
+      "group": "Plan proposed approaches",
+      "title": "Moderated prototype walkthroughs",
+      "description": "People can explain the invitation purpose before requesting help"
+    },
+    {
+      "group": "Test access requirements",
+      "title": "Moderated prototype walkthroughs",
+      "description": "People can choose a relevant template without asking a colleague"
+    },
+    {
+      "group": "Test proposed approaches",
+      "title": "Moderated prototype walkthroughs",
+      "description": "People can choose a relevant template without a training session"
+    },
+    {
+      "group": "Map handoff expectations",
+      "title": "Moderated prototype walkthroughs",
+      "description": "People can choose a relevant template with the proposed guidance"
+    },
+    {
+      "group": "Shared support and needs",
+      "title": "Moderated prototype walkthroughs",
+      "description": "People can choose a relevant template in an unfamiliar workspace"
+    }
+  ]
+}

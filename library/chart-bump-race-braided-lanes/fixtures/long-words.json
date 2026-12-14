@@ -1,0 +1,38 @@
+{
+  "title": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "subtext": "Ersatzteilbeschaffungsverfahren und Netzbetreiber/Betriebsführung",
+  "valueLabel": "Reaktionsgeschwindigkeit/Auftragsbearbeitung",
+  "better": "lower",
+  "periods": [
+    "Tagesbetrieb",
+    "Nachtbetrieb",
+    "Prüfbetrieb"
+  ],
+  "series": [
+    {
+      "name": "Schadensausgleich",
+      "values": [
+        12.25,
+        4.125,
+        6.375
+      ]
+    },
+    {
+      "name": "Bestandsaufnahme",
+      "values": [
+        8.125,
+        6.375,
+        9.125
+      ]
+    },
+    {
+      "name": "Netzinstandhaltung",
+      "values": [
+        5.125,
+        8.375,
+        4.25
+      ]
+    }
+  ],
+  "suffix": "Stunde"
+}

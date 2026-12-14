@@ -1,0 +1,34 @@
+{
+  "title": "Aisle C pallet positions in use",
+  "subtext": "Loaded positions against each zone's capacity at Monday's stock count",
+  "unit": "pallet positions",
+  "valueLabel": "Loaded positions",
+  "remainingLabel": "Vacant positions",
+  "resources": [
+    {
+      "label": "Ambient grocery overflow",
+      "capacity": 10,
+      "value": 10
+    },
+    {
+      "label": "Household cleaning goods",
+      "capacity": 10,
+      "value": 9
+    },
+    {
+      "label": "Seasonal stock overflow",
+      "capacity": 10,
+      "value": 8
+    },
+    {
+      "label": "Returns awaiting review",
+      "capacity": 10,
+      "value": 7
+    },
+    {
+      "label": "Outbound shipping stock",
+      "capacity": 10,
+      "value": 6
+    }
+  ]
+}

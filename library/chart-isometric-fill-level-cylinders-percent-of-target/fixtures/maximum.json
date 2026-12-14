@@ -1,0 +1,49 @@
+{
+  "title": "Revenue by product line after the expansion of the international sales territory",
+  "subtext": "Reported in millions of euros per year using the same accounting period and excluding transfers between regional offices",
+  "targetLabel": "Quarterly target",
+  "metrics": [
+    {
+      "label": "Northern region accounts",
+      "value": 25,
+      "target": 100,
+      "prefix": "EUR",
+      "suffix": "million/year"
+    },
+    {
+      "label": "Regional revenue outlook",
+      "value": 55,
+      "target": 100,
+      "prefix": "EUR",
+      "suffix": "million/year"
+    },
+    {
+      "label": "European partner channel",
+      "value": 85,
+      "target": 100,
+      "prefix": "EUR",
+      "suffix": "million/year"
+    },
+    {
+      "label": "Pacific partner accounts",
+      "value": 115,
+      "target": 100,
+      "prefix": "EUR",
+      "suffix": "million/year"
+    },
+    {
+      "label": "Southern Europe revenues",
+      "value": 145,
+      "target": 100,
+      "prefix": "EUR",
+      "suffix": "million/year"
+    },
+    {
+      "label": "European direct accounts",
+      "value": 200,
+      "target": 100,
+      "prefix": "EUR",
+      "suffix": "million/year"
+    }
+  ]
+}

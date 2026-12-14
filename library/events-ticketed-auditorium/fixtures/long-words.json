@@ -1,0 +1,35 @@
+{
+  "title": "Platzauslastung im Veranstaltungssaal",
+  "subtext": "Fiktiver Konzertsaal mit zwei Preisklassen",
+  "unit": "EUR",
+  "classes": [
+    {
+      "label": "Unterstützerbereich",
+      "price": 75.25
+    },
+    {
+      "label": "Veranstaltungsloge",
+      "price": 52.25
+    }
+  ],
+  "rows": [
+    {
+      "label": "Park 1",
+      "group": "Unterstützerbereich",
+      "sideSeats": 2,
+      "centerSeats": 8
+    },
+    {
+      "label": "Park 2",
+      "group": "Unterstützerbereich",
+      "sideSeats": 0,
+      "centerSeats": 8
+    },
+    {
+      "label": "Loge A",
+      "group": "Veranstaltungsloge",
+      "sideSeats": 3,
+      "centerSeats": 0
+    }
+  ]
+}

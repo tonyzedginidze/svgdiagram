@@ -1,0 +1,42 @@
+{
+  "title": "Donaudampfschifffahrtsgesellschaft",
+  "subtext": "Unternehmensentwicklung",
+  "groups": [
+    {
+      "id": "acquire",
+      "title": "Interoperability"
+    },
+    {
+      "id": "expand",
+      "title": "Infrastructure"
+    }
+  ],
+  "stages": [
+    {
+      "group": "acquire",
+      "title": "Implementation",
+      "description": "Implementation"
+    },
+    {
+      "group": "acquire",
+      "title": "Commercialization",
+      "description": "Commercialization"
+    },
+    {
+      "group": "expand",
+      "title": "Reorganization",
+      "description": "Reorganization"
+    },
+    {
+      "group": "expand",
+      "title": "Unternehmensentwicklung",
+      "description": "Donaudampfschifffahrtsgesellschaft 11"
+    }
+  ],
+  "subject": {
+    "title": "Interoperability 12",
+    "description": "Internationalization 13",
+    "icon": "tabler:signature"
+  },
+  "footnote": "Qualitative sequence · widths are not quantities"
+}

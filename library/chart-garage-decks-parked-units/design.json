@@ -1,0 +1,17 @@
+{
+  "id": "chart-garage-decks-parked-units",
+  "title": "Chart · multi-storey garage cutaway · one stacked concrete deck per group with columns and ramps · painted bays as capacity · one parked car per unit in use · count over capacity readout per deck",
+  "description": "A projected multi-storey parking garage in cutaway: two to four open concrete decks with slab thickness stacked over back columns, joined by sloped ramps with painted arrows in a ramp bay at the left. Each deck is as long as its group's capacity, painted with one bay and wheel stop per unit, and holds one solid car with body, cabin, glass and wheels per unit in use, filling from the ramp so the empty bays at the far end show what is left. A readout beside each deck gives its name and its count in use over its capacity with the unit.",
+  "usageNote": "Use for whole units in use against each pool's own fixed capacity: reserved cloud instances running per region, licence seats assigned per team, desks booked per office floor, rooms or appointment slots taken per site. Deck length is capacity and parked cars count exactly. Not for amounts that are not whole units, usage above capacity, more than four pools, more than twelve units per pool, or trends over time.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-garage-decks-parked-units.jsx",
+  "publication": {
+    "runId": "20261212T100843767Z-6c4863ec99bd",
+    "reviewId": "20261212T101034252Z-bcbbea078d79",
+    "draftSha256": "46d9665f4d276d4b3a382142cebd6e422db3d122a01388210a014f10393754a8",
+    "fontId": "inter"
+  }
+}

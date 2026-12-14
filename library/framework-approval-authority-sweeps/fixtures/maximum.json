@@ -1,0 +1,28 @@
+{
+  "title": "Illustrative spending limits for the regional capital equipment approval process",
+  "subtext": "Read every role’s ceiling as an inclusive endpoint. The shaded area beyond the last arc has no known approval authority.",
+  "unit": "cost units",
+  "maximum": 10000000,
+  "roles": [
+    {
+      "name": "Equipment planning deputy",
+      "maximum": 1
+    },
+    {
+      "name": "Regional operations chief",
+      "maximum": 125000
+    },
+    {
+      "name": "Operations finance deputy",
+      "maximum": 5000000
+    },
+    {
+      "name": "Facilities budget manager",
+      "maximum": 9500000
+    },
+    {
+      "name": "Property services manager",
+      "maximum": 9999999
+    }
+  ]
+}

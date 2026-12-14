@@ -1,0 +1,13 @@
+{
+  "title": "Support tickets opened last week",
+  "subtext": "Illustrative help desk queue, by category",
+  "unit": "tickets",
+  "segments": [
+    { "label": "Billing", "value": 21 },
+    { "label": "Login and access", "value": 16 },
+    { "label": "Bug reports", "value": 13 },
+    { "label": "Feature requests", "value": 9 },
+    { "label": "How-to questions", "value": 7 }
+  ],
+  "newest": { "group": "Bug reports", "label": "CSV export drops accented characters" }
+}

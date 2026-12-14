@@ -1,0 +1,19 @@
+{
+  "unit": "$",
+  "retention": 0,
+  "limit": 0.01,
+  "claims": [
+    {
+      "label": "A",
+      "lossAmount": 0.01
+    },
+    {
+      "label": "B",
+      "lossAmount": 0.01
+    },
+    {
+      "label": "C",
+      "lossAmount": 0.01
+    }
+  ]
+}

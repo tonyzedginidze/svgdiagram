@@ -1,0 +1,22 @@
+{
+  "title": "Consider the whole offer",
+  "center": "A useful service",
+  "groups": [
+    {
+      "name": "Customer",
+      "description": "Useful in the real world"
+    },
+    {
+      "name": "People",
+      "description": "Practical for the team"
+    },
+    {
+      "name": "Delivery",
+      "description": "Dependable in daily use"
+    },
+    {
+      "name": "Business",
+      "description": "Sustainable to provide"
+    }
+  ]
+}

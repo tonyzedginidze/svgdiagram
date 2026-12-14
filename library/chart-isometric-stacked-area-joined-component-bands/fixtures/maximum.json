@@ -1,0 +1,49 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "prefix": "USD",
+  "suffix": "per campaign",
+  "categories": [
+    "Reporting month 01, 2027",
+    "Reporting month 02, 2027",
+    "Reporting month 03, 2027",
+    "Reporting month 04, 2027",
+    "Reporting month 05, 2027",
+    "Reporting month 06, 2027"
+  ],
+  "series": [
+    {
+      "name": "Local operations development",
+      "values": [
+        40,
+        48,
+        56,
+        64,
+        50,
+        60
+      ]
+    },
+    {
+      "name": "Local development operations",
+      "values": [
+        20,
+        24,
+        28,
+        34,
+        70,
+        80
+      ]
+    },
+    {
+      "name": "Local development management",
+      "values": [
+        12,
+        18,
+        24,
+        30,
+        90,
+        100
+      ]
+    }
+  ]
+}

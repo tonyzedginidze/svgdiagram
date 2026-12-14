@@ -1,0 +1,17 @@
+{
+  "id": "hub-five-petal-radial",
+  "title": "Hub & spoke · five-petal radial blossom · sculpted accent calyx cuffs · color-keyed orbital hub ring · in-petal icon badges and copy",
+  "description": "Five rotationally symmetric curved radial petals fanning evenly around a central circular hub in a five-fold blossom separated by uniform parallel channels. Each petal pairs a soft-tinted rounded annular sector with a sculpted directional-shaded accent calyx cuff hugging its inner arc and lower flanks, and carries its own centered circular icon badge, title, and description measured to clear the curved boundaries. A five-segment color-keyed orbital ring links each petal cuff to the central hub holding the shared theme.",
+  "usageNote": "Use for five peer dimensions, readiness pillars, capability areas, or strategic facets that radiate around one central theme or goal: product launch readiness, customer experience pillars, data governance domains, or leadership competencies. Petal areas are schematic and carry no numeric weight, sequence, or hierarchy. Not for quantitative shares, ordered step sequences, hierarchies, or models with more or fewer than five parts.",
+  "categories": [
+    "hub-and-spoke",
+    "framework"
+  ],
+  "sourceFile": "hub-five-petal-radial.jsx",
+  "publication": {
+    "runId": "20261129T195442764Z-9a8d6315b600",
+    "reviewId": "20261129T200347681Z-5d210a2cbab2",
+    "draftSha256": "738cb2cbaa5164892f4844945c43ad1095a6d7dc8d8a02ec618e7e454ada19d5",
+    "fontId": "inter"
+  }
+}

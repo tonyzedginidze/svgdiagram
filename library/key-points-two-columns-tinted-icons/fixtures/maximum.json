@@ -1,0 +1,66 @@
+{
+  "title": "Twelve supplied highlights from the workspace review for the full delivery team.",
+  "subtext": "The source notes describe areas of work; their position does not imply rank, timing, ownership or a paired relationship.",
+  "points": [
+    {
+      "title": "Enterprise analytics and reporting tools",
+      "description": "Combine sales and service reports in a shared workspace for the weekly performance review.",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Customer data platforms for global sales",
+      "description": "Keep customer profiles and current sales activity together so account teams share context.",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Security audits and compliance platforms",
+      "description": "Record review findings and link each required follow-up action to its supporting evidence.",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Workflow automation for operations teams",
+      "description": "Route routine requests to the right team and make the current owner visible to colleagues.",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Design collaboration for product studios",
+      "description": "Collect design feedback beside the current draft so reviewers can discuss the same version",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Help desk with live chat and email tools",
+      "description": "Bring chat and email requests into a shared queue with a clear owner for each conversation",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Project planning for remote agency teams",
+      "description": "Plan forthcoming project work with assigned owners and visible dependencies between tasks.",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Video meetings and transcription service",
+      "description": "Keep meeting recordings with searchable transcripts so absent teammates can catch up later",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Password management for enterprise teams",
+      "description": "Store internal business credentials in managed vaults and record approved access requests.",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Survey and feedback collection platforms",
+      "description": "Collect customer feedback with reusable forms and group responses for each product review.",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Team onboarding and knowledge management",
+      "description": "Give new teammates a clear starting point for team guidance and the current working notes.",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Customer success and accounts management",
+      "description": "Track account conversations and open commitments so the receiving team has useful context.",
+      "icon": "tabler:file-text"
+    }
+  ]
+}

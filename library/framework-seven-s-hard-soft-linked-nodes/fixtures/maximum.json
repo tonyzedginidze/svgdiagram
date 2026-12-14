@@ -1,0 +1,53 @@
+{
+  "title": "Post-merger alignment review of the combined logistics network",
+  "subtext": "Illustrative 7S findings for the fictional Northwind and Harbor Freight integration, one year after closing",
+  "blocks": [
+    {
+      "block": "shared-values",
+      "label": "Shared values & aims",
+      "description": "Both prize reliability, but one firm rewards speed and the other rigor",
+      "kind": "partial"
+    },
+    {
+      "block": "strategy",
+      "label": "Strategy and roadmap",
+      "description": "One network plan agreed, yet regional prices and account terms diverge",
+      "kind": "aligned"
+    },
+    {
+      "block": "structure",
+      "label": "Organizing structure",
+      "description": "Duplicate regional leads, overlapping hubs and spans of control of 15+",
+      "kind": "unaligned"
+    },
+    {
+      "block": "systems",
+      "label": "Systems and routines",
+      "description": "Two dispatch platforms and two finance ledgers remain until Q3 cutover",
+      "kind": "partial"
+    },
+    {
+      "block": "style",
+      "label": "Leadership and style",
+      "description": "Consensus culture meets a top-down acquirer; escalations go to the CEO",
+      "kind": "unaligned"
+    },
+    {
+      "block": "staff",
+      "label": "Staffing and talents",
+      "description": "Driver retention is stable, while planner and dispatcher roles overlap",
+      "kind": "partial"
+    },
+    {
+      "block": "skills",
+      "label": "Skills and expertise",
+      "description": "Strong route planning and pricing; weak data engineering and analytics",
+      "kind": "aligned"
+    }
+  ],
+  "hardLabel": "Hard, formal factors",
+  "softLabel": "Soft, people factors",
+  "alignedLabel": "Aligned across the group",
+  "partialLabel": "Partly aligned this year",
+  "unalignedLabel": "Misaligned, needs action"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "flowchart-vertical-chain-side-notes",
+  "title": "Flowchart · vertical chain · icon step cards · semantic side notes",
+  "description": "Three to eight icon step cards in one top-down sequence, joined by arrows. Optional right-side note cards carry Info, Tip, or Warning labels and semantic icons, linked directly to their steps.",
+  "usageNote": "Use for one straight sequence of three to eight steps where some steps need a side remark, such as a setup guide with tips, an onboarding flow with warnings, a data migration with caveats, or a release checklist with reminders. Not for flows that branch or loop, swimlanes, timelines, hierarchies, or comparisons.",
+  "categories": [
+    "flowchart",
+    "process"
+  ],
+  "sourceFile": "flowchart-vertical-chain-side-notes.jsx",
+  "publication": {
+    "runId": "20261005T134652038Z-9cfd35094b4c",
+    "reviewId": "20261005T184355506Z-2dc1a66c825f",
+    "draftSha256": "b615f4d9d208d5e956af4bfccf8d27a0a6a770b2dc752f8437a32f6dd7cc2002",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Where leaders stand on the billing rebuild",
+  "subtext": "Illustrative positions before the planning review",
+  "sides": [
+    { "name": "Rebuild now", "description": "Replace the system this year" },
+    { "name": "Keep patching", "description": "Fix problems as they appear" }
+  ],
+  "members": [
+    { "label": "CTO", "group": "Rebuild now" },
+    { "label": "Finance lead", "group": "Rebuild now" },
+    { "label": "Support lead", "group": "Rebuild now" },
+    { "label": "Billing team", "group": "Rebuild now" },
+    { "label": "Security lead", "group": "Rebuild now" },
+    { "label": "Sales lead", "group": "Keep patching" },
+    { "label": "Product lead", "group": "Keep patching" },
+    { "label": "CEO", "group": "Keep patching" }
+  ]
+}

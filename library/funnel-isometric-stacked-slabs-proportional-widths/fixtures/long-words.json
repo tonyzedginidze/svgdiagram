@@ -1,0 +1,26 @@
+{
+  "title": "Donaudampfschifffahrtsgesellschaft",
+  "subtext": "Unternehmensentwicklung",
+  "stages": [
+    {
+      "title": "Interoperability",
+      "count": 24800
+    },
+    {
+      "title": "Infrastructure",
+      "count": 18600
+    },
+    {
+      "title": "Implementation",
+      "count": 12900
+    },
+    {
+      "title": "Multidisciplinary",
+      "count": 8400
+    },
+    {
+      "title": "Commercialization",
+      "count": 5560
+    }
+  ]
+}

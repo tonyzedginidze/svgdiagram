@@ -1,0 +1,26 @@
+{
+  "leftLabel": "C",
+  "rightLabel": "D",
+  "milestones": [
+    {
+      "label": "A",
+      "side": "left",
+      "kind": "done"
+    },
+    {
+      "label": "B",
+      "side": "left",
+      "kind": "planned"
+    },
+    {
+      "label": "C",
+      "side": "right",
+      "kind": "done"
+    },
+    {
+      "label": "D",
+      "side": "right",
+      "kind": "planned"
+    }
+  ]
+}

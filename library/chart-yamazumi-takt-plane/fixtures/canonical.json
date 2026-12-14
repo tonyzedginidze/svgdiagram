@@ -1,0 +1,29 @@
+{
+  "title": "Line 2 work balance against takt",
+  "subtext": "Seconds of work per unit at each station, e-bike assembly",
+  "target": 60,
+  "targetLabel": "Takt time",
+  "suffix": "s",
+  "stages": ["Frame prep", "Wiring", "Motor fit", "Panels", "Final test"],
+  "tasks": [
+    { "stage": "Frame prep", "label": "Load frame", "kind": "required", "duration": 10 },
+    { "stage": "Frame prep", "label": "Drill mounts", "kind": "value", "duration": 22 },
+    { "stage": "Frame prep", "label": "Deburr holes", "kind": "value", "duration": 9 },
+    { "stage": "Frame prep", "label": "Wait for crane", "kind": "waste", "duration": 7 },
+    { "stage": "Wiring", "label": "Fetch harness", "kind": "waste", "duration": 11 },
+    { "stage": "Wiring", "label": "Route harness", "kind": "value", "duration": 26 },
+    { "stage": "Wiring", "label": "Continuity test", "kind": "required", "duration": 9 },
+    { "stage": "Wiring", "label": "Crimp terminals", "kind": "value", "duration": 18 },
+    { "stage": "Motor fit", "label": "Seat motor", "kind": "value", "duration": 24 },
+    { "stage": "Motor fit", "label": "Torque bolts", "kind": "value", "duration": 16 },
+    { "stage": "Motor fit", "label": "Rework alignment", "kind": "waste", "duration": 14 },
+    { "stage": "Motor fit", "label": "Inspect mount", "kind": "required", "duration": 13 },
+    { "stage": "Panels", "label": "Fit side panels", "kind": "value", "duration": 21 },
+    { "stage": "Panels", "label": "Fasten clips", "kind": "value", "duration": 12 },
+    { "stage": "Panels", "label": "Peel film", "kind": "required", "duration": 7 },
+    { "stage": "Final test", "label": "Calibrate drive", "kind": "value", "duration": 15 },
+    { "stage": "Final test", "label": "Power-on test", "kind": "required", "duration": 18 },
+    { "stage": "Final test", "label": "Wait for tester", "kind": "waste", "duration": 10 },
+    { "stage": "Final test", "label": "Label unit", "kind": "required", "duration": 6 }
+  ]
+}

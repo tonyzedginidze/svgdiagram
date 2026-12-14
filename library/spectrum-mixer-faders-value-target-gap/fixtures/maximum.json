@@ -1,0 +1,56 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Observed in November",
+  "targetLabel": "Proposed in February",
+  "rows": [
+    {
+      "label": "Product access",
+      "low": "Invite-only beta",
+      "high": "Open to everyone",
+      "value": 10,
+      "target": 0
+    },
+    {
+      "label": "Sales channels",
+      "low": "Direct sales rep",
+      "high": "Web store signup",
+      "value": 2,
+      "target": 6
+    },
+    {
+      "label": "Support levels",
+      "low": "Community forums",
+      "high": "Assigned adviser",
+      "value": 0,
+      "target": 10
+    },
+    {
+      "label": "Implementation",
+      "low": "Customer handled",
+      "high": "Guided by an MSP",
+      "value": 6,
+      "target": 4
+    },
+    {
+      "label": "Brand language",
+      "low": "Technical jargon",
+      "high": "Everyday English",
+      "value": 7,
+      "target": 10
+    },
+    {
+      "label": "Feature spread",
+      "low": "Single use cases",
+      "high": "Many use options",
+      "value": 8.4,
+      "target": 3.5
+    },
+    {
+      "label": "Billing access",
+      "low": "Central accounts",
+      "high": "Department owned",
+      "value": 2,
+      "target": 2
+    }
+  ]
+}

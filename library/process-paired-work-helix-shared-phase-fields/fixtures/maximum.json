@@ -1,0 +1,88 @@
+{
+  "title": "Map the work with the team. Review the requirements before choosing a direction.",
+  "subtext": "Review the shared context before choosing a direction. Document the practical requirements using the available evidence.",
+  "tracks": [
+    {
+      "id": "review-the-direction",
+      "title": "Review the customer work"
+    },
+    {
+      "id": "review-the-resources",
+      "title": "Review the service needs"
+    }
+  ],
+  "stages": [
+    {
+      "id": "review-the-direction",
+      "title": "Review the customer work"
+    },
+    {
+      "id": "review-the-resources",
+      "title": "Review the service needs"
+    },
+    {
+      "id": "review-the-questions",
+      "title": "Review the service plans"
+    },
+    {
+      "id": "review-the-team-work",
+      "title": "Review the proposed work"
+    },
+    {
+      "id": "clarify-the-evidence",
+      "title": "Review the local context"
+    }
+  ],
+  "tasks": [
+    {
+      "group": "review-the-direction",
+      "stage": "review-the-direction",
+      "title": "Review the needs for the next phase."
+    },
+    {
+      "group": "review-the-resources",
+      "stage": "review-the-direction",
+      "title": "Review the direction with customers."
+    },
+    {
+      "group": "review-the-direction",
+      "stage": "review-the-resources",
+      "title": "Review the priorities with the team."
+    },
+    {
+      "group": "review-the-resources",
+      "stage": "review-the-resources",
+      "title": "Review the activities with the team."
+    },
+    {
+      "group": "review-the-direction",
+      "stage": "review-the-questions",
+      "title": "Review the resources with customers."
+    },
+    {
+      "group": "review-the-resources",
+      "stage": "review-the-questions",
+      "title": "Review the questions with customers."
+    },
+    {
+      "group": "review-the-direction",
+      "stage": "review-the-team-work",
+      "title": "Review the plans for the next phase."
+    },
+    {
+      "group": "review-the-resources",
+      "stage": "review-the-team-work",
+      "title": "Review the boundaries with the team."
+    },
+    {
+      "group": "review-the-direction",
+      "stage": "clarify-the-evidence",
+      "title": "Review the experience with the team."
+    },
+    {
+      "group": "review-the-resources",
+      "stage": "clarify-the-evidence",
+      "title": "Review the local work with the team."
+    }
+  ]
+}

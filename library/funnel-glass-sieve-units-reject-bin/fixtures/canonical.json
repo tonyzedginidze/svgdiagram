@@ -1,0 +1,13 @@
+{
+  "title": "Inbound lead funnel, Q3",
+  "subtext": "Illustrative B2B pipeline · losses collected by the stage they left",
+  "unit": "leads",
+  "lostLabel": "Filtered out",
+  "markValue": 20,
+  "stages": [
+    { "title": "All contacts", "value": 1200 },
+    { "title": "Qualified leads", "value": 720 },
+    { "title": "Prospects", "value": 380 },
+    { "title": "Opportunities", "value": 140 }
+  ]
+}

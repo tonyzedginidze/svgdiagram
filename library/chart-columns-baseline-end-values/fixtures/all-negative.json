@@ -1,0 +1,23 @@
+{
+  "title": "Cash flow by quarter",
+  "prefix": "$",
+  "suffix": "M",
+  "bars": [
+    {
+      "label": "Q1",
+      "value": -1.2
+    },
+    {
+      "label": "Q2",
+      "value": -2.6
+    },
+    {
+      "label": "Q3",
+      "value": -0.4
+    },
+    {
+      "label": "Q4",
+      "value": -3.1
+    }
+  ]
+}

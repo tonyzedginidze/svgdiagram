@@ -1,0 +1,56 @@
+{
+  "criteria": [
+    {
+      "label": "A",
+      "weight": 100
+    },
+    {
+      "label": "B",
+      "weight": 0
+    },
+    {
+      "label": "C",
+      "weight": 0
+    }
+  ],
+  "candidates": [
+    {
+      "label": "A"
+    },
+    {
+      "label": "B"
+    }
+  ],
+  "ratings": [
+    {
+      "from": "A",
+      "to": "A",
+      "value": 0
+    },
+    {
+      "from": "A",
+      "to": "B",
+      "value": 1
+    },
+    {
+      "from": "A",
+      "to": "C",
+      "value": 0
+    },
+    {
+      "from": "B",
+      "to": "A",
+      "value": 0
+    },
+    {
+      "from": "B",
+      "to": "B",
+      "value": 0
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "value": 1
+    }
+  ]
+}

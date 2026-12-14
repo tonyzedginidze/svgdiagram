@@ -1,0 +1,16 @@
+{
+  "id": "process-capsule-wrapping-arrows",
+  "title": "Process · alternating high and low capsules · constant-width arrow bands weaving over and under · folded tuck behind each capsule · numbered bands · icon, label and note inside",
+  "description": "Three to six upright capsules in a row, every second one hanging lower, each a raised plate holding its step's icon badge concentric with one rounded end, its label and a short note. One thick constant-width arrow band per step leaves from behind its own capsule's end, where a shaded fold shows it turning over the rim, arcs in a semicircle over the top or under the bottom, and lands its arrowhead on the next capsule's opposite end, casting a shadow on it; the bands alternate over and under so they weave a continuous path, and each carries its step number at its apex. The last band hands on past the final capsule.",
+  "usageNote": "Use for three to six sequential steps where work passes from one stage, team or owner to the next: content production, order fulfilment, hiring pipelines, incident handling, product delivery, customer onboarding. Equal capsules and spacing show order only, never duration or effort. Not for branching or parallel flows, cycles, dated timelines or quantities.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-capsule-wrapping-arrows.jsx",
+  "publication": {
+    "runId": "20261205T165906803Z-c7f1cc77e21e",
+    "reviewId": "20261205T173340900Z-b51371445795",
+    "draftSha256": "e03cc96356a59916d8f3a14ed3c1b3a5994d95325609b37437ed5a465454f677",
+    "fontId": "inter"
+  }
+}

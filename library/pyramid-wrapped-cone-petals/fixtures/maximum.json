@@ -1,0 +1,31 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Five wrapping layers from foundational data governance up to autonomous business impact",
+  "levels": [
+    {
+      "label": "Review results by region",
+      "description": "Identify where clear ownership would help teams complete the work on time with project sponsors.",
+      "icon": "tabler:trophy"
+    },
+    {
+      "label": "Review partner readiness",
+      "description": "Identify where clear ownership would help teams complete the work on time using recent examples.",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Review decision criteria",
+      "description": "Record the decisions and evidence needed to make the next review productive with delivery leads.",
+      "icon": "tabler:network"
+    },
+    {
+      "label": "Track outcomes by region",
+      "description": "Ask delivery teams to share recent examples and explain what made them work with delivery leads.",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Track the plan by region",
+      "description": "Show which activities contributed to the result and which still need review with delivery leads.",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

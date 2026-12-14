@@ -1,0 +1,119 @@
+{
+  "title": "Five ticket classes share a 540-seat fundraiser layout",
+  "subtext": "Illustrative charity concert using ticket face values in New Zealand cents and a fully allocated auditorium",
+  "unit": "NZ cents",
+  "classes": [
+    {
+      "label": "Patron circle seats",
+      "price": 1000000
+    },
+    {
+      "label": "Orchestra front row",
+      "price": 37500
+    },
+    {
+      "label": "Orchestra rear zone",
+      "price": 22500
+    },
+    {
+      "label": "Balcony center view",
+      "price": 17000
+    },
+    {
+      "label": "Balcony side aisles",
+      "price": 9000
+    }
+  ],
+  "rows": [
+    {
+      "label": "Row A1",
+      "group": "Patron circle seats",
+      "sideSeats": 10,
+      "centerSeats": 16
+    },
+    {
+      "label": "Row A2",
+      "group": "Patron circle seats",
+      "sideSeats": 10,
+      "centerSeats": 16
+    },
+    {
+      "label": "Row A3",
+      "group": "Patron circle seats",
+      "sideSeats": 10,
+      "centerSeats": 16
+    },
+    {
+      "label": "Row B1",
+      "group": "Orchestra front row",
+      "sideSeats": 10,
+      "centerSeats": 16
+    },
+    {
+      "label": "Row B2",
+      "group": "Orchestra front row",
+      "sideSeats": 10,
+      "centerSeats": 16
+    },
+    {
+      "label": "Row B3",
+      "group": "Orchestra front row",
+      "sideSeats": 10,
+      "centerSeats": 16
+    },
+    {
+      "label": "Row C1",
+      "group": "Orchestra rear zone",
+      "sideSeats": 10,
+      "centerSeats": 16
+    },
+    {
+      "label": "Row C2",
+      "group": "Orchestra rear zone",
+      "sideSeats": 10,
+      "centerSeats": 16
+    },
+    {
+      "label": "Row C3",
+      "group": "Orchestra rear zone",
+      "sideSeats": 10,
+      "centerSeats": 16
+    },
+    {
+      "label": "Row D1",
+      "group": "Balcony center view",
+      "sideSeats": 10,
+      "centerSeats": 16
+    },
+    {
+      "label": "Row D2",
+      "group": "Balcony center view",
+      "sideSeats": 10,
+      "centerSeats": 16
+    },
+    {
+      "label": "Row D3",
+      "group": "Balcony center view",
+      "sideSeats": 10,
+      "centerSeats": 16
+    },
+    {
+      "label": "Row E1",
+      "group": "Balcony side aisles",
+      "sideSeats": 10,
+      "centerSeats": 16
+    },
+    {
+      "label": "Row E2",
+      "group": "Balcony side aisles",
+      "sideSeats": 10,
+      "centerSeats": 16
+    },
+    {
+      "label": "Row E3",
+      "group": "Balcony side aisles",
+      "sideSeats": 10,
+      "centerSeats": 16
+    }
+  ]
+}

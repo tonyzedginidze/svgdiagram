@@ -1,0 +1,14 @@
+{
+  "title": "Customer data capabilities",
+  "hub": { "label": "Customer data", "icon": "tabler:database" },
+  "cells": [
+    { "row": 0, "column": 4, "label": "Data quality", "icon": "tabler:shield-check" },
+    { "row": 1, "column": 3, "label": "Segmentation", "icon": "tabler:users-group" },
+    { "row": 1, "column": 5, "label": "Identity resolution", "icon": "tabler:fingerprint" },
+    { "row": 2, "column": 2, "label": "Analytics", "icon": "tabler:chart-bar" },
+    { "row": 2, "column": 6, "label": "Personalization", "icon": "tabler:sparkles" },
+    { "row": 3, "column": 3, "label": "Consent & privacy", "icon": "tabler:lock" },
+    { "row": 3, "column": 5, "label": "Campaigns", "icon": "tabler:speakerphone" },
+    { "row": 3, "column": 7, "label": "Lifecycle email", "icon": "tabler:mail" }
+  ]
+}

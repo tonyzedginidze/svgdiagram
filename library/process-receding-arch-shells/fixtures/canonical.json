@@ -1,0 +1,36 @@
+{
+  "title": "Customer portal rollout",
+  "goal": "Self-service for every customer",
+  "stages": [
+    {
+      "title": "Discovery",
+      "description": "Interview twelve accounts and map the support journeys to replace"
+    },
+    {
+      "title": "Design",
+      "description": "Prototype self-service flows and test them with five pilot users"
+    },
+    {
+      "title": "Build",
+      "description": "Ship the portal, single sign-on and ticket sync behind a feature flag"
+    },
+    {
+      "title": "Pilot",
+      "description": "Open the portal to three regions and track deflected tickets weekly"
+    },
+    {
+      "title": "Launch",
+      "description": "Enable every account, retire email intake and brief the help desk"
+    }
+  ],
+  "timing": {
+    "unit": "weeks",
+    "durations": [
+      3,
+      4,
+      8,
+      5,
+      2
+    ]
+  }
+}

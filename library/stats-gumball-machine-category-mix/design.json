@@ -1,0 +1,17 @@
+{
+  "id": "stats-gumball-machine-category-mix",
+  "title": "Unit mix · gumball machine · one ball per counted unit packed in a glass globe · balls colored by category · newest unit waiting in the chute · counts and shares beside it",
+  "description": "A front view of a gumball machine: a glass globe on a cast base with a coin plate, a crank and a dispensing chute. The globe holds exactly one shaded ball per supplied unit, packed from the globe's floor in a hexagonal stack clipped to the round glass and mixed in a fixed shuffle, each ball colored by its category. An optional newest unit sits apart in the chute, counted in its category, with a leader to its label. Beside the machine a key lists every category with its ball, derived count and share of the total, under the derived total.",
+  "usageNote": "Use to show what one counted pool is made of while every unit stays a visible ball: support tickets by category, an investment portfolio by position count, a hiring pipeline by source, survey responses by answer, orders by channel. Takes 2 to 6 categories and 20 to 90 whole units in total, one ball each, with an optional newest unit to single out. Not for amounts that are not whole counts, totals above 90, comparing several pools, or trends over time.",
+  "categories": [
+    "stats",
+    "chart"
+  ],
+  "sourceFile": "stats-gumball-machine-category-mix.jsx",
+  "publication": {
+    "runId": "20261210T203940006Z-f6810c3e2a55",
+    "reviewId": "20261210T204427522Z-6426386c3b4b",
+    "draftSha256": "e80879713230a1d04d9bad9ac93590b95fa64b30c610e9a7f15e9ab5f1b73bea",
+    "fontId": "inter"
+  }
+}

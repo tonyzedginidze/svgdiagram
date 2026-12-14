@@ -1,0 +1,27 @@
+{
+  "title": "Classement des régions",
+  "subtext": "Chiffres fictifs pour cinq équipes",
+  "suffix": "ventes",
+  "entries": [
+    {
+      "name": "Zürich",
+      "value": 100
+    },
+    {
+      "name": "Łódź",
+      "value": 90
+    },
+    {
+      "name": "İzmir",
+      "value": 80
+    },
+    {
+      "name": "Málaga",
+      "value": 70
+    },
+    {
+      "name": "Québec",
+      "value": 60
+    }
+  ]
+}

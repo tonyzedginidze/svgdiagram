@@ -1,0 +1,24 @@
+{
+  "steps": [
+    {
+      "label": "Explore",
+      "description": "Try one useful workflow"
+    },
+    {
+      "label": "Repeat",
+      "description": "Build a dependable routine"
+    },
+    {
+      "label": "Extend",
+      "description": "Connect work across the team"
+    },
+    {
+      "label": "Lead",
+      "description": "Help others adopt good practice"
+    },
+    {
+      "label": "Sustain",
+      "description": "Keep shared routines useful as needs change"
+    }
+  ]
+}

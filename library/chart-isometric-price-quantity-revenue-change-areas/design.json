@@ -1,0 +1,18 @@
+{
+  "id": "chart-isometric-price-quantity-revenue-change-areas",
+  "title": "Revenue change · price and quantity · exact added areas",
+  "description": "One upright common-origin price-by-quantity body contains the original rectangle, an added-quantity strip, an added-price strip and their joint corner. Every front area represents its exact monetary contribution, and the outer rectangle represents the new total.",
+  "usageNote": "Use to explain the exact monetary change when both a positive unit price and a positive whole-unit quantity increase: ticket revenue, room revenue or purchasing cost. The four areas separate the original amount, extra units at the original price, the price increase on original units, and both increases together. Not for decreases, fractional units, mixed currencies, inferred effects or causal claims beyond this arithmetic identity. Both axes start at zero; shallow extrusion carries no data. Narrow regions retain their true proportions or fail the fit check.",
+  "categories": [
+    "chart",
+    "comparison",
+    "pricing"
+  ],
+  "sourceFile": "chart-isometric-price-quantity-revenue-change-areas.jsx",
+  "publication": {
+    "runId": "20261017T213957176Z-1d46c75939a9",
+    "reviewId": "20261017T235236978Z-68cc71fe695a",
+    "draftSha256": "5c1f8d31baf4d1ba4a69ff42a8bc46c046fa60906c9f4e5ddb857e232301b1c7",
+    "fontId": "inter"
+  }
+}

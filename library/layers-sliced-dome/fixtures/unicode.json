@@ -1,0 +1,33 @@
+{
+  "title": "Déploiement à Zürich, Łódź et İzmir",
+  "subtext": "Vérifier les activités à Gdańsk et partager les résultats avec l’équipe de São Paulo",
+  "totalLabel": "Revenus à Zürich",
+  "prefix": "€",
+  "suffix": "millions/an",
+  "segments": [
+    {
+      "label": "Zürich",
+      "value": 24
+    },
+    {
+      "label": "Łódź",
+      "value": 20
+    },
+    {
+      "label": "İzmir",
+      "value": 17
+    },
+    {
+      "label": "Gdańsk",
+      "value": 15
+    },
+    {
+      "label": "São Paulo",
+      "value": 13
+    },
+    {
+      "label": "München",
+      "value": 11
+    }
+  ]
+}

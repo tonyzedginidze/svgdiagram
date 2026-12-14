@@ -1,0 +1,33 @@
+{
+  "title": "Container delivery loop",
+  "loops": [
+    "Build",
+    "Run"
+  ],
+  "stages": [
+    {
+      "loop": "first",
+      "title": "Code on GitHub",
+      "description": "Pull requests with required reviews.",
+      "icon": "thesvg-color:github-light"
+    },
+    {
+      "loop": "first",
+      "title": "Image in Docker",
+      "description": "Each merge builds a tagged image.",
+      "icon": "thesvg-color:docker"
+    },
+    {
+      "loop": "second",
+      "title": "Run on Kubernetes",
+      "description": "Rolling updates across three zones.",
+      "icon": "thesvg-color:kubernetes"
+    },
+    {
+      "loop": "second",
+      "title": "Watch in Grafana",
+      "description": "Dashboards feed the next change.",
+      "icon": "thesvg-color:grafana"
+    }
+  ]
+}

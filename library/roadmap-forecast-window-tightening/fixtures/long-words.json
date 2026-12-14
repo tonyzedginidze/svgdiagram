@@ -1,0 +1,22 @@
+{
+  "title": "Terminverschiebung vor der Inbetriebnahme",
+  "subtext": "Illustrative Inbetriebnahmeplanung und Datenverfügbarkeitsprüfung.",
+  "targetDate": "2028-03-02",
+  "checkpoints": [
+    {
+      "date": "2027-10-02",
+      "earliestDate": "2028-01-02",
+      "latestDate": "2028-05-20"
+    },
+    {
+      "date": "2027-12-14",
+      "earliestDate": "2028-02-15",
+      "latestDate": "2028-04-30"
+    },
+    {
+      "date": "2028-01-04",
+      "earliestDate": "2028-03-07",
+      "latestDate": "2028-06-18"
+    }
+  ]
+}

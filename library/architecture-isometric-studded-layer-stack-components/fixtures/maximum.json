@@ -1,0 +1,84 @@
+{
+  "title": "Commerce platform architecture · with results measured against the approved goal",
+  "subtext": "Five layers from cloud infrastructure to customer channels · from the latest weekly report before the start of the pilot",
+  "layers": [
+    {
+      "label": "Key infrastructure group",
+      "components": [
+        "Key kubernetes group",
+        "Local object storage",
+        "Key cDN distribution",
+        "Shared secrets vault",
+        "Key kubernetes check",
+        "Pilot object storage",
+        "New cDN distribution",
+        "Annual secrets vault"
+      ]
+    },
+    {
+      "label": "Main data implementation",
+      "components": [
+        "Key orders DB review",
+        "Current event stream",
+        "Key warehouse review",
+        "Current search index",
+        "Key cache projection",
+        "Key orders DB region",
+        "Central event stream",
+        "Key warehouse region"
+      ]
+    },
+    {
+      "label": "Key core services review",
+      "components": [
+        "Key catalog estimate",
+        "Key pricing estimate",
+        "Key inventory review",
+        "Key checkout release",
+        "Key payments release",
+        "Key fulfilment group",
+        "Key accounts release",
+        "Key promotions group"
+      ]
+    },
+    {
+      "label": "Key aPI gateway estimate",
+      "components": [
+        "Key public API group",
+        "Key partner API East",
+        "Key auth measurement",
+        "Key public API check",
+        "Key partner API West",
+        "New auth measurement",
+        "Key public API queue",
+        "Key partner API desk"
+      ]
+    },
+    {
+      "label": "Key channels measurement",
+      "components": [
+        "Key web store review",
+        "Key mobile app group",
+        "Key web store region",
+        "Key mobile app check",
+        "New web store review",
+        "Key mobile app queue",
+        "New web store region",
+        "New mobile app group"
+      ]
+    },
+    {
+      "label": "Key infrastructure check",
+      "components": [
+        "Key kubernetes queue",
+        "Early object storage",
+        "Main cDN measurement",
+        "Weekly secrets vault",
+        "New kubernetes group",
+        "North object storage",
+        "Local cDN projection",
+        "Active secrets vault"
+      ]
+    }
+  ]
+}

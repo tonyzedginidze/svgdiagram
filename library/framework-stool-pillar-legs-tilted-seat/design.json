@@ -1,0 +1,17 @@
+{
+  "id": "framework-stool-pillar-legs-tilted-seat",
+  "title": "Framework · solid three-legged stool · one leg per pillar as tall as its score · seat tilting toward the weakest pillar · leader labels with scores",
+  "description": "A projected three-legged stool: a round seat with real thickness naming the goal, carried by three tapered splayed legs joined by a level ring of stretchers. Each leg is one pillar, as tall as its score on a stated scale, and the seat rests on the three leg tops, so it tilts toward the weakest pillar against a dashed level ring. Each leg leads to its pillar's title, score and description.",
+  "usageNote": "Use for exactly three supports of one goal, each with a score on a shared scale: the people, process and technology behind a transformation, the three income sources of a retirement plan, the economic, social and environmental pillars of a sustainability goal, the skills balance of a small team. Leg heights and the tilt are drawn to scale from zero, so the weakest pillar must score at least two fifths of the strongest. Not for unscored pillars, more or fewer than three supports, sequences or rankings.",
+  "categories": [
+    "framework",
+    "chart"
+  ],
+  "sourceFile": "framework-stool-pillar-legs-tilted-seat.jsx",
+  "publication": {
+    "runId": "20261210T203347205Z-09f3808fe7f0",
+    "reviewId": "20261210T203708495Z-0b115912fc27",
+    "draftSha256": "a86a81dce50d464fe48cc4c967c5d863f97b29529deddfd75eba6cdfa40f82ad",
+    "fontId": "inter"
+  }
+}

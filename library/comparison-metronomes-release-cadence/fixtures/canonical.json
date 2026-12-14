@@ -1,0 +1,12 @@
+{
+  "title": "Release cadence by team against this year's targets",
+  "subtext": "Illustrative production releases per month, Q3 average",
+  "unit": "releases / month",
+  "targetLabel": "Target",
+  "metronomes": [
+    { "label": "Payments", "value": 4, "target": 4 },
+    { "label": "Mobile app", "value": 2, "target": 4 },
+    { "label": "Search", "value": 9, "target": 8 },
+    { "label": "Identity platform", "value": 1.5, "target": 2 }
+  ]
+}

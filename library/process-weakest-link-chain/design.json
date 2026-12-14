@@ -1,0 +1,17 @@
+{
+  "id": "process-weakest-link-chain",
+  "title": "Weakest link · interlocked chain · link thickness to scale · thinnest link marked",
+  "description": "A chain of interlocked links, one per stage, each drawn as thick as its value on one scale. The thinnest link is marked and named, and every link carries its label and value.",
+  "usageNote": "Use when a sequence of three to seven stages is only as strong as its weakest one: capacity per stage, reliability per dependency, quality score per handoff, cover per shift. Values are positive and share one unit, and the smallest is at least an eighth of the largest. It does not show flow between stages or add the values up.",
+  "categories": [
+    "process",
+    "chart"
+  ],
+  "sourceFile": "process-weakest-link-chain.jsx",
+  "publication": {
+    "runId": "20261128T161023861Z-8e917e9dbaeb",
+    "reviewId": "20261128T163414763Z-dc573863f254",
+    "draftSha256": "989755d187978086ef708046881e05793d2740609b3b685378cd8abe4d1ede58",
+    "fontId": "inter"
+  }
+}

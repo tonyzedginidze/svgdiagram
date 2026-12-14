@@ -1,0 +1,38 @@
+{
+  "groups": [
+    {
+      "title": "A",
+      "description": "B"
+    },
+    {
+      "title": "C",
+      "description": "D"
+    }
+  ],
+  "branches": [
+    {
+      "label": "E",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "F",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "G",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "label": "H",
+      "icon": "tabler:brain"
+    },
+    {
+      "label": "I",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "J",
+      "icon": "tabler:search"
+    }
+  ]
+}

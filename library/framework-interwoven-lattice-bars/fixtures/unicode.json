@@ -1,0 +1,26 @@
+{
+  "title": "Zürich and Łódź: How product-led growth depends on four shared practices",
+  "subtext": "Teams in İzmir and Malmö review the plan with partners in Bogotá and Québec",
+  "pillars": [
+    {
+      "label": "Zürich Self-serve",
+      "description": "Zürich teams review zürich self-serve every Friday.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Łódź In-product activation",
+      "description": "Łódź teams review łódź ın-product activation every Friday.",
+      "icon": "tabler:sparkles"
+    },
+    {
+      "label": "İzmir Usage-based",
+      "description": "İzmir teams review izmir usage-based every Friday.",
+      "icon": "tabler:trending-up"
+    },
+    {
+      "label": "České Budějovice Lifecycle",
+      "description": "České Budějovice teams review české budějovice lifecycle every Friday.",
+      "icon": "tabler:chart-dots-3"
+    }
+  ]
+}

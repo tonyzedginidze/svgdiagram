@@ -1,0 +1,24 @@
+{
+  "pillars": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:magnet"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:bolt"
+    },
+    {
+      "title": "R",
+      "description": "R",
+      "icon": "tabler:repeat"
+    },
+    {
+      "title": "E",
+      "description": "E",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

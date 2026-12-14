@@ -1,0 +1,34 @@
+{
+  "title": "Continuous delivery cycle (illustrative)",
+  "subtext": "Seven recurring engineering phases locking together in a self-reinforcing release loop",
+  "stages": [
+    {
+      "title": "Signal Intake",
+      "description": "Synthesize customer telemetry, support tickets, and roadmap priorities."
+    },
+    {
+      "title": "Scope & Spec",
+      "description": "Define acceptance criteria, risk boundaries, and architecture contracts."
+    },
+    {
+      "title": "Build & Review",
+      "description": "Implement small increments with automated tests and peer verification."
+    },
+    {
+      "title": "Canary Rollout",
+      "description": "Release progressively to segmented cohorts behind feature flags."
+    },
+    {
+      "title": "Live Telemetry",
+      "description": "Monitor latency, error budgets, and adoption metrics in real time."
+    },
+    {
+      "title": "Outcome Audit",
+      "description": "Compare realized user impact against target hypotheses and KPIs."
+    },
+    {
+      "title": "Playbook Update",
+      "description": "Codify lessons into golden templates and automated guardrails."
+    }
+  ]
+}

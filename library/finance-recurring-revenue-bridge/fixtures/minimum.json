@@ -1,0 +1,16 @@
+{
+  "unit": "$",
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "start": 0,
+  "rows": [
+    {
+      "label": "C",
+      "delta": 0.1
+    },
+    {
+      "label": "D",
+      "delta": -0.1
+    }
+  ]
+}

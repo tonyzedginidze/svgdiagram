@@ -1,0 +1,11 @@
+{
+  "title": "Pallet load per departure, Tuesday",
+  "subtext": "Pallets loaded against each vehicle's capacity on the Benelux network",
+  "unit": "pallets",
+  "metrics": [
+    { "title": "Rotterdam to Duisburg", "description": "Semi-trailer on the overnight trunk run", "capacity": 33, "value": 31 },
+    { "title": "Antwerp to Lille", "description": "Curtain-sider for retail store replenishment", "capacity": 26, "value": 13 },
+    { "title": "Ghent city loop", "description": "Rigid box truck, twelve store drops", "capacity": 18, "value": 16 },
+    { "title": "Brussels airport shuttle", "description": "Box van for urgent air freight", "capacity": 8, "value": 3 }
+  ]
+}

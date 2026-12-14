@@ -1,0 +1,70 @@
+{
+  "title": "Cömpárísön öf ánnüál ínvéstmént ácröss cüstömér ánd régíönál büsínéss öpérátíöns",
+  "subtext": "Süpplíéd ánnüál plánníng ámöünts för cüstömér prögrámmés ánd régíönál öpérátíöns, shöwn pér örígínál répörtíng séqüéncés",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "categories": [
+    "Cüstömér süccéss léádérs",
+    "Entérprísé áccöünt téáms",
+    "Régíönál sálés díréctörs",
+    "Prödüct réséárch léádérs",
+    "Cüstömér ínsíght répörts",
+    "Strátégíc pártnér gröüps",
+    "Qüártérly démánd révíéws",
+    "Márkétíng süppört gröüps"
+  ],
+  "series": [
+    {
+      "name": "Cüstömér sérvícé ímprövémént",
+      "values": [
+        80,
+        72,
+        64,
+        56,
+        48,
+        40,
+        32,
+        24
+      ]
+    },
+    {
+      "name": "Entérprísé áccöünt éxpánsíön",
+      "values": [
+        77,
+        69,
+        61,
+        53,
+        45,
+        37,
+        29,
+        21
+      ]
+    },
+    {
+      "name": "Strátégíc pártnér áctívátíön",
+      "values": [
+        74,
+        66,
+        58,
+        50,
+        42,
+        34,
+        26,
+        18
+      ]
+    },
+    {
+      "name": "Régíönál büsínéss öpérátíöns",
+      "values": [
+        71,
+        63,
+        55,
+        47,
+        39,
+        31,
+        23,
+        15
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Équipe de direction à Zürich",
+  "subtext": "Répartition des responsabilités entre Łódź, İzmir et São Paulo",
+  "nodes": [
+    {
+      "id": "ceo",
+      "name": "Zoë Šťastná",
+      "role": "Directrice générale"
+    },
+    {
+      "id": "cto",
+      "parent": "ceo",
+      "name": "Łukasz Żółkiewski",
+      "role": "Directeur technique"
+    },
+    {
+      "id": "dev",
+      "parent": "cto",
+      "name": "Ayşe Gündoğdu",
+      "role": "Développeuse senior"
+    },
+    {
+      "id": "ops",
+      "parent": "cto",
+      "name": "İlker Çelik",
+      "role": "Ingénieur fiabilité"
+    },
+    {
+      "id": "cfo",
+      "parent": "ceo",
+      "name": "Søren Ødegård",
+      "role": "Directrice financière"
+    },
+    {
+      "id": "acct",
+      "parent": "cfo",
+      "name": "Mária Ñúñez",
+      "role": "Comptable principale"
+    }
+  ]
+}

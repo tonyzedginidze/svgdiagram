@@ -1,0 +1,23 @@
+{
+  "title": "Renouvellement des abonnements",
+  "subtext": "Étude à Montréal",
+  "totalLabel": "Clients ayant renouvelé",
+  "unit": "abonnés",
+  "segments": [
+    {
+      "label": "Forfait à l’année",
+      "count": 33,
+      "description": "Préférence déclarée pour une facturation à l’année."
+    },
+    {
+      "label": "Forfait au mois",
+      "count": 42,
+      "description": "Adopté pour gérer des équipes à taille variable."
+    },
+    {
+      "label": "Abonnement résilié",
+      "count": 25,
+      "description": "Les abonnés ont choisi une autre solution."
+    }
+  ]
+}

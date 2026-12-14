@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative regional rollout assessment for a fictional weekly delivery network",
+  "subtext": "The fictional weekly team records regional rollout results across the region before handing ownership to the local team.",
+  "steps": [
+    {
+      "label": "Weekly scope signoff",
+      "description": "Define the current service records with the team before handing ownership to the local team.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Weekly design checks",
+      "description": "Plan the current service records with the team before committing to the revised launch plan.",
+      "icon": "tabler:pencil"
+    },
+    {
+      "label": "Prepare coordination",
+      "description": "Test customer feedback with team leads before the team reports results to the project board.",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Monthly pilot review",
+      "description": "Measure the service procedures agreed with local staff with the team before the next review.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Local validate board",
+      "description": "Launch the pilot with local staff before confirming launch readiness with the site managers.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

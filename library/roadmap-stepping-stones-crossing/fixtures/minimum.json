@@ -1,0 +1,29 @@
+{
+  "startLabel": "A",
+  "endLabel": "A",
+  "timeUnit": "A",
+  "deadline": 1,
+  "valueLabel": "A",
+  "doneLabel": "A",
+  "pendingLabel": "A",
+  "milestones": [
+    {
+      "label": "A",
+      "time": 0.25,
+      "value": 0.01,
+      "checked": true
+    },
+    {
+      "label": "B",
+      "time": 0.5,
+      "value": 0.01,
+      "checked": true
+    },
+    {
+      "label": "C",
+      "time": 0.75,
+      "value": 0.01,
+      "checked": false
+    }
+  ]
+}

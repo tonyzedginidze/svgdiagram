@@ -1,0 +1,29 @@
+{
+  "levels": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:trophy"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "E",
+      "description": "F",
+      "icon": "tabler:network"
+    },
+    {
+      "label": "G",
+      "description": "H",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "I",
+      "description": "J",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

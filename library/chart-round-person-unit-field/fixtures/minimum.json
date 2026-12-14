@@ -1,0 +1,13 @@
+{
+  "totalLabel": "A",
+  "segments": [
+    {
+      "label": "A",
+      "count": 0
+    },
+    {
+      "label": "B",
+      "count": 100
+    }
+  ]
+}

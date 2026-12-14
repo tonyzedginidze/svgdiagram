@@ -1,0 +1,33 @@
+{
+  "title": "Every lost-time injury sat on 75 reported unsafe acts · Zürich",
+  "subtext": "Illustrative safety reports from one distribution centre, 2026 · Łódź",
+  "unit": "reports",
+  "markValue": 2,
+  "levels": [
+    {
+      "label": "Lost-time injuries · Zürich",
+      "count": 2,
+      "description": "Injuries that kept someone off work for a shift or more · Zürich"
+    },
+    {
+      "label": "Medical treatment · Łódź",
+      "count": 6,
+      "description": "Injuries treated by a doctor beyond first aid · Łódź"
+    },
+    {
+      "label": "First-aid cases · İzmir",
+      "count": 24,
+      "description": "Minor cuts, strains and bruises treated on site · İzmir"
+    },
+    {
+      "label": "Near misses · Québec",
+      "count": 58,
+      "description": "Events that could have hurt someone but did not · Québec"
+    },
+    {
+      "label": "Malmö",
+      "count": 150,
+      "description": "Hazards and risky behaviour logged by floor teams · Malmö"
+    }
+  ]
+}

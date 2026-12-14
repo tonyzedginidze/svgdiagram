@@ -1,0 +1,55 @@
+{
+  "title": "This illustrative data maturity assessment compares current and targeted levels.",
+  "subtext": "The fictional assessment assigns every capability a current maturity level and target level agreed by the planning team.",
+  "levels": [
+    {
+      "name": "Initial practice"
+    },
+    {
+      "name": "Developing model"
+    },
+    {
+      "name": "Defined practice"
+    },
+    {
+      "name": "Managed practice"
+    },
+    {
+      "name": "Optimized system"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Data governance strategy",
+      "currentLevel": "Initial practice",
+      "targetLevel": "Defined practice"
+    },
+    {
+      "name": "Data quality improvement",
+      "currentLevel": "Developing model",
+      "targetLevel": "Managed practice"
+    },
+    {
+      "name": "Data platform operations",
+      "currentLevel": "Defined practice",
+      "targetLevel": "Optimized system"
+    },
+    {
+      "name": "Security policy controls",
+      "currentLevel": "Managed practice",
+      "targetLevel": "Managed practice"
+    },
+    {
+      "name": "Customer data management",
+      "currentLevel": "Initial practice",
+      "targetLevel": "Optimized system"
+    },
+    {
+      "name": "Reporting and dashboards",
+      "currentLevel": "Optimized system",
+      "targetLevel": "Optimized system"
+    }
+  ],
+  "currentLabel": "Current position",
+  "targetLabel": "Desired position"
+}

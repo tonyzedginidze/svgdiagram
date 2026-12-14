@@ -1,0 +1,54 @@
+{
+  "title": "Operating model shift (illustrative)",
+  "subtext": "How four legacy constraints invert into modern platform capabilities",
+  "left": {
+    "label": "Legacy Operations",
+    "entries": [
+      {
+        "title": "Siloed Data",
+        "description": "Regional spreadsheets delay reporting by weeks.",
+        "icon": "tabler:database"
+      },
+      {
+        "title": "Manual Handoffs",
+        "description": "Email approvals stall releases between teams.",
+        "icon": "tabler:mail"
+      },
+      {
+        "title": "Fixed Capacity",
+        "description": "Static servers overprovision for peak demand.",
+        "icon": "tabler:server"
+      },
+      {
+        "title": "Reactive Support",
+        "description": "Customers report outages before alerts fire.",
+        "icon": "tabler:alert-triangle"
+      }
+    ]
+  },
+  "right": {
+    "label": "Modern Platform",
+    "entries": [
+      {
+        "title": "Unified Telemetry",
+        "description": "Real-time event streams power live dashboards.",
+        "icon": "tabler:chart-bar"
+      },
+      {
+        "title": "Automated Gates",
+        "description": "Policy-as-code clears builds in minutes.",
+        "icon": "tabler:lock"
+      },
+      {
+        "title": "Elastic Scaling",
+        "description": "Workload-driven autoscaling matches demand.",
+        "icon": "tabler:bolt"
+      },
+      {
+        "title": "Proactive SLOs",
+        "description": "Synthetic probes resolve anomalies early.",
+        "icon": "tabler:rocket"
+      }
+    ]
+  }
+}

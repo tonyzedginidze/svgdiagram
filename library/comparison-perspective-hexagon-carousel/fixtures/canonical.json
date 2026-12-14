@@ -1,0 +1,21 @@
+{
+  "title": "Core platform pillars (illustrative)",
+  "subtext": "Unified customer data at center stage flanked by predictive intelligence and workflow automation",
+  "hero": {
+    "title": "Unified Customer Graph",
+    "description": "Single real-time profile linking billing, product usage, and support history across every workspace.",
+    "icon": "tabler:users-group"
+  },
+  "cards": [
+    {
+      "title": "Predictive Insights",
+      "description": "Surface churn risk and expansion signals automatically from live telemetry.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Workflow Automation",
+      "description": "Trigger CRM tasks, alerts, and playbooks without manual handoffs.",
+      "icon": "tabler:puzzle"
+    }
+  ]
+}

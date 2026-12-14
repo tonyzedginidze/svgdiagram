@@ -1,0 +1,17 @@
+{
+  "id": "chart-cone-of-uncertainty-log-envelope-phases",
+  "title": "Chart · cone of uncertainty · solid envelope on a log multiple axis · phase slices · optional estimate markers",
+  "description": "Upper and lower estimate multiples at four to seven ordered milestones, plotted on a true logarithmic axis of multiples of the final actual (ticks at powers of two), join as two smooth non-overshooting curves. The area between them is a solid slab with real thickness, sliced at each milestone so every cut shows the range there and banded in alternating tints per phase, with a lit upper edge. The 1x line marks the final actual; optional markers show the estimate made at each milestone. Milestone names and ranges head the plot and phase names sit along the bottom.",
+  "usageNote": "Use for a range that narrows (or widens) over ordered phases, given as multiples of a final or reference value: software effort and cost estimates, forecast confidence by planning stage, market sizing ranges as research matures, construction cost estimates by design stage. Phases are shown in order, not to time scale. Not for absolute values, ranges without a reference value inside them, or confidence intervals from a statistical model.",
+  "categories": [
+    "chart",
+    "roadmap"
+  ],
+  "sourceFile": "chart-cone-of-uncertainty-log-envelope-phases.jsx",
+  "publication": {
+    "runId": "20261210T202507425Z-b83c524dda11",
+    "reviewId": "20261210T202738444Z-0418998b28a6",
+    "draftSha256": "fdf6f3d226bef1179e845ac9d2a731b0b6e510efc7e7ea73307f02047add5d10",
+    "fontId": "inter"
+  }
+}

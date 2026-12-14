@@ -1,0 +1,38 @@
+{
+  "title": "Paperwork waiting for sign-off · with results measured against the approved goal",
+  "subtext": "Documents pending approval by department, end of Q3 with results tracked each working day before the start of the pilot.",
+  "unit": "Shared documents",
+  "unitValue": 1000,
+  "referenceLine": {
+    "value": 10000,
+    "label": "Current review limit",
+    "belowLabel": "Local within limit",
+    "aboveLabel": "Current over limit"
+  },
+  "bars": [
+    {
+      "label": "Key finance estimate",
+      "value": 12000
+    },
+    {
+      "label": "Key legal projection",
+      "value": 10000
+    },
+    {
+      "label": "Key procurement East",
+      "value": 8000
+    },
+    {
+      "label": "Main hR distribution",
+      "value": 6000
+    },
+    {
+      "label": "Key facilities group",
+      "value": 4000
+    },
+    {
+      "label": "Key finance forecast",
+      "value": 2000
+    }
+  ]
+}

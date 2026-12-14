@@ -1,0 +1,108 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "valueLabel": "Wiederherstellungsstrategie",
+  "totalLabel": "Wiederherstellungsstrategie",
+  "months": [
+    {
+      "start": "2026-01-01",
+      "label": "Prüfplan"
+    },
+    {
+      "start": "2026-02-01",
+      "label": "Nachweis"
+    },
+    {
+      "start": "2026-03-01",
+      "label": "Vertrieb"
+    },
+    {
+      "start": "2026-04-01",
+      "label": "Wartung"
+    },
+    {
+      "start": "2026-05-01",
+      "label": "Service"
+    },
+    {
+      "start": "2026-06-01",
+      "label": "Audit"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Auftragsverwaltung"
+    },
+    {
+      "name": "Kundendatenanalyse"
+    },
+    {
+      "name": "Abschlusskontrolle"
+    },
+    {
+      "name": "Projektüberwachung"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-01-14",
+      "label": "Datenmodellvalidierung",
+      "group": "Auftragsverwaltung",
+      "value": 4200
+    },
+    {
+      "date": "2026-02-03",
+      "label": "Haushaltsmittelplanung",
+      "group": "Kundendatenanalyse",
+      "value": 1800
+    },
+    {
+      "date": "2026-02-21",
+      "label": "Voreinstellungsauswahl",
+      "group": "Abschlusskontrolle",
+      "value": 650
+    },
+    {
+      "date": "2026-03-09",
+      "label": "Einführungsbegleitung",
+      "group": "Projektüberwachung",
+      "value": 12400
+    },
+    {
+      "date": "2026-03-19",
+      "label": "Kundennachweisführung",
+      "group": "Auftragsverwaltung",
+      "value": 2600
+    },
+    {
+      "date": "2026-04-02",
+      "label": "Servicebereitstellung",
+      "group": "Kundendatenanalyse",
+      "value": 300
+    },
+    {
+      "date": "2026-04-27",
+      "label": "Lagerbestandsführung",
+      "group": "Abschlusskontrolle",
+      "value": 7800
+    },
+    {
+      "date": "2026-05-18",
+      "label": "Anforderungsanalyse",
+      "group": "Projektüberwachung",
+      "value": 1100
+    },
+    {
+      "date": "2026-06-05",
+      "label": "Kundenserviceportal",
+      "group": "Auftragsverwaltung",
+      "value": 2300
+    },
+    {
+      "date": "2026-06-24",
+      "label": "Fachverantwortliche",
+      "group": "Kundendatenanalyse",
+      "value": 3500
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "How the release team prepares a customer service to open across business regions",
+  "subtext": "The pilot exercise connects customer needs, service reliability and the work teams complete before opening a new region.",
+  "pillars": [
+    {
+      "title": "Identity and permissions",
+      "description": "The team checks access grants using the role register before production rollout.",
+      "icon": "tabler:key"
+    },
+    {
+      "title": "Customer data protection",
+      "description": "The team checks privacy limits against contract terms before production rollout.",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "Service recovery testing",
+      "description": "The team runs recovery steps against known failure modes before release signoff.",
+      "icon": "tabler:refresh"
+    },
+    {
+      "title": "Production observability",
+      "description": "The team tracks health signals using regional outages before production rollout.",
+      "icon": "tabler:activity"
+    }
+  ]
+}

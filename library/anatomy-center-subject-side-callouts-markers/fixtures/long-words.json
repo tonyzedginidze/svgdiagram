@@ -1,0 +1,27 @@
+{
+  "title": "Bauteile eines Fahrrads",
+  "subtext": "Lange deutsche Fachwörter bleiben vollständig lesbar",
+  "subject": {
+    "title": "Fahrradbeleuchtung",
+    "icon": "tabler:bike",
+    "description": "Eine Beleuchtungsanlage für den Straßenverkehr."
+  },
+  "callouts": [
+    {
+      "title": "Beleuchtungsanlage",
+      "description": "Die Spannungsversorgung speist die Leuchten."
+    },
+    {
+      "title": "Straßenverkehrsordnung",
+      "description": "Die Sicherheitsanforderungen bestimmen die Ausstattung."
+    },
+    {
+      "title": "Befestigungsschraube",
+      "description": "Die Schraubverbindung hält das Bauteil am Fahrrad."
+    },
+    {
+      "title": "Stromversorgungskabel",
+      "description": "Die Kabelverbindung überträgt elektrische Energie."
+    }
+  ]
+}

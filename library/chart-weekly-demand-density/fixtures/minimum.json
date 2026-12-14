@@ -1,0 +1,104 @@
+{
+  "measureLabel": "x",
+  "weekdays": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G"
+  ],
+  "observations": [
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 0,
+      "minute": 0,
+      "count": 1
+    },
+    {
+      "weekdayIndex": 6,
+      "minute": 1439,
+      "count": 1
+    }
+  ]
+}

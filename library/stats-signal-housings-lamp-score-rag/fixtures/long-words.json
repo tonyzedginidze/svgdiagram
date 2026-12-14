@@ -1,0 +1,56 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "valueLabel": "Anwendungsanalyse",
+  "targetLabel": "Kundenbetreuung",
+  "housings": [
+    {
+      "name": "Betriebsplanung",
+      "value": 4,
+      "status": "Vor",
+      "tone": "positive",
+      "description": "Betriebsplanung/Betriebsplanung",
+      "target": 4
+    },
+    {
+      "name": "Qualitätskontrolle",
+      "value": 2,
+      "status": "Nach",
+      "tone": "warning",
+      "description": "Qualitätskontrolle/Qualitätskontrolle",
+      "target": 4
+    },
+    {
+      "name": "Anwendungsanalyse",
+      "value": 5,
+      "status": "Test",
+      "tone": "positive",
+      "description": "Anwendungsanalyse/Anwendungsanalyse",
+      "target": 4
+    },
+    {
+      "name": "Kundenbetreuung",
+      "value": 1,
+      "status": "Plan",
+      "tone": "negative",
+      "description": "Kundenbetreuung/Kundenbetreuung",
+      "target": 3
+    },
+    {
+      "name": "Zugriffsplanung",
+      "value": 3,
+      "status": "Los",
+      "tone": "warning",
+      "description": "Zugriffsplanung/Zugriffsplanung",
+      "target": 4
+    },
+    {
+      "name": "Datenverarbeitung",
+      "value": 4,
+      "status": "Ziel",
+      "tone": "positive",
+      "description": "Datenverarbeitung/Datenverarbeitung",
+      "target": 3
+    }
+  ]
+}

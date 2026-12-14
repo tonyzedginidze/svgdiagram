@@ -1,0 +1,29 @@
+{
+  "categories": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "values": [
+    100,
+    135,
+    170,
+    145,
+    180,
+    215
+  ],
+  "valueLabel": "A",
+  "events": [
+    {
+      "position": "A",
+      "label": "A"
+    },
+    {
+      "position": "F",
+      "label": "B"
+    }
+  ]
+}

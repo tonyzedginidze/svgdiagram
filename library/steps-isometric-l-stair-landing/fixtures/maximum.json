@@ -1,0 +1,41 @@
+{
+  "title": "Illustrative skills pathway for staff improving nationwide delivery data quality",
+  "subtext": "Each fictional stage builds on the previous one until the team can publish a weekly report and audit every source entry.",
+  "steps": [
+    {
+      "title": "Read the intake report",
+      "description": "Read the dispatch log and identify which open orders are missing a planned date."
+    },
+    {
+      "title": "Map request exceptions",
+      "description": "Trace canceled orders to the point where a dispatcher rejects the submitted job."
+    },
+    {
+      "title": "Clean the orders table",
+      "description": "Standardize order dates and preserve the original value next to each correction."
+    },
+    {
+      "title": "Reconcile the invoices",
+      "description": "Check every unpaid invoice against the open orders for the same delivery window."
+    },
+    {
+      "title": "Write the review query",
+      "description": "Write a query comparing planned and actual dispatch dates by warehouse and week."
+    },
+    {
+      "title": "Publish the team chart",
+      "description": "Publish a chart of dispatch delays with links to the records behind each figure."
+    },
+    {
+      "title": "Coach the review teams",
+      "description": "Coach shift leads to spot duplicate order IDs and check the linked source entry."
+    },
+    {
+      "title": "Audit the report trail",
+      "description": "Verify the final report totals against the records saved at the dispatch office."
+    }
+  ],
+  "highlight": {
+    "title": "Coach the review teams"
+  }
+}

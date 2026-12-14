@@ -1,0 +1,52 @@
+{
+  "title": "Kosten für unterschiedliche Renderstundenabrufe",
+  "subtext": "Illustrative Übersetzungsdienstabrechnung · amounts apply to incremental usage",
+  "unit": "Renderstunden",
+  "priceUnit": "EUR/Abrechnung",
+  "plans": [
+    {
+      "name": "Renderstundenabrufe",
+      "baseCharge": 0
+    },
+    {
+      "name": "Abrechnungsperioden",
+      "baseCharge": 11
+    },
+    {
+      "name": "Übersetzungspaket",
+      "baseCharge": 25
+    }
+  ],
+  "bands": [
+    {
+      "group": "Renderstundenabrufe",
+      "end": 10,
+      "unitPrice": 5
+    },
+    {
+      "group": "Renderstundenabrufe",
+      "end": 20,
+      "unitPrice": 3
+    },
+    {
+      "group": "Abrechnungsperioden",
+      "end": 10,
+      "unitPrice": 3
+    },
+    {
+      "group": "Abrechnungsperioden",
+      "end": 20,
+      "unitPrice": 2
+    },
+    {
+      "group": "Übersetzungspaket",
+      "end": 15,
+      "unitPrice": 2
+    },
+    {
+      "group": "Übersetzungspaket",
+      "end": 20,
+      "unitPrice": 1
+    }
+  ]
+}

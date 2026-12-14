@@ -1,0 +1,16 @@
+{
+  "title": "Revenue by customer cohort",
+  "subtext": "Fictional software company, grouped by the year each customer signed",
+  "valueLabel": "Annual revenue",
+  "prefix": "$",
+  "suffix": "M",
+  "periods": ["2020", "2021", "2022", "2023", "2024", "2025"],
+  "cohorts": [
+    { "name": "Signed 2020", "start": "2020", "values": [1.2, 1.4, 1.5, 1.6, 1.6, 1.7] },
+    { "name": "Signed 2021", "start": "2021", "values": [1.8, 2.1, 2.3, 2.4, 2.5] },
+    { "name": "Signed 2022", "start": "2022", "values": [2.5, 2.9, 3.1, 3.3] },
+    { "name": "Signed 2023", "start": "2023", "values": [3.1, 3.6, 3.9] },
+    { "name": "Signed 2024", "start": "2024", "values": [3.8, 4.4] },
+    { "name": "Signed 2025", "start": "2025", "values": [4.6] }
+  ]
+}

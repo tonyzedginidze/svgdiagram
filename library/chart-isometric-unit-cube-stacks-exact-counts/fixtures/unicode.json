@@ -1,0 +1,31 @@
+{
+  "title": "Zürich 1",
+  "subtext": "Łódź 1",
+  "unit": "İzmir 1",
+  "bars": [
+    {
+      "label": "Málaga 1",
+      "value": 100
+    },
+    {
+      "label": "Bogotá 1",
+      "value": 100
+    },
+    {
+      "label": "São Paulo 2",
+      "value": 100
+    },
+    {
+      "label": "Zürich 2",
+      "value": 100
+    },
+    {
+      "label": "Łódź 2",
+      "value": 100
+    },
+    {
+      "label": "İzmir 2",
+      "value": 100
+    }
+  ]
+}

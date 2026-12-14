@@ -1,0 +1,24 @@
+{
+  "title": "Umsatz je Filiale · Zürich, Łódź, İzmir",
+  "subtext": "Stand: Août 2026 · équipe Opérations",
+  "prefix": "€",
+  "suffix": "Mio.",
+  "bars": [
+    {
+      "label": "Zürich Hauptbahnhof",
+      "value": 1.24
+    },
+    {
+      "label": "Łódź Piotrkowska",
+      "value": 0.64
+    },
+    {
+      "label": "İzmir Alsancak",
+      "value": 0.91
+    },
+    {
+      "label": "Genève Plainpalais",
+      "value": 0.38
+    }
+  ]
+}

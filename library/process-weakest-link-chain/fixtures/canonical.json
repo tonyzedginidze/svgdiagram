@@ -1,0 +1,14 @@
+{
+  "title": "Fulfilment is only as strong as packing",
+  "subtext": "Illustrative weekly capacity of each stage · orders per week",
+  "valueLabel": "Weekly capacity",
+  "unit": "orders",
+  "stages": [
+    { "label": "Order intake", "value": 420 },
+    { "label": "Picking", "value": 300 },
+    { "label": "Packing", "value": 180 },
+    { "label": "Labelling", "value": 340 },
+    { "label": "Dispatch", "value": 260 },
+    { "label": "Last-mile delivery", "value": 380 }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "suffix": "Datenzugriff",
+  "inlet": {
+    "label": "Grundstoffgewinnung",
+    "value": 64,
+    "description": "Geschäftsprozessevaluierung im Lieferantenbewertungsverfahren"
+  },
+  "loops": [
+    {
+      "label": "Arbeitsablaufplanung",
+      "value": 14,
+      "description": "Arbeitsablaufplanung im Lieferantenbewertungsverfahren"
+    },
+    {
+      "label": "Qualitätssicherung",
+      "value": 22,
+      "description": "Bestandskundenbetreuung im Lieferantenbewertungsverfahren"
+    },
+    {
+      "label": "Rückverfolgbarkeit",
+      "value": 18,
+      "description": "Verantwortungsübergabe im Lieferantenbewertungsverfahren"
+    },
+    {
+      "label": "Prozessoptimierung",
+      "value": 30,
+      "description": "Markterschließungsstrategie im Lieferantenbewertungsverfahren"
+    }
+  ],
+  "outlet": {
+    "label": "Reststoffentsorgung",
+    "value": 26,
+    "description": "Zahlungsabwicklungsanalyse im Lieferantenbewertungsverfahren"
+  }
+}

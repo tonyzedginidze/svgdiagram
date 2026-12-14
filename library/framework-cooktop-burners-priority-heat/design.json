@@ -1,0 +1,17 @@
+{
+  "id": "framework-cooktop-burners-priority-heat",
+  "title": "Framework · solid cooktop · front and back burner rows · pots over 0–3 concentric flame rings · leadered pot labels · flame-level key",
+  "description": "A solid cooktop with rounded corners and real thickness, seen in three-quarter view, carries a front row and a back row of one to four burners each. Each initiative is a lidded pot with side handles standing on its own burner in its supplied row and order; the burner shows as many concentric rings of upright flames around the pot's base as its supplied ordinal level, an unlit level leaving only the grate. Back-row labels stand above on leaders from the lid knobs, front-row labels below on leaders from the grates, each with name, level and optional note; the row names sit at the cooktop's edge and a key of miniature burners names each level.",
+  "usageNote": "Use for a portfolio sorted into what is pushed now and what is deliberately parked, each with an ordinal level of investment: product roadmap bets, marketing campaigns, an M&A or partnership pipeline, research programmes, personal goals. Levels are ordinal names, not amounts. Not for more than four items per row, more than two priority groups, measured budgets or headcounts to compare to scale, or sequences over time.",
+  "categories": [
+    "framework",
+    "roadmap"
+  ],
+  "sourceFile": "framework-cooktop-burners-priority-heat.jsx",
+  "publication": {
+    "runId": "20261210T204443971Z-90823aa7d551",
+    "reviewId": "20261210T204824404Z-4fff37d9f237",
+    "draftSha256": "4095548d3b72b379a9beca4af3b50fb0f81d0ff1e7ebface66a67591dc72be95",
+    "fontId": "inter"
+  }
+}

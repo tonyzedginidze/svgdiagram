@@ -1,0 +1,19 @@
+{
+  "stages": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:radar"
+    },
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:code"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

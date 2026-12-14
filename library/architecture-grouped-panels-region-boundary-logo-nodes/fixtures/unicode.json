@@ -1,0 +1,55 @@
+{
+  "title": "Plattform in Zürich und Łódź",
+  "subtext": "Rechenzentren in İzmir und Göteborg",
+  "boundary": {
+    "name": "Rechenzentrum Zürich",
+    "description": "Region Schweiz-Nord"
+  },
+  "groups": [
+    {
+      "name": "Öffentliches Netz",
+      "description": "Zugänge für Kunden"
+    },
+    {
+      "name": "Interne Dienste",
+      "description": "Łódź-Team betreut"
+    },
+    {
+      "name": "Datenbanken",
+      "description": "Sicherung in Göteborg"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "lb",
+      "label": "Lastverteiler",
+      "description": "TLS-Endpunkt",
+      "icon": "tabler:arrows-split",
+      "group": "Öffentliches Netz"
+    },
+    {
+      "id": "api",
+      "label": "Buchungsdienst",
+      "description": "Betreut in İzmir",
+      "icon": "tabler:server",
+      "group": "Interne Dienste"
+    },
+    {
+      "id": "pg",
+      "label": "PostgreSQL",
+      "description": "Primärdaten für Genève",
+      "icon": "thesvg-color:postgresql",
+      "group": "Datenbanken"
+    }
+  ],
+  "edges": [
+    {
+      "from": "lb",
+      "to": "api"
+    },
+    {
+      "from": "api",
+      "to": "pg"
+    }
+  ]
+}

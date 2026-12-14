@@ -1,0 +1,11 @@
+{
+  "title": "Partner program tiers",
+  "subtext": "Where our agency stands on the path to a strategic alliance",
+  "steps": [
+    { "title": "Registered", "status": "Unlocked", "kind": "open", "description": "Signed the partner agreement and listed in the public directory" },
+    { "title": "Certified", "status": "Unlocked", "kind": "open", "description": "Four consultants passed the platform certification exams" },
+    { "title": "Silver partner", "status": "In review", "kind": "ajar", "description": "Ten client launches submitted; the partner team is checking them" },
+    { "title": "Gold partner", "status": "Locked", "kind": "closed", "description": "Needs twenty launches and a named technical lead" },
+    { "title": "Strategic alliance", "status": "By invitation", "kind": "closed", "description": "Joint roadmap and co-selling, offered to a few partners each year" }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Enterprise bookings and commitments take four different paths toward sales quota",
+  "subtext": "Illustrative quarters on a common currency basis. Signed bookings and additional commitments are reported independently.",
+  "unit": "Swiss francs",
+  "rows": [
+    {
+      "label": "Enterprise FY Q1",
+      "booked": 1000000000,
+      "committed": 1000000000,
+      "target": 1000000000
+    },
+    {
+      "label": "Enterprise FY Q2",
+      "booked": 500000000,
+      "committed": 500000000,
+      "target": 1000000000
+    },
+    {
+      "label": "Enterprise FY Q3",
+      "booked": 325000000,
+      "committed": 190000000,
+      "target": 760000000
+    },
+    {
+      "label": "Enterprise FY Q4",
+      "booked": 720000000,
+      "committed": 0,
+      "target": 900000000
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "staves": [
+    {
+      "label": "A",
+      "description": "B",
+      "value": 0.25
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "value": 1
+    },
+    {
+      "label": "E",
+      "description": "F",
+      "value": 1
+    },
+    {
+      "label": "G",
+      "description": "H",
+      "value": 1
+    }
+  ],
+  "scoreMax": 1,
+  "valueLabel": "I"
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Décisions à Zürich, à Łódź et à İzmir",
+  "subtext": "Synthèse préparée à Montréal, révisée à Genève et complétée à Québec",
+  "quadrants": [
+    {
+      "title": "Accueil à Québec",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Soutien à Łódź",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:lifebuoy"
+    },
+    {
+      "title": "Coûts à Zürich",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Communauté à İzmir",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:users"
+    }
+  ]
+}

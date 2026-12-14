@@ -1,0 +1,15 @@
+{
+  "hub": {
+    "title": "A",
+    "icon": "tabler:box"
+  },
+  "rings": [
+    {
+      "name": "B",
+      "points": [
+        "C",
+        "D"
+      ]
+    }
+  ]
+}

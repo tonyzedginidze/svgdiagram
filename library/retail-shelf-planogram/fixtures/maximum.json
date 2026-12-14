@@ -1,0 +1,105 @@
+{
+  "title": "An illustrative shelf elevation shows twelve product runs at their actual widths",
+  "subtext": "All shelves share one clear width. Full facing counts and each supplied pack width appear with that shelf in the ledger.",
+  "width": 400,
+  "shelves": [
+    {
+      "label": "Upper product display"
+    },
+    {
+      "label": "Middle breakfast rack"
+    },
+    {
+      "label": "Lower household shelf"
+    },
+    {
+      "label": "Bottom storage region"
+    }
+  ],
+  "products": [
+    {
+      "label": "Seasonal fruit cartons",
+      "shelf": "Upper product display",
+      "kind": "carton",
+      "facings": 3,
+      "width": 100
+    },
+    {
+      "label": "Workshop mineral water",
+      "shelf": "Upper product display",
+      "kind": "bottle",
+      "facings": 25,
+      "width": 0.1
+    },
+    {
+      "label": "Regional beverage tins",
+      "shelf": "Upper product display",
+      "kind": "can",
+      "facings": 5,
+      "width": 15.5
+    },
+    {
+      "label": "Vanilla cereal cartons",
+      "shelf": "Middle breakfast rack",
+      "kind": "carton",
+      "facings": 5,
+      "width": 20.02
+    },
+    {
+      "label": "Filtered spring bottle",
+      "shelf": "Middle breakfast rack",
+      "kind": "bottle",
+      "facings": 10,
+      "width": 12
+    },
+    {
+      "label": "Morning infusion packs",
+      "shelf": "Middle breakfast rack",
+      "kind": "carton",
+      "facings": 3,
+      "width": 40
+    },
+    {
+      "label": "Cleaning solution pack",
+      "shelf": "Lower household shelf",
+      "kind": "carton",
+      "facings": 9,
+      "width": 10
+    },
+    {
+      "label": "Kitchen surface spray.",
+      "shelf": "Lower household shelf",
+      "kind": "bottle",
+      "facings": 10,
+      "width": 12
+    },
+    {
+      "label": "Aromatic storage cans.",
+      "shelf": "Lower household shelf",
+      "kind": "can",
+      "facings": 6,
+      "width": 30
+    },
+    {
+      "label": "Paper storage supplies",
+      "shelf": "Bottom storage region",
+      "kind": "carton",
+      "facings": 12,
+      "width": 20
+    },
+    {
+      "label": "Utility bottles refill",
+      "shelf": "Bottom storage region",
+      "kind": "bottle",
+      "facings": 3,
+      "width": 23.3
+    },
+    {
+      "label": "Heavy hardware can set",
+      "shelf": "Bottom storage region",
+      "kind": "can",
+      "facings": 5,
+      "width": 10
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "periods": [
+    "M",
+    "T",
+    "W",
+    "R",
+    "F"
+  ],
+  "slots": [
+    {
+      "label": "A",
+      "values": [
+        "done",
+        "done",
+        "done",
+        "missed",
+        "upcoming"
+      ]
+    }
+  ]
+}

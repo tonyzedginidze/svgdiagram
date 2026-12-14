@@ -1,0 +1,28 @@
+{
+  "title": "Current à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "sides": [
+    {
+      "label": "Current à Zürich",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Łódź.",
+      "icon": "tabler:rocket",
+      "points": [
+        "Étude fictive d’un nouveau service à Malmö.",
+        "Étude fictive d’un nouveau service à Gdańsk.",
+        "Étude fictive d’un nouveau service à Québec.",
+        "Étude fictive d’un nouveau service à São Paulo."
+      ]
+    },
+    {
+      "label": "Proposed à Łódź",
+      "description": "Le scénario fictif prévoit une phase de contrôle à İzmir.",
+      "icon": "tabler:shield-check",
+      "points": [
+        "Étude fictive d’un nouveau service à Gdańsk.",
+        "Étude fictive d’un nouveau service à Québec.",
+        "Étude fictive d’un nouveau service à São Paulo.",
+        "Étude fictive d’un nouveau service à Sevilla."
+      ]
+    }
+  ]
+}

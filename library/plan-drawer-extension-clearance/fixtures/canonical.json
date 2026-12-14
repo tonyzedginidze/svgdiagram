@@ -1,0 +1,11 @@
+{
+  "title": "Full extension exceeds the aisle by 14 cm",
+  "subtext": "Illustrative storage fit · the same cabinet and aisle boundary in both views",
+  "unit": "cm",
+  "cabinetDepth": 62,
+  "drawerDepth": 55,
+  "drawerWidth": 48,
+  "drawerHeight": 13,
+  "drawerTravel": 46,
+  "aisleClearance": 32
+}

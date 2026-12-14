@@ -1,0 +1,12 @@
+{
+  "doLabel": "Do",
+  "dontLabel": "Avoid",
+  "dos": [
+    "Read",
+    "Test"
+  ],
+  "donts": [
+    "Rush",
+    "Skip"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Two feedback hypotheses in a membership plan",
+  "subtext": "Illustrative membership hypotheses",
+  "subject": { "id": "M", "title": "Active members" },
+  "left": { "title": "Referral hypothesis", "nodes": [{ "id": "R", "title": "Referrals" }, { "id": "J", "title": "New joins" }] },
+  "right": { "title": "Crowding hypothesis", "nodes": [{ "id": "C", "title": "Crowding" }, { "id": "E", "title": "Member experience" }] },
+  "edges": [
+    { "from": "M", "to": "R", "polarity": "positive" },
+    { "from": "R", "to": "J", "polarity": "positive" },
+    { "from": "J", "to": "M", "polarity": "positive" },
+    { "from": "M", "to": "C", "polarity": "positive" },
+    { "from": "C", "to": "E", "polarity": "negative" },
+    { "from": "E", "to": "M", "polarity": "positive" }
+  ]
+}

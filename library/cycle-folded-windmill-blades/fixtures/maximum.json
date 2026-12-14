@@ -1,0 +1,50 @@
+{
+  "title": "Illustrative service planning cycle plan for a fictional weekly delivery network",
+  "subtext": "The fictional regional team records service planning cycle results across the region before updating the operating plan.",
+  "hub": {
+    "title": "Weekly research coordination",
+    "description": "Plan the current plan with the pilot team."
+  },
+  "stages": [
+    {
+      "title": "Weekly research guidance",
+      "description": "Plan the service checklist with the team before the next review.",
+      "icon": "tabler:bell"
+    },
+    {
+      "title": "Weekly planning briefing",
+      "description": "Define customer feedback with team leads before the next review.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Weekly priorities report",
+      "description": "Deliver the operating plan with the team before the next review.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Weekly delivery proposal",
+      "description": "Measure support responsibilities with the team before the trial.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Weekly outcomes forecast",
+      "description": "Review handoff risks with the pilot team before the next review.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Weekly feedback baseline",
+      "description": "Assess customer feedback with the pilot team before each launch.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Weekly learning approval",
+      "description": "Revise site readiness with the project leads before each launch.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Internal adjustment plan",
+      "description": "Collect operating rules with local staff before the next review.",
+      "icon": "tabler:users"
+    }
+  ]
+}

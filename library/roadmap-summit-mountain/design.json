@@ -1,0 +1,17 @@
+{
+  "id": "roadmap-summit-mountain",
+  "title": "Roadmap · faceted mountain · dashed route zigzagging through milestones to a summit flag · side callouts with icon, date and progress",
+  "description": "A low-poly mountain, lit from the left in facets of one hue, with paler ranges behind it. A dashed route zigzags from its foot through three to five milestone markers to a flag on the summit. Each milestone is called out on its side of the mountain with a dashed leader, an icon disc, an optional date pill, its title and description, and an optional progress bar.",
+  "usageNote": "Use for a staged ascent to one goal: growth targets, product or strategy roadmaps, transformation or certification journeys. The last milestone is the goal at the summit; heights and route segments are schematic and show order only, never time or effort. Progress, when given, is drawn to scale. Not for cycles, parallel tracks, or dated timelines needing a time axis.",
+  "categories": [
+    "roadmap",
+    "timeline"
+  ],
+  "sourceFile": "roadmap-summit-mountain.jsx",
+  "publication": {
+    "runId": "20261128T162042656Z-02dfce853379",
+    "reviewId": "20261128T163414042Z-a394d6a29fdb",
+    "draftSha256": "dfcf775a9b06662ba2582a5c681bb9f24e4e6e40f589db3e3efbdbf443123106",
+    "fontId": "inter"
+  }
+}

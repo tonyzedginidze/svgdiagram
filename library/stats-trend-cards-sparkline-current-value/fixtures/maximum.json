@@ -1,0 +1,186 @@
+{
+  "categories": [
+    "202601",
+    "202602",
+    "202603",
+    "202604",
+    "202605",
+    "202606",
+    "202607",
+    "202608",
+    "202609",
+    "202610",
+    "202611",
+    "202612"
+  ],
+  "metrics": [
+    {
+      "label": "Customer service development",
+      "values": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "prefix": "USD",
+      "suffix": "million sold",
+      "better": "higher",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Customer support development",
+      "values": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121
+      ],
+      "prefix": "USD",
+      "suffix": "million sold",
+      "better": "lower",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Customer account development",
+      "values": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "prefix": "USD",
+      "suffix": "million sold",
+      "better": "higher",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Customer delivery operations",
+      "values": [
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141
+      ],
+      "prefix": "USD",
+      "suffix": "million sold",
+      "better": "lower",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Customer delivery assessment",
+      "values": [
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151
+      ],
+      "prefix": "USD",
+      "suffix": "million sold",
+      "better": "higher",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Customer process development",
+      "values": [
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161
+      ],
+      "prefix": "USD",
+      "suffix": "million sold",
+      "better": "lower",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Customer channel development",
+      "values": [
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171
+      ],
+      "prefix": "USD",
+      "suffix": "million sold",
+      "better": "higher",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Customer capacity operations",
+      "values": [
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181
+      ],
+      "prefix": "USD",
+      "suffix": "million sold",
+      "better": "lower",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

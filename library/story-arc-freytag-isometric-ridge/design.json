@@ -1,0 +1,17 @@
+{
+  "id": "story-arc-freytag-isometric-ridge",
+  "title": "Story arc · isometric faceted ridge · five narrative stages · crest markers and callouts",
+  "description": "Five ordered narrative stages sculpted as one continuous isometric faceted ridge — a low entry terrace, ascending rising-action ramp, sharp climax peak, steeper falling slope, and grounded resolution terrace — standing over a cast shadow with crest markers and upright callouts.",
+  "usageNote": "Use for a five-stage dramatic or narrative arc (Freytag's pyramid: exposition, rising action, climax, falling action, resolution), a case study story, a product turnaround narrative, or a keynote tension arc. Not for quantitative time series (use a line or area chart), a circular hero's journey, or more than five stages.",
+  "categories": [
+    "framework",
+    "process"
+  ],
+  "sourceFile": "story-arc-freytag-isometric-ridge.jsx",
+  "publication": {
+    "runId": "20261123T174703985Z-f2833eb43398",
+    "reviewId": "20261123T175655492Z-f30d29028380",
+    "draftSha256": "f30bf27f335ef7c0306219905c2a47b8c076bfebd8b6eb571f4c524f065db1d0",
+    "fontId": "inter"
+  }
+}

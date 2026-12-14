@@ -1,0 +1,11 @@
+{
+  "title": "What keeps customer retention turning",
+  "hub": { "title": "Customer retention", "icon": "tabler:heart-handshake" },
+  "satellites": [
+    { "title": "Fast onboarding", "description": "New accounts reach their first result within the first week", "icon": "tabler:rocket" },
+    { "title": "Responsive support", "description": "Every ticket gets a human reply within four business hours", "icon": "tabler:headset" },
+    { "title": "Product quality", "description": "Fewer defects reach customers with each monthly release", "icon": "tabler:shield-check" },
+    { "title": "Usage insights", "description": "Account teams spot falling activity before renewal talks", "icon": "tabler:chart-line" },
+    { "title": "Community", "description": "Peer forums and user groups answer questions between releases", "icon": "tabler:users-group" }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Moving the display stand clears the entire door swing",
+  "subtext": "Illustrative showroom plan · fixed hinge and panel reach",
+  "unit": "cm",
+  "roomWidth": 236,
+  "roomDepth": 151,
+  "swingLength": 108,
+  "beforeLabel": "Current position",
+  "afterLabel": "Revised position",
+  "obstacles": [
+    {
+      "id": "stand",
+      "label": "Display stand",
+      "width": 49,
+      "depth": 47
+    },
+    {
+      "id": "storage",
+      "label": "Storage unit",
+      "width": 61,
+      "depth": 52
+    }
+  ],
+  "placements": [
+    {
+      "obstacleId": "stand",
+      "layout": "Current position",
+      "x": 63,
+      "y": 38
+    },
+    {
+      "obstacleId": "storage",
+      "layout": "Current position",
+      "x": 156,
+      "y": 17
+    },
+    {
+      "obstacleId": "stand",
+      "layout": "Revised position",
+      "x": 120,
+      "y": 83
+    },
+    {
+      "obstacleId": "storage",
+      "layout": "Revised position",
+      "x": 156,
+      "y": 17
+    }
+  ]
+}

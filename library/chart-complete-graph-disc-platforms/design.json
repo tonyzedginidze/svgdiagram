@@ -1,0 +1,17 @@
+{
+  "id": "chart-complete-graph-disc-platforms",
+  "title": "Chart · complete graphs on projected disc platforms in a row · platform area to scale with node count · every pair linked on the top · node and derived link counts below",
+  "description": "Two to four networks of growing size stand side by side as low projected disc platforms whose top areas are exactly proportional to their node counts. Each platform carries its nodes as small upright pegs evenly spaced around a ring, and every pair of pegs is joined by a thin straight link on the platform's top, so the drawn links are exactly n(n-1)/2. Under each platform sit its name, the supplied node count and the derived link count, and a note under the row states the pairing rule and the area scale.",
+  "usageNote": "Use to show how possible pairwise connections grow much faster than the number of participants: network effects and Metcalfe's law (users and possible connections), communication paths as a team grows, point-to-point integrations between systems, partner or marketplace ecosystems. Needs two to four groups of increasing whole counts from 2 to 12. Not for actual measured traffic or a sparse real network with specific edges, more than twelve nodes in a group, or values that are not counts.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-complete-graph-disc-platforms.jsx",
+  "publication": {
+    "runId": "20261212T100546857Z-b314c2b2d606",
+    "reviewId": "20261212T100804817Z-39d7262fb6d9",
+    "draftSha256": "60247d4ca96a9e82e056229947fbcf56b41d687cdaade37d3c8cb38df80d9861",
+    "fontId": "inter"
+  }
+}

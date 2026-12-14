@@ -1,0 +1,60 @@
+{
+  "title": "AI development & knowledge lifecycle (illustrative)",
+  "subtext": "Eight continuous stages orbiting a shared model core on compute and storage infrastructure",
+  "hub": {
+    "title": "AI Model Core",
+    "description": "Parameters, weights & continuous learning",
+    "icon": "tabler:brain"
+  },
+  "stages": [
+    {
+      "title": "Raw Data Sources",
+      "description": "Text, vision, audio & code",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Data Curation",
+      "description": "Clean, filter & tokenize",
+      "icon": "tabler:filter"
+    },
+    {
+      "title": "Model Architecture",
+      "description": "Neural networks & transformers",
+      "icon": "tabler:sitemap"
+    },
+    {
+      "title": "Model Training",
+      "description": "Pattern learning & optimization",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Human Alignment",
+      "description": "SFT, RLHF & fine-tuning",
+      "icon": "tabler:user-check"
+    },
+    {
+      "title": "Evaluation & Safety",
+      "description": "Bias checks & guardrails",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Deployment & RAG",
+      "description": "Serving, vector DBs & APIs",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "Continuous Retraining",
+      "description": "Monitoring & feedback loops",
+      "icon": "tabler:refresh"
+    }
+  ],
+  "foundation": {
+    "label": "Foundation",
+    "title": "Compute & Storage Infrastructure",
+    "components": [
+      { "label": "GPUs & TPUs", "icon": "tabler:cpu" },
+      { "label": "Cloud Clusters", "icon": "tabler:cloud" },
+      { "label": "Storage", "icon": "tabler:server-2" }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-risk-appetite-tiered-towers",
+  "title": "Chart · risk appetite, tolerance and capacity · projected towers of three inset tiers on one exact scale · collar clamped at the current exposure · stacked limit labels · derived zone status on a shared plinth",
+  "description": "A row of projected towers standing corner-on along one plinth, one per risk. Each tower stacks three tiers, each inset from the one below, whose lit tops stand exactly at the risk's appetite, tolerance and capacity on one shared scale from the plinth. A thin accent collar clamps round the tower with its top at the current exposure, carried on a post when it exceeds capacity. A column beside each tower stacks the three limit values and the exposure pill, each led to its level; the plinth's front band names each risk over its derived status (within appetite, within tolerance, beyond tolerance, over capacity), and a key under the plinth names the measure and the zones.",
+  "usageNote": "Use for the risk appetite framework: three to six risks with appetite, tolerance and capacity limits and a current exposure in one common measure, such as enterprise risk categories against board limits, trading desks against market risk limits, operational and cyber loss limits, or liquidity and treasury limits. Tier footprints are schematic; only heights carry values. Not for risks measured in different units, likelihood and impact scoring (use a risk matrix), or trends over time.",
+  "categories": [
+    "chart",
+    "framework"
+  ],
+  "sourceFile": "chart-risk-appetite-tiered-towers.jsx",
+  "publication": {
+    "runId": "20261212T101250793Z-6c612e5cc699",
+    "reviewId": "20261212T101424003Z-711480058a6a",
+    "draftSha256": "ec7d84ba1a1e55b29c0240c1bdd39ceb42f245d00e89416767bae649994856c3",
+    "fontId": "inter"
+  }
+}

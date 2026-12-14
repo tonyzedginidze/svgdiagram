@@ -1,0 +1,35 @@
+{
+  "title": "Ways to preserve food",
+  "subtext": "Some methods are terminal; fermentation divides into narrower methods",
+  "nodes": [
+    {
+      "id": "root",
+      "label": "Food preservation"
+    },
+    {
+      "id": "frozen",
+      "parent": "root",
+      "label": "Freezing"
+    },
+    {
+      "id": "ferment",
+      "parent": "root",
+      "label": "Fermentation"
+    },
+    {
+      "id": "lactic",
+      "parent": "ferment",
+      "label": "Lactic fermentation"
+    },
+    {
+      "id": "alcohol",
+      "parent": "ferment",
+      "label": "Alcoholic fermentation"
+    },
+    {
+      "id": "dried",
+      "parent": "root",
+      "label": "Drying"
+    }
+  ]
+}

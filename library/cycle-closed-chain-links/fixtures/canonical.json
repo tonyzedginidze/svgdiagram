@@ -1,0 +1,11 @@
+{
+  "title": "The continuous improvement loop",
+  "subtext": "Illustrative operations team · each stage depends on the one before it",
+  "stages": [
+    { "title": "Measure", "description": "Track cycle time, defects and customer complaints every week" },
+    { "title": "Analyze", "description": "Trace the biggest delays and defects back to their root causes" },
+    { "title": "Improve", "description": "Pilot one change on a single line before rolling it out" },
+    { "title": "Standardize", "description": "Write the new method into work instructions and training" },
+    { "title": "Review", "description": "Check results with the team and choose the next target" }
+  ]
+}

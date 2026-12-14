@@ -1,0 +1,25 @@
+{
+  "title": "Genehmigung in Zürich, Łódź und İzmir",
+  "subtext": "Circuit de validation · été 2026",
+  "steps": [
+    {
+      "title": "Antrag in Zürich",
+      "description": "Formular ausfüllen, Belege von Frau Müller beilegen.",
+      "icon": "tabler:file-text",
+      "chip": "Büro Zürich"
+    },
+    {
+      "title": "Kontrola w Łodzi",
+      "description": "Prüfung durch das Team in Łódź und Kraków.",
+      "icon": "tabler:search",
+      "chip": "Zespół Łódź"
+    },
+    {
+      "title": "Validation à İzmir",
+      "description": "Signature du directeur de la région Égée.",
+      "icon": "tabler:signature",
+      "chip": "Équipe d'İzmir"
+    }
+  ],
+  "chipKind": "owner"
+}

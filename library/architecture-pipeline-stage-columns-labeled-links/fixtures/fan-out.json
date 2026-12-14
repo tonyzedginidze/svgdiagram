@@ -1,0 +1,72 @@
+{
+  "title": "Event streaming fan-out",
+  "stages": [
+    {
+      "name": "Producers"
+    },
+    {
+      "name": "Bus"
+    },
+    {
+      "name": "Consumers"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "app",
+      "label": "Mobile app",
+      "description": "Tap and screen events",
+      "icon": "tabler:device-mobile",
+      "stage": "Producers"
+    },
+    {
+      "id": "bus",
+      "label": "Kafka",
+      "description": "events topic",
+      "icon": "thesvg-color:kafka",
+      "stage": "Bus"
+    },
+    {
+      "id": "ch",
+      "label": "ClickHouse",
+      "description": "Real-time analytics",
+      "icon": "thesvg-color:clickhouse",
+      "stage": "Consumers"
+    },
+    {
+      "id": "s3",
+      "label": "S3 archive",
+      "description": "Parquet by day",
+      "icon": "thesvg-color:aws",
+      "stage": "Consumers"
+    },
+    {
+      "id": "ml",
+      "label": "Personalization",
+      "description": "Feature updates",
+      "icon": "tabler:brain",
+      "stage": "Consumers"
+    }
+  ],
+  "edges": [
+    {
+      "from": "app",
+      "to": "bus",
+      "label": "JSON events"
+    },
+    {
+      "from": "bus",
+      "to": "ch",
+      "label": "Live inserts"
+    },
+    {
+      "from": "bus",
+      "to": "s3",
+      "label": "Hourly batches"
+    },
+    {
+      "from": "bus",
+      "to": "ml"
+    }
+  ]
+}

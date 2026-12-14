@@ -1,0 +1,66 @@
+{
+  "title": null,
+  "subtext": null,
+  "subject": {
+    "id": "A",
+    "title": "Users"
+  },
+  "left": {
+    "title": "Growth",
+    "nodes": [
+      {
+        "id": "B",
+        "title": "Invites"
+      },
+      {
+        "id": "C",
+        "title": "Signups"
+      }
+    ]
+  },
+  "right": {
+    "title": "Limit",
+    "nodes": [
+      {
+        "id": "D",
+        "title": "Load"
+      },
+      {
+        "id": "E",
+        "title": "Speed"
+      }
+    ]
+  },
+  "edges": [
+    {
+      "from": "A",
+      "to": "B",
+      "polarity": "positive"
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "polarity": "positive"
+    },
+    {
+      "from": "C",
+      "to": "A",
+      "polarity": "positive"
+    },
+    {
+      "from": "A",
+      "to": "D",
+      "polarity": "positive"
+    },
+    {
+      "from": "D",
+      "to": "E",
+      "polarity": "negative"
+    },
+    {
+      "from": "E",
+      "to": "A",
+      "polarity": "positive"
+    }
+  ]
+}

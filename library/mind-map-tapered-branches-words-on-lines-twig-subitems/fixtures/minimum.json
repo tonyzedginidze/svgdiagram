@@ -1,0 +1,20 @@
+{
+  "topic": "A",
+  "branches": [
+    {
+      "label": "A",
+      "icon": "tabler:users",
+      "points": []
+    },
+    {
+      "label": "B",
+      "icon": "tabler:code",
+      "points": []
+    },
+    {
+      "label": "C",
+      "icon": "tabler:palette",
+      "points": []
+    }
+  ]
+}

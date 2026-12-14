@@ -1,0 +1,22 @@
+{
+  "title": "What a product launch rests on",
+  "subtext": "Illustrative launch plan",
+  "roof": { "title": "A launch customers adopt" },
+  "hub": { "title": "Positioning" },
+  "left": {
+    "foundation": { "title": "Customer need", "description": "A problem buyers already pay to solve" },
+    "components": [
+      { "title": "Pricing" },
+      { "title": "Packaging" },
+      { "title": "Onboarding" }
+    ]
+  },
+  "right": {
+    "foundation": { "title": "Working product", "description": "Stable enough to demo and trial" },
+    "components": [
+      { "title": "Sales kit" },
+      { "title": "Channels" },
+      { "title": "Support" }
+    ]
+  }
+}

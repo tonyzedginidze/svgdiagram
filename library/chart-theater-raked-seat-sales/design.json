@@ -1,0 +1,17 @@
+{
+  "id": "chart-theater-raked-seat-sales",
+  "title": "Chart · raked auditorium seen from the stage · stepped stalls tiers and a lifted balcony · one solid theater seat per seat by row · sold seats tinted by price class, unsold neutral · sold over capacity, sell-through and revenue per section",
+  "description": "One auditorium in projected view from behind the stage: a stage lip in the foreground, then stalls rows rising on stepped risers away from it and a balcony lifted behind them on a fascia with a parapet, its stepped profile showing down the right side. Every row is drawn from its supplied side and center blocks with one solid theater seat (backrest, cushion and two side standards) per seat across two aisles. Each row's sold seats are tinted by the row's price class on one accent ramp, deepest for the highest price, filling from the center outward; unsold seats stay neutral. A readout beside each section's edge gives its sell-through, seats sold over seats and derived revenue, and a final readout the whole house's totals with the price key.",
+  "usageNote": "Use for a fixed seat inventory sold row by row in priced classes: ticket sales by section for a theater, concert hall or lecture venue, conference keynote seating, cinema screens, stadium stands or classroom tiers. Seat and sold counts are exact per row; seat positions within a row are schematic. Not for more than three sections, more than 14 rows, more than 24 seats in a row, unpriced capacity, or trends over time.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-theater-raked-seat-sales.jsx",
+  "publication": {
+    "runId": "20261212T100439638Z-e4972ed7d712",
+    "reviewId": "20261212T100834537Z-1e39fbc7fd7e",
+    "draftSha256": "d923a0e8c3328c3a758dc23fa40ae61ac898791875612e000a9d04345ae92dac",
+    "fontId": "inter"
+  }
+}

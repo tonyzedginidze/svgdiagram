@@ -1,0 +1,116 @@
+{
+  "title": "Checkout and payments roadmap for 2026 and 2027, from the payments platform team",
+  "subtext": "Fifteen initiatives across wallets, fraud, speed, and local payment methods, sorted by how soon the team starts on them.",
+  "notes": {
+    "now": "Jul – September 2026",
+    "next": "Oct – December, 2026",
+    "later": "From 2027 · unscoped"
+  },
+  "items": [
+    {
+      "horizon": "now",
+      "title": "Apple Pay and Google Pay at checkout",
+      "description": "Wallet buttons on the first checkout step, for web and both mobile apps.",
+      "status": "Shipping in June",
+      "tone": "positive"
+    },
+    {
+      "horizon": "now",
+      "title": "Address autocomplete for all markets",
+      "description": "Fewer typos and failed deliveries, with postcode lookup in every market.",
+      "status": "Waiting on legal",
+      "tone": "warning"
+    },
+    {
+      "horizon": "now",
+      "title": "3-D Secure 2 with frictionless flow.",
+      "description": "No challenge for low-risk cards, and fewer abandoned payments in the EU.",
+      "status": "In design review",
+      "tone": "neutral"
+    },
+    {
+      "horizon": "now",
+      "title": "Fraud rules moved to the new engine.",
+      "description": "Every rule migrated and tested against a month of real past transactions",
+      "status": "Blocked on legal",
+      "tone": "negative"
+    },
+    {
+      "horizon": "now",
+      "title": "Checkout speed budget under a second",
+      "description": "Each step renders in under one second on mid-range phones on 4G networks",
+      "status": "Ready for review",
+      "tone": "positive"
+    },
+    {
+      "horizon": "next",
+      "title": "Saved carts across the web and apps.",
+      "description": "Carts sync between the website and both apps for every signed-in shopper",
+      "status": "Scoping with ops",
+      "tone": "neutral"
+    },
+    {
+      "horizon": "next",
+      "title": "Buy now, pay later in the DACH area.",
+      "description": "Klarna and PayPal Pay Later at checkout in Germany, Austria, Switzerland",
+      "status": "Pending approval",
+      "tone": "warning"
+    },
+    {
+      "horizon": "next",
+      "title": "Gift cards for every store and brand",
+      "description": "Digital and plastic gift cards, redeemable online and at any store till.",
+      "status": "Research started",
+      "tone": "neutral"
+    },
+    {
+      "horizon": "next",
+      "title": "Split payments across two bank cards",
+      "description": "Shoppers pay part of a big order with one card and the rest with another",
+      "status": "Awaiting funding",
+      "tone": "warning"
+    },
+    {
+      "horizon": "next",
+      "title": "Digital receipts by email and in app",
+      "description": "Itemized receipts sent by email and kept in the order history in the app",
+      "status": "Discovery needed",
+      "tone": "neutral"
+    },
+    {
+      "horizon": "later",
+      "title": "One-click checkout for return users.",
+      "description": "Returning customers skip every form and pay with a single confirming tap",
+      "status": "Idea, not scoped",
+      "tone": "neutral"
+    },
+    {
+      "horizon": "later",
+      "title": "Local payment methods in LATAM, Asia",
+      "description": "Pix in Brazil, UPI in India, and PayNow in Singapore for local shoppers.",
+      "status": "Exploring vendor",
+      "tone": "neutral"
+    },
+    {
+      "horizon": "later",
+      "title": "Subscriptions for regular deliveries",
+      "description": "Customers subscribe to regular deliveries and manage them from one page.",
+      "status": "Parked until Q2.",
+      "tone": "neutral"
+    },
+    {
+      "horizon": "later",
+      "title": "Stablecoin payments through partners",
+      "description": "Stablecoin payments settled in euros through a licensed payment partner.",
+      "status": "Needs sponsoring",
+      "tone": "neutral"
+    },
+    {
+      "horizon": "later",
+      "title": "Voice reorders with a smart speaker.",
+      "description": "Reorders placed by voice on smart speakers, confirmed in the mobile apps",
+      "status": "Idea, not scoped",
+      "tone": "neutral"
+    }
+  ]
+}

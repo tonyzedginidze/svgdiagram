@@ -1,0 +1,51 @@
+{
+  "title": "Telecommunications infrastructure interdependencies",
+  "nodes": [
+    {
+      "id": "authentication-gateway",
+      "label": "Authentication-gateway",
+      "description": "Single-sign-on/OAuth2",
+      "icon": "tabler:lock"
+    },
+    {
+      "id": "telecommunications",
+      "label": "Telecommunications",
+      "description": "Internationalisation",
+      "icon": "tabler:antenna"
+    },
+    {
+      "id": "microservices-hub",
+      "label": "Service-mesh/gateway",
+      "description": "Containerisation-layer",
+      "icon": "tabler:server"
+    },
+    {
+      "id": "postgresql-primary",
+      "label": "PostgreSQL-replication",
+      "description": "Cross-region/failover",
+      "icon": "thesvg-color:postgresql"
+    }
+  ],
+  "edges": [
+    {
+      "from": "authentication-gateway",
+      "to": "telecommunications",
+      "label": "HTTP/2-streams"
+    },
+    {
+      "from": "telecommunications",
+      "to": "microservices-hub",
+      "label": "gRPC/protobuf"
+    },
+    {
+      "from": "microservices-hub",
+      "to": "postgresql-primary",
+      "label": "SQL/replicate"
+    },
+    {
+      "from": "postgresql-primary",
+      "to": "authentication-gateway",
+      "label": "OAuth2/OIDC"
+    }
+  ]
+}

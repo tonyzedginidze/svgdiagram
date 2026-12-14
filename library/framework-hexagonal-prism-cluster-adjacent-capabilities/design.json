@@ -1,0 +1,17 @@
+{
+  "id": "framework-hexagonal-prism-cluster-adjacent-capabilities",
+  "title": "Framework · hexagonal prism cluster · raised hub · adjacent labeled tiles",
+  "description": "Short solid hexagonal prisms touch edge to edge on a projected honeycomb around one raised hub prism; each tile carries its label on its lit top face, and touching tiles mark related parts.",
+  "usageNote": "Use for capabilities around a core offer, skills around a team's purpose, services around a platform or workstreams around a programme goal, where which parts sit next to each other matters. Touching shows relatedness only; it does not show order, sequence, size, importance or measured dependency.",
+  "categories": [
+    "framework",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "framework-hexagonal-prism-cluster-adjacent-capabilities.jsx",
+  "publication": {
+    "runId": "20261015T190707690Z-4e7d4106f99c",
+    "reviewId": "20261015T213851636Z-56585d749e37",
+    "draftSha256": "fc46e4198d380be24358cb1f7ee68af60ff0c678bf9f2261172c25e1425843ba",
+    "fontId": "inter"
+  }
+}

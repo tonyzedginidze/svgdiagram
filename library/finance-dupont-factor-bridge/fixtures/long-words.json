@@ -1,0 +1,20 @@
+{
+  "title": "Analyze equity returns before and after recapitalization",
+  "subtext": "Illustrative telecommunications/electrophotography reporting periods",
+  "periods": [
+    {
+      "label": "Recapitalization Q1",
+      "netIncome": 32.125,
+      "revenue": 181.216,
+      "averageAssets": 209.125,
+      "averageEquity": 81.25
+    },
+    {
+      "label": "Post-reorganization",
+      "netIncome": 17.1,
+      "revenue": 190.079,
+      "averageAssets": 207.95,
+      "averageEquity": 45.125
+    }
+  ]
+}

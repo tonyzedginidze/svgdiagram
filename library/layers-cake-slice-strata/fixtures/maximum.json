@@ -1,0 +1,33 @@
+{
+  "title": "How a supplier and a retailer set the shop price for each pair of running shoes.",
+  "subtext": "Six line items explain the prices, from materials and assembly through customs duties, brand overhead and retail margin.",
+  "totalLabel": "Final price per pair",
+  "prefix": "EUR",
+  "suffix": "per new pair",
+  "segments": [
+    {
+      "label": "Materials and tooling charge",
+      "value": 24
+    },
+    {
+      "label": "Factory assembly and repairs",
+      "value": 20
+    },
+    {
+      "label": "Freight consolidation charge",
+      "value": 17
+    },
+    {
+      "label": "Customs duties and brokerage",
+      "value": 15
+    },
+    {
+      "label": "Brand management and margins",
+      "value": 13
+    },
+    {
+      "label": "Retail operations and profit",
+      "value": 11
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "title": "The regional rollout is held at the pilot gate",
+  "subtext": "Illustrative launch review · three workstreams report on each gate",
+  "workstreams": [
+    {
+      "id": "ops",
+      "name": "Operations"
+    },
+    {
+      "id": "training",
+      "name": "Training"
+    },
+    {
+      "id": "support",
+      "name": "Support"
+    }
+  ],
+  "stages": [
+    {
+      "id": "scope",
+      "name": "Scope locked"
+    },
+    {
+      "id": "setup",
+      "name": "Setup signed"
+    },
+    {
+      "id": "pilot",
+      "name": "First pilot"
+    },
+    {
+      "id": "region",
+      "name": "Regional rollout"
+    }
+  ],
+  "requirements": [
+    {
+      "stage": "scope",
+      "status": "confirmed",
+      "workstreamId": "ops"
+    },
+    {
+      "stage": "scope",
+      "status": "confirmed",
+      "workstreamId": "training"
+    },
+    {
+      "stage": "scope",
+      "status": "confirmed",
+      "workstreamId": "support"
+    },
+    {
+      "stage": "setup",
+      "status": "confirmed",
+      "workstreamId": "ops"
+    },
+    {
+      "stage": "setup",
+      "status": "confirmed",
+      "workstreamId": "training"
+    },
+    {
+      "stage": "setup",
+      "status": "confirmed",
+      "workstreamId": "support"
+    },
+    {
+      "stage": "pilot",
+      "status": "confirmed",
+      "workstreamId": "ops"
+    },
+    {
+      "stage": "pilot",
+      "status": "blocked",
+      "workstreamId": "training"
+    },
+    {
+      "stage": "pilot",
+      "status": "pending",
+      "workstreamId": "support"
+    },
+    {
+      "stage": "region",
+      "status": "confirmed",
+      "workstreamId": "ops"
+    },
+    {
+      "stage": "region",
+      "status": "confirmed",
+      "workstreamId": "training"
+    },
+    {
+      "stage": "region",
+      "status": "confirmed",
+      "workstreamId": "support"
+    }
+  ]
+}

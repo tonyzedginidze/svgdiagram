@@ -1,0 +1,14 @@
+{
+  "title": "Self-serve trial conversion, October",
+  "subtext": "Illustrative SaaS funnel · drop-outs collected at each step",
+  "unit": "visitors",
+  "lostLabel": "Dropped out",
+  "markValue": 100,
+  "stages": [
+    { "title": "Pricing page visits", "value": 2200 },
+    { "title": "Trial sign-ups", "value": 1400 },
+    { "title": "Activated workspace", "value": 800 },
+    { "title": "Invited a teammate", "value": 500 },
+    { "title": "Paid subscription", "value": 300 }
+  ]
+}

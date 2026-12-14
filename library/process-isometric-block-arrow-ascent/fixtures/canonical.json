@@ -1,0 +1,11 @@
+{
+  "title": "Analytics maturity path",
+  "subtext": "Illustrative stages · equal schematic steps",
+  "stages": [
+    { "title": "Collect", "description": "Core systems feed one shared, governed warehouse", "icon": "tabler:database" },
+    { "title": "Report", "description": "Standard dashboards replace manual spreadsheets", "icon": "tabler:chart-bar" },
+    { "title": "Analyze", "description": "Teams explore the drivers behind each number", "icon": "tabler:report-analytics" },
+    { "title": "Predict", "description": "Forecasts guide stock, staffing and spend", "icon": "tabler:trending-up" },
+    { "title": "Decide with data", "description": "Every major decision cites shared evidence", "icon": "tabler:target-arrow" }
+  ]
+}

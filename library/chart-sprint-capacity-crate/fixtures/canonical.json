@@ -1,0 +1,32 @@
+{
+  "title": "Sprint 24: what the checkout team can commit",
+  "subtext": "Ten working days, stories in priority order with estimates in person-days",
+  "unit": "days",
+  "capacity": 10,
+  "members": [
+    { "name": "Priya", "unavailable": 0 },
+    { "name": "Marco", "unavailable": 2 },
+    { "name": "Aiko", "unavailable": 0 },
+    { "name": "Sam", "unavailable": 1 },
+    { "name": "Lena", "unavailable": 3 }
+  ],
+  "commitments": [
+    { "label": "Checkout API", "owner": "Priya", "value": 4 },
+    { "label": "Payment retries", "owner": "Priya", "value": 3 },
+    { "label": "Refund flow UI", "owner": "Aiko", "value": 5 },
+    { "label": "Fraud rules", "owner": "Marco", "value": 3 },
+    { "label": "Receipt emails", "owner": "Sam", "value": 2 },
+    { "label": "Saved cards", "owner": "Aiko", "value": 3 },
+    { "label": "Order history", "owner": "Sam", "value": 4 },
+    { "label": "Tax report", "owner": "Lena", "value": 4 },
+    { "label": "Address lookup", "owner": "Marco", "value": 4 },
+    { "label": "Promo codes", "owner": "Priya", "value": 2 },
+    { "label": "Gift cards", "owner": "Lena", "value": 3 },
+    { "label": "Webhooks v2", "owner": "Marco", "value": 3 },
+    { "label": "Dark mode", "owner": "Aiko", "value": 3 }
+  ],
+  "capacityLabel": "Team capacity",
+  "unavailableLabel": "Leave",
+  "remainingLabel": "Room left",
+  "missedLabel": "Won't fit"
+}

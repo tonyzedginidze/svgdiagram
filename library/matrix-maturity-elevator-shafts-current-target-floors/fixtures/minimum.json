@@ -1,0 +1,28 @@
+{
+  "levels": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    },
+    {
+      "name": "C"
+    }
+  ],
+  "rows": [
+    {
+      "name": "D",
+      "currentLevel": "A"
+    },
+    {
+      "name": "E",
+      "currentLevel": "B"
+    },
+    {
+      "name": "F",
+      "currentLevel": "C"
+    }
+  ],
+  "currentLabel": "G"
+}

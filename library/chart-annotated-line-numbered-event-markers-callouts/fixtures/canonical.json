@@ -1,0 +1,14 @@
+{
+  "title": "Monthly active users, 2026",
+  "subtext": "Fictional hiking app",
+  "categories": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  "values": [41.2, 43.4, 52.6, 58.1, 61.3, 54.7, 59.8, 57.2, 60.4, 71.9, 78.3, 82.6],
+  "valueLabel": "Monthly active users",
+  "events": [
+    { "position": "Mar", "label": "Offline maps launch", "description": "Spring release for all plans" },
+    { "position": "Jun", "label": "Nine-hour outage", "description": "Sync service down on a weekend" },
+    { "position": "Aug", "label": "Premium price rise", "description": "Annual plan from $36 to $48" },
+    { "position": "Oct", "label": "Android app", "description": "Launched in 14 countries" }
+  ],
+  "suffix": "k"
+}

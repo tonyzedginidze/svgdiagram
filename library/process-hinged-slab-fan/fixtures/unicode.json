@@ -1,0 +1,26 @@
+{
+  "title": "Raising a new product line · Zürich",
+  "subtext": "Five stages from first sketch to full production · Łódź",
+  "steps": [
+    {
+      "title": "Concept · Zürich",
+      "description": "Sketch three directions and test them with twelve loyal customers · Zürich"
+    },
+    {
+      "title": "Prototype · Łódź",
+      "description": "Build working samples and fix the issues found in the first trials · Łódź"
+    },
+    {
+      "title": "Pilot run · İzmir",
+      "description": "Produce 500 units on one line and sell them in two flagship stores · İzmir"
+    },
+    {
+      "title": "Launch · Québec",
+      "description": "Open online sales and ship to every partner retailer at once · Québec"
+    },
+    {
+      "title": "Full production · Malmö",
+      "description": "Move to three lines and hand quality checks to the plant team · Malmö"
+    }
+  ]
+}

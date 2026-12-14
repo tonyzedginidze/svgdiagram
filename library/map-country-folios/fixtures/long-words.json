@@ -1,0 +1,14 @@
+{
+  "title": "Länderblätter für ein Hochwasserschutzprogramm",
+  "subtext": "Fiktive grenzüberschreitende Untersuchungsprojekte",
+  "nodes": [
+    {
+      "id": "DEU",
+      "description": "Flussufervegetationskartierung im Hochwasserschutzgebiet"
+    },
+    {
+      "id": "CHE",
+      "description": "Niederschlagsmessinstrumente im Beobachtungsnetz"
+    }
+  ]
+}

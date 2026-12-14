@@ -1,0 +1,11 @@
+{
+  "title": "Analytics platform roadmap",
+  "subtext": "Horizons drawn to scale from today",
+  "durationUnit": "months",
+  "horizons": [
+    { "name": "Now", "duration": 3, "points": ["Self-serve dashboards", "Warehouse cost alerts", "SSO for all workspaces"] },
+    { "name": "Next", "duration": 6, "points": ["Semantic metrics layer", "Embedded reports", "Row-level permissions"] },
+    { "name": "Later", "duration": 9, "points": ["Natural-language queries", "Forecasting models"] },
+    { "name": "Vision", "duration": 18, "points": ["Real-time event streams", "Partner data marketplace"] }
+  ]
+}

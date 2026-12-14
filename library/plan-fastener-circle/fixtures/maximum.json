@@ -1,0 +1,10 @@
+{
+  "title": "Twelve holes fit the supplied pitch circle with space at the edge of the flange.",
+  "subtext": "Illustrative mounting plate seen from the front. Equal hole spacing begins at the supplied angle clockwise from the top.",
+  "unit": "microns (µm)",
+  "radius": 10000,
+  "pitchRadius": 7500,
+  "holeRadius": 1000,
+  "count": 12,
+  "rotation": 359.9
+}

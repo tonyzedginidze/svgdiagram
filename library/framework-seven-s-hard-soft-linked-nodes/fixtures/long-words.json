@@ -1,0 +1,18 @@
+{
+  "title": "Transformationsbereitschaft der Konzernlogistik",
+  "subtext": "Illustrative 7S-Befunde für die fiktive Nordwind Logistik AG",
+  "blocks": [
+    { "block": "shared-values", "label": "Gemeinsame Werte", "description": "Kundenzufriedenheitsorientierung gelebt, Eigenverantwortung kaum", "kind": "partial" },
+    { "block": "strategy", "label": "Strategie", "description": "Digitalisierungsverantwortung und Wachstumsziele sind festgelegt", "kind": "aligned" },
+    { "block": "structure", "label": "Aufbauorganisation", "description": "Niederlassungsleitungen/Regionalbereichsleitungen doppelt besetzt", "kind": "unaligned" },
+    { "block": "systems", "label": "Managementsysteme", "description": "SAP/S4HANA-Migration und Ende-zu-Ende-Prozessverantwortung offen", "kind": "partial" },
+    { "block": "style", "label": "Führungsstil", "description": "Entscheidungsfindungsprozesse bleiben hierarchiegetrieben", "kind": "unaligned" },
+    { "block": "staff", "label": "Personalausstattung", "description": "Personalentwicklungsprogramme fehlen für Disponentinnen", "kind": "partial" },
+    { "block": "skills", "label": "Kernkompetenzen", "description": "Tourenoptimierungsalgorithmen stark, Datenqualitätsmanagement schwach", "kind": "aligned" }
+  ],
+  "hardLabel": "Harte Faktoren",
+  "softLabel": "Weiche Faktoren",
+  "alignedLabel": "Abgestimmt",
+  "partialLabel": "Teilweise abgestimmt",
+  "unalignedLabel": "Nicht abgestimmt"
+}

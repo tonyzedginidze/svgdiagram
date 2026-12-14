@@ -1,0 +1,16 @@
+{
+  "id": "framework-interlocking-isometric-sections-owned-fields",
+  "title": "Framework · interlocking isometric sections · owned fields",
+  "description": "Four coherent interlocking cube sections retain their own names and descriptions inside measured projected faces.",
+  "usageNote": "For operating capabilities, partnership contributions or service ingredients assembled into one whole. Schematic sections show component membership and fit, not measured volume, importance or causal dependencies.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-interlocking-isometric-sections-owned-fields.jsx",
+  "publication": {
+    "runId": "20261015T201956006Z-0b91355717d6",
+    "reviewId": "20261015T213915568Z-1a28ccdd1e71",
+    "draftSha256": "d50df1160e366fb343c7d0fe36d33f40c342f5318421822427a523b7e9470fa0",
+    "fontId": "inter"
+  }
+}

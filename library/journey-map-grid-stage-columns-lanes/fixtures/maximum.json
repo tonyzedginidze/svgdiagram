@@ -1,0 +1,46 @@
+{
+  "title": "Journey map of a first-time patient at a local clinic, from booking to follow-up",
+  "subtext": "Five stages from our patient interviews in spring: what patients did, thought, and struggled with, and what we could fix",
+  "stages": [
+    {
+      "title": "Books the first check-up",
+      "icon": "tabler:calendar-plus",
+      "action": "Searches online for a clinic that accepts their insurance, then books the first open slot.",
+      "thought": "I hope they can see me this week, and that the clinic will accept my insurance plan as is.",
+      "painPoint": "The booking form asks for insurance details that most patients do not have on them at all.",
+      "opportunity": "Let patients book first and add their insurance details later from a link in the reminder."
+    },
+    {
+      "title": "Checks in at the counter",
+      "icon": "tabler:clipboard-list",
+      "action": "Parks, walks to the front desk, and fills in a paper form about their full health history.",
+      "thought": "Why am I writing all of this down again when I already typed most of it into the web form?",
+      "painPoint": "Paper forms repeat the questions from booking, and the queue at the desk grows by the day.",
+      "opportunity": "Prefill the check-in forms from the booking and offer a tablet check-in at the front door."
+    },
+    {
+      "title": "Waits to see a physician",
+      "icon": "tabler:clock",
+      "action": "Sits in the waiting room, with no idea how long it will take before a doctor can see them.",
+      "thought": "Did they forget about me? Nobody has said anything since I checked in with the front desk.",
+      "painPoint": "There are no updates on delays, so patients keep asking the front desk if it's their turn.",
+      "opportunity": "Send a text message with the expected wait time, and a short note when the doctor is late."
+    },
+    {
+      "title": "Consults with the doctor",
+      "icon": "tabler:stethoscope",
+      "action": "Talks through the symptoms, gets examined, then leaves with a prescription and a referral.",
+      "thought": "The doctor listened, but I'm not sure I remember everything she said about my medications.",
+      "painPoint": "Instructions are only given out loud, so patients forget half of them before getting home.",
+      "opportunity": "Email every patient a written summary of the visit, their medications, and the next steps."
+    },
+    {
+      "title": "Follows up after a visit",
+      "icon": "tabler:phone",
+      "action": "Waits for lab results and calls the clinic to ask about the next appointment, often twice.",
+      "thought": "Are the results back yet, and do I need to come in again, or would a phone call be enough?",
+      "painPoint": "The phone line is busy for hours, and the lab results come by post a week after the tests.",
+      "opportunity": "Post lab results in the patient portal and let patients book the follow-up without a call."
+    }
+  ]
+}

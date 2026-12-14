@@ -1,0 +1,147 @@
+{
+  "title": "Release path across environments",
+  "lanes": [
+    {
+      "name": "Development",
+      "description": "Feature branches"
+    },
+    {
+      "name": "Staging",
+      "description": "Release candidates"
+    },
+    {
+      "name": "Production",
+      "description": "Customer traffic"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "dev-web",
+      "label": "Web app",
+      "description": "Hot reload server",
+      "icon": "tabler:world",
+      "lane": "Development",
+      "row": 0
+    },
+    {
+      "id": "stg-web",
+      "label": "Web app",
+      "description": "Preview build",
+      "icon": "tabler:world",
+      "lane": "Staging",
+      "row": 0
+    },
+    {
+      "id": "prd-web",
+      "label": "Web app",
+      "description": "Served from the CDN",
+      "icon": "tabler:world",
+      "lane": "Production",
+      "row": 0
+    },
+    {
+      "id": "dev-api",
+      "label": "API service",
+      "description": "Single container",
+      "icon": "thesvg-color:docker",
+      "lane": "Development",
+      "row": 1
+    },
+    {
+      "id": "stg-api",
+      "label": "API service",
+      "description": "Mirrors production",
+      "icon": "thesvg-color:docker",
+      "lane": "Staging",
+      "row": 1
+    },
+    {
+      "id": "prd-api",
+      "label": "API service",
+      "description": "Autoscaled containers",
+      "icon": "thesvg-color:docker",
+      "lane": "Production",
+      "row": 1
+    },
+    {
+      "id": "dev-db",
+      "label": "Postgres",
+      "description": "Seeded test data",
+      "icon": "thesvg-color:postgresql",
+      "lane": "Development",
+      "row": 2
+    },
+    {
+      "id": "stg-db",
+      "label": "Postgres",
+      "description": "Masked data copy",
+      "icon": "thesvg-color:postgresql",
+      "lane": "Staging",
+      "row": 2
+    },
+    {
+      "id": "prd-db",
+      "label": "Postgres",
+      "description": "Multi-AZ primary",
+      "icon": "thesvg-color:postgresql",
+      "lane": "Production",
+      "row": 2
+    }
+  ],
+  "edges": [
+    {
+      "from": "dev-web",
+      "to": "stg-web",
+      "label": "Promote"
+    },
+    {
+      "from": "stg-web",
+      "to": "prd-web",
+      "label": "Promote"
+    },
+    {
+      "from": "dev-api",
+      "to": "stg-api",
+      "label": "Promote"
+    },
+    {
+      "from": "stg-api",
+      "to": "prd-api",
+      "label": "Promote"
+    },
+    {
+      "from": "dev-db",
+      "to": "stg-db",
+      "label": "Migrate"
+    },
+    {
+      "from": "stg-db",
+      "to": "prd-db",
+      "label": "Migrate"
+    },
+    {
+      "from": "dev-web",
+      "to": "dev-api"
+    },
+    {
+      "from": "stg-web",
+      "to": "stg-api"
+    },
+    {
+      "from": "prd-web",
+      "to": "prd-api"
+    },
+    {
+      "from": "dev-api",
+      "to": "dev-db"
+    },
+    {
+      "from": "stg-api",
+      "to": "stg-db"
+    },
+    {
+      "from": "prd-api",
+      "to": "prd-db"
+    }
+  ]
+}

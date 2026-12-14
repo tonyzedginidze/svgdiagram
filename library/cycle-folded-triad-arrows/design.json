@@ -1,0 +1,17 @@
+{
+  "id": "cycle-folded-triad-arrows",
+  "title": "Cycle · 120-degree folded triad arrows · hexagonal aperture · three callout cards",
+  "description": "Three thick folded-ribbon arrows interlocked in exact 120-degree rotational symmetry around a hollow hexagonal aperture, each with a lighter shaded inner fold facet, a bevelled 90-degree arrowhead carrying an icon badge, and a linked outer callout card.",
+  "usageNote": "Use for three-phase continuous loops, closed feedback cycles, or self-reinforcing triads where each stage feeds directly into the next around one shared core. Works across product discovery loops, build-measure-learn cycles, operational PDCA triads, and customer retention flywheels. Not for linear sequences with more than three stages, branching decisions, or quantitative comparisons.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-folded-triad-arrows.jsx",
+  "publication": {
+    "runId": "20261201T183720826Z-2eea62650dd8",
+    "reviewId": "20261201T184852629Z-6fb9c2d22d8b",
+    "draftSha256": "149cac68779d07f5ee95c5f7cc4b3433165419707350b76735e5659496ad0aaf",
+    "fontId": "inter"
+  }
+}

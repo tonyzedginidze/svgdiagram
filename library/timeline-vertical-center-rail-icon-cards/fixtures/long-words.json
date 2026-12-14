@@ -1,0 +1,24 @@
+{
+  "title": "Datenschutzprogramm für Unternehmen",
+  "subtext": "Von der Datenschutzfolgenabschätzung zur Zugriffsberechtigungsverwaltung",
+  "milestones": [
+    {
+      "title": "Datenschutzfolgenabschätzung",
+      "description": "Softwareentwicklungsprozessdokumentation",
+      "icon": "tabler:search",
+      "date": "September 2026"
+    },
+    {
+      "title": "Zugriffsberechtigungsverwaltung",
+      "description": "https://example.com/datenschutz/zugriffsberechtigungen",
+      "icon": "tabler:lock",
+      "date": "October 2026"
+    },
+    {
+      "title": "Rechtsschutzversicherungsgesellschaft",
+      "description": "Datenschutzverantwortlichkeiten und Informationssicherheitsmanagement",
+      "icon": "tabler:shield-check",
+      "date": "November 2026"
+    }
+  ]
+}

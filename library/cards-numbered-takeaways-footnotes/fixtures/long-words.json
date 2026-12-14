@@ -1,0 +1,21 @@
+{
+  "title": "Sichere Systeme entwickeln",
+  "subtext": "Grundsätze für verlässliche Entwicklungsarbeit",
+  "takeaways": [
+    {
+      "title": "Zugriffsberechtigungen",
+      "description": "Berechtigungsverwaltung schützt sensible Daten durch nachvollziehbare Verantwortungsbereiche.",
+      "footnote": "Zugriffsverwaltung"
+    },
+    {
+      "title": "Wiederherstellungsübungen",
+      "description": "Datensicherungsverfahren brauchen regelmäßige Wiederherstellungsübungen.",
+      "footnote": "Datensicherung"
+    },
+    {
+      "title": "Sicherheitsanforderungen",
+      "description": "Entwicklungsabteilungen berücksichtigen Sicherheitsanforderungen schon bei der Planung.",
+      "footnote": "Qualitätssicherung"
+    }
+  ]
+}

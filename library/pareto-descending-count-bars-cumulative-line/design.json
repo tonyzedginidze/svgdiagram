@@ -1,0 +1,16 @@
+{
+  "id": "pareto-descending-count-bars-cumulative-line",
+  "title": "Pareto · descending count bars · cumulative percentage line",
+  "description": "Descending exact-count columns with a separate cumulative-percent line and complete category details.",
+  "usageNote": "Use to rank a supplied complete set of category counts and inspect their cumulative share. Sorting is intrinsic and ties preserve source order. Unlike ordinary category bars, this derives a cumulative whole; it does not assert an 80/20 law.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "pareto-descending-count-bars-cumulative-line.jsx",
+  "publication": {
+    "runId": "20261011T071014023Z-89f4e2296fff",
+    "reviewId": "20261011T073146859Z-48d359ce598e",
+    "draftSha256": "11ccf229f9036a828e73bcfbb4086d9e3c884b7a8549e0c77543337060d9f58e",
+    "fontId": "inter"
+  }
+}

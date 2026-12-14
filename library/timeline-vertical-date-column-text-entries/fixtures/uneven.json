@@ -1,0 +1,41 @@
+{
+  "title": "Field app review and rollout",
+  "entries": [
+    {
+      "title": "Discovery",
+      "date": "January 5 – 16, 2026"
+    },
+    {
+      "title": "Design sprint with a clickable offline prototype",
+      "description": "A prototype of offline sync, tested with five customers over two days at a depot, with notes on every step they skipped.",
+      "date": "February 2 – 6, 2026"
+    },
+    {
+      "title": "Architecture",
+      "date": "February 16 – 27 '26"
+    },
+    {
+      "title": "Private beta with three hundred pilot site users",
+      "description": "Three hundred users on iOS and Android, with crash reports, in-app feedback prompts, and weekly calls with pilot groups.",
+      "date": "Mar 2 – Apr 24, 2026"
+    },
+    {
+      "title": "Security",
+      "date": "May 4 – May 15, 2026"
+    },
+    {
+      "title": "Store submission and reviews by Apple and Google",
+      "description": "Both stores reviewed the build, all the privacy labels, and the screenshots within one week, with a single resubmission.",
+      "date": "May 18 – May 22 2026"
+    },
+    {
+      "title": "Launch",
+      "date": "June 1 – June 3 2026"
+    },
+    {
+      "title": "Year-end retrospective",
+      "description": "Reviewed adoption, ratings, and support tickets to agree on improvements for the next release.",
+      "date": "November–December 26"
+    }
+  ]
+}

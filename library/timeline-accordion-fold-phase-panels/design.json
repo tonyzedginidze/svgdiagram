@@ -1,0 +1,17 @@
+{
+  "id": "timeline-accordion-fold-phase-panels",
+  "title": "Timeline · accordion-folded paper strip · one phase per folded panel · lit and shaded faces · numbered date bands · titled descriptions",
+  "description": "Three to six phases in order on one strip of paper folded like an accordion. Each fold turns the strip, so every phase owns one panel and neighboring panels face opposite ways, one lit and one in shade, with creases between them and a shadow on the floor under the folds. Each panel has a colored band with its number and optional date, then its name and description, all lying on the slanted face.",
+  "usageNote": "Suits a short sequence of phases told as one continuous unfolding story: a product roadmap, an onboarding plan, a campaign or event schedule, a migration in stages. Needs three to six phases, each with a name and a short description, and dates for every phase or none. Not for exact durations, overlapping work, many milestones or parallel tracks: use a proportional timeline, a Gantt chart or a roadmap with lanes.",
+  "categories": [
+    "timeline",
+    "roadmap"
+  ],
+  "sourceFile": "timeline-accordion-fold-phase-panels.jsx",
+  "publication": {
+    "runId": "20261118T174949183Z-10355c8c10d7",
+    "reviewId": "20261118T195319760Z-f558a775769f",
+    "draftSha256": "1f072b4344abad5dd6a67930fde538f841ecfa0618ca69fc7bbfc5f8980b02e0",
+    "fontId": "inter"
+  }
+}

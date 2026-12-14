@@ -1,0 +1,42 @@
+{
+  "title": "Illustrative service investment guidance for a fictional weekly delivery network",
+  "subtext": "The fictional team uses the service investment to coordinate work and compare service results across multiple locations.",
+  "note": {
+    "title": "Weekly support measurement",
+    "description": "Review the latest service feedback from all sites with local staff before committing to the revised launch plan."
+  },
+  "stages": [
+    {
+      "label": "Weekly support signoff",
+      "value": 240,
+      "icon": "tabler:seedling"
+    },
+    {
+      "label": "Weekly platform checks",
+      "value": 264,
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Weekly training report",
+      "value": 288,
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Monthly network review",
+      "value": 312,
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "label": "Monthly delivery board",
+      "value": 336,
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Monthly service report",
+      "value": 360,
+      "icon": "tabler:users"
+    }
+  ],
+  "prefix": "Budget US$",
+  "suffix": "each year."
+}

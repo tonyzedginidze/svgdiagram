@@ -1,0 +1,9 @@
+{
+  "title": "Above the conversion threshold, the preferred class gets its ownership fraction.",
+  "subtext": "Illustrative net exit proceeds shared by one preferred class and common. The preference is capped by available proceeds.",
+  "unit": "US dollars",
+  "preference": 1000000000,
+  "ownershipPercent": 25,
+  "maximum": 10000000000,
+  "value": 7000000000
+}

@@ -1,0 +1,17 @@
+{
+  "id": "mind-map-two-sided-curved-links-marked-subitems",
+  "title": "Mind map · two-sided icon cards · curved links · marked sub-items",
+  "description": "A central topic connects to icon-bearing branch cards on both sides. Each branch may connect to a measured stack of marked sub-items farther outward; curved links show association without direction or quantitative scale.",
+  "usageNote": "Use for one topic broken into two to eight branches with up to five short sub-items each, such as a brainstorm, a study outline, a feature map, or the areas of a plan. Not for ordered processes, timelines, reporting hierarchies, comparison tables, or yes/no decisions.",
+  "categories": [
+    "mind-map",
+    "tree"
+  ],
+  "sourceFile": "mind-map-two-sided-curved-links-marked-subitems.jsx",
+  "publication": {
+    "runId": "20261005T143721511Z-7a9ca3a545ff",
+    "reviewId": "20261005T185139841Z-afb95918a7d4",
+    "draftSha256": "34baa21f4ee1c409baa975f4340f3b2822d50ef49159da14f80bfaf02a221ee5",
+    "fontId": "inter"
+  }
+}

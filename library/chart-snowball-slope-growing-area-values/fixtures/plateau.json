@@ -1,0 +1,21 @@
+{
+  "title": "Illustrative subscriber growth and plateau",
+  "bars": [
+    {
+      "label": "2022",
+      "value": 10
+    },
+    {
+      "label": "2023",
+      "value": 20
+    },
+    {
+      "label": "2024",
+      "value": 20
+    },
+    {
+      "label": "2025",
+      "value": 30
+    }
+  ]
+}

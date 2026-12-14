@@ -1,0 +1,36 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "steps": [
+    {
+      "label": "Code-review",
+      "title": "Platform-modernization",
+      "description": "Platform-modernization",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Team-charter",
+      "title": "Sicherheitsüberprüfung",
+      "description": "Sicherheitsüberprüfung",
+      "icon": "tabler:sitemap"
+    },
+    {
+      "label": "Data-quality",
+      "title": "Arbeitsplatzgestaltung",
+      "description": "Arbeitsplatzgestaltung",
+      "icon": "tabler:code"
+    },
+    {
+      "label": "User-research",
+      "title": "Service-level/targets",
+      "description": "Service-level/targets",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Pilot-launch",
+      "title": "Zuständigkeitsbereich",
+      "description": "Zuständigkeitsbereich",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

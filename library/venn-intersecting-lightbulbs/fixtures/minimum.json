@@ -1,0 +1,18 @@
+{
+  "left": {
+    "title": "A",
+    "points": [
+      "X"
+    ]
+  },
+  "right": {
+    "title": "B",
+    "points": [
+      "Y"
+    ]
+  },
+  "overlap": {
+    "title": "C",
+    "description": "Z"
+  }
+}

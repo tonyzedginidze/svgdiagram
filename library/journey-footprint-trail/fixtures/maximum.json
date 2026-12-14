@@ -1,0 +1,30 @@
+{
+  "title": "How a customer moves from the first project meeting to the annual renewal review",
+  "subtext": "The assigned account team helps the customer set up the workspace, migrate records, train users and review live outcomes",
+  "steps": [
+    {
+      "title": "Account kickoff briefing",
+      "description": "Agree on project ownership, dates and success measures with the customer on time"
+    },
+    {
+      "title": "Set up tenant workspaces",
+      "description": "Set up access groups, single sign-on & permissions for the admins in production."
+    },
+    {
+      "title": "Historical record import",
+      "description": "Load the open accounts and transactions, then check the source totals each month"
+    },
+    {
+      "title": "Client training sessions",
+      "description": "Walk the first group through the tasks they will do after the switch each month."
+    },
+    {
+      "title": "Production access launch",
+      "description": "Switch to the live API and review adoption and support tickets after the rollout"
+    },
+    {
+      "title": "Usage and renewal review",
+      "description": "Show the account sponsor how usage measures up against the new launch objectives"
+    }
+  ]
+}

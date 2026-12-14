@@ -1,0 +1,101 @@
+{
+  "title": "Online order fulfillment",
+  "nodes": [
+    {
+      "id": "order-received",
+      "label": "Order received",
+      "kind": "start"
+    },
+    {
+      "id": "check-stock",
+      "label": "Check stock levels",
+      "kind": "process"
+    },
+    {
+      "id": "in-stock",
+      "label": "Items in stock?",
+      "kind": "decision"
+    },
+    {
+      "id": "reserve-supplier",
+      "label": "Reserve stock from supplier",
+      "kind": "process"
+    },
+    {
+      "id": "charge-card",
+      "label": "Charge the card on file",
+      "kind": "process"
+    },
+    {
+      "id": "payment-ok",
+      "label": "Payment approved?",
+      "kind": "decision"
+    },
+    {
+      "id": "email-failure",
+      "label": "Email the payment failure",
+      "kind": "process"
+    },
+    {
+      "id": "order-cancelled",
+      "label": "Order cancelled",
+      "kind": "end"
+    },
+    {
+      "id": "pack-ship",
+      "label": "Pack and ship the order",
+      "kind": "process"
+    },
+    {
+      "id": "delivered",
+      "label": "Order delivered",
+      "kind": "end"
+    }
+  ],
+  "edges": [
+    {
+      "from": "order-received",
+      "to": "check-stock"
+    },
+    {
+      "from": "check-stock",
+      "to": "in-stock"
+    },
+    {
+      "from": "in-stock",
+      "to": "charge-card",
+      "label": "Yes"
+    },
+    {
+      "from": "in-stock",
+      "to": "reserve-supplier",
+      "label": "No"
+    },
+    {
+      "from": "reserve-supplier",
+      "to": "charge-card"
+    },
+    {
+      "from": "charge-card",
+      "to": "payment-ok"
+    },
+    {
+      "from": "payment-ok",
+      "to": "pack-ship",
+      "label": "Yes"
+    },
+    {
+      "from": "payment-ok",
+      "to": "email-failure",
+      "label": "No"
+    },
+    {
+      "from": "email-failure",
+      "to": "order-cancelled"
+    },
+    {
+      "from": "pack-ship",
+      "to": "delivered"
+    }
+  ]
+}

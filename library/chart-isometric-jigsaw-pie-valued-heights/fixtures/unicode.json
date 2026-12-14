@@ -1,0 +1,33 @@
+{
+  "title": "Revenue mix and growth by product line à Zürich",
+  "subtext": "Fiscal 2026 share of revenue, with year-on-year growth à Łódź",
+  "heightLabel": "Growth à İzmir",
+  "heightUnit": "Québec",
+  "segments": [
+    {
+      "label": "Subscriptions à Genève",
+      "value": 41,
+      "heightValue": 18
+    },
+    {
+      "label": "Services à Liège",
+      "value": 23,
+      "heightValue": 6
+    },
+    {
+      "label": "Hardware à Malmö",
+      "value": 17,
+      "heightValue": 3.5
+    },
+    {
+      "label": "Marketplace à Bogotá",
+      "value": 12,
+      "heightValue": 31
+    },
+    {
+      "label": "Licensing à Kraków",
+      "value": 7,
+      "heightValue": 9
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "stages": [
+    {
+      "label": "A",
+      "description": "A"
+    },
+    {
+      "label": "B",
+      "description": "A"
+    },
+    {
+      "label": "C",
+      "description": "A"
+    },
+    {
+      "label": "D",
+      "description": "A"
+    },
+    {
+      "label": "E",
+      "description": "A"
+    },
+    {
+      "label": "F",
+      "description": "A"
+    }
+  ],
+  "center": "A",
+  "phases": [
+    {
+      "label": "A"
+    },
+    {
+      "label": "B"
+    }
+  ]
+}

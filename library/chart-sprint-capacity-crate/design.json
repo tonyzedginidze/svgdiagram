@@ -1,0 +1,17 @@
+{
+  "id": "chart-sprint-capacity-crate",
+  "title": "Chart · open wooden crate as team capacity · one shelf per member, one cell per unit · unavailable cells as ghost cubes · work items packed as blocks to their estimate · items that do not fit stacked beside",
+  "description": "An open-fronted, slatted wooden crate on skids, one shelf per member and one cell per unit of the period, so its volume is the team's gross capacity. On each shelf the member's unavailable units stand at the end as dashed ghost cubes; their work items, taken in priority order, are packed from the left as solid blocks exactly as long as their estimates, with day ticks and their names on the front face, and the cells still free show the dashed back of the crate. An item that no longer fits in its owner's remaining units is stacked beside the crate with its owner and estimate. The header gives the derived net capacity and its derivation, and the key gives the derived unavailable and remaining totals.",
+  "usageNote": "Use for capacity planning across a few people or resources with equal periods and work estimated in whole units: sprint capacity in person-days, a consultancy team's weekly hours against assigned tasks, machine shifts against production orders, a support rota's slots against booked cases. Each item belongs to one owner and is taken in the supplied priority order. Not for fractional estimates, members with different period lengths, items shared between owners, schedules with dates, or more than six members or ten units per member.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-sprint-capacity-crate.jsx",
+  "publication": {
+    "runId": "20261212T101306213Z-6995c5c4a380",
+    "reviewId": "20261212T101455852Z-c03c0551db7a",
+    "draftSha256": "3a97cec14fbbf95bc4e5ea6ca05b36c4efc91ac201213c4376ecf535e3d2b270",
+    "fontId": "inter"
+  }
+}

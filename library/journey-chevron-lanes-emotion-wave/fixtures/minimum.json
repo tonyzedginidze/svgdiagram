@@ -1,0 +1,45 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:speakerphone",
+      "points": [
+        "A"
+      ]
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:search",
+      "points": [
+        "A"
+      ]
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:shopping-cart",
+      "points": [
+        "A"
+      ]
+    }
+  ],
+  "touchpoints": [
+    {
+      "stage": "A",
+      "label": "A",
+      "icon": "tabler:browser"
+    },
+    {
+      "stage": "B",
+      "label": "B",
+      "icon": "tabler:search"
+    },
+    {
+      "stage": "C",
+      "label": "C",
+      "icon": "tabler:building-store"
+    }
+  ]
+}

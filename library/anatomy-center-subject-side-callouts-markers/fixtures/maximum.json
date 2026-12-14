@@ -1,0 +1,43 @@
+{
+  "title": "Anatomy of a landing page for a new SaaS product that turns visitors into trials",
+  "subtext": "Each part of the page and the job it does, from the first screen to the footer, as reviewed by the growth marketing team",
+  "subject": {
+    "title": "High-converting B2B landing page",
+    "icon": "tabler:browser",
+    "description": "One page that explains the product simply and asks for one clear action."
+  },
+  "callouts": [
+    {
+      "title": "Navigation bar with a single CTA",
+      "description": "Logo, three links, and one sign-up button that stays in view while users scroll."
+    },
+    {
+      "title": "Hero headline with a subheadline",
+      "description": "States the outcome in under ten words and names exactly whom the product is for."
+    },
+    {
+      "title": "Live product shot above the fold",
+      "description": "Shows the real interface doing the main job, not an abstract illustration of it."
+    },
+    {
+      "title": "Social proof with customer logos",
+      "description": "Logos of well-known customers right below the hero lower the risk of signing up."
+    },
+    {
+      "title": "Benefits framed as three results",
+      "description": "Each benefit names a result the customer gets, and a short line on how it works."
+    },
+    {
+      "title": "Testimonial with name and a face",
+      "description": "A quote from a real customer, with their photo, role, and company, builds trust."
+    },
+    {
+      "title": "Pricing summary with a free plan",
+      "description": "Shows the plans side by side so visitors see the cost before they start a trial."
+    },
+    {
+      "title": "Last call to action and a footer",
+      "description": "Repeats the main action once, then links to the docs, security, and legal pages."
+    }
+  ]
+}

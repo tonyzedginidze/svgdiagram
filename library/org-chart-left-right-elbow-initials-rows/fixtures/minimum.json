@@ -1,0 +1,21 @@
+{
+  "nodes": [
+    {
+      "id": "a",
+      "role": "A",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "id": "b",
+      "parent": "a",
+      "role": "B",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "c",
+      "parent": "b",
+      "role": "C",
+      "icon": "tabler:terminal"
+    }
+  ]
+}

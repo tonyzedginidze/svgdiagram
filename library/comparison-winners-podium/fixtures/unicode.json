@@ -1,0 +1,32 @@
+{
+  "title": "Décisions à Zürich, à Łódź et à İzmir",
+  "subtext": "Synthèse préparée à Montréal, révisée à Genève et complétée à Québec",
+  "entries": [
+    {
+      "name": "Asie-Pacifique",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "value": 88.5
+    },
+    {
+      "name": "Moyen-Orient",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "value": 74.25
+    },
+    {
+      "name": "Amérique latine",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "value": 60
+    },
+    {
+      "name": "Québec et Ontario",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "value": 45.75
+    },
+    {
+      "name": "Europe à Zürich",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "value": 31.5
+    }
+  ],
+  "unit": "score à Łódź"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dumbbell-paired-values-connecting-line",
+  "title": "Dumbbell · two values per row joined by a line · shared numeric axis · values beside the dots · color legend",
+  "description": "Three to ten rows, each with two dots for its two supplied values joined by a line on one shared numeric axis with quiet gridlines, the exact values beside the dots, and a two-color legend naming the two sides.",
+  "usageNote": "Use to compare the same measure on two sides for several items, such as before and after, last year and this year, or actual and target, where the gap per item matters, such as page speed by flow before and after a release. Not for one value per item (use the bar chart), more than two values per item, series over ordered categories (use the line chart), shares of one whole, or requests that give no numbers.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "dumbbell-paired-values-connecting-line.jsx",
+  "publication": {
+    "runId": "20261010T235749766Z-dc5e9b2be180",
+    "reviewId": "20261011T073105063Z-f6647b2c2319",
+    "draftSha256": "730d92d95e4c049c58e44c0651c14068c25b0b36d7d128af93aeb12af6c41f5d",
+    "fontId": "inter"
+  }
+}

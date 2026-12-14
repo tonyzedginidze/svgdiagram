@@ -1,0 +1,26 @@
+{
+  "hub": {
+    "label": "A",
+    "icon": "tabler:bulb"
+  },
+  "sides": [
+    {
+      "title": "A",
+      "description": "A",
+      "points": [
+        "A",
+        "B"
+      ],
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "points": [
+        "A",
+        "B"
+      ],
+      "icon": "tabler:building"
+    }
+  ]
+}

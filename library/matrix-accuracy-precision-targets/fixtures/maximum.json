@@ -1,0 +1,273 @@
+{
+  "title": "Revenue and volume forecast errors by projection method in North America in 2026",
+  "subtext": "Sample figures from the modeling exercise. The estimates are presented here for discussion at the next planning meeting.",
+  "unit": "workdays",
+  "xAxis": {
+    "label": "Revenue error QA",
+    "low": "Below projection",
+    "high": "Above projection"
+  },
+  "yAxis": {
+    "label": "Units error desk",
+    "low": "Below projection",
+    "high": "Above projection"
+  },
+  "accurateWithin": 2,
+  "preciseWithin": 3,
+  "groups": [
+    {
+      "name": "Seasonal model workforce"
+    },
+    {
+      "name": "Sales team roll-up owner"
+    },
+    {
+      "name": "Moving average workforce"
+    },
+    {
+      "name": "Analyst judgement review"
+    }
+  ],
+  "observations": [
+    {
+      "group": "Seasonal model workforce",
+      "x": -1,
+      "y": -1
+    },
+    {
+      "group": "Seasonal model workforce",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "group": "Seasonal model workforce",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "group": "Seasonal model workforce",
+      "x": -1,
+      "y": -1
+    },
+    {
+      "group": "Seasonal model workforce",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "group": "Seasonal model workforce",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "group": "Seasonal model workforce",
+      "x": -1,
+      "y": -1
+    },
+    {
+      "group": "Seasonal model workforce",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "group": "Seasonal model workforce",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "group": "Seasonal model workforce",
+      "x": -1,
+      "y": -1
+    },
+    {
+      "group": "Seasonal model workforce",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "group": "Seasonal model workforce",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "group": "Sales team roll-up owner",
+      "x": 9,
+      "y": -1
+    },
+    {
+      "group": "Sales team roll-up owner",
+      "x": 10,
+      "y": 0
+    },
+    {
+      "group": "Sales team roll-up owner",
+      "x": 11,
+      "y": 1
+    },
+    {
+      "group": "Sales team roll-up owner",
+      "x": 9,
+      "y": -1
+    },
+    {
+      "group": "Sales team roll-up owner",
+      "x": 10,
+      "y": 0
+    },
+    {
+      "group": "Sales team roll-up owner",
+      "x": 11,
+      "y": 1
+    },
+    {
+      "group": "Sales team roll-up owner",
+      "x": 9,
+      "y": -1
+    },
+    {
+      "group": "Sales team roll-up owner",
+      "x": 10,
+      "y": 0
+    },
+    {
+      "group": "Sales team roll-up owner",
+      "x": 11,
+      "y": 1
+    },
+    {
+      "group": "Sales team roll-up owner",
+      "x": 9,
+      "y": -1
+    },
+    {
+      "group": "Sales team roll-up owner",
+      "x": 10,
+      "y": 0
+    },
+    {
+      "group": "Sales team roll-up owner",
+      "x": 11,
+      "y": 1
+    },
+    {
+      "group": "Moving average workforce",
+      "x": -8,
+      "y": -1
+    },
+    {
+      "group": "Moving average workforce",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "group": "Moving average workforce",
+      "x": 8,
+      "y": 1
+    },
+    {
+      "group": "Moving average workforce",
+      "x": -8,
+      "y": -1
+    },
+    {
+      "group": "Moving average workforce",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "group": "Moving average workforce",
+      "x": 8,
+      "y": 1
+    },
+    {
+      "group": "Moving average workforce",
+      "x": -8,
+      "y": -1
+    },
+    {
+      "group": "Moving average workforce",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "group": "Moving average workforce",
+      "x": 8,
+      "y": 1
+    },
+    {
+      "group": "Moving average workforce",
+      "x": -8,
+      "y": -1
+    },
+    {
+      "group": "Moving average workforce",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "group": "Moving average workforce",
+      "x": 8,
+      "y": 1
+    },
+    {
+      "group": "Analyst judgement review",
+      "x": 2,
+      "y": -1
+    },
+    {
+      "group": "Analyst judgement review",
+      "x": 10,
+      "y": 0
+    },
+    {
+      "group": "Analyst judgement review",
+      "x": 18,
+      "y": 1
+    },
+    {
+      "group": "Analyst judgement review",
+      "x": 2,
+      "y": -1
+    },
+    {
+      "group": "Analyst judgement review",
+      "x": 10,
+      "y": 0
+    },
+    {
+      "group": "Analyst judgement review",
+      "x": 18,
+      "y": 1
+    },
+    {
+      "group": "Analyst judgement review",
+      "x": 2,
+      "y": -1
+    },
+    {
+      "group": "Analyst judgement review",
+      "x": 10,
+      "y": 0
+    },
+    {
+      "group": "Analyst judgement review",
+      "x": 18,
+      "y": 1
+    },
+    {
+      "group": "Analyst judgement review",
+      "x": 2,
+      "y": -1
+    },
+    {
+      "group": "Analyst judgement review",
+      "x": 10,
+      "y": 0
+    },
+    {
+      "group": "Analyst judgement review",
+      "x": 18,
+      "y": 1
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Fiktive Anfrageverteilung",
+  "unit": "Anfragen",
+  "segments": [
+    {
+      "label": "Dokumentenverwaltung",
+      "count": 50
+    },
+    {
+      "label": "Berechtigungsprüfung",
+      "count": 30
+    },
+    {
+      "label": "Qualitätssicherung",
+      "count": 20
+    }
+  ],
+  "subtext": "Illustrative Beispieldaten zur Dokumentenverwaltung und Berechtigungsprüfung"
+}

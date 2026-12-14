@@ -1,0 +1,29 @@
+{
+  "title": "Three levels of a product",
+  "subtext": "What customers buy, expect, and are delighted by",
+  "hub": {
+    "title": "Core benefit",
+    "icon": "tabler:target"
+  },
+  "rings": [
+    {
+      "name": "Actual product",
+      "points": [
+        "Design",
+        "Features",
+        "Quality",
+        "Brand name"
+      ]
+    },
+    {
+      "name": "Augmented product",
+      "points": [
+        "Warranty",
+        "Free delivery",
+        "Installation",
+        "After-sales support",
+        "Credit terms"
+      ]
+    }
+  ]
+}

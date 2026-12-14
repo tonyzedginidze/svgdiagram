@@ -1,0 +1,31 @@
+{
+  "title": "Customer onboarding workflow (illustrative)",
+  "subtext": "Five linked handoffs from signed contract to active account expansion",
+  "steps": [
+    {
+      "label": "Kickoff",
+      "description": "Align executive goals, timeline, and success metrics within 48 hours.",
+      "icon": "tabler:flag"
+    },
+    {
+      "label": "Discovery",
+      "description": "Audit existing workflows, data sources, and integration constraints.",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Configure",
+      "description": "Provision workspace, permissions, and automated sync pipelines.",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Enable",
+      "description": "Train core admins and publish role-based playbooks for daily use.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "label": "Expand",
+      "description": "Review adoption milestones at day 60 and unlock phase-two modules.",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

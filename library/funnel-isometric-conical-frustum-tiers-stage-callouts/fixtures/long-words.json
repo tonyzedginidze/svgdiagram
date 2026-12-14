@@ -1,0 +1,21 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "stages": [
+    {
+      "title": "Kundenkommunikation",
+      "value": "Planung",
+      "description": "Geschäftsentwicklung"
+    },
+    {
+      "title": "Qualitätssicherung",
+      "value": "Kundenservice",
+      "description": "Zusammenarbeit"
+    },
+    {
+      "title": "Koordination",
+      "value": "Prüfung",
+      "description": "Local support office and operational communications coordination"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Zürich 1",
+  "subtext": "Łódź 1",
+  "prefix": "€",
+  "suffix": "İzmir 1",
+  "bars": [
+    {
+      "label": "Málaga 1",
+      "group": "Bogotá 1",
+      "value": 1000
+    },
+    {
+      "label": "São Paulo 2",
+      "group": "Bogotá 1",
+      "value": 1001
+    },
+    {
+      "label": "Zürich 2",
+      "group": "Bogotá 1",
+      "value": 1002
+    },
+    {
+      "label": "Łódź 2",
+      "group": "Bogotá 1",
+      "value": 1003
+    },
+    {
+      "label": "İzmir 2",
+      "group": "Bogotá 1",
+      "value": 1004
+    },
+    {
+      "label": "Málaga 2",
+      "group": "Bogotá 1",
+      "value": 1005
+    },
+    {
+      "label": "Málaga 1",
+      "group": "Bogotá 2",
+      "value": 1006
+    },
+    {
+      "label": "São Paulo 2",
+      "group": "Bogotá 2",
+      "value": 1007
+    },
+    {
+      "label": "Zürich 2",
+      "group": "Bogotá 2",
+      "value": 1008
+    },
+    {
+      "label": "Łódź 2",
+      "group": "Bogotá 2",
+      "value": 1009
+    },
+    {
+      "label": "İzmir 2",
+      "group": "Bogotá 2",
+      "value": 1010
+    },
+    {
+      "label": "Málaga 2",
+      "group": "Bogotá 2",
+      "value": 1011
+    }
+  ]
+}

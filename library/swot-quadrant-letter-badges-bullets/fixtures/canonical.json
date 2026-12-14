@@ -1,0 +1,31 @@
+{
+  "title": "SWOT analysis: Brightside, a meal-kit startup",
+  "strengths": {
+    "points": [
+      "Loyal subscriber base with 70% six-month retention",
+      "Recipes developed with local chefs",
+      "Own cold-chain delivery in three cities"
+    ]
+  },
+  "weaknesses": {
+    "points": [
+      "High customer acquisition cost",
+      "Menu changes only once a month",
+      "Packaging is hard to recycle"
+    ]
+  },
+  "opportunities": {
+    "points": [
+      "Hybrid offices seek corporate lunch services",
+      "Grocery chains seek local meal-kit partners",
+      "Demand for plant-based meals is growing"
+    ]
+  },
+  "threats": {
+    "points": [
+      "Grocery delivery apps adding meal kits",
+      "Rising food and fuel prices",
+      "Stricter packaging regulation in the EU"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Illustrative planning example",
+  "subtext": "Fictional data used to demonstrate the full supported content range.",
+  "sides": [
+    {
+      "name": "Product infrastructure",
+      "description": "Product support for regional teams"
+    },
+    {
+      "name": "Product communications",
+      "description": "Product support across all regions"
+    }
+  ],
+  "members": [
+    {
+      "label": "Customer support",
+      "group": "Product infrastructure"
+    },
+    {
+      "label": "Product planning",
+      "group": "Product infrastructure"
+    },
+    {
+      "label": "Product research",
+      "group": "Product infrastructure"
+    },
+    {
+      "label": "Product services",
+      "group": "Product infrastructure"
+    },
+    {
+      "label": "Product delivery",
+      "group": "Product infrastructure"
+    },
+    {
+      "label": "Partner planning",
+      "group": "Product infrastructure"
+    },
+    {
+      "label": "Partner research",
+      "group": "Product communications"
+    },
+    {
+      "label": "Partner services",
+      "group": "Product communications"
+    },
+    {
+      "label": "Partner delivery",
+      "group": "Product communications"
+    },
+    {
+      "label": "Regional support",
+      "group": "Product communications"
+    },
+    {
+      "label": "Service planning",
+      "group": "Product communications"
+    },
+    {
+      "label": "Service research",
+      "group": "Product communications"
+    }
+  ]
+}

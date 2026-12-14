@@ -1,0 +1,16 @@
+{
+  "id": "chart-isometric-prism-grid-receding-rows-exact-heights",
+  "title": "Chart · isometric prism grid · rows receding in depth · one lane per column · exact heights and values",
+  "description": "Two to four rows by three to six columns (at most twenty crossings) of equal-footprint projected square prisms on one shared plinth: each row stands one step further back in its own color, each column's prisms climb back along a lane named on the plinth's front face, every height is exactly proportional to its value from a common zero, every exact value sits above its prism in a band of its own, row names sit beside the row ends, and a missing crossing is a dashed empty footprint keyed apart from a flat zero tile.",
+  "usageNote": "Use for one nonnegative measure broken down by two short lists, when a solid presentation look suits the slide, such as revenue by region and quarter, cloud spend by team and month, tickets by channel and weekday, orders by store and product line or headcount by office and function. Not for negative amounts, more than four rows, six columns or twenty crossings, several measures per crossing, shares of one whole or precise reading against gridlines; use a heatmap for larger grids.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-isometric-prism-grid-receding-rows-exact-heights.jsx",
+  "publication": {
+    "runId": "20261016T200544654Z-53b0f9f9d279",
+    "reviewId": "20261016T215935832Z-ab61ce21c57b",
+    "draftSha256": "e779253aaa97a604688fbc9542c20ce5e9b11aa519bc6bf5b1ce27b7e9033140",
+    "fontId": "inter"
+  }
+}

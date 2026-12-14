@@ -1,0 +1,36 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "satellites": [
+    {
+      "title": "Zielvereinbarung",
+      "description": "Zielvereinbarung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Teambeitrittsanfrage",
+      "description": "Teambeitrittsanfrage und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Wochenzusammenfassung",
+      "description": "Wochenzusammenfassung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Voreinstellungsauswahl",
+      "description": "Voreinstellungsauswahl und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Vorlagenzusammenstellung",
+      "description": "Vorlagenzusammenstellung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:layout-grid"
+    },
+    {
+      "title": "Erfolgsmessung",
+      "description": "Erfolgsmessung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

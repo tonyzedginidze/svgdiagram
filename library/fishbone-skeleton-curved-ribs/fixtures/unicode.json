@@ -1,0 +1,21 @@
+{
+  "title": "Illustrative example",
+  "effect": {
+    "label": "Retards à l’expédition",
+    "description": "Hypothèses pour le dépôt de Zürich"
+  },
+  "groups": [
+    {
+      "name": "Équipe",
+      "causes": [
+        "Créneaux réservés trop tard"
+      ]
+    },
+    {
+      "name": "Équipement",
+      "causes": [
+        "Étiquettes abîmées"
+      ]
+    }
+  ]
+}

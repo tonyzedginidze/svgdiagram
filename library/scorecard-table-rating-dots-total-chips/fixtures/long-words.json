@@ -1,0 +1,28 @@
+{
+  "title": "Internationalization-localization-scorecard",
+  "subtext": "packages/evaluation-criteria-aggregation",
+  "scoreMax": 4,
+  "criteria": [
+    "Interoperabilität",
+    "Informationsfreiheit"
+  ],
+  "candidates": [
+    {
+      "name": "Datenschutzbeauftragter",
+      "description": "Datenschutzfolgenabschätzung",
+      "scores": [
+        4,
+        2
+      ]
+    },
+    {
+      "name": "Verantwortungsbewusstsein",
+      "description": "Versorgungssicherheitskonzept",
+      "scores": [
+        1,
+        3
+      ]
+    }
+  ],
+  "candidateLabel": "Rechtsschutz"
+}

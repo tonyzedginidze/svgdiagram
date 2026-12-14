@@ -1,0 +1,54 @@
+{
+  "title": "How the release team prepares a customer service to open across business regions",
+  "subtext": "The pilot exercise connects customer needs, service reliability and the work teams complete before opening a new region.",
+  "layers": [
+    {
+      "label": "Identity and permissions",
+      "holders": [
+        "Francesca Yu",
+        "Alex Miranda",
+        "Farah Nasser"
+      ]
+    },
+    {
+      "label": "Customer data protection",
+      "holders": [
+        "Alex Miranda",
+        "Farah Nasser",
+        "Fatima Nouri"
+      ]
+    },
+    {
+      "label": "Service recovery testing",
+      "holders": [
+        "Farah Nasser",
+        "Fatima Nouri",
+        "Olivia Mertz"
+      ]
+    },
+    {
+      "label": "Production observability",
+      "holders": [
+        "Fatima Nouri",
+        "Olivia Mertz",
+        "Nora Al-Hadi"
+      ]
+    },
+    {
+      "label": "Customer support handoff",
+      "holders": [
+        "Olivia Mertz",
+        "Nora Al-Hadi",
+        "Rafael Hamid"
+      ]
+    },
+    {
+      "label": "Migration and onboarding",
+      "holders": [
+        "Nora Al-Hadi",
+        "Rafael Hamid",
+        "Alicia Chang"
+      ]
+    }
+  ]
+}

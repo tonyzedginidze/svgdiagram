@@ -1,0 +1,14 @@
+{
+  "title": "Technical debt swept under the rug",
+  "subtext": "Estimated effort to fix and how long each item has been deferred",
+  "valueLabel": "Effort to fix",
+  "unit": "days",
+  "issues": [
+    { "label": "Hard-coded tax rules", "value": 34, "ageMonths": 30 },
+    { "label": "Unpatched auth library", "value": 12, "ageMonths": 4 },
+    { "label": "Flaky checkout tests", "value": 8, "ageMonths": 14 },
+    { "label": "Manual month-end export", "value": 21, "ageMonths": 22 },
+    { "label": "Duplicate customer records", "value": 16, "ageMonths": 9 },
+    { "label": "Untested backup restore", "value": 6, "ageMonths": 36 }
+  ]
+}

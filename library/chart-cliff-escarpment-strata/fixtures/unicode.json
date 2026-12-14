@@ -1,0 +1,90 @@
+{
+  "title": "Where the patent cliff hits à Zürich",
+  "subtext": "Illustrative portfolio revenue by brand, $ billions à Łódź",
+  "prefix": "€",
+  "suffix": "millón",
+  "eventLabel": "Patent expiry à Genève",
+  "changeLabel": "Équipe à Liège",
+  "afterLabel": "After patent expiry à Malmö",
+  "totalLabel": "Total à Bogotá",
+  "categories": [
+    "2025 à Kraków",
+    "2026 à São Paulo",
+    "2027 à Tromsø",
+    "2028 à Montréal",
+    "2029 à València",
+    "2030 à Córdoba",
+    "2031 à Düsseldorf",
+    "2032 à München"
+  ],
+  "series": [
+    {
+      "name": "New launches à Zamość",
+      "values": [
+        0,
+        0,
+        0.8,
+        2.1,
+        3.6,
+        5,
+        6.2,
+        7.1
+      ]
+    },
+    {
+      "name": "Established brands à Évora",
+      "values": [
+        9,
+        9.2,
+        9.4,
+        9.6,
+        9.8,
+        10,
+        10.2,
+        10.4
+      ]
+    },
+    {
+      "name": "Veltrix à Nîmes",
+      "values": [
+        6,
+        6.8,
+        7.5,
+        8.1,
+        8.6,
+        9,
+        3.1,
+        2
+      ],
+      "period": "2031 à Düsseldorf"
+    },
+    {
+      "name": "Corvexa à Zürich",
+      "values": [
+        7.2,
+        7.6,
+        7.9,
+        8,
+        2.6,
+        1.7,
+        1.3,
+        1.1
+      ],
+      "period": "2029 à València"
+    },
+    {
+      "name": "Lumora à İzmir",
+      "values": [
+        12.4,
+        12.9,
+        4.3,
+        2.8,
+        2.1,
+        1.8,
+        1.6,
+        1.5
+      ],
+      "period": "2027 à Tromsø"
+    }
+  ]
+}

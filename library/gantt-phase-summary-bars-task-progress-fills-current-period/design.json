@@ -1,0 +1,17 @@
+{
+  "id": "gantt-phase-summary-bars-task-progress-fills-current-period",
+  "title": "Gantt · phase summary bars · task bars with progress fills · highlighted current period",
+  "description": "Tasks grouped under two to four phases on equal-width period columns: each phase has a slim summary bar with end caps spanning its tasks, each task a bar from its start to its end period filled to its supplied percent complete with the percent beside it, and one optional highlighted period column carries a labeled pill.",
+  "usageNote": "For a phased plan whose status matters: a product launch by workstream, an office move, a clinical study setup, an event build-up, a system migration. Needs each task's phase, start and end period and percent complete. Not for exact dates, dependencies or critical paths, per-period effort, or plans without progress.",
+  "categories": [
+    "roadmap",
+    "timeline"
+  ],
+  "sourceFile": "gantt-phase-summary-bars-task-progress-fills-current-period.jsx",
+  "publication": {
+    "runId": "20261114T191836413Z-e0b862538234",
+    "reviewId": "20261114T193453791Z-e6ad5a16a2ca",
+    "draftSha256": "5fd1a47604ece8b5fca3f86652e75d14d6ef8b70f909b09e15c9e77480c5bf5a",
+    "fontId": "inter"
+  }
+}

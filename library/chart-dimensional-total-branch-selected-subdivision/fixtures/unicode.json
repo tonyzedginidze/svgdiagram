@@ -1,0 +1,36 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "totalLabel": "İzmir Programme budget",
+  "segments": [
+    {
+      "label": "Málaga Delivery",
+      "value": 120
+    },
+    {
+      "label": "Genève Outreach",
+      "value": 50
+    },
+    {
+      "label": "Örebro Administration",
+      "value": 30
+    }
+  ],
+  "breakdownOf": "Málaga Delivery",
+  "breakdown": [
+    {
+      "label": "Zürich Staff",
+      "value": 60
+    },
+    {
+      "label": "Łódź Venues",
+      "value": 35
+    },
+    {
+      "label": "İzmir Materials",
+      "value": 25
+    }
+  ],
+  "prefix": "€",
+  "suffix": "k"
+}

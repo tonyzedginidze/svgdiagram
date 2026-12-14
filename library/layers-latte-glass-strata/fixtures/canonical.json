@@ -1,0 +1,12 @@
+{
+  "title": "Our 2026 marketing mix",
+  "subtext": "Share of the annual marketing budget, from the base up",
+  "segments": [
+    { "label": "Brand foundation", "value": 34 },
+    { "label": "Content and SEO", "value": 24 },
+    { "label": "Paid search", "value": 19 },
+    { "label": "Events and partners", "value": 14 },
+    { "label": "Social campaigns", "value": 9 }
+  ],
+  "suffix": "%"
+}

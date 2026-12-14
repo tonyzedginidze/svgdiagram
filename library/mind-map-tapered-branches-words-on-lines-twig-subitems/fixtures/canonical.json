@@ -1,0 +1,13 @@
+{
+  "title": "Launching the Trailhead app",
+  "subtext": "Workshop brainstorm before the spring release",
+  "topic": "Spring launch",
+  "branches": [
+    { "label": "Audience", "icon": "tabler:users", "points": ["Weekend hikers in the Alps", "Trail running clubs", "Outdoor gear shops"] },
+    { "label": "Product", "icon": "tabler:device-mobile", "points": ["Offline trail maps", "Live weather alerts", "Shared group routes"] },
+    { "label": "Channels", "icon": "tabler:speakerphone", "points": ["Hiking forums", "Gear shop posters", "Creator partnerships", "App store feature"] },
+    { "label": "Pricing", "icon": "tabler:coin", "points": ["Free core maps", "Annual premium plan"] },
+    { "label": "Launch day", "icon": "tabler:rocket", "points": ["Summit livestream", "Press kit and demo video", "Early access waitlist"] },
+    { "label": "Success signals", "icon": "tabler:chart-line", "points": ["Weekly active hikers", "Premium conversions", "Store rating"] }
+  ]
+}

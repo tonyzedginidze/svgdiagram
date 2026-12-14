@@ -1,0 +1,51 @@
+{
+  "title": "Services the internal developer platform offers to all product engineering teams",
+  "subtext": "Each service has a named owner, clear documentation and a maintained path for product teams to request support smoothly.",
+  "hub": {
+    "title": "Internal developer platform team",
+    "description": "Shared services let product teams build, ship and run software with clear owners",
+    "icon": "tabler:stack-2"
+  },
+  "satellites": [
+    {
+      "title": "Build and deployment engineering",
+      "description": "Templates build, test, scan and deploy each service from a single reviewed repository file",
+      "icon": "tabler:git-merge"
+    },
+    {
+      "title": "Logging metrics and trace search",
+      "description": "All services send logs, metrics and traces to shared dashboards for live outage diagnosis.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Identity and permissions control",
+      "description": "One login covers internal tools, with permissions granted through reviewed access requests",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "title": "Managed database fault tolerance",
+      "description": "Managed databases offer nightly backups, failover and upgrades in planned service windows.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Service catalog and runbook docs",
+      "description": "A searchable catalog records each service owner, runbook, dashboards and support contacts.",
+      "icon": "tabler:layout-dashboard"
+    },
+    {
+      "title": "Secrets and certificate handling",
+      "description": "Secrets stay in a shared vault while certificates renew before scheduled expiration dates.",
+      "icon": "tabler:key"
+    },
+    {
+      "title": "Cloud cost reporting and budgets",
+      "description": "Reports assign cloud spending to service owners and suggest changes for unneeded capacity.",
+      "icon": "tabler:coin"
+    },
+    {
+      "title": "Incident response and escalation",
+      "description": "Paging, incident channels and status updates help teams coordinate major outage responses.",
+      "icon": "tabler:alarm"
+    }
+  ]
+}

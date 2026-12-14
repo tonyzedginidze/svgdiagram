@@ -1,0 +1,17 @@
+{
+  "id": "chart-diverging-scale-neutral-centered-rows",
+  "title": "Chart · five-class ordered scale · diverging neutral-centered rows · count ledgers",
+  "description": "Two or three rows split their supplied counts across one five-class ordered scale: lower classes extend left, higher classes right and the neutral class straddles the center. Lettered class keys, whole-count ledgers and a shared share ruler preserve each row's exact composition.",
+  "usageNote": "For complete supplied counts on one five-class ordered scale compared across two or three groups: survey agreement by segment, review star ratings by product, risk ratings by business unit, performance grades by team or difficulty ratings by release. The neutral class is centered geometrically while its full count stays in the ledger; empty rows keep zero counts without invented proportions. Not for scales with other than five classes, unordered categories, signed values, averages or an inferred score, favorability, significance or verdict.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-diverging-scale-neutral-centered-rows.jsx",
+  "publication": {
+    "runId": "20261014T070341194Z-6296db955fc9",
+    "reviewId": "20261014T081147314Z-0947be5b7cbb",
+    "draftSha256": "e4cc81d538a2b822145269bebdc0ff85e5b0e40dfe5e5389d8a6dbcf9e267e1a",
+    "fontId": "inter"
+  }
+}

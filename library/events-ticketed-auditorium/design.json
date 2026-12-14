@@ -1,0 +1,17 @@
+{
+  "id": "events-ticketed-auditorium",
+  "title": "Event revenue · priced seating plan",
+  "description": "Build an auditorium from the supplied seating rows, two side blocks and a center block. The seating plan, inventory by class and gross sellout value reconcile seat for seat.",
+  "usageNote": "Supply ticket classes and seating rows in front-to-back order. Each row has equal left/right side blocks and a center block. State face value per seat on a common currency basis. Gross capacity excludes discounts and fees.",
+  "categories": [
+    "framework",
+    "stats"
+  ],
+  "sourceFile": "events-ticketed-auditorium.jsx",
+  "publication": {
+    "runId": "20261127T204700951Z-1eb2f35ce0e3",
+    "reviewId": "20261127T210332945Z-80b394a6a496",
+    "draftSha256": "0a412e3ad44a6a7275df72a36a33f7ba2a198627b0b7c1082ddd89e5ec3c9395",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Illustrative example",
+  "timeReference": "UTC zero",
+  "overlapLabel": "Staffed handoffs",
+  "gapLabel": "No staffed hours",
+  "footnote": "Illustrative local schedules. The pale band marks 22:00 to 06:00 at each operating site.",
+  "rings": [
+    {
+      "name": "Pacific Coast Desk",
+      "start": "14:00",
+      "end": "20:00",
+      "offset": -720
+    },
+    {
+      "name": "South Pacific Desk",
+      "start": "16:00",
+      "end": "22:00",
+      "offset": 840
+    },
+    {
+      "name": "Northern Asia Desk",
+      "start": "22:00",
+      "end": "04:00",
+      "offset": 840
+    },
+    {
+      "name": "Central Asian Desk",
+      "start": "04:00",
+      "end": "10:00",
+      "offset": 840
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Project participants",
+  "subtext": "Known names and supplied roles",
+  "people": [
+    {
+      "name": "Willem Worthmore",
+      "role": "Platform lead",
+      "tags": [
+        "Roadmap"
+      ]
+    },
+    {
+      "icon": "tabler:code",
+      "role": "Staff engineer",
+      "description": "Reviews the supplied build system.",
+      "tags": [
+        "CI/CD"
+      ]
+    },
+    {
+      "name": "Maya Chen",
+      "role": "Product manager"
+    },
+    {
+      "icon": "tabler:shield-check",
+      "role": "Security reviewer",
+      "tags": []
+    }
+  ]
+}

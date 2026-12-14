@@ -1,0 +1,43 @@
+{
+  "title": "Illustrative regional rollout assessment for a fictional weekly delivery network",
+  "subtext": "The fictional weekly team records regional rollout results across the region before handing ownership to the local team.",
+  "stages": [
+    {
+      "label": "Weekly scope audit",
+      "title": "Weekly design requirements",
+      "description": "Plan service priorities with the team before confirming launch readiness with the site managers."
+    },
+    {
+      "label": "Design measurement",
+      "title": "Monthly prepare assessment",
+      "description": "Test the operating plan with the team before confirming launch readiness with the site managers."
+    },
+    {
+      "label": "Prepare priorities",
+      "title": "Monthly pilot requirements",
+      "description": "Measure handoff risks with team leads before confirming launch readiness with the site managers."
+    }
+  ],
+  "gates": [
+    {
+      "label": "Weekly scope signoff",
+      "description": "Define the current service records with the team before handing ownership to the local team.",
+      "left": {
+        "icon": "tabler:bulb"
+      },
+      "right": {
+        "icon": "tabler:database"
+      }
+    },
+    {
+      "label": "Weekly design checks",
+      "description": "Plan the current service records with the team before committing to the revised launch plan.",
+      "left": {
+        "icon": "tabler:clock"
+      },
+      "right": {
+        "icon": "tabler:target-arrow"
+      }
+    }
+  ]
+}

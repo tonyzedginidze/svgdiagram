@@ -1,0 +1,17 @@
+{
+  "id": "layers-iceberg-surface-subsurface",
+  "title": "Layers · faceted iceberg · above and below waterline callout cards",
+  "description": "A sculpted 35-facet low-poly glacial iceberg pierces a calm waterline horizon, pairing two visible-surface callout cards above the water with four tapered below-surface callout cards inside a depth-tinted ocean field.",
+  "usageNote": "Use for contrasting visible surface outcomes, symptoms, or customer-facing features (two items above the waterline) against the larger hidden drivers, root causes, infrastructure, or operational costs beneath (two or four items below the waterline). Surface and underwater labels are supplied in the request's own terms. Not for quantitative proportions, timelines, or processes.",
+  "categories": [
+    "layers",
+    "framework"
+  ],
+  "sourceFile": "layers-iceberg-surface-subsurface.jsx",
+  "publication": {
+    "runId": "20261129T194705898Z-e8418d46e41a",
+    "reviewId": "20261129T200349518Z-425f8b987a23",
+    "draftSha256": "6074fedcbd9e285989e49e36b817647667f7c4d51c9ea011e7968d4c8771e827",
+    "fontId": "inter"
+  }
+}

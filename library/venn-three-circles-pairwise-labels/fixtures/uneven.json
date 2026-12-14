@@ -1,0 +1,20 @@
+{
+  "title": "Product sweet spot",
+  "sets": [
+    {
+      "name": "Desirable"
+    },
+    {
+      "name": "Feasible"
+    },
+    {
+      "name": "Viable for business"
+    }
+  ],
+  "overlaps": {
+    "ab": "Loved but costly to run",
+    "bc": "Efficient",
+    "ac": "Wanted and profitable"
+  },
+  "center": "Sweet spot"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Committed burn sits at 69% of what keeps us afloat à Zürich",
+  "subtext": "Runway sources against committed spend for the next 12 months à Łódź",
+  "floats": [
+    {
+      "label": "Cash in bank à İzmir",
+      "value": 4.2
+    },
+    {
+      "label": "Équipe à Québec",
+      "value": 2.6
+    },
+    {
+      "label": "Credit line à Genève",
+      "value": 1.5
+    }
+  ],
+  "commitments": [
+    {
+      "label": "Payroll à Liège",
+      "value": 2.9
+    },
+    {
+      "label": "Équipe à Malmö",
+      "value": 1.4
+    },
+    {
+      "label": "Debt service à Bogotá",
+      "value": 1.4
+    }
+  ],
+  "capacityLabel": "Équipe à Kraków",
+  "totalLabel": "Équipe à São Paulo",
+  "remainingLabel": "Headroom à Tromsø",
+  "excessLabel": "Shortfall à Montréal",
+  "prefix": "€",
+  "unit": "Mio."
+}

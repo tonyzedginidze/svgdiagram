@@ -1,0 +1,47 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "stages": [
+    {
+      "title": "Identify service signals",
+      "description": "Collect reporting patterns from support and interviews for the accounts in scope",
+      "icon": "tabler:radar"
+    },
+    {
+      "title": "Frame the customer issue",
+      "description": "Name the affected operator and the interrupted task throughout the current cycle",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Review usage and support",
+      "description": "Check the reports to see whether this issue recurs after customers finish setup.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "List feasible approaches",
+      "description": "Sketch several approaches and estimate which teams would have to build each one.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Assess the delivery risk",
+      "description": "Compare reach, development effort and the delivery risks across the alternatives",
+      "icon": "tabler:scale"
+    },
+    {
+      "title": "Choose the winning scope",
+      "description": "Assign the chosen path to one team and agree on a measure that can show progress",
+      "icon": "tabler:circle-check"
+    },
+    {
+      "title": "Run a limited pilot test",
+      "description": "Release a narrow workflow to the invited teams while keeping each owner informed",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Review impact at renewal",
+      "description": "Revisit the assumptions before choosing the next project, for teams in the pilot",
+      "icon": "tabler:refresh"
+    }
+  ],
+  "center": "Product investment cycle"
+}

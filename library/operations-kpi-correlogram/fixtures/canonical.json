@@ -1,0 +1,206 @@
+{
+  "title": "Which operating metrics move together?",
+  "subtext": "Illustrative weekly operations review · Pearson correlations across eight weeks",
+  "metrics": [
+    {
+      "label": "Demand"
+    },
+    {
+      "label": "Lead time"
+    },
+    {
+      "label": "Fill rate"
+    },
+    {
+      "label": "Returns"
+    }
+  ],
+  "periods": [
+    {
+      "label": "W1"
+    },
+    {
+      "label": "W2"
+    },
+    {
+      "label": "W3"
+    },
+    {
+      "label": "W4"
+    },
+    {
+      "label": "W5"
+    },
+    {
+      "label": "W6"
+    },
+    {
+      "label": "W7"
+    },
+    {
+      "label": "W8"
+    }
+  ],
+  "observations": [
+    {
+      "metric": "Demand",
+      "period": "W1",
+      "value": 12
+    },
+    {
+      "metric": "Demand",
+      "period": "W2",
+      "value": 15
+    },
+    {
+      "metric": "Demand",
+      "period": "W3",
+      "value": 13
+    },
+    {
+      "metric": "Demand",
+      "period": "W4",
+      "value": 19
+    },
+    {
+      "metric": "Demand",
+      "period": "W5",
+      "value": 17
+    },
+    {
+      "metric": "Demand",
+      "period": "W6",
+      "value": 23
+    },
+    {
+      "metric": "Demand",
+      "period": "W7",
+      "value": 20
+    },
+    {
+      "metric": "Demand",
+      "period": "W8",
+      "value": 22
+    },
+    {
+      "metric": "Lead time",
+      "period": "W1",
+      "value": 8
+    },
+    {
+      "metric": "Lead time",
+      "period": "W2",
+      "value": 9
+    },
+    {
+      "metric": "Lead time",
+      "period": "W3",
+      "value": 8
+    },
+    {
+      "metric": "Lead time",
+      "period": "W4",
+      "value": 11
+    },
+    {
+      "metric": "Lead time",
+      "period": "W5",
+      "value": 9
+    },
+    {
+      "metric": "Lead time",
+      "period": "W6",
+      "value": 13
+    },
+    {
+      "metric": "Lead time",
+      "period": "W7",
+      "value": 10
+    },
+    {
+      "metric": "Lead time",
+      "period": "W8",
+      "value": 12
+    },
+    {
+      "metric": "Fill rate",
+      "period": "W1",
+      "value": 98
+    },
+    {
+      "metric": "Fill rate",
+      "period": "W2",
+      "value": 95
+    },
+    {
+      "metric": "Fill rate",
+      "period": "W3",
+      "value": 99
+    },
+    {
+      "metric": "Fill rate",
+      "period": "W4",
+      "value": 91
+    },
+    {
+      "metric": "Fill rate",
+      "period": "W5",
+      "value": 96
+    },
+    {
+      "metric": "Fill rate",
+      "period": "W6",
+      "value": 89
+    },
+    {
+      "metric": "Fill rate",
+      "period": "W7",
+      "value": 94
+    },
+    {
+      "metric": "Fill rate",
+      "period": "W8",
+      "value": 92
+    },
+    {
+      "metric": "Returns",
+      "period": "W1",
+      "value": 4
+    },
+    {
+      "metric": "Returns",
+      "period": "W2",
+      "value": 7
+    },
+    {
+      "metric": "Returns",
+      "period": "W3",
+      "value": 8
+    },
+    {
+      "metric": "Returns",
+      "period": "W4",
+      "value": 5
+    },
+    {
+      "metric": "Returns",
+      "period": "W5",
+      "value": 8
+    },
+    {
+      "metric": "Returns",
+      "period": "W6",
+      "value": 7
+    },
+    {
+      "metric": "Returns",
+      "period": "W7",
+      "value": 6
+    },
+    {
+      "metric": "Returns",
+      "period": "W8",
+      "value": 7
+    }
+  ]
+}

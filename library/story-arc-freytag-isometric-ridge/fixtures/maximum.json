@@ -1,0 +1,26 @@
+{
+  "title": "Illustrative planning scenario showing a complete supported set of relationships",
+  "subtext": "Fictional planning data exercises every supported field and count to verify labels, geometry and relationships at limits",
+  "stages": [
+    {
+      "label": "Product infrastructure",
+      "description": "Customer team reviews the proposal with customers before committing."
+    },
+    {
+      "label": "Product communications",
+      "description": "Customer team reviews the proposal before the next quarterly review."
+    },
+    {
+      "label": "Product implementation",
+      "description": "Customer team reviews new services with customers before committing."
+    },
+    {
+      "label": "Product transformation",
+      "description": "Customer team reviews new services before the next quarterly review."
+    },
+    {
+      "label": "Product administration",
+      "description": "Customer team reviews the strategy with customers before committing."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "steps-chevron-ribbon-numbered-captions",
+  "title": "Steps · horizontal chevron ribbon · numbered segments · captions below",
+  "description": "A horizontal ribbon of numbered chevrons with measured captions below, contained on a neutral panel. Every segment uses the same pitch, and the points clearly separate consecutive stages.",
+  "usageNote": "Use for three to six sequential steps or phases that read left to right, such as a sales process, a delivery method, or an onboarding plan. Not for steps that branch, repeat as a cycle, run in parallel tracks, or have no order.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "steps-chevron-ribbon-numbered-captions.jsx",
+  "publication": {
+    "runId": "20261005T153635232Z-b0f52fdb07b6",
+    "reviewId": "20261005T184531335Z-34838bb37eb8",
+    "draftSha256": "dea495bf435ebd4aedced5dc953ddcea84ce0422fdee9415807c43d161c03d5f",
+    "fontId": "inter"
+  }
+}

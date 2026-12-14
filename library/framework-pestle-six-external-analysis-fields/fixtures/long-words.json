@@ -1,0 +1,53 @@
+{
+  "title": "Verantwortungsübergabe",
+  "subtext": "Verantwortungsübergabe",
+  "groups": [
+    {
+      "kind": "political",
+      "title": "Politische Einflüsse",
+      "points": [
+        "Kommunalpolitische Prioritäten prägen Fördermöglichkeiten"
+      ]
+    },
+    {
+      "kind": "economic",
+      "title": "Ökonomische Einflüsse",
+      "points": [
+        "Haushaltskosten schränken Teilnahmebereitschaft ein"
+      ]
+    },
+    {
+      "kind": "social",
+      "title": "Gesellschaft",
+      "points": [
+        "Familienverantwortung beeinflusst Teilnahmemöglichkeiten"
+      ]
+    },
+    {
+      "kind": "technological",
+      "title": "Technologie",
+      "points": [
+        "Breitbandverfügbarkeit prägt die digitale Teilnahme"
+      ]
+    },
+    {
+      "kind": "legal",
+      "title": "Rechtliche Einflüsse",
+      "points": [
+        "Datenschutzanforderungen bestimmen die Datenerhebung"
+      ]
+    },
+    {
+      "kind": "environmental",
+      "title": "Ökologische Einflüsse",
+      "points": [
+        "Verkehrsanbindungen beeinflussen den Anreiseaufwand"
+      ]
+    }
+  ],
+  "subject": {
+    "title": "Gemeinschaftliches Lernen",
+    "description": "Externe Annahmen für das geplante Bildungsangebot"
+  },
+  "unknownLabel": "Ungeprüft"
+}

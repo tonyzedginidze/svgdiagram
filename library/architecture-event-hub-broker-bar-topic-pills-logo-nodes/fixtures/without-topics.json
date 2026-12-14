@@ -1,0 +1,36 @@
+{
+  "title": "Order events on EventBridge",
+  "hub": {
+    "label": "Event bus",
+    "description": "Default account bus",
+    "icon": "tabler:topology-star"
+  },
+  "producers": [
+    {
+      "label": "Checkout API",
+      "description": "Order intake",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "label": "Returns portal",
+      "description": "Refund requests",
+      "icon": "tabler:arrow-back-up"
+    }
+  ],
+  "consumers": [
+    {
+      "label": "Billing worker",
+      "description": "Invoices and refunds",
+      "icon": "tabler:receipt"
+    },
+    {
+      "label": "Stock updater",
+      "description": "Inventory counts",
+      "icon": "tabler:packages"
+    },
+    {
+      "label": "Customer emails",
+      "icon": "tabler:mail"
+    }
+  ]
+}

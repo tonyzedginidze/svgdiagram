@@ -1,0 +1,77 @@
+{
+  "title": "Illustrative values with full decimal precision",
+  "subtext": "Fictional reporting averages; each supplied value retains its own precision",
+  "xAxis": {
+    "label": "Effort",
+    "low": "Low effort",
+    "high": "High effort"
+  },
+  "yAxis": {
+    "label": "Customer impact",
+    "low": "Low impact",
+    "high": "High impact"
+  },
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "Quick wins"
+    },
+    {
+      "position": "top-right",
+      "title": "Big bets"
+    },
+    {
+      "position": "bottom-left",
+      "title": "Fill-ins"
+    },
+    {
+      "position": "bottom-right",
+      "title": "Money pits"
+    }
+  ],
+  "valueLabel": "Estimated cost",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "nodes": [
+    {
+      "label": "Saved searches",
+      "quadrant": "top-left",
+      "value": 14.814814681481481
+    },
+    {
+      "label": "Usage alerts",
+      "quadrant": "top-left",
+      "value": 10.493827066049382
+    },
+    {
+      "label": "Self-serve billing",
+      "quadrant": "top-right",
+      "value": 59.259258725925925
+    },
+    {
+      "label": "Mobile app",
+      "quadrant": "top-right",
+      "value": 76.54320918765433
+    },
+    {
+      "label": "AI summaries",
+      "quadrant": "top-right",
+      "value": 43.20987615432099
+    },
+    {
+      "label": "Dark mode",
+      "quadrant": "bottom-left",
+      "value": 4.938271560493827
+    },
+    {
+      "label": "CSV export",
+      "quadrant": "bottom-left",
+      "value": 3.086419725308642
+    },
+    {
+      "label": "Custom themes",
+      "quadrant": "bottom-right",
+      "value": 32.098765143209874
+    }
+  ]
+}

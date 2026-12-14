@@ -1,0 +1,54 @@
+{
+  "title": "Technologiebewertungen der Digitalisierungsabteilung",
+  "subtext": "Unternehmensweite Einschätzung: Informationssicherheitsverantwortliche und Digitalisierungsbeauftragte",
+  "entries": [
+    {
+      "label": "Zero-Trust-Architekturen",
+      "stage": "trigger",
+      "timeToPlateau": "5-10"
+    },
+    {
+      "label": "Spracherkennungssoftware",
+      "stage": "trigger",
+      "timeToPlateau": "2-5"
+    },
+    {
+      "label": "Wissensmanagementsysteme",
+      "stage": "peak",
+      "timeToPlateau": "2-5"
+    },
+    {
+      "label": "CI/CD-Pipelineautomation",
+      "stage": "peak",
+      "timeToPlateau": "under-2"
+    },
+    {
+      "label": "Prozessdigitalisierungen",
+      "stage": "trough",
+      "timeToPlateau": "5-10"
+    },
+    {
+      "label": "Betrugserkennungssysteme",
+      "stage": "slope",
+      "timeToPlateau": "2-5"
+    },
+    {
+      "label": "Energiemanagementsysteme",
+      "stage": "slope",
+      "timeToPlateau": "under-2"
+    },
+    {
+      "label": "Datenschutzmanagement",
+      "stage": "plateau",
+      "timeToPlateau": "under-2"
+    }
+  ],
+  "stageNames": [
+    "Innovationsauslöser",
+    "Gipfel der Überschätzungen",
+    "Desillusionierungstal",
+    "Erkenntnisanstieg",
+    "Produktivitätsplateau"
+  ],
+  "timeToPlateauLabel": "Marktreife in Jahren"
+}

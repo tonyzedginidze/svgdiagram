@@ -1,0 +1,24 @@
+{
+  "sourceLabel": "A",
+  "total": 2,
+  "stages": [
+    {
+      "title": "A",
+      "description": "A"
+    },
+    {
+      "title": "B",
+      "description": "B"
+    }
+  ],
+  "outputs": [
+    {
+      "label": "A",
+      "value": 1
+    },
+    {
+      "label": "B",
+      "value": 1
+    }
+  ]
+}

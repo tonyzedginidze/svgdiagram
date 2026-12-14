@@ -1,0 +1,33 @@
+{
+  "title": "Unternehmensabonnements und Systemintegrationsvertrag",
+  "subtext": "Entscheidungsgrundlagen für die Ressourcenallokation und Qualitätsüberprüfung",
+  "totalLabel": "Jahresumsatzrechnung",
+  "prefix": "EUR",
+  "suffix": "million/year",
+  "segments": [
+    {
+      "label": "Unternehmensabonnements",
+      "value": 24
+    },
+    {
+      "label": "Sicherheitskomponenten",
+      "value": 20
+    },
+    {
+      "label": "Nutzungsgebühren",
+      "value": 17
+    },
+    {
+      "label": "Premiumdienstleistung",
+      "value": 15
+    },
+    {
+      "label": "Partnermarktplatz",
+      "value": 13
+    },
+    {
+      "label": "Systemintegrationsvertrag",
+      "value": 11
+    }
+  ]
+}

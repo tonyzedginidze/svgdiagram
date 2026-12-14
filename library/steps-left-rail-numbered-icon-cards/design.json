@@ -1,0 +1,16 @@
+{
+  "id": "steps-left-rail-numbered-icon-cards",
+  "title": "Steps · vertical left rail · numbered markers · icon cards",
+  "description": "A vertical rail on the left with a numbered marker for every step, each joined to a white card on its right that holds a tinted icon tile, a title, and a description.",
+  "usageNote": "Use for three to seven steps of one process read top to bottom, such as setup instructions, an onboarding checklist, or an incident procedure, where each step needs a sentence of detail. Not for dated milestones, steps in two parallel tracks, cycles that repeat, or items with no order.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "steps-left-rail-numbered-icon-cards.jsx",
+  "publication": {
+    "runId": "20261001T183222438Z-1c4012a8f6bf",
+    "reviewId": "20261001T183251437Z-77d8aa411077",
+    "draftSha256": "90f7586a96ed92b0d2b2e200832de1a9ebe0c4c71dc183332269b01a93591d45",
+    "fontId": "inter"
+  }
+}

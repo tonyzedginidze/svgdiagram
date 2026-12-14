@@ -1,0 +1,17 @@
+{
+  "id": "hub-honeycomb-ring",
+  "title": "Hub honeycomb · beveled six-cell ring · bilateral numbered callouts",
+  "description": "Six machined beveled hexagonal cells lock around one solid central hub in a 2-3-2 honeycomb cluster, each linked by a horizontal leader to a numbered callout on the left or right.",
+  "usageNote": "Use for one central product, platform, strategy or operating core surrounded by six peer pillars, capabilities, workstreams or components that each need a short explanation. Cells are peers around the hub; position and callout numbers are visual indices only and do not imply rank, sequence, weight or dependency between outer cells. Not for fewer or more than six surrounding items, ordered processes, timelines or multi-level hierarchies.",
+  "categories": [
+    "hub-and-spoke",
+    "framework"
+  ],
+  "sourceFile": "hub-honeycomb-ring.jsx",
+  "publication": {
+    "runId": "20261129T195442736Z-819261c5fdf0",
+    "reviewId": "20261129T200348254Z-4885e5dc57ff",
+    "draftSha256": "fb840e42ed24b5d3c522bf830708ef6c2113e4b7564152b7a862395f27f0b6e6",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "valueLabel": "A",
+  "minimum": 0,
+  "maximum": 1,
+  "cycles": [
+    {
+      "period": "A",
+      "value": 0,
+      "standard": "A"
+    },
+    {
+      "period": "B",
+      "value": 1,
+      "standard": "B"
+    }
+  ]
+}

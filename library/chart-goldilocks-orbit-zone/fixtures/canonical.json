@@ -1,0 +1,20 @@
+{
+  "title": "Inventory cover by warehouse",
+  "subtext": "Illustrative days of stock on hand, sized by annual sales",
+  "xAxis": { "label": "Stock on hand", "unit": "days" },
+  "valueLabel": "Annual sales",
+  "prefix": "$",
+  "suffix": "M",
+  "zone": { "label": "Healthy cover", "start": 30, "end": 60 },
+  "belowLabel": "Stockout risk",
+  "aboveLabel": "Capital tied up",
+  "options": [
+    { "name": "Rotterdam", "x": 18, "value": 42 },
+    { "name": "Atlanta", "x": 27, "value": 65 },
+    { "name": "Dallas", "x": 36, "value": 88 },
+    { "name": "Leeds", "x": 44, "value": 31 },
+    { "name": "Chicago", "x": 52, "value": 74 },
+    { "name": "Singapore", "x": 71, "value": 23 },
+    { "name": "Denver", "x": 96, "value": 12 }
+  ]
+}

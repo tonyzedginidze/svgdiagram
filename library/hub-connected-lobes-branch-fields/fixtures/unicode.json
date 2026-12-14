@@ -1,0 +1,22 @@
+{
+  "title": "Zürich",
+  "center": "Łódź",
+  "branches": [
+    {
+      "name": "İzmir",
+      "description": "Málaga"
+    },
+    {
+      "name": "Genève",
+      "description": "Montréal"
+    },
+    {
+      "name": "Düsseldorf",
+      "description": "Évora"
+    },
+    {
+      "name": "Århus",
+      "description": "Tromsø"
+    }
+  ]
+}

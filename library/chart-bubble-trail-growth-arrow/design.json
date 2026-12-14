@@ -1,0 +1,16 @@
+{
+  "id": "chart-bubble-trail-growth-arrow",
+  "title": "Chart · packed disc trail curving up into an arrowhead · area by value · numbered milestone rings with callouts · first and last values",
+  "description": "Eight to thirty periods of one measure as a trail of discs, one per period in order, packed tangent to each other along a curve that leaves the lower left almost level and bends up into a steep climb, ending in an arrowhead that caps the last disc. Each disc's area is proportional to its value, so the trail swells as the measure grows; the discs deepen in one accent from first to last. Two to four supplied milestones get a broken ring round their disc, a numbered badge on the ring and a callout with the event, value and period on the inside of the bend; the first and last values sit on the outside, with the measure's name and the area note under the bend.",
+  "usageNote": "Suits a measure that grows over many periods where the swelling build-up and a few turning points are the story: monthly active users with launches, recurring revenue with funding rounds, subscribers with campaigns, installed base with releases, members with programme stages. Needs eight to thirty positive values in time order, the last above the first, each large enough relative to the largest to stay visible. Not for exact reading of close values, a measure that ends lower than it started, several series, or a few periods: use a line or column chart.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-bubble-trail-growth-arrow.jsx",
+  "publication": {
+    "runId": "20261205T163405608Z-bd86a5cbd53f",
+    "reviewId": "20261205T172935350Z-a7b985da401a",
+    "draftSha256": "71c13d735c8a75b1e15d680666704547056880a6632aef8bf260ff617dcc0fcf",
+    "fontId": "inter"
+  }
+}

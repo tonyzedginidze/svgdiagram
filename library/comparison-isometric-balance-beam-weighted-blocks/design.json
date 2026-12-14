@@ -1,0 +1,17 @@
+{
+  "id": "comparison-isometric-balance-beam-weighted-blocks",
+  "title": "Comparison · solid isometric balance · tilt from weight totals · weighted trait blocks",
+  "description": "A solid isometric balance: a plinth and pillar carry a beam whose two ends hold level platforms on posts; each platform stacks one block per trait, its height exactly proportional to its whole-number weight, with the trait label on the block's front face and its weight on the end face, the side name and exact total on the platform, and the difference on the plinth. The heavier side drops 2° per point of difference, capped at 12°; equal totals keep the beam level.",
+  "usageNote": "For weighing two options or positions by scored reasons, such as pros against cons, build against buy, benefits against risks, or two vendors, hires or locations, when each reason carries a 1-5 importance weight. Weights are judged importance, not measured amounts. Not for more than two sides, more than four reasons per side, unweighted lists or measured quantities with units.",
+  "categories": [
+    "comparison"
+  ],
+  "sourceFile": "comparison-isometric-balance-beam-weighted-blocks.jsx",
+  "wet": "high",
+  "publication": {
+    "runId": "20261015T200744653Z-da9343271f9a",
+    "reviewId": "20261015T213640732Z-a5ab6887a4d6",
+    "draftSha256": "5b6463c85f9a8157f842d9629e624d54c519213f07b5861204b0cb97da2df11a",
+    "fontId": "inter"
+  }
+}

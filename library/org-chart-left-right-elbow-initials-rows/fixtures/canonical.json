@@ -1,0 +1,83 @@
+{
+  "title": "Engineering organization",
+  "subtext": "Reporting lines from the CTO to every squad",
+  "nodes": [
+    {
+      "id": "cto",
+      "name": "Daniel Okafor",
+      "role": "Chief Technology Officer"
+    },
+    {
+      "id": "platform",
+      "parent": "cto",
+      "name": "Priya Nair",
+      "role": "Director of Platform"
+    },
+    {
+      "id": "infra",
+      "parent": "platform",
+      "name": "Tom Becker",
+      "role": "Infrastructure Lead"
+    },
+    {
+      "id": "sre",
+      "parent": "infra",
+      "name": "Ines Duarte",
+      "role": "Site Reliability Engineer"
+    },
+    {
+      "id": "devops",
+      "parent": "infra",
+      "name": "Ravi Menon",
+      "role": "DevOps Engineer"
+    },
+    {
+      "id": "data",
+      "parent": "platform",
+      "name": "Lena Park",
+      "role": "Data Engineering Lead"
+    },
+    {
+      "id": "product-eng",
+      "parent": "cto",
+      "name": "Sofia Alvarez",
+      "role": "Director of Product Engineering"
+    },
+    {
+      "id": "web",
+      "parent": "product-eng",
+      "name": "Jonas Weber",
+      "role": "Web Team Lead"
+    },
+    {
+      "id": "frontend",
+      "parent": "web",
+      "name": "Aisha Rahman",
+      "role": "Frontend Engineer"
+    },
+    {
+      "id": "mobile",
+      "parent": "product-eng",
+      "name": "Kenji Sato",
+      "role": "Mobile Team Lead"
+    },
+    {
+      "id": "ios",
+      "parent": "mobile",
+      "name": "Marta Kowal",
+      "role": "iOS Engineer"
+    },
+    {
+      "id": "android",
+      "parent": "mobile",
+      "name": "Omar Haddad",
+      "role": "Android Engineer"
+    },
+    {
+      "id": "security",
+      "parent": "cto",
+      "name": "Elena Rossi",
+      "role": "Head of Security"
+    }
+  ]
+}

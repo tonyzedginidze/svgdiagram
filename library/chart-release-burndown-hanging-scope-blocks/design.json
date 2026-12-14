@@ -1,0 +1,17 @@
+{
+  "id": "chart-release-burndown-hanging-scope-blocks",
+  "title": "Release burndown · corner-on block columns through a zero deck · added scope hanging below · finished work as dashed ghosts · fitted trends meeting at the projected finish · aligned ledger",
+  "description": "An opening column and three to seven period columns stand corner-on in one row and pass through a thin translucent deck at zero. Above the deck each column holds the planned work still open, below it hangs the scope added so far in a second tint, both cut into blocks of one nice scale step that line up across columns. The work finished during each period sits as a dashed wireframe ghost on top of its column. Least-squares trend lines through the column tops and bottoms run along the front corners and continue dashed past the last column to a marker where they meet, over dashed footprints for the periods still needed. A ledger under the columns aligns each period's label, finished work, added scope and derived remaining work, with a block key.",
+  "usageNote": "Use for a release or project burndown where scope keeps changing, so finishing pace and scope growth must read apart: agile release burndowns in story points, project hours remaining against new requirements, migration items left while new systems arrive, audit findings closed while new ones are raised. Not for removed scope, fractional amounts, a single sprint's daily burndown, or more than seven periods.",
+  "categories": [
+    "chart",
+    "timeline"
+  ],
+  "sourceFile": "chart-release-burndown-hanging-scope-blocks.jsx",
+  "publication": {
+    "runId": "20261212T101239921Z-b9092ac81597",
+    "reviewId": "20261212T101423831Z-b84e5aa3af44",
+    "draftSha256": "99a3d493209ede9c39b29b37f4b6249578ffe5ea07983649c813e57d09abd1af",
+    "fontId": "inter"
+  }
+}

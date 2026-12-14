@@ -1,0 +1,19 @@
+{
+  "title": "Principal maturities across the telecommunications financing",
+  "subtext": "Illustrative repayment schedule · outstanding and maturing principal share a scale",
+  "unit": "Czech crowns",
+  "periods": [
+    {
+      "label": "Pre-amortization",
+      "maturity": 22.0123456789
+    },
+    {
+      "label": "Recapitalization",
+      "maturity": 1
+    },
+    {
+      "label": "Post-refinancing",
+      "maturity": 6.402
+    }
+  ]
+}

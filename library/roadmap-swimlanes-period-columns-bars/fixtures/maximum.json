@@ -1,0 +1,129 @@
+{
+  "title": "Field app roadmap for 2026 by workstream, from offline mode to multi-region sync",
+  "subtext": "Sixteen initiatives across four workstreams for the offline field apps, each one planned in two-month blocks across 2026",
+  "periods": [
+    "Jan–Feb 2026",
+    "Mar–Apr 2026",
+    "May–Jun 2026",
+    "Jul–Aug 2026",
+    "Sep–Oct 2026",
+    "Nov–Dec 2026"
+  ],
+  "laneLabel": "Workstream owner",
+  "lanes": [
+    {
+      "name": "Mobile apps in the field",
+      "icon": "tabler:device-mobile"
+    },
+    {
+      "name": "Sync and storage backend",
+      "icon": "tabler:server"
+    },
+    {
+      "name": "Security, privacy, legal",
+      "icon": "tabler:shield"
+    },
+    {
+      "name": "Customer support and ops",
+      "icon": "tabler:headset"
+    }
+  ],
+  "initiatives": [
+    {
+      "lane": "Mobile apps in the field",
+      "title": "Offline mode for iOS and Android",
+      "start": "Jan–Feb 2026",
+      "end": "Mar–Apr 2026"
+    },
+    {
+      "lane": "Mobile apps in the field",
+      "title": "Photo capture and markup editing",
+      "start": "May–Jun 2026",
+      "end": "May–Jun 2026"
+    },
+    {
+      "lane": "Mobile apps in the field",
+      "title": "Home screen widgets for iOS apps",
+      "start": "Jul–Aug 2026",
+      "end": "Sep–Oct 2026"
+    },
+    {
+      "lane": "Mobile apps in the field",
+      "title": "Tablet layout for depot managers",
+      "start": "Nov–Dec 2026",
+      "end": "Nov–Dec 2026"
+    },
+    {
+      "lane": "Sync and storage backend",
+      "title": "Conflict rules for offline edits",
+      "start": "Jan–Feb 2026",
+      "end": "Jan–Feb 2026"
+    },
+    {
+      "lane": "Sync and storage backend",
+      "title": "Sync engine rebuilt using queues",
+      "start": "Mar–Apr 2026",
+      "end": "Jul–Aug 2026"
+    },
+    {
+      "lane": "Sync and storage backend",
+      "title": "Storage quotas for organizations",
+      "start": "May–Jun 2026",
+      "end": "Jul–Aug 2026"
+    },
+    {
+      "lane": "Sync and storage backend",
+      "title": "Multi-region sync for EU tenants",
+      "start": "Sep–Oct 2026",
+      "end": "Nov–Dec 2026"
+    },
+    {
+      "lane": "Security, privacy, legal",
+      "title": "External penetration test rounds",
+      "start": "Mar–Apr 2026",
+      "end": "Mar–Apr 2026"
+    },
+    {
+      "lane": "Security, privacy, legal",
+      "title": "SOC 2 Type II audit for the apps",
+      "start": "May–Jun 2026",
+      "end": "Sep–Oct 2026"
+    },
+    {
+      "lane": "Security, privacy, legal",
+      "title": "Single sign-on for all customers",
+      "start": "Jul–Aug 2026",
+      "end": "Sep–Oct 2026"
+    },
+    {
+      "lane": "Security, privacy, legal",
+      "title": "Audit log exports for SIEM tools",
+      "start": "Nov–Dec 2026",
+      "end": "Nov–Dec 2026"
+    },
+    {
+      "lane": "Customer support and ops",
+      "title": "Help center articles for the app",
+      "start": "Jan–Feb 2026",
+      "end": "Mar–Apr 2026"
+    },
+    {
+      "lane": "Customer support and ops",
+      "title": "Chat support inside the new apps",
+      "start": "May–Jun 2026",
+      "end": "May–Jun 2026"
+    },
+    {
+      "lane": "Customer support and ops",
+      "title": "Training for field team managers",
+      "start": "Jul–Aug 2026",
+      "end": "Jul–Aug 2026"
+    },
+    {
+      "lane": "Customer support and ops",
+      "title": "Support playbooks for the launch",
+      "start": "Sep–Oct 2026",
+      "end": "Nov–Dec 2026"
+    }
+  ]
+}

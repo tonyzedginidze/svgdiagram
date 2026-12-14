@@ -1,0 +1,17 @@
+{
+  "id": "framework-keyring-system-access-holders",
+  "title": "Framework · keyring · one solid key per system around a steel ring · keys shaded by holder count · single-holder warning tags · derived single-holder count in the ring",
+  "description": "Four to ten systems drawn as solid keys fanned around one steel ring lying on a table, each key threaded through its bow and shaded by the supplied number of people holding access, binned into one, two to three, and four or more holders with a key. Each key's tip carries a card with the system's name and its exact holder count; keys with a single holder carry a warning tag, and the ring's center counts how many systems have one keyholder.",
+  "usageNote": "Use for access concentration and bus-factor reviews: admin rights per production system, people who can approve payments per account, bank signatories per account, engineers able to restore each service, operators trained on each critical machine. Equal spacing around the ring is reading order only. Not for counts of zero, for access split by role or level, or for more than ten systems.",
+  "categories": [
+    "framework",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "framework-keyring-system-access-holders.jsx",
+  "publication": {
+    "runId": "20261210T204612039Z-9aabc1a4898b",
+    "reviewId": "20261210T204918230Z-158166ddc020",
+    "draftSha256": "54864acc0a0f4290b2c2cebf19f6c15052d0eb2e31d0afd82173f5bee80e48ae",
+    "fontId": "inter"
+  }
+}

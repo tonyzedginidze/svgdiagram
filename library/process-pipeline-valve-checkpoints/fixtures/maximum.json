@@ -1,0 +1,40 @@
+{
+  "title": "An illustrative vendor rollout and the checks that each delivery team completes.",
+  "subtext": "An example based on a phased nationwide rollout, with separate workstreams for account migration and customer enablement",
+  "stages": [
+    {
+      "label": "Assess buyer workflows",
+      "description": "Record the workflows clients need from the new account platform.",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "Vendor readiness audit",
+      "description": "Verify each supplier's references and terms before shortlisting.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Annual contract review",
+      "description": "Agree on migration fees and the support obligations for renewal.",
+      "icon": "tabler:receipt"
+    },
+    {
+      "label": "Confirm service access",
+      "description": "Check identity and billing with representative customer records.",
+      "icon": "tabler:code"
+    },
+    {
+      "label": "Pilot account transfer",
+      "description": "Move volunteer customers and measure downtime during each pilot.",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Launch customer signup",
+      "description": "Brief the help desk before opening signup to eligible customers.",
+      "icon": "tabler:rocket"
+    }
+  ],
+  "outcome": {
+    "label": "Approved supplier launch",
+    "description": "Enable registration and publish customer guides."
+  }
+}

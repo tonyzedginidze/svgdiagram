@@ -1,0 +1,37 @@
+{
+  "title": "Zuständigkeitsprüfung",
+  "subtext": "Zuständigkeitsprüfung mit dem örtlichen Team abstimmen.",
+  "unit": "réservations",
+  "steps": [
+    {
+      "title": "Vertragsverlängerung",
+      "description": "Berechtigungsverwaltung vor der Freigabe prüfen.",
+      "icon": "tabler:hourglass",
+      "value": 240
+    },
+    {
+      "title": "Lieferantenauswahl",
+      "description": "Qualitätssicherungsplan vor der Freigabe prüfen.",
+      "icon": "tabler:target",
+      "value": 264
+    },
+    {
+      "title": "Kapazitätsplanung",
+      "description": "Anforderungsmanagement mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:bulb",
+      "value": 288
+    },
+    {
+      "title": "Sicherheitsprüfung",
+      "description": "Bestandskundenbetreuung vor der Freigabe prüfen.",
+      "icon": "tabler:activity",
+      "value": 312
+    },
+    {
+      "title": "Ressourcenverteilung",
+      "description": "Vertragsverlängerung mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:settings",
+      "value": 336
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Example field recorder specification for processor, storage, display and housing",
+  "subtext": "Illustrative supplied settings for one field recording workstation, grouped by purpose and kept in their original order.",
+  "subject": {
+    "name": "Illustrative field recording workstation",
+    "description": "Example configuration for a mobile recording workstation; supplied values describe a fictional unit.",
+    "icon": "tabler:device-laptop"
+  },
+  "rows": [
+    {
+      "group": "Processor and memory use",
+      "label": "Processor model and architecture",
+      "value": "Example ARM64 processor with eight general cores"
+    },
+    {
+      "group": "Processor and memory use",
+      "label": "Available processor thread count",
+      "value": "16 hardware threads in the example configuration"
+    },
+    {
+      "group": "Processor and memory use",
+      "label": "Installed memory module capacity",
+      "value": "32 GB main memory across two replaceable modules"
+    },
+    {
+      "group": "Storage and transfer use",
+      "label": "Internal recording storage space",
+      "value": "Two removable 1 TB solid-state recording modules"
+    },
+    {
+      "group": "Storage and transfer use",
+      "label": "Removable media interface format",
+      "value": "Full-size SD cards using a dedicated UHS-II slot"
+    },
+    {
+      "group": "Storage and transfer use",
+      "label": "External storage connection type",
+      "value": "Two USB-C ports supporting external drive access"
+    },
+    {
+      "group": "Display and control data",
+      "label": "Primary display panel dimensions",
+      "value": "14-inch matte HD display at 1920 by 1200 pixels."
+    },
+    {
+      "group": "Display and control data",
+      "label": "Touch input controller interface",
+      "value": "Ten-point touch input with a plastic cover layer"
+    },
+    {
+      "group": "Display and control data",
+      "label": "External monitor connector types",
+      "value": "One HDMI port plus a USB-C display output socket"
+    },
+    {
+      "group": "Power and enclosure data",
+      "label": "Primary electrical supply rating",
+      "value": "24 V DC supplied through a locking power socket."
+    },
+    {
+      "group": "Power and enclosure data",
+      "label": "Enclosure outer panel dimensions",
+      "value": "A 360 by 240 by 50 mm protective metal enclosure"
+    },
+    {
+      "group": "Power and enclosure data",
+      "label": "Operating ambient thermal limits",
+      "value": "From 0 to 40 °C in the stated operating profile."
+    }
+  ]
+}

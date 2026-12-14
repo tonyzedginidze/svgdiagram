@@ -1,0 +1,51 @@
+{
+  "title": "Renting vs. buying a home",
+  "subtext": "What changes for a couple planning to stay in the city for the next ten years.",
+  "sides": [
+    {
+      "name": "Renting",
+      "icon": "tabler:key"
+    },
+    {
+      "name": "Buying",
+      "icon": "tabler:home"
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Upfront cost",
+      "values": [
+        "Deposit and first month",
+        "Down payment and closing fees"
+      ]
+    },
+    {
+      "name": "Monthly cost",
+      "values": [
+        "Rent can rise each year",
+        "Fixed-rate payment"
+      ]
+    },
+    {
+      "name": "Maintenance",
+      "values": [
+        "Landlord pays",
+        "You pay for repairs"
+      ]
+    },
+    {
+      "name": "Flexibility",
+      "values": [
+        "Move with a month's notice",
+        "Selling takes months"
+      ]
+    },
+    {
+      "name": "Wealth",
+      "values": [
+        "No equity",
+        "Equity grows over time"
+      ]
+    }
+  ]
+}

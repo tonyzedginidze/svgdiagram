@@ -1,0 +1,32 @@
+{
+  "title": "Arbeitsplatzverteilung im Entwicklungsbüro",
+  "subtext": "Fiktiver Belegungsplan mit gemeinsamer Bankgrenze",
+  "width": 16,
+  "height": 8,
+  "groups": [
+    {
+      "label": "Benutzeroberflächenteam",
+      "x": 0,
+      "y": 0,
+      "bays": 2,
+      "assignedSeats": 3,
+      "orientation": "horizontal"
+    },
+    {
+      "label": "Qualitätssicherungsbüro",
+      "x": 2.8,
+      "y": 0,
+      "bays": 4,
+      "assignedSeats": 3,
+      "orientation": "horizontal"
+    },
+    {
+      "label": "Kundenserviceabteilung",
+      "x": 10.9,
+      "y": 3.8,
+      "bays": 3,
+      "assignedSeats": 4,
+      "orientation": "vertical"
+    }
+  ]
+}

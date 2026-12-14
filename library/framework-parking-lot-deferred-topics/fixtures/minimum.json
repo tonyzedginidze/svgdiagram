@@ -1,0 +1,25 @@
+{
+  "durationLabel": "A",
+  "groups": [
+    {
+      "name": "A",
+      "capacity": 2
+    },
+    {
+      "name": "B",
+      "capacity": 2
+    }
+  ],
+  "entries": [
+    {
+      "label": "A",
+      "group": "A",
+      "duration": 0
+    },
+    {
+      "label": "B",
+      "group": "B",
+      "duration": 0
+    }
+  ]
+}

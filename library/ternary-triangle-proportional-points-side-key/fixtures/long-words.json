@@ -1,0 +1,27 @@
+{
+  "title": "Fiktive Verteilung der Arbeitszeit",
+  "poles": [
+    "Kundenbetreuung",
+    "Softwareentwicklung",
+    "Dokumentenverwaltung"
+  ],
+  "nodes": [
+    {
+      "label": "Qualitätssicherung",
+      "values": [
+        20,
+        50,
+        30
+      ]
+    },
+    {
+      "label": "Berechtigungsprüfung",
+      "values": [
+        50,
+        20,
+        30
+      ]
+    }
+  ],
+  "subtext": "Illustrative Beispieldaten zur Dokumentenverwaltung und Berechtigungsprüfung"
+}

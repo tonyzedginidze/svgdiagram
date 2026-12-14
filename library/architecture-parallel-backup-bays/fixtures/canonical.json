@@ -1,0 +1,47 @@
+{
+  "title": "A single settlement route limits checkout availability",
+  "subtext": "Illustrative model · independent route failures",
+  "stages": [
+    {
+      "label": "Order intake"
+    },
+    {
+      "label": "Settlement"
+    },
+    {
+      "label": "Confirmation"
+    }
+  ],
+  "routes": [
+    {
+      "label": "Primary gateway",
+      "stage": "Order intake",
+      "probability": 99
+    },
+    {
+      "label": "Backup gateway",
+      "stage": "Order intake",
+      "probability": 95
+    },
+    {
+      "label": "Settlement API",
+      "stage": "Settlement",
+      "probability": 98.5
+    },
+    {
+      "label": "Email delivery",
+      "stage": "Confirmation",
+      "probability": 98
+    },
+    {
+      "label": "SMS delivery",
+      "stage": "Confirmation",
+      "probability": 97
+    },
+    {
+      "label": "Account inbox",
+      "stage": "Confirmation",
+      "probability": 96
+    }
+  ]
+}

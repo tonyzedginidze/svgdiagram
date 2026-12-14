@@ -1,0 +1,103 @@
+{
+  "title": "Review customer service across all teams during rollout, using the supplied plan",
+  "subtext": "Illustrative planning example: preserve each supplied role, relationship and amount without implying a completed outcome",
+  "rings": [
+    {
+      "year": "2024"
+    },
+    {
+      "year": "2025"
+    },
+    {
+      "year": "2026"
+    }
+  ],
+  "months": [
+    {
+      "id": "01",
+      "name": "Month 01"
+    },
+    {
+      "id": "02",
+      "name": "Month 02"
+    },
+    {
+      "id": "03",
+      "name": "Month 03"
+    },
+    {
+      "id": "04",
+      "name": "Month 04"
+    },
+    {
+      "id": "05",
+      "name": "Month 05"
+    },
+    {
+      "id": "06",
+      "name": "Month 06"
+    },
+    {
+      "id": "07",
+      "name": "Month 07"
+    },
+    {
+      "id": "08",
+      "name": "Month 08"
+    },
+    {
+      "id": "09",
+      "name": "Month 09"
+    },
+    {
+      "id": "10",
+      "name": "Month 10"
+    },
+    {
+      "id": "11",
+      "name": "Month 11"
+    },
+    {
+      "id": "12",
+      "name": "Month 12"
+    }
+  ],
+  "events": [
+    {
+      "date": "2024-01",
+      "label": "Customer service renewal"
+    },
+    {
+      "date": "2024-01",
+      "label": "Customer support renewal"
+    },
+    {
+      "date": "2024-06",
+      "label": "Customer account renewal"
+    },
+    {
+      "date": "2024-12",
+      "label": "Customer delivery review"
+    },
+    {
+      "date": "2025-02",
+      "label": "Customer process renewal"
+    },
+    {
+      "date": "2025-06",
+      "label": "Customer channel renewal"
+    },
+    {
+      "date": "2025-11",
+      "label": "Customer capacity review"
+    },
+    {
+      "date": "2026-02",
+      "label": "Customer research review"
+    },
+    {
+      "date": "2026-09",
+      "label": "Customer planning review"
+    }
+  ]
+}

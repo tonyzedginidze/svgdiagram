@@ -1,0 +1,306 @@
+{
+  "title": "Çlíñíçs üsíñg Fíéldñöté, pér míllíöñ résídéñts",
+  "subtext": "Fíçtíöñál fígürés by ÜS státé, Séptémbér 2026",
+  "cells": [
+    {
+      "id": "AK",
+      "row": 0,
+      "column": 0,
+      "value": 1.4
+    },
+    {
+      "id": "ME",
+      "row": 0,
+      "column": 10,
+      "value": 3.8
+    },
+    {
+      "id": "VT",
+      "row": 1,
+      "column": 9,
+      "value": 4.8
+    },
+    {
+      "id": "NH",
+      "row": 1,
+      "column": 10,
+      "value": 5.6
+    },
+    {
+      "id": "WA",
+      "row": 2,
+      "column": 0,
+      "value": 8.4
+    },
+    {
+      "id": "ID",
+      "row": 2,
+      "column": 1,
+      "value": 3.1
+    },
+    {
+      "id": "MT",
+      "row": 2,
+      "column": 2,
+      "value": 2.4
+    },
+    {
+      "id": "ND",
+      "row": 2,
+      "column": 3,
+      "value": 2.2
+    },
+    {
+      "id": "MN",
+      "row": 2,
+      "column": 4,
+      "value": 7.4
+    },
+    {
+      "id": "IL",
+      "row": 2,
+      "column": 5,
+      "value": 6.9
+    },
+    {
+      "id": "WI",
+      "row": 2,
+      "column": 6,
+      "value": 5.8
+    },
+    {
+      "id": "MI",
+      "row": 2,
+      "column": 7,
+      "value": 5.5
+    },
+    {
+      "id": "NY",
+      "row": 2,
+      "column": 8,
+      "value": 8.9
+    },
+    {
+      "id": "RI",
+      "row": 2,
+      "column": 9,
+      "value": 6.4
+    },
+    {
+      "id": "MA",
+      "row": 2,
+      "column": 10,
+      "value": 9.8
+    },
+    {
+      "id": "OR",
+      "row": 3,
+      "column": 0,
+      "value": 7.9
+    },
+    {
+      "id": "NV",
+      "row": 3,
+      "column": 1,
+      "value": 5.2
+    },
+    {
+      "id": "WY",
+      "row": 3,
+      "column": 2,
+      "value": 1.8
+    },
+    {
+      "id": "SD",
+      "row": 3,
+      "column": 3,
+      "value": 1.9
+    },
+    {
+      "id": "IA",
+      "row": 3,
+      "column": 4,
+      "value": 4.1
+    },
+    {
+      "id": "IN",
+      "row": 3,
+      "column": 5,
+      "value": 4.4
+    },
+    {
+      "id": "OH",
+      "row": 3,
+      "column": 6,
+      "value": 5.3
+    },
+    {
+      "id": "PA",
+      "row": 3,
+      "column": 7,
+      "value": 6.2
+    },
+    {
+      "id": "NJ",
+      "row": 3,
+      "column": 8,
+      "value": 8.1
+    },
+    {
+      "id": "CT",
+      "row": 3,
+      "column": 9,
+      "value": 7.5
+    },
+    {
+      "id": "CA",
+      "row": 4,
+      "column": 0,
+      "value": 9.6
+    },
+    {
+      "id": "UT",
+      "row": 4,
+      "column": 1,
+      "value": 6.7
+    },
+    {
+      "id": "CO",
+      "row": 4,
+      "column": 2,
+      "value": 8.8
+    },
+    {
+      "id": "NE",
+      "row": 4,
+      "column": 3,
+      "value": 3.6
+    },
+    {
+      "id": "MO",
+      "row": 4,
+      "column": 4,
+      "value": 4.6
+    },
+    {
+      "id": "KY",
+      "row": 4,
+      "column": 5,
+      "value": 3.7
+    },
+    {
+      "id": "WV",
+      "row": 4,
+      "column": 6,
+      "value": 2.1
+    },
+    {
+      "id": "VA",
+      "row": 4,
+      "column": 7,
+      "value": 7.1
+    },
+    {
+      "id": "MD",
+      "row": 4,
+      "column": 8,
+      "value": 7.7
+    },
+    {
+      "id": "DE",
+      "row": 4,
+      "column": 9,
+      "value": 5.4
+    },
+    {
+      "id": "AZ",
+      "row": 5,
+      "column": 1,
+      "value": 6.1
+    },
+    {
+      "id": "NM",
+      "row": 5,
+      "column": 2,
+      "value": 3.4
+    },
+    {
+      "id": "KS",
+      "row": 5,
+      "column": 3,
+      "value": 3.9
+    },
+    {
+      "id": "AR",
+      "row": 5,
+      "column": 4,
+      "value": 2.7
+    },
+    {
+      "id": "TN",
+      "row": 5,
+      "column": 5,
+      "value": 5.1
+    },
+    {
+      "id": "NC",
+      "row": 5,
+      "column": 6,
+      "value": 6.6
+    },
+    {
+      "id": "SC",
+      "row": 5,
+      "column": 7,
+      "value": 4.2
+    },
+    {
+      "id": "OK",
+      "row": 6,
+      "column": 3,
+      "value": 3.3
+    },
+    {
+      "id": "LA",
+      "row": 6,
+      "column": 4,
+      "value": 3.5
+    },
+    {
+      "id": "MS",
+      "row": 6,
+      "column": 5,
+      "value": 2.3
+    },
+    {
+      "id": "AL",
+      "row": 6,
+      "column": 6,
+      "value": 2.9
+    },
+    {
+      "id": "GA",
+      "row": 6,
+      "column": 7,
+      "value": 6.3
+    },
+    {
+      "id": "HI",
+      "row": 7,
+      "column": 0,
+      "value": 4.9
+    },
+    {
+      "id": "TX",
+      "row": 7,
+      "column": 3,
+      "value": 7.2
+    },
+    {
+      "id": "FL",
+      "row": 7,
+      "column": 8,
+      "value": 7.3
+    }
+  ]
+}

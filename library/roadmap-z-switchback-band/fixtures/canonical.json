@@ -1,0 +1,13 @@
+{
+  "title": "Data platform migration",
+  "subtext": "Illustrative programme plan, 2027 to 2028",
+  "milestones": [
+    { "date": "Feb 2027", "title": "Discovery", "description": "Inventory of 140 pipelines and owners signed off" },
+    { "date": "Apr 2027", "title": "Landing zone", "description": "Cloud accounts, networking and access policies live" },
+    { "date": "Jun 2027", "title": "First domain", "description": "Finance data moved with daily reconciliation" },
+    { "date": "Sep 2027", "title": "Self-serve catalog", "description": "Analysts find and request datasets on their own" },
+    { "date": "Nov 2027", "title": "Bulk migration", "description": "Remaining domains moved in four waves" },
+    { "date": "Feb 2028", "title": "Legacy freeze", "description": "Old warehouse turned read-only for audit" },
+    { "date": "Apr 2028", "title": "Decommission", "description": "Licences ended and on-premise servers retired" }
+  ]
+}

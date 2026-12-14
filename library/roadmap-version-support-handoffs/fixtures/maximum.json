@@ -1,0 +1,36 @@
+{
+  "title": "An illustrative version plan shows five support periods and consecutive handoffs",
+  "subtext": "The first phase starts on release. The maintenance phase runs from the defined full-support end up to the exclusive end.",
+  "versions": [
+    {
+      "label": "Workshop release A",
+      "releaseDate": "2025-01-01",
+      "fullSupportEnd": "2025-06-01",
+      "supportEnd": "2026-08-01"
+    },
+    {
+      "label": "Workshop release B",
+      "releaseDate": "2025-08-12",
+      "fullSupportEnd": "2026-01-12",
+      "supportEnd": "2026-09-12"
+    },
+    {
+      "label": "Scheduled update C",
+      "releaseDate": "2026-10-01",
+      "fullSupportEnd": "2027-04-01",
+      "supportEnd": "2027-10-01"
+    },
+    {
+      "label": "Scheduled update D",
+      "releaseDate": "2027-06-21",
+      "fullSupportEnd": "2027-09-21",
+      "supportEnd": "2027-12-30"
+    },
+    {
+      "label": "Scheduled update E",
+      "releaseDate": "2027-12-30",
+      "fullSupportEnd": "2028-02-29",
+      "supportEnd": "2028-12-31"
+    }
+  ]
+}

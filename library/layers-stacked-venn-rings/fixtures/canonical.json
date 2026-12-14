@@ -1,0 +1,30 @@
+{
+  "title": "Six nested layers of enterprise data security",
+  "subtext": "Illustrative containment model · outermost perimeter to innermost data core",
+  "layers": [
+    {
+      "title": "Network Edge",
+      "description": "DDoS mitigation, WAF rules, and TLS termination at global points of presence."
+    },
+    {
+      "title": "Identity Gate",
+      "description": "SSO, hardware MFA, and device posture checks before any session opens."
+    },
+    {
+      "title": "Service Mesh",
+      "description": "Mutual TLS and least-privilege routing policies between internal services."
+    },
+    {
+      "title": "App Logic",
+      "description": "Role-scoped authorization checks, input validation, and audit logging."
+    },
+    {
+      "title": "Data Vault",
+      "description": "Field-level encryption with tenant-isolated keys and automated rotation."
+    },
+    {
+      "title": "Core Records",
+      "description": "Immutable ledger of customer secrets and regulated PII at rest."
+    }
+  ]
+}

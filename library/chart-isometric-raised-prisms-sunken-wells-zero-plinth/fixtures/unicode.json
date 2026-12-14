@@ -1,0 +1,49 @@
+{
+  "title": "Cömpárísön öf ánnüál ínvéstmént ácröss cüstömér ánd régíönál büsínéss öpérátíöns",
+  "subtext": "Süpplíéd ánnüál plánníng ámöünts för cüstömér prögrámmés ánd régíönál öpérátíöns, shöwn pér örígínál répörtíng séqüéncés",
+  "better": "lower",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "bars": [
+    {
+      "label": "Cüstömér süccéss",
+      "value": 120
+    },
+    {
+      "label": "Accöünt mánágérs",
+      "value": -100
+    },
+    {
+      "label": "Régíönál léádérs",
+      "value": 50
+    },
+    {
+      "label": "Prödüct ánálysts",
+      "value": -40
+    },
+    {
+      "label": "Chánnél pártnérs",
+      "value": 0
+    },
+    {
+      "label": "Cüstömér süppört",
+      "value": 30
+    },
+    {
+      "label": "Plátförm léádérs",
+      "value": -20
+    },
+    {
+      "label": "Régíönál márkéts",
+      "value": 10
+    },
+    {
+      "label": "Büsínéss léádérs",
+      "value": -5
+    },
+    {
+      "label": "Réséárch léádérs",
+      "value": 1
+    }
+  ]
+}

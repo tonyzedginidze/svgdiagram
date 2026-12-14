@@ -1,0 +1,16 @@
+{
+  "id": "funnel-hollow-ring-tiers",
+  "title": "Funnel · stacked hollow frustum rings · front step badges · right-side horizontal callouts",
+  "description": "Three to six hollow 3D frustum rings stack vertically along a shared tapering cone, seen from slightly above. Each tier shows a lit elliptical top rim, a deep concave inner bowl, a shaded tapered outer wall with a centered circular step badge, and a soft contact shadow beneath it. Horizontal leaders run from each ring's right flank to an aligned column of ringed markers and title-and-description blocks.",
+  "usageNote": "Use for three to six ordered stages of a qualitative funnel read from top to bottom: a B2B sales or demand funnel, a recruiting pipeline, an idea-to-launch innovation funnel, or a customer onboarding sequence. Ring taper is schematic and carries no quantitative scale. Not for measured conversion counts, proportional volumes, cycles, or unordered lists.",
+  "categories": [
+    "funnel"
+  ],
+  "sourceFile": "funnel-hollow-ring-tiers.jsx",
+  "publication": {
+    "runId": "20261128T210240125Z-1205ed7ebea6",
+    "reviewId": "20261128T212216747Z-cf10677d59fb",
+    "draftSha256": "2e77400d407b080ae19c95cc6ced93b5517921b9961c2ed56d468dba00534329",
+    "fontId": "inter"
+  }
+}

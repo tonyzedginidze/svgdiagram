@@ -1,0 +1,17 @@
+{
+  "title": "Signed amounts at numeric limits",
+  "bars": [
+    {
+      "label": "Positive",
+      "value": 1e+308
+    },
+    {
+      "label": "Negative",
+      "value": -1e+308
+    },
+    {
+      "label": "Also negative",
+      "value": -1e+308
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Incident response",
+  "milestones": [
+    {
+      "title": "Alert fires",
+      "description": "Error rate on checkout crosses the paging threshold.",
+      "icon": "tabler:bell"
+    },
+    {
+      "title": "Triage",
+      "description": "On-call confirms impact and opens the incident channel.",
+      "icon": "tabler:alert-triangle"
+    },
+    {
+      "title": "Mitigation",
+      "description": "Traffic moves to the healthy region.",
+      "icon": "tabler:tool"
+    },
+    {
+      "title": "Recovery check",
+      "description": "Error rate and latency back to normal for an hour.",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Postmortem",
+      "description": "Timeline, root cause, and follow-ups shared within two days.",
+      "icon": "tabler:file-analytics"
+    }
+  ]
+}

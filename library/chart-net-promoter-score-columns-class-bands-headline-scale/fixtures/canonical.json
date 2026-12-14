@@ -1,0 +1,20 @@
+{
+  "title": "How likely customers are to recommend Fieldnote",
+  "subtext": "Fictional September survey of active clinics",
+  "label": "Net Promoter Score",
+  "question": "How likely are you to recommend Fieldnote to a colleague?",
+  "unit": "responses",
+  "responses": [
+    6,
+    3,
+    5,
+    8,
+    9,
+    14,
+    21,
+    38,
+    58,
+    92,
+    118
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Who carries the shipment at each handover?",
+  "subtext": "Illustrative supply agreement · responsibility by transport leg",
+  "legs": [
+    {
+      "from": "Mill",
+      "to": "Origin port",
+      "kind": "road",
+      "payer": "Seller",
+      "riskHolder": "Seller"
+    },
+    {
+      "from": "Origin port",
+      "to": "Arrival port",
+      "kind": "sea",
+      "payer": "Seller",
+      "riskHolder": "Buyer"
+    },
+    {
+      "from": "Arrival port",
+      "to": "Inland terminal",
+      "kind": "rail",
+      "payer": "Buyer",
+      "riskHolder": "Buyer"
+    },
+    {
+      "from": "Inland terminal",
+      "to": "Depot",
+      "kind": "road",
+      "payer": "Buyer",
+      "riskHolder": "Buyer"
+    }
+  ]
+}

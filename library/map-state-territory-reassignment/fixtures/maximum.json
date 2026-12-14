@@ -1,0 +1,101 @@
+{
+  "title": "Six compact eastern jurisdictions change support territory",
+  "subtext": "Illustrative coverage plans for only the supplied jurisdictions, with omitted areas left neutral",
+  "beforeLabel": "Existing service plan",
+  "afterLabel": "Proposed service plan",
+  "groups": [
+    {
+      "id": "atlantic-north1",
+      "label": "Northeast services"
+    },
+    {
+      "id": "central-service",
+      "label": "Central operations"
+    },
+    {
+      "id": "mountain-office",
+      "label": "Western operations"
+    },
+    {
+      "id": "pacific-coastal",
+      "label": "Atlantic territory"
+    }
+  ],
+  "regions": [
+    {
+      "stateCode": "MA",
+      "before": "atlantic-north1",
+      "after": "pacific-coastal"
+    },
+    {
+      "stateCode": "NH",
+      "before": "atlantic-north1",
+      "after": "pacific-coastal"
+    },
+    {
+      "stateCode": "RI",
+      "before": "atlantic-north1",
+      "after": "pacific-coastal"
+    },
+    {
+      "stateCode": "NJ",
+      "before": "atlantic-north1",
+      "after": "pacific-coastal"
+    },
+    {
+      "stateCode": "DE",
+      "before": "atlantic-north1",
+      "after": "pacific-coastal"
+    },
+    {
+      "stateCode": "DC",
+      "before": "atlantic-north1",
+      "after": "pacific-coastal"
+    },
+    {
+      "stateCode": "CT",
+      "before": "atlantic-north1",
+      "after": "atlantic-north1"
+    },
+    {
+      "stateCode": "NY",
+      "before": "atlantic-north1",
+      "after": "atlantic-north1"
+    },
+    {
+      "stateCode": "VT",
+      "before": "atlantic-north1",
+      "after": "atlantic-north1"
+    },
+    {
+      "stateCode": "LA",
+      "before": "central-service",
+      "after": "central-service"
+    },
+    {
+      "stateCode": "KS",
+      "before": "central-service",
+      "after": "central-service"
+    },
+    {
+      "stateCode": "IL",
+      "before": "central-service",
+      "after": "central-service"
+    },
+    {
+      "stateCode": "UT",
+      "before": "mountain-office",
+      "after": "mountain-office"
+    },
+    {
+      "stateCode": "CO",
+      "before": "mountain-office",
+      "after": "mountain-office"
+    },
+    {
+      "stateCode": "AK",
+      "before": "mountain-office",
+      "after": "mountain-office"
+    }
+  ]
+}

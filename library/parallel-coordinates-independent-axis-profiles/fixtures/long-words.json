@@ -1,0 +1,29 @@
+{
+  "axes": [
+    {
+      "label": "Dokumentationsverwaltung",
+      "start": 0,
+      "end": 100
+    },
+    {
+      "label": "Berechtigungsprüfung",
+      "start": 0,
+      "end": 100
+    },
+    {
+      "label": "Qualitätssicherung",
+      "start": 0,
+      "end": 100
+    }
+  ],
+  "series": [
+    {
+      "name": "Dokumentationsverantwortung",
+      "values": [
+        25,
+        75,
+        50
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "itemLabel": "A",
+  "selectedLabel": "B",
+  "sections": [
+    {
+      "id": "A",
+      "title": "A"
+    },
+    {
+      "id": "B",
+      "title": "B"
+    }
+  ],
+  "selectedId": "A",
+  "entries": [
+    {
+      "title": "A",
+      "description": "A"
+    },
+    {
+      "title": "B",
+      "description": "B"
+    }
+  ],
+  "relation": "A"
+}

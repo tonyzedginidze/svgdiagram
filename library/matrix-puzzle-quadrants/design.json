@@ -1,0 +1,17 @@
+{
+  "id": "matrix-puzzle-quadrants",
+  "title": "Matrix · sculpted four-piece interlocking puzzle · beveled 3D jigsaw tiles · centered circular icon badges · flanking callouts",
+  "description": "Four peer quadrants forming a 2×2 square of interlocking 3D jigsaw puzzle pieces in a four-fold rotational pinwheel lock: each piece carries one tab and one socket with an exact uniform seam channel, an extruded thickness skirt along every downward-facing edge and socket recess, a directional chamfered bevel rim, a pillowed face, and a centered circular icon badge over a grounded contact shadow. Right-aligned left callouts and left-aligned right callouts anchor to the outer puzzle edges with markers and leaders.",
+  "usageNote": "Use for four interdependent pillars, functions, strategic dimensions, or system components that lock together into one whole: go-to-market alignment, operating model pillars, platform architecture capabilities, or cross-functional ownership areas. Piece areas are schematic and carry no numeric weight, sequence, or axis coordinates. Not for quantitative shares, 2×2 axis-plotted scores, ordered steps, hierarchies, or models with more or fewer than four parts.",
+  "categories": [
+    "matrix",
+    "framework"
+  ],
+  "sourceFile": "matrix-puzzle-quadrants.jsx",
+  "publication": {
+    "runId": "20261129T194734919Z-0039cc514d7c",
+    "reviewId": "20261129T200350459Z-605fe22ce728",
+    "draftSha256": "d6654b25a1d2c204e678d69aad67a5a6b8810dc2d34262041e93db41982d5c72",
+    "fontId": "inter"
+  }
+}

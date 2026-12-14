@@ -1,0 +1,167 @@
+{
+  "label": "Service terms",
+  "groups": [
+    {
+      "id": "self",
+      "name": "Self-serve"
+    },
+    {
+      "id": "assisted",
+      "name": "Assisted"
+    }
+  ],
+  "columns": [
+    {
+      "id": "starter",
+      "group": "self",
+      "label": "Starter"
+    },
+    {
+      "id": "team",
+      "group": "self",
+      "label": "Team"
+    },
+    {
+      "id": "guided",
+      "group": "assisted",
+      "label": "Guided"
+    },
+    {
+      "id": "managed",
+      "group": "assisted",
+      "label": "Managed"
+    }
+  ],
+  "rows": [
+    {
+      "id": "hosting",
+      "label": "Hosting"
+    },
+    {
+      "id": "support",
+      "label": "Support"
+    },
+    {
+      "id": "onboarding",
+      "label": "Onboarding"
+    },
+    {
+      "id": "governance",
+      "label": "Governance"
+    }
+  ],
+  "cells": [
+    {
+      "row": "hosting",
+      "columns": [
+        "starter"
+      ],
+      "value": "Same wording"
+    },
+    {
+      "row": "hosting",
+      "columns": [
+        "team"
+      ],
+      "value": "Same wording"
+    },
+    {
+      "row": "hosting",
+      "columns": [
+        "guided"
+      ],
+      "value": "Same wording"
+    },
+    {
+      "row": "hosting",
+      "columns": [
+        "managed"
+      ],
+      "value": "Same wording"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "starter"
+      ],
+      "value": "Same wording"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "team"
+      ],
+      "value": "Same wording"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "guided"
+      ],
+      "value": "Same wording"
+    },
+    {
+      "row": "support",
+      "columns": [
+        "managed"
+      ],
+      "value": "Same wording"
+    },
+    {
+      "row": "onboarding",
+      "columns": [
+        "starter"
+      ],
+      "value": "Same wording"
+    },
+    {
+      "row": "onboarding",
+      "columns": [
+        "team"
+      ],
+      "value": "Same wording"
+    },
+    {
+      "row": "onboarding",
+      "columns": [
+        "guided"
+      ],
+      "value": "Same wording"
+    },
+    {
+      "row": "onboarding",
+      "columns": [
+        "managed"
+      ],
+      "value": "Same wording"
+    },
+    {
+      "row": "governance",
+      "columns": [
+        "starter"
+      ],
+      "value": "Same wording"
+    },
+    {
+      "row": "governance",
+      "columns": [
+        "team"
+      ],
+      "value": "Same wording"
+    },
+    {
+      "row": "governance",
+      "columns": [
+        "guided"
+      ],
+      "value": "Same wording"
+    },
+    {
+      "row": "governance",
+      "columns": [
+        "managed"
+      ],
+      "value": "Same wording"
+    }
+  ]
+}

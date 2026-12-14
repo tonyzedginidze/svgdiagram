@@ -1,0 +1,56 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "stages": [
+    {
+      "label": "Zürich",
+      "description": "Review work in Zürich.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Łódź",
+      "description": "Review work in Łódź.",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "İzmir",
+      "description": "Review work in İzmir.",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Malmö",
+      "description": "Review work in Malmö.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Genève",
+      "description": "Review work in Genève.",
+      "icon": "tabler:chart-arrows-vertical"
+    },
+    {
+      "label": "Tromsø",
+      "description": "Review work in Tromsø.",
+      "icon": "tabler:building-community"
+    },
+    {
+      "label": "A Coruña",
+      "description": "Review work in A Coruña.",
+      "icon": "tabler:plug-connected"
+    },
+    {
+      "label": "Kraków",
+      "description": "Review work in Kraków.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Šiauliai",
+      "description": "Review work in Šiauliai.",
+      "icon": "tabler:world"
+    },
+    {
+      "label": "Évora",
+      "description": "Review work in Évora.",
+      "icon": "tabler:crown"
+    }
+  ]
+}

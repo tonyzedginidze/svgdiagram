@@ -1,0 +1,17 @@
+{
+  "id": "chart-graduated-pricing-crossover",
+  "title": "Graduated pricing · total cost profiles · cheapest usage intervals",
+  "description": "Three progressive tariff profiles are traced from their base charges through every rate break. A linked band shows each cheapest interval, with break-even locations pinned back to their plotted crossings.",
+  "usageNote": "Use for usage-based software, storage or production pricing with a fixed charge and graduated marginal rates in one common price unit.",
+  "categories": [
+    "chart",
+    "pricing"
+  ],
+  "sourceFile": "chart-graduated-pricing-crossover.jsx",
+  "publication": {
+    "runId": "20261127T203636538Z-d1452472bb80",
+    "reviewId": "20261127T204139648Z-8d3479346c8f",
+    "draftSha256": "9e6ba739f46c4ea14e6fe108e0d56decf933bd8ab509a32138f605037067ad4d",
+    "fontId": "inter"
+  }
+}

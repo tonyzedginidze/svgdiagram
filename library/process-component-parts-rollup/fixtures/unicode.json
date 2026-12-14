@@ -1,0 +1,52 @@
+{
+  "title": "Exemple de kit assemblé à Łódź",
+  "subtext": "Les quantités du cas fictif sont données par assemblage.",
+  "assemblies": [
+    {
+      "id": "a",
+      "name": "Étagère réglable",
+      "quantity": 1
+    },
+    {
+      "id": "A",
+      "name": "Section de façade",
+      "quantity": 2
+    }
+  ],
+  "parts": [
+    {
+      "id": "S",
+      "name": "Vis à tête fraisée"
+    },
+    {
+      "id": "s",
+      "name": "Écrou moleté"
+    },
+    {
+      "id": "c",
+      "name": "Führungsschiene"
+    }
+  ],
+  "componentUses": [
+    {
+      "assemblyId": "a",
+      "partId": "S",
+      "quantity": 1
+    },
+    {
+      "assemblyId": "a",
+      "partId": "s",
+      "quantity": 2
+    },
+    {
+      "assemblyId": "A",
+      "partId": "s",
+      "quantity": 3
+    },
+    {
+      "assemblyId": "A",
+      "partId": "c",
+      "quantity": 1
+    }
+  ]
+}

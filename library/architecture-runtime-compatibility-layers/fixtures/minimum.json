@@ -1,0 +1,15 @@
+{
+  "runtimeVersions": [
+    "1",
+    "2"
+  ],
+  "clientVersions": [
+    "A"
+  ],
+  "adapterVersions": [
+    "B"
+  ],
+  "supportedCombinations": [],
+  "selectedClient": "A",
+  "selectedAdapter": "B"
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Eight connected stages flowing from market discovery through delivery and retention telemetry",
+  "stages": [
+    {
+      "label": "Platform-modernization",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Sicherheitsüberprüfung",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Arbeitsplatzgestaltung",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:eye"
+    },
+    {
+      "label": "Review goals by region",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Review risks by region",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Review operating costs",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "label": "Track next steps today",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:filter"
+    },
+    {
+      "label": "Track project outcomes",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:settings"
+    }
+  ]
+}

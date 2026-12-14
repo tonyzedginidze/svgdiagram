@@ -1,0 +1,17 @@
+{
+  "id": "chart-hourglass-row-remaining-volume-compare",
+  "title": "Hourglass row · identical glass hourglasses side by side · sand volume above and below to scale · name, remaining, used and note under each",
+  "description": "Two to five identical hourglasses stand in a row, glass bulbs of revolution between solid caps, one per named item. Each glass holds that item's own total as sand: the volume resting in the upper bulb is the derived remaining amount and the poured pile in the lower bulb is the amount used, each solved against the curved bulb, with a thin stream falling while any remains. Under each glass sit its name, a keyed remaining and used amount with their shares, and an optional short note.",
+  "usageNote": "Suits comparing how far several finite allowances have run down: budget burn across teams, months left on several contracts, runway across products, leave or credit quotas by person. Each item needs a total and an amount used in one common unit, used not above the total. Every glass is filled to its own total, so sizes compare shares, not totals. Not for one allowance split by category, targets that can be exceeded, or change over time: use a single strata hourglass, a bullet chart or a burn-down line.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-hourglass-row-remaining-volume-compare.jsx",
+  "publication": {
+    "runId": "20261210T202603652Z-fb80bc108b83",
+    "reviewId": "20261210T202907414Z-77721d4901f6",
+    "draftSha256": "3513b48fc3ba9c66365f1b587b047e85c369a00a11dc26c66daa963b5c41503d",
+    "fontId": "inter"
+  }
+}

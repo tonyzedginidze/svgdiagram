@@ -1,0 +1,17 @@
+{
+  "id": "map-central-europe-country-shading-keyed-value-ledger",
+  "title": "Map · Central Europe country shading · keyed value ledger",
+  "description": "Eight fixed, complete country outlines use a common numeric color scale and interior correspondence keys. An aligned ledger retains every supplied value, including zero and explicit unknowns.",
+  "usageNote": "Country-level market amounts, recruitment figures or programme observations for the eight supported Central European countries. Exact Natural Earth identifiers AUT, CHE, CZE, DEU, HUN, POL, SVK and SVN only. Fixed geography is not territory sized by the metric; no missing observation becomes zero and no country total is inferred from area.",
+  "categories": [
+    "map",
+    "comparison"
+  ],
+  "sourceFile": "map-central-europe-country-shading-keyed-value-ledger.jsx",
+  "publication": {
+    "runId": "20261101T112219148Z-ee12a7059c66",
+    "reviewId": "20261101T112854702Z-8646ceb7be27",
+    "draftSha256": "589b26134aaaed4f846786a244bfdd9833886865b850e1cd314272131e988aa9",
+    "fontId": "inter"
+  }
+}

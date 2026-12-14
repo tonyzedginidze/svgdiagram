@@ -1,0 +1,16 @@
+{
+  "id": "funnel-origami-folded-bands",
+  "title": "Funnel · origami folded bands · nested mountain folds · icons on lit faces · counts and derived shares on exit strips",
+  "description": "Stacked paper strips seen from above and the front, each a constant-width band with a cut edge of real thickness. Every band runs in flat from the left, climbs over a crease into a mountain fold with a lit and a shaded face, and drops back into a flat exit strip; the folds of the later stages sit lower and nest inside the earlier ones, back to front, with a quiet gap between bands and the hollow under each fold showing. Each stage's icon is printed on its lit face; its exit strip carries the title, the supplied count and the derived share kept from the previous stage, explained by a small key.",
+  "usageNote": "Use for three to six ordered stages of one shrinking cohort with supplied counts: sales and marketing funnels, hiring pipelines, user activation, admissions, checkout flows. Fold heights are schematic and show order only; the counts and shares are read from the strips. Not for qualitative stages without counts, growing or branching flows, or comparisons of several cohorts.",
+  "categories": [
+    "funnel"
+  ],
+  "sourceFile": "funnel-origami-folded-bands.jsx",
+  "publication": {
+    "runId": "20261205T165239805Z-39276c82e3d0",
+    "reviewId": "20261205T173309925Z-14f78f6e50a3",
+    "draftSha256": "d4883c928c5b24ba925c554b3d30b3f4662f759f3087bf0656cad8df24c23c6f",
+    "fontId": "inter"
+  }
+}

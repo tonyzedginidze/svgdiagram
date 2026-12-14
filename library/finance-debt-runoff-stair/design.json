@@ -1,0 +1,17 @@
+{
+  "id": "finance-debt-runoff-stair",
+  "title": "Debt maturity · stepped principal wall · maturing caps",
+  "description": "A projected staircase cuts each opening debt balance at the amount maturing in that period. Periods and exact payments sit below the corresponding steps.",
+  "usageNote": "Use to show when a fixed book of obligations comes due, such as refinancing notes, lease principal, or seller installments. Supply the complete maturity schedule in one unit with no new draws.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "finance-debt-runoff-stair.jsx",
+  "publication": {
+    "runId": "20261127T213506482Z-1c522a9d3be9",
+    "reviewId": "20261127T214317094Z-abb5d15d4ec2",
+    "draftSha256": "d826aaa78d314a2ba93a538b84219b5f3dacaac7f455ff5177d8b96399cd291a",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Q1 release train",
+  "subtext": "Planned launches and where each one stands",
+  "dateLabel": "Planned",
+  "itemLabel": "Release",
+  "ownerLabel": "Team",
+  "statusLabel": "Status",
+  "asOf": "09:40",
+  "entries": [
+    { "date": "08 Jan", "name": "Billing v3", "owner": "PAY", "status": "departed" },
+    { "date": "15 Jan", "name": "Mobile 5.2", "owner": "APP", "status": "boarding" },
+    { "date": "22 Jan", "name": "SSO for teams", "owner": "IAM", "status": "onTime" },
+    { "date": "29 Jan", "name": "Usage reports", "owner": "DATA", "status": "delayed", "delay": "2 wk" },
+    { "date": "05 Feb", "name": "EU data region", "owner": "INFRA", "status": "onTime" },
+    { "date": "12 Feb", "name": "Legacy API off", "owner": "CORE", "status": "cancelled" },
+    { "date": "19 Feb", "name": "Search rewrite", "owner": "FIND", "status": "delayed", "delay": "5 days" }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "entrants": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    },
+    {
+      "name": "C"
+    },
+    {
+      "name": "D"
+    },
+    {
+      "name": "E"
+    },
+    {
+      "name": "F"
+    },
+    {
+      "name": "G"
+    },
+    {
+      "name": "H"
+    }
+  ],
+  "matches": [
+    {
+      "winner": "A"
+    },
+    {
+      "winner": "C"
+    },
+    {
+      "winner": "F"
+    },
+    {
+      "winner": "G"
+    },
+    {
+      "winner": "A"
+    },
+    {
+      "winner": "F"
+    },
+    {
+      "winner": "A"
+    }
+  ],
+  "roundLabels": [
+    "I",
+    "J",
+    "K"
+  ],
+  "championLabel": "L"
+}

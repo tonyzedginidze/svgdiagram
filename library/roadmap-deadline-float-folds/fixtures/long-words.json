@@ -1,0 +1,50 @@
+{
+  "title": "Illustrative project records",
+  "subtext": "The labels and timing are fictional.",
+  "timeUnit": "days",
+  "deadline": 33,
+  "nodes": [
+    {
+      "id": "a"
+    },
+    {
+      "id": "b"
+    },
+    {
+      "id": "c"
+    },
+    {
+      "id": "d"
+    }
+  ],
+  "edges": [
+    {
+      "id": "ab",
+      "label": "Verantwortungsübergabe",
+      "from": "a",
+      "to": "b",
+      "duration": 8
+    },
+    {
+      "id": "ac",
+      "label": "Qualitätssicherungsplan",
+      "from": "a",
+      "to": "c",
+      "duration": 5
+    },
+    {
+      "id": "bc",
+      "label": "Anforderungsabstimmung",
+      "from": "b",
+      "to": "c",
+      "duration": 7
+    },
+    {
+      "id": "cd",
+      "label": "Produktionserprobung",
+      "from": "c",
+      "to": "d",
+      "duration": 3
+    }
+  ]
+}

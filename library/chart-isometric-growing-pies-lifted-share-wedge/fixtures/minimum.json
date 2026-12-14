@@ -1,0 +1,16 @@
+{
+  "valueLabel": "A",
+  "partLabel": "B",
+  "periods": [
+    {
+      "label": "C",
+      "value": 1,
+      "sharePercent": 1
+    },
+    {
+      "label": "D",
+      "value": 1,
+      "sharePercent": 1
+    }
+  ]
+}

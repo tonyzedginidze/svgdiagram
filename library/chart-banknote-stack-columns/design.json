@@ -1,0 +1,17 @@
+{
+  "id": "chart-banknote-stack-columns",
+  "title": "Column chart · isometric stacks of banknote bundles · one bundle per unit with a key · amount pill on top · label and description beneath",
+  "description": "Three to six columns standing on one floor, each a stack of strapped banknote bundles drawn as true solids: one full bundle per whole unit of its amount and a thinner bundle for any fraction, so stack height is the amount to scale. A key bundle gives the value of one bundle, a pill on each stack gives its amount, and its label and description sit beneath it.",
+  "usageNote": "Use to compare a few money amounts in one currency and magnitude: revenue by region, budget by department, funding by round, savings by initiative, spend by channel. Each amount is up to 30 of the stated magnitude, such as 30 million. Not for negative amounts, mixed currencies, shares of a whole, or amounts spanning several magnitudes.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-banknote-stack-columns.jsx",
+  "publication": {
+    "runId": "20261128T161704678Z-0056fb62ee06",
+    "reviewId": "20261128T163225448Z-de56f7edf9ab",
+    "draftSha256": "fb2b98df5ba7091ad57b0e6111af25ada4ed2fef6ffd5b19fd2b43b9ab956aa4",
+    "fontId": "inter"
+  }
+}

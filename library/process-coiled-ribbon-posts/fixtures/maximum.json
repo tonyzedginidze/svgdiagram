@@ -1,0 +1,37 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Five steps from today's spreadsheets to one shared pipeline",
+  "durationUnit": "Customer-journey",
+  "steps": [
+    {
+      "title": "Review results by region",
+      "description": "List the evidence required before the team commits additional resources.",
+      "duration": 4
+    },
+    {
+      "title": "Review partner readiness",
+      "description": "Share the result of the trial with the teams responsible for later work.",
+      "duration": 4
+    },
+    {
+      "title": "Review decision criteria",
+      "description": "Review international expansion with the partner teams and regional leads",
+      "duration": 4
+    },
+    {
+      "title": "Track outcomes by region",
+      "description": "Record international expansion with the partner teams and regional leads",
+      "duration": 4
+    },
+    {
+      "title": "Track the plan by region",
+      "description": "Document quarterly projections with the partner teams and regional leads",
+      "duration": 4
+    },
+    {
+      "title": "Track milestone evidence",
+      "description": "Report international expansion with the partner teams and regional leads",
+      "duration": 4
+    }
+  ]
+}

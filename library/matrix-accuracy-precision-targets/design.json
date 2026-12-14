@@ -1,0 +1,18 @@
+{
+  "id": "matrix-accuracy-precision-targets",
+  "title": "Matrix · accuracy by precision two-by-two · one target per group at a shared scale · shot holes at signed misses · average-miss arrow and root-mean-square spread circle · limit gauges in the headers",
+  "description": "A two-by-two grid with Accurate and Inaccurate columns and Precise and Imprecise rows. Each group is a target in the quadrant its derived average miss and spread place it in, with ringed bands at one shared scale, the accuracy limit as a deeper bullseye zone, a torn shot hole at each observation's signed miss on two measures, an arrow from the centre to the average miss, and a dashed circle whose radius is the root-mean-square distance of the shots from that average. The column and row headers draw the two supplied limits at the targets' scale, and a key gives the axis directions and the marks.",
+  "usageNote": "Use to compare two to four forecasting methods, estimation techniques, measurement instruments or teams on bias and consistency, when each has three to twelve signed misses on two measures sharing one unit and zero is a perfect result. Each quadrant holds one group, so the groups must differ in accuracy or precision against the supplied limits. Not for a single set of misses, measures in different units, or more than four groups.",
+  "categories": [
+    "matrix",
+    "comparison",
+    "chart"
+  ],
+  "sourceFile": "matrix-accuracy-precision-targets.jsx",
+  "publication": {
+    "runId": "20261212T100923544Z-0061891077dc",
+    "reviewId": "20261212T101113212Z-8758c9ccafcd",
+    "draftSha256": "1ec9abdb090882eef25e759c13ffcee4f0b011626aaec1427c0738ee4a87f072",
+    "fontId": "inter"
+  }
+}

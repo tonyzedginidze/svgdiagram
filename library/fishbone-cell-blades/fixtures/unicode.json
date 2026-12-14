@@ -1,0 +1,35 @@
+{
+  "title": "Décisions à Zürich, à Łódź et à İzmir",
+  "subtext": "Synthèse préparée à Montréal, révisée à Genève et complétée à Québec",
+  "effect": {
+    "label": "Retours à Zürich et à Łódź",
+    "description": "Articles renvoyés après réception à İzmir"
+  },
+  "unit": "pièces retournées",
+  "categories": [
+    "Préparation",
+    "Réception"
+  ],
+  "causes": [
+    {
+      "category": "Préparation",
+      "label": "Pièce égarée",
+      "count": 92
+    },
+    {
+      "category": "Préparation",
+      "label": "Étiquette erronée",
+      "count": 65
+    },
+    {
+      "category": "Réception",
+      "label": "Délai dépassé",
+      "count": 61
+    },
+    {
+      "category": "Réception",
+      "label": "Boîte endommagée",
+      "count": 47
+    }
+  ]
+}

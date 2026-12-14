@@ -1,0 +1,32 @@
+{
+  "phases": [
+    {
+      "title": "A",
+      "start": "1967",
+      "end": "1978"
+    },
+    {
+      "title": "B",
+      "start": "1979",
+      "end": "1990"
+    }
+  ],
+  "events": [
+    {
+      "title": "A",
+      "year": "1967"
+    },
+    {
+      "title": "B",
+      "year": "1973"
+    },
+    {
+      "title": "C",
+      "year": "1979"
+    },
+    {
+      "title": "D",
+      "year": "1985"
+    }
+  ]
+}

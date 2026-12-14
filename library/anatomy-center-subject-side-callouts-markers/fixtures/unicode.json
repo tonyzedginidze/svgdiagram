@@ -1,0 +1,31 @@
+{
+  "title": "Éléments du vélo à Zürich",
+  "subtext": "Pièces révisées par l’équipe à Łódź",
+  "subject": {
+    "title": "Vélo urbain",
+    "icon": "tabler:bike",
+    "description": "Un vélo équipé pour les déplacements réguliers."
+  },
+  "callouts": [
+    {
+      "title": "Poignée réglable",
+      "description": "Une poignée adaptée améliore la prise en main."
+    },
+    {
+      "title": "Siège réglable",
+      "description": "La hauteur du siège s’adapte à la personne."
+    },
+    {
+      "title": "Éclairage",
+      "description": "Les feux améliorent la visibilité du vélo."
+    },
+    {
+      "title": "Chaîne protégée",
+      "description": "Un carter sépare les vêtements de la chaîne."
+    },
+    {
+      "title": "Porte-bagages arrière",
+      "description": "Une plateforme reçoit les bagages transportés."
+    }
+  ]
+}

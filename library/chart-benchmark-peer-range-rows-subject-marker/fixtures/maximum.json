@@ -1,0 +1,16 @@
+{
+  "title": "Westfield Harbor flagship store against the coastal region store network, FY2026",
+  "subtext": "Illustrative fiscal 2026 store metrics for a fictional chain; each bar shows peer minimum, quartiles, median and maximum",
+  "subjectLabel": "Westfield Harbor flagship SF",
+  "peerLabel": "Coastal region stores, similar footprint",
+  "metrics": [
+    {"label": "Average order value in the store", "start": 38.5, "lowerQuartile": 52.25, "median": 61.4, "upperQuartile": 70.75, "end": 96.1, "value": 104.85, "better": "higher", "prefix": "US$", "suffix": "per checkout"},
+    {"label": "Gross profit per visit to stores", "start": 4.1, "lowerQuartile": 6.85, "median": 8.2, "upperQuartile": 9.6, "end": 13.75, "value": 11.4, "better": "higher", "prefix": "US$", "suffix": "per footfall"},
+    {"label": "Revenue per square foot of space", "start": 410, "lowerQuartile": 585, "median": 662, "upperQuartile": 790, "end": 1120, "value": 948, "better": "higher", "prefix": "US$", "suffix": "per sq ft/yr"},
+    {"label": "Labor cost per order shipped out", "start": 2.35, "lowerQuartile": 3.1, "median": 3.65, "upperQuartile": 4.4, "end": 6.9, "value": 4.05, "better": "lower", "prefix": "US$", "suffix": "per shipment"},
+    {"label": "Marketing cost per new buyer won", "start": 18, "lowerQuartile": 27.5, "median": 33, "upperQuartile": 41.25, "end": 64, "value": 29.5, "better": "lower", "prefix": "US$", "suffix": "per customer"},
+    {"label": "Markdown cost per store and week", "start": 6.2, "lowerQuartile": 9.8, "median": 12.4, "upperQuartile": 15.1, "end": 24.6, "value": 27.3, "better": "lower", "prefix": "US$", "suffix": "in thousands"},
+    {"label": "Inventory value at the month end", "start": 280, "lowerQuartile": 355, "median": 402.5, "upperQuartile": 448, "end": 610, "value": 391, "better": "lower", "prefix": "US$", "suffix": "in thousands"},
+    {"label": "Shrink loss per store and a week", "start": 0.6, "lowerQuartile": 1.1, "median": 1.45, "upperQuartile": 1.9, "end": 3.2, "value": 0.45, "better": "lower", "prefix": "US$", "suffix": "in thousands"}
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Highlights from the supplied service update",
+  "points": [
+    {
+      "title": "Shared inbox",
+      "icon": "tabler:mail",
+      "description": "Route incoming requests to one place for the support team."
+    },
+    {
+      "title": "Clear ownership",
+      "icon": "tabler:user",
+      "description": "Show the person responsible for the next action."
+    },
+    {
+      "title": "Saved replies",
+      "icon": "tabler:message-circle",
+      "description": "Reuse approved answers to common customer questions."
+    },
+    {
+      "title": "Searchable history",
+      "icon": "tabler:search",
+      "description": "Find earlier conversations without switching tools."
+    },
+    {
+      "title": "Team handoffs",
+      "icon": "tabler:users",
+      "description": "Pass open requests to the next available team."
+    },
+    {
+      "title": "Weekly overview",
+      "icon": "tabler:chart-line",
+      "description": "Review the supplied summary of team activity."
+    }
+  ]
+}

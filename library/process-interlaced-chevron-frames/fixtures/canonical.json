@@ -1,0 +1,22 @@
+{
+  "title": "Enterprise customer onboarding",
+  "subtext": "Illustrative B2B rollout · four sequential stages",
+  "stages": [
+    {
+      "title": "Discovery",
+      "description": "Audit data sources, security policies and team workflows before setup begins."
+    },
+    {
+      "title": "Configuration",
+      "description": "Connect identity providers, import core records and configure role permissions."
+    },
+    {
+      "title": "Pilot rollout",
+      "description": "Run a scoped two-week trial with champions to validate daily operations."
+    },
+    {
+      "title": "Full adoption",
+      "description": "Enable all departments, track usage milestones and hand off to account support."
+    }
+  ]
+}

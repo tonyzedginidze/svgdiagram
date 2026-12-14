@@ -1,0 +1,109 @@
+{
+  "title": "Password reset",
+  "nodes": [
+    {
+      "id": "forgot",
+      "label": "Forgot password",
+      "kind": "start",
+      "icon": "tabler:lock-question"
+    },
+    {
+      "id": "enter-email",
+      "label": "Enter account email",
+      "kind": "process",
+      "icon": "tabler:mail"
+    },
+    {
+      "id": "exists",
+      "label": "Account exists?",
+      "kind": "decision"
+    },
+    {
+      "id": "send-link",
+      "label": "Email a reset link",
+      "kind": "process",
+      "icon": "tabler:send"
+    },
+    {
+      "id": "mfa",
+      "label": "MFA enabled?",
+      "kind": "decision"
+    },
+    {
+      "id": "verify-code",
+      "label": "Verify one-time code",
+      "kind": "process",
+      "icon": "tabler:device-mobile"
+    },
+    {
+      "id": "set-password",
+      "label": "Set a new password",
+      "kind": "process",
+      "icon": "tabler:key"
+    },
+    {
+      "id": "signed-in",
+      "label": "Signed in",
+      "kind": "end",
+      "icon": "tabler:circle-check"
+    },
+    {
+      "id": "generic-message",
+      "label": "Show the same notice",
+      "kind": "process",
+      "icon": "tabler:message-circle"
+    },
+    {
+      "id": "closed",
+      "label": "Request closed",
+      "kind": "end",
+      "icon": "tabler:circle-x"
+    }
+  ],
+  "edges": [
+    {
+      "from": "forgot",
+      "to": "enter-email"
+    },
+    {
+      "from": "enter-email",
+      "to": "exists"
+    },
+    {
+      "from": "exists",
+      "to": "send-link",
+      "label": "Yes"
+    },
+    {
+      "from": "exists",
+      "to": "generic-message",
+      "label": "No"
+    },
+    {
+      "from": "generic-message",
+      "to": "closed"
+    },
+    {
+      "from": "send-link",
+      "to": "mfa"
+    },
+    {
+      "from": "mfa",
+      "to": "set-password",
+      "label": "No"
+    },
+    {
+      "from": "mfa",
+      "to": "verify-code",
+      "label": "Yes"
+    },
+    {
+      "from": "verify-code",
+      "to": "set-password"
+    },
+    {
+      "from": "set-password",
+      "to": "signed-in"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "framework-isometric-crossword-keyword-tiles",
+  "title": "Framework · isometric crossword · theme word across in raised accent tiles · related words crossing it down at shared letters · numbered clues beside",
+  "description": "One theme word laid across as a row of raised solid letter tiles in the accent, with three to six related words each running down through a letter they share with it, every letter a lit tile with its letter on the top. The crossings are found from the words themselves, and the theme and each word's numbered clue stand in a list beside the grid.",
+  "usageNote": "Use for one word and the ideas gathered around it: company values, campaign keywords, strategy themes, a program's pillars. The grid shows which letters the words share only, never rank, weight or order. Not for quantities, sequences, words that share no letters with the theme, or more than six related words.",
+  "categories": [
+    "framework",
+    "list"
+  ],
+  "sourceFile": "framework-isometric-crossword-keyword-tiles.jsx",
+  "publication": {
+    "runId": "20261210T204540037Z-044a072e939a",
+    "reviewId": "20261210T204834854Z-bbc54b5227eb",
+    "draftSha256": "7596f6c722349ddb0e41b0b2239fd7250a94028f911c2dd5efc9aa8c9081f19e",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "strategy-value-proposition-fit",
+  "title": "Value proposition · offer and customer profile",
+  "description": "Put the offer beside the customer profile. The two split forms show how products support the job, relieve pains and create gains for one customer segment.",
+  "usageNote": "Provide a short concrete entry for each of the six named blocks: products, relievers, creators, jobs, pains and gains. Use the offer and segment names as the side headings.",
+  "categories": [
+    "framework",
+    "comparison"
+  ],
+  "sourceFile": "strategy-value-proposition-fit.jsx",
+  "publication": {
+    "runId": "20261127T230659172Z-6879bc177721",
+    "reviewId": "20261127T232047518Z-0f2cc4a4d2b7",
+    "draftSha256": "2cb8984c2555f9a42a44565d79df5e60905bc38754c745bf659e0ae069946b13",
+    "fontId": "inter"
+  }
+}

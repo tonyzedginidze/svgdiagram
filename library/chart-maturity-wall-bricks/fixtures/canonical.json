@@ -1,0 +1,14 @@
+{
+  "title": "Refinancing wall peaks in 2028",
+  "subtext": "Illustrative debt maturities by year",
+  "prefix": "$",
+  "suffix": "M",
+  "unitValue": 50,
+  "categories": ["2026", "2027", "2028", "2029", "2030", "2031", "2032", "2033"],
+  "series": [
+    { "name": "Term loan", "values": [100, 150, 200, 100, 50, 0, 0, 0] },
+    { "name": "Senior notes", "values": [0, 250, 500, 300, 350, 250, 400, 150] },
+    { "name": "Revolver", "values": [50, 0, 150, 0, 100, 0, 0, 0] }
+  ],
+  "referenceLine": { "value": 450, "label": "Available liquidity" }
+}

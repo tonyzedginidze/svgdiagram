@@ -1,0 +1,35 @@
+{
+  "title": "Steer infrastructure procurement through each review",
+  "subtext": "Illustrative Ausschreibung · proposed requirements",
+  "stages": [
+    {
+      "id": "bedarfsanalyse",
+      "title": "Bedarfsermittlung",
+      "description": "Document requirements for interoperability/accessibility"
+    },
+    {
+      "id": "ausschreibung",
+      "title": "Ausschreibungsverfahren",
+      "description": "Publish the specification on procurement.example.org/tenders"
+    },
+    {
+      "id": "zuschlag",
+      "title": "Zuschlagserteilung",
+      "description": "Award the contract after the Wirtschaftlichkeitsprüfung"
+    }
+  ],
+  "edges": [
+    {
+      "from": "bedarfsanalyse",
+      "to": "ausschreibung",
+      "label": "Are the requirements complete?",
+      "description": "Signed Anforderungsdokumentation from the steering group"
+    },
+    {
+      "from": "ausschreibung",
+      "to": "zuschlag",
+      "label": "Is the evaluation defensible?",
+      "description": "A documented Wirtschaftlichkeitsbetrachtung per bid"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Normalized benchmark results",
+  "options": [
+    "Baseline",
+    "Candidate"
+  ],
+  "scale": "scores",
+  "scoreMax": 1,
+  "attributes": [
+    {
+      "name": "Empty run",
+      "values": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "name": "Partial match",
+      "values": [
+        "0.125",
+        "0.5"
+      ]
+    },
+    {
+      "name": "Complete match",
+      "values": [
+        "1",
+        "1"
+      ]
+    }
+  ]
+}

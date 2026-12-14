@@ -1,0 +1,17 @@
+{
+  "id": "matrix-maturity-levels-capability-rows-current-target",
+  "title": "Maturity grid · numbered level columns · stepped capability rows · target markers and gap pills",
+  "description": "A grid of four or five ordered, numbered level columns with optional descriptors over three to seven rows. Each row fills separated level steps up to its current level; an optional target level carries a ring marker, dashed planned steps, an arrow across the gap and a +N gap pill. A key names the current and target marks.",
+  "usageNote": "Use to show where several capabilities, teams or practices stand on one ordered maturity scale and how far each must go: digital or data maturity, security posture, sales enablement, process or skills readiness. Levels are ordered steps, not measured scores. Not for numeric KPIs against targets, for comparing options on criteria, or for timelines and roadmaps.",
+  "categories": [
+    "matrix",
+    "framework"
+  ],
+  "sourceFile": "matrix-maturity-levels-capability-rows-current-target.jsx",
+  "publication": {
+    "runId": "20261014T134020447Z-b4ed30dd02c3",
+    "reviewId": "20261014T135339348Z-133793cf80e5",
+    "draftSha256": "bdfc5587fc94cdc39a36b6c5d975940c6d2ef80e13166bba0b7a20e3afb48eaf",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Two teams building toward the March integration",
+  "subtext": "Milestones delivered by each side of the new partner API",
+  "leftLabel": "Platform team",
+  "rightLabel": "Partner team",
+  "milestones": [
+    { "label": "Auth service", "side": "left", "kind": "done" },
+    { "label": "Rate limits", "side": "left", "kind": "done" },
+    { "label": "Webhooks", "side": "left", "kind": "done" },
+    { "label": "Sandbox", "side": "left", "kind": "planned" },
+    { "label": "SDK client", "side": "right", "kind": "done" },
+    { "label": "Order sync", "side": "right", "kind": "planned" },
+    { "label": "Refund flow", "side": "right", "kind": "planned" }
+  ]
+}

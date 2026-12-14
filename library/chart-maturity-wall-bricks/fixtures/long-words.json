@@ -1,0 +1,62 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "prefix": "$",
+  "suffix": "M",
+  "unitValue": 50,
+  "categories": [
+    "Kunden-Serviceportal",
+    "Auftrags-Abwicklung",
+    "Vertrags-Verwaltung",
+    "Lieferanten-Portal",
+    "Planungs-Dashboard",
+    "Verkaufs-Abteilung",
+    "Support-Netzwerk",
+    "Partner-Verträge"
+  ],
+  "series": [
+    {
+      "name": "Kapazitätsbedarfsberechnung",
+      "values": [
+        100,
+        150,
+        200,
+        100,
+        50,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Datenschnittstellenprüfung",
+      "values": [
+        0,
+        250,
+        500,
+        300,
+        350,
+        250,
+        400,
+        150
+      ]
+    },
+    {
+      "name": "Produktentwicklungsplanung",
+      "values": [
+        50,
+        0,
+        150,
+        0,
+        100,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "referenceLine": {
+    "value": 450,
+    "label": "Betriebsmittelplanung"
+  }
+}

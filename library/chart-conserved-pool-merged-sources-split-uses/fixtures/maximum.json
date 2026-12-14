@@ -1,0 +1,47 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "inputsLabel": "Local support services",
+  "outputsLabel": "Local support planning",
+  "subject": {
+    "title": "Local support partnerships"
+  },
+  "inputs": [
+    {
+      "label": "Local operations group",
+      "value": 50
+    },
+    {
+      "label": "Local services support",
+      "value": 40
+    },
+    {
+      "label": "Local services network",
+      "value": 30
+    },
+    {
+      "label": "Commercial development",
+      "value": 20
+    }
+  ],
+  "outputs": [
+    {
+      "label": "Local delivery support",
+      "value": 60
+    },
+    {
+      "label": "Local delivery network",
+      "value": 35
+    },
+    {
+      "label": "Local development team",
+      "value": 25
+    },
+    {
+      "label": "Independent operations",
+      "value": 20
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "per campaign"
+}

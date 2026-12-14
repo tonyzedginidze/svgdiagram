@@ -1,0 +1,33 @@
+{
+  "sets": [
+    {
+      "name": "Home delivery purchasers",
+      "elements": [
+        "Choose home delivery windows",
+        "Receive goods in safe places",
+        "Track the courier in transit",
+        "Request safe doorstep access"
+      ]
+    },
+    {
+      "name": "Store collection clients",
+      "elements": [
+        "Collect goods at the counter",
+        "Choose a preferred pick time",
+        "Check products before pickup",
+        "Ask store staff for guidance"
+      ]
+    }
+  ],
+  "overlap": {
+    "elements": [
+      "Pay using your saved details",
+      "Review orders in one account",
+      "Apply eligible store coupons",
+      "Receive emailed tax receipts"
+    ],
+    "label": "Common shopping services"
+  },
+  "title": "Delivery and collection options share checkout services with distinct fulfilment",
+  "subtext": "Delivery and collection have distinct fulfilment steps but share account, payment and receipt services for every client."
+}

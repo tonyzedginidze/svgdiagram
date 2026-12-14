@@ -1,0 +1,29 @@
+{
+  "title": "Seed money burns a little faster every month à Zürich",
+  "subtext": "Illustrative startup cash, January to June à Łódź",
+  "capacityLabel": "Seed round à İzmir",
+  "capacity": 3.6,
+  "unitValue": 0.1,
+  "prefix": "€",
+  "suffix": "millón",
+  "periods": [
+    "Liège",
+    "Malmö",
+    "Bogotá",
+    "Kraków",
+    "São Paulo",
+    "Tromsø"
+  ],
+  "values": [
+    0.2,
+    0.2,
+    0.3,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "timeUnit": "month",
+  "valueLabel": "Montréal",
+  "remainingLabel": "València",
+  "depletionLabel": "Runway à Córdoba"
+}

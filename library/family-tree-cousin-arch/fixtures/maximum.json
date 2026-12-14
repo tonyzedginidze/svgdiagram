@@ -1,0 +1,75 @@
+{
+  "title": "A fictional tree traces two first cousins through the same pair of grandparents.",
+  "subtext": "Each line follows one parent to a cousin from the same pair of fictional grandparents at the top of an illustrated arch.",
+  "people": [
+    {
+      "id": "family-record-person-001",
+      "name": "Alexandra Catherine Hamilton",
+      "birthYear": 1815,
+      "deathYear": 1886,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-002",
+      "name": "Catherine Elizabeth Anderson",
+      "birthYear": 1816,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-003",
+      "name": "Theodore Alexander Nicholson",
+      "birthYear": 1842,
+      "deathYear": 1913,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-004",
+      "name": "Margaret Christine Henderson",
+      "birthYear": 1843,
+      "deathYear": 1914,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-005",
+      "name": "Elizabeth Victoria Robertson",
+      "birthYear": 1865,
+      "deathYear": 1936,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-006",
+      "name": "Benjamin Christopher Johnson",
+      "birthYear": 1866,
+      "deathYear": 1937,
+      "vitalStatus": "deceased"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "family-record-person-001",
+        "family-record-person-002"
+      ],
+      "children": [
+        "family-record-person-003",
+        "family-record-person-004"
+      ]
+    },
+    {
+      "parents": [
+        "family-record-person-003"
+      ],
+      "children": [
+        "family-record-person-005"
+      ]
+    },
+    {
+      "parents": [
+        "family-record-person-004"
+      ],
+      "children": [
+        "family-record-person-006"
+      ]
+    }
+  ]
+}

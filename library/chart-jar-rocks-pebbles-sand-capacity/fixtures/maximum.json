@@ -1,0 +1,25 @@
+{
+  "title": "Big rocks first: my working week with results measured against the approved goal",
+  "subtext": "Hours planned against a 40-hour week, most important first · from the latest weekly report before the start of the pilot",
+  "unit": "Key hours review",
+  "capacity": 1000000,
+  "capacityLabel": "Key working week measurement",
+  "remainingLabel": "Key unplanned projection",
+  "layers": [
+    {
+      "label": "Key big rocks projection",
+      "value": 500000,
+      "description": "Product strategy, hiring the two covering the first phase of the rollout"
+    },
+    {
+      "label": "Key pebbles distribution",
+      "value": 300000,
+      "description": "Shared weekly one-on-ones, design reviews and the customer advisory call"
+    },
+    {
+      "label": "Main sand implementation",
+      "value": 200000,
+      "description": "International email, status updates, expense reports and ad hoc requests"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "center": "A",
+  "left": {
+    "name": "B",
+    "segments": [
+      {
+        "label": "C"
+      },
+      {
+        "label": "D"
+      }
+    ]
+  },
+  "right": {
+    "name": "E",
+    "segments": [
+      {
+        "label": "F"
+      },
+      {
+        "label": "G"
+      }
+    ]
+  }
+}

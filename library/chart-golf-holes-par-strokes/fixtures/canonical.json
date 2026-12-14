@@ -1,0 +1,12 @@
+{
+  "title": "Par for the course: 2026 product projects",
+  "subtext": "Planned sprints per project against sprints actually used",
+  "holes": [
+    { "name": "Billing migration", "plannedCount": 4, "actualCount": 5 },
+    { "name": "Mobile checkout", "plannedCount": 6, "actualCount": 8 },
+    { "name": "SSO for enterprise", "plannedCount": 3, "actualCount": 3 },
+    { "name": "Search relevance", "plannedCount": 5, "actualCount": 4 },
+    { "name": "Admin audit log", "plannedCount": 4, "actualCount": 2 }
+  ],
+  "unit": "sprints"
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "periods": [
+    {
+      "label": "Zeitverlauf",
+      "target": 62,
+      "value": 68
+    },
+    {
+      "label": "Grenzwert",
+      "target": 66,
+      "value": 71
+    },
+    {
+      "label": "Kapazität",
+      "target": 72,
+      "value": 70
+    },
+    {
+      "label": "Messpunkt",
+      "target": 75,
+      "value": 79
+    },
+    {
+      "label": "Sollwert",
+      "target": 80,
+      "value": 81
+    }
+  ],
+  "targetLabel": "Kundenbestandsverwaltung",
+  "valueLabel": "Kapazitätsbedarfsberechnung"
+}

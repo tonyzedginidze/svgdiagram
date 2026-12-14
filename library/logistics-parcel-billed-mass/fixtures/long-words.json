@@ -1,0 +1,23 @@
+{
+  "title": "Abrechnungsgewicht der Frachtverpackung",
+  "subtext": "Fiktives Versandangebot mit identischem Umrechnungsfaktor",
+  "dimensionUnit": "cm",
+  "massUnit": "kg",
+  "volumeDivisor": 6701,
+  "parcels": [
+    {
+      "name": "Schaumstoffpolsterkiste",
+      "length": 72.275,
+      "width": 58.102,
+      "height": 46.085,
+      "actualMass": 16.404
+    },
+    {
+      "name": "Präzisionsgerätepaket",
+      "length": 40.3333333333333,
+      "width": 27.925,
+      "height": 21.062,
+      "actualMass": 8.401000000000002
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Make the assumptions behind engagement visible",
+  "subtext": "Illustrative membership proposal",
+  "nodes": [
+    { "id": "welcome", "title": "Relevant welcome", "description": "A clear first step for each member" },
+    { "id": "interaction", "title": "Useful first interaction", "description": "Try a practical session with peers" },
+    { "id": "return", "title": "A reason to return", "description": "Choose another relevant interaction" }
+  ],
+  "edges": [
+    { "from": "welcome", "to": "interaction", "label": "Members recognise a relevant next step" },
+    { "from": "interaction", "to": "return", "label": "The first interaction gives members useful value" }
+  ]
+}

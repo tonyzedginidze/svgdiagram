@@ -1,0 +1,25 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "valueLabel": "Vermögensaufstellung",
+  "partLabel": "Vermögensaufstellung",
+  "prefix": "$",
+  "unit": "Sollwert",
+  "periods": [
+    {
+      "label": "Kontenabstimmung",
+      "value": 12.4,
+      "sharePercent": 18
+    },
+    {
+      "label": "Vorhersagemodell",
+      "value": 19.6,
+      "sharePercent": 15
+    },
+    {
+      "label": "Vertriebsgebiet",
+      "value": 31.5,
+      "sharePercent": 12
+    }
+  ]
+}

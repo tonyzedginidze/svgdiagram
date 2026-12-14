@@ -1,0 +1,16 @@
+{
+  "id": "pyramid-isometric-tapered-solid-tiers-side-notes",
+  "title": "Pyramid · isometric tapered solid tiers · side notes",
+  "description": "Three or four touching tapered solid tiers form one continuous square pyramid with a small flat cap. Upright side notes connect to the exact tier they explain.",
+  "usageNote": "Use for a familiar hierarchy with short tier-owned explanations: strategic direction to daily work, support escalation levels, or learning levels. Supply the hierarchy from apex to base. Shape, areas and heights are schematic and do not encode quantities, elapsed time or inferred rank. Not a funnel, an unordered list or a quantitative population pyramid.",
+  "categories": [
+    "pyramid"
+  ],
+  "sourceFile": "pyramid-isometric-tapered-solid-tiers-side-notes.jsx",
+  "publication": {
+    "runId": "20261017T224517819Z-b5afbe0ab083",
+    "reviewId": "20261017T235705182Z-c26431aa913e",
+    "draftSha256": "8542409ac14285157764f1bb7a0f0c8255c027d13cbb89eff9d1898cf5b2d479",
+    "fontId": "inter"
+  }
+}

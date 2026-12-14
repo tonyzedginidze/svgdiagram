@@ -1,0 +1,20 @@
+{
+  "title": "Internationalization-localization-pipeline",
+  "subtext": "packages/authentication-authorization-middleware",
+  "stages": [
+    {
+      "title": "Internationalization-ready",
+      "value": "100,000"
+    },
+    {
+      "title": "Workspace/authorization",
+      "value": "50,000",
+      "rate": "50%"
+    },
+    {
+      "title": "Multilingual-publishing",
+      "value": "25,000",
+      "rate": "50%"
+    }
+  ]
+}

@@ -1,0 +1,622 @@
+{
+  "title": "Related measures across 18 fiscal weeks",
+  "subtext": "Illustrative operating network with six nonconstant metrics and one supplied observation for each pair",
+  "metrics": [
+    {
+      "label": "Order intake value"
+    },
+    {
+      "label": "Operations revenue"
+    },
+    {
+      "label": "Fulfillment volume"
+    },
+    {
+      "label": "Backorder duration"
+    },
+    {
+      "label": "Net inventory move"
+    },
+    {
+      "label": "Transit loss count"
+    }
+  ],
+  "periods": [
+    {
+      "label": "Fiscal week 001"
+    },
+    {
+      "label": "Fiscal week 002"
+    },
+    {
+      "label": "Fiscal week 003"
+    },
+    {
+      "label": "Fiscal week 004"
+    },
+    {
+      "label": "Fiscal week 005"
+    },
+    {
+      "label": "Fiscal week 006"
+    },
+    {
+      "label": "Fiscal week 007"
+    },
+    {
+      "label": "Fiscal week 008"
+    },
+    {
+      "label": "Fiscal week 009"
+    },
+    {
+      "label": "Fiscal week 010"
+    },
+    {
+      "label": "Fiscal week 011"
+    },
+    {
+      "label": "Fiscal week 012"
+    },
+    {
+      "label": "Fiscal week 013"
+    },
+    {
+      "label": "Fiscal week 014"
+    },
+    {
+      "label": "Fiscal week 015"
+    },
+    {
+      "label": "Fiscal week 016"
+    },
+    {
+      "label": "Fiscal week 017"
+    },
+    {
+      "label": "Fiscal week 018"
+    }
+  ],
+  "observations": [
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 001",
+      "value": 3000000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 002",
+      "value": 4000000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 003",
+      "value": 3500000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 004",
+      "value": 5000000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 005",
+      "value": 2900000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 006",
+      "value": 2600000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 007",
+      "value": 4200000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 008",
+      "value": 5700000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 009",
+      "value": 6100000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 010",
+      "value": 6700000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 011",
+      "value": 5300000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 012",
+      "value": 8500000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 013",
+      "value": 8300000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 014",
+      "value": 7600000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 015",
+      "value": 9400000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 016",
+      "value": 8900000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 017",
+      "value": 9900000000
+    },
+    {
+      "metric": "Order intake value",
+      "period": "Fiscal week 018",
+      "value": 10000000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 001",
+      "value": 2000000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 002",
+      "value": 3800000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 003",
+      "value": 3200000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 004",
+      "value": 4200000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 005",
+      "value": 2200000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 006",
+      "value": 2300000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 007",
+      "value": 3900000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 008",
+      "value": 5200000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 009",
+      "value": 4600000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 010",
+      "value": 6100000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 011",
+      "value": 5100000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 012",
+      "value": 7800000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 013",
+      "value": 7700000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 014",
+      "value": 7300000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 015",
+      "value": 8100000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 016",
+      "value": 8700000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 017",
+      "value": 9100000000
+    },
+    {
+      "metric": "Operations revenue",
+      "period": "Fiscal week 018",
+      "value": 9800000000
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 001",
+      "value": 2200
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 002",
+      "value": 3200
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 003",
+      "value": 2910
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 004",
+      "value": 4500
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 005",
+      "value": 2300
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 006",
+      "value": 2400
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 007",
+      "value": 4100
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 008",
+      "value": 4300
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 009",
+      "value": 5700
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 010",
+      "value": 5600
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 011",
+      "value": 5900
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 012",
+      "value": 6600
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 013",
+      "value": 7220
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 014",
+      "value": 6750
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 015",
+      "value": 8280
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 016",
+      "value": 8400
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 017",
+      "value": 8999
+    },
+    {
+      "metric": "Fulfillment volume",
+      "period": "Fiscal week 018",
+      "value": 9120
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 001",
+      "value": 12
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 002",
+      "value": 13
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 003",
+      "value": 13
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 004",
+      "value": 18
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 005",
+      "value": 24
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 006",
+      "value": 16
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 007",
+      "value": 12
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 008",
+      "value": 23
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 009",
+      "value": 25
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 010",
+      "value": 20
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 011",
+      "value": 16
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 012",
+      "value": 22
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 013",
+      "value": 17
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 014",
+      "value": 15
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 015",
+      "value": 19
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 016",
+      "value": 39
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 017",
+      "value": 28
+    },
+    {
+      "metric": "Backorder duration",
+      "period": "Fiscal week 018",
+      "value": 32
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 001",
+      "value": 50000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 002",
+      "value": -30000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 003",
+      "value": 80000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 004",
+      "value": 7000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 005",
+      "value": -600000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 006",
+      "value": 2000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 007",
+      "value": 90000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 008",
+      "value": 350000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 009",
+      "value": 87000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 010",
+      "value": -470000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 011",
+      "value": 78000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 012",
+      "value": -42000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 013",
+      "value": -650000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 014",
+      "value": 1000000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 015",
+      "value": -2000000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 016",
+      "value": -5900000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 017",
+      "value": -7800000000
+    },
+    {
+      "metric": "Net inventory move",
+      "period": "Fiscal week 018",
+      "value": -10000000000
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 001",
+      "value": 11
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 002",
+      "value": 10
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 003",
+      "value": 12
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 004",
+      "value": 15
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 005",
+      "value": 15
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 006",
+      "value": 16
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 007",
+      "value": 18
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 008",
+      "value": 15
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 009",
+      "value": 13
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 010",
+      "value": 18
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 011",
+      "value": 18
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 012",
+      "value": 24
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 013",
+      "value": 21
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 014",
+      "value": 19
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 015",
+      "value": 28
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 016",
+      "value": 27
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 017",
+      "value": 21
+    },
+    {
+      "metric": "Transit loss count",
+      "period": "Fiscal week 018",
+      "value": 23
+    }
+  ]
+}

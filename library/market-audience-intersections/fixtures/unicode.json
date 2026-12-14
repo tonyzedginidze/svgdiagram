@@ -1,0 +1,74 @@
+{
+  "title": "Audiences recoupées à Zürich et à Łódź",
+  "subtext": "Comptes hypothétiques · les croisements sont recensés séparément",
+  "sets": [
+    {
+      "id": "Z",
+      "label": "Infolettre Zürich"
+    },
+    {
+      "id": "L",
+      "label": "Atelier de Łódź"
+    },
+    {
+      "id": "I",
+      "label": "Rencontre d’İzmir"
+    }
+  ],
+  "combinations": [
+    {
+      "id": "a",
+      "count": 190
+    },
+    {
+      "id": "b",
+      "count": 72
+    },
+    {
+      "id": "c",
+      "count": 52
+    },
+    {
+      "id": "d",
+      "count": 21
+    },
+    {
+      "id": "e",
+      "count": 15
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "Z"
+    },
+    {
+      "from": "b",
+      "to": "L"
+    },
+    {
+      "from": "c",
+      "to": "Z"
+    },
+    {
+      "from": "c",
+      "to": "L"
+    },
+    {
+      "from": "d",
+      "to": "Z"
+    },
+    {
+      "from": "d",
+      "to": "I"
+    },
+    {
+      "from": "e",
+      "to": "L"
+    },
+    {
+      "from": "e",
+      "to": "I"
+    }
+  ]
+}

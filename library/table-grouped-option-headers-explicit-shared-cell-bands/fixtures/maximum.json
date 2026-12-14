@@ -1,0 +1,169 @@
+{
+  "title": "A complete view of the activities and relationships that guide our next decision",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "label": "Independent study routines",
+  "groups": [
+    {
+      "id": "professional-study-group",
+      "name": "Community learning teams"
+    },
+    {
+      "id": "independent-study-groups",
+      "name": "Independent study groups"
+    }
+  ],
+  "columns": [
+    {
+      "id": "learning-format-option-a",
+      "group": "professional-study-group",
+      "label": "Shared teaching team"
+    },
+    {
+      "id": "learning-format-option-b",
+      "group": "professional-study-group",
+      "label": "Independent learners"
+    },
+    {
+      "id": "learning-format-option-c",
+      "group": "independent-study-groups",
+      "label": "Personal study plans"
+    },
+    {
+      "id": "learning-format-option-d",
+      "group": "independent-study-groups",
+      "label": "Live teaching groups"
+    }
+  ],
+  "rows": [
+    {
+      "id": "community-learning-teams",
+      "label": "community learning teams"
+    },
+    {
+      "id": "weekday-workshop-session",
+      "label": "weekday workshop session"
+    },
+    {
+      "id": "weekend-workshop-session",
+      "label": "weekend workshop session"
+    },
+    {
+      "id": "professional-study-group",
+      "label": "professional study group"
+    }
+  ],
+  "cells": [
+    {
+      "row": "community-learning-teams",
+      "columns": [
+        "learning-format-option-a"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    },
+    {
+      "row": "community-learning-teams",
+      "columns": [
+        "learning-format-option-b"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    },
+    {
+      "row": "community-learning-teams",
+      "columns": [
+        "learning-format-option-c"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    },
+    {
+      "row": "community-learning-teams",
+      "columns": [
+        "learning-format-option-d"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    },
+    {
+      "row": "weekday-workshop-session",
+      "columns": [
+        "learning-format-option-a"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    },
+    {
+      "row": "weekday-workshop-session",
+      "columns": [
+        "learning-format-option-b"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    },
+    {
+      "row": "weekday-workshop-session",
+      "columns": [
+        "learning-format-option-c"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    },
+    {
+      "row": "weekday-workshop-session",
+      "columns": [
+        "learning-format-option-d"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    },
+    {
+      "row": "weekend-workshop-session",
+      "columns": [
+        "learning-format-option-a"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    },
+    {
+      "row": "weekend-workshop-session",
+      "columns": [
+        "learning-format-option-b"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    },
+    {
+      "row": "weekend-workshop-session",
+      "columns": [
+        "learning-format-option-c"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    },
+    {
+      "row": "weekend-workshop-session",
+      "columns": [
+        "learning-format-option-d"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    },
+    {
+      "row": "professional-study-group",
+      "columns": [
+        "learning-format-option-a"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    },
+    {
+      "row": "professional-study-group",
+      "columns": [
+        "learning-format-option-b"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    },
+    {
+      "row": "professional-study-group",
+      "columns": [
+        "learning-format-option-c"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    },
+    {
+      "row": "professional-study-group",
+      "columns": [
+        "learning-format-option-d"
+      ],
+      "value": "Gather evidence to guide the next discussion"
+    }
+  ]
+}

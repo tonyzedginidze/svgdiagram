@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative project delivery unfolds across six phases from discovery to launch",
+  "subtext": "A hypothetical roadmap describes these planned phases, from initial discovery through delivery and operational handover.",
+  "unit": "working days",
+  "phases": [
+    {
+      "name": "Discovery and planning",
+      "duration": 2
+    },
+    {
+      "name": "Scoping and assessment",
+      "duration": 3
+    },
+    {
+      "name": "Architecture and setup",
+      "duration": 4
+    },
+    {
+      "name": "Development and launch",
+      "duration": 5
+    },
+    {
+      "name": "Validation and testing",
+      "duration": 4
+    },
+    {
+      "name": "Transition and support",
+      "duration": 3
+    }
+  ]
+}

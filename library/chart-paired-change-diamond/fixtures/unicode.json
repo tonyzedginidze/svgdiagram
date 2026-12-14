@@ -1,0 +1,34 @@
+{
+  "title": "Écarts de délai observés à Zürich, Łódź et İzmir",
+  "subtext": "Exemple hypothétique · chaque site est comparé à sa propre mesure initiale",
+  "beforeLabel": "Mesure initiale",
+  "afterLabel": "Après réglage",
+  "unit": "journées",
+  "pairs": [
+    {
+      "label": "Atelier Zürich",
+      "before": 3.2,
+      "after": 2.9
+    },
+    {
+      "label": "Dépôt de Łódź",
+      "before": 4.1,
+      "after": 4.6
+    },
+    {
+      "label": "Réserve d’İzmir",
+      "before": 2.3,
+      "after": 1.7
+    },
+    {
+      "label": "Hangar de Skövde",
+      "before": 3.1,
+      "after": 3.4
+    },
+    {
+      "label": "Contrôle à Växjö",
+      "before": 2.3,
+      "after": 2.1
+    }
+  ]
+}

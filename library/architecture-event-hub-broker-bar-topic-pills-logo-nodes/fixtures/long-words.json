@@ -1,0 +1,48 @@
+{
+  "title": "Infrastructure-as-code event routing",
+  "hub": {
+    "label": "Message-broker/cluster",
+    "description": "Cross-region/multi-tenant",
+    "icon": "tabler:topology-star"
+  },
+  "producers": [
+    {
+      "label": "Authentication-service",
+      "description": "Single-sign-on/OpenID",
+      "icon": "tabler:lock",
+      "topic": "authentication.login"
+    },
+    {
+      "label": "Internationalization",
+      "description": "Localization-pipeline",
+      "icon": "tabler:language",
+      "topic": "internationalization"
+    },
+    {
+      "label": "Telecommunications",
+      "description": "Provisioning/orchestrator",
+      "icon": "tabler:antenna",
+      "topic": "telecommunications"
+    }
+  ],
+  "consumers": [
+    {
+      "label": "Misconfiguration-alerts",
+      "description": "Infrastructure-as-code",
+      "icon": "tabler:alert-triangle",
+      "topic": "misconfigurations"
+    },
+    {
+      "label": "Interoperability-layer",
+      "description": "Backwards-compatibility",
+      "icon": "tabler:plug-connected",
+      "topic": "interoperability.v1"
+    },
+    {
+      "label": "Responsibilities/audits",
+      "description": "Compartmentalization",
+      "icon": "tabler:clipboard-check",
+      "topic": "responsibilities"
+    }
+  ]
+}

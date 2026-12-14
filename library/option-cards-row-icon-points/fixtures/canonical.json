@@ -1,0 +1,40 @@
+{
+  "title": "Three ways to add search to our product",
+  "subtext": "Options for a catalog of about two million products.",
+  "options": [
+    {
+      "name": "Database full-text",
+      "icon": "tabler:database",
+      "description": "Use the search built into Postgres",
+      "points": [
+        "No new service to run",
+        "Simple keyword queries in existing SQL",
+        "Search shares the database backup"
+      ],
+      "bestFor": "Best for an early MVP"
+    },
+    {
+      "name": "Self-hosted engine",
+      "icon": "tabler:server",
+      "description": "Run OpenSearch on our own cluster",
+      "points": [
+        "Full control over ranking and analyzers",
+        "Scales with shards and replicas",
+        "Private network deployment",
+        "Flexible hardware selection"
+      ],
+      "bestFor": "Best for a strong platform team"
+    },
+    {
+      "name": "Hosted search API",
+      "icon": "tabler:cloud-search",
+      "description": "Send the catalog to a managed service",
+      "points": [
+        "Typo tolerance and facets out of the box",
+        "Managed upgrades and availability",
+        "Usage grows without cluster management"
+      ],
+      "bestFor": "Best for shipping fast"
+    }
+  ]
+}

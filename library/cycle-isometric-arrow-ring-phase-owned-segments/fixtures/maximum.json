@@ -1,0 +1,26 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "stages": [
+    {
+      "title": "Local support office",
+      "description": "Regional communications partnerships"
+    },
+    {
+      "title": "Local support review",
+      "description": "Regional communications coordination"
+    },
+    {
+      "title": "Local services group",
+      "description": "Customer communications partnerships"
+    },
+    {
+      "title": "Local delivery group",
+      "description": "Customer communications coordination"
+    },
+    {
+      "title": "Local research group",
+      "description": "Community communications development"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Platform build-out by team implementation with the team responsible for delivery",
+  "subtext": "Features shipped against the plan for this year requirements and check the results against the previous reporting period",
+  "unit": "features",
+  "towers": [
+    {
+      "name": "Payments / Zürich",
+      "actualCount": 40,
+      "plannedCount": 40,
+      "description": "Refunds and implementation and verify the result"
+    },
+    {
+      "name": "International search",
+      "actualCount": 32,
+      "plannedCount": 40,
+      "description": "International index rebuild held up two releases"
+    },
+    {
+      "name": "Scheduled mobile app",
+      "actualCount": 24,
+      "plannedCount": 40,
+      "description": "Offline mode is in beta after the initial review"
+    },
+    {
+      "name": "Production analytics",
+      "actualCount": 22,
+      "plannedCount": 40,
+      "description": "Dashboards due in the next sprint implementation"
+    },
+    {
+      "name": "Payments / Malmö",
+      "actualCount": 34,
+      "plannedCount": 40,
+      "description": "Refunds and payouts review and verify the result"
+    }
+  ]
+}

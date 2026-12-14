@@ -1,0 +1,26 @@
+{
+  "center": "Service capabilities",
+  "segments": [
+    {
+      "label": "Research"
+    },
+    {
+      "label": "Design"
+    },
+    {
+      "label": "Engineering"
+    },
+    {
+      "label": "Quality"
+    },
+    {
+      "label": "Operations"
+    },
+    {
+      "label": "Support"
+    },
+    {
+      "label": "Learning"
+    }
+  ]
+}

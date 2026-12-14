@@ -1,0 +1,75 @@
+{
+  "title": "Illustrative percentage compositions across eight regional service site profiles",
+  "subtext": "Illustrative allocations retain supplied three-part totals; the triangle positions show compositions, never performance.",
+  "poles": [
+    "Customer service support",
+    "Product development team",
+    "Administration functions"
+  ],
+  "nodes": [
+    {
+      "label": "District 01 service desk",
+      "values": [
+        100,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "District 02 service desk",
+      "values": [
+        0,
+        100,
+        0
+      ]
+    },
+    {
+      "label": "District 03 service desk",
+      "values": [
+        0,
+        0,
+        100
+      ]
+    },
+    {
+      "label": "District 04 service desk",
+      "values": [
+        60,
+        20,
+        20
+      ]
+    },
+    {
+      "label": "District 05 service desk",
+      "values": [
+        20,
+        60,
+        20
+      ]
+    },
+    {
+      "label": "District 06 service desk",
+      "values": [
+        20,
+        20,
+        60
+      ]
+    },
+    {
+      "label": "District 07 service desk",
+      "values": [
+        40,
+        45,
+        15
+      ]
+    },
+    {
+      "label": "District 08 service desk",
+      "values": [
+        10,
+        35,
+        55
+      ]
+    }
+  ]
+}

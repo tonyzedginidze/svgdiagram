@@ -1,0 +1,130 @@
+{
+  "title": "Which deals are sitting too long?",
+  "subtext": "Illustrative open pipeline · one dot per opportunity, measured in days at its current stage",
+  "stages": [
+    {
+      "label": "Discovery",
+      "target": 14
+    },
+    {
+      "label": "Evaluation",
+      "target": 21
+    },
+    {
+      "label": "Negotiation",
+      "target": 12
+    }
+  ],
+  "rows": [
+    {
+      "label": "Rook",
+      "stage": "Discovery",
+      "days": 2
+    },
+    {
+      "label": "Copper",
+      "stage": "Discovery",
+      "days": 3
+    },
+    {
+      "label": "Tamar",
+      "stage": "Discovery",
+      "days": 4
+    },
+    {
+      "label": "Vantage",
+      "stage": "Discovery",
+      "days": 6
+    },
+    {
+      "label": "Cleo",
+      "stage": "Discovery",
+      "days": 7
+    },
+    {
+      "label": "Alba",
+      "stage": "Discovery",
+      "days": 7
+    },
+    {
+      "label": "Forge",
+      "stage": "Discovery",
+      "days": 9
+    },
+    {
+      "label": "Southbank",
+      "stage": "Discovery",
+      "days": 18
+    },
+    {
+      "label": "Junction",
+      "stage": "Evaluation",
+      "days": 6
+    },
+    {
+      "label": "Pala",
+      "stage": "Evaluation",
+      "days": 10
+    },
+    {
+      "label": "Dover",
+      "stage": "Evaluation",
+      "days": 12
+    },
+    {
+      "label": "Lime",
+      "stage": "Evaluation",
+      "days": 12
+    },
+    {
+      "label": "Arc",
+      "stage": "Evaluation",
+      "days": 14
+    },
+    {
+      "label": "Cedar",
+      "stage": "Evaluation",
+      "days": 21
+    },
+    {
+      "label": "Nera",
+      "stage": "Evaluation",
+      "days": 24
+    },
+    {
+      "label": "Beacon",
+      "stage": "Evaluation",
+      "days": 32
+    },
+    {
+      "label": "Loom",
+      "stage": "Negotiation",
+      "days": 3
+    },
+    {
+      "label": "Loft",
+      "stage": "Negotiation",
+      "days": 3
+    },
+    {
+      "label": "Gate",
+      "stage": "Negotiation",
+      "days": 6
+    },
+    {
+      "label": "Firma",
+      "stage": "Negotiation",
+      "days": 8
+    },
+    {
+      "label": "Keepsake",
+      "stage": "Negotiation",
+      "days": 13
+    },
+    {
+      "label": "Fieldstone",
+      "stage": "Negotiation",
+      "days": 19
+    }
+  ]
+}

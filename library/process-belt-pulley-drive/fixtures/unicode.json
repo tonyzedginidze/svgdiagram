@@ -1,0 +1,41 @@
+{
+  "title": "Déploiement à Zürich, Łódź et İzmir",
+  "subtext": "Vérifier les activités à Gdańsk et partager les résultats avec l’équipe de São Paulo",
+  "stages": [
+    {
+      "label": "Zürich",
+      "description": "Vérifier les écarts avec l’équipe de Zürich",
+      "icon": "tabler:magnet"
+    },
+    {
+      "label": "Łódź",
+      "description": "Valider les résultats avant le déploiement à Łódź",
+      "icon": "tabler:list-check"
+    },
+    {
+      "label": "İzmir",
+      "description": "Informer les équipes régionales de İzmir",
+      "icon": "tabler:presentation"
+    },
+    {
+      "label": "Gdańsk",
+      "description": "Préparer les données d’essai pour Gdańsk",
+      "icon": "tabler:file-text"
+    },
+    {
+      "label": "São Paulo",
+      "description": "Suivre les résultats et prévenir l’équipe à São Paulo",
+      "icon": "tabler:signature"
+    },
+    {
+      "label": "München",
+      "description": "Présenter les mesures d’adoption à München",
+      "icon": "tabler:award"
+    },
+    {
+      "label": "Kraków",
+      "description": "Partager les contrôles avec l’équipe de Kraków",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

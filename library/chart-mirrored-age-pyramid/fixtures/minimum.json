@@ -1,0 +1,75 @@
+{
+  "leftLabel": "A",
+  "rightLabel": "B",
+  "beforeLabel": "C",
+  "afterLabel": "D",
+  "unit": "employees",
+  "levels": [
+    {
+      "label": "E",
+      "left": {
+        "before": 64,
+        "after": 98
+      },
+      "right": {
+        "before": 41,
+        "after": 72
+      }
+    },
+    {
+      "label": "F",
+      "left": {
+        "before": 88,
+        "after": 112
+      },
+      "right": {
+        "before": 63,
+        "after": 84
+      }
+    },
+    {
+      "label": "G",
+      "left": {
+        "before": 116,
+        "after": 128
+      },
+      "right": {
+        "before": 92,
+        "after": 101
+      }
+    },
+    {
+      "label": "H",
+      "left": {
+        "before": 142,
+        "after": 139
+      },
+      "right": {
+        "before": 118,
+        "after": 126
+      }
+    },
+    {
+      "label": "I",
+      "left": {
+        "before": 168,
+        "after": 151
+      },
+      "right": {
+        "before": 146,
+        "after": 139
+      }
+    },
+    {
+      "label": "J",
+      "left": {
+        "before": 181,
+        "after": 164
+      },
+      "right": {
+        "before": 162,
+        "after": 148
+      }
+    }
+  ]
+}

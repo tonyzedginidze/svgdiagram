@@ -1,0 +1,21 @@
+{
+  "title": "Where 2026 revenue came from",
+  "subtext": "Annual recurring revenue by region, in US dollars",
+  "prefix": "$",
+  "suffix": "M",
+  "totalLabel": "Total revenue",
+  "segments": [
+    { "label": "North America", "value": 18.4 },
+    { "label": "Europe", "value": 9.6 },
+    { "label": "Asia Pacific", "value": 5.2 },
+    { "label": "Latin America", "value": 2.3 }
+  ],
+  "breakdownOf": "Europe",
+  "breakdown": [
+    { "label": "Germany", "value": 3.4 },
+    { "label": "United Kingdom", "value": 2.8 },
+    { "label": "France", "value": 1.9 },
+    { "label": "Nordics", "value": 1.0 },
+    { "label": "Rest of Europe", "value": 0.5 }
+  ]
+}

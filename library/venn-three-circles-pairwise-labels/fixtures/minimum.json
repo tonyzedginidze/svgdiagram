@@ -1,0 +1,19 @@
+{
+  "sets": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    },
+    {
+      "name": "C"
+    }
+  ],
+  "overlaps": {
+    "ab": "AB",
+    "bc": "BC",
+    "ac": "AC"
+  },
+  "center": "All"
+}

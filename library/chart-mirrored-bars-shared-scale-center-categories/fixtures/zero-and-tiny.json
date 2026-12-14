@@ -1,0 +1,23 @@
+{
+  "beforeLabel": "Previous",
+  "afterLabel": "Current",
+  "unit": "units",
+  "changes": [
+    {
+      "aspect": "Zero",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "aspect": "Small",
+      "before": 0.00001,
+      "after": 0.00002
+    },
+    {
+      "aspect": "Large",
+      "before": 1000000000,
+      "after": 1000000000
+    }
+  ],
+  "subtext": "Illustrative boundary observations; preserve the supplied values."
+}

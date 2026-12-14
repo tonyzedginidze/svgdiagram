@@ -1,0 +1,25 @@
+{
+  "title": "Connect the stack you already run",
+  "cards": [
+    {
+      "title": "PostgreSQL",
+      "description": "Replicate tables in real time with logical decoding and no extra agents.",
+      "icon": "thesvg-color:postgresql"
+    },
+    {
+      "title": "GitHub",
+      "description": "Open a pull request for every schema change and review it like code.",
+      "icon": "thesvg-color:github-light"
+    },
+    {
+      "title": "Slack",
+      "description": "Send alerts to the on-call channel with a link to the slow query.",
+      "icon": "thesvg-color:slack"
+    },
+    {
+      "title": "Stripe",
+      "description": "Sync payments and subscriptions into your warehouse every five minutes.",
+      "icon": "thesvg-color:stripe"
+    }
+  ]
+}

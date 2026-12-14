@@ -1,0 +1,26 @@
+{
+  "characteristics": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    },
+    {
+      "name": "C"
+    }
+  ],
+  "codes": [
+    {
+      "code": "S",
+      "label": "D",
+      "description": "E"
+    },
+    {
+      "code": "P",
+      "label": "F",
+      "description": "G"
+    }
+  ],
+  "correlations": []
+}

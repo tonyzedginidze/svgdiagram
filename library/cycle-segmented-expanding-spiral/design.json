@@ -1,0 +1,17 @@
+{
+  "id": "cycle-segmented-expanding-spiral",
+  "title": "Cycle · expanding segmented Archimedean spiral · central swirl core · flanking icon callouts",
+  "description": "A multi-turn expanding Archimedean spiral divided into six to ten radially segmented arc bands spiraling outward from a pinched central teardrop swirl, separated by uniform parallel spiral and radial gutters. Each curved segment carries directional bevel shading, an icon, and a stage numeral, paired with symmetrically flanked left and right callout columns using matching color-coded icon badges.",
+  "usageNote": "Use to show six to ten progressive, iterative, or expanding stages that build outward from a core foundation—such as product maturity journeys, market expansion phases, capability evolution, or iterative growth cycles. Segment arc lengths and widths are schematic and represent order, not quantitative amounts. Not for branching workflows, parallel tracks, or numeric comparisons.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-segmented-expanding-spiral.jsx",
+  "publication": {
+    "runId": "20261205T164443110Z-fd85fc3d909c",
+    "reviewId": "20261205T173146824Z-4d5a7d6016d2",
+    "draftSha256": "6d8258a78c7af4d0d629e86469f303a0e26004dc08919f209284f9e011e75e35",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Five pillars of revenue operations",
+  "subtext": "Core capabilities unified around one commercial operating hub",
+  "hub": {
+    "title": "RevOps core",
+    "description": "Shared governance, tooling, and metrics aligning marketing, sales, and customer success",
+    "icon": "tabler:share"
+  },
+  "segments": [
+    {
+      "title": "Pipeline visibility",
+      "description": "Unified stage definitions and forecast hygiene across every region",
+      "icon": "tabler:eye"
+    },
+    {
+      "title": "Pricing & quoting",
+      "description": "Standardized deal desk rules and automated approval workflows",
+      "icon": "tabler:coins"
+    },
+    {
+      "title": "Systems & tooling",
+      "description": "Integrated CRM, billing, and enrichment with one source of truth",
+      "icon": "tabler:tool"
+    },
+    {
+      "title": "Revenue analytics",
+      "description": "Cohort conversion, velocity, and retention dashboards for leaders",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Territory design",
+      "description": "Balanced account routing and quota capacity aligned to market potential",
+      "icon": "tabler:puzzle"
+    }
+  ]
+}

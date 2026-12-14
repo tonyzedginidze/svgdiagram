@@ -1,0 +1,17 @@
+{
+  "id": "cycle-isometric-phase-ring-radial-entry-exit-arrows",
+  "title": "Cycle · isometric phase ring · radial entry and exit arrows",
+  "description": "Three recurring phase sectors form one solid ring. A radial entry arrow touches the first phase, and a radial exit arrow leaves the second while the ring continues.",
+  "usageNote": "A material reuse cycle with new supply and disposal, reusable content with incoming briefs and retired material, or equipment use with acquisition and retirement. Exactly three recurring phases plus one entry and one exit; band widths are schematic, not measured flow.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-isometric-phase-ring-radial-entry-exit-arrows.jsx",
+  "publication": {
+    "runId": "20261101T103134532Z-b51a80fb0a07",
+    "reviewId": "20261101T104149845Z-5d2d74ac72f9",
+    "draftSha256": "42489cbd678ff4b143c585030620c32f57c9fd28b4c7342b18104542cb9bb417",
+    "fontId": "inter"
+  }
+}

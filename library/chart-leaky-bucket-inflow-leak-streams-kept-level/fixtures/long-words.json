@@ -1,0 +1,22 @@
+{
+  "title": "Illustrative customer retention",
+  "subtext": "Hypothetical signups and departures",
+  "suffix": "customers",
+  "capacityLabel": "Initial subscriptions",
+  "capacity": 500,
+  "remainingLabel": "Still subscribed",
+  "segments": [
+    {
+      "label": "Telecommunications",
+      "value": 50
+    },
+    {
+      "label": "Interoperability",
+      "value": 70
+    },
+    {
+      "label": "Incompatibilities",
+      "value": 30
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cycle-entry-rail-phase-ring",
+  "title": "Cycle · one-time entry rail · recurring phase ring",
+  "description": "A one-time entry rail flows into a separate recurring ring, preserving the distinction between setup and repeated work.",
+  "usageNote": "For service setup and delivery, customer activation and use, or community onboarding and participation. Entry steps occur once; only the ring repeats. Geometry does not encode time or completion.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-entry-rail-phase-ring.jsx",
+  "publication": {
+    "runId": "20261015T201113459Z-0c4fc14d8fc9",
+    "reviewId": "20261015T213707668Z-e39423d37feb",
+    "draftSha256": "636119dc21e2f9ef90605c19ec79905711416efef84df9151f10cba9962652e4",
+    "fontId": "inter"
+  }
+}

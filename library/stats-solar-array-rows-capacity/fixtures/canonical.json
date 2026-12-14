@@ -1,0 +1,16 @@
+{
+  "title": "Are our solar sites running at capacity?",
+  "subtext": "Capacity online against installed capacity at each site, 1 December",
+  "unit": "MW",
+  "unitValue": 5,
+  "valueLabel": "Online",
+  "remainingLabel": "Offline",
+  "utilizationLabel": "Running, rounded",
+  "resources": [
+    { "label": "Almería, Spain", "capacity": 40, "value": 35 },
+    { "label": "Kalgoorlie, Australia", "capacity": 60, "value": 45 },
+    { "label": "Tucson, Arizona", "capacity": 30, "value": 30 },
+    { "label": "Bhadla, India", "capacity": 75, "value": 50 },
+    { "label": "Atacama, Chile", "capacity": 50, "value": 40 }
+  ]
+}

@@ -1,0 +1,11 @@
+import React from "react";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { SweptRibbonBody, layoutSweptRibbon } from "./process-swept-ribbon-integrated-stage-fields.jsx";
+export const id="process-swept-ribbon-integrated-stage-fields";
+const stageFields={title:{type:'string',minLength:1,maxLength:22},description:{type:'string',minLength:1,maxLength:40}};
+export const responseSchema={type:'object',additionalProperties:false,properties:{...STABLE_RESPONSE_PROPERTIES,stages:{type:'array',minItems:3,maxItems:3,items:{type:'object',additionalProperties:false,properties:stageFields,required:Object.keys(stageFields)}}},required:['stages']};
+export const systemInstruction="Show three supplied phases as one rising swept ribbon. Useful for campaign preparation, learning sequences and service setup. stages contains exactly three records in supplied sequence, each with title up to 22 and description up to 40 characters. Large numbers show ordinal positions only. Retain repeated phase names as separate stages. One final tip indicates the end; there is no recurrence or branching. Rise, widths and areas are schematic, never quantities, progress, duration or improvement. Do not invent metrics or completion. "+presentationInstruction("that names the progression");
+export function validate(value){requireKnownFields(value,'parameters',responseSchema.properties);const stages=requireList(value.stages,'stages',{min:3,max:3}).map((stage,i)=>{const field=`stages[${i}]`;requireKnownFields(stage,field,stageFields);return{title:requiredText(stage.title,`${field}.title`,{max:22}),description:requiredText(stage.description,`${field}.description`,{max:40})};});return{...presentationText(value),stages};}
+export const options = { typography: DESIGN_STYLE_OPTIONS.typography };
+export function render(parameters, { measureText, options }){const layout=layoutSweptRibbon(parameters, measureText, options);return{body:React.createElement(SweptRibbonBody,{layout}),width:layout.width,height:layout.height,text:presentationText(parameters)};}
+export default{id,responseSchema,systemInstruction,options, validate,render};

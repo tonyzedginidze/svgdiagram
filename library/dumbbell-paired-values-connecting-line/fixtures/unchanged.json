@@ -1,0 +1,28 @@
+{
+  "title": "Satisfaction by channel",
+  "subtext": "Average rating out of ten, before and after the support redesign",
+  "beforeLabel": "Before",
+  "afterLabel": "After",
+  "changes": [
+    {
+      "aspect": "Phone",
+      "before": 7.5,
+      "after": 7.5
+    },
+    {
+      "aspect": "Chat",
+      "before": 6.2,
+      "after": 8.4
+    },
+    {
+      "aspect": "Email",
+      "before": 8.1,
+      "after": 7.3
+    },
+    {
+      "aspect": "Help center",
+      "before": 5.9,
+      "after": 5.9
+    }
+  ]
+}

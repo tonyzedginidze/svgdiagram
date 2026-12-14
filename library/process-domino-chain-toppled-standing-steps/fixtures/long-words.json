@@ -1,0 +1,23 @@
+{
+  "title": "Illustrative technology handover",
+  "doneLabel": "Completed",
+  "pendingLabel": "Upcoming",
+  "steps": [
+    {
+      "label": "Telecommunications",
+      "checked": true
+    },
+    {
+      "label": "Interconnectivity",
+      "checked": true
+    },
+    {
+      "label": "Electrification",
+      "checked": false
+    },
+    {
+      "label": "Infrastructure",
+      "checked": false
+    }
+  ]
+}

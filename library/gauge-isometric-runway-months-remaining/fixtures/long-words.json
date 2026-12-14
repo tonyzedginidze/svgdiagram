@@ -1,0 +1,35 @@
+{
+  "title": "Telekommunikationsnetz",
+  "subtext": "Telekommunikationsnetz",
+  "months": [
+    "Nov 26",
+    "Dec 26",
+    "Jan 27",
+    "Feb 27",
+    "Mar 27",
+    "Apr 27",
+    "May 27",
+    "Jun 27",
+    "Jul 27",
+    "Aug 27",
+    "Sep 27",
+    "Oct 27",
+    "Nov 27",
+    "Dec 27"
+  ],
+  "remainingLabel": "Telekommunikationsnetz",
+  "milestones": [
+    {
+      "label": "Telekommunikationsnetz",
+      "date": "Apr 27"
+    },
+    {
+      "label": "Qualitätsmanagement",
+      "date": "Aug 27"
+    },
+    {
+      "label": "Genehmigungsverfahren",
+      "date": "Nov 27"
+    }
+  ]
+}

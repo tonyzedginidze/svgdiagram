@@ -1,0 +1,105 @@
+{
+  "title": "Example launch milestones across product, data, identity and partner workstreams",
+  "subtext": "Illustrative milestones for four delivery streams across six named phases; each event retains its given stream and phase",
+  "laneLabel": "Delivery streams",
+  "lanes": [
+    "Web application delivery",
+    "Data platform operations",
+    "Identity access services",
+    "Partner support services"
+  ],
+  "periods": [
+    "Planning phase A",
+    "Planning phase B",
+    "Planning phase C",
+    "Planning phase D",
+    "Planning phase E",
+    "Planning phase F"
+  ],
+  "milestones": [
+    {
+      "lane": "Web application delivery",
+      "period": "Planning phase A",
+      "title": "Product prototype review session",
+      "description": "Product staff review the supplied prototype with invited testers",
+      "icon": "tabler:device-mobile"
+    },
+    {
+      "lane": "Web application delivery",
+      "period": "Planning phase A",
+      "title": "Customer workspace pilot release",
+      "description": "A pilot customer group receives access to shared workspace tools",
+      "icon": "tabler:layout-kanban"
+    },
+    {
+      "lane": "Web application delivery",
+      "period": "Planning phase A",
+      "title": "Offline editing feature released",
+      "description": "The client retains edits while disconnected and syncs on return.",
+      "icon": "tabler:wand"
+    },
+    {
+      "lane": "Data platform operations",
+      "period": "Planning phase B",
+      "title": "Shared database staging approved",
+      "description": "Database owners confirm the staging schema and migration process",
+      "icon": "thesvg-color:postgresql"
+    },
+    {
+      "lane": "Data platform operations",
+      "period": "Planning phase C",
+      "title": "Event delivery pipeline reviewed",
+      "description": "Event consumers review delivery contracts and retry instructions",
+      "icon": "tabler:server"
+    },
+    {
+      "lane": "Data platform operations",
+      "period": "Planning phase D",
+      "title": "Regional data retention reviewed",
+      "description": "Regional owners check retention settings for each stored dataset",
+      "icon": "tabler:cloud-computing"
+    },
+    {
+      "lane": "Identity access services",
+      "period": "Planning phase D",
+      "title": "Workspace access policy reviewed",
+      "description": "Access reviewers confirm who may read or change shared documents",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "lane": "Identity access services",
+      "period": "Planning phase E",
+      "title": "Account recovery checks approved",
+      "description": "Support staff exercise an account recovery check with test data.",
+      "icon": "tabler:lock"
+    },
+    {
+      "lane": "Identity access services",
+      "period": "Planning phase F",
+      "title": "Incident response drill complete",
+      "description": "Operations staff rehearse response tasks using a sample scenario",
+      "icon": "tabler:cpu"
+    },
+    {
+      "lane": "Partner support services",
+      "period": "Planning phase A",
+      "title": "Partner onboarding guide release",
+      "description": "Partners receive setup instructions and named technical contacts",
+      "icon": "thesvg-color:stripe"
+    },
+    {
+      "lane": "Partner support services",
+      "period": "Planning phase C",
+      "title": "Integration review forum started",
+      "description": "Integration owners discuss the documented interface requirements",
+      "icon": "tabler:rocket"
+    },
+    {
+      "lane": "Partner support services",
+      "period": "Planning phase F",
+      "title": "Partner support handoff complete",
+      "description": "Support teams receive ownership of agreed partner support queues",
+      "icon": "tabler:building"
+    }
+  ]
+}

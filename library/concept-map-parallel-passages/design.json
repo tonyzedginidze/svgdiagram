@@ -1,0 +1,17 @@
+{
+  "id": "concept-map-parallel-passages",
+  "title": "Concept map · two paths between shared endpoints",
+  "description": "Two parallel paths leave one source and converge at one outcome. Each passage has its own intermediate concept and two directed linking phrases.",
+  "usageNote": "Use for a four-concept diamond with exactly two routes from source to outcome.",
+  "categories": [
+    "mind-map",
+    "framework"
+  ],
+  "sourceFile": "concept-map-parallel-passages.jsx",
+  "publication": {
+    "runId": "20261127T211227418Z-0998511e9c13",
+    "reviewId": "20261127T213344350Z-ab8080aefe1d",
+    "draftSha256": "0cae00c78e2e127c1aa218faa8d2ab64dd1e18a374c5fe53f9ac10f69537c084",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Acceptées",
+  "remainingLabel": "En attente",
+  "rows": [
+    {
+      "label": "Évry",
+      "value": 4,
+      "denominator": 8
+    },
+    {
+      "label": "Zürich",
+      "value": 7,
+      "denominator": 7
+    },
+    {
+      "label": "İzmir",
+      "value": 2,
+      "denominator": 6
+    }
+  ],
+  "unit": "demandes traitées"
+}

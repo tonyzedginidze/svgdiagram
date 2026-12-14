@@ -1,0 +1,47 @@
+{
+  "title": "Telekommunikationsnetz",
+  "subtext": "Telekommunikationsnetz",
+  "center": "Telekommunikationsnetz",
+  "phases": [
+    {
+      "label": "Qualitätsmanagement"
+    },
+    {
+      "label": "Infrastrukturplanung"
+    }
+  ],
+  "stages": [
+    {
+      "label": "Qualitätsmanagement",
+      "description": "Telekommunikationsnetz"
+    },
+    {
+      "label": "Infrastrukturplanung",
+      "description": "Qualitätsmanagement"
+    },
+    {
+      "label": "Informationssystem",
+      "description": "Genehmigungsverfahren"
+    },
+    {
+      "label": "Genehmigungsverfahren",
+      "description": "Infrastrukturplanung"
+    },
+    {
+      "label": "Zuständigkeitsbereich",
+      "description": "Informationssystem"
+    },
+    {
+      "label": "Telekommunikationsnetz",
+      "description": "Zuständigkeitsbereich"
+    },
+    {
+      "label": "Donaudampfschifffahrt",
+      "description": "Donaudampfschifffahrt"
+    },
+    {
+      "label": "Öffentlichkeitsarbeit",
+      "description": "Öffentlichkeitsarbeit"
+    }
+  ]
+}

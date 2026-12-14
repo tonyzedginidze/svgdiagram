@@ -1,0 +1,36 @@
+{
+  "roof": {
+    "title": "A"
+  },
+  "hub": {
+    "title": "B"
+  },
+  "left": {
+    "foundation": {
+      "title": "C",
+      "description": "c"
+    },
+    "components": [
+      {
+        "title": "D"
+      },
+      {
+        "title": "E"
+      }
+    ]
+  },
+  "right": {
+    "foundation": {
+      "title": "F",
+      "description": "f"
+    },
+    "components": [
+      {
+        "title": "G"
+      },
+      {
+        "title": "H"
+      }
+    ]
+  }
+}

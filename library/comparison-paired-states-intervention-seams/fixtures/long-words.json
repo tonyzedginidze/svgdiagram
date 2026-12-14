@@ -1,0 +1,27 @@
+{
+  "title": "Customer-onboarding redesign for self-service-subscription accounts",
+  "subtext": "Illustrative proposal · proposed states",
+  "beforeLabel": "Current onboarding",
+  "center": "Proposed intervention",
+  "afterLabel": "Proposed onboarding",
+  "rows": [
+    {
+      "aspect": "Identity-verification",
+      "before": "Identity-verification via support.example.com/verification-requests",
+      "title": "Automated-verification-handoff",
+      "after": "Verification completes inside the self-service-onboarding-workflow"
+    },
+    {
+      "aspect": "Workspace-provisioning",
+      "before": "Workspace-provisioning waits on infrastructure/operations tickets",
+      "title": "Template-based-provisioning",
+      "after": "Pre-approved workspace-templates provision accounts immediately"
+    },
+    {
+      "aspect": "Datenschutzerklärung",
+      "before": "Datenschutzerklärungsbestätigung happens by email after signup",
+      "title": "Inline-consent-confirmation",
+      "after": "Consent is captured within the registration form itself"
+    }
+  ]
+}

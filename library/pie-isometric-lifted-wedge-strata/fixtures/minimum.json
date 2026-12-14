@@ -1,0 +1,27 @@
+{
+  "segments": [
+    {
+      "label": "A",
+      "value": 10
+    },
+    {
+      "label": "B",
+      "value": 41
+    },
+    {
+      "label": "C",
+      "value": 49
+    }
+  ],
+  "breakdownOf": "A",
+  "breakdown": [
+    {
+      "label": "X",
+      "value": 9.9
+    },
+    {
+      "label": "Y",
+      "value": 0.1
+    }
+  ]
+}

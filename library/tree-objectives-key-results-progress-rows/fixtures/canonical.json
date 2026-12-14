@@ -1,0 +1,20 @@
+{
+  "title": "Lumen growth team OKRs · Q3",
+  "subtext": "Fictional scheduling company, week 9 of 13",
+  "goal": "Become the default scheduling tool for small clinics",
+  "objectives": [
+    { "title": "Win more self-serve trials" },
+    { "title": "Grow revenue from existing clinics" },
+    { "title": "Make onboarding effortless" }
+  ],
+  "keyResults": [
+    { "group": "Win more self-serve trials", "label": "Grow weekly trial signups", "start": 420, "value": 610, "target": 700, "status": "On track", "tone": "positive" },
+    { "group": "Win more self-serve trials", "label": "Raise trial-to-paid conversion", "start": 8.5, "value": 9.2, "target": 12, "suffix": "%", "status": "At risk", "tone": "warning" },
+    { "group": "Win more self-serve trials", "label": "Cut median time to first booking", "start": 3.5, "value": 2, "target": 1.5, "suffix": "days", "status": "On track", "tone": "positive" },
+    { "group": "Grow revenue from existing clinics", "label": "Lift net revenue retention", "start": 104, "value": 109, "target": 115, "suffix": "%", "status": "On track", "tone": "positive" },
+    { "group": "Grow revenue from existing clinics", "label": "Sign multi-location accounts", "start": 0, "value": 14, "target": 25, "status": "At risk", "tone": "warning" },
+    { "group": "Make onboarding effortless", "label": "Raise onboarding NPS", "start": 31, "value": 34, "target": 50, "status": "Off track", "tone": "negative" },
+    { "group": "Make onboarding effortless", "label": "Cut support tickets per new clinic", "start": 4.2, "value": 3.1, "target": 2, "status": "At risk", "tone": "warning" },
+    { "group": "Make onboarding effortless", "label": "Ship guided setup to every plan", "start": 0, "value": 100, "target": 100, "suffix": "%", "status": "Done", "tone": "positive" }
+  ]
+}

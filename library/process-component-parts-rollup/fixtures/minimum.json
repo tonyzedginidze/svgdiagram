@@ -1,0 +1,50 @@
+{
+  "assemblies": [
+    {
+      "id": "a",
+      "name": "A",
+      "quantity": 1
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "quantity": 1
+    }
+  ],
+  "parts": [
+    {
+      "id": "a",
+      "name": "A"
+    },
+    {
+      "id": "b",
+      "name": "B"
+    },
+    {
+      "id": "c",
+      "name": "C"
+    }
+  ],
+  "componentUses": [
+    {
+      "assemblyId": "a",
+      "partId": "a",
+      "quantity": 1
+    },
+    {
+      "assemblyId": "a",
+      "partId": "b",
+      "quantity": 1
+    },
+    {
+      "assemblyId": "b",
+      "partId": "b",
+      "quantity": 1
+    },
+    {
+      "assemblyId": "b",
+      "partId": "c",
+      "quantity": 1
+    }
+  ]
+}

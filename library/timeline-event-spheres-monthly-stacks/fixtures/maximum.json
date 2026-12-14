@@ -1,0 +1,149 @@
+{
+  "title": "Monthly cost of service disruptions across five regions in North America in 2026",
+  "subtext": "Example figures from the modeling exercise. The estimates are provided here for discussion at the next planning meeting.",
+  "valueLabel": "EU customers affected operations",
+  "totalLabel": "Managed customers affected per month",
+  "prefix": "USD",
+  "suffix": "per contract",
+  "months": [
+    {
+      "start": "2026-01-01",
+      "label": "Jan. 2026"
+    },
+    {
+      "start": "2026-02-01",
+      "label": "Feb. 2026"
+    },
+    {
+      "start": "2026-03-01",
+      "label": "Mar. 2026"
+    },
+    {
+      "start": "2026-04-01",
+      "label": "Apr. 2026"
+    },
+    {
+      "start": "2026-05-01",
+      "label": "May, 2026"
+    },
+    {
+      "start": "2026-06-01",
+      "label": "Jun. 2026"
+    },
+    {
+      "start": "2026-07-01",
+      "label": "Jul. 2026"
+    },
+    {
+      "start": "2026-08-01",
+      "label": "Aug. 2026"
+    },
+    {
+      "start": "2026-09-01",
+      "label": "Sep. 2026"
+    },
+    {
+      "start": "2026-10-01",
+      "label": "Oct. 2026"
+    },
+    {
+      "start": "2026-11-01",
+      "label": "Nov. 2026"
+    },
+    {
+      "start": "2026-12-01",
+      "label": "Dec. 2026"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Operational outage"
+    },
+    {
+      "name": "Slowdown workforce"
+    },
+    {
+      "name": "Billing error desk"
+    },
+    {
+      "name": "Security workforce"
+    },
+    {
+      "name": "Planning Outage QA"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-01-01",
+      "label": "Login outage workforce",
+      "group": "Operational outage",
+      "value": 4200
+    },
+    {
+      "date": "2026-02-01",
+      "label": "Search slowdown review",
+      "group": "Slowdown workforce",
+      "value": 1800
+    },
+    {
+      "date": "2026-03-01",
+      "label": "Double charges records",
+      "group": "Billing error desk",
+      "value": 650
+    },
+    {
+      "date": "2026-04-01",
+      "label": "EU region outage owner",
+      "group": "Security workforce",
+      "value": 12400
+    },
+    {
+      "date": "2026-05-01",
+      "label": "Webhook delays records",
+      "group": "Planning Outage QA",
+      "value": 2600
+    },
+    {
+      "date": "2026-06-01",
+      "label": "Leaked API token owner",
+      "group": "Operational outage",
+      "value": 300
+    },
+    {
+      "date": "2026-07-01",
+      "label": "Payments outage review",
+      "group": "Slowdown workforce",
+      "value": 7800
+    },
+    {
+      "date": "2026-08-01",
+      "label": "Report delays approval",
+      "group": "Billing error desk",
+      "value": 1100
+    },
+    {
+      "date": "2026-09-01",
+      "label": "Tax miscalculation log",
+      "group": "Security workforce",
+      "value": 2300
+    },
+    {
+      "date": "2026-10-01",
+      "label": "Mobile app outage desk",
+      "group": "Planning Outage QA",
+      "value": 3500
+    },
+    {
+      "date": "2026-11-01",
+      "label": "Launch Login outage QA",
+      "group": "Operational outage",
+      "value": 4200
+    },
+    {
+      "date": "2026-12-01",
+      "label": "Operations Search desk",
+      "group": "Slowdown workforce",
+      "value": 1800
+    }
+  ]
+}

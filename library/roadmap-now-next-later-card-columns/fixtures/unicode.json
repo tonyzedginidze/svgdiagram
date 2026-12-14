@@ -1,0 +1,28 @@
+{
+  "title": "Fahrplan für Zürich, Łódź und İzmir",
+  "subtext": "Priorités · été 2026 · Ingénierie",
+  "notes": {
+    "now": "Été 2026",
+    "next": "Hiver 2026",
+    "later": "Année 2027"
+  },
+  "items": [
+    {
+      "horizon": "now",
+      "title": "Brückenprüfung in Zürich",
+      "description": "Gutachten von Ingenieurin Müller",
+      "status": "Läuft",
+      "tone": "positive"
+    },
+    {
+      "horizon": "next",
+      "title": "Stahlträger für Łódź",
+      "description": "Geliefert aus Kraków und Gdańsk"
+    },
+    {
+      "horizon": "later",
+      "title": "Kabel für İzmir",
+      "description": "Câbles étudiés à Genève, région Égée"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Prévisions de contrats à Zürich et Łódź",
+  "subtext": "Exemple hypothétique · engagements supplémentaires et commandes signées",
+  "unit": "zł prévus",
+  "rows": [
+    {
+      "label": "T1 · Zürich",
+      "booked": 4.1,
+      "committed": 2.3,
+      "target": 7.2
+    },
+    {
+      "label": "T2 · Łódź",
+      "booked": 6.3,
+      "committed": 3.5,
+      "target": 8.4
+    },
+    {
+      "label": "T3 · İzmir",
+      "booked": 5.25,
+      "committed": 1.75,
+      "target": 7
+    }
+  ]
+}

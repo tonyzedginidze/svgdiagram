@@ -1,0 +1,20 @@
+{
+  "title": "New shares dilute ownership without changing existing counts",
+  "subtext": "Illustrative single-class issuance · 25,000 newly issued shares",
+  "holders": [
+    {
+      "name": "Founders",
+      "shares": 60000
+    },
+    {
+      "name": "Early investors",
+      "shares": 30000
+    },
+    {
+      "name": "Team trust",
+      "shares": 10000
+    }
+  ],
+  "newHolder": "New investor",
+  "issuedShares": 25000
+}

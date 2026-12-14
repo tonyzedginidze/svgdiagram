@@ -1,0 +1,36 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Illustrative five-quarter plan for a regional sales team",
+  "steps": [
+    {
+      "label": "Review results by region",
+      "description": "Review operating costs with the partner teams and regional leads",
+      "date": "Q1 2027"
+    },
+    {
+      "label": "Review partner readiness",
+      "description": "Track project outcomes with the partner teams and regional leads",
+      "date": "Q2 2027"
+    },
+    {
+      "label": "Review decision criteria",
+      "description": "Track product feedback with the partner teams and regional leads",
+      "date": "Q3 2027"
+    },
+    {
+      "label": "Track outcomes by region",
+      "description": "Track quality requirements before the team commits its resources",
+      "date": "Q4 2027"
+    },
+    {
+      "label": "Track the plan by region",
+      "description": "Record operating costs with the partner teams and regional leads",
+      "date": "Q1 2028"
+    },
+    {
+      "label": "Track milestone evidence",
+      "description": "Confirm delivery dates with the partner teams and regional leads",
+      "date": "Q1 2027"
+    }
+  ]
+}

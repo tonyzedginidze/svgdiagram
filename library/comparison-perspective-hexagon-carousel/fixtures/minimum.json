@@ -1,0 +1,19 @@
+{
+  "hero": {
+    "title": "A",
+    "description": "B",
+    "icon": "tabler:users-group"
+  },
+  "cards": [
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "E",
+      "description": "F",
+      "icon": "tabler:puzzle"
+    }
+  ]
+}

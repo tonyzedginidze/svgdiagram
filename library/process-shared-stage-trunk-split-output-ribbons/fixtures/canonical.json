@@ -1,0 +1,14 @@
+{
+  "title": "Prepare once, publish in several forms",
+  "subtext": "Illustrative workflow · ribbon widths are schematic",
+  "stages": [
+    { "title": "Research", "description": "Gather source material" },
+    { "title": "Review", "description": "Check the facts" },
+    { "title": "Approve", "description": "Agree the core story" }
+  ],
+  "outputs": [
+    { "title": "Article", "description": "Explain the full story" },
+    { "title": "Social post", "description": "Share the key idea" },
+    { "title": "Sales brief", "description": "Support the conversation" }
+  ]
+}

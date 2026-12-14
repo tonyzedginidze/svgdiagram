@@ -1,0 +1,52 @@
+{
+  "title": "How dependent Northwind Components has become on eight annual contracts",
+  "subtext": "Annual billed revenue is shown in millions. The state of each strand indicates whether the contract still provides",
+  "subject": {
+    "title": "Northwind Industrial Components"
+  },
+  "supports": [
+    {
+      "label": "Halvorsen Retail Group",
+      "value": 22.5,
+      "status": "held"
+    },
+    {
+      "label": "Castell Pharma Research",
+      "value": 15,
+      "status": "held"
+    },
+    {
+      "label": "Oakridge Logistics Ltd",
+      "value": 12,
+      "status": "at risk"
+    },
+    {
+      "label": "Meridian Health Network",
+      "value": 9.5,
+      "status": "held"
+    },
+    {
+      "label": "Brightline Foods Group",
+      "value": 6.25,
+      "status": "lost"
+    },
+    {
+      "label": "Pell & Daughters Trading",
+      "value": 4,
+      "status": "lost"
+    },
+    {
+      "label": "Monarch Agricultural Co",
+      "value": 3.8,
+      "status": "held"
+    },
+    {
+      "label": "Aster Partners Holdings",
+      "value": 1.95,
+      "status": "held"
+    }
+  ],
+  "valueLabel": "Recurring annual revenue",
+  "prefix": "USD",
+  "suffix": "millions"
+}

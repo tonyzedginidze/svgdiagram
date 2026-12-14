@@ -1,0 +1,36 @@
+{
+  "title": "Illustrative transfer throughput along a seven-stage intermodal export operation",
+  "subtext": "The fictional transfer chain compares each stage on the same throughput basis. Two stages share the lowest weekly rates.",
+  "valueLabel": "Weekly parcel transfer limit",
+  "unit": "parcels / week",
+  "stages": [
+    {
+      "label": "Inbound train handling",
+      "value": 1000000000
+    },
+    {
+      "label": "Dockside receipt check",
+      "value": 525000000
+    },
+    {
+      "label": "Warehouse pallet sorts",
+      "value": 125000000
+    },
+    {
+      "label": "Bonded storage receipt",
+      "value": 387500000
+    },
+    {
+      "label": "Send to outbound depot",
+      "value": 625000000
+    },
+    {
+      "label": "Outbound parcel checks",
+      "value": 125000000
+    },
+    {
+      "label": "Final dispatch loading",
+      "value": 650000000
+    }
+  ]
+}

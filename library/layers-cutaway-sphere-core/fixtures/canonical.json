@@ -1,0 +1,11 @@
+{
+  "title": "How our brand is built from the core out",
+  "subtext": "Five layers, from what customers see to what never changes",
+  "layers": [
+    { "title": "Products and services", "description": "The apps, plans and support customers buy and use every day" },
+    { "title": "Experience", "description": "Onboarding, design and service standards that shape every touchpoint" },
+    { "title": "Practices", "description": "Weekly releases, open roadmaps and customer reviews in every team" },
+    { "title": "Beliefs", "description": "Simple beats clever, and customers should own their data" },
+    { "title": "Purpose", "description": "Help small businesses run with the tools large companies have" }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "title": "Product summit workshop programme: illustrative sessions across a weeklong event",
+  "subtext": "Twenty illustrative sessions arranged across seven days and twelve named slots, with breaks left open between workshops.",
+  "periods": [
+    "Workshop Mon",
+    "Workshop Tue",
+    "Workshop Wed",
+    "Workshop Thu",
+    "Workshop Fri",
+    "Workshop Sat",
+    "Workshop Sun"
+  ],
+  "slots": [
+    "Session 01",
+    "Session 02",
+    "Session 03",
+    "Session 04",
+    "Session 05",
+    "Session 06",
+    "Session 07",
+    "Session 08",
+    "Session 09",
+    "Session 10",
+    "Session 11",
+    "Session 12"
+  ],
+  "events": [
+    {
+      "label": "Product discovery with customers",
+      "column": 0,
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "Interview practice in groups",
+      "column": 0,
+      "start": 3,
+      "end": 4
+    },
+    {
+      "label": "Research synthesis and planning",
+      "column": 0,
+      "start": 7,
+      "end": 9
+    },
+    {
+      "label": "Journey mapping with teams",
+      "column": 1,
+      "start": 0,
+      "end": 0
+    },
+    {
+      "label": "Service design for partner teams",
+      "column": 1,
+      "start": 2,
+      "end": 4
+    },
+    {
+      "label": "Prototype critique and revisions",
+      "column": 1,
+      "start": 8,
+      "end": 11
+    },
+    {
+      "label": "Accessible interface design",
+      "column": 2,
+      "start": 1,
+      "end": 2
+    },
+    {
+      "label": "Usability testing with users",
+      "column": 2,
+      "start": 5,
+      "end": 5
+    },
+    {
+      "label": "Design systems for product teams",
+      "column": 2,
+      "start": 7,
+      "end": 8
+    },
+    {
+      "label": "API design and integration plans",
+      "column": 3,
+      "start": 0,
+      "end": 2
+    },
+    {
+      "label": "Migration planning and tradeoffs",
+      "column": 3,
+      "start": 4,
+      "end": 4
+    },
+    {
+      "label": "Release preparation and handoffs",
+      "column": 3,
+      "start": 6,
+      "end": 9
+    },
+    {
+      "label": "Monitoring and incident review",
+      "column": 4,
+      "start": 1,
+      "end": 1
+    },
+    {
+      "label": "Security and privacy by design",
+      "column": 4,
+      "start": 3,
+      "end": 5
+    },
+    {
+      "label": "Data retention and consent flows",
+      "column": 4,
+      "start": 10,
+      "end": 11
+    },
+    {
+      "label": "Onboarding for customer success",
+      "column": 5,
+      "start": 2,
+      "end": 3
+    },
+    {
+      "label": "Support escalation and ownership",
+      "column": 5,
+      "start": 6,
+      "end": 8
+    },
+    {
+      "label": "Documentation for product teams",
+      "column": 5,
+      "start": 9,
+      "end": 9
+    },
+    {
+      "label": "Roadmap questions and discussion",
+      "column": 6,
+      "start": 0,
+      "end": 0
+    },
+    {
+      "label": "Closing reflections and feedback",
+      "column": 6,
+      "start": 5,
+      "end": 7
+    }
+  ]
+}

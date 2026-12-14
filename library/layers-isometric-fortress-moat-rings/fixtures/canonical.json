@@ -1,0 +1,12 @@
+{
+  "title": "What protects our payroll platform's lead",
+  "subtext": "Competitive moat, from the core advantage outward",
+  "hub": { "title": "Payroll compliance engine", "description": "Tax rules for 48 countries, kept current by our in-house legal team" },
+  "rings": [
+    { "title": "Proprietary payroll data", "description": "Ten years of filings that train our error checks and salary benchmarks" },
+    { "title": "Switching costs", "description": "Moving payroll mid-year means re-running filings and retraining HR staff" },
+    { "title": "Network effects", "description": "Every accounting firm on the platform brings its whole client book" },
+    { "title": "Regulatory licenses", "description": "Payment licenses in the EU and UK that take new entrants two years" },
+    { "title": "Brand trust", "description": "Payroll is never late: the promise finance teams recommend us for" }
+  ]
+}

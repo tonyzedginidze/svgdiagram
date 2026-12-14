@@ -1,0 +1,22 @@
+{
+  "title": "Évolution de l’abonnement à Zürich",
+  "subtext": "Exemple fictif · mêmes unités pour les mouvements et les soldes",
+  "unit": "francs suisses",
+  "beforeLabel": "Début à Łódź",
+  "afterLabel": "Clôture à İzmir",
+  "start": 22,
+  "rows": [
+    {
+      "label": "Réactivation du réseau",
+      "delta": 1.2
+    },
+    {
+      "label": "Élargissement du périmètre",
+      "delta": 0.45
+    },
+    {
+      "label": "Départ du client échu",
+      "delta": -1.7
+    }
+  ]
+}

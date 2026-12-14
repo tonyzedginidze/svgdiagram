@@ -1,0 +1,37 @@
+{
+  "title": "Approved long haul shipping routes by operating area for the new delivery season",
+  "subtext": "The fictional network compares approved routes across six operating areas as new carrier schedules go into effect today.",
+  "unit": "One approved transport route",
+  "bars": [
+    {
+      "label": "Eastern shipping lanes",
+      "description": "Allocations cover routes across the region's three largest ports",
+      "count": 10
+    },
+    {
+      "label": "Regional carrier paths",
+      "description": "Delivery windows open once the morning cross dock crew signs out",
+      "count": 8
+    },
+    {
+      "label": "Midwest shipping lanes",
+      "description": "Most approved lanes bypass construction on the central motorway.",
+      "count": 6
+    },
+    {
+      "label": "Northern depot network",
+      "description": "Operators use the newly expanded rail siding by the city airport",
+      "count": 9
+    },
+    {
+      "label": "Seaport transfer lanes",
+      "description": "Each route has space reserved for refrigerated cargo at the port",
+      "count": 4
+    },
+    {
+      "label": "Western rail terminals",
+      "description": "The final connection opens when the warehouse annex is complete.",
+      "count": 1
+    }
+  ]
+}

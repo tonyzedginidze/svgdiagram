@@ -1,0 +1,17 @@
+{
+  "id": "timeline-working-day-countdown-calendar",
+  "title": "Working-day deadline · synchronized week plates · calendar comparison",
+  "description": "One receipt starts two service calendars on the same week grid. Numbered tracks count eligible working dates and skip explicitly closed dates.",
+  "usageNote": "Use for a short operational service promise under a supplied Monday-through-Sunday calendar. All weekdays and date exceptions are explicit.",
+  "categories": [
+    "timeline",
+    "comparison"
+  ],
+  "sourceFile": "timeline-working-day-countdown-calendar.jsx",
+  "publication": {
+    "runId": "20261127T230826893Z-84495c530dad",
+    "reviewId": "20261127T231824888Z-64334b0787a4",
+    "draftSha256": "c7d736b14badc9f9a14baef4a425aef33cd3501e3860249b0b5b7dd47e1d9e98",
+    "fontId": "inter"
+  }
+}

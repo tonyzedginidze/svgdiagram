@@ -1,0 +1,64 @@
+{
+  "title": "Which customers each plan captures à Liège",
+  "subtext": "Illustrative survey of 260 prospects' monthly willingness to pay à São Paulo",
+  "label": "Monthly willingness to pay à Genève",
+  "prefix": "€",
+  "countLabel": "Tromsø",
+  "uncapturedLabel": "Priced out à Tromsø",
+  "bins": [
+    {
+      "start": 0,
+      "end": 10,
+      "count": 18
+    },
+    {
+      "start": 10,
+      "end": 20,
+      "count": 34
+    },
+    {
+      "start": 20,
+      "end": 30,
+      "count": 46
+    },
+    {
+      "start": 30,
+      "end": 40,
+      "count": 52
+    },
+    {
+      "start": 40,
+      "end": 50,
+      "count": 38
+    },
+    {
+      "start": 50,
+      "end": 60,
+      "count": 30
+    },
+    {
+      "start": 60,
+      "end": 70,
+      "count": 26
+    },
+    {
+      "start": 70,
+      "end": 80,
+      "count": 16
+    }
+  ],
+  "tiers": [
+    {
+      "name": "Wrocław",
+      "price": 20
+    },
+    {
+      "name": "Team à São Paulo",
+      "price": 40
+    },
+    {
+      "name": "Córdoba",
+      "price": 60
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Łódź Shared development",
+  "subtext": "Łódź Shared improvement",
+  "hub": {
+    "label": "Łódź Shared planning",
+    "icon": "tabler:database"
+  },
+  "cells": [
+    {
+      "row": 0,
+      "column": 4,
+      "label": "Łódź Shared delivery",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "label": "Łódź Shared practice",
+      "icon": "tabler:users-group"
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "label": "Łódź Shared learning",
+      "icon": "tabler:fingerprint"
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "label": "Łódź Shared guidance",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "label": "Łódź Shared feedback",
+      "icon": "tabler:sparkles"
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "label": "Łódź Shared research",
+      "icon": "tabler:lock"
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "label": "Łódź Shared capacity",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "label": "Łódź Practical needs",
+      "icon": "tabler:mail"
+    }
+  ]
+}

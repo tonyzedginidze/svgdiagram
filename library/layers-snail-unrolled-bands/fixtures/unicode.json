@@ -1,0 +1,41 @@
+{
+  "title": "Déploiement à Zürich, Łódź et İzmir",
+  "subtext": "Vérifier les activités à Gdańsk et partager les résultats avec l’équipe de São Paulo",
+  "levels": [
+    {
+      "title": "Zürich",
+      "description": "Vérifier le déploiement à Zürich",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Łódź",
+      "description": "Vérifier le déploiement à Łódź",
+      "icon": "tabler:file-dollar"
+    },
+    {
+      "title": "İzmir",
+      "description": "Vérifier le déploiement à İzmir",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Gdańsk",
+      "description": "Vérifier le déploiement à Gdańsk",
+      "icon": "tabler:flask"
+    },
+    {
+      "title": "São Paulo",
+      "description": "Vérifier le déploiement à São Paulo",
+      "icon": "tabler:map-pin"
+    },
+    {
+      "title": "München",
+      "description": "Vérifier le déploiement à München",
+      "icon": "tabler:building"
+    },
+    {
+      "title": "Kraków",
+      "description": "Vérifier le déploiement à Kraków",
+      "icon": "tabler:world"
+    }
+  ]
+}

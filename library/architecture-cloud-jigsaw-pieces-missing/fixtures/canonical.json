@@ -1,0 +1,13 @@
+{
+  "title": "Cloud landing zone: one piece still missing",
+  "subtext": "Illustrative readiness review before the first migration wave",
+  "placedLabel": "In place",
+  "missingLabel": "Missing",
+  "components": [
+    { "title": "Identity and access", "description": "Single sign-on, roles and least-privilege policies for every account", "icon": "tabler:lock", "placed": true },
+    { "title": "Network backbone", "description": "Hub-and-spoke VPCs, private links and a shared egress firewall", "icon": "tabler:network", "placed": true },
+    { "title": "Cost controls", "description": "Budgets, tagging rules and alerts per team and environment", "icon": "tabler:receipt", "placed": true },
+    { "title": "Container platform", "description": "Managed Kubernetes clusters with a golden deployment path", "icon": "tabler:server", "placed": true },
+    { "title": "Disaster recovery", "description": "Cross-region backups and a tested failover runbook", "icon": "tabler:refresh-alert", "placed": false }
+  ]
+}

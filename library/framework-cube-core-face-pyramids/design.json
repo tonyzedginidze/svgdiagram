@@ -1,0 +1,17 @@
+{
+  "id": "framework-cube-core-face-pyramids",
+  "title": "Framework · isometric core cube · square pyramid rising from each face · leadered icon labels in two columns",
+  "description": "One isometric cube stands for the core, and a square pyramid rises from the middle of each of its faces, one per component: the top and front faces for three, the four side faces for four, the top and all four sides for five. Every facet is shaded by one shared light and nearer pyramids cover farther ones. A leader runs from each pyramid's apex to an icon label in a column on either side, and the core's label sits under the cube on a leader from its front edge.",
+  "usageNote": "Use for one core with three to five components that extend it: a platform and the products built on it, a shared service and the teams it equips, a brand and its sub-brands, a mission and its programmes. Pyramids are equal and schematic, so they carry no value, rank or order; the drawing says so in a note. Not for quantities, sequences, hierarchies or more than five components.",
+  "categories": [
+    "framework",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "framework-cube-core-face-pyramids.jsx",
+  "publication": {
+    "runId": "20261128T211457830Z-6e1c13149d56",
+    "reviewId": "20261128T212211800Z-2923bc7bf282",
+    "draftSha256": "359e51e2021a130a15a6737b4df9c1be5081ad1d7905b71eee3775c5b5147668",
+    "fontId": "inter"
+  }
+}

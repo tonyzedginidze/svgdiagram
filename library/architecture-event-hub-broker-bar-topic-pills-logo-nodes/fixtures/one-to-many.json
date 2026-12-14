@@ -1,0 +1,48 @@
+{
+  "title": "Webhook fan-out",
+  "hub": {
+    "label": "Webhook gateway",
+    "description": "Signed, retried deliveries",
+    "icon": "tabler:webhook"
+  },
+  "producers": [
+    {
+      "label": "Stripe",
+      "description": "Payment events",
+      "icon": "thesvg-color:stripe",
+      "topic": "invoice.paid"
+    }
+  ],
+  "consumers": [
+    {
+      "label": "Subscription service",
+      "description": "Renews plans",
+      "icon": "tabler:refresh",
+      "topic": "invoice.paid"
+    },
+    {
+      "label": "Accounting sync",
+      "description": "Ledger entries",
+      "icon": "tabler:calculator",
+      "topic": "invoice.paid"
+    },
+    {
+      "label": "Customer emails",
+      "description": "Receipts",
+      "icon": "tabler:mail",
+      "topic": "invoice.paid"
+    },
+    {
+      "label": "Slack alerts",
+      "description": "Finance channel",
+      "icon": "thesvg-color:slack",
+      "topic": "invoice.paid"
+    },
+    {
+      "label": "Audit log",
+      "description": "Immutable record",
+      "icon": "tabler:history",
+      "topic": "invoice.paid"
+    }
+  ]
+}

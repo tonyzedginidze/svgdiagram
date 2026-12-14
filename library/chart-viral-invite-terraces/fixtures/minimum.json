@@ -1,0 +1,15 @@
+{
+  "unit": "A",
+  "markValue": 1,
+  "total": 1,
+  "rounds": [
+    {
+      "value": 1,
+      "inviteCount": 1
+    },
+    {
+      "value": 1,
+      "inviteCount": 1
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-dimensional-total-branch-selected-subdivision",
+  "title": "Allocation tree · one whole · selected branch subdivision",
+  "description": "One substantial front-facing solid splits a derived whole into two to four exact amount-thickness branches. Only the selected parent continues into its two to four actual sub-parts; unexpanded leaves end early, preserving unequal-depth ownership in one coherent silhouette.",
+  "usageNote": "Use for a positive common-unit allocation with two to four parts and an exact complete two-to-four-part breakdown of one selected parent. The whole and both branching levels share one absolute vertical front-thickness scale. Unexpanded leaves have no inferred children. Branch reach, gaps and shallow material depth encode no quantity. The composition rejects zero or negative parts and any positive distinctions or captions that cannot fit their true owned geometry; it never inflates a branch. Not for independent margins, pairwise flow matrices, overlapping groups or normalized child shares.",
+  "categories": [
+    "chart",
+    "tree"
+  ],
+  "sourceFile": "chart-dimensional-total-branch-selected-subdivision.jsx",
+  "publication": {
+    "runId": "20261017T230313360Z-3ae73d6a728a",
+    "reviewId": "20261017T235111289Z-015823cfb4e7",
+    "draftSha256": "1ad7b30736e2fa6e4b94a7941d356a9a879ce53ee40b487100f10271f2248c9f",
+    "fontId": "inter"
+  }
+}

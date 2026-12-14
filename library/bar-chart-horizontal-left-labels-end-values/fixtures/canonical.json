@@ -1,0 +1,28 @@
+{
+  "title": "Q3 revenue by region",
+  "subtext": "In US dollars, July to September",
+  "prefix": "$",
+  "suffix": "M",
+  "bars": [
+    {
+      "label": "North America",
+      "value": 4.8
+    },
+    {
+      "label": "Europe",
+      "value": 3.6
+    },
+    {
+      "label": "Asia Pacific",
+      "value": 2.9
+    },
+    {
+      "label": "Latin America",
+      "value": 1.4
+    },
+    {
+      "label": "Middle East and Africa",
+      "value": 0.7
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Ranked transfers give the live pilot a majority",
+  "subtext": "Illustrative staff ballot · one elimination and no first-round majority",
+  "candidates": [
+    {
+      "name": "Self-service"
+    },
+    {
+      "name": "Live pilot"
+    },
+    {
+      "name": "Partner trial"
+    }
+  ],
+  "ballots": [
+    {
+      "count": 11,
+      "ranking": [
+        "Self-service",
+        "Partner trial"
+      ]
+    },
+    {
+      "count": 10,
+      "ranking": [
+        "Live pilot",
+        "Self-service"
+      ]
+    },
+    {
+      "count": 2,
+      "ranking": [
+        "Partner trial",
+        "Self-service"
+      ]
+    },
+    {
+      "count": 4,
+      "ranking": [
+        "Partner trial",
+        "Live pilot"
+      ]
+    },
+    {
+      "count": 1,
+      "ranking": [
+        "Partner trial"
+      ]
+    }
+  ]
+}

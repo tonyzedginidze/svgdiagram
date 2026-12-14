@@ -1,0 +1,73 @@
+{
+  "title": "An illustrative customer lifecycle rests on four shared operational capabilities",
+  "subtext": "How sales, inventory, and web events reach the analysts and the demand forecast model, every morning before stores open.",
+  "hub": {
+    "title": "Core customer operations",
+    "description": "External assumptions for the proposed community learning service",
+    "icon": "tabler:brain"
+  },
+  "stages": [
+    {
+      "title": "Customer data verification",
+      "description": "Rank commercial figures with the leadership team",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Customer data capabilities",
+      "description": "Map commercial readiness with the service owners",
+      "icon": "tabler:filter"
+    },
+    {
+      "title": "SaaS platform architecture",
+      "description": "Teams carefully review global research networks.",
+      "icon": "tabler:sitemap"
+    },
+    {
+      "title": "Global service development",
+      "description": "Strong route optimization; weak data engineering",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Local services development",
+      "description": "Refresh release figures with the leadership team",
+      "icon": "tabler:user-check"
+    },
+    {
+      "title": "Quarterly knowledge upkeep",
+      "description": "Prepare release results with the leadership team",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Global support development",
+      "description": "Report account outcomes with regional leadership",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "Quarterly panel interviews",
+      "description": "Track adoption and feedback to plan what's next.",
+      "icon": "tabler:refresh"
+    }
+  ],
+  "foundation": {
+    "label": "Brand foundation",
+    "title": "Product launch workflow (illustrative)",
+    "components": [
+      {
+        "label": "Enablement workspace",
+        "icon": "tabler:cpu"
+      },
+      {
+        "label": "Cloud data platforms",
+        "icon": "tabler:cloud"
+      },
+      {
+        "label": "Backup storage image",
+        "icon": "tabler:server-2"
+      },
+      {
+        "label": "Integration european",
+        "icon": "tabler:users"
+      }
+    ]
+  }
+}

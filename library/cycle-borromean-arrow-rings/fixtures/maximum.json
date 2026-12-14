@@ -1,0 +1,25 @@
+{
+  "title": "Growth compounds as referrals, regular usage and retention reinforce one another",
+  "subtext": "Illustrative feedback loops for a paid product, showing how active customers attract, activate and retain the next users",
+  "hub": {
+    "title": "Continued customer retention",
+    "icon": "tabler:trending-up"
+  },
+  "drivers": [
+    {
+      "title": "Sales acquisition growth",
+      "description": "Satisfied customers bring new referrals at lower cost each month",
+      "icon": "tabler:user-plus"
+    },
+    {
+      "title": "Build regular engagement",
+      "description": "People who adopt the product daily find it easier to start again",
+      "icon": "tabler:bolt"
+    },
+    {
+      "title": "Retain engaged customers",
+      "description": "Customers build shared history that makes leaving less appealing",
+      "icon": "tabler:repeat"
+    }
+  ]
+}

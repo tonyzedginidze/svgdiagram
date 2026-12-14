@@ -1,0 +1,12 @@
+{
+  "title": "Too many eggs in one basket",
+  "subtext": "Illustrative annual revenue by customer · one egg is 1% of revenue",
+  "unit": "1% of revenue",
+  "baskets": [
+    { "label": "Northwind Retail", "count": 46 },
+    { "label": "Halden Group", "count": 19 },
+    { "label": "Orrin Foods", "count": 14 },
+    { "label": "Vesper Travel", "count": 12 },
+    { "label": "All other customers", "count": 9 }
+  ]
+}

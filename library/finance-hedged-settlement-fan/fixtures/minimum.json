@@ -1,0 +1,21 @@
+{
+  "foreignUnit": "A",
+  "settlementUnit": "B",
+  "foreignAmount": 2,
+  "hedgedAmount": 1,
+  "forwardRate": 0.0002,
+  "scenarios": [
+    {
+      "name": "A",
+      "spotRate": 0.0001
+    },
+    {
+      "name": "C",
+      "spotRate": 0.0002
+    },
+    {
+      "name": "D",
+      "spotRate": 0.0003
+    }
+  ]
+}

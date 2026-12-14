@@ -1,0 +1,54 @@
+{
+  "title": "A cutoff of 70 catches 22 issues and flags 9 clean cases",
+  "subtext": "Illustrative service review · outcomes were independently confirmed",
+  "threshold": 70,
+  "positiveLabel": "Issue confirmed",
+  "negativeLabel": "Clean case",
+  "observations": [
+    {
+      "value": 15,
+      "positiveCount": 0,
+      "negativeCount": 16
+    },
+    {
+      "value": 25,
+      "positiveCount": 1,
+      "negativeCount": 16
+    },
+    {
+      "value": 35,
+      "positiveCount": 1,
+      "negativeCount": 13
+    },
+    {
+      "value": 45,
+      "positiveCount": 2,
+      "negativeCount": 11
+    },
+    {
+      "value": 55,
+      "positiveCount": 3,
+      "negativeCount": 8
+    },
+    {
+      "value": 65,
+      "positiveCount": 3,
+      "negativeCount": 6
+    },
+    {
+      "value": 75,
+      "positiveCount": 7,
+      "negativeCount": 5
+    },
+    {
+      "value": 85,
+      "positiveCount": 8,
+      "negativeCount": 3
+    },
+    {
+      "value": 95,
+      "positiveCount": 7,
+      "negativeCount": 1
+    }
+  ]
+}

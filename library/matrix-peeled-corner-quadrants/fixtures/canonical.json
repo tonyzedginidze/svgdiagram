@@ -1,0 +1,26 @@
+{
+  "title": "Product growth operating matrix",
+  "subtext": "Four core levers driving acquisition, activation, retention, and expansion",
+  "quadrants": [
+    {
+      "label": "Acquisition Engine",
+      "description": "Targeted demand programs, partner referrals, and self-serve trials bringing qualified teams in.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Activation & Setup",
+      "description": "Guided workspace templates and first-day integrations that shorten time to first value.",
+      "icon": "tabler:bolt"
+    },
+    {
+      "label": "Habit & Retention",
+      "description": "Automated health alerts, workflow depth, and proactive customer success reviews.",
+      "icon": "tabler:heart-handshake"
+    },
+    {
+      "label": "Account Expansion",
+      "description": "Usage-based seat growth, multi-team rollouts, and enterprise security upgrades.",
+      "icon": "tabler:chart-arrows-vertical"
+    }
+  ]
+}

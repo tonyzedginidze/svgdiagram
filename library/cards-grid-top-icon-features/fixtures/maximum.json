@@ -1,0 +1,15 @@
+{
+  "title": "Why operations teams move their daily field work onto the Relay platform in 2026",
+  "subtext": "Capabilities that technicians, dispatchers, and site managers rely on every shift, from the first call to final sign-off",
+  "cards": [
+    { "title": "Live sync between office and van", "description": "Every edit a technician makes on site shows up for the dispatcher at once, even over a weak mobile connection.", "icon": "tabler:bolt" },
+    { "title": "Single sign-on with any provider", "description": "Staff sign in with the identity provider they already use, and access ends the moment someone leaves the team.", "icon": "tabler:shield-check" },
+    { "title": "Region-by-region reporting views", "description": "Managers see first-time fix rates, travel time, and open jobs by region without having to export spreadsheets.", "icon": "tabler:chart-line" },
+    { "title": "Two-way sync with existing tools", "description": "Connect the CRM, the accounting system, and the parts inventory so job details flow in both ways, no retyping.", "icon": "tabler:plug-connected" },
+    { "title": "Guest access for outside vendors", "description": "Invite outside crews to the jobs they work on, with no view of customer records or prices past their own work.", "icon": "tabler:users" },
+    { "title": "Offline work on remote job sites", "description": "Technicians keep filling in forms and taking photos underground or in rural areas and sync when back in range.", "icon": "tabler:wifi-off" },
+    { "title": "Photo and signature capture tool", "description": "Before and after photos, customer signatures, and notes attach to each job so disputes are settled with proof.", "icon": "tabler:camera" },
+    { "title": "Smart scheduling and dispatching", "description": "Jobs are suggested to the nearest qualified technician with the right parts, so fewer trucks cross town twice.", "icon": "tabler:calendar-event" },
+    { "title": "Arrival texts for every customer", "description": "Customers get a text when the technician is on the way, with a live arrival window, not a four-hour time slot.", "icon": "tabler:message" }
+  ]
+}

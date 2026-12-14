@@ -1,0 +1,130 @@
+{
+  "rows": [
+    "A",
+    "B",
+    "C"
+  ],
+  "columns": [
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "value": 0,
+      "capacity": 1
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "value": 0,
+      "capacity": 1
+    }
+  ],
+  "unit": "J",
+  "valueLabel": "K",
+  "capacityLabel": "L",
+  "excessLabel": "M",
+  "totalLabel": "N"
+}

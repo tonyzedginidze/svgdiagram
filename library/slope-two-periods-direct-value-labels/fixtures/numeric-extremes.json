@@ -1,0 +1,19 @@
+{
+  "axis": {
+    "label": "Observed magnitude"
+  },
+  "beforeLabel": "Before",
+  "afterLabel": "After",
+  "changes": [
+    {
+      "aspect": "A",
+      "before": -1e+308,
+      "after": 1e+308
+    },
+    {
+      "aspect": "B",
+      "before": 1e+308,
+      "after": -1e+308
+    }
+  ]
+}

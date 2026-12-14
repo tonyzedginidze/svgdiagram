@@ -1,0 +1,25 @@
+{
+  "title": "Vertragsverlängerungen",
+  "subtext": "Kundenbetreuungsorganisation",
+  "targetLabel": "Umsatzziel",
+  "metrics": [
+    {
+      "label": "Kundenentwicklung",
+      "value": 20,
+      "target": 100,
+      "suffix": "transactions"
+    },
+    {
+      "label": "Vertragsverlängerung",
+      "value": 50,
+      "target": 100,
+      "suffix": "transactions"
+    },
+    {
+      "label": "Bestandskundenumsatz",
+      "value": 80,
+      "target": 100,
+      "suffix": "transactions"
+    }
+  ]
+}

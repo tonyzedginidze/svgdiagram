@@ -1,0 +1,17 @@
+{
+  "id": "framework-parking-lot-deferred-topics",
+  "title": "Framework · isometric parking lot · one painted row of bays per group · solid cars colored by time parked · numbered list per row",
+  "description": "An isometric parking lot with two or three painted rows of bays, one row per group and as many bays as its capacity. Each deferred item is a solid car with body, cabin, windows and wheels, parked in its group's row, numbered on its roof and colored by how long it has been parked, in duration bands shown in a key of small cars; open bays are dashed. A numbered list per row beside the lot names each car and its duration.",
+  "usageNote": "Use for items deliberately set aside for later, grouped and aged: meeting topics put in the parking lot, feature ideas held for a future release, decisions waiting on information, requests queued for next budget. Bay order within a row is listing order only. Not for priorities, scores, progress or flows between stages.",
+  "categories": [
+    "framework",
+    "list"
+  ],
+  "sourceFile": "framework-parking-lot-deferred-topics.jsx",
+  "publication": {
+    "runId": "20261210T203107417Z-5ad4213aae80",
+    "reviewId": "20261210T203305629Z-2365eac350d6",
+    "draftSha256": "38425e7f8b97af049bd0d93bff3cbf6859cb1f77e695cc8ea0f443934ccb10b1",
+    "fontId": "inter"
+  }
+}

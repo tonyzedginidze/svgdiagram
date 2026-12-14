@@ -1,0 +1,16 @@
+{
+  "id": "funnel-isometric-slotted-taper-stage-faces",
+  "title": "Funnel · isometric slotted taper · stage faces",
+  "description": "Four touching solid tiers narrow below a shallow open inlet. Upright titles and explanations sit directly on their owning front faces; a restrained side return carries the depth.",
+  "usageNote": "Four qualitative buying, recruiting or investment-screening stages. Taper and depth show progression, never quantities or conversion.",
+  "categories": [
+    "funnel"
+  ],
+  "sourceFile": "funnel-isometric-slotted-taper-stage-faces.jsx",
+  "publication": {
+    "runId": "20261101T105114693Z-e9f3e3f765b3",
+    "reviewId": "20261101T105630304Z-e120af163cd9",
+    "draftSha256": "887ae78824f6f7ea61c4c6531fc7f684872eac68410d89158de7138327e4a555",
+    "fontId": "inter"
+  }
+}

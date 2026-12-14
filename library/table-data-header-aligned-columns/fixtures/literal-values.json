@@ -1,0 +1,54 @@
+{
+  "title": "Supplied values retain their notation",
+  "columns": [
+    {
+      "label": "Record",
+      "kind": "text"
+    },
+    {
+      "label": "Code",
+      "kind": "text"
+    },
+    {
+      "label": "Reading",
+      "kind": "number"
+    }
+  ],
+  "rows": [
+    {
+      "values": [
+        "Lower bound",
+        "000012",
+        "< 0.001 mg/L"
+      ]
+    },
+    {
+      "values": [
+        "Correction",
+        "000025",
+        "-12.50 EUR"
+      ]
+    },
+    {
+      "values": [
+        "Upper bound",
+        "A-0100",
+        ">= 99.95%"
+      ]
+    },
+    {
+      "values": [
+        "Not measured",
+        "B-0101",
+        "—"
+      ]
+    },
+    {
+      "values": [
+        "Large integer",
+        "001234",
+        "123456789012345678901234"
+      ]
+    }
+  ]
+}

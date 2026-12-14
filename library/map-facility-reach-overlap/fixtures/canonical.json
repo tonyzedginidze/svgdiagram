@@ -1,0 +1,48 @@
+{
+  "title": "Which pickup points are in reach on the event floor?",
+  "subtext": "Illustrative layout · reach is specified as a straight-line distance",
+  "unit": "m",
+  "width": 78,
+  "depth": 50,
+  "sites": [
+    {
+      "name": "West station",
+      "x": 22,
+      "y": 24,
+      "reachRadius": 21
+    },
+    {
+      "name": "East station",
+      "x": 51,
+      "y": 21,
+      "reachRadius": 19
+    }
+  ],
+  "waypoints": [
+    {
+      "name": "West queue",
+      "x": 9,
+      "y": 28
+    },
+    {
+      "name": "Central counter",
+      "x": 36,
+      "y": 22
+    },
+    {
+      "name": "East entrance",
+      "x": 65,
+      "y": 16
+    },
+    {
+      "name": "South holding",
+      "x": 49,
+      "y": 45
+    },
+    {
+      "name": "North desk",
+      "x": 31,
+      "y": 7
+    }
+  ]
+}

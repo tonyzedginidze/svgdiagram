@@ -1,0 +1,21 @@
+{
+  "title": "Six parts of a product platform that helps customers finish their work reliably.",
+  "subtext": "Illustrative studio layout. The two views use the same room, hinge, and panel reach, and show the three fixed obstacles.",
+  "stages": [
+    {
+      "title": "Continuous delivery pipeline",
+      "description": "Frame the customer problem, define success metrics, and align stakeholders on scope.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Static analysis in the build",
+      "description": "Give the test team access to the route plans and explain the full dispatch sequence.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Measure the delivery results",
+      "description": "The local team checks the latest results and reports each major change with the team",
+      "icon": "tabler:target-arrow"
+    }
+  ]
+}

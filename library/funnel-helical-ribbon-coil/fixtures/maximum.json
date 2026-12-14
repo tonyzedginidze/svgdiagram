@@ -1,0 +1,35 @@
+{
+  "title": "Conversion from trial to renewal for self-serve accounts before the next release",
+  "subtext": "Each band records the account count at a particular stage of the same illustrative trial funnel during the weekly review",
+  "unit": "customer records",
+  "stages": [
+    {
+      "title": "Quarterly trial sign-ups",
+      "count": 600000
+    },
+    {
+      "title": "Core activated workspace",
+      "count": 520000
+    },
+    {
+      "title": "Daily invited a teammate",
+      "count": 410000
+    },
+    {
+      "title": "Core reached usage limit",
+      "count": 290000
+    },
+    {
+      "title": "Central paid subscribers",
+      "count": 240000
+    },
+    {
+      "title": "New validated team needs",
+      "count": 177000
+    },
+    {
+      "title": "Daily confirmed renewals",
+      "count": 120000
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "chart-abacus-bead-rows-done-remaining",
+  "title": "Abacus · one rod per row · one bead per unit · done beads slid left, remaining beads resting right · names left, done and total right",
+  "description": "Three to six rows drawn as the rods of one framed abacus. Each rod carries exactly as many faceted beads as the row's supplied total on one shared bead pitch: the done beads sit in the accent against the left of the frame, the remaining beads stay neutral against the right, and bare rod separates them. Every fifth bead on a rod is darker so the runs count quickly. Row names sit left of the frame, done and total counts right, with a key below.",
+  "usageNote": "Suits small whole-number progress compared across a few rows, where each unit should stay countable: sprint or quota progress by team, seats filled by course, orders picked by warehouse, checklist items completed by site. Needs a whole done count and a whole total of at most 20 per row in one unit. Not for large totals, percentages without counts, or parts of one whole: use a bar or bullet chart for large amounts and a waffle for shares of one total.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-abacus-bead-rows-done-remaining.jsx",
+  "publication": {
+    "runId": "20261114T193258252Z-ed7cc49492b2",
+    "reviewId": "20261114T193418497Z-19d599ce09d7",
+    "draftSha256": "d2c78b725832c14db550cf010d58426d969a1d28e0099e934c95eb3f352b8058",
+    "fontId": "inter"
+  }
+}

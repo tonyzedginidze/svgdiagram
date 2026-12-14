@@ -1,0 +1,33 @@
+{
+  "title": "Recovery objectives for a telecommunications/electromechanical outage",
+  "subtext": "Illustrative recoverable data checkpoints and fractional-hour restoration",
+  "recoveryPointTarget": 1,
+  "recoveryTimeTarget": 7.333333,
+  "checkpoints": [
+    {
+      "label": "Telecommunications",
+      "time": -5.128291
+    },
+    {
+      "label": "Electromechanical",
+      "time": -1.000000001
+    }
+  ],
+  "steps": [
+    {
+      "label": "Counterbalance service",
+      "time": 2.333333,
+      "value": 21.925
+    },
+    {
+      "label": "Reconciliation intake",
+      "time": 4.128292,
+      "value": 63.175
+    },
+    {
+      "label": "Complete restoration",
+      "time": 7.333333111,
+      "value": 100
+    }
+  ]
+}

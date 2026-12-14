@@ -1,0 +1,31 @@
+{
+  "title": "Build a clear research outline",
+  "subtext": "Illustrative outline \u00b7 branches express topic membership",
+  "topic": "Customer research",
+  "branches": [
+    {
+      "label": "Questions",
+      "icon": "tabler:target",
+      "points": [
+        "Unmet needs",
+        "Decision barriers"
+      ]
+    },
+    {
+      "label": "Methods",
+      "icon": "tabler:clipboard-list",
+      "points": [
+        "Short interviews",
+        "Prototype sessions"
+      ]
+    },
+    {
+      "label": "Measures",
+      "icon": "tabler:chart-line",
+      "points": [
+        "Task completion",
+        "Return intent"
+      ]
+    }
+  ]
+}

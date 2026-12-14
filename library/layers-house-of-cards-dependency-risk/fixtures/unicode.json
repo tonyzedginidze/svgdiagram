@@ -1,0 +1,57 @@
+{
+  "title": "What rests on the legacy login server à Liège",
+  "subtext": "Checkout stack dependencies, from infrastructure up à São Paulo",
+  "components": [
+    {
+      "name": "Cloud hosting à Montréal",
+      "description": "Managed containers and load balancers in two regions à Liège"
+    },
+    {
+      "name": "Billing database à Zürich",
+      "description": "Postgres cluster holding invoices and payment records à Malmö"
+    },
+    {
+      "name": "Legacy login server à Łódź",
+      "description": "Single on-premise box issuing every customer session à Genève"
+    },
+    {
+      "name": "Email gateway à İzmir",
+      "description": "Third-party relay for receipts and account alerts à Nîmes"
+    },
+    {
+      "name": "Payments API à Québec",
+      "description": "Charges cards and writes each payment to billing à Kraków",
+      "restsOn": [
+        "Cloud hosting à Montréal",
+        "Billing database à Zürich"
+      ]
+    },
+    {
+      "name": "Customer accounts à Liège",
+      "description": "Profiles, saved cards and order history à Tromsø",
+      "restsOn": [
+        "Billing database à Zürich",
+        "Legacy login server à Łódź"
+      ]
+    },
+    {
+      "name": "Notifications à Malmö",
+      "description": "Sends receipts and security alerts to signed-in users à Málaga",
+      "restsOn": [
+        "Legacy login server à Łódź",
+        "Email gateway à İzmir"
+      ]
+    },
+    {
+      "name": "Checkout à Genève",
+      "description": "The flow every online order passes through à Besançon",
+      "restsOn": [
+        "Payments API à Québec",
+        "Customer accounts à Liège"
+      ]
+    }
+  ],
+  "fragile": "Legacy login server à Łódź",
+  "fragileLabel": "Wrocław",
+  "atRiskLabel": "Falls with it à Liège"
+}

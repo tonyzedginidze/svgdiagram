@@ -1,0 +1,16 @@
+{
+  "id": "map-latitude-register",
+  "title": "Map · world map with a latitude-aligned register",
+  "description": "Align a register of supplied observations with the mapped latitude of each site.",
+  "usageNote": "Use for comparing sites from north to south. Keep the actual coordinates and reported amounts.",
+  "categories": [
+    "map"
+  ],
+  "sourceFile": "map-latitude-register.jsx",
+  "publication": {
+    "runId": "20261127T222045505Z-4ec1fcb2007c",
+    "reviewId": "20261127T224948543Z-043aec7d7e6e",
+    "draftSha256": "51e86574b9bcfa206b5827baa9b1ad25f8fef3514b8aaf1b04a99d3fe94491bd",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Check the electromechanical insert against the tolerance stack",
+  "subtext": "Illustrative polyurethane/polycarbonate spacing pack",
+  "unit": "micrometre",
+  "opening": {
+    "minimum": 190,
+    "nominal": 200,
+    "maximum": 215
+  },
+  "parts": [
+    {
+      "label": "Fluoropolymer shim",
+      "minimum": 41,
+      "nominal": 45,
+      "maximum": 55
+    },
+    {
+      "label": "Electromechanical",
+      "minimum": 109,
+      "nominal": 115,
+      "maximum": 124
+    },
+    {
+      "label": "Polyurethane",
+      "minimum": 32,
+      "nominal": 40,
+      "maximum": 48
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Retail turnaround: the cash J-curve · Zürich",
+  "subtext": "Operating cash flow by fiscal year; FY2026 is the plan · Łódź",
+  "milestones": [
+    {
+      "date": "FY2021",
+      "title": "Steady core · Zürich",
+      "description": "Forty stores profitable, but sales flat for three years · Zürich",
+      "value": 12.4
+    },
+    {
+      "date": "FY2022",
+      "title": "Store refits · Łódź",
+      "description": "Refit 18 stores and move stock to one regional hub · Łódź",
+      "value": 4.1
+    },
+    {
+      "date": "FY2023",
+      "title": "Restructuring · İzmir",
+      "description": "Close 9 loss-making stores and pay the lease exits · İzmir",
+      "value": -7.6
+    },
+    {
+      "date": "FY2024",
+      "title": "New format · Québec",
+      "description": "Smaller click-and-collect stores open in 6 cities · Québec",
+      "value": -2.3
+    },
+    {
+      "date": "FY2025",
+      "title": "Online scale-up · Malmö",
+      "description": "Online reaches 30% of sales; the hub cuts delivery cost · Malmö",
+      "value": 9.8
+    },
+    {
+      "date": "FY2026",
+      "title": "Planned plateau · Liège",
+      "description": "Plan: steady cash funds the next round of openings · Liège",
+      "value": 18.5
+    }
+  ],
+  "valueLabel": "Operating cash flow · Québec",
+  "prefix": "$",
+  "suffix": "M"
+}

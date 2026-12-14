@@ -1,0 +1,45 @@
+{
+  "title": "One shared observed duration",
+  "columns": [
+    "Jan",
+    "Feb",
+    "Mar"
+  ],
+  "rows": [
+    "X",
+    "Y"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 7.5
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 7.5
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 7.5
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 7.5
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 7.5
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "value": 7.5
+    }
+  ],
+  "suffix": "milliseconds"
+}

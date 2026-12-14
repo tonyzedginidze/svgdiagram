@@ -1,0 +1,56 @@
+{
+  "title": "Informationssicherheit",
+  "columns": [
+    "Sofortbearbeitung",
+    "Terminplanung"
+  ],
+  "rows": [
+    "Geschäftskritisch",
+    "Nicht kritisch"
+  ],
+  "quadrants": [
+    {
+      "position": "top-left",
+      "icon": "tabler:bolt",
+      "title": "Sicherheitsmaßnahmen"
+    },
+    {
+      "position": "top-right",
+      "icon": "tabler:calendar-event",
+      "title": "Weiterentwicklung"
+    },
+    {
+      "position": "bottom-left",
+      "icon": "tabler:users",
+      "title": "Aufgabenübertragung"
+    },
+    {
+      "position": "bottom-right",
+      "icon": "tabler:trash",
+      "title": "Nachrangige Aufgaben"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Zugriffsberechtigungen prüfen",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Datensicherungsverfahren testen",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Wiederherstellungsplan schreiben",
+      "quadrant": "top-right"
+    },
+    {
+      "title": "Benutzerverwaltung dokumentieren",
+      "quadrant": "bottom-left"
+    },
+    {
+      "title": "Informationsmaterial sortieren",
+      "quadrant": "bottom-right"
+    }
+  ],
+  "subtext": "Die Teamleitung hat Dringlichkeit und Wichtigkeit zugeordnet."
+}

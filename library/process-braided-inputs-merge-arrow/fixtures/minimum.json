@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "title": "A",
+      "description": "I",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "B",
+      "description": "O",
+      "icon": "tabler:shield-check"
+    }
+  ],
+  "outcome": {
+    "title": "C",
+    "description": "R",
+    "icon": "tabler:rocket"
+  }
+}

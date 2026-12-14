@@ -1,0 +1,50 @@
+{
+  "title": "How successive delivery stages turn customer feedback into measured improvements",
+  "subtext": "A practical model of the path from customer evidence to the next delivery plan, repeated as the team checks all outcomes",
+  "hub": {
+    "label": "Service delivery routine",
+    "icon": "tabler:target"
+  },
+  "stages": [
+    {
+      "title": "Initial Market Discovery",
+      "description": "The engineering team reviews the current reports before deciding on the next release",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Customer needs and scale",
+      "description": "The local team records any errors and allocates someone to investigate before launch",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Product concept delivery",
+      "description": "Review the revised plan with the delivery teams before the next round of work begins",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Phased workflow delivery",
+      "description": "The local team checks the latest results and reports each major change with the team",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Release timetable review",
+      "description": "Keep the local team informed of changes while checking the latest reports each month",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Customer onboarding work",
+      "description": "The local team agrees on its plan after discussing the latest reports with its leads",
+      "icon": "tabler:package"
+    },
+    {
+      "title": "Quarterly measurement QA",
+      "description": "Give the local team the latest results and agree who will resolve outstanding issues",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Feedback action planning",
+      "description": "Compare the latest results with the plan and decide what the team should change next",
+      "icon": "tabler:repeat"
+    }
+  ]
+}

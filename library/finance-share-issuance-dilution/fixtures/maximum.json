@@ -1,0 +1,24 @@
+{
+  "title": "Each existing holder keeps its share count as the total rises after an issuance.",
+  "subtext": "Illustrative issuance in one class. All newly issued shares go to the incoming holder, and original holdings stay fixed.",
+  "holders": [
+    {
+      "name": "Original founder pool",
+      "shares": 10000000
+    },
+    {
+      "name": "Early employee scheme",
+      "shares": 7200000
+    },
+    {
+      "name": "Existing seed capital",
+      "shares": 3900000
+    },
+    {
+      "name": "Initial investment LP",
+      "shares": 1650000
+    }
+  ],
+  "newHolder": "Incoming investor lot",
+  "issuedShares": 10000000
+}

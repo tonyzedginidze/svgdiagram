@@ -1,0 +1,24 @@
+{
+  "title": "What holds up customer retention à Liège",
+  "subtext": "Strength of each support, scored by the account team in Q3 à São Paulo",
+  "pillars": [
+    {
+      "title": "Product quality à Québec",
+      "description": "Defects down by half since the spring platform rewrite à Québec",
+      "value": 8
+    },
+    {
+      "title": "Customer success à Liège",
+      "description": "A named manager for every account above the top tier à Liège",
+      "value": 7
+    },
+    {
+      "title": "Pricing clarity à Malmö",
+      "description": "Renewal quotes still surprise one client in three à Malmö",
+      "value": 5
+    }
+  ],
+  "scoreMax": 10,
+  "valueLabel": "Strength à Besançon",
+  "goal": "Keep every key account à Québec"
+}

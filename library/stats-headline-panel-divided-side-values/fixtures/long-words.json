@@ -1,0 +1,18 @@
+{
+  "title": "Unternehmenskennzahlen",
+  "headline": {
+    "label": "Kundenzufriedenheitsmessung",
+    "value": "95.12345678 Prozent",
+    "description": "Die Ergebnisse stammen aus der aktuellen Kundenbefragung."
+  },
+  "stats": [
+    {
+      "label": "Unternehmensentwicklung",
+      "value": "123.456 Unternehmen"
+    },
+    {
+      "label": "Gesamtumsatzentwicklung",
+      "value": "€12.345.678,90 Umsatz"
+    }
+  ]
+}

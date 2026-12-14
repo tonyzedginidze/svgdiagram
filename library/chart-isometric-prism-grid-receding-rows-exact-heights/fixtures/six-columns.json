@@ -1,0 +1,76 @@
+{
+  "rows": [
+    "North",
+    "South"
+  ],
+  "columns": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 0
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 2
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 3
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "value": 0
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "value": 5
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "value": 6
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 0
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 8
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "value": 9
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "value": 0
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "value": 11
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "value": 12
+    }
+  ]
+}

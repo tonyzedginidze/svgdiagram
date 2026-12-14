@@ -1,0 +1,59 @@
+{
+  "title": "When the checkout release is likely to be ready",
+  "subtext": "Simulated completion dates for the remaining backlog based on weekly throughput",
+  "unit": "simulated deliveries",
+  "markValue": 1000000000,
+  "label": "Delivery date for the last story",
+  "periods": [
+    {
+      "date": "01 March",
+      "count": 6000000000
+    },
+    {
+      "date": "02 March",
+      "count": 7000000000
+    },
+    {
+      "date": "03 March",
+      "count": 8000000000
+    },
+    {
+      "date": "04 March",
+      "count": 9000000000
+    },
+    {
+      "date": "05 March",
+      "count": 10000000000
+    },
+    {
+      "date": "06 March",
+      "count": 11000000000
+    },
+    {
+      "date": "07 March",
+      "count": 12000000000
+    },
+    {
+      "date": "08 March",
+      "count": 11000000000
+    },
+    {
+      "date": "09 March",
+      "count": 10000000000
+    },
+    {
+      "date": "10 March",
+      "count": 9000000000
+    },
+    {
+      "date": "11 March",
+      "count": 8000000000
+    },
+    {
+      "date": "12 March",
+      "count": 7000000000
+    }
+  ],
+  "targetDate": "09 March",
+  "targetLabel": "Scheduled launch"
+}

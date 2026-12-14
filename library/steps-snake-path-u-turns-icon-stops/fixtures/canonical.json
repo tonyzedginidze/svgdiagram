@@ -1,0 +1,40 @@
+{
+  "title": "Product development lifecycle",
+  "steps": [
+    {
+      "title": "Discover",
+      "description": "Interview customers and size the problem worth solving.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Define",
+      "description": "Write the brief with goals, scope, and success metrics.",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Design",
+      "description": "Sketch flows, then test a clickable prototype with users.",
+      "icon": "tabler:pencil"
+    },
+    {
+      "title": "Build",
+      "description": "Ship in small increments behind a feature flag.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Test",
+      "description": "Run automated tests and a beta with friendly customers.",
+      "icon": "tabler:test-pipe"
+    },
+    {
+      "title": "Launch",
+      "description": "Roll out to everyone with docs, emails, and training.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Learn",
+      "description": "Track adoption and feed what you learn into the next cycle.",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

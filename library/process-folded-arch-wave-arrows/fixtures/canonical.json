@@ -1,0 +1,34 @@
+{
+  "title": "Product experimentation loop (illustrative)",
+  "subtext": "Five alternating folded stages turning customer signals into validated releases",
+  "left": {
+    "title": "Customer Signals",
+    "description": "Begin each cycle with qualitative interviews, funnel drop-off telemetry, and support themes."
+  },
+  "right": {
+    "title": "Validated Rollout",
+    "description": "Promote winning variants to general availability and archive lessons in the playbook."
+  },
+  "steps": [
+    {
+      "label": "Hypothesize",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Prototype",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "label": "Run Test",
+      "icon": "tabler:users-group"
+    },
+    {
+      "label": "Analyze",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Ship Winner",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

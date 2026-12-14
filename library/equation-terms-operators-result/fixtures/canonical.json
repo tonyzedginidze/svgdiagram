@@ -1,0 +1,30 @@
+{
+  "title": "Books available at closing",
+  "subtext": "A daily library balance, with every term counting physical copies",
+  "terms": [
+    {
+      "label": "Opening stock",
+      "icon": "tabler:books",
+      "description": "Copies available at the start"
+    },
+    {
+      "label": "Books returned",
+      "icon": "tabler:book",
+      "description": "Copies checked back in today"
+    },
+    {
+      "label": "Books borrowed",
+      "icon": "tabler:book-upload",
+      "description": "Copies checked out today"
+    }
+  ],
+  "operators": [
+    "plus",
+    "minus"
+  ],
+  "result": {
+    "label": "Closing stock",
+    "icon": "tabler:books",
+    "description": "Copies available at the end"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "sides": [
+    {
+      "name": "Rent",
+      "icon": "tabler:key",
+      "points": [
+        "Low upfront",
+        "Easy to move"
+      ]
+    },
+    {
+      "name": "Buy",
+      "icon": "tabler:home",
+      "points": [
+        "Builds equity",
+        "Fixed costs"
+      ]
+    }
+  ]
+}

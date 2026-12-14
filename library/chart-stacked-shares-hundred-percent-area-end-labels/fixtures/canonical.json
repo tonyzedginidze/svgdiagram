@@ -1,0 +1,85 @@
+{
+  "title": "Smartphone platform share, 2018–2025",
+  "subtext": "Illustrative unit shipments for fictional platforms",
+  "categories": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+  ],
+  "series": [
+    {
+      "name": "Nimbus OS",
+      "values": [
+        412,
+        448,
+        470,
+        506,
+        529,
+        551,
+        574,
+        602
+      ]
+    },
+    {
+      "name": "Arc",
+      "values": [
+        298,
+        301,
+        294,
+        289,
+        281,
+        268,
+        262,
+        251
+      ]
+    },
+    {
+      "name": "Kestrel",
+      "values": [
+        96,
+        118,
+        141,
+        158,
+        162,
+        171,
+        180,
+        188
+      ]
+    },
+    {
+      "name": "Lumen",
+      "values": [
+        131,
+        104,
+        82,
+        61,
+        44,
+        31,
+        22,
+        15
+      ]
+    },
+    {
+      "name": "Other",
+      "values": [
+        63,
+        52,
+        47,
+        41,
+        38,
+        36,
+        33,
+        30
+      ]
+    }
+  ],
+  "unit": "M units",
+  "highlight": {
+    "name": "Kestrel"
+  }
+}

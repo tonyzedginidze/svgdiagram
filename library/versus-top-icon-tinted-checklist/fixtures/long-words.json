@@ -1,0 +1,31 @@
+{
+  "title": "Internationalization-ready monorepos versus polyrepo-per-microservice setups",
+  "subtext": "Infrastructure-as-code/GitOps pipelines, observability-first tooling, and platform-engineering responsibilities",
+  "sides": [
+    {
+      "name": "Internationalization-ready",
+      "icon": "tabler:world",
+      "traits": [
+        "Kubernetes-native",
+        "Single-source-repo",
+        "Atomic-refactors"
+      ],
+      "points": [
+        "Shared tooling at github.com/organization/monorepo-infrastructure-config keeps builds aligned.",
+        "Cross-cutting refactors land atomically: packages/authentication-authorization-middleware."
+      ]
+    },
+    {
+      "name": "Polyrepo-per-microservice",
+      "icon": "tabler:git-fork",
+      "traits": [
+        "Independently-run",
+        "Blast-radius-small"
+      ],
+      "points": [
+        "Each repository ships its own continuous-integration/continuous-deployment configuration.",
+        "Dependency-version-drift across services requires automated-update-bots and review queues."
+      ]
+    }
+  ]
+}

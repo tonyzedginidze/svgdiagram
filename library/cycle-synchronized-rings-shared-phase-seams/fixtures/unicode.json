@@ -1,0 +1,82 @@
+{
+  "title": "Zürich",
+  "subtext": "Zürich",
+  "center": "Zürich",
+  "tracks": [
+    {
+      "name": "Zürich"
+    },
+    {
+      "name": "Łódź"
+    }
+  ],
+  "phases": [
+    {
+      "name": "Zürich"
+    },
+    {
+      "name": "Łódź"
+    },
+    {
+      "name": "İzmir"
+    },
+    {
+      "name": "Málaga"
+    },
+    {
+      "name": "Genève"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "label": "Zürich"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "label": "Łódź"
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "label": "İzmir"
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "label": "Málaga"
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "label": "Genève"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "label": "Tromsø"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "label": "Brno"
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "label": "Évora"
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "label": "Kraków"
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "label": "Düsseldorf"
+    }
+  ]
+}

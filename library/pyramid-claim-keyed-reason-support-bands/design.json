@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-claim-keyed-reason-support-bands",
+  "title": "Pyramid · claim apex · keyed reason and support bands",
+  "description": "A proposed claim caps three measured tapered bands. Peer reasons split the middle band, and exact supporting items sit directly beneath their own keyed reason in the wider base.",
+  "usageNote": "For any argument that connects one proposed claim to two or three supplied reasons and the specific support behind each: executive recommendations, offer pitches, research or policy summaries, hiring or investment cases, project proposals. The pyramid shows argument hierarchy and ownership, not quantified importance, proof of causality or observed results. Not for generic ranked levels, unrelated feature lists, unnamed evidence or arbitrary hierarchies.",
+  "categories": [
+    "pyramid",
+    "framework"
+  ],
+  "sourceFile": "pyramid-claim-keyed-reason-support-bands.jsx",
+  "publication": {
+    "runId": "20261014T065730813Z-d70751f43ab3",
+    "reviewId": "20261014T081333211Z-d5d665f158b6",
+    "draftSha256": "d2990fd2f0cde5985a57d83aa4fe1d3dfd5803b64765849039aeaacb799b99a4",
+    "fontId": "inter"
+  }
+}

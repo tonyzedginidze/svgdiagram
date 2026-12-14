@@ -1,0 +1,17 @@
+{
+  "id": "cycle-time-of-use-energy-clocks",
+  "title": "Time-of-use energy · paired daily clocks · tariff overlap cost",
+  "description": "Two load profiles occupy the same clock and radial scale. Tariff colors cut the load at exact time boundaries, and each period’s energy and cost reconcile below.",
+  "usageNote": "Use for two daily equipment or facility schedules with constant kW within each supplied interval and one supplied time-of-use schedule.",
+  "categories": [
+    "cycle",
+    "comparison"
+  ],
+  "sourceFile": "cycle-time-of-use-energy-clocks.jsx",
+  "publication": {
+    "runId": "20261127T213423646Z-08ae7d284a58",
+    "reviewId": "20261127T214307007Z-dcb67c591298",
+    "draftSha256": "4db575b187d4099c7ed1d6a4b55dd5a94ed3bd7478683d7dbbc8290efdc30e6b",
+    "fontId": "inter"
+  }
+}

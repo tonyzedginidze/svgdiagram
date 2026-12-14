@@ -1,0 +1,10 @@
+{
+  "title": "Where we take the platform next",
+  "subtext": "Four directions the leadership team is weighing for next year",
+  "entries": [
+    { "title": "Enterprise tier", "description": "Add single sign-on, audit logs and admin roles to win teams above 500 seats", "position": "right" },
+    { "title": "Self-serve growth", "description": "Cut onboarding to five minutes and let small teams buy without talking to sales", "position": "left" },
+    { "title": "Partner channel", "description": "Resell through three agencies that already deliver projects for our segment", "position": "right" },
+    { "title": "European launch", "description": "Host data in Frankfurt and localise the product into German and French", "position": "left" }
+  ]
+}

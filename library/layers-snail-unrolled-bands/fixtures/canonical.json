@@ -1,0 +1,11 @@
+{
+  "title": "Rollout rings for the new billing engine",
+  "subtext": "Each ring includes everyone inside it",
+  "levels": [
+    { "title": "Core team", "description": "Engineers run it daily on their own accounts", "icon": "tabler:code" },
+    { "title": "All employees", "description": "Every staff account moves to the new engine", "icon": "tabler:building" },
+    { "title": "Beta customers", "description": "Forty opted-in accounts send weekly feedback", "icon": "tabler:flask" },
+    { "title": "One region", "description": "EU customers switch over behind a flag", "icon": "tabler:map-pin" },
+    { "title": "Everyone", "description": "General availability in every region", "icon": "tabler:world" }
+  ]
+}

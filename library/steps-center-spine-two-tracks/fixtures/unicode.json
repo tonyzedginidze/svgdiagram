@@ -1,0 +1,46 @@
+{
+  "title": "Übergabe von Zürich nach Łódź",
+  "subtext": "Wie Aufträge zwischen São Paulo, İzmir und Kraków weitergegeben werden",
+  "tracks": [
+    "Büro Zürich",
+    "Zespół Łódź"
+  ],
+  "steps": [
+    {
+      "left": {
+        "title": "Auftrag prüfen",
+        "description": "Frau Müller gleicht die Bestellung mit dem Vertrag ab.",
+        "icon": "tabler:file-check"
+      },
+      "right": {
+        "title": "Zlecenie przyjęte",
+        "description": "Paweł Wójcik potwierdza termin dostawy.",
+        "icon": "tabler:calendar-check"
+      }
+    },
+    {
+      "left": {
+        "title": "Übergabe an İzmir",
+        "description": "Çağla Öztürk übernimmt die Verzollung.",
+        "icon": "tabler:truck"
+      },
+      "right": {
+        "title": "Kontrola jakości",
+        "description": "Ewa Dvořáková sprawdza każdą partię w Łodzi.",
+        "icon": "tabler:checklist"
+      }
+    },
+    {
+      "left": {
+        "title": "Rechnung für São Paulo",
+        "description": "Die Buchhaltung stellt die Rechnung in Réis aus.",
+        "icon": "tabler:receipt"
+      },
+      "right": {
+        "title": "Wysyłka gotowa",
+        "description": "Ładunek wyjeżdża w piątek o świcie.",
+        "icon": "tabler:package"
+      }
+    }
+  ]
+}

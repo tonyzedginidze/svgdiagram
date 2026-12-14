@@ -1,0 +1,21 @@
+{
+  "title": "Three pillars of trusted analytics",
+  "subtext": "Peer pillars support one shared foundation",
+  "pillars": [
+    {
+      "label": "Coverage"
+    },
+    {
+      "label": "Clarity",
+      "description": "Agree on definitions"
+    },
+    {
+      "label": "Confidence",
+      "description": "Make sources visible"
+    }
+  ],
+  "foundation": {
+    "label": "Better decisions",
+    "description": "A shared evidence base"
+  }
+}

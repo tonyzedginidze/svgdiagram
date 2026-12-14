@@ -1,0 +1,28 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "unit": "Relève à İzmir",
+  "targetLabel": "Débit",
+  "metronomes": [
+    {
+      "label": "Équipe de Zürich",
+      "value": 4,
+      "target": 4
+    },
+    {
+      "label": "Dépôt à Łódź",
+      "value": 2,
+      "target": 4
+    },
+    {
+      "label": "Relève à İzmir",
+      "value": 9,
+      "target": 8
+    },
+    {
+      "label": "Entrepôt à Malmö",
+      "value": 1.5,
+      "target": 2
+    }
+  ]
+}

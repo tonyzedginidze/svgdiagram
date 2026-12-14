@@ -1,0 +1,17 @@
+{
+  "id": "chart-yamazumi-takt-plane",
+  "title": "Chart · operator balance (Yamazumi) · face-on block columns stacked from task elements · exact durations · translucent takt plane at exact height · over and under flags",
+  "description": "Three to six projected block columns stand face-on in one row on a shared floor plinth, each stacked from its task elements in the order they are done, every block's height exactly proportional to its duration on one common scale and colored by class (value-adding, necessary non-value-adding, waste). A thin translucent plane crosses every column at the exact height of the target cycle time, so blocks above it pass through it; the longest column over it carries a solid Bottleneck flag with its excess, other columns over it their excess, and columns under it a dashed ghost block up to the plane with the remaining gap. Each block carries its task name and exact duration on its front face, or beside the column on a leader when too short; station names and derived totals sit on the plinth's front face and the class key below.",
+  "usageNote": "Use to balance work content across stations, roles or stages against one target cycle time: assembly line balancing against takt, hospital admission steps per role against a patient arrival rate, warehouse pick-pack-ship stations, release stages against a sprint cadence or call-centre steps per role against a service target. Not for durations in different units, more than six stations or six task elements per station, values without a target, or work that runs in parallel inside one station.",
+  "categories": [
+    "chart",
+    "process"
+  ],
+  "sourceFile": "chart-yamazumi-takt-plane.jsx",
+  "publication": {
+    "runId": "20261212T100631414Z-2c8ab3fe311a",
+    "reviewId": "20261212T100918166Z-ee69ffde197b",
+    "draftSha256": "aea806e8f9f63deec429d0f0e9128bc7ea2a6fc4860f85268b668b26a8d4ac83",
+    "fontId": "inter"
+  }
+}

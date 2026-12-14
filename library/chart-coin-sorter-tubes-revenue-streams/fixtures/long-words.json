@@ -1,0 +1,29 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "prefix": "$",
+  "suffix": "M",
+  "unitValue": 1,
+  "parts": [
+    {
+      "label": "Kundenbestandsverwaltung",
+      "value": 18.5
+    },
+    {
+      "label": "Deckungsbeitragsrechnung",
+      "value": 9
+    },
+    {
+      "label": "Längsschnittuntersuchung",
+      "value": 6.25
+    },
+    {
+      "label": "Nutzungsdatenauswertung",
+      "value": 4
+    },
+    {
+      "label": "Jahresabschlussprüfung",
+      "value": 2.75
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Illustrative dated event positions across eight service document release reviews",
+  "subtext": "Fictional event dates retain daily precision and source order; horizontal distances show elapsed days, not equal stages.",
+  "milestones": [
+    {
+      "title": "Region 01 release completion",
+      "date": "2026-01-01",
+      "description": "The regional document review has been completed."
+    },
+    {
+      "title": "Region 02 release completion",
+      "date": "2026-02-01",
+      "description": "The regional document review has been completed."
+    },
+    {
+      "title": "Region 03 release completion",
+      "date": "2026-03-01",
+      "description": "The regional document review has been completed."
+    },
+    {
+      "title": "Region 04 release completion",
+      "date": "2026-04-01",
+      "description": "The regional document review has been completed."
+    },
+    {
+      "title": "Region 05 release completion",
+      "date": "2026-05-01",
+      "description": "The regional document review has been completed."
+    },
+    {
+      "title": "Region 06 release completion",
+      "date": "2026-06-01",
+      "description": "The regional document review has been completed."
+    },
+    {
+      "title": "Region 07 release completion",
+      "date": "2026-07-01",
+      "description": "The regional document review has been completed."
+    },
+    {
+      "title": "Region 08 release completion",
+      "date": "2026-08-01",
+      "description": "The regional document review has been completed."
+    }
+  ]
+}

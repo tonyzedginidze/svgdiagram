@@ -1,0 +1,31 @@
+{
+  "title": "Growth in the product lines against the global software industry benchmark",
+  "subtext": "Each boat shows year-on-year revenue change for a product, with the tide level marked at the overall market benchmark.",
+  "valueLabel": "New revenue growth, 2025",
+  "referenceLine": {
+    "label": "Quarterly global SaaS market",
+    "value": 12.4
+  },
+  "boats": [
+    {
+      "label": "Enterprise analytics",
+      "value": -100
+    },
+    {
+      "label": "Independent payments",
+      "value": -10
+    },
+    {
+      "label": "CRM programme update",
+      "value": 12.4
+    },
+    {
+      "label": "Enterprise messaging",
+      "value": 400
+    },
+    {
+      "label": "Local storage review",
+      "value": 1000
+    }
+  ]
+}

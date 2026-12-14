@@ -1,0 +1,39 @@
+{
+  "title": "Product roadmap and ARR targets · Zürich",
+  "subtext": "Planned releases with the annual recurring revenue each one targets, in US dollars · Łódź",
+  "valueLabel": "ARR target · İzmir",
+  "prefix": "$",
+  "suffix": "M",
+  "milestones": [
+    {
+      "date": "Q1 2026",
+      "title": "Zürich",
+      "description": "Free trial and card checkout open to every team · Zürich",
+      "value": 2.4
+    },
+    {
+      "date": "Q3 2026",
+      "title": "Team plans · Łódź",
+      "description": "Shared workspaces with seat-based billing · Łódź",
+      "value": 4.8
+    },
+    {
+      "date": "Q1 2027",
+      "title": "Enterprise tier · İzmir",
+      "description": "SSO, audit logs and annual contracts · İzmir",
+      "value": 8.5
+    },
+    {
+      "date": "Q3 2027",
+      "title": "Partner channel · Québec",
+      "description": "Resellers in the UK, DACH and the Nordics · Québec",
+      "value": 12.6
+    },
+    {
+      "date": "Q1 2028",
+      "title": "EU region · Malmö",
+      "description": "Frankfurt hosting and local billing go live · Malmö",
+      "value": 17.2
+    }
+  ]
+}

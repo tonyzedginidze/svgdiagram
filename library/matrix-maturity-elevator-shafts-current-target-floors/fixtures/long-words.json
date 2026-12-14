@@ -1,0 +1,33 @@
+{
+  "title": "Illustrative infrastructure readiness",
+  "levels": [
+    {
+      "name": "Initial"
+    },
+    {
+      "name": "Developing"
+    },
+    {
+      "name": "Operational"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Telecommunications",
+      "currentLevel": "Initial",
+      "targetLevel": "Developing"
+    },
+    {
+      "name": "Interconnectivity",
+      "currentLevel": "Developing",
+      "targetLevel": "Operational"
+    },
+    {
+      "name": "Electrification",
+      "currentLevel": "Operational",
+      "targetLevel": "Operational"
+    }
+  ],
+  "currentLabel": "Current",
+  "targetLabel": "Target"
+}

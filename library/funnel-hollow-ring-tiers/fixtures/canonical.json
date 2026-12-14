@@ -1,0 +1,26 @@
+{
+  "title": "B2B demand-to-customer funnel",
+  "subtext": "Five qualifying stages from first reach to signed annual contract",
+  "stages": [
+    {
+      "title": "Market reach",
+      "description": "Targeted campaigns, search content and partner events introduce the product to qualified buyers"
+    },
+    {
+      "title": "Captured interest",
+      "description": "Visitors download guides, join live demos or start a guided product tour with work email"
+    },
+    {
+      "title": "Qualified pipeline",
+      "description": "Discovery calls confirm budget, timeline, technical fit and an active internal champion"
+    },
+    {
+      "title": "Proposal and review",
+      "description": "Tailored pricing, security review and pilot success criteria move through legal approval"
+    },
+    {
+      "title": "Closed customer",
+      "description": "Signed annual agreements hand off to onboarding with clear 90-day adoption milestones"
+    }
+  ]
+}

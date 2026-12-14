@@ -1,0 +1,43 @@
+{
+  "title": "Checkout platform context",
+  "system": {
+    "label": "Checkout platform",
+    "description": "Orders and payments",
+    "icon": "tabler:shopping-cart"
+  },
+  "actors": [
+    {
+      "label": "Customer",
+      "description": "Web and mobile",
+      "icon": "tabler:user",
+      "relation": "Places orders"
+    },
+    {
+      "label": "Support agent",
+      "description": "Internal staff",
+      "icon": "tabler:headset",
+      "relation": "Refunds orders"
+    }
+  ],
+  "externals": [
+    {
+      "label": "Stripe",
+      "description": "Card payments",
+      "icon": "thesvg-color:stripe",
+      "relation": "Charges cards"
+    },
+    {
+      "label": "Postmark",
+      "description": "Order receipts",
+      "icon": "thesvg-color:postmark",
+      "relation": "Sends email"
+    },
+    {
+      "label": "Shipping API",
+      "description": "Carrier updates",
+      "icon": "tabler:truck-delivery",
+      "relation": "Sends tracking events",
+      "inbound": true
+    }
+  ]
+}

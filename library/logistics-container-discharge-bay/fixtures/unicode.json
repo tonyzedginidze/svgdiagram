@@ -1,0 +1,43 @@
+{
+  "title": "Chargement du Québec vers Gdańsk",
+  "subtext": "Exemple fictif de chargement maritime",
+  "stacks": 3,
+  "tiersHigh": 3,
+  "ports": [
+    {
+      "label": "Quai du Québec"
+    },
+    {
+      "label": "Dünkirchen-Fret"
+    },
+    {
+      "label": "Gdańsk główny"
+    }
+  ],
+  "containers": [
+    {
+      "id": "Québec-A",
+      "stack": 1,
+      "tier": 1,
+      "to": "Dünkirchen-Fret"
+    },
+    {
+      "id": "Québec-B",
+      "stack": 1,
+      "tier": 2,
+      "to": "Quai du Québec"
+    },
+    {
+      "id": "Gdańsk-C",
+      "stack": 2,
+      "tier": 1,
+      "to": "Gdańsk główny"
+    },
+    {
+      "id": "Gdańsk-D",
+      "stack": 2,
+      "tier": 2,
+      "to": "Gdańsk główny"
+    }
+  ]
+}

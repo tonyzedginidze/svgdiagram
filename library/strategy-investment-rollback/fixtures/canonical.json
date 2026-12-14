@@ -1,0 +1,51 @@
+{
+  "title": "Which launch route has the higher expected payoff?",
+  "subtext": "Illustrative investment decision · one-year net payoff in USD thousands",
+  "unit": "$k",
+  "choices": [
+    {
+      "label": "Direct launch"
+    },
+    {
+      "label": "Partner launch"
+    }
+  ],
+  "outcomes": [
+    {
+      "choice": "Direct launch",
+      "label": "Strong direct sales",
+      "probability": 35,
+      "value": 350
+    },
+    {
+      "choice": "Direct launch",
+      "label": "Base direct sales",
+      "probability": 45,
+      "value": 140
+    },
+    {
+      "choice": "Direct launch",
+      "label": "Weak direct sales",
+      "probability": 20,
+      "value": -110
+    },
+    {
+      "choice": "Partner launch",
+      "label": "Strong channel sales",
+      "probability": 50,
+      "value": 210
+    },
+    {
+      "choice": "Partner launch",
+      "label": "Base channel sales",
+      "probability": 35,
+      "value": 150
+    },
+    {
+      "choice": "Partner launch",
+      "label": "Weak channel sales",
+      "probability": 15,
+      "value": 55
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Illustrative editorial sequence",
+  "subtext": "The scene and viewpoint names are fictional.",
+  "stages": [
+    {
+      "label": "Vertragsverpflichtung",
+      "description": "The service team starts from the initial Verantwortungsvereinbarung."
+    },
+    {
+      "label": "Datenfreigabeentscheidung",
+      "description": "The manager signs the Prozessverantwortungsnachweis."
+    },
+    {
+      "label": "Veröffentlichungsplanung",
+      "description": "The office finalizes the Bereitstellungsdokumentation."
+    }
+  ]
+}

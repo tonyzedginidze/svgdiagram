@@ -1,0 +1,29 @@
+{
+  "axes": [
+    {
+      "label": "A",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "B",
+      "start": 0,
+      "end": 1
+    },
+    {
+      "label": "C",
+      "start": 0,
+      "end": 1
+    }
+  ],
+  "series": [
+    {
+      "name": "D",
+      "values": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}

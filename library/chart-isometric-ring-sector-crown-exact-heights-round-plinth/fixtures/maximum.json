@@ -1,0 +1,57 @@
+{
+  "title": "How regional teams plan customer service across a growing international business",
+  "subtext": "Illustrative planning data shows how teams coordinate delivery, review performance, and share services across the region",
+  "valueLabel": "Enterprise infrastructure transformation",
+  "segments": [
+    {
+      "label": "Local sales team",
+      "value": 0
+    },
+    {
+      "label": "Regional support",
+      "value": 41
+    },
+    {
+      "label": "Regional service",
+      "value": 52
+    },
+    {
+      "label": "Regional product",
+      "value": 63
+    },
+    {
+      "label": "Regional offices",
+      "value": 74
+    },
+    {
+      "label": "Regional reviews",
+      "value": 85
+    },
+    {
+      "label": "Regional program",
+      "value": 96
+    },
+    {
+      "label": "Regional network",
+      "value": 107
+    },
+    {
+      "label": "Local operations",
+      "value": 118
+    },
+    {
+      "label": "Local onboarding",
+      "value": 129
+    },
+    {
+      "label": "Local management",
+      "value": 140
+    },
+    {
+      "label": "National support",
+      "value": 151
+    }
+  ],
+  "prefix": "EUR",
+  "suffix": "quadrillions"
+}

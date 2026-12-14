@@ -1,0 +1,181 @@
+{
+  "title": "Generative AI application landscape",
+  "subtext": "Selected companies by primary category",
+  "groups": [
+    {
+      "name": "Zürich",
+      "icon": "tabler:brain"
+    },
+    {
+      "name": "Łódź",
+      "icon": "tabler:code"
+    },
+    {
+      "name": "İzmir",
+      "icon": "tabler:writing"
+    },
+    {
+      "name": "Málaga",
+      "icon": "tabler:photo"
+    },
+    {
+      "name": "Genève",
+      "icon": "tabler:search"
+    },
+    {
+      "name": "Montréal",
+      "icon": "tabler:robot"
+    },
+    {
+      "name": "Düsseldorf",
+      "icon": "tabler:headset"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Équipe 1",
+      "group": "Zürich",
+      "icon": "thesvg-color:openai-light"
+    },
+    {
+      "name": "Équipe 2",
+      "group": "Zürich",
+      "icon": "thesvg-color:anthropic-light"
+    },
+    {
+      "name": "Équipe 3",
+      "group": "Zürich",
+      "icon": "thesvg-color:gemini"
+    },
+    {
+      "name": "Équipe 4",
+      "group": "Zürich",
+      "icon": "thesvg-color:mistral"
+    },
+    {
+      "name": "Équipe 5",
+      "group": "Zürich",
+      "icon": "thesvg-color:meta"
+    },
+    {
+      "name": "Équipe 6",
+      "group": "Zürich",
+      "icon": "thesvg-color:deepseek"
+    },
+    {
+      "name": "Équipe 7",
+      "group": "Łódź",
+      "icon": "thesvg-color:github-copilot-light"
+    },
+    {
+      "name": "Équipe 8",
+      "group": "Łódź",
+      "icon": "thesvg-color:cursor-light"
+    },
+    {
+      "name": "Équipe 9",
+      "group": "Łódź",
+      "icon": "thesvg-color:windsurf-light"
+    },
+    {
+      "name": "Équipe 10",
+      "group": "Łódź",
+      "icon": "thesvg-color:replit"
+    },
+    {
+      "name": "Équipe 11",
+      "group": "İzmir",
+      "icon": "thesvg-color:notion"
+    },
+    {
+      "name": "Équipe 12",
+      "group": "İzmir",
+      "icon": "thesvg-color:grammarly"
+    },
+    {
+      "name": "Équipe 13",
+      "group": "İzmir",
+      "icon": "thesvg-color:deepl"
+    },
+    {
+      "name": "Équipe 14",
+      "group": "Málaga",
+      "icon": "thesvg-color:midjourney-light"
+    },
+    {
+      "name": "Équipe 15",
+      "group": "Málaga",
+      "icon": "thesvg-color:runway"
+    },
+    {
+      "name": "Équipe 16",
+      "group": "Málaga",
+      "icon": "thesvg-color:stability-ai"
+    },
+    {
+      "name": "Équipe 17",
+      "group": "Málaga",
+      "icon": "thesvg-color:adobe"
+    },
+    {
+      "name": "Équipe 18",
+      "group": "Málaga",
+      "icon": "thesvg-color:canva"
+    },
+    {
+      "name": "Équipe 19",
+      "group": "Málaga",
+      "icon": "thesvg-color:elevenlabs"
+    },
+    {
+      "name": "Équipe 20",
+      "group": "Genève",
+      "icon": "thesvg-color:perplexity"
+    },
+    {
+      "name": "Équipe 21",
+      "group": "Genève",
+      "icon": "thesvg-color:grok-light"
+    },
+    {
+      "name": "Équipe 22",
+      "group": "Montréal",
+      "icon": "thesvg-color:zapier"
+    },
+    {
+      "name": "Équipe 23",
+      "group": "Montréal",
+      "icon": "thesvg-color:n8n"
+    },
+    {
+      "name": "Équipe 24",
+      "group": "Montréal",
+      "icon": "thesvg-color:make"
+    },
+    {
+      "name": "Équipe 25",
+      "group": "Montréal",
+      "icon": "thesvg-color:langchain-light"
+    },
+    {
+      "name": "Équipe 26",
+      "group": "Montréal",
+      "icon": "thesvg-color:llamaindex"
+    },
+    {
+      "name": "Équipe 27",
+      "group": "Düsseldorf",
+      "icon": "thesvg-color:salesforce"
+    },
+    {
+      "name": "Équipe 28",
+      "group": "Düsseldorf",
+      "icon": "thesvg-color:gong"
+    },
+    {
+      "name": "Équipe 29",
+      "group": "Düsseldorf",
+      "icon": "thesvg-color:intercom"
+    }
+  ]
+}

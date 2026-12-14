@@ -1,0 +1,22 @@
+{
+  "title": "Product roadmap 2026",
+  "subtext": "Committed initiatives by quarter and team",
+  "periods": ["Q1 2026", "Q2 2026", "Q3 2026", "Q4 2026"],
+  "groups": [
+    { "name": "Platform" },
+    { "name": "Growth" },
+    { "name": "Mobile" }
+  ],
+  "initiatives": [
+    { "title": "Postgres 17 upgrade", "group": "Platform", "period": "Q1 2026" },
+    { "title": "New onboarding flow", "group": "Growth", "period": "Q1 2026" },
+    { "title": "Offline mode", "group": "Mobile", "period": "Q1 2026" },
+    { "title": "Public API v2", "group": "Platform", "period": "Q2 2026" },
+    { "title": "SSO for enterprise", "group": "Platform", "period": "Q2 2026" },
+    { "title": "Referral program", "group": "Growth", "period": "Q2 2026" },
+    { "title": "iOS home widgets", "group": "Mobile", "period": "Q2 2026" },
+    { "title": "Usage-based pricing", "group": "Growth", "period": "Q3 2026" },
+    { "title": "Tablet layout", "group": "Mobile", "period": "Q3 2026" },
+    { "title": "Audit log export", "group": "Platform", "period": "Q4 2026" }
+  ]
+}

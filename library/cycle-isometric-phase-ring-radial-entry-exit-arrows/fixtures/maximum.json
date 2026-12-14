@@ -1,0 +1,32 @@
+{
+  "center": "Community learning teams",
+  "stages": [
+    {
+      "kind": "entry",
+      "title": "Identify suitable topics",
+      "description": "Collect evidence from practical sessions"
+    },
+    {
+      "kind": "phase",
+      "title": "Gather relevant evidence",
+      "description": "Gather evidence from practical tests now"
+    },
+    {
+      "kind": "phase",
+      "title": "Compare feasible options",
+      "description": "Check the evidence with the project team"
+    },
+    {
+      "kind": "phase",
+      "title": "Review incoming requests",
+      "description": "Plan the next review with delivery teams"
+    },
+    {
+      "kind": "exit",
+      "title": "Identify suitable topics",
+      "description": "Collect evidence from practical sessions"
+    }
+  ],
+  "title": "Our complete view of the activities and relationships guiding our next decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps"
+}

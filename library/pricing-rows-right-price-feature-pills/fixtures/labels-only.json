@@ -1,0 +1,35 @@
+{
+  "title": "Support packages",
+  "plans": [
+    {
+      "name": "Standard",
+      "audience": "Included with every plan",
+      "icon": "tabler:mail",
+      "features": [
+        "Email",
+        "Help center"
+      ]
+    },
+    {
+      "name": "Priority",
+      "audience": "For teams that need fast answers",
+      "icon": "tabler:message-circle",
+      "features": [
+        "Chat",
+        "4-hour response",
+        "Onboarding call"
+      ]
+    },
+    {
+      "name": "Premier",
+      "audience": "For business-critical deployments",
+      "icon": "tabler:headset",
+      "features": [
+        "Phone",
+        "1-hour response",
+        "Named engineer",
+        "Quarterly review"
+      ]
+    }
+  ]
+}

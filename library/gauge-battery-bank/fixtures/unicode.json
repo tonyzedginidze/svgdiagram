@@ -1,0 +1,19 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les valeurs et intitulés sont donnés à titre d’exemple.",
+  "target": 20,
+  "rows": [
+    {
+      "label": "Réserve à Zürich",
+      "value": 35
+    },
+    {
+      "label": "Batterie de Łódź",
+      "value": 20
+    },
+    {
+      "label": "Alimentation à São Paulo",
+      "value": 19.9
+    }
+  ]
+}

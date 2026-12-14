@@ -1,0 +1,12 @@
+{
+  "bars": [
+    {
+      "label": "Zürich",
+      "count": 30
+    },
+    {
+      "label": "Łódź",
+      "count": 70
+    }
+  ]
+}

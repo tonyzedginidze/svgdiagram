@@ -1,0 +1,17 @@
+{
+  "id": "architecture-isometric-stacked-plates-dependency-pillars-tablets",
+  "title": "Architecture · isometric floating layer plates stacked with a clear gap · vertical dependency pillars · icon tablets",
+  "description": "Two to four thin isometric plates float one above another, each named on its front edge face and carrying one row of solid tablets with an icon, label and optional description on the upright front face; every dependency is a thin pillar dropping straight down from under a tablet onto the roof of the tablet it relies on in the next plate down.",
+  "usageNote": "Use for a layered system where components rely on specific components in the layer directly below: software layers from experience through services to data, an operating model from strategy through operations to delivery teams, or a data stack from reports through warehouse and pipelines to sources. Each component depends on and supports at most two neighbors. Tablet and plate sizes are schematic. Not for dependencies inside one layer, skipping a layer or pointing upward, flows between zones on one level, layer stacks without dependencies, more than four components per layer, or long descriptions.",
+  "categories": [
+    "architecture",
+    "layers"
+  ],
+  "sourceFile": "architecture-isometric-stacked-plates-dependency-pillars-tablets.jsx",
+  "publication": {
+    "runId": "20261016T192215179Z-23536f5bb3f8",
+    "reviewId": "20261016T215744640Z-adfc8badeeda",
+    "draftSha256": "a078d34e99185730a03fb46636d6f0aaf346988a32fecd0090f260b8f7273c8b",
+    "fontId": "inter"
+  }
+}

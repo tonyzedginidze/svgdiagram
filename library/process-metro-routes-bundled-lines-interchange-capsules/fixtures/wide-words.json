@@ -1,0 +1,50 @@
+{
+  "title": "Rechtsschutzversicherungsgesellschaften",
+  "subtext": "Rechtsschutzversicherungsgesellschaften",
+  "routes": [
+    {
+      "name": "Global sales development",
+      "stations": [
+        "International sales strategy",
+        "Global operations management",
+        "Global onboarding operations",
+        "Global onboarding management",
+        "Global infrastructure groups",
+        "Global infrastructure office"
+      ]
+    },
+    {
+      "name": "Global research planning",
+      "stations": [
+        "International sales strategy",
+        "Global operations management",
+        "Global infrastructure review",
+        "Regional support development",
+        "Global infrastructure groups",
+        "Global infrastructure office"
+      ]
+    },
+    {
+      "name": "Global research services",
+      "stations": [
+        "International sales strategy",
+        "Global operations management",
+        "Regional service development",
+        "Regional research operations",
+        "Global infrastructure groups",
+        "Global infrastructure office"
+      ]
+    },
+    {
+      "name": "Global research programs",
+      "stations": [
+        "International sales strategy",
+        "Regional research management",
+        "Regional product development",
+        "Regional customer operations",
+        "Regional customer management",
+        "Global infrastructure office"
+      ]
+    }
+  ]
+}

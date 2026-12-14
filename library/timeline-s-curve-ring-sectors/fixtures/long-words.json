@@ -1,0 +1,46 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "phases": [
+    {
+      "name": "Customer-journey",
+      "icon": "tabler:hammer"
+    },
+    {
+      "name": "Cross-functional",
+      "icon": "tabler:rocket"
+    }
+  ],
+  "steps": [
+    {
+      "group": "Customer-journey",
+      "title": "Platform-modernization",
+      "description": "Platform-modernization"
+    },
+    {
+      "group": "Customer-journey",
+      "title": "Sicherheitsüberprüfung",
+      "description": "Sicherheitsüberprüfung"
+    },
+    {
+      "group": "Customer-journey",
+      "title": "Arbeitsplatzgestaltung",
+      "description": "Arbeitsplatzgestaltung"
+    },
+    {
+      "group": "Cross-functional",
+      "title": "Service-level/targets",
+      "description": "Service-level/targets"
+    },
+    {
+      "group": "Cross-functional",
+      "title": "Zuständigkeitsbereich",
+      "description": "Zuständigkeitsbereich"
+    },
+    {
+      "group": "Cross-functional",
+      "title": "Under-representation",
+      "description": "Under-representation"
+    }
+  ]
+}

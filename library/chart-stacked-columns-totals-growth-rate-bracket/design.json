@@ -1,0 +1,16 @@
+{
+  "id": "chart-stacked-columns-totals-growth-rate-bracket",
+  "title": "Stacked columns · totals on top · growth-rate bracket · optional forecast span",
+  "description": "One to five series stacked into columns over three to ten evenly spaced periods, each column topped by its total, with a bracket from the first to the last column carrying the derived compound growth rate, an optional second bracket over a sub-range, lighter forecast columns, and each series' own growth rate in the legend.",
+  "usageNote": "Suits growth stories told in consulting and investor decks: market size by segment over years, revenue by product line, active users by region, cloud spend by category, installed capacity by technology. Needs one nonnegative amount per series and evenly spaced period (normally years) in one unit, with a positive first total. Not for shares of a whole (use a 100% chart), unevenly spaced dates, or series that do not add up to a meaningful total.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-stacked-columns-totals-growth-rate-bracket.jsx",
+  "publication": {
+    "runId": "20261014T131240429Z-74febe2d3906",
+    "reviewId": "20261014T135227283Z-a1c338e25b49",
+    "draftSha256": "80d1559b0a58e27b3d62bb5a659d31a1983f8d5723a1ed98983d5a27f8f96851",
+    "fontId": "inter"
+  }
+}

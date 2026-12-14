@@ -1,0 +1,52 @@
+{
+  "title": "Three dispatch cutoffs sort the afternoon orders",
+  "subtext": "Illustrative readiness times · minutes from opening",
+  "timeUnit": "min",
+  "dispatches": [
+    {
+      "name": "First pickup",
+      "cutoff": 30,
+      "departure": 43
+    },
+    {
+      "name": "Second pickup",
+      "cutoff": 65,
+      "departure": 78
+    },
+    {
+      "name": "Final pickup",
+      "cutoff": 103,
+      "departure": 115
+    }
+  ],
+  "orders": [
+    {
+      "name": "Mosaic",
+      "arrival": 12
+    },
+    {
+      "name": "Atlas",
+      "arrival": 25
+    },
+    {
+      "name": "Upland",
+      "arrival": 30
+    },
+    {
+      "name": "Brook",
+      "arrival": 46
+    },
+    {
+      "name": "Silver",
+      "arrival": 62
+    },
+    {
+      "name": "Aster",
+      "arrival": 87
+    },
+    {
+      "name": "Harbor",
+      "arrival": 110
+    }
+  ]
+}

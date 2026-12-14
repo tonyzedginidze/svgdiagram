@@ -1,0 +1,28 @@
+{
+  "title": "The five highest earning regions rank by their illustrative annual revenue total",
+  "subtext": "Illustrative annual revenues for five regional teams, ranked from highest to lowest for the current full reporting year.",
+  "prefix": "USD",
+  "suffix": "million/year",
+  "entries": [
+    {
+      "name": "Northern territory",
+      "value": 100
+    },
+    {
+      "name": "Central operations",
+      "value": 90
+    },
+    {
+      "name": "Southern territory",
+      "value": 80
+    },
+    {
+      "name": "Western operations",
+      "value": 70
+    },
+    {
+      "name": "Eastern enterprise",
+      "value": 60
+    }
+  ]
+}

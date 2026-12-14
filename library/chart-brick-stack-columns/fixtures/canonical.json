@@ -1,0 +1,12 @@
+{
+  "title": "2026 engineering hiring plan",
+  "subtext": "Approved headcount by team",
+  "unit": "1 approved hire",
+  "bars": [
+    { "label": "Payments", "count": 6, "description": "Card issuing and instant payouts for marketplace sellers" },
+    { "label": "Platform", "count": 9, "description": "Shared services, deploy tooling and the developer portal" },
+    { "label": "Mobile app", "count": 4, "description": "Offline mode and the redesigned onboarding flow" },
+    { "label": "Data", "count": 7, "description": "Warehouse migration and self-serve revenue dashboards" },
+    { "label": "Security", "count": 3, "description": "SOC 2 Type II controls and automated secrets rotation" }
+  ]
+}

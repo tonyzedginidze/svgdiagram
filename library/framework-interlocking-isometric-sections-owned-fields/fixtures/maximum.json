@@ -1,0 +1,27 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "footnote": "Schematic assembly; section sizes do not measure volume or relative contribution",
+  "groups": [
+    {
+      "id": "upper-a",
+      "name": "Shared knowledge",
+      "description": "Collaborative coordination"
+    },
+    {
+      "id": "upper-b",
+      "name": "Shared ownership",
+      "description": "Review access requirements"
+    },
+    {
+      "id": "lower-a",
+      "name": "Shared questions",
+      "description": "Review proposed approaches"
+    },
+    {
+      "id": "lower-b",
+      "name": "Shared decisions",
+      "description": "Clarify community feedback"
+    }
+  ]
+}

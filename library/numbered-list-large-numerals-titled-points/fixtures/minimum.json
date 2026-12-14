@@ -1,0 +1,16 @@
+{
+  "id": "minimum",
+  "parameters": {
+    "points": [
+      {
+        "title": "A"
+      },
+      {
+        "title": "B"
+      },
+      {
+        "title": "C"
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-three-period-keyed-rank-paths",
+  "title": "Chart · three periods · keyed ordinal rank paths",
+  "description": "Named identities follow exact supplied ranks through three period fields. Endpoint names stay at their rank slots, and literal identity keys join paired ports within one measured middle-period band.",
+  "usageNote": "For two to five named identities with explicit integer ranks from one to six at three supplied reviews: supplier shortlists, league or poll standings, candidate evaluations, feature priorities or product rankings. Retains rank gaps and crossing identity paths without deriving ranks from amounts. Tied ranks, missing observations, numeric trends and inferred winners require another composition.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-three-period-keyed-rank-paths.jsx",
+  "publication": {
+    "runId": "20261014T081106426Z-230362135583",
+    "reviewId": "20261014T081203306Z-234056c5f2e2",
+    "draftSha256": "c8fc2f18a31c9449838f25812c1e230e1f5175fddf3413122c71fb786e1a638e",
+    "fontId": "inter"
+  }
+}

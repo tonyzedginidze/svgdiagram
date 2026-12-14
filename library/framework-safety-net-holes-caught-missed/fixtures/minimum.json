@@ -1,0 +1,28 @@
+{
+  "valueLabel": "A",
+  "countLabel": "A",
+  "markValue": 1,
+  "caught": 1,
+  "gaps": [
+    {
+      "label": "A",
+      "value": 1,
+      "count": 0
+    },
+    {
+      "label": "B",
+      "value": 1,
+      "count": 0
+    },
+    {
+      "label": "C",
+      "value": 1,
+      "count": 0
+    },
+    {
+      "label": "D",
+      "value": 1,
+      "count": 0
+    }
+  ]
+}

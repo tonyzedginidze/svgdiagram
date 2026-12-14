@@ -1,0 +1,34 @@
+{
+  "title": "Genauigkeitsmessungen nach Inbetriebnahmeprüfung",
+  "subtext": "Illustrative Wiederholgenauigkeitsmessungen using one common basis",
+  "beforeLabel": "Ausgangsmessungen",
+  "afterLabel": "Nachbeobachtung",
+  "unit": "Mikrosekunde",
+  "pairs": [
+    {
+      "label": "Genauigkeitsmessungen",
+      "before": 0.1234567890123456,
+      "after": 0.1234567890123457
+    },
+    {
+      "label": "Inbetriebnahmeprüfung",
+      "before": 0.3434567890123451,
+      "after": 0.2434567890123452
+    },
+    {
+      "label": "Kostenverrechnungen",
+      "before": 0.411,
+      "after": 0.452
+    },
+    {
+      "label": "Druckfreigabeprozess",
+      "before": 0.301,
+      "after": 0.301
+    },
+    {
+      "label": "Warenumschlagleitung",
+      "before": 0.101,
+      "after": 0.201
+    }
+  ]
+}

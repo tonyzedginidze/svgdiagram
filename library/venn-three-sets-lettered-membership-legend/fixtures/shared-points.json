@@ -1,0 +1,69 @@
+{
+  "title": "Which houseplants suit which home",
+  "subtext": "Illustrative plant guide · supplied suitability",
+  "itemLabel": "Houseplants",
+  "sets": [
+    {
+      "id": "low-light",
+      "name": "Low light rooms"
+    },
+    {
+      "id": "pets",
+      "name": "Homes with pets"
+    },
+    {
+      "id": "beginners",
+      "name": "First-time owners"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "A",
+      "title": "Snake plant",
+      "description": "Tolerates shade and irregular watering",
+      "sets": [
+        "low-light",
+        "beginners"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "ZZ plant",
+      "description": "Thrives on little light and little care",
+      "sets": [
+        "low-light",
+        "beginners"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Spider plant",
+      "description": "Safe around cats and easy to grow",
+      "sets": [
+        "pets",
+        "beginners",
+        "low-light"
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Calathea",
+      "description": "Pet-safe but needs steady humidity",
+      "sets": [
+        "pets"
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Fiddle-leaf fig",
+      "description": "Needs bright light and careful watering",
+      "sets": []
+    },
+    {
+      "id": "F",
+      "title": "Monstera",
+      "description": "Grows large and needs space and light",
+      "sets": []
+    }
+  ]
+}

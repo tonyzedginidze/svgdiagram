@@ -1,0 +1,29 @@
+{
+  "axes": [
+    {
+      "label": "Zürich",
+      "start": -10,
+      "end": 10
+    },
+    {
+      "label": "Łódź",
+      "start": -10,
+      "end": 10
+    },
+    {
+      "label": "Création",
+      "start": -10,
+      "end": 10
+    }
+  ],
+  "series": [
+    {
+      "name": "Évaluation",
+      "values": [
+        -5,
+        0,
+        5
+      ]
+    }
+  ]
+}

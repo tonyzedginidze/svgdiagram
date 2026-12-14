@@ -1,0 +1,50 @@
+{
+  "title": "Why our school should start a reading hour",
+  "subtext": "Illustrative proposal for the parent council",
+  "subject": {
+    "title": "A daily reading hour would help every pupil read with confidence"
+  },
+  "groups": [
+    {
+      "id": "habit",
+      "title": "Builds a daily habit",
+      "description": "Short, regular practice is easier to keep"
+    },
+    {
+      "id": "choice",
+      "title": "Gives pupils a choice",
+      "description": "Pupils pick books that match their interests"
+    },
+    {
+      "id": "library",
+      "title": "Uses what we have",
+      "description": "The school library already holds enough books"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "timetable",
+      "group": "habit",
+      "title": "Draft timetable",
+      "description": "Shows where the hour fits each day"
+    },
+    {
+      "id": "survey",
+      "group": "choice",
+      "title": "Pupil reading survey",
+      "description": "Lists the genres pupils asked for"
+    },
+    {
+      "id": "booklist",
+      "group": "choice",
+      "title": "Starter book list",
+      "description": "Suggests titles for each year group"
+    },
+    {
+      "id": "stock",
+      "group": "library",
+      "title": "Library stock check",
+      "description": "Counts books available per class"
+    }
+  ]
+}

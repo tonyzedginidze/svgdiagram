@@ -1,0 +1,45 @@
+{
+  "title": "Łódź Shared development",
+  "subtext": "Łódź Shared improvement",
+  "relation": "Breite zeigt Erkunden und Fokussieren, nicht Zeit oder Aufwand.",
+  "status": "Ungeklärt",
+  "stages": [
+    {
+      "id": "discover",
+      "name": "Entdecken",
+      "description": "Łódź Practical practice"
+    },
+    {
+      "id": "define",
+      "name": "Definieren",
+      "description": "Łódź Practical learning"
+    },
+    {
+      "id": "develop",
+      "name": "Entwickeln",
+      "description": "Łódź Practical guidance"
+    },
+    {
+      "id": "deliver",
+      "name": "Erproben",
+      "description": "Łódź Practical feedback"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "challenge",
+      "title": "Ausgangsfrage",
+      "label": "Reparaturbuchung wirkt unvorhersehbar"
+    },
+    {
+      "id": "definition",
+      "title": "Problemdefinition",
+      "label": "Besuchsmöglichkeiten sind unklar"
+    },
+    {
+      "id": "outcome",
+      "title": "Zu prüfende Richtung",
+      "label": "Terminauswahl verständlich erklären"
+    }
+  ]
+}

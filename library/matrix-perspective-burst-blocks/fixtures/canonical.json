@@ -1,0 +1,32 @@
+{
+  "title": "Product investment allocation (illustrative)",
+  "subtext": "Annual engineering budget projected across four strategic pillars by front-face area",
+  "prefix": "$",
+  "suffix": "M",
+  "quadrants": [
+    {
+      "title": "Core Platform",
+      "description": "Multi-region resilience, zero-downtime upgrades, and query latency.",
+      "icon": "tabler:cpu",
+      "value": 4.8
+    },
+    {
+      "title": "AI Workflows",
+      "description": "Embedded copilots, automated summaries, and evaluation harnesses.",
+      "icon": "tabler:sparkles",
+      "value": 2.2
+    },
+    {
+      "title": "Security & Trust",
+      "description": "Fine-grained audit trails, customer-managed keys, and SOC 2 controls.",
+      "icon": "tabler:shield-lock",
+      "value": 1.8
+    },
+    {
+      "title": "Ecosystem & APIs",
+      "description": "Public SDKs, webhook reliability, and certified partner connectors.",
+      "icon": "tabler:plug-connected",
+      "value": 3.9
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "list-segmented-pencil",
+  "title": "List · pencil of colored facets bending into stacked bars · titles in the bars · numbered descriptions beside them",
+  "description": "A sharpened pencil whose body is a bundle of colored facets: each facet runs up the body and bends through a concentric turn into a horizontal bar holding one point's title, with a numbered disc and the point's description at the bar's end. The facets end in scallops above a wooden cone and graphite tip.",
+  "usageNote": "Use for three to six short ordered points about creating or planning something: writing guidelines, a brief's key messages, content or design steps, training stages. Order is top to bottom; equal bars imply no size or duration. Not for quantities, long titles, hierarchies or cycles.",
+  "categories": [
+    "list",
+    "process"
+  ],
+  "sourceFile": "list-segmented-pencil.jsx",
+  "publication": {
+    "runId": "20261128T162248816Z-03dad407f1d2",
+    "reviewId": "20261128T163418910Z-62cd9ea77109",
+    "draftSha256": "cb1ebedf8fd2bbd36d2f9290923da485ebc3a1b76dd2aeedbe578fd7e56589a9",
+    "fontId": "inter"
+  }
+}

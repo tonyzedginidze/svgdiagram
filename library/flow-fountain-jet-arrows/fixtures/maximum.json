@@ -1,0 +1,30 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "One governed event stream diverging into four real-time product and revenue workflows",
+  "hub": {
+    "label": "Review results with the team",
+    "description": "Review team capacity for the next funding review"
+  },
+  "branches": [
+    {
+      "label": "Review results by region",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Review partner readiness",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:bell-ringing"
+    },
+    {
+      "label": "Review decision criteria",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:receipt"
+    },
+    {
+      "label": "Track outcomes by region",
+      "description": "Identify where clear ownership would help teams complete the work on time by region.",
+      "icon": "tabler:cpu"
+    }
+  ]
+}

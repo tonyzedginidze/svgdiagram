@@ -1,0 +1,17 @@
+{
+  "id": "timeline-quarter-calendar-month-panels-date-owned-notes",
+  "title": "Timeline · quarter calendar · month panels and date-owned notes",
+  "description": "Three full Monday-first month grids align side by side. Actual milestone dates are highlighted in place and retain complete date-owned captions beneath their own month.",
+  "usageNote": "A product quarter, training term or community event season. Supply three consecutive Gregorian months and exactly two distinct milestone dates in each. Calendar position is exact; there are no invented events or duration estimates.",
+  "categories": [
+    "timeline",
+    "roadmap"
+  ],
+  "sourceFile": "timeline-quarter-calendar-month-panels-date-owned-notes.jsx",
+  "publication": {
+    "runId": "20261101T124734634Z-d50ac5a091a9",
+    "reviewId": "20261101T125417365Z-1e2945d41ec0",
+    "draftSha256": "fa09f55d8d062d49563be9b65c071f37d3ecefde7720674808a1cd1789e90458",
+    "fontId": "inter"
+  }
+}

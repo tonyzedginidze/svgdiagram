@@ -1,0 +1,57 @@
+{
+  "title": "Reserve fund allocation across the safest and highest-risk investments",
+  "subtext": "Each plate shows an investment’s size and the end it belongs to, from cash reserves to holdings with market risk.",
+  "prefix": "US$",
+  "suffix": "millions USD",
+  "middleLabel": "Enterprise nothing in the middle",
+  "left": {
+    "name": "Local hyper-conservative",
+    "parts": [
+      {
+        "label": "Quarterly treasury bills",
+        "value": 300
+      },
+      {
+        "label": "Independent cash reserve",
+        "value": 265
+      },
+      {
+        "label": "Local gold consolidation",
+        "value": 230
+      },
+      {
+        "label": "Local Quarterly treasury",
+        "value": 195
+      },
+      {
+        "label": "Global local Independent",
+        "value": 160
+      }
+    ]
+  },
+  "right": {
+    "name": "Central hyper-aggressive",
+    "parts": [
+      {
+        "label": "Independent venture fund",
+        "value": 230
+      },
+      {
+        "label": "Enterprise crypto assets",
+        "value": 195
+      },
+      {
+        "label": "Independent call options",
+        "value": 160
+      },
+      {
+        "label": "Local local Global local",
+        "value": 125
+      },
+      {
+        "label": "Local Enterprise crypto.",
+        "value": 90
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "title": "An illustrative order and returns workflow across four shared processing stages.",
+  "subtext": "Recognized revenue across six customer segments; the column widths show each segment’s share of the overall annual total",
+  "steps": [
+    {
+      "title": "Retention review queue",
+      "description": "Pricing, scope and rollout plan are agreed with the buying group"
+    },
+    {
+      "title": "Read the intake report",
+      "description": "Integrated CRM, billing, and enrichment with one source of truth"
+    },
+    {
+      "title": "Consider every request",
+      "description": "Model new usage tiers against existing customer bills and margin"
+    },
+    {
+      "title": "Dashboard storytelling",
+      "description": "Track activation events and publish a consistent usage baseline."
+    },
+    {
+      "title": "Edit the opening first",
+      "description": "Simple plans that grow with each account with the customer team."
+    },
+    {
+      "title": "Review the useful work",
+      "description": "Builds live behavioral cohorts from purchase history and intent."
+    },
+    {
+      "title": "Revenue mix by quarter",
+      "description": "Run reviews and flag renewal risks before the due date each week"
+    }
+  ]
+}

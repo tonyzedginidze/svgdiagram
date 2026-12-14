@@ -1,0 +1,30 @@
+{
+  "title": "Customer journey",
+  "stages": [
+    {
+      "title": "Awareness",
+      "description": "Hears about the product from a colleague or a post.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Consideration",
+      "description": "Compares plans and reads the case studies.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Conversion",
+      "description": "Starts a paid plan.",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "title": "Retention",
+      "description": "Renews the plan and adds more seats each year.",
+      "icon": "tabler:repeat"
+    },
+    {
+      "title": "Advocacy",
+      "description": "Recommends it to peers.",
+      "icon": "tabler:heart"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Who ate the platform budget à Zürich",
+  "subtext": "Illustrative FY26 tooling budget, spend by team through Q3 à Łódź",
+  "prefix": "€",
+  "suffix": "millón",
+  "wholeLabel": "Équipe à Genève",
+  "total": 360,
+  "unitValue": 10,
+  "remainingLabel": "Équipe à Liège",
+  "segments": [
+    {
+      "label": "Data à Malmö",
+      "value": 90
+    },
+    {
+      "label": "Mobile à Bogotá",
+      "value": 50
+    },
+    {
+      "label": "Équipe à Kraków",
+      "value": 40
+    },
+    {
+      "label": "Web à São Paulo",
+      "value": 20
+    }
+  ]
+}

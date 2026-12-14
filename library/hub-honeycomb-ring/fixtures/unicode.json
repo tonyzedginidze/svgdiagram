@@ -1,0 +1,40 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "hub": {
+    "label": "Données clients",
+    "icon": "tabler:database"
+  },
+  "satellites": [
+    {
+      "title": "Équipe de Zürich",
+      "description": "L’équipe de Zürich vérifie les résultats.",
+      "icon": "tabler:fingerprint"
+    },
+    {
+      "title": "Équipe de Łódź",
+      "description": "L’équipe de Łódź vérifie les résultats.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Équipe de İzmir",
+      "description": "L’équipe de İzmir vérifie les résultats.",
+      "icon": "tabler:bolt"
+    },
+    {
+      "title": "Équipe de Montréal",
+      "description": "L’équipe de Montréal vérifie les résultats.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "Équipe de Gdańsk",
+      "description": "L’équipe de Gdańsk vérifie les résultats.",
+      "icon": "tabler:send"
+    },
+    {
+      "title": "Équipe de München",
+      "description": "L’équipe de München vérifie les résultats.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

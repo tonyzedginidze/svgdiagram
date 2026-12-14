@@ -1,0 +1,56 @@
+{
+  "title": "Kundenbeziehungsmanagement and Dienstleistungskoordination",
+  "subtext": "The Unternehmensarchitektur review also tracks quality-assurance/customer-relationship-management work",
+  "center": "Finanzberichterstattung/Plan",
+  "valueLabel": "Vertriebsplanung",
+  "satellites": [
+    {
+      "title": "Ressourcenbedarfsplanung",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "icon": "tabler:user-star",
+      "value": 5
+    },
+    {
+      "title": "Vertragsänderungsprozess",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "icon": "tabler:chart-line",
+      "value": 5
+    },
+    {
+      "title": "Wissensmanagement-Review",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "icon": "tabler:headset",
+      "value": 4
+    },
+    {
+      "title": "Beschaffungsplanung/Plan",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "icon": "tabler:plug-connected",
+      "value": 3
+    },
+    {
+      "title": "Finanzberichterstattung",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "icon": "tabler:coin",
+      "value": 4
+    },
+    {
+      "title": "Unternehmensarchitektur",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "icon": "tabler:rocket",
+      "value": 2
+    },
+    {
+      "title": "Kundenbindungsprogramme",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "icon": "tabler:map",
+      "value": 3
+    },
+    {
+      "title": "Vertriebsplanung-Review",
+      "description": "Dienstleistungskoordination-Review is updated weekly.",
+      "icon": "tabler:users",
+      "value": 1
+    }
+  ]
+}

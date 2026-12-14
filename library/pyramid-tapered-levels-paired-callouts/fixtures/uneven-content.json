@@ -1,0 +1,49 @@
+{
+  "title": "Example operating models",
+  "subtext": "Supplied levels are shared; each side keeps its own activities",
+  "sides": [
+    {
+      "name": "Small team"
+    },
+    {
+      "name": "Distributed organization"
+    }
+  ],
+  "levels": [
+    {
+      "title": "Execution",
+      "values": [
+        "Direct delivery",
+        "Regional teams deliver within shared operating guidelines"
+      ]
+    },
+    {
+      "title": "Coordination",
+      "values": [
+        "Daily collaboration between the people doing the work",
+        "Regional forums"
+      ]
+    },
+    {
+      "title": "Planning",
+      "values": [
+        "Shared plan",
+        "Regional proposals inform a common planning discussion"
+      ]
+    },
+    {
+      "title": "Governance",
+      "values": [
+        "Owner review",
+        "Delegated decisions with escalation for shared concerns"
+      ]
+    },
+    {
+      "title": "Strategy",
+      "values": [
+        "The team agrees its direction with the owner",
+        "Shared direction"
+      ]
+    }
+  ]
+}

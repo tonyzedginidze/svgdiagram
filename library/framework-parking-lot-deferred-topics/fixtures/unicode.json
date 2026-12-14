@@ -1,0 +1,66 @@
+{
+  "title": "Parking lot from the Q3 planning offsite à Liège",
+  "subtext": "Topics we agreed to revisit, by how long they have waited à São Paulo",
+  "durationLabel": "Weeks parked à Kraków",
+  "groups": [
+    {
+      "name": "Product ideas à Québec",
+      "capacity": 5
+    },
+    {
+      "name": "Process changes à Liège",
+      "capacity": 4
+    },
+    {
+      "name": "Tooling requests à Malmö",
+      "capacity": 4
+    }
+  ],
+  "entries": [
+    {
+      "label": "Offline mode for the field app à Wrocław",
+      "group": "Product ideas à Québec",
+      "duration": 9
+    },
+    {
+      "label": "Usage-based pricing tier à São Paulo",
+      "group": "Product ideas à Québec",
+      "duration": 6
+    },
+    {
+      "label": "Partner referral portal à Córdoba",
+      "group": "Product ideas à Québec",
+      "duration": 2
+    },
+    {
+      "label": "In-app onboarding checklist à Montréal",
+      "group": "Product ideas à Québec",
+      "duration": 1
+    },
+    {
+      "label": "Zürich",
+      "group": "Product ideas à Québec",
+      "duration": 7
+    },
+    {
+      "label": "No-meeting Wednesdays à Łódź",
+      "group": "Process changes à Liège",
+      "duration": 3
+    },
+    {
+      "label": "Single tracker for all teams à İzmir",
+      "group": "Process changes à Liège",
+      "duration": 5
+    },
+    {
+      "label": "Self-serve analytics dashboards à Québec",
+      "group": "Tooling requests à Malmö",
+      "duration": 4
+    },
+    {
+      "label": "Shared design token library à Liège",
+      "group": "Tooling requests à Malmö",
+      "duration": 1
+    }
+  ]
+}

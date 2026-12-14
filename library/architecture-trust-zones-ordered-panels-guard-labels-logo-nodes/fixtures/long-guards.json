@@ -1,0 +1,49 @@
+{
+  "title": "Guards at the character limit",
+  "groups": [
+    {
+      "name": "Internet"
+    },
+    {
+      "name": "DMZ"
+    },
+    {
+      "name": "Internal network"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "client",
+      "label": "Browser client",
+      "description": "Public visitors",
+      "icon": "tabler:world",
+      "group": "Internet"
+    },
+    {
+      "id": "edge",
+      "label": "Edge gateway",
+      "description": "Entry point",
+      "icon": "tabler:shield-lock",
+      "group": "DMZ"
+    },
+    {
+      "id": "svc",
+      "label": "Billing service",
+      "description": "Invoices",
+      "icon": "tabler:server",
+      "group": "Internal network"
+    }
+  ],
+  "edges": [
+    {
+      "from": "client",
+      "to": "edge",
+      "label": "Web app firewall"
+    },
+    {
+      "from": "edge",
+      "to": "svc",
+      "label": "Client cert mTLS"
+    }
+  ]
+}

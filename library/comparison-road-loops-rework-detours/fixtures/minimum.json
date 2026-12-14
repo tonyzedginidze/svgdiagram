@@ -1,0 +1,19 @@
+{
+  "startLabel": "A",
+  "endLabel": "B",
+  "valueLabel": "C",
+  "routes": [
+    {
+      "name": "A",
+      "loopCount": 0,
+      "value": 1,
+      "description": "A"
+    },
+    {
+      "name": "B",
+      "loopCount": 1,
+      "value": 1,
+      "description": "B"
+    }
+  ]
+}

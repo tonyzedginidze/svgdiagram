@@ -1,0 +1,63 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "leader": {
+    "name": "Élodie Martín",
+    "role": "Équipe de Zürich"
+  },
+  "departments": [
+    {
+      "name": "Élodie Martín",
+      "leader": {
+        "name": "Élodie Martín",
+        "role": "Équipe de Zürich"
+      }
+    },
+    {
+      "name": "Łukasz Nowak",
+      "leader": {
+        "name": "Łukasz Nowak",
+        "role": "Équipe de Łódź"
+      }
+    },
+    {
+      "name": "İpek Yılmaz",
+      "leader": {
+        "name": "İpek Yılmaz",
+        "role": "Équipe de İzmir"
+      }
+    }
+  ],
+  "members": [
+    {
+      "department": "Élodie Martín",
+      "name": "Élodie Martín",
+      "role": "Équipe de Zürich"
+    },
+    {
+      "department": "Łukasz Nowak",
+      "name": "Łukasz Nowak",
+      "role": "Équipe de Łódź"
+    },
+    {
+      "department": "İpek Yılmaz",
+      "name": "İpek Yılmaz",
+      "role": "Équipe de İzmir"
+    },
+    {
+      "department": "Élodie Martín",
+      "name": "Zoë Fréchette",
+      "role": "Équipe de Montréal"
+    },
+    {
+      "department": "Łukasz Nowak",
+      "name": "André Bérubé",
+      "role": "Équipe de Gdańsk"
+    },
+    {
+      "department": "İpek Yılmaz",
+      "name": "Léa Krämer",
+      "role": "Équipe de München"
+    }
+  ]
+}

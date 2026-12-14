@@ -1,0 +1,30 @@
+{
+  "title": "Review customer service across all teams during rollout, using the supplied plan",
+  "subtext": "Illustrative planning example: preserve each supplied role, relationship and amount without implying a completed outcome",
+  "stages": [
+    {
+      "title": "Customer service renewal",
+      "count": 100
+    },
+    {
+      "title": "Customer support renewal",
+      "count": 80
+    },
+    {
+      "title": "Customer account renewal",
+      "count": 60
+    },
+    {
+      "title": "Customer delivery review",
+      "count": 40
+    },
+    {
+      "title": "Customer process renewal",
+      "count": 30
+    },
+    {
+      "title": "Customer channel renewal",
+      "count": 20
+    }
+  ]
+}

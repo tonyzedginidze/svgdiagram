@@ -1,0 +1,19 @@
+{
+  "title": "Réglage de l’étagère à Łódź",
+  "subtext": "Exemple fictif · même caisse et même boîte d’un côté à l’autre",
+  "unit": "milimetre",
+  "height": 630,
+  "thickness": 20,
+  "before": 270,
+  "after": 320,
+  "products": [
+    {
+      "name": "Caisse de Zürich",
+      "height": 320
+    },
+    {
+      "name": "Boîte d’étalonnage",
+      "height": 240
+    }
+  ]
+}

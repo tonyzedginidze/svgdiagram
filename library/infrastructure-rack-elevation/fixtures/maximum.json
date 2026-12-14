@@ -1,0 +1,113 @@
+{
+  "title": "The last open slot sits directly beneath the storage shelf of the equipment rack",
+  "subtext": "Illustrative rack elevation with hypothetical power figures for a high-density compute and storage lab",
+  "capacity": 48,
+  "powerBudget": 1000000,
+  "devices": [
+    {
+      "label": "Compute enclosure north",
+      "kind": "server",
+      "start": 1,
+      "quantity": 12,
+      "watts": 100000
+    },
+    {
+      "label": "Compute enclosure south",
+      "kind": "server",
+      "start": 13,
+      "quantity": 9,
+      "watts": 73000
+    },
+    {
+      "label": "Database server group A",
+      "kind": "server",
+      "start": 22,
+      "quantity": 3,
+      "watts": 650
+    },
+    {
+      "label": "Database server group B",
+      "kind": "server",
+      "start": 25,
+      "quantity": 2,
+      "watts": 650
+    },
+    {
+      "label": "Database server group C",
+      "kind": "server",
+      "start": 27,
+      "quantity": 2,
+      "watts": 650
+    },
+    {
+      "label": "Object storage server A",
+      "kind": "server",
+      "start": 29,
+      "quantity": 2,
+      "watts": 490
+    },
+    {
+      "label": "Object storage server B",
+      "kind": "server",
+      "start": 31,
+      "quantity": 2,
+      "watts": 490
+    },
+    {
+      "label": "Object storage server C",
+      "kind": "server",
+      "start": 33,
+      "quantity": 2,
+      "watts": 490
+    },
+    {
+      "label": "Archive disk shelf east",
+      "kind": "storage",
+      "start": 35,
+      "quantity": 3,
+      "watts": 350
+    },
+    {
+      "label": "Archive disk shelf west",
+      "kind": "storage",
+      "start": 38,
+      "quantity": 3,
+      "watts": 350
+    },
+    {
+      "label": "Primary fabric switch A",
+      "kind": "switch",
+      "start": 41,
+      "quantity": 1,
+      "watts": 230
+    },
+    {
+      "label": "Primary fabric switch B",
+      "kind": "switch",
+      "start": 42,
+      "quantity": 1,
+      "watts": 230
+    },
+    {
+      "label": "Regional switch stack A",
+      "kind": "switch",
+      "start": 43,
+      "quantity": 2,
+      "watts": 560
+    },
+    {
+      "label": "Regional switch stack B",
+      "kind": "switch",
+      "start": 45,
+      "quantity": 2,
+      "watts": 560
+    },
+    {
+      "label": "Backend storage shelf A",
+      "kind": "storage",
+      "start": 48,
+      "quantity": 1,
+      "watts": 200
+    }
+  ]
+}

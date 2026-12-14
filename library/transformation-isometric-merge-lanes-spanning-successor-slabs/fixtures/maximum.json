@@ -1,0 +1,66 @@
+{
+  "title": "An illustrative view of how customer services connect across the operating model",
+  "subtext": "Illustrative example: supplied relationships and categories stay visible without implying future results or commitments.",
+  "beforeLabel": "Customer customer skills",
+  "afterLabel": "Customer customer growth",
+  "removedLabel": "Customer success",
+  "groups": [
+    {
+      "name": "Strategic communications",
+      "icon": "tabler:building-community"
+    },
+    {
+      "name": "Strategic transformation",
+      "icon": "tabler:building-community"
+    },
+    {
+      "name": "Operational coordination",
+      "icon": "tabler:building-community"
+    },
+    {
+      "name": "Operational distribution",
+      "icon": "tabler:building-community"
+    }
+  ],
+  "nodes": [
+    {
+      "label": "Customer readiness",
+      "icon": "tabler:building-community",
+      "group": "Strategic communications"
+    },
+    {
+      "label": "Regional readiness",
+      "icon": "tabler:building-community",
+      "group": "Strategic transformation"
+    },
+    {
+      "label": "Digital operations",
+      "icon": "tabler:building-community",
+      "group": "Operational coordination"
+    },
+    {
+      "label": "Digital enablement",
+      "icon": "tabler:building-community",
+      "group": "Operational distribution"
+    },
+    {
+      "label": "Digital assessment",
+      "icon": "tabler:building-community",
+      "group": "Strategic communications"
+    },
+    {
+      "label": "Digital management",
+      "icon": "tabler:building-community",
+      "group": "Strategic transformation"
+    },
+    {
+      "label": "Digital governance",
+      "icon": "tabler:building-community",
+      "group": "Operational coordination"
+    },
+    {
+      "label": "Digital experience",
+      "icon": "tabler:building-community"
+    }
+  ]
+}

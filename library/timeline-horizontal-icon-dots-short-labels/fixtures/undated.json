@@ -1,0 +1,29 @@
+{
+  "title": "A customer's first week",
+  "events": [
+    {
+      "label": "Sign up",
+      "icon": "tabler:user-plus"
+    },
+    {
+      "label": "Welcome email",
+      "icon": "tabler:mail-opened"
+    },
+    {
+      "label": "Connect data",
+      "icon": "tabler:plug-connected"
+    },
+    {
+      "label": "Invite team",
+      "icon": "tabler:users-group"
+    },
+    {
+      "label": "First report",
+      "icon": "tabler:file-analytics"
+    },
+    {
+      "label": "Check-in call",
+      "icon": "tabler:headset"
+    }
+  ]
+}

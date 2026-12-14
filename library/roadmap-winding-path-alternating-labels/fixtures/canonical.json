@@ -1,0 +1,31 @@
+{
+  "title": "Path to general availability",
+  "subtext": "Analytics workspace, 2026",
+  "milestones": [
+    {
+      "title": "Private alpha",
+      "description": "Ten design partners on the new query engine",
+      "date": "Q1 2026"
+    },
+    {
+      "title": "Public beta",
+      "description": "Self-serve sign-up with usage limits",
+      "date": "Q2 2026"
+    },
+    {
+      "title": "SOC 2 report",
+      "description": "Type II audit covering the full platform",
+      "date": "Q3 2026"
+    },
+    {
+      "title": "Enterprise tier",
+      "description": "SSO, audit logs, and dedicated support",
+      "date": "Q3 2026"
+    },
+    {
+      "title": "General availability",
+      "description": "Pricing live in every region",
+      "date": "Q4 2026"
+    }
+  ]
+}

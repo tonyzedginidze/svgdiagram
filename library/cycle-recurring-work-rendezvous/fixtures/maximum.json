@@ -1,0 +1,28 @@
+{
+  "title": "Four illustrative operating routines share exact due times in a ninety-unit span",
+  "subtext": "Each due time follows the supplied first date offset and recurrence, including the final date of the observation window.",
+  "timeUnit": "review hours",
+  "horizonLength": 90,
+  "routines": [
+    {
+      "name": "Verify intake records",
+      "firstDue": 2,
+      "repeatEvery": 8
+    },
+    {
+      "name": "Inspect service loads",
+      "firstDue": 10,
+      "repeatEvery": 8
+    },
+    {
+      "name": "Review dispatch rates",
+      "firstDue": 18,
+      "repeatEvery": 8
+    },
+    {
+      "name": "Publish status report",
+      "firstDue": 90,
+      "repeatEvery": 90
+    }
+  ]
+}

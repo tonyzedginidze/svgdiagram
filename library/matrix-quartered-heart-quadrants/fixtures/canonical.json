@@ -1,0 +1,26 @@
+{
+  "title": "Core drivers of customer loyalty",
+  "subtext": "Four mutually reinforcing commitments behind long-term retention",
+  "quadrants": [
+    {
+      "title": "Effortless onboarding",
+      "description": "Guided setup helps new teams reach first value within their opening week",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Proactive support",
+      "description": "Fast human help resolves blockers before they stall daily workflows",
+      "icon": "tabler:lifebuoy"
+    },
+    {
+      "title": "Transparent pricing",
+      "description": "Predictable renewal terms eliminate surprise overages as usage scales",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Community advocacy",
+      "description": "Peer councils and shared playbooks turn satisfied buyers into champions",
+      "icon": "tabler:users"
+    }
+  ]
+}

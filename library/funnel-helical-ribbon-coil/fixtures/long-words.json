@@ -1,0 +1,27 @@
+{
+  "title": "Kundenbeziehungsmanagement and Dienstleistungskoordination",
+  "subtext": "The Unternehmensarchitektur review also tracks quality-assurance/customer-relationship-management work",
+  "unit": "Vertriebsplanung",
+  "stages": [
+    {
+      "title": "Ressourcenbedarfsplanung",
+      "count": 24800
+    },
+    {
+      "title": "Vertragsänderungsprozess",
+      "count": 18600
+    },
+    {
+      "title": "Wissensmanagement-Review",
+      "count": 12900
+    },
+    {
+      "title": "Beschaffungsplanung/Plan",
+      "count": 8400
+    },
+    {
+      "title": "Finanzberichterstattung",
+      "count": 5560
+    }
+  ]
+}

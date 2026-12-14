@@ -1,0 +1,31 @@
+{
+  "title": "How successive delivery stages turn customer feedback into measured improvements",
+  "subtext": "A practical model of the path from customer evidence to the next delivery plan, repeated as the team checks all outcomes",
+  "center": "Continuous service release",
+  "stages": [
+    {
+      "title": "Initial Market Discovery",
+      "description": "The engineering team reviews the current reports before deciding on the next release"
+    },
+    {
+      "title": "Customer needs and scale",
+      "description": "The local team records any errors and allocates someone to investigate before launch"
+    },
+    {
+      "title": "Product concept delivery",
+      "description": "Review the revised plan with the delivery teams before the next round of work begins"
+    },
+    {
+      "title": "Phased workflow delivery",
+      "description": "The local team checks the latest results and reports each major change with the team"
+    },
+    {
+      "title": "Release timetable review",
+      "description": "Keep the local team informed of changes while checking the latest reports each month"
+    },
+    {
+      "title": "Customer onboarding work",
+      "description": "The local team agrees on its plan after discussing the latest reports with its leads"
+    }
+  ]
+}

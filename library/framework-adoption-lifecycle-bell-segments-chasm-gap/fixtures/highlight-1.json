@@ -1,0 +1,26 @@
+{
+  "title": "Crossing the chasm for our analytics platform",
+  "subtext": "Where we stand and what each segment needs next",
+  "segments": [
+    {
+      "description": "Want early access and raw new capability"
+    },
+    {
+      "description": "Buy a strategic leap; accept rough edges"
+    },
+    {
+      "description": "Need proven ROI and peer references"
+    },
+    {
+      "description": "Wait for standards and full integrations"
+    },
+    {
+      "description": "Adopt only when the old tool is retired"
+    }
+  ],
+  "chasm": "Whole product + reference wins",
+  "highlight": {
+    "segment": 1,
+    "label": "We are here"
+  }
+}

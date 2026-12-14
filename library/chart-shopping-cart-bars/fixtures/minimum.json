@@ -1,0 +1,19 @@
+{
+  "bars": [
+    {
+      "label": "A",
+      "value": 0,
+      "icon": "tabler:letter-a"
+    },
+    {
+      "label": "B",
+      "value": 0,
+      "icon": "tabler:letter-b"
+    },
+    {
+      "label": "C",
+      "value": 0,
+      "icon": "tabler:letter-c"
+    }
+  ]
+}

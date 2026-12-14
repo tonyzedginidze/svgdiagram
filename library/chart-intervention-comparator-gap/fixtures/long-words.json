@@ -1,0 +1,41 @@
+{
+  "title": "Wiederholgenauigkeitsprüfung vor und nach Freigabe",
+  "subtext": "Illustrative Werkstückprofilmessungen mit unverändertem Vergleichsverfahren",
+  "targetLabel": "Vorserienvermessung",
+  "comparisonLabel": "Freigabeprüfung",
+  "eventLabel": "Musteranlaufdatum",
+  "eventDate": "2026-05-12",
+  "unit": "Mikrosekunde",
+  "observations": [
+    {
+      "date": "2026-05-04",
+      "value": 0.0031,
+      "comparisonValue": 0.0031001
+    },
+    {
+      "date": "2026-05-07",
+      "value": 0.0032,
+      "comparisonValue": 0.0032001
+    },
+    {
+      "date": "2026-05-11",
+      "value": 0.0033,
+      "comparisonValue": 0.0033001
+    },
+    {
+      "date": "2026-05-14",
+      "value": 0.0034,
+      "comparisonValue": 0.0034002
+    },
+    {
+      "date": "2026-05-18",
+      "value": 0.0035,
+      "comparisonValue": 0.003500001
+    },
+    {
+      "date": "2026-05-21",
+      "value": 0.0036,
+      "comparisonValue": 0.0036001
+    }
+  ]
+}

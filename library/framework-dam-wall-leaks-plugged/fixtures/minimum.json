@@ -1,0 +1,19 @@
+{
+  "segments": [
+    {
+      "label": "A",
+      "value": 1,
+      "plugged": true
+    },
+    {
+      "label": "B",
+      "value": 1,
+      "plugged": false
+    },
+    {
+      "label": "C",
+      "value": 1,
+      "plugged": false
+    }
+  ]
+}

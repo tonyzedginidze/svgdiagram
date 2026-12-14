@@ -1,0 +1,17 @@
+{
+  "id": "comparison-twisted-crossover-bands",
+  "title": "Comparison · opposing twisted crossover bands · tonal ramps · shoulder icons",
+  "description": "Two opposing stacks of 3–4 horizontal tonal-ramp bands that sweep inward along smooth cubic Bezier curves and twist over-and-under through a central scissor nexus, with shoulder-mounted icons, cast crossover shadows, side header pills, and measured titles and descriptions inside each band.",
+  "usageNote": "Suits before-and-after transformations, old-vs-new operating models, competing strategic approaches, or two opposing sets of 3–4 parallel factors meeting at a central inflection point: legacy vs modern architecture, product-led vs sales-led motion, reactive vs proactive operations, and current vs target state. Not for quantitative charts, hierarchies, or multi-step sequential timelines.",
+  "categories": [
+    "comparison",
+    "framework"
+  ],
+  "sourceFile": "comparison-twisted-crossover-bands.jsx",
+  "publication": {
+    "runId": "20261201T190709296Z-eb323b258810",
+    "reviewId": "20261201T191316274Z-3d8d9938da56",
+    "draftSha256": "aafa529af4ac5bab0a34d8a75b67a511140204c4f43593659a781ea45826e728",
+    "fontId": "inter"
+  }
+}

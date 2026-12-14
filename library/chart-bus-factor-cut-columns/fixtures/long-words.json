@@ -1,0 +1,80 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "majorityLabel": "Kontenabstimmung",
+  "categories": [
+    "Kundenbestandsverwaltung",
+    "Deckungsbeitragsrechnung",
+    "Längsschnittuntersuchung",
+    "Nutzungsdatenauswertung",
+    "Jahresabschlussprüfung"
+  ],
+  "series": [
+    {
+      "id": "DEA",
+      "name": "Kapazitätsbedarfsberechnung",
+      "values": [
+        148,
+        0,
+        41,
+        0,
+        52
+      ]
+    },
+    {
+      "id": "DEB",
+      "name": "Datenschnittstellenprüfung",
+      "values": [
+        46,
+        88,
+        0,
+        31,
+        30
+      ]
+    },
+    {
+      "id": "DEC",
+      "name": "Produktentwicklungsplanung",
+      "values": [
+        27,
+        0,
+        162,
+        25,
+        0
+      ]
+    },
+    {
+      "id": "DED",
+      "name": "Wiederherstellungsprüfung",
+      "values": [
+        19,
+        79,
+        0,
+        46,
+        86
+      ]
+    },
+    {
+      "id": "DEE",
+      "name": "Verantwortungsübertragung",
+      "values": [
+        0,
+        52,
+        0,
+        50,
+        41
+      ]
+    },
+    {
+      "id": "DEF",
+      "name": "Betriebskapazitätsplanung",
+      "values": [
+        0,
+        38,
+        26,
+        48,
+        0
+      ]
+    }
+  ]
+}

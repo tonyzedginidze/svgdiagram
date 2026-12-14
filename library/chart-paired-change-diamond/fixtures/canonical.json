@@ -1,0 +1,49 @@
+{
+  "title": "Most branches reduced their processing time",
+  "subtext": "Illustrative matched results · same branches before and after the change",
+  "beforeLabel": "Previous cycle",
+  "afterLabel": "Current cycle",
+  "unit": "days",
+  "pairs": [
+    {
+      "label": "North",
+      "before": 40,
+      "after": 26
+    },
+    {
+      "label": "Harbor",
+      "before": 33,
+      "after": 28
+    },
+    {
+      "label": "Market",
+      "before": 23,
+      "after": 25
+    },
+    {
+      "label": "West",
+      "before": 39,
+      "after": 39
+    },
+    {
+      "label": "Lakeside",
+      "before": 28,
+      "after": 18
+    },
+    {
+      "label": "Airport",
+      "before": 45,
+      "after": 31
+    },
+    {
+      "label": "Riverside",
+      "before": 34,
+      "after": 25
+    },
+    {
+      "label": "Old Town",
+      "before": 48,
+      "after": 43
+    }
+  ]
+}

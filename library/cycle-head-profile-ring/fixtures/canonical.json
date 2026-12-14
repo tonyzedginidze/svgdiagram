@@ -1,0 +1,15 @@
+{
+  "title": "How product teams decide what to build",
+  "subtext": "The eight steps each roadmap call goes through",
+  "center": "Product decision",
+  "stages": [
+    { "title": "Notice the signal", "description": "Spot a pattern in support tickets, churn reasons or sales calls", "icon": "tabler:radar" },
+    { "title": "Frame the problem", "description": "Write who is affected, what they try to do and what blocks them", "icon": "tabler:target" },
+    { "title": "Gather evidence", "description": "Pull usage data and interview five customers who hit the problem", "icon": "tabler:search" },
+    { "title": "Generate options", "description": "Sketch at least three ways to solve it, including doing nothing", "icon": "tabler:bulb" },
+    { "title": "Weigh trade-offs", "description": "Compare reach, effort and risk for each option side by side", "icon": "tabler:scale" },
+    { "title": "Decide and commit", "description": "Pick one option, name an owner and set the success metric", "icon": "tabler:circle-check" },
+    { "title": "Ship a small slice", "description": "Release the smallest version that tests the core assumption", "icon": "tabler:rocket" },
+    { "title": "Reflect and learn", "description": "Review the metric after four weeks and feed lessons back in", "icon": "tabler:refresh" }
+  ]
+}

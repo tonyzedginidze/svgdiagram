@@ -1,0 +1,28 @@
+{
+  "hub": {
+    "label": "A",
+    "icon": "tabler:cpu"
+  },
+  "satellites": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "D",
+      "description": "E",
+      "icon": "tabler:activity"
+    }
+  ]
+}

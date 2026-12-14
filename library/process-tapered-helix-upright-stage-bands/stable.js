@@ -1,0 +1,11 @@
+import React from "react";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { HelixBandsBody, layoutHelixBands } from "./process-tapered-helix-upright-stage-bands.jsx";
+export const id="process-tapered-helix-upright-stage-bands";
+const text=maxLength=>({type:'string',minLength:1,maxLength}),stageFields={title:text(22),description:text(36)};
+export const responseSchema={type:'object',additionalProperties:false,properties:{...STABLE_RESPONSE_PROPERTIES,stages:{type:'array',minItems:3,maxItems:3,items:{type:'object',additionalProperties:false,properties:stageFields,required:Object.keys(stageFields)}}},required:['stages']};
+export const systemInstruction="Show three supplied phases as one open ribbon winding upward. Useful for learning, a product launch or volunteer onboarding. stages contains exactly three records, each with title up to 22 and description up to 36. Preserve source sequence, shown bottom to top as 01, 02 and 03, including repeated names. Each front band owns its full caption; the return face leads to the next phase without repeating the earlier one. Width and height are schematic, never duration, amount, rank, measured progress or guaranteed improvement. Do not invent numerical claims or completion. "+presentationInstruction("that names the upward progression");
+export function validate(value){requireKnownFields(value,'parameters',responseSchema.properties);return{...presentationText(value),stages:requireList(value.stages,'stages',{min:3,max:3}).map((stage,i)=>{const field=`stages[${i}]`;requireKnownFields(stage,field,stageFields);return{title:requiredText(stage.title,`${field}.title`,{max:22}),description:requiredText(stage.description,`${field}.description`,{max:36})};})};}
+export const options = { typography: DESIGN_STYLE_OPTIONS.typography };
+export function render(parameters, { measureText, options }){const layout=layoutHelixBands(parameters, measureText, options);return{body:React.createElement(HelixBandsBody,{layout}),width:layout.width,height:layout.height,text:presentationText(parameters)};}
+export default{id,responseSchema,systemInstruction,options, validate,render};

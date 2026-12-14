@@ -1,0 +1,51 @@
+{
+  "title": "Ten days in Japan",
+  "subtext": "Tokyo to Osaka in April",
+  "events": [
+    {
+      "label": "Land in Tokyo",
+      "icon": "tabler:plane-arrival",
+      "date": "Apr 3"
+    },
+    {
+      "label": "Shibuya",
+      "icon": "tabler:building-skyscraper",
+      "date": "Apr 4"
+    },
+    {
+      "label": "Tsukiji market",
+      "icon": "tabler:tools-kitchen-2",
+      "date": "Apr 5"
+    },
+    {
+      "label": "Mount Fuji",
+      "icon": "tabler:mountain",
+      "date": "Apr 6"
+    },
+    {
+      "label": "Bullet train",
+      "icon": "tabler:train",
+      "date": "Apr 8"
+    },
+    {
+      "label": "Kyoto temples",
+      "icon": "tabler:camera",
+      "date": "Apr 9"
+    },
+    {
+      "label": "Nara deer park",
+      "icon": "tabler:plant",
+      "date": "Apr 10"
+    },
+    {
+      "label": "Osaka food tour",
+      "icon": "tabler:tools-kitchen-2",
+      "date": "Apr 11"
+    },
+    {
+      "label": "Fly home",
+      "icon": "tabler:plane-departure",
+      "date": "Apr 12"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "xAxis": {
+    "label": "Duration",
+    "unit": "days"
+  },
+  "yAxis": {
+    "label": "Distance",
+    "unit": "km"
+  },
+  "groups": [
+    "Group A",
+    "Group B"
+  ],
+  "nodes": [
+    {
+      "x": 0,
+      "y": 0,
+      "group": "Group B"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "group": "Group A"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "group": "Group B"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "group": "Group A"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "group": "Group B"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "group": "Group A"
+    }
+  ],
+  "subtext": "Illustrative boundary observations; preserve the supplied values."
+}

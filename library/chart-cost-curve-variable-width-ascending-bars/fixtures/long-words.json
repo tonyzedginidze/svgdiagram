@@ -1,0 +1,50 @@
+{
+  "title": "Grenzvermeidungskostenkurve der Energieversorgungsunternehmen",
+  "subtext": "Fiktive Potenziale und Kosten je Tonne",
+  "xAxis": {
+    "label": "Vermeidungspotenzial",
+    "unit": "Mio. t CO2"
+  },
+  "yAxis": {
+    "label": "Vermeidungskosten",
+    "unit": "EUR/t"
+  },
+  "bars": [
+    {
+      "label": "Gebäudeautomationssystem",
+      "width": 6,
+      "value": -38
+    },
+    {
+      "label": "Wärmepumpenbeschaffung",
+      "width": 3.5,
+      "value": -12
+    },
+    {
+      "label": "Fernwärmeübergabestation",
+      "width": 4,
+      "value": 9
+    },
+    {
+      "label": "Photovoltaik-Dachanlagen",
+      "width": 7.5,
+      "value": 21
+    },
+    {
+      "label": "Elektro-/Wasserstoff-Lkw",
+      "width": 2.5,
+      "value": 64
+    },
+    {
+      "label": "Kohlenstoffabscheidung",
+      "width": 5,
+      "value": 112
+    }
+  ],
+  "referenceLine": {
+    "value": 80,
+    "label": "CO2-Preisvorgabe",
+    "belowLabel": "Wirtschaftlich unterhalb",
+    "aboveLabel": "Unwirtschaftlich darüber"
+  }
+}

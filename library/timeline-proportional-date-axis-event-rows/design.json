@@ -1,0 +1,16 @@
+{
+  "id": "timeline-proportional-date-axis-event-rows",
+  "title": "Timeline · proportional calendar-date axis · event rows",
+  "description": "Dated event markers aligned to elapsed calendar days, with exact date labels and independent event rows.",
+  "usageNote": "Use for actual date-only milestones where horizontal distances should reflect elapsed days. Unlike published period-axis timelines and the parallel slot draft, events are not evenly spaced. Preserves coincident dates and source row order; no durations or invented times.",
+  "categories": [
+    "timeline"
+  ],
+  "sourceFile": "timeline-proportional-date-axis-event-rows.jsx",
+  "publication": {
+    "runId": "20261011T071749141Z-7d59ec3f1bc8",
+    "reviewId": "20261011T073242619Z-0230d012884c",
+    "draftSha256": "ff448022c489b305f5ab4b880acbcec3e26f550da8eff1549efee0143e0c47a1",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "From commit to production",
+  "steps": [
+    {
+      "title": "Push the branch",
+      "description": "Code goes up to the shared repository.",
+      "icon": "thesvg-color:github-light"
+    },
+    {
+      "title": "Run the checks",
+      "description": "Tests and builds run on every commit.",
+      "icon": "thesvg-color:github-actions"
+    },
+    {
+      "title": "Deploy a preview",
+      "description": "Each branch gets its own preview URL.",
+      "icon": "thesvg-color:vercel-light"
+    },
+    {
+      "title": "Watch for errors",
+      "description": "New exceptions are grouped by release.",
+      "icon": "thesvg-color:sentry"
+    },
+    {
+      "title": "Tell the team",
+      "description": "A release note posts to the channel.",
+      "icon": "thesvg-color:slack"
+    }
+  ]
+}

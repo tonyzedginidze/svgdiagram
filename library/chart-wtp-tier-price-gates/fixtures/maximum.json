@@ -1,0 +1,79 @@
+{
+  "title": "Monthly purchase intent at four subscription prices in North America in December",
+  "subtext": "Hypothetical figures for the quarterly review. The values are provided here for discussion at the next planning meeting.",
+  "label": "Monthly willingness to pay with approval",
+  "prefix": "USD",
+  "suffix": "per contract",
+  "countLabel": "Customers review",
+  "uncapturedLabel": "Priced out workforce",
+  "bins": [
+    {
+      "start": 0,
+      "end": 10,
+      "count": 9000
+    },
+    {
+      "start": 10,
+      "end": 20,
+      "count": 9001
+    },
+    {
+      "start": 20,
+      "end": 30,
+      "count": 9002
+    },
+    {
+      "start": 30,
+      "end": 40,
+      "count": 9003
+    },
+    {
+      "start": 40,
+      "end": 50,
+      "count": 9004
+    },
+    {
+      "start": 50,
+      "end": 60,
+      "count": 9005
+    },
+    {
+      "start": 60,
+      "end": 70,
+      "count": 9006
+    },
+    {
+      "start": 70,
+      "end": 80,
+      "count": 9007
+    },
+    {
+      "start": 80,
+      "end": 90,
+      "count": 9008
+    },
+    {
+      "start": 90,
+      "end": 100,
+      "count": 9009
+    }
+  ],
+  "tiers": [
+    {
+      "name": "Starter approval",
+      "price": 10
+    },
+    {
+      "name": "Operational team",
+      "price": 30
+    },
+    {
+      "name": "Business records",
+      "price": 50
+    },
+    {
+      "name": "Review workforce",
+      "price": 70
+    }
+  ]
+}

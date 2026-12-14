@@ -1,0 +1,16 @@
+{
+  "id": "process-braided-opposing-arrows",
+  "title": "Process · braided opposing ribbon arrows · enclosed stadium bays · icon badges · stage descriptions",
+  "description": "Two thick sinusoidal ribbon strands weave over and under each other across the canvas with crisp transparent seam knockouts and subtle cast-shadow creases, exiting on the left and right into four bold curved arrowheads carrying stream endpoint labels. Between crossings, the braided strands enclose two to four vertical stadium-shaped stage bays holding each stage's centered bold title and icon badge, with its description column aligned directly beneath each bay.",
+  "usageNote": "Use for a two-to-four-stage process where two continuous opposing or complementary streams weave together across every stage: product roadmap delivery and customer feedback, supply sourcing and demand fulfillment, DevSecOps engineering and security readiness, or customer acquisition and retention. Bay widths and ribbon thicknesses are equal and schematic; not for measured volumes, durations, timelines, or branching decision trees.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-braided-opposing-arrows.jsx",
+  "publication": {
+    "runId": "20261128T210333266Z-781eb38f5024",
+    "reviewId": "20261128T212221585Z-05fe6dec4f5e",
+    "draftSha256": "283dbadd7dfb02ebcfe3ba0511b476a47c8ed84a36a9a1b3ee2dba663193d6a4",
+    "fontId": "inter"
+  }
+}

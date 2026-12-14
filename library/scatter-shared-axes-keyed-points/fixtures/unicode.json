@@ -1,0 +1,29 @@
+{
+  "title": "Mesures illustratives des accueils",
+  "xAxis": {
+    "label": "Durée moyenne",
+    "unit": "minutes"
+  },
+  "yAxis": {
+    "label": "Demandes traitées",
+    "unit": "par semaine"
+  },
+  "nodes": [
+    {
+      "label": "Zürich",
+      "x": 2,
+      "y": 10
+    },
+    {
+      "label": "Łódź",
+      "x": 5,
+      "y": 8
+    },
+    {
+      "label": "İzmir",
+      "x": 8,
+      "y": 14
+    }
+  ],
+  "subtext": "Données fictives; conserver les libellés, valeurs et règles fournis"
+}

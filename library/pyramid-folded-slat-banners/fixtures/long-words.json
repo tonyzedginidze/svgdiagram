@@ -1,0 +1,40 @@
+{
+  "title": "Zuständigkeitsprüfung",
+  "subtext": "Zuständigkeitsprüfung mit dem örtlichen Team abstimmen.",
+  "note": {
+    "title": "Zuständigkeitsprüfung",
+    "description": "Berechtigungsverwaltung mit dem örtlichen Team abstimmen."
+  },
+  "levels": [
+    {
+      "title": "Zuständigkeitsprüfung",
+      "description": "Berechtigungsverwaltung mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Berechtigungsverwaltung",
+      "description": "Qualitätssicherungsplan mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Qualitätssicherungsplan",
+      "description": "Anforderungsmanagement mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:layers-linked"
+    },
+    {
+      "title": "Anforderungsmanagement",
+      "description": "Bestandskundenbetreuung mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Bestandskundenbetreuung",
+      "description": "Vertragsverlängerung mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:arrows-split"
+    },
+    {
+      "title": "Vertragsverlängerung",
+      "description": "Transportorganisation mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:database"
+    }
+  ]
+}

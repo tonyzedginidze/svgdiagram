@@ -1,0 +1,20 @@
+{
+  "title": "Revenus récurrents par catégorie",
+  "subtext": "Résultats prévisionnels en euros",
+  "prefix": "€",
+  "suffix": "par an",
+  "bars": [
+    {
+      "label": "Abonnés à Zürich",
+      "value": 1
+    },
+    {
+      "label": "Comptes de Łódź",
+      "value": 6
+    },
+    {
+      "label": "Clients à İzmir",
+      "value": 4
+    }
+  ]
+}

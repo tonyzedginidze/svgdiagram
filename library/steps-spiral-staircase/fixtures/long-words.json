@@ -1,0 +1,22 @@
+{
+  "title": "Beispiel für Berichtsschulung",
+  "subtext": "Die beschriebenen Vorgänge sind frei erfunden.",
+  "steps": [
+    {
+      "title": "Dokumentenklassifizierungen",
+      "description": "Erst die Qualitätsanforderungen für Eingangsbelege dokumentieren."
+    },
+    {
+      "title": "Jahresabschlussdokumentation",
+      "description": "Die Jahresabschlussberichterstattung im Team erläutern."
+    },
+    {
+      "title": "Vollständigkeitscheck",
+      "description": "Die Rechnungsprüfungsdokumentation mit der Buchhaltung abgleichen."
+    },
+    {
+      "title": "Verantwortlichkeitsprüfung",
+      "description": "Eine Prozessverantwortliche für die Berichtskontrolle benennen."
+    }
+  ]
+}

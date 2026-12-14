@@ -1,0 +1,87 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "periods": [
+    "Grenzwert",
+    "Kapazität",
+    "Messpunkt",
+    "Sollwert",
+    "Abstand",
+    "Stütze",
+    "markt"
+  ],
+  "countLabel": "Zeitverlauf",
+  "focus": "Messpunkt",
+  "cohorts": [
+    {
+      "name": "Kontenabstimmung",
+      "count": 1240,
+      "values": [
+        1240,
+        744,
+        595,
+        521,
+        471,
+        446,
+        434
+      ]
+    },
+    {
+      "name": "Vorhersagemodell",
+      "count": 1385,
+      "values": [
+        1385,
+        859,
+        706,
+        623,
+        568,
+        540
+      ]
+    },
+    {
+      "name": "Vertriebsgebiet",
+      "count": 1512,
+      "values": [
+        1512,
+        968,
+        801,
+        711,
+        650
+      ]
+    },
+    {
+      "name": "Laufzeitprüfung",
+      "count": 1468,
+      "values": [
+        1468,
+        969,
+        822,
+        734
+      ]
+    },
+    {
+      "name": "Standortplanung",
+      "count": 1630,
+      "values": [
+        1630,
+        1108,
+        945
+      ]
+    },
+    {
+      "name": "Zusammenarbeit",
+      "count": 1702,
+      "values": [
+        1702,
+        1191
+      ]
+    },
+    {
+      "name": "Verfügbarkeit",
+      "count": 1815,
+      "values": [
+        1815
+      ]
+    }
+  ]
+}

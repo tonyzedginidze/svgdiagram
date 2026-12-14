@@ -1,0 +1,69 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "hub": {
+    "title": "Équipe de Zürich",
+    "description": "L’équipe de Zürich vérifie les résultats.",
+    "icon": "tabler:brain"
+  },
+  "stages": [
+    {
+      "title": "Équipe de Zürich",
+      "description": "L’équipe de Zürich vérifie les résultats.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Équipe de Łódź",
+      "description": "L’équipe de Łódź vérifie les résultats.",
+      "icon": "tabler:filter"
+    },
+    {
+      "title": "Équipe de İzmir",
+      "description": "L’équipe de İzmir vérifie les résultats.",
+      "icon": "tabler:sitemap"
+    },
+    {
+      "title": "Équipe de Montréal",
+      "description": "L’équipe de Montréal vérifie les résultats.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Équipe de Gdańsk",
+      "description": "L’équipe de Gdańsk vérifie les résultats.",
+      "icon": "tabler:user-check"
+    },
+    {
+      "title": "Équipe de München",
+      "description": "L’équipe de München vérifie les résultats.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Équipe de Düsseldorf",
+      "description": "L’équipe de Düsseldorf vérifie les résultats.",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "Équipe de São Paulo",
+      "description": "L’équipe de São Paulo vérifie les résultats.",
+      "icon": "tabler:refresh"
+    }
+  ],
+  "foundation": {
+    "label": "Équipe de Zürich",
+    "title": "Équipe de Zürich",
+    "components": [
+      {
+        "label": "Équipe de Zürich",
+        "icon": "tabler:cpu"
+      },
+      {
+        "label": "Équipe de Łódź",
+        "icon": "tabler:cloud"
+      },
+      {
+        "label": "Équipe de İzmir",
+        "icon": "tabler:server-2"
+      }
+    ]
+  }
+}

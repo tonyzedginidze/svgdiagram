@@ -1,0 +1,29 @@
+{
+  "segments": [
+    {
+      "name": "Customer service renewal",
+      "description": "Review customer service with shared standards during rollout"
+    },
+    {
+      "name": "Customer support renewal",
+      "description": "Review product delivery with shared standards during rollout"
+    },
+    {
+      "name": "Customer account renewal",
+      "description": "Review partner support in every region through local reviews"
+    },
+    {
+      "name": "Customer delivery review",
+      "description": "Review sales processes in every region through local reviews"
+    },
+    {
+      "name": "Customer process renewal",
+      "description": "Review team capacity with clear owners through local reviews"
+    }
+  ],
+  "chasm": "Customer portfolio opportunities",
+  "highlight": {
+    "segment": 1,
+    "label": "Regional delivery review"
+  }
+}

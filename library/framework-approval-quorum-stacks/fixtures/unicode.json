@@ -1,0 +1,19 @@
+{
+  "title": "Exemple de comité d’examen",
+  "subtext": "Règle et votes donnés à titre fictif.",
+  "threshold": 60,
+  "members": [
+    {
+      "label": "Équipe de Łódź",
+      "voteWeight": 40
+    },
+    {
+      "label": "Atelier de Zürich",
+      "voteWeight": 30
+    },
+    {
+      "label": "Étienne Lemaître",
+      "voteWeight": 20
+    }
+  ]
+}

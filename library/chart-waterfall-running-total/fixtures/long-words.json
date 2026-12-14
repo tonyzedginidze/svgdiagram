@@ -1,0 +1,43 @@
+{
+  "title": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "subtext": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "value": 10,
+  "changes": [
+    {
+      "label": "A Zusammenarbeit",
+      "value": 10
+    },
+    {
+      "label": "B Zusammenarbeit",
+      "value": 27
+    },
+    {
+      "label": "C Zusammenarbeit",
+      "value": 44
+    },
+    {
+      "label": "D Zusammenarbeit",
+      "value": 61
+    },
+    {
+      "label": "E Zusammenarbeit",
+      "value": 78
+    },
+    {
+      "label": "F Zusammenarbeit",
+      "value": 25
+    },
+    {
+      "label": "G Zusammenarbeit",
+      "value": 42
+    },
+    {
+      "label": "H Zusammenarbeit",
+      "value": 59
+    }
+  ],
+  "beforeLabel": "Zusammenarbeit",
+  "afterLabel": "Datenerfassung",
+  "prefix": "EUR",
+  "suffix": "milliseconds"
+}

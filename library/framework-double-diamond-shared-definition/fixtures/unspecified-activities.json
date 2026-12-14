@@ -1,0 +1,41 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "relation": "Width shows exploration and focus, not time, effort or certainty",
+  "status": "Not supplied or assessed",
+  "stages": [
+    {
+      "id": "discover",
+      "name": "Explore this problem"
+    },
+    {
+      "id": "define",
+      "name": "Define the challenge"
+    },
+    {
+      "id": "develop",
+      "name": "Develop alternatives"
+    },
+    {
+      "id": "deliver",
+      "name": "Deliver tested ideas"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "challenge",
+      "title": "Initial design issue",
+      "label": "Booking a repair feels too unpredictable"
+    },
+    {
+      "id": "definition",
+      "title": "Shared problem focus",
+      "label": "People cannot judge repair visit options"
+    },
+    {
+      "id": "outcome",
+      "title": "Resulting test focus",
+      "label": "Explain appointment choices more clearly"
+    }
+  ]
+}

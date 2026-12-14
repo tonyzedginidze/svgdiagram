@@ -1,0 +1,17 @@
+{
+  "id": "comparison-principle-preferred-avoided-example-fields",
+  "title": "Comparison · principle seams · preferred and avoided literal example fields",
+  "description": "One subject crowns two continuous example fields. Measured inward seams attach each supplied principle to its exact preferred and avoided example pair, preserving literal sample text rather than generating replacements.",
+  "usageNote": "For two to four supplied principles, each owning one exact preferred example and one exact example to avoid: brand voice guides, product interface copy, support reply standards, documentation style, naming conventions, inclusive language or meeting etiquette. Paired examples remain source text with at most two declared LF lines; field widths follow actual literal text. Not for invented testimonials, inferred assessments, automatic rewrites, long passages or independent Do/Avoid lists.",
+  "categories": [
+    "comparison",
+    "framework"
+  ],
+  "sourceFile": "comparison-principle-preferred-avoided-example-fields.jsx",
+  "publication": {
+    "runId": "20261014T070934096Z-119586e3cc69",
+    "reviewId": "20261014T081219048Z-0169f0df4530",
+    "draftSha256": "4762182851961e6f85c35c2bed419fb27de4e91302ba544ec9b05bf958801e8c",
+    "fontId": "inter"
+  }
+}

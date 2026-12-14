@@ -1,0 +1,12 @@
+{
+  "title": "Who can cover each payments duty?",
+  "subtext": "Illustrative on-call team · one block per trained engineer",
+  "layers": [
+    { "label": "Card disputes", "holders": ["Ana", "Ben", "Chloe"] },
+    { "label": "Fraud rules", "holders": ["Dmitri"] },
+    { "label": "Ledger exports", "holders": ["Ana", "Elif"] },
+    { "label": "Bank reconciliation", "holders": ["Ben", "Chloe", "Farah"] },
+    { "label": "Payout scheduling", "holders": ["Elif"] },
+    { "label": "Gateway failover", "holders": ["Ana", "Dmitri", "Farah"] }
+  ]
+}

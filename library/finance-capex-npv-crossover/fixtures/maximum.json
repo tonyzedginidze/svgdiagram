@@ -1,0 +1,138 @@
+{
+  "title": "The project with the higher NPV changes as the discount rate rises in the model.",
+  "subtext": "Illustrative alternatives with a complete schedule of annual inflows and an upfront investment for each of two projects.",
+  "unit": "CAD (CA$)",
+  "maximum": 100,
+  "projects": [
+    {
+      "label": "Additional capacity",
+      "investment": 1000000000
+    },
+    {
+      "label": "Existing plant line",
+      "investment": 700000000
+    }
+  ],
+  "cashFlows": [
+    {
+      "project": "Additional capacity",
+      "yearIndex": 1,
+      "value": 12000000
+    },
+    {
+      "project": "Additional capacity",
+      "yearIndex": 2,
+      "value": 12000000
+    },
+    {
+      "project": "Additional capacity",
+      "yearIndex": 3,
+      "value": 12000000
+    },
+    {
+      "project": "Additional capacity",
+      "yearIndex": 4,
+      "value": 12000000
+    },
+    {
+      "project": "Additional capacity",
+      "yearIndex": 5,
+      "value": 12000000
+    },
+    {
+      "project": "Additional capacity",
+      "yearIndex": 6,
+      "value": 12000000
+    },
+    {
+      "project": "Additional capacity",
+      "yearIndex": 7,
+      "value": 22000000
+    },
+    {
+      "project": "Additional capacity",
+      "yearIndex": 8,
+      "value": 54000000
+    },
+    {
+      "project": "Additional capacity",
+      "yearIndex": 9,
+      "value": 155000000
+    },
+    {
+      "project": "Additional capacity",
+      "yearIndex": 10,
+      "value": 203000000
+    },
+    {
+      "project": "Additional capacity",
+      "yearIndex": 11,
+      "value": 333000000
+    },
+    {
+      "project": "Additional capacity",
+      "yearIndex": 12,
+      "value": 546000000
+    },
+    {
+      "project": "Existing plant line",
+      "yearIndex": 1,
+      "value": 66000000
+    },
+    {
+      "project": "Existing plant line",
+      "yearIndex": 2,
+      "value": 66000000
+    },
+    {
+      "project": "Existing plant line",
+      "yearIndex": 3,
+      "value": 66000000
+    },
+    {
+      "project": "Existing plant line",
+      "yearIndex": 4,
+      "value": 66000000
+    },
+    {
+      "project": "Existing plant line",
+      "yearIndex": 5,
+      "value": 66000000
+    },
+    {
+      "project": "Existing plant line",
+      "yearIndex": 6,
+      "value": 60000000
+    },
+    {
+      "project": "Existing plant line",
+      "yearIndex": 7,
+      "value": 39000000
+    },
+    {
+      "project": "Existing plant line",
+      "yearIndex": 8,
+      "value": 28000000
+    },
+    {
+      "project": "Existing plant line",
+      "yearIndex": 9,
+      "value": 26000000
+    },
+    {
+      "project": "Existing plant line",
+      "yearIndex": 10,
+      "value": 23000000
+    },
+    {
+      "project": "Existing plant line",
+      "yearIndex": 11,
+      "value": 20000000
+    },
+    {
+      "project": "Existing plant line",
+      "yearIndex": 12,
+      "value": 16000000
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Pulse analytics plans",
+  "subtext": "Billed monthly, cancel anytime",
+  "tiers": [
+    {
+      "name": "Free",
+      "description": "For individuals exploring product analytics.",
+      "price": "$0",
+      "features": [
+        "One project",
+        "10k events per month",
+        "Core charts",
+        "Community support"
+      ],
+      "cta": "Get started"
+    },
+    {
+      "name": "Pro",
+      "description": "For product teams that ship every week.",
+      "price": "$24",
+      "period": "per seat / month",
+      "features": [
+        "Unlimited projects",
+        "1M events per month",
+        "Funnels and cohorts",
+        "Scheduled reports",
+        "Email support"
+      ],
+      "cta": "Start free trial"
+    },
+    {
+      "name": "Enterprise",
+      "description": "For companies with security and scale needs.",
+      "price": "Custom",
+      "features": [
+        "Unlimited events",
+        "SSO and SCIM",
+        "Dedicated region",
+        "Named success manager"
+      ],
+      "cta": "Contact sales"
+    }
+  ],
+  "highlight": {
+    "tier": 1,
+    "label": "Most popular"
+  }
+}

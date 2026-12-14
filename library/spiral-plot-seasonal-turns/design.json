@@ -1,0 +1,16 @@
+{
+  "id": "spiral-plot-seasonal-turns",
+  "title": "Spiral plot · one turn per series · curved value bars on shared spokes · end scale · totals and peaks ledger",
+  "description": "Two to four ordered series of one repeating cycle wound onto a single Archimedean spiral, one turn per series, so the same category of every series sits on the same spoke. Each value is a curved bar growing outward from the spiral line, its radial length exact on one scale drawn as parallel guide spirals and read off an axis at the spiral's open end. Series labels sit at the turn starts, category labels ring the outer turn, and a ledger gives each series' derived total and peak.",
+  "usageNote": "Suits a quantity that repeats over a cycle and is compared across a few cycles: monthly orders, visitors, bookings, energy use or rainfall over two to four years, or weekday traffic over a few weeks. Needs one nonnegative value for every category of every series, in one unit. It shows where in the cycle the peak recurs and whether later cycles are larger; use a line chart for precise comparisons of neighbouring values, for more than four cycles, or for values that can be negative.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "spiral-plot-seasonal-turns.jsx",
+  "publication": {
+    "runId": "20261114T191854617Z-3bc6df75f9d8",
+    "reviewId": "20261114T193517902Z-d27225b7a4fd",
+    "draftSha256": "c74ff387c2811f0eba0a33b3896bbfba01d4052d29c71b5046a774e17d6e1685",
+    "fontId": "inter"
+  }
+}

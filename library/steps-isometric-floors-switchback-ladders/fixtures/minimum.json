@@ -1,0 +1,21 @@
+{
+  "levels": [
+    {
+      "label": "A",
+      "description": "A",
+      "value": 1
+    },
+    {
+      "label": "B",
+      "description": "B",
+      "value": 1
+    },
+    {
+      "label": "C",
+      "description": "C",
+      "value": 1
+    }
+  ],
+  "unit": "hours",
+  "valueLabel": "E"
+}

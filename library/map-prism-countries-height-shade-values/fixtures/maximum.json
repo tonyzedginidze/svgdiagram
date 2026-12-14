@@ -1,0 +1,56 @@
+{
+  "title": "Illustrative planning scenario showing a complete supported set of relationships",
+  "subtext": "Fictional planning data exercises every supported field and count to verify labels, geometry and relationships at limits",
+  "valueLabel": "Customer operations strategy",
+  "unit": "Customer support",
+  "nodes": [
+    {
+      "id": "FRA",
+      "value": 1000000000
+    },
+    {
+      "id": "DEU",
+      "value": 10000000
+    },
+    {
+      "id": "BEL",
+      "value": 20000000
+    },
+    {
+      "id": "NLD",
+      "value": 30000000
+    },
+    {
+      "id": "LUX",
+      "value": 40000000
+    },
+    {
+      "id": "CHE",
+      "value": 50000000
+    },
+    {
+      "id": "AUT",
+      "value": 60000000
+    },
+    {
+      "id": "CZE",
+      "value": 70000000
+    },
+    {
+      "id": "POL",
+      "value": 80000000
+    },
+    {
+      "id": "DNK",
+      "value": 90000000
+    },
+    {
+      "id": "ITA",
+      "value": 100000000
+    },
+    {
+      "id": "SVN",
+      "value": 110000000
+    }
+  ]
+}

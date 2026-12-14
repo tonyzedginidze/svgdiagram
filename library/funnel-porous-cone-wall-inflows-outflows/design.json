@@ -1,0 +1,17 @@
+{
+  "id": "funnel-porous-cone-wall-inflows-outflows",
+  "title": "Funnel · horizontal perforated cone · ring diameter proportional to each stage's count · inflow arrows entering through the wall from above · outflow arrows dropping out below · arrow width to the same scale",
+  "description": "A lit, perforated cone lies on its side with its open mouth at the left and a solid collar at each stage, each collar's diameter exactly proportional to the stage's count. Between collars, arrows as wide as their counts on the same scale enter slots in the wall from above and drop out of the wall below, so each change in diameter equals what joined minus what left. Stage names and counts sit under the collars, flow names and amounts at the free arrow ends, and a scale key below.",
+  "usageNote": "Use for three to five stages with whole counts where items join from outside and leave between stages, and every change is accounted for: open innovation with partner and university ideas and out-licensing, a talent pipeline with external hires and leavers, customer acquisition with partner referrals and churn, a grant or admissions round with transfers in and withdrawals. Diameters and arrow widths share one scale; even stage spacing shows order only. Not for funnels without flow counts, counts that do not balance, or many sources per stage.",
+  "categories": [
+    "funnel",
+    "chart"
+  ],
+  "sourceFile": "funnel-porous-cone-wall-inflows-outflows.jsx",
+  "publication": {
+    "runId": "20261210T204100885Z-2a5db129a7f0",
+    "reviewId": "20261210T204312566Z-08d8f1038360",
+    "draftSha256": "21512850774f6b613c8cd31f9b01a7569ced3c5ce61c07b168de51b3aa6df05d",
+    "fontId": "inter"
+  }
+}

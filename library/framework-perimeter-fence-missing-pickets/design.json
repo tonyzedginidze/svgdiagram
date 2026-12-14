@@ -1,0 +1,17 @@
+{
+  "id": "framework-perimeter-fence-missing-pickets",
+  "title": "Framework · isometric picket fence around a closed plot · one fence section per domain, as long as its required pickets · missing pickets as gaps with the fallen picket beside each",
+  "description": "A closed plot on a solid ground slab, fenced by four to eight sections between corner posts. Every picket is one required item at one shared pitch, so each section is as long as its required count; each missing item is a gap in the section with its picket lying fallen on the ground beside it, the rails still running across. Each section is labelled outside the fence with its name and its in-place and missing counts, and a key gives the totals.",
+  "usageNote": "Use for coverage around a whole perimeter, counted per domain: security controls by domain, compliance requirements by framework area, audit findings closed by function, safety checks by site zone, policy coverage by region. Counts are exact; where the gaps fall within a section is spread evenly for the picture only, and the plot's shape follows from the section lengths. Not for scores, percentages without counts, time sequences, or more than eight sections.",
+  "categories": [
+    "framework",
+    "chart"
+  ],
+  "sourceFile": "framework-perimeter-fence-missing-pickets.jsx",
+  "publication": {
+    "runId": "20261210T203203171Z-1280bea51e63",
+    "reviewId": "20261210T203511550Z-3bd3e1ba9c47",
+    "draftSha256": "8ad57aaa75b68d4d96f1c395ad878f18f831b1db9793d39d54284fe3cb78be8e",
+    "fontId": "inter"
+  }
+}

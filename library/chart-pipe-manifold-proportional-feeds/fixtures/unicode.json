@@ -1,0 +1,28 @@
+{
+  "title": "Where this quarter's qualified leads come from à Zürich",
+  "subtext": "Five lead sources feeding one sales pipeline, Q3 à Łódź",
+  "suffix": "millón",
+  "totalLabel": "Équipe à Québec",
+  "parts": [
+    {
+      "name": "Équipe à Genève",
+      "value": 420
+    },
+    {
+      "name": "Paid social à Liège",
+      "value": 260
+    },
+    {
+      "name": "Équipe à Malmö",
+      "value": 180
+    },
+    {
+      "name": "Events à Bogotá",
+      "value": 140
+    },
+    {
+      "name": "Équipe à Kraków",
+      "value": 90
+    }
+  ]
+}

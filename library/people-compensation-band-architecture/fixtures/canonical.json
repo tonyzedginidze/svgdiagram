@@ -1,0 +1,143 @@
+{
+  "title": "Where does pay sit outside the grade structure?",
+  "subtext": "Illustrative salary review · full-time annual pay in USD thousands",
+  "unit": "$k",
+  "grades": [
+    {
+      "label": "Associate",
+      "minimum": 42,
+      "midpoint": 50,
+      "maximum": 58
+    },
+    {
+      "label": "Specialist",
+      "minimum": 51,
+      "midpoint": 63,
+      "maximum": 75
+    },
+    {
+      "label": "Senior",
+      "minimum": 65,
+      "midpoint": 80,
+      "maximum": 95
+    },
+    {
+      "label": "Lead",
+      "minimum": 81,
+      "midpoint": 100,
+      "maximum": 119
+    }
+  ],
+  "observations": [
+    {
+      "id": "0-0",
+      "grade": "Associate",
+      "value": 41
+    },
+    {
+      "id": "0-1",
+      "grade": "Associate",
+      "value": 46
+    },
+    {
+      "id": "0-2",
+      "grade": "Associate",
+      "value": 49
+    },
+    {
+      "id": "0-3",
+      "grade": "Associate",
+      "value": 50
+    },
+    {
+      "id": "0-4",
+      "grade": "Associate",
+      "value": 52
+    },
+    {
+      "id": "0-5",
+      "grade": "Associate",
+      "value": 56
+    },
+    {
+      "id": "1-0",
+      "grade": "Specialist",
+      "value": 54
+    },
+    {
+      "id": "1-1",
+      "grade": "Specialist",
+      "value": 60
+    },
+    {
+      "id": "1-2",
+      "grade": "Specialist",
+      "value": 63
+    },
+    {
+      "id": "1-3",
+      "grade": "Specialist",
+      "value": 63
+    },
+    {
+      "id": "1-4",
+      "grade": "Specialist",
+      "value": 69
+    },
+    {
+      "id": "1-5",
+      "grade": "Specialist",
+      "value": 78
+    },
+    {
+      "id": "2-0",
+      "grade": "Senior",
+      "value": 66
+    },
+    {
+      "id": "2-1",
+      "grade": "Senior",
+      "value": 72
+    },
+    {
+      "id": "2-2",
+      "grade": "Senior",
+      "value": 78
+    },
+    {
+      "id": "2-3",
+      "grade": "Senior",
+      "value": 83
+    },
+    {
+      "id": "2-4",
+      "grade": "Senior",
+      "value": 90
+    },
+    {
+      "id": "3-0",
+      "grade": "Lead",
+      "value": 80
+    },
+    {
+      "id": "3-1",
+      "grade": "Lead",
+      "value": 94
+    },
+    {
+      "id": "3-2",
+      "grade": "Lead",
+      "value": 96
+    },
+    {
+      "id": "3-3",
+      "grade": "Lead",
+      "value": 100
+    },
+    {
+      "id": "3-4",
+      "grade": "Lead",
+      "value": 111
+    }
+  ]
+}

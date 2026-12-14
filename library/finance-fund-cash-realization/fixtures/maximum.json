@@ -1,0 +1,67 @@
+{
+  "title": "Ending fund value combines cash already distributed and the remaining portfolio.",
+  "subtext": "Illustrative annual fund cash flows. All calls, distributions and residual net asset values share one investor and unit.",
+  "unit": "US dollars",
+  "periods": [
+    {
+      "label": "FY 2021 report",
+      "capitalCall": 1000000000,
+      "distribution": 12000000,
+      "netAssetValue": 870000000
+    },
+    {
+      "label": "FY 2022 report",
+      "capitalCall": 500000000,
+      "distribution": 45000000,
+      "netAssetValue": 1310000000
+    },
+    {
+      "label": "FY 2023 report",
+      "capitalCall": 750000000,
+      "distribution": 0,
+      "netAssetValue": 2080000000
+    },
+    {
+      "label": "FY 2024 report",
+      "capitalCall": 200000000,
+      "distribution": 160000000,
+      "netAssetValue": 2210000000
+    },
+    {
+      "label": "FY 2025 report",
+      "capitalCall": 100000000,
+      "distribution": 530000000,
+      "netAssetValue": 1910000000
+    },
+    {
+      "label": "FY 2026 report",
+      "capitalCall": 20000000,
+      "distribution": 880000000,
+      "netAssetValue": 1430000000
+    },
+    {
+      "label": "FY 2027 report",
+      "capitalCall": 0,
+      "distribution": 1000000000,
+      "netAssetValue": 840000000
+    },
+    {
+      "label": "FY 2028 report",
+      "capitalCall": 0,
+      "distribution": 540000000,
+      "netAssetValue": 510000000
+    },
+    {
+      "label": "FY 2029 report",
+      "capitalCall": 0,
+      "distribution": 190000000,
+      "netAssetValue": 450000000
+    },
+    {
+      "label": "FY 2030 report",
+      "capitalCall": 0,
+      "distribution": 490000000,
+      "netAssetValue": 210000000
+    }
+  ]
+}

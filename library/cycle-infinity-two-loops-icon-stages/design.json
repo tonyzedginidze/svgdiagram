@@ -1,0 +1,16 @@
+{
+  "id": "cycle-infinity-two-loops-icon-stages",
+  "title": "Cycle · infinity with two named loops · icon stages · caption cards",
+  "description": "One directed figure-eight path passes through two named phases, each with two to four icon stages and external caption cards. A gap at the crossing marks an overpass, not a branch.",
+  "usageNote": "Use for two phases that feed each other forever, each with two to four stages, such as DevOps (dev and ops), build and learn, design and deliver, or train and deploy. Not for a single loop, one-way processes, timelines, comparisons, hierarchies, or funnels.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-infinity-two-loops-icon-stages.jsx",
+  "publication": {
+    "runId": "20261005T131230873Z-2eab0e0fb641",
+    "reviewId": "20261005T184343329Z-fd3ed6e3065b",
+    "draftSha256": "6bcb57a24ffddda90c4f15a7f9a0388f43a5b87e5e115296b5698e464b8fd601",
+    "fontId": "inter"
+  }
+}

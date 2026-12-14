@@ -1,0 +1,12 @@
+{
+  "title": "Choose whom the lunch offer speaks to",
+  "subtext": "Illustrative Maple Bakery targeting plan · selection supplied",
+  "selectedLabel": "Selected audience positioning",
+  "subject": { "title": "Weekday lunch", "description": "A fresh bakery lunch between meetings." },
+  "options": [
+    { "id": "office", "name": "Office workers" },
+    { "id": "weekend", "name": "Weekend visitors" },
+    { "id": "families", "name": "Local families" }
+  ],
+  "selectedId": "office"
+}

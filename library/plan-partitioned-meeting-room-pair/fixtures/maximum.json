@@ -1,0 +1,59 @@
+{
+  "title": "Removing the partition makes room for three tables with twelve seats at a table.",
+  "subtext": "Illustrative training room with the fixed exterior walls in both layouts. Chairs mark each supplied seating arrangement.",
+  "width": 14,
+  "depth": 10,
+  "partitionX": 10,
+  "beforeLabel": "Partitioned seminar room",
+  "afterLabel": "Combined training layout",
+  "tables": [
+    {
+      "layout": "before",
+      "x": 1.2,
+      "y": 2,
+      "width": 3.8,
+      "depth": 1.5,
+      "seats": 12
+    },
+    {
+      "layout": "before",
+      "x": 1.2,
+      "y": 6.5,
+      "width": 3.8,
+      "depth": 1.5,
+      "seats": 12
+    },
+    {
+      "layout": "before",
+      "x": 10.7,
+      "y": 4.2,
+      "width": 2.8,
+      "depth": 1.7,
+      "seats": 10
+    },
+    {
+      "layout": "after",
+      "x": 1,
+      "y": 4,
+      "width": 3.85,
+      "depth": 1.2,
+      "seats": 12
+    },
+    {
+      "layout": "after",
+      "x": 5.18,
+      "y": 4,
+      "width": 3.85,
+      "depth": 1.2,
+      "seats": 12
+    },
+    {
+      "layout": "after",
+      "x": 9.42,
+      "y": 4,
+      "width": 3.85,
+      "depth": 1.2,
+      "seats": 12
+    }
+  ]
+}

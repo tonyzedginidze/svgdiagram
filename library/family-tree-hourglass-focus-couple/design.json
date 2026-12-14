@@ -1,0 +1,16 @@
+{
+  "id": "family-tree-hourglass-focus-couple",
+  "title": "Family tree · hourglass around one couple · ancestors converging above · descendants fanning below",
+  "description": "A family centred on one couple in a highlighted middle band: each partner's parents and grandparents sit above on that partner's side, their lines converging on the couple, and the couple's children and grandchildren fan out below beside their partners. Couples are tinted capsules of round initials avatars that shrink with distance from the centre. Supplied living or deceased status is shown independently of any unknown year.",
+  "usageNote": "Use when one couple joins two family lines: a wedding or anniversary tree, a family history centred on one generation, a genealogy summary for two sides of a family. Not for one person's ancestry alone, wide families with aunts, uncles and cousins, remarriages, or organisations.",
+  "categories": [
+    "tree"
+  ],
+  "sourceFile": "family-tree-hourglass-focus-couple.jsx",
+  "publication": {
+    "runId": "20261118T182434343Z-e915b8f6e475",
+    "reviewId": "20261118T195246782Z-915ed6683962",
+    "draftSha256": "e339bdc4a05cae30f420e26d37bdb1fcccd4f7d00802c08783344b1f079f8c51",
+    "fontId": "inter"
+  }
+}

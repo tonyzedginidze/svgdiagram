@@ -1,0 +1,44 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Monthly budget per channel in thousands of US dollars, against the Q3 level",
+  "unit": "K USD",
+  "valueLabel": "Review results by region",
+  "beforeLabel": "Review partner readiness",
+  "bars": [
+    {
+      "label": "Review decision criteria",
+      "value": 84,
+      "before": 62
+    },
+    {
+      "label": "Track outcomes by region",
+      "value": 46,
+      "before": 58
+    },
+    {
+      "label": "Track the plan by region",
+      "value": 52,
+      "before": 40
+    },
+    {
+      "label": "Track milestone evidence",
+      "value": 28,
+      "before": 35
+    },
+    {
+      "label": "Track service experience",
+      "value": 18,
+      "before": 12
+    },
+    {
+      "label": "Record results by region",
+      "value": 84,
+      "before": 62
+    },
+    {
+      "label": "Record partner readiness",
+      "value": 46,
+      "before": 58
+    }
+  ]
+}

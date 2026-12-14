@@ -1,0 +1,22 @@
+{
+  "title": "Répartition illustrative",
+  "segments": [
+    {
+      "label": "Zürich",
+      "count": 40
+    },
+    {
+      "label": "Łódź",
+      "count": 30
+    },
+    {
+      "label": "Création",
+      "count": 20
+    },
+    {
+      "label": "Évaluation",
+      "count": 10
+    }
+  ],
+  "subtext": "Données fictives; conserver les libellés, valeurs et règles fournis"
+}

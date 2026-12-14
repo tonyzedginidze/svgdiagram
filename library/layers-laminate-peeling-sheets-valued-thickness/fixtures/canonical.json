@@ -1,0 +1,15 @@
+{
+  "title": "Where a $6.0M product platform budget goes, layer by layer",
+  "subtext": "Illustrative allocation, from the customer-facing surface down to the data base",
+  "prefix": "$",
+  "suffix": "M",
+  "layers": [
+    { "label": "Interface", "value": 0.9, "description": "Web and mobile apps, design system and accessibility work" },
+    { "label": "Experience APIs", "value": 0.6, "description": "Gateway, auth and the APIs the apps call directly" },
+    { "label": "Core services", "value": 1.5, "description": "Orders, billing, search and the business rules behind them" },
+    { "label": "Integration", "value": 0.7, "description": "Event bus, partner connectors and the ERP and CRM sync" },
+    { "label": "Data platform", "value": 1.3, "description": "Warehouse, pipelines, governance and the analytics models" },
+    { "label": "Infrastructure", "value": 1.0, "description": "Cloud accounts, networking, observability and backups" }
+  ],
+  "totalLabel": "Platform budget"
+}

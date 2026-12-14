@@ -1,0 +1,38 @@
+{
+  "title": "One failed service darkens checkout à Zürich",
+  "subtext": "Synchronous call chain behind a single checkout request à Łódź",
+  "startLabel": "Checkout request à İzmir",
+  "reachedLabel": "Responding à Québec",
+  "fragileLabel": "Down à Genève",
+  "atRiskLabel": "Never reached à Liège",
+  "services": [
+    {
+      "name": "API gateway à Malmö",
+      "status": "up"
+    },
+    {
+      "name": "Auth service à Bogotá",
+      "status": "up"
+    },
+    {
+      "name": "Cart service à Kraków",
+      "status": "up"
+    },
+    {
+      "name": "Équipe à São Paulo",
+      "status": "down"
+    },
+    {
+      "name": "Payments à Tromsø",
+      "status": "up"
+    },
+    {
+      "name": "Inventory à Montréal",
+      "status": "up"
+    },
+    {
+      "name": "Équipe à València",
+      "status": "up"
+    }
+  ]
+}

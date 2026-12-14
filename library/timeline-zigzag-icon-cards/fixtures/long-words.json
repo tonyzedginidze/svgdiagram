@@ -1,0 +1,24 @@
+{
+  "title": "Internationalization-localization-milestones",
+  "subtext": "packages/authentication-authorization-middleware",
+  "milestones": [
+    {
+      "title": "Datenschutzgrundverordnung",
+      "description": "Pneumonoultramicroscopic-silicovolcanoconiosis-antidisestablishment",
+      "icon": "tabler:flag",
+      "date": "Midsummer 2026"
+    },
+    {
+      "title": "Internationalization",
+      "description": "https://example.com/very/long/path/without/any/spaces/at/all",
+      "icon": "tabler:rocket",
+      "date": "Michaelmas 2026"
+    },
+    {
+      "title": "Interoperability-certification",
+      "description": "Counterrevolutionaries",
+      "icon": "tabler:chart-line",
+      "date": "Hogmanay 2026"
+    }
+  ]
+}

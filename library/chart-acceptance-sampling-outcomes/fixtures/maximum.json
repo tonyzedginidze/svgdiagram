@@ -1,0 +1,12 @@
+{
+  "title": "How the packaging test behaves at four assumed population defect rates by volume",
+  "subtext": "Illustrative independent trials for a batch inspection with a sample of 80 units that can pass with four observed flaws.",
+  "sampleSize": 80,
+  "acceptanceNumber": 4,
+  "defectPercentages": [
+    8,
+    16,
+    32,
+    50
+  ]
+}

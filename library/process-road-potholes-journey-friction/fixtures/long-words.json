@@ -1,0 +1,50 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "stages": [
+    {
+      "name": "Betriebsplanung"
+    },
+    {
+      "name": "Qualitätskontrolle"
+    },
+    {
+      "name": "Anwendungsanalyse"
+    },
+    {
+      "name": "Kundenbetreuung"
+    },
+    {
+      "name": "Zugriffsplanung"
+    },
+    {
+      "name": "Datenverarbeitung"
+    }
+  ],
+  "frictions": [
+    {
+      "stage": "Qualitätskontrolle",
+      "label": "Betriebsplanung/Betriebsplanung",
+      "lossPercent": 9,
+      "kind": "fixed"
+    },
+    {
+      "stage": "Anwendungsanalyse",
+      "label": "Qualitätskontrolle/Qualitätskontrolle",
+      "lossPercent": 22,
+      "kind": "open"
+    },
+    {
+      "stage": "Kundenbetreuung",
+      "label": "Anwendungsanalyse/Anwendungsanalyse",
+      "lossPercent": 31,
+      "kind": "open"
+    },
+    {
+      "stage": "Zugriffsplanung",
+      "label": "Kundenbetreuung/Kundenbetreuung",
+      "lossPercent": 12,
+      "kind": "open"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "unit": "h",
+  "buffer": 1,
+  "thresholds": [
+    {
+      "label": "L",
+      "startPercent": 0,
+      "endPercent": 0
+    },
+    {
+      "label": "U",
+      "startPercent": 1,
+      "endPercent": 1
+    }
+  ],
+  "checkpoints": [
+    {
+      "label": "A",
+      "progressPercent": 0,
+      "bufferUsed": 0
+    },
+    {
+      "label": "B",
+      "progressPercent": 0,
+      "bufferUsed": 0
+    },
+    {
+      "label": "C",
+      "progressPercent": 0,
+      "bufferUsed": 0
+    },
+    {
+      "label": "D",
+      "progressPercent": 0,
+      "bufferUsed": 0
+    }
+  ]
+}

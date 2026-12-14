@@ -1,0 +1,13 @@
+{
+  "pillars": [
+    {
+      "label": "A"
+    },
+    {
+      "label": "B"
+    }
+  ],
+  "foundation": {
+    "label": "F"
+  }
+}

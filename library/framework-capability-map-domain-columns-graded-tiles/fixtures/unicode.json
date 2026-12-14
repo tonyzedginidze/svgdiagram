@@ -1,0 +1,171 @@
+{
+  "title": "Harbor Mutual capability map",
+  "subtext": "Illustrative maturity assessment for a fictional insurer",
+  "levelLabel": "Maturité",
+  "levelNames": [
+    "Début",
+    "Évolution",
+    "Établi",
+    "Référence"
+  ],
+  "groups": [
+    {
+      "name": "Customers and channels"
+    },
+    {
+      "name": "Underwriting"
+    },
+    {
+      "name": "Policy servicing"
+    },
+    {
+      "name": "Claims"
+    },
+    {
+      "name": "Finance and risk"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Capacité Zürich 1",
+      "group": "Customers and channels",
+      "level": "Établi"
+    },
+    {
+      "name": "Capacité Zürich 2",
+      "group": "Customers and channels",
+      "level": "Début",
+      "flagged": true
+    },
+    {
+      "name": "Capacité Zürich 3",
+      "group": "Customers and channels",
+      "level": "Évolution",
+      "flagged": true
+    },
+    {
+      "name": "Capacité Zürich 4",
+      "group": "Customers and channels",
+      "level": "Évolution"
+    },
+    {
+      "name": "Capacité Zürich 5",
+      "group": "Customers and channels",
+      "level": "Établi"
+    },
+    {
+      "name": "Capacité Zürich 6",
+      "group": "Customers and channels",
+      "level": "Début"
+    },
+    {
+      "name": "Capacité Zürich 7",
+      "group": "Underwriting",
+      "level": "Établi"
+    },
+    {
+      "name": "Capacité Zürich 8",
+      "group": "Underwriting",
+      "level": "Référence"
+    },
+    {
+      "name": "Capacité Zürich 9",
+      "group": "Underwriting",
+      "level": "Établi"
+    },
+    {
+      "name": "Capacité Zürich 10",
+      "group": "Underwriting",
+      "level": "Évolution",
+      "flagged": true
+    },
+    {
+      "name": "Capacité Zürich 11",
+      "group": "Underwriting",
+      "level": "Établi"
+    },
+    {
+      "name": "Capacité Zürich 12",
+      "group": "Policy servicing",
+      "level": "Établi"
+    },
+    {
+      "name": "Capacité Zürich 13",
+      "group": "Policy servicing",
+      "level": "Évolution"
+    },
+    {
+      "name": "Capacité Zürich 14",
+      "group": "Policy servicing",
+      "level": "Établi"
+    },
+    {
+      "name": "Capacité Zürich 15",
+      "group": "Policy servicing",
+      "level": "Référence"
+    },
+    {
+      "name": "Capacité Zürich 16",
+      "group": "Policy servicing",
+      "level": "Début"
+    },
+    {
+      "name": "Capacité Zürich 17",
+      "group": "Claims",
+      "level": "Évolution",
+      "flagged": true
+    },
+    {
+      "name": "Capacité Zürich 18",
+      "group": "Claims",
+      "level": "Début"
+    },
+    {
+      "name": "Capacité Zürich 19",
+      "group": "Claims",
+      "level": "Évolution",
+      "flagged": true
+    },
+    {
+      "name": "Capacité Zürich 20",
+      "group": "Claims",
+      "level": "Établi"
+    },
+    {
+      "name": "Capacité Zürich 21",
+      "group": "Claims",
+      "level": "Référence"
+    },
+    {
+      "name": "Capacité Zürich 22",
+      "group": "Claims",
+      "level": "Début"
+    },
+    {
+      "name": "Capacité Zürich 23",
+      "group": "Finance and risk",
+      "level": "Référence"
+    },
+    {
+      "name": "Capacité Zürich 24",
+      "group": "Finance and risk",
+      "level": "Établi"
+    },
+    {
+      "name": "Capacité Zürich 25",
+      "group": "Finance and risk",
+      "level": "Établi"
+    },
+    {
+      "name": "Capacité Zürich 26",
+      "group": "Finance and risk",
+      "level": "Évolution"
+    },
+    {
+      "name": "Capacité Zürich 27",
+      "group": "Finance and risk",
+      "level": "Évolution"
+    }
+  ],
+  "flagLabel": "Priorité stratégique"
+}

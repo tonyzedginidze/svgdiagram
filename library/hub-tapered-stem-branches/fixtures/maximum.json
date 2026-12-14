@@ -1,0 +1,48 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Illustrative plan for a B2B software company",
+  "hub": {
+    "title": "Review results with the team",
+    "icon": "tabler:coins"
+  },
+  "prefix": "$",
+  "unit": "M",
+  "branches": [
+    {
+      "title": "Review results by region",
+      "description": "List the evidence required before the team commits additional resources.",
+      "icon": "tabler:search",
+      "value": 1.25
+    },
+    {
+      "title": "Review partner readiness",
+      "description": "Share the result of the trial with the teams responsible for later work.",
+      "icon": "tabler:brand-linkedin",
+      "value": 0.9
+    },
+    {
+      "title": "Review decision criteria",
+      "description": "Review international expansion with the partner teams and regional leads",
+      "icon": "tabler:calendar-event",
+      "value": 0.7
+    },
+    {
+      "title": "Track outcomes by region",
+      "description": "Record international expansion with the partner teams and regional leads",
+      "icon": "tabler:heart-handshake",
+      "value": 0.6
+    },
+    {
+      "title": "Track the plan by region",
+      "description": "Document quarterly projections with the partner teams and regional leads",
+      "icon": "tabler:article",
+      "value": 0.6
+    },
+    {
+      "title": "Track milestone evidence",
+      "description": "Report international expansion with the partner teams and regional leads",
+      "icon": "tabler:search",
+      "value": 1.25
+    }
+  ]
+}

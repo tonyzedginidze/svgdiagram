@@ -1,0 +1,43 @@
+{
+  "title": "Product life cycle (illustrative)",
+  "subtext": "Four stages of commercial performance and annual sales over product tenure",
+  "attributes": ["Sales", "Profit", "Competition"],
+  "valueLabel": "Annual sales",
+  "xAxis": { "label": "Time" },
+  "prefix": "$",
+  "suffix": "M",
+  "stages": [
+    {
+      "title": "Introduction",
+      "icon": "tabler:sparkles",
+      "description": "Initial launch with early adopters, high awareness spend, and slow revenue ramp.",
+      "values": ["Low", "Negative", "Few"],
+      "value": 0.4,
+      "period": "0-6 months"
+    },
+    {
+      "title": "Growth",
+      "icon": "tabler:trending-up",
+      "description": "Demand accelerates as distribution expands and unit economics turn positive.",
+      "values": ["Rapid rise", "Rising", "Growing"],
+      "value": 2.1,
+      "period": "6-18 months"
+    },
+    {
+      "title": "Maturity",
+      "icon": "tabler:award",
+      "description": "Volume peaks in a saturated market where retention and margin defense dominate.",
+      "values": ["Peak", "High", "Intense"],
+      "value": 4.8,
+      "period": "18-48 months"
+    },
+    {
+      "title": "Decline",
+      "icon": "tabler:trending-down",
+      "description": "Substitutes erode demand while pricing pressure and channel exits shrink margins.",
+      "values": ["Falling", "Shrinking", "Fading"],
+      "value": 3.0,
+      "period": "48+ months"
+    }
+  ]
+}

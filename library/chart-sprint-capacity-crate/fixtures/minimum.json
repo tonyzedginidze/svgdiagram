@@ -1,0 +1,30 @@
+{
+  "unit": "A",
+  "capacity": 3,
+  "members": [
+    {
+      "name": "B",
+      "unavailable": 0
+    },
+    {
+      "name": "C",
+      "unavailable": 0
+    }
+  ],
+  "commitments": [
+    {
+      "label": "D",
+      "owner": "B",
+      "value": 1
+    },
+    {
+      "label": "F",
+      "owner": "C",
+      "value": 1
+    }
+  ],
+  "capacityLabel": "H",
+  "unavailableLabel": "I",
+  "remainingLabel": "J",
+  "missedLabel": "K"
+}

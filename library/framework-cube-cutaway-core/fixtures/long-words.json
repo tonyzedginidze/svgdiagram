@@ -1,0 +1,26 @@
+{
+  "title": "Unternehmensdatenintegrationsplattform",
+  "subtext": "Datenschutzverantwortung/Unternehmensanwendungsintegration",
+  "subject": {
+    "title": "Kundendatenmanagement",
+    "description": "Datenverarbeitungsvereinbarung/Einwilligungsverwaltung",
+    "icon": "tabler:database"
+  },
+  "components": [
+    {
+      "title": "Unternehmensberatung",
+      "description": "Kapazitätsüberwachung/Wirkungsgradüberwachung",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Versorgungsnetz",
+      "description": "Datenqualitätsbericht/Wirkungsgradüberwachung",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Kundenrückgewinnung",
+      "description": "Auftragsverfolgung/Wirkungsgradüberwachung",
+      "icon": "tabler:settings"
+    }
+  ]
+}

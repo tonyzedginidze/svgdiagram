@@ -1,0 +1,37 @@
+{
+  "title": "How our teams launch a shared product for the national team in our latest review",
+  "subtext": "Team leads review a shared product for the next planning cycle. Sponsors see the same status information at each review.",
+  "center": "Ship a product people keep using",
+  "nodes": [
+    {
+      "title": "Regional research review",
+      "description": "Finds the problems worth solving first during the weekly review.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Regional design function",
+      "description": "Turns findings into flows people understand before each release.",
+      "icon": "tabler:palette"
+    },
+    {
+      "title": "Engineering coordination",
+      "description": "Builds reliable releases on a steady cadence before the handoff.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Regional support program",
+      "description": "Hears where customers still struggle for the next planning cycle",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Cross-team accessibility",
+      "description": "Tests the experience with assistive technology during the pilot.",
+      "icon": "tabler:eye"
+    },
+    {
+      "title": "Regional operations team",
+      "description": "Plans staffing and partners for launch week before each release.",
+      "icon": "tabler:settings"
+    }
+  ]
+}

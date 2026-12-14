@@ -1,0 +1,27 @@
+{
+  "title": "How busy each team is this quarter à Zürich",
+  "subtext": "Committed hours as a share of each team's available capacity, Q3 à Łódź",
+  "averageLabel": "Équipe à İzmir",
+  "frames": [
+    {
+      "label": "Platform à Québec",
+      "loadPercent": 92
+    },
+    {
+      "label": "Mobile apps à Genève",
+      "loadPercent": 74
+    },
+    {
+      "label": "Équipe à Liège",
+      "loadPercent": 58
+    },
+    {
+      "label": "Équipe à Malmö",
+      "loadPercent": 37
+    },
+    {
+      "label": "Design system à Bogotá",
+      "loadPercent": 81
+    }
+  ]
+}

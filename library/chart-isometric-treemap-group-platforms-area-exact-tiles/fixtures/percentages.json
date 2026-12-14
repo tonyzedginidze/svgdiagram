@@ -1,0 +1,33 @@
+{
+  "suffix": "%",
+  "groups": [
+    {
+      "name": "Core"
+    },
+    {
+      "name": "Growth"
+    }
+  ],
+  "tiles": [
+    {
+      "label": "A",
+      "group": "Core",
+      "value": 50
+    },
+    {
+      "label": "B",
+      "group": "Core",
+      "value": 20
+    },
+    {
+      "label": "C",
+      "group": "Growth",
+      "value": 20
+    },
+    {
+      "label": "D",
+      "group": "Growth",
+      "value": 10
+    }
+  ]
+}

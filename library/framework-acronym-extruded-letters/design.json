@@ -1,0 +1,17 @@
+{
+  "id": "framework-acronym-extruded-letters",
+  "title": "Framework · acronym · each initial a solid extruded letter column · term and description above its letter",
+  "description": "Three to six terms of an acronym framework, each drawn as its initial letter: the letter's real outline from the diagram's font, raised as a solid column with lit top, shaded walls and open counters, standing in one row that spells the acronym. Each term's name and description stand above its own letter.",
+  "usageNote": "Use for frameworks named by an acronym whose letters are the initials of their parts: PESTLE or PESTEL, SWOT read as four terms, AIDA, SMART goals, VRIO, the 4Ps or a team's own values acronym. Equal columns show membership and spelling order only, never weight, rank or sequence. Not for words whose letters are not initials of the parts, quantities, or more than six terms.",
+  "categories": [
+    "framework",
+    "list"
+  ],
+  "sourceFile": "framework-acronym-extruded-letters.jsx",
+  "publication": {
+    "runId": "20261210T204148488Z-795a1dca8521",
+    "reviewId": "20261210T204556622Z-d7c12ca85046",
+    "draftSha256": "d2a24d14171fe61aa6a9bfa7ae8941eaa639fd5fec053560b6041dd42036b1ca",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Field app program for fiscal 2026, from the first discovery interviews to launch",
+  "subtext": "Eight phases of the offline field apps across twelve two-week sprints, from product discovery to the public store launch",
+  "periods": [
+    "Sprint 01/12",
+    "Sprint 02/12",
+    "Sprint 03/12",
+    "Sprint 04/12",
+    "Sprint 05/12",
+    "Sprint 06/12",
+    "Sprint 07/12",
+    "Sprint 08/12",
+    "Sprint 09/12",
+    "Sprint 10/12",
+    "Sprint 11/12",
+    "Sprint 12/12"
+  ],
+  "phases": [
+    {
+      "title": "Discovery interviews and surveys",
+      "description": "Twenty interviews with field teams about their offline tasks",
+      "start": "Sprint 01/12",
+      "end": "Sprint 02/12"
+    },
+    {
+      "title": "Design sprints and UI prototypes",
+      "description": "A prototype of offline sync tested with five pilot customers",
+      "start": "Sprint 02/12",
+      "end": "Sprint 04/12"
+    },
+    {
+      "title": "Architecture review of sync APIs",
+      "description": "Sync design, conflict rules and storage limits agreed by all",
+      "start": "Sprint 03/12",
+      "end": "Sprint 04/12"
+    },
+    {
+      "title": "Build of the offline sync engine",
+      "description": "Local storage, the sync queue, and conflict handling for iOS",
+      "start": "Sprint 04/12",
+      "end": "Sprint 09/12"
+    },
+    {
+      "title": "Private beta with 300 site users",
+      "description": "Three hundred users on iOS and Android, with crash reporting",
+      "start": "Sprint 07/12",
+      "end": "Sprint 10/12"
+    },
+    {
+      "title": "External security review reports",
+      "description": "An external penetration test with fixes before store release",
+      "start": "Sprint 09/12",
+      "end": "Sprint 11/12"
+    },
+    {
+      "title": "Customer training and onboarding",
+      "description": "Train support and operations staff on new apps and workflows",
+      "start": "Sprint 10/12",
+      "end": "Sprint 12/12"
+    },
+    {
+      "title": "Public launch with launch emails",
+      "description": "Released in both stores, with a launch email to each account",
+      "start": "Sprint 12/12",
+      "end": "Sprint 12/12"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Illustrative benchmark: share of decisions backed by data at each level",
+  "hub": {
+    "icon": "tabler:database"
+  },
+  "valueLabel": "Review goals for the next funding review",
+  "unit": "%",
+  "stages": [
+    {
+      "label": "Review results by region",
+      "description": "Review operating costs with the partner teams and regional leads",
+      "value": 24
+    },
+    {
+      "label": "Review partner readiness",
+      "description": "Track project outcomes with the partner teams and regional leads",
+      "value": 38
+    },
+    {
+      "label": "Review decision criteria",
+      "description": "Track product feedback with the partner teams and regional leads",
+      "value": 55
+    },
+    {
+      "label": "Track outcomes by region",
+      "description": "Track quality requirements before the team commits its resources",
+      "value": 72
+    },
+    {
+      "label": "Track the plan by region",
+      "description": "Record operating costs with the partner teams and regional leads",
+      "value": 90
+    },
+    {
+      "label": "Track milestone evidence",
+      "description": "Confirm delivery dates with the partner teams and regional leads",
+      "value": 24
+    }
+  ]
+}

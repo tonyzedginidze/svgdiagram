@@ -1,0 +1,17 @@
+{
+  "id": "timeline-zigzag-icon-cards",
+  "title": "Timeline · horizontal zigzag · icon-badge cards · optional dates",
+  "description": "A horizontal line ending in an arrow, with milestone cards alternating above and below it; each card has an icon badge on its top edge, a title, and a description, joined to its marker by a dashed connector, with an optional date by the marker.",
+  "usageNote": "Use for three to eight milestones or phases in time order, such as a project rollout, a product launch, a company history, an incident timeline, or a quarterly roadmap, with or without dates. Not for comparisons, hierarchies, cycles that repeat, or items with no order in time.",
+  "categories": [
+    "timeline",
+    "roadmap"
+  ],
+  "sourceFile": "timeline-zigzag-icon-cards.jsx",
+  "publication": {
+    "runId": "20261001T183148107Z-095b4c44a2e6",
+    "reviewId": "20261001T183221557Z-ae6c53bccfab",
+    "draftSha256": "8ea5150776b15e5af22f7afbcb01d9cf63ecbcc6b2d8d2a87088456bbcb8049e",
+    "fontId": "inter"
+  }
+}

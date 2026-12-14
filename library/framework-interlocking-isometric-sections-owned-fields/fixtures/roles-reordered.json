@@ -1,0 +1,26 @@
+{
+  "title": "Show the capabilities that make the service work",
+  "footnote": "Schematic component assembly; section size does not measure contribution.",
+  "groups": [
+    {
+      "id": "lower-b",
+      "name": "Tools",
+      "description": "Useful daily support"
+    },
+    {
+      "id": "lower-a",
+      "name": "Process",
+      "description": "Workable shared practices"
+    },
+    {
+      "id": "upper-b",
+      "name": "People",
+      "description": "Skills and ownership"
+    },
+    {
+      "id": "upper-a",
+      "name": "Purpose",
+      "description": "A clear customer need"
+    }
+  ]
+}

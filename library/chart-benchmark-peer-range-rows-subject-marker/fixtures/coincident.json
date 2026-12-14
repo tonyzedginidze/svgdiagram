@@ -1,0 +1,12 @@
+{
+  "title": "Clinic 4 against the regional network",
+  "subtext": "Illustrative weekly operating metrics where peer values and the subject coincide",
+  "subjectLabel": "Clinic 4",
+  "peerLabel": "Regional clinics",
+  "metrics": [
+    {"label": "Opening days per week", "start": 5, "lowerQuartile": 5, "median": 5, "upperQuartile": 5, "end": 5, "value": 5, "suffix": "days"},
+    {"label": "Same-day appointments", "start": 40, "lowerQuartile": 40, "median": 55, "upperQuartile": 70, "end": 70, "value": 55, "better": "higher", "suffix": "%"},
+    {"label": "No-show rate", "start": 3, "lowerQuartile": 6, "median": 9, "upperQuartile": 9, "end": 9, "value": 3, "better": "lower", "suffix": "%"},
+    {"label": "Doctors on shift", "start": 2, "lowerQuartile": 2, "median": 2, "upperQuartile": 4, "end": 6, "value": 6}
+  ]
+}

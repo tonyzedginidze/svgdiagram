@@ -1,0 +1,11 @@
+{
+  "title": "Who renewed after the first year",
+  "subtext": "Illustrative customer cohort",
+  "totalLabel": "Renewed after year one",
+  "unit": "customers",
+  "segments": [
+    { "label": "Annual plan", "count": 41, "description": "Most switched to annual billing at the first renewal reminder." },
+    { "label": "Monthly plan", "count": 21, "description": "Stayed monthly, mostly small teams with seasonal workloads." },
+    { "label": "Did not renew", "count": 38, "description": "Price and a bundled competitor were the reasons cited most." }
+  ]
+}

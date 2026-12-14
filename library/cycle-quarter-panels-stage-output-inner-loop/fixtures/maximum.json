@@ -1,0 +1,49 @@
+{
+  "title": "A weekly study routine that turns every practice test into the next review round",
+  "subtext": "Illustrative study cycle for one secondary school pupil before their end-of-year exams; outputs are planned, not results",
+  "center": "Which topics need work before the tests?",
+  "stages": [
+    {
+      "id": "study-the-new-topics",
+      "title": "Study the new material first",
+      "description": "Read each new chapter, then write a one-page summary in your own wording",
+      "icon": "tabler:book"
+    },
+    {
+      "id": "practise-on-problems",
+      "title": "Practise on worked questions",
+      "description": "Solve all of the end-of-chapter questions before you look at any answers",
+      "icon": "tabler:pencil"
+    },
+    {
+      "id": "take-timed-mock-test",
+      "title": "Take a short timed mock test",
+      "description": "Sit a twenty-minute paper under strict exam conditions at a quieter desk",
+      "icon": "tabler:clock"
+    },
+    {
+      "id": "sort-and-reflect-now",
+      "title": "Reflect on all mistakes made",
+      "description": "Sort every wrong answer by its cause and pick the topics to revisit next",
+      "icon": "tabler:bulb"
+    }
+  ],
+  "outputs": [
+    {
+      "stage": "study-the-new-topics",
+      "title": "One-page summaries for every chapter"
+    },
+    {
+      "stage": "practise-on-problems",
+      "title": "Marked problem set with open queries"
+    },
+    {
+      "stage": "take-timed-mock-test",
+      "title": "Mock test paper with a written score"
+    },
+    {
+      "stage": "sort-and-reflect-now",
+      "title": "Short list of topics to review again"
+    }
+  ]
+}

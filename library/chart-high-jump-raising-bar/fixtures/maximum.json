@@ -1,0 +1,40 @@
+{
+  "title": "Current estimates of sales performance against quota for the next planning cycle",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "periods": [
+    {
+      "label": "Fiscal 2020A",
+      "target": 100,
+      "value": 40
+    },
+    {
+      "label": "Fiscal 2021A",
+      "target": 200,
+      "value": 200
+    },
+    {
+      "label": "Fiscal 2022A",
+      "target": 300,
+      "value": 360
+    },
+    {
+      "label": "Fiscal 2023A",
+      "target": 400,
+      "value": 340
+    },
+    {
+      "label": "Fiscal 2024A",
+      "target": 500,
+      "value": 500
+    },
+    {
+      "label": "Fiscal 2025A",
+      "target": 600,
+      "value": 660
+    }
+  ],
+  "targetLabel": "Sales quota improvements",
+  "valueLabel": "Annual sales revenue results",
+  "prefix": "USD",
+  "suffix": "mill. units."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "steps-nested-shell-bands",
+  "title": "Steps · nested concentric shell bands from a hexagon root · thick plates with lit ledges · numbered tabs · optional value-scaled reach · side labels",
+  "description": "Three to six bands of one constant width nested like the ridges of a shell: each rises from a shared baseline, leans out to a rounded corner, climbs over a rounded shoulder and runs level to a rounded tab holding a large stage number. Every band is the exact outward offset of the one inside it, its corners concentric arcs, so the set fans out from a hexagon root badge in the innermost pocket. The bands are plates with real thickness: lit ledges along their upper edges tuck behind the next band, shaded sides show along the legs and tab ends. Each stage's label, optional value and description sit beside its tab; with values, each level run's length from the shoulder line is to scale.",
+  "usageNote": "Use for three to six stages that each build on the ones before: data or capability maturity levels, product-led growth stages, customer adoption tiers, career levels, security maturity, sustainability programmes. Supplied positive values (for every stage or none) set each band's level run to scale; without them lengths step evenly and show order only. Not for cycles, branching processes, dated timelines, independent categories, or values whose smallest is under about a quarter of the largest.",
+  "categories": [
+    "process",
+    "layers"
+  ],
+  "sourceFile": "steps-nested-shell-bands.jsx",
+  "publication": {
+    "runId": "20261205T170842046Z-f2461afa689d",
+    "reviewId": "20261205T173509843Z-f5f418817331",
+    "draftSha256": "a241e901505f0e14870e1b3ada8f721ebd6a809ad25988bbe78a7d4c899ebf04",
+    "fontId": "inter"
+  }
+}

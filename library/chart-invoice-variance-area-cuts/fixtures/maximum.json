@@ -1,0 +1,29 @@
+{
+  "title": "Quoted and billed areas show the quantity and price differences on three entries",
+  "subtext": "Illustrative comparison of three matched order lines on a uniform price basis. Each line retains its stated unit prices.",
+  "unit": "calibration hr",
+  "priceUnit": "Swiss francs",
+  "lineItems": [
+    {
+      "label": "Industrial kit series",
+      "quotedQuantity": 100000,
+      "quotedUnitPrice": 1000000,
+      "billedQuantity": 95000,
+      "billedUnitPrice": 950000
+    },
+    {
+      "label": "Premium testing bench",
+      "quotedQuantity": 67000,
+      "quotedUnitPrice": 680000,
+      "billedQuantity": 100000,
+      "billedUnitPrice": 1000000
+    },
+    {
+      "label": "Partner shipment plan",
+      "quotedQuantity": 88000,
+      "quotedUnitPrice": 770000,
+      "billedQuantity": 92000,
+      "billedUnitPrice": 695000
+    }
+  ]
+}

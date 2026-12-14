@@ -1,0 +1,98 @@
+{
+  "title": "Whát án ëcósystëm ïs mádë óf",
+  "nodes": [
+    {
+      "id": "ecosystem",
+      "label": "Ecósystëm"
+    },
+    {
+      "id": "living",
+      "label": "Lïvïng thïngs"
+    },
+    {
+      "id": "environment",
+      "label": "Envïrónmënt"
+    },
+    {
+      "id": "producers",
+      "label": "Pródücërs"
+    },
+    {
+      "id": "consumers",
+      "label": "Cónsümërs"
+    },
+    {
+      "id": "decomposers",
+      "label": "Dëcómpósërs"
+    },
+    {
+      "id": "sunlight",
+      "label": "Sünlïght"
+    },
+    {
+      "id": "water",
+      "label": "Wátër"
+    },
+    {
+      "id": "soil",
+      "label": "Sóïl"
+    }
+  ],
+  "edges": [
+    {
+      "from": "ecosystem",
+      "to": "living",
+      "label": "hólds"
+    },
+    {
+      "from": "ecosystem",
+      "to": "environment",
+      "label": "nëëds"
+    },
+    {
+      "from": "living",
+      "to": "producers",
+      "label": "ïnclüdë"
+    },
+    {
+      "from": "living",
+      "to": "consumers",
+      "label": "ïnclüdë"
+    },
+    {
+      "from": "living",
+      "to": "decomposers",
+      "label": "ïnclüdë"
+    },
+    {
+      "from": "environment",
+      "to": "sunlight",
+      "label": "süpplïës"
+    },
+    {
+      "from": "environment",
+      "to": "water",
+      "label": "süpplïës"
+    },
+    {
+      "from": "environment",
+      "to": "soil",
+      "label": "süpplïës"
+    },
+    {
+      "from": "sunlight",
+      "to": "producers",
+      "label": "pówërs"
+    },
+    {
+      "from": "consumers",
+      "to": "producers",
+      "label": "ëát"
+    },
+    {
+      "from": "decomposers",
+      "to": "soil",
+      "label": "ënrïch"
+    }
+  ]
+}

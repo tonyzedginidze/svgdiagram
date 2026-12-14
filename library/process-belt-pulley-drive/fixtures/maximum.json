@@ -1,0 +1,41 @@
+{
+  "title": "How the commercial sales pipeline brings in prospects and sets up paid customers",
+  "subtext": "The sales team moves each opportunity from qualification through the signed contract to a guided customer launch on time",
+  "stages": [
+    {
+      "label": "Capture qualified requests",
+      "description": "Capture inbound requests that meet the active account criteria each week",
+      "icon": "tabler:magnet"
+    },
+    {
+      "label": "Client needs qualification",
+      "description": "Confirm the client has a funded initiative and an internal owner on time",
+      "icon": "tabler:list-check"
+    },
+    {
+      "label": "Assess technical use cases",
+      "description": "Reproduce the buyer's target workflow during the technical demo each day",
+      "icon": "tabler:presentation"
+    },
+    {
+      "label": "Commercial proposal review",
+      "description": "Review the order form with business owners and procurement leads on time",
+      "icon": "tabler:file-text"
+    },
+    {
+      "label": "Director contract approval",
+      "description": "Collect signatures from the buyer and countersign the order form on time",
+      "icon": "tabler:signature"
+    },
+    {
+      "label": "Annual licensing agreement",
+      "description": "Open the workspace and hand the account to the onboarding lead each week",
+      "icon": "tabler:award"
+    },
+    {
+      "label": "Account launch orientation",
+      "description": "Train administrators and open the first live customer workspace each day",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "totalLabel": "Kundenkommunikation",
+  "segments": [
+    {
+      "label": "Unternehmensplanung",
+      "value": 120
+    },
+    {
+      "label": "Geschäftsentwicklung",
+      "value": 50
+    },
+    {
+      "label": "Qualitätssicherung",
+      "value": 30
+    }
+  ],
+  "breakdownOf": "Unternehmensplanung",
+  "breakdown": [
+    {
+      "label": "Zusammenarbeit",
+      "value": 60
+    },
+    {
+      "label": "Kundenservice",
+      "value": 35
+    },
+    {
+      "label": "Koordination",
+      "value": 25
+    }
+  ],
+  "prefix": "£",
+  "suffix": "k"
+}

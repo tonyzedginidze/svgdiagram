@@ -1,0 +1,42 @@
+{
+  "title": "Traffic light states",
+  "states": [
+    {
+      "id": "start",
+      "kind": "start"
+    },
+    {
+      "id": "red",
+      "kind": "state",
+      "name": "Red"
+    },
+    {
+      "id": "green",
+      "kind": "state",
+      "name": "Green"
+    },
+    {
+      "id": "amber",
+      "kind": "state",
+      "name": "Amber"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "start",
+      "to": "red"
+    },
+    {
+      "from": "red",
+      "to": "green"
+    },
+    {
+      "from": "green",
+      "to": "amber"
+    },
+    {
+      "from": "amber",
+      "to": "red"
+    }
+  ]
+}

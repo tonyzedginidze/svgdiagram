@@ -1,0 +1,37 @@
+{
+  "title": "Donaudampfschifffahrtsgesellschaft",
+  "layers": [
+    {
+      "label": "Interoperability",
+      "components": [
+        "Implementation",
+        "Multidisciplinary",
+        "Commercialization"
+      ]
+    },
+    {
+      "label": "Commercialization",
+      "components": [
+        "Responsibilities",
+        "Interoperability 7",
+        "Infrastructure 8"
+      ]
+    },
+    {
+      "label": "Interoperability 9",
+      "components": [
+        "Multidisciplinary",
+        "Commercialization",
+        "Reorganization 12"
+      ]
+    },
+    {
+      "label": "Commercialization 13",
+      "components": [
+        "Interoperability",
+        "Infrastructure 15",
+        "Implementation 16"
+      ]
+    }
+  ]
+}

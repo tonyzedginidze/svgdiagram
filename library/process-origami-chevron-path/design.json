@@ -1,0 +1,16 @@
+{
+  "id": "process-origami-chevron-path",
+  "title": "Process · origami-folded chevron path · numbered icon banners · drop-stem captions",
+  "description": "Three to five interlocking horizontal chevron banners with rolled left spines, folded triangular pennant tails, chamfered 3D chevron tips, bold step numbers, icons, and hollow-marker drop stems above centered captions.",
+  "usageNote": "Use for a linear three-to-five step process, launch sequence, or operational workflow where each phase hands off directly to the next. Not for branching flows, cycles, or quantitative charts.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-origami-chevron-path.jsx",
+  "publication": {
+    "runId": "20261129T195419591Z-0826aa7ad9cb",
+    "reviewId": "20261129T200352991Z-0423e7bedafd",
+    "draftSha256": "64be76b1cf080585559dcb57cbdc1c2886135622fe209980199032de350fb1dc",
+    "fontId": "inter"
+  }
+}

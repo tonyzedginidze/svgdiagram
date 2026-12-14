@@ -1,0 +1,45 @@
+{
+  "title": "Shipping a pull request",
+  "tracks": [
+    "Developer",
+    "Automation"
+  ],
+  "steps": [
+    {
+      "left": {
+        "title": "Opens a pull request",
+        "description": "Pushes the branch and asks for review.",
+        "icon": "thesvg-color:github-light"
+      },
+      "right": {
+        "title": "Runs the checks",
+        "description": "Tests and lint run on every commit.",
+        "icon": "thesvg-color:github-actions"
+      }
+    },
+    {
+      "left": {
+        "title": "Discusses the review",
+        "description": "Answers comments in the team channel.",
+        "icon": "thesvg-color:slack"
+      },
+      "right": {
+        "title": "Deploys a preview",
+        "description": "Every branch gets its own URL.",
+        "icon": "thesvg-color:vercel-light"
+      }
+    },
+    {
+      "left": {
+        "title": "Merges to main",
+        "description": "Squashes the commits into one.",
+        "icon": "tabler:git-merge"
+      },
+      "right": {
+        "title": "Tracks errors",
+        "description": "New exceptions are grouped by release.",
+        "icon": "thesvg-color:sentry"
+      }
+    }
+  ]
+}

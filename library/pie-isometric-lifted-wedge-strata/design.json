@@ -1,0 +1,16 @@
+{
+  "id": "pie-isometric-lifted-wedge-strata",
+  "title": "Pie chart · isometric disc · one wedge drawn out and raised · breakdown strata on its wall · side callouts",
+  "description": "A pie as a low projected disc with one wedge drawn out toward the viewer and raised into a column. The column is cut into layers, one per sub-part of that wedge, each as thick as its share of the wedge, and callouts name every slice and layer.",
+  "usageNote": "Use for three to six parts of one whole when one part needs its own breakdown into two to five sub-parts: revenue by region with one region by country, hours by team with one team by task, spend by category with one category by line. The broken-out part is between 10% and 45% of the whole.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "pie-isometric-lifted-wedge-strata.jsx",
+  "publication": {
+    "runId": "20261128T162252211Z-72c052f97dc2",
+    "reviewId": "20261128T163417785Z-d5866fac382f",
+    "draftSha256": "5873ef969c18aee98dfb164261f6c8ecc23746bd57341cd280cea9aecfd88e13",
+    "fontId": "inter"
+  }
+}

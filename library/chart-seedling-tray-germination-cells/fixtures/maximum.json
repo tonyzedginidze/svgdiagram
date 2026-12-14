@@ -1,0 +1,34 @@
+{
+  "title": "Activation rates for five onboarding experiences",
+  "subtext": "Illustrative onboarding pilot, first 14 days",
+  "positiveLabel": "Activated trial accounts",
+  "negativeLabel": "Awaiting user activation",
+  "unit": "Trial workspace user",
+  "groups": [
+    {
+      "name": "Original signup flow",
+      "count": 30,
+      "positiveCount": 30
+    },
+    {
+      "name": "First week checklist",
+      "count": 30,
+      "positiveCount": 25
+    },
+    {
+      "name": "Assisted onboarding",
+      "count": 30,
+      "positiveCount": 20
+    },
+    {
+      "name": "Video demonstrations",
+      "count": 30,
+      "positiveCount": 15
+    },
+    {
+      "name": "Personal setup calls",
+      "count": 30,
+      "positiveCount": 10
+    }
+  ]
+}

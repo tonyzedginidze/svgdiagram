@@ -1,0 +1,17 @@
+{
+  "id": "process-option-corridor-selected-path-boundaries",
+  "title": "Process · choice corridor · supplied selection path",
+  "description": "Stage-owned available choices form a counted corridor around an explicitly flagged proposed route.",
+  "usageNote": "For site selection, supplier screening, or program planning. Shows supplied options per stage and one proposed choice in each; does not infer access between all alternatives or completed decisions.",
+  "categories": [
+    "process",
+    "comparison"
+  ],
+  "sourceFile": "process-option-corridor-selected-path-boundaries.jsx",
+  "publication": {
+    "runId": "20261015T184917756Z-d57fc9106e80",
+    "reviewId": "20261015T214338155Z-895b4f07275f",
+    "draftSha256": "7046f978e6d7fb51ab9a47b475fdaaf660ebffaacf1941a0412b344459715187",
+    "fontId": "inter"
+  }
+}

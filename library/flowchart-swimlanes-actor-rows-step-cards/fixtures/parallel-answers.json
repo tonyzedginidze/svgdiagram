@@ -1,0 +1,85 @@
+{
+  "title": "Two reviewer decisions with a common outcome",
+  "lanes": [
+    {
+      "name": "Requester",
+      "icon": "tabler:user"
+    },
+    {
+      "name": "Reviewer",
+      "icon": "tabler:clipboard-check"
+    }
+  ],
+  "steps": [
+    {
+      "id": "s",
+      "label": "Request received",
+      "kind": "start",
+      "lane": "Requester"
+    },
+    {
+      "id": "d",
+      "label": "Details complete?",
+      "kind": "decision",
+      "lane": "Reviewer"
+    },
+    {
+      "id": "a",
+      "label": "Approval required?",
+      "kind": "decision",
+      "lane": "Reviewer"
+    },
+    {
+      "id": "p",
+      "label": "Approve request",
+      "kind": "process",
+      "lane": "Reviewer"
+    },
+    {
+      "id": "r",
+      "label": "Record outcome",
+      "kind": "process",
+      "lane": "Requester"
+    },
+    {
+      "id": "e",
+      "label": "Outcome sent",
+      "kind": "end",
+      "lane": "Reviewer"
+    }
+  ],
+  "edges": [
+    {
+      "from": "s",
+      "to": "d"
+    },
+    {
+      "from": "d",
+      "to": "a",
+      "label": "Yes"
+    },
+    {
+      "from": "d",
+      "to": "r",
+      "label": "No"
+    },
+    {
+      "from": "a",
+      "to": "p",
+      "label": "Yes"
+    },
+    {
+      "from": "a",
+      "to": "r",
+      "label": "No"
+    },
+    {
+      "from": "p",
+      "to": "r"
+    },
+    {
+      "from": "r",
+      "to": "e"
+    }
+  ]
+}

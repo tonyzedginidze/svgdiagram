@@ -1,0 +1,83 @@
+{
+  "groups": [
+    {
+      "name": "Foundation models",
+      "icon": "tabler:brain"
+    },
+    {
+      "name": "Coding assistants",
+      "icon": "tabler:code"
+    },
+    {
+      "name": "Writing and language",
+      "icon": "tabler:writing"
+    }
+  ],
+  "entries": [
+    {
+      "name": "OpenAI",
+      "group": "Foundation models",
+      "icon": "thesvg-color:openai-light"
+    },
+    {
+      "name": "Anthropic",
+      "group": "Foundation models",
+      "icon": "thesvg-color:anthropic-light"
+    },
+    {
+      "name": "Google Gemini",
+      "group": "Foundation models",
+      "icon": "thesvg-color:gemini"
+    },
+    {
+      "name": "Mistral AI",
+      "group": "Foundation models",
+      "icon": "thesvg-color:mistral"
+    },
+    {
+      "name": "Meta Llama",
+      "group": "Foundation models",
+      "icon": "thesvg-color:meta"
+    },
+    {
+      "name": "DeepSeek",
+      "group": "Foundation models",
+      "icon": "thesvg-color:deepseek"
+    },
+    {
+      "name": "GitHub Copilot",
+      "group": "Coding assistants",
+      "icon": "thesvg-color:github-copilot-light"
+    },
+    {
+      "name": "Cursor",
+      "group": "Coding assistants",
+      "icon": "thesvg-color:cursor-light"
+    },
+    {
+      "name": "Windsurf",
+      "group": "Coding assistants",
+      "icon": "thesvg-color:windsurf-light"
+    },
+    {
+      "name": "Replit",
+      "group": "Coding assistants",
+      "icon": "thesvg-color:replit"
+    },
+    {
+      "name": "Notion AI",
+      "group": "Writing and language",
+      "icon": "thesvg-color:notion"
+    },
+    {
+      "name": "Grammarly",
+      "group": "Writing and language",
+      "icon": "thesvg-color:grammarly"
+    },
+    {
+      "name": "DeepL",
+      "group": "Writing and language",
+      "icon": "thesvg-color:deepl"
+    }
+  ]
+}

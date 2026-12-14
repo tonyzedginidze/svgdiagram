@@ -1,0 +1,26 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "loops": [
+    "Kundenservice",
+    "Koordination"
+  ],
+  "stages": [
+    {
+      "loop": "Kundenservice",
+      "title": "Planung"
+    },
+    {
+      "loop": "Kundenservice",
+      "title": "Prüfung"
+    },
+    {
+      "loop": "Koordination",
+      "title": "Qualitätssicherung"
+    },
+    {
+      "loop": "Koordination",
+      "title": "Zusammenarbeit"
+    }
+  ]
+}

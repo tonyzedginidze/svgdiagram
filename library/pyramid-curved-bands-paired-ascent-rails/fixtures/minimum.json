@@ -1,0 +1,22 @@
+{
+  "left": {
+    "name": "A"
+  },
+  "right": {
+    "name": "B"
+  },
+  "levels": [
+    {
+      "label": "A",
+      "description": "A"
+    },
+    {
+      "label": "B",
+      "description": "A"
+    },
+    {
+      "label": "C",
+      "description": "A"
+    }
+  ]
+}

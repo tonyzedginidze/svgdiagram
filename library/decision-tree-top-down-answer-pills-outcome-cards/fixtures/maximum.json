@@ -1,0 +1,86 @@
+{
+  "title": "Software purchase approvals: which review does a new vendor contract need first?",
+  "subtext": "The path from a purchase request to its approval, based on contract value, where customer data is stored, and each audit",
+  "nodes": [
+    {
+      "id": "trade-approval-branch-q1",
+      "kind": "question",
+      "title": "Which software purchase request requires approval today?"
+    },
+    {
+      "id": "trade-approval-branch-q2",
+      "parent": "trade-approval-branch-q1",
+      "answer": "Paid: above €50k",
+      "kind": "question",
+      "title": "Will this vendor store any customer data outside the EU?"
+    },
+    {
+      "id": "trade-approval-branch-q4",
+      "parent": "trade-approval-branch-q2",
+      "answer": "Stored elsewhere",
+      "kind": "question",
+      "title": "Has this vendor completed an independent security audit?"
+    },
+    {
+      "id": "trade-approval-branch-o3",
+      "parent": "trade-approval-branch-q4",
+      "answer": "Audit is on file",
+      "kind": "outcome",
+      "title": "Send the full vendor contract to legal before signing it",
+      "description": "Legal adds the standard data processing clauses before the team signs it",
+      "icon": "tabler:gavel"
+    },
+    {
+      "id": "trade-approval-branch-o4",
+      "parent": "trade-approval-branch-q4",
+      "answer": "No audit on file",
+      "kind": "outcome",
+      "title": "Ask the CISO to assess this vendor before data is shared",
+      "description": "The CISO reviews the complete risk assessment before customer data moves",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "id": "trade-approval-branch-o2",
+      "parent": "trade-approval-branch-q2",
+      "answer": "Data stays in EU",
+      "kind": "outcome",
+      "title": "Approve after finance has reviewed your competing quotes",
+      "description": "The CFO signs off after reviewing the competing quotes from every vendor",
+      "icon": "tabler:coin"
+    },
+    {
+      "id": "trade-approval-branch-q3",
+      "parent": "trade-approval-branch-q1",
+      "answer": "Paid, up to €50k",
+      "kind": "question",
+      "title": "Does this vendor handle personal data from EU customers?"
+    },
+    {
+      "id": "trade-approval-branch-o5",
+      "parent": "trade-approval-branch-q3",
+      "answer": "Has EU user data",
+      "kind": "outcome",
+      "title": "Approve with the standard data processing agreement form",
+      "description": "Procurement attaches an addendum and issues an order in two working days",
+      "icon": "tabler:file-check"
+    },
+    {
+      "id": "trade-approval-branch-o6",
+      "parent": "trade-approval-branch-q3",
+      "answer": "Holds no EU data",
+      "kind": "outcome",
+      "title": "Route the purchase to procurement for a routine sign-off",
+      "description": "Procurement approves within two working days and then issues a new order",
+      "icon": "tabler:rocket"
+    },
+    {
+      "id": "trade-approval-branch-o1",
+      "parent": "trade-approval-branch-q1",
+      "answer": "Free trial plans",
+      "kind": "outcome",
+      "title": "Start a free trial using only synthetic customer records",
+      "description": "The team evaluates this tool for thirty days using synthetic client data",
+      "icon": "tabler:test-pipe"
+    }
+  ]
+}

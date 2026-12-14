@@ -1,0 +1,42 @@
+{
+  "title": "Set up a local dev environment",
+  "steps": [
+    {
+      "title": "Clone the repository",
+      "description": "Pull the monorepo with its submodules.",
+      "icon": "thesvg-color:github-light"
+    },
+    {
+      "title": "Install dependencies",
+      "description": "Run bun install from the repository root.",
+      "icon": "tabler:package",
+      "note": {
+        "text": "Use the Bun version pinned in .tool-versions.",
+        "tone": "tip"
+      }
+    },
+    {
+      "title": "Start Postgres",
+      "description": "Launch the database container with bun run db:up.",
+      "icon": "thesvg-color:postgresql",
+      "note": {
+        "text": "Port 5432 must be free; stop any local Postgres first.",
+        "tone": "warning"
+      }
+    },
+    {
+      "title": "Copy the env file",
+      "description": "Duplicate .env.example and fill in the API keys.",
+      "icon": "tabler:key"
+    },
+    {
+      "title": "Run the dev server",
+      "description": "Open the app at the local URL it prints.",
+      "icon": "tabler:rocket",
+      "note": {
+        "text": "The first build takes about a minute while caches warm up.",
+        "tone": "info"
+      }
+    }
+  ]
+}

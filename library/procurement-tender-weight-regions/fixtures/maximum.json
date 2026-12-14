@@ -1,0 +1,112 @@
+{
+  "title": "Five fictional bids occupy different winning regions for three weighted criteria",
+  "subtext": "The review marker uses the supplied weights. Each filled region identifies a bid with the greatest weighted score there.",
+  "criteria": [
+    {
+      "label": "Measured performance",
+      "weight": 34
+    },
+    {
+      "label": "Training preparation",
+      "weight": 27
+    },
+    {
+      "label": "Support availability",
+      "weight": 39
+    }
+  ],
+  "candidates": [
+    {
+      "label": "Regional service offer"
+    },
+    {
+      "label": "Central service vendor"
+    },
+    {
+      "label": "Local operating vendor"
+    },
+    {
+      "label": "Partner support branch"
+    },
+    {
+      "label": "Independent bid vendor"
+    }
+  ],
+  "ratings": [
+    {
+      "from": "Regional service offer",
+      "to": "Measured performance",
+      "value": 100
+    },
+    {
+      "from": "Regional service offer",
+      "to": "Training preparation",
+      "value": 40
+    },
+    {
+      "from": "Regional service offer",
+      "to": "Support availability",
+      "value": 55
+    },
+    {
+      "from": "Central service vendor",
+      "to": "Measured performance",
+      "value": 60
+    },
+    {
+      "from": "Central service vendor",
+      "to": "Training preparation",
+      "value": 100
+    },
+    {
+      "from": "Central service vendor",
+      "to": "Support availability",
+      "value": 43
+    },
+    {
+      "from": "Local operating vendor",
+      "to": "Measured performance",
+      "value": 55
+    },
+    {
+      "from": "Local operating vendor",
+      "to": "Training preparation",
+      "value": 60
+    },
+    {
+      "from": "Local operating vendor",
+      "to": "Support availability",
+      "value": 100
+    },
+    {
+      "from": "Partner support branch",
+      "to": "Measured performance",
+      "value": 81.5
+    },
+    {
+      "from": "Partner support branch",
+      "to": "Training preparation",
+      "value": 78.25
+    },
+    {
+      "from": "Partner support branch",
+      "to": "Support availability",
+      "value": 76
+    },
+    {
+      "from": "Independent bid vendor",
+      "to": "Measured performance",
+      "value": 45
+    },
+    {
+      "from": "Independent bid vendor",
+      "to": "Training preparation",
+      "value": 55
+    },
+    {
+      "from": "Independent bid vendor",
+      "to": "Support availability",
+      "value": 70
+    }
+  ]
+}

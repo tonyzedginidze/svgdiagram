@@ -1,0 +1,16 @@
+{
+  "id": "cycle-folded-ribbon-square",
+  "title": "Cycle · folded square ribbon arrows · flanking stage cards",
+  "description": "Four folded diagonal ribbon arrows wrap clockwise around a central square plate with shaded underside curls, arrowhead icons, and symmetrical flanking stage cards.",
+  "usageNote": "Four-stage recurring cycles such as continuous improvement (PDCA), incident response loops, or iterative product discovery. An ordered four-stage closed cycle, not an open linear process, a variable-count list, or a quantitative chart.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-folded-ribbon-square.jsx",
+  "publication": {
+    "runId": "20261129T195155644Z-3f29165144a1",
+    "reviewId": "20261129T200343610Z-3d444eb54f86",
+    "draftSha256": "ed565178ff157a8b146f2a799b3b5c95a85a119e94e6e9d72246a0fc50f22622",
+    "fontId": "inter"
+  }
+}

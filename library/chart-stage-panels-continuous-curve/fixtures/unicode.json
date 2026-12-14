@@ -1,0 +1,65 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "attributes": [
+    "Équipe de Zürich",
+    "Équipe de Łódź",
+    "Équipe de İzmir"
+  ],
+  "stages": [
+    {
+      "title": "Équipe de Zürich",
+      "icon": "tabler:sparkles",
+      "description": "L’équipe de Zürich vérifie les résultats.",
+      "values": [
+        "Équipe de Zürich",
+        "Équipe de Łódź",
+        "Équipe de İzmir"
+      ],
+      "value": 0.4,
+      "period": "Début à Zürich"
+    },
+    {
+      "title": "Équipe de Łódź",
+      "icon": "tabler:trending-up",
+      "description": "L’équipe de Łódź vérifie les résultats.",
+      "values": [
+        "Équipe de Zürich",
+        "Équipe de Łódź",
+        "Équipe de İzmir"
+      ],
+      "value": 2.1,
+      "period": "Été à Łódź"
+    },
+    {
+      "title": "Équipe de İzmir",
+      "icon": "tabler:award",
+      "description": "L’équipe de İzmir vérifie les résultats.",
+      "values": [
+        "Équipe de Zürich",
+        "Équipe de Łódź",
+        "Équipe de İzmir"
+      ],
+      "value": 4.8,
+      "period": "Hiver à İzmir"
+    },
+    {
+      "title": "Équipe de Montréal",
+      "icon": "tabler:trending-down",
+      "description": "L’équipe de Montréal vérifie les résultats.",
+      "values": [
+        "Équipe de Zürich",
+        "Équipe de Łódź",
+        "Équipe de İzmir"
+      ],
+      "value": 3,
+      "period": "Été à Gdańsk"
+    }
+  ],
+  "valueLabel": "Équipe de Zürich",
+  "xAxis": {
+    "label": "Équipe de Zürich"
+  },
+  "prefix": "É",
+  "suffix": "Zürich"
+}

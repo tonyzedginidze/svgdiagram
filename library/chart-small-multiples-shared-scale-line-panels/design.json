@@ -1,0 +1,16 @@
+{
+  "id": "chart-small-multiples-shared-scale-line-panels",
+  "title": "Small multiples · line panels on one shared scale · optional repeated reference line",
+  "description": "A grid of four to twelve small panels, one per supplied series, each drawing its line and area over the same ordered periods on one shared value scale. An optional reference series repeats faintly in every panel for comparison, and an optional highlighted panel carries the accent while the others stay neutral. Only the left column carries value ticks and only each column's lowest panel carries the first and last period. A shared numbered period key retains every period name.",
+  "usageNote": "Suits comparing the shape of one measure across many segments at once: sales growth by region, sign-ups by channel, churn by plan, traffic by market, utilization by site, each optionally against an overall average or plan. Every series needs one value per period in one common unit. Not for two to four series that read better overlaid on one line chart, for series in different units that need their own scales, or for part-to-whole shares.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-small-multiples-shared-scale-line-panels.jsx",
+  "publication": {
+    "runId": "20261014T130822949Z-657287a90b16",
+    "reviewId": "20261014T135227281Z-036402337000",
+    "draftSha256": "bb9066421c9e720b8a8cddbf88db2b6efc07c0559aaba712d7bad5c7ac6261c6",
+    "fontId": "inter"
+  }
+}

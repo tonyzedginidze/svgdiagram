@@ -1,0 +1,30 @@
+{
+  "left": {
+    "name": "A",
+    "nodes": [
+      "B",
+      "C"
+    ]
+  },
+  "right": {
+    "name": "D",
+    "nodes": [
+      "E",
+      "F"
+    ]
+  },
+  "edges": [
+    {
+      "from": "B",
+      "to": "E"
+    },
+    {
+      "from": "B",
+      "to": "F"
+    },
+    {
+      "from": "C",
+      "to": "F"
+    }
+  ]
+}

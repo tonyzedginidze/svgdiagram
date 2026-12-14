@@ -1,0 +1,30 @@
+{
+  "title": "Workshop example: developer journey",
+  "subtext": "Illustrative supplied touchpoints; no feelings reported",
+  "stages": [
+    {
+      "title": "Search with Google",
+      "icon": "thesvg-color:google",
+      "touchpoints": [
+        "Project search",
+        "Search results"
+      ]
+    },
+    {
+      "title": "Explore GitHub",
+      "icon": "thesvg-color:github-light",
+      "touchpoints": [
+        "Project repository",
+        "Setup documentation"
+      ]
+    },
+    {
+      "title": "Ask in Discord",
+      "icon": "thesvg-color:discord",
+      "touchpoints": [
+        "Community channel",
+        "Question thread"
+      ]
+    }
+  ]
+}

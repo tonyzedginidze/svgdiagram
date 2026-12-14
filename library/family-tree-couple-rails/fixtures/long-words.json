@@ -1,0 +1,28 @@
+{
+  "title": "Illustrative family tree",
+  "people": [
+    {
+      "id": "a",
+      "name": "Alexandria-Christopherson"
+    },
+    {
+      "id": "b",
+      "name": "Maximilian-Willoughby"
+    },
+    {
+      "id": "c",
+      "name": "Evangeline-Montgomery"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a",
+        "b"
+      ],
+      "children": [
+        "c"
+      ]
+    }
+  ]
+}

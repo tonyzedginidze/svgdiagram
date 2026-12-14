@@ -1,0 +1,16 @@
+{
+  "id": "architecture-pipeline-stage-columns-labeled-links",
+  "title": "Architecture · pipeline stage columns · logo cards · labeled links",
+  "description": "Two to five numbered stage columns hold measured logo cards with tool names and optional details. Separate labeled runs and curved arrows connect distinct ports in adjacent stages, preserving individual data flows.",
+  "usageNote": "Use for data moving through two to five stages of tools, such as an analytics stack, an ETL or ELT pipeline, event streaming, or an ML feature pipeline, with two to fifteen tools and labeled flows between neighboring stages. Not for layered web stacks, components grouped into cloud networks, process flows with decisions, timelines, or comparisons.",
+  "categories": [
+    "architecture"
+  ],
+  "sourceFile": "architecture-pipeline-stage-columns-labeled-links.jsx",
+  "publication": {
+    "runId": "20261005T190250271Z-581013654684",
+    "reviewId": "20261005T191225361Z-83620e7cd457",
+    "draftSha256": "1fe7b1b037c9f1dd54b4a42bf88eacd514b86163c8e5e3afb6813b7628e67574",
+    "fontId": "inter"
+  }
+}

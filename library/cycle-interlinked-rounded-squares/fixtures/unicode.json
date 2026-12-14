@@ -1,0 +1,45 @@
+{
+  "title": "Boucle d’amélioration continue",
+  "subtext": "Retours des équipes et décisions à chaque étape",
+  "hub": {
+    "label": "Livraison à Genève",
+    "icon": "tabler:target"
+  },
+  "stages": [
+    {
+      "title": "Étudier à Zürich",
+      "description": "L’équipe de Zürich présente le résultat à l’étape suivante.",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Évaluer à Łódź",
+      "description": "L’équipe de Łódź présente le résultat à l’étape suivante.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Préparer à İzmir",
+      "description": "L’équipe de İzmir présente le résultat à l’étape suivante.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Déployer à München",
+      "description": "L’équipe de München présente le résultat à l’étape suivante.",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Réviser à Genève",
+      "description": "L’équipe de Genève présente le résultat à l’étape suivante.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Former à Köln",
+      "description": "L’équipe de Köln présente le résultat à l’étape suivante.",
+      "icon": "tabler:package"
+    },
+    {
+      "title": "Mesurer à Montréal",
+      "description": "L’équipe de Montréal présente le résultat à l’étape suivante.",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

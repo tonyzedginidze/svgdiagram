@@ -1,0 +1,21 @@
+{
+  "sources": [
+    "A"
+  ],
+  "destinations": [
+    "B",
+    "C"
+  ],
+  "edges": [
+    {
+      "from": "A",
+      "to": "B",
+      "value": 5e+307
+    },
+    {
+      "from": "A",
+      "to": "C",
+      "value": 5e+307
+    }
+  ]
+}

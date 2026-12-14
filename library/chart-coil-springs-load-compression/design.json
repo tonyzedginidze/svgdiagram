@@ -1,0 +1,17 @@
+{
+  "id": "chart-coil-springs-load-compression",
+  "title": "Chart · springs under load · coil compression to scale of load over capacity · bottomed-out springs over capacity",
+  "description": "A row of steel coil springs between round plates, each carrying a weight. Each spring is pressed down in proportion to its load as a share of its capacity, from its free length at no load to fully closed coils at capacity; springs loaded past capacity bottom out under a warning-colored weight.",
+  "usageNote": "Use to show how close teams, systems or budgets are to their limit: team workload against capacity, server load against limits, support queues against staffing. Needs three to six items, each with a supplied load and capacity in one unit. Compression is linear in load up to capacity; past it the spring stays closed and the percentage tells how far over it is. Not for trends over time.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-coil-springs-load-compression.jsx",
+  "publication": {
+    "runId": "20261210T202427079Z-13ec6e942c54",
+    "reviewId": "20261210T202721268Z-d2112a1e24fc",
+    "draftSha256": "af42730f52eb17f15b033a6d34723414bef55ecaab87e019224df1fa6d310768",
+    "fontId": "inter"
+  }
+}

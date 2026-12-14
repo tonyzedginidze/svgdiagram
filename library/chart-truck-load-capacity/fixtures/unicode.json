@@ -1,0 +1,25 @@
+{
+  "title": "Capacité des départs à quai",
+  "subtext": "Données des itinéraires présentées à titre d’exemple",
+  "unit": "chargés",
+  "metrics": [
+    {
+      "title": "Départ de Zürich",
+      "description": "Départ programmé depuis le dépôt régional de Zürich.",
+      "capacity": 10,
+      "value": 2
+    },
+    {
+      "title": "Départ de Łódź",
+      "description": "Départ programmé depuis le dépôt régional de Łódź.",
+      "capacity": 11,
+      "value": 4
+    },
+    {
+      "title": "Départ de İzmir",
+      "description": "Départ programmé depuis le dépôt régional de İzmir.",
+      "capacity": 12,
+      "value": 6
+    }
+  ]
+}

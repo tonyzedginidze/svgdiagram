@@ -1,0 +1,11 @@
+{
+  "title": "Go-to-market expansion",
+  "subtext": "Illustrative path for a B2B analytics product",
+  "steps": [
+    { "title": "Design-partner pilot", "description": "Prove value with five paying design partners" },
+    { "title": "Public launch", "description": "Self-serve trial and pricing for mid-market teams" },
+    { "title": "Repeatable sales", "description": "Playbook, sales hires and a predictable pipeline" },
+    { "title": "Partner channel", "description": "Resellers and integrations open new segments" },
+    { "title": "Category leader", "description": "Enterprise tier and the reference brand in the market" }
+  ]
+}

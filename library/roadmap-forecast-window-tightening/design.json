@@ -1,0 +1,17 @@
+{
+  "id": "roadmap-forecast-window-tightening",
+  "title": "Delivery forecast · changing date windows · target crossings",
+  "description": "Dated review gates show both ends of the latest delivery window. Connected boundaries reveal where the range narrowed or moved and which parts fell after the supplied target.",
+  "usageNote": "Use for one milestone assessed at three to five dated reviews, with an explicit earliest and latest estimate at each and one independently supplied target date.",
+  "categories": [
+    "roadmap",
+    "chart"
+  ],
+  "sourceFile": "roadmap-forecast-window-tightening.jsx",
+  "publication": {
+    "runId": "20261127T230134372Z-b9bdbc1862f7",
+    "reviewId": "20261127T232140107Z-f25c5f0bc106",
+    "draftSha256": "b68f55f088603215569ed1bede5343ed0a80aa6d15db6238e54ed4e10753f327",
+    "fontId": "inter"
+  }
+}

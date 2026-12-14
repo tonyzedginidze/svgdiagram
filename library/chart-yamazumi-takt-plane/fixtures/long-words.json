@@ -1,0 +1,130 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "target": 60,
+  "targetLabel": "Nachschubplanung",
+  "suffix": "Stück",
+  "stages": [
+    "Lagerbestandsführung",
+    "Anforderungsanalyse",
+    "Kundenserviceportal",
+    "Fachverantwortliche",
+    "Einstellungsanfrage"
+  ],
+  "tasks": [
+    {
+      "stage": "Lagerbestandsführung",
+      "label": "Verantwortungsübergabe",
+      "kind": "required",
+      "duration": 10
+    },
+    {
+      "stage": "Lagerbestandsführung",
+      "label": "Datenmodellvalidierung",
+      "kind": "value",
+      "duration": 22
+    },
+    {
+      "stage": "Lagerbestandsführung",
+      "label": "Haushaltsmittelplanung",
+      "kind": "value",
+      "duration": 9
+    },
+    {
+      "stage": "Lagerbestandsführung",
+      "label": "Voreinstellungsauswahl",
+      "kind": "waste",
+      "duration": 7
+    },
+    {
+      "stage": "Anforderungsanalyse",
+      "label": "Einführungsbegleitung",
+      "kind": "waste",
+      "duration": 11
+    },
+    {
+      "stage": "Anforderungsanalyse",
+      "label": "Kundennachweisführung",
+      "kind": "value",
+      "duration": 26
+    },
+    {
+      "stage": "Anforderungsanalyse",
+      "label": "Servicebereitstellung",
+      "kind": "required",
+      "duration": 9
+    },
+    {
+      "stage": "Anforderungsanalyse",
+      "label": "Lagerbestandsführung",
+      "kind": "value",
+      "duration": 18
+    },
+    {
+      "stage": "Kundenserviceportal",
+      "label": "Anforderungsanalyse",
+      "kind": "value",
+      "duration": 24
+    },
+    {
+      "stage": "Kundenserviceportal",
+      "label": "Kundenserviceportal",
+      "kind": "value",
+      "duration": 16
+    },
+    {
+      "stage": "Kundenserviceportal",
+      "label": "Fachverantwortliche",
+      "kind": "waste",
+      "duration": 14
+    },
+    {
+      "stage": "Kundenserviceportal",
+      "label": "Einstellungsanfrage",
+      "kind": "required",
+      "duration": 13
+    },
+    {
+      "stage": "Fachverantwortliche",
+      "label": "Auftragsverwaltung",
+      "kind": "value",
+      "duration": 21
+    },
+    {
+      "stage": "Fachverantwortliche",
+      "label": "Kundendatenanalyse",
+      "kind": "value",
+      "duration": 12
+    },
+    {
+      "stage": "Fachverantwortliche",
+      "label": "Abschlusskontrolle",
+      "kind": "required",
+      "duration": 7
+    },
+    {
+      "stage": "Einstellungsanfrage",
+      "label": "Projektüberwachung",
+      "kind": "value",
+      "duration": 15
+    },
+    {
+      "stage": "Einstellungsanfrage",
+      "label": "Auftragsverfolgung",
+      "kind": "required",
+      "duration": 18
+    },
+    {
+      "stage": "Einstellungsanfrage",
+      "label": "Abrechnungsperiode",
+      "kind": "waste",
+      "duration": 10
+    },
+    {
+      "stage": "Einstellungsanfrage",
+      "label": "Personalverwaltung",
+      "kind": "required",
+      "duration": 6
+    }
+  ]
+}

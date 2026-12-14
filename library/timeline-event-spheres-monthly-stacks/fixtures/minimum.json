@@ -1,0 +1,39 @@
+{
+  "valueLabel": "A",
+  "totalLabel": "A",
+  "months": [
+    {
+      "start": "2026-01-01",
+      "label": "A"
+    },
+    {
+      "start": "2026-02-01",
+      "label": "B"
+    }
+  ],
+  "groups": [
+    {
+      "name": "A"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-01-01",
+      "label": "A",
+      "group": "A",
+      "value": 0.01
+    },
+    {
+      "date": "2026-02-01",
+      "label": "B",
+      "group": "A",
+      "value": 0.01
+    },
+    {
+      "date": "2026-02-19",
+      "label": "C",
+      "group": "A",
+      "value": 0.01
+    }
+  ]
+}

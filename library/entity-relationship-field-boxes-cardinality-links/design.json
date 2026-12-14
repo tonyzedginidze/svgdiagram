@@ -1,0 +1,16 @@
+{
+  "id": "entity-relationship-field-boxes-cardinality-links",
+  "title": "Entity relationship · field boxes · key tags · crow's-foot cardinality links",
+  "description": "Two to eight entity boxes listing their fields with optional data types and primary or foreign key tags, arranged downward and joined by routed relationship links that end in crow's-foot symbols for how many records relate, each link optionally labeled.",
+  "usageNote": "Use for a data model, such as the tables of a shop, a booking system, or a school database, where each entity lists its fields and each relationship states how many relate to how many. Not for services calling each other (use the dependency graph), a hierarchy, processes, or comparisons, and not for an entity related to itself.",
+  "categories": [
+    "architecture"
+  ],
+  "sourceFile": "entity-relationship-field-boxes-cardinality-links.jsx",
+  "publication": {
+    "runId": "20261011T005315966Z-9670548290e1",
+    "reviewId": "20261011T073105938Z-badf7ce6d800",
+    "draftSha256": "dde11d8cea2ccc3646d6bbc82af1ad59108e1c67eb44372f18b8cf24f5f4e426",
+    "fontId": "inter"
+  }
+}

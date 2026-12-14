@@ -1,0 +1,31 @@
+{
+  "title": "Addressable market rings (illustrative)",
+  "subtext": "Four concentric expansion tiers sized proportionally to annual revenue opportunity",
+  "unit": "$M",
+  "layers": [
+    {
+      "label": "Core",
+      "title": "Core Enterprise",
+      "description": "Direct Fortune 500 platform deployments with multi-year contracts.",
+      "value": 28
+    },
+    {
+      "label": "Mid-Market",
+      "title": "Mid-Market Growth",
+      "description": "Self-serve team adoption across high-growth regional accounts.",
+      "value": 42
+    },
+    {
+      "label": "Partners",
+      "title": "Channel Ecosystem",
+      "description": "System integrators and cloud marketplaces extending global reach.",
+      "value": 58
+    },
+    {
+      "label": "Adjacent",
+      "title": "Adjacent Verticals",
+      "description": "Regulated healthcare and public-sector workflows entering next phase.",
+      "value": 72
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Two cart routes share the approach to a conveyor platform",
+  "subtext": "Illustrative bench-scale material handling model · equal units on both plan axes",
+  "unit": "millimetre",
+  "width": 1000,
+  "depth": 1000,
+  "waypoints": [
+    {
+      "id": "site-waypoint-1",
+      "name": "Dispatch cart staging",
+      "x": 0,
+      "y": 1000
+    },
+    {
+      "id": "site-waypoint-2",
+      "name": "Tool collection point",
+      "x": 120,
+      "y": 780
+    },
+    {
+      "id": "site-waypoint-3",
+      "name": "Material staging area",
+      "x": 240,
+      "y": 745
+    },
+    {
+      "id": "site-waypoint-4",
+      "name": "South conveyor bypass",
+      "x": 360,
+      "y": 900
+    },
+    {
+      "id": "site-waypoint-5",
+      "name": "East conveyor passage",
+      "x": 580,
+      "y": 900
+    },
+    {
+      "id": "site-waypoint-6",
+      "name": "Maintenance door east",
+      "x": 780,
+      "y": 750
+    },
+    {
+      "id": "site-waypoint-7",
+      "name": "Conveyor platform end",
+      "x": 1000,
+      "y": 800
+    },
+    {
+      "id": "site-waypoint-8",
+      "name": "Battery charging zone",
+      "x": 330,
+      "y": 420
+    },
+    {
+      "id": "site-waypoint-9",
+      "name": "Spare equipment aisle",
+      "x": 540,
+      "y": 0
+    }
+  ],
+  "referencePath": [
+    "site-waypoint-1",
+    "site-waypoint-2",
+    "site-waypoint-3",
+    "site-waypoint-4",
+    "site-waypoint-5",
+    "site-waypoint-6",
+    "site-waypoint-7"
+  ],
+  "alternatePath": [
+    "site-waypoint-1",
+    "site-waypoint-2",
+    "site-waypoint-3",
+    "site-waypoint-8",
+    "site-waypoint-9",
+    "site-waypoint-6",
+    "site-waypoint-7"
+  ]
+}

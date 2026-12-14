@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "lead",
+      "title": "Programmverantwortung",
+      "description": "Verantwortungsbereichsplanung"
+    },
+    {
+      "id": "delivery",
+      "parent": "lead",
+      "title": "Dienstleistungsplanung",
+      "description": "Verantwortungsbereichsplanung"
+    },
+    {
+      "id": "community",
+      "parent": "lead",
+      "title": "Veranstaltungsplanung",
+      "description": "Verantwortungsbereichsplanung"
+    },
+    {
+      "id": "scheduling",
+      "parent": "delivery",
+      "title": "Terminplanungsmanagement",
+      "description": "Verantwortungsbereichsplanung"
+    },
+    {
+      "id": "quality",
+      "parent": "delivery",
+      "title": "Qualifikationsprüfung",
+      "description": "Verantwortungsbereichsplanung"
+    },
+    {
+      "id": "partnerships",
+      "parent": "community",
+      "title": "Kooperationsentwicklung",
+      "description": "Verantwortungsbereichsplanung"
+    },
+    {
+      "id": "events",
+      "parent": "community",
+      "title": "Fortbildungsorganisation",
+      "description": "Verantwortungsbereichsplanung"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "title": "Opening night ticket sales by section à Zürich",
+  "subtext": "Seats sold per row at face value; sold seats fill from the center, positions are schematic à Łódź",
+  "unit": "İzmir",
+  "sections": [
+    {
+      "name": "Équipe à Québec",
+      "kind": "stalls"
+    },
+    {
+      "name": "Équipe à Genève",
+      "kind": "stalls"
+    },
+    {
+      "name": "Balcony à Liège",
+      "kind": "balcony"
+    }
+  ],
+  "classes": [
+    {
+      "label": "Équipe à Malmö",
+      "price": 95
+    },
+    {
+      "label": "Bogotá",
+      "price": 68
+    },
+    {
+      "label": "Value à Kraków",
+      "price": 42
+    }
+  ],
+  "rows": [
+    {
+      "section": "Équipe à Québec",
+      "group": "Équipe à Malmö",
+      "sideSeats": 3,
+      "centerSeats": 8,
+      "activeCount": 14
+    },
+    {
+      "section": "Équipe à Québec",
+      "group": "Équipe à Malmö",
+      "sideSeats": 3,
+      "centerSeats": 9,
+      "activeCount": 15
+    },
+    {
+      "section": "Équipe à Québec",
+      "group": "Équipe à Malmö",
+      "sideSeats": 3,
+      "centerSeats": 10,
+      "activeCount": 15
+    },
+    {
+      "section": "Équipe à Québec",
+      "group": "Bogotá",
+      "sideSeats": 4,
+      "centerSeats": 10,
+      "activeCount": 16
+    },
+    {
+      "section": "Équipe à Québec",
+      "group": "Bogotá",
+      "sideSeats": 4,
+      "centerSeats": 11,
+      "activeCount": 14
+    },
+    {
+      "section": "Équipe à Genève",
+      "group": "Bogotá",
+      "sideSeats": 4,
+      "centerSeats": 11,
+      "activeCount": 15
+    },
+    {
+      "section": "Équipe à Genève",
+      "group": "Bogotá",
+      "sideSeats": 4,
+      "centerSeats": 12,
+      "activeCount": 13
+    },
+    {
+      "section": "Équipe à Genève",
+      "group": "Value à Kraków",
+      "sideSeats": 5,
+      "centerSeats": 12,
+      "activeCount": 10
+    },
+    {
+      "section": "Équipe à Genève",
+      "group": "Value à Kraków",
+      "sideSeats": 5,
+      "centerSeats": 12,
+      "activeCount": 6
+    },
+    {
+      "section": "Balcony à Liège",
+      "group": "Bogotá",
+      "sideSeats": 5,
+      "centerSeats": 12,
+      "activeCount": 17
+    },
+    {
+      "section": "Balcony à Liège",
+      "group": "Value à Kraków",
+      "sideSeats": 5,
+      "centerSeats": 13,
+      "activeCount": 12
+    },
+    {
+      "section": "Balcony à Liège",
+      "group": "Value à Kraków",
+      "sideSeats": 5,
+      "centerSeats": 13,
+      "activeCount": 7
+    }
+  ]
+}

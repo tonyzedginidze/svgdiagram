@@ -1,0 +1,17 @@
+{
+  "id": "process-conveyor-belt-stage-signs-unit-boxes",
+  "title": "Process · conveyor belt · one zone per stage · one carton per unit in progress · stage signs with counts · flow arrow",
+  "description": "Three to six stages in order as zones of one conveyor belt with its drums, rollers and legs, seen from the front and slightly above. Each stage holds exactly as many cartons as its supplied count, queued against the end of its zone and stacked in rows of six, so where work piles up is seen before a number is read. A sign on a post over each zone gives the stage name and its count, an arrow marks the direction of flow, and a note gives the derived total.",
+  "usageNote": "Suits work in progress across the stages of one flow, where the pile-up matters: orders by fulfilment stage, tickets by support step, candidates by hiring stage, claims or invoices by processing step. Needs three to six stages with a whole count from 0 to 18 each. Not for large counts, durations, rates between stages or branching flows: use a funnel, a process timing chart or a flowchart.",
+  "categories": [
+    "process",
+    "chart"
+  ],
+  "sourceFile": "process-conveyor-belt-stage-signs-unit-boxes.jsx",
+  "publication": {
+    "runId": "20261118T182040587Z-189a654fd397",
+    "reviewId": "20261118T195309924Z-44b516945fbe",
+    "draftSha256": "9478eeccb7561684244b4d2b3d8b79e56c83a1f2dfdd16fd10839aa7c6eb980b",
+    "fontId": "inter"
+  }
+}

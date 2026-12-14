@@ -1,0 +1,16 @@
+{
+  "id": "venn-three-circles-pairwise-labels",
+  "title": "Venn · three sets · pairwise labels",
+  "description": "Three schematic circles preserve supplied pair-only and triple membership, with measured set identification and overlap labels.",
+  "usageNote": "Use for exactly three supplied named sets with named pair-only regions and a triple region. Pair labels exclude the third set. Set notes describe whole sets; equal circle areas do not encode amounts.",
+  "categories": [
+    "venn"
+  ],
+  "sourceFile": "venn-three-circles-pairwise-labels.jsx",
+  "publication": {
+    "runId": "20261005T185211098Z-04fd6efbf2e6",
+    "reviewId": "20261005T191244081Z-d7717fc03703",
+    "draftSha256": "1b8b8417e343de81263275cd6af791b5f2df92c0849ac2533ecd2f05029c3239",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Trial activation is improving",
+  "subtext": "Supplied percentages at equal monthly intervals",
+  "entries": [
+    {
+      "label": "May",
+      "value": 24
+    },
+    {
+      "label": "Jun",
+      "value": 29
+    },
+    {
+      "label": "Jul",
+      "value": 28
+    },
+    {
+      "label": "Aug",
+      "value": 36
+    },
+    {
+      "label": "Sep",
+      "value": 42
+    }
+  ],
+  "suffix": "%"
+}

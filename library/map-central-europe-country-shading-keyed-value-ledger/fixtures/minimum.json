@@ -1,0 +1,39 @@
+{
+  "valueLabel": "x",
+  "unit": "x",
+  "label": "x",
+  "nodes": [
+    {
+      "id": "DEU",
+      "value": 0
+    },
+    {
+      "id": "POL",
+      "value": 0
+    },
+    {
+      "id": "CZE",
+      "value": 0
+    },
+    {
+      "id": "SVK",
+      "value": 0
+    },
+    {
+      "id": "AUT",
+      "value": 0
+    },
+    {
+      "id": "HUN",
+      "value": 0
+    },
+    {
+      "id": "CHE",
+      "value": 0
+    },
+    {
+      "id": "SVN",
+      "value": 0
+    }
+  ]
+}

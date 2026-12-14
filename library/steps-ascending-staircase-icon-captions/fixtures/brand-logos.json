@@ -1,0 +1,25 @@
+{
+  "title": "Growing a developer community",
+  "steps": [
+    {
+      "title": "Open source",
+      "description": "Publish the SDK and docs on GitHub under a clear license.",
+      "icon": "thesvg-color:github-light"
+    },
+    {
+      "title": "Community chat",
+      "description": "Start a Discord server with channels for help and ideas.",
+      "icon": "thesvg-color:discord"
+    },
+    {
+      "title": "Video tutorials",
+      "description": "Record short walkthroughs of common tasks on YouTube.",
+      "icon": "thesvg-color:youtube"
+    },
+    {
+      "title": "Ambassadors",
+      "description": "Recognize top contributors and invite them to talk at meetups.",
+      "icon": "tabler:award"
+    }
+  ]
+}

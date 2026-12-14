@@ -1,0 +1,9 @@
+{
+  "title": "Seuil de rentabilité de l’atelier à Zürich",
+  "subtext": "Exemple fictif · coût variable et prix fixes par inscription",
+  "unit": "franç. CHF",
+  "fixedCost": 650,
+  "variableCost": 14,
+  "price": 37.4,
+  "quantity": 60
+}

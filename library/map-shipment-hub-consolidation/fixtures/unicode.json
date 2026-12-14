@@ -1,0 +1,35 @@
+{
+  "title": "Regroupement des colis à l’entrepôt",
+  "subtext": "Scénario fictif avec mesures en kilomètres",
+  "unit": "colis",
+  "distanceUnit": "km",
+  "origins": [
+    {
+      "label": "Atelier d’İzmir",
+      "latitude": 33.5,
+      "longitude": -112.1,
+      "count": 320,
+      "directDistance": 2100.2,
+      "hubDistance": 930.23
+    },
+    {
+      "label": "Dépôt de Zürich",
+      "latitude": 41.3,
+      "longitude": -95.9,
+      "count": 240,
+      "directDistance": 530,
+      "hubDistance": 630.2
+    }
+  ],
+  "hub": {
+    "label": "Plateforme d’Évry",
+    "latitude": 40.7,
+    "longitude": -111.9
+  },
+  "deliverySite": {
+    "label": "Réception de Łódź",
+    "latitude": 39.1,
+    "longitude": -94.6
+  },
+  "onwardDistance": 1170.1
+}

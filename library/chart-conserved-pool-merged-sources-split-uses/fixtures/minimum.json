@@ -1,0 +1,27 @@
+{
+  "inputsLabel": "A",
+  "outputsLabel": "B",
+  "subject": {
+    "title": "C"
+  },
+  "inputs": [
+    {
+      "label": "D",
+      "value": 50
+    },
+    {
+      "label": "E",
+      "value": 40
+    }
+  ],
+  "outputs": [
+    {
+      "label": "G",
+      "value": 60
+    },
+    {
+      "label": "H",
+      "value": 30
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Kundenbetreuung",
+  "subtext": "Illustrative turnaround times",
+  "suffix": "Arbeitsstd",
+  "stages": [
+    {
+      "label": "Auftragsprüfung",
+      "duration": 0.25
+    },
+    {
+      "label": "Datenabgleich",
+      "duration": 1.5,
+      "wait": 0
+    },
+    {
+      "label": "Qualitätsprüfung",
+      "duration": 0,
+      "wait": 3.75
+    },
+    {
+      "label": "Rechnungsprüfung",
+      "duration": 0.125,
+      "wait": 0.5
+    },
+    {
+      "label": "Betriebsfreigabe",
+      "duration": 2.25,
+      "wait": 1.25
+    },
+    {
+      "label": "Nachbearbeitung",
+      "duration": 0.5,
+      "wait": 0.125
+    }
+  ]
+}

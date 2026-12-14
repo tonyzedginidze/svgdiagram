@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "icon": "tabler:calendar-event",
+      "title": "A",
+      "description": "A"
+    },
+    {
+      "icon": "tabler:database-import",
+      "title": "B",
+      "description": "B"
+    },
+    {
+      "icon": "tabler:school",
+      "title": "C",
+      "description": "C"
+    }
+  ]
+}

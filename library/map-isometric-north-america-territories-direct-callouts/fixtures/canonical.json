@@ -1,0 +1,9 @@
+{
+  "title": "Our North American partner network",
+  "subtext": "Illustrative partner coverage",
+  "entries": [
+    { "id": "CAN", "description": "14 partner sites" },
+    { "id": "USA", "description": "26 partner sites" },
+    { "id": "MEX", "description": "9 partner sites" }
+  ]
+}

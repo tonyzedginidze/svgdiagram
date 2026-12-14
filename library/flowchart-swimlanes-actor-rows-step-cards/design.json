@@ -1,0 +1,16 @@
+{
+  "id": "flowchart-swimlanes-actor-rows-step-cards",
+  "title": "Flowchart · swimlanes · actor rows with icon headers · step cards and diamonds",
+  "description": "Two to four named actor lanes with icon headers, measured process cards, decision diamonds and terminal shapes. Directed connectors show forward handoffs and alternatives, with separate incoming ports and clear gaps around answer labels.",
+  "usageNote": "Use for a forward process handed between two to four people, teams or systems, with three to ten steps and up to two decisions. Each step belongs to its performing actor. Not for retry loops, timelines, hierarchies, comparisons or a single actor.",
+  "categories": [
+    "flowchart"
+  ],
+  "sourceFile": "flowchart-swimlanes-actor-rows-step-cards.jsx",
+  "publication": {
+    "runId": "20261005T133900407Z-46e48f16b965",
+    "reviewId": "20261005T185139889Z-f7e388fe38dd",
+    "draftSha256": "faf9eb52fa43932301aa616429ceb4c6291f22723e0ca4aa86b3be74b95eba3d",
+    "fontId": "inter"
+  }
+}

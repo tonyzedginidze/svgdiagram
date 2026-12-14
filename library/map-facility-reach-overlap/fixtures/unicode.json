@@ -1,0 +1,38 @@
+{
+  "title": "Bornes de portée pour l’accueil et le dépôt",
+  "subtext": "Étude fictive de points placés sur et juste au-delà de la limite",
+  "unit": "m",
+  "width": 4,
+  "depth": 4,
+  "sites": [
+    {
+      "name": "Accueil d’Évry",
+      "x": 0,
+      "y": 0,
+      "reachRadius": 1
+    },
+    {
+      "name": "Dépôt de Zürich",
+      "x": 2.5,
+      "y": 2.5,
+      "reachRadius": 1
+    }
+  ],
+  "waypoints": [
+    {
+      "name": "Entrée Łódź",
+      "x": 0.6,
+      "y": 0.8
+    },
+    {
+      "name": "Sortie d’İzmir",
+      "x": 0.6,
+      "y": 0.8000000001
+    },
+    {
+      "name": "Étage inférieur",
+      "x": 2.5,
+      "y": 1.5
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Where our revenue's centre of gravity sits à Zürich",
+  "subtext": "Annual revenue by segment, placed by price tier and customer type à Łódź",
+  "xAxis": {
+    "label": "Price tier à İzmir",
+    "low": "Budget à Québec",
+    "high": "Premium à Genève"
+  },
+  "yAxis": {
+    "label": "Customer type à Liège",
+    "low": "Consumer à Malmö",
+    "high": "Enterprise à Bogotá"
+  },
+  "valueLabel": "Annual revenue à Kraków",
+  "prefix": "€",
+  "suffix": "millón",
+  "weights": [
+    {
+      "label": "Équipe à Montréal",
+      "value": 6.4,
+      "x": 14,
+      "y": 12
+    },
+    {
+      "label": "Family plan à València",
+      "value": 9.8,
+      "x": 38,
+      "y": 22
+    },
+    {
+      "label": "Pro creators à Córdoba",
+      "value": 7.1,
+      "x": 70,
+      "y": 30
+    },
+    {
+      "label": "Équipe à Düsseldorf",
+      "value": 12.6,
+      "x": 46,
+      "y": 56
+    },
+    {
+      "label": "Équipe à München",
+      "value": 15.2,
+      "x": 72,
+      "y": 70
+    },
+    {
+      "label": "Équipe à Zamość",
+      "value": 10.5,
+      "x": 88,
+      "y": 90
+    },
+    {
+      "label": "Public sector à Évora",
+      "value": 3.9,
+      "x": 24,
+      "y": 84
+    }
+  ],
+  "before": {
+    "label": "Équipe à Nîmes",
+    "x": 41,
+    "y": 38
+  }
+}

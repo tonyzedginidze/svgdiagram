@@ -1,0 +1,36 @@
+{
+  "title": "Handing the new app from research to support · Zürich",
+  "subtext": "Each team's leg is drawn to scale in days · Łódź",
+  "phases": [
+    {
+      "owner": "Insights team · Zürich",
+      "label": "Discovery research · Zürich",
+      "start": "2026-01-05",
+      "end": "2026-02-13"
+    },
+    {
+      "owner": "Studio North · Łódź",
+      "label": "Product design · Łódź",
+      "start": "2026-02-02",
+      "end": "2026-03-27"
+    },
+    {
+      "owner": "Platform squad · İzmir",
+      "label": "Build · İzmir",
+      "start": "2026-03-27",
+      "end": "2026-06-05"
+    },
+    {
+      "owner": "Release crew · Québec",
+      "label": "Beta and launch · Québec",
+      "start": "2026-06-12",
+      "end": "2026-07-10"
+    },
+    {
+      "owner": "Customer care · Malmö",
+      "label": "Support takeover · Malmö",
+      "start": "2026-07-01",
+      "end": "2026-08-14"
+    }
+  ]
+}

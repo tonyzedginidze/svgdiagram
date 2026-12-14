@@ -1,0 +1,24 @@
+{
+  "title": "Dienstleistungskennzahlen",
+  "subtext": "Übermittelte Zahlen und ausdrücklich angegebene Änderungen",
+  "cards": [
+    {
+      "label": "Kundenzufriedenheitsmessung",
+      "value": "95.123456789 Punkte",
+      "icon": "tabler:chart-bar",
+      "delta": 0.123456789,
+      "direction": "up",
+      "deltaUnit": "Punkte",
+      "description": "Verfügbarkeitsbestätigungen"
+    },
+    {
+      "label": "Verfügbarkeitsüberwachungen",
+      "value": "99.9999%",
+      "icon": "tabler:chart-bar",
+      "delta": 1e-05,
+      "direction": "down",
+      "deltaUnit": "Prozent",
+      "description": "Dienstleistungsvereinbarungen"
+    }
+  ]
+}

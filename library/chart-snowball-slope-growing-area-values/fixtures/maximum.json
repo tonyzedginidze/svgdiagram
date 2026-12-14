@@ -1,0 +1,32 @@
+{
+  "title": "Illustrative recurring revenue grew steadily across six successive fiscal years.",
+  "subtext": "Hypothetical annual recurring revenue at year end for the six consecutive fiscal years, shown in a common monetary unit.",
+  "prefix": "USD",
+  "suffix": "million/year",
+  "bars": [
+    {
+      "label": "FY 2020/21",
+      "value": 1
+    },
+    {
+      "label": "FY 2021/22",
+      "value": 2
+    },
+    {
+      "label": "FY 2022/23",
+      "value": 4
+    },
+    {
+      "label": "FY 2023/24",
+      "value": 8
+    },
+    {
+      "label": "FY 2024/25",
+      "value": 12
+    },
+    {
+      "label": "FY 2025/26",
+      "value": 20
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "title": "Illustrative inheritance of service policies across seven operating staff scopes",
+  "subtext": "Each tab shows an effective setting and its displayed origin. An explicit local replacement can repeat the former value.",
+  "nodes": [
+    {
+      "id": "scope-register-001",
+      "label": "Central services desk"
+    },
+    {
+      "id": "scope-register-002",
+      "label": "Digital services team",
+      "parent": "scope-register-001"
+    },
+    {
+      "id": "scope-register-003",
+      "label": "Customer success team",
+      "parent": "scope-register-001"
+    },
+    {
+      "id": "scope-register-004",
+      "label": "Regional support unit",
+      "parent": "scope-register-001"
+    },
+    {
+      "id": "scope-register-005",
+      "label": "Knowledge content hub",
+      "parent": "scope-register-002"
+    },
+    {
+      "id": "scope-register-006",
+      "label": "Priority service desk",
+      "parent": "scope-register-003"
+    },
+    {
+      "id": "scope-register-007",
+      "label": "Service delivery unit",
+      "parent": "scope-register-004"
+    }
+  ],
+  "settings": [
+    {
+      "id": "setting-record-001",
+      "label": "Case escalation route",
+      "value": "Escalate to senior lead"
+    },
+    {
+      "id": "setting-record-002",
+      "label": "Incident review owner",
+      "value": "Change advisory council"
+    },
+    {
+      "id": "setting-record-003",
+      "label": "Client contact window",
+      "value": "Monday during work time"
+    }
+  ],
+  "overrides": [
+    {
+      "scopeId": "scope-register-002",
+      "settingId": "setting-record-001",
+      "value": "Use local service queue"
+    },
+    {
+      "scopeId": "scope-register-002",
+      "settingId": "setting-record-002",
+      "value": "Specialist intake group"
+    },
+    {
+      "scopeId": "scope-register-002",
+      "settingId": "setting-record-003",
+      "value": "Review each service day"
+    },
+    {
+      "scopeId": "scope-register-003",
+      "settingId": "setting-record-001",
+      "value": "Wednesday during office"
+    },
+    {
+      "scopeId": "scope-register-003",
+      "settingId": "setting-record-002",
+      "value": "Regional flow personnel"
+    },
+    {
+      "scopeId": "scope-register-003",
+      "settingId": "setting-record-003",
+      "value": "Contact team supervisor"
+    },
+    {
+      "scopeId": "scope-register-004",
+      "settingId": "setting-record-001",
+      "value": "Use late support roster"
+    },
+    {
+      "scopeId": "scope-register-004",
+      "settingId": "setting-record-002",
+      "value": "Duty escalation manager"
+    },
+    {
+      "scopeId": "scope-register-004",
+      "settingId": "setting-record-003",
+      "value": "Weekday afternoon hours"
+    },
+    {
+      "scopeId": "scope-register-005",
+      "settingId": "setting-record-001",
+      "value": "Change advisory contact"
+    },
+    {
+      "scopeId": "scope-register-005",
+      "settingId": "setting-record-002",
+      "value": "Project coordination HQ"
+    },
+    {
+      "scopeId": "scope-register-005",
+      "settingId": "setting-record-003",
+      "value": "Friday during work time"
+    }
+  ]
+}

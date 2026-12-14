@@ -1,0 +1,12 @@
+{
+  "title": "Monthly recurring revenue by plan",
+  "subtext": "January to August 2026, in US dollars",
+  "prefix": "$",
+  "suffix": "k",
+  "categories": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug"],
+  "series": [
+    { "name": "Enterprise", "values": [210, 224, 241, 236, 259, 282, 296, 318] },
+    { "name": "Team", "values": [126, 131, 129, 144, 152, 149, 168, 181] },
+    { "name": "Starter", "values": [58, 66, 71, 69, 78, 86, 84, 97] }
+  ]
+}

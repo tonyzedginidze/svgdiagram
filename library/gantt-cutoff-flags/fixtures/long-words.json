@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {
+      "label": "Arbeitsplatzbesichtigung",
+      "start": 2,
+      "end": 5,
+      "target": 7
+    },
+    {
+      "label": "Schallpegelüberprüfung",
+      "start": 4,
+      "end": 8,
+      "target": 8
+    },
+    {
+      "label": "Bühnenzugangsbescheinigung",
+      "start": 6,
+      "end": 12,
+      "target": 11
+    }
+  ]
+}

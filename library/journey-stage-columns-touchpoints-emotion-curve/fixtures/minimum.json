@@ -1,0 +1,25 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "icon": "tabler:circle",
+      "touchpoints": [
+        "D"
+      ]
+    },
+    {
+      "title": "B",
+      "icon": "tabler:circle",
+      "touchpoints": [
+        "E"
+      ]
+    },
+    {
+      "title": "C",
+      "icon": "tabler:circle",
+      "touchpoints": [
+        "F"
+      ]
+    }
+  ]
+}

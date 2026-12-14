@@ -1,0 +1,14 @@
+{
+  "title": "Revenue mix by product line",
+  "subtext": "Fiscal 2026, in millions of US dollars",
+  "prefix": "$",
+  "suffix": "M",
+  "totalLabel": "Total revenue",
+  "segments": [
+    { "label": "Cloud platform", "value": 18.4 },
+    { "label": "Analytics suite", "value": 9.6 },
+    { "label": "Professional services", "value": 6.2 },
+    { "label": "Support plans", "value": 4.1 },
+    { "label": "Training", "value": 1.7 }
+  ]
+}

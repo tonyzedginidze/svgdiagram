@@ -1,0 +1,109 @@
+{
+  "title": "Order swings grow at every step up the supply chain à Zürich",
+  "subtext": "Illustrative weekly orders for one product line, cases per week à Łódź",
+  "categories": [
+    "W1 à İzmir",
+    "W2 à Québec",
+    "W3 à Genève",
+    "W4 à Liège",
+    "W5 à Malmö",
+    "W6 à Bogotá",
+    "W7 à Kraków",
+    "W8 à São Paulo",
+    "W9 à Tromsø",
+    "W10 à Montréal",
+    "W11 à València",
+    "W12 à Córdoba",
+    "W13 à Düsseldorf",
+    "W14 à München",
+    "W15 à Zamość",
+    "W16 à Évora"
+  ],
+  "series": [
+    {
+      "name": "Consumer demand à Nîmes",
+      "values": [
+        100,
+        102,
+        99,
+        101,
+        112,
+        110,
+        113,
+        108,
+        106,
+        111,
+        109,
+        104,
+        108,
+        106,
+        103,
+        107
+      ]
+    },
+    {
+      "name": "Retailer orders à Jönköping",
+      "values": [
+        100,
+        100,
+        106,
+        96,
+        104,
+        126,
+        114,
+        124,
+        104,
+        102,
+        120,
+        108,
+        96,
+        116,
+        104,
+        96
+      ]
+    },
+    {
+      "name": "Wholesaler orders à Zürich",
+      "values": [
+        100,
+        100,
+        98,
+        112,
+        88,
+        108,
+        146,
+        116,
+        140,
+        94,
+        92,
+        138,
+        108,
+        84,
+        130,
+        100
+      ]
+    },
+    {
+      "name": "Manufacturer orders à Łódź",
+      "values": [
+        100,
+        100,
+        100,
+        94,
+        124,
+        72,
+        114,
+        176,
+        122,
+        166,
+        80,
+        76,
+        160,
+        104,
+        64,
+        152
+      ]
+    }
+  ],
+  "unit": "İzmir"
+}

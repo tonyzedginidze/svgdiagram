@@ -1,0 +1,46 @@
+{
+  "title": "Informationssicherheitsmanagement",
+  "subtext": "Informationssicherheitsmanagement",
+  "participants": [
+    {
+      "id": "interoperability",
+      "title": "Qualitätsverbesserung"
+    },
+    {
+      "id": "institutionalization",
+      "title": "Veränderungsmanagement"
+    }
+  ],
+  "steps": [
+    {
+      "owner": "interoperability",
+      "title": "Informationssicherheitsmanagement",
+      "label": "Verantwortungsübertragung"
+    },
+    {
+      "owner": "institutionalization",
+      "title": "Verantwortungsübertragung",
+      "label": "Qualitätsverbesserung"
+    },
+    {
+      "owner": "interoperability",
+      "title": "Qualitätsverbesserung",
+      "label": "Veränderungsmanagement"
+    },
+    {
+      "owner": "institutionalization",
+      "title": "Veränderungsmanagement",
+      "label": "Kundenrückgewinnung"
+    },
+    {
+      "owner": "interoperability",
+      "title": "Kundenrückgewinnung",
+      "label": "Wissensmanagement"
+    },
+    {
+      "owner": "institutionalization",
+      "title": "Wissensmanagement",
+      "label": "Interoperability"
+    }
+  ]
+}

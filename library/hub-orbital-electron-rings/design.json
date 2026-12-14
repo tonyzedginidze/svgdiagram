@@ -1,0 +1,17 @@
+{
+  "id": "hub-orbital-electron-rings",
+  "title": "Orbital hub · 4-axis interwoven elliptical rings · 3D satellite spheres · balanced side callout cards",
+  "description": "Four symmetrically tilted elliptical orbits (0°, 45°, 90°, 135°) woven with over-and-under surface cutout crossings around a layered central hub medallion, carrying 4–6 dimensional shaded satellite spheres with centered icons. Balanced left and right detail cards link to each orbital satellite via clean orthogonal elbow leaders.",
+  "usageNote": "Suits hub-and-spoke architectures, ecosystems, or core-and-capability models with one unifying center and 4–6 interdependent surrounding domains: cloud platform cores, zero-trust security models, revenue operations hubs, product ecosystems, or core competency frameworks. Not for linear sequences, hierarchies, or quantitative comparisons.",
+  "categories": [
+    "hub-and-spoke",
+    "framework"
+  ],
+  "sourceFile": "hub-orbital-electron-rings.jsx",
+  "publication": {
+    "runId": "20261201T202242208Z-acb26df84ec1",
+    "reviewId": "20261201T202857732Z-60f143d1f91e",
+    "draftSha256": "6387685ee2180468ad5f4c4267241ba49369fe13a382aac3fa79e8a4eb06deca",
+    "fontId": "inter"
+  }
+}

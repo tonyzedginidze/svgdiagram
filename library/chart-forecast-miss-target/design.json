@@ -1,0 +1,17 @@
+{
+  "id": "chart-forecast-miss-target",
+  "title": "Accuracy target · tolerance rings · keyed darts at signed misses · average miss and scatter",
+  "description": "A target whose rings are supplied tolerances. Each observation is a dart at its signed miss on two measures in one unit, an arrow runs from the bullseye to the average miss, and a dashed circle shows the scatter around it. A keyed ledger lists every miss.",
+  "usageNote": "Use to show whether three to nine estimates, forecasts or deliveries miss in a consistent direction or simply scatter: cost and schedule variance of projects, forecast error by region, delivery offsets. Both measures share one unit, and zero on each is a perfect result. It does not suit measures in different units.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-forecast-miss-target.jsx",
+  "publication": {
+    "runId": "20261128T162634032Z-de7b57bf5ff3",
+    "reviewId": "20261128T163346799Z-ed9a9617f0e3",
+    "draftSha256": "594e378ae953c2c75f3063c941e337b5cf0d48e0cc431cbe576f0f2ee4fd14c9",
+    "fontId": "inter"
+  }
+}

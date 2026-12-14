@@ -1,0 +1,11 @@
+{
+  "title": "Path to the annual revenue target",
+  "subtext": "Illustrative five-quarter plan for a regional sales team",
+  "steps": [
+    { "label": "Clean the pipeline", "description": "Score every open deal against one shared qualification checklist", "date": "Q1 2027" },
+    { "label": "Coach every rep", "description": "Weekly deal reviews and recorded call coaching for each rep", "date": "Q2 2027" },
+    { "label": "Expand key accounts", "description": "Upsell the top 40 customers into a second team or product", "date": "Q3 2027" },
+    { "label": "Open the Nordic region", "description": "Hire two reps and a partner manager for the new territory", "date": "Q4 2027" },
+    { "label": "Reach the target", "description": "Close the year with the planned new annual revenue booked", "date": "Q1 2028" }
+  ]
+}

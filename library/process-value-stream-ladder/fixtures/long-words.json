@@ -1,0 +1,31 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "stages": [
+    {
+      "label": "Marktbeobachtung",
+      "wait": 8,
+      "queue": 6,
+      "duration": 1
+    },
+    {
+      "label": "Nachschubplanung",
+      "wait": 8,
+      "queue": 9,
+      "duration": 1
+    },
+    {
+      "label": "Eingangsprüfung",
+      "wait": 8,
+      "queue": 5,
+      "duration": 1
+    },
+    {
+      "label": "Kundenbetreuung",
+      "wait": 8,
+      "queue": 11,
+      "duration": 1
+    }
+  ],
+  "suffix": "Fallzahlen"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Release tasks classified by the delivery lead",
+  "columns": [
+    "Urgent",
+    "Not urgent"
+  ],
+  "rows": [
+    "Important",
+    "Not important"
+  ],
+  "quadrants": [
+    {
+      "position": "top-left",
+      "icon": "tabler:bolt",
+      "title": "Do now"
+    },
+    {
+      "position": "top-right",
+      "icon": "tabler:calendar-event",
+      "title": "Schedule"
+    },
+    {
+      "position": "bottom-left",
+      "icon": "tabler:users",
+      "title": "Delegate"
+    },
+    {
+      "position": "bottom-right",
+      "icon": "tabler:trash",
+      "title": "Drop"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Restore payment service",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Rotate exposed credentials",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Notify affected customers",
+      "quadrant": "top-left"
+    },
+    {
+      "title": "Verify the recovery",
+      "quadrant": "top-left"
+    }
+  ]
+}

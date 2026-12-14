@@ -1,0 +1,20 @@
+{
+  "pillars": [
+    {
+      "label": "S",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "I",
+      "icon": "tabler:sparkles"
+    },
+    {
+      "label": "U",
+      "icon": "tabler:trending-up"
+    },
+    {
+      "label": "L",
+      "icon": "tabler:chart-dots-3"
+    }
+  ]
+}

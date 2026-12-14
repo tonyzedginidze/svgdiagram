@@ -1,0 +1,17 @@
+{
+  "id": "framework-sandcastle-towers-tech-debt",
+  "title": "Framework · sandcastle on a beach diorama with one bucket tower per part · standing height by supplied percentage · slumped sand fan · tide-mark threshold line · flag labels",
+  "description": "A block of beach with a shoreline and sea carries three to six tapered sand towers in a row. Each tower stands as tall as its supplied percentage of a dashed full-height outline, crenellated when it is at or above a supplied threshold and broken into uneven stubs when below it; what it has lost lies slumped around its base as a sand fan. A dashed tide-mark line crosses the row at the threshold height, and each tower carries a flag with its name and percentage.",
+  "usageNote": "Use for the health of parts built on a weak foundation: technical debt per system, erosion of product quality per area, decaying documentation or test coverage per module, maintenance backlog per facility. Every part needs a whole-number percentage of its intact state and the diagram needs one threshold percentage. Placement shows list order only. Not for flows, timelines, signed values or amounts in different units.",
+  "categories": [
+    "framework",
+    "chart"
+  ],
+  "sourceFile": "framework-sandcastle-towers-tech-debt.jsx",
+  "publication": {
+    "runId": "20261210T203306963Z-3f57d1850847",
+    "reviewId": "20261210T203657436Z-d68a818bf9c2",
+    "draftSha256": "f944d60f71a725de8df81f7f5147b465ba05703b8ce820203913fbc7dcf9a657",
+    "fontId": "inter"
+  }
+}

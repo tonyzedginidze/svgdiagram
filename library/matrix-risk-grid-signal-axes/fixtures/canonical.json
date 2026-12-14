@@ -1,0 +1,82 @@
+{
+  "title": "Operational risk response rubric",
+  "subtext": "Illustrative 3×3 governance matrix mapping likelihood and impact to escalation tiers",
+  "xAxis": {
+    "label": "Impact",
+    "levelNames": [
+      "Low",
+      "Moderate",
+      "Severe"
+    ]
+  },
+  "yAxis": {
+    "label": "Probability",
+    "levelNames": [
+      "Rare",
+      "Possible",
+      "Likely"
+    ]
+  },
+  "levelNames": [
+    "Low",
+    "Medium",
+    "High",
+    "Critical"
+  ],
+  "cells": [
+    {
+      "row": "Rare",
+      "column": "Low",
+      "level": "Low",
+      "description": "Accept risk and track in annual register."
+    },
+    {
+      "row": "Rare",
+      "column": "Moderate",
+      "level": "Medium",
+      "description": "Assign owner and review semi-annually."
+    },
+    {
+      "row": "Rare",
+      "column": "Severe",
+      "level": "Medium",
+      "description": "Maintain contingency playbook and backup."
+    },
+    {
+      "row": "Possible",
+      "column": "Low",
+      "level": "Medium",
+      "description": "Monitor trend with quarterly team check-in."
+    },
+    {
+      "row": "Possible",
+      "column": "Moderate",
+      "level": "Medium",
+      "description": "Implement preventive controls within quarter."
+    },
+    {
+      "row": "Possible",
+      "column": "Severe",
+      "level": "High",
+      "description": "Require VP mitigation plan and monthly audit."
+    },
+    {
+      "row": "Likely",
+      "column": "Low",
+      "level": "Medium",
+      "description": "Automate detection and standardize triage."
+    },
+    {
+      "row": "Likely",
+      "column": "Moderate",
+      "level": "High",
+      "description": "Prioritize remediation in active sprint cycle."
+    },
+    {
+      "row": "Likely",
+      "column": "Severe",
+      "level": "Critical",
+      "description": "Halt rollout and escalate to executive board."
+    }
+  ]
+}

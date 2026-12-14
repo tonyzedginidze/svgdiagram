@@ -1,0 +1,73 @@
+{
+  "title": "Reorganization/1",
+  "subtext": "Interoperability/2",
+  "periods": [
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026"
+  ],
+  "groups": [
+    {
+      "name": "Decentralization/3"
+    },
+    {
+      "name": "Commercialization/4"
+    },
+    {
+      "name": "Product/portfolio/5"
+    }
+  ],
+  "initiatives": [
+    {
+      "title": "Customer/operations/6",
+      "group": "Decentralization/3",
+      "period": "Q1 2026"
+    },
+    {
+      "title": "Self-service/support/7",
+      "group": "Commercialization/4",
+      "period": "Q1 2026"
+    },
+    {
+      "title": "Cross-functional/8",
+      "group": "Product/portfolio/5",
+      "period": "Q1 2026"
+    },
+    {
+      "title": "Reorganization/9",
+      "group": "Decentralization/3",
+      "period": "Q2 2026"
+    },
+    {
+      "title": "Interoperability/10",
+      "group": "Decentralization/3",
+      "period": "Q2 2026"
+    },
+    {
+      "title": "Decentralization/11",
+      "group": "Commercialization/4",
+      "period": "Q2 2026"
+    },
+    {
+      "title": "Commercialization/12",
+      "group": "Product/portfolio/5",
+      "period": "Q2 2026"
+    },
+    {
+      "title": "Product/portfolio/13",
+      "group": "Commercialization/4",
+      "period": "Q3 2026"
+    },
+    {
+      "title": "Customer/operations/14",
+      "group": "Product/portfolio/5",
+      "period": "Q3 2026"
+    },
+    {
+      "title": "Self-service/support/15",
+      "group": "Decentralization/3",
+      "period": "Q4 2026"
+    }
+  ]
+}

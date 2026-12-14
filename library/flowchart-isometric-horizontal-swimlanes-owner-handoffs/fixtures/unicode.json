@@ -1,0 +1,36 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "lanes": [
+    {
+      "id": "İzmir sales",
+      "name": "Málaga Sales"
+    },
+    {
+      "id": "Genève finance",
+      "name": "Örebro Finance"
+    },
+    {
+      "id": "Zürich operations",
+      "name": "Łódź Operations"
+    }
+  ],
+  "steps": [
+    {
+      "lane": "İzmir sales",
+      "title": "İzmir Confirm order"
+    },
+    {
+      "lane": "Genève finance",
+      "title": "Málaga Approve payment"
+    },
+    {
+      "lane": "Zürich operations",
+      "title": "Genève Dispatch goods"
+    },
+    {
+      "lane": "İzmir sales",
+      "title": "Örebro Notify customer"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "title": "How we write a product announcement",
+  "subtext": "Five steps every launch post follows",
+  "steps": [
+    { "title": "Lead with the problem", "description": "Open with the customer pain in their own words, not the feature name" },
+    { "title": "Show the change", "description": "One screenshot or short clip of the new flow next to the old one" },
+    { "title": "Prove it works", "description": "A metric or quote from a beta customer, with permission to publish" },
+    { "title": "Explain the rollout", "description": "Who gets it, when, and whether any setup or plan change is needed" },
+    { "title": "End with one action", "description": "A single link to try it, never a list of five places to click" }
+  ]
+}

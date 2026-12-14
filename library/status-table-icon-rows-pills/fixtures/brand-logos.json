@@ -1,0 +1,72 @@
+{
+  "title": "Vendor health",
+  "itemLabel": "Service",
+  "columns": [
+    {
+      "label": "Uptime",
+      "kind": "number"
+    },
+    {
+      "label": "p95 latency",
+      "kind": "number"
+    }
+  ],
+  "statusLabel": "Status",
+  "rows": [
+    {
+      "title": "Stripe",
+      "description": "Payments",
+      "icon": "thesvg-color:stripe",
+      "values": [
+        "99.99%",
+        "210 ms"
+      ],
+      "status": "Operational",
+      "tone": "positive"
+    },
+    {
+      "title": "Cloudflare",
+      "description": "CDN and DNS",
+      "icon": "thesvg-color:cloudflare",
+      "values": [
+        "100%",
+        "18 ms"
+      ],
+      "status": "Operational",
+      "tone": "positive"
+    },
+    {
+      "title": "Supabase",
+      "description": "Database",
+      "icon": "thesvg-color:supabase",
+      "values": [
+        "99.71%",
+        "95 ms"
+      ],
+      "status": "Degraded",
+      "tone": "warning"
+    },
+    {
+      "title": "Vercel",
+      "description": "Hosting",
+      "icon": "thesvg-color:vercel-light",
+      "values": [
+        "99.95%",
+        "64 ms"
+      ],
+      "status": "Operational",
+      "tone": "positive"
+    },
+    {
+      "title": "GitHub",
+      "description": "Source control",
+      "icon": "thesvg-color:github-light",
+      "values": [
+        "98.9%",
+        "340 ms"
+      ],
+      "status": "Incident",
+      "tone": "negative"
+    }
+  ]
+}

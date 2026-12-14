@@ -1,0 +1,22 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les noms et les dates sont donnés à titre d’exemple.",
+  "targetDate": "2026-03-12",
+  "checkpoints": [
+    {
+      "date": "2026-02-15",
+      "earliestDate": "2026-02-28",
+      "latestDate": "2026-03-14"
+    },
+    {
+      "date": "2026-02-20",
+      "earliestDate": "2026-03-12",
+      "latestDate": "2026-03-15"
+    },
+    {
+      "date": "2026-02-22",
+      "earliestDate": "2026-03-13",
+      "latestDate": "2026-03-18"
+    }
+  ]
+}

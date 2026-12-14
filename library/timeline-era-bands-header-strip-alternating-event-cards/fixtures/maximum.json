@@ -1,0 +1,93 @@
+{
+  "title": "How regional teams plan customer service across a growing international business",
+  "subtext": "Illustrative planning data shows how teams coordinate delivery, review performance, and share services across the region",
+  "phases": [
+    {
+      "title": "Global sales development",
+      "start": "1967",
+      "end": "1978"
+    },
+    {
+      "title": "Global research planning",
+      "start": "1979",
+      "end": "1990"
+    },
+    {
+      "title": "Global research services",
+      "start": "1991",
+      "end": "2002"
+    },
+    {
+      "title": "Global research programs",
+      "start": "2003",
+      "end": "2014"
+    },
+    {
+      "title": "Global research networks",
+      "start": "2015",
+      "end": "2026"
+    }
+  ],
+  "events": [
+    {
+      "title": "Global operations transformation",
+      "year": "1967",
+      "description": "Teams carefully review local sales team."
+    },
+    {
+      "title": "Global onboarding transformation",
+      "year": "1972",
+      "description": "Teams carefully review regional support."
+    },
+    {
+      "title": "Global infrastructure operations",
+      "year": "1977",
+      "description": "Teams carefully review regional service."
+    },
+    {
+      "title": "Global infrastructure management",
+      "year": "1982",
+      "description": "Teams carefully review regional product."
+    },
+    {
+      "title": "Regional research transformation",
+      "year": "1987",
+      "description": "Teams carefully review regional offices."
+    },
+    {
+      "title": "Regional customer transformation",
+      "year": "1992",
+      "description": "Teams carefully review regional reviews."
+    },
+    {
+      "title": "Regional supplier transformation",
+      "year": "1997",
+      "description": "Teams carefully review regional program."
+    },
+    {
+      "title": "Regional platform transformation",
+      "year": "2002",
+      "description": "Teams carefully review regional network."
+    },
+    {
+      "title": "Regional delivery transformation",
+      "year": "2007",
+      "description": "Teams carefully review local operations."
+    },
+    {
+      "title": "Regional security transformation",
+      "year": "2012",
+      "description": "Teams carefully review local onboarding."
+    },
+    {
+      "title": "International market development",
+      "year": "2017",
+      "description": "Teams carefully review local management."
+    },
+    {
+      "title": "Regional infrastructure planning",
+      "year": "2022",
+      "description": "Teams carefully review national support."
+    }
+  ]
+}

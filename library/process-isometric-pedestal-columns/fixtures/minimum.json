@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:bulb"
+    }
+  ]
+}

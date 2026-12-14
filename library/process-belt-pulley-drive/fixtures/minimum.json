@@ -1,0 +1,24 @@
+{
+  "stages": [
+    {
+      "label": "A",
+      "description": "A",
+      "icon": "tabler:magnet"
+    },
+    {
+      "label": "B",
+      "description": "B",
+      "icon": "tabler:list-check"
+    },
+    {
+      "label": "C",
+      "description": "C",
+      "icon": "tabler:presentation"
+    },
+    {
+      "label": "D",
+      "description": "D",
+      "icon": "tabler:file-text"
+    }
+  ]
+}

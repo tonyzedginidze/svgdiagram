@@ -1,0 +1,41 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "durationUnit": "months",
+  "horizons": [
+    {
+      "name": "Betriebsplanung",
+      "duration": 3,
+      "points": [
+        "Betriebsplanung/Betriebsplanung",
+        "Kundenbetreuung/Qualitätskontrolle",
+        "Zugriffsplanung/Anwendungsanalyse"
+      ]
+    },
+    {
+      "name": "Kundenbetreuung",
+      "duration": 6,
+      "points": [
+        "Betriebsplanung/Betriebsplanung",
+        "Kundenbetreuung/Qualitätskontrolle",
+        "Zugriffsplanung/Anwendungsanalyse"
+      ]
+    },
+    {
+      "name": "Zugriffsplanung",
+      "duration": 9,
+      "points": [
+        "Betriebsplanung/Betriebsplanung",
+        "Kundenbetreuung/Qualitätskontrolle"
+      ]
+    },
+    {
+      "name": "Umsatzsteigerung",
+      "duration": 18,
+      "points": [
+        "Betriebsplanung/Betriebsplanung",
+        "Kundenbetreuung/Qualitätskontrolle"
+      ]
+    }
+  ]
+}

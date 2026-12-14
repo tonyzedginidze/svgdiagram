@@ -1,0 +1,13 @@
+{
+  "title": "Where the contract backlog is piling up",
+  "subtext": "Contracts waiting for legal review, by type, at the end of November",
+  "unit": "contracts",
+  "markValue": 2,
+  "drawers": [
+    { "label": "Vendor agreements", "value": 14 },
+    { "label": "Customer renewals", "value": 22 },
+    { "label": "NDAs", "value": 4 },
+    { "label": "Employment", "value": 0 },
+    { "label": "Partnerships", "value": 10 }
+  ]
+}

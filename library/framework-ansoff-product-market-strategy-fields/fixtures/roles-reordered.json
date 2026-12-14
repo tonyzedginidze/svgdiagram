@@ -1,0 +1,33 @@
+{
+  "title": "Four ways the service could grow",
+  "rowAxis": "Markets",
+  "columnAxis": "Products",
+  "beforeLabel": "Existing",
+  "afterLabel": "New",
+  "entries": [
+    {
+      "kind": "diversification",
+      "points": []
+    },
+    {
+      "kind": "market-development",
+      "points": [
+        "Offer the current service in a new region"
+      ]
+    },
+    {
+      "kind": "product-development",
+      "points": [
+        "Add a guided planning service"
+      ]
+    },
+    {
+      "kind": "market-penetration",
+      "points": [
+        "Help current customers use the full offer",
+        "Improve renewal conversations"
+      ]
+    }
+  ],
+  "subtext": "Illustrative Ansoff review · initiatives are proposals"
+}

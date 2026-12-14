@@ -1,0 +1,24 @@
+{
+  "milestones": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:device-mobile"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "D",
+      "description": "E",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

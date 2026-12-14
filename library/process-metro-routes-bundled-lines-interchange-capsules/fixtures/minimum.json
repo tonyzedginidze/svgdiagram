@@ -1,0 +1,20 @@
+{
+  "routes": [
+    {
+      "name": "A",
+      "stations": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "name": "B",
+      "stations": [
+        "A",
+        "C",
+        "D"
+      ]
+    }
+  ]
+}

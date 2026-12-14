@@ -1,0 +1,15 @@
+{
+  "topic": "A",
+  "branches": [
+    {
+      "label": "B",
+      "icon": "tabler:leaf",
+      "points": []
+    },
+    {
+      "label": "C",
+      "icon": "tabler:cup",
+      "points": []
+    }
+  ]
+}

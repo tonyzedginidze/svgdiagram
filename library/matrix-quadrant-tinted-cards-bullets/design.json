@@ -1,0 +1,16 @@
+{
+  "id": "matrix-quadrant-tinted-cards-bullets",
+  "title": "Matrix · quadrant cards with bullet points",
+  "description": "Four explicitly positioned quadrant cards with supplied qualitative axis meanings, icons, optional descriptions and one to four points.",
+  "usageNote": "Use for four groups defined by two axes, such as a portfolio matrix, a skill/will grid, or a positioning map, where each quadrant needs a short explanation. Not for plotting individual items, SWOT analyses, processes, or comparisons of named options.",
+  "categories": [
+    "matrix"
+  ],
+  "sourceFile": "matrix-quadrant-tinted-cards-bullets.jsx",
+  "publication": {
+    "runId": "20261005T143138356Z-735dbca94741",
+    "reviewId": "20261005T184414195Z-89ef13992c89",
+    "draftSha256": "26408e4486f8da17343538a48de87b2caee29da342ff34a12cbefc1542efb9e4",
+    "fontId": "inter"
+  }
+}

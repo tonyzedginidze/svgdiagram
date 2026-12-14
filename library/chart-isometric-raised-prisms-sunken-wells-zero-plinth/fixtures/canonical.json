@@ -1,0 +1,17 @@
+{
+  "title": "Monthly net cash flow",
+  "subtext": "Operating cash in minus cash out, 2025, in thousands of US dollars",
+  "better": "higher",
+  "prefix": "$",
+  "suffix": "k",
+  "bars": [
+    { "label": "Jan", "value": 42 },
+    { "label": "Feb", "value": 18 },
+    { "label": "Mar", "value": -12 },
+    { "label": "Apr", "value": -27 },
+    { "label": "May", "value": 8 },
+    { "label": "Jun", "value": 35 },
+    { "label": "Jul", "value": -5 },
+    { "label": "Aug", "value": 21 }
+  ]
+}

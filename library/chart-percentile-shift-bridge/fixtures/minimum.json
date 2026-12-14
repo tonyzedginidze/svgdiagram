@@ -1,0 +1,87 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "unit": "s",
+  "samples": [
+    {
+      "group": "A",
+      "value": -1000000
+    },
+    {
+      "group": "A",
+      "value": -1000000
+    },
+    {
+      "group": "A",
+      "value": -1000000
+    },
+    {
+      "group": "A",
+      "value": -1000000
+    },
+    {
+      "group": "A",
+      "value": -1000000
+    },
+    {
+      "group": "A",
+      "value": -1000000
+    },
+    {
+      "group": "A",
+      "value": -1000000
+    },
+    {
+      "group": "A",
+      "value": -1000000
+    },
+    {
+      "group": "A",
+      "value": -1000000
+    },
+    {
+      "group": "A",
+      "value": -1000000
+    },
+    {
+      "group": "B",
+      "value": -1000000
+    },
+    {
+      "group": "B",
+      "value": -1000000
+    },
+    {
+      "group": "B",
+      "value": -1000000
+    },
+    {
+      "group": "B",
+      "value": -1000000
+    },
+    {
+      "group": "B",
+      "value": -1000000
+    },
+    {
+      "group": "B",
+      "value": -1000000
+    },
+    {
+      "group": "B",
+      "value": -1000000
+    },
+    {
+      "group": "B",
+      "value": -1000000
+    },
+    {
+      "group": "B",
+      "value": -1000000
+    },
+    {
+      "group": "B",
+      "value": -1000000
+    }
+  ]
+}

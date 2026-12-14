@@ -1,0 +1,11 @@
+{
+  "title": "Platform build-out by team",
+  "subtext": "Features shipped against the plan for this year",
+  "unit": "features",
+  "towers": [
+    { "name": "Payments", "actualCount": 18, "plannedCount": 24, "description": "Refunds and payouts ship next" },
+    { "name": "Search", "actualCount": 6, "plannedCount": 20, "description": "Index rebuild held up two releases" },
+    { "name": "Mobile app", "actualCount": 14, "plannedCount": 16, "description": "Offline mode is in beta" },
+    { "name": "Analytics", "actualCount": 9, "plannedCount": 12, "description": "Dashboards due in the next sprint" }
+  ]
+}

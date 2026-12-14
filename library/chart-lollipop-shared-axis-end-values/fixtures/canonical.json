@@ -1,0 +1,27 @@
+{
+  "title": "Customer satisfaction score by channel",
+  "subtext": "Net promoter index across support touchpoints",
+  "suffix": "pts",
+  "bars": [
+    {
+      "label": "Live chat",
+      "value": 48
+    },
+    {
+      "label": "Email support",
+      "value": 32
+    },
+    {
+      "label": "Phone helpline",
+      "value": 18
+    },
+    {
+      "label": "Self-service portal",
+      "value": -5
+    },
+    {
+      "label": "Community forum",
+      "value": 12
+    }
+  ]
+}

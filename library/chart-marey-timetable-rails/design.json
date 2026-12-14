@@ -1,0 +1,17 @@
+{
+  "id": "chart-marey-timetable-rails",
+  "title": "Chart · Marey string graph · stations as projected rails at true distances · clock time across · each run an extruded wire · flat runs are dwell, crossings are overtakes",
+  "description": "Four to six stations stand as projected rail slabs down the page, each at its exact supplied distance along the route, with a station head holding its name and distance; clock time runs across on a ten-minute style grid. Each of three to seven runs is a thin extruded wire with a lit top: it lies flat along a station's rail for exactly the time it stands there and slopes between stations, so its steepness is its speed. Where one wire crosses another, the later run overtook the earlier one. A pill above the first rail names each run and its departure time, a pill below the last rail gives its arrival time and derived end-to-end minutes, and dwells at least half as long as their label carry their derived minutes.",
+  "usageNote": "Use for vehicles or items that pass the same ordered stations on one clock, when where they wait and where they overtake matters: train or bus timetables, linehaul trucks through hubs, ships through locks or ports, parcels through sort centres, batches through production stations at known positions. Stations need real distances along one route. Not for items that skip, reverse or loop, for runs that cross midnight, or for workflow stages with no physical distance between them.",
+  "categories": [
+    "chart",
+    "timeline"
+  ],
+  "sourceFile": "chart-marey-timetable-rails.jsx",
+  "publication": {
+    "runId": "20261212T101128995Z-c55f7930a523",
+    "reviewId": "20261212T101300249Z-aeae4be87935",
+    "draftSha256": "9023abd7be59a65d019d4d24ab8ebcde041e98279ec69539f751e779efb4d631",
+    "fontId": "inter"
+  }
+}

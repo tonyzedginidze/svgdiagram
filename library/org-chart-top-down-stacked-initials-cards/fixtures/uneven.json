@@ -1,0 +1,46 @@
+{
+  "title": "A small operating team",
+  "nodes": [
+    {
+      "id": "analyst",
+      "parent": "finance",
+      "name": "Lena Park",
+      "role": "Financial Analyst"
+    },
+    {
+      "id": "director",
+      "name": "Maya Chen",
+      "role": "Managing Director"
+    },
+    {
+      "id": "product",
+      "parent": "director",
+      "role": "Product Lead",
+      "icon": "tabler:palette"
+    },
+    {
+      "id": "finance",
+      "parent": "director",
+      "name": "Kenji Sato",
+      "role": "Finance Lead"
+    },
+    {
+      "id": "engineer",
+      "parent": "product",
+      "name": "Daniel Okafor",
+      "role": "Engineering Lead"
+    },
+    {
+      "id": "designer",
+      "parent": "product",
+      "name": "Sofia Alvarez",
+      "role": "Product Designer"
+    },
+    {
+      "id": "research",
+      "parent": "product",
+      "role": "Research Lead",
+      "icon": "tabler:search"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "hub": {
+    "label": "Shared communication",
+    "icon": "tabler:database"
+  },
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "label": "Shared relationships",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "label": "Shared participation",
+      "icon": "tabler:users-group"
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "label": "Practical experience",
+      "icon": "tabler:fingerprint"
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "label": "Practical operations",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "label": "Customer development",
+      "icon": "tabler:sparkles"
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "label": "Customer improvement",
+      "icon": "tabler:lock"
+    },
+    {
+      "row": 2,
+      "column": 8,
+      "label": "Regional development",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "label": "Regional improvement",
+      "icon": "tabler:mail"
+    },
+    {
+      "row": 4,
+      "column": 8,
+      "label": "Reliable development",
+      "icon": "tabler:mail"
+    }
+  ]
+}

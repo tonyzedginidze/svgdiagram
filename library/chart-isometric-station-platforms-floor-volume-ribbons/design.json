@@ -1,0 +1,17 @@
+{
+  "id": "chart-isometric-station-platforms-floor-volume-ribbons",
+  "title": "Chart · isometric station platforms in stage columns · floor ribbons as wide as each volume · stage names on the plinth",
+  "description": "Two to four stages stand as columns of projected station platforms on one plinth, left to right in supplied order. Every supplied volume between stations in neighboring stages is a flat ribbon on the floor whose width is exactly that volume on one shared scale, leaving the sending station's lit end and passing behind the receiving one. Each platform's front carries its name and its exact derived total, each ribbon its exact volume, and the plinth's front names the stages.",
+  "usageNote": "Use for one measured quantity moving through a chain of stages where every middle station passes on exactly what it receives: supply chain volumes from suppliers through plants to stores, data moving between systems in a pipeline, students moving from intake routes through programmes into destinations. Not for flows that skip a stage or run backwards, stations that keep or lose part of what they receive, more than three stations in one stage, or links that cannot be drawn without crossing.",
+  "categories": [
+    "chart",
+    "process"
+  ],
+  "sourceFile": "chart-isometric-station-platforms-floor-volume-ribbons.jsx",
+  "publication": {
+    "runId": "20261017T233924190Z-f63beaf9b308",
+    "reviewId": "20261017T235319770Z-6f01646a86f6",
+    "draftSha256": "5574fae7f3ec8510e7990e65f0472173ea6a0d0ee44d062394b2282bd9b515c0",
+    "fontId": "inter"
+  }
+}

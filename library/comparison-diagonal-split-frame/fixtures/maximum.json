@@ -1,0 +1,32 @@
+{
+  "title": "Workforce scheduling software market sizing for one fictional product, 2030 view",
+  "subtext": "How a self-serve customer finds the product, starts a trial, pays, grows into a team account, renews, and refers a peer.",
+  "hub": {
+    "label": "Program applications",
+    "icon": "tabler:bulb"
+  },
+  "sides": [
+    {
+      "title": "Dual go-to-market motion",
+      "description": "Ship a focused increment with telemetry wired in so real usage can be observed directly.",
+      "points": [
+        "Log product progress and flag any changes that need approval",
+        "Log product requests and flag any changes that need approval",
+        "Log product volumes and agree which next steps need an owner",
+        "Log product volumes and record decisions for the next review"
+      ],
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Sales acquisition growth",
+      "description": "Keep reliable user records so every platform team starts from the same operational data.",
+      "points": [
+        "Limited localization for country-specific payroll compliance",
+        "Report product plans and flag any changes that need approval",
+        "Report product costs and flag any changes that need approval",
+        "Report growth plans and agree which next steps need an owner"
+      ],
+      "icon": "tabler:building"
+    }
+  ]
+}

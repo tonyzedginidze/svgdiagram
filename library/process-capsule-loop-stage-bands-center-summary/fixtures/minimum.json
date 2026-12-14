@@ -1,0 +1,34 @@
+{
+  "tracks": [
+    {
+      "id": "A",
+      "title": "A"
+    },
+    {
+      "id": "B",
+      "title": "B"
+    }
+  ],
+  "steps": [
+    {
+      "group": "A",
+      "title": "A"
+    },
+    {
+      "group": "A",
+      "title": "B"
+    },
+    {
+      "group": "B",
+      "title": "C"
+    },
+    {
+      "group": "B",
+      "title": "D"
+    }
+  ],
+  "subject": {
+    "title": "A",
+    "description": "A"
+  }
+}

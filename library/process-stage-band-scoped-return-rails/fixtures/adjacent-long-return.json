@@ -1,0 +1,32 @@
+{
+  "title": "Review information security",
+  "stages": [
+    {
+      "id": "brief",
+      "title": "Brief",
+      "description": "Agree the review scope"
+    },
+    {
+      "id": "draft",
+      "title": "Draft",
+      "description": "Document the proposed approach"
+    },
+    {
+      "id": "review",
+      "title": "Review",
+      "description": "Inspect the evidence"
+    }
+  ],
+  "edges": [
+    {
+      "from": "draft",
+      "to": "brief",
+      "label": "Informationssicherheitsmanagementsystem unklar"
+    },
+    {
+      "from": "review",
+      "to": "draft",
+      "label": "Informationssicherheitsmanagementsystem unklar"
+    }
+  ]
+}

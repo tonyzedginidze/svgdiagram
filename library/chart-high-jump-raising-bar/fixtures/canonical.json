@@ -1,0 +1,33 @@
+{
+  "title": "Raising the hiring bar for engineers",
+  "subtext": "Minimum interview score set each year against the average score of hires",
+  "periods": [
+    {
+      "label": "2021",
+      "target": 62,
+      "value": 68
+    },
+    {
+      "label": "2022",
+      "target": 66,
+      "value": 71
+    },
+    {
+      "label": "2023",
+      "target": 72,
+      "value": 70
+    },
+    {
+      "label": "2024",
+      "target": 75,
+      "value": 79
+    },
+    {
+      "label": "2025",
+      "target": 80,
+      "value": 81
+    }
+  ],
+  "targetLabel": "Minimum hiring score",
+  "valueLabel": "Average score of hires"
+}

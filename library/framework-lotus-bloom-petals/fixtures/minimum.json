@@ -1,0 +1,24 @@
+{
+  "pillars": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:messages"
+    },
+    {
+      "title": "E",
+      "description": "F",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "G",
+      "description": "H",
+      "icon": "tabler:settings"
+    }
+  ]
+}

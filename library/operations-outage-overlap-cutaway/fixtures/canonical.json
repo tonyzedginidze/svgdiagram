@@ -1,0 +1,43 @@
+{
+  "title": "Parallel incidents affected 126 minutes",
+  "subtext": "Illustrative 4-hour incident review",
+  "duration": 240,
+  "services": [
+    {
+      "label": "Checkout"
+    },
+    {
+      "label": "Inventory API"
+    },
+    {
+      "label": "Fulfillment"
+    }
+  ],
+  "outages": [
+    {
+      "serviceId": "Checkout",
+      "start": 24,
+      "end": 72
+    },
+    {
+      "serviceId": "Inventory API",
+      "start": 53,
+      "end": 105
+    },
+    {
+      "serviceId": "Fulfillment",
+      "start": 82,
+      "end": 111
+    },
+    {
+      "serviceId": "Checkout",
+      "start": 144,
+      "end": 163
+    },
+    {
+      "serviceId": "Fulfillment",
+      "start": 153,
+      "end": 183
+    }
+  ]
+}

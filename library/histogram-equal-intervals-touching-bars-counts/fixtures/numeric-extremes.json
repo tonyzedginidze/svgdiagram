@@ -1,0 +1,21 @@
+{
+  "title": "Large signed interval boundaries",
+  "label": "Observed value",
+  "bins": [
+    {
+      "start": -1.5e+308,
+      "end": -5e+307,
+      "count": 0
+    },
+    {
+      "start": -5e+307,
+      "end": 5e+307,
+      "count": 1
+    },
+    {
+      "start": 5e+307,
+      "end": 1.5e+308,
+      "count": 9007199254740991
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Engineering promotions and hiring across five grades in the Netherlands in April",
+  "subtext": "Simulated figures for the quarterly review. The estimates are provided here for discussion at the next planning meeting.",
+  "unit": "full-time developers",
+  "markValue": 1000000000,
+  "upLabel": "Promoted to role",
+  "inLabel": "Recruited to job",
+  "outLabel": "Left the company",
+  "levels": [
+    {
+      "label": "Core engineer operations",
+      "count": 1000000000,
+      "inCount": 1000000000,
+      "outCount": 1000000000
+    },
+    {
+      "label": "Senior engineer approval",
+      "count": 1000000000,
+      "upCount": 1000000000,
+      "inCount": 1000000000,
+      "outCount": 1000000000
+    },
+    {
+      "label": "Lead engineer operations",
+      "count": 1000000000,
+      "upCount": 1000000000,
+      "inCount": 1000000000,
+      "outCount": 1000000000
+    },
+    {
+      "label": "Staff engineer workforce",
+      "count": 1000000000,
+      "upCount": 1000000000,
+      "inCount": 1000000000,
+      "outCount": 1000000000
+    },
+    {
+      "label": "Principal implementation",
+      "count": 1000000000,
+      "upCount": 1000000000,
+      "inCount": 1000000000,
+      "outCount": 1000000000
+    }
+  ]
+}

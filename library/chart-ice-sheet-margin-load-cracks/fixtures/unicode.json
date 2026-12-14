@@ -1,0 +1,34 @@
+{
+  "title": "Two covenants crack under the downside case à Zürich",
+  "subtext": "EBITDA headroom per covenant against the board's downside scenario, FY2027 à Łódź",
+  "buffers": [
+    {
+      "label": "Net leverage à İzmir",
+      "margin": 42,
+      "exposure": 18
+    },
+    {
+      "label": "Interest cover à Québec",
+      "margin": 24,
+      "exposure": 31
+    },
+    {
+      "label": "Équipe à Genève",
+      "margin": 55,
+      "exposure": 22
+    },
+    {
+      "label": "Équipe à Liège",
+      "margin": 16,
+      "exposure": 27
+    },
+    {
+      "label": "Capex basket à Malmö",
+      "margin": 30,
+      "exposure": 12
+    }
+  ],
+  "unit": "$M à Bogotá",
+  "marginLabel": "EBITDA headroom à Kraków",
+  "exposureLabel": "Équipe à São Paulo"
+}

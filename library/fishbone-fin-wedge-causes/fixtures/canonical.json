@@ -1,0 +1,56 @@
+{
+  "title": "Enterprise onboarding delays (illustrative)",
+  "subtext": "Illustrative contributing hypotheses grouped across four operational categories",
+  "effect": {
+    "label": "Slow Go-Live",
+    "description": "Enterprise accounts stall past target launch"
+  },
+  "categories": [
+    "Data Migration",
+    "Security Review",
+    "Team Enablement",
+    "Scope Alignment"
+  ],
+  "causes": [
+    {
+      "category": "Data Migration",
+      "label": "Unmapped legacy schemas",
+      "description": "Custom CRM fields arrive without documented export rules."
+    },
+    {
+      "category": "Data Migration",
+      "label": "Manual CSV validation",
+      "description": "Analysts clean duplicate records by hand before import."
+    },
+    {
+      "category": "Security Review",
+      "label": "Late SSO provisioning",
+      "description": "Identity team tickets open only after kickoff concludes."
+    },
+    {
+      "category": "Security Review",
+      "label": "Custom questionnaire lag",
+      "description": "Bespoke compliance forms wait on legal sign-off cycles."
+    },
+    {
+      "category": "Team Enablement",
+      "label": "Low admin attendance",
+      "description": "Key workflow owners miss live configuration workshops."
+    },
+    {
+      "category": "Team Enablement",
+      "label": "Role-specific gaps",
+      "description": "Generic guides omit regional approval steps for managers."
+    },
+    {
+      "category": "Scope Alignment",
+      "label": "Mid-flight integrations",
+      "description": "Unscoped ERP sync requests emerge during user testing."
+    },
+    {
+      "category": "Scope Alignment",
+      "label": "Unclear launch owner",
+      "description": "No single executive signs off on production cutover."
+    }
+  ]
+}

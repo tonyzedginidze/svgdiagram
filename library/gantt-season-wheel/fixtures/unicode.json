@@ -1,0 +1,21 @@
+{
+  "title": "Échéancier de l’équipe à Łódź",
+  "subtext": "Durées données à titre d’exemple.",
+  "tasks": [
+    {
+      "label": "Semer à l’abri",
+      "start": 2,
+      "end": 4
+    },
+    {
+      "label": "Récolter à Łódź",
+      "start": 6,
+      "end": 8
+    },
+    {
+      "label": "Préparer le paillage",
+      "start": 8,
+      "end": 11
+    }
+  ]
+}

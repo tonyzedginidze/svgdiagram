@@ -1,0 +1,36 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "observations": [
+    {
+      "label": "Zeitverlauf",
+      "value": 18
+    },
+    {
+      "label": "Grenzwert",
+      "value": 22
+    },
+    {
+      "label": "Kapazität",
+      "value": 17
+    },
+    {
+      "label": "Messpunkt",
+      "value": 26
+    },
+    {
+      "label": "Sollwert",
+      "value": 24
+    },
+    {
+      "label": "Abstand",
+      "value": 31
+    }
+  ],
+  "capacity": 250,
+  "capacityLabel": "Kapazitätsbedarfsberechnung",
+  "valueLabel": "Kapazitätsbedarfsberechnung",
+  "timeUnit": "Zeitverlauf",
+  "prefix": "$",
+  "suffix": "K"
+}

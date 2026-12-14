@@ -1,0 +1,20 @@
+{
+  "title": "Committed burn sits at 69% of what keeps us afloat",
+  "subtext": "Runway sources against committed spend for the next 12 months",
+  "floats": [
+    { "label": "Cash in bank", "value": 4.2 },
+    { "label": "Contracted ARR", "value": 2.6 },
+    { "label": "Credit line", "value": 1.5 }
+  ],
+  "commitments": [
+    { "label": "Payroll", "value": 2.9 },
+    { "label": "Vendors and cloud", "value": 1.4 },
+    { "label": "Debt service", "value": 1.4 }
+  ],
+  "capacityLabel": "Runway sources",
+  "totalLabel": "Committed burn",
+  "remainingLabel": "Headroom",
+  "excessLabel": "Shortfall",
+  "prefix": "$",
+  "unit": "M"
+}

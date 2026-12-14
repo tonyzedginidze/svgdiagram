@@ -1,0 +1,30 @@
+{
+  "title": "Wegstrecke für den Verpackungsauftrag",
+  "subtext": "Fiktive Kommissionierung in einem schmalen Lagerfachsystem",
+  "aisles": 3,
+  "bays": 10,
+  "aisleSpacing": 0.55,
+  "baySpacing": 19,
+  "stops": [
+    {
+      "label": "Wellpappenverpackung",
+      "aisle": 2,
+      "bay": 1
+    },
+    {
+      "label": "Frachtbegleitscheine",
+      "aisle": 2,
+      "bay": 7
+    },
+    {
+      "label": "Klebebandabroller",
+      "aisle": 3,
+      "bay": 7
+    },
+    {
+      "label": "Wellpappenverpackung",
+      "aisle": 2,
+      "bay": 1
+    }
+  ]
+}

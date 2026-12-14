@@ -1,0 +1,89 @@
+{
+  "title": "Five transfer depots reconcile the current shared shipment batches across routes",
+  "subtext": "Illustrative transfers between five participants. Each direction is recorded independently using a common unit of stock.",
+  "unit": "pallet loads",
+  "nodes": [
+    {
+      "id": "Regional-North1",
+      "label": "North transfer depot"
+    },
+    {
+      "id": "Regional-East01",
+      "label": "East receiving depot"
+    },
+    {
+      "id": "Regional-South1",
+      "label": "South dispatch floor"
+    },
+    {
+      "id": "Regional-West01",
+      "label": "West transfer center"
+    },
+    {
+      "id": "Regional-Centre",
+      "label": "Main shipping center"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Regional-North1",
+      "to": "Regional-East01",
+      "count": 100000
+    },
+    {
+      "from": "Regional-North1",
+      "to": "Regional-South1",
+      "count": 66000
+    },
+    {
+      "from": "Regional-North1",
+      "to": "Regional-West01",
+      "count": 35000
+    },
+    {
+      "from": "Regional-East01",
+      "to": "Regional-North1",
+      "count": 47000
+    },
+    {
+      "from": "Regional-East01",
+      "to": "Regional-South1",
+      "count": 26000
+    },
+    {
+      "from": "Regional-East01",
+      "to": "Regional-Centre",
+      "count": 59000
+    },
+    {
+      "from": "Regional-South1",
+      "to": "Regional-North1",
+      "count": 33000
+    },
+    {
+      "from": "Regional-South1",
+      "to": "Regional-Centre",
+      "count": 48000
+    },
+    {
+      "from": "Regional-West01",
+      "to": "Regional-North1",
+      "count": 41000
+    },
+    {
+      "from": "Regional-West01",
+      "to": "Regional-South1",
+      "count": 25000
+    },
+    {
+      "from": "Regional-West01",
+      "to": "Regional-Centre",
+      "count": 22000
+    },
+    {
+      "from": "Regional-Centre",
+      "to": "Regional-West01",
+      "count": 75000
+    }
+  ]
+}

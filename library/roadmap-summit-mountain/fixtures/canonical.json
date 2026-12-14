@@ -1,0 +1,10 @@
+{
+  "title": "Road to 10,000 paying customers",
+  "subtext": "Growth plan milestones and progress as of October",
+  "milestones": [
+    { "title": "Base camp", "description": "Self-serve checkout live with annual and monthly plans", "icon": "tabler:tent", "date": "Q1 2026", "progress": 100 },
+    { "title": "First ascent", "description": "Partner channel signs its first twenty resellers", "icon": "tabler:building-store", "date": "Q2 2026", "progress": 80 },
+    { "title": "High camp", "description": "Enterprise tier with SSO and audit logs in general availability", "icon": "tabler:binoculars", "date": "Q3 2026", "progress": 45 },
+    { "title": "Summit", "description": "10,000 paying customers across all plans", "icon": "tabler:mountain", "date": "Q4 2026", "progress": 10 }
+  ]
+}

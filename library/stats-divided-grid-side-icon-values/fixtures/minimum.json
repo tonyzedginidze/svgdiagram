@@ -1,0 +1,14 @@
+{
+  "stats": [
+    {
+      "icon": "tabler:chart-bar",
+      "value": "0",
+      "label": "A"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "value": "1",
+      "label": "B"
+    }
+  ]
+}

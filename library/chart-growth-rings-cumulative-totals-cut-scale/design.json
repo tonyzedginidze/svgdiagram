@@ -1,0 +1,16 @@
+{
+  "id": "chart-growth-rings-cumulative-totals-cut-scale",
+  "title": "Cumulative chart · concentric growth rings · quarter cut scale · stepped period labels",
+  "description": "Three to eight ordered periods of one running total drawn as concentric rings with a quarter cut away. Each ring's outer radius is exactly proportional to the total at that period's end, so a ring's thickness is the amount added in the period. Guides drop from every ring boundary on the straight cut edge to a stepped ledger of period, total and derived addition, with a key stating that radius, not area, carries the value.",
+  "usageNote": "Suits a total that only accumulates and whose strong and lean periods matter: customers at each year end, recurring revenue by year, installed capacity, members, a fund's contributions. Needs one nonnegative, never decreasing total per period in one unit. It shows the rhythm of growth, not shares or rates: use a waterfall for signed changes, a line or area chart for totals that can fall or for more than eight periods, and bars when periods must be compared by area.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-growth-rings-cumulative-totals-cut-scale.jsx",
+  "publication": {
+    "runId": "20261114T190742734Z-c133f485f317",
+    "reviewId": "20261114T193420541Z-fc73f9996eb9",
+    "draftSha256": "4e6bacf3d9e3b60ac90d77dbbb84b2d86e96c24e15c1d21b94a3f0d0922a13c4",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "steps-isometric-key-teeth",
+  "title": "Steps · isometric key lying diagonally · solid teeth rising as stairs toward the bow · icon on each tooth top, number on each riser · leaders to alternating notes · goal on the bow ring",
+  "description": "A key lying flat in true isometric volume: a thick bow ring with a real hole at the upper right and a blade running down to a bevelled tip at the lower left. The blade is three to six solid teeth of equal length, each one step taller than the tooth before it, so the bitting climbs as a staircase from the tip to the bow, which stands one step higher still. Each tooth carries its icon flat on its top and its number on its exposed riser, and a leader runs from it to the step's title and description, alternating above and below the blade. A leader from the bow's top band names the goal.",
+  "usageNote": "Use for three to six ordered steps that together unlock one outcome: the keys to success, a product adoption path, security or compliance readiness, a certification track, onboarding to a first win. Equal teeth and equal rises show order only, never size, effort or time. Not for unordered factors, cycles, quantities, or more than one goal.",
+  "categories": [
+    "process",
+    "framework"
+  ],
+  "sourceFile": "steps-isometric-key-teeth.jsx",
+  "publication": {
+    "runId": "20261128T161504181Z-1feea6cc0f70",
+    "reviewId": "20261128T163412555Z-223f4c04aabe",
+    "draftSha256": "b5e4372978de14ea976e491443d24eaa8ef733048e2da7c149a5dbf66be899e1",
+    "fontId": "inter"
+  }
+}

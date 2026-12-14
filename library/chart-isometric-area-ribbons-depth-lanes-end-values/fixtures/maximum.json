@@ -1,0 +1,65 @@
+{
+  "title": "Revenue by product line after the expansion of the international sales territory",
+  "subtext": "Reported in millions of euros per year using the same accounting period and excluding transfers between regional offices",
+  "prefix": "EUR",
+  "suffix": "million/year",
+  "categories": [
+    "January to March outlook",
+    "April through June sales",
+    "July to September orders",
+    "October to December plan",
+    "Enterprise annual volume",
+    "Regional renewal outlook",
+    "Customer service outlook",
+    "International sales plan",
+    "Partner development plan",
+    "Consolidated annual plan"
+  ],
+  "series": [
+    {
+      "name": "Northern region key accounts",
+      "values": [
+        100,
+        112,
+        124,
+        136,
+        148,
+        160,
+        172,
+        184,
+        196,
+        208
+      ]
+    },
+    {
+      "name": "Southern region key accounts",
+      "values": [
+        150,
+        162,
+        174,
+        186,
+        198,
+        210,
+        222,
+        234,
+        246,
+        258
+      ]
+    },
+    {
+      "name": "Central region key customers",
+      "values": [
+        200,
+        212,
+        224,
+        236,
+        248,
+        260,
+        272,
+        284,
+        296,
+        308
+      ]
+    }
+  ]
+}

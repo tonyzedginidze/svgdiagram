@@ -1,0 +1,37 @@
+{
+  "title": "A small stock sample and three crates share one parcel quote scale",
+  "subtext": "Illustrative specialty shipment billed under a supplied high-volume divisor before carrier rounding",
+  "dimensionUnit": "mm",
+  "massUnit": "g",
+  "volumeDivisor": 1000000,
+  "parcels": [
+    {
+      "name": "Oversized display crate",
+      "length": 2000,
+      "width": 2000,
+      "height": 2000,
+      "actualMass": 100000
+    },
+    {
+      "name": "Dense replacement parts",
+      "length": 400,
+      "width": 350,
+      "height": 250,
+      "actualMass": 50000
+    },
+    {
+      "name": "Protective display case",
+      "length": 900,
+      "width": 800,
+      "height": 600,
+      "actualMass": 10000.000000013015
+    },
+    {
+      "name": "Calibrated stock sample",
+      "length": 0.1,
+      "width": 0.1,
+      "height": 0.1,
+      "actualMass": 0.001
+    }
+  ]
+}

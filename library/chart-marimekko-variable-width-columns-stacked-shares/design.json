@@ -1,0 +1,16 @@
+{
+  "id": "chart-marimekko-variable-width-columns-stacked-shares",
+  "title": "Marimekko · variable-width columns · stacked shares · column ledger",
+  "description": "Two to six columns whose widths are their share of one grand total, each stacked with two to five series at their share of that column, with in-cell percentages where they fit, a 0–100% share axis, a series legend and a ledger of column names, totals and width shares.",
+  "usageNote": "Suits a two-way breakdown of one additive total: market share by segment and competitor, revenue by region and product line, headcount by department and level, budget by program and cost type. Needs an amount for every column and series pair in one common unit. Not for trends over time, unrelated rates or percentages that do not add to a whole; use stacked or grouped columns for those.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-marimekko-variable-width-columns-stacked-shares.jsx",
+  "publication": {
+    "runId": "20261014T110008585Z-bd6175fabfbb",
+    "reviewId": "20261014T110345387Z-bc49f8a5f480",
+    "draftSha256": "c211cba3b22b0531160b6b2353d259b20bc16cbf2bd43d74eb0cc48aab2a44ed",
+    "fontId": "inter"
+  }
+}

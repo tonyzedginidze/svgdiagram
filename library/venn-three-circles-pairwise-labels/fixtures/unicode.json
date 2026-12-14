@@ -1,0 +1,24 @@
+{
+  "title": "Zugangsprüfung in Zürich, Łódź und İzmir",
+  "subtext": "Drei vorgegebene Anforderungen für die Teilnahme",
+  "sets": [
+    {
+      "name": "Schulung bestanden",
+      "description": "Sicherheitskurs in Zürich abgeschlossen"
+    },
+    {
+      "name": "Zertifikat gültig",
+      "description": "Aktuelles Zertifikat aus Łódź"
+    },
+    {
+      "name": "Freigabe erteilt",
+      "description": "Genehmigung der Leitung in İzmir"
+    }
+  ],
+  "overlaps": {
+    "ab": "Freigabe fehlt",
+    "bc": "Schulung fehlt",
+    "ac": "Zertifikat fehlt"
+  },
+  "center": "Zugang möglich"
+}

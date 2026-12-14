@@ -1,0 +1,17 @@
+{
+  "id": "cards-numbered-takeaways-footnotes",
+  "title": "Numbered takeaways with optional footnotes",
+  "description": "Three to six parallel takeaways with structural reading-order labels, explanations and independently optional supplied contextual notes.",
+  "usageNote": "Use for parallel principles or takeaways. Numbers identify source order, not quantities, rankings or dependencies. Preserve supplied footnotes without inventing missing notes.",
+  "categories": [
+    "cards",
+    "process"
+  ],
+  "sourceFile": "cards-numbered-takeaways-footnotes.jsx",
+  "publication": {
+    "runId": "20261005T120030813Z-17d1dae22769",
+    "reviewId": "20261005T184316279Z-6d9ffb9659be",
+    "draftSha256": "183cf85e64d9ed73872cff7c84e48529399af610a120f6ebe0ff818a27b2de74",
+    "fontId": "inter"
+  }
+}

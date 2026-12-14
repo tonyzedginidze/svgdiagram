@@ -1,0 +1,17 @@
+{
+  "id": "framework-ripple-effect-order-rings",
+  "title": "Ripple effect · drop at the centre · named ripples on tilted water · effects marked on the ripple they belong to",
+  "description": "A drop lands on water seen at an angle and sends out one ripple per supplied order of effect, each ripple a wider, fainter crest named at its near edge. The cause sits at the centre under the drop, and every effect is a marker floating exactly on its ripple with its label beside it, so how far an effect lies from the centre is how far removed it is from the cause.",
+  "usageNote": "Use for one cause and two to ten effects sorted into one to three orders, where the point is how far consequences travel: first-, second- and third-order effects of a decision, the impact of an outage over hours, days and weeks, a policy change by who feels it first, or a launch's reach from team to market. Not for a cycle that returns to its start, effects with amounts (use a chart), a dated timeline, or causes of a problem (use a fishbone).",
+  "categories": [
+    "framework",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "framework-ripple-effect-order-rings.jsx",
+  "publication": {
+    "runId": "20261123T174219053Z-d8d4c3878d1e",
+    "reviewId": "20261123T175546141Z-94ff25011aa1",
+    "draftSha256": "05cdfdb9fbaeeb98e0098c482e58bedc9af10a05c9004b3da2d655f898a2dbba",
+    "fontId": "inter"
+  }
+}

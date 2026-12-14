@@ -1,0 +1,78 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "traits": [
+    {
+      "label": "Wiederherstellungsstrategie",
+      "quadrant": "open",
+      "before": "open"
+    },
+    {
+      "label": "Arbeitsablaufdokumentation",
+      "quadrant": "open",
+      "before": "open"
+    },
+    {
+      "label": "Vertragsfreigabeverfahren",
+      "quadrant": "open",
+      "before": "hidden"
+    },
+    {
+      "label": "Lieferantenqualifizierung",
+      "quadrant": "open",
+      "before": "blind"
+    },
+    {
+      "label": "Projektplanungsgrundlage",
+      "quadrant": "open",
+      "before": "blind"
+    },
+    {
+      "label": "Auftragsbearbeitungszeit",
+      "quadrant": "open",
+      "before": "open"
+    },
+    {
+      "label": "Geschäftsleitungssitzung",
+      "quadrant": "blind",
+      "before": "blind"
+    },
+    {
+      "label": "Anwendungsbereitstellung",
+      "quadrant": "blind",
+      "before": "blind"
+    },
+    {
+      "label": "Rückmeldungsverarbeitung",
+      "quadrant": "blind",
+      "before": "blind"
+    },
+    {
+      "label": "Bestandskundenbetreuung",
+      "quadrant": "hidden",
+      "before": "hidden"
+    },
+    {
+      "label": "Wiederanlaufüberprüfung",
+      "quadrant": "hidden",
+      "before": "hidden"
+    },
+    {
+      "label": "Qualitätssicherungsplan",
+      "quadrant": "unknown",
+      "before": "unknown"
+    },
+    {
+      "label": "Betriebsfreigabeprüfung",
+      "quadrant": "unknown",
+      "before": "unknown"
+    },
+    {
+      "label": "Wirksamkeitsüberprüfung",
+      "quadrant": "unknown",
+      "before": "unknown"
+    }
+  ],
+  "beforeLabel": "Wiederherstellungsstrategie",
+  "afterLabel": "Wiederherstellungsstrategie"
+}

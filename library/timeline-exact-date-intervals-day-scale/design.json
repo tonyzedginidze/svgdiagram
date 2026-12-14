@@ -1,0 +1,17 @@
+{
+  "id": "timeline-exact-date-intervals-day-scale",
+  "title": "Timeline · exact date intervals · elapsed-day scale",
+  "description": "Independent date-only [start,end) intervals occupy their exact elapsed-day distances on one shared calendar axis with preserved overlaps.",
+  "usageNote": "For hiring windows, service availability or launch phases with supplied exact dates. Unlike period-membership Gantt designs, partial-period starts and elapsed durations are preserved; right boundaries are exclusive and dates never round to slots.",
+  "categories": [
+    "timeline",
+    "roadmap"
+  ],
+  "sourceFile": "timeline-exact-date-intervals-day-scale.jsx",
+  "publication": {
+    "runId": "20261015T210832767Z-a68516f74018",
+    "reviewId": "20261015T214646824Z-4daed52e2010",
+    "draftSha256": "27f0549067d239c6fac75e0728784b730ea989e07f2e469d97b45d27632734a2",
+    "fontId": "inter"
+  }
+}

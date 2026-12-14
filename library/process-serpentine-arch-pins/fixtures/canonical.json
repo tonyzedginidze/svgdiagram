@@ -1,0 +1,31 @@
+{
+  "title": "Product release lifecycle",
+  "subtext": "Five continuous delivery stages alternating between discovery arches and execution pins",
+  "steps": [
+    {
+      "label": "Discover",
+      "description": "Synthesize customer signals and usage telemetry into scoped opportunities.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Design",
+      "description": "Prototype flows, validate edge cases, and lock interface contracts early.",
+      "icon": "tabler:pencil"
+    },
+    {
+      "label": "Engineer",
+      "description": "Build modular services behind feature flags with automated test coverage.",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Verify",
+      "description": "Run load benchmarks, security audits, and staged canary rollouts.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Measure",
+      "description": "Track adoption lift against target metrics to guide the next cycle.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

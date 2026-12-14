@@ -1,0 +1,40 @@
+{
+  "title": "Research à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "hub": {
+    "title": "Research à Zürich",
+    "description": "Essai à Łódź."
+  },
+  "stages": [
+    {
+      "title": "Research à Zürich",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Łódź.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Planning à Łódź",
+      "description": "Le scénario fictif prévoit une phase de contrôle à İzmir.",
+      "icon": "tabler:trophy"
+    },
+    {
+      "title": "Priorities à İzmir",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Malmö.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Delivery à Malmö",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Gdańsk.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Outcomes à Gdańsk",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Québec.",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Feedback à Québec",
+      "description": "Le scénario fictif prévoit une phase de contrôle à São Paulo.",
+      "icon": "tabler:users"
+    }
+  ]
+}

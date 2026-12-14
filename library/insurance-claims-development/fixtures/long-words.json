@@ -1,0 +1,48 @@
+{
+  "title": "Property claims development after reclassification",
+  "subtext": "Illustrative electromechanical equipment insurance cash payments",
+  "unit": "US dollars",
+  "cohorts": [
+    {
+      "label": "Reclassified 24"
+    },
+    {
+      "label": "Indemnification"
+    },
+    {
+      "label": "Reimbursement"
+    }
+  ],
+  "observations": [
+    {
+      "cohort": "Reclassified 24",
+      "ageIndex": 1,
+      "value": 21850.03125
+    },
+    {
+      "cohort": "Reclassified 24",
+      "ageIndex": 2,
+      "value": 38390.0012345
+    },
+    {
+      "cohort": "Reclassified 24",
+      "ageIndex": 3,
+      "value": 59600.038125
+    },
+    {
+      "cohort": "Indemnification",
+      "ageIndex": 1,
+      "value": 31236.09765
+    },
+    {
+      "cohort": "Indemnification",
+      "ageIndex": 2,
+      "value": 55230.09125
+    },
+    {
+      "cohort": "Reimbursement",
+      "ageIndex": 1,
+      "value": 31220.012345
+    }
+  ]
+}

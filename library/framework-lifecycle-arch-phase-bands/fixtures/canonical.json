@@ -1,0 +1,23 @@
+{
+  "title": "Change the response as the programme matures",
+  "subtext": "Illustrative lifecycle framing \u00b7 the profile is not measured data",
+  "stages": [
+    {
+      "title": "Introduce",
+      "label": "Help the first members start"
+    },
+    {
+      "title": "Build use",
+      "label": "Remove recurring friction"
+    },
+    {
+      "title": "Sustain",
+      "label": "Keep the experience useful"
+    },
+    {
+      "title": "Refresh",
+      "label": "Revisit needs and the offer"
+    }
+  ],
+  "relation": "Qualitative lifecycle arch; phase widths do not measure elapsed time."
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Regional library services",
+  "hub": {
+    "title": "City library",
+    "icon": "tabler:books"
+  },
+  "satellites": [
+    {
+      "title": "Borrowing",
+      "description": "Reserve and borrow print books from the shared collection.",
+      "icon": "tabler:book"
+    },
+    {
+      "title": "Study spaces",
+      "icon": "tabler:desk"
+    },
+    {
+      "title": "Digital library",
+      "description": "Read ebooks and listen to audiobooks with a library membership.",
+      "icon": "tabler:device-tablet"
+    },
+    {
+      "title": "Community events",
+      "icon": "tabler:calendar-event"
+    },
+    {
+      "title": "Research help",
+      "description": "Librarians help locate reliable sources for research projects.",
+      "icon": "tabler:search"
+    }
+  ]
+}

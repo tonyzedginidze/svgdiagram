@@ -1,0 +1,71 @@
+{
+  "title": "Northwind leadership team",
+  "subtext": "Executives and their direct reports after the 2026 reorganization",
+  "nodes": [
+    {
+      "id": "ceo",
+      "name": "Maya Chen",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "id": "cto",
+      "parent": "ceo",
+      "name": "Daniel Okafor",
+      "role": "Chief Technology Officer"
+    },
+    {
+      "id": "eng-manager",
+      "parent": "cto",
+      "name": "Priya Nair",
+      "role": "Engineering Manager"
+    },
+    {
+      "id": "staff-eng",
+      "parent": "cto",
+      "name": "Tom Becker",
+      "role": "Staff Engineer"
+    },
+    {
+      "id": "platform",
+      "parent": "cto",
+      "name": "Lena Park",
+      "role": "Platform Lead"
+    },
+    {
+      "id": "cpo",
+      "parent": "ceo",
+      "name": "Sofia Alvarez",
+      "role": "Chief Product Officer"
+    },
+    {
+      "id": "designer",
+      "parent": "cpo",
+      "name": "Jonas Weber",
+      "role": "Product Designer"
+    },
+    {
+      "id": "pm",
+      "parent": "cpo",
+      "name": "Aisha Rahman",
+      "role": "Product Manager"
+    },
+    {
+      "id": "coo",
+      "parent": "ceo",
+      "name": "Marcus Hill",
+      "role": "Chief Operating Officer"
+    },
+    {
+      "id": "success",
+      "parent": "coo",
+      "name": "Elena Rossi",
+      "role": "Head of Customer Success"
+    },
+    {
+      "id": "finance",
+      "parent": "coo",
+      "name": "Kenji Sato",
+      "role": "Finance Lead"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Two inspection gates account for most rejects",
+  "subtext": "Illustrative incoming lot · no replacements added",
+  "startCount": 20,
+  "stages": [
+    {
+      "label": "Incoming check",
+      "rejectedCount": 2
+    },
+    {
+      "label": "Dimensional check",
+      "rejectedCount": 4
+    },
+    {
+      "label": "Load test",
+      "rejectedCount": 3
+    },
+    {
+      "label": "Final review",
+      "rejectedCount": 1
+    }
+  ]
+}

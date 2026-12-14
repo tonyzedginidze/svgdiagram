@@ -1,0 +1,16 @@
+{
+  "id": "framework-interwoven-loop-pinwheel",
+  "title": "Framework · three to six interwoven band loops in a pinwheel · each loop over one neighbour and under the other · icon badge in each solid head · goal in the central opening · captions beside the heads",
+  "description": "Three to six elongated band loops, each lying along one side of a regular polygon around a central opening and rotated by 360/n. Each loop's tip hooks through the next loop's opening, so every neighbouring pair is linked: a loop passes over its neighbour at one crossing and under it at the other, with a thin ground-colored gap at every crossing. Each loop runs past its other corner to a solid head holding an icon badge; the central opening carries the shared goal and each part's caption sits beside its head.",
+  "usageNote": "Use for interdependent parts that hold one shared goal together: the pillars of an operating model, the functions of a product team, the partners of a program, the habits behind a wellbeing goal. Order runs clockwise from the top left and implies no rank or sequence. Every loop links only with its two neighbours; the weave is a motif for mutual dependence, not measured strength, flow or overlap. Not for sequential processes, hierarchies or quantities.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-interwoven-loop-pinwheel.jsx",
+  "publication": {
+    "runId": "20261128T210539899Z-4dfe64b7cbc4",
+    "reviewId": "20261128T212214029Z-43df53f43485",
+    "draftSha256": "9717764153de4fd051b463eb2bb287f9db84701a13f59701b0b9ffa2b770b83a",
+    "fontId": "inter"
+  }
+}

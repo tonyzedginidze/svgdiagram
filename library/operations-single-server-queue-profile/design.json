@@ -1,0 +1,17 @@
+{
+  "id": "operations-single-server-queue-profile",
+  "title": "Service queue · arrival and service lanes · backlog profile",
+  "description": "Exact waiting and service intervals share their clock with a live-count profile derived from arrivals and service starts.",
+  "usageNote": "Use to explain a first-come-first-served queue at one processor, desk, or machine. The system opens empty, jobs are never interrupted, and service begins as soon as the processor is free.",
+  "categories": [
+    "process",
+    "chart"
+  ],
+  "sourceFile": "operations-single-server-queue-profile.jsx",
+  "publication": {
+    "runId": "20261127T225141112Z-41a2d9f82371",
+    "reviewId": "20261127T231846402Z-da93fe54034d",
+    "draftSha256": "3593730ba41720134b5a3121da35a036d81df9ca210aadca226849a59c9535f1",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "title": "Supplier risk review",
+  "subtext": "Fictional manufacturer · moves show the position expected after the agreed actions",
+  "yAxis": {
+    "label": "Likelihood",
+    "levelNames": [
+      "Rare",
+      "Unlikely",
+      "Likely",
+      "Almost certain"
+    ]
+  },
+  "xAxis": {
+    "label": "Impact",
+    "levelNames": [
+      "Minor",
+      "Moderate",
+      "Major",
+      "Severe"
+    ]
+  },
+  "levelNames": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "cells": [
+    {
+      "row": "Rare",
+      "column": "Minor",
+      "level": "Low"
+    },
+    {
+      "row": "Rare",
+      "column": "Moderate",
+      "level": "Low"
+    },
+    {
+      "row": "Rare",
+      "column": "Major",
+      "level": "Low"
+    },
+    {
+      "row": "Rare",
+      "column": "Severe",
+      "level": "Medium"
+    },
+    {
+      "row": "Unlikely",
+      "column": "Minor",
+      "level": "Low"
+    },
+    {
+      "row": "Unlikely",
+      "column": "Moderate",
+      "level": "Low"
+    },
+    {
+      "row": "Unlikely",
+      "column": "Major",
+      "level": "Medium"
+    },
+    {
+      "row": "Unlikely",
+      "column": "Severe",
+      "level": "Medium"
+    },
+    {
+      "row": "Likely",
+      "column": "Minor",
+      "level": "Low"
+    },
+    {
+      "row": "Likely",
+      "column": "Moderate",
+      "level": "Medium"
+    },
+    {
+      "row": "Likely",
+      "column": "Major",
+      "level": "Medium"
+    },
+    {
+      "row": "Likely",
+      "column": "Severe",
+      "level": "High"
+    },
+    {
+      "row": "Almost certain",
+      "column": "Minor",
+      "level": "Medium"
+    },
+    {
+      "row": "Almost certain",
+      "column": "Moderate",
+      "level": "Medium"
+    },
+    {
+      "row": "Almost certain",
+      "column": "Major",
+      "level": "High"
+    },
+    {
+      "row": "Almost certain",
+      "column": "Severe",
+      "level": "High"
+    }
+  ],
+  "entries": [
+    {
+      "id": "S1",
+      "label": "Single source for the controller chip",
+      "row": "Almost certain",
+      "column": "Major",
+      "residual": {
+        "row": "Unlikely",
+        "column": "Major"
+      }
+    },
+    {
+      "id": "S2",
+      "label": "Port strikes delay inbound containers",
+      "row": "Likely",
+      "column": "Major"
+    },
+    {
+      "id": "S3",
+      "label": "Packaging supplier misses audit",
+      "row": "Likely",
+      "column": "Severe",
+      "residual": {
+        "row": "Likely",
+        "column": "Minor"
+      }
+    },
+    {
+      "id": "S4",
+      "label": "Resin prices rise above the contract cap",
+      "row": "Likely",
+      "column": "Moderate"
+    },
+    {
+      "id": "S5",
+      "label": "Logistics partner changes owner",
+      "row": "Almost certain",
+      "column": "Severe",
+      "residual": {
+        "row": "Unlikely",
+        "column": "Moderate"
+      }
+    },
+    {
+      "id": "S6",
+      "label": "Test lab capacity booked out in Q3",
+      "row": "Unlikely",
+      "column": "Moderate"
+    }
+  ],
+  "currentLabel": "Current",
+  "targetLabel": "After actions"
+}

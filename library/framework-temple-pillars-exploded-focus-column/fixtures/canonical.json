@@ -1,0 +1,19 @@
+{
+  "title": "Five pillars of the 2027 operating plan",
+  "subtext": "Customer experience, broken down into what it is built from",
+  "roof": { "title": "Become the most trusted provider in our region" },
+  "pillars": [
+    { "title": "Operational excellence" },
+    { "title": "Customer experience" },
+    { "title": "Product innovation" },
+    { "title": "People and culture" },
+    { "title": "Financial discipline" }
+  ],
+  "focus": "Customer experience",
+  "components": [
+    { "title": "Service standards", "description": "One response time and tone of voice across every channel" },
+    { "title": "Feedback loop", "description": "Monthly survey results reviewed by each product team" },
+    { "title": "Self-service portal", "description": "Orders, invoices and returns handled without a call" },
+    { "title": "Account managers", "description": "A named contact for every customer above 50 seats" }
+  ]
+}

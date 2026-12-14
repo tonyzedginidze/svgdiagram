@@ -1,0 +1,32 @@
+{
+  "title": "Self-serve feature adoption by capability (illustrative)",
+  "subtext": "Percentage of active workspaces using each feature within 30 days; bars measure rightward from zero",
+  "unit": "%",
+  "bars": [
+    {
+      "label": "Workflow Templates",
+      "value": 88,
+      "description": "Teams launch faster by cloning prebuilt playbooks on day one."
+    },
+    {
+      "label": "Role Permissions",
+      "value": 74,
+      "description": "Admins configure workspace roles during initial team rollout."
+    },
+    {
+      "label": "Scheduled Digests",
+      "value": 62,
+      "description": "Managers subscribe to weekly automated summary snapshots."
+    },
+    {
+      "label": "Webhook Triggers",
+      "value": 45,
+      "description": "Engineering teams connect live events to internal queues."
+    },
+    {
+      "label": "Audit Exports",
+      "value": 28,
+      "description": "Compliance leads pull quarterly logs ahead of security reviews."
+    }
+  ]
+}

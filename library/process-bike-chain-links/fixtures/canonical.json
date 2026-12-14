@@ -1,0 +1,36 @@
+{
+  "title": "How an order moves through fulfillment",
+  "subtext": "Illustrative e-commerce operations · six linked steps",
+  "steps": [
+    {
+      "label": "Capture order",
+      "description": "Validate payment, stock allocation and shipping address at checkout",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "label": "Wave planning",
+      "description": "Group orders by zone, carrier cutoff and parcel size for picking",
+      "icon": "tabler:clipboard-list"
+    },
+    {
+      "label": "Pick and sort",
+      "description": "Retrieve items from bins and route totes to packing stations",
+      "icon": "tabler:package"
+    },
+    {
+      "label": "Pack and weigh",
+      "description": "Choose carton size, add dunnage, print label and verify parcel weight",
+      "icon": "tabler:box"
+    },
+    {
+      "label": "Carrier handoff",
+      "description": "Stage pallets by lane, scan manifests and load outbound trucks",
+      "icon": "tabler:truck-delivery"
+    },
+    {
+      "label": "Confirm delivery",
+      "description": "Track last-mile scans, capture proof of delivery and notify the buyer",
+      "icon": "tabler:circle-check"
+    }
+  ]
+}

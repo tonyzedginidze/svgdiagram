@@ -1,0 +1,38 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "floats": [
+    {
+      "label": "Kunden-Serviceportal",
+      "value": 4.2
+    },
+    {
+      "label": "Auftrags-Abwicklung",
+      "value": 2.6
+    },
+    {
+      "label": "Vertrags-Verwaltung",
+      "value": 1.5
+    }
+  ],
+  "commitments": [
+    {
+      "label": "Lieferanten-Portal",
+      "value": 2.9
+    },
+    {
+      "label": "Bank-Zins-Satz",
+      "value": 1.4
+    },
+    {
+      "label": "Kredit-Zins-Satz",
+      "value": 1.4
+    }
+  ],
+  "capacityLabel": "Vermögensaufstellung",
+  "totalLabel": "Kostenträgerrechnung",
+  "remainingLabel": "Prozessdokumentation",
+  "excessLabel": "Kundenbedarfsanalyse",
+  "prefix": "$",
+  "unit": "Mio."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "layers-solid-slab-stack-owned-top-faces",
+  "title": "Layers · solid isometric slab stack · labeled end caps · component blocks",
+  "description": "Thick touching isometric slabs stack from foundation to top, each set back to expose its own lit top; the layer label sits on the slab's end cap and its components are blocks cut into its front face.",
+  "usageNote": "For a technology stack, an operating model from foundations to outcomes, or a layered security or service model, where each level supports the one above and owns a few named parts. Slab size and order are schematic: they show support and membership, not measured volume, importance or call dependencies. Not for more than five layers, long descriptions or links between individual components.",
+  "categories": [
+    "layers"
+  ],
+  "sourceFile": "layers-solid-slab-stack-owned-top-faces.jsx",
+  "publication": {
+    "runId": "20261015T204228633Z-8f27bed24047",
+    "reviewId": "20261015T214127523Z-0146cb42ed83",
+    "draftSha256": "06a31164c5963a38a2c68c9cfd15b03d278cf7910154a1fb4f26d01b8480a55e",
+    "fontId": "inter"
+  }
+}

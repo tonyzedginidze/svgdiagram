@@ -1,0 +1,29 @@
+{
+  "valueLabel": "A",
+  "groups": [
+    {
+      "name": "B",
+      "start": 0,
+      "lowerQuartile": 0,
+      "median": 0,
+      "upperQuartile": 1,
+      "end": 1
+    },
+    {
+      "name": "C",
+      "start": 0,
+      "lowerQuartile": 1,
+      "median": 1,
+      "upperQuartile": 1,
+      "end": 2
+    },
+    {
+      "name": "D",
+      "start": 0,
+      "lowerQuartile": 1,
+      "median": 2,
+      "upperQuartile": 2,
+      "end": 2
+    }
+  ]
+}

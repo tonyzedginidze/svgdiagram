@@ -1,0 +1,28 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "start": "2027-03-01",
+  "weekdays": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+  ],
+  "events": [
+    {
+      "date": "2027-03-02",
+      "title": "Kundenkommunikation"
+    },
+    {
+      "date": "2027-03-05",
+      "title": "Unternehmensplanung"
+    },
+    {
+      "date": "2027-03-11",
+      "title": "Geschäftsentwicklung"
+    }
+  ]
+}

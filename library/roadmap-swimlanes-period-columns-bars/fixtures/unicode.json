@@ -1,0 +1,44 @@
+{
+  "title": "Brückenprogramm für Zürich, Łódź und İzmir",
+  "subtext": "Bauphasen · été 2026 · Ingénierie",
+  "periods": [
+    "Frühjahr",
+    "Sommer",
+    "Automne"
+  ],
+  "laneLabel": "Stadt",
+  "lanes": [
+    {
+      "name": "Zürich",
+      "icon": "tabler:building"
+    },
+    {
+      "name": "Łódź",
+      "icon": "tabler:tool"
+    },
+    {
+      "name": "İzmir",
+      "icon": "tabler:world"
+    }
+  ],
+  "initiatives": [
+    {
+      "lane": "Zürich",
+      "title": "Prüfung durch Müller",
+      "start": "Frühjahr",
+      "end": "Sommer"
+    },
+    {
+      "lane": "Łódź",
+      "title": "Stahl aus Kraków, Gdańsk",
+      "start": "Sommer",
+      "end": "Automne"
+    },
+    {
+      "lane": "İzmir",
+      "title": "Câbles révisés à Genève",
+      "start": "Automne",
+      "end": "Automne"
+    }
+  ]
+}

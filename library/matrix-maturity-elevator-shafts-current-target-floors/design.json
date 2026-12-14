@@ -1,0 +1,16 @@
+{
+  "id": "matrix-maturity-elevator-shafts-current-target-floors",
+  "title": "Maturity · building cutaway · one floor per level · one elevator shaft per row · car at the current level · dashed car at the target · travel arrows",
+  "description": "A maturity assessment drawn as the cutaway of a building. Each ordered level is a floor, lowest at the ground, named on the left wall. Each assessed row owns one elevator shaft with its cable and guide rails: its car stands at the floor of its current level, and an optional dashed car outline marks its target floor, joined by an arrow for the distance still to travel. Row names sit under their shafts, with a key for the current and target marks.",
+  "usageNote": "Suits rating a few capabilities, teams or products against one ordered scale of levels and showing how far each still has to climb: digital, data, security or process maturity, skills levels, readiness reviews, customer tiers. Needs three to five ordered levels and three to six rows, each at one level with an optional target at or above it. Not for numeric scores, levels with long descriptions, or many rows: use a radar chart or the maturity grid.",
+  "categories": [
+    "matrix"
+  ],
+  "sourceFile": "matrix-maturity-elevator-shafts-current-target-floors.jsx",
+  "publication": {
+    "runId": "20261118T180220837Z-0a00973ffbd1",
+    "reviewId": "20261118T195306787Z-c6e11e78908b",
+    "draftSha256": "73f4a537e6cf1a8ac5ae4aee41ec67e2642c037f3d14d594a7e24c052b3330d0",
+    "fontId": "inter"
+  }
+}

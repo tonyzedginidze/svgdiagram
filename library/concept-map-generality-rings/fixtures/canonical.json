@@ -1,0 +1,27 @@
+{
+  "title": "What an ecosystem is made of",
+  "nodes": [
+    { "id": "ecosystem", "label": "Ecosystem" },
+    { "id": "living", "label": "Living things" },
+    { "id": "environment", "label": "Environment" },
+    { "id": "producers", "label": "Producers" },
+    { "id": "consumers", "label": "Consumers" },
+    { "id": "decomposers", "label": "Decomposers" },
+    { "id": "sunlight", "label": "Sunlight" },
+    { "id": "water", "label": "Water" },
+    { "id": "soil", "label": "Soil" }
+  ],
+  "edges": [
+    { "from": "ecosystem", "to": "living", "label": "holds" },
+    { "from": "ecosystem", "to": "environment", "label": "needs" },
+    { "from": "living", "to": "producers", "label": "include" },
+    { "from": "living", "to": "consumers", "label": "include" },
+    { "from": "living", "to": "decomposers", "label": "include" },
+    { "from": "environment", "to": "sunlight", "label": "supplies" },
+    { "from": "environment", "to": "water", "label": "supplies" },
+    { "from": "environment", "to": "soil", "label": "supplies" },
+    { "from": "sunlight", "to": "producers", "label": "powers" },
+    { "from": "consumers", "to": "producers", "label": "eat" },
+    { "from": "decomposers", "to": "soil", "label": "enrich" }
+  ]
+}

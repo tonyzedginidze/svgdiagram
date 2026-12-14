@@ -1,0 +1,26 @@
+{
+  "title": "Look at the venue decision from four sides",
+  "subtext": "Illustrative review \u00b7 perspectives frame one shared question",
+  "groups": [
+    {
+      "title": "Visitor experience",
+      "description": "Can people arrive and participate easily?"
+    },
+    {
+      "title": "Delivery needs",
+      "description": "Can the team run the intended programme?"
+    },
+    {
+      "title": "Known constraints",
+      "description": "What limits must the plan respect?"
+    },
+    {
+      "title": "Open questions",
+      "description": "What still needs checking before a choice?"
+    }
+  ],
+  "subject": {
+    "title": "A suitable venue",
+    "description": "Which option best supports this event?"
+  }
+}

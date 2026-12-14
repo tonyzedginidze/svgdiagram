@@ -1,0 +1,35 @@
+{
+  "title": "Where leads slip through the cracks à Liège",
+  "subtext": "Inbound leads in Q3, by team handoff à São Paulo",
+  "unit": "prospects",
+  "markValue": 10,
+  "total": 420,
+  "stages": [
+    {
+      "title": "Marketing à Montréal"
+    },
+    {
+      "title": "Zürich"
+    },
+    {
+      "title": "Łódź"
+    },
+    {
+      "title": "İzmir"
+    }
+  ],
+  "handoffs": [
+    {
+      "label": "MQL to SDR à Düsseldorf",
+      "value": 90
+    },
+    {
+      "label": "Meeting to AE à Wrocław",
+      "value": 110
+    },
+    {
+      "label": "São Paulo",
+      "value": 40
+    }
+  ]
+}

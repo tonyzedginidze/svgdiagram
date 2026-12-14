@@ -1,0 +1,16 @@
+{
+  "id": "bar-chart-horizontal-left-labels-end-values",
+  "title": "Bar chart · horizontal bars · labels in a left column · values at the bar ends",
+  "description": "Three to ten horizontal bars growing from one quiet baseline, with their labels in a left column and each value, with an optional currency sign and unit, just past the end of its bar.",
+  "usageNote": "Use to compare three to ten amounts of the same kind, such as sales by region, survey answers, or time per task. Not for amounts on different scales, negative values, shares of one whole shown as parts, trends over time, or requests that give no numbers.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "bar-chart-horizontal-left-labels-end-values.jsx",
+  "publication": {
+    "runId": "20261005T182605583Z-f2a12229038c",
+    "reviewId": "20261005T183430065Z-c570d882e285",
+    "draftSha256": "1dc7bfc9c558c8629d3fd561fc71f5963956f03db6f16d59e3f3abce1a7d7184",
+    "fontId": "inter"
+  }
+}

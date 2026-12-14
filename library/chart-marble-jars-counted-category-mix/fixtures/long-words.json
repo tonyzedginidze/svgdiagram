@@ -1,0 +1,56 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "unit": "Vermögensaufstellung",
+  "capacity": 40,
+  "markValue": 1,
+  "series": [
+    {
+      "name": "Kundenbestandsverwaltung"
+    },
+    {
+      "name": "Deckungsbeitragsrechnung"
+    },
+    {
+      "name": "Längsschnittuntersuchung"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Kundenbestandsverwaltung",
+      "values": [
+        14,
+        12,
+        8
+      ],
+      "description": "Unternehmensanwendungsintegration/Projektfortschrittsüberprüfung"
+    },
+    {
+      "name": "Deckungsbeitragsrechnung",
+      "values": [
+        9,
+        11,
+        7
+      ],
+      "description": "Informationssicherheitsmanagement/Zugangsberechtigungsverwaltung"
+    },
+    {
+      "name": "Längsschnittuntersuchung",
+      "values": [
+        5,
+        8,
+        6
+      ],
+      "description": "Projektfortschrittsüberprüfung/Kapazitätsbedarfsberechnung"
+    },
+    {
+      "name": "Nutzungsdatenauswertung",
+      "values": [
+        2,
+        4,
+        5
+      ],
+      "description": "Zugangsberechtigungsverwaltung/Datenschnittstellenprüfung"
+    }
+  ]
+}

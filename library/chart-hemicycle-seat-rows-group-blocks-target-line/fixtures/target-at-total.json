@@ -1,0 +1,28 @@
+{
+  "title": "Unanimous approval staff ballot",
+  "subtext": "Fictional company vote; every eligible staff member must approve",
+  "totalLabel": "Eligible staff",
+  "unit": "staff",
+  "segments": [
+    {
+      "label": "In favour",
+      "count": 78
+    },
+    {
+      "label": "Against",
+      "count": 41
+    },
+    {
+      "label": "Abstained",
+      "count": 13
+    },
+    {
+      "label": "Did not vote",
+      "count": 8
+    }
+  ],
+  "referenceLine": {
+    "value": 140,
+    "label": "All eligible staff"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Marge des ateliers à Zürich",
+  "subtext": "Exemple fictif · mêmes conventions de calcul pour les trois segments",
+  "unit": "francs",
+  "segments": [
+    {
+      "label": "Établis compacts",
+      "revenue": 34,
+      "contribution": 6
+    },
+    {
+      "label": "Réglage à Łódź",
+      "revenue": 17,
+      "contribution": -3
+    },
+    {
+      "label": "Châssis d’İzmir",
+      "revenue": 16,
+      "contribution": 9
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-three-stage-aggregate-transfer-node-balance-bands",
+  "title": "Chart · adjacent aggregate transfers · neutral middle totals · separate ribbon bays",
+  "description": "Two independent sets of proportional pairwise transfers meet opposite faces of a neutral intermediate total rail. Complete adjacent ledgers, exact middle conservation and one cohort scale preserve supplied aggregates without constructing individual paths.",
+  "usageNote": "For an explicitly closed conserved cohort classified into two categories at each of three ordered stages, with all eight adjacent pair counts including known zeros: enquiries by origin, route and offer; students by entry track, course and outcome; patients by referral, pathway and setting; or orders by channel, warehouse and carrier. Missing pairs are unsupported, not zero. This shows adjacent aggregates only; no individual end-to-end trajectory, within-stage timing, cause, probability or recommendation is inferred.",
+  "categories": [
+    "chart",
+    "process"
+  ],
+  "sourceFile": "chart-three-stage-aggregate-transfer-node-balance-bands.jsx",
+  "publication": {
+    "runId": "20261014T070609386Z-b4821d28619c",
+    "reviewId": "20261014T081203308Z-5707c5f76cf2",
+    "draftSha256": "702bff9f24e6387a34fc49184e510a1517e44cd520715653db813a476367bed6",
+    "fontId": "inter"
+  }
+}

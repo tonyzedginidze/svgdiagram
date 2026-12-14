@@ -1,0 +1,16 @@
+{
+  "title": "How the platform budget was cut, quarter by quarter",
+  "subtext": "No single cut looked big; together they took more than a third",
+  "prefix": "$",
+  "suffix": "k",
+  "wholeLabel": "FY25 platform budget",
+  "total": 1200,
+  "remainingLabel": "Budget left",
+  "totalLabel": "Cut so far",
+  "segments": [
+    { "label": "Q1 freeze", "value": 60 },
+    { "label": "Q2 trim", "value": 95 },
+    { "label": "Q3 savings", "value": 140 },
+    { "label": "Q4 reforecast", "value": 150 }
+  ]
+}

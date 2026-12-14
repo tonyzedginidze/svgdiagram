@@ -1,0 +1,25 @@
+{
+  "title": "Release readiness checklist",
+  "subtext": "Illustrative supplied confirmation states",
+  "tasks": [
+    {
+      "title": "Verify archived backups",
+      "checked": true,
+      "description": "Confirm that the supplied recovery evidence is available."
+    },
+    {
+      "title": "Review service permissions",
+      "checked": false,
+      "description": "Check the requested roles and access boundaries."
+    },
+    {
+      "title": "Confirm rollback ownership",
+      "checked": true
+    },
+    {
+      "title": "Review customer notices",
+      "checked": false,
+      "description": "Keep the supplied communication details attached to this task."
+    }
+  ]
+}

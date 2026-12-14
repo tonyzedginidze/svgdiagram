@@ -1,0 +1,17 @@
+{
+  "id": "finance-break-even-frontier",
+  "title": "Unit economics · break-even volume and operating profit",
+  "description": "Sales and total cost share a volume axis. Their crossing separates the loss-making and profitable ranges, while the side calculation identifies the contribution per unit.",
+  "usageNote": "Supply fixed cost, variable cost and price in the same monetary unit, plus the maximum units to examine. The linear model assumes a constant selling price and variable cost per unit. Show an in-range crossing.",
+  "categories": [
+    "chart",
+    "framework"
+  ],
+  "sourceFile": "finance-break-even-frontier.jsx",
+  "publication": {
+    "runId": "20261127T210351665Z-9680e284824e",
+    "reviewId": "20261127T210824479Z-93a2a8bea78c",
+    "draftSha256": "6db6781f5e45bcf88836d61bc5609a7b894c3bfb3d539a8c1315eef6c967ccc8",
+    "fontId": "inter"
+  }
+}

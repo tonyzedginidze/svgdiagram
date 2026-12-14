@@ -1,0 +1,42 @@
+{
+  "title": "Review customer service across all teams during rollout, using the supplied plan",
+  "subtext": "Illustrative planning example: preserve each supplied role, relationship and amount without implying a completed outcome",
+  "groups": [
+    {
+      "id": "Commercial portfolio",
+      "title": "Customer service opportunities"
+    },
+    {
+      "id": "Commercial readiness",
+      "title": "Customer support opportunities"
+    }
+  ],
+  "stages": [
+    {
+      "group": "Commercial portfolio",
+      "title": "Customer service renewal",
+      "description": "Review regional operations in every region"
+    },
+    {
+      "group": "Commercial portfolio",
+      "title": "Customer support renewal",
+      "description": "Review team capacity with shared standards"
+    },
+    {
+      "group": "Commercial readiness",
+      "title": "Customer account renewal",
+      "description": "Improve customer service with clear owners"
+    },
+    {
+      "group": "Commercial readiness",
+      "title": "Customer delivery review",
+      "description": "Improve customer service for new customers"
+    }
+  ],
+  "subject": {
+    "title": "Customer process renewal",
+    "description": "Improve product delivery with clear owners",
+    "icon": "tabler:signature"
+  },
+  "footnote": "Qualitative sequence: widths do not encode any measured quantity"
+}

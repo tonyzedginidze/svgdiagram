@@ -1,0 +1,117 @@
+{
+  "title": "An illustrative investment comparison rolls up four exhaustive decision branches",
+  "subtext": "All probability and payoff inputs are supplied. Equal expected monetary values receive the same emphasis in the drawing.",
+  "unit": "budget USD",
+  "choices": [
+    {
+      "label": "Split warehouse rollout"
+    },
+    {
+      "label": "Centralized hub program"
+    },
+    {
+      "label": "Regional warehouse plan"
+    },
+    {
+      "label": "Shared delivery service"
+    }
+  ],
+  "outcomes": [
+    {
+      "choice": "Split warehouse rollout",
+      "label": "Long lease delays delivery",
+      "probability": 0.01,
+      "value": -10000000000
+    },
+    {
+      "choice": "Split warehouse rollout",
+      "label": "Base operating plan works.",
+      "probability": 36.99,
+      "value": 100
+    },
+    {
+      "choice": "Split warehouse rollout",
+      "label": "High demand lifts service.",
+      "probability": 23,
+      "value": 200
+    },
+    {
+      "choice": "Split warehouse rollout",
+      "label": "Spare capacity adds volume",
+      "probability": 40,
+      "value": 10000000000
+    },
+    {
+      "choice": "Centralized hub program",
+      "label": "Long lease delays delivery",
+      "probability": 0.01,
+      "value": -10000000000
+    },
+    {
+      "choice": "Centralized hub program",
+      "label": "Base operating plan works.",
+      "probability": 36.99,
+      "value": 101
+    },
+    {
+      "choice": "Centralized hub program",
+      "label": "High demand lifts service.",
+      "probability": 23,
+      "value": 201
+    },
+    {
+      "choice": "Centralized hub program",
+      "label": "Spare capacity adds volume",
+      "probability": 40,
+      "value": 10000000000
+    },
+    {
+      "choice": "Regional warehouse plan",
+      "label": "Long lease delays delivery",
+      "probability": 0.01,
+      "value": -10000000000
+    },
+    {
+      "choice": "Regional warehouse plan",
+      "label": "Base operating plan works.",
+      "probability": 36.99,
+      "value": 102
+    },
+    {
+      "choice": "Regional warehouse plan",
+      "label": "High demand lifts service.",
+      "probability": 23,
+      "value": 202
+    },
+    {
+      "choice": "Regional warehouse plan",
+      "label": "Spare capacity adds volume",
+      "probability": 40,
+      "value": 10000000000
+    },
+    {
+      "choice": "Shared delivery service",
+      "label": "Long lease delays delivery",
+      "probability": 0.01,
+      "value": -10000000000
+    },
+    {
+      "choice": "Shared delivery service",
+      "label": "Base operating plan works.",
+      "probability": 36.99,
+      "value": 103
+    },
+    {
+      "choice": "Shared delivery service",
+      "label": "High demand lifts service.",
+      "probability": 23,
+      "value": 203
+    },
+    {
+      "choice": "Shared delivery service",
+      "label": "Spare capacity adds volume",
+      "probability": 40,
+      "value": 10000000000
+    }
+  ]
+}

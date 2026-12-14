@@ -1,0 +1,69 @@
+{
+  "title": "Kundenbetreuungsstrategie",
+  "subtext": "Kundenbetreuungsstrategie",
+  "valueLabel": "Kundenbetreuungsstrategie",
+  "phases": [
+    {
+      "title": "Infrastrukturplanung",
+      "start": "1986",
+      "end": "1994",
+      "value": 20
+    },
+    {
+      "title": "Global research planning",
+      "start": "1994",
+      "end": "2002",
+      "value": 40
+    },
+    {
+      "title": "Global research services",
+      "start": "2002",
+      "end": "2010",
+      "value": 60
+    },
+    {
+      "title": "Global research programs",
+      "start": "2010",
+      "end": "2018",
+      "value": 80
+    },
+    {
+      "title": "Global research networks",
+      "start": "2018",
+      "end": "2026",
+      "value": 100
+    }
+  ],
+  "milestones": [
+    {
+      "label": "Kundenbetreuungsstrategie",
+      "year": "1986"
+    },
+    {
+      "label": "Annual infrastructure transformation",
+      "year": "1992"
+    },
+    {
+      "label": "Shared infrastructure transformation",
+      "year": "1998"
+    },
+    {
+      "label": "Strategic development transformation",
+      "year": "2004"
+    },
+    {
+      "label": "Strategic infrastructure development",
+      "year": "2010"
+    },
+    {
+      "label": "Technical development transformation",
+      "year": "2016"
+    },
+    {
+      "label": "Technical infrastructure development",
+      "year": "2022"
+    }
+  ],
+  "prefix": "EUR",
+  "suffix": "quadrillions"
+}

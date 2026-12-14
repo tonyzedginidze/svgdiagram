@@ -1,0 +1,62 @@
+{
+  "title": "Zürich–Łódź logistics systems",
+  "nodes": [
+    {
+      "id": "zurich",
+      "label": "Zürich dispatch",
+      "description": "Entrées prioritaires",
+      "icon": "tabler:truck"
+    },
+    {
+      "id": "lodz",
+      "label": "Łódź warehouse",
+      "description": "Magazyn główny",
+      "icon": "tabler:building-warehouse"
+    },
+    {
+      "id": "izmir",
+      "label": "İzmir customs",
+      "description": "Gümrük kontrolü",
+      "icon": "tabler:flag"
+    },
+    {
+      "id": "sao",
+      "label": "São Paulo billing",
+      "description": "Facturação mensal",
+      "icon": "tabler:receipt"
+    },
+    {
+      "id": "malmo",
+      "label": "Malmö archive",
+      "description": "Åtkomstlogg",
+      "icon": "tabler:archive"
+    }
+  ],
+  "edges": [
+    {
+      "from": "zurich",
+      "to": "lodz",
+      "label": "Événements"
+    },
+    {
+      "from": "lodz",
+      "to": "izmir",
+      "label": "Würdigung"
+    },
+    {
+      "from": "izmir",
+      "to": "sao",
+      "label": "Ñandú API"
+    },
+    {
+      "from": "sao",
+      "to": "malmo",
+      "label": "Çözüm"
+    },
+    {
+      "from": "zurich",
+      "to": "izmir",
+      "label": "Köprü"
+    }
+  ]
+}

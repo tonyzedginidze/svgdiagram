@@ -1,0 +1,28 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Observed",
+  "targetLabel": "Recommended",
+  "rows": [
+    {
+      "label": "Decentralizing",
+      "low": "Departmental",
+      "high": "Centralized",
+      "value": 0,
+      "target": 10
+    },
+    {
+      "label": "Authentication",
+      "low": "Uncredentialed",
+      "high": "Password-managed",
+      "value": 5,
+      "target": 5
+    },
+    {
+      "label": "Documentation",
+      "low": "Unstandardized",
+      "high": "Institutional",
+      "value": 10,
+      "target": 0
+    }
+  ]
+}

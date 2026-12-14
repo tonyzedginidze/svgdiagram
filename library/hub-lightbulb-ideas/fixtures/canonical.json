@@ -1,0 +1,12 @@
+{
+  "title": "Ideas from the retention workshop",
+  "subtext": "Six themes the team will prototype next quarter",
+  "satellites": [
+    { "title": "Clear first goal", "description": "Ask new users what they want to achieve and tailor the first screen to it", "icon": "tabler:target" },
+    { "title": "Team invites", "description": "Prompt owners to invite colleagues once the first project has content", "icon": "tabler:users" },
+    { "title": "Weekly progress", "description": "A Monday summary showing what the workspace achieved last week", "icon": "tabler:chart-bar" },
+    { "title": "Smart defaults", "description": "Pre-fill settings from the company's industry and team size", "icon": "tabler:settings" },
+    { "title": "Template gallery", "description": "Start from proven boards instead of an empty canvas", "icon": "tabler:layout-grid" },
+    { "title": "Launch moments", "description": "Celebrate the first shared board and the first completed project", "icon": "tabler:rocket" }
+  ]
+}

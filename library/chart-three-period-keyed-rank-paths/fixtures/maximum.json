@@ -1,0 +1,56 @@
+{
+  "title": "Five-a-side league standings across the season",
+  "subtext": "Illustrative club table · rank 1 is top of the table",
+  "periods": [
+    "After autumn round",
+    "After winter round",
+    "After spring round"
+  ],
+  "series": [
+    {
+      "id": "RV1",
+      "name": "Riverside United Football Cl",
+      "values": [
+        1,
+        4,
+        2
+      ]
+    },
+    {
+      "id": "HL1",
+      "name": "Hillcrest Rovers Sunday Club",
+      "values": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "PR1",
+      "name": "Parkside Athletic Veteran XI",
+      "values": [
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "id": "CN1",
+      "name": "Canalside Wanderers Reserves",
+      "values": [
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "MR1",
+      "name": "Market Town Football Academy",
+      "values": [
+        4,
+        6,
+        6
+      ]
+    }
+  ]
+}

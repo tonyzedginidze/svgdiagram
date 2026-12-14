@@ -1,0 +1,19 @@
+{
+  "pillars": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:tools"
+    },
+    {
+      "label": "E",
+      "description": "F",
+      "icon": "tabler:coins"
+    }
+  ]
+}

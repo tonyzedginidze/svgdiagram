@@ -1,0 +1,13 @@
+{
+  "title": "Developer docs coverage",
+  "subtext": "Pages written and still missing per product area, Q3 audit",
+  "groups": [
+    { "label": "Getting started", "placedCount": 9, "missingCount": 1 },
+    { "label": "API reference", "placedCount": 11, "missingCount": 4 },
+    { "label": "SDK guides", "placedCount": 6, "missingCount": 6 },
+    { "label": "Admin console", "placedCount": 4, "missingCount": 3 },
+    { "label": "Migration", "placedCount": 2, "missingCount": 5 }
+  ],
+  "placedLabel": "Written",
+  "missingLabel": "Missing"
+}

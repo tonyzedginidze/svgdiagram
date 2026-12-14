@@ -1,0 +1,22 @@
+{
+  "title": "Support tickets by type",
+  "totalLabel": "Tickets",
+  "segments": [
+    {
+      "label": "Billing",
+      "value": 5120
+    },
+    {
+      "label": "Technical",
+      "value": 4380
+    },
+    {
+      "label": "Account",
+      "value": 310
+    },
+    {
+      "label": "Outage",
+      "value": 1
+    }
+  ]
+}

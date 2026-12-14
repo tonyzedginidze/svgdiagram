@@ -1,0 +1,21 @@
+{
+  "unit": "x",
+  "nodes": [
+    {
+      "label": "A",
+      "value": 0
+    },
+    {
+      "label": "B",
+      "value": 0
+    },
+    {
+      "label": "C",
+      "value": 0
+    },
+    {
+      "label": "D",
+      "value": 0
+    }
+  ]
+}

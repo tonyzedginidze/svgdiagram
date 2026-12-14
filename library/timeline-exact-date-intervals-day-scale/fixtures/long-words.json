@@ -1,0 +1,28 @@
+{
+  "title": "Donaudampfschifffahrtsgesellschaft",
+  "start": "2026-10-01",
+  "end": "2026-11-12",
+  "footnote": "Date-only [start, end) windows; dashed right edges are exclusive.",
+  "stages": [
+    {
+      "label": "Interoperability",
+      "start": "2026-10-03",
+      "end": "2026-10-12"
+    },
+    {
+      "label": "Infrastructure",
+      "start": "2026-10-09",
+      "end": "2026-10-29"
+    },
+    {
+      "label": "Implementation",
+      "start": "2026-10-24",
+      "end": "2026-11-02"
+    },
+    {
+      "label": "Multidisciplinary",
+      "start": "2026-11-02",
+      "end": "2026-11-12"
+    }
+  ]
+}

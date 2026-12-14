@@ -1,0 +1,47 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "stages": [
+    {
+      "title": "Anforderungsanalyse",
+      "description": "Anforderungsanalyse und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:radar"
+    },
+    {
+      "title": "Kundenbedarfsanalyse",
+      "description": "Kundenbedarfsanalyse und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Nutzungsdatenauswertung",
+      "description": "Nutzungsdatenauswertung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Lösungsmöglichkeiten",
+      "description": "Lösungsmöglichkeiten und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Entscheidungsgrundlagen",
+      "description": "Entscheidungsgrundlagen und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:scale"
+    },
+    {
+      "title": "Verantwortungsübergabe",
+      "description": "Verantwortungsübergabe und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:circle-check"
+    },
+    {
+      "title": "Bereitstellungstest",
+      "description": "Bereitstellungstest und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Ergebnisdokumentation",
+      "description": "Ergebnisdokumentation und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:refresh"
+    }
+  ],
+  "center": "Entscheidungsfindung"
+}

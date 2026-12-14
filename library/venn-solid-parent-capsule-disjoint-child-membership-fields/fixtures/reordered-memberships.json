@@ -1,0 +1,47 @@
+{
+  "label": "Schematic areas",
+  "sets": [
+    {
+      "id": "learners",
+      "name": "Learners",
+      "parent": "covered"
+    },
+    {
+      "id": "staff",
+      "name": "Staff",
+      "parent": "covered"
+    },
+    {
+      "id": "covered",
+      "name": "Covered people"
+    }
+  ],
+  "elements": [
+    {
+      "title": "Office visitors",
+      "sets": [
+        "covered"
+      ]
+    },
+    {
+      "title": "Partner observers",
+      "sets": [
+        "covered"
+      ]
+    },
+    {
+      "title": "Training participants",
+      "sets": [
+        "covered",
+        "learners"
+      ]
+    },
+    {
+      "title": "Service coordinators",
+      "sets": [
+        "covered",
+        "staff"
+      ]
+    }
+  ]
+}

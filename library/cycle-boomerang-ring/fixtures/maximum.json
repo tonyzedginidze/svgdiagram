@@ -1,0 +1,37 @@
+{
+  "title": "Our operating model for product-led growth for growth teams in our latest review",
+  "subtext": "Illustrative ages for 75 open cases across six stages. Each threshold applies to the elapsed open time in its own stage.",
+  "center": "Service Operations inventory",
+  "stages": [
+    {
+      "title": "Product growth lifecycle",
+      "description": "Store transactions and hold a regional read replica for recovery and reporting before going live",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Regional focused product",
+      "description": "Execute product workflows and persist consistent state across regional services for the customer",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Product research leaders",
+      "description": "Confirm the revised plan with the delivery managers before they start work on the next milestone",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Product readiness review",
+      "description": "Open with a customer’s explanation of the blockage and examine how it delayed the task that day.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Annual product analytics",
+      "description": "The regional team records any problems and allocates a named person to investigate before launch",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Product and design squad",
+      "description": "Contextual prompts and templates turn first-time signups into recurring weekly users every week.",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

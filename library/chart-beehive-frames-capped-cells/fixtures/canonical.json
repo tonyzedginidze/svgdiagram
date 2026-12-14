@@ -1,0 +1,12 @@
+{
+  "title": "How busy each team is this quarter",
+  "subtext": "Committed hours as a share of each team's available capacity, Q3",
+  "averageLabel": "Average team load",
+  "frames": [
+    { "label": "Platform", "loadPercent": 92 },
+    { "label": "Mobile apps", "loadPercent": 74 },
+    { "label": "Data and analytics", "loadPercent": 58 },
+    { "label": "Customer support tools", "loadPercent": 37 },
+    { "label": "Design system", "loadPercent": 81 }
+  ]
+}

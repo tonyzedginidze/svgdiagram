@@ -1,0 +1,16 @@
+{
+  "id": "funnel-isometric-stacked-slabs-proportional-widths",
+  "title": "Funnel · isometric stacked slabs · widths to scale · conversion on each step",
+  "description": "Three to six touching solid slabs step down and forward from the widest first stage; each slab's width and footprint are exactly proportional to its count, its front face carries the stage, count and share of the start, and the exposed step in front of each slab carries the exact conversion from the stage above.",
+  "usageNote": "For conversion funnels with supplied whole counts per stage: sales pipelines, sign-up and checkout journeys, hiring pipelines, campaign reach to purchase. Counts never increase from one stage to the next, and the last stage keeps at least a fifth of the first so every slab stays readable at scale. Not for steeper funnels, supplied percentages without counts, or qualitative narrowing; use a schematic funnel for those.",
+  "categories": [
+    "funnel"
+  ],
+  "sourceFile": "funnel-isometric-stacked-slabs-proportional-widths.jsx",
+  "publication": {
+    "runId": "20261015T203532825Z-b1d2f5ba67aa",
+    "reviewId": "20261015T214100124Z-8d542664bfe0",
+    "draftSha256": "1391b784b29fbbc49b410e9e7770ef19cd9e7dec1078fbd5344159a28fd99d84",
+    "fontId": "inter"
+  }
+}

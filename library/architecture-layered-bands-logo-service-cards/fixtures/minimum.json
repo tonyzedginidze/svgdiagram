@@ -1,0 +1,30 @@
+{
+  "layers": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "a",
+      "label": "A",
+      "icon": "tabler:device-mobile",
+      "layer": "A"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "icon": "tabler:database",
+      "layer": "B"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "title": "An example order lifecycle with payment, shipment, cancellation and return paths",
+  "subtext": "Example states and supplied transitions for an order workflow, including retry paths and two separate completion markers",
+  "states": [
+    {
+      "id": "order-lifecycle-starting",
+      "kind": "start"
+    },
+    {
+      "id": "awaiting-payment-receipt",
+      "kind": "state",
+      "name": "Awaiting payment receipt",
+      "description": "Card authorisation requested"
+    },
+    {
+      "id": "packing-customer-parcels",
+      "kind": "state",
+      "name": "Packing customer parcels",
+      "description": "Warehouse staff pack parcels"
+    },
+    {
+      "id": "shipment-in-courier-care",
+      "kind": "state",
+      "name": "Shipment in courier care",
+      "description": "Courier accepts the shipment"
+    },
+    {
+      "id": "delivery-attempt-pending",
+      "kind": "state",
+      "name": "Delivery attempt pending",
+      "description": "Driver awaits delivery retry"
+    },
+    {
+      "id": "return-shipment-received",
+      "kind": "state",
+      "name": "Return shipment received",
+      "description": "Returned parcel is inspected"
+    },
+    {
+      "id": "cancelled-customer-order",
+      "kind": "state",
+      "name": "Cancelled customer order",
+      "description": "Customer cancellation logged"
+    },
+    {
+      "id": "refund-transfer-released",
+      "kind": "state",
+      "name": "Refund transfer released",
+      "description": "Refund sent to payment owner"
+    },
+    {
+      "id": "order-delivery-completed",
+      "kind": "end"
+    },
+    {
+      "id": "order-workflow-completed",
+      "kind": "end"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "order-lifecycle-starting",
+      "to": "awaiting-payment-receipt"
+    },
+    {
+      "from": "awaiting-payment-receipt",
+      "to": "packing-customer-parcels",
+      "label": "payment authorised"
+    },
+    {
+      "from": "awaiting-payment-receipt",
+      "to": "cancelled-customer-order",
+      "label": "customer cancelled"
+    },
+    {
+      "from": "packing-customer-parcels",
+      "to": "shipment-in-courier-care",
+      "label": "courier collection"
+    },
+    {
+      "from": "packing-customer-parcels",
+      "to": "cancelled-customer-order",
+      "label": "stock check failed"
+    },
+    {
+      "from": "packing-customer-parcels",
+      "to": "awaiting-payment-receipt",
+      "label": "payment chargeback"
+    },
+    {
+      "from": "shipment-in-courier-care",
+      "to": "order-delivery-completed",
+      "label": "delivery confirmed"
+    },
+    {
+      "from": "shipment-in-courier-care",
+      "to": "delivery-attempt-pending",
+      "label": "delivery postponed"
+    },
+    {
+      "from": "packing-customer-parcels",
+      "to": "delivery-attempt-pending",
+      "label": "address correction"
+    },
+    {
+      "from": "delivery-attempt-pending",
+      "to": "order-workflow-completed",
+      "label": "all retries failed"
+    },
+    {
+      "from": "shipment-in-courier-care",
+      "to": "return-shipment-received",
+      "label": "return parcel sent"
+    },
+    {
+      "from": "return-shipment-received",
+      "to": "order-workflow-completed",
+      "label": "return review done"
+    },
+    {
+      "from": "return-shipment-received",
+      "to": "shipment-in-courier-care",
+      "label": "reshipment ordered"
+    },
+    {
+      "from": "cancelled-customer-order",
+      "to": "refund-transfer-released",
+      "label": "refund is required"
+    },
+    {
+      "from": "refund-transfer-released",
+      "to": "order-workflow-completed",
+      "label": "refund is complete"
+    },
+    {
+      "from": "cancelled-customer-order",
+      "to": "order-workflow-completed",
+      "label": "close cancellation"
+    }
+  ]
+}

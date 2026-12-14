@@ -1,0 +1,22 @@
+{
+  "title": "Three lenses on every product bet",
+  "subtext": "A new idea earns funding only when it holds up on all three",
+  "center": "Innovation",
+  "pillars": [
+    {
+      "label": "Desirability",
+      "description": "Customers feel the pain today and would switch from their current workaround",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Feasibility",
+      "description": "The team can build and run it with current skills, data and platform",
+      "icon": "tabler:tools"
+    },
+    {
+      "label": "Viability",
+      "description": "Pricing and unit costs support a profitable business within three years",
+      "icon": "tabler:coins"
+    }
+  ]
+}

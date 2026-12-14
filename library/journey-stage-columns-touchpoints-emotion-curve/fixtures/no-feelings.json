@@ -1,0 +1,38 @@
+{
+  "title": "Hotel guest journey",
+  "stages": [
+    {
+      "title": "Book",
+      "icon": "tabler:calendar",
+      "touchpoints": [
+        "Booking site",
+        "Confirmation email"
+      ]
+    },
+    {
+      "title": "Arrive",
+      "icon": "tabler:door-enter",
+      "touchpoints": [
+        "Front desk",
+        "Mobile key"
+      ]
+    },
+    {
+      "title": "Stay",
+      "icon": "tabler:bed",
+      "touchpoints": [
+        "Room service",
+        "Spa",
+        "Concierge chat"
+      ]
+    },
+    {
+      "title": "Depart",
+      "icon": "tabler:luggage",
+      "touchpoints": [
+        "Express checkout",
+        "Feedback survey"
+      ]
+    }
+  ]
+}

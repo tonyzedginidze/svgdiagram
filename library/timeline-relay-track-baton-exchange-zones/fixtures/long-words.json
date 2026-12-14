@@ -1,0 +1,36 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "phases": [
+    {
+      "owner": "Betriebsplanung",
+      "label": "Betriebsplanung",
+      "start": "2026-01-05",
+      "end": "2026-02-13"
+    },
+    {
+      "owner": "Qualitätskontrolle",
+      "label": "Qualitätskontrolle",
+      "start": "2026-02-02",
+      "end": "2026-03-27"
+    },
+    {
+      "owner": "Anwendungsanalyse",
+      "label": "Anwendungsanalyse",
+      "start": "2026-03-27",
+      "end": "2026-06-05"
+    },
+    {
+      "owner": "Kundenbetreuung",
+      "label": "Kundenbetreuung",
+      "start": "2026-06-12",
+      "end": "2026-07-10"
+    },
+    {
+      "owner": "Zugriffsplanung",
+      "label": "Zugriffsplanung",
+      "start": "2026-07-01",
+      "end": "2026-08-14"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Moving the goalposts on the Q4 sales quota · as recorded before the next release",
+  "subtext": "Quota revisions this year against bookings to date covering the first phase of the rollout before the start of the pilot",
+  "revisions": [
+    {
+      "date": "01 Sept 2026",
+      "target": 10000,
+      "description": "Set from the annual plan · from the latest weekly report"
+    },
+    {
+      "date": "02 Sept 2026",
+      "target": 12000,
+      "description": "Shared raised after two EMEA territories joined the team"
+    },
+    {
+      "date": "03 Sept 2026",
+      "target": 14000,
+      "description": "International lifted to cover the delayed product launch"
+    },
+    {
+      "date": "04 Sept 2026",
+      "target": 16000,
+      "description": "Local trimmed once the Acme renewal slipped to next year"
+    },
+    {
+      "date": "05 Sept 2026",
+      "target": 18000,
+      "description": "Set from the annual plan with the new baseline in place."
+    },
+    {
+      "date": "06 Sept 2026",
+      "target": 20000,
+      "description": "Annual raised after two EMEA territories joined the team"
+    }
+  ],
+  "value": 19500,
+  "currentLabel": "Current booked by 31 Oct",
+  "prefix": "USD",
+  "suffix": "mill. units."
+}

@@ -1,0 +1,40 @@
+{
+  "unit": "A",
+  "durationUnit": "B",
+  "openingStock": 0,
+  "reorderPoint": 2,
+  "safetyStock": 1,
+  "periods": [
+    {
+      "label": "C",
+      "demand": 0
+    },
+    {
+      "label": "D",
+      "demand": 0
+    },
+    {
+      "label": "E",
+      "demand": 0
+    },
+    {
+      "label": "F",
+      "demand": 0
+    },
+    {
+      "label": "G",
+      "demand": 0
+    },
+    {
+      "label": "H",
+      "demand": 0
+    }
+  ],
+  "orders": [
+    {
+      "start": 0,
+      "end": 1,
+      "receiptQuantity": 1
+    }
+  ]
+}

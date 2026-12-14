@@ -1,0 +1,21 @@
+{
+  "title": "Beispiel für Transportorganisation",
+  "subtext": "Die beschriebenen Vorgänge sind frei erfunden.",
+  "steps": [
+    {
+      "title": "Anforderungsprüfung",
+      "description": "Die Warenwirtschaftssystemkonfiguration im Schichtbuch dokumentieren.",
+      "icon": "tabler:map-pin"
+    },
+    {
+      "title": "Bestandsüberwachung",
+      "description": "Die Lieferscheinkontrolle mit der Lagerverwaltung abstimmen.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Zuständigkeitsprüfung",
+      "description": "Für die Transportsicherheitsprüfung den Prüftermin vereinbaren.",
+      "icon": "tabler:route"
+    }
+  ]
+}

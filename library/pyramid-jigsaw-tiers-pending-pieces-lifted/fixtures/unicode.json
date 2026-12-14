@@ -1,0 +1,68 @@
+{
+  "title": "Launch readiness: two pieces still to place · Zürich",
+  "subtext": "Illustrative readiness review six weeks before go-live · Łódź",
+  "placedLabel": "In place · İzmir",
+  "missingLabel": "Pending · Québec",
+  "components": [
+    {
+      "row": 0,
+      "title": "Public launch · Zürich",
+      "description": "Go live in all twelve markets on the announced date · Zürich",
+      "placed": false
+    },
+    {
+      "row": 1,
+      "title": "Sales enablement · Łódź",
+      "description": "Pitch deck, demo script and objection handling for reps · Łódź",
+      "placed": true
+    },
+    {
+      "row": 1,
+      "title": "İzmir",
+      "description": "Resellers trained and listed in the partner portal · İzmir",
+      "placed": true
+    },
+    {
+      "row": 2,
+      "title": "Québec",
+      "description": "Three tiers approved by finance with regional prices · Québec",
+      "placed": true
+    },
+    {
+      "row": 2,
+      "title": "Malmö",
+      "description": "Runbooks and macros for the top forty ticket types · Malmö",
+      "placed": true
+    },
+    {
+      "row": 2,
+      "title": "Launch campaign · Liège",
+      "description": "Paid, email and press plan booked for launch week · Liège",
+      "placed": false
+    },
+    {
+      "row": 3,
+      "title": "Core platform · Nîmes",
+      "description": "Release candidate passing load tests at twice peak · Nîmes",
+      "placed": true
+    },
+    {
+      "row": 3,
+      "title": "Security review · Genève",
+      "description": "Penetration test closed with no high findings · Genève",
+      "placed": true
+    },
+    {
+      "row": 3,
+      "title": "A Coruña",
+      "description": "Invoices, taxes and refunds tested in every currency · A Coruña",
+      "placed": true
+    },
+    {
+      "row": 3,
+      "title": "São Paulo",
+      "description": "Customer accounts moved with checksums verified · São Paulo",
+      "placed": true
+    }
+  ]
+}

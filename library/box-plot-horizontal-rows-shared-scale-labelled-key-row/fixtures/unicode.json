@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Délais mesurés par dépôt",
+  "groups": [
+    {
+      "name": "Évry",
+      "start": 1,
+      "lowerQuartile": 2,
+      "median": 3,
+      "upperQuartile": 4,
+      "end": 5
+    },
+    {
+      "name": "Zürich",
+      "start": 0,
+      "lowerQuartile": 1,
+      "median": 3,
+      "upperQuartile": 5,
+      "end": 8
+    },
+    {
+      "name": "Łódź",
+      "start": 2,
+      "lowerQuartile": 2,
+      "median": 4,
+      "upperQuartile": 6,
+      "end": 12
+    }
+  ],
+  "suffix": "journées"
+}

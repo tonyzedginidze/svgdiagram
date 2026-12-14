@@ -1,0 +1,31 @@
+{
+  "title": "Zürich",
+  "center": "Łódź",
+  "footnote": "İzmir",
+  "stages": [
+    {
+      "title": "Málaga",
+      "description": "Genève",
+      "start": "09:00",
+      "end": "10:30"
+    },
+    {
+      "title": "Montréal",
+      "description": "Düsseldorf",
+      "start": "10:45",
+      "end": "12:00"
+    },
+    {
+      "title": "Évora",
+      "description": "Århus",
+      "start": "13:00",
+      "end": "14:30"
+    },
+    {
+      "title": "Tromsø",
+      "description": "São Paulo",
+      "start": "15:00",
+      "end": "16:00"
+    }
+  ]
+}

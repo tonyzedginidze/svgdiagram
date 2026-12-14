@@ -1,0 +1,50 @@
+{
+  "title": "Operational review of mandates and rewards for app adoption in the annual report",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "leftLabel": "Mandatory changes operations",
+  "rightLabel": "Employee incentives schedule",
+  "valueLabel": "Annual increase in active users schedule",
+  "unit": "Participants",
+  "bars": [
+    {
+      "label": "Mandatory online filing schedule",
+      "kind": "stick",
+      "value": 80
+    },
+    {
+      "label": "Gift cards for prompt enrollment",
+      "kind": "carrot",
+      "value": 70
+    },
+    {
+      "label": "New restricted paper submissions",
+      "kind": "stick",
+      "value": 60
+    },
+    {
+      "label": "Early reimbursement improvements",
+      "kind": "carrot",
+      "value": 50
+    },
+    {
+      "label": "Digital approval deadlines group",
+      "kind": "stick",
+      "value": 40
+    },
+    {
+      "label": "Rewards for mobile claims review",
+      "kind": "carrot",
+      "value": 30
+    },
+    {
+      "label": "Penalties for late filing review",
+      "kind": "stick",
+      "value": 20
+    },
+    {
+      "label": "Annual training vouchers results",
+      "kind": "carrot",
+      "value": 10
+    }
+  ]
+}

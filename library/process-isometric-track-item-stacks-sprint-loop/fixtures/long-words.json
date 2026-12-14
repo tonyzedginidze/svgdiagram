@@ -1,0 +1,35 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "unit": "stories",
+  "markValue": 4,
+  "stages": [
+    {
+      "title": "Betriebsplanung",
+      "count": 46,
+      "description": "Betriebsplanung/Betriebsplanung"
+    },
+    {
+      "title": "Qualitätskontrolle",
+      "count": 14,
+      "description": "Qualitätskontrolle/Qualitätskontrolle"
+    },
+    {
+      "title": "Anwendungsanalyse",
+      "count": 9,
+      "description": "Anwendungsanalyse/Anwendungsanalyse"
+    },
+    {
+      "title": "Kundenbetreuung",
+      "count": 5,
+      "description": "Kundenbetreuung/Kundenbetreuung"
+    },
+    {
+      "title": "Zugriffsplanung",
+      "count": 30,
+      "description": "Zugriffsplanung/Zugriffsplanung"
+    }
+  ],
+  "repeatStage": "Anwendungsanalyse",
+  "repeatLabel": "Arbeitsverteilung"
+}

@@ -1,0 +1,56 @@
+{
+  "states": [
+    {
+      "id": "start",
+      "kind": "start"
+    },
+    {
+      "id": "provisioning",
+      "kind": "state",
+      "name": "Anmeldung erforderlich",
+      "description": "Benutzerkennung eingeben"
+    },
+    {
+      "id": "verification",
+      "kind": "state",
+      "name": "Berechtigung prüfen",
+      "description": "Zugriffsrechte kontrollieren"
+    },
+    {
+      "id": "active",
+      "kind": "state",
+      "name": "Zugriff freigegeben",
+      "description": "Authentifizierung bestätigt"
+    },
+    {
+      "id": "end",
+      "kind": "end"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "start",
+      "to": "provisioning"
+    },
+    {
+      "from": "provisioning",
+      "to": "verification",
+      "label": "Daten eingereicht"
+    },
+    {
+      "from": "verification",
+      "to": "active",
+      "label": "Prüfung bestanden"
+    },
+    {
+      "from": "active",
+      "to": "provisioning",
+      "label": "Sitzung abgelaufen"
+    },
+    {
+      "from": "active",
+      "to": "end",
+      "label": "Abmeldung"
+    }
+  ]
+}

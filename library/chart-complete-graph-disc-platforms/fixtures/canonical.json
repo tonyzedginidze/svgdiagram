@@ -1,0 +1,11 @@
+{
+  "title": "Communication paths grow faster than the team",
+  "subtext": "Every pair of members is one channel to keep in sync",
+  "countLabel": "Members",
+  "edgeLabel": "Possible channels",
+  "groups": [
+    { "name": "Founding team", "count": 3 },
+    { "name": "Product squad", "count": 6 },
+    { "name": "Product group", "count": 12 }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "process-folded-arch-wave-arrows",
+  "title": "Process · folded 3D sine-wave ribbon arrows · crest labels · endpoint cards",
+  "description": "Four to five 3D-folded arched ribbon arrows alternating up and down in a continuous sine wave—each arch rises as a lit front curved strip carrying its step index, folds over its rounded crest into a shaded receding back-strip ending in a pointed arrowhead with an icon that hands off into the next inverted arch, paired with crest/trough titles and left/right endpoint cards.",
+  "usageNote": "Suits 4–5 stage iterative workflows, alternating feedback processes, or rhythmic end-to-end pipelines framed by a starting input and final outcome, such as experimentation loops, design-build-test cycles, customer journeys, or supply-chain handoffs. Not for branching workflows or quantitative charts.",
+  "categories": [
+    "process",
+    "timeline"
+  ],
+  "sourceFile": "process-folded-arch-wave-arrows.jsx",
+  "publication": {
+    "runId": "20261201T212513344Z-3316672c3c77",
+    "reviewId": "20261201T213247557Z-d6d9cccc9f38",
+    "draftSha256": "e5797b4851b978d3e24986a825d5f92b91f7a2537993258415018e9c8647c8c9",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Illustrative operations record",
+  "subtext": "All categories and readings are fictional.",
+  "width": 160,
+  "shelves": [
+    {
+      "label": "Aufbewahrungssysteme"
+    },
+    {
+      "label": "Verbrauchsmaterialien"
+    }
+  ],
+  "products": [
+    {
+      "label": "Getränkeaufbewahrung",
+      "shelf": "Aufbewahrungssysteme",
+      "kind": "carton",
+      "facings": 5,
+      "width": 12
+    },
+    {
+      "label": "Mehrweggetränkeflasche",
+      "shelf": "Aufbewahrungssysteme",
+      "kind": "bottle",
+      "facings": 4,
+      "width": 13.525
+    },
+    {
+      "label": "Reinigungsmittelkanne",
+      "shelf": "Verbrauchsmaterialien",
+      "kind": "can",
+      "facings": 3,
+      "width": 19.275
+    },
+    {
+      "label": "Verpackungsmaterial",
+      "shelf": "Verbrauchsmaterialien",
+      "kind": "carton",
+      "facings": 6,
+      "width": 9.1
+    }
+  ]
+}

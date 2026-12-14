@@ -1,0 +1,17 @@
+{
+  "id": "layers-cylinder-wedge-cutaway-valued-walls",
+  "title": "Layers · one projected cylinder of nested walls · wedge cut away to show every wall in section · wall thickness as each layer's value · leader labels from the cut face · radius bracket for the total",
+  "description": "One upright cylinder built from three to six nested layers, the first a solid core and each later layer a wall around it, drawn as a true projected solid with a wedge cut out of its front so every layer shows in section on both cut faces. Each layer's wall is exactly as thick as its value's share of the total, so the cylinder's radius is the whole, bracketed along the cut face with its derived total. A leader runs from a marker in each layer's section to its name, value, share and description.",
+  "usageNote": "Use for three to six positive parts in one unit that nest around a core, read from the inside out: a security budget across the layers of defense in depth, the effort spent on each ring of a product from core to augmented offer, the headcount in each circle of an organization from founders outward. Only wall thickness carries data; the wedge, height and angles are fixed. Not for unordered parts, comparisons of several wholes, trends, negative or zero amounts, or layers below 7% of the total.",
+  "categories": [
+    "layers",
+    "chart"
+  ],
+  "sourceFile": "layers-cylinder-wedge-cutaway-valued-walls.jsx",
+  "publication": {
+    "runId": "20261210T204020641Z-30912da0a3b7",
+    "reviewId": "20261210T204302695Z-a82b82b404b9",
+    "draftSha256": "b2651aed6f72b8798b0e1e6c5552a91a4b4bef6e292db925510bd6a55f00ccba",
+    "fontId": "inter"
+  }
+}

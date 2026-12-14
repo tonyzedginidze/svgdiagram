@@ -1,0 +1,16 @@
+{
+  "id": "chart-columns-baseline-end-values",
+  "title": "Column chart · vertical columns from one baseline · values at the column ends · category labels below",
+  "description": "Three to ten vertical columns rising above, or falling below, one quiet baseline in supplied order, with each exact value, and an optional currency sign and unit, past the end of its column and its category label below.",
+  "usageNote": "Use for one measure over ordered categories such as months, quarters, versions or stages, or for amounts that can go negative, such as profit by quarter. Not for several series (a trend of lines or grouped columns), shares of one whole, amounts on different scales, ranking a list of names (use the horizontal bar chart) or requests that give no numbers.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-columns-baseline-end-values.jsx",
+  "publication": {
+    "runId": "20261011T001410189Z-dbd0b722aeb5",
+    "reviewId": "20261011T073044438Z-dfc87adb2442",
+    "draftSha256": "859e7033405c3934b2be350b84544a9df7725c3f77927b4e3f02c03d7bf0bd3f",
+    "fontId": "inter"
+  }
+}

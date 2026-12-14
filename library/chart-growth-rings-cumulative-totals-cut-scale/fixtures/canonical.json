@@ -1,0 +1,15 @@
+{
+  "title": "Seven years of customer growth",
+  "subtext": "Illustrative figures; 2022 was the lean year",
+  "valueLabel": "Customers at year end",
+  "changeLabel": "Added in the year",
+  "periods": [
+    { "label": "2019", "value": 1200 },
+    { "label": "2020", "value": 2900 },
+    { "label": "2021", "value": 5400 },
+    { "label": "2022", "value": 6100 },
+    { "label": "2023", "value": 8800 },
+    { "label": "2024", "value": 12600 },
+    { "label": "2025", "value": 15300 }
+  ]
+}

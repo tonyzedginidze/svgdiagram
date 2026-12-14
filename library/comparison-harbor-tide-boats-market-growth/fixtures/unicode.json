@@ -1,0 +1,31 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "valueLabel": "Relève à İzmir",
+  "referenceLine": {
+    "label": "Entrepôt à Malmö",
+    "value": 12.4
+  },
+  "boats": [
+    {
+      "label": "Équipe de Zürich",
+      "value": 21.8
+    },
+    {
+      "label": "Dépôt à Łódź",
+      "value": 15.1
+    },
+    {
+      "label": "Relève à İzmir",
+      "value": 12.9
+    },
+    {
+      "label": "Entrepôt à Malmö",
+      "value": 9.6
+    },
+    {
+      "label": "Agence à Québec",
+      "value": 4.2
+    }
+  ]
+}

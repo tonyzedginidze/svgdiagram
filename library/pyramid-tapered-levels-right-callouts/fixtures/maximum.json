@@ -1,0 +1,30 @@
+{
+  "title": "Platform strategy pyramid, from infrastructure at the base to the company vision",
+  "subtext": "Each level depends on the one below it and is reviewed by the architecture council every quarter with product leadership",
+  "levels": [
+    {
+      "title": "Cloud infrastructure and ops",
+      "description": "Managed compute, storage, and networking run in three regions, with automated failover and restores."
+    },
+    {
+      "title": "Data platforms and pipelines",
+      "description": "Streaming and batch pipelines load product events into the governed warehouse every fifteen minutes."
+    },
+    {
+      "title": "Shared services, dev tooling",
+      "description": "Identity, billing, feature flags, and observability are shared by every product team in the company."
+    },
+    {
+      "title": "Product teams and their apps",
+      "description": "Cross-functional squads own customer journeys end to end and ship small changes to production daily."
+    },
+    {
+      "title": "Customer outcomes and growth",
+      "description": "Customers reach their goals earlier, which shows up as stronger retention, expansion, and referrals."
+    },
+    {
+      "title": "Company vision for this year",
+      "description": "Become the default workspace for regulated industries, trusted by risk officers and engineers alike."
+    }
+  ]
+}

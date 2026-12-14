@@ -1,0 +1,38 @@
+{
+  "title": "Illustrative regional service network plan for a fictional team delivery network",
+  "subtext": "The fictional weekly team records regional service network results across the region before updating the operating plan.",
+  "hub": {
+    "label": "Weekly access review",
+    "icon": "tabler:network"
+  },
+  "nodes": [
+    {
+      "title": "Weekly access assessment",
+      "description": "Review customer feedback with the team before committing to the revised launch plan."
+    },
+    {
+      "title": "Weekly service checklist",
+      "description": "Improve service priorities with the team before handing ownership to the local team."
+    },
+    {
+      "title": "Weekly support reporting",
+      "description": "Support the service checklist with the team before confirming the next rollout date."
+    },
+    {
+      "title": "Weekly delivery proposal",
+      "description": "Plan customer feedback with team leads before committing to the revised launch plan."
+    },
+    {
+      "title": "Weekly training forecast",
+      "description": "Monitor the latest service feedback from all sites with the team before each launch."
+    },
+    {
+      "title": "Weekly security baseline",
+      "description": "Assess customer feedback with team leads before handing ownership to the local team."
+    },
+    {
+      "title": "Weekly recovery approval",
+      "description": "Revise site readiness with local staff before committing to the revised launch plan."
+    }
+  ]
+}

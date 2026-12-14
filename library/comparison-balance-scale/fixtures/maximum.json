@@ -1,0 +1,19 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "options": [
+    {
+      "name": "Build with our own lab",
+      "description": "Own the roadmap and keep account records in our managed environment under corporate policy",
+      "icon": "tabler:code",
+      "value": 1000000000000
+    },
+    {
+      "name": "Buy an external system",
+      "description": "Buy a tested service so we can move live accounts ahead of the next quarter starts in July",
+      "icon": "tabler:shopping-cart",
+      "value": 999999999999
+    }
+  ],
+  "unit": "score points"
+}

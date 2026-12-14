@@ -1,0 +1,55 @@
+{
+  "title": "Standorte in Zürich, Łódź und İzmir",
+  "subtext": "Stand: Août 2026 · équipe Opérations",
+  "xAxis": {
+    "label": "Présence",
+    "low": "Réduite",
+    "high": "Élevée"
+  },
+  "yAxis": {
+    "label": "Dynamique régionale",
+    "low": "Modérée",
+    "high": "Accélérée"
+  },
+  "quadrants": [
+    {
+      "position": "top-left",
+      "title": "Łódź Piotrkowska",
+      "description": "Wachsender Markt, noch kleine Präsenz in der Innenstadt.",
+      "icon": "tabler:building",
+      "points": [
+        "Łucja Wójcik übernimmt",
+        "Prüfung im März"
+      ]
+    },
+    {
+      "position": "top-right",
+      "title": "Zürich Hauptbahnhof",
+      "description": "Marktführer mit starker Nachfrage und hohem Umsatz.",
+      "icon": "tabler:building-store",
+      "points": [
+        "Jürg Müller · Leitung",
+        "Ausbau für Ölprüfung"
+      ]
+    },
+    {
+      "position": "bottom-left",
+      "title": "Genève Plainpalais",
+      "description": "Petit marché stable, équipe réduite à Genève.",
+      "icon": "tabler:building-cottage",
+      "points": [
+        "Hélène Dubois · Revue"
+      ]
+    },
+    {
+      "position": "bottom-right",
+      "title": "İzmir Alsancak",
+      "description": "Olgun pazar, istikrarlı gelir ve düşük maliyet.",
+      "icon": "tabler:building-bank",
+      "points": [
+        "Ayşe Yılmaz · Şube",
+        "Çalışma saatleri genişler"
+      ]
+    }
+  ]
+}

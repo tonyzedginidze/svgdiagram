@@ -1,0 +1,13 @@
+{
+  "title": "Why customers cancel",
+  "subtext": "The churn number leadership sees, and the four causes beneath it",
+  "aboveLabel": "What the dashboard shows",
+  "belowLabel": "What drives it",
+  "layers": [
+    { "title": "Rising cancellations", "description": "Monthly churn up from 2.1% to 3.4% across the SMB plans", "icon": "tabler:trending-up" },
+    { "title": "Slow onboarding", "description": "New accounts take 19 days on average to send their first invoice", "icon": "tabler:hourglass" },
+    { "title": "Unresolved tickets", "description": "One in five billing questions waits more than two days for a reply", "icon": "tabler:message-exclamation" },
+    { "title": "Missing integrations", "description": "No native sync with the accounting tools most small firms already use", "icon": "tabler:plug-x" },
+    { "title": "Pricing out of step", "description": "Per-seat plans charge growing teams for users who rarely log in", "icon": "tabler:receipt" }
+  ]
+}

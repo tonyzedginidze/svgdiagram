@@ -1,0 +1,195 @@
+{
+  "title": "Zürich 1",
+  "subtext": "Łódź 1",
+  "rowAxis": "İzmir 1",
+  "columnAxis": "Málaga 1",
+  "footnote": "Zürich : une case vide reste non renseignée, sans contribution ou corrélation déduite.",
+  "rows": [
+    {
+      "id": "São Paulo 2",
+      "name": "Zürich 2"
+    },
+    {
+      "id": "Łódź 2",
+      "name": "İzmir 2"
+    },
+    {
+      "id": "Málaga 2",
+      "name": "Bogotá 2"
+    },
+    {
+      "id": "São Paulo 3",
+      "name": "Zürich 3"
+    }
+  ],
+  "columns": [
+    {
+      "id": "Łódź 3",
+      "name": "İzmir 3"
+    },
+    {
+      "id": "Málaga 3",
+      "name": "Bogotá 3"
+    },
+    {
+      "id": "São Paulo 4",
+      "name": "Zürich 4"
+    },
+    {
+      "id": "Łódź 4",
+      "name": "İzmir 4"
+    },
+    {
+      "id": "Málaga 4",
+      "name": "Bogotá 4"
+    }
+  ],
+  "cells": [
+    {
+      "row": "São Paulo 2",
+      "column": "Łódź 3"
+    },
+    {
+      "row": "São Paulo 2",
+      "column": "Málaga 3"
+    },
+    {
+      "row": "São Paulo 2",
+      "column": "São Paulo 4"
+    },
+    {
+      "row": "São Paulo 2",
+      "column": "Łódź 4"
+    },
+    {
+      "row": "São Paulo 2",
+      "column": "Málaga 4"
+    },
+    {
+      "row": "Łódź 2",
+      "column": "Łódź 3"
+    },
+    {
+      "row": "Łódź 2",
+      "column": "Málaga 3"
+    },
+    {
+      "row": "Łódź 2",
+      "column": "São Paulo 4"
+    },
+    {
+      "row": "Łódź 2",
+      "column": "Łódź 4"
+    },
+    {
+      "row": "Łódź 2",
+      "column": "Málaga 4"
+    },
+    {
+      "row": "Málaga 2",
+      "column": "Łódź 3"
+    },
+    {
+      "row": "Málaga 2",
+      "column": "Málaga 3"
+    },
+    {
+      "row": "Málaga 2",
+      "column": "São Paulo 4"
+    },
+    {
+      "row": "Málaga 2",
+      "column": "Łódź 4"
+    },
+    {
+      "row": "Málaga 2",
+      "column": "Málaga 4"
+    },
+    {
+      "row": "São Paulo 3",
+      "column": "Łódź 3"
+    },
+    {
+      "row": "São Paulo 3",
+      "column": "Málaga 3"
+    },
+    {
+      "row": "São Paulo 3",
+      "column": "São Paulo 4"
+    },
+    {
+      "row": "São Paulo 3",
+      "column": "Łódź 4"
+    },
+    {
+      "row": "São Paulo 3",
+      "column": "Málaga 4"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Łódź 3",
+      "to": "Málaga 3",
+      "kind": "reinforce"
+    },
+    {
+      "from": "Łódź 3",
+      "to": "São Paulo 4",
+      "kind": "tension"
+    },
+    {
+      "from": "Łódź 3",
+      "to": "Łódź 4",
+      "kind": "reinforce"
+    },
+    {
+      "from": "Łódź 3",
+      "to": "Málaga 4",
+      "kind": "tension"
+    },
+    {
+      "from": "Málaga 3",
+      "to": "São Paulo 4",
+      "kind": "reinforce"
+    },
+    {
+      "from": "Málaga 3",
+      "to": "Łódź 4",
+      "kind": "tension"
+    },
+    {
+      "from": "Málaga 3",
+      "to": "Málaga 4",
+      "kind": "reinforce"
+    },
+    {
+      "from": "São Paulo 4",
+      "to": "Łódź 4",
+      "kind": "reinforce"
+    },
+    {
+      "from": "São Paulo 4",
+      "to": "Málaga 4",
+      "kind": "tension"
+    },
+    {
+      "from": "Łódź 4",
+      "to": "Málaga 4",
+      "kind": "reinforce"
+    }
+  ],
+  "codes": [
+    {
+      "code": "A",
+      "label": "São Paulo 5"
+    },
+    {
+      "code": "B",
+      "label": "Zürich 5"
+    },
+    {
+      "code": "C",
+      "label": "Łódź 5"
+    }
+  ]
+}

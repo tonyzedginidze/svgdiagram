@@ -1,0 +1,28 @@
+{
+  "levels": [
+    {
+      "label": "A",
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "label": "B",
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "C",
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "D",
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:settings"
+    }
+  ]
+}

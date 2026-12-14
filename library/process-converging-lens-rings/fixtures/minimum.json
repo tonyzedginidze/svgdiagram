@@ -1,0 +1,41 @@
+{
+  "stages": [
+    {
+      "label": "A",
+      "title": "B",
+      "description": "C"
+    },
+    {
+      "label": "B",
+      "title": "C",
+      "description": "D"
+    },
+    {
+      "label": "C",
+      "title": "D",
+      "description": "E"
+    }
+  ],
+  "gates": [
+    {
+      "label": "A",
+      "description": "B",
+      "left": {
+        "icon": "tabler:bulb"
+      },
+      "right": {
+        "icon": "tabler:database"
+      }
+    },
+    {
+      "label": "B",
+      "description": "C",
+      "left": {
+        "icon": "tabler:clock"
+      },
+      "right": {
+        "icon": "tabler:target-arrow"
+      }
+    }
+  ]
+}

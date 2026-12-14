@@ -1,0 +1,72 @@
+{
+  "title": "Prix du contrat à Łódź · évolution des séances",
+  "subtext": "Illustration hypothétique · volumes observés à l’ouverture et à la clôture",
+  "priceUnit": "zł za tonę",
+  "unit": "udziały",
+  "observations": [
+    {
+      "date": "2026-11-02",
+      "openPrice": 1234.5678901234567,
+      "highPrice": 1270,
+      "lowPrice": 1190,
+      "closePrice": 1250,
+      "tradedUnits": 650
+    },
+    {
+      "date": "2026-11-03",
+      "openPrice": 1230,
+      "highPrice": 1300,
+      "lowPrice": 1220,
+      "closePrice": 1270,
+      "tradedUnits": 890
+    },
+    {
+      "date": "2026-11-04",
+      "openPrice": 1300,
+      "highPrice": 1310,
+      "lowPrice": 1240,
+      "closePrice": 1250,
+      "tradedUnits": 1150
+    },
+    {
+      "date": "2026-11-05",
+      "openPrice": 1250,
+      "highPrice": 1260,
+      "lowPrice": 1230,
+      "closePrice": 1240,
+      "tradedUnits": 0
+    },
+    {
+      "date": "2026-11-06",
+      "openPrice": 1250,
+      "highPrice": 1330,
+      "lowPrice": 1250,
+      "closePrice": 1290,
+      "tradedUnits": 720
+    },
+    {
+      "date": "2026-11-09",
+      "openPrice": 1187.6543210987654,
+      "highPrice": 1210,
+      "lowPrice": 1150,
+      "closePrice": 1200,
+      "tradedUnits": 1990
+    },
+    {
+      "date": "2026-11-10",
+      "openPrice": 1200,
+      "highPrice": 1210,
+      "lowPrice": 1170,
+      "closePrice": 1200,
+      "tradedUnits": 900
+    },
+    {
+      "date": "2026-11-12",
+      "openPrice": 1200,
+      "highPrice": 1250,
+      "lowPrice": 1190,
+      "closePrice": 1240,
+      "tradedUnits": 750
+    }
+  ]
+}

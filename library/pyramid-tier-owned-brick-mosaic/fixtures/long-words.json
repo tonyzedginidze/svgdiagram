@@ -1,0 +1,49 @@
+{
+  "title": "Donaudampfschifffahrtsgesellschaft",
+  "levels": [
+    {
+      "id": "purpose",
+      "name": "Interoperability"
+    },
+    {
+      "id": "approach",
+      "name": "Infrastructure"
+    },
+    {
+      "id": "support",
+      "name": "Implementation"
+    }
+  ],
+  "entries": [
+    {
+      "group": "purpose",
+      "label": "Implementation",
+      "description": "Implementation"
+    },
+    {
+      "group": "approach",
+      "label": "Commercialization",
+      "description": "Commercialization"
+    },
+    {
+      "group": "approach",
+      "label": "Reorganization",
+      "description": "Reorganization"
+    },
+    {
+      "group": "support",
+      "label": "Unternehmensentwicklung",
+      "description": "Donaudampfschifffahrtsgesellschaft 11"
+    },
+    {
+      "group": "support",
+      "label": "Interoperability 12",
+      "description": "Internationalization 13"
+    },
+    {
+      "group": "support",
+      "label": "Implementation 14",
+      "description": "Infrastructure 15"
+    }
+  ]
+}

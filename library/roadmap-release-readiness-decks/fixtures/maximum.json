@@ -1,0 +1,98 @@
+{
+  "title": "Four illustrative release gates gather confirmed and unresolved readiness checks",
+  "subtext": "All reported statuses stay with their own gate. A later gate clears only after its own and every earlier check confirms.",
+  "workstreams": [
+    {
+      "id": "readiness-team-a",
+      "name": "Technical operations"
+    },
+    {
+      "id": "readiness-team-b",
+      "name": "Publication training"
+    },
+    {
+      "id": "readiness-team-c",
+      "name": "Onboarding readiness"
+    }
+  ],
+  "stages": [
+    {
+      "id": "readiness-gate-a",
+      "name": "Initial scope review"
+    },
+    {
+      "id": "readiness-gate-b",
+      "name": "Provisional sign-off"
+    },
+    {
+      "id": "readiness-gate-c",
+      "name": "Regional pilot check"
+    },
+    {
+      "id": "readiness-gate-d",
+      "name": "Deployment readiness"
+    }
+  ],
+  "requirements": [
+    {
+      "stage": "readiness-gate-a",
+      "workstreamId": "readiness-team-a",
+      "status": "confirmed"
+    },
+    {
+      "stage": "readiness-gate-a",
+      "workstreamId": "readiness-team-b",
+      "status": "confirmed"
+    },
+    {
+      "stage": "readiness-gate-a",
+      "workstreamId": "readiness-team-c",
+      "status": "confirmed"
+    },
+    {
+      "stage": "readiness-gate-b",
+      "workstreamId": "readiness-team-a",
+      "status": "confirmed"
+    },
+    {
+      "stage": "readiness-gate-b",
+      "workstreamId": "readiness-team-b",
+      "status": "blocked"
+    },
+    {
+      "stage": "readiness-gate-b",
+      "workstreamId": "readiness-team-c",
+      "status": "confirmed"
+    },
+    {
+      "stage": "readiness-gate-c",
+      "workstreamId": "readiness-team-a",
+      "status": "confirmed"
+    },
+    {
+      "stage": "readiness-gate-c",
+      "workstreamId": "readiness-team-b",
+      "status": "confirmed"
+    },
+    {
+      "stage": "readiness-gate-c",
+      "workstreamId": "readiness-team-c",
+      "status": "pending"
+    },
+    {
+      "stage": "readiness-gate-d",
+      "workstreamId": "readiness-team-a",
+      "status": "confirmed"
+    },
+    {
+      "stage": "readiness-gate-d",
+      "workstreamId": "readiness-team-b",
+      "status": "confirmed"
+    },
+    {
+      "stage": "readiness-gate-d",
+      "workstreamId": "readiness-team-c",
+      "status": "confirmed"
+    }
+  ]
+}

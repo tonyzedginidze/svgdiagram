@@ -1,0 +1,40 @@
+{
+  "title": "Neighborhood association committee",
+  "nodes": [
+    {
+      "id": "chair",
+      "role": "Chair",
+      "icon": "tabler:crown"
+    },
+    {
+      "id": "secretary",
+      "parent": "chair",
+      "role": "Secretary",
+      "icon": "tabler:pencil"
+    },
+    {
+      "id": "treasurer",
+      "parent": "chair",
+      "role": "Treasurer",
+      "icon": "tabler:coin"
+    },
+    {
+      "id": "events",
+      "parent": "chair",
+      "role": "Events Lead",
+      "icon": "tabler:calendar"
+    },
+    {
+      "id": "volunteers",
+      "parent": "events",
+      "role": "Volunteer Coordinator",
+      "icon": "tabler:users"
+    },
+    {
+      "id": "outreach",
+      "parent": "events",
+      "role": "Outreach",
+      "icon": "tabler:speakerphone"
+    }
+  ]
+}

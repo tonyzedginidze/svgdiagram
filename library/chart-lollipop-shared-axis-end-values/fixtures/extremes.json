@@ -1,0 +1,23 @@
+{
+  "title": "Change in transaction throughput",
+  "subtext": "Change in peak operations processed per second",
+  "suffix": "ops/s",
+  "bars": [
+    {
+      "label": "Payment gateway",
+      "value": 1250000
+    },
+    {
+      "label": "Authentication service",
+      "value": 850000
+    },
+    {
+      "label": "Ledger sync engine",
+      "value": -250000
+    },
+    {
+      "label": "Audit logging stream",
+      "value": 420000
+    }
+  ]
+}

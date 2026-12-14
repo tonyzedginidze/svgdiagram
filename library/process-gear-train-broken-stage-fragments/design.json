@@ -1,0 +1,17 @@
+{
+  "id": "process-gear-train-broken-stage-fragments",
+  "title": "Process · meshed solid gear train in a row · one broken stage shattered into fallen fragments below its empty axle · stage titles above each gear",
+  "description": "Three to five equal solid gears with involute teeth and hub collars mesh in one row, one gear per stage in order. One stage is broken: its axle stands empty, leaving a gap in the train, and its gear lies shattered into four fragments on the floor in front, with the failure reason beneath them. Each gear's numbered title and description stand above it.",
+  "usageNote": "Use for three to five stages that work as one linked mechanism where a single stage failed: an incident post-mortem, a supply chain break, a stalled approval chain, a broken onboarding funnel step or a failed release pipeline. Equal gears show order only, never load, capacity or duration. Not for processes without a failure, several failures, quantities or branching flows.",
+  "categories": [
+    "process",
+    "flowchart"
+  ],
+  "sourceFile": "process-gear-train-broken-stage-fragments.jsx",
+  "publication": {
+    "runId": "20261210T204628051Z-59fe757710fa",
+    "reviewId": "20261210T204906867Z-138f6ec522ac",
+    "draftSha256": "502835ba4773de239f8b67783e43e8670393edb19b917e50a46df800238f293a",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "kind": "complete-adjacent-counts",
+  "unit": "Anfragen",
+  "stages": [
+    {
+      "id": "herkunft",
+      "name": "Herkunftskanal"
+    },
+    {
+      "id": "bearbeitung",
+      "name": "Bearbeitungsweg"
+    },
+    {
+      "id": "ergebnis",
+      "name": "Vertragsergebnis"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "empfehlung",
+      "stage": "herkunft",
+      "name": "Partnerempfehlung"
+    },
+    {
+      "id": "webportal",
+      "stage": "herkunft",
+      "name": "Webportal/Formular"
+    },
+    {
+      "id": "selbst",
+      "stage": "bearbeitung",
+      "name": "Selbstbedienung"
+    },
+    {
+      "id": "berater",
+      "stage": "bearbeitung",
+      "name": "Beratungsgespräch"
+    },
+    {
+      "id": "standard",
+      "stage": "ergebnis",
+      "name": "Standardvertrag"
+    },
+    {
+      "id": "individuell",
+      "stage": "ergebnis",
+      "name": "Individualvertrag"
+    }
+  ],
+  "edges": [
+    {
+      "from": "empfehlung",
+      "to": "selbst",
+      "value": 18
+    },
+    {
+      "from": "empfehlung",
+      "to": "berater",
+      "value": 32
+    },
+    {
+      "from": "webportal",
+      "to": "selbst",
+      "value": 27
+    },
+    {
+      "from": "webportal",
+      "to": "berater",
+      "value": 23
+    },
+    {
+      "from": "selbst",
+      "to": "standard",
+      "value": 35
+    },
+    {
+      "from": "selbst",
+      "to": "individuell",
+      "value": 10
+    },
+    {
+      "from": "berater",
+      "to": "standard",
+      "value": 6
+    },
+    {
+      "from": "berater",
+      "to": "individuell",
+      "value": 49
+    }
+  ]
+}

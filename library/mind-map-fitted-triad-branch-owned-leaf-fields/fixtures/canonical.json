@@ -1,0 +1,27 @@
+{
+  "title": "Give a launch plan three clear work areas",
+  "topic": "Launch plan",
+  "branches": [
+    {
+      "title": "Offer",
+      "points": [
+        "Useful promise",
+        "Clear package"
+      ]
+    },
+    {
+      "title": "Experience",
+      "points": [
+        "Easy first step",
+        "Helpful support"
+      ]
+    },
+    {
+      "title": "Reach",
+      "points": [
+        "Right audience",
+        "Trusted channels"
+      ]
+    }
+  ]
+}

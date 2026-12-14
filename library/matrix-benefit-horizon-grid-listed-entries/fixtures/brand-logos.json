@@ -1,0 +1,72 @@
+{
+  "title": "Collaboration tool bets for the design team",
+  "subtext": "Illustrative assessment for a fictional product studio",
+  "yAxis": {
+    "label": "Benefit to the team",
+    "levelNames": [
+      "Low",
+      "Moderate",
+      "High",
+      "Transformational"
+    ]
+  },
+  "xAxis": {
+    "label": "Time until rollout",
+    "levelNames": [
+      "Now",
+      "Within a year",
+      "One to three years",
+      "Later"
+    ]
+  },
+  "entries": [
+    {
+      "name": "Figma",
+      "x": "Now",
+      "y": "Transformational",
+      "icon": "thesvg-color:figma"
+    },
+    {
+      "name": "GitHub Copilot",
+      "x": "Now",
+      "y": "High",
+      "icon": "thesvg-color:github-light"
+    },
+    {
+      "name": "Notion",
+      "x": "Now",
+      "y": "High",
+      "icon": "thesvg-color:notion"
+    },
+    {
+      "name": "Slack huddles",
+      "x": "Within a year",
+      "y": "Moderate",
+      "icon": "thesvg-color:slack"
+    },
+    {
+      "name": "Linear",
+      "x": "Within a year",
+      "y": "High",
+      "icon": "thesvg-color:linear"
+    },
+    {
+      "name": "Trello boards",
+      "x": "One to three years",
+      "y": "Moderate",
+      "icon": "thesvg-color:trello"
+    },
+    {
+      "name": "Zoom rooms",
+      "x": "One to three years",
+      "y": "Low",
+      "icon": "thesvg-color:zoom"
+    },
+    {
+      "name": "Loom",
+      "x": "Later",
+      "y": "Low",
+      "icon": "thesvg-color:loom"
+    }
+  ]
+}

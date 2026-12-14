@@ -1,0 +1,88 @@
+{
+  "title": "Zürich",
+  "subtext": "Zürich",
+  "tracks": [
+    {
+      "id": "Zürich",
+      "title": "Zürich"
+    },
+    {
+      "id": "Łódź",
+      "title": "Łódź"
+    }
+  ],
+  "stages": [
+    {
+      "id": "Zürich",
+      "title": "Zürich"
+    },
+    {
+      "id": "Łódź",
+      "title": "Łódź"
+    },
+    {
+      "id": "İzmir",
+      "title": "İzmir"
+    },
+    {
+      "id": "Málaga",
+      "title": "Málaga"
+    },
+    {
+      "id": "Genève",
+      "title": "Genève"
+    }
+  ],
+  "tasks": [
+    {
+      "group": "Zürich",
+      "stage": "Zürich",
+      "title": "Zürich"
+    },
+    {
+      "group": "Łódź",
+      "stage": "Zürich",
+      "title": "Łódź"
+    },
+    {
+      "group": "Zürich",
+      "stage": "Łódź",
+      "title": "İzmir"
+    },
+    {
+      "group": "Łódź",
+      "stage": "Łódź",
+      "title": "Málaga"
+    },
+    {
+      "group": "Zürich",
+      "stage": "İzmir",
+      "title": "Genève"
+    },
+    {
+      "group": "Łódź",
+      "stage": "İzmir",
+      "title": "Tromsø"
+    },
+    {
+      "group": "Zürich",
+      "stage": "Málaga",
+      "title": "Brno"
+    },
+    {
+      "group": "Łódź",
+      "stage": "Málaga",
+      "title": "Évora"
+    },
+    {
+      "group": "Zürich",
+      "stage": "Genève",
+      "title": "Kraków"
+    },
+    {
+      "group": "Łódź",
+      "stage": "Genève",
+      "title": "Düsseldorf"
+    }
+  ]
+}

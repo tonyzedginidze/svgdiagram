@@ -1,0 +1,27 @@
+{
+  "rings": [
+    "A",
+    "B"
+  ],
+  "groups": [
+    "C",
+    "D"
+  ],
+  "entries": [
+    {
+      "label": "E",
+      "group": "C",
+      "ring": 0
+    },
+    {
+      "label": "F",
+      "group": "C",
+      "ring": 0
+    },
+    {
+      "label": "G",
+      "group": "C",
+      "ring": 0
+    }
+  ]
+}

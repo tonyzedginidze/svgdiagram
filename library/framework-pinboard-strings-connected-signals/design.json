@@ -1,0 +1,16 @@
+{
+  "id": "framework-pinboard-strings-connected-signals",
+  "title": "Framework · framed pinboard · numbered pushpins · sagging strings between linked pins · string loop enclosing a labelled conclusion",
+  "description": "Five to twelve numbered signals stand as solid pushpins on a framed board seen from above. Strings sag between the pins the request links, and one closed loop of string runs round the pins that support the conclusion, shading the area it encloses and carrying the conclusion's text. Pins with no link stay muted. Each pin leads to its numbered label and source at the side, with a key below.",
+  "usageNote": "Use for connecting scattered observations into one finding: research synthesis from interviews and surveys, a root-cause investigation, market or competitive insight, an incident review. Pin positions are schematic and show no measure, rank or time. Not for ordered steps, quantities, hierarchies or more than one conclusion.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-pinboard-strings-connected-signals.jsx",
+  "publication": {
+    "runId": "20261210T203523592Z-106a6d3a55b5",
+    "reviewId": "20261210T203856086Z-b56407025144",
+    "draftSha256": "b7cab3f967f6141bbd7d61f75cbb71d22a9948382a32bc474e37e85a66e326a2",
+    "fontId": "inter"
+  }
+}

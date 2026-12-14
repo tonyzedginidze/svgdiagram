@@ -1,0 +1,17 @@
+{
+  "title": "Portefeuille d’activités à Zürich",
+  "subtext": "Exemple fictif · les deux mesures utilisent la même période d’observation",
+  "assets": [
+    {
+      "label": "Obligations de Łódź",
+      "expectedReturn": 3.4,
+      "volatility": 8.1
+    },
+    {
+      "label": "Actions d’İzmir",
+      "expectedReturn": 6.2,
+      "volatility": 13.7
+    }
+  ],
+  "correlation": -0.16
+}

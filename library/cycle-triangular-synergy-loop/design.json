@@ -1,0 +1,17 @@
+{
+  "id": "cycle-triangular-synergy-loop",
+  "title": "Cycle · triangular synergy loop · three interlocking ribbons · callout cards",
+  "description": "Three 120-degree rotationally symmetric interlocking ribbon arms form a closed equilateral synergy triangle with uniform channel seams, centered icon badges, and three leader-linked callout cards.",
+  "usageNote": "Explaining three mutually reinforcing pillars, forces, or capabilities that interlock into one continuous synergy loop (such as People-Process-Technology, Insight-Execution-Ownership, or Strategy-Operations-Culture). Fixed three-part schematic structure; not for variable counts, quantitative shares, or branching workflows.",
+  "categories": [
+    "cycle",
+    "framework"
+  ],
+  "sourceFile": "cycle-triangular-synergy-loop.jsx",
+  "publication": {
+    "runId": "20261129T195427713Z-65095d30faef",
+    "reviewId": "20261129T200345824Z-872f9e084ad2",
+    "draftSha256": "ad2c52f98a60d85345f154dcb4bae0736eb3e09b85fa600833c9b4871bd0298f",
+    "fontId": "inter"
+  }
+}

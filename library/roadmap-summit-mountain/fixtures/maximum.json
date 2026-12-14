@@ -1,0 +1,41 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "milestones": [
+    {
+      "title": "Start the paid rollout",
+      "description": "Make monthly and annual plans available through card checkout during the rollout",
+      "icon": "tabler:tent",
+      "date": "1 January 2027",
+      "progress": 100
+    },
+    {
+      "title": "Launch partner channel",
+      "description": "Train local resellers and document the customer migration plan in each territory",
+      "icon": "tabler:building-store",
+      "date": "25 August 2027",
+      "progress": 100
+    },
+    {
+      "title": "Launch enterprise tier",
+      "description": "Ship single sign-on and audit history to early enterprise accounts for each team",
+      "icon": "tabler:binoculars",
+      "date": "2 October 2027",
+      "progress": 63
+    },
+    {
+      "title": "Add the French service",
+      "description": "Open the French support desk and move regional accounts to the local data centre",
+      "icon": "tabler:mountain",
+      "date": "27 August 2028",
+      "progress": 21
+    },
+    {
+      "title": "Reach the account goal",
+      "description": "Compare active paid subscriptions with the target fixed at the start of the year",
+      "icon": "tabler:tent",
+      "date": "8 October 2028",
+      "progress": 0
+    }
+  ]
+}

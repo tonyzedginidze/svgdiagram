@@ -1,0 +1,25 @@
+{
+  "title": "Zürich",
+  "entries": [
+    {
+      "date": "May",
+      "label": "Łódź",
+      "description": "İzmir"
+    },
+    {
+      "date": "June",
+      "label": "Málaga",
+      "description": "Genève"
+    },
+    {
+      "date": "July",
+      "label": "Montréal",
+      "description": "Düsseldorf"
+    },
+    {
+      "date": "August",
+      "label": "Évora",
+      "description": "Århus"
+    }
+  ]
+}

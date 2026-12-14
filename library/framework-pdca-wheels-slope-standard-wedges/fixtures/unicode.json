@@ -1,0 +1,30 @@
+{
+  "title": "PDCA cycles lifting first-pass yield on assembly line 2 à Liège",
+  "subtext": "Each gain held by a new standard before the next cycle à São Paulo",
+  "valueLabel": "First-pass yield à Besançon",
+  "unit": "journées",
+  "minimum": 60,
+  "maximum": 100,
+  "cycles": [
+    {
+      "period": "Q1 2024 à İzmir",
+      "value": 71,
+      "standard": "Torque values posted at every station à Kraków"
+    },
+    {
+      "period": "Q3 2024 à Québec",
+      "value": 79,
+      "standard": "Standard work sheet for bracket fitting à Tromsø"
+    },
+    {
+      "period": "Q1 2025 à Liège",
+      "value": 86,
+      "standard": "Poka-yoke jig on the bracket press à Málaga"
+    },
+    {
+      "period": "Q3 2025 à Malmö",
+      "value": 93,
+      "standard": "Daily layered audit by team leaders à Besançon"
+    }
+  ]
+}

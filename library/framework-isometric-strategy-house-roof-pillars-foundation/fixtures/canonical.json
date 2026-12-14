@@ -1,0 +1,11 @@
+{
+  "title": "A house for dependable public service",
+  "subtext": "An illustrative strategy built on shared principles",
+  "roof": { "title": "Dependable public service" },
+  "pillars": [
+    { "title": "Clear access", "description": "Simple routes to the right help" },
+    { "title": "Capable teams", "description": "Skills and support at the front line" },
+    { "title": "Reliable delivery", "description": "Consistent service across channels" }
+  ],
+  "foundation": { "title": "Trust, fairness and shared accountability" }
+}

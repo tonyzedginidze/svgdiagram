@@ -1,0 +1,36 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "satellites": [
+    {
+      "title": "Set the first account goal",
+      "description": "Ask what task the team wants to complete and record that goal for others in the workspace.",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Invite teams after sign-up",
+      "description": "Prompt the owner to invite colleagues after the first project is usable during the rollout",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Share weekly usage reports",
+      "description": "Show what the account finished each week and highlight the tasks that still need an owner.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Apply learned user choices",
+      "description": "Start with permissions that match the owner's team structure, throughout the current cycle",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Curate workspace templates",
+      "description": "Provide usable workspace examples for recurring operational tasks from trial to activation",
+      "icon": "tabler:layout-grid"
+    },
+    {
+      "title": "Celebrate the opening task",
+      "description": "Show which first project outcome came from using the new workflow from trial to activation",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

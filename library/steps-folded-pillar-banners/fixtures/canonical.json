@@ -1,0 +1,26 @@
+{
+  "title": "Quarterly GTM launch playbook",
+  "subtext": "Illustrative four-stage execution cascade from messaging alignment to pipeline review",
+  "steps": [
+    {
+      "title": "Message positioning",
+      "description": "Lock value narrative, proof points, and target buyer personas",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "title": "Target segmentation",
+      "description": "Score priority accounts and assign regional campaign budgets",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Channel automation",
+      "description": "Configure sequences, webinar funnels, and CRM attribution",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Velocity review",
+      "description": "Track conversion speed, pipeline coverage, and sales feedback",
+      "icon": "tabler:clock"
+    }
+  ]
+}

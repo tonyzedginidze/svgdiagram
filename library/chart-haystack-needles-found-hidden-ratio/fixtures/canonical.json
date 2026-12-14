@@ -1,0 +1,12 @@
+{
+  "title": "Rules caught 17 of 24 fraudulent payments",
+  "subtext": "Card payments in March, checked against the full quarterly audit",
+  "stackLabel": "Card payments screened in March",
+  "totalCount": 120000,
+  "relevantCount": 24,
+  "foundCount": 17,
+  "markValue": 1,
+  "unit": "fraudulent payments",
+  "foundLabel": "Flagged by the rules engine",
+  "hiddenLabel": "Missed, found only by audit"
+}

@@ -1,0 +1,212 @@
+{
+  "title": "Two sample distributions reveal the spread around the required quality threshold",
+  "subtext": "Illustrative assessment of two samples with 24 measurements apiece. One dot is retained for every submitted observation.",
+  "label": "Signed cycle deviation",
+  "unit": "microseconds",
+  "referenceLine": {
+    "label": "Upper timing ceiling",
+    "value": 1000000
+  },
+  "groups": [
+    {
+      "label": "Baseline line timing"
+    },
+    {
+      "label": "Adjusted line timing"
+    }
+  ],
+  "samples": [
+    {
+      "group": "Baseline line timing",
+      "value": -1000000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -650000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -530000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -510000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -390000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -270000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -200000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -180000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -140000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -132000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -102000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -79000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -48000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": -15000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 0
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 75000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 156000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 260000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 325000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 470000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 680000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 880000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 1000000
+    },
+    {
+      "group": "Baseline line timing",
+      "value": 1000000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -200000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -185000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -172000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -161000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -151000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -125000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -117000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -98000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -89000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -86000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -52000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": -41000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 19000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 20100
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 20100
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 20100
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 20200
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 20300
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 21000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 38000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 69000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 94000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 100000
+    },
+    {
+      "group": "Adjusted line timing",
+      "value": 125000
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-perspective-progress-lanes",
+  "title": "Chart · perspective progress lanes · shared horizon goal · scaled track beacons",
+  "description": "Four to six parallel 1-point perspective track lanes converging on a shared 100% horizon goal, with true projective distance gridlines, filled lane progress ribbons, perspective-scaled beacons with percentage labels, and aligned starting-block headers, icons, and descriptions.",
+  "usageNote": "Use for four to six parallel workstreams, initiatives, or readiness tracks with supplied 0–100% completion percentages converging toward one shared milestone or goal. Not for sequential step-by-step timelines, branching flows, or multi-series time charts.",
+  "categories": [
+    "chart",
+    "roadmap"
+  ],
+  "sourceFile": "chart-perspective-progress-lanes.jsx",
+  "publication": {
+    "runId": "20261129T195442774Z-0f446c623961",
+    "reviewId": "20261129T200308219Z-6c363e2c76b2",
+    "draftSha256": "04faca405590fbac60e68deeaf3ae6d8be78aaf98e80738cf4977c1a77b1f4f6",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "rowAxis": "A",
+  "columnAxis": "B",
+  "rows": [
+    {
+      "name": "C"
+    },
+    {
+      "name": "D"
+    }
+  ],
+  "columns": [
+    {
+      "name": "E"
+    },
+    {
+      "name": "F"
+    }
+  ],
+  "entries": [
+    {
+      "row": 0,
+      "column": 0,
+      "label": "G"
+    },
+    {
+      "row": 0,
+      "column": 0,
+      "label": "H"
+    }
+  ]
+}

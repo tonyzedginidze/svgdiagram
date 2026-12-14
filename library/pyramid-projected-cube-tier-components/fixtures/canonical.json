@@ -1,0 +1,26 @@
+{
+  "title": "Capabilities form a connected foundation",
+  "levels": [
+    {
+      "label": "Direction",
+      "components": [
+        "Shared priorities"
+      ]
+    },
+    {
+      "label": "Delivery",
+      "components": [
+        "Clear ownership",
+        "Useful feedback"
+      ]
+    },
+    {
+      "label": "Foundation",
+      "components": [
+        "Knowledge",
+        "Routines",
+        "Tools"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-radial-clock-hands",
+  "title": "Radial clock chart · precision dial with concentric scale · tapered watch hands of exact value length · color-coded sector dot rings · flanking callout columns",
+  "description": "Three to six metrics on a shared nonnegative scale radiate as tapered horological clock hands from a central zero hub across equal angular sectors of a circular watch dial. Each hand's radial reach encodes its exact value against concentric scale rings labeled along the hand-free 12 o'clock meridian, framed by inner and outer color-coded sector dot rings and outer rim value pills. Matching color-keyed callout blocks flank the left and right of the dial in vertical sector order.",
+  "usageNote": "Use for three to six comparable metrics that share one nonnegative scale and unit, such as regional quota attainment, service SLA compliance, product scorecard indices, survey dimension scores or department budget utilization. Not for metrics with different units, negative values, time series trends, or more than six dimensions.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-radial-clock-hands.jsx",
+  "publication": {
+    "runId": "20261128T210629765Z-c6720324ac30",
+    "reviewId": "20261128T212001161Z-c0b0e3247f07",
+    "draftSha256": "34c00da982a70dc5436ba69e9b1d4026dd6944a4c16d808c1695ab6d4e6d9c2d",
+    "fontId": "inter"
+  }
+}

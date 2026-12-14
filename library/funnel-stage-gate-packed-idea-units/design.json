@@ -1,0 +1,17 @@
+{
+  "id": "funnel-stage-gate-packed-idea-units",
+  "title": "Funnel · horizontal tapering channel crossed by solid gate posts · one packed circle per counted unit · stage counts above, gate pass rates below",
+  "description": "Three to six stages run left to right as segments of one smooth solid channel whose height at the mouth and at each gate is exactly proportional to the count entering that stage. Each segment holds one packed circle per counted unit, optionally colored by up to three series with a key. Between segments a gate of two solid posts leaves an opening as tall as the channel there; each stage shows its name and count above, and each gate its name and the derived share that passed below.",
+  "usageNote": "Use for three to six stages of a cohort screened through named gates, with supplied, non-increasing whole counts from 2 to 80 where the last keeps at least a sixteenth of the first: an R&D or innovation pipeline, startup accelerator intake, grant or proposal review, a hiring pipeline. Channel height and the circles carry the counts; segment length only makes room for the circles and labels, never time or effort. Not for stages without counts, counts that grow, very large volumes or steep funnels whose last stage is under a sixteenth of the first.",
+  "categories": [
+    "funnel",
+    "process"
+  ],
+  "sourceFile": "funnel-stage-gate-packed-idea-units.jsx",
+  "publication": {
+    "runId": "20261210T203835807Z-709ded5c56af",
+    "reviewId": "20261210T204229693Z-f44c0914f7fe",
+    "draftSha256": "105ce21ac05c0da2b485673551f1f93af6001ecbb7808813b2f5941f54b6bdde",
+    "fontId": "inter"
+  }
+}

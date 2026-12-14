@@ -1,0 +1,102 @@
+{
+  "title": "Customer retention by signup month",
+  "subtext": "Illustrative share of each month's new customers still active",
+  "periods": [
+    "Month 0",
+    "Month 1",
+    "Month 2",
+    "Month 3",
+    "Month 4",
+    "Month 5",
+    "Month 6",
+    "Month 7"
+  ],
+  "countLabel": "Signups",
+  "averageLabel": "Weighted average",
+  "cohorts": [
+    {
+      "name": "Jan 2026",
+      "count": 1240,
+      "values": [
+        1240,
+        769,
+        632,
+        570,
+        533,
+        508,
+        496,
+        484
+      ]
+    },
+    {
+      "name": "Feb 2026",
+      "count": 1385,
+      "values": [
+        1385,
+        886,
+        734,
+        665,
+        623,
+        596,
+        582
+      ]
+    },
+    {
+      "name": "Mar 2026",
+      "count": 1512,
+      "values": [
+        1512,
+        998,
+        847,
+        756,
+        711,
+        680
+      ]
+    },
+    {
+      "name": "Apr 2026",
+      "count": 1468,
+      "values": [
+        1468,
+        954,
+        807,
+        734,
+        690
+      ]
+    },
+    {
+      "name": "May 2026",
+      "count": 1630,
+      "values": [
+        1630,
+        1125,
+        962,
+        880
+      ]
+    },
+    {
+      "name": "Jun 2026",
+      "count": 1702,
+      "values": [
+        1702,
+        1208,
+        1038
+      ]
+    },
+    {
+      "name": "Jul 2026",
+      "count": 1815,
+      "values": [
+        1815,
+        1325
+      ]
+    },
+    {
+      "name": "Aug 2026",
+      "count": 1904,
+      "values": [
+        1904
+      ]
+    }
+  ]
+}

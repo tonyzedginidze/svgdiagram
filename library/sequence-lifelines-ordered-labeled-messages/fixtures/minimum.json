@@ -1,0 +1,27 @@
+{
+  "participants": [
+    {
+      "id": "a",
+      "label": "A",
+      "icon": "tabler:device-laptop"
+    },
+    {
+      "id": "b",
+      "label": "B",
+      "icon": "tabler:server"
+    }
+  ],
+  "messages": [
+    {
+      "from": "a",
+      "to": "b",
+      "label": "X"
+    },
+    {
+      "from": "b",
+      "to": "a",
+      "label": "Y",
+      "kind": "reply"
+    }
+  ]
+}

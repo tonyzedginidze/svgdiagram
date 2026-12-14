@@ -1,0 +1,45 @@
+{
+  "title": "Data platform maturity, 2025 to 2027 plan with the team responsible for delivery",
+  "subtext": "Thirty-two months from hand-built reports to embedded intelligence implementation with the team responsible for delivery",
+  "valueLabel": "International maturity score",
+  "unit": "Current",
+  "durationUnit": "months",
+  "stages": [
+    {
+      "title": "Scheduled ad hoc reporting",
+      "description": "Spreadsheets and check the results against the previous reporting period",
+      "duration": 3,
+      "value": 1.2
+    },
+    {
+      "title": "Regional central warehouse",
+      "description": "Nightly plan and check the results against the previous reporting period",
+      "duration": 5,
+      "value": 2.1
+    },
+    {
+      "title": "Core self-serve dashboards",
+      "description": "Every review and check the results against the previous reporting period",
+      "duration": 6,
+      "value": 2.9
+    },
+    {
+      "title": "Governed data products run",
+      "description": "Organization-wide owned datasets with contracts, quality checks and SLAs",
+      "duration": 8,
+      "value": 3.8
+    },
+    {
+      "title": "Core embedded intelligence",
+      "description": "International forecasts and alerts built into everyday product workflows",
+      "duration": 10,
+      "value": 4.6
+    },
+    {
+      "title": "Operating ad hoc reporting",
+      "description": "Spreadsheets baseline before presenting the result to the steering group",
+      "duration": 12,
+      "value": 5
+    }
+  ]
+}

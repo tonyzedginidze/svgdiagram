@@ -1,0 +1,17 @@
+{
+  "id": "infrastructure-rack-row-device-fronts",
+  "title": "Infrastructure capacity · row of projected rack cabinets · numbered rails · device fronts at exact rack units · blanking plates per free unit · power against budget",
+  "description": "Two to four equipment cabinets stand side by side as projected solids with frame, side panel, top cap and plinth. Each cabinet's numbered front rails carry its installed devices at their exact rack units, every device a protruding front panel crafted for its kind (drive bays, disk carriers, port rows, keystones, outlets) and coloured by kind, while every free unit holds its own flush blanking plate. Under each cabinet sit its derived free units, its largest contiguous gap and its summed planning load against its power budget on one shared scale.",
+  "usageNote": "Use to compare where new equipment fits across a row of server cabinets, network closets, lab racks or edge sites: free rack units, contiguous space and power headroom side by side. Needs two to four racks with usable height (12 to 48 U) and a power budget in watts, and devices with kind, lowest rack unit, height in whole units and declared watts. Not for a single rack's equipment list, floor plans, cabling or anything other than rack-mounted equipment.",
+  "categories": [
+    "architecture",
+    "comparison"
+  ],
+  "sourceFile": "infrastructure-rack-row-device-fronts.jsx",
+  "publication": {
+    "runId": "20261212T101057584Z-5785cd8dc787",
+    "reviewId": "20261212T101321688Z-2ec6cbee5fd4",
+    "draftSha256": "f1c26461a6ab22fd688e4b0bc406aa027c0984eff94b0af12a38727953e78a75",
+    "fontId": "inter"
+  }
+}

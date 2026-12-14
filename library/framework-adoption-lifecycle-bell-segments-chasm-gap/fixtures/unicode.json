@@ -1,0 +1,31 @@
+{
+  "title": "Crossing the chasm for our analytics platform",
+  "subtext": "Where we stand and what each segment needs next",
+  "segments": [
+    {
+      "description": "Équipes Zürich et Łódź",
+      "name": "Pionniers"
+    },
+    {
+      "description": "Équipes Zürich et Łódź",
+      "name": "Précurseurs"
+    },
+    {
+      "description": "Équipes Zürich et Łódź",
+      "name": "Majorité initiale"
+    },
+    {
+      "description": "Équipes Zürich et Łódź",
+      "name": "Majorité tardive"
+    },
+    {
+      "description": "Équipes Zürich et Łódź",
+      "name": "Retardataires"
+    }
+  ],
+  "chasm": "Références établies",
+  "highlight": {
+    "segment": 2,
+    "label": "Déploiement à İzmir"
+  }
+}

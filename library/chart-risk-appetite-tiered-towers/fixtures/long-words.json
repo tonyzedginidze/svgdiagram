@@ -1,0 +1,44 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "exposureLabel": "Kredit-Risiken/Ausfall-Werte",
+  "prefix": "$",
+  "suffix": "M",
+  "risks": [
+    {
+      "label": "Kunden-Serviceportal",
+      "appetite": 40,
+      "tolerance": 60,
+      "capacity": 90,
+      "exposure": 34
+    },
+    {
+      "label": "Auftrags-Abwicklung",
+      "appetite": 25,
+      "tolerance": 40,
+      "capacity": 60,
+      "exposure": 46
+    },
+    {
+      "label": "Vertrags-Verwaltung",
+      "appetite": 15,
+      "tolerance": 25,
+      "capacity": 40,
+      "exposure": 21
+    },
+    {
+      "label": "Lieferanten-Portal",
+      "appetite": 30,
+      "tolerance": 45,
+      "capacity": 70,
+      "exposure": 28
+    },
+    {
+      "label": "Planungs-Dashboard",
+      "appetite": 10,
+      "tolerance": 18,
+      "capacity": 30,
+      "exposure": 27
+    }
+  ]
+}

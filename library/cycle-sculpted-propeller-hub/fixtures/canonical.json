@@ -1,0 +1,45 @@
+{
+  "title": "Continuous improvement operating cycle (illustrative)",
+  "subtext": "Seven recurring phases driving product reliability and customer outcomes",
+  "hub": {
+    "label": "Quality Core",
+    "icon": "tabler:award"
+  },
+  "stages": [
+    {
+      "label": "Align",
+      "description": "Confirm quarterly reliability targets and shared ownership.",
+      "icon": "tabler:flag"
+    },
+    {
+      "label": "Measure",
+      "description": "Track latency, error budgets, and user friction continuously.",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "label": "Diagnose",
+      "description": "Isolate root causes behind top regressions and incidents.",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Design",
+      "description": "Scope resilient fixes and guardrails with clear acceptance criteria.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Build",
+      "description": "Implement changes behind feature flags with automated tests.",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Verify",
+      "description": "Validate canary metrics before rolling out to all regions.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Learn",
+      "description": "Share post-release insights and update team runbooks.",
+      "icon": "tabler:users-group"
+    }
+  ]
+}

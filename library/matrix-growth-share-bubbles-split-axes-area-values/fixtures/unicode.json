@@ -1,0 +1,54 @@
+{
+  "title": "Portefeuille régional : part de marché et croissance",
+  "subtext": "Surface des bulles : chiffre d’affaires annuel",
+  "xAxis": {
+    "label": "Part de marché relative",
+    "unit": "×"
+  },
+  "yAxis": {
+    "label": "Croissance du marché",
+    "unit": "%"
+  },
+  "xSplit": 1,
+  "ySplit": 8,
+  "quadrants": [
+    "Dilemmes à Łódź",
+    "Vedettes à Zürich",
+    "Poids morts à İzmir",
+    "Vaches à lait à Ærø"
+  ],
+  "valueLabel": "Chiffre d’affaires",
+  "suffix": "M€",
+  "nodes": [
+    {
+      "label": "Zürich Süd",
+      "x": 1.5,
+      "y": 14,
+      "value": 260
+    },
+    {
+      "label": "Łódź Śródmieście",
+      "x": 0.5,
+      "y": 12,
+      "value": 80
+    },
+    {
+      "label": "İzmir Karşıyaka",
+      "x": 0.4,
+      "y": 3,
+      "value": 40
+    },
+    {
+      "label": "Ærøskøbing",
+      "x": 2.1,
+      "y": 5,
+      "value": 310
+    },
+    {
+      "label": "Göteborg Hisingen",
+      "x": 1.1,
+      "y": 2,
+      "value": 150
+    }
+  ]
+}

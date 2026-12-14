@@ -1,0 +1,21 @@
+{
+  "title": "Three moments that shaped the service",
+  "subtext": "Illustrative milestones \u00b7 spacing is schematic",
+  "milestones": [
+    {
+      "date": "2024-03-12",
+      "title": "First pilot",
+      "description": "One neighbourhood, one small team"
+    },
+    {
+      "date": "2025-06-18",
+      "title": "Wider access",
+      "description": "Open to every local household"
+    },
+    {
+      "date": "2026-09-08",
+      "title": "Shared ownership",
+      "description": "Residents help set the next priorities"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Progress across three launch goals",
+  "subtext": "Illustrative workstream update",
+  "rows": [
+    { "title": "Platform", "value": 94 },
+    { "title": "Enablement", "value": 78 },
+    { "title": "Support", "value": 52 }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Brückenbau in Zürich, Łódź und İzmir",
+  "subtext": "Étapes du projet · été 2026",
+  "steps": [
+    {
+      "title": "Planung in Zürich",
+      "description": "Statik und Genehmigung mit Ingenieurin Müller abgestimmt."
+    },
+    {
+      "title": "Stal z Łodzi",
+      "description": "Träger aus Łódź, geprüft in Kraków und Gdańsk."
+    },
+    {
+      "title": "Montage à İzmir",
+      "description": "Pose des câbles, contrôle qualité par l'équipe d'Égée."
+    },
+    {
+      "title": "Übergabe",
+      "description": "Abnahme und Eröffnung, gefeiert in Zürich und Genève."
+    }
+  ]
+}

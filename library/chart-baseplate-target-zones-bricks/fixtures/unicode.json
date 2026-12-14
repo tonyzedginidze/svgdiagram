@@ -1,0 +1,28 @@
+{
+  "title": "Sprint 42 capacity against the target mix à Zürich",
+  "subtext": "Illustrative plan for one product team à Łódź",
+  "capacityLabel": "Sprint 42 capacity à İzmir",
+  "unit": "1 story point à Québec",
+  "parts": [
+    {
+      "label": "Features à Genève",
+      "plannedCount": 48,
+      "actualCount": 58
+    },
+    {
+      "label": "Tech debt à Liège",
+      "plannedCount": 19,
+      "actualCount": 12
+    },
+    {
+      "label": "Bugs à Malmö",
+      "plannedCount": 14,
+      "actualCount": 14
+    },
+    {
+      "label": "Équipe à Bogotá",
+      "plannedCount": 15,
+      "actualCount": 0
+    }
+  ]
+}

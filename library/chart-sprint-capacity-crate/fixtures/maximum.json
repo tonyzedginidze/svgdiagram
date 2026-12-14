@@ -1,0 +1,118 @@
+{
+  "title": "Sprint 24: what the checkout team can commit",
+  "subtext": "Ten working days, stories in priority order with estimates in person-days",
+  "unit": "working days",
+  "capacity": 10,
+  "members": [
+    {
+      "name": "Priya Srinivasan",
+      "unavailable": 0
+    },
+    {
+      "name": "Marco Valenzuela",
+      "unavailable": 1
+    },
+    {
+      "name": "Aiko Higashiyama",
+      "unavailable": 2
+    },
+    {
+      "name": "Samuel Henderson",
+      "unavailable": 3
+    },
+    {
+      "name": "Lena Kristiansen",
+      "unavailable": 3
+    },
+    {
+      "name": "Rebecca Morrison",
+      "unavailable": 3
+    }
+  ],
+  "commitments": [
+    {
+      "label": "New checkout API release",
+      "owner": "Priya Srinivasan",
+      "value": 10
+    },
+    {
+      "label": "Payment retry scheduling",
+      "owner": "Marco Valenzuela",
+      "value": 3
+    },
+    {
+      "label": "Refund flow design tests",
+      "owner": "Aiko Higashiyama",
+      "value": 3
+    },
+    {
+      "label": "New fraud rule estimates",
+      "owner": "Samuel Henderson",
+      "value": 3
+    },
+    {
+      "label": "Receipt email templates",
+      "owner": "Lena Kristiansen",
+      "value": 3
+    },
+    {
+      "label": "Secure card vault update",
+      "owner": "Rebecca Morrison",
+      "value": 3
+    },
+    {
+      "label": "Order history navigation",
+      "owner": "Priya Srinivasan",
+      "value": 3
+    },
+    {
+      "label": "Tax report export tests",
+      "owner": "Marco Valenzuela",
+      "value": 3
+    },
+    {
+      "label": "Postal address lookup",
+      "owner": "Aiko Higashiyama",
+      "value": 3
+    },
+    {
+      "label": "Discount code validation",
+      "owner": "Samuel Henderson",
+      "value": 3
+    },
+    {
+      "label": "Gift card balance lookup",
+      "owner": "Lena Kristiansen",
+      "value": 3
+    },
+    {
+      "label": "Webhooks migration tests",
+      "owner": "Rebecca Morrison",
+      "value": 3
+    },
+    {
+      "label": "Dark theme accessibility",
+      "owner": "Priya Srinivasan",
+      "value": 3
+    },
+    {
+      "label": "Checkout API usage logs",
+      "owner": "Marco Valenzuela",
+      "value": 3
+    },
+    {
+      "label": "Failed payment reporting",
+      "owner": "Aiko Higashiyama",
+      "value": 3
+    },
+    {
+      "label": "Refund flow status check",
+      "owner": "Samuel Henderson",
+      "value": 3
+    }
+  ],
+  "capacityLabel": "Shared team capacity",
+  "unavailableLabel": "Planned staff leave",
+  "remainingLabel": "Unassigned work days",
+  "missedLabel": "Work beyond capacity"
+}

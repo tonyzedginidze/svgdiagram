@@ -1,0 +1,22 @@
+{
+  "title": "Fiktive Kompetenzprofile",
+  "categories": [
+    "Qualitätssicherung",
+    "Softwareentwicklung",
+    "Dokumentenverwaltung",
+    "Berechtigungsprüfung"
+  ],
+  "scoreMax": 5,
+  "series": [
+    {
+      "name": "Dokumentenverantwortliche",
+      "values": [
+        4,
+        3,
+        5,
+        2
+      ]
+    }
+  ],
+  "subtext": "Illustrative Beispieldaten zur Dokumentenverwaltung und Berechtigungsprüfung"
+}

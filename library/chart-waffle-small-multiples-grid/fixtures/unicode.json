@@ -1,0 +1,26 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "metrics": [
+    {
+      "label": "Équipe de Zürich",
+      "description": "L’équipe de Zürich vérifie les résultats.",
+      "count": 20
+    },
+    {
+      "label": "Équipe de Łódź",
+      "description": "L’équipe de Łódź vérifie les résultats.",
+      "count": 67
+    },
+    {
+      "label": "Équipe de İzmir",
+      "description": "L’équipe de İzmir vérifie les résultats.",
+      "count": 77
+    },
+    {
+      "label": "Équipe de Montréal",
+      "description": "L’équipe de Montréal vérifie les résultats.",
+      "count": 54
+    }
+  ]
+}

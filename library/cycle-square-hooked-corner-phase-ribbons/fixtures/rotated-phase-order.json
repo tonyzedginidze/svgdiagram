@@ -1,0 +1,21 @@
+{
+  "center": "Editorial learning",
+  "stages": [
+    {
+      "title": "Share",
+      "description": "Put the story where the right readers find it."
+    },
+    {
+      "title": "Learn",
+      "description": "Use reader questions to shape the next plan."
+    },
+    {
+      "title": "Plan",
+      "description": "Choose the reader questions worth answering."
+    },
+    {
+      "title": "Create",
+      "description": "Develop a clear story with useful evidence."
+    }
+  ]
+}

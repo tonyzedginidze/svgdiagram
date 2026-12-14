@@ -1,0 +1,21 @@
+{
+  "title": "Zürich, Łódź und İzmir",
+  "subtext": "Équipe régionale · été 2026",
+  "stats": [
+    {
+      "icon": "tabler:chart-bar",
+      "value": "€12,400",
+      "label": "Umsätze in Zürich"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "value": "38 µs",
+      "label": "Réponse médiane"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "value": "−3.2%",
+      "label": "Veränderung gegenüber Vorjahr"
+    }
+  ]
+}

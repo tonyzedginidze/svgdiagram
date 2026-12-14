@@ -1,0 +1,16 @@
+{
+  "id": "chart-isometric-ring-sector-crown-exact-heights-round-plinth",
+  "title": "Chart · isometric crown of ring sectors · exact heights from one zero · round plinth · rim labels",
+  "description": "Six to twelve equal-angle ring sectors stand edge to edge as one crown on a round plinth, the first at the back and the rest clockwise in supplied order, each sector's height exactly proportional to its value from the plinth's shared zero. Every sector's exact value and category label sit upright just outside the rim in front of it, and a caption in the ring's hole names the measure and the height encoding.",
+  "usageNote": "Use for one nonnegative measure across a repeating cycle when the shape of the whole cycle matters and a solid presentation look suits the slide: monthly bookings or sales, footfall by hour band, support tickets or orders by weekday. Values share one unit and may be zero. Not for negative values, shares of one total, fewer than six or more than twelve categories, non-cyclic categories, or precise comparison of close values.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-isometric-ring-sector-crown-exact-heights-round-plinth.jsx",
+  "publication": {
+    "runId": "20261017T153206815Z-f4793fc9ccd7",
+    "reviewId": "20261017T155855697Z-7d9d1f30ff1f",
+    "draftSha256": "f121f93cc0c677f2677750a7964215081318a9e0c9a80b430bcbc1e6aa913326",
+    "fontId": "inter"
+  }
+}

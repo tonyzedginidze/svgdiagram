@@ -1,0 +1,23 @@
+{
+  "title": "Évolution des adhésions",
+  "subtext": "Données fictives au fil des mois",
+  "suffix": "adhérents",
+  "bars": [
+    {
+      "label": "Février",
+      "value": 100
+    },
+    {
+      "label": "März",
+      "value": 150
+    },
+    {
+      "label": "Avril",
+      "value": 200
+    },
+    {
+      "label": "Mai",
+      "value": 250
+    }
+  ]
+}

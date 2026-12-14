@@ -1,0 +1,38 @@
+{
+  "center": "Community learning teams",
+  "description": "Gather evidence to guide the next discussion",
+  "loops": [
+    {
+      "id": "delivery-routine",
+      "label": "Community learning teams"
+    },
+    {
+      "id": "research-routine",
+      "label": "Independent study groups"
+    }
+  ],
+  "stages": [
+    {
+      "loop": "delivery-routine",
+      "title": "Gather useful evidence",
+      "description": "Gather evidence from practical tests"
+    },
+    {
+      "loop": "delivery-routine",
+      "title": "Consider every request",
+      "description": "Check the evidence before proceeding"
+    },
+    {
+      "loop": "research-routine",
+      "title": "Discuss the next steps",
+      "description": "Present the results to all reviewers"
+    },
+    {
+      "loop": "research-routine",
+      "title": "Prepare a clear answer",
+      "description": "Explore useful options with everyone"
+    }
+  ],
+  "title": "Our complete view of the activities and relationships guiding our next decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps"
+}

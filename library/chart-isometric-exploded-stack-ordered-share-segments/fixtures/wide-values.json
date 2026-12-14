@@ -1,0 +1,32 @@
+{
+  "title": "Illustrative values with full decimal precision",
+  "subtext": "Fictional reporting averages; each supplied value retains its own precision",
+  "prefix": "USD",
+  "totalLabel": "Retail price",
+  "segments": [
+    {
+      "label": "Materials",
+      "value": 3.888888853888889
+    },
+    {
+      "label": "Manufacturing",
+      "value": 1.7530864039753085
+    },
+    {
+      "label": "Freight and duties",
+      "value": 1.0246913488024691
+    },
+    {
+      "label": "Brand overhead",
+      "value": 2.7160493582716048
+    },
+    {
+      "label": "Brand margin",
+      "value": 2.2716049178271605
+    },
+    {
+      "label": "Retailer margin",
+      "value": 4.27160489982716
+    }
+  ]
+}

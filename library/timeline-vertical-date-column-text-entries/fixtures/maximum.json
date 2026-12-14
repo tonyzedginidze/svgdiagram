@@ -1,0 +1,46 @@
+{
+  "title": "Field app program for fiscal 2026, from the first discovery interviews to retros",
+  "subtext": "Eight milestones for the offline field app, across product, design, engineering, security, and customer support in 2026.",
+  "entries": [
+    {
+      "title": "Discovery interviews with forty field engineers.",
+      "description": "Twenty interviews with field teams about offline work, the tools they rely on, and the moments when the signal cuts out.",
+      "date": "January 5 – 16, 2026"
+    },
+    {
+      "title": "Design sprint with a clickable offline prototype",
+      "description": "A prototype of offline sync, tested with five customers over two days at a depot, with notes on every step they skipped.",
+      "date": "February 2 – 6, 2026"
+    },
+    {
+      "title": "Architecture review of the sync and storage APIs",
+      "description": "Sync service design, conflict rules, and storage limits agreed with the platform team and written up as a decision note.",
+      "date": "February 16 – 27 '26"
+    },
+    {
+      "title": "Private beta with three hundred pilot site users",
+      "description": "Three hundred users on iOS and Android, with crash reports, in-app feedback prompts, and weekly calls with pilot groups.",
+      "date": "Mar 2 – Apr 24, 2026"
+    },
+    {
+      "title": "External security review and fixes for findings.",
+      "description": "An external penetration test of the app and the sync API, with fixes for every finding before the build went for review.",
+      "date": "May 4 – May 15, 2026"
+    },
+    {
+      "title": "Store submission and reviews by Apple and Google",
+      "description": "Both stores reviewed the build, all the privacy labels, and the screenshots within one week, with a single resubmission.",
+      "date": "May 18 – May 22 2026"
+    },
+    {
+      "title": "Public launch with customer emails and a webinar",
+      "description": "Released in both stores, with a launch email to all customers, a blog post, and a short video for all the field leaders.",
+      "date": "June 1 – June 3 2026"
+    },
+    {
+      "title": "First retrospective on adoption and app ratings.",
+      "description": "Adoption, store ratings, and support tickets from month one, reviewed with every squad, with goals for the next quarter.",
+      "date": "July 6 – July 10 '26"
+    }
+  ]
+}

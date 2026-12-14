@@ -1,0 +1,29 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "unit": "visitors",
+  "lostLabel": "Kundenbetreuung",
+  "markValue": 100,
+  "stages": [
+    {
+      "title": "Betriebsplanung",
+      "value": 2200
+    },
+    {
+      "title": "Qualitätskontrolle",
+      "value": 1400
+    },
+    {
+      "title": "Anwendungsanalyse",
+      "value": 800
+    },
+    {
+      "title": "Kundenbetreuung",
+      "value": 500
+    },
+    {
+      "title": "Zugriffsplanung",
+      "value": 300
+    }
+  ]
+}

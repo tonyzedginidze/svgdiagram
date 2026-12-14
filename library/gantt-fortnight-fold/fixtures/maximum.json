@@ -1,0 +1,36 @@
+{
+  "title": "Illustrative fourteen-day schedule for a mini documentary and its release teaser",
+  "subtext": "Two seven-day panels show the same task order. A task crossing the fold keeps its lane at the start of the second panel.",
+  "tasks": [
+    {
+      "label": "Select alternate locations",
+      "start": 1,
+      "end": 3
+    },
+    {
+      "label": "Prepare the equipment list",
+      "start": 2,
+      "end": 5
+    },
+    {
+      "label": "Schedule founder interview",
+      "start": 5,
+      "end": 8
+    },
+    {
+      "label": "Approve campaign headlines",
+      "start": 7,
+      "end": 7
+    },
+    {
+      "label": "Edit and color the footage",
+      "start": 8,
+      "end": 11
+    },
+    {
+      "label": "Publish the product teaser",
+      "start": 14,
+      "end": 14
+    }
+  ]
+}

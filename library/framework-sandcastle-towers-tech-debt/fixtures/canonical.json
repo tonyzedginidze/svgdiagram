@@ -1,0 +1,13 @@
+{
+  "title": "A product built on sand",
+  "subtext": "How much of each platform component still stands after years of deferred fixes",
+  "valueLabel": "Code health",
+  "referenceLine": { "value": 40, "label": "Rebuild line" },
+  "components": [
+    { "label": "Checkout", "standingPercent": 82 },
+    { "label": "Search index", "standingPercent": 64 },
+    { "label": "Billing engine", "standingPercent": 31 },
+    { "label": "Mobile app", "standingPercent": 57 },
+    { "label": "Legacy reports", "standingPercent": 18 }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Gliederung der Digitalisierungsstrategie",
+  "subjectLabel": "Unternehmensziel",
+  "subject": {
+    "title": "Verwaltungsdigitalisierung",
+    "description": "Bürgerdienstleistungsportal/Antragsverfahren",
+    "icon": "tabler:building-bank"
+  },
+  "groups": [
+    {
+      "id": "infrastruktur",
+      "name": "Netzwerkmodernisierung",
+      "description": "Rechenzentrumskonsolidierung",
+      "icon": "tabler:server"
+    },
+    {
+      "id": "qualifizierung",
+      "name": "Mitarbeiterqualifizierung",
+      "description": "Weiterbildungsverpflichtungen",
+      "icon": "tabler:school"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "migration",
+      "group": "infrastruktur",
+      "title": "Datenbankmigration",
+      "description": "Altanwendungsablösungsplanung"
+    },
+    {
+      "id": "schulung",
+      "group": "qualifizierung",
+      "title": "Führungskräfteschulung",
+      "description": "Veränderungsmanagementmethoden"
+    },
+    {
+      "id": "lernplattform",
+      "group": "qualifizierung",
+      "title": "Lernplattformeinführung",
+      "description": "lernen.example/digitalisierung"
+    }
+  ]
+}

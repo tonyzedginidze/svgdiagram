@@ -1,0 +1,20 @@
+{
+  "title": "Programme fictif à Zürich",
+  "phases": [
+    {
+      "name": "Évaluation",
+      "description": "Évaluer les besoins de l’équipe.",
+      "date": "Fév"
+    },
+    {
+      "name": "Préparation",
+      "description": "Préparer les équipements nécessaires.",
+      "date": "März"
+    },
+    {
+      "name": "Déploiement",
+      "description": "Déployer le service à Łódź.",
+      "date": "Avril"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "left": {
+    "name": "Kundenbestandsverwaltung",
+    "nodes": [
+      "Jahresabschlussprüfung",
+      "Instandhaltungsplanung",
+      "Lieferkettenmanagement",
+      "Entscheidungsgrundlage",
+      "Betriebsmittelplanung"
+    ]
+  },
+  "right": {
+    "name": "Deckungsbeitragsrechnung",
+    "nodes": [
+      "Anwenderdokumentation",
+      "Vermögensaufstellung",
+      "Kostenträgerrechnung",
+      "Prozessdokumentation",
+      "Kundenbedarfsanalyse",
+      "Leistungsbeurteilung"
+    ]
+  },
+  "edges": [
+    {
+      "from": "Jahresabschlussprüfung",
+      "to": "Prozessdokumentation"
+    },
+    {
+      "from": "Jahresabschlussprüfung",
+      "to": "Kostenträgerrechnung"
+    },
+    {
+      "from": "Jahresabschlussprüfung",
+      "to": "Leistungsbeurteilung"
+    },
+    {
+      "from": "Instandhaltungsplanung",
+      "to": "Kundenbedarfsanalyse"
+    },
+    {
+      "from": "Instandhaltungsplanung",
+      "to": "Vermögensaufstellung"
+    },
+    {
+      "from": "Lieferkettenmanagement",
+      "to": "Vermögensaufstellung"
+    },
+    {
+      "from": "Lieferkettenmanagement",
+      "to": "Anwenderdokumentation"
+    },
+    {
+      "from": "Lieferkettenmanagement",
+      "to": "Leistungsbeurteilung"
+    },
+    {
+      "from": "Entscheidungsgrundlage",
+      "to": "Anwenderdokumentation"
+    },
+    {
+      "from": "Entscheidungsgrundlage",
+      "to": "Kostenträgerrechnung"
+    },
+    {
+      "from": "Betriebsmittelplanung",
+      "to": "Anwenderdokumentation"
+    },
+    {
+      "from": "Betriebsmittelplanung",
+      "to": "Prozessdokumentation"
+    },
+    {
+      "from": "Betriebsmittelplanung",
+      "to": "Vermögensaufstellung"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Why the March 14 checkout outage happened",
+  "subtext": "Release pipeline stages, with the one that failed",
+  "stages": [
+    { "title": "Code review", "description": "Two engineers approved the payment retry change" },
+    { "title": "Automated tests", "description": "Unit and contract suites passed in 14 minutes" },
+    { "title": "Canary rollout", "description": "Change reached 5% of checkout traffic for one hour" },
+    { "title": "Alerting", "description": "Error-rate alerts route to the on-call payments engineer" },
+    { "title": "Rollback", "description": "One command restores the previous release" }
+  ],
+  "focus": "Alerting",
+  "failure": "The alert threshold was set per region, so a 9% global error rate never paged anyone"
+}

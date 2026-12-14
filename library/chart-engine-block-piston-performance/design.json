@@ -1,0 +1,17 @@
+{
+  "id": "chart-engine-block-piston-performance",
+  "title": "Chart · cutaway inline engine block · piston crown height per bore on one % of target scale · etched target and misfire lines · lit or unlit spark plugs",
+  "description": "A projected inline engine block cut open on the plane through its bores, one bore per unit in the supplied order, with real wall thickness, a cylinder head, head bolts and a spark plug over each bore. Each bore holds a round piston with rings and a connecting rod, its crown standing at the unit's percentage of target on one shared 0–120% scale. A solid target line at 100% and a dashed misfire line at the supplied threshold are etched across every web and around the back of every bore; units at or below the misfire line have an amber piston and no spark, the rest show a spark under their plug. Each unit's name, percentage and a short note sit beneath its bore, with the scale at the left and a key below.",
+  "usageNote": "Use for three to eight units measured against their own target on one percentage scale, with a supplied cut-off that separates performing from underperforming units: business units against plan, sales regions against quota, product lines against forecast, plants against output targets, teams against goals. Not for absolute amounts, values above 120% of target, negative values, time series or units without a common target basis.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-engine-block-piston-performance.jsx",
+  "publication": {
+    "runId": "20261210T202515186Z-fcddca5fba37",
+    "reviewId": "20261210T202759731Z-032269f02778",
+    "draftSha256": "6912d7c731f6b9eaa66779b236cf3c4cbf1c967bebd934d14111153a2d27a5df",
+    "fontId": "inter"
+  }
+}

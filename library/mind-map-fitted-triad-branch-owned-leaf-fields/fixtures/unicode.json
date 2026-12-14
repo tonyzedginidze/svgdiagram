@@ -1,0 +1,26 @@
+{
+  "topic": "Projet pédagogique",
+  "branches": [
+    {
+      "title": "Étudier",
+      "points": [
+        "Échanges entre équipes",
+        "Idées des adhérents"
+      ]
+    },
+    {
+      "title": "Préparer",
+      "points": [
+        "Ressources partagées",
+        "Créativité collective"
+      ]
+    },
+    {
+      "title": "Évaluer",
+      "points": [
+        "Résultats observés",
+        "Révisions proposées"
+      ]
+    }
+  ]
+}

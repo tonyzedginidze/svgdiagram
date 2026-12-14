@@ -1,0 +1,41 @@
+{
+  "title": "Betriebskostenübersicht",
+  "subtext": "Illustrative Quartalskosten für Verwaltungsaufgaben",
+  "columns": [
+    {
+      "label": "Verwaltungszweig",
+      "kind": "text"
+    },
+    {
+      "label": "Verantwortlicher",
+      "kind": "text"
+    },
+    {
+      "label": "Quartalskosten",
+      "kind": "number"
+    }
+  ],
+  "rows": [
+    {
+      "values": [
+        "Benutzerkontenverwaltung",
+        "Personalverwaltung",
+        "12.480,00 EUR"
+      ]
+    },
+    {
+      "values": [
+        "Berechtigungsverwaltung",
+        "Systemadministration",
+        "8.250,00 EUR"
+      ]
+    },
+    {
+      "values": [
+        "Datenschutzkoordination",
+        "Datenschutzbeauftragter",
+        "6.400,00 EUR"
+      ]
+    }
+  ]
+}

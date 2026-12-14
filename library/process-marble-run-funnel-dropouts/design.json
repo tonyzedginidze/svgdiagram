@@ -1,0 +1,18 @@
+{
+  "id": "process-marble-run-funnel-dropouts",
+  "title": "Funnel · wall-mounted marble run · zig-zag sloped tracks, one per stage · one marble per counted unit queued at each stage gate · side chute into a tray holding the units lost at each turn · stage counts and conversion on the board",
+  "description": "A wooden marble run seen at a slight angle: a backboard on a plinth carries three to six sloped tracks that zig-zag down from the top, one per stage in order. Each track holds exactly one marble per counted unit, queued against a gate at its low end. At every turn a chute runs off the track's low end into a wooden tray beside the tracks that holds exactly the units lost before the next stage, in the color of the stage they left. Each stage's name, count and derived conversion from the previous stage sit on the board above its queue; each tray's derived loss sits under it, and the plinth states what one marble stands for.",
+  "usageNote": "Use for three to six stages of one cohort with supplied, non-increasing whole counts, where both what passes and what drops out at each step should stay countable: a sign-up or checkout conversion funnel, leads through a sales pipeline, applicants through hiring rounds, proposals through review. One marble stands for a supplied number of units that divides every count, with 1 to 24 marbles per stage. Track length is the same for every stage; only the marbles carry counts. Not for counts that grow, stages without counts, fractional amounts or very large volumes no whole marble value divides.",
+  "categories": [
+    "funnel",
+    "process",
+    "chart"
+  ],
+  "sourceFile": "process-marble-run-funnel-dropouts.jsx",
+  "publication": {
+    "runId": "20261210T203219372Z-228082012ec7",
+    "reviewId": "20261210T203606123Z-194d7771955a",
+    "draftSha256": "e244a96efac2c60406c6d83f2d40e9a02c87c350976013a295c6f7066a9d6d98",
+    "fontId": "inter"
+  }
+}

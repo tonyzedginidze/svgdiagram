@@ -1,0 +1,30 @@
+{
+  "title": "Kundenreise durch die Antragsbearbeitung",
+  "subtext": "Beobachtungen zur Dokumentenverwaltung",
+  "stages": [
+    {
+      "title": "Informationsbeschaffung",
+      "icon": "tabler:search",
+      "action": "Prüft die Teilnahmevoraussetzungen.",
+      "thought": "Welche Zuständigkeitsbereiche bearbeiten meinen Antrag?",
+      "painPoint": "Die Kontaktinformationen fehlen.",
+      "opportunity": "Ansprechpartner im Kundenportal nennen."
+    },
+    {
+      "title": "Dokumentenübermittlung",
+      "icon": "tabler:upload",
+      "action": "Übermittelt den Versicherungsnachweis.",
+      "thought": "Ist meine Dokumentensammlung vollständig?",
+      "painPoint": "Die Dateigrößenbeschränkung ist unklar.",
+      "opportunity": "Übertragungsbedingungen verständlich erklären."
+    },
+    {
+      "title": "Bearbeitungsbestätigung",
+      "icon": "tabler:mail",
+      "action": "Liest die Eingangsbestätigung.",
+      "thought": "Wann beginnt die Vollständigkeitsprüfung?",
+      "painPoint": "Die Bearbeitungsreihenfolge bleibt unklar.",
+      "opportunity": "Verfahrensinformationen im Kundenkonto anzeigen."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "process-ranked-ballot-transfer-trays",
+  "title": "Ranked ballot · transferred unit tokens · final-round trays",
+  "description": "Two sets of projected counting trays show exactly how ballots move after one elimination. The final trays distinguish retained ballots, transfers, and exhausted rankings.",
+  "usageNote": "Use for internal priority, shortlist or committee elections with three named choices, a single unique lowest first-round tally, and the majority rule for continuing ballots.",
+  "categories": [
+    "process",
+    "comparison"
+  ],
+  "sourceFile": "process-ranked-ballot-transfer-trays.jsx",
+  "publication": {
+    "runId": "20261127T230449421Z-c8207ccb72ba",
+    "reviewId": "20261127T232157260Z-a33d568b8cac",
+    "draftSha256": "bfa34fe1752a9e2c0c114e67b2f05194312a8dbeb200ff117dd0272469b27ef7",
+    "fontId": "inter"
+  }
+}

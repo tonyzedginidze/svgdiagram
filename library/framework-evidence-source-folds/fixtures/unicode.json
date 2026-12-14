@@ -1,0 +1,29 @@
+{
+  "title": "Exemple de provenance à Łódź",
+  "subtext": "Les rapports et références sont fictifs.",
+  "evidenceRecords": [
+    {
+      "id": "a",
+      "label": "Étude de Zürich"
+    },
+    {
+      "id": "b",
+      "label": "Rapport à São Paulo"
+    },
+    {
+      "id": "c",
+      "label": "Révision d’Íñigo",
+      "parent": "a"
+    },
+    {
+      "id": "d",
+      "label": "Synthèse d’Émile",
+      "parent": "b"
+    },
+    {
+      "id": "e",
+      "label": "Édition de Guðrún",
+      "parent": "d"
+    }
+  ]
+}

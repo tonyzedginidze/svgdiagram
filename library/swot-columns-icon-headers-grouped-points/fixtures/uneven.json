@@ -1,0 +1,34 @@
+{
+  "strengths": {
+    "points": [
+      "Experienced bakers",
+      "Loyal regular customers",
+      "Flexible seasonal recipes",
+      "Close supplier relationships",
+      "Knowledge of local preferences",
+      "Adaptable small batches"
+    ]
+  },
+  "weaknesses": {
+    "points": [
+      "Small storage area",
+      "Ageing equipment"
+    ]
+  },
+  "opportunities": {
+    "points": [
+      "Office catering partnerships",
+      "Community market events",
+      "Local baking workshops",
+      "Seasonal festival partnerships"
+    ]
+  },
+  "threats": {
+    "points": [
+      "New competing bakeries",
+      "Rising ingredient costs"
+    ]
+  },
+  "title": "Bakery planning with uneven evidence",
+  "subtext": "Internal capabilities and external conditions"
+}

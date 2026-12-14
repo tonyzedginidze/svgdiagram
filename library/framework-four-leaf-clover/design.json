@@ -1,0 +1,17 @@
+{
+  "id": "framework-four-leaf-clover",
+  "title": "Framework · four-leaf clover on a curved stem · shaded heart-shaped leaflets with veins · icon badge on each leaf · optional centered goal hub · flank leaders to side callouts",
+  "description": "A four-leaf clover on a curved, tapering stem over a quiet ground shadow: four heart-shaped leaflets radiate diagonally from a central calyx, clockwise from top-left, each modeled with a base-to-tip gradient, sunlit and shaded fold halves across its midrib, a delicate inner rim highlight, a tapered central vein and branching lateral veins. Each leaflet carries one pillar's circular icon badge inside its widest body, and an optional compact bordered capsule at the center names the shared goal clear of all four badges. A marker on each leaflet's outer flank links by a leader to the pillar's title and description in left and right columns beside the clover.",
+  "usageNote": "Use for exactly four peer pillars that together make a complete or fortunate whole: four keys to durable customer retention, four habits of high-trust engineering teams, four elements of a balanced strategy, four brand or culture values, or four parts of preparedness and opportunity. Leaflets run clockwise from top-left in supplied order and are drawn equally; position implies no rank, sequence or quantity. Not for processes, quantities, hierarchies, comparisons, or counts other than four.",
+  "categories": [
+    "framework",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "framework-four-leaf-clover.jsx",
+  "publication": {
+    "runId": "20261128T161551108Z-0dc303eec28d",
+    "reviewId": "20261128T163427295Z-4e2d42a6fe32",
+    "draftSha256": "b929dd677dd1f6d7b79599a2b5cefab9d6cb9bf1eddbb03188276c3275976b80",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "timeUnit": "h",
+  "horizonLength": 4,
+  "routines": [
+    {
+      "name": "A",
+      "firstDue": 1,
+      "repeatEvery": 1
+    },
+    {
+      "name": "B",
+      "firstDue": 1,
+      "repeatEvery": 1
+    },
+    {
+      "name": "C",
+      "firstDue": 1,
+      "repeatEvery": 1
+    }
+  ]
+}

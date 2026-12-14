@@ -1,0 +1,24 @@
+{
+  "id": "canonical",
+  "parameters": {
+    "title": "Reasons to retain supplied context",
+    "subtext": "An ordered set of explanatory points",
+    "points": [
+      {
+        "title": "Keep the original wording",
+        "description": "Preserve the source meaning when laying out each point."
+      },
+      {
+        "title": "Make the reading order clear"
+      },
+      {
+        "title": "Attach the explanation",
+        "description": "Keep the supplied explanation with the point it describes."
+      },
+      {
+        "title": "Keep the whole list visible",
+        "description": "Measure every row before drawing the surrounding layout."
+      }
+    ]
+  }
+}

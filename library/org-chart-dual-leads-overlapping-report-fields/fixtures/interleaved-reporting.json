@@ -1,0 +1,69 @@
+{
+  "center": "Shared direct-report roles",
+  "people": [
+    {
+      "id": "engineering",
+      "role": "International customer research lead",
+      "icon": "tabler:code",
+      "name": "Christopher Alexander Nelson"
+    },
+    {
+      "id": "product",
+      "role": "International customer research lead",
+      "icon": "tabler:briefcase",
+      "name": "Christopher Alexander Martin"
+    }
+  ],
+  "members": [
+    {
+      "name": "Christopher Alexander Wilson",
+      "role": "International customer research lead",
+      "icon": "tabler:user",
+      "parents": [
+        "engineering"
+      ]
+    },
+    {
+      "name": "Christopher Alexander Taylor",
+      "role": "International customer research lead",
+      "icon": "tabler:user",
+      "parents": [
+        "engineering",
+        "product"
+      ]
+    },
+    {
+      "name": "Christopher Alexander Foster",
+      "role": "International customer research lead",
+      "icon": "tabler:user",
+      "parents": [
+        "product"
+      ]
+    },
+    {
+      "name": "Christopher Alexander Parker",
+      "role": "International customer research lead",
+      "icon": "tabler:user",
+      "parents": [
+        "engineering"
+      ]
+    },
+    {
+      "name": "Christopher Alexander Jordan",
+      "role": "International customer research lead",
+      "icon": "tabler:user",
+      "parents": [
+        "engineering",
+        "product"
+      ]
+    },
+    {
+      "name": "Christopher Alexander Cooper",
+      "role": "International customer research lead",
+      "icon": "tabler:user",
+      "parents": [
+        "product"
+      ]
+    }
+  ]
+}

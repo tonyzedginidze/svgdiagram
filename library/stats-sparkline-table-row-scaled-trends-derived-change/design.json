@@ -1,0 +1,17 @@
+{
+  "id": "stats-sparkline-table-row-scaled-trends-derived-change",
+  "title": "Stats · sparkline table · one row per metric · trend scaled to its own low and high · derived current value and change · optional target",
+  "description": "One aligned table panel with a header row and three to eight metric rows sharing one sequence of four to twelve periods. Each row shows an optional icon with the metric's name and description, an inline trend line scaled to that row's own lowest and highest values with both marked and labeled at its right end, the final period's value, a change pill against the previous period, and, when supplied, a target pill marked met or not met.",
+  "usageNote": "Use for a compact dashboard of several metrics with a short shared history: monthly KPI reviews, product health or support operations metrics, regional or channel sales summaries, board pack scorecards. Change and target colors appear only when a favorable direction is supplied. Each trend has its own scale, so rows show shape and range rather than comparing magnitudes. Not for one headline number, comparing series on one shared axis, metrics measured over different periods, or long histories.",
+  "categories": [
+    "stats",
+    "table"
+  ],
+  "sourceFile": "stats-sparkline-table-row-scaled-trends-derived-change.jsx",
+  "publication": {
+    "runId": "20261017T150545645Z-cbbd3a3e9b80",
+    "reviewId": "20261017T160151461Z-5d9b9f9a8e7a",
+    "draftSha256": "ac0bb30c68bcccceecdb8941ba3459d33a3edeb4755d4e3a9172082c9a8f26a3",
+    "fontId": "inter"
+  }
+}

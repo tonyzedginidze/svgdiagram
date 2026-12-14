@@ -1,0 +1,28 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "nodes": [
+    {
+      "id": "1159151577",
+      "description": "Kundenkommunikation"
+    },
+    {
+      "id": "1159151597",
+      "description": "Unternehmensplanung"
+    },
+    {
+      "id": "1159151541",
+      "description": "Geschäftsentwicklung"
+    }
+  ],
+  "edges": [
+    {
+      "from": "1159151577",
+      "to": "1159151597"
+    },
+    {
+      "from": "1159151577",
+      "to": "1159151541"
+    }
+  ]
+}

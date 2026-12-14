@@ -1,0 +1,72 @@
+{
+  "title": "Changes in user confidence as the organisation introduces new analytics tools",
+  "subtext": "The flags mark significant changes in confidence across each period of training and adoption during the implementation.",
+  "xAxis": {
+    "label": "Experience consolidation"
+  },
+  "yAxis": {
+    "label": "Confidence consolidation"
+  },
+  "stages": [
+    {
+      "title": "Local first login review",
+      "description": "Guided tours make every report look one click away for the pilot",
+      "x": 0,
+      "y": 5
+    },
+    {
+      "title": "Early wins consolidation",
+      "description": "Starter dashboards ship and the team feels it knows it all",
+      "x": 16.666666666666668,
+      "y": 90
+    },
+    {
+      "title": "Enterprise reality check",
+      "description": "Custom models break and data gaps surface everywhere",
+      "x": 33.333333333333336,
+      "y": 16
+    },
+    {
+      "title": "Rebuilding consolidation",
+      "description": "Training sessions and shared templates restore footing",
+      "x": 50,
+      "y": 75
+    },
+    {
+      "title": "Local fluent integration",
+      "description": "Analysts build their own models and review each other's",
+      "x": 66.66666666666667,
+      "y": 10
+    },
+    {
+      "title": "Local expert integration",
+      "description": "Knows the limits well and coaches new joiners after each review.",
+      "x": 83.33333333333333,
+      "y": 85
+    },
+    {
+      "title": "Local experienced report",
+      "description": "Identify the limitations before taking on complex reporting work",
+      "x": 100,
+      "y": 100
+    }
+  ],
+  "phases": [
+    {
+      "title": "Central enthusiasm",
+      "end": 25
+    },
+    {
+      "title": "Local doubt review",
+      "end": 50
+    },
+    {
+      "title": "Independent growth",
+      "end": 75
+    },
+    {
+      "title": "Enterprise mastery",
+      "end": 100
+    }
+  ]
+}

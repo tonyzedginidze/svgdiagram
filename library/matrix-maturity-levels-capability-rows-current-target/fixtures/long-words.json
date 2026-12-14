@@ -1,0 +1,65 @@
+{
+  "title": "Data and analytics maturity",
+  "subtext": "Assessed capability levels and agreed 2027 targets",
+  "levels": [
+    {
+      "name": "Interoperability",
+      "description": "Ad hoc, person-dependent"
+    },
+    {
+      "name": "Responsibilities",
+      "description": "Repeatable within teams"
+    },
+    {
+      "name": "Implementation",
+      "description": "Shared standards and owners"
+    },
+    {
+      "name": "Standardization",
+      "description": "Measured and monitored"
+    },
+    {
+      "name": "Personalization",
+      "description": "Continuously improved"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Cross-functional-review 1",
+      "icon": "tabler:shield-check",
+      "currentLevel": "Responsibilities",
+      "targetLevel": "Standardization"
+    },
+    {
+      "name": "Cross-functional-review 2",
+      "icon": "tabler:circle-check",
+      "currentLevel": "Implementation",
+      "targetLevel": "Standardization"
+    },
+    {
+      "name": "Cross-functional-review 3",
+      "icon": "tabler:chart-bar",
+      "currentLevel": "Standardization",
+      "targetLevel": "Personalization"
+    },
+    {
+      "name": "Cross-functional-review 4",
+      "icon": "tabler:database",
+      "currentLevel": "Implementation",
+      "targetLevel": "Implementation"
+    },
+    {
+      "name": "Cross-functional-review 5",
+      "icon": "tabler:brain",
+      "currentLevel": "Interoperability",
+      "targetLevel": "Implementation"
+    },
+    {
+      "name": "Cross-functional-review 6",
+      "icon": "tabler:school",
+      "currentLevel": "Responsibilities"
+    }
+  ],
+  "currentLabel": "Current level",
+  "targetLabel": "2027 target"
+}

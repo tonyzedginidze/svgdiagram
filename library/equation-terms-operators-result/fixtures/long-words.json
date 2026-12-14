@@ -1,0 +1,24 @@
+{
+  "title": "Jahresverbrauchsmessung",
+  "subtext": "Zählerdifferenz eines Stromzählers ohne Rücksetzung",
+  "terms": [
+    {
+      "label": "Jahresendzählerstand",
+      "icon": "tabler:gauge",
+      "description": "Gesamtablesung zum Jahresende"
+    },
+    {
+      "label": "Jahresanfangszählerstand",
+      "icon": "tabler:gauge",
+      "description": "Gesamtablesung zum Jahresanfang"
+    }
+  ],
+  "operators": [
+    "minus"
+  ],
+  "result": {
+    "label": "Jahresstromverbrauch",
+    "icon": "tabler:bolt",
+    "description": "Stromverbrauch zwischen den Ablesungen"
+  }
+}

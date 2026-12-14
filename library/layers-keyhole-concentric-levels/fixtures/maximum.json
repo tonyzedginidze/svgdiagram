@@ -1,0 +1,31 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Every ring an attacker must pass before reaching the core",
+  "hub": {
+    "label": "Review results by region",
+    "description": "Review operating costs before the team commits its resources",
+    "icon": "tabler:database"
+  },
+  "rings": [
+    {
+      "label": "Review partner readiness",
+      "description": "Review quarterly projections with the customer research team"
+    },
+    {
+      "label": "Review decision criteria",
+      "description": "Track project outcomes before the team commits its resources"
+    },
+    {
+      "label": "Track outcomes by region",
+      "description": "Track product feedback before the team commits its resources"
+    },
+    {
+      "label": "Track the plan by region",
+      "description": "Record operating costs before the team commits its resources"
+    },
+    {
+      "label": "Track milestone evidence",
+      "description": "Record quarterly projections with the customer research team"
+    }
+  ]
+}

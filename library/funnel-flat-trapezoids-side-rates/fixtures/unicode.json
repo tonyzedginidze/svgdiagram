@@ -1,0 +1,25 @@
+{
+  "title": "Bewerbungen für Zürich, Łódź und İzmir",
+  "subtext": "Recrutement été 2026 · équipe Ingénierie",
+  "stages": [
+    {
+      "title": "Bewerbungen eingegangen",
+      "value": "1 280"
+    },
+    {
+      "title": "Vorauswahl bestätigt",
+      "value": "312",
+      "rate": "24 %"
+    },
+    {
+      "title": "Entretiens réalisés",
+      "value": "84",
+      "rate": "27 %"
+    },
+    {
+      "title": "Teklif kabul edildi",
+      "value": "17",
+      "rate": "20 %"
+    }
+  ]
+}

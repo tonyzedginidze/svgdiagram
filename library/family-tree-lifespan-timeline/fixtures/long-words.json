@@ -1,0 +1,33 @@
+{
+  "title": "Illustrative family timeline",
+  "people": [
+    {
+      "id": "a",
+      "name": "Alexandria-Christopherson",
+      "start": 1950,
+      "end": 2020
+    },
+    {
+      "id": "b",
+      "name": "Maximilian-Willoughby",
+      "start": 1952,
+      "aliveThrough": 2022
+    },
+    {
+      "id": "c",
+      "name": "Evangeline-Montgomery",
+      "start": 1980
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a",
+        "b"
+      ],
+      "children": [
+        "c"
+      ]
+    }
+  ]
+}

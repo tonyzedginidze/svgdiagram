@@ -1,0 +1,23 @@
+{
+  "unit": "A",
+  "capacity": 1,
+  "capacityLabel": "B",
+  "remainingLabel": "C",
+  "layers": [
+    {
+      "label": "D",
+      "value": 0,
+      "description": "E"
+    },
+    {
+      "label": "F",
+      "value": 0,
+      "description": "G"
+    },
+    {
+      "label": "H",
+      "value": 0,
+      "description": "I"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Map the work with the team. Review the requirements before choosing a direction.",
+  "subtext": "Review the shared context before choosing a direction. Document the practical requirements using the available evidence.",
+  "center": "Review the customer work",
+  "tracks": [
+    {
+      "name": "Review the constraints"
+    },
+    {
+      "name": "Review the assumptions"
+    }
+  ],
+  "phases": [
+    {
+      "name": "Review the context"
+    },
+    {
+      "name": "Review the options"
+    },
+    {
+      "name": "Review the choices"
+    },
+    {
+      "name": "Review the process"
+    },
+    {
+      "name": "Refine the context"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "label": "Review the customer work"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "label": "Review the service needs"
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "label": "Review the service plans"
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "label": "Review the proposed work"
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "label": "Review the local context"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "label": "Review the local options"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "label": "Review the local choices"
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "label": "Review the local process"
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "label": "Review the current needs"
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "label": "Review the current plans"
+    }
+  ]
+}

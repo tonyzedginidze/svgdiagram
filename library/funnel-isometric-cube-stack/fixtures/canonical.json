@@ -1,0 +1,36 @@
+{
+  "title": "Enterprise sales conversion funnel",
+  "subtext": "Five-stage progression from inbound demand to active annual customer",
+  "center": "Inbound demand",
+  "stages": [
+    {
+      "title": "Lead capture",
+      "description": "Web sign-ups, partner referrals and event inquiries",
+      "icon": "tabler:magnet"
+    },
+    {
+      "title": "Fit qualification",
+      "description": "Confirm use case, budget owner and target timeline",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Solution demo",
+      "description": "Live technical walkthrough on customer workflows",
+      "icon": "tabler:presentation"
+    },
+    {
+      "title": "Proposal review",
+      "description": "Security review, pricing terms and legal redlines",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Contract close",
+      "description": "Executive sign-off and final order execution",
+      "icon": "tabler:award"
+    }
+  ],
+  "outcome": {
+    "title": "Active customer",
+    "description": "Handoff to onboarding with signed annual plan"
+  }
+}

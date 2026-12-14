@@ -1,0 +1,19 @@
+{
+  "title": "Where our revenue's centre of gravity sits",
+  "subtext": "Annual revenue by segment, placed by price tier and customer type",
+  "xAxis": { "label": "Price tier", "low": "Budget", "high": "Premium" },
+  "yAxis": { "label": "Customer type", "low": "Consumer", "high": "Enterprise" },
+  "valueLabel": "Annual revenue",
+  "prefix": "$",
+  "suffix": "M",
+  "weights": [
+    { "label": "Self-serve starter", "value": 6.4, "x": 14, "y": 12 },
+    { "label": "Family plan", "value": 9.8, "x": 38, "y": 22 },
+    { "label": "Pro creators", "value": 7.1, "x": 70, "y": 30 },
+    { "label": "Small business", "value": 12.6, "x": 46, "y": 56 },
+    { "label": "Mid-market suite", "value": 15.2, "x": 72, "y": 70 },
+    { "label": "Enterprise platform", "value": 10.5, "x": 88, "y": 90 },
+    { "label": "Public sector", "value": 3.9, "x": 24, "y": 84 }
+  ],
+  "before": { "label": "2022 centre", "x": 41, "y": 38 }
+}

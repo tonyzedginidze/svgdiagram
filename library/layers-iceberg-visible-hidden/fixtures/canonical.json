@@ -1,0 +1,22 @@
+{
+  "title": "What the dashboard does not show",
+  "subtext": "A visible symptom above three hidden causes; illustrative area",
+  "layers": [
+    {
+      "label": "Missed targets",
+      "description": "What leaders can see"
+    },
+    {
+      "label": "Tracking gaps",
+      "description": "Events never recorded"
+    },
+    {
+      "label": "Fragmented data",
+      "description": "Signals stay in silos"
+    },
+    {
+      "label": "Unclear ownership",
+      "description": "No one closes the loop"
+    }
+  ]
+}

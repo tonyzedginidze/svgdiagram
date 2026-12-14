@@ -1,0 +1,16 @@
+{
+  "bars": [
+    {
+      "label": "Dokumentationsverwaltung",
+      "count": 50
+    },
+    {
+      "label": "Berechtigungsprüfung",
+      "count": 30
+    },
+    {
+      "label": "Qualitätssicherung",
+      "count": 20
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "title": "Telekommunikationsnetz",
+  "nodes": [
+    {
+      "id": "marketing",
+      "label": "Qualitätsmanagement",
+      "group": "Acquisition"
+    },
+    {
+      "id": "trials",
+      "label": "Infrastrukturplanung",
+      "group": "Acquisition"
+    },
+    {
+      "id": "referrals",
+      "label": "Informationssystem",
+      "group": "Acquisition"
+    },
+    {
+      "id": "onboarding",
+      "label": "Genehmigungsverfahren",
+      "group": "Product"
+    },
+    {
+      "id": "features",
+      "label": "Zuständigkeitsbereich",
+      "group": "Product"
+    },
+    {
+      "id": "habit",
+      "label": "Telekommunikationsnetz",
+      "group": "Product"
+    },
+    {
+      "id": "subscribers",
+      "label": "Donaudampfschifffahrt",
+      "group": "Revenue"
+    },
+    {
+      "id": "revenue",
+      "label": "Öffentlichkeitsarbeit",
+      "group": "Revenue"
+    },
+    {
+      "id": "churn",
+      "label": "Produktentwicklung",
+      "group": "Revenue"
+    }
+  ],
+  "edges": [
+    {
+      "from": "marketing",
+      "to": "trials",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "referrals",
+      "to": "trials",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "trials",
+      "to": "onboarding",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "onboarding",
+      "to": "features",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "features",
+      "to": "habit",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "habit",
+      "to": "subscribers",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "habit",
+      "to": "churn",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "churn",
+      "to": "subscribers",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "subscribers",
+      "to": "revenue",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "subscribers",
+      "to": "referrals",
+      "label": "Informationssystem"
+    },
+    {
+      "from": "revenue",
+      "to": "marketing",
+      "label": "Informationssystem"
+    }
+  ]
+}

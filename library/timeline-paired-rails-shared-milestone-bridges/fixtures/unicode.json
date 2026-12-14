@@ -1,0 +1,57 @@
+{
+  "tracks": [
+    {
+      "id": "product",
+      "title": "Produit à Zürich"
+    },
+    {
+      "id": "company",
+      "title": "Équipe à Łódź"
+    }
+  ],
+  "periods": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "milestones": [
+    {
+      "column": 0,
+      "title": "Révision à İzmir",
+      "tracks": [
+        "product"
+      ]
+    },
+    {
+      "column": 0,
+      "title": "Révision à İzmir",
+      "tracks": [
+        "company"
+      ]
+    },
+    {
+      "column": 1,
+      "title": "Révision à İzmir",
+      "tracks": [
+        "product",
+        "company"
+      ]
+    },
+    {
+      "column": 2,
+      "title": "Révision à İzmir",
+      "tracks": [
+        "product"
+      ]
+    },
+    {
+      "column": 3,
+      "title": "Révision à İzmir",
+      "tracks": [
+        "product",
+        "company"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "title": "From idea to launch",
+  "subtext": "The five steps every new product idea goes through",
+  "steps": [
+    { "title": "Spot the problem", "description": "Collect support tickets and interviews until one customer pain clearly repeats" },
+    { "title": "Shape the idea", "description": "Sketch the smallest solution and agree on the one metric it should move" },
+    { "title": "Test with customers", "description": "Put a clickable prototype in front of real users and note where they stall" },
+    { "title": "Build the release", "description": "Ship behind a feature flag to a small group of accounts and fix what breaks" },
+    { "title": "Launch and learn", "description": "Open it to everyone, announce the change and review the metric a month later" }
+  ]
+}

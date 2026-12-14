@@ -1,0 +1,63 @@
+{
+  "title": "Nine platform tools and one reporting service",
+  "hub": {
+    "title": "Northwind Commerce Cloud",
+    "icon": "tabler:building-store"
+  },
+  "satellites": [
+    {
+      "title": "Stripe card payments API",
+      "icon": "thesvg-color:stripe",
+      "ring": 0
+    },
+    {
+      "title": "PostgreSQL orders ledger",
+      "icon": "thesvg-color:postgresql",
+      "ring": 0
+    },
+    {
+      "title": "Salesforce customer data",
+      "icon": "thesvg-color:salesforce",
+      "ring": 0
+    },
+    {
+      "title": "Shopify storefront theme",
+      "icon": "thesvg-color:shopify",
+      "ring": 0
+    },
+    {
+      "title": "Slack alerts for refunds",
+      "icon": "thesvg-color:slack",
+      "ring": 0
+    },
+    {
+      "title": "HubSpot email automation",
+      "icon": "thesvg-color:hubspot",
+      "ring": 0
+    },
+    {
+      "title": "Zendesk customer support",
+      "icon": "thesvg-color:zendesk",
+      "ring": 0
+    },
+    {
+      "title": "GitHub storefront themes",
+      "icon": "thesvg-color:github-light",
+      "ring": 0
+    },
+    {
+      "title": "Figma design system kits",
+      "icon": "thesvg-color:figma",
+      "ring": 0
+    },
+    {
+      "title": "Google Analytics reports",
+      "icon": "thesvg-color:google-analytics",
+      "ring": 1
+    }
+  ],
+  "rings": [
+    "Platform tools",
+    "Reporting service"
+  ]
+}

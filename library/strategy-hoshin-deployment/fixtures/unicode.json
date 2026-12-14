@@ -1,0 +1,68 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les valeurs sont données à titre d’exemple.",
+  "nodes": [
+    {
+      "id": "00",
+      "label": "Réduire les délais",
+      "kind": "goals"
+    },
+    {
+      "id": "01",
+      "label": "Préserver la qualité",
+      "kind": "goals"
+    },
+    {
+      "id": "10",
+      "label": "Suivi à Zürich",
+      "kind": "objectives"
+    },
+    {
+      "id": "11",
+      "label": "Révision à Łódź",
+      "kind": "objectives"
+    },
+    {
+      "id": "20",
+      "label": "Vérification régionale",
+      "kind": "priorities"
+    },
+    {
+      "id": "21",
+      "label": "Améliorer l’accès",
+      "kind": "priorities"
+    },
+    {
+      "id": "30",
+      "label": "Fréquence mesurée",
+      "kind": "measures"
+    },
+    {
+      "id": "31",
+      "label": "Durée enregistrée",
+      "kind": "measures"
+    }
+  ],
+  "edges": [
+    {
+      "from": "00",
+      "to": "10",
+      "kind": "primary"
+    },
+    {
+      "from": "10",
+      "to": "20",
+      "kind": "supporting"
+    },
+    {
+      "from": "20",
+      "to": "30",
+      "kind": "primary"
+    },
+    {
+      "from": "30",
+      "to": "00",
+      "kind": "supporting"
+    }
+  ]
+}

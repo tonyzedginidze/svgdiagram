@@ -1,0 +1,47 @@
+{
+  "label": "Aires non quantitatives",
+  "sets": [
+    {
+      "id": "covered",
+      "name": "Communauté à Zürich"
+    },
+    {
+      "id": "staff",
+      "name": "Équipe à Łódź",
+      "parent": "covered"
+    },
+    {
+      "id": "learners",
+      "name": "Étudiants à İzmir",
+      "parent": "covered"
+    }
+  ],
+  "elements": [
+    {
+      "title": "Coordination à Zürich",
+      "sets": [
+        "covered",
+        "staff"
+      ]
+    },
+    {
+      "title": "Études à Łódź",
+      "sets": [
+        "covered",
+        "learners"
+      ]
+    },
+    {
+      "title": "Visiteurs à İzmir",
+      "sets": [
+        "covered"
+      ]
+    },
+    {
+      "title": "Échanges en équipe",
+      "sets": [
+        "covered"
+      ]
+    }
+  ]
+}

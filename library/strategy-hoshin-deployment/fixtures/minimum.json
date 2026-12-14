@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "00",
+      "label": "A",
+      "kind": "goals"
+    },
+    {
+      "id": "01",
+      "label": "B",
+      "kind": "goals"
+    },
+    {
+      "id": "10",
+      "label": "C",
+      "kind": "objectives"
+    },
+    {
+      "id": "11",
+      "label": "D",
+      "kind": "objectives"
+    },
+    {
+      "id": "20",
+      "label": "E",
+      "kind": "priorities"
+    },
+    {
+      "id": "21",
+      "label": "F",
+      "kind": "priorities"
+    },
+    {
+      "id": "30",
+      "label": "G",
+      "kind": "measures"
+    },
+    {
+      "id": "31",
+      "label": "H",
+      "kind": "measures"
+    }
+  ],
+  "edges": [
+    {
+      "from": "00",
+      "to": "10",
+      "kind": "primary"
+    },
+    {
+      "from": "10",
+      "to": "20",
+      "kind": "supporting"
+    },
+    {
+      "from": "20",
+      "to": "30",
+      "kind": "primary"
+    },
+    {
+      "from": "30",
+      "to": "00",
+      "kind": "supporting"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Product launch plan",
+  "subtext": "Two phases from first build to steady growth",
+  "phases": [
+    { "name": "Build", "icon": "tabler:hammer" },
+    { "name": "Grow", "icon": "tabler:rocket" }
+  ],
+  "steps": [
+    { "group": "Build", "title": "Research", "description": "Interview target buyers and rank their biggest pains" },
+    { "group": "Build", "title": "Prototype", "description": "Put a clickable prototype in front of design partners" },
+    { "group": "Build", "title": "Private beta", "description": "Fix the onboarding gaps the beta teams report" },
+    { "group": "Grow", "title": "Launch", "description": "Go public with a demo video, press kit and webinar" },
+    { "group": "Grow", "title": "Expand", "description": "Add the team plans and integrations partners asked for" },
+    { "group": "Grow", "title": "Scale", "description": "Open new regions and build the reseller channel" }
+  ]
+}

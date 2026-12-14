@@ -1,0 +1,24 @@
+{
+  "levels": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:bolt"
+    },
+    {
+      "label": "E",
+      "description": "F",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "G",
+      "description": "H",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

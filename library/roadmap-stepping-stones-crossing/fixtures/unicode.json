@@ -1,0 +1,46 @@
+{
+  "title": "Crossing to an EU launch in 14 months à Liège",
+  "subtext": "Illustrative plan: stone size shows the team's confidence in each milestone à São Paulo",
+  "startLabel": "US-only today à Córdoba",
+  "endLabel": "Live in the EU à Malmö",
+  "timeUnit": "Besançon",
+  "deadline": 14,
+  "valueLabel": "Besançon",
+  "suffix": "journées",
+  "doneLabel": "Wrocław",
+  "pendingLabel": "Montréal",
+  "flagLabel": "Weak footing à İzmir",
+  "milestones": [
+    {
+      "label": "Tromsø",
+      "time": 2,
+      "value": 95,
+      "checked": true
+    },
+    {
+      "label": "Málaga",
+      "time": 4,
+      "value": 85,
+      "checked": true
+    },
+    {
+      "label": "Besançon",
+      "time": 7,
+      "value": 40,
+      "checked": false,
+      "flagged": true
+    },
+    {
+      "label": "Göteborg",
+      "time": 9,
+      "value": 70,
+      "checked": false
+    },
+    {
+      "label": "Düsseldorf",
+      "time": 12,
+      "value": 60,
+      "checked": false
+    }
+  ]
+}

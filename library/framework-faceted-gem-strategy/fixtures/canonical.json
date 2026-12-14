@@ -1,0 +1,11 @@
+{
+  "title": "Strategy diamond",
+  "subtext": "Hambrick and Fredrickson's five elements of a business strategy",
+  "hub": { "title": "Economic logic", "description": "How will returns be obtained?" },
+  "pillars": [
+    { "title": "Arenas", "description": "Where will we be active: which products, segments, regions and technologies?" },
+    { "title": "Vehicles", "description": "How will we get there: internal build, joint ventures, licensing or acquisitions?" },
+    { "title": "Staging", "description": "What will be our speed and sequence of moves?" },
+    { "title": "Differentiators", "description": "How will we win: image, customization, price, styling or reliability?" }
+  ]
+}

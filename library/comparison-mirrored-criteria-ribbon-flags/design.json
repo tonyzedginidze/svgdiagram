@@ -1,0 +1,16 @@
+{
+  "id": "comparison-mirrored-criteria-ribbon-flags",
+  "title": "Comparison · mirrored ribbon flags · shared criteria spine",
+  "description": "Mirrored ribbon flags carry exact corresponding descriptions toward a common central criterion spine.",
+  "usageNote": "For comparing service offers, policies or working methods by the same criteria. Flag widths are schematic; the design does not infer ratings, ranking or a winner.",
+  "categories": [
+    "comparison"
+  ],
+  "sourceFile": "comparison-mirrored-criteria-ribbon-flags.jsx",
+  "publication": {
+    "runId": "20261015T194323872Z-6ec89463182c",
+    "reviewId": "20261015T213641567Z-d73d5d15b4b4",
+    "draftSha256": "ae47d7381efb5286329f117eeffc46c6c3f50f74956730925956e9f23ee6b81e",
+    "fontId": "inter"
+  }
+}

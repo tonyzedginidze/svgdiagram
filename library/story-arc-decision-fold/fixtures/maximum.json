@@ -1,0 +1,18 @@
+{
+  "title": "A fictional turning point links the initial situation to an irreversible outcome",
+  "subtext": "The left scene establishes a situation, the centre scene shows a choice, and the final scene shows the resulting change.",
+  "stages": [
+    {
+      "label": "The archive stays in the vault",
+      "description": "The curator holds the only key when the council considers public access."
+    },
+    {
+      "label": "Open the archive to outsiders.",
+      "description": "The curator chooses to unlock the record before the vote can take place."
+    },
+    {
+      "label": "The archive goes to the public",
+      "description": "Visitors copy the contents and the council can no longer contain access."
+    }
+  ]
+}

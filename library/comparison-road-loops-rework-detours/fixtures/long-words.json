@@ -1,0 +1,34 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "startLabel": "Verantwortungsübergabe",
+  "endLabel": "Beschaffungsorganisation",
+  "valueLabel": "Qualitätssicherung",
+  "unit": "Warenlager",
+  "routes": [
+    {
+      "name": "Arbeitsablaufplanung",
+      "loopCount": 0,
+      "value": 4,
+      "description": "Arbeitsablaufplanung im Lieferantenbewertungsverfahren"
+    },
+    {
+      "name": "Bestandskundenbetreuung",
+      "loopCount": 1,
+      "value": 9,
+      "description": "Bestandskundenbetreuung im Lieferantenbewertungsverfahren"
+    },
+    {
+      "name": "Verantwortungsübergabe",
+      "loopCount": 2,
+      "value": 15,
+      "description": "Verantwortungsübergabe im Lieferantenbewertungsverfahren"
+    },
+    {
+      "name": "Markterschließungsstrategie",
+      "loopCount": 3,
+      "value": 23,
+      "description": "Markterschließungsstrategie im Lieferantenbewertungsverfahren"
+    }
+  ]
+}

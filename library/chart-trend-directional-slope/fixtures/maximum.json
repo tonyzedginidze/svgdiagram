@@ -1,0 +1,48 @@
+{
+  "title": "Stable service delivery supports teams with clear source data and shared reviews",
+  "subtext": "Stable service delivery supports teams with clear source data and shared review for customer planning and team capacity.",
+  "entries": [
+    {
+      "label": "A Customer value reviews",
+      "value": 10
+    },
+    {
+      "label": "B Customer value reviews",
+      "value": 27
+    },
+    {
+      "label": "C Customer value reviews",
+      "value": 44
+    },
+    {
+      "label": "D Customer value reviews",
+      "value": 61
+    },
+    {
+      "label": "E Customer value reviews",
+      "value": 78
+    },
+    {
+      "label": "F Customer value reviews",
+      "value": 25
+    },
+    {
+      "label": "G Customer value reviews",
+      "value": 42
+    },
+    {
+      "label": "H Customer value reviews",
+      "value": 59
+    },
+    {
+      "label": "I Customer value reviews",
+      "value": 76
+    },
+    {
+      "label": "J Customer value reviews",
+      "value": 23
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "net receipts"
+}

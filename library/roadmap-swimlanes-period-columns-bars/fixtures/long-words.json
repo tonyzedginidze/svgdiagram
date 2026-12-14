@@ -1,0 +1,33 @@
+{
+  "title": "Internationalization-localization-roadmap",
+  "subtext": "packages/authentication-authorization-middleware",
+  "periods": [
+    "2026-09/10",
+    "2026-11/12"
+  ],
+  "laneLabel": "Workstream-name",
+  "lanes": [
+    {
+      "name": "Datenschutzbeauftragter",
+      "icon": "tabler:flag"
+    },
+    {
+      "name": "Rechtsschutzversicherung",
+      "icon": "tabler:rocket"
+    }
+  ],
+  "initiatives": [
+    {
+      "lane": "Datenschutzbeauftragter",
+      "title": "Floccinaucinihilipilification",
+      "start": "2026-09/10",
+      "end": "2026-09/10"
+    },
+    {
+      "lane": "Rechtsschutzversicherung",
+      "title": "https://example.com/very/long/x",
+      "start": "2026-09/10",
+      "end": "2026-11/12"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "stats-divided-grid-side-icon-values",
+  "title": "Stats · divided panel · side icons and supplied values",
+  "description": "Two to six supplied figures in one measured divided panel, with side icon badges and complete display values. Five figures use a centered final row.",
+  "usageNote": "Use for two to six separate supplied figures with labels and icons. Preserves value formatting and order; no plotted quantities, inferred status or invented figures.",
+  "categories": [
+    "stats"
+  ],
+  "sourceFile": "stats-divided-grid-side-icon-values.jsx",
+  "publication": {
+    "runId": "20261005T152157245Z-d6b1ce76aa39",
+    "reviewId": "20261005T184459522Z-12c5d4c36307",
+    "draftSha256": "4888000a3c2ec44e579eaaeb279e5f876323ec8dc75a3ed9008fad858d159960",
+    "fontId": "inter"
+  }
+}

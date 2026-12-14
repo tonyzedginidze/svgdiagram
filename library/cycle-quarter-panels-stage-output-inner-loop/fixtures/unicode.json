@@ -1,0 +1,49 @@
+{
+  "title": "Probenzyklus des Chors in Łódź",
+  "subtext": "Illustrative Probenroutine mit geplanten Ergebnissen",
+  "center": "Wo klingt es noch unsauber?",
+  "stages": [
+    {
+      "id": "hören",
+      "title": "Zuhören",
+      "description": "Aufnahme der letzten Probe gemeinsam anhören",
+      "icon": "tabler:headphones"
+    },
+    {
+      "id": "wählen",
+      "title": "Stellen auswählen",
+      "description": "Zwei schwierige Passagen von Dvořák wählen",
+      "icon": "tabler:filter"
+    },
+    {
+      "id": "üben",
+      "title": "Stimmproben üben",
+      "description": "Getrennte Proben für Sopran, Alt, Tenor und Bass",
+      "icon": "tabler:music"
+    },
+    {
+      "id": "prüfen",
+      "title": "Durchlauf prüfen",
+      "description": "Gesamtdurchlauf mit Gästen aus Zürich und İzmir",
+      "icon": "tabler:checklist"
+    }
+  ],
+  "outputs": [
+    {
+      "stage": "hören",
+      "title": "Notizen zur Aufnahme"
+    },
+    {
+      "stage": "wählen",
+      "title": "Liste der Übungsstellen"
+    },
+    {
+      "stage": "üben",
+      "title": "Markierte Partituren"
+    },
+    {
+      "stage": "prüfen",
+      "title": "Rückmeldungen der Gäste"
+    }
+  ]
+}

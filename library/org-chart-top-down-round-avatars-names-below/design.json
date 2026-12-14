@@ -1,0 +1,17 @@
+{
+  "id": "org-chart-top-down-round-avatars-names-below",
+  "title": "Org chart · top-down tree · round avatars · names below",
+  "description": "A reporting tree of measured round avatars and centered name/role captions, with one shared reporting rail per parent and space reserved for every subtree.",
+  "usageNote": "Use for a compact picture of three to twenty people over at most three levels, with up to six direct reports each, such as a small company's whole team, a department with its leads and members, or a committee, with or without names. Not for processes, timelines, comparisons, taxonomies of things, or orgs deeper than three levels.",
+  "categories": [
+    "org-chart",
+    "tree"
+  ],
+  "sourceFile": "org-chart-top-down-round-avatars-names-below.jsx",
+  "publication": {
+    "runId": "20261005T144749744Z-df711fbd1eb2",
+    "reviewId": "20261010T202154235Z-76f2471e87ed",
+    "draftSha256": "7cba1f62669d1f9015ee43ee9913eae3259277b376299fb9eff0d591c03f606c",
+    "fontId": "inter"
+  }
+}

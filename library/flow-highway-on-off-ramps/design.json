@@ -1,0 +1,17 @@
+{
+  "id": "flow-highway-on-off-ramps",
+  "title": "Flow · highway slab seen from above as wide as the running total · on-ramps merging from the far side and off-ramps exiting on the near side, each as wide as its amount · painted edge lines, lane lines and hatched gores · opening and closing totals at the road's ends",
+  "description": "A paved highway slab with real thickness, seen from above and in front, runs left to right as wide as the opening amount. Three to eight ramps join or leave it in order: each on-ramp arrives diagonally from the far side along a tangent curve and merges, so the far edge steps out by exactly its width; each off-ramp peels off the near edge along a curve, so the near edge steps in by exactly its width. Between junctions the road is as wide as the running total. Ramps are paved in their class's tone, separated from the highway by a paved gore with a blunt nose and a hatched painted wedge; edge lines run along every edge and a dashed lane line marks where each ramp's lanes join or leave. Each ramp's signed value and label sit beyond its cut end, led by a key naming each class; the opening total and its name sit before the road's start, the derived closing total after its end.",
+  "usageNote": "Use for one running quantity over a period with amounts joining and leaving it in order: a customer or subscriber base with sign-ups and churn, headcount with hires and leavers, inventory with receipts and shipments, a cash balance with inflows and outflows, members joining and lapsing. Widths are to scale on the largest running total; every ramp and running total must be at least 5% of it. Not for one total splitting into outcomes without anything joining (use a peel band or Sankey), for flows between several stages, or for signed changes plotted against a value axis (use a waterfall).",
+  "categories": [
+    "chart",
+    "process"
+  ],
+  "sourceFile": "flow-highway-on-off-ramps.jsx",
+  "publication": {
+    "runId": "20261212T100631422Z-df701b0ed6e8",
+    "reviewId": "20261212T100915993Z-f935e36a70b2",
+    "draftSha256": "c9655e2d5bde811d77a6eda96294bfc5516004fdc30c9e3cc8db65a66f9ee3e0",
+    "fontId": "inter"
+  }
+}

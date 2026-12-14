@@ -1,0 +1,18 @@
+{
+  "title": "Fiktive Abhängigkeitsübersicht",
+  "nodes": [
+    "Dokumentationsverwaltung",
+    "Berechtigungsprüfung",
+    "Qualitätssicherung"
+  ],
+  "edges": [
+    {
+      "from": "Dokumentationsverwaltung",
+      "to": "Berechtigungsprüfung"
+    },
+    {
+      "from": "Berechtigungsprüfung",
+      "to": "Qualitätssicherung"
+    }
+  ]
+}

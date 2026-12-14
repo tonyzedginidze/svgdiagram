@@ -1,0 +1,29 @@
+{
+  "unit": "A",
+  "unitValue": 1,
+  "series": [
+    {
+      "name": "A"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "AL",
+      "values": [
+        1
+      ]
+    },
+    {
+      "id": "AK",
+      "values": [
+        0
+      ]
+    },
+    {
+      "id": "AZ",
+      "values": [
+        0
+      ]
+    }
+  ]
+}

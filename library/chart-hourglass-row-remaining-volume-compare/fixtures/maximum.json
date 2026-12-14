@@ -1,0 +1,40 @@
+{
+  "title": "Data and Platform have used most of their annual · from the latest weekly report",
+  "subtext": "Illustrative team budgets, spend to the end of Q3 covering the first phase of the rollout before the start of the pilot.",
+  "prefix": "USD",
+  "suffix": "mill. units.",
+  "valueLabel": "Key spent East",
+  "remainingLabel": "Key left group",
+  "hourglasses": [
+    {
+      "label": "Key platform operation",
+      "capacity": 1000000,
+      "value": 1000000,
+      "description": "Key cloud migration pulled forward group"
+    },
+    {
+      "label": "Key mobile app release",
+      "capacity": 1100000,
+      "value": 880000,
+      "description": "Key redesign starts in Q4 implementation"
+    },
+    {
+      "label": "Main data distribution",
+      "capacity": 1200000,
+      "value": 720000,
+      "description": "Key warehouse renewal paid upfront group"
+    },
+    {
+      "label": "Key growth measurement",
+      "capacity": 1300000,
+      "value": 520000,
+      "description": "Key campaigns paced to plan distribution"
+    },
+    {
+      "label": "New platform operation",
+      "capacity": 1400000,
+      "value": 280000,
+      "description": "Key cloud migration pulled forward check"
+    }
+  ]
+}

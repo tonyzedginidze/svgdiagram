@@ -1,0 +1,21 @@
+{
+  "commitments": [
+    {
+      "label": "A",
+      "value": 1
+    },
+    {
+      "label": "B",
+      "value": 1
+    },
+    {
+      "label": "C",
+      "value": 1
+    }
+  ],
+  "capacity": 2,
+  "capacityLabel": "C",
+  "remainingLabel": "D",
+  "missedLabel": "E",
+  "excessLabel": "F"
+}

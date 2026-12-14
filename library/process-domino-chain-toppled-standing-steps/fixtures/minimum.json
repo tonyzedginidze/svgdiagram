@@ -1,0 +1,22 @@
+{
+  "doneLabel": "A",
+  "pendingLabel": "B",
+  "steps": [
+    {
+      "label": "C",
+      "checked": true
+    },
+    {
+      "label": "D",
+      "checked": true
+    },
+    {
+      "label": "E",
+      "checked": false
+    },
+    {
+      "label": "F",
+      "checked": false
+    }
+  ]
+}

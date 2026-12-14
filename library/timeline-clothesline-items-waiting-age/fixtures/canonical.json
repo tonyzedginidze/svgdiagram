@@ -1,0 +1,15 @@
+{
+  "title": "Left hanging: launch requests waiting on other teams",
+  "durationLabel": "Days waiting",
+  "targetLabel": "Chase after",
+  "target": 14,
+  "entries": [
+    { "label": "Security review", "owner": "Infosec", "days": 3 },
+    { "label": "Legal sign-off on terms", "owner": "Legal", "days": 6 },
+    { "label": "Pricing approval", "owner": "Finance", "days": 9 },
+    { "label": "Partner sandbox API key", "owner": "Partner team", "days": 13 },
+    { "label": "Checkout design QA", "owner": "Design", "days": 17 },
+    { "label": "CRM data export", "owner": "RevOps", "days": 22 },
+    { "label": "Launch copy review", "owner": "Marketing", "days": 28 }
+  ]
+}

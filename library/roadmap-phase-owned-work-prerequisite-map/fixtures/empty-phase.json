@@ -1,0 +1,50 @@
+{
+  "title": "Plan the family move to a new flat",
+  "subtext": "Illustrative household plan · nothing yet planned for settling in",
+  "groups": [
+    {
+      "id": "pack",
+      "name": "Pack and sort"
+    },
+    {
+      "id": "move",
+      "name": "Moving day"
+    },
+    {
+      "id": "settle",
+      "name": "Settle in"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "1",
+      "group": "pack",
+      "title": "Sort clothes and donate extras",
+      "owner": "Whole family"
+    },
+    {
+      "id": "2",
+      "group": "pack",
+      "title": "Book the removal van",
+      "owner": "Parents"
+    },
+    {
+      "id": "3",
+      "group": "move",
+      "title": "Load and unload the van",
+      "owner": "Removal crew"
+    },
+    {
+      "id": "4",
+      "group": "move",
+      "title": "Hand back the old keys",
+      "owner": "Parents"
+    }
+  ],
+  "edges": [
+    {
+      "from": "2",
+      "to": "3"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "unit": "$",
+  "segments": [
+    {
+      "label": "A",
+      "revenue": 0.000001,
+      "contribution": 0
+    },
+    {
+      "label": "B",
+      "revenue": 0.000001,
+      "contribution": 0
+    },
+    {
+      "label": "C",
+      "revenue": 0.000001,
+      "contribution": 0
+    }
+  ]
+}

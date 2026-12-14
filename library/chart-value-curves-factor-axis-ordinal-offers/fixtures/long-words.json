@@ -1,0 +1,12 @@
+{
+  "title": "Wertkurven einer Versicherungsplattform im Wettbewerbsvergleich",
+  "subtext": "Fiktive Einschätzung entlang geordneter Stufen",
+  "categories": ["Reaktionsgeschwindigkeit", "Dienstleistungsqualität", "Lieferzuverlässigkeit", "Benutzerfreundlichkeit", "Self-Service/Onboarding", "Datenschutzkonformität", "Implementierungsaufwand"],
+  "levelNames": ["Ungenügend", "Durchschnitt", "Hervorragend"],
+  "series": [
+    { "name": "Versicherungsgesellschaft", "values": ["Durchschnitt", "Hervorragend", "Hervorragend", "Ungenügend", "Ungenügend", "Hervorragend", "Ungenügend"] },
+    { "name": "Vergleichsportal-Betreiber", "values": ["Hervorragend", "Ungenügend", "Durchschnitt", "Hervorragend", "Hervorragend", "Durchschnitt", "Hervorragend"] },
+    { "name": "Digitalversicherungsportal", "values": ["Hervorragend", "Durchschnitt", "Hervorragend", "Hervorragend", "Hervorragend", "Hervorragend", "Durchschnitt"] }
+  ],
+  "highlight": { "name": "Digitalversicherungsportal" }
+}

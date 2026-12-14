@@ -1,0 +1,43 @@
+{
+  "title": "Illustrative regional rollout assessment for a fictional weekly delivery network",
+  "subtext": "The fictional weekly team records regional rollout results across the region before handing ownership to the local team.",
+  "unit": "thousand credits",
+  "steps": [
+    {
+      "label": "Scope rollout coordination",
+      "description": "Define the current plan with the team before confirming launch readiness with the site managers.",
+      "icon": "tabler:rocket",
+      "value": 600000000000
+    },
+    {
+      "label": "Weekly design requirements",
+      "description": "Plan service priorities with the team before confirming launch readiness with the site managers.",
+      "icon": "tabler:users",
+      "value": 680000000000
+    },
+    {
+      "label": "Monthly prepare assessment",
+      "description": "Test the operating plan with the team before confirming launch readiness with the site managers.",
+      "icon": "tabler:building",
+      "value": 760000000000
+    },
+    {
+      "label": "Monthly pilot requirements",
+      "description": "Measure handoff risks with team leads before confirming launch readiness with the site managers.",
+      "icon": "tabler:shield-check",
+      "value": 840000000000
+    },
+    {
+      "label": "Weekly validate validation",
+      "description": "Launch staff coverage with team leads before confirming launch readiness with the site managers.",
+      "icon": "tabler:world",
+      "value": 920000000000
+    },
+    {
+      "label": "Quarterly launch checklist",
+      "description": "Assess the current service records with team leads before committing to the revised launch plan.",
+      "icon": "tabler:users",
+      "value": 1000000000000
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "hub-nautilus-shell-wedges",
+  "title": "Hub · nautilus shell wedges · stepped radial chambers · inner collar · flanking callouts",
+  "description": "Four to six rounded-corner annular shell chambers stepping monotonically down in outer radius clockwise around a circular central hub, open at the lower-right like an uncoiling nautilus shell. Each chamber carries a darker curved inner collar band hugging the core, directional bevel shading, a centered icon, and a precision leader connecting its outer arc to a numbered flanking callout card.",
+  "usageNote": "Suits prioritized 4–6 part strategic frameworks, tiered growth levers, phased maturity pillars, or ranked capability models anchored around one shared core: revenue growth drivers, GTM priorities, product investment pillars, or operational focus areas. Radii are schematic (not drawn to a numeric axis). Not for quantitative pie charts or branching flows.",
+  "categories": [
+    "hub-and-spoke",
+    "framework",
+    "cycle"
+  ],
+  "sourceFile": "hub-nautilus-shell-wedges.jsx",
+  "publication": {
+    "runId": "20261205T165452209Z-aaa5d88af52b",
+    "reviewId": "20261205T173320605Z-83b5ce5ed46a",
+    "draftSha256": "566d82d578135c046304eb487ad7d96c937b132afc154f6bdd267ece47f956c5",
+    "fontId": "inter"
+  }
+}

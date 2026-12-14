@@ -1,0 +1,51 @@
+{
+  "title": "Intake à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "inputs": [
+    {
+      "label": "Intake à Zürich"
+    },
+    {
+      "label": "Screening à Łódź"
+    },
+    {
+      "label": "Discovery à İzmir"
+    }
+  ],
+  "stages": [
+    {
+      "title": "Intake à Zürich",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Łódź.",
+      "value": 300
+    },
+    {
+      "title": "Screening à Łódź",
+      "description": "Le scénario fictif prévoit une phase de contrôle à İzmir.",
+      "value": 272
+    },
+    {
+      "title": "Discovery à İzmir",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Malmö.",
+      "value": 244
+    },
+    {
+      "title": "Review à Malmö",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Gdańsk.",
+      "value": 216
+    },
+    {
+      "title": "Proposal à Gdańsk",
+      "description": "Le scénario fictif prévoit une phase de contrôle à Québec.",
+      "value": 188
+    },
+    {
+      "title": "Approval à Québec",
+      "description": "Le scénario fictif prévoit une phase de contrôle à São Paulo.",
+      "value": 160
+    }
+  ],
+  "unit": "réservations",
+  "outcome": {
+    "label": "Intake à Zürich"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Why orders were returned last quarter",
+  "subtext": "Illustrative warehouse review · each return attributed to one cause",
+  "effect": { "label": "Returned orders", "description": "Orders sent back within 30 days" },
+  "unit": "returns",
+  "categories": ["Fulfilment", "Product", "Delivery", "Customer"],
+  "causes": [
+    { "category": "Fulfilment", "label": "Wrong item picked", "count": 118 },
+    { "category": "Fulfilment", "label": "Missing parts", "count": 64 },
+    { "category": "Fulfilment", "label": "Poor packing", "count": 41 },
+    { "category": "Product", "label": "Size runs small", "count": 92 },
+    { "category": "Product", "label": "Colour unlike photos", "count": 57 },
+    { "category": "Product", "label": "Defect on arrival", "count": 33 },
+    { "category": "Product", "label": "Description unclear", "count": 21 },
+    { "category": "Delivery", "label": "Arrived damaged", "count": 46 },
+    { "category": "Delivery", "label": "Arrived too late", "count": 38 },
+    { "category": "Customer", "label": "Changed mind", "count": 72 },
+    { "category": "Customer", "label": "Ordered two sizes", "count": 49 }
+  ]
+}

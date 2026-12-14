@@ -1,0 +1,89 @@
+{
+  "title": "Technologieprioritätenmatrix für den Lebensmitteleinzelhandel",
+  "subtext": "Illustrative Bewertung für eine fiktive Supermarktkette",
+  "yAxis": {
+    "label": "Geschäftsnutzenerwartung",
+    "levelNames": [
+      "Geringfügig",
+      "Beträchtlich",
+      "Transformationsstark"
+    ]
+  },
+  "xAxis": {
+    "label": "Zeithorizont bis Marktreife",
+    "levelNames": [
+      "Unter zwei Jahren",
+      "Zwei bis fünf Jahre",
+      "Fünf bis zehn Jahre",
+      "Langfristperspektive"
+    ]
+  },
+  "entries": [
+    {
+      "name": "Selbstbedienungskassensystem",
+      "x": "Unter zwei Jahren",
+      "y": "Transformationsstark",
+      "icon": "tabler:scan"
+    },
+    {
+      "name": "Bedarfsprognosealgorithmen",
+      "x": "Unter zwei Jahren",
+      "y": "Transformationsstark",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "name": "Preisoptimierungsplattform",
+      "x": "Zwei bis fünf Jahre",
+      "y": "Transformationsstark",
+      "icon": "tabler:currency-euro"
+    },
+    {
+      "name": "Regalüberwachungsroboter",
+      "x": "Fünf bis zehn Jahre",
+      "y": "Transformationsstark",
+      "icon": "tabler:robot"
+    },
+    {
+      "name": "Lieferkettentransparenz",
+      "x": "Zwei bis fünf Jahre",
+      "y": "Beträchtlich",
+      "icon": "tabler:truck-delivery"
+    },
+    {
+      "name": "Elektronik-Preisschilder",
+      "x": "Unter zwei Jahren",
+      "y": "Beträchtlich",
+      "icon": "tabler:tag"
+    },
+    {
+      "name": "Online/Offline-Verknüpfung",
+      "x": "Zwei bis fünf Jahre",
+      "y": "Beträchtlich",
+      "icon": "tabler:link"
+    },
+    {
+      "name": "Energiemanagementsysteme",
+      "x": "Fünf bis zehn Jahre",
+      "y": "Beträchtlich",
+      "icon": "tabler:bolt"
+    },
+    {
+      "name": "Drohnen-Inventurzählung",
+      "x": "Langfristperspektive",
+      "y": "Geringfügig",
+      "icon": "tabler:drone"
+    },
+    {
+      "name": "Warenwirtschaftssoftware",
+      "x": "Unter zwei Jahren",
+      "y": "Geringfügig",
+      "icon": "tabler:package"
+    },
+    {
+      "name": "Schadenregulierungsautomatisierungen",
+      "x": "Fünf bis zehn Jahre",
+      "y": "Geringfügig",
+      "icon": "tabler:file-check"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Checkout funnel",
+  "subtext": "Web store, last 30 days",
+  "stages": [
+    {
+      "title": "Product views",
+      "value": "84,500"
+    },
+    {
+      "title": "Added to cart",
+      "value": "12,700",
+      "rate": "15%"
+    },
+    {
+      "title": "Started checkout",
+      "value": "6,100",
+      "rate": "48%"
+    },
+    {
+      "title": "Orders placed",
+      "value": "3,900",
+      "rate": "64%"
+    }
+  ]
+}

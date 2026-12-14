@@ -1,0 +1,34 @@
+{
+  "title": "PostgreSQL vs MongoDB",
+  "subtext": "Picking a primary database for a B2B SaaS product.",
+  "sides": [
+    {
+      "name": "PostgreSQL",
+      "icon": "thesvg-color:postgresql",
+      "traits": [
+        "Relational",
+        "ACID",
+        "Mature"
+      ],
+      "points": [
+        "Strict schemas and foreign keys keep multi-tenant data consistent.",
+        "Joins, window functions, and JSONB cover reporting and flexible fields.",
+        "Row-level security isolates tenants inside one shared database."
+      ]
+    },
+    {
+      "name": "MongoDB",
+      "icon": "thesvg-color:mongodb-light",
+      "traits": [
+        "Document",
+        "Flexible",
+        "Sharded"
+      ],
+      "points": [
+        "Documents change shape per customer without migrations.",
+        "Horizontal sharding spreads write-heavy workloads across nodes.",
+        "Aggregation pipelines handle analytics without a separate warehouse."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Savings we have locked in à Zürich",
+  "subtext": "Run-rate procurement savings secured each quarter against the two-year program target (illustrative) à Łódź",
+  "observations": [
+    {
+      "label": "İzmir",
+      "value": 1.4
+    },
+    {
+      "label": "Québec",
+      "value": 2.1
+    },
+    {
+      "label": "Genève",
+      "value": 1.2
+    },
+    {
+      "label": "Liège",
+      "value": 1.8
+    },
+    {
+      "label": "Malmö",
+      "value": 2.4
+    },
+    {
+      "label": "Bogotá",
+      "value": 0.9
+    }
+  ],
+  "target": 12,
+  "targetLabel": "Équipe à Kraków",
+  "valueLabel": "Équipe à São Paulo",
+  "remainingLabel": "Équipe à Tromsø",
+  "prefix": "€",
+  "suffix": "millón"
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Cash realization after the telecommunications reinvestment",
+  "subtext": "Illustrative divestiture/reinvestment and operating distributions",
+  "unit": "US dollars",
+  "periods": [
+    {
+      "label": "Reinvestment",
+      "capitalCall": 1000.125,
+      "distribution": 0,
+      "netAssetValue": 864.125
+    },
+    {
+      "label": "Reorganization",
+      "capitalCall": 991.425,
+      "distribution": 155.625,
+      "netAssetValue": 1761.5
+    },
+    {
+      "label": "Recapitalizing",
+      "capitalCall": 17.25,
+      "distribution": 820.9825,
+      "netAssetValue": 1260.125
+    },
+    {
+      "label": "Divestiture",
+      "capitalCall": 0,
+      "distribution": 1800.123456789,
+      "netAssetValue": 602.18
+    }
+  ]
+}

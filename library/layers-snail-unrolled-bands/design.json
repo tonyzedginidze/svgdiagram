@@ -1,0 +1,16 @@
+{
+  "id": "layers-snail-unrolled-bands",
+  "title": "Layers · snail coil of nested bands · each band unrolls into its own label lane · folded number tabs · icon badges on a shared spoke",
+  "description": "Four to seven nested levels drawn as concentric bands of real thickness, the core innermost. Each band is one continuous strip: three quarters of a circle around the core, joined tangentially to a straight lane that runs right and carries the level's title and optional description, ending in a numbered tab folded up off the floor. Icon badges sit where every band crosses one shared diagonal spoke, and the bands deepen in tone toward the core.",
+  "usageNote": "Use for levels that each contain or build on the one inside them: rollout rings from the core team to general availability, circles of stakeholders from owners to the public, nested data-access or security scopes, a maturity model where each level extends the last. Not for unrelated categories, a process with a start and an end, or sized quantities: equal band widths and lane lengths show order and nesting, not size.",
+  "categories": [
+    "layers"
+  ],
+  "sourceFile": "layers-snail-unrolled-bands.jsx",
+  "publication": {
+    "runId": "20261128T210102179Z-fe8cbe38692f",
+    "reviewId": "20261128T212218986Z-ff91b8b67911",
+    "draftSha256": "d9164c262b8694469557b5a155077f0da4d677462880da3b36f4bf82c10491cd",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "aboveLabel": "Équipe de Zürich",
+  "belowLabel": "Dépenses cachées",
+  "cards": [
+    {
+      "layer": "above",
+      "title": "Équipe de Zürich",
+      "description": "L’équipe de Zürich vérifie les résultats.",
+      "icon": "tabler:coin"
+    },
+    {
+      "layer": "above",
+      "title": "Équipe de Łódź",
+      "description": "L’équipe de Łódź vérifie les résultats.",
+      "icon": "tabler:layout-dashboard"
+    },
+    {
+      "layer": "below",
+      "title": "Équipe de İzmir",
+      "description": "L’équipe de İzmir vérifie les résultats.",
+      "icon": "tabler:database"
+    },
+    {
+      "layer": "below",
+      "title": "Équipe de Montréal",
+      "description": "L’équipe de Montréal vérifie les résultats.",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "layer": "below",
+      "title": "Équipe de Gdańsk",
+      "description": "L’équipe de Gdańsk vérifie les résultats.",
+      "icon": "tabler:activity"
+    },
+    {
+      "layer": "below",
+      "title": "Équipe de München",
+      "description": "L’équipe de München vérifie les résultats.",
+      "icon": "tabler:users-group"
+    }
+  ]
+}

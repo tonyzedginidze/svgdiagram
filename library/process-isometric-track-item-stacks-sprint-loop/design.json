@@ -1,0 +1,17 @@
+{
+  "id": "process-isometric-track-item-stacks-sprint-loop",
+  "title": "Process · isometric arrow track through stages · stacks of counted item slabs · glass pane with a solid loop arrow over the repeating stage",
+  "description": "A solid arrow-tipped track runs left to right through three to five stages. Each stage holds a stack of flat slabs, one slab per fixed number of items and a thinner slab for the remainder. Over the stage that repeats stands an upright glass pane in a solid frame with a solid looping arrow in front of it, labeled with how the stage repeats. Each stage's title, count and description sit below the track.",
+  "usageNote": "Use for a delivery or intake flow with real item counts at each stage and one stage that runs in repeated cycles: scrum backlogs through a sprint to released work, a sales pipeline with weekly deal reviews, a hiring pipeline with interview rounds, a content queue with editing passes. Slab counts are to scale; the loop and pane are schematic and the even spacing shows order only. Not for conversion rates, durations, branching flows or more than one repeating stage.",
+  "categories": [
+    "process",
+    "cycle"
+  ],
+  "sourceFile": "process-isometric-track-item-stacks-sprint-loop.jsx",
+  "publication": {
+    "runId": "20261210T203107730Z-ee4c55134935",
+    "reviewId": "20261210T203400897Z-ac71c7513ed7",
+    "draftSha256": "5ea635056f2d4b2bec1d8c61bc822b160b6b3442082d504e973801ed573f03ad",
+    "fontId": "inter"
+  }
+}

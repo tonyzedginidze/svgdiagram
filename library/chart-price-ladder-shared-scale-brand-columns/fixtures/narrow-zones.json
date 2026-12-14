@@ -1,0 +1,27 @@
+{
+  "title": "Television prices by retailer",
+  "subtext": "Illustrative 55-inch television prices with narrow budget bands",
+  "valueLabel": "Shelf price",
+  "prefix": "$",
+  "groups": [
+    { "name": "Northgate" },
+    { "name": "Clearmart" },
+    { "name": "Voltway" }
+  ],
+  "entries": [
+    { "name": "Vista 55", "group": "Northgate", "price": 129 },
+    { "name": "Vista 55 Pro", "group": "Northgate", "price": 899 },
+    { "name": "Vista OLED", "group": "Northgate", "price": 1999 },
+    { "name": "Clear HD", "group": "Clearmart", "price": 189 },
+    { "name": "Clear QLED", "group": "Clearmart", "price": 649 },
+    { "name": "Clear Ultra", "group": "Clearmart", "price": 1499 },
+    { "name": "Volt Basic", "group": "Voltway", "price": 249 },
+    { "name": "Volt Cinema", "group": "Voltway", "price": 2099 }
+  ],
+  "zones": [
+    { "name": "Budget", "start": 100, "end": 200 },
+    { "name": "Value", "start": 200, "end": 300 },
+    { "name": "Core", "start": 300, "end": 1200 },
+    { "name": "Premium", "start": 1200, "end": 2100 }
+  ]
+}

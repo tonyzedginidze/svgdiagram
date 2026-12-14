@@ -1,0 +1,16 @@
+{
+  "phases": [
+    {
+      "name": "A",
+      "description": "D"
+    },
+    {
+      "name": "B",
+      "description": "E"
+    },
+    {
+      "name": "C",
+      "description": "F"
+    }
+  ]
+}

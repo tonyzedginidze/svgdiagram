@@ -1,0 +1,17 @@
+{
+  "id": "process-isometric-unit-backlog-bottleneck",
+  "title": "Process · bottleneck · unit cubes piled before a funnel neck · throat as wide as capacity · passed cubes in rows",
+  "description": "A projected floor with a solid funnel neck in the middle: the items waiting before the constraint stand as a staircase pile of unit cubes against the funnel mouth, the throat is exactly as many cubes wide as the constraint handles per period, and the items already through stand in neat rows past the outlet. Every cube is the same number of items and a shorter cube holds the remainder; labels above name each stage with its count and the constraint with its capacity.",
+  "usageNote": "Use to show a queue held up by one constraint with real counts: support tickets waiting for triage, candidates waiting for interviews, releases waiting for review, orders waiting for packing. Cube counts and throat width are to scale; the pile's shape and the funnel's taper are schematic. Not for multi-stage funnels, conversion rates, trends over time or more than one constraint.",
+  "categories": [
+    "process",
+    "chart"
+  ],
+  "sourceFile": "process-isometric-unit-backlog-bottleneck.jsx",
+  "publication": {
+    "runId": "20261210T203203172Z-3c1a814e9a86",
+    "reviewId": "20261210T203544041Z-60b2ffb13741",
+    "draftSha256": "216be5bb32c692b2dafc4e53e0209f5b758125157cb317397de1a2e4f57c92fb",
+    "fontId": "inter"
+  }
+}

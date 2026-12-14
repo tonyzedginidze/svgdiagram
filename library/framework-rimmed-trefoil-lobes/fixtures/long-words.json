@@ -1,0 +1,22 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "center": "Customer-value",
+  "pillars": [
+    {
+      "label": "Product-development",
+      "description": "Platform-modernization",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "User-research",
+      "description": "Sicherheitsüberprüfung",
+      "icon": "tabler:tools"
+    },
+    {
+      "label": "Cross-functional",
+      "description": "Arbeitsplatzgestaltung",
+      "icon": "tabler:coins"
+    }
+  ]
+}

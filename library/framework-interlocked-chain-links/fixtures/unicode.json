@@ -1,0 +1,25 @@
+{
+  "title": "Zürich and Łódź: How our fulfilment chain keeps orders moving",
+  "subtext": "Teams in İzmir and Malmö review the plan with partners in Bogotá and Québec",
+  "components": [
+    {
+      "title": "Zürich Supplier sourcing",
+      "description": "Zürich teams review zürich supplier sourcing every Friday.",
+      "icon": "tabler:building-factory-2"
+    },
+    {
+      "title": "Łódź Warehouse operations",
+      "description": "Łódź teams review łódź warehouse operations every Friday.",
+      "icon": "tabler:building-warehouse"
+    },
+    {
+      "title": "İzmir Last-mile delivery",
+      "description": "İzmir teams review izmir last-mile delivery every Friday.",
+      "icon": "tabler:truck-delivery"
+    }
+  ],
+  "highlight": {
+    "title": "İzmir Last-mile delivery",
+    "label": "Zürich Weakest"
+  }
+}

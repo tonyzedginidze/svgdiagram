@@ -1,0 +1,17 @@
+{
+  "id": "process-isometric-spiral-wall-rising-segments",
+  "title": "Process · isometric spiral wall winding out from a curled core · segment length is each stage's duration · wall height steps up to each stage's value · numbered titles with value and duration beside the spiral",
+  "description": "Three to six stages as consecutive segments of one thin standing wall that winds outward along an Archimedean spiral from a curled core, seen from above in projection. Each segment's length along the spiral is its share of the summed durations, and its wall height is its value on one scale from zero. A leader runs from each segment's visible face to its numbered title, value, duration and description, and a key states both scales.",
+  "usageNote": "Use for three to six consecutive stages that each last a known time and reach a measured level: maturity growth, compounding programs, expanding market reach, capability building, adoption waves. Not for stages without durations and values, cycles, branching paths, or comparisons between independent items.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "process-isometric-spiral-wall-rising-segments.jsx",
+  "publication": {
+    "runId": "20261210T203107436Z-d75e7f3f37be",
+    "reviewId": "20261210T203349441Z-53f842979f32",
+    "draftSha256": "de1301376146ab32639db2b18833ab0fde12a1d790b82395bc314c8f657a26a3",
+    "fontId": "inter"
+  }
+}

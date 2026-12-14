@@ -1,0 +1,49 @@
+{
+  "title": "Soll-Ist-Abgleich der Versandstandorte",
+  "subtext": "Fiktive Sendungszahlen eng benachbarter Standorte",
+  "unit": "Sendungen",
+  "sites": [
+    {
+      "label": "Versanddrehscheibe",
+      "latitude": 39.1,
+      "longitude": -94.58,
+      "plannedCount": 67000,
+      "actualCount": 68000
+    },
+    {
+      "label": "Warenausgangsprüfung",
+      "latitude": 39.11,
+      "longitude": -94.59,
+      "plannedCount": 63000,
+      "actualCount": 66000
+    },
+    {
+      "label": "Materiallagerstation",
+      "latitude": 39.12,
+      "longitude": -94.6,
+      "plannedCount": 60000,
+      "actualCount": 57000
+    },
+    {
+      "label": "Auftragsabfertigung",
+      "latitude": 39.13,
+      "longitude": -94.61,
+      "plannedCount": 67000,
+      "actualCount": 65000
+    },
+    {
+      "label": "Transportabfertigung",
+      "latitude": 39.14,
+      "longitude": -94.62,
+      "plannedCount": 76000,
+      "actualCount": 76600
+    },
+    {
+      "label": "Verpackungszentrum",
+      "latitude": 39.15,
+      "longitude": -94.63,
+      "plannedCount": 96500,
+      "actualCount": 94200
+    }
+  ]
+}

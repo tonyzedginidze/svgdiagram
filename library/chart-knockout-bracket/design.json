@@ -1,0 +1,17 @@
+{
+  "id": "chart-knockout-bracket",
+  "title": "Knockout bracket · mirrored halves meeting at a central final · runs thickening per win · highlighted champion path · round lanes · per-slot scores",
+  "description": "A single-elimination bracket of 8 or 16 entrants in two mirrored halves of round lanes that converge on a central final. Every entrant draws a run toward the centre through rounded elbow junctions that merge each pair into the slot it feeds; a run thickens with each match won, an eliminated run stops in a dot just short of the winner's turn, and the champion's run is drawn in the accent on a tint casing from its first slot through the final marker to a champion card with a trophy badge. Slots carry each entrant's name at the outer edge and its supplied score at the inner edge; advancing slots are bordered cards, eliminated slots quiet, the champion's tinted.",
+  "usageNote": "Use for head-to-head elimination results with 8 or 16 entrants: feature or product playoffs, sales-region contests, pitch competitions, idea challenges, vendor shortlists, internal tournaments. Every match needs a supplied winner; scores are optional for every match or none. Not for round-robin standings, rankings without head-to-head matches, brackets of other sizes, or contests still in progress.",
+  "categories": [
+    "comparison",
+    "tree"
+  ],
+  "sourceFile": "chart-knockout-bracket.jsx",
+  "publication": {
+    "runId": "20261205T172853318Z-661ba29b4774",
+    "reviewId": "20261205T173104372Z-3269801cd90f",
+    "draftSha256": "b63c37e19ffeb2bd66c1eeb70ce2165082a5658faa89a67643ee6e51abd9c8b9",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "chart-forecast-history-line-scenario-range-bands",
+  "title": "Forecast · actual history line · dashed base scenario · low–high range band",
+  "description": "A solid line of supplied actual values over three to eight ordered periods, then two to five forecast periods with a dashed base scenario continuing from the last actual inside a shaded band between supplied low and high scenarios. Header tabs and a dashed divider mark where the forecast begins; scenario names and final values label the line ends, and the value axis spans the supplied values rather than always starting at zero.",
+  "usageNote": "Suits a supplied outlook continuing a measured history: revenue or bookings scenarios, headcount or demand plans, cost projections, user growth targets and capacity forecasts. Needs actual values for the history and exactly three supplied scenarios (low, base, high) for every forecast period, in one unit. The band is a scenario range, not a statistical confidence interval. Not for comparing unrelated series, history without a forecast, or forecasts without scenarios; use a line chart for those.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-forecast-history-line-scenario-range-bands.jsx",
+  "publication": {
+    "runId": "20261014T113548704Z-8d25bb9515fb",
+    "reviewId": "20261014T114124080Z-7d615d1e5e6f",
+    "draftSha256": "c518f3468f10ae12f11fcf304a4ab40aaf5ba9ebbe646ba2c8f7fc0d80799c91",
+    "fontId": "inter"
+  }
+}

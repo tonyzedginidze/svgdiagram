@@ -1,0 +1,50 @@
+{
+  "title": "Where new subscribers fall out of the signup journey · Zürich",
+  "subtext": "Drop-off at each friction point, share of visitors reaching it, web funnel Q3 2026 · Łódź",
+  "stages": [
+    {
+      "name": "Landing page · Zürich"
+    },
+    {
+      "name": "Plan selection · Łódź"
+    },
+    {
+      "name": "Account details · İzmir"
+    },
+    {
+      "name": "Payment · Québec"
+    },
+    {
+      "name": "Malmö"
+    },
+    {
+      "name": "First login · Liège"
+    }
+  ],
+  "frictions": [
+    {
+      "stage": "Plan selection · Łódź",
+      "label": "Prices shown only after choosing a plan · Zürich",
+      "lossPercent": 9,
+      "kind": "fixed"
+    },
+    {
+      "stage": "Account details · İzmir",
+      "label": "Eleven required fields, phone number included · Łódź",
+      "lossPercent": 22,
+      "kind": "open"
+    },
+    {
+      "stage": "Payment · Québec",
+      "label": "Card asked for before the free trial starts · İzmir",
+      "lossPercent": 31,
+      "kind": "open"
+    },
+    {
+      "stage": "Malmö",
+      "label": "Confirmation email lands in spam · Québec",
+      "lossPercent": 12,
+      "kind": "open"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Revenue by product line after the expansion of the international sales territory",
+  "subtext": "Reported in millions of euros per year using the same accounting period and excluding transfers between regional offices",
+  "beforeLabel": "Northern region accounts",
+  "afterLabel": "European partner channel",
+  "prefix": "EUR",
+  "suffix": "million/year",
+  "changes": [
+    {
+      "aspect": "Qualified demand",
+      "before": 1000000000,
+      "after": 3400
+    },
+    {
+      "aspect": "Commercial sales",
+      "before": 1377,
+      "after": 3793
+    },
+    {
+      "aspect": "Enterprise sales",
+      "before": 1554,
+      "after": 4186
+    },
+    {
+      "aspect": "Customer success",
+      "before": 1731,
+      "after": 4579
+    },
+    {
+      "aspect": "Account renewals",
+      "before": 1908,
+      "after": 4972
+    },
+    {
+      "aspect": "Direct enquiries",
+      "before": 2085,
+      "after": 5365
+    },
+    {
+      "aspect": "Regional offices",
+      "before": 2262,
+      "after": 5758
+    }
+  ]
+}

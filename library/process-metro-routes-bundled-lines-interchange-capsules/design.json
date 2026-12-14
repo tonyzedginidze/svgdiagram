@@ -1,0 +1,18 @@
+{
+  "id": "process-metro-routes-bundled-lines-interchange-capsules",
+  "title": "Process · metro map · named routes left to right · bundled shared runs · interchange capsules",
+  "description": "Two to four colored routes run left to right through their ordered stations on octilinear lines. Stations shared by several routes become one interchange capsule where the routes meet and run side by side before parting with 45° bends; stations on one route are ring markers. Station names sit above or below their marks, clear of every line, under a key of route names.",
+  "usageNote": "Use when several paths share some steps and not others, and the reader needs to see where they meet and where each goes its own way: learning or career paths sharing core modules, onboarding tracks by role, product workstreams converging on shared milestones, customer journeys by segment sharing touchpoints. Order only: no dates, durations or distances. Not for a single path, for paths that share nothing, or for networks whose routes visit shared stations in conflicting orders.",
+  "categories": [
+    "process",
+    "roadmap",
+    "journey"
+  ],
+  "sourceFile": "process-metro-routes-bundled-lines-interchange-capsules.jsx",
+  "publication": {
+    "runId": "20261017T150023941Z-a8d804b036c2",
+    "reviewId": "20261017T160137780Z-19c5c807809c",
+    "draftSha256": "47e5658db082bc9389f0a838243033414a3145c00791dcf7b2f4df01c9126d75",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Anatomie du dossier de Zürich",
+  "subtext": "Exemple fictif · Zürich, Łódź et İzmir",
+  "subject": {
+    "title": "Dossier Zürich–Łódź",
+    "description": "Décision proposée pour les équipes de Zürich, Łódź et İzmir"
+  },
+  "sections": [
+    {
+      "label": "Décision à présenter",
+      "description": "Précise le choix à effectuer et les responsabilités de l’équipe à Zürich.",
+      "points": [
+        "Équipe de Zürich",
+        "Référente de Łódź"
+      ]
+    },
+    {
+      "label": "Éléments vérifiés",
+      "description": "Distingue les observations vérifiées des hypothèses proposées à İzmir.",
+      "points": [
+        "Synthèse de l’étude de Łódź"
+      ]
+    },
+    {
+      "label": "Révision et suivi",
+      "description": "Décrit les prochaines étapes proposées et les retours à étudier à Zürich."
+    }
+  ]
+}

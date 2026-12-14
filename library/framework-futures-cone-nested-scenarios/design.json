@@ -1,0 +1,17 @@
+{
+  "id": "framework-futures-cone-nested-scenarios",
+  "title": "Framework · futures cone · solid cone from now to a horizon · nested scenario rings at the mouth · optional offset preferred ring · time axis",
+  "description": "A solid cone lying on its side opens from a now point to a horizon date. Three to five scenario classes are nested cones inside it, seen through its shell as deepening bands and at its mouth as nested rings from the narrowest to the widest; an optional preferred scenario is an offset, highlighted cone and ring inside them. A time axis under the cone marks now and the horizon, and each ring leads to its numbered name and description.",
+  "usageNote": "Use for futures and foresight framing: strategy scenarios, market or demand forecasts, technology outlooks, workforce or capacity planning, policy foresight. Ring widths are schematic and show nesting order only, never probability, likelihood or size. Not for dated milestones, quantitative forecast ranges or more than five classes.",
+  "categories": [
+    "framework",
+    "timeline"
+  ],
+  "sourceFile": "framework-futures-cone-nested-scenarios.jsx",
+  "publication": {
+    "runId": "20261210T204508196Z-c29339f56ba6",
+    "reviewId": "20261210T204830333Z-c2cbfb3d8e83",
+    "draftSha256": "f251f1a9457b526de879d795f34209679365e209d6d802d76d296651e14553e9",
+    "fontId": "inter"
+  }
+}

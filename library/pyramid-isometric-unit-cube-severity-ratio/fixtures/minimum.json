@@ -1,0 +1,21 @@
+{
+  "unit": "reports",
+  "markValue": 1,
+  "levels": [
+    {
+      "label": "A",
+      "count": 1,
+      "description": "A"
+    },
+    {
+      "label": "B",
+      "count": 2,
+      "description": "B"
+    },
+    {
+      "label": "C",
+      "count": 3,
+      "description": "C"
+    }
+  ]
+}

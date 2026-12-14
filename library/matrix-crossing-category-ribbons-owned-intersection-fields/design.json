@@ -1,0 +1,17 @@
+{
+  "id": "matrix-crossing-category-ribbons-owned-intersection-fields",
+  "title": "Matrix · crossing category ribbons · owned intersection fields",
+  "description": "Two horizontal category bands cross two vertical category bands. Their four intersections own the supplied combined-case captions, while category headings remain attached to the same continuous ribbons.",
+  "usageNote": "Match audience to channel, urgency to contact method or customer type to service format. The full two-by-two grid has one supplied caption for every exact row/column pair; blended intersections show joint membership, without priority or sequence.",
+  "categories": [
+    "matrix",
+    "framework"
+  ],
+  "sourceFile": "matrix-crossing-category-ribbons-owned-intersection-fields.jsx",
+  "publication": {
+    "runId": "20261101T112724191Z-5805a8f571a6",
+    "reviewId": "20261101T113328483Z-56c57b36ba49",
+    "draftSha256": "b511763f7bc203183fbce7461bde95c9e3b8c342add3be63413890998c8d07ed",
+    "fontId": "inter"
+  }
+}

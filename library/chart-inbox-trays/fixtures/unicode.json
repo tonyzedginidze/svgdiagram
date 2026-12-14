@@ -1,0 +1,23 @@
+{
+  "title": "Dossiers à vérifier à Zürich et İzmir",
+  "subtext": "Exemple hypothétique · chaque feuille représente une demande",
+  "unit": "vérifications",
+  "rows": [
+    {
+      "label": "Dépôt de Zürich",
+      "count": 2
+    },
+    {
+      "label": "Préparation à Łódź",
+      "count": 0
+    },
+    {
+      "label": "Révision à İzmir",
+      "count": 3
+    },
+    {
+      "label": "Contrôle à Skövde",
+      "count": 1
+    }
+  ]
+}

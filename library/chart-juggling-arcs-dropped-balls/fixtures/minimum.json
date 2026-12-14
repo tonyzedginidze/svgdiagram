@@ -1,0 +1,26 @@
+{
+  "unit": "A",
+  "sizeUnit": "B",
+  "groups": [
+    {
+      "name": "C",
+      "capacity": 1,
+      "active": [
+        1
+      ],
+      "dropped": []
+    },
+    {
+      "name": "D",
+      "capacity": 1,
+      "active": [],
+      "dropped": []
+    },
+    {
+      "name": "E",
+      "capacity": 1,
+      "active": [],
+      "dropped": []
+    }
+  ]
+}

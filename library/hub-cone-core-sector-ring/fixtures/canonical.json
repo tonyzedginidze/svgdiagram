@@ -1,0 +1,39 @@
+{
+  "title": "Where the 2027 growth budget goes",
+  "subtext": "Illustrative program budgets",
+  "hub": {
+    "title": "Grow recurring revenue",
+    "description": "Lift annual recurring revenue 30% by the end of 2027"
+  },
+  "satellites": [
+    {
+      "title": "Enterprise sales",
+      "description": "Named-account teams for the top 200 prospects",
+      "value": 14
+    },
+    {
+      "title": "Product-led growth",
+      "description": "Self-serve trials that convert inside the app",
+      "value": 9
+    },
+    {
+      "title": "Partner channel",
+      "description": "Resellers and cloud marketplaces in three regions",
+      "value": 6
+    },
+    {
+      "title": "Customer success",
+      "description": "Expansion plays for accounts past their first year",
+      "value": 7.5
+    },
+    {
+      "title": "Pricing and packaging",
+      "description": "Usage tiers that grow with each account",
+      "value": 3.5
+    }
+  ],
+  "measurement": {
+    "label": "2027 program budget",
+    "unit": "million EUR"
+  }
+}

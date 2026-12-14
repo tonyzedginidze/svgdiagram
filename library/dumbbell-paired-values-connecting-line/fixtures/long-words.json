@@ -1,0 +1,34 @@
+{
+  "title": "Gesamtkostenreduzierungsprogramm",
+  "subtext": "Internationalisation/standardisation figures for the Q3/Q4-carry-over-items",
+  "suffix": "EUR/Quartal",
+  "beforeLabel": "Vorjahresquartal",
+  "afterLabel": "Berichtsquartal",
+  "changes": [
+    {
+      "aspect": "Gesamtkostenreduzierung",
+      "before": 920,
+      "after": 860
+    },
+    {
+      "aspect": "Wettbewerbsfähigkeitsplus",
+      "before": 140,
+      "after": 185
+    },
+    {
+      "aspect": "Donaudampfschifffahrts",
+      "before": 85,
+      "after": 60
+    },
+    {
+      "aspect": "Rückstellungsauflösungen",
+      "before": 60,
+      "after": 95
+    },
+    {
+      "aspect": "Roaming/Telekomzuschläge",
+      "before": 45,
+      "after": 30
+    }
+  ]
+}

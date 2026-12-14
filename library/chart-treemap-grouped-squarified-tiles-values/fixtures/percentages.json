@@ -1,0 +1,19 @@
+{
+  "title": "Smartphone market share by platform and vendor",
+  "subtext": "Share of global unit shipments, Q2",
+  "suffix": "%",
+  "groups": [
+    { "name": "Android" },
+    { "name": "iOS" },
+    { "name": "Other platforms" }
+  ],
+  "tiles": [
+    { "label": "Samsung", "group": "Android", "value": 21.4 },
+    { "label": "Xiaomi", "group": "Android", "value": 14.8 },
+    { "label": "vivo", "group": "Android", "value": 9.1 },
+    { "label": "OPPO", "group": "Android", "value": 8.7 },
+    { "label": "Other Android", "group": "Android", "value": 26.3 },
+    { "label": "Apple", "group": "iOS", "value": 18.2 },
+    { "label": "HarmonyOS", "group": "Other platforms", "value": 1.5 }
+  ]
+}

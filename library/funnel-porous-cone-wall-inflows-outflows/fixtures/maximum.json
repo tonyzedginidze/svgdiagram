@@ -1,0 +1,71 @@
+{
+  "title": "External partnerships bring additions and losses to the research pipeline",
+  "subtext": "The projects at the end of each stage reflect the initial count plus new work from partners minus projects that moved",
+  "unit": "pilot projects",
+  "stages": [
+    {
+      "title": "Initial research ideas",
+      "count": 120
+    },
+    {
+      "title": "Business concept work",
+      "count": 106
+    },
+    {
+      "title": "Working prototypes",
+      "count": 94
+    },
+    {
+      "title": "Customer market pilots",
+      "count": 86
+    },
+    {
+      "title": "Full service delivery",
+      "count": 78
+    }
+  ],
+  "inflows": [
+    {
+      "stage": "Initial research ideas",
+      "label": "University research",
+      "count": 18
+    },
+    {
+      "stage": "Business concept work",
+      "label": "Startup partner projects",
+      "count": 12
+    },
+    {
+      "stage": "Working prototypes",
+      "label": "Acquired research teams",
+      "count": 8
+    },
+    {
+      "stage": "Customer market pilots",
+      "label": "Joint venture proposals",
+      "count": 4
+    }
+  ],
+  "outflows": [
+    {
+      "stage": "Initial research ideas",
+      "label": "Initial screening losses",
+      "count": 32
+    },
+    {
+      "stage": "Business concept work",
+      "label": "Licensed research work",
+      "count": 24
+    },
+    {
+      "stage": "Working prototypes",
+      "label": "Spun-out trial projects",
+      "count": 16
+    },
+    {
+      "stage": "Customer market pilots",
+      "label": "Work moved to partners",
+      "count": 12
+    }
+  ]
+}

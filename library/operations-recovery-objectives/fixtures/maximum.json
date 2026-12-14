@@ -1,0 +1,72 @@
+{
+  "title": "Full restoration finishes past the target, and the latest backup is out of date.",
+  "subtext": "Illustrative service outage with backups before the disruption and six restoration milestones on the same elapsed scale.",
+  "recoveryPointTarget": 60,
+  "recoveryTimeTarget": 640,
+  "checkpoints": [
+    {
+      "label": "Primary archive copy",
+      "time": -1000
+    },
+    {
+      "label": "Daily export archive",
+      "time": -850
+    },
+    {
+      "label": "Mirrored backup copy",
+      "time": -720
+    },
+    {
+      "label": "Offsite copy archive",
+      "time": -600
+    },
+    {
+      "label": "Protected checkpoint",
+      "time": -480
+    },
+    {
+      "label": "Latest backup record",
+      "time": -310
+    },
+    {
+      "label": "Backup storage image",
+      "time": -180
+    },
+    {
+      "label": "Replicated site copy",
+      "time": -80
+    }
+  ],
+  "steps": [
+    {
+      "label": "Authentication service",
+      "time": 100,
+      "value": 8
+    },
+    {
+      "label": "Read-only catalog feed",
+      "time": 190,
+      "value": 20
+    },
+    {
+      "label": "Payment lookup service",
+      "time": 270,
+      "value": 34
+    },
+    {
+      "label": "Background maintenance",
+      "time": 400,
+      "value": 55
+    },
+    {
+      "label": "Account reconciliation",
+      "time": 560,
+      "value": 83
+    },
+    {
+      "label": "Complete service state",
+      "time": 780,
+      "value": 100
+    }
+  ]
+}

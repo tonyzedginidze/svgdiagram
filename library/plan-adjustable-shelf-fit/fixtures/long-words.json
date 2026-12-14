@@ -1,0 +1,19 @@
+{
+  "title": "Reposition the telecommunications shelf",
+  "subtext": "Illustrative telecommunications/diagnostic cabinet · fit is checked vertically",
+  "unit": "decimeter",
+  "height": 21,
+  "thickness": 1.1,
+  "before": 8.3,
+  "after": 10.5,
+  "products": [
+    {
+      "name": "Telecommunications box",
+      "height": 9.8
+    },
+    {
+      "name": "Electrophotometry case",
+      "height": 8.5
+    }
+  ]
+}

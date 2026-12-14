@@ -1,0 +1,65 @@
+{
+  "title": "Reorganization/1",
+  "rings": [
+    "Reorganization/2",
+    "Reorganization/3",
+    "Reorganization/4"
+  ],
+  "groups": [
+    "Product/portfolio/5",
+    "Customer/operations/6",
+    "Self-service/support/7"
+  ],
+  "entries": [
+    {
+      "label": "Cross-functional/8",
+      "group": "Product/portfolio/5",
+      "ring": 0
+    },
+    {
+      "label": "Reorganization/9",
+      "group": "Product/portfolio/5",
+      "ring": 0
+    },
+    {
+      "label": "Interoperability/10",
+      "group": "Customer/operations/6",
+      "ring": 0
+    },
+    {
+      "label": "Decentralization/11",
+      "group": "Self-service/support/7",
+      "ring": 0
+    },
+    {
+      "label": "Commercialization/12",
+      "group": "Product/portfolio/5",
+      "ring": 1
+    },
+    {
+      "label": "Product/portfolio/13",
+      "group": "Customer/operations/6",
+      "ring": 1
+    },
+    {
+      "label": "Customer/operations/14",
+      "group": "Self-service/support/7",
+      "ring": 1
+    },
+    {
+      "label": "Self-service/support/15",
+      "group": "Product/portfolio/5",
+      "ring": 2
+    },
+    {
+      "label": "Cross-functional/16",
+      "group": "Customer/operations/6",
+      "ring": 2
+    },
+    {
+      "label": "Reorganization/17",
+      "group": "Self-service/support/7",
+      "ring": 2
+    }
+  ]
+}

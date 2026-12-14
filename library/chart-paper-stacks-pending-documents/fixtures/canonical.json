@@ -1,0 +1,14 @@
+{
+  "title": "Paperwork waiting for sign-off",
+  "subtext": "Documents pending approval by department, end of Q3",
+  "unit": "documents",
+  "unitValue": 10,
+  "referenceLine": { "value": 60, "label": "Review limit", "belowLabel": "Within limit", "aboveLabel": "Over limit" },
+  "bars": [
+    { "label": "Finance", "value": 84 },
+    { "label": "Legal", "value": 112 },
+    { "label": "Procurement", "value": 47 },
+    { "label": "HR", "value": 23 },
+    { "label": "Facilities", "value": 65 }
+  ]
+}

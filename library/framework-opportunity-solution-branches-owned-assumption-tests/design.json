@@ -1,0 +1,16 @@
+{
+  "id": "framework-opportunity-solution-branches-owned-assumption-tests",
+  "title": "Opportunity solution tree · branch fields · owned assumption tests",
+  "description": "A desired outcome opens into customer-opportunity fields. Each explored solution owns its adjacent assumption test, retaining exact four-level membership through measured shared branch enclosures.",
+  "usageNote": "A selective Teresa Torres opportunity solution tree: one desired outcome, two supplied customer needs or pain points, one or two explored solutions per opportunity, and one named assumption test per solution. Suits product onboarding, patient-service discovery or student-support discovery. Unlike a taxonomy or metric driver tree, these are proposed paths and tests of assumptions, not decomposition, observed impact or arithmetic. Not a complete opportunity hierarchy, test-result report or feature roadmap.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-opportunity-solution-branches-owned-assumption-tests.jsx",
+  "publication": {
+    "runId": "20261015T202020574Z-bbbec65b732f",
+    "reviewId": "20261015T213918429Z-27a994ba4bf9",
+    "draftSha256": "40634638fce2cf73a7594b8d700b01a5d25b30c42eb66cb8733a9fe5aa9eb3bd",
+    "fontId": "inter"
+  }
+}

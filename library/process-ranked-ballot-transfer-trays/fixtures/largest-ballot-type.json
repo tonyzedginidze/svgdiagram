@@ -1,0 +1,45 @@
+{
+  "title": "Illustrative tally with 48 ballots",
+  "subtext": "The first tally has one half but no majority.",
+  "candidates": [
+    {
+      "name": "Night service trial"
+    },
+    {
+      "name": "Expanded pickup hub"
+    },
+    {
+      "name": "Express pickup desk"
+    }
+  ],
+  "ballots": [
+    {
+      "ranking": [
+        "Night service trial",
+        "Expanded pickup hub"
+      ],
+      "count": 24
+    },
+    {
+      "ranking": [
+        "Expanded pickup hub",
+        "Night service trial"
+      ],
+      "count": 13
+    },
+    {
+      "ranking": [
+        "Express pickup desk"
+      ],
+      "count": 5
+    },
+    {
+      "ranking": [
+        "Express pickup desk",
+        "Night service trial",
+        "Expanded pickup hub"
+      ],
+      "count": 6
+    }
+  ]
+}

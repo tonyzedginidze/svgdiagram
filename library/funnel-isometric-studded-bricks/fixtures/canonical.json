@@ -1,0 +1,26 @@
+{
+  "title": "Enterprise sales qualification funnel (illustrative)",
+  "subtext": "Four modular stages narrowing broad inbound demand into closed partnerships",
+  "stages": [
+    {
+      "title": "Audience Reach",
+      "description": "Capture inbound demand across search, events, and partner referrals.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "Lead Qualification",
+      "description": "Score product fit, buying authority, and implementation readiness.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Technical Evaluation",
+      "description": "Run scoped pilots, security reviews, and ROI validation checkpoints.",
+      "icon": "tabler:clock"
+    },
+    {
+      "title": "Closed Partnership",
+      "description": "Finalize commercial terms, execute MSA, and kick off onboarding.",
+      "icon": "tabler:award"
+    }
+  ]
+}

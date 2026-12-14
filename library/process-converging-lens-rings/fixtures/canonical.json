@@ -1,0 +1,35 @@
+{
+  "title": "Discovery-to-scale product pipeline (illustrative)",
+  "subtext": "Three core phases connected by two optical convergence gates from insight to launch",
+  "stages": [
+    {
+      "label": "Discover",
+      "title": "Problem Discovery",
+      "description": "Interview target buyers, quantify workflow bottlenecks, and validate willingness to pay."
+    },
+    {
+      "label": "Build Core",
+      "title": "Focused Execution",
+      "description": "Ship the minimum lovable architecture with instrumentation and design-partner feedback."
+    },
+    {
+      "label": "Scale Up",
+      "title": "Market Expansion",
+      "description": "Standardize self-serve onboarding, partner channels, and enterprise reliability SLAs."
+    }
+  ],
+  "gates": [
+    {
+      "label": "Evidence Gate",
+      "description": "Align validated demand with technical feasibility before committing engineering sprints.",
+      "left": { "icon": "tabler:bulb" },
+      "right": { "icon": "tabler:database" }
+    },
+    {
+      "label": "Readiness Gate",
+      "description": "Verify retention benchmarks and operational resilience before opening full distribution.",
+      "left": { "icon": "tabler:clock" },
+      "right": { "icon": "tabler:target-arrow" }
+    }
+  ]
+}

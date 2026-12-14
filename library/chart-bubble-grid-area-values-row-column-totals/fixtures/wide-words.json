@@ -1,0 +1,514 @@
+{
+  "title": "Rechtsschutzversicherungsgesellschaften",
+  "subtext": "Rechtsschutzversicherungsgesellschaften",
+  "rowAxis": "Infrastructure-as-code",
+  "columnAxis": "Infrastructure-as-code",
+  "rows": [
+    "Global sales development",
+    "Global research planning",
+    "Global research services",
+    "Global research programs",
+    "Global research networks",
+    "Regional market research",
+    "Global research strategy",
+    "Global customer planning"
+  ],
+  "columns": [
+    "Global sales",
+    "Global teams",
+    "Global group",
+    "Local groups",
+    "Local office",
+    "Local review",
+    "Partner team",
+    "Annual sales",
+    "Annual teams",
+    "Annual group",
+    "Monthly team",
+    "Digital team"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 0
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 11
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 22
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "value": 33
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "value": 44
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "value": 55
+    },
+    {
+      "row": 0,
+      "column": 6,
+      "value": 66
+    },
+    {
+      "row": 0,
+      "column": 7,
+      "value": 77
+    },
+    {
+      "row": 0,
+      "column": 8,
+      "value": 88
+    },
+    {
+      "row": 0,
+      "column": 9,
+      "value": 99
+    },
+    {
+      "row": 0,
+      "column": 10,
+      "value": 110
+    },
+    {
+      "row": 0,
+      "column": 11,
+      "value": 121
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 132
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 143
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "value": 154
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "value": 165
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "value": 176
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "value": 0
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "value": 11
+    },
+    {
+      "row": 1,
+      "column": 7,
+      "value": 22
+    },
+    {
+      "row": 1,
+      "column": 8,
+      "value": 33
+    },
+    {
+      "row": 1,
+      "column": 9,
+      "value": 44
+    },
+    {
+      "row": 1,
+      "column": 10,
+      "value": 55
+    },
+    {
+      "row": 1,
+      "column": 11,
+      "value": 66
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "value": 77
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "value": 88
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "value": 99
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "value": 110
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "value": 121
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "value": 132
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "value": 143
+    },
+    {
+      "row": 2,
+      "column": 7,
+      "value": 154
+    },
+    {
+      "row": 2,
+      "column": 8,
+      "value": 165
+    },
+    {
+      "row": 2,
+      "column": 9,
+      "value": 176
+    },
+    {
+      "row": 2,
+      "column": 10,
+      "value": 0
+    },
+    {
+      "row": 2,
+      "column": 11,
+      "value": 11
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "value": 22
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "value": 33
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "value": 44
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "value": 55
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "value": 66
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "value": 77
+    },
+    {
+      "row": 3,
+      "column": 6,
+      "value": 88
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "value": 99
+    },
+    {
+      "row": 3,
+      "column": 8,
+      "value": 110
+    },
+    {
+      "row": 3,
+      "column": 9,
+      "value": 121
+    },
+    {
+      "row": 3,
+      "column": 10,
+      "value": 132
+    },
+    {
+      "row": 3,
+      "column": 11,
+      "value": 143
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "value": 154
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "value": 165
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "value": 176
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "value": 0
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "value": 11
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "value": 22
+    },
+    {
+      "row": 4,
+      "column": 6,
+      "value": 33
+    },
+    {
+      "row": 4,
+      "column": 7,
+      "value": 44
+    },
+    {
+      "row": 4,
+      "column": 8,
+      "value": 55
+    },
+    {
+      "row": 4,
+      "column": 9,
+      "value": 66
+    },
+    {
+      "row": 4,
+      "column": 10,
+      "value": 77
+    },
+    {
+      "row": 4,
+      "column": 11,
+      "value": 88
+    },
+    {
+      "row": 5,
+      "column": 0,
+      "value": 99
+    },
+    {
+      "row": 5,
+      "column": 1,
+      "value": 110
+    },
+    {
+      "row": 5,
+      "column": 2,
+      "value": 121
+    },
+    {
+      "row": 5,
+      "column": 3,
+      "value": 132
+    },
+    {
+      "row": 5,
+      "column": 4,
+      "value": 143
+    },
+    {
+      "row": 5,
+      "column": 5,
+      "value": 154
+    },
+    {
+      "row": 5,
+      "column": 6,
+      "value": 165
+    },
+    {
+      "row": 5,
+      "column": 7,
+      "value": 176
+    },
+    {
+      "row": 5,
+      "column": 8,
+      "value": 0
+    },
+    {
+      "row": 5,
+      "column": 9,
+      "value": 11
+    },
+    {
+      "row": 5,
+      "column": 10,
+      "value": 22
+    },
+    {
+      "row": 5,
+      "column": 11,
+      "value": 33
+    },
+    {
+      "row": 6,
+      "column": 0,
+      "value": 44
+    },
+    {
+      "row": 6,
+      "column": 1,
+      "value": 55
+    },
+    {
+      "row": 6,
+      "column": 2,
+      "value": 66
+    },
+    {
+      "row": 6,
+      "column": 3,
+      "value": 77
+    },
+    {
+      "row": 6,
+      "column": 4,
+      "value": 88
+    },
+    {
+      "row": 6,
+      "column": 5,
+      "value": 99
+    },
+    {
+      "row": 6,
+      "column": 6,
+      "value": 110
+    },
+    {
+      "row": 6,
+      "column": 7,
+      "value": 121
+    },
+    {
+      "row": 6,
+      "column": 8,
+      "value": 132
+    },
+    {
+      "row": 6,
+      "column": 9,
+      "value": 143
+    },
+    {
+      "row": 6,
+      "column": 10,
+      "value": 154
+    },
+    {
+      "row": 6,
+      "column": 11,
+      "value": 165
+    },
+    {
+      "row": 7,
+      "column": 0,
+      "value": 176
+    },
+    {
+      "row": 7,
+      "column": 1,
+      "value": 0
+    },
+    {
+      "row": 7,
+      "column": 2,
+      "value": 11
+    },
+    {
+      "row": 7,
+      "column": 3,
+      "value": 22
+    },
+    {
+      "row": 7,
+      "column": 4,
+      "value": 33
+    },
+    {
+      "row": 7,
+      "column": 5,
+      "value": 44
+    },
+    {
+      "row": 7,
+      "column": 6,
+      "value": 55
+    },
+    {
+      "row": 7,
+      "column": 7,
+      "value": 66
+    },
+    {
+      "row": 7,
+      "column": 8,
+      "value": 77
+    },
+    {
+      "row": 7,
+      "column": 9,
+      "value": 88
+    },
+    {
+      "row": 7,
+      "column": 10,
+      "value": 99
+    },
+    {
+      "row": 7,
+      "column": 11,
+      "value": 110
+    }
+  ],
+  "prefix": "EUR",
+  "suffix": "quadrillions"
+}

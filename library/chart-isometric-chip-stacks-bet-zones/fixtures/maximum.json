@@ -1,0 +1,83 @@
+{
+  "title": "Innovation portfolio for next year · for the teams in the current planning cycle",
+  "subtext": "A $10M budget placed across three horizons to inform the next review before the rollout reaches the rest of the company.",
+  "prefix": "USD",
+  "suffix": "millions",
+  "unitValue": 1000000000,
+  "levelLabel": "Key risk release",
+  "levelNames": [
+    "Key low review",
+    "Current medium",
+    "Key high group"
+  ],
+  "groups": [
+    {
+      "name": "Key core measurement"
+    },
+    {
+      "name": "Key adjacent release"
+    },
+    {
+      "name": "Key transformational"
+    },
+    {
+      "name": "New core measurement"
+    }
+  ],
+  "allocations": [
+    {
+      "label": "Main checkout redesign",
+      "group": "Key core measurement",
+      "level": "Key low review",
+      "value": 16000000000
+    },
+    {
+      "label": "Key loyalty tiers East",
+      "group": "Key adjacent release",
+      "level": "Current medium",
+      "value": 15000000000
+    },
+    {
+      "label": "Local mobile app speed",
+      "group": "Key transformational",
+      "level": "Key high group",
+      "value": 14000000000
+    },
+    {
+      "label": "Current small business",
+      "group": "New core measurement",
+      "level": "Key low review",
+      "value": 13000000000
+    },
+    {
+      "label": "Key partner projection",
+      "group": "Key core measurement",
+      "level": "Current medium",
+      "value": 12000000000
+    },
+    {
+      "label": "Key aI shopping review",
+      "group": "Key adjacent release",
+      "level": "Key high group",
+      "value": 11000000000
+    },
+    {
+      "label": "Current drone delivery",
+      "group": "Key transformational",
+      "level": "Key low review",
+      "value": 10000000000
+    },
+    {
+      "label": "Late checkout redesign",
+      "group": "New core measurement",
+      "level": "Current medium",
+      "value": 9000000000
+    },
+    {
+      "label": "Key loyalty tiers West",
+      "group": "Key core measurement",
+      "level": "Key high group",
+      "value": 8000000000
+    }
+  ]
+}

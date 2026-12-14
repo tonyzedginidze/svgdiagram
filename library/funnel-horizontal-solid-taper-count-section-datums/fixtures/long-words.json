@@ -1,0 +1,21 @@
+{
+  "unit": "Weiterbildung",
+  "stages": [
+    {
+      "title": "Wissensmanagement",
+      "value": 1000
+    },
+    {
+      "title": "Veranstaltungsplanung",
+      "value": 700
+    },
+    {
+      "title": "Mitarbeiterentwicklung",
+      "value": 400
+    },
+    {
+      "title": "Fortbildungsangebote",
+      "value": 200
+    }
+  ]
+}

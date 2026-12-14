@@ -1,0 +1,26 @@
+{
+  "title": "Quarterly OKR operating cadence",
+  "subtext": "Four linked planning and review loops connecting strategy to execution",
+  "stages": [
+    {
+      "label": "Frame Priorities",
+      "description": "Translate annual company bets into three measurable quarterly themes per product area.",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "Align & Commit",
+      "description": "Resolve cross-team dependencies and lock target outcomes before sprint kickoff.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "label": "Track Weekly",
+      "description": "Surface confidence shifts early through brief metric check-ins and blocker escalations.",
+      "icon": "tabler:activity"
+    },
+    {
+      "label": "Review & Reset",
+      "description": "Grade final results honestly, document lessons, and carry validated insights into next quarter.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

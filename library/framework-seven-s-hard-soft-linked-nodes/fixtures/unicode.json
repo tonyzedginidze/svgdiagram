@@ -1,0 +1,18 @@
+{
+  "title": "Revue d'alignement après la fusion Zürich–Łódź",
+  "subtext": "Constats 7S illustratifs pour l'intégration fictive des sites de Zürich, Łódź et İzmir",
+  "blocks": [
+    { "block": "shared-values", "label": "Valeurs partagées", "description": "Fiabilité reconnue ; à İzmir, la rapidité prime sur la procédure", "kind": "partial" },
+    { "block": "strategy", "label": "Stratégie", "description": "Réseau unifié décidé ; tarifs régionaux encore différents à Łódź", "kind": "aligned" },
+    { "block": "structure", "label": "Structure", "description": "Responsables régionaux en double entre Zürich et Łódź", "kind": "unaligned" },
+    { "block": "systems", "label": "Systèmes", "description": "Deux outils de répartition jusqu'à la bascule prévue à Göteborg", "kind": "partial" },
+    { "block": "style", "label": "Style de management", "description": "Culture du consensus face à un acquéreur très hiérarchique", "kind": "unaligned" },
+    { "block": "staff", "label": "Personnel", "description": "Rétention stable ; rôles de planificateur qui se chevauchent", "kind": "partial" },
+    { "block": "skills", "label": "Compétences", "description": "Optimisation des tournées forte ; ingénierie des données à développer", "kind": "aligned" }
+  ],
+  "hardLabel": "Éléments durs",
+  "softLabel": "Éléments souples",
+  "alignedLabel": "Aligné",
+  "partialLabel": "Partiellement aligné",
+  "unalignedLabel": "Désaligné"
+}

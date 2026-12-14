@@ -1,0 +1,9 @@
+{
+  "title": "The workshop needs one hundred thousand ticket sales to break even in the model.",
+  "subtext": "Illustrative ticketed workshop. Ticket price and variable cost per attendee remain fixed over the displayed sales range.",
+  "unit": "US dollars",
+  "fixedCost": 100000000,
+  "variableCost": 500,
+  "price": 1500,
+  "quantity": 1000000
+}

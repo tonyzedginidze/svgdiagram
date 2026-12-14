@@ -1,0 +1,17 @@
+{
+  "id": "chart-classification-threshold-tradeoff",
+  "title": "Score cutoff · observed ROC steps · score and outcome comparison",
+  "description": "An empirical ROC path and mirrored score distributions share one chosen cutoff. Exact tallies show correct flags, missed cases and extra reviews at that cutoff.",
+  "usageNote": "Use for a supplied binary outcome and an observed score from 0 to 100, where higher scores trigger review. Both observed outcome classes are required.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-classification-threshold-tradeoff.jsx",
+  "publication": {
+    "runId": "20261127T211248136Z-5e401b27e245",
+    "reviewId": "20261127T211730048Z-18d80693dbe3",
+    "draftSha256": "ad53a29d1b0b64238b13557fd9cbef0a9e8baa72d60831831d747546896b4f1c",
+    "fontId": "inter"
+  }
+}

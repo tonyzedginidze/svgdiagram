@@ -1,0 +1,31 @@
+{
+  "title": "Cloud migration blueprint",
+  "subtext": "Illustrative five-step progression from workload discovery to live cutover",
+  "steps": [
+    {
+      "title": "Discover",
+      "description": "Inventory apps, data links, and latency tiers",
+      "icon": "tabler:hourglass"
+    },
+    {
+      "title": "Target",
+      "description": "Define landing zone and security baselines",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Refactor",
+      "description": "Decouple state and containerize core APIs",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Validate",
+      "description": "Run shadow traffic and failover drills",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Cutover",
+      "description": "Shift live traffic and retire legacy hosts",
+      "icon": "tabler:settings"
+    }
+  ]
+}

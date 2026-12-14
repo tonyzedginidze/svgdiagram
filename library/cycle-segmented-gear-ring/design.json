@@ -1,0 +1,16 @@
+{
+  "id": "cycle-segmented-gear-ring",
+  "title": "Cycle · projected segmented ring gear · equal stub teeth per segment · raised hub label · numbered stage labels around the teeth",
+  "description": "One thick spur gear seen from above at a tilt, its ring cut by hairline gaps into six to twelve equal segments around a raised central hub that carries the cycle's name. Every segment is a rim sector with the same whole number of equal trapezoidal stub teeth computed from the gear's module, lit on its top face with shaded tooth flanks, cut faces and walls, and an icon on its rim. Each segment's number, optional date and title stand outside its teeth on a ring of positions running clockwise from the top.",
+  "usageNote": "Use for six to twelve recurring parts of one turning cycle: the months or periods of an annual operating calendar, the stages of a planning or budgeting cycle, the parts of an operating system that must mesh to keep it running, a recurring release or maintenance rhythm. Equal segments show order and recurrence only, never share, duration or effort. Not for fewer than six stages, one-way processes, branching flows or quantitative parts of a whole.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-segmented-gear-ring.jsx",
+  "publication": {
+    "runId": "20261205T164514770Z-0e5d66135ca5",
+    "reviewId": "20261205T173233487Z-8e317cdba109",
+    "draftSha256": "122f640ae09f71cf5ffcb02a42643ca1a8b56ae1da1595bcb09860726807cc3d",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Where 10,000 trial sign-ups went",
+  "subtext": "Illustrative 30-day trial cohort, in the order each outcome happened",
+  "sourceLabel": "Trial sign-ups",
+  "total": 10000,
+  "upLabel": "Converted",
+  "downLabel": "Lost",
+  "remainingLabel": "Still in trial",
+  "streams": [
+    { "label": "Never activated", "value": 2200, "direction": "down" },
+    { "label": "Upgraded to Starter", "value": 1800, "direction": "up" },
+    { "label": "Dropped after setup", "value": 1300, "direction": "down" },
+    { "label": "Upgraded to Team", "value": 1500, "direction": "up" },
+    { "label": "Payment failed", "value": 700, "direction": "down" },
+    { "label": "Signed Enterprise", "value": 600, "direction": "up" }
+  ]
+}

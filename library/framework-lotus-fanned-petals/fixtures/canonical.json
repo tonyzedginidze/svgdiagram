@@ -1,0 +1,12 @@
+{
+  "title": "Our employee wellbeing framework",
+  "subtext": "Six pillars the people team funds and measures each year",
+  "pillars": [
+    { "title": "Physical health", "description": "Annual checkups, gym subsidy and ergonomic home-office kits", "icon": "tabler:heart" },
+    { "title": "Mental health", "description": "Confidential counselling sessions and manager training on burnout", "icon": "tabler:brain" },
+    { "title": "Rest and recovery", "description": "Two company-wide quiet weeks and no meetings on Friday afternoons", "icon": "tabler:moon" },
+    { "title": "Connection", "description": "Funded team offsites and mentoring circles across offices", "icon": "tabler:users" },
+    { "title": "Financial security", "description": "Pension matching and free sessions with an independent adviser", "icon": "tabler:coin" },
+    { "title": "Purpose", "description": "Paid volunteering days and a yearly review of personal goals", "icon": "tabler:leaf" }
+  ]
+}

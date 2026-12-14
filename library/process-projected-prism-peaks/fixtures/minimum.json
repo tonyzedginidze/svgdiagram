@@ -1,0 +1,19 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "description": "I",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "B",
+      "description": "O",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "C",
+      "description": "R",
+      "icon": "tabler:receipt"
+    }
+  ]
+}

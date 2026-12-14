@@ -1,0 +1,26 @@
+{
+  "title": "Win customers, then keep them coming back",
+  "subtext": "Illustrative stages from acquisition to retention",
+  "steps": [
+    {
+      "title": "Lead"
+    },
+    {
+      "title": "Qualified"
+    }
+  ],
+  "subject": {
+    "title": "Customer"
+  },
+  "stages": [
+    {
+      "title": "Use"
+    },
+    {
+      "title": "Support"
+    },
+    {
+      "title": "Renew"
+    }
+  ]
+}

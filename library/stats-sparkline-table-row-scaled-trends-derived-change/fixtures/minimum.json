@@ -1,0 +1,40 @@
+{
+  "itemLabel": "A",
+  "valueLabel": "B",
+  "changeLabel": "C",
+  "categories": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "metrics": [
+    {
+      "label": "A",
+      "values": [
+        100,
+        103,
+        106,
+        109
+      ]
+    },
+    {
+      "label": "B",
+      "values": [
+        120,
+        118,
+        116,
+        114
+      ]
+    },
+    {
+      "label": "C",
+      "values": [
+        140,
+        143,
+        146,
+        149
+      ]
+    }
+  ]
+}

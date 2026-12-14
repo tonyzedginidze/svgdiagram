@@ -1,0 +1,40 @@
+{
+  "title": "Internationalization-localization-projects",
+  "subtext": "packages/authentication-authorization-middleware",
+  "itemLabel": "Datenschutzkontrolle",
+  "columns": [
+    {
+      "label": "Verantwortlicher",
+      "kind": "text"
+    },
+    {
+      "label": "Abrechnungsdaten",
+      "kind": "number"
+    }
+  ],
+  "statusLabel": "Prüfungsergebnis",
+  "rows": [
+    {
+      "title": "Datenschutzfolgenabschätzung",
+      "description": "Rechtsschutzversicherungsgesellschaft",
+      "icon": "tabler:folder",
+      "values": [
+        "Datenschutzbeauftragter",
+        "99999999999999999999999"
+      ],
+      "status": "Handlungsbedarf",
+      "tone": "warning"
+    },
+    {
+      "title": "Haftpflichtversicherung",
+      "description": "packages/authentication-authorization",
+      "icon": "tabler:server",
+      "values": [
+        "Rechtsschutzversicherung",
+        "12345678901234567890123"
+      ],
+      "status": "Freigabevermerk",
+      "tone": "negative"
+    }
+  ]
+}

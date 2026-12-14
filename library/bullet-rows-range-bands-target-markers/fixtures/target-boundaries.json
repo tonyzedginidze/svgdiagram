@@ -1,0 +1,38 @@
+{
+  "title": "Illustrative weekly dispatch targets",
+  "axis": {
+    "label": "Dispatched orders",
+    "unit": "orders"
+  },
+  "bands": [
+    {
+      "label": "Initial capacity",
+      "end": 60
+    },
+    {
+      "label": "Planned capacity",
+      "end": 100
+    },
+    {
+      "label": "Extended capacity",
+      "end": 140
+    }
+  ],
+  "bars": [
+    {
+      "label": "Zero actual",
+      "value": 0,
+      "target": 60
+    },
+    {
+      "label": "At target",
+      "value": 100,
+      "target": 100
+    },
+    {
+      "label": "Above target",
+      "value": 140,
+      "target": 100
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Enterprise onboarding & expansion workflow (illustrative)",
+  "subtext": "Six sequential phases from initial discovery through multi-team scale",
+  "steps": [
+    {
+      "label": "Discovery",
+      "description": "Map customer goals, technical constraints, and target success metrics.",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "Blueprint",
+      "description": "Define integration architecture, rollout milestones, and launch owners.",
+      "icon": "tabler:route"
+    },
+    {
+      "label": "Configuration",
+      "description": "Provision workspaces, SSO roles, and automated data sync pipelines.",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Validation",
+      "description": "Complete security sign-off, failover drills, and acceptance testing.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Enablement",
+      "description": "Train team champions, publish playbooks, and launch pilot cohorts.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Scale",
+      "description": "Expand across business units and track quarterly adoption outcomes.",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

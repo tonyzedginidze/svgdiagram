@@ -1,0 +1,16 @@
+{
+  "levels": [
+    {
+      "title": "C",
+      "icon": "tabler:receipt"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "A",
+      "icon": "tabler:compass"
+    }
+  ]
+}

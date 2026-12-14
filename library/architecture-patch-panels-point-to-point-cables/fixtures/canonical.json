@@ -1,0 +1,27 @@
+{
+  "title": "Point-to-point integrations in the order stack",
+  "subtext": "Every customer channel is wired straight into the back office",
+  "left": {
+    "name": "Customer channels",
+    "nodes": ["Web store", "Mobile app", "Call center", "Partner portal", "Marketplace feed"]
+  },
+  "right": {
+    "name": "Back-office systems",
+    "nodes": ["ERP", "CRM", "Billing", "Warehouse", "Loyalty", "Data warehouse"]
+  },
+  "edges": [
+    { "from": "Web store", "to": "Warehouse" },
+    { "from": "Web store", "to": "Billing" },
+    { "from": "Web store", "to": "Data warehouse" },
+    { "from": "Mobile app", "to": "Loyalty" },
+    { "from": "Mobile app", "to": "CRM" },
+    { "from": "Call center", "to": "CRM" },
+    { "from": "Call center", "to": "ERP" },
+    { "from": "Call center", "to": "Data warehouse" },
+    { "from": "Partner portal", "to": "ERP" },
+    { "from": "Partner portal", "to": "Billing" },
+    { "from": "Marketplace feed", "to": "ERP" },
+    { "from": "Marketplace feed", "to": "Warehouse" },
+    { "from": "Marketplace feed", "to": "CRM" }
+  ]
+}

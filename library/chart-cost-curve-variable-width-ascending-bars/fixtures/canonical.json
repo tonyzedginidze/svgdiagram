@@ -1,0 +1,80 @@
+{
+  "title": "Regional iron ore supply curve",
+  "subtext": "Illustrative 2027 capacity and cash costs for fictional mines",
+  "xAxis": {
+    "label": "Cumulative capacity",
+    "unit": "Mt"
+  },
+  "yAxis": {
+    "label": "Cash cost",
+    "unit": "$/t"
+  },
+  "bars": [
+    {
+      "label": "Marlin Creek",
+      "width": 80,
+      "value": 28
+    },
+    {
+      "label": "Halden Deep",
+      "width": 22,
+      "value": 66
+    },
+    {
+      "label": "Koora North",
+      "width": 60,
+      "value": 22
+    },
+    {
+      "label": "Okapi Range",
+      "width": 55,
+      "value": 38
+    },
+    {
+      "label": "Sable Point",
+      "width": 12,
+      "value": 41
+    },
+    {
+      "label": "Red Hill",
+      "width": 45,
+      "value": 25
+    },
+    {
+      "label": "Westmere",
+      "width": 30,
+      "value": 58
+    },
+    {
+      "label": "Tallis Ridge",
+      "width": 35,
+      "value": 31
+    },
+    {
+      "label": "Juno Pit",
+      "width": 18,
+      "value": 53
+    },
+    {
+      "label": "Corrin Basin",
+      "width": 40,
+      "value": 47
+    },
+    {
+      "label": "Frostvale",
+      "width": 15,
+      "value": 74
+    },
+    {
+      "label": "Ember Flats",
+      "width": 25,
+      "value": 34
+    }
+  ],
+  "referenceLine": {
+    "value": 55,
+    "label": "Market price",
+    "belowLabel": "Cash margin positive",
+    "aboveLabel": "Cash margin negative"
+  }
+}

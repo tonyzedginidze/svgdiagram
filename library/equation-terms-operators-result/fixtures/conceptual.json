@@ -1,0 +1,23 @@
+{
+  "title": "A proposed recipe for teamwork",
+  "subtext": "Illustrative metaphor, not a measured or guaranteed relationship",
+  "terms": [
+    {
+      "label": "Shared purpose",
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Open communication",
+      "icon": "tabler:messages",
+      "description": "Discuss needs and constraints"
+    }
+  ],
+  "operators": [
+    "plus"
+  ],
+  "result": {
+    "label": "Team alignment",
+    "icon": "tabler:users",
+    "description": "A common direction for the work"
+  }
+}

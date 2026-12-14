@@ -1,0 +1,37 @@
+{
+  "title": "How much freight moved against annual capacity on five scheduled delivery routes",
+  "subtext": "Illustrative annual delivery volumes and route capacities using one shared scale across all five scheduled freight lanes",
+  "unit": "freight packages",
+  "metrics": [
+    {
+      "title": "Rotterdam to Oberhausen Lane",
+      "description": "Rotterdam sends online orders and retail stock on direct overnight runs.",
+      "capacity": 1000000,
+      "value": 1000000
+    },
+    {
+      "title": "Antwerp to Roubaix Depot Run",
+      "description": "Daily depot transfers combine local orders and retail stock for Roubaix.",
+      "capacity": 720000,
+      "value": 330000
+    },
+    {
+      "title": "Brussels Central Store Drops",
+      "description": "Central Brussels vans restock stores in pedestrian streets after opening",
+      "capacity": 410000,
+      "value": 210000
+    },
+    {
+      "title": "Brussels Airport Cargo Route",
+      "description": "No parcels were allocated to the airport route during the reporting year",
+      "capacity": 270000,
+      "value": 0
+    },
+    {
+      "title": "Eindhoven Regional Cargo Run",
+      "description": "Eindhoven consolidates urgent regional shipments in its cross-dock depot",
+      "capacity": 180000,
+      "value": 179999
+    }
+  ]
+}

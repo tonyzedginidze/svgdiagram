@@ -1,0 +1,100 @@
+{
+  "title": "An illustrative view of how customer services connect across the operating model",
+  "subtext": "Illustrative example: supplied relationships and categories stay visible without implying future results or commitments.",
+  "levelLabel": "Digital coordination",
+  "levels": [
+    {
+      "name": "Customer success"
+    },
+    {
+      "name": "Customer control"
+    },
+    {
+      "name": "Customer support"
+    },
+    {
+      "name": "Regional success"
+    },
+    {
+      "name": "Regional control"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Digital coordination"
+    },
+    {
+      "name": "Digital distribution"
+    },
+    {
+      "name": "Enterprise readiness"
+    },
+    {
+      "name": "Service coordination"
+    }
+  ],
+  "currentLabel": "Global readiness",
+  "targetLabel": "Digital planning",
+  "entries": [
+    {
+      "name": "Strategic communications",
+      "group": "Digital coordination",
+      "currentLevel": "Customer success",
+      "targetLevel": "Regional control"
+    },
+    {
+      "name": "Strategic transformation",
+      "group": "Digital coordination",
+      "currentLevel": "Customer control",
+      "targetLevel": "Regional control"
+    },
+    {
+      "name": "Operational coordination",
+      "group": "Digital coordination",
+      "currentLevel": "Customer support",
+      "targetLevel": "Regional control"
+    },
+    {
+      "name": "Operational distribution",
+      "group": "Digital distribution",
+      "currentLevel": "Regional success",
+      "targetLevel": "Regional control"
+    },
+    {
+      "name": "Customer customer skills",
+      "group": "Digital distribution",
+      "currentLevel": "Regional control",
+      "targetLevel": "Regional control"
+    },
+    {
+      "name": "Customer customer growth",
+      "group": "Digital distribution",
+      "currentLevel": "Customer success",
+      "targetLevel": "Regional control"
+    },
+    {
+      "name": "Customer customer review",
+      "group": "Enterprise readiness",
+      "currentLevel": "Customer control",
+      "targetLevel": "Regional control"
+    },
+    {
+      "name": "Customer customer design",
+      "group": "Enterprise readiness",
+      "currentLevel": "Customer support",
+      "targetLevel": "Regional control"
+    },
+    {
+      "name": "Customer service success",
+      "group": "Service coordination",
+      "currentLevel": "Regional success",
+      "targetLevel": "Regional control"
+    },
+    {
+      "name": "Customer service control",
+      "group": "Service coordination",
+      "currentLevel": "Regional control",
+      "targetLevel": "Regional control"
+    }
+  ]
+}

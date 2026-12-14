@@ -1,0 +1,13 @@
+{
+  "title": "Road to general availability",
+  "subtext": "Illustrative product roadmap for 2027",
+  "goal": "General availability",
+  "icon": "tabler:rocket",
+  "milestones": [
+    { "date": "Q1 2027", "title": "Design partners", "description": "Twelve partner teams run the beta on live data with weekly feedback calls" },
+    { "date": "Q2 2027", "title": "Private beta", "description": "Invite-only access for 200 teams, usage billing switched on" },
+    { "date": "Q3 2027", "title": "Public beta", "description": "Self-serve signup opens with the free tier and in-app onboarding" },
+    { "date": "Q4 2027", "title": "SOC 2 Type II", "description": "Audit report issued and enterprise SSO shipped for regulated buyers" },
+    { "date": "Q1 2028", "title": "Launch readiness", "description": "Pricing final, support rota staffed and the status page live" }
+  ]
+}

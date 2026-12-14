@@ -1,0 +1,74 @@
+{
+  "title": "Łódź Shared development",
+  "subtext": "Łódź Shared improvement",
+  "hazard": {
+    "title": "Gefährdung",
+    "label": "Eine große ankommende Menschenmenge"
+  },
+  "topEvent": {
+    "title": "Kontrollverlust",
+    "label": "Die zulässige Belegung wird überschritten"
+  },
+  "groups": [
+    {
+      "id": "causes",
+      "name": "Mögliche Ursachen"
+    },
+    {
+      "id": "prevention",
+      "name": "Präventionsmaßnahmen"
+    },
+    {
+      "id": "recovery",
+      "name": "Wiederherstellung"
+    },
+    {
+      "id": "consequences",
+      "name": "Mögliche Folgen"
+    }
+  ],
+  "status": "Ungeklärt",
+  "relation": "Vorgeschlagene Kontrollen garantieren keine wirksame Vorbeugung.",
+  "causes": [
+    {
+      "id": "Łódź Sustainable",
+      "label": "Fehlerhafte Besucherzählung"
+    },
+    {
+      "id": "Łódź Independent",
+      "label": "Unbewachter Nebeneingang"
+    }
+  ],
+  "consequences": [
+    {
+      "id": "Łódź development",
+      "label": "Eingeschränkte Bewegungsfreiheit"
+    },
+    {
+      "id": "Łódź improvement",
+      "label": "Verzögerte Evakuierung"
+    }
+  ],
+  "barriers": [
+    {
+      "path": "Łódź Sustainable",
+      "kind": "prevention",
+      "label": "Ein- und Ausgänge laufend abgleichen"
+    },
+    {
+      "path": "Łódź Independent",
+      "kind": "prevention",
+      "label": "Alle öffentlichen Eingänge besetzen"
+    },
+    {
+      "path": "Łódź development",
+      "kind": "recovery",
+      "label": "Einlass stoppen und Engstellen räumen"
+    },
+    {
+      "path": "Łódź improvement",
+      "kind": "recovery",
+      "label": "Geübten Evakuierungsplan aktivieren"
+    }
+  ]
+}

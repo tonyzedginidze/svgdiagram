@@ -1,0 +1,42 @@
+{
+  "title": "Illustrative family with one recorded parent",
+  "people": [
+    {
+      "id": "a",
+      "name": "Alice",
+      "vitalStatus": "living"
+    },
+    {
+      "id": "b",
+      "name": "Bruno",
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "c",
+      "name": "Clara"
+    },
+    {
+      "id": "d",
+      "name": "Dina"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a",
+        "b"
+      ],
+      "children": [
+        "c"
+      ]
+    },
+    {
+      "parents": [
+        "c"
+      ],
+      "children": [
+        "d"
+      ]
+    }
+  ]
+}

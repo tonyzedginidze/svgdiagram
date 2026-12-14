@@ -1,0 +1,14 @@
+{
+  "title": "Analytics maturity model",
+  "subtext": "Illustrative benchmark: share of decisions backed by data at each level",
+  "hub": { "icon": "tabler:database" },
+  "valueLabel": "Decisions backed by data",
+  "unit": "%",
+  "stages": [
+    { "label": "Ad hoc", "description": "Reports are built by hand whenever someone asks", "value": 24 },
+    { "label": "Repeatable", "description": "Shared dashboards refresh on a fixed schedule", "value": 38 },
+    { "label": "Defined", "description": "One governed metric layer serves every team", "value": 55 },
+    { "label": "Managed", "description": "Forecasts steer budgets, hiring and stock levels", "value": 72 },
+    { "label": "Optimizing", "description": "Experiments and models tune decisions daily", "value": 90 }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Profitability across the electromechanical services portfolio",
+  "subtext": "Illustrative telecommunications/spectrophotometer support accounts",
+  "unit": "US dollars",
+  "rows": [
+    {
+      "label": "Telecommunications lab",
+      "value": 30.07123456789
+    },
+    {
+      "label": "Electromechanical office",
+      "value": -12.65
+    },
+    {
+      "label": "Spectrophotometer repairs",
+      "value": 16.26
+    },
+    {
+      "label": "Disproportionate costs",
+      "value": 17.149
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "hub": {
+    "icon": "tabler:refresh",
+    "title": "A",
+    "description": "A"
+  },
+  "stages": [
+    {
+      "icon": "tabler:compass",
+      "title": "A",
+      "description": "A"
+    },
+    {
+      "icon": "tabler:puzzle",
+      "title": "B",
+      "description": "B"
+    },
+    {
+      "icon": "tabler:hammer",
+      "title": "C",
+      "description": "C"
+    },
+    {
+      "icon": "tabler:checklist",
+      "title": "D",
+      "description": "D"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Contract manufacturing sourcing curve",
+  "subtext": "Illustrative monthly volume and unit price by supplier",
+  "xAxis": {
+    "label": "Cumulative volume",
+    "unit": "k units"
+  },
+  "yAxis": {
+    "label": "Unit price",
+    "unit": "USD"
+  },
+  "bars": [
+    {
+      "label": "Supplier A",
+      "width": 40,
+      "value": 3.2
+    },
+    {
+      "label": "Supplier B",
+      "width": 25,
+      "value": 3.85
+    },
+    {
+      "label": "Supplier C",
+      "width": 60,
+      "value": 4.1
+    },
+    {
+      "label": "Supplier D",
+      "width": 10,
+      "value": 4.95
+    },
+    {
+      "label": "Supplier E",
+      "width": 35,
+      "value": 5.4
+    }
+  ],
+  "referenceLine": {
+    "value": 6,
+    "label": "Budget ceiling",
+    "belowLabel": "Within budget",
+    "aboveLabel": "Over budget"
+  }
+}

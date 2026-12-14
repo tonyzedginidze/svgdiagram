@@ -1,0 +1,37 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "durationUnit": "Étude",
+  "maximum": 90,
+  "target": 14,
+  "targetLabel": "Clôture à Genève",
+  "belowLabel": "Soutien à Liège",
+  "aboveLabel": "Comptes à Montréal",
+  "totalLabel": "Contrôle à Nîmes",
+  "stages": [
+    {
+      "label": "Équipe de Zürich",
+      "duration": 14
+    },
+    {
+      "label": "Dépôt à Łódź",
+      "duration": 13
+    },
+    {
+      "label": "Relève à İzmir",
+      "duration": 17
+    },
+    {
+      "label": "Entrepôt à Malmö",
+      "duration": 14
+    },
+    {
+      "label": "Agence à Québec",
+      "duration": 16
+    },
+    {
+      "label": "Clôture à Genève",
+      "duration": 12
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-unit-fish-school-versus-rival",
+  "title": "Chart · unit fish school in a big-fish silhouette · one larger rival fish · key per fish",
+  "description": "A unit chart of many against one: identical faceted small fish, each standing for the same whole number of members, fill a staggered lattice clipped to a schematic big-fish outline sized by the count, its open mouth facing one larger faceted fish, the rival. Names and descriptions sit under each side, with a key giving the members per fish.",
+  "usageNote": "Use for strength in numbers against one dominant player: independent shops against a chain, open-source contributors against a vendor, small investors against an institution, union members against an employer. The count is exact; the outline's shape and the rival's size are schematic. Not for comparing several groups, shares of a whole, or counts that are not a whole number of 20 to 120 marks.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-unit-fish-school-versus-rival.jsx",
+  "publication": {
+    "runId": "20261210T203315087Z-3dd51f5c664c",
+    "reviewId": "20261210T203421527Z-2d277ec49511",
+    "draftSha256": "05a1ec709bee0067a59640f7d3099d2f8ef77612da245e24d9032aecc391dc62",
+    "fontId": "inter"
+  }
+}

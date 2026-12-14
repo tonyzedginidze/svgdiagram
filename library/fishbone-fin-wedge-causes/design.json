@@ -1,0 +1,16 @@
+{
+  "id": "fishbone-fin-wedge-causes",
+  "title": "Fishbone · sculpted spine and head · rounded fin-wedge categories · diagonal dot-anchored causes",
+  "description": "A cause-and-effect fishbone with a continuous filleted dark spine, vertical tail fin, and rounded triangular head holding the effect; two to six bold rounded right-triangle category fin wedges sit above and below the spine with oversized numerals and category names, and zero to three dot-anchored cause callouts stagger cleanly along each fin's diagonal hypotenuse.",
+  "usageNote": "Use to organize supplied or explicitly brainstormed causes of one outcome across two to six categories, such as onboarding delays, checkout drop-off, recurring defects, or release bottlenecks, when each cause benefits from both a short heading and a brief explanation. Empty categories remain open; supplied causes may appear in multiple categories. Fin sizes are schematic and imply no ranking or root cause. Not for counted quantitative attribution, timelines, or branching workflows.",
+  "categories": [
+    "tree"
+  ],
+  "sourceFile": "fishbone-fin-wedge-causes.jsx",
+  "publication": {
+    "runId": "20261205T164646611Z-5333d5be6e32",
+    "reviewId": "20261205T173239044Z-e95a4311cea5",
+    "draftSha256": "0dbe01315387c358523645fb915c9f3296d4c90e1b660562dfee8239aef726e1",
+    "fontId": "inter"
+  }
+}

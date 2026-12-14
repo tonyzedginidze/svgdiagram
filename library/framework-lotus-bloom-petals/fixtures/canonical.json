@@ -1,0 +1,37 @@
+{
+  "title": "Customer experience pillars (illustrative)",
+  "subtext": "Six interlocking capabilities blooming from one shared service foundation",
+  "center": "Customer Trust",
+  "pillars": [
+    {
+      "title": "Guided Discovery",
+      "description": "Help buyers evaluate fit quickly with interactive demos and clear benchmarks.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Proactive Comms",
+      "description": "Surface status updates, release notes, and guidance inside daily workflows.",
+      "icon": "tabler:messages"
+    },
+    {
+      "title": "Community Care",
+      "description": "Connect practitioners through peer forums, templates, and office hours.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Workflow Engine",
+      "description": "Automate repetitive handoffs with reliable triggers and audit trails.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Unified Data",
+      "description": "Keep customer history, billing, and usage synced across every touchpoint.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Ecosystem Fit",
+      "description": "Integrate cleanly with existing CRM, analytics, and identity platforms.",
+      "icon": "tabler:puzzle"
+    }
+  ]
+}

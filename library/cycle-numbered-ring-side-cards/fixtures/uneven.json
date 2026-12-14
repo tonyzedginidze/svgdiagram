@@ -1,0 +1,26 @@
+{
+  "title": "Customer success loop",
+  "stages": [
+    {
+      "title": "Onboard",
+      "icon": "tabler:user-check"
+    },
+    {
+      "title": "Adopt",
+      "description": "Track weekly usage of the core features.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Review",
+      "icon": "tabler:presentation"
+    },
+    {
+      "title": "Expand",
+      "icon": "tabler:arrows-maximize"
+    },
+    {
+      "title": "Renew",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

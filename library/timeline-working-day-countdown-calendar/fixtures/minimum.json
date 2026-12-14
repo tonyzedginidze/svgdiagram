@@ -1,0 +1,25 @@
+{
+  "receivedDate": "2028-02-28",
+  "workingDaysDue": 2,
+  "calendars": [
+    {
+      "name": "A",
+      "workingWeekdays": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "B",
+      "workingWeekdays": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "closures": []
+}

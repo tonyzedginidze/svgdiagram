@@ -1,0 +1,34 @@
+{
+  "title": "How successive delivery stages turn customer feedback into measured improvements",
+  "subtext": "A practical model of the path from customer evidence to the next delivery plan, repeated as the team checks all outcomes",
+  "stages": [
+    {
+      "title": "Technical customer discovery",
+      "description": "The engineering team reviews the current reports before deciding on the next release"
+    },
+    {
+      "title": "Technical needs confirmation",
+      "description": "The local team records any errors and allocates someone to investigate before launch"
+    },
+    {
+      "title": "Workflow design verification",
+      "description": "Review the revised plan with the delivery teams before the next round of work begins"
+    },
+    {
+      "title": "Incremental product delivery",
+      "description": "The local team checks the latest results and reports each major change with the team"
+    },
+    {
+      "title": "Release schedule and support",
+      "description": "Keep the local team informed of changes while checking the latest reports each month"
+    },
+    {
+      "title": "Customer activation training",
+      "description": "The local team agrees on its plan after discussing the latest reports with its leads"
+    },
+    {
+      "title": "Programme tracking and audit",
+      "description": "Give the local team the latest results and agree who will resolve outstanding issues"
+    }
+  ]
+}

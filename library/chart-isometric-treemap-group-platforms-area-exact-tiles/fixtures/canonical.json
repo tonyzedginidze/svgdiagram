@@ -1,0 +1,25 @@
+{
+  "title": "Endowment portfolio by asset class",
+  "subtext": "Market value on 30 September 2026",
+  "prefix": "$",
+  "suffix": "M",
+  "groups": [
+    { "name": "Equities" },
+    { "name": "Fixed income" },
+    { "name": "Real assets" },
+    { "name": "Alternatives" }
+  ],
+  "tiles": [
+    { "label": "US large cap", "group": "Equities", "value": 412 },
+    { "label": "International developed", "group": "Equities", "value": 236 },
+    { "label": "Emerging markets", "group": "Equities", "value": 98 },
+    { "label": "US small cap", "group": "Equities", "value": 74 },
+    { "label": "Treasuries", "group": "Fixed income", "value": 268 },
+    { "label": "Corporate bonds", "group": "Fixed income", "value": 184 },
+    { "label": "Municipal bonds", "group": "Fixed income", "value": 61 },
+    { "label": "Real estate", "group": "Real assets", "value": 142 },
+    { "label": "Infrastructure", "group": "Real assets", "value": 88 },
+    { "label": "Private equity", "group": "Alternatives", "value": 120 },
+    { "label": "Hedge funds", "group": "Alternatives", "value": 54 }
+  ]
+}

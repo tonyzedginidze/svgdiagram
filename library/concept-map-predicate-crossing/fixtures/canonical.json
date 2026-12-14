@@ -1,0 +1,62 @@
+{
+  "title": "What green infrastructure changes",
+  "subtext": "Read each filled crossing as a statement from left to top.",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Tree canopy"
+    },
+    {
+      "id": "n2",
+      "label": "Permeable paving"
+    },
+    {
+      "id": "n3",
+      "label": "Rain garden"
+    },
+    {
+      "id": "n4",
+      "label": "Summer heat"
+    },
+    {
+      "id": "n5",
+      "label": "Surface runoff"
+    },
+    {
+      "id": "n6",
+      "label": "Groundwater"
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n4",
+      "label": "reduces"
+    },
+    {
+      "from": "n1",
+      "to": "n5",
+      "label": "intercepts"
+    },
+    {
+      "from": "n2",
+      "to": "n5",
+      "label": "slows"
+    },
+    {
+      "from": "n2",
+      "to": "n6",
+      "label": "replenishes"
+    },
+    {
+      "from": "n3",
+      "to": "n5",
+      "label": "collects"
+    },
+    {
+      "from": "n3",
+      "to": "n6",
+      "label": "recharges"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "plates": [
+    {
+      "name": "A",
+      "value": 0,
+      "description": "A"
+    },
+    {
+      "name": "B",
+      "value": 0,
+      "description": "B"
+    },
+    {
+      "name": "C",
+      "value": 0,
+      "description": "C"
+    }
+  ],
+  "maximum": 1,
+  "unit": "A",
+  "valueLabel": "A"
+}

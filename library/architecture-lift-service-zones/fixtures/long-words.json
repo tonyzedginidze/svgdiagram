@@ -1,0 +1,29 @@
+{
+  "title": "Besucheraufzugbank im Stadttheater",
+  "subtext": "Fiktives Gebäude mit getrennten Aufzugsbereichen",
+  "levels": [
+    "Hauptbahnhof",
+    "Zwischenebene",
+    "Kundenbereich",
+    "Dachgeschoss"
+  ],
+  "cars": [
+    {
+      "name": "Besucheraufzugbank",
+      "stops": [
+        "Hauptbahnhof",
+        "Zwischenebene"
+      ]
+    },
+    {
+      "name": "Veranstaltungsaufzug",
+      "stops": [
+        "Zwischenebene",
+        "Kundenbereich",
+        "Dachgeschoss"
+      ]
+    }
+  ],
+  "from": "Hauptbahnhof",
+  "to": "Dachgeschoss"
+}

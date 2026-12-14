@@ -1,0 +1,73 @@
+{
+  "title": "Product bets by expected impact and delivery horizon",
+  "subtext": "Illustrative portfolio for a fictional banking app",
+  "yAxis": {
+    "label": "Expected customer impact",
+    "levelNames": [
+      "Incremental",
+      "Significant",
+      "Breakthrough"
+    ]
+  },
+  "xAxis": {
+    "label": "Delivery horizon",
+    "levelNames": [
+      "This quarter",
+      "Next two quarters",
+      "Next year",
+      "Beyond a year"
+    ]
+  },
+  "entries": [
+    {
+      "name": "Instant card freeze",
+      "x": "This quarter",
+      "y": "Incremental"
+    },
+    {
+      "name": "Spending categories",
+      "x": "This quarter",
+      "y": "Incremental"
+    },
+    {
+      "name": "Dark mode",
+      "x": "This quarter",
+      "y": "Incremental"
+    },
+    {
+      "name": "Bill reminders",
+      "x": "This quarter",
+      "y": "Incremental"
+    },
+    {
+      "name": "Receipt capture",
+      "x": "This quarter",
+      "y": "Incremental"
+    },
+    {
+      "name": "Round-up savings",
+      "x": "This quarter",
+      "y": "Incremental"
+    },
+    {
+      "name": "Shared accounts",
+      "x": "Next two quarters",
+      "y": "Significant"
+    },
+    {
+      "name": "Subscription manager",
+      "x": "Next two quarters",
+      "y": "Significant"
+    },
+    {
+      "name": "Open banking aggregation",
+      "x": "Next year",
+      "y": "Breakthrough"
+    },
+    {
+      "name": "Voice payments",
+      "x": "Beyond a year",
+      "y": "Significant"
+    }
+  ]
+}

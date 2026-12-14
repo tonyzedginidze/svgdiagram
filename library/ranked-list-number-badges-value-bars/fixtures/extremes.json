@@ -1,0 +1,21 @@
+{
+  "title": "Supplied ranking with extreme finite values",
+  "subtext": "Tiny values can fall below a pixel; exact amounts remain in the labels.",
+  "entries": [
+    {
+      "rank": 1,
+      "label": "Largest finite amount",
+      "value": 1.7976931348623157e+308
+    },
+    {
+      "rank": 10,
+      "label": "Smallest positive amount",
+      "value": 5e-324
+    },
+    {
+      "rank": 100,
+      "label": "Zero amount",
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "inflowLabel": "Kontenabstimmung",
+  "capacityLabel": "Vorhersagemodell",
+  "excessLabel": "Vertriebsgebiet",
+  "unit": "Kundenbestandsverwaltung",
+  "periods": [
+    {
+      "label": "Zusammenarbeit",
+      "inflow": 40,
+      "capacity": 12
+    },
+    {
+      "label": "Verfügbarkeit",
+      "inflow": 32,
+      "capacity": 18
+    },
+    {
+      "label": "Zeitverlauf",
+      "inflow": 26,
+      "capacity": 23
+    },
+    {
+      "label": "Grenzwert",
+      "inflow": 18,
+      "capacity": 28
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Observed size groups",
+  "subtext": "Supplied zero counts remain visible",
+  "label": "Size",
+  "suffix": "mm",
+  "bins": [
+    {
+      "start": 0,
+      "end": 5,
+      "count": 0
+    },
+    {
+      "start": 5,
+      "end": 10,
+      "count": 4
+    },
+    {
+      "start": 10,
+      "end": 15,
+      "count": 0
+    },
+    {
+      "start": 15,
+      "end": 20,
+      "count": 8
+    },
+    {
+      "start": 20,
+      "end": 25,
+      "count": 0
+    },
+    {
+      "start": 25,
+      "end": 30,
+      "count": 0
+    }
+  ]
+}

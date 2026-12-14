@@ -1,0 +1,55 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "xAxis": {
+    "label": "Kundenbestandsverwaltung",
+    "unit": "Zeitverlauf"
+  },
+  "valueLabel": "Deckungsbeitragsrechnung",
+  "prefix": "$",
+  "suffix": "M",
+  "zone": {
+    "label": "Vermögensaufstellung",
+    "start": 30,
+    "end": 60
+  },
+  "belowLabel": "Kostenträgerrechnung",
+  "aboveLabel": "Prozessdokumentation",
+  "options": [
+    {
+      "name": "Vergleichsrechnung",
+      "x": 18,
+      "value": 42
+    },
+    {
+      "name": "Zugriffsverwaltung",
+      "x": 27,
+      "value": 65
+    },
+    {
+      "name": "Transaktionsstatus",
+      "x": 36,
+      "value": 88
+    },
+    {
+      "name": "Qualitätssicherung",
+      "x": 44,
+      "value": 31
+    },
+    {
+      "name": "Abrechnungsmodell",
+      "x": 52,
+      "value": 74
+    },
+    {
+      "name": "Planungsübersicht",
+      "x": 71,
+      "value": 23
+    },
+    {
+      "name": "Kontenabstimmung",
+      "x": 96,
+      "value": 12
+    }
+  ]
+}

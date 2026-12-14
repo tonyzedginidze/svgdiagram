@@ -1,0 +1,160 @@
+{
+  "title": "Illustrative store results across twelve European locations for fiscal year 2026",
+  "subtext": "Sample revenue, plans, margins, staffing and customer ratings for twelve stores; totals combine only compatible measures",
+  "columns": [
+    {
+      "label": "Store and region",
+      "kind": "text"
+    },
+    {
+      "label": "Manager and tier",
+      "kind": "text"
+    },
+    {
+      "label": "Revenue and plan",
+      "kind": "number"
+    },
+    {
+      "label": "Margin vs target",
+      "kind": "number"
+    },
+    {
+      "label": "Staff vs. budget",
+      "kind": "number"
+    },
+    {
+      "label": "Customer ratings",
+      "kind": "number"
+    }
+  ],
+  "rows": [
+    {
+      "values": [
+        "Berlin Old Town Plaza DE",
+        "Maya Kowalski · Flagship",
+        "$1,240K of $2,000K",
+        "18.4% against 20.0% goal",
+        "128 of 140 budgeted",
+        "4.6 of 5 · 984 votes"
+      ]
+    },
+    {
+      "values": [
+        "Madrid Central Avenue ES",
+        "Ahmed Mansouri · Compact",
+        "$1,880K of $2,200K",
+        "15.2% against 18.0% goal",
+        "196 of 210 budgeted",
+        "4.2 of 5 · 761 votes"
+      ]
+    },
+    {
+      "values": [
+        "Paris River Promenade FR",
+        "Daniel Webster · Express",
+        "$1,410K of $1,900K",
+        "21.7% against 20.0% goal",
+        "114 of 120 budgeted",
+        "4.4 of 5 · 853 votes"
+      ]
+    },
+    {
+      "values": [
+        "Milan Cathedral Close IT",
+        "Sofia Alvarez · Flagship",
+        "$2,050K of $3,100K",
+        "12.9% against 16.0% goal",
+        "172 of 190 budgeted",
+        "4.1 of 5 · 642 votes"
+      ]
+    },
+    {
+      "values": [
+        "Vienna Park Boulevard AT",
+        "Hannah Fischer · Compact",
+        "$1,000K of $1,600K",
+        "19.6% against 19.0% goal",
+        "188 of 200 budgeted",
+        "4.7 of 5 · 912 votes"
+      ]
+    },
+    {
+      "values": [
+        "Lisbon University Row PT",
+        "Elena Rossetti · Express",
+        "$1,530K of $1,800K",
+        "17.3% against 18.0% goal",
+        "102 of 105 budgeted",
+        "4.3 of 5 · 705 votes"
+      ]
+    },
+    {
+      "values": [
+        "Prague Central Avenue CZ",
+        "Lucas Moreira · Flagship",
+        "$1,190K of $1,700K",
+        "14.8% against 17.0% goal",
+        "193 of 200 budgeted",
+        "4.0 of 5 · 598 votes"
+      ]
+    },
+    {
+      "values": [
+        "Warsaw Old Town Plaza PL",
+        "Pierre Leclerc · Compact",
+        "$1,760K of $2,400K",
+        "22.1% against 21.0% goal",
+        "136 of 150 budgeted",
+        "4.5 of 5 · 877 votes"
+      ]
+    },
+    {
+      "values": [
+        "Dublin Park Boulevard IE",
+        "Yusuf Demirbas · Express",
+        "$1,320K of $2,100K",
+        "16.5% against 18.0% goal",
+        "105 of 115 budgeted",
+        "4.2 of 5 · 733 votes"
+      ]
+    },
+    {
+      "values": [
+        "Zurich University Row CH",
+        "Ingrid Larsen · Flagship",
+        "$2,240K of $3,300K",
+        "20.4% against 20.0% goal",
+        "181 of 200 budgeted",
+        "4.8 of 5 · 951 votes"
+      ]
+    },
+    {
+      "values": [
+        "Brussels Station Road BE",
+        "Nadia Petrovic · Compact",
+        "$1,090K of $1,500K",
+        "13.7% against 15.0% goal",
+        "179 of 190 budgeted",
+        "3.9 of 5 · 584 votes"
+      ]
+    },
+    {
+      "values": [
+        "Amsterdam Church Gate NL",
+        "Giulia Romanov · Express",
+        "$1,670K of $2,000K",
+        "18.9% against 19.0% goal",
+        "121 of 130 budgeted",
+        "4.4 of 5 · 826 votes"
+      ]
+    }
+  ],
+  "footer": [
+    "Total across all stores",
+    "12 illustrative stores",
+    "$18,380K of $25,600K",
+    "Not aggregated",
+    "1,815 of 1,950 budgeted",
+    "9,426 votes"
+  ]
+}

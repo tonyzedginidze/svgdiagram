@@ -1,0 +1,13 @@
+{
+  "people": [
+    {
+      "name": "A",
+      "role": "B"
+    },
+    {
+      "name": "C",
+      "role": "D",
+      "tags": []
+    }
+  ]
+}

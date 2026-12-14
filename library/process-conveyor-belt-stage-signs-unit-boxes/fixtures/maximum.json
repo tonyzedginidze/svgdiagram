@@ -1,0 +1,31 @@
+{
+  "title": "Illustrative support requests are spread across six stages of this service flow.",
+  "subtext": "Hypothetical open support requests at a single point in time, shown across six stages of this customer service workflow.",
+  "unit": "support requests",
+  "stages": [
+    {
+      "name": "Incoming enquiries",
+      "count": 18
+    },
+    {
+      "name": "Triage and sorting",
+      "count": 18
+    },
+    {
+      "name": "Technical analysis",
+      "count": 18
+    },
+    {
+      "name": "Specialist support",
+      "count": 18
+    },
+    {
+      "name": "Customer follow-up",
+      "count": 18
+    },
+    {
+      "name": "Resolution closure",
+      "count": 18
+    }
+  ]
+}

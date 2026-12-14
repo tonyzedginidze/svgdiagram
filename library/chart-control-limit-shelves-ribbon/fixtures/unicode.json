@@ -1,0 +1,109 @@
+{
+  "title": "Handle time drifted after the routing change à Zürich",
+  "subtext": "Average handle time per call each working day, November, illustrative support desk à Łódź",
+  "observations": [
+    {
+      "label": "Á01",
+      "value": 6.1
+    },
+    {
+      "label": "Á02",
+      "value": 5.8
+    },
+    {
+      "label": "Á03",
+      "value": 6.3
+    },
+    {
+      "label": "Á04",
+      "value": 5.9
+    },
+    {
+      "label": "Á05",
+      "value": 6
+    },
+    {
+      "label": "Á06",
+      "value": 6.2
+    },
+    {
+      "label": "Á07",
+      "value": 7.6
+    },
+    {
+      "label": "Á08",
+      "value": 6
+    },
+    {
+      "label": "Á09",
+      "value": 5.7
+    },
+    {
+      "label": "Á10",
+      "value": 6.1
+    },
+    {
+      "label": "Á11",
+      "value": 5.9
+    },
+    {
+      "label": "Á12",
+      "value": 6.2
+    },
+    {
+      "label": "Á13",
+      "value": 5.8
+    },
+    {
+      "label": "Á14",
+      "value": 6
+    },
+    {
+      "label": "Á15",
+      "value": 6.1
+    },
+    {
+      "label": "Á16",
+      "value": 5.9
+    },
+    {
+      "label": "Á17",
+      "value": 6.4
+    },
+    {
+      "label": "Á18",
+      "value": 6.6
+    },
+    {
+      "label": "Á19",
+      "value": 6.3
+    },
+    {
+      "label": "Á20",
+      "value": 6.7
+    },
+    {
+      "label": "Á21",
+      "value": 6.5
+    },
+    {
+      "label": "Á22",
+      "value": 6.4
+    },
+    {
+      "label": "Á23",
+      "value": 6.8
+    },
+    {
+      "label": "Á24",
+      "value": 6.6
+    },
+    {
+      "label": "Á25",
+      "value": 6.5
+    }
+  ],
+  "periodLabel": "Working day à Bogotá",
+  "valueLabel": "Handle time à Kraków",
+  "unit": "São Paulo"
+}

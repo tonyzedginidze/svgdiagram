@@ -1,0 +1,103 @@
+{
+  "title": "Where shoppers click on the product page",
+  "subtext": "Illustrative click observations · positions relative to one desktop viewport",
+  "regions": [
+    {
+      "label": "Navigation",
+      "x": 2,
+      "y": 3,
+      "width": 96,
+      "height": 13
+    },
+    {
+      "label": "Product image",
+      "x": 2,
+      "y": 20,
+      "width": 44,
+      "height": 63
+    },
+    {
+      "label": "Details",
+      "x": 50,
+      "y": 20,
+      "width": 48,
+      "height": 22
+    },
+    {
+      "label": "Select size",
+      "x": 50,
+      "y": 46,
+      "width": 48,
+      "height": 14
+    },
+    {
+      "label": "Add to bag",
+      "x": 50,
+      "y": 65,
+      "width": 48,
+      "height": 18
+    }
+  ],
+  "points": [
+    {
+      "x": 16,
+      "y": 8,
+      "count": 3
+    },
+    {
+      "x": 80,
+      "y": 9,
+      "count": 5
+    },
+    {
+      "x": 20,
+      "y": 27,
+      "count": 6
+    },
+    {
+      "x": 20,
+      "y": 47,
+      "count": 11
+    },
+    {
+      "x": 25,
+      "y": 48,
+      "count": 9
+    },
+    {
+      "x": 77,
+      "y": 30,
+      "count": 5
+    },
+    {
+      "x": 68,
+      "y": 52,
+      "count": 12
+    },
+    {
+      "x": 75,
+      "y": 54,
+      "count": 15
+    },
+    {
+      "x": 78,
+      "y": 72,
+      "count": 31
+    },
+    {
+      "x": 76,
+      "y": 75,
+      "count": 32
+    },
+    {
+      "x": 84,
+      "y": 73,
+      "count": 21
+    },
+    {
+      "x": 48,
+      "y": 92,
+      "count": 2
+    }
+  ]
+}

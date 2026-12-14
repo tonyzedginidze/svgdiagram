@@ -1,0 +1,17 @@
+{
+  "id": "pricing-stepped-inclusion-bands-aligned-tier-headings",
+  "title": "Pricing · stepped inclusion bands · aligned tier headings",
+  "description": "Three connected inclusion layers form a stepped solid. Each benefit band begins at the tier that introduces it and continues under every higher tier; plan names and exact prices sit above their own exposed step.",
+  "usageNote": "Compare three cumulative software plans, membership packages or support subscriptions. Each tier adds one named benefit bundle and retains every earlier bundle. Prices are supplied display text, not charted quantities.",
+  "categories": [
+    "pricing",
+    "comparison"
+  ],
+  "sourceFile": "pricing-stepped-inclusion-bands-aligned-tier-headings.jsx",
+  "publication": {
+    "runId": "20261101T120311141Z-5b8fdc088e48",
+    "reviewId": "20261101T120729264Z-10a4b4b9ea1d",
+    "draftSha256": "0f4a064fffc7575cfd5338151d2989f62badb1fc91df678cacb38fc72effa718",
+    "fontId": "inter"
+  }
+}

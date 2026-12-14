@@ -1,0 +1,82 @@
+{
+  "title": "Plan the move to the new clinic records system",
+  "subtext": "Illustrative migration plan · supplied prerequisites only",
+  "groups": [
+    {
+      "id": "prepare-data",
+      "name": "Prepare patient data"
+    },
+    {
+      "id": "trial-system",
+      "name": "Trial the new system"
+    },
+    {
+      "id": "go-live-week",
+      "name": "Switch over to live!"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "RE1",
+      "group": "prepare-data",
+      "title": "Clean up duplicate patient files",
+      "owner": "Records management teams"
+    },
+    {
+      "id": "RE2",
+      "group": "prepare-data",
+      "title": "Map old fields to the new system",
+      "owner": "Health data analyst team"
+    },
+    {
+      "id": "TR1",
+      "group": "trial-system",
+      "title": "Run a two-week trial at one site",
+      "owner": "Clinic operations leader"
+    },
+    {
+      "id": "ST1",
+      "group": "trial-system",
+      "title": "Train reception and nursing team",
+      "owner": "Learning and development"
+    },
+    {
+      "id": "LI1",
+      "group": "go-live-week",
+      "title": "Switch all clinics to new system",
+      "owner": "IT service delivery lead"
+    },
+    {
+      "id": "LI2",
+      "group": "go-live-week",
+      "title": "Staff the help desk for week one",
+      "owner": "Service desk team leader"
+    }
+  ],
+  "edges": [
+    {
+      "from": "RE1",
+      "to": "TR1"
+    },
+    {
+      "from": "RE2",
+      "to": "TR1"
+    },
+    {
+      "from": "RE2",
+      "to": "ST1"
+    },
+    {
+      "from": "TR1",
+      "to": "LI1"
+    },
+    {
+      "from": "ST1",
+      "to": "LI1"
+    },
+    {
+      "from": "ST1",
+      "to": "LI2"
+    }
+  ]
+}

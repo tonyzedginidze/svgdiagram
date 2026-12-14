@@ -1,0 +1,30 @@
+{
+  "title": "Kundenanforderungsanalyse und Nutzerverhaltensanalyse",
+  "subtext": "Entscheidungsgrundlagen für die Ressourcenallokation und Qualitätsüberprüfung",
+  "steps": [
+    {
+      "title": "Kundenanforderungsanalyse",
+      "description": "Datenqualitätsüberprüfung für Kundenanforderungsanalyse"
+    },
+    {
+      "title": "Experimentumfang",
+      "description": "Einführungsdokumentation für Experimentumfang"
+    },
+    {
+      "title": "Prototypenbewertung",
+      "description": "Kundenkommunikationsplan für Prototypenbewertung"
+    },
+    {
+      "title": "Funktionsbereitstellung",
+      "description": "Geschäftsprozessanalyse für Funktionsbereitstellung"
+    },
+    {
+      "title": "Produkteinführungsplanung",
+      "description": "Produktivsystemüberwachung für Produkteinführungsplanung"
+    },
+    {
+      "title": "Nutzerverhaltensanalyse",
+      "description": "Anforderungsdokumentation für Nutzerverhaltensanalyse"
+    }
+  ]
+}

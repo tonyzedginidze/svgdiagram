@@ -1,0 +1,22 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "unit": "x",
+  "groups": [
+    {
+      "kind": "removed",
+      "name": "X",
+      "value": 0
+    },
+    {
+      "kind": "retained",
+      "name": "Y",
+      "value": 0
+    },
+    {
+      "kind": "added",
+      "name": "Z",
+      "value": 0
+    }
+  ]
+}

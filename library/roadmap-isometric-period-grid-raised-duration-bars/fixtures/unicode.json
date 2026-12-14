@@ -1,0 +1,29 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "periods": [
+    "Janvier 2027",
+    "Février 2027",
+    "Mars 2027",
+    "Avril 2027",
+    "Mai 2027",
+    "Juin 2027"
+  ],
+  "initiatives": [
+    {
+      "title": "Örebro Customer research",
+      "start": "Janvier 2027",
+      "end": "Février 2027"
+    },
+    {
+      "title": "Zürich Build and pilot",
+      "start": "Février 2027",
+      "end": "Mai 2027"
+    },
+    {
+      "title": "Łódź Launch preparation",
+      "start": "Avril 2027",
+      "end": "Juin 2027"
+    }
+  ]
+}

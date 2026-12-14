@@ -1,0 +1,16 @@
+{
+  "id": "steps-snake-path-u-turns-icon-stops",
+  "title": "Steps · snake path · icon stops and numbered captions",
+  "description": "Four to nine ordered steps follow a continuous winding path across two to four columns, with measured icon stops and numbered captions. Arrows preserve direction through each rounded turn.",
+  "usageNote": "Use for four to nine steps of one long process, such as a customer onboarding program, a product development lifecycle, or a hiring process, where a single row would be too wide. Not for cycles that repeat, steps in parallel tracks, dated milestones, or items with no order.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "steps-snake-path-u-turns-icon-stops.jsx",
+  "publication": {
+    "runId": "20261010T202158706Z-ce6e7618241a",
+    "reviewId": "20261010T202348767Z-a35c6298c6e1",
+    "draftSha256": "0df59ac3ad1278bab80aa1bf1d7f947090ce7f23ad192470467df750887c8395",
+    "fontId": "inter"
+  }
+}

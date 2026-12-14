@@ -1,0 +1,42 @@
+{
+  "title": "Enterprise pipeline for the fiscal year, from marketing leads to signed contract",
+  "subtext": "Lead counts by stage across North America, Europe, and Asia Pacific, reported by the revenue operations team each month.",
+  "stages": [
+    {
+      "title": "Qualified marketing leads from campaigns",
+      "description": "Leads that match the ideal customer profile and opened two campaign emails within a month.",
+      "icon": "tabler:mail-opened",
+      "value": "18,640 leads"
+    },
+    {
+      "title": "Sales accepted leads after first contact",
+      "description": "Leads a sales rep reviewed and agreed to work within five business days of their handoffs.",
+      "icon": "tabler:user-check",
+      "value": "15,320 leads"
+    },
+    {
+      "title": "Discovery calls booked with buying teams",
+      "description": "Buyers who joined a thirty minute call to walk through their process and their main needs.",
+      "icon": "tabler:phone",
+      "value": "12,660 leads"
+    },
+    {
+      "title": "Technical evaluations with the IT groups",
+      "description": "Evaluations where the IT team tested single sign-on, data export, and complete audit logs.",
+      "icon": "tabler:settings",
+      "value": "10,330 leads"
+    },
+    {
+      "title": "Proposals sent with pricing and the term",
+      "description": "Proposals listing the seats, the annual price, the support tier, and the start of rollout.",
+      "icon": "tabler:file-text",
+      "value": "10,165 leads"
+    },
+    {
+      "title": "Contracts signed by the procurement lead",
+      "description": "Deals that passed the security and legal reviews and were signed by the procurement leads.",
+      "icon": "tabler:briefcase",
+      "value": "10,082 leads"
+    }
+  ]
+}

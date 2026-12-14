@@ -1,0 +1,17 @@
+{
+  "id": "manufacturing-costed-bom",
+  "title": "Manufacturing · costed bill of materials",
+  "description": "Explode a finished unit into assembly quantities and purchased components. Inner arcs give each assembly’s share of material cost, outer arcs split it by component and the purchase list consolidates shared parts.",
+  "usageNote": "Supply assembly quantities per finished unit, purchased component prices and quantities needed per assembly. Include every material cost and one currency unit; labor and overhead are outside the total.",
+  "categories": [
+    "tree",
+    "chart"
+  ],
+  "sourceFile": "manufacturing-costed-bom.jsx",
+  "publication": {
+    "runId": "20261127T220751321Z-388ff0285113",
+    "reviewId": "20261127T224724921Z-cf03eb2c69f5",
+    "draftSha256": "fadfde89c2a6b1c3ee08580dcf9f3daf4e2e2120f3e3503a755397330b74e1d5",
+    "fontId": "inter"
+  }
+}

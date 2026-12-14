@@ -1,0 +1,24 @@
+{
+  "title": "Performance against operating targets",
+  "subtext": "One shared scale for supplied weekly throughput",
+  "metrics": [
+    {
+      "label": "Platform",
+      "value": 72,
+      "target": 80
+    },
+    {
+      "label": "Product",
+      "value": 64,
+      "target": 60
+    },
+    {
+      "label": "Operations",
+      "value": 48,
+      "target": 65
+    }
+  ],
+  "suffix": "tasks",
+  "beforeLabel": "Actual",
+  "afterLabel": "Target"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Saturday support desk coverage",
+  "subtext": "Agents on duty each hour against the forecast requirement",
+  "unit": "1 agent on duty",
+  "periods": [
+    { "label": "06:00", "count": 4, "required": 3 },
+    { "label": "07:00", "count": 5, "required": 5 },
+    { "label": "08:00", "count": 6, "required": 8 },
+    { "label": "09:00", "count": 8, "required": 10 },
+    { "label": "10:00", "count": 11, "required": 11 },
+    { "label": "11:00", "count": 12, "required": 11 },
+    { "label": "12:00", "count": 12, "required": 10 },
+    { "label": "13:00", "count": 9, "required": 9 },
+    { "label": "14:00", "count": 7, "required": 8 },
+    { "label": "15:00", "count": 8, "required": 8 },
+    { "label": "16:00", "count": 8, "required": 9 },
+    { "label": "17:00", "count": 8, "required": 10 },
+    { "label": "18:00", "count": 9, "required": 9 },
+    { "label": "19:00", "count": 8, "required": 7 },
+    { "label": "20:00", "count": 6, "required": 5 },
+    { "label": "21:00", "count": 3, "required": 3 }
+  ]
+}

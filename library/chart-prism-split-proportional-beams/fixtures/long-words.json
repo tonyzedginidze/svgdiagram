@@ -1,0 +1,39 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "sourceLabel": "Unternehmensfinanzierung",
+  "total": 2400,
+  "unit": "Lagerverwaltung",
+  "parts": [
+    {
+      "label": "Arbeitsablaufplanung",
+      "value": 720,
+      "description": "Arbeitsablaufplanung im Lieferantenbewertungsverfahren"
+    },
+    {
+      "label": "Bestandskundenbetreuung",
+      "value": 480,
+      "description": "Bestandskundenbetreuung im Lieferantenbewertungsverfahren"
+    },
+    {
+      "label": "Verantwortungsübergabe",
+      "value": 420,
+      "description": "Verantwortungsübergabe im Lieferantenbewertungsverfahren"
+    },
+    {
+      "label": "Markterschließungsstrategie",
+      "value": 360,
+      "description": "Markterschließungsstrategie im Lieferantenbewertungsverfahren"
+    },
+    {
+      "label": "Beschaffungsorganisation",
+      "value": 300,
+      "description": "Beschaffungsorganisation im Lieferantenbewertungsverfahren"
+    },
+    {
+      "label": "Geschäftsprozessevaluierung",
+      "value": 120,
+      "description": "Geschäftsprozessevaluierung im Lieferantenbewertungsverfahren"
+    }
+  ]
+}

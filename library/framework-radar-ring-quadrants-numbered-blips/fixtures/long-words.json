@@ -1,0 +1,111 @@
+{
+  "title": "Engineering technology radar",
+  "subtext": "Spring edition: what we adopt, trial, assess and hold across the platform team",
+  "quadrants": [
+    "Interoperability",
+    "Internationalization",
+    "Commercialization",
+    "Responsibilities"
+  ],
+  "rings": [
+    "Interdependent",
+    "Reorganization",
+    "Implementation",
+    "Prioritization"
+  ],
+  "entries": [
+    {
+      "label": "Internationalization",
+      "quadrant": "Interoperability",
+      "ring": 0
+    },
+    {
+      "label": "Customer-service-review",
+      "quadrant": "Interoperability",
+      "ring": 0
+    },
+    {
+      "label": "Platform/modernization",
+      "quadrant": "Interoperability",
+      "ring": 1,
+      "kind": "moved-in"
+    },
+    {
+      "label": "Interoperability-checks",
+      "quadrant": "Interoperability",
+      "ring": 2,
+      "kind": "new"
+    },
+    {
+      "label": "Cross-functional-review",
+      "quadrant": "Internationalization",
+      "ring": 0
+    },
+    {
+      "label": "Responsibilities-review",
+      "quadrant": "Internationalization",
+      "ring": 1,
+      "kind": "new"
+    },
+    {
+      "label": "Regional/implementation",
+      "quadrant": "Internationalization",
+      "ring": 3,
+      "kind": "moved-out"
+    },
+    {
+      "label": "Knowledge/management",
+      "quadrant": "Commercialization",
+      "ring": 0
+    },
+    {
+      "label": "Customer/relationships",
+      "quadrant": "Commercialization",
+      "ring": 1
+    },
+    {
+      "label": "Personalization-review",
+      "quadrant": "Commercialization",
+      "ring": 1
+    },
+    {
+      "label": "Product/implementation",
+      "quadrant": "Commercialization",
+      "ring": 2,
+      "kind": "new"
+    },
+    {
+      "label": "Commercialization-review",
+      "quadrant": "Responsibilities",
+      "ring": 0
+    },
+    {
+      "label": "Operational/renewal",
+      "quadrant": "Responsibilities",
+      "ring": 2
+    },
+    {
+      "label": "Infrastructure-review",
+      "quadrant": "Responsibilities",
+      "ring": 3
+    }
+  ],
+  "kinds": [
+    {
+      "kind": "unchanged",
+      "name": "No change noted"
+    },
+    {
+      "kind": "new",
+      "name": "New"
+    },
+    {
+      "kind": "moved-in",
+      "name": "Moved in"
+    },
+    {
+      "kind": "moved-out",
+      "name": "Moved out"
+    }
+  ]
+}

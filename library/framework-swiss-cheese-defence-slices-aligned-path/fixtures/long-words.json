@@ -1,0 +1,19 @@
+{
+  "title": "Hypothetical infrastructure incident",
+  "threat": "Telecommunications outage",
+  "loss": "Interoperability failure",
+  "layers": [
+    {
+      "name": "Authentication",
+      "description": "A hypothetical bypass of authentication"
+    },
+    {
+      "name": "Interconnectivity",
+      "description": "A hypothetical connection failure"
+    },
+    {
+      "name": "Electrification",
+      "description": "A hypothetical power interruption"
+    }
+  ]
+}

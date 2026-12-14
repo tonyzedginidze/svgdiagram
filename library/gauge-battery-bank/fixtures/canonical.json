@@ -1,0 +1,23 @@
+{
+  "title": "Field batteries before departure",
+  "subtext": "Illustrative charge levels · reserve marks show the minimum for departure",
+  "target": 40,
+  "rows": [
+    {
+      "label": "Camera A",
+      "value": 83
+    },
+    {
+      "label": "Camera B",
+      "value": 62
+    },
+    {
+      "label": "Sound kit",
+      "value": 38
+    },
+    {
+      "label": "Field monitor",
+      "value": 54
+    }
+  ]
+}

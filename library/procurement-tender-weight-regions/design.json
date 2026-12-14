@@ -1,0 +1,17 @@
+{
+  "id": "procurement-tender-weight-regions",
+  "title": "Tender evaluation · winning regions by criterion weight",
+  "description": "Partition all possible three-criterion weightings into regions where each bid earns the highest weighted score. The review marker locates the supplied weighting, and the scorecard reconciles the result.",
+  "usageNote": "Supply exactly three criteria whose integer weights sum to 100, two to five competing bids and a complete 0–100 score panel. Higher is better on all criteria. Regions share a boundary at ties; equal scores at the review point remain visible.",
+  "categories": [
+    "framework",
+    "matrix"
+  ],
+  "sourceFile": "procurement-tender-weight-regions.jsx",
+  "publication": {
+    "runId": "20261127T225702784Z-5512479f54d0",
+    "reviewId": "20261127T232027916Z-30bdfcbd551e",
+    "draftSha256": "c63390358962656fb49f64a81e77a2a976bcfad16c97f0a9ca707a8ba4997191",
+    "fontId": "inter"
+  }
+}

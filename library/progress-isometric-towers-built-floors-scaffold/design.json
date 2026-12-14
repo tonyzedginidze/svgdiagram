@@ -1,0 +1,17 @@
+{
+  "id": "progress-isometric-towers-built-floors-scaffold",
+  "title": "Progress · projected towers on one plinth · built storeys glazed, planned storeys as open frame · tower crane at the least complete tower · labels on the plinth front",
+  "description": "Two to five solid towers stand on one shared plinth, one storey per counted unit at one shared storey height. Built storeys are solid with a glazed window band on each face; the storeys still planned rise above them as an open lattice frame outlining the full planned height. A tower crane with mast, jib, counter-jib and hook stands beside the least complete tower. Each tower's name, built and planned count, and a short note sit on the plinth's front face below it.",
+  "usageNote": "Use for two to five efforts measured in whole units against a plan, where the reader compares how far each has come: product build-outs counted in features, hiring plans counted in hires, migration programmes counted in services, store openings, training cohorts. Heights share one scale, so towers compare exactly. Not for amounts that are not whole counts, for more than forty planned units, for timelines or for ordered stages.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "progress-isometric-towers-built-floors-scaffold.jsx",
+  "publication": {
+    "runId": "20261210T203355271Z-d22309a89200",
+    "reviewId": "20261210T203644610Z-8cfe47bee0b1",
+    "draftSha256": "76ff06f0b185ded5f6bb383b2555958c3793fe3b948d72e3239e4fe40b5b5dba",
+    "fontId": "inter"
+  }
+}

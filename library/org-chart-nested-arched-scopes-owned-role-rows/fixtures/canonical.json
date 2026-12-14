@@ -1,0 +1,47 @@
+{
+  "title": "Make reporting ownership easy to see",
+  "subtext": "Illustrative roles \u00b7 each enclosure belongs to its heading",
+  "nodes": [
+    {
+      "id": "lead",
+      "title": "Programme lead",
+      "description": "Overall direction"
+    },
+    {
+      "id": "delivery",
+      "parent": "lead",
+      "title": "Delivery manager",
+      "description": "Service operations"
+    },
+    {
+      "id": "community",
+      "parent": "lead",
+      "title": "Community manager",
+      "description": "Local participation"
+    },
+    {
+      "id": "scheduling",
+      "parent": "delivery",
+      "title": "Scheduling",
+      "description": "Timetables and cover"
+    },
+    {
+      "id": "quality",
+      "parent": "delivery",
+      "title": "Quality",
+      "description": "Checks and improvements"
+    },
+    {
+      "id": "partnerships",
+      "parent": "community",
+      "title": "Partnerships",
+      "description": "Local organisations"
+    },
+    {
+      "id": "events",
+      "parent": "community",
+      "title": "Events",
+      "description": "Meetups and workshops"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "fishbone-spine-category-bones-cause-ribs",
+  "title": "Fishbone · spine to an effect card · category bones above and below · causes on ribs",
+  "description": "One spine running into an accent effect card, with two to six category cards on angled bones alternating above and below it and zero to four causes written on short ribs along each bone.",
+  "usageNote": "Use to organize supplied or explicitly brainstormed possible causes of one problem or outcome, such as late deliveries or a recurring defect, with two to six categories and zero to four causes per category. Empty categories remain open; supplied causes may belong to multiple categories. No cause is ranked or proven by its position. Not for multi-level chains of subcauses, hierarchies, taxonomies, processes, timelines, or comparisons.",
+  "categories": [
+    "tree"
+  ],
+  "sourceFile": "fishbone-spine-category-bones-cause-ribs.jsx",
+  "publication": {
+    "runId": "20261011T034058224Z-773ee849bf79",
+    "reviewId": "20261011T073116702Z-66de2f23fdec",
+    "draftSha256": "4a5fcba618074f90484a6e5da59f2048a5197ed1f8e31958c6d901352efdc5e1",
+    "fontId": "inter"
+  }
+}

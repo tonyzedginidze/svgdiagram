@@ -1,0 +1,70 @@
+{
+  "title": "Why trial accounts stall in week one à Liège",
+  "subtext": "Signals gathered across support, product and sales à São Paulo",
+  "nodes": [
+    {
+      "label": "Nîmes",
+      "description": "Onboarding funnel analytics à Tromsø"
+    },
+    {
+      "label": "Kraków",
+      "description": "Support tickets, Q3 à Málaga"
+    },
+    {
+      "label": "Tromsø",
+      "description": "Customer interviews à Besançon"
+    },
+    {
+      "label": "Málaga",
+      "description": "Product usage dashboard à Göteborg"
+    },
+    {
+      "label": "Besançon",
+      "description": "Activation cohort study à Düsseldorf"
+    },
+    {
+      "label": "Göteborg",
+      "description": "Exit survey à Wrocław"
+    },
+    {
+      "label": "Düsseldorf",
+      "description": "Competitor review à São Paulo"
+    },
+    {
+      "label": "Mobile signups up 18% à Wrocław",
+      "description": "Acquisition report à Córdoba"
+    },
+    {
+      "label": "São Paulo",
+      "description": "Docs site analytics à Montréal"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Kraków",
+      "to": "São Paulo"
+    },
+    {
+      "from": "Düsseldorf",
+      "to": "Nîmes"
+    },
+    {
+      "from": "Göteborg",
+      "to": "Besançon"
+    },
+    {
+      "from": "Tromsø",
+      "to": "São Paulo"
+    }
+  ],
+  "conclusion": {
+    "label": "Québec",
+    "members": [
+      "Nîmes",
+      "Kraków",
+      "Málaga",
+      "Besançon",
+      "Tromsø"
+    ]
+  }
+}

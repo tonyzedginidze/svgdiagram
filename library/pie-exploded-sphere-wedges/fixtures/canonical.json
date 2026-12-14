@@ -1,0 +1,13 @@
+{
+  "title": "Where the 2026 operating budget goes",
+  "subtext": "Planned spend by function, in millions of US dollars",
+  "segments": [
+    { "label": "Product & engineering", "value": 4.6 },
+    { "label": "Sales & marketing", "value": 3.1 },
+    { "label": "Customer success", "value": 1.5 },
+    { "label": "Operations", "value": 0.9 },
+    { "label": "General & admin", "value": 0.7 }
+  ],
+  "prefix": "$",
+  "suffix": "M"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Kundenzufriedenheitsbefragungsergebnisse",
+  "subtext": "Messungen/Analysen/Untersuchungen",
+  "bars": [
+    {
+      "label": "Kundenzufriedenheitsbefragungen",
+      "value": 85
+    },
+    {
+      "label": "Qualit\u00e4tssicherungsma\u00dfnahmen",
+      "value": 62
+    },
+    {
+      "label": "Wirtschaftlichkeitsberechnung",
+      "value": -14
+    },
+    {
+      "label": "Benutzerfreundlichkeitsanalyse",
+      "value": 40
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "title": "One agenda for two workshop tracks",
+  "subtext": "Illustrative workshop \u00b7 local time \u00b7 vertical spans match minutes",
+  "label": "Local time",
+  "start": 540,
+  "end": 720,
+  "tracks": [
+    {
+      "id": "design",
+      "title": "Design track"
+    },
+    {
+      "id": "delivery",
+      "title": "Delivery track"
+    }
+  ],
+  "events": [
+    {
+      "title": "Map the problem",
+      "description": "Research methods",
+      "start": 540,
+      "end": 600,
+      "tracks": [
+        "design"
+      ]
+    },
+    {
+      "title": "Plan the service",
+      "description": "Operating constraints",
+      "start": 540,
+      "end": 600,
+      "tracks": [
+        "delivery"
+      ]
+    },
+    {
+      "title": "Shared break",
+      "description": "Both tracks",
+      "start": 600,
+      "end": 630,
+      "tracks": [
+        "design",
+        "delivery"
+      ]
+    },
+    {
+      "title": "Prototype review",
+      "description": "Test the proposal",
+      "start": 630,
+      "end": 690,
+      "tracks": [
+        "design"
+      ]
+    },
+    {
+      "title": "Delivery planning",
+      "description": "Assign the next steps",
+      "start": 630,
+      "end": 690,
+      "tracks": [
+        "delivery"
+      ]
+    },
+    {
+      "title": "Bring findings together",
+      "description": "Both tracks",
+      "start": 690,
+      "end": 720,
+      "tracks": [
+        "design",
+        "delivery"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Principal maturities peak in 2028",
+  "subtext": "Illustrative maturity schedule · USD millions",
+  "unit": "USD M",
+  "periods": [
+    {
+      "label": "2027",
+      "maturity": 24
+    },
+    {
+      "label": "2028",
+      "maturity": 62
+    },
+    {
+      "label": "2029",
+      "maturity": 11
+    },
+    {
+      "label": "2030",
+      "maturity": 31
+    },
+    {
+      "label": "2031",
+      "maturity": 18
+    }
+  ]
+}

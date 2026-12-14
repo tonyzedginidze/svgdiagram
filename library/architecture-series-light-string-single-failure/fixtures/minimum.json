@@ -1,0 +1,24 @@
+{
+  "startLabel": "A",
+  "reachedLabel": "B",
+  "fragileLabel": "C",
+  "atRiskLabel": "D",
+  "services": [
+    {
+      "name": "E",
+      "status": "up"
+    },
+    {
+      "name": "F",
+      "status": "up"
+    },
+    {
+      "name": "G",
+      "status": "up"
+    },
+    {
+      "name": "H",
+      "status": "up"
+    }
+  ]
+}

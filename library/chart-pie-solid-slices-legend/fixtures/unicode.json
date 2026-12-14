@@ -1,0 +1,32 @@
+{
+  "title": "Zürich, Łódź und İzmir",
+  "subtext": "Zürich, Łódź und İzmir",
+  "segments": [
+    {
+      "label": "A Zürich, Łódź und İzmir",
+      "value": 10
+    },
+    {
+      "label": "B Zürich, Łódź und İzmir",
+      "value": 27
+    },
+    {
+      "label": "C Zürich, Łódź und İzmir",
+      "value": 44
+    },
+    {
+      "label": "D Zürich, Łódź und İzmir",
+      "value": 61
+    },
+    {
+      "label": "E Zürich, Łódź und İzmir",
+      "value": 78
+    },
+    {
+      "label": "F Zürich, Łódź und İzmir",
+      "value": 25
+    }
+  ],
+  "prefix": "à",
+  "suffix": "mètres"
+}

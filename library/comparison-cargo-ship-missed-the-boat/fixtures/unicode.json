@@ -1,0 +1,28 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "groups": [
+    {
+      "label": "Équipe de Zürich",
+      "shipped": 6,
+      "missed": 1
+    },
+    {
+      "label": "Dépôt à Łódź",
+      "shipped": 4,
+      "missed": 3
+    },
+    {
+      "label": "Relève à İzmir",
+      "shipped": 5,
+      "missed": 0
+    },
+    {
+      "label": "Entrepôt à Malmö",
+      "shipped": 2,
+      "missed": 2
+    }
+  ],
+  "shippedLabel": "Entrepôt à Malmö",
+  "missedLabel": "Agence à Québec"
+}

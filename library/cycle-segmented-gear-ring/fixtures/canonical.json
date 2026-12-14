@@ -1,0 +1,19 @@
+{
+  "title": "Retail operating calendar",
+  "subtext": "Twelve recurring moments of a February-to-January trading year",
+  "center": "Retail year",
+  "stages": [
+    { "title": "Annual planning", "date": "February", "icon": "tabler:target" },
+    { "title": "Spring launch", "date": "March", "icon": "tabler:plant-2" },
+    { "title": "Easter promotions", "date": "April", "icon": "tabler:egg" },
+    { "title": "Supplier reviews", "date": "May", "icon": "tabler:truck-delivery" },
+    { "title": "Mid-year sale", "date": "June", "icon": "tabler:discount-2" },
+    { "title": "Stock clearance", "date": "July", "icon": "tabler:packages" },
+    { "title": "Back to school", "date": "August", "icon": "tabler:school" },
+    { "title": "Autumn range", "date": "September", "icon": "tabler:leaf" },
+    { "title": "Seasonal hiring", "date": "October", "icon": "tabler:users-plus" },
+    { "title": "Black Friday", "date": "November", "icon": "tabler:shopping-cart" },
+    { "title": "Holiday peak", "date": "December", "icon": "tabler:gift" },
+    { "title": "Year-end review", "date": "January", "icon": "tabler:chart-bar" }
+  ]
+}

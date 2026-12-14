@@ -1,0 +1,9 @@
+{
+  "title": "Both readings show this horizontal storage tank filled right up to the very top.",
+  "subtext": "Illustrative storage cylinder with flat ends. The same dimensions apply to liquid level and volume in both observations.",
+  "unit": "milimetr",
+  "radius": 10000,
+  "length": 10000,
+  "before": 20000,
+  "after": 20000
+}

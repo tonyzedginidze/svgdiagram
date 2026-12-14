@@ -1,0 +1,32 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "resources": [
+    {
+      "label": "Vergleichsrechnung",
+      "value": 42,
+      "capacity": 120
+    },
+    {
+      "label": "Zugriffsverwaltung",
+      "value": 96,
+      "capacity": 110
+    },
+    {
+      "label": "Transaktionsstatus",
+      "value": 151,
+      "capacity": 130
+    },
+    {
+      "label": "Qualitätssicherung",
+      "value": 64,
+      "capacity": 90
+    },
+    {
+      "label": "Abrechnungsmodell",
+      "value": 88,
+      "capacity": 100
+    }
+  ],
+  "unit": "Vermögensaufstellung"
+}

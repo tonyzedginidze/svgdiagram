@@ -1,0 +1,51 @@
+{
+  "title": "Risk appetite against current exposure",
+  "subtext": "Illustrative limits by risk category, potential annual loss",
+  "exposureLabel": "Current annual exposure estimate",
+  "prefix": "USD",
+  "suffix": "per incident",
+  "risks": [
+    {
+      "label": "Consumer credit losses",
+      "appetite": 20000,
+      "tolerance": 50000,
+      "capacity": 80000,
+      "exposure": 0
+    },
+    {
+      "label": "Market price movements",
+      "appetite": 25000,
+      "tolerance": 55000,
+      "capacity": 85000,
+      "exposure": 25000
+    },
+    {
+      "label": "Operational disruption",
+      "appetite": 30000,
+      "tolerance": 60000,
+      "capacity": 90000,
+      "exposure": 50000
+    },
+    {
+      "label": "Funding and liquidity",
+      "appetite": 35000,
+      "tolerance": 65000,
+      "capacity": 95000,
+      "exposure": 75000
+    },
+    {
+      "label": "Cybersecurity breaches",
+      "appetite": 40000,
+      "tolerance": 70000,
+      "capacity": 100000,
+      "exposure": 100000
+    },
+    {
+      "label": "Corporate credit risk",
+      "appetite": 45000,
+      "tolerance": 75000,
+      "capacity": 105000,
+      "exposure": 125000
+    }
+  ]
+}

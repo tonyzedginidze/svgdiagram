@@ -1,0 +1,16 @@
+{
+  "id": "chart-paired-donut-rings-shared-category-ledger",
+  "title": "Chart · paired donut rings · shared category ledger",
+  "description": "Inner and outer composition rings retain the same category keys across two snapshots, with paired exact values and separately derived totals.",
+  "usageNote": "Revenue mix, service demand mix and budget composition. Within-snapshot shares; separate totals are not forced equal.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-paired-donut-rings-shared-category-ledger.jsx",
+  "publication": {
+    "runId": "20261015T200701910Z-75bcde017706",
+    "reviewId": "20261015T213611473Z-dc0d9730083d",
+    "draftSha256": "88a246e667aee4e93e2aa77e2f7059cb69d49342638d153bcddaf74ad430cea1",
+    "fontId": "inter"
+  }
+}

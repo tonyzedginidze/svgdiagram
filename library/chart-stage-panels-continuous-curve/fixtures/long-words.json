@@ -1,0 +1,65 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Rückverfolgbarkeitsanforderungen",
+  "attributes": [
+    "Vertragsverwaltung",
+    "Produktentwicklung",
+    "Zielgruppenanalyse"
+  ],
+  "stages": [
+    {
+      "title": "Vertriebscontrolling",
+      "icon": "tabler:sparkles",
+      "description": "Rückverfolgbarkeitsanforderungen/Telekommunikationsinfrastruktur",
+      "values": [
+        "Vertriebscontrolling",
+        "Kundenkommunikation",
+        "Qualitätsmanagement"
+      ],
+      "value": 0.4,
+      "period": "Vertragsverwaltung"
+    },
+    {
+      "title": "Kundenkommunikation",
+      "icon": "tabler:trending-up",
+      "description": "Kundenbindungswahrscheinlichkeit/Geschäftsprozessmodellierung",
+      "values": [
+        "Vertriebscontrolling",
+        "Kundenkommunikation",
+        "Qualitätsmanagement"
+      ],
+      "value": 2.1,
+      "period": "Produktentwicklung"
+    },
+    {
+      "title": "Qualitätsmanagement",
+      "icon": "tabler:award",
+      "description": "Telekommunikationsinfrastruktur/Rückverfolgbarkeitsanforderungen",
+      "values": [
+        "Vertriebscontrolling",
+        "Kundenkommunikation",
+        "Qualitätsmanagement"
+      ],
+      "value": 4.8,
+      "period": "Zielgruppenanalyse"
+    },
+    {
+      "title": "Vertragsverwaltung",
+      "icon": "tabler:trending-down",
+      "description": "Geschäftsprozessmodellierung/Kundenbindungswahrscheinlichkeit",
+      "values": [
+        "Vertriebscontrolling",
+        "Kundenkommunikation",
+        "Qualitätsmanagement"
+      ],
+      "value": 3,
+      "period": "Auftragsabwicklung"
+    }
+  ],
+  "valueLabel": "Geschäftsprozessmodellierung",
+  "xAxis": {
+    "label": "Vertragsverwaltung"
+  },
+  "prefix": "Maß",
+  "suffix": "Datenimport"
+}

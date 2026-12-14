@@ -1,0 +1,37 @@
+{
+  "title": "Did the recovery plan meet both targets?",
+  "subtext": "Illustrative service incident · hours before and after disruption",
+  "recoveryPointTarget": 4,
+  "recoveryTimeTarget": 8,
+  "checkpoints": [
+    {
+      "label": "Full snapshot",
+      "time": -12
+    },
+    {
+      "label": "Incremental",
+      "time": -6
+    },
+    {
+      "label": "Last good copy",
+      "time": -2
+    }
+  ],
+  "steps": [
+    {
+      "label": "Core access",
+      "time": 3,
+      "value": 40
+    },
+    {
+      "label": "Processing",
+      "time": 6,
+      "value": 75
+    },
+    {
+      "label": "Full service",
+      "time": 9,
+      "value": 100
+    }
+  ]
+}

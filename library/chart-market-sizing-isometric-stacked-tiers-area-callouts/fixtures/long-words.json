@@ -1,0 +1,29 @@
+{
+  "title": "Comparison-of-annual-investment-across-customer-and-regional-business-operations",
+  "subtext": "Supplied-annual-planning-amounts-for-customer-programmes-and-regional-operations,-shown-per-original-reporting-sequences",
+  "valueLabel": "Annual-customer-investment-total",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "layers": [
+    {
+      "label": "Customer-success-leaders",
+      "value": 100,
+      "description": "All-customers-in-the-supplied-market-before-eligibility,-coverage-and-sales-capacity-limits-are-used"
+    },
+    {
+      "label": "Enterprise-account-teams",
+      "value": 70,
+      "description": "All-customers-in-the-supplied-market-before-eligibility,-coverage-and-sales-capacity-limits-are-used"
+    },
+    {
+      "label": "Regional-sales-directors",
+      "value": 30,
+      "description": "All-customers-in-the-supplied-market-before-eligibility,-coverage-and-sales-capacity-limits-are-used"
+    },
+    {
+      "label": "Product-research-leaders",
+      "value": 5,
+      "description": "All-customers-in-the-supplied-market-before-eligibility,-coverage-and-sales-capacity-limits-are-used"
+    }
+  ]
+}

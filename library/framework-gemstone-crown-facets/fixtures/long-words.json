@@ -1,0 +1,27 @@
+{
+  "title": "Verantwortungsverteilung bei der Produktionsfreigabe",
+  "subtext": "Berechtigungsverwaltung, Datenschutzfolgenabschätzung und Wiederanlaufüberprüfung begleiten den Freigabeprozess.",
+  "center": "Betriebsverantwortung",
+  "pillars": [
+    {
+      "title": "Berechtigungsverwaltung",
+      "description": "Authentifizierungsinfrastruktur und Nutzungsrechteverwaltung prüfen"
+    },
+    {
+      "title": "Informationssicherheit",
+      "description": "Datenschutzfolgenabschätzung in die Datenaufbewahrungsrichtlinien übernehmen"
+    },
+    {
+      "title": "Wiederanlaufüberprüfung",
+      "description": "Wiederherstellbarkeitsprüfung nach Datenbanksynchronisationsfehlern wiederholen"
+    },
+    {
+      "title": "Verfügbarkeitsprüfung",
+      "description": "Verfügbarkeitsüberwachung für produktion/verkehrsmanagement aktualisieren"
+    },
+    {
+      "title": "Kundenbetreuungsübergabe",
+      "description": "Kundenserviceverantwortlichkeiten anhand der Rückrufpriorisierung bestätigen"
+    }
+  ]
+}

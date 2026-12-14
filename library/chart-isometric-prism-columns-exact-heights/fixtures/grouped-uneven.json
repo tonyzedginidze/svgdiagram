@@ -1,0 +1,65 @@
+{
+  "bars": [
+    {
+      "label": "Period 1",
+      "group": "Region 1",
+      "value": 0
+    },
+    {
+      "label": "Period 2",
+      "group": "Region 1",
+      "value": 0.2
+    },
+    {
+      "label": "Period 3",
+      "group": "Region 1",
+      "value": 0.3
+    },
+    {
+      "label": "Period 1",
+      "group": "Region 2",
+      "value": 0.4
+    },
+    {
+      "label": "Period 2",
+      "group": "Region 2",
+      "value": 0
+    },
+    {
+      "label": "Period 3",
+      "group": "Region 2",
+      "value": 0.6
+    },
+    {
+      "label": "Period 1",
+      "group": "Region 3",
+      "value": 0.7
+    },
+    {
+      "label": "Period 2",
+      "group": "Region 3",
+      "value": 0.8
+    },
+    {
+      "label": "Period 3",
+      "group": "Region 3",
+      "value": 0
+    },
+    {
+      "label": "Period 1",
+      "group": "Region 4",
+      "value": 1
+    },
+    {
+      "label": "Period 2",
+      "group": "Region 4",
+      "value": 1.1
+    },
+    {
+      "label": "Period 3",
+      "group": "Region 4",
+      "value": 1.2
+    }
+  ],
+  "subtext": "Illustrative boundary observations; preserve the supplied values."
+}

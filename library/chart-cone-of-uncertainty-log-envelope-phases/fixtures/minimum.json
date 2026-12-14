@@ -1,0 +1,30 @@
+{
+  "valueLabel": "A",
+  "milestones": [
+    {
+      "label": "B",
+      "upperMultiple": 1,
+      "lowerMultiple": 0.0625
+    },
+    {
+      "label": "C",
+      "upperMultiple": 1,
+      "lowerMultiple": 0.0625
+    },
+    {
+      "label": "D",
+      "upperMultiple": 1,
+      "lowerMultiple": 0.0625
+    },
+    {
+      "label": "E",
+      "upperMultiple": 1,
+      "lowerMultiple": 1
+    }
+  ],
+  "phases": [
+    "F",
+    "G",
+    "H"
+  ]
+}

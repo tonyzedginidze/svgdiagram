@@ -1,0 +1,11 @@
+{
+  "title": "Consolidating the finance application estate onto one ERP",
+  "subtext": "Illustrative three-year plan for a mid-size retailer",
+  "unit": "systems",
+  "stages": [
+    { "label": "Today", "count": 27, "description": "Regional ledgers, billing tools and spreadsheets kept apart" },
+    { "label": "Shared platforms", "count": 12, "description": "Billing and reporting moved onto common services" },
+    { "label": "Regional hubs", "count": 4, "description": "One finance stack for each operating region" },
+    { "label": "Single ERP", "count": 1, "description": "One ledger and one close process for the group" }
+  ]
+}

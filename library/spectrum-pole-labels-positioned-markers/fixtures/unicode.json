@@ -1,0 +1,40 @@
+{
+  "title": "Standorte in Zürich, Łódź und İzmir",
+  "subtext": "Beispielhafte Einstufung der Teams in Zürich, Łódź, İzmir, São Paulo und Kraków",
+  "axis": {
+    "label": "Reifegrad",
+    "low": "Erste Schritte",
+    "high": "Etablierte Praxis"
+  },
+  "levelNames": [
+    "Anfang",
+    "Fortschritt",
+    "İyi düzey",
+    "Spitze"
+  ],
+  "entries": [
+    {
+      "title": "Zürich Pilotteam",
+      "description": "Erste Schritte in Zürich",
+      "position": "Anfang"
+    },
+    {
+      "title": "Łódź Entwicklung",
+      "description": "Stabile Abläufe in Łódź",
+      "position": "Fortschritt"
+    },
+    {
+      "title": "İzmir Betrieb",
+      "position": "İyi düzey"
+    },
+    {
+      "title": "São Paulo Support",
+      "description": "Vorbildliche Praxis in São Paulo",
+      "position": "Spitze"
+    },
+    {
+      "title": "Kraków Analyse",
+      "position": "Fortschritt"
+    }
+  ]
+}

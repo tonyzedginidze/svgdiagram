@@ -1,0 +1,95 @@
+{
+  "title": "A complete component allocation across three illustrative display kit assemblies",
+  "subtext": "The three assemblies consume the exact quantities shown. Shared components contribute to the actual finished kit counts.",
+  "assemblies": [
+    {
+      "id": "assembly-asset-01",
+      "name": "Left display section",
+      "quantity": 2
+    },
+    {
+      "id": "assembly-asset-02",
+      "name": "Back panel lift rail",
+      "quantity": 1
+    },
+    {
+      "id": "assembly-asset-03",
+      "name": "Wall fixture bracket",
+      "quantity": 2
+    }
+  ],
+  "parts": [
+    {
+      "id": "component-item-01",
+      "name": "Milled support plate"
+    },
+    {
+      "id": "component-item-02",
+      "name": "Top mounting bracket"
+    },
+    {
+      "id": "component-item-03",
+      "name": "Machine screw insert"
+    },
+    {
+      "id": "component-item-04",
+      "name": "Leveling foot spacer"
+    },
+    {
+      "id": "component-item-05",
+      "name": "Upper alignment rail"
+    }
+  ],
+  "componentUses": [
+    {
+      "assemblyId": "assembly-asset-01",
+      "partId": "component-item-01",
+      "quantity": 2
+    },
+    {
+      "assemblyId": "assembly-asset-01",
+      "partId": "component-item-02",
+      "quantity": 1
+    },
+    {
+      "assemblyId": "assembly-asset-01",
+      "partId": "component-item-03",
+      "quantity": 1
+    },
+    {
+      "assemblyId": "assembly-asset-02",
+      "partId": "component-item-01",
+      "quantity": 1
+    },
+    {
+      "assemblyId": "assembly-asset-02",
+      "partId": "component-item-02",
+      "quantity": 1
+    },
+    {
+      "assemblyId": "assembly-asset-02",
+      "partId": "component-item-03",
+      "quantity": 1
+    },
+    {
+      "assemblyId": "assembly-asset-02",
+      "partId": "component-item-04",
+      "quantity": 6
+    },
+    {
+      "assemblyId": "assembly-asset-03",
+      "partId": "component-item-03",
+      "quantity": 1
+    },
+    {
+      "assemblyId": "assembly-asset-03",
+      "partId": "component-item-04",
+      "quantity": 1
+    },
+    {
+      "assemblyId": "assembly-asset-03",
+      "partId": "component-item-05",
+      "quantity": 2
+    }
+  ]
+}

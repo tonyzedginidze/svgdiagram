@@ -1,0 +1,18 @@
+{
+  "title": "How the release team prepares a customer service to open across business regions",
+  "subtext": "The pilot exercise connects customer needs, service reliability and the work teams complete before opening a new region.",
+  "levels": [
+    {
+      "title": "Stop the planned migration",
+      "description": "The team blocks the rollout after an unresolved incident is recorded and before release signoff."
+    },
+    {
+      "title": "Review the planned rollout",
+      "description": "The team reviews the migration after a warning in the pilot is recorded and before each release."
+    },
+    {
+      "title": "Approve the planned launch",
+      "description": "The team approves the next region after the risk signoff is filed and before pilot access opens."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cycle-causal-paired-loops-shared-variable",
+  "title": "Cycle · causal · paired loops sharing one variable · signed links",
+  "description": "Two supplied three-link causal loops meet one shared variable drawn once. Separate shared-variable ports, exact variable keys and link-owned polarity signs keep both feedback paths readable.",
+  "usageNote": "For a compact qualitative causal-loop view with exactly five variables and two three-link loops sharing one variable: a referral loop against crowding in a membership plan, workload against hiring in a team, adoption against support load in a product, or demand against price in a market. Positive and negative mean same or opposite relative influence with other influences held fixed, following MIT's causal-loop definitions. Not for loops of other sizes, execution cycles, forecasts, measured magnitudes, timing, dominant-loop, equilibrium or stability claims.",
+  "categories": [
+    "cycle",
+    "framework"
+  ],
+  "sourceFile": "cycle-causal-paired-loops-shared-variable.jsx",
+  "publication": {
+    "runId": "20261014T081103009Z-1432cf80aec5",
+    "reviewId": "20261014T081219049Z-c5a0852e1490",
+    "draftSha256": "10122d7c7552616f270b5ad56ca194a5a3c5a87ac832298859266adcdecd10ab",
+    "fontId": "inter"
+  }
+}

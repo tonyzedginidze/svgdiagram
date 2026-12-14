@@ -1,0 +1,38 @@
+{
+  "title": "Déploiement coordonné à Liège",
+  "subtext": "Exemple suivi par les équipes de Bogotá, Zürich et İzmir",
+  "inputs": [
+    {
+      "title": "Étude à Liège",
+      "description": "Données vérifiées à Łódź",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "Données à Łódź",
+      "description": "Données vérifiées à Łódź",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Accord à Bogotá",
+      "description": "Données vérifiées à Łódź",
+      "icon": "tabler:receipt"
+    }
+  ],
+  "outputs": [
+    {
+      "title": "Démo à Malmö",
+      "description": "Accès validé à Liège",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Pilote à İzmir",
+      "description": "Accès validé à Liège",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Lancement à Zürich",
+      "description": "Accès validé à Liège",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

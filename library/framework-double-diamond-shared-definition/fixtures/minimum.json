@@ -1,0 +1,39 @@
+{
+  "relation": "Width shows exploration and focus, not time or effort.",
+  "status": "Not supplied",
+  "stages": [
+    {
+      "id": "discover",
+      "name": "Discover"
+    },
+    {
+      "id": "define",
+      "name": "Define"
+    },
+    {
+      "id": "develop",
+      "name": "Develop"
+    },
+    {
+      "id": "deliver",
+      "name": "Deliver"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "challenge",
+      "title": "Challenge",
+      "label": "H"
+    },
+    {
+      "id": "definition",
+      "title": "Definition",
+      "label": "J"
+    },
+    {
+      "id": "outcome",
+      "title": "Outcome",
+      "label": "L"
+    }
+  ]
+}

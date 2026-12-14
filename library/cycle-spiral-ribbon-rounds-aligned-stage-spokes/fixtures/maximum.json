@@ -1,0 +1,52 @@
+{
+  "title": "How regional teams plan customer service across a growing international business",
+  "subtext": "Illustrative planning data shows how teams coordinate delivery, review performance, and share services across the region",
+  "stages": [
+    {
+      "title": "Global sales teams",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Global sales group",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Local sales groups",
+      "icon": "tabler:palette"
+    },
+    {
+      "title": "Local sales office",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Local sales review",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "title": "Local support team",
+      "icon": "tabler:shield-check"
+    }
+  ],
+  "rounds": [
+    {
+      "title": "Global support development",
+      "description": "Teams carefully review enterprise infrastructure transformation."
+    },
+    {
+      "title": "Global service development",
+      "description": "Teams carefully review international development transformation."
+    },
+    {
+      "title": "Global research operations",
+      "description": "Teams carefully review international infrastructure development."
+    },
+    {
+      "title": "Global research management",
+      "description": "Teams carefully review collaborative development transformation."
+    }
+  ],
+  "center": "Global sales development",
+  "outcome": {
+    "title": "Regional customer operations"
+  }
+}

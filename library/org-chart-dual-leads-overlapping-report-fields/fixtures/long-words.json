@@ -1,0 +1,39 @@
+{
+  "center": "Gemeinschaftsverantwortung",
+  "people": [
+    {
+      "id": "engineering",
+      "role": "Entwicklungsverantwortung",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "product",
+      "role": "Produktverantwortlichkeit",
+      "icon": "tabler:briefcase"
+    }
+  ],
+  "members": [
+    {
+      "role": "Plattformentwicklung",
+      "icon": "tabler:server",
+      "parents": [
+        "engineering"
+      ]
+    },
+    {
+      "role": "Dienstleistungsentwicklung",
+      "icon": "tabler:code",
+      "parents": [
+        "engineering",
+        "product"
+      ]
+    },
+    {
+      "role": "Gestaltungsverantwortung",
+      "icon": "tabler:palette",
+      "parents": [
+        "product"
+      ]
+    }
+  ]
+}

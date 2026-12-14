@@ -1,0 +1,274 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Illustrative planning view",
+  "nodes": [
+    {
+      "label": "Review results with the team"
+    },
+    {
+      "label": "Review results before launch"
+    },
+    {
+      "label": "Review operating costs today"
+    },
+    {
+      "label": "Review quarterly projections"
+    },
+    {
+      "label": "Track goals during the trial"
+    },
+    {
+      "label": "Track risks during the trial"
+    },
+    {
+      "label": "Track outcomes with the team"
+    },
+    {
+      "label": "Track outcomes before launch"
+    },
+    {
+      "label": "Track the plan with the team"
+    }
+  ],
+  "relationKinds": [
+    {
+      "label": "Review results by region"
+    },
+    {
+      "label": "Review partner readiness"
+    },
+    {
+      "label": "Review decision criteria"
+    },
+    {
+      "label": "Track outcomes by region"
+    },
+    {
+      "label": "Track the plan by region"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Review results with the team",
+      "to": "Review results before launch",
+      "kind": "Review results by region",
+      "strength": 1
+    },
+    {
+      "from": "Review results with the team",
+      "to": "Review operating costs today",
+      "kind": "Review partner readiness",
+      "strength": 2
+    },
+    {
+      "from": "Review results with the team",
+      "to": "Review quarterly projections",
+      "kind": "Review decision criteria",
+      "strength": 3
+    },
+    {
+      "from": "Review results with the team",
+      "to": "Track goals during the trial",
+      "kind": "Track outcomes by region",
+      "strength": 1
+    },
+    {
+      "from": "Review results with the team",
+      "to": "Track risks during the trial",
+      "kind": "Track the plan by region",
+      "strength": 2
+    },
+    {
+      "from": "Review results with the team",
+      "to": "Track outcomes with the team",
+      "kind": "Review results by region",
+      "strength": 3
+    },
+    {
+      "from": "Review results with the team",
+      "to": "Track outcomes before launch",
+      "kind": "Review partner readiness",
+      "strength": 1
+    },
+    {
+      "from": "Review results with the team",
+      "to": "Track the plan with the team",
+      "kind": "Review decision criteria",
+      "strength": 2
+    },
+    {
+      "from": "Review results before launch",
+      "to": "Review operating costs today",
+      "kind": "Review partner readiness",
+      "strength": 2
+    },
+    {
+      "from": "Review results before launch",
+      "to": "Review quarterly projections",
+      "kind": "Review decision criteria",
+      "strength": 3
+    },
+    {
+      "from": "Review results before launch",
+      "to": "Track goals during the trial",
+      "kind": "Track outcomes by region",
+      "strength": 1
+    },
+    {
+      "from": "Review results before launch",
+      "to": "Track risks during the trial",
+      "kind": "Track the plan by region",
+      "strength": 2
+    },
+    {
+      "from": "Review results before launch",
+      "to": "Track outcomes with the team",
+      "kind": "Review results by region",
+      "strength": 3
+    },
+    {
+      "from": "Review results before launch",
+      "to": "Track outcomes before launch",
+      "kind": "Review partner readiness",
+      "strength": 1
+    },
+    {
+      "from": "Review results before launch",
+      "to": "Track the plan with the team",
+      "kind": "Review decision criteria",
+      "strength": 2
+    },
+    {
+      "from": "Review operating costs today",
+      "to": "Review quarterly projections",
+      "kind": "Review decision criteria",
+      "strength": 3
+    },
+    {
+      "from": "Review operating costs today",
+      "to": "Track goals during the trial",
+      "kind": "Track outcomes by region",
+      "strength": 1
+    },
+    {
+      "from": "Review operating costs today",
+      "to": "Track risks during the trial",
+      "kind": "Track the plan by region",
+      "strength": 2
+    },
+    {
+      "from": "Review operating costs today",
+      "to": "Track outcomes with the team",
+      "kind": "Review results by region",
+      "strength": 3
+    },
+    {
+      "from": "Review operating costs today",
+      "to": "Track outcomes before launch",
+      "kind": "Review partner readiness",
+      "strength": 1
+    },
+    {
+      "from": "Review operating costs today",
+      "to": "Track the plan with the team",
+      "kind": "Review decision criteria",
+      "strength": 2
+    },
+    {
+      "from": "Review quarterly projections",
+      "to": "Track goals during the trial",
+      "kind": "Track outcomes by region",
+      "strength": 1
+    },
+    {
+      "from": "Review quarterly projections",
+      "to": "Track risks during the trial",
+      "kind": "Track the plan by region",
+      "strength": 2
+    },
+    {
+      "from": "Review quarterly projections",
+      "to": "Track outcomes with the team",
+      "kind": "Review results by region",
+      "strength": 3
+    },
+    {
+      "from": "Review quarterly projections",
+      "to": "Track outcomes before launch",
+      "kind": "Review partner readiness",
+      "strength": 1
+    },
+    {
+      "from": "Review quarterly projections",
+      "to": "Track the plan with the team",
+      "kind": "Review decision criteria",
+      "strength": 2
+    },
+    {
+      "from": "Track goals during the trial",
+      "to": "Track risks during the trial",
+      "kind": "Track the plan by region",
+      "strength": 2
+    },
+    {
+      "from": "Track goals during the trial",
+      "to": "Track outcomes with the team",
+      "kind": "Review results by region",
+      "strength": 3
+    },
+    {
+      "from": "Track goals during the trial",
+      "to": "Track outcomes before launch",
+      "kind": "Review partner readiness",
+      "strength": 1
+    },
+    {
+      "from": "Track goals during the trial",
+      "to": "Track the plan with the team",
+      "kind": "Review decision criteria",
+      "strength": 2
+    },
+    {
+      "from": "Track risks during the trial",
+      "to": "Track outcomes with the team",
+      "kind": "Review results by region",
+      "strength": 3
+    },
+    {
+      "from": "Track risks during the trial",
+      "to": "Track outcomes before launch",
+      "kind": "Review partner readiness",
+      "strength": 1
+    },
+    {
+      "from": "Track risks during the trial",
+      "to": "Track the plan with the team",
+      "kind": "Review decision criteria",
+      "strength": 2
+    },
+    {
+      "from": "Track outcomes with the team",
+      "to": "Track outcomes before launch",
+      "kind": "Review partner readiness",
+      "strength": 1
+    },
+    {
+      "from": "Track outcomes with the team",
+      "to": "Track the plan with the team",
+      "kind": "Review decision criteria",
+      "strength": 2
+    },
+    {
+      "from": "Track outcomes before launch",
+      "to": "Track the plan with the team",
+      "kind": "Review decision criteria",
+      "strength": 2
+    }
+  ],
+  "strengthLevels": [
+    "Customer-journey",
+    "Cross-functional",
+    "Customer Qualify"
+  ],
+  "focus": "Track goals during the trial"
+}

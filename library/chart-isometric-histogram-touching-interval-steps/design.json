@@ -1,0 +1,16 @@
+{
+  "id": "chart-isometric-histogram-touching-interval-steps",
+  "title": "Histogram · isometric joined interval steps · exact count heights",
+  "description": "Contiguous equal-width numeric bins form one dominant stepped solid, with a continuous front face, shared depth and exact count heights. Supplied boundaries run along the common zero edge and counts remain directly visible.",
+  "usageNote": "Use for supplied fulfillment-time, order-value or employee-tenure distributions with contiguous equal-width intervals and nonnegative whole counts. The front top edge reads count height from zero; depth carries no data. Keep empty bins and all-zero distributions empty. Not for unequal intervals, inferred samples, rebinned data or inferred endpoint inclusion.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-isometric-histogram-touching-interval-steps.jsx",
+  "publication": {
+    "runId": "20261017T230704352Z-9b8ecba7b372",
+    "reviewId": "20261017T235209199Z-3fa184204c20",
+    "draftSha256": "b6da5d49f3a39a9fc7f1ef909f92fccf665abd22671506bf3bfb600c5375a6fb",
+    "fontId": "inter"
+  }
+}

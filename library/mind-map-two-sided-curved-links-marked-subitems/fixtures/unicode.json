@@ -1,0 +1,39 @@
+{
+  "title": "Voyage d'été en Europe",
+  "subtext": "Idées pour un itinéraire entre Zürich, Łódź, İzmir et São Paulo",
+  "topic": "Été à l'étranger",
+  "branches": [
+    {
+      "label": "Zürich",
+      "icon": "tabler:mountain",
+      "points": [
+        "Promenade au bord du lac",
+        "Fondue à la vieille ville"
+      ]
+    },
+    {
+      "label": "Łódź",
+      "icon": "tabler:building",
+      "points": [
+        "Rue Piotrkowska",
+        "Musée de l'art moderne"
+      ]
+    },
+    {
+      "label": "İzmir",
+      "icon": "tabler:sun",
+      "points": [
+        "Kordon au coucher du soleil",
+        "Marché de Kemeraltı"
+      ]
+    },
+    {
+      "label": "São Paulo",
+      "icon": "tabler:plane",
+      "points": [
+        "Vol depuis Genève",
+        "Café à Vila Madalena"
+      ]
+    }
+  ]
+}

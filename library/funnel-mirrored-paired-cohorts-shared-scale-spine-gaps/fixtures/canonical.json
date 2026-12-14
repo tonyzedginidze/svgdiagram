@@ -1,0 +1,12 @@
+{
+  "title": "Checkout test: current vs one-page",
+  "subtext": "Illustrative four-week A/B test, sessions per variant",
+  "unit": "Sessions",
+  "sides": [{ "title": "Current checkout" }, { "title": "One-page checkout" }],
+  "stages": [
+    { "title": "Viewed cart", "left": 12480, "right": 12310 },
+    { "title": "Started checkout", "left": 6240, "right": 7020 },
+    { "title": "Entered payment", "left": 3870, "right": 4980 },
+    { "title": "Placed order", "left": 2910, "right": 3940 }
+  ]
+}

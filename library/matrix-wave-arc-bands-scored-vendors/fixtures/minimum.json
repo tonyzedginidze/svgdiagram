@@ -1,0 +1,26 @@
+{
+  "xAxis": {
+    "label": "X"
+  },
+  "yAxis": {
+    "label": "Y"
+  },
+  "scoreMax": 1,
+  "rings": [
+    "C",
+    "D",
+    "E"
+  ],
+  "nodes": [
+    {
+      "label": "A",
+      "x": 0.2,
+      "y": 0.3
+    },
+    {
+      "label": "B",
+      "x": 0.8,
+      "y": 0.7
+    }
+  ]
+}

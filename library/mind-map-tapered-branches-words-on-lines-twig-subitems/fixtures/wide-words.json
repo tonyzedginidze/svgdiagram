@@ -1,0 +1,67 @@
+{
+  "title": "Rechtsschutzversicherungsgesellschaften",
+  "subtext": "Rechtsschutzversicherungsgesellschaften",
+  "topic": "Rechtsschutzversicherungsgesellschaften",
+  "branches": [
+    {
+      "label": "Geschäftsprozessoptimierung",
+      "icon": "tabler:users",
+      "points": [
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung"
+      ]
+    },
+    {
+      "label": "Global operations management",
+      "icon": "tabler:code",
+      "points": [
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung"
+      ]
+    },
+    {
+      "label": "Global onboarding operations",
+      "icon": "tabler:palette",
+      "points": [
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung"
+      ]
+    },
+    {
+      "label": "Global onboarding management",
+      "icon": "tabler:chart-bar",
+      "points": [
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung"
+      ]
+    },
+    {
+      "label": "Global infrastructure groups",
+      "icon": "tabler:speakerphone",
+      "points": [
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung"
+      ]
+    },
+    {
+      "label": "Global infrastructure office",
+      "icon": "tabler:shield-check",
+      "points": [
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung",
+        "Kraftfahrzeughaftpflichtversicherung"
+      ]
+    }
+  ]
+}

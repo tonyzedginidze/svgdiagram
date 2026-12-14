@@ -1,0 +1,25 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:radar"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:bulb"
+    }
+  ],
+  "center": "A"
+}

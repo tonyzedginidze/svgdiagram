@@ -1,0 +1,16 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "unit": "Zeitverlauf",
+  "spend": 50,
+  "valueLabel": "Kapazitätsbedarfsberechnung",
+  "minimumReturn": 1,
+  "values": [
+    210,
+    360,
+    465,
+    537,
+    585,
+    615
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Each support level builds on the last",
+  "subtext": "Outer levels include everything inside",
+  "layers": [
+    {
+      "title": "Essential",
+      "description": "Self-service guidance"
+    },
+    {
+      "title": "Assisted",
+      "description": "Adds specialist advice"
+    },
+    {
+      "title": "Dedicated",
+      "description": "Adds a named service lead"
+    }
+  ]
+}

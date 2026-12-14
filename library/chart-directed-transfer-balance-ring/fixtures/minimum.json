@@ -1,0 +1,39 @@
+{
+  "unit": "u",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "A"
+    },
+    {
+      "id": "B",
+      "label": "B"
+    },
+    {
+      "id": "C",
+      "label": "C"
+    }
+  ],
+  "edges": [
+    {
+      "from": "A",
+      "to": "B",
+      "count": 1
+    },
+    {
+      "from": "B",
+      "to": "A",
+      "count": 1
+    },
+    {
+      "from": "A",
+      "to": "C",
+      "count": 1
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "count": 1
+    }
+  ]
+}

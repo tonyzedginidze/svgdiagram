@@ -1,0 +1,26 @@
+{
+  "title": "Product-led growth operating model",
+  "subtext": "Four interlocking disciplines that connect acquisition, activation, retention and expansion",
+  "pillars": [
+    {
+      "title": "Acquisition",
+      "description": "Draw qualified teams through free tools, templates and organic search entry points.",
+      "icon": "tabler:magnet"
+    },
+    {
+      "title": "Activation",
+      "description": "Guide new workspaces to their first shared outcome within minutes of signup.",
+      "icon": "tabler:bolt"
+    },
+    {
+      "title": "Retention",
+      "description": "Build weekly team workflows and notifications that anchor recurring product habits.",
+      "icon": "tabler:repeat"
+    },
+    {
+      "title": "Expansion",
+      "description": "Convert active usage milestones into seat growth, upgrades and multi-team plans.",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

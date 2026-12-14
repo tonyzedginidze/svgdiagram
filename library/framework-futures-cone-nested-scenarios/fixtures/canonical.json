@@ -1,0 +1,13 @@
+{
+  "title": "Regional grocery demand to 2035",
+  "subtext": "Scenario classes for the network strategy review",
+  "start": "Today",
+  "end": "2035",
+  "scenarios": [
+    { "title": "Projected", "description": "Current trend holds: online orders keep growing at today's pace" },
+    { "title": "Probable", "description": "Quick delivery becomes the norm in every city we serve" },
+    { "title": "Plausible", "description": "A rival chain consolidates the market and squeezes margins" },
+    { "title": "Possible", "description": "Autonomous delivery removes the need for most local stores" }
+  ],
+  "preferred": { "title": "Preferred", "description": "Stores double as pickup hubs and own same-day delivery locally" }
+}

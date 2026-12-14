@@ -1,0 +1,16 @@
+{
+  "id": "map-country-folios",
+  "title": "Map · country outline folios",
+  "description": "Show two to four countries in individual atlas frames and name the supplied characteristic of each. Each frame is independently fitted.",
+  "usageNote": "Use to compare national programs, markets or field sites.",
+  "categories": [
+    "map"
+  ],
+  "sourceFile": "map-country-folios.jsx",
+  "publication": {
+    "runId": "20261127T220924039Z-6ba2d27b93b2",
+    "reviewId": "20261127T224804346Z-15bcceea5cd4",
+    "draftSha256": "97de05fee2130eb4ca205e481bba9e5b0136d2d743fccd06b7271695c405a29e",
+    "fontId": "inter"
+  }
+}

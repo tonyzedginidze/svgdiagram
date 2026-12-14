@@ -1,0 +1,45 @@
+{
+  "title": "Illustrative example of our activities and relationship supporting key decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "label": "Visibility of service action",
+  "lanes": [
+    {
+      "id": "action",
+      "title": "Patient choice and needs"
+    },
+    {
+      "id": "frontstage",
+      "title": "Customer-visible service"
+    },
+    {
+      "id": "backstage",
+      "title": "Service work not visible"
+    }
+  ],
+  "stages": [
+    {
+      "title": "Understand the needs",
+      "action": "Choose an available booking slot",
+      "frontstage": "Confirm the selected clinical visit time",
+      "backstage": "Reserve the requested clinical resources"
+    },
+    {
+      "title": "Collect the evidence",
+      "action": "Review the available visit slots",
+      "frontstage": "Review the requested appointment details",
+      "backstage": "Reserve the requested clinical resources"
+    },
+    {
+      "title": "Prepare the response",
+      "action": "Choose an available booking slot",
+      "frontstage": "Check the details before the appointment",
+      "backstage": "Reserve the requested clinical resources"
+    },
+    {
+      "title": "Evaluate the results",
+      "action": "Review the available visit slots",
+      "frontstage": "Confirm the selected clinical visit time",
+      "backstage": "Reserve the requested clinical resources"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "capacityLabel": "A",
+  "capacity": 6,
+  "unitValue": 1,
+  "periods": [
+    "B",
+    "C"
+  ],
+  "values": [
+    0,
+    1
+  ],
+  "timeUnit": "month",
+  "valueLabel": "D",
+  "remainingLabel": "E",
+  "depletionLabel": "F"
+}

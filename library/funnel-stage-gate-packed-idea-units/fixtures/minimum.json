@@ -1,0 +1,25 @@
+{
+  "unit": "A",
+  "stages": [
+    {
+      "title": "A",
+      "value": 2
+    },
+    {
+      "title": "B",
+      "value": 2
+    },
+    {
+      "title": "C",
+      "value": 2
+    }
+  ],
+  "gates": [
+    {
+      "title": "A"
+    },
+    {
+      "title": "B"
+    }
+  ]
+}

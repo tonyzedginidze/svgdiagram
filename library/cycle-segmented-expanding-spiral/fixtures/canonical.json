@@ -1,0 +1,56 @@
+{
+  "title": "Product growth maturity spiral (illustrative)",
+  "subtext": "Ten progressive phases expanding from initial discovery to category platform",
+  "stages": [
+    {
+      "label": "Problem Discovery",
+      "description": "Interview target buyers to validate a painful recurring workflow.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Prototype Loop",
+      "description": "Ship clickable drafts and tighten core flows from daily feedback.",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "Design Partners",
+      "description": "Run live pilots with early teams to prove repeatable value.",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Self-Serve Beta",
+      "description": "Open guided signup with templates and automated onboarding.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Activation Funnel",
+      "description": "Remove setup friction so new workspaces reach first output fast.",
+      "icon": "tabler:chart-arrows-vertical"
+    },
+    {
+      "label": "Team Expansion",
+      "description": "Add shared workspaces, roles, and collaborative review tools.",
+      "icon": "tabler:building-community"
+    },
+    {
+      "label": "Ecosystem APIs",
+      "description": "Connect webhooks and integrations into core customer stacks.",
+      "icon": "tabler:plug-connected"
+    },
+    {
+      "label": "Enterprise Trust",
+      "description": "Deliver SSO, audit logs, and regional compliance controls.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Global Reach",
+      "description": "Localize billing, languages, and support across key markets.",
+      "icon": "tabler:world"
+    },
+    {
+      "label": "Category Platform",
+      "description": "Compound partner apps and standards into an enduring moat.",
+      "icon": "tabler:crown"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Illustrative planning scenario showing a complete supported set of relationships",
+  "subtext": "Fictional planning data exercises every supported field and count to verify labels, geometry and relationships at limits",
+  "months": [
+    "Jan2027",
+    "Feb2027",
+    "Mar2027",
+    "Apr2027",
+    "May2027",
+    "Jun2027",
+    "Jul2027",
+    "Aug2027",
+    "Sep2027",
+    "Oct2027",
+    "Nov2027",
+    "Dec2027",
+    "Jan2028",
+    "Feb2028",
+    "Mar2028",
+    "Apr2028",
+    "May2028",
+    "Jun2028"
+  ],
+  "remainingLabel": "Customer operations strategy",
+  "milestones": [
+    {
+      "label": "Product infrastructure",
+      "date": "Jan2027"
+    },
+    {
+      "label": "Product communications",
+      "date": "Jun2027"
+    },
+    {
+      "label": "Product implementation",
+      "date": "Dec2027"
+    },
+    {
+      "label": "Product transformation",
+      "date": "Jun2028"
+    }
+  ]
+}

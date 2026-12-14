@@ -1,0 +1,81 @@
+{
+  "title": "Topics the product and operations leads deferred at their September offsite",
+  "subtext": "The queue shows the weeks since each decision was deferred, so leads can schedule the oldest items for reconsideration.",
+  "durationLabel": "Weeks since deferral",
+  "groups": [
+    {
+      "name": "Product opportunities",
+      "capacity": 6
+    },
+    {
+      "name": "Operating model changes",
+      "capacity": 6
+    },
+    {
+      "name": "Internal tooling needs",
+      "capacity": 6
+    }
+  ],
+  "entries": [
+    {
+      "label": "Offline mode for field-service staff",
+      "group": "Product opportunities",
+      "duration": 99
+    },
+    {
+      "label": "Usage-based pricing for small teams",
+      "group": "Product opportunities",
+      "duration": 99
+    },
+    {
+      "label": "Partner referral and tracking portal",
+      "group": "Product opportunities",
+      "duration": 99
+    },
+    {
+      "label": "Guided checklist for new account admins",
+      "group": "Product opportunities",
+      "duration": 99
+    },
+    {
+      "label": "Quarterly objectives for support leads",
+      "group": "Operating model changes",
+      "duration": 99
+    },
+    {
+      "label": "Weekly focus days without meetings",
+      "group": "Operating model changes",
+      "duration": 99
+    },
+    {
+      "label": "One issue tracker for shared projects",
+      "group": "Operating model changes",
+      "duration": 99
+    },
+    {
+      "label": "Self-serve account usage dashboards",
+      "group": "Operating model changes",
+      "duration": 99
+    },
+    {
+      "label": "Shared UI tokens for internal products",
+      "group": "Internal tooling needs",
+      "duration": 99
+    },
+    {
+      "label": "Anonymous survey after team retros",
+      "group": "Internal tooling needs",
+      "duration": 99
+    },
+    {
+      "label": "Quarterly access checks for contractors",
+      "group": "Internal tooling needs",
+      "duration": 99
+    },
+    {
+      "label": "Archive tickets after their retention",
+      "group": "Internal tooling needs",
+      "duration": 99
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Ausfallsicherheit der Telefonleitstelle",
+  "subtext": "Modellrechnung zur Stellwerksverbindung mit unabhängigen Ausfällen",
+  "stages": [
+    {
+      "label": "Telefonleitstelle"
+    },
+    {
+      "label": "Stellwerksverbindung"
+    },
+    {
+      "label": "Stellwerksleitung"
+    }
+  ],
+  "routes": [
+    {
+      "label": "Notrufweiterleitung",
+      "stage": "Telefonleitstelle",
+      "probability": 80
+    },
+    {
+      "label": "Rettungsdienstkanal",
+      "stage": "Telefonleitstelle",
+      "probability": 50
+    },
+    {
+      "label": "Satellitenfunk",
+      "stage": "Stellwerksverbindung",
+      "probability": 1e-11
+    },
+    {
+      "label": "Datenfunkverbindung",
+      "stage": "Stellwerksverbindung",
+      "probability": 1e-30
+    },
+    {
+      "label": "Stellwerkssteuerung",
+      "stage": "Stellwerksleitung",
+      "probability": 99.999999999
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Small leaks add up",
+  "subtext": "Monthly revenue leakage from billing errors, against the year's write-off tolerance",
+  "valueLabel": "Revenue leaked",
+  "prefix": "$",
+  "suffix": "K",
+  "timeUnit": "months",
+  "capacity": 250,
+  "capacityLabel": "Write-off tolerance",
+  "observations": [
+    { "label": "Jan", "value": 18 },
+    { "label": "Feb", "value": 22 },
+    { "label": "Mar", "value": 17 },
+    { "label": "Apr", "value": 26 },
+    { "label": "May", "value": 24 },
+    { "label": "Jun", "value": 31 }
+  ]
+}

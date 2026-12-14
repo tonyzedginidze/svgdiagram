@@ -1,0 +1,17 @@
+{
+  "id": "radar-shared-scale-polygon-profiles",
+  "title": "Radar · common numeric scale · polygon profiles · exact-value key",
+  "description": "Three to eight measured spokes with one to three closed profile lines and distinct line patterns; exact values remain in a side key.",
+  "usageNote": "Use for supplied scores on comparable dimensions sharing zero and a common maximum. Published scorecards compare criteria in aligned rows; this shows profile shape across a fixed dimension order. Not for mixed units, invented assessment scores, negative values or inferring an overall winner from polygon area.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "radar-shared-scale-polygon-profiles.jsx",
+  "publication": {
+    "runId": "20261011T062822614Z-9c7bdb2e5477",
+    "reviewId": "20261011T073159926Z-2f802e72efc9",
+    "draftSha256": "46f4782851df061493df9f9d1218af8a7615412239cd0559108484a8c9ef14f6",
+    "fontId": "inter"
+  }
+}

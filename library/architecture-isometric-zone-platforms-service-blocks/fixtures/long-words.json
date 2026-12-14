@@ -1,0 +1,105 @@
+{
+  "title": "Donaudampfschifffahrtsgesellschaft",
+  "groups": [
+    {
+      "name": "Infrastructure"
+    },
+    {
+      "name": "Implementation"
+    },
+    {
+      "name": "Multidisciplinary"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cdn",
+      "label": "Commercialization",
+      "description": "Commercialization",
+      "icon": "thesvg-color:cloudflare",
+      "group": "Infrastructure"
+    },
+    {
+      "id": "gateway",
+      "label": "Responsibilities",
+      "description": "Responsibilities",
+      "icon": "tabler:shield-lock",
+      "group": "Infrastructure"
+    },
+    {
+      "id": "web",
+      "label": "Infrastructure 8",
+      "description": "Interoperability 9",
+      "icon": "thesvg-color:nextdotjs",
+      "group": "Implementation"
+    },
+    {
+      "id": "orders",
+      "label": "Multidisciplinary",
+      "description": "Implementation 11",
+      "icon": "tabler:shopping-cart",
+      "group": "Implementation"
+    },
+    {
+      "id": "search",
+      "label": "Reorganization 12",
+      "description": "Commercialization 13",
+      "icon": "tabler:search",
+      "group": "Implementation"
+    },
+    {
+      "id": "postgres",
+      "label": "Interoperability",
+      "description": "Responsibilities 15",
+      "icon": "thesvg-color:postgresql",
+      "group": "Multidisciplinary",
+      "kind": "store"
+    },
+    {
+      "id": "redis",
+      "label": "Implementation 16",
+      "description": "Interoperability 17",
+      "icon": "thesvg-color:redis",
+      "group": "Multidisciplinary",
+      "kind": "store"
+    },
+    {
+      "id": "elastic",
+      "label": "Commercialization",
+      "description": "Implementation 19",
+      "icon": "thesvg-color:elasticsearch",
+      "group": "Multidisciplinary",
+      "kind": "store"
+    }
+  ],
+  "edges": [
+    {
+      "from": "cdn",
+      "to": "web"
+    },
+    {
+      "from": "gateway",
+      "to": "orders"
+    },
+    {
+      "from": "gateway",
+      "to": "search"
+    },
+    {
+      "from": "web",
+      "to": "redis"
+    },
+    {
+      "from": "orders",
+      "to": "postgres"
+    },
+    {
+      "from": "orders",
+      "to": "redis"
+    },
+    {
+      "from": "search",
+      "to": "elastic"
+    }
+  ]
+}

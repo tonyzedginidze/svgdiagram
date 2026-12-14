@@ -1,0 +1,99 @@
+{
+  "title": "Which branch serves each field account?",
+  "subtext": "Illustrative 12 km district · straight-line proximity and weekly service demand",
+  "width": 12,
+  "nodes": [
+    {
+      "id": "N",
+      "label": "North depot",
+      "x": 4,
+      "y": 9
+    },
+    {
+      "id": "E",
+      "label": "East depot",
+      "x": 9,
+      "y": 7
+    },
+    {
+      "id": "S",
+      "label": "South depot",
+      "x": 5,
+      "y": 3
+    }
+  ],
+  "locations": [
+    {
+      "label": "Quay",
+      "x": 1,
+      "y": 10,
+      "count": 9
+    },
+    {
+      "label": "Rowan",
+      "x": 3,
+      "y": 8,
+      "count": 15
+    },
+    {
+      "label": "Crown",
+      "x": 5,
+      "y": 10,
+      "count": 8
+    },
+    {
+      "label": "Cliff",
+      "x": 6,
+      "y": 8.5,
+      "count": 9
+    },
+    {
+      "label": "Mall",
+      "x": 11,
+      "y": 8,
+      "count": 18
+    },
+    {
+      "label": "Station",
+      "x": 8,
+      "y": 9,
+      "count": 11
+    },
+    {
+      "label": "Holt",
+      "x": 10,
+      "y": 5,
+      "count": 9
+    },
+    {
+      "label": "Birch",
+      "x": 9,
+      "y": 10,
+      "count": 8
+    },
+    {
+      "label": "Park",
+      "x": 2,
+      "y": 2,
+      "count": 7
+    },
+    {
+      "label": "Market",
+      "x": 4,
+      "y": 4,
+      "count": 15
+    },
+    {
+      "label": "Solar",
+      "x": 7,
+      "y": 3,
+      "count": 10
+    },
+    {
+      "label": "Mill",
+      "x": 3,
+      "y": 5,
+      "count": 7
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "The minimum-variance blend has lower modeled volatility than either asset alone.",
+  "subtext": "Illustrative risk and return estimates for two assets on one horizon with a specified correlation between asset returns.",
+  "assets": [
+    {
+      "label": "Short duration bond mix",
+      "expectedReturn": -12.5,
+      "volatility": 74
+    },
+    {
+      "label": "Global developed equity",
+      "expectedReturn": 150,
+      "volatility": 150
+    }
+  ],
+  "correlation": -0.25
+}

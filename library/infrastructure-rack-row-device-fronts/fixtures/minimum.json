@@ -1,0 +1,15 @@
+{
+  "racks": [
+    {
+      "name": "A",
+      "capacity": 12,
+      "powerBudget": 1
+    },
+    {
+      "name": "B",
+      "capacity": 12,
+      "powerBudget": 1
+    }
+  ],
+  "devices": []
+}

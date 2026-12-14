@@ -1,0 +1,20 @@
+{
+  "title": "Buying an electric car",
+  "subject": {
+    "name": "Electric car",
+    "icon": "tabler:car"
+  },
+  "prosLabel": "Pros",
+  "consLabel": "Cons",
+  "pros": [
+    "Charging at home costs far less than petrol.",
+    "Fewer moving parts mean lower servicing bills.",
+    "Instant torque makes city driving smooth and quiet.",
+    "No tailpipe emissions in low-emission zones.",
+    "Many regions still offer purchase incentives."
+  ],
+  "cons": [
+    "Higher upfront price than a comparable petrol car.",
+    "Public fast chargers can be busy on long trips."
+  ]
+}

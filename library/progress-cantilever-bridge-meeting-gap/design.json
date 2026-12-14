@@ -1,0 +1,17 @@
+{
+  "id": "progress-cantilever-bridge-meeting-gap",
+  "title": "Progress · bridge built from both banks · done milestones as cast deck segments · planned ones as outlines · the gap still to close",
+  "description": "A bridge deck cantilevered out from both sides of a gorge. Each team's milestones run from its bank toward the middle: finished ones are cast deck segments with railings, planned ones dashed outlines, so the gap between the two built ends is the work left before the sides meet.",
+  "usageNote": "Use for two teams or organizations working toward each other: frontend and backend meeting at an integration, two merging companies converging on one system, a vendor and a client building to a handover. Needs a name for each side and two to five ordered milestones per side, each done or planned. Each side spans half the gap and its milestones split it evenly, so segment lengths show order only, not effort.",
+  "categories": [
+    "process",
+    "comparison"
+  ],
+  "sourceFile": "progress-cantilever-bridge-meeting-gap.jsx",
+  "publication": {
+    "runId": "20261210T203330974Z-8d4d11b10cab",
+    "reviewId": "20261210T203635030Z-684a0f801be7",
+    "draftSha256": "93dd9af4a86b5c5875774b93fb78b7f89ad6c5af5b59f5255585a17385bf34aa",
+    "fontId": "inter"
+  }
+}

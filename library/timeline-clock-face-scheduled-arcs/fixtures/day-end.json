@@ -1,0 +1,25 @@
+{
+  "title": "Give the workshop day a clear shape",
+  "center": "Workshop day",
+  "footnote": "Local same-day schedule; unallocated gaps remain open on the 24-hour clock.",
+  "stages": [
+    {
+      "title": "Evening",
+      "description": "Illustrative evening session",
+      "start": "21:00",
+      "end": "22:00"
+    },
+    {
+      "title": "Review",
+      "description": "Illustrative review session",
+      "start": "22:00",
+      "end": "23:59"
+    },
+    {
+      "title": "Close",
+      "description": "Illustrative closing minute",
+      "start": "23:59",
+      "end": "24:00"
+    }
+  ]
+}

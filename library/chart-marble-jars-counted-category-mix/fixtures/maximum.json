@@ -1,0 +1,73 @@
+{
+  "title": "Design-partner seats filled by region after the regional teams reviewed the data",
+  "subtext": "Illustrative pilot cohort with 40 seats per region, by company size from the latest weekly report before launch in July.",
+  "unit": "Key seats projection",
+  "capacity": 60000000000,
+  "markValue": 1000000000,
+  "series": [
+    {
+      "name": "Key enterprise operation"
+    },
+    {
+      "name": "Key mid-market operation"
+    },
+    {
+      "name": "Key startup distribution"
+    },
+    {
+      "name": "New enterprise operation"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Key north America review",
+      "values": [
+        18000000000,
+        17000000000,
+        15000000000,
+        10000000000
+      ],
+      "description": "Consolidated strongest enterprise pull; waitlist opened in March"
+    },
+    {
+      "name": "Main europe distribution",
+      "values": [
+        17000000000,
+        16000000000,
+        14000000000,
+        9000000000
+      ],
+      "description": "Regional data-residency review held back two enterprise sign-ups"
+    },
+    {
+      "name": "Key asia Pacific release",
+      "values": [
+        16000000000,
+        15000000000,
+        13000000000,
+        8000000000
+      ],
+      "description": "Consolidated japan and Australia only until the Singapore launch"
+    },
+    {
+      "name": "Key latin America review",
+      "values": [
+        15000000000,
+        14000000000,
+        12000000000,
+        7000000000
+      ],
+      "description": "Startup-led; enterprise pipeline still to inform the next review"
+    },
+    {
+      "name": "Key north America region",
+      "values": [
+        14000000000,
+        13000000000,
+        11000000000,
+        6000000000
+      ],
+      "description": "Cross-region strongest enterprise pull; waitlist opened in March"
+    }
+  ]
+}

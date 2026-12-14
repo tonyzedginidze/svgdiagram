@@ -1,0 +1,17 @@
+{
+  "id": "chart-mix-paired-half-rings",
+  "title": "Composition · mirrored half rings · count versus value",
+  "description": "Two equal semicircular rings divide a cohort by count and by a second additive measure. Every segment keeps its position in the shared reading order.",
+  "usageNote": "Use for customer outcomes by account count and opening revenue, shipments by parcel count and weight, or purchases by order count and spend. Each half totals its own complete denominator.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-mix-paired-half-rings.jsx",
+  "publication": {
+    "runId": "20261127T204113713Z-b2dcdee0e61c",
+    "reviewId": "20261127T210842524Z-9824c9eda336",
+    "draftSha256": "4d32372b738bb47b854a22db4441f0d8009d7fa6113888c881919d29975c169b",
+    "fontId": "inter"
+  }
+}

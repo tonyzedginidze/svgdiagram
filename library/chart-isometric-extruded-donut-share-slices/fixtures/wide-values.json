@@ -1,0 +1,29 @@
+{
+  "title": "Illustrative values with full decimal precision",
+  "subtext": "Fictional reporting averages; each supplied value retains its own precision",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "totalLabel": "Total revenue",
+  "segments": [
+    {
+      "label": "Cloud platform",
+      "value": 2.2716049178271605
+    },
+    {
+      "label": "Analytics suite",
+      "value": 1.1851851745185185
+    },
+    {
+      "label": "Professional services",
+      "value": 0.7654320918765433
+    },
+    {
+      "label": "Support plans",
+      "value": 0.5061728349506173
+    },
+    {
+      "label": "Training",
+      "value": 0.20987654132098765
+    }
+  ]
+}

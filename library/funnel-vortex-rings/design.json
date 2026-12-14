@@ -1,0 +1,17 @@
+{
+  "id": "funnel-vortex-rings",
+  "title": "Funnel · nested 3D vortex rings · curved feed arrows · alternating callout cards",
+  "description": "Three to six vertically nested 3D flared funnel cups tapering into a central vortex column, with curved top input arrows entering the opening bowl, an exit arrow to an outcome badge, and alternating left/right callout cards linked to each tier.",
+  "usageNote": "Use for a three-to-six stage filtering, qualification, decision, or conversion funnel where multiple inputs converge through progressively narrower stages to a single outcome. Not for branching workflows, parallel tracks, or multi-series charts.",
+  "categories": [
+    "funnel",
+    "process"
+  ],
+  "sourceFile": "funnel-vortex-rings.jsx",
+  "publication": {
+    "runId": "20261201T200749625Z-611318ecec4f",
+    "reviewId": "20261201T201332466Z-4fac186e0fe1",
+    "draftSha256": "24931d7391dd98d21acbdd5c63877bfa8487a2696902bf9490a2f44c383755f5",
+    "fontId": "inter"
+  }
+}

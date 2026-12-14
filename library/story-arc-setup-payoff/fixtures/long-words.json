@@ -1,0 +1,18 @@
+{
+  "title": "Illustrative editorial sequence",
+  "subtext": "The scene and viewpoint names are fictional.",
+  "rows": [
+    {
+      "label": "Ausstellungsdokumentation",
+      "description": "The Vermittlungsveranstaltung begins"
+    },
+    {
+      "label": "Sicherheitsüberprüfung",
+      "description": "The Aufbewahrungsverzeichnis is opened"
+    },
+    {
+      "label": "Verantwortungsvereinbarung",
+      "description": "The Zuständigkeitsverzeichnis is consulted"
+    }
+  ]
+}

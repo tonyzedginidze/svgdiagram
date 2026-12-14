@@ -1,0 +1,16 @@
+{
+  "valueLabel": "A",
+  "remainingLabel": "B",
+  "hourglasses": [
+    {
+      "label": "C",
+      "capacity": 1,
+      "value": 0
+    },
+    {
+      "label": "D",
+      "capacity": 1,
+      "value": 0
+    }
+  ]
+}

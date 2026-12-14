@@ -1,0 +1,16 @@
+{
+  "title": "How much of Northwind hangs on a few customers",
+  "subtext": "Annual revenue by customer account, fiscal 2026 (illustrative)",
+  "subject": { "title": "Northwind Components" },
+  "valueLabel": "Annual revenue",
+  "prefix": "$",
+  "suffix": "M",
+  "supports": [
+    { "label": "Halvorsen Retail", "value": 4.2, "status": "held" },
+    { "label": "Castell Pharma", "value": 1.6, "status": "held" },
+    { "label": "Oakridge Logistics", "value": 1.3, "status": "at risk" },
+    { "label": "Meridian Health", "value": 0.9, "status": "held" },
+    { "label": "Brightline Foods", "value": 1.9, "status": "lost" },
+    { "label": "Pell & Daughters", "value": 0.5, "status": "lost" }
+  ]
+}

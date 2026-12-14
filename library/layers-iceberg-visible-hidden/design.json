@@ -1,0 +1,17 @@
+{
+  "id": "layers-iceberg-visible-hidden",
+  "title": "Iceberg · visible tip and hidden layers",
+  "description": "Show 3–6 ordered layers of an iceberg: the first visible layer above a waterline and the remaining hidden layers below it. Each distinct label is up to 28 characters with independently optional specific description up to 80. Preserve the supplied order and whether hidden layers are proposed or established. Areas are schematic, not numeric quantities.",
+  "usageNote": "Show 3–6 ordered layers of an iceberg: the first visible layer above a waterline and the remaining hidden layers below it. Each distinct label is up to 28 characters with independently optional specific description up to 80. Preserve the supplied order and whether hidden layers are proposed or established. Areas are schematic, not numeric quantities.",
+  "categories": [
+    "layers",
+    "framework"
+  ],
+  "sourceFile": "layers-iceberg-visible-hidden.jsx",
+  "publication": {
+    "runId": "20261011T090755391Z-5bfce696d011",
+    "reviewId": "20261011T172612891Z-21d121701e99",
+    "draftSha256": "6308751747b7510bde8dab5d83290140cd0376c9f449100cf2e8cf346850d8c2",
+    "fontId": "inter"
+  }
+}

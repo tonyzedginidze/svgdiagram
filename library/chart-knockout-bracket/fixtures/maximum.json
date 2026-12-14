@@ -1,0 +1,123 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Customer votes in each head-to-head round, Q3 roadmap survey",
+  "entrants": [
+    {
+      "name": "Review results with the team"
+    },
+    {
+      "name": "Review results before launch"
+    },
+    {
+      "name": "Review operating costs today"
+    },
+    {
+      "name": "Review quarterly projections"
+    },
+    {
+      "name": "Track goals during the trial"
+    },
+    {
+      "name": "Track risks during the trial"
+    },
+    {
+      "name": "Track outcomes with the team"
+    },
+    {
+      "name": "Track outcomes before launch"
+    },
+    {
+      "name": "Track the plan with the team"
+    },
+    {
+      "name": "Track the plan before launch"
+    },
+    {
+      "name": "Track project outcomes today"
+    },
+    {
+      "name": "Track product feedback today"
+    },
+    {
+      "name": "Record results with the team"
+    },
+    {
+      "name": "Record results before launch"
+    },
+    {
+      "name": "Record operating costs today"
+    },
+    {
+      "name": "Record quarterly projections"
+    }
+  ],
+  "matches": [
+    {
+      "winner": "Review results with the team",
+      "matchScores": { "winnerScore": "412", "loserScore": "288" }
+    },
+    {
+      "winner": "Review operating costs today",
+      "matchScores": { "winnerScore": "356", "loserScore": "301" }
+    },
+    {
+      "winner": "Track risks during the trial",
+      "matchScores": { "winnerScore": "391", "loserScore": "274" }
+    },
+    {
+      "winner": "Track outcomes with the team",
+      "matchScores": { "winnerScore": "448", "loserScore": "207" }
+    },
+    {
+      "winner": "Track the plan with the team",
+      "matchScores": { "winnerScore": "502", "loserScore": "163" }
+    },
+    {
+      "winner": "Track product feedback today",
+      "matchScores": { "winnerScore": "337", "loserScore": "329" }
+    },
+    {
+      "winner": "Record results before launch",
+      "matchScores": { "winnerScore": "381", "loserScore": "245" }
+    },
+    {
+      "winner": "Record quarterly projections",
+      "matchScores": { "winnerScore": "296", "loserScore": "284" }
+    },
+    {
+      "winner": "Review results with the team",
+      "matchScores": { "winnerScore": "389", "loserScore": "342" }
+    },
+    {
+      "winner": "Track outcomes with the team",
+      "matchScores": { "winnerScore": "421", "loserScore": "317" }
+    },
+    {
+      "winner": "Track the plan with the team",
+      "matchScores": { "winnerScore": "455", "loserScore": "268" }
+    },
+    {
+      "winner": "Record results before launch",
+      "matchScores": { "winnerScore": "312", "loserScore": "301" }
+    },
+    {
+      "winner": "Track outcomes with the team",
+      "matchScores": { "winnerScore": "436", "loserScore": "371" }
+    },
+    {
+      "winner": "Track the plan with the team",
+      "matchScores": { "winnerScore": "474", "loserScore": "290" }
+    },
+    {
+      "winner": "Track the plan with the team",
+      "matchScores": { "winnerScore": "518", "loserScore": "466" }
+    }
+  ],
+  "roundLabels": [
+    "Review results by region",
+    "Review partner readiness",
+    "Review decision criteria",
+    "Track outcomes by region"
+  ],
+  "championLabel": "Track the plan by region"
+}

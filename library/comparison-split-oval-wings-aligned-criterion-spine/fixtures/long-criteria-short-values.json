@@ -1,0 +1,26 @@
+{
+  "beforeLabel": "A",
+  "afterLabel": "B",
+  "changes": [
+    {
+      "aspect": "Mitarbeiterentwicklung",
+      "before": "x",
+      "after": "y"
+    },
+    {
+      "aspect": "Veranstaltungsplanung",
+      "before": "x",
+      "after": "y"
+    },
+    {
+      "aspect": "Prüfungsvorbereitung",
+      "before": "x",
+      "after": "y"
+    },
+    {
+      "aspect": "Gruppenbesprechungen",
+      "before": "x",
+      "after": "y"
+    }
+  ]
+}

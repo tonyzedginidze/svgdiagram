@@ -1,0 +1,19 @@
+{
+  "title": "How the programme budget is funded and used",
+  "subtext": "Illustrative funding sources and uses",
+  "inputsLabel": "Sources",
+  "outputsLabel": "Uses",
+  "subject": { "title": "Programme budget" },
+  "inputs": [
+    { "label": "Memberships", "value": 50 },
+    { "label": "Grant", "value": 40 },
+    { "label": "Sponsors", "value": 30 }
+  ],
+  "outputs": [
+    { "label": "Delivery", "value": 60 },
+    { "label": "Outreach", "value": 35 },
+    { "label": "Administration", "value": 25 }
+  ],
+  "prefix": "£",
+  "suffix": "k"
+}

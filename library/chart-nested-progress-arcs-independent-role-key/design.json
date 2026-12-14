@@ -1,0 +1,16 @@
+{
+  "id": "chart-nested-progress-arcs-independent-role-key",
+  "title": "Chart · nested progress arcs · independent role key",
+  "description": "Independent percentage arcs share one zero angle and full sweep; each ordered ring keeps its own exact percentage beside its role key.",
+  "usageNote": "Programme objectives, audience coverage and training milestones. Independent supplied shares, never parts of one whole or inferred completion quality.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-nested-progress-arcs-independent-role-key.jsx",
+  "publication": {
+    "runId": "20261015T193518572Z-bd4e6b384a01",
+    "reviewId": "20261015T213610317Z-62dd1d64abb0",
+    "draftSha256": "9464a4ddc29e14aee980936ae394c60c1f0cfdafb5728a7a7d0aab00c4bef191",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "title": "Five-year regional capital plan by program areas and individual capital projects",
+  "subtext": "Approved annual allocations for each program area, shown as one whole so any project reads against the full capital plan",
+  "prefix": "CA$",
+  "suffix": "million/year",
+  "groups": [
+    {
+      "name": "Transport infrastructure"
+    },
+    {
+      "name": "Water and wastewater ops"
+    },
+    {
+      "name": "Energy transition grants"
+    },
+    {
+      "name": "Public health facilities"
+    },
+    {
+      "name": "Digital government stack"
+    },
+    {
+      "name": "Housing and neighborhood"
+    }
+  ],
+  "tiles": [
+    {
+      "label": "Highway resurfacing and repaving program",
+      "group": "Transport infrastructure",
+      "value": 412.5
+    },
+    {
+      "label": "Commuter rail signalling system upgrades",
+      "group": "Transport infrastructure",
+      "value": 286.4
+    },
+    {
+      "label": "Bridge seismic retrofit program, phase 2",
+      "group": "Transport infrastructure",
+      "value": 174.9
+    },
+    {
+      "label": "Bus rapid transit corridor build program",
+      "group": "Transport infrastructure",
+      "value": 121.3
+    },
+    {
+      "label": "Protected bike lane network construction",
+      "group": "Transport infrastructure",
+      "value": 48.2
+    },
+    {
+      "label": "Port access road widening and new bridge",
+      "group": "Transport infrastructure",
+      "value": 36.7
+    },
+    {
+      "label": "Airport rail link design and route study",
+      "group": "Transport infrastructure",
+      "value": 14.1
+    },
+    {
+      "label": "Freight corridor capacity review studies",
+      "group": "Transport infrastructure",
+      "value": 6.8
+    },
+    {
+      "label": "Water treatment plant renewal, expansion",
+      "group": "Water and wastewater ops",
+      "value": 158.6
+    },
+    {
+      "label": "Stormwater flood barrier repair programs",
+      "group": "Water and wastewater ops",
+      "value": 92.4
+    },
+    {
+      "label": "Combined sewer overflow reduction scheme",
+      "group": "Water and wastewater ops",
+      "value": 61.9
+    },
+    {
+      "label": "Reservoir dam safety inspection programs",
+      "group": "Water and wastewater ops",
+      "value": 9.3
+    },
+    {
+      "label": "Rooftop solar incentives for small firms",
+      "group": "Energy transition grants",
+      "value": 104.2
+    },
+    {
+      "label": "Heat pump rebates for private households",
+      "group": "Energy transition grants",
+      "value": 77.5
+    },
+    {
+      "label": "Grid-scale battery storage installations",
+      "group": "Energy transition grants",
+      "value": 55.1
+    },
+    {
+      "label": "District heating network capacity growth",
+      "group": "Energy transition grants",
+      "value": 31.6
+    },
+    {
+      "label": "Regional hospital emergency ward rebuild",
+      "group": "Public health facilities",
+      "value": 133.8
+    },
+    {
+      "label": "Community clinic network renovation work",
+      "group": "Public health facilities",
+      "value": 64.7
+    },
+    {
+      "label": "Psychiatric crisis stabilization centers",
+      "group": "Public health facilities",
+      "value": 27.4
+    },
+    {
+      "label": "Ambulance fleet renewal, electric models",
+      "group": "Public health facilities",
+      "value": 19.9
+    },
+    {
+      "label": "Digital ID service rollout to all cities",
+      "group": "Digital government stack",
+      "value": 42.3
+    },
+    {
+      "label": "Records cloud migration and archive work",
+      "group": "Digital government stack",
+      "value": 18.6
+    },
+    {
+      "label": "Affordable rental homes new construction",
+      "group": "Housing and neighborhood",
+      "value": 96.1
+    },
+    {
+      "label": "Public housing boiler replacement scheme",
+      "group": "Housing and neighborhood",
+      "value": 38.5
+    }
+  ]
+}

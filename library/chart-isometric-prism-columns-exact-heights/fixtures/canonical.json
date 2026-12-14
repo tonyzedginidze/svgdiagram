@@ -1,0 +1,20 @@
+{
+  "title": "Quarterly revenue by region",
+  "subtext": "Fiscal 2025, in US dollars",
+  "prefix": "$",
+  "suffix": "M",
+  "bars": [
+    { "group": "North America", "label": "Q1", "value": 4.2 },
+    { "group": "North America", "label": "Q2", "value": 4.8 },
+    { "group": "North America", "label": "Q3", "value": 5.1 },
+    { "group": "North America", "label": "Q4", "value": 5.9 },
+    { "group": "Europe", "label": "Q1", "value": 3.1 },
+    { "group": "Europe", "label": "Q2", "value": 3.4 },
+    { "group": "Europe", "label": "Q3", "value": 2.9 },
+    { "group": "Europe", "label": "Q4", "value": 3.8 },
+    { "group": "Asia Pacific", "label": "Q1", "value": 1.6 },
+    { "group": "Asia Pacific", "label": "Q2", "value": 2.2 },
+    { "group": "Asia Pacific", "label": "Q3", "value": 2.9 },
+    { "group": "Asia Pacific", "label": "Q4", "value": 3.5 }
+  ]
+}

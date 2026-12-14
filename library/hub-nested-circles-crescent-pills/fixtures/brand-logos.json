@@ -1,0 +1,26 @@
+{
+  "title": "Services and teams around Stripe",
+  "hub": {
+    "title": "Stripe",
+    "icon": "thesvg-color:stripe"
+  },
+  "rings": [
+    {
+      "name": "Billing services",
+      "points": [
+        "Invoices",
+        "Subscriptions",
+        "Refunds"
+      ]
+    },
+    {
+      "name": "Business teams",
+      "points": [
+        "Finance",
+        "Support",
+        "Sales ops",
+        "Analytics"
+      ]
+    }
+  ]
+}

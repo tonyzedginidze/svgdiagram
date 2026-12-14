@@ -1,0 +1,29 @@
+{
+  "title": "Quantités facturées pour le dépôt de Łódź",
+  "subtext": "Exemple hypothétique · montants hors taxes",
+  "unit": "séances",
+  "priceUnit": "zł",
+  "lineItems": [
+    {
+      "label": "Dépôt de Łódź",
+      "quotedQuantity": 42,
+      "quotedUnitPrice": 5.25,
+      "billedQuantity": 40,
+      "billedUnitPrice": 5.25
+    },
+    {
+      "label": "Étalonnage à Zürich",
+      "quotedQuantity": 10,
+      "quotedUnitPrice": 25,
+      "billedQuantity": 14,
+      "billedUnitPrice": 22
+    },
+    {
+      "label": "Révision d’İzmir",
+      "quotedQuantity": 0,
+      "quotedUnitPrice": 10,
+      "billedQuantity": 8,
+      "billedUnitPrice": 0
+    }
+  ]
+}

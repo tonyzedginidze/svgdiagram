@@ -1,0 +1,17 @@
+{
+  "title": "Make written handoffs easier to use",
+  "dontLabel": "Avoid these gaps",
+  "doLabel": "Do",
+  "dos": [
+    "Name the current owner.",
+    "State the expected next action.",
+    "Link the latest working document.",
+    "Describe open questions.",
+    "Record the reason for the decision.",
+    "Name the person receiving the work."
+  ],
+  "donts": [
+    "Rely on an undocumented conversation.",
+    "Leave the receiving team to guess the context."
+  ]
+}

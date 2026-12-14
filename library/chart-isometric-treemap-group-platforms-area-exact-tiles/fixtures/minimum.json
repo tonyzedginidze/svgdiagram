@@ -1,0 +1,32 @@
+{
+  "groups": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "tiles": [
+    {
+      "label": "C",
+      "group": "A",
+      "value": 1
+    },
+    {
+      "label": "D",
+      "group": "A",
+      "value": 2
+    },
+    {
+      "label": "E",
+      "group": "B",
+      "value": 3
+    },
+    {
+      "label": "F",
+      "group": "B",
+      "value": 4
+    }
+  ]
+}

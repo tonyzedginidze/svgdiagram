@@ -1,0 +1,114 @@
+{
+  "title": "Northbay Goods monthly store dashboard",
+  "subtext": "Illustrative 2026 figures for a fictional online retailer",
+  "categories": [
+    "Janv",
+    "Févr",
+    "Mars",
+    "Avril",
+    "Mai",
+    "Juin",
+    "Juil",
+    "Août"
+  ],
+  "metrics": [
+    {
+      "label": "Équipe Zürich 1",
+      "values": [
+        412,
+        398,
+        436,
+        451,
+        447,
+        472,
+        489,
+        503
+      ],
+      "prefix": "$",
+      "suffix": "unités",
+      "better": "higher",
+      "icon": "tabler:currency-dollar"
+    },
+    {
+      "label": "Équipe Zürich 2",
+      "values": [
+        5120,
+        4960,
+        5340,
+        5510,
+        5480,
+        5690,
+        5820,
+        5905
+      ],
+      "better": "higher",
+      "icon": "tabler:shopping-cart",
+      "suffix": "unités"
+    },
+    {
+      "label": "Équipe Zürich 3",
+      "values": [
+        2.8,
+        2.7,
+        2.9,
+        3.1,
+        3,
+        3.2,
+        3.3,
+        3.2
+      ],
+      "suffix": "unités",
+      "better": "higher",
+      "icon": "tabler:percentage"
+    },
+    {
+      "label": "Équipe Zürich 4",
+      "values": [
+        80.5,
+        80.2,
+        81.6,
+        81.9,
+        81.6,
+        83,
+        84,
+        85.2
+      ],
+      "prefix": "$",
+      "better": "higher",
+      "icon": "tabler:receipt",
+      "suffix": "unités"
+    },
+    {
+      "label": "Équipe Zürich 5",
+      "values": [
+        9.4,
+        9.1,
+        8.8,
+        8.9,
+        8.5,
+        8.2,
+        8.4,
+        7.9
+      ],
+      "suffix": "unités",
+      "better": "lower",
+      "icon": "tabler:truck-return"
+    },
+    {
+      "label": "Équipe Zürich 6",
+      "values": [
+        41,
+        43,
+        42,
+        44,
+        46,
+        45,
+        47,
+        48
+      ],
+      "better": "higher",
+      "icon": "tabler:mood-smile",
+      "suffix": "unités"
+    }
+  ]
+}

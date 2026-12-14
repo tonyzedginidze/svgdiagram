@@ -1,0 +1,28 @@
+{
+  "title": "Choose the Kreislaufwirtschaft pilot municipality",
+  "subtext": "Illustrative selection supplied by the steering group",
+  "subject": {
+    "title": "Kreislaufwirtschaftspilot",
+    "description": "Abfallvermeidungsprogramm with deposit-return infrastructure-partners"
+  },
+  "options": [
+    {
+      "id": "oberhausen",
+      "name": "Oberhausen-Sterkrade"
+    },
+    {
+      "id": "gelsenkirch",
+      "name": "Gelsenkirchen-Buer"
+    },
+    {
+      "id": "recklinghs",
+      "name": "Recklinghausen-Süd"
+    },
+    {
+      "id": "bottrop",
+      "name": "Bottrop-Kirchhellen"
+    }
+  ],
+  "selectedId": "gelsenkirch",
+  "selectedLabel": "Auswahlbegründung"
+}

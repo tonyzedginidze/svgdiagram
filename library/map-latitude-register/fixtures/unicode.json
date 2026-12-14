@@ -1,0 +1,32 @@
+{
+  "title": "Mesures près de Łódź et Zürich",
+  "subtext": "Exemple fictif avec une station à l’équateur",
+  "valueLabel": "Mesures vérifiées",
+  "unit": "relevés",
+  "nodes": [
+    {
+      "label": "Station de Łódź",
+      "latitude": 51.7592,
+      "longitude": 19.456,
+      "value": 33
+    },
+    {
+      "label": "Atelier de Zürich",
+      "latitude": 47.3769,
+      "longitude": 8.5417,
+      "value": 24
+    },
+    {
+      "label": "Station équatoriale",
+      "latitude": 0,
+      "longitude": 71.6224,
+      "value": 14.5
+    },
+    {
+      "label": "Valparaíso",
+      "latitude": -33.0458,
+      "longitude": -71.6197,
+      "value": 31
+    }
+  ]
+}

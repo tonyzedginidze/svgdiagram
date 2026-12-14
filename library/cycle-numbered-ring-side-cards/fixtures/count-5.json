@@ -1,0 +1,30 @@
+{
+  "title": "Customer success loop",
+  "stages": [
+    {
+      "title": "Onboard",
+      "description": "Set up the workspace and train the first admins.",
+      "icon": "tabler:user-check"
+    },
+    {
+      "title": "Adopt",
+      "description": "Track weekly usage of the core features.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Review",
+      "description": "Quarterly business reviews with the sponsor.",
+      "icon": "tabler:presentation"
+    },
+    {
+      "title": "Expand",
+      "description": "Add teams and seats where value is proven.",
+      "icon": "tabler:arrows-maximize"
+    },
+    {
+      "title": "Renew",
+      "description": "Renewal starts early with a clear value story.",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

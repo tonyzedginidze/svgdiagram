@@ -1,0 +1,50 @@
+{
+  "title": "Zufriedenheit nach Standort",
+  "categories": [
+    "Kundendienstzentrale",
+    "Ersatzteillogistik/Nord"
+  ],
+  "unit": "Antworten",
+  "series": [
+    {
+      "name": "Völlig unzufrieden",
+      "kind": "lowest",
+      "values": [
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Eher unzufrieden",
+      "kind": "lower",
+      "values": [
+        7,
+        4
+      ]
+    },
+    {
+      "name": "Unentschieden",
+      "kind": "neutral",
+      "values": [
+        10,
+        6
+      ]
+    },
+    {
+      "name": "Eher zufrieden",
+      "kind": "higher",
+      "values": [
+        12,
+        9
+      ]
+    },
+    {
+      "name": "Außerordentlich zufrieden",
+      "kind": "highest",
+      "values": [
+        8,
+        11
+      ]
+    }
+  ]
+}

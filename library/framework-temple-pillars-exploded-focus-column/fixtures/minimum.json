@@ -1,0 +1,27 @@
+{
+  "roof": {
+    "title": "A"
+  },
+  "pillars": [
+    {
+      "title": "A"
+    },
+    {
+      "title": "B"
+    },
+    {
+      "title": "C"
+    }
+  ],
+  "focus": "A",
+  "components": [
+    {
+      "title": "A",
+      "description": "A"
+    },
+    {
+      "title": "B",
+      "description": "B"
+    }
+  ]
+}

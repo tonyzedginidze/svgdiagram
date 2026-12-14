@@ -1,0 +1,31 @@
+{
+  "title": "Déploiement contrôlé du service à Montréal et à Łódź",
+  "subtext": "L’équipe vérifie l’accès, le délai de reprise et l’assistance à Zürich, à İzmir et à Montréal.",
+  "stages": [
+    {
+      "title": "Accès à Łódź",
+      "description": "Vérifier l’accès aux dossiers de l’équipe à Łódź.",
+      "icon": "tabler:key"
+    },
+    {
+      "title": "Confidentialité",
+      "description": "Réviser la durée de conservation à Montréal.",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "Reprise à Zürich",
+      "description": "Rétablir l’accès en cas d’arrêt du service à Zürich.",
+      "icon": "tabler:refresh"
+    },
+    {
+      "title": "Vigilance à İzmir",
+      "description": "Prévenir l’équipe d’İzmir d’une panne régionale.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Équipe d’assistance",
+      "description": "Transférer les demandes à l’équipe d’assistance locale.",
+      "icon": "tabler:headset"
+    }
+  ]
+}

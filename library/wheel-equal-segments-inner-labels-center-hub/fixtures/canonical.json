@@ -1,0 +1,25 @@
+{
+  "title": "Dimensions of wellbeing",
+  "subtext": "Connected parts of everyday life",
+  "center": "Wellbeing",
+  "segments": [
+    {
+      "label": "Physical health"
+    },
+    {
+      "label": "Emotional health"
+    },
+    {
+      "label": "Relationships"
+    },
+    {
+      "label": "Purpose"
+    },
+    {
+      "label": "Learning"
+    },
+    {
+      "label": "Environment"
+    }
+  ]
+}

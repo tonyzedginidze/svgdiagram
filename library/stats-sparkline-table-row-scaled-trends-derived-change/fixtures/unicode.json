@@ -1,0 +1,107 @@
+{
+  "title": "Fíéldñöté prödüçt héálth, Áügüst révíéw",
+  "subtext": "Íllüstrátívé 2026 fígürés för á fíçtíöñál sçhédülíñg ápp",
+  "itemLabel": "Métríç",
+  "valueLabel": "Áügüst",
+  "changeLabel": "vs Jüly",
+  "targetLabel": "Tárgét",
+  "categories": [
+    "Jáñ",
+    "Féb",
+    "Már",
+    "Ápr",
+    "Máy",
+    "Jüñ",
+    "Jül",
+    "Áüg"
+  ],
+  "metrics": [
+    {
+      "label": "Möñthly áçtívé üsérs",
+      "description": "Sígñéd íñ át léást öñçé",
+      "values": [
+        18.2,
+        19.1,
+        19.8,
+        21.4,
+        22.9,
+        23.6,
+        24.8,
+        26.1
+      ],
+      "suffix": "K",
+      "better": "higher",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Páíd áççöüñts",
+      "description": "Çlíñíçs öñ á páíd pláñ",
+      "values": [
+        612,
+        640,
+        655,
+        701,
+        738,
+        760,
+        794,
+        821
+      ],
+      "better": "higher",
+      "target": 800,
+      "icon": "tabler:credit-card"
+    },
+    {
+      "label": "Áçtívátíöñ ráté",
+      "description": "Ñéw çlíñíçs böökíñg íñ wéék öñé",
+      "values": [
+        41.5,
+        40.8,
+        43.2,
+        44.1,
+        42.7,
+        45.3,
+        46.2,
+        44.9
+      ],
+      "suffix": "%",
+      "better": "higher",
+      "target": 45,
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Möñthly çhürñ",
+      "description": "Páíd áççöüñts çáñçélléd",
+      "values": [
+        2.9,
+        3.1,
+        2.7,
+        2.6,
+        2.8,
+        2.4,
+        2.2,
+        2.3
+      ],
+      "suffix": "%",
+      "better": "lower",
+      "target": 2.5,
+      "icon": "tabler:door-exit"
+    },
+    {
+      "label": "Fírst réspöñsé tímé",
+      "description": "Médíáñ süppört réply",
+      "values": [
+        5.8,
+        6.4,
+        5.1,
+        4.7,
+        4.9,
+        4.2,
+        3.8,
+        3.6
+      ],
+      "suffix": "hrs",
+      "better": "lower",
+      "icon": "tabler:clock"
+    }
+  ]
+}

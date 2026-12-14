@@ -1,0 +1,26 @@
+{
+  "countLabel": "A",
+  "valueLabel": "B",
+  "groups": [
+    {
+      "label": "C",
+      "count": 1,
+      "value": 1
+    },
+    {
+      "label": "D",
+      "count": 1,
+      "value": 0
+    },
+    {
+      "label": "E",
+      "count": 1,
+      "value": 0
+    },
+    {
+      "label": "F",
+      "count": 1,
+      "value": 0
+    }
+  ]
+}

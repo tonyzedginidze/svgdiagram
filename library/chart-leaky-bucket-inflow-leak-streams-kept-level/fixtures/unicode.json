@@ -1,0 +1,22 @@
+{
+  "title": "Rétention des adhérents",
+  "subtext": "Cohorte fictive à Zürich",
+  "suffix": "adhérents",
+  "capacityLabel": "Nouveaux adhérents",
+  "capacity": 100,
+  "remainingLabel": "Toujours inscrits",
+  "segments": [
+    {
+      "label": "Prix élevé",
+      "value": 10
+    },
+    {
+      "label": "Fonction manquante",
+      "value": 15
+    },
+    {
+      "label": "Départ à l’étranger",
+      "value": 5
+    }
+  ]
+}

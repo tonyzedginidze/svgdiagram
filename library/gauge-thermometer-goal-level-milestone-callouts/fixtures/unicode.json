@@ -1,0 +1,22 @@
+{
+  "title": "Collecte pour le parc à Zürich",
+  "subtext": "Données fictives pour l’équipe locale",
+  "valueLabel": "Montant récolté",
+  "value": 65,
+  "targetLabel": "Objectif fixé",
+  "target": 100,
+  "milestones": [
+    {
+      "label": "Aménagement",
+      "value": 20
+    },
+    {
+      "label": "Équipement",
+      "value": 50
+    },
+    {
+      "label": "Inauguration",
+      "value": 80
+    }
+  ]
+}

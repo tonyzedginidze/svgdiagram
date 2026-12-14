@@ -1,0 +1,14 @@
+{
+  "title": "Gross margin is being squeezed from both sides",
+  "subtext": "Quarterly gross margin of the hardware line, 2025 to 2026",
+  "leftLabel": "Retail price cuts",
+  "rightLabel": "Rising component costs",
+  "periods": [
+    { "label": "Q1 2025", "value": 34 },
+    { "label": "Q2 2025", "value": 32.5 },
+    { "label": "Q3 2025", "value": 29 },
+    { "label": "Q4 2025", "value": 27 },
+    { "label": "Q1 2026", "value": 23.5 },
+    { "label": "Q2 2026", "value": 21 }
+  ]
+}

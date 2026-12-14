@@ -1,0 +1,20 @@
+{
+  "segments": [
+    {
+      "label": "A",
+      "count": 25
+    },
+    {
+      "label": "B",
+      "count": 25
+    },
+    {
+      "label": "C",
+      "count": 25
+    },
+    {
+      "label": "D",
+      "count": 25
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "The work behind our customer retention target for the national team this quarter",
+  "hub": {
+    "title": "Quarterly customer retention",
+    "icon": "tabler:heart-handshake"
+  },
+  "satellites": [
+    {
+      "title": "Fast onboarding coordination",
+      "description": "Portfolio leads set priorities for fast onboarding coordination at the end of the quarter.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Quarterly responsive support",
+      "description": "Portfolio leads set priorities for quarterly responsive support at the end of the quarter.",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Product quality coordination",
+      "description": "Portfolio leads set priorities for product quality coordination at the end of the quarter.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Regional usage insights team",
+      "description": "Portfolio leads set priorities for regional usage insights team at the end of the quarter.",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Regional community readiness",
+      "description": "Peer forums and user groups answer questions between releases for the next planning cycle.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "Regional account health team",
+      "description": "Portfolio leads set priorities for regional account health team at the end of the quarter.",
+      "icon": "tabler:activity"
+    }
+  ],
+  "subtext": "Six teams contribute to keeping customers by building habits and acting before renewal risks grow with the service team."
+}

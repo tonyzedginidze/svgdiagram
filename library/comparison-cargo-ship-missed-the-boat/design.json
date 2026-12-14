@@ -1,0 +1,17 @@
+{
+  "id": "comparison-cargo-ship-missed-the-boat",
+  "title": "Comparison · missed the boat · cargo ship leaving with one container per shipped item · the rest left on the quay · counts by group",
+  "description": "A cargo ship pulling away from the quay, its deck stacked with one container per item that made it aboard, colored by group, while the items that missed it stand as containers on the quay behind a cast-off mooring line. A key counts each group on board and left behind.",
+  "usageNote": "Use for what made a cut-off and what missed it: features in a release against those that slipped, orders shipped before a deadline against those left over, applications accepted in a round against those deferred. Needs two to five groups with supplied whole counts on board and left behind, and names for the two states. Not for values that are not counts.",
+  "categories": [
+    "comparison",
+    "chart"
+  ],
+  "sourceFile": "comparison-cargo-ship-missed-the-boat.jsx",
+  "publication": {
+    "runId": "20261210T203427131Z-47538af1347e",
+    "reviewId": "20261210T203831825Z-f6c4d162b444",
+    "draftSha256": "de355801b203083365ed503c4ed5c50493e4af361772bb3e28387988dcf10bb0",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "axis": {
+    "label": "Observed magnitude"
+  },
+  "bands": [
+    {
+      "label": "Lower range",
+      "end": 5e+307
+    },
+    {
+      "label": "Upper range",
+      "end": 1e+308
+    }
+  ],
+  "bars": [
+    {
+      "label": "Extreme value",
+      "value": 1e+308,
+      "target": 5e+307
+    }
+  ]
+}

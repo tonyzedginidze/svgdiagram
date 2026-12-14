@@ -1,0 +1,38 @@
+{
+  "title": "Six recurring revenue milestones from launch through the first overseas rollout.",
+  "subtext": "Illustrative growth dataset in US dollars with a reported revenue figure for each of the six observed company milestones",
+  "prefix": "USD",
+  "suffix": "million/year",
+  "milestones": [
+    {
+      "title": "First paid subscriptions",
+      "value": 3,
+      "description": "Convert the first trial customers onto annual contracts."
+    },
+    {
+      "title": "Initial contract renewal",
+      "value": 4,
+      "description": "Sign renewals with the initial group of paying customers"
+    },
+    {
+      "title": "Mid-market plan launched",
+      "value": 6,
+      "description": "Start a dedicated sales channel for mid-market accounts."
+    },
+    {
+      "title": "Enterprise customer tier",
+      "value": 7,
+      "description": "Offer large customers volume pricing and premium support"
+    },
+    {
+      "title": "Partner network roll-out",
+      "value": 9,
+      "description": "Let approved partners sell and implement the new product"
+    },
+    {
+      "title": "European rollout go-live",
+      "value": 14,
+      "description": "Open the billing and support services in the new market."
+    }
+  ]
+}

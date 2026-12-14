@@ -1,0 +1,30 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "target": 99.9,
+  "horizonLength": 30,
+  "elapsed": 18,
+  "markValue": 5,
+  "events": [
+    {
+      "label": "Kontenabstimmung",
+      "start": 3,
+      "value": 4
+    },
+    {
+      "label": "Vorhersagemodell",
+      "start": 8,
+      "value": 11.5
+    },
+    {
+      "label": "Vertriebsgebiet",
+      "start": 12,
+      "value": 3
+    },
+    {
+      "label": "Laufzeitprüfung",
+      "start": 16,
+      "value": 8.5
+    }
+  ]
+}

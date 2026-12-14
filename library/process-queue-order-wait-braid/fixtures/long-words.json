@@ -1,0 +1,23 @@
+{
+  "title": "Illustrative process records",
+  "subtext": "The names and quantities are supplied as a fictional example.",
+  "timeUnit": "min",
+  "jobs": [
+    {
+      "name": "Veranstaltungsplakate",
+      "duration": 30.15
+    },
+    {
+      "name": "Bestandskennzeichnung",
+      "duration": 18.04
+    },
+    {
+      "name": "Druckfreigabevermerk",
+      "duration": 18.04
+    },
+    {
+      "name": "Auftragsdokumentation",
+      "duration": 12.45
+    }
+  ]
+}

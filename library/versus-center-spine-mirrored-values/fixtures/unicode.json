@@ -1,0 +1,44 @@
+{
+  "title": "Zürich oder Łódź als neuer Standort?",
+  "subtext": "Einschätzung für ein Entwicklerteam mit 40 Personen – Stand Frühjahr.",
+  "sides": [
+    {
+      "name": "Zürich",
+      "icon": "tabler:building-bank"
+    },
+    {
+      "name": "Łódź",
+      "icon": "tabler:building-factory"
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Gehälter",
+      "values": [
+        "Sehr hoch",
+        "Deutlich günstiger"
+      ]
+    },
+    {
+      "name": "Talentpool",
+      "values": [
+        "Klein, stark umkämpft",
+        "Groß, viele Universitäten"
+      ]
+    },
+    {
+      "name": "Zeitzone",
+      "values": [
+        "MEZ – wie das Büro",
+        "MEZ – wie das Büro"
+      ]
+    },
+    {
+      "name": "Anreise",
+      "values": [
+        "Flughafen in 12 Minuten",
+        "Über Warschau oder İzmir"
+      ]
+    }
+  ]
+}

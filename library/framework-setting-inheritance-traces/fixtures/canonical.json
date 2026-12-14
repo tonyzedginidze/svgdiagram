@@ -1,0 +1,69 @@
+{
+  "title": "Local overrides change the rules for three downstream teams",
+  "subtext": "Illustrative service policy · unspecified settings inherit from the parent scope",
+  "nodes": [
+    {
+      "id": "global",
+      "label": "Global default"
+    },
+    {
+      "id": "emea",
+      "label": "Europe",
+      "parent": "global"
+    },
+    {
+      "id": "dach",
+      "label": "DACH desk",
+      "parent": "emea"
+    },
+    {
+      "id": "south",
+      "label": "Southern desk",
+      "parent": "emea"
+    },
+    {
+      "id": "north",
+      "label": "North America",
+      "parent": "global"
+    },
+    {
+      "id": "west",
+      "label": "Western desk",
+      "parent": "north"
+    }
+  ],
+  "settings": [
+    {
+      "id": "response",
+      "label": "Response window",
+      "value": "48 hours"
+    },
+    {
+      "id": "review",
+      "label": "Review cadence",
+      "value": "Weekly"
+    },
+    {
+      "id": "queue",
+      "label": "Escalation queue",
+      "value": "Central desk"
+    }
+  ],
+  "overrides": [
+    {
+      "scopeId": "emea",
+      "settingId": "response",
+      "value": "24 hours"
+    },
+    {
+      "scopeId": "dach",
+      "settingId": "queue",
+      "value": "Regional lead"
+    },
+    {
+      "scopeId": "north",
+      "settingId": "review",
+      "value": "Each weekday"
+    }
+  ]
+}

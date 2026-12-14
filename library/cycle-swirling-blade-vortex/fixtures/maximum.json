@@ -1,0 +1,46 @@
+{
+  "title": "Illustrative service planning cycle plan for a fictional weekly delivery network",
+  "subtext": "The fictional regional team records service planning cycle results across the region before updating the operating plan.",
+  "stages": [
+    {
+      "title": "Weekly research guidance",
+      "description": "Plan handoff risks with the team before committing to the revised launch plan.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Weekly planning briefing",
+      "description": "Define the current plan with the team before confirming the next rollout date.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Weekly priorities report",
+      "description": "Deliver service priorities with team leads before updating the operating plan.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Weekly delivery proposal",
+      "description": "Measure the service checklist with team leads before approving the next phase.",
+      "icon": "tabler:eye"
+    },
+    {
+      "title": "Weekly outcomes forecast",
+      "description": "Review support responsibilities with the team before approving the next phase.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Weekly feedback baseline",
+      "description": "Assess the pilot with team leads before committing to the revised launch plan.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Weekly learning approval",
+      "description": "Revise site readiness with team leads before confirming the next rollout date.",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "Internal adjustment plan",
+      "description": "Collect customer feedback with local staff before updating the operating plan.",
+      "icon": "tabler:hourglass"
+    }
+  ]
+}

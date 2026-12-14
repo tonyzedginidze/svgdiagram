@@ -1,0 +1,35 @@
+{
+  "targetLabel": "Target",
+  "metrics": [
+    {
+      "label": "Zero actual",
+      "value": 0,
+      "target": 100
+    },
+    {
+      "label": "Just below target",
+      "value": 99.9,
+      "target": 100
+    },
+    {
+      "label": "Target reached",
+      "value": 100,
+      "target": 100
+    },
+    {
+      "label": "Just above target",
+      "value": 100.1,
+      "target": 100
+    },
+    {
+      "label": "Double target",
+      "value": 200,
+      "target": 100
+    },
+    {
+      "label": "Small positive actual",
+      "value": 0.001,
+      "target": 100
+    }
+  ]
+}

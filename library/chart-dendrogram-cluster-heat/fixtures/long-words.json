@@ -1,0 +1,193 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "valueLabel": "Projektfortschrittsüberprüfung",
+  "columns": [
+    "Vergleichsrechnung",
+    "Zugriffsverwaltung",
+    "Transaktionsstatus"
+  ],
+  "nodes": [
+    {
+      "name": "Kundenbestandsverwaltung",
+      "values": [
+        18.4,
+        71,
+        38
+      ]
+    },
+    {
+      "name": "Deckungsbeitragsrechnung",
+      "values": [
+        14.2,
+        64,
+        41
+      ]
+    },
+    {
+      "name": "Längsschnittuntersuchung",
+      "values": [
+        22.9,
+        48,
+        52
+      ]
+    },
+    {
+      "name": "Nutzungsdatenauswertung",
+      "values": [
+        31.5,
+        83,
+        19
+      ]
+    },
+    {
+      "name": "Jahresabschlussprüfung",
+      "values": [
+        34.8,
+        69,
+        27
+      ]
+    },
+    {
+      "name": "Instandhaltungsplanung",
+      "values": [
+        29.1,
+        74,
+        31
+      ]
+    },
+    {
+      "name": "Lieferkettenmanagement",
+      "values": [
+        58.6,
+        37,
+        34
+      ]
+    },
+    {
+      "name": "Entscheidungsgrundlage",
+      "values": [
+        46.3,
+        42,
+        36
+      ]
+    },
+    {
+      "name": "Betriebsmittelplanung",
+      "values": [
+        52.7,
+        45,
+        29
+      ]
+    },
+    {
+      "name": "Anwenderdokumentation",
+      "values": [
+        39.4,
+        51,
+        44
+      ]
+    }
+  ],
+  "merges": [
+    {
+      "id": "M0",
+      "members": [
+        "Kundenbestandsverwaltung",
+        "Deckungsbeitragsrechnung"
+      ],
+      "value": 0.8
+    },
+    {
+      "id": "M1",
+      "members": [
+        "Nutzungsdatenauswertung",
+        "Jahresabschlussprüfung"
+      ],
+      "value": 0.6
+    },
+    {
+      "id": "M2",
+      "members": [
+        "Lieferkettenmanagement",
+        "Entscheidungsgrundlage"
+      ],
+      "value": 0.9
+    },
+    {
+      "id": "M3",
+      "members": [
+        "Betriebsmittelplanung",
+        "Anwenderdokumentation"
+      ],
+      "value": 1.1
+    },
+    {
+      "id": "M4",
+      "members": [
+        "M1",
+        "Instandhaltungsplanung"
+      ],
+      "value": 1.3
+    },
+    {
+      "id": "M5",
+      "members": [
+        "M0",
+        "Längsschnittuntersuchung"
+      ],
+      "value": 1.6
+    },
+    {
+      "id": "M6",
+      "members": [
+        "M2",
+        "M3"
+      ],
+      "value": 2.1
+    },
+    {
+      "id": "M7",
+      "members": [
+        "M5",
+        "M4"
+      ],
+      "value": 3.4
+    },
+    {
+      "id": "M8",
+      "members": [
+        "M7",
+        "M6"
+      ],
+      "value": 5.2
+    }
+  ],
+  "groups": [
+    {
+      "name": "Ziel",
+      "members": [
+        "Kundenbestandsverwaltung",
+        "Deckungsbeitragsrechnung",
+        "Längsschnittuntersuchung"
+      ]
+    },
+    {
+      "name": "Maß",
+      "members": [
+        "Nutzungsdatenauswertung",
+        "Jahresabschlussprüfung",
+        "Instandhaltungsplanung"
+      ]
+    },
+    {
+      "name": "Kundenbestandsverwaltung",
+      "members": [
+        "Lieferkettenmanagement",
+        "Entscheidungsgrundlage",
+        "Betriebsmittelplanung",
+        "Anwenderdokumentation"
+      ]
+    }
+  ]
+}

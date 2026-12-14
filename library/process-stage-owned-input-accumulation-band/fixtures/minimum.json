@@ -1,0 +1,36 @@
+{
+  "stages": [
+    {
+      "id": "A",
+      "title": "A",
+      "description": "A"
+    },
+    {
+      "id": "B",
+      "title": "B",
+      "description": "B"
+    },
+    {
+      "id": "C",
+      "title": "C",
+      "description": "C"
+    }
+  ],
+  "inputs": [
+    {
+      "stage": "A",
+      "label": "A",
+      "description": "A"
+    },
+    {
+      "stage": "B",
+      "label": "B",
+      "description": "B"
+    },
+    {
+      "stage": "C",
+      "label": "C",
+      "description": "C"
+    }
+  ]
+}

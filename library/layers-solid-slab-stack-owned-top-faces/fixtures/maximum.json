@@ -1,0 +1,51 @@
+{
+  "title": "Review customer service across all teams during rollout, using the supplied plan",
+  "subtext": "Illustrative planning example: preserve each supplied role, relationship and amount without implying a completed outcome",
+  "layers": [
+    {
+      "label": "Operational governance",
+      "components": [
+        "Customer portfolio",
+        "Customer readiness",
+        "Customer standards",
+        "Regional portfolio"
+      ]
+    },
+    {
+      "label": "Operational management",
+      "components": [
+        "Regional readiness",
+        "Regional standards",
+        "Platform portfolio",
+        "Platform readiness"
+      ]
+    },
+    {
+      "label": "Operational operations",
+      "components": [
+        "Platform standards",
+        "Internal portfolio",
+        "Internal readiness",
+        "Internal standards"
+      ]
+    },
+    {
+      "label": "Digital service review",
+      "components": [
+        "Commercial service",
+        "Commercial support",
+        "Commercial account",
+        "Commercial process"
+      ]
+    },
+    {
+      "label": "Digital support review",
+      "components": [
+        "Commercial channel",
+        "Digital governance",
+        "Digital management",
+        "Digital operations"
+      ]
+    }
+  ]
+}

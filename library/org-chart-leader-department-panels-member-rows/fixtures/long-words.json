@@ -1,0 +1,29 @@
+{
+  "title": "Unternehmenskommunikation und Datenschutz",
+  "leader": {
+    "name": "Anna Zimmermann",
+    "role": "Informationssicherheitsbeauftragte"
+  },
+  "departments": [
+    {
+      "name": "Unternehmenskommunikation",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "name": "Datenschutzverwaltung",
+      "icon": "tabler:shield-check"
+    }
+  ],
+  "members": [
+    {
+      "department": "Unternehmenskommunikation",
+      "name": "Martin Weiß",
+      "role": "Kommunikationsverantwortlicher"
+    },
+    {
+      "department": "Datenschutzverwaltung",
+      "name": "Elisabeth Müller",
+      "role": "Datenschutzbeauftragte"
+    }
+  ]
+}

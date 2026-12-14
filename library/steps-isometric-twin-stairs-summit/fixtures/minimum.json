@@ -1,0 +1,29 @@
+{
+  "left": {
+    "name": "P",
+    "steps": [
+      {
+        "title": "A",
+        "description": "I"
+      },
+      {
+        "title": "B",
+        "description": "O"
+      }
+    ]
+  },
+  "right": {
+    "name": "M",
+    "steps": [
+      {
+        "title": "B",
+        "description": "O"
+      },
+      {
+        "title": "C",
+        "description": "R"
+      }
+    ]
+  },
+  "goal": "G"
+}

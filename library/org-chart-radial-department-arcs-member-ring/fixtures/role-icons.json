@@ -1,0 +1,89 @@
+{
+  "title": "Fieldnote product team",
+  "subtext": "Who works where, by department",
+  "leader": {
+    "role": "Chief Executive",
+    "icon": "tabler:users"
+  },
+  "departments": [
+    {
+      "name": "Engineering"
+    },
+    {
+      "name": "Design"
+    },
+    {
+      "name": "Sales"
+    },
+    {
+      "name": "Operations"
+    }
+  ],
+  "members": [
+    {
+      "department": "Engineering",
+      "role": "Tech Lead",
+      "icon": "tabler:users"
+    },
+    {
+      "department": "Engineering",
+      "role": "Frontend Engineer",
+      "icon": "tabler:users"
+    },
+    {
+      "department": "Engineering",
+      "role": "Backend Engineer",
+      "icon": "tabler:users"
+    },
+    {
+      "department": "Engineering",
+      "role": "QA Engineer",
+      "icon": "tabler:users"
+    },
+    {
+      "department": "Engineering",
+      "role": "Data Engineer",
+      "icon": "tabler:users"
+    },
+    {
+      "department": "Design",
+      "role": "Design Lead",
+      "icon": "tabler:users"
+    },
+    {
+      "department": "Design",
+      "role": "Product Designer",
+      "icon": "tabler:users"
+    },
+    {
+      "department": "Sales",
+      "role": "Head of Sales",
+      "icon": "tabler:users"
+    },
+    {
+      "department": "Sales",
+      "role": "Account Executive",
+      "icon": "tabler:users"
+    },
+    {
+      "department": "Sales",
+      "role": "Customer Success",
+      "icon": "tabler:users"
+    },
+    {
+      "department": "Operations",
+      "role": "Operations Manager",
+      "icon": "tabler:users"
+    },
+    {
+      "department": "Operations",
+      "role": "People Partner",
+      "icon": "tabler:users"
+    },
+    {
+      "department": "Operations",
+      "role": "Finance Lead",
+      "icon": "tabler:users"
+    }
+  ]
+}

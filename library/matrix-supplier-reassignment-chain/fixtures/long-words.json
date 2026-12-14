@@ -1,0 +1,83 @@
+{
+  "title": "Illustrative model",
+  "subtext": "The inputs and labels are fictional.",
+  "tasks": [
+    {
+      "id": "a",
+      "name": "Wärmebehandlungsfolge",
+      "supplierId": "A"
+    },
+    {
+      "id": "b",
+      "name": "Prüfstandsbelegung",
+      "supplierId": "B"
+    },
+    {
+      "id": "c",
+      "name": "Wareneingangsprüfung",
+      "supplierId": "C"
+    },
+    {
+      "id": "d",
+      "name": "Transportvorbereitung",
+      "supplierId": "D"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "A",
+      "name": "Anlageninstandhaltung"
+    },
+    {
+      "id": "B",
+      "name": "Betriebsmittelprüfung"
+    },
+    {
+      "id": "C",
+      "name": "Beschichtungsbetrieb"
+    },
+    {
+      "id": "D",
+      "name": "Produktionsbegleitung"
+    },
+    {
+      "id": "E",
+      "name": "Logistikdienstleister"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "A"
+    },
+    {
+      "from": "a",
+      "to": "B"
+    },
+    {
+      "from": "b",
+      "to": "B"
+    },
+    {
+      "from": "b",
+      "to": "C"
+    },
+    {
+      "from": "c",
+      "to": "C"
+    },
+    {
+      "from": "c",
+      "to": "D"
+    },
+    {
+      "from": "d",
+      "to": "D"
+    },
+    {
+      "from": "d",
+      "to": "E"
+    }
+  ],
+  "failedSupplierId": "A"
+}

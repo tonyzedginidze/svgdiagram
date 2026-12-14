@@ -1,0 +1,63 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Rückverfolgbarkeitsanforderungen",
+  "leader": {
+    "name": "Geschäftsprozessmodellierung",
+    "role": "Rückverfolgbarkeitsanforderungen/Ü"
+  },
+  "departments": [
+    {
+      "name": "Lieferantenkommunikation",
+      "leader": {
+        "name": "Geschäftsprozessmodellierung",
+        "role": "Rückverfolgbarkeitsanforderungen/Maß"
+      }
+    },
+    {
+      "name": "Unternehmensentwicklung",
+      "leader": {
+        "name": "Schnittstellenkoordination",
+        "role": "Kundenbindungswahrscheinlichkeit/Maß"
+      }
+    },
+    {
+      "name": "Geschäftsanforderungen",
+      "leader": {
+        "name": "Verfügbarkeitsüberwachung",
+        "role": "Telekommunikationsinfrastruktur/Maß"
+      }
+    }
+  ],
+  "members": [
+    {
+      "department": "Lieferantenkommunikation",
+      "name": "Geschäftsprozessmodellierung",
+      "role": "Rückverfolgbarkeitsanforderungen/Ü"
+    },
+    {
+      "department": "Unternehmensentwicklung",
+      "name": "Schnittstellenkoordination",
+      "role": "Kundenbindungswahrscheinlichkeit/Öl"
+    },
+    {
+      "department": "Geschäftsanforderungen",
+      "name": "Verfügbarkeitsüberwachung",
+      "role": "Telekommunikationsinfrastruktur/Ziel"
+    },
+    {
+      "department": "Lieferantenkommunikation",
+      "name": "Lieferantenkommunikation",
+      "role": "Geschäftsprozessmodellierung/Ziel"
+    },
+    {
+      "department": "Unternehmensentwicklung",
+      "name": "Unternehmensentwicklung",
+      "role": "Schnittstellenkoordination/Umsatz"
+    },
+    {
+      "department": "Geschäftsanforderungen",
+      "name": "Geschäftsanforderungen",
+      "role": "Verfügbarkeitsüberwachung/Zugriff"
+    }
+  ]
+}

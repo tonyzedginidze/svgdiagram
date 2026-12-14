@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "lead",
+      "title": "Direction générale",
+      "description": "Échanges et préparation à İzmir"
+    },
+    {
+      "id": "delivery",
+      "parent": "lead",
+      "title": "Coordination opération",
+      "description": "Échanges et préparation à İzmir"
+    },
+    {
+      "id": "community",
+      "parent": "lead",
+      "title": "Coordination communauté",
+      "description": "Échanges et préparation à İzmir"
+    },
+    {
+      "id": "scheduling",
+      "parent": "delivery",
+      "title": "Réunions planifiées",
+      "description": "Échanges et préparation à İzmir"
+    },
+    {
+      "id": "quality",
+      "parent": "delivery",
+      "title": "Qualité des activités",
+      "description": "Échanges et préparation à İzmir"
+    },
+    {
+      "id": "partnerships",
+      "parent": "community",
+      "title": "Partenariats à Zürich",
+      "description": "Échanges et préparation à İzmir"
+    },
+    {
+      "id": "events",
+      "parent": "community",
+      "title": "Événements à Łódź",
+      "description": "Échanges et préparation à İzmir"
+    }
+  ]
+}

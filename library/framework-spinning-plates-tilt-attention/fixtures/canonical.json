@@ -1,0 +1,14 @@
+{
+  "title": "Keeping every key account spinning",
+  "subtext": "Days since each account last had our attention",
+  "valueLabel": "Days since last attention",
+  "unit": "days",
+  "maximum": 30,
+  "plates": [
+    { "name": "Northwind renewal", "value": 2, "description": "Pricing agreed on Monday's call; contract out for signature" },
+    { "name": "Acme onboarding", "value": 7, "description": "Waiting on their IT team for single sign-on details" },
+    { "name": "Globex expansion", "value": 14, "description": "Our champion changed roles; new sponsor not yet met" },
+    { "name": "Initech support", "value": 22, "description": "Twelve tickets open, two escalated to their director" },
+    { "name": "Umbrella pilot", "value": 28, "description": "No contact since kickoff; usage has dropped every week" }
+  ]
+}

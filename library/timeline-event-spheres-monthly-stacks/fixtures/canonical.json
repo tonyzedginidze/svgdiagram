@@ -1,0 +1,32 @@
+{
+  "title": "Customer-impacting incidents in the first half",
+  "subtext": "Illustrative incident log, January to June 2026",
+  "valueLabel": "Customers affected",
+  "totalLabel": "Customers affected per month",
+  "months": [
+    { "start": "2026-01-01", "label": "Jan" },
+    { "start": "2026-02-01", "label": "Feb" },
+    { "start": "2026-03-01", "label": "Mar" },
+    { "start": "2026-04-01", "label": "Apr" },
+    { "start": "2026-05-01", "label": "May" },
+    { "start": "2026-06-01", "label": "Jun" }
+  ],
+  "groups": [
+    { "name": "Outage" },
+    { "name": "Slowdown" },
+    { "name": "Billing error" },
+    { "name": "Security" }
+  ],
+  "events": [
+    { "date": "2026-01-14", "label": "Login outage", "group": "Outage", "value": 4200 },
+    { "date": "2026-02-03", "label": "Search slowdown", "group": "Slowdown", "value": 1800 },
+    { "date": "2026-02-21", "label": "Double charges", "group": "Billing error", "value": 650 },
+    { "date": "2026-03-09", "label": "EU region outage", "group": "Outage", "value": 12400 },
+    { "date": "2026-03-19", "label": "Webhook delays", "group": "Slowdown", "value": 2600 },
+    { "date": "2026-04-02", "label": "Leaked API token", "group": "Security", "value": 300 },
+    { "date": "2026-04-27", "label": "Payments outage", "group": "Outage", "value": 7800 },
+    { "date": "2026-05-18", "label": "Report delays", "group": "Slowdown", "value": 1100 },
+    { "date": "2026-06-05", "label": "Tax miscalculation", "group": "Billing error", "value": 2300 },
+    { "date": "2026-06-24", "label": "Mobile app outage", "group": "Outage", "value": 3500 }
+  ]
+}

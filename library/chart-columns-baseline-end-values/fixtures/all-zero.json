@@ -1,0 +1,17 @@
+{
+  "title": "Open incidents",
+  "bars": [
+    {
+      "label": "North",
+      "value": 0
+    },
+    {
+      "label": "South",
+      "value": 0
+    },
+    {
+      "label": "West",
+      "value": 0
+    }
+  ]
+}

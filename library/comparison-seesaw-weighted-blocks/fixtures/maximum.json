@@ -1,0 +1,17 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "sides": [
+    {
+      "name": "Trial four-day working",
+      "description": "Use staggered shifts to keep service coverage and publish the pilot's daily response times",
+      "value": 12
+    },
+    {
+      "name": "Keep the five-day rota",
+      "description": "Keep Friday staffing predictable and avoid delays in the handover queue during the rollout",
+      "value": 11
+    }
+  ],
+  "unit": "ballot votes"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cycle-knotted-band-lobes",
+  "title": "Cycle · one closed band knotted into a lobed rosette · alternating over-under crossings · color changes per stage with clean seams · icon badge in each lobe's opening · numbered notes in two columns with leaders",
+  "description": "One continuous band follows a computed closed curve that swings out into one lobe per stage and weaves back through the middle, so every lobe crosses its own return and both neighbours. Each crossing is drawn as a true alternating knot: travelling along the band it passes over, then under, then over, with a thin ground-colored gap and a quiet contact shade on the strand beneath. The band changes color at a clean seam between stages, each lobe's opening holds the stage's icon badge, and a leader runs from each lobe to its numbered note, the notes in two upright columns read clockwise from the top.",
+  "usageNote": "Use for six to eight stages of one continuous loop where every stage feeds the next and the last feeds the first: a DevOps or product delivery loop, a customer lifecycle, a continuous improvement routine, a seasonal planning cycle, a content or research cycle. Equal lobes show order and recurrence only, never duration, effort or size. Not for a one-way process, fewer than six stages, a cycle that branches, or stages that need numbers or dates.",
+  "categories": [
+    "cycle",
+    "process"
+  ],
+  "sourceFile": "cycle-knotted-band-lobes.jsx",
+  "publication": {
+    "runId": "20261128T211428369Z-4c66dd38c3f4",
+    "reviewId": "20261128T212211005Z-71b8de03c0f4",
+    "draftSha256": "73a1b1c8936cd0266a86f2220b0d7b4dfd6c5ff083e5a02c62732ccb6eba2d3a",
+    "fontId": "inter"
+  }
+}

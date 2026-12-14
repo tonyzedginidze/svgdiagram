@@ -1,0 +1,12 @@
+{
+  "title": "A small sample can pass even at higher defect rates",
+  "subtext": "Illustrative packaging audit · independent draws at each assumed defect rate",
+  "sampleSize": 20,
+  "acceptanceNumber": 1,
+  "defectPercentages": [
+    2,
+    5,
+    10,
+    15
+  ]
+}

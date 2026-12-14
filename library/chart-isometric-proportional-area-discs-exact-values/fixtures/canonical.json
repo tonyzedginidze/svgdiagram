@@ -1,0 +1,15 @@
+{
+  "title": "Annual recurring revenue by country",
+  "subtext": "FY2025, top six markets",
+  "valueLabel": "ARR",
+  "prefix": "$",
+  "suffix": "M",
+  "nodes": [
+    { "label": "United States", "value": 48.2 },
+    { "label": "Germany", "value": 11.6 },
+    { "label": "United Kingdom", "value": 9.4 },
+    { "label": "Japan", "value": 4.1 },
+    { "label": "Brazil", "value": 1.3 },
+    { "label": "Singapore", "value": 0.6 }
+  ]
+}

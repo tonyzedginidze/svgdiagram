@@ -1,0 +1,58 @@
+{
+  "title": "Zürich",
+  "subtext": "Zürich",
+  "stages": [
+    {
+      "id": "Zürich",
+      "title": "Zürich",
+      "description": "Zürich"
+    },
+    {
+      "id": "Łódź",
+      "title": "Łódź",
+      "description": "Łódź"
+    },
+    {
+      "id": "İzmir",
+      "title": "İzmir",
+      "description": "İzmir"
+    },
+    {
+      "id": "Málaga",
+      "title": "Málaga",
+      "description": "Málaga"
+    },
+    {
+      "id": "Genève",
+      "title": "Genève",
+      "description": "Genève"
+    }
+  ],
+  "inputs": [
+    {
+      "stage": "Zürich",
+      "label": "Zürich",
+      "description": "Zürich"
+    },
+    {
+      "stage": "Łódź",
+      "label": "Łódź",
+      "description": "Łódź"
+    },
+    {
+      "stage": "İzmir",
+      "label": "İzmir",
+      "description": "İzmir"
+    },
+    {
+      "stage": "Málaga",
+      "label": "Málaga",
+      "description": "Málaga"
+    },
+    {
+      "stage": "Genève",
+      "label": "Genève",
+      "description": "Genève"
+    }
+  ]
+}

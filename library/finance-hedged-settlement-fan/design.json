@@ -1,0 +1,17 @@
+{
+  "id": "finance-hedged-settlement-fan",
+  "title": "Foreign settlement · partial hedge · crossover fan",
+  "description": "Spot-only and partially fixed settlement costs diverge around the fixed rate. An aligned funding split shows the fixed and spot-paid portions for every supplied scenario.",
+  "usageNote": "Use for a supplied illustrative foreign-currency obligation and an existing or hypothetical fixed-rate portion, excluding fees.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "finance-hedged-settlement-fan.jsx",
+  "publication": {
+    "runId": "20261127T213703275Z-54ec7b953ac3",
+    "reviewId": "20261127T214347587Z-e72979be21f2",
+    "draftSha256": "b48925727ce4ecab7f0c33069d49f9a8efe50929e00c5230fecfd7d6f0b5f106",
+    "fontId": "inter"
+  }
+}

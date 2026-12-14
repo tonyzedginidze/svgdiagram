@@ -1,0 +1,43 @@
+{
+  "title": "Informationssicherheit im Unternehmen",
+  "hub": {
+    "title": "Informationssicherheit",
+    "icon": "tabler:shield-check"
+  },
+  "rings": [
+    "Zugriffsberechtigungen",
+    "Datensicherungsverfahren"
+  ],
+  "satellites": [
+    {
+      "title": "Berechtigungsverwaltung",
+      "icon": "tabler:key",
+      "ring": 0
+    },
+    {
+      "title": "Netzwerksegmentierung",
+      "icon": "tabler:network",
+      "ring": 0
+    },
+    {
+      "title": "Benutzerverwaltung",
+      "icon": "tabler:users",
+      "ring": 0
+    },
+    {
+      "title": "Datensicherung",
+      "icon": "tabler:database",
+      "ring": 1
+    },
+    {
+      "title": "Wiederherstellung",
+      "icon": "tabler:restore",
+      "ring": 1
+    },
+    {
+      "title": "Sicherheitsprüfung",
+      "icon": "tabler:checklist",
+      "ring": 1
+    }
+  ]
+}

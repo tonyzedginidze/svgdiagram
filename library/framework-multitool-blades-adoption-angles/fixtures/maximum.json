@@ -1,0 +1,38 @@
+{
+  "title": "Feature adoption among active accounts using the shared analytics product",
+  "subtext": "Blades open in proportion to measured usage while a separate treatment shows features without a survey measurement.",
+  "tools": [
+    {
+      "label": "Independent dashboards",
+      "adoptionPercent": 0
+    },
+    {
+      "label": "Core scheduled reports",
+      "adoptionPercent": 5
+    },
+    {
+      "label": "Independent SQL editor",
+      "adoptionPercent": 20
+    },
+    {
+      "label": "Quarterly data catalog",
+      "adoptionPercent": 45
+    },
+    {
+      "label": "Local alerts portfolio",
+      "adoptionPercent": 65
+    },
+    {
+      "label": "New embedded analytics",
+      "adoptionPercent": 80
+    },
+    {
+      "label": "Central AI forecasting",
+      "adoptionPercent": 95
+    },
+    {
+      "label": "Customer segmentation.",
+      "adoptionPercent": 100
+    }
+  ]
+}

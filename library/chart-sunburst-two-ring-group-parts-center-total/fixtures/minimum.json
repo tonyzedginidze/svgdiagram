@@ -1,0 +1,32 @@
+{
+  "groups": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "segments": [
+    {
+      "label": "A",
+      "group": "A",
+      "value": 1
+    },
+    {
+      "label": "B",
+      "group": "A",
+      "value": 0
+    },
+    {
+      "label": "C",
+      "group": "B",
+      "value": 0
+    },
+    {
+      "label": "D",
+      "group": "B",
+      "value": 0
+    }
+  ]
+}

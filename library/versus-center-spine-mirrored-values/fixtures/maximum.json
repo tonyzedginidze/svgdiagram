@@ -1,0 +1,65 @@
+{
+  "title": "Hiring one full-time designer versus working with a design agency for the launch",
+  "subtext": "What each route means for our budget, speed, and product quality during the twelve months before the public launch date.",
+  "sides": [
+    {
+      "name": "One full-time staff designer",
+      "icon": "tabler:user"
+    },
+    {
+      "name": "An outside specialist agency",
+      "icon": "tabler:building"
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Cost structure per month",
+      "values": [
+        "Salary, benefits, and new equipment, every month",
+        "Project fees or a monthly retainer for the scope"
+      ]
+    },
+    {
+      "name": "Lead time to first draft",
+      "values": [
+        "Weeks of hiring before your designer’s first day",
+        "Kick-off within days once the contract is signed"
+      ]
+    },
+    {
+      "name": "Depth of product context",
+      "values": [
+        "Deep context that grows with every single launch",
+        "A briefing is needed at the start of any project"
+      ]
+    },
+    {
+      "name": "Breadth of design skills",
+      "values": [
+        "One person’s strengths, from UX to visual design",
+        "A whole team for research, UI, motion, and brand"
+      ]
+    },
+    {
+      "name": "Availability for changes",
+      "values": [
+        "Always there for quick fixes and daily questions",
+        "Booked by the hour, with a queue for any changes"
+      ]
+    },
+    {
+      "name": "Consistency of the brand",
+      "values": [
+        "One clear voice across the product and the brand",
+        "Style can shift as the agency rotates its people"
+      ]
+    },
+    {
+      "name": "Scaling the team up/down",
+      "values": [
+        "Hard to change without hires or letting staff go",
+        "Scope can grow or shrink with every new contract"
+      ]
+    }
+  ]
+}

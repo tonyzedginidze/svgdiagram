@@ -1,0 +1,49 @@
+{
+  "timeUnit": "s",
+  "routes": [
+    {
+      "name": "A"
+    },
+    {
+      "name": "B"
+    }
+  ],
+  "sections": [
+    {
+      "group": "A",
+      "label": "A",
+      "kind": "active",
+      "duration": 0.01
+    },
+    {
+      "group": "A",
+      "label": "B",
+      "kind": "waiting",
+      "duration": 0.01
+    },
+    {
+      "group": "A",
+      "label": "C",
+      "kind": "active",
+      "duration": 0.01
+    },
+    {
+      "group": "B",
+      "label": "A",
+      "kind": "active",
+      "duration": 0.01
+    },
+    {
+      "group": "B",
+      "label": "B",
+      "kind": "waiting",
+      "duration": 0.01
+    },
+    {
+      "group": "B",
+      "label": "C",
+      "kind": "active",
+      "duration": 0.01
+    }
+  ]
+}

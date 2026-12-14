@@ -1,0 +1,48 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "valueLabel": "Anwendungsanalyse",
+  "flagLabel": "Umsatzsteigerung",
+  "breakers": [
+    {
+      "label": "Betriebsplanung",
+      "loadPercent": 92,
+      "flagged": false
+    },
+    {
+      "label": "Qualitätskontrolle",
+      "loadPercent": 131,
+      "flagged": true
+    },
+    {
+      "label": "Anwendungsanalyse",
+      "loadPercent": 118,
+      "flagged": true
+    },
+    {
+      "label": "Kundenbetreuung",
+      "loadPercent": 64,
+      "flagged": false
+    },
+    {
+      "label": "Zugriffsplanung",
+      "loadPercent": 47,
+      "flagged": false
+    },
+    {
+      "label": "Datenverarbeitung",
+      "loadPercent": 104,
+      "flagged": true
+    },
+    {
+      "label": "Arbeitsverteilung",
+      "loadPercent": 78,
+      "flagged": false
+    },
+    {
+      "label": "Lieferverzögerung",
+      "loadPercent": 85,
+      "flagged": false
+    }
+  ]
+}

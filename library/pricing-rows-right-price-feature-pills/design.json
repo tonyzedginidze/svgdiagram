@@ -1,0 +1,17 @@
+{
+  "id": "pricing-rows-right-price-feature-pills",
+  "title": "Pricing · stacked rows · right price · feature pills · optional plan label",
+  "description": "Two to five plan rows with side icon badges, a name and optional audience, feature pills in a shared middle column, optional prices aligned on the right, and an explicitly supplied plan label.",
+  "usageNote": "Use for two to five plans, memberships, or packages with a price (or none), who each is for, and a few short key features, and optionally one recommended plan. Not for feature-by-feature tables, usage rates by volume, processes, or a single product's details.",
+  "categories": [
+    "pricing",
+    "list"
+  ],
+  "sourceFile": "pricing-rows-right-price-feature-pills.jsx",
+  "publication": {
+    "runId": "20261005T170645080Z-b09f9e79c93f",
+    "reviewId": "20261005T184436348Z-c2aa86244f56",
+    "draftSha256": "c74fb6738f95a6887902e59ceffdeb5c93924480986f542294e668aaeaa7a42b",
+    "fontId": "inter"
+  }
+}

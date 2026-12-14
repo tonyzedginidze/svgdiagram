@@ -1,0 +1,56 @@
+{
+  "title": "Ziele für Zürich, Łódź und İzmir · 3. Quartal",
+  "subtext": "Fiktiver Händler, Überprüfung nach neun Wochen",
+  "goal": "Größter Fahrradhändler in Zürich, Łódź und İzmir werden",
+  "objectives": [
+    {
+      "title": "Erweitern in Zürich, Łódź und İzmir"
+    },
+    {
+      "title": "Kundenerlebnis in Årets Søndervång"
+    }
+  ],
+  "keyResults": [
+    {
+      "group": "Erweitern in Zürich, Łódź und İzmir",
+      "label": "Filialen in Łódź eröffnen",
+      "start": 0,
+      "value": 2,
+      "target": 3,
+      "suffix": "Filialen",
+      "status": "Zgodnie z planem",
+      "tone": "positive"
+    },
+    {
+      "group": "Erweitern in Zürich, Łódź und İzmir",
+      "label": "Umsatz in İzmir steigern",
+      "start": 1.2,
+      "value": 1.6,
+      "target": 2.5,
+      "prefix": "€",
+      "suffix": "Mio.",
+      "status": "Gecikmeli",
+      "tone": "warning"
+    },
+    {
+      "group": "Kundenerlebnis in Årets Søndervång",
+      "label": "Wartezeit in Zürich senken",
+      "start": 14,
+      "value": 9,
+      "target": 5,
+      "suffix": "Minuten",
+      "status": "Im Plan",
+      "tone": "positive"
+    },
+    {
+      "group": "Kundenerlebnis in Årets Søndervång",
+      "label": "Kundenzufriedenheit in Malmö erhöhen",
+      "start": 72,
+      "value": 74,
+      "target": 85,
+      "suffix": "Poäng",
+      "status": "Försenad",
+      "tone": "negative"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Revenue by region and country",
+  "subtext": "Fiscal 2026 for a fictional software company, in US dollars",
+  "prefix": "$",
+  "suffix": "M",
+  "totalLabel": "Total revenue",
+  "groups": [
+    {
+      "name": "North America"
+    },
+    {
+      "name": "Europe"
+    },
+    {
+      "name": "Asia-Pacific"
+    },
+    {
+      "name": "Latin America"
+    }
+  ],
+  "segments": [
+    {
+      "label": "United States",
+      "group": "North America",
+      "value": 0
+    },
+    {
+      "label": "Canada",
+      "group": "North America",
+      "value": 0
+    },
+    {
+      "label": "Mexico",
+      "group": "North America",
+      "value": 0
+    },
+    {
+      "label": "Germany",
+      "group": "Europe",
+      "value": 48
+    },
+    {
+      "label": "United Kingdom",
+      "group": "Europe",
+      "value": 41
+    },
+    {
+      "label": "France",
+      "group": "Europe",
+      "value": 27
+    },
+    {
+      "label": "Nordics",
+      "group": "Europe",
+      "value": 14
+    },
+    {
+      "label": "Japan",
+      "group": "Asia-Pacific",
+      "value": 38
+    },
+    {
+      "label": "Australia",
+      "group": "Asia-Pacific",
+      "value": 22
+    },
+    {
+      "label": "Singapore",
+      "group": "Asia-Pacific",
+      "value": 6
+    },
+    {
+      "label": "Brazil",
+      "group": "Latin America",
+      "value": 12
+    },
+    {
+      "label": "Chile",
+      "group": "Latin America",
+      "value": 3
+    }
+  ]
+}

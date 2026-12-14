@@ -1,0 +1,34 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "sourceLabel": "Financement à Genève",
+  "total": 2400,
+  "unit": "Agence à Québec",
+  "parts": [
+    {
+      "label": "Équipe de Zürich",
+      "value": 480,
+      "description": "Équipe de Zürich : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "label": "Dépôt à Łódź",
+      "value": 420,
+      "description": "Dépôt à Łódź : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "label": "Relève à İzmir",
+      "value": 720,
+      "description": "Relève à İzmir : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "label": "Entrepôt à Malmö",
+      "value": 360,
+      "description": "Entrepôt à Malmö : vérifié auprès de l’équipe chargée du dossier"
+    },
+    {
+      "label": "Agence à Québec",
+      "value": 420,
+      "description": "Agence à Québec : vérifié auprès de l’équipe chargée du dossier"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "valueLabel": "A",
+  "maximum": 1,
+  "edgeLabel": "C",
+  "nodes": [
+    {
+      "name": "A",
+      "value": 1,
+      "description": "A"
+    },
+    {
+      "name": "B",
+      "value": 0,
+      "description": "B"
+    },
+    {
+      "name": "C",
+      "value": 0,
+      "description": "C"
+    }
+  ],
+  "edges": [
+    {
+      "from": "A",
+      "to": "B"
+    }
+  ]
+}

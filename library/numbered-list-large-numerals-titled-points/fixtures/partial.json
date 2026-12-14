@@ -1,0 +1,24 @@
+{
+  "id": "partial",
+  "parameters": {
+    "points": [
+      {
+        "title": "Retain the name"
+      },
+      {
+        "title": "Retain the explanation",
+        "description": "One supplied explanation belongs only to this point."
+      },
+      {
+        "title": "Retain the order"
+      },
+      {
+        "title": "Retain the full context",
+        "description": "A longer supplied explanation stays attached to the point without creating details for its neighbours."
+      },
+      {
+        "title": "Retain all points"
+      }
+    ]
+  }
+}

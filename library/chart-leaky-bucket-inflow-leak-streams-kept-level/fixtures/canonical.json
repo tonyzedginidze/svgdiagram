@@ -1,0 +1,13 @@
+{
+  "title": "Of 400 new customers, only 190 were still with us after a year",
+  "subtext": "Illustrative 2026 signup cohort and why customers left",
+  "capacityLabel": "New customers",
+  "capacity": 400,
+  "remainingLabel": "Still active",
+  "segments": [
+    { "label": "Never activated", "value": 96 },
+    { "label": "Too expensive", "value": 62 },
+    { "label": "Missing features", "value": 38 },
+    { "label": "Switched provider", "value": 14 }
+  ]
+}

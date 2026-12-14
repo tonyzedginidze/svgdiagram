@@ -1,0 +1,17 @@
+{
+  "id": "process-queue-order-wait-braid",
+  "title": "Queue order · paired schedules · waiting-time braid",
+  "description": "Matched run ribbons connect every job across first-in order and shortest-run-first order. The shared clock exposes exactly who waits longer and how average waiting changes.",
+  "usageNote": "Use for a small complete batch of work ready at the same time on one uninterrupted resource.",
+  "categories": [
+    "process",
+    "comparison"
+  ],
+  "sourceFile": "process-queue-order-wait-braid.jsx",
+  "publication": {
+    "runId": "20261127T225149727Z-743eb5729ca5",
+    "reviewId": "20261127T231926945Z-40a9202eb7f5",
+    "draftSha256": "cb954a2ad8be193adced0ea456357d02d4dc06c73fae8a61e29b3ac4106c41eb",
+    "fontId": "inter"
+  }
+}

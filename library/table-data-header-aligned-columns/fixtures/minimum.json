@@ -1,0 +1,26 @@
+{
+  "columns": [
+    {
+      "label": "A",
+      "kind": "text"
+    },
+    {
+      "label": "B",
+      "kind": "number"
+    }
+  ],
+  "rows": [
+    {
+      "values": [
+        "x",
+        "1"
+      ]
+    },
+    {
+      "values": [
+        "y",
+        "2"
+      ]
+    }
+  ]
+}

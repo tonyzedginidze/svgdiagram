@@ -1,0 +1,109 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "categories": [
+    "Kundenbestandsverwaltung",
+    "Deckungsbeitragsrechnung",
+    "Längsschnittuntersuchung",
+    "Nutzungsdatenauswertung",
+    "Jahresabschlussprüfung",
+    "Instandhaltungsplanung",
+    "Lieferkettenmanagement",
+    "Entscheidungsgrundlage",
+    "Betriebsmittelplanung",
+    "Anwenderdokumentation",
+    "Vermögensaufstellung",
+    "Kostenträgerrechnung",
+    "Prozessdokumentation",
+    "Kundenbedarfsanalyse",
+    "Leistungsbeurteilung",
+    "Geschäftsentwicklung"
+  ],
+  "series": [
+    {
+      "name": "Kapazitätsbedarfsberechnung",
+      "values": [
+        100,
+        102,
+        99,
+        101,
+        112,
+        110,
+        113,
+        108,
+        106,
+        111,
+        109,
+        104,
+        108,
+        106,
+        103,
+        107
+      ]
+    },
+    {
+      "name": "Datenschnittstellenprüfung",
+      "values": [
+        100,
+        100,
+        106,
+        96,
+        104,
+        126,
+        114,
+        124,
+        104,
+        102,
+        120,
+        108,
+        96,
+        116,
+        104,
+        96
+      ]
+    },
+    {
+      "name": "Produktentwicklungsplanung",
+      "values": [
+        100,
+        100,
+        98,
+        112,
+        88,
+        108,
+        146,
+        116,
+        140,
+        94,
+        92,
+        138,
+        108,
+        84,
+        130,
+        100
+      ]
+    },
+    {
+      "name": "Wiederherstellungsprüfung",
+      "values": [
+        100,
+        100,
+        100,
+        94,
+        124,
+        72,
+        114,
+        176,
+        122,
+        166,
+        80,
+        76,
+        160,
+        104,
+        64,
+        152
+      ]
+    }
+  ],
+  "unit": "Zeitverlauf"
+}

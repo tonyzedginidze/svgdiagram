@@ -1,0 +1,66 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "characteristics": [
+    {
+      "name": "Platform-modernization",
+      "description": "Platform-modernization"
+    },
+    {
+      "name": "Sicherheitsüberprüfung",
+      "description": "Sicherheitsüberprüfung"
+    },
+    {
+      "name": "Arbeitsplatzgestaltung",
+      "description": "Arbeitsplatzgestaltung"
+    },
+    {
+      "name": "Service-level/targets",
+      "description": "Service-level/targets"
+    }
+  ],
+  "codes": [
+    {
+      "code": "S",
+      "label": "Platform-modernization",
+      "description": "Platform-modernization"
+    },
+    {
+      "code": "P",
+      "label": "Sicherheitsüberprüfung",
+      "description": "Sicherheitsüberprüfung"
+    },
+    {
+      "code": "T",
+      "label": "Arbeitsplatzgestaltung",
+      "description": "Arbeitsplatzgestaltung"
+    },
+    {
+      "code": "C",
+      "label": "Service-level/targets",
+      "description": "Service-level/targets"
+    }
+  ],
+  "correlations": [
+    {
+      "from": "Platform-modernization",
+      "to": "Sicherheitsüberprüfung",
+      "code": "S"
+    },
+    {
+      "from": "Sicherheitsüberprüfung",
+      "to": "Arbeitsplatzgestaltung",
+      "code": "P"
+    },
+    {
+      "from": "Platform-modernization",
+      "to": "Arbeitsplatzgestaltung",
+      "code": "C"
+    },
+    {
+      "from": "Platform-modernization",
+      "to": "Service-level/targets",
+      "code": "T"
+    }
+  ]
+}

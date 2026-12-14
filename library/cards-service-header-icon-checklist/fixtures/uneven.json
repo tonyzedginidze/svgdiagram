@@ -1,0 +1,33 @@
+{
+  "title": "Supplied delivery scope",
+  "services": [
+    {
+      "name": "Discovery",
+      "icon": "tabler:search",
+      "points": [
+        "Stakeholder interviews",
+        "Research summary"
+      ],
+      "description": "Understand the supplied project context."
+    },
+    {
+      "name": "Design",
+      "icon": "tabler:palette",
+      "points": [
+        "Wireframes",
+        "Interface components",
+        "Review session",
+        "Handoff notes"
+      ]
+    },
+    {
+      "name": "Implementation",
+      "icon": "tabler:code",
+      "points": [
+        "Component setup",
+        "Delivery review"
+      ],
+      "description": "Build the agreed components."
+    }
+  ]
+}

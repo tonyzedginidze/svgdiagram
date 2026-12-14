@@ -1,0 +1,35 @@
+{
+  "title": "Verantwortungsübergabe",
+  "subtext": "Verantwortungsübergabe",
+  "center": "Verantwortungsübergabe",
+  "groups": [
+    {
+      "name": "Interoperability"
+    },
+    {
+      "name": "Internationalization"
+    }
+  ],
+  "entries": [
+    {
+      "group": "Interoperability",
+      "label": "Verantwortungsübergabe",
+      "description": "Verantwortungsübergabe"
+    },
+    {
+      "group": "Interoperability",
+      "label": "Interoperability",
+      "description": "Kundenservice-Verantwortung"
+    },
+    {
+      "group": "Internationalization",
+      "label": "Internationalization",
+      "description": "Organisationsentwicklung"
+    },
+    {
+      "group": "Internationalization",
+      "label": "Counterrevolutionaries",
+      "description": "Interoperability"
+    }
+  ]
+}

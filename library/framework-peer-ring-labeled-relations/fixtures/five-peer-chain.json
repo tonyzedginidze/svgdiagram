@@ -1,0 +1,49 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "footnote": "Pairs read sender / receiver; crossings do not represent additional peers or relationships",
+  "nodes": [
+    {
+      "id": "Accessible communication",
+      "name": "Shared communication"
+    },
+    {
+      "id": "Accessible relationships",
+      "name": "Shared relationships"
+    },
+    {
+      "id": "Accessible participation",
+      "name": "Shared participation"
+    },
+    {
+      "id": "Consistent communication",
+      "name": "Practical experience"
+    },
+    {
+      "id": "Consistent relationships",
+      "name": "Practical operations"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Accessible communication",
+      "to": "Accessible relationships",
+      "label": "Review customer needs across the service"
+    },
+    {
+      "from": "Accessible relationships",
+      "to": "Accessible participation",
+      "label": "Review team practices across the service"
+    },
+    {
+      "from": "Accessible participation",
+      "to": "Consistent communication",
+      "label": "Review local delivery across the service"
+    },
+    {
+      "from": "Consistent communication",
+      "to": "Consistent relationships",
+      "label": "Review access requirements before launch"
+    }
+  ]
+}

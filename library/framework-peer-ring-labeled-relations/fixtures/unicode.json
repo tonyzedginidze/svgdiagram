@@ -1,0 +1,45 @@
+{
+  "title": "Łódź Shared development",
+  "subtext": "Łódź Shared improvement",
+  "footnote": "Paare: Sender / Empfänger; Kreuzungen sind keine zusätzlichen Knoten.",
+  "nodes": [
+    {
+      "id": "Łódź Practical delivery",
+      "name": "Łódź Shared planning"
+    },
+    {
+      "id": "Łódź Practical practice",
+      "name": "Łódź Shared delivery"
+    },
+    {
+      "id": "Łódź Practical learning",
+      "name": "Łódź Shared practice"
+    },
+    {
+      "id": "Łódź Practical guidance",
+      "name": "Łódź Shared learning"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Łódź Practical delivery",
+      "to": "Łódź Practical practice",
+      "label": "Łódź Practical capacity"
+    },
+    {
+      "from": "Łódź Practical practice",
+      "to": "Łódź Practical learning",
+      "label": "Łódź Customer questions"
+    },
+    {
+      "from": "Łódź Practical learning",
+      "to": "Łódź Practical guidance",
+      "label": "Łódź Regional ownership"
+    },
+    {
+      "from": "Łódź Practical guidance",
+      "to": "Łódź Practical delivery",
+      "label": "Łódź Reliable knowledge"
+    }
+  ]
+}

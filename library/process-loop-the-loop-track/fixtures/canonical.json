@@ -1,0 +1,11 @@
+{
+  "title": "From idea to launch",
+  "subtext": "Two loops repeat before the release moves on",
+  "steps": [
+    { "label": "Frame the problem", "description": "Agree the user problem and one success metric" },
+    { "label": "Prototype", "description": "Sketch, test with five users and refine", "repeatLabel": "3 test rounds", "icon": "tabler:bulb" },
+    { "label": "Commit scope", "description": "Lock the release scope and the team plan" },
+    { "label": "Build", "description": "Two-week sprints, each ending in a demo", "repeatLabel": "Until tests pass", "icon": "tabler:code" },
+    { "label": "Launch", "description": "Roll out to every customer and watch the metric" }
+  ]
+}

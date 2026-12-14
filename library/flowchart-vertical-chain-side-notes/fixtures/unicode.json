@@ -1,0 +1,29 @@
+{
+  "title": "Umzug des Büros nach Zürich",
+  "subtext": "Schritte für die Teams in Łódź und İzmir",
+  "steps": [
+    {
+      "title": "Mietvertrag in Zürich prüfen",
+      "description": "Kündigungsfrist und Übergabe klären.",
+      "icon": "tabler:file-text"
+    },
+    {
+      "title": "Möbel aus Łódź verschiffen",
+      "description": "Spedition für Dienstag buchen.",
+      "icon": "tabler:truck",
+      "note": {
+        "text": "Zollpapiere für die Schweiz rechtzeitig beantragen.",
+        "tone": "warning"
+      }
+    },
+    {
+      "title": "IT in İzmir einrichten",
+      "description": "Laptops und Zugänge vorbereiten.",
+      "icon": "tabler:device-desktop",
+      "note": {
+        "text": "Grüße an das Team in Göteborg ausrichten.",
+        "tone": "info"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Image upload path",
+  "hops": [
+    {
+      "label": "Web browser",
+      "description": "Picks a file",
+      "icon": "tabler:world"
+    },
+    {
+      "label": "CDN",
+      "description": "Edge upload endpoint",
+      "icon": "tabler:cloud"
+    },
+    {
+      "label": "Upload service",
+      "description": "Validates the image",
+      "icon": "tabler:server"
+    },
+    {
+      "label": "Object storage",
+      "description": "Keeps the original",
+      "icon": "tabler:database"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Unlocking enterprise deals",
+  "subtext": "Five steps the go-to-market team completes in order",
+  "goal": "First enterprise contract signed",
+  "steps": [
+    { "title": "Ideal customer profile", "description": "Agree which industries, sizes and buying roles fit the product best", "icon": "tabler:target" },
+    { "title": "Security review pack", "description": "SOC 2 report, data map and answers to standard questionnaires", "icon": "tabler:shield-check" },
+    { "title": "Champion programme", "description": "Equip internal advocates with a business case and pilot results", "icon": "tabler:users" },
+    { "title": "Procurement playbook", "description": "Standard terms, pricing approvals and a redline process legal trusts", "icon": "tabler:file-certificate" },
+    { "title": "Executive sponsor", "description": "A named leader meets the buyer's sponsor at every quarterly review", "icon": "tabler:briefcase" }
+  ]
+}

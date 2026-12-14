@@ -1,0 +1,17 @@
+{
+  "id": "chart-silo-cylinders-fill-bridged-links",
+  "title": "Chart · row of projected grain silos · exact fill level in a front window · catwalk bridges only between linked neighbours",
+  "description": "Three to six projected grain silos with conical roofs stand in one row, each on its own pad; a sight window on each silo's front fills exactly to its value on one shared scale. Neighbouring silos joined by a supplied link stand close and share one railed catwalk across their roof peaks; unlinked silos stand farther apart. Each silo's name, value and short note sit beneath it, with a key for the catwalk and the window scale.",
+  "usageNote": "Use for three to six units measured on one scale where it matters which of them are connected: departments' data shared with a common platform, regional sales teams that share accounts, product lines with overlapping customers, business units on shared services. Links join only neighbours in the supplied order. Not for links between non-neighbouring units, directed flows, values on different scales, negative values or time series.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-silo-cylinders-fill-bridged-links.jsx",
+  "publication": {
+    "runId": "20261210T202827949Z-e68025873418",
+    "reviewId": "20261210T203046466Z-29a8d46a6786",
+    "draftSha256": "40a07a949ab178bfb89e02cbba89ffbb700afa2ff4f2ee4dc676f1f14c9967ef",
+    "fontId": "inter"
+  }
+}

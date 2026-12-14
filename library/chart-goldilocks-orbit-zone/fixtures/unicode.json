@@ -1,0 +1,55 @@
+{
+  "title": "Inventory cover by warehouse à Zürich",
+  "subtext": "Illustrative days of stock on hand, sized by annual sales à Łódź",
+  "xAxis": {
+    "label": "Stock on hand à İzmir",
+    "unit": "Québec"
+  },
+  "valueLabel": "Annual sales à Genève",
+  "prefix": "€",
+  "suffix": "millón",
+  "zone": {
+    "label": "Équipe à Bogotá",
+    "start": 30,
+    "end": 60
+  },
+  "belowLabel": "Équipe à Kraków",
+  "aboveLabel": "Équipe à São Paulo",
+  "options": [
+    {
+      "name": "Rotterdam à Tromsø",
+      "x": 18,
+      "value": 42
+    },
+    {
+      "name": "Atlanta à Montréal",
+      "x": 27,
+      "value": 65
+    },
+    {
+      "name": "Dallas à València",
+      "x": 36,
+      "value": 88
+    },
+    {
+      "name": "Leeds à Córdoba",
+      "x": 44,
+      "value": 31
+    },
+    {
+      "name": "Düsseldorf",
+      "x": 52,
+      "value": 74
+    },
+    {
+      "name": "Équipe à München",
+      "x": 71,
+      "value": 23
+    },
+    {
+      "name": "Denver à Zamość",
+      "x": 96,
+      "value": 12
+    }
+  ]
+}

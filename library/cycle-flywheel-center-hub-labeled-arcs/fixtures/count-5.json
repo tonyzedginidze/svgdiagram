@@ -1,0 +1,29 @@
+{
+  "title": "Content flywheel",
+  "hub": {
+    "title": "Audience",
+    "icon": "tabler:users"
+  },
+  "drivers": [
+    {
+      "title": "Publish guides",
+      "description": "Weekly in-depth guides answer the questions customers search for."
+    },
+    {
+      "title": "Earn search traffic",
+      "description": "Guides rank for long-tail searches and bring in new readers."
+    },
+    {
+      "title": "Grow the newsletter",
+      "description": "Readers subscribe for the next guide and forward it to peers."
+    },
+    {
+      "title": "Hear from readers",
+      "description": "Replies and comments reveal what to write about next."
+    },
+    {
+      "title": "Sharper topics",
+      "description": "Better topics make every new guide more useful than the last."
+    }
+  ]
+}

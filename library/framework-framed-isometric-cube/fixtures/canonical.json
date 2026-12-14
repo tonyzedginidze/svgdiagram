@@ -1,0 +1,21 @@
+{
+  "title": "Cloud security triad",
+  "subtext": "Three interlocking architectural planes protecting enterprise workloads end to end",
+  "pillars": [
+    {
+      "label": "Identity & Policy",
+      "description": "Enforce zero-trust authentication, least-privilege roles, and automated policy guardrails across every tenant.",
+      "icon": "tabler:shield-lock"
+    },
+    {
+      "label": "Runtime Defense",
+      "description": "Isolate container workloads, inspect egress traffic, and block anomalous privilege escalations as they occur.",
+      "icon": "tabler:cpu"
+    },
+    {
+      "label": "Data Resilience",
+      "description": "Encrypt sensitive records with customer-managed keys, immutable backups, and continuous audit logging.",
+      "icon": "tabler:database"
+    }
+  ]
+}

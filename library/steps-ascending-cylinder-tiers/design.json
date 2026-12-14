@@ -1,0 +1,17 @@
+{
+  "id": "steps-ascending-cylinder-tiers",
+  "title": "Process · ascending 3D cylinder staircase · top-face icon medallions · stair-stepped callouts",
+  "description": "Three to six 3D cylindrical discs climbing diagonally from bottom-left to top-right, each resting on the right shoulder of the tier below with a lit elliptical top face holding an icon badge, a shaded curved wall holding its step index, cast contact shadows, optional value-proportional wall heights, and stair-stepped right-hand callout cards.",
+  "usageNote": "Use for three to six progressive stages, maturity tiers, revenue expansion ladders, or capability milestones that build upward step by step. Optionally scale cylinder heights proportionally to supplied positive values. Works across SaaS account expansion, organizational maturity, phased implementation roadmaps, and cumulative funding tiers. Not for branching decisions, cyclical loops, or datasets with extreme value ratios where a tier wall becomes too thin to read.",
+  "categories": [
+    "process",
+    "layers"
+  ],
+  "sourceFile": "steps-ascending-cylinder-tiers.jsx",
+  "publication": {
+    "runId": "20261201T224630699Z-d75bb6d5ccef",
+    "reviewId": "20261201T224736431Z-179cb3c90611",
+    "draftSha256": "e3af4bc251948d91e66d1ef904a26a38bf853d1b758913b3f466112001fc97dd",
+    "fontId": "inter"
+  }
+}

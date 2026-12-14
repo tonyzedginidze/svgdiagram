@@ -1,0 +1,36 @@
+{
+  "title": "Bestellannahmeprozess und Zustellungsbescheinigung",
+  "subtext": "Entscheidungsgrundlagen für die Ressourcenallokation und Qualitätsüberprüfung",
+  "steps": [
+    {
+      "label": "Bestellannahmeprozess",
+      "description": "Datenqualitätsüberprüfung für Bestellannahmeprozess",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "label": "Lagerkommissionierung",
+      "description": "Einführungsdokumentation für Lagerkommissionierung",
+      "icon": "tabler:clipboard-list"
+    },
+    {
+      "label": "Warenzusammenstellung",
+      "description": "Kundenkommunikationsplan für Warenzusammenstellung",
+      "icon": "tabler:package"
+    },
+    {
+      "label": "Paketgewichtsüberprüfung",
+      "description": "Geschäftsprozessanalyse für Paketgewichtsüberprüfung",
+      "icon": "tabler:box"
+    },
+    {
+      "label": "Versanddokumentation",
+      "description": "Produktivsystemüberwachung für Versanddokumentation",
+      "icon": "tabler:truck-delivery"
+    },
+    {
+      "label": "Zustellungsbescheinigung",
+      "description": "Anforderungsdokumentation für Zustellungsbescheinigung",
+      "icon": "tabler:circle-check"
+    }
+  ]
+}

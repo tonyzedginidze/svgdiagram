@@ -1,0 +1,18 @@
+{
+  "title": "Cash reserve is running dry",
+  "subtext": "Month-end cash balance since January, against the covenant minimum",
+  "valueLabel": "Cash balance",
+  "prefix": "$",
+  "suffix": "M",
+  "timeUnit": "months",
+  "minimum": 2,
+  "minimumLabel": "Covenant minimum",
+  "observations": [
+    { "label": "Jan", "value": 9.4 },
+    { "label": "Feb", "value": 8.6 },
+    { "label": "Mar", "value": 8.1 },
+    { "label": "Apr", "value": 7.0 },
+    { "label": "May", "value": 6.2 },
+    { "label": "Jun", "value": 5.1 }
+  ]
+}

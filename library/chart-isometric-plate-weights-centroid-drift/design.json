@@ -1,0 +1,17 @@
+{
+  "id": "chart-isometric-plate-weights-centroid-drift",
+  "title": "Chart · projected square plate on a two-axis grid · solid discs at supplied positions, area to scale · derived weighted centre on a pole over the pin the plate balances on · optional drift from an earlier centre",
+  "description": "A square slab with real thickness, seen from the front and above, carries a light grid for two named axes, its x axis written along the slab's front edge and its y axis beside its left edge. Three to eight named weights stand on it as solid discs at their supplied positions, each disc's area to scale with its amount and labelled with its name and amount. The derived weighted centre is a ring on the plate with a pole rising to a bold marker, on the same vertical as the pin beneath the plate it balances on; an optional earlier centre shows as a dashed ring with an arrow to today's.",
+  "usageNote": "Use to show where a mix's centre of gravity sits on two dimensions and how it moved: revenue across price tier and customer type, headcount across regions placed by direction, a customer base across company size and industry, a portfolio across maturity and margin. Positions are supplied on a 0 to 100 scale per axis. Not for time series, negative amounts, more than eight weights, or weights so close that their discs cannot stand apart.",
+  "categories": [
+    "chart",
+    "matrix"
+  ],
+  "sourceFile": "chart-isometric-plate-weights-centroid-drift.jsx",
+  "publication": {
+    "runId": "20261210T202707811Z-93ea0a9eb784",
+    "reviewId": "20261210T202955527Z-34c4c842fe88",
+    "draftSha256": "66102359d92a42a549a509462ece0e35663f2e8c45994cd3c86e5e8cd3812277",
+    "fontId": "inter"
+  }
+}

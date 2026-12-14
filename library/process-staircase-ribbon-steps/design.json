@@ -1,0 +1,16 @@
+{
+  "id": "process-staircase-ribbon-steps",
+  "title": "Process · ascending rounded staircase ribbon · numbered bends · curved turn arrows",
+  "description": "Three to six stacked horizontal ribbon bars linked by alternating semicircular switchback bends with shaded inner fold pockets, bold step numbers, curved directional turn arrows, and concise stage titles and descriptions.",
+  "usageNote": "Use for an ascending three-to-six step progression, maturity climb, rollout roadmap, or phased workflow where each stage builds on the previous one. Not for branching flows, parallel tracks, or quantitative charts.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-staircase-ribbon-steps.jsx",
+  "publication": {
+    "runId": "20261129T194717466Z-5caf50d83fc1",
+    "reviewId": "20261129T200353557Z-5fb1c5ad3a3e",
+    "draftSha256": "162a7324420a26bb18ab40f711f68bac36be1fa51bed76c181ae38e5ab287334",
+    "fontId": "inter"
+  }
+}

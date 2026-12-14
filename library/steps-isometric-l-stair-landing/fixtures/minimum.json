@@ -1,0 +1,23 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "description": "1"
+    },
+    {
+      "title": "B",
+      "description": "2"
+    },
+    {
+      "title": "C",
+      "description": "3"
+    },
+    {
+      "title": "D",
+      "description": "4"
+    }
+  ],
+  "highlight": {
+    "title": "B"
+  }
+}

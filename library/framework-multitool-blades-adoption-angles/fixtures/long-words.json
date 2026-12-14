@@ -1,0 +1,33 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "tools": [
+    {
+      "label": "Arbeitsablaufplanung",
+      "adoptionPercent": 92
+    },
+    {
+      "label": "Verantwortungsübergabe",
+      "adoptionPercent": 61
+    },
+    {
+      "label": "Qualitätssicherung",
+      "adoptionPercent": 34
+    },
+    {
+      "label": "Softwarebereitstellung",
+      "adoptionPercent": 0
+    },
+    {
+      "label": "Abrechnungsüberprüfung",
+      "adoptionPercent": 47
+    },
+    {
+      "label": "Rückverfolgbarkeit",
+      "adoptionPercent": 18
+    },
+    {
+      "label": "Prozessoptimierung"
+    }
+  ]
+}

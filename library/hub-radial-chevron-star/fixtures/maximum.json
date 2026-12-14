@@ -1,0 +1,49 @@
+{
+  "title": "Illustrative regional service network plan for a fictional team delivery network",
+  "subtext": "The fictional weekly team records regional service network results across the region before updating the operating plan.",
+  "hub": {
+    "icon": "tabler:compass"
+  },
+  "satellites": [
+    {
+      "title": "Weekly access guidance",
+      "description": "Review operating rules with the team before updating the operating plan.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Weekly service records",
+      "description": "Improve staff coverage with the team before updating the operating plan.",
+      "icon": "tabler:clock-hour-4"
+    },
+    {
+      "title": "Weekly support roadmap",
+      "description": "Support customer feedback with the team before approving the next phase.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Monthly delivery audit",
+      "description": "Plan service priorities with team leads before approving the next phase.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Monthly training board",
+      "description": "Monitor service records with team leads before approving the next phase.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "District-wide security",
+      "description": "Assess readiness checks with team leads before approving the next phase.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Regional recovery plan",
+      "description": "Revise the current plan with team leads before approving the next phase.",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "title": "Internal planning plan",
+      "description": "Maintain the latest service feedback from all sites with the pilot team.",
+      "icon": "tabler:users-group"
+    }
+  ]
+}

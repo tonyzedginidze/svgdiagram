@@ -1,0 +1,38 @@
+{
+  "title": "Data platform maturity, 2025 to 2027 · Zürich",
+  "subtext": "Thirty-two months from hand-built reports to embedded intelligence · Łódź",
+  "valueLabel": "Maturity score · İzmir",
+  "durationUnit": "months",
+  "stages": [
+    {
+      "title": "Ad hoc reporting · Zürich",
+      "description": "Spreadsheets pulled by hand from five source systems · Zürich",
+      "duration": 3,
+      "value": 1.2
+    },
+    {
+      "title": "Central warehouse · Łódź",
+      "description": "Nightly loads into one warehouse with shared definitions · Łódź",
+      "duration": 5,
+      "value": 2.1
+    },
+    {
+      "title": "İzmir",
+      "description": "Every team builds its own views on certified datasets · İzmir",
+      "duration": 6,
+      "value": 2.9
+    },
+    {
+      "title": "Québec",
+      "description": "Owned datasets with contracts, quality checks and SLAs · Québec",
+      "duration": 8,
+      "value": 3.8
+    },
+    {
+      "title": "Malmö",
+      "description": "Forecasts and alerts built into everyday product workflows · Malmö",
+      "duration": 10,
+      "value": 4.6
+    }
+  ]
+}

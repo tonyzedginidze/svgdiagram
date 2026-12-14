@@ -1,0 +1,16 @@
+{
+  "id": "process-coiled-ribbon-posts",
+  "title": "Process · ribbon coiled round a horizontal rod · one helix turn per step · numbered front passes · step text on the rod between turns · optional duration spacing",
+  "description": "A horizontal cylinder seen slightly from above and from its left end, lit on top and shaded underneath, with one continuous ribbon coiled round it as a helix: each turn is one step in its own palette color, crossing the front of the rod nearly upright with the step number on its outer face, folding over the rod's top and bottom silhouettes and showing its darker inner face where it passes behind. Each step's title and description sit on the exposed rod after its turn. Turns are evenly spaced, or spaced exactly by supplied step durations.",
+  "usageNote": "Use for four to six sequential steps that build on one another along a single thread: implementation and rollout phases, onboarding programs, manufacturing or fulfilment stages, project delivery methods, sales or hiring processes. Supplied durations set the spacing between turns to scale. Not for branching or parallel flows, cycles that return to the start, more than six steps, or long paragraphs per step.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-coiled-ribbon-posts.jsx",
+  "publication": {
+    "runId": "20261205T170008865Z-614d4d50e661",
+    "reviewId": "20261205T173347933Z-f4139019da50",
+    "draftSha256": "4c0011dd3c1256c2fce86f5cd7053ee7dac2e0f5d560a2e17394e141fac2ad55",
+    "fontId": "inter"
+  }
+}

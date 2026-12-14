@@ -1,0 +1,12 @@
+{
+  "title": "Where the time goes in loan approval",
+  "subtext": "Average working days per application, Q3 2026",
+  "suffix": "days",
+  "stages": [
+    { "label": "Application", "duration": 0.5 },
+    { "label": "Document check", "duration": 1.5, "wait": 3 },
+    { "label": "Credit review", "duration": 2.5, "wait": 5 },
+    { "label": "Underwriting", "duration": 3, "wait": 8 },
+    { "label": "Offer issued", "duration": 0.5, "wait": 2 }
+  ]
+}

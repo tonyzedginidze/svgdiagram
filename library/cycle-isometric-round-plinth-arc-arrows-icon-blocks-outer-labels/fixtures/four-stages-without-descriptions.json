@@ -1,0 +1,21 @@
+{
+  "center": "Content publishing",
+  "stages": [
+    {
+      "title": "Research",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Draft",
+      "icon": "tabler:pencil"
+    },
+    {
+      "title": "Publish",
+      "icon": "tabler:send"
+    },
+    {
+      "title": "Learn",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

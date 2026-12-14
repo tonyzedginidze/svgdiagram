@@ -1,0 +1,34 @@
+{
+  "title": "How a $4.0M security budget spreads across the layers of defense à Liège",
+  "subtext": "Illustrative allocation, from the data at the core out to the perimeter à São Paulo",
+  "layers": [
+    {
+      "label": "Data protection à Zürich",
+      "value": 0.8,
+      "description": "Encryption, key management and data loss prevention à Kraków"
+    },
+    {
+      "label": "Application security à Łódź",
+      "value": 0.9,
+      "description": "Code scanning, secrets management and a web firewall à Tromsø"
+    },
+    {
+      "label": "Endpoint protection à İzmir",
+      "value": 0.6,
+      "description": "Málaga"
+    },
+    {
+      "label": "Network security à Québec",
+      "value": 1.1,
+      "description": "Besançon"
+    },
+    {
+      "label": "Perimeter defense à Liège",
+      "value": 0.6,
+      "description": "Email filtering, DDoS protection and edge firewalls à Göteborg"
+    }
+  ],
+  "prefix": "€",
+  "suffix": "millions",
+  "totalLabel": "Security budget à İzmir"
+}

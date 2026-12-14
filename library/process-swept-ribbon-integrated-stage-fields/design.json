@@ -1,0 +1,16 @@
+{
+  "id": "process-swept-ribbon-integrated-stage-fields",
+  "title": "Process · swept ribbon · integrated stage fields",
+  "description": "Three broad curved fields meet along swept seams in one rising ribbon. Each field owns a large ordinal, phase title and short activity; a single terminal tip closes the progression.",
+  "usageNote": "A campaign from research to release, a learning sequence from practice to application, or a service setup from discovery to delivery. The ribbon expresses supplied sequence only; rise and width do not encode improvement, duration or quantity.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-swept-ribbon-integrated-stage-fields.jsx",
+  "publication": {
+    "runId": "20261101T121455243Z-91850517e49c",
+    "reviewId": "20261101T121919081Z-5a9e6db6e15f",
+    "draftSha256": "cd7a85659fc7bf579072164a3b6afcbda055b84fb4532c3284f59efe8fa75878",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Cost and risk change hands at different freight terminals",
+  "subtext": "Illustrative six-leg equipment consignment with separate contractual parties for carriage payments and cargo risk",
+  "legs": [
+    {
+      "from": "Central Equipment Park",
+      "to": "Northern Freight Depot",
+      "kind": "road",
+      "payer": "Exporter Logistics Team",
+      "riskHolder": "Exporter Logistics Team"
+    },
+    {
+      "from": "Northern Freight Depot",
+      "to": "Central Freight Estate",
+      "kind": "rail",
+      "payer": "Exporter Logistics Team",
+      "riskHolder": "Transit Rail Contractor"
+    },
+    {
+      "from": "Central Freight Estate",
+      "to": "Coastal Export Station",
+      "kind": "road",
+      "payer": "Origin Freight Operator",
+      "riskHolder": "Transit Rail Contractor"
+    },
+    {
+      "from": "Coastal Export Station",
+      "to": "Southern Port Terminal",
+      "kind": "road",
+      "payer": "Origin Freight Operator",
+      "riskHolder": "Transit Rail Contractor"
+    },
+    {
+      "from": "Southern Port Terminal",
+      "to": "Transshipment Terminal",
+      "kind": "sea",
+      "payer": "Buyer Distribution Team",
+      "riskHolder": "Receiving Importer Team"
+    },
+    {
+      "from": "Transshipment Terminal",
+      "to": "Western Export Station",
+      "kind": "sea",
+      "payer": "Buyer Distribution Team",
+      "riskHolder": "Receiving Importer Team"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "tasks": [
+    {
+      "label": "A",
+      "duration": 1
+    },
+    {
+      "label": "B",
+      "duration": 2
+    },
+    {
+      "label": "C",
+      "duration": 3
+    }
+  ],
+  "unit": "B",
+  "slackLabel": "C"
+}

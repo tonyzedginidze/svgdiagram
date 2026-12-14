@@ -1,0 +1,18 @@
+{
+  "id": "hub-four-way-converging-arrows",
+  "title": "Hub & spoke · four-way converging arrows · folded icon ears · central hexagon",
+  "description": "Four pill-backed diagonal mitered banners with folded teardrop icon ears converge symmetrically across uniform seam channels onto a central hexagonal hub.",
+  "usageNote": "Showing four equal inputs, drivers, pillars, or perspectives that converge on one shared central goal, outcome, or core concept (such as four retention levers, four research streams, or four strategic pillars). Schematic equal weighting; not for sequential steps, quantitative shares, or variable counts.",
+  "categories": [
+    "hub-and-spoke",
+    "framework",
+    "process"
+  ],
+  "sourceFile": "hub-four-way-converging-arrows.jsx",
+  "publication": {
+    "runId": "20261129T195442770Z-0147da813264",
+    "reviewId": "20261129T200348043Z-05fa6c66af12",
+    "draftSha256": "8e2f4d9f77e3f5505a4d4f9628dfaad63fdb18bbb800b32e53cfbadbcf7ecd0e",
+    "fontId": "inter"
+  }
+}

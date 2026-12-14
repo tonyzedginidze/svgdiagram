@@ -1,0 +1,32 @@
+{
+  "title": "How the release team prepares a customer service to open across business regions",
+  "subtext": "The pilot exercise connects customer needs, service reliability and the work teams complete before opening a new region.",
+  "segments": [
+    {
+      "label": "Identity and access controls",
+      "value": 68
+    },
+    {
+      "label": "Storage and retention policy",
+      "value": 8
+    },
+    {
+      "label": "Service and recovery testing",
+      "value": 8
+    },
+    {
+      "label": "Monitoring and error budgets",
+      "value": 6
+    },
+    {
+      "label": "Customer onboarding practice",
+      "value": 6
+    },
+    {
+      "label": "Release approval and signoff",
+      "value": 4
+    }
+  ],
+  "prefix": "CA$",
+  "suffix": "per campaign"
+}

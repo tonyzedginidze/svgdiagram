@@ -1,0 +1,12 @@
+{
+  "title": "Customer onboarding journey",
+  "subtext": "Six steps from signing the contract to the first renewal",
+  "steps": [
+    { "title": "Kickoff call", "description": "Agree goals, owners and a go-live date with the customer's project lead" },
+    { "title": "Account setup", "description": "Create the workspace, connect single sign-on and invite the first admins" },
+    { "title": "Data import", "description": "Move contacts and open deals from the old CRM and check the totals" },
+    { "title": "Team training", "description": "Run two live sessions for sales reps and share recorded how-to guides" },
+    { "title": "Go live", "description": "Switch the team over and review the first week of usage together" },
+    { "title": "Renewal review", "description": "Show adoption against the kickoff goals and plan the next year" }
+  ]
+}

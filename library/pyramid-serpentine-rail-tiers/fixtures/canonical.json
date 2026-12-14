@@ -1,0 +1,31 @@
+{
+  "title": "Engineering maturity climb",
+  "subtext": "Six ascending foundations leading to continuous delivery",
+  "goal": "Continuous delivery",
+  "levels": [
+    {
+      "title": "Version control",
+      "description": "Trunk-based branching with peer code reviews"
+    },
+    {
+      "title": "Automated tests",
+      "description": "Fast unit and integration suites gate every merge"
+    },
+    {
+      "title": "Build pipelines",
+      "description": "Reproducible artifacts built on every commit"
+    },
+    {
+      "title": "Staging parity",
+      "description": "Ephemeral environments mirror production config"
+    },
+    {
+      "title": "Observability",
+      "description": "Traces and error budgets guard live releases"
+    },
+    {
+      "title": "Canary rollouts",
+      "description": "Progressive traffic shifts with instant rollback"
+    }
+  ]
+}

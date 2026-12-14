@@ -1,0 +1,26 @@
+{
+  "title": "Änderung der Bearbeitungszeit pro Abteilung",
+  "suffix": "h",
+  "bars": [
+    {
+      "label": "Datenschutzbeauftragte",
+      "value": 14
+    },
+    {
+      "label": "Rechnungsprüfungsstelle",
+      "value": 9.5
+    },
+    {
+      "label": "Kundenbetreuungsstelle",
+      "value": -3
+    },
+    {
+      "label": "IT/Infrastruktur-Betrieb",
+      "value": 6.25
+    },
+    {
+      "label": "Telekommunikationsrecht",
+      "value": 11
+    }
+  ]
+}

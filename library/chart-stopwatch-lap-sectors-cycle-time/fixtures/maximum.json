@@ -1,0 +1,45 @@
+{
+  "title": "Time taken by the workstreams in the quarterly software release calendar",
+  "subtext": "The stopwatch shows elapsed working days in sequence and highlights how individual deliveries compare with their target.",
+  "durationUnit": "working days",
+  "maximum": 136,
+  "target": 18,
+  "targetLabel": "Enterprise target sprint",
+  "belowLabel": "Enterprise within target",
+  "aboveLabel": "Local over target report",
+  "totalLabel": "Local elapsed in quarter",
+  "stages": [
+    {
+      "label": "Quarterly search filters",
+      "duration": 10
+    },
+    {
+      "label": "Local saved carts review",
+      "duration": 12
+    },
+    {
+      "label": "Global checkout redesign",
+      "duration": 14
+    },
+    {
+      "label": "Quarterly loyalty points",
+      "duration": 16
+    },
+    {
+      "label": "Gift cards consolidation",
+      "duration": 18
+    },
+    {
+      "label": "Independent store pickup",
+      "duration": 20
+    },
+    {
+      "label": "Customer refund workflow",
+      "duration": 22
+    },
+    {
+      "label": "Store inventory controls",
+      "duration": 24
+    }
+  ]
+}

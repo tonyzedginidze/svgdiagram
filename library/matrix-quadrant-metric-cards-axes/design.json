@@ -1,0 +1,17 @@
+{
+  "id": "matrix-quadrant-metric-cards-axes",
+  "title": "Quadrant matrix · left-rail metric panels · mini-locator glyphs · crosshair axes",
+  "description": "A 2×2 named-axis quadrant matrix with a central crosshair compass and directional X/Y axes (supporting reversed X for classic growth-share layouts). Each quadrant is a left-accented panel with a tinted header band, numbered badge, 2×2 position mini-locator, derived axis-coordinate subtitle, circular icon badge, summary description, and a row of accent-topped metric cells.",
+  "usageNote": "Suits four-quadrant strategic portfolios and classification frameworks where each quadrant is characterized by 2–3 shared attributes and a concise playbook: BCG growth-share matrices (with xReversed true), impact-effort prioritization, risk-urgency triage, and customer segmentation matrices. Axes are named ordinal dimensions; xReversed reverses the horizontal axis without altering quadrant semantics. Not for numeric scatter plots or multi-series charts.",
+  "categories": [
+    "matrix",
+    "framework"
+  ],
+  "sourceFile": "matrix-quadrant-metric-cards-axes.jsx",
+  "publication": {
+    "runId": "20261129T195411599Z-87788f6a2317",
+    "reviewId": "20261129T200350861Z-9402cf72a6a9",
+    "draftSha256": "1fc2179c774e69cf63936e61121c7825e3326caa618a2ae336e99e80f210c755",
+    "fontId": "inter"
+  }
+}

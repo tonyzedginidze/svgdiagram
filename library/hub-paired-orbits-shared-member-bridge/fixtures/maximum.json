@@ -1,0 +1,46 @@
+{
+  "title": "Illustrative example of our activities and relationship supporting key decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "groups": [
+    {
+      "id": "record-00000000001",
+      "name": "Customer advisory groups",
+      "description": "Gather feedback from service customers"
+    },
+    {
+      "id": "record-00000000002",
+      "name": "Service delivery experts",
+      "description": "Build and operate the proposed service"
+    }
+  ],
+  "subject": {
+    "title": "Shared service design team",
+    "description": "Gather evidence to guide the next discussion"
+  },
+  "nodes": [
+    {
+      "group": "record-00000000001",
+      "title": "Research participation"
+    },
+    {
+      "group": "record-00000000001",
+      "title": "Operational scheduling"
+    },
+    {
+      "group": "record-00000000001",
+      "title": "Customer communication"
+    },
+    {
+      "group": "record-00000000002",
+      "title": "Programme coordination"
+    },
+    {
+      "group": "record-00000000002",
+      "title": "Independent assessment"
+    },
+    {
+      "group": "record-00000000002",
+      "title": "Service implementation"
+    }
+  ]
+}

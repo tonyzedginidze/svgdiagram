@@ -1,0 +1,17 @@
+{
+  "id": "framework-inset-center-four-perspective-fields",
+  "title": "Framework · inset center · four perspective fields",
+  "description": "Four contiguous trapezoidal perspective fields form one shared frame around an inset question; each perspective retains its own text.",
+  "usageNote": "Product review, venue choice and service policy. Four supplied perspectives, without scores, overlap membership or implied consensus.",
+  "categories": [
+    "framework",
+    "process"
+  ],
+  "sourceFile": "framework-inset-center-four-perspective-fields.jsx",
+  "publication": {
+    "runId": "20261015T201840819Z-7326ab5d1557",
+    "reviewId": "20261015T213853020Z-9b7e52a1ce32",
+    "draftSha256": "cbf878075197ada2af1d12fbe49bcd0e9de0e37d8051d2ac68f9596e1cc8c020",
+    "fontId": "inter"
+  }
+}

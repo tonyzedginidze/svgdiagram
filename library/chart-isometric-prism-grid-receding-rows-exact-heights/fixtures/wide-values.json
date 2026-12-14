@@ -1,0 +1,79 @@
+{
+  "title": "Illustrative values with full decimal precision",
+  "subtext": "Fictional reporting averages; each supplied value retains its own precision",
+  "prefix": "USD",
+  "suffix": "million USDs",
+  "rows": [
+    "Platform",
+    "Data",
+    "Web app"
+  ],
+  "columns": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 15.802468993580247
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 17.40740725074074
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 18.76543192987654
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "value": 20.617283765061728
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 10.617283855061729
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 11.97530853419753
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "value": 12.83950605728395
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "value": 14.938271470493827
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "value": 6.666666606666666
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "value": 6.29629623962963
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "value": 7.777777707777778
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "value": 8.888888808888888
+    }
+  ]
+}

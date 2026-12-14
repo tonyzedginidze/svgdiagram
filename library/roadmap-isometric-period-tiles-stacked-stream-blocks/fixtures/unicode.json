@@ -1,0 +1,73 @@
+{
+  "title": "Łódź 1",
+  "subtext": "İzmir 2",
+  "periods": [
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026"
+  ],
+  "groups": [
+    {
+      "name": "Málaga 3"
+    },
+    {
+      "name": "São Paulo 4"
+    },
+    {
+      "name": "Bogotá 5"
+    }
+  ],
+  "initiatives": [
+    {
+      "title": "Zürich 6",
+      "group": "Málaga 3",
+      "period": "Q1 2026"
+    },
+    {
+      "title": "Łódź 7",
+      "group": "São Paulo 4",
+      "period": "Q1 2026"
+    },
+    {
+      "title": "İzmir 8",
+      "group": "Bogotá 5",
+      "period": "Q1 2026"
+    },
+    {
+      "title": "Málaga 9",
+      "group": "Málaga 3",
+      "period": "Q2 2026"
+    },
+    {
+      "title": "São Paulo 10",
+      "group": "Málaga 3",
+      "period": "Q2 2026"
+    },
+    {
+      "title": "Bogotá 11",
+      "group": "São Paulo 4",
+      "period": "Q2 2026"
+    },
+    {
+      "title": "Zürich 12",
+      "group": "Bogotá 5",
+      "period": "Q2 2026"
+    },
+    {
+      "title": "Łódź 13",
+      "group": "São Paulo 4",
+      "period": "Q3 2026"
+    },
+    {
+      "title": "İzmir 14",
+      "group": "Bogotá 5",
+      "period": "Q3 2026"
+    },
+    {
+      "title": "Málaga 15",
+      "group": "Málaga 3",
+      "period": "Q4 2026"
+    }
+  ]
+}

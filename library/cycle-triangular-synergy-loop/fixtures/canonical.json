@@ -1,0 +1,21 @@
+{
+  "title": "Three interlocking forces of product velocity",
+  "subtext": "Illustrative synergy triad · each pillar reinforces the next",
+  "stages": [
+    {
+      "icon": "tabler:bulb",
+      "title": "Customer Insight",
+      "description": "Continuous discovery interviews and usage signals surface the highest-leverage problems to solve next."
+    },
+    {
+      "icon": "tabler:settings",
+      "title": "Focused Execution",
+      "description": "Small cross-functional teams ship weekly increments with clear telemetry and tight feedback loops."
+    },
+    {
+      "icon": "tabler:users",
+      "title": "Shared Ownership",
+      "description": "Aligned incentives and open post-launch reviews turn every release into durable team learning."
+    }
+  ]
+}

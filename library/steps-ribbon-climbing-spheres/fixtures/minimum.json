@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:eye"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:tags"
+    },
+    {
+      "label": "E",
+      "description": "F",
+      "icon": "tabler:adjustments-horizontal"
+    }
+  ]
+}

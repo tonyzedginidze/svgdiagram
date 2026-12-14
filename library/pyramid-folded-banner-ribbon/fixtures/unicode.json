@@ -1,0 +1,30 @@
+{
+  "title": "Déploiement coordonné à Liège",
+  "subtext": "Exemple suivi par les équipes de Bogotá, Zürich et İzmir",
+  "levels": [
+    {
+      "title": "Données vérifiées",
+      "description": "Conservez les données à jour avant chaque clôture."
+    },
+    {
+      "title": "Services intégrés",
+      "description": "Réutilisez l'identité et la facturation sécurisées."
+    },
+    {
+      "title": "Accès documenté",
+      "description": "Partagez les accès avec les équipes à Liège."
+    },
+    {
+      "title": "Fonctions testées",
+      "description": "Faites tester le produit par l'équipe à Malmö."
+    },
+    {
+      "title": "Parcours éprouvés",
+      "description": "Mesurez les délais réels sur le marché à Bogotá."
+    },
+    {
+      "title": "Qualité confirmée",
+      "description": "Vérifiez la satisfaction d'un client à Zürich."
+    }
+  ]
+}

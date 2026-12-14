@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-folded-banner-ribbon",
+  "title": "Pyramid · folded paper ribbon · shaded diagonal back-folds · numbered front bands · angled description banners",
+  "description": "A continuous folded paper ribbon zigzagging upward from a broad base to a sharp triangular apex cap. Three to six colored front trapezoid bands conform to one pyramid slope with bold two-digit tier numbers centered on each band, linked behind the gaps by darker shaded diagonal back-fold strips. Right-aligned headings step inward along the left slope while sleek angled-left description banners extend to a shared right edge.",
+  "usageNote": "Use for three to six ordered levels that build from a broad foundation to a focused apex, read bottom to top: a capability maturity model, a strategy hierarchy from mission to priorities, a customer loyalty ladder, or a skills progression. Supply the base first. Band widths and folds are schematic, never quantities or proportions. Not for numeric data, cycles, branching hierarchies, or more than six levels.",
+  "categories": [
+    "pyramid",
+    "process"
+  ],
+  "sourceFile": "pyramid-folded-banner-ribbon.jsx",
+  "publication": {
+    "runId": "20261128T210439549Z-7edff51ebc07",
+    "reviewId": "20261128T212222410Z-764ae77fff44",
+    "draftSha256": "daaa591a952773a07a0c8f9b4acb55874a3b3fdc2966adf05bc8d2b6b304cdad",
+    "fontId": "inter"
+  }
+}

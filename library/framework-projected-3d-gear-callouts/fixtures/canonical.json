@@ -1,0 +1,36 @@
+{
+  "title": "Revenue operations engine (illustrative)",
+  "subtext": "Six interlocked operational levers driving predictable pipeline and retention",
+  "parts": [
+    {
+      "title": "CRM Architecture",
+      "description": "Unified account hierarchy and clean attribution across every funnel stage.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Deal Velocity",
+      "description": "Automated approval routing and SLA timers eliminate quoting bottlenecks.",
+      "icon": "tabler:clock"
+    },
+    {
+      "title": "Process Automation",
+      "description": "Self-healing billing, provisioning, and renewal handoffs reduce manual rework.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Forecast Accuracy",
+      "description": "Weighted stage conversion models align weekly commits with board targets.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Territory Design",
+      "description": "Balanced quota capacity and account scoring focus reps on high-fit segments.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Demand Capture",
+      "description": "Intent signals and lifecycle campaigns route qualified leads in minutes.",
+      "icon": "tabler:speakerphone"
+    }
+  ]
+}

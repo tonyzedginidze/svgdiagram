@@ -1,0 +1,27 @@
+{
+  "title": "Salle de réunion modulable à Łódź",
+  "subtext": "Exemple fictif · les mêmes murs entourent les deux dispositions",
+  "width": 9.8,
+  "depth": 7,
+  "partitionX": 4.4,
+  "beforeLabel": "Réunion à Zürich",
+  "afterLabel": "Séminaire à İzmir",
+  "tables": [
+    {
+      "layout": "before",
+      "x": 1.1,
+      "y": 3.4,
+      "width": 2.6,
+      "depth": 1.1,
+      "seats": 8
+    },
+    {
+      "layout": "after",
+      "x": 2.3,
+      "y": 3.25,
+      "width": 5.2,
+      "depth": 1.4,
+      "seats": 12
+    }
+  ]
+}

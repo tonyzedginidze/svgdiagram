@@ -1,0 +1,41 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "sourceLabel": "Zürich+Malmö",
+  "total": 10000,
+  "upLabel": "Łódź",
+  "downLabel": "İzmir",
+  "remainingLabel": "Łódź+Tromsø",
+  "streams": [
+    {
+      "label": "Zürich",
+      "value": 2200,
+      "direction": "down"
+    },
+    {
+      "label": "Łódź",
+      "value": 1800,
+      "direction": "up"
+    },
+    {
+      "label": "İzmir",
+      "value": 1300,
+      "direction": "down"
+    },
+    {
+      "label": "Malmö",
+      "value": 1500,
+      "direction": "up"
+    },
+    {
+      "label": "Genève",
+      "value": 700,
+      "direction": "down"
+    },
+    {
+      "label": "Tromsø",
+      "value": 600,
+      "direction": "up"
+    }
+  ]
+}

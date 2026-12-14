@@ -1,0 +1,9 @@
+{
+  "title": "Variation du stock d’étiquettes à Zürich",
+  "subtext": "Exemple fictif · le diamètre intérieur reste identique après déroulement",
+  "unit": "centimètre",
+  "coreRadius": 4,
+  "thickness": 0.01,
+  "before": 12.6,
+  "after": 7.9
+}

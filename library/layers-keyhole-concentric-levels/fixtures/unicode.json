@@ -1,0 +1,31 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "hub": {
+    "label": "Zürich",
+    "description": "Review work in Zürich.",
+    "icon": "tabler:database"
+  },
+  "rings": [
+    {
+      "label": "Łódź",
+      "description": "Review work in Łódź."
+    },
+    {
+      "label": "İzmir",
+      "description": "Review work in İzmir."
+    },
+    {
+      "label": "Malmö",
+      "description": "Review work in Malmö."
+    },
+    {
+      "label": "Genève",
+      "description": "Review work in Genève."
+    },
+    {
+      "label": "Tromsø",
+      "description": "Review work in Tromsø."
+    }
+  ]
+}

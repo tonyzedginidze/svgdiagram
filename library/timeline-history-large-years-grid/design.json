@@ -1,0 +1,16 @@
+{
+  "id": "timeline-history-large-years-grid",
+  "title": "Timeline · history grid · large year numerals · line with markers under the years · text entries",
+  "description": "A dated history in balanced rows of two to four entries, with large year labels above connected markers and measured titles and descriptions below.",
+  "usageNote": "Use for three to eight dated moments in a history where the years matter most, such as a company's founding story, the history of a technology, a brand's heritage, or an organization's anniversaries. Not for undated steps, plans without years, comparisons, hierarchies, or cycles that repeat.",
+  "categories": [
+    "timeline"
+  ],
+  "sourceFile": "timeline-history-large-years-grid.jsx",
+  "publication": {
+    "runId": "20261005T155300625Z-481823739e63",
+    "reviewId": "20261005T184554786Z-280a848197b9",
+    "draftSha256": "74c1a615e7c8a9347c3e86a36970d261022d73793210fb5a9164c28103a14843",
+    "fontId": "inter"
+  }
+}

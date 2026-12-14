@@ -1,0 +1,24 @@
+{
+  "title": "Version 3 leaves a shorter migration window",
+  "subtext": "Illustrative software support plan · end dates are exclusive",
+  "versions": [
+    {
+      "label": "Version 1",
+      "releaseDate": "2025-09-01",
+      "fullSupportEnd": "2026-03-01",
+      "supportEnd": "2026-09-01"
+    },
+    {
+      "label": "Version 2",
+      "releaseDate": "2026-03-01",
+      "fullSupportEnd": "2026-11-01",
+      "supportEnd": "2027-03-01"
+    },
+    {
+      "label": "Version 3",
+      "releaseDate": "2026-12-01",
+      "fullSupportEnd": "2027-07-01",
+      "supportEnd": "2028-01-01"
+    }
+  ]
+}

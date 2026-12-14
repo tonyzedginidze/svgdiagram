@@ -1,0 +1,73 @@
+{
+  "title": "Q1 release train requirements before presenting the result to the steering group",
+  "subtext": "Planned launches and where each one stands / Łódź",
+  "dateLabel": "Regional planned",
+  "itemLabel": "Regional release",
+  "ownerLabel": "Team / Malmö",
+  "statusLabel": "Scheduled status",
+  "asOf": "09:40",
+  "entries": [
+    {
+      "date": "10 March",
+      "name": "Local billing v3",
+      "owner": "PAYOPS",
+      "status": "departed"
+    },
+    {
+      "date": "11 March",
+      "name": "Local mobile 5.2",
+      "owner": "MOBILE",
+      "status": "boarding"
+    },
+    {
+      "date": "12 March",
+      "name": "SSO for teams Q1",
+      "owner": "ACCTQA",
+      "status": "onTime"
+    },
+    {
+      "date": "13 March",
+      "name": "Usage reports Q1",
+      "owner": "DATAUX",
+      "status": "delayed",
+      "delay": "14 hours"
+    },
+    {
+      "date": "14 March",
+      "name": "International eU",
+      "owner": "INFRA1",
+      "status": "onTime"
+    },
+    {
+      "date": "15 March",
+      "name": "Scheduled legacy",
+      "owner": "CORE01",
+      "status": "cancelled"
+    },
+    {
+      "date": "16 March",
+      "name": "Scheduled search",
+      "owner": "FINDQA",
+      "status": "delayed",
+      "delay": "14 hours"
+    },
+    {
+      "date": "17 March",
+      "name": "Billing v3 guide",
+      "owner": "CLOUD2",
+      "status": "departed"
+    },
+    {
+      "date": "18 March",
+      "name": "Mobile 5.2 guide",
+      "owner": "BILLQA",
+      "status": "boarding"
+    },
+    {
+      "date": "19 March",
+      "name": "SSO requirements",
+      "owner": "TEST01",
+      "status": "onTime"
+    }
+  ]
+}

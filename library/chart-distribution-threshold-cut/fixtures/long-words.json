@@ -1,0 +1,20 @@
+{
+  "title": "Werkstückmaßabweichungen an der Eingriffsgrenze",
+  "subtext": "Illustrative Oberflächenprofilvermessung with each bin counted as measured",
+  "label": "Werkstückmaßabweichung",
+  "unit": "Mikrometern",
+  "start": -18,
+  "binWidth": 4,
+  "threshold": 2,
+  "counts": [
+    0,
+    1,
+    2,
+    11,
+    19,
+    8,
+    2,
+    1,
+    0
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "How many returned orders can the team address?",
+  "subtext": "Illustrative warehouse review · addressable cases have an assigned process change",
+  "causes": [
+    {
+      "label": "Pick mismatch",
+      "count": 46,
+      "addressableCount": 40
+    },
+    {
+      "label": "Package damage",
+      "count": 33,
+      "addressableCount": 18
+    },
+    {
+      "label": "Wrong dimensions",
+      "count": 26,
+      "addressableCount": 12
+    },
+    {
+      "label": "Late dispatch",
+      "count": 19,
+      "addressableCount": 15
+    },
+    {
+      "label": "Buyer change",
+      "count": 14,
+      "addressableCount": 0
+    }
+  ]
+}

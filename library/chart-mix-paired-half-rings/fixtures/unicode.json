@@ -1,0 +1,29 @@
+{
+  "title": "Composition des commandes à Zürich et Łódź",
+  "subtext": "Exemple hypothétique sur une même base · volumes contractuels exprimés en zł",
+  "countLabel": "Dossiers d’origine",
+  "valueLabel": "Valeur d’origine",
+  "unit": "zł prévus",
+  "segments": [
+    {
+      "label": "Dépôt de Zürich",
+      "count": 31,
+      "value": 45.25
+    },
+    {
+      "label": "Équipe de Łódź",
+      "count": 18,
+      "value": 32.4
+    },
+    {
+      "label": "Réserve d’İzmir",
+      "count": 24,
+      "value": 16.8
+    },
+    {
+      "label": "Relais Skövde",
+      "count": 7,
+      "value": 4.55
+    }
+  ]
+}

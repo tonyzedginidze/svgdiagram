@@ -1,0 +1,26 @@
+{
+  "title": "The heavier load sits closer to the right support",
+  "subtext": "Illustrative static model · supplied applied forces only",
+  "platformLength": 600,
+  "leftSupport": 80,
+  "rightSupport": 490,
+  "positionUnit": "cm",
+  "unit": "kN",
+  "appliedLoads": [
+    {
+      "label": "Tool cabinet",
+      "loadPosition": 132,
+      "loadAmount": 14
+    },
+    {
+      "label": "Motor crate",
+      "loadPosition": 362,
+      "loadAmount": 22
+    },
+    {
+      "label": "Fixture pack",
+      "loadPosition": 464,
+      "loadAmount": 9
+    }
+  ]
+}

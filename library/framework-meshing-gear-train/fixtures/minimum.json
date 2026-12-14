@@ -1,0 +1,23 @@
+{
+  "hub": {
+    "title": "C",
+    "icon": "tabler:heart-handshake"
+  },
+  "satellites": [
+    {
+      "title": "F",
+      "description": "F",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "R",
+      "description": "R",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "P",
+      "description": "P",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

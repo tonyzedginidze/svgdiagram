@@ -1,0 +1,15 @@
+{
+  "title": "Retail turnaround: the cash J-curve",
+  "subtext": "Operating cash flow by fiscal year; FY2026 is the plan",
+  "valueLabel": "Operating cash flow",
+  "prefix": "$",
+  "suffix": "M",
+  "milestones": [
+    { "date": "FY2021", "title": "Steady core", "description": "Forty stores profitable, but sales flat for three years", "value": 12.4 },
+    { "date": "FY2022", "title": "Store refits", "description": "Refit 18 stores and move stock to one regional hub", "value": 4.1 },
+    { "date": "FY2023", "title": "Restructuring", "description": "Close 9 loss-making stores and pay the lease exits", "value": -7.6 },
+    { "date": "FY2024", "title": "New format", "description": "Smaller click-and-collect stores open in 6 cities", "value": -2.3 },
+    { "date": "FY2025", "title": "Online scale-up", "description": "Online reaches 30% of sales; the hub cuts delivery cost", "value": 9.8 },
+    { "date": "FY2026", "title": "Planned plateau", "description": "Plan: steady cash funds the next round of openings", "value": 18.5 }
+  ]
+}

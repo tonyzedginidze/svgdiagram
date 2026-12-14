@@ -1,0 +1,16 @@
+{
+  "id": "heatmap-isometric-skyline",
+  "title": "Heatmap · isometric block of prisms · exact heights shaded by value · value on every roof · names along the plinth edges",
+  "description": "Two to six rows by two to seven columns of equal-footprint projected square prisms standing close together on one shared plinth: every crossing's height is exactly proportional to its value from a common zero and its shade deepens with the value in one hue, each exact value sits upright on its prism's roof, row and column names stand along the plinth's two front edges, and a scale bar keys the shades.",
+  "usageNote": "Use to show where one nonnegative measure peaks and dips across two short ordered lists, when the ridge and the valley matter more than reading every number, such as support tickets by weekday and time of day, store visits by day and hour, energy use by month and daypart or defects by line and shift. Needs a value for every crossing. Not for negative values, missing crossings, more than six rows or seven columns, or grids where a tall front prism would hide most of what stands behind it; use the flat heatmap for larger or sparse grids.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "heatmap-isometric-skyline.jsx",
+  "publication": {
+    "runId": "20261114T192244949Z-c7426d6616ca",
+    "reviewId": "20261114T193457045Z-1d0b032da2cf",
+    "draftSha256": "ca33c1375ee4057c1ae4c6e1ab9afb61c3cfedad8b82cbb470e0c01aad923468",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "description": "x"
+    },
+    {
+      "title": "B",
+      "description": "x"
+    }
+  ],
+  "outputs": [
+    {
+      "title": "C",
+      "description": "x"
+    },
+    {
+      "title": "D",
+      "description": "x"
+    }
+  ]
+}

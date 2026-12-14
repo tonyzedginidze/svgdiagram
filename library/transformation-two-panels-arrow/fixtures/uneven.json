@@ -1,0 +1,21 @@
+{
+  "title": "Proposed help centre migration",
+  "subtext": "Illustrative design proposal; effects on support demand have not been measured",
+  "before": {
+    "title": "Current help centre",
+    "icon": "tabler:book",
+    "points": [
+      "Articles live in one searchable collection"
+    ]
+  },
+  "after": {
+    "title": "Proposed help centre",
+    "icon": "tabler:books",
+    "points": [
+      "Keep existing article addresses",
+      "Group related articles by subject",
+      "Show searches without a matching article",
+      "Authors still review changes before publication"
+    ]
+  }
+}

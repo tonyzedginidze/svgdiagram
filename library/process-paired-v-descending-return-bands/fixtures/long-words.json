@@ -1,0 +1,32 @@
+{
+  "title": "Informationssicherheitsmanagement",
+  "subtext": "Informationssicherheitsmanagement",
+  "beforeLabel": "Qualitätsverbesserung",
+  "afterLabel": "Qualitätsverbesserung",
+  "rows": [
+    {
+      "label": "Qualitätsverbesserung",
+      "before": "Informationssicherheitsmanagement",
+      "after": "Informationssicherheitsmanagement"
+    },
+    {
+      "label": "Veränderungsmanagement",
+      "before": "Verantwortungsübertragung",
+      "after": "Verantwortungsübertragung"
+    },
+    {
+      "label": "Kundenrückgewinnung",
+      "before": "Qualitätsverbesserung",
+      "after": "Qualitätsverbesserung"
+    },
+    {
+      "label": "Wissensmanagement",
+      "before": "Veränderungsmanagement",
+      "after": "Veränderungsmanagement"
+    }
+  ],
+  "subject": {
+    "title": "Verantwortungsübertragung",
+    "description": "Informationssicherheitsmanagement"
+  }
+}

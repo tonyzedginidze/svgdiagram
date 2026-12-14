@@ -1,0 +1,45 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "stages": [
+    {
+      "label": "Kontenabstimmung",
+      "title": "Kundenbestandsverwaltung",
+      "description": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+      "value": 0.6,
+      "rootValue": 2.5
+    },
+    {
+      "label": "Vorhersagemodell",
+      "title": "Deckungsbeitragsrechnung",
+      "description": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+      "value": 2.4,
+      "rootValue": 5.5
+    },
+    {
+      "label": "Vertriebsgebiet",
+      "title": "Längsschnittuntersuchung",
+      "description": "Anforderungsspezifikationsprüfung/Informationssicherheitsmanagement",
+      "value": 6.8,
+      "rootValue": 9
+    },
+    {
+      "label": "Laufzeitprüfung",
+      "title": "Nutzungsdatenauswertung",
+      "description": "Unternehmensanwendungsintegration/Projektfortschrittsüberprüfung",
+      "value": 12.5,
+      "rootValue": 12
+    },
+    {
+      "label": "Standortplanung",
+      "title": "Jahresabschlussprüfung",
+      "description": "Informationssicherheitsmanagement/Zugangsberechtigungsverwaltung",
+      "value": 19,
+      "rootValue": 14
+    }
+  ],
+  "valueLabel": "Projektfortschrittsüberprüfung",
+  "rootLabel": "Projektfortschrittsüberprüfung",
+  "prefix": "$",
+  "suffix": "M"
+}

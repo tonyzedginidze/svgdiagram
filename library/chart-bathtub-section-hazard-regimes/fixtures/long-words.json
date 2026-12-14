@@ -1,0 +1,73 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "periods": [
+    {
+      "label": "Sollwert",
+      "value": 42
+    },
+    {
+      "label": "Abstand",
+      "value": 21
+    },
+    {
+      "label": "Stütze",
+      "value": 11
+    },
+    {
+      "label": "markt",
+      "value": 7
+    },
+    {
+      "label": "Zeit",
+      "value": 6
+    },
+    {
+      "label": "Kurs",
+      "value": 6
+    },
+    {
+      "label": "Ziel",
+      "value": 5
+    },
+    {
+      "label": "Prüf",
+      "value": 6
+    },
+    {
+      "label": "Bau",
+      "value": 8
+    },
+    {
+      "label": "Tag",
+      "value": 13
+    },
+    {
+      "label": "Maß",
+      "value": 22
+    },
+    {
+      "label": "Öl",
+      "value": 36
+    }
+  ],
+  "phases": [
+    {
+      "label": "Kundenbestandsverwaltung",
+      "description": "Unternehmensanwendungsintegration/Projektfortschrittsüberprüfung",
+      "start": "Sollwert"
+    },
+    {
+      "label": "Deckungsbeitragsrechnung",
+      "description": "Informationssicherheitsmanagement/Zugangsberechtigungsverwaltung",
+      "start": "markt"
+    },
+    {
+      "label": "Längsschnittuntersuchung",
+      "description": "Projektfortschrittsüberprüfung/Kapazitätsbedarfsberechnung",
+      "start": "Tag"
+    }
+  ],
+  "periodLabel": "Kapazitätsbedarfsberechnung",
+  "valueLabel": "Kapazitätsbedarfsberechnung"
+}

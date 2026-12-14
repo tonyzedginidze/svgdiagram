@@ -1,0 +1,69 @@
+{
+  "title": "Banking platform context",
+  "subtext": "Systems the platform depends on",
+  "system": {
+    "label": "Retail banking platform",
+    "description": "Accounts and payments hub",
+    "icon": "tabler:building-bank"
+  },
+  "actors": [
+    {
+      "label": "Retail customer",
+      "description": "Web and mobile banking",
+      "icon": "tabler:user",
+      "relation": "Moves money online"
+    },
+    {
+      "label": "Branch advisor",
+      "description": "Staff with branch access",
+      "icon": "tabler:headset",
+      "relation": "Opens new accounts"
+    },
+    {
+      "label": "Compliance analyst",
+      "description": "Anti-money-laundering",
+      "icon": "tabler:shield-check",
+      "relation": "Reviews flagged items"
+    },
+    {
+      "label": "Partner developer",
+      "description": "Third-party apps",
+      "icon": "tabler:code",
+      "relation": "Calls open banking"
+    }
+  ],
+  "externals": [
+    {
+      "label": "Card network",
+      "description": "Visa and Mastercard",
+      "icon": "tabler:credit-card",
+      "relation": "Authorizes card payments"
+    },
+    {
+      "label": "Credit bureau",
+      "description": "Lending decisions",
+      "icon": "tabler:report-analytics",
+      "relation": "Returns credit scores"
+    },
+    {
+      "label": "Twilio",
+      "description": "SMS verification",
+      "icon": "thesvg-color:twilio",
+      "relation": "Sends one-time codes"
+    },
+    {
+      "label": "Core ledger",
+      "description": "Mainframe ledger",
+      "icon": "tabler:database",
+      "relation": "Posts transactions",
+      "inbound": true
+    },
+    {
+      "label": "Fraud service",
+      "description": "Risk engine",
+      "icon": "tabler:alert-triangle",
+      "relation": "Scores each payment",
+      "inbound": true
+    }
+  ]
+}

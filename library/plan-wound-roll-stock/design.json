@@ -1,0 +1,17 @@
+{
+  "id": "plan-wound-roll-stock",
+  "title": "Roll stock · paired cross-sections · remaining length",
+  "description": "The same core is shown at two wound radii. The removed annulus exposes how a change in radius translates into usable length at a fixed thickness.",
+  "usageNote": "Use for winding or consumption comparisons for paper, labels, film, or fabric under an ideal tightly wound model.",
+  "categories": [
+    "anatomy",
+    "comparison"
+  ],
+  "sourceFile": "plan-wound-roll-stock.jsx",
+  "publication": {
+    "runId": "20261127T224949200Z-7d3ae08855c4",
+    "reviewId": "20261127T231824873Z-9faca6948148",
+    "draftSha256": "cfb2d63e69cb7382319972989c3d2a3fc0b5538ba8bc5e0360eb8fb84a09cfdc",
+    "fontId": "inter"
+  }
+}

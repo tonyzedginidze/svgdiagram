@@ -1,0 +1,20 @@
+{
+  "levels": [
+    {
+      "title": "A",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:file-dollar"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "D",
+      "icon": "tabler:flask"
+    }
+  ]
+}

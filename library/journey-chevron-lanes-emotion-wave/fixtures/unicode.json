@@ -1,0 +1,83 @@
+{
+  "title": "Équipe de Zürich",
+  "subtext": "L’équipe de Zürich vérifie les résultats.",
+  "stages": [
+    {
+      "title": "Équipe de Zürich",
+      "description": "L’équipe de Zürich vérifie les résultats.",
+      "icon": "tabler:speakerphone",
+      "feeling": "negative",
+      "points": [
+        "L’équipe de Zürich vérifie les résultats.",
+        "L’équipe de Łódź vérifie les résultats."
+      ]
+    },
+    {
+      "title": "Équipe de Łódź",
+      "description": "L’équipe de Łódź vérifie les résultats.",
+      "icon": "tabler:search",
+      "feeling": "neutral",
+      "points": [
+        "L’équipe de Zürich vérifie les résultats.",
+        "L’équipe de Łódź vérifie les résultats."
+      ]
+    },
+    {
+      "title": "Équipe de İzmir",
+      "description": "L’équipe de İzmir vérifie les résultats.",
+      "icon": "tabler:shopping-cart",
+      "feeling": "negative",
+      "points": [
+        "L’équipe de Zürich vérifie les résultats.",
+        "L’équipe de Łódź vérifie les résultats."
+      ]
+    },
+    {
+      "title": "Équipe de Montréal",
+      "description": "L’équipe de Montréal vérifie les résultats.",
+      "icon": "tabler:user-check",
+      "feeling": "positive",
+      "points": [
+        "L’équipe de Zürich vérifie les résultats.",
+        "L’équipe de Łódź vérifie les résultats."
+      ]
+    },
+    {
+      "title": "Équipe de Gdańsk",
+      "description": "L’équipe de Gdańsk vérifie les résultats.",
+      "icon": "tabler:heart",
+      "feeling": "very-positive",
+      "points": [
+        "L’équipe de Zürich vérifie les résultats.",
+        "L’équipe de Łódź vérifie les résultats."
+      ]
+    }
+  ],
+  "touchpoints": [
+    {
+      "stage": "Équipe de Zürich",
+      "label": "Équipe de Zürich",
+      "icon": "tabler:browser"
+    },
+    {
+      "stage": "Équipe de Łódź",
+      "label": "Équipe de Łódź",
+      "icon": "tabler:search"
+    },
+    {
+      "stage": "Équipe de İzmir",
+      "label": "Équipe de İzmir",
+      "icon": "tabler:building-store"
+    },
+    {
+      "stage": "Équipe de Montréal",
+      "label": "Suivi à Montréal",
+      "icon": "tabler:school"
+    },
+    {
+      "stage": "Équipe de Gdańsk",
+      "label": "Équipe de Gdańsk",
+      "icon": "tabler:share"
+    }
+  ]
+}

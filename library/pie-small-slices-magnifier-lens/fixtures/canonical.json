@@ -1,0 +1,15 @@
+{
+  "title": "The small revenue lines, up close",
+  "subtext": "Illustrative 2026 revenue by line · US dollars, thousands",
+  "prefix": "$",
+  "suffix": "k",
+  "segments": [
+    { "label": "Enterprise plans", "value": 412 },
+    { "label": "Team plans", "value": 268 },
+    { "label": "Self-serve", "value": 171 },
+    { "label": "Training", "value": 34 },
+    { "label": "Marketplace fees", "value": 27 },
+    { "label": "Support add-ons", "value": 19 },
+    { "label": "Hardware", "value": 9 }
+  ]
+}

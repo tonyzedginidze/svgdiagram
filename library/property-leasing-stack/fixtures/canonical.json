@@ -1,0 +1,54 @@
+{
+  "title": "Where the office has space to lease",
+  "subtext": "Illustrative asset review · rentable area by floor and lease expiry",
+  "floors": [
+    {
+      "label": "Ground",
+      "area": 800
+    },
+    {
+      "label": "Level 1",
+      "area": 800
+    },
+    {
+      "label": "Level 2",
+      "area": 800
+    },
+    {
+      "label": "Level 3",
+      "area": 650
+    }
+  ],
+  "leases": [
+    {
+      "label": "Fieldwork",
+      "floor": "Ground",
+      "area": 510,
+      "expiryYear": 2029
+    },
+    {
+      "label": "Morrow Studio",
+      "floor": "Level 1",
+      "area": 440,
+      "expiryYear": 2028
+    },
+    {
+      "label": "North Clinic",
+      "floor": "Level 1",
+      "area": 300,
+      "expiryYear": 2031
+    },
+    {
+      "label": "Atlas Partners",
+      "floor": "Level 2",
+      "area": 800,
+      "expiryYear": 2032
+    },
+    {
+      "label": "Kite Advisory",
+      "floor": "Level 3",
+      "area": 430,
+      "expiryYear": 2030
+    }
+  ]
+}

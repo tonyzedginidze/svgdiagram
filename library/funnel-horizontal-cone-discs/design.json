@@ -1,0 +1,17 @@
+{
+  "id": "funnel-horizontal-cone-discs",
+  "title": "Horizontal cone funnel · 3D elliptical cross-section discs · translucent frustum skin · alternating callout cards",
+  "description": "A horizontal expanding 3D perspective cone sliced by 4–6 extruded elliptical cross-section discs along a dashed optical axis, wrapped in a translucent shaded frustum envelope. Optional numeric values scale each disc's cross-sectional area proportionally. Left origin and right outcome cards anchor the axis while alternating above/below callout cards with icon badges link to each disc's rim.",
+  "usageNote": "Suits progressive expansion, compounding growth, reach amplification, or staged rollout models of 4–6 stages moving from a starting premise to a full-scale outcome: revenue expansion, market reach, platform adoption, capability scaling, or multi-stage audience growth. When numeric values are supplied, disc areas are proportional to value; otherwise expansion is schematic. Not for shrinking attrition funnels or unordered comparisons.",
+  "categories": [
+    "funnel",
+    "process"
+  ],
+  "sourceFile": "funnel-horizontal-cone-discs.jsx",
+  "publication": {
+    "runId": "20261201T200221663Z-6cb27b002038",
+    "reviewId": "20261201T200841001Z-f515b0a536e0",
+    "draftSha256": "02c0d231ed73224ec09823e1482f387de58c7f7b7a9c74900d26bba2106d9b0e",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "equation-terms-operators-result",
+  "title": "Equation · icon term cards joined by operator badges · emphasized result after an equals sign",
+  "description": "Two to four neutral term cards in a row, each with an icon, a label, and an optional description, joined by plus, minus, times, or divide badges and ending after an equals badge in an emphasized accent result card.",
+  "usageNote": "Use for a flat relationship with two to four named terms and a result, such as opening stock plus returns minus loans equals closing stock, or campaign spend divided by leads equals cost per lead. Also suits an explicitly requested conceptual metaphor identified as such. Supplied operator order follows ordinary arithmetic precedence; no values are calculated. Not for formulas requiring parentheses, fractions with grouped numerators or denominators, powers, ordered steps, cycles, comparisons of options, or independent lists.",
+  "categories": [
+    "list"
+  ],
+  "sourceFile": "equation-terms-operators-result.jsx",
+  "publication": {
+    "runId": "20261011T033254542Z-94f2ed9384a4",
+    "reviewId": "20261011T073105218Z-680e9feb52ec",
+    "draftSha256": "5b2372eb0fb6fcb903c4c7994aad16e5a19c5f8d57a8473567dce3167e64e71c",
+    "fontId": "inter"
+  }
+}

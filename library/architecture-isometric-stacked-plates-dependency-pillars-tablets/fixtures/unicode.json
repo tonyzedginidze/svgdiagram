@@ -1,0 +1,113 @@
+{
+  "title": "Łódź 1",
+  "layers": [
+    {
+      "label": "İzmir 2"
+    },
+    {
+      "label": "Málaga 3"
+    },
+    {
+      "label": "São Paulo 4"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "Bogotá 5",
+      "label": "Zürich 6",
+      "description": "Łódź 7",
+      "icon": "thesvg-color:nextdotjs",
+      "layer": "İzmir 2"
+    },
+    {
+      "id": "İzmir 8",
+      "label": "Málaga 9",
+      "description": "São Paulo 10",
+      "icon": "tabler:device-mobile",
+      "layer": "İzmir 2"
+    },
+    {
+      "id": "Bogotá 11",
+      "label": "Zürich 12",
+      "description": "Łódź 13",
+      "icon": "tabler:building-store",
+      "layer": "İzmir 2"
+    },
+    {
+      "id": "İzmir 14",
+      "label": "Málaga 15",
+      "description": "São Paulo 16",
+      "icon": "tabler:tags",
+      "layer": "Málaga 3"
+    },
+    {
+      "id": "Bogotá 17",
+      "label": "Zürich 18",
+      "description": "Łódź 19",
+      "icon": "tabler:shopping-cart",
+      "layer": "Málaga 3"
+    },
+    {
+      "id": "İzmir 20",
+      "label": "Málaga 21",
+      "description": "São Paulo 22",
+      "icon": "tabler:user-circle",
+      "layer": "Málaga 3"
+    },
+    {
+      "id": "Bogotá 23",
+      "label": "Zürich 24",
+      "description": "Łódź 25",
+      "icon": "thesvg-color:elasticsearch",
+      "layer": "São Paulo 4"
+    },
+    {
+      "id": "İzmir 26",
+      "label": "Málaga 27",
+      "description": "São Paulo 28",
+      "icon": "thesvg-color:postgresql",
+      "layer": "São Paulo 4"
+    },
+    {
+      "id": "Bogotá 29",
+      "label": "Zürich 30",
+      "description": "Łódź 31",
+      "icon": "thesvg-color:redis",
+      "layer": "São Paulo 4"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Bogotá 5",
+      "to": "İzmir 14"
+    },
+    {
+      "from": "Bogotá 5",
+      "to": "Bogotá 17"
+    },
+    {
+      "from": "İzmir 8",
+      "to": "Bogotá 17"
+    },
+    {
+      "from": "İzmir 8",
+      "to": "İzmir 20"
+    },
+    {
+      "from": "Bogotá 11",
+      "to": "İzmir 20"
+    },
+    {
+      "from": "İzmir 14",
+      "to": "Bogotá 23"
+    },
+    {
+      "from": "Bogotá 17",
+      "to": "İzmir 26"
+    },
+    {
+      "from": "İzmir 20",
+      "to": "Bogotá 29"
+    }
+  ]
+}

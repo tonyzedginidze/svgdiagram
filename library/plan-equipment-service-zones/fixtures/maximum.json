@@ -1,0 +1,59 @@
+{
+  "title": "The three machine service zones extend through the walls of the model workspace.",
+  "subtext": "Illustrative machine room with three machines and three fixed obstacles. Each access strip extends from its stated face.",
+  "unit": "decimeter",
+  "width": 1000,
+  "depth": 1000,
+  "equipment": [
+    {
+      "name": "Differential flow skid",
+      "x": 110,
+      "y": 80,
+      "width": 255,
+      "depth": 190,
+      "accessSide": "north",
+      "serviceDepth": 220
+    },
+    {
+      "name": "Refrigeration test bay",
+      "x": 635,
+      "y": 220,
+      "width": 300,
+      "depth": 207,
+      "accessSide": "east",
+      "serviceDepth": 360
+    },
+    {
+      "name": "Air manifold enclosure",
+      "x": 215,
+      "y": 735,
+      "width": 274,
+      "depth": 220,
+      "accessSide": "south",
+      "serviceDepth": 130
+    }
+  ],
+  "obstacles": [
+    {
+      "name": "Instrument supply cage",
+      "x": 185,
+      "y": 12,
+      "width": 167,
+      "depth": 39
+    },
+    {
+      "name": "Electrical panels rack",
+      "x": 940,
+      "y": 285,
+      "width": 60,
+      "depth": 45
+    },
+    {
+      "name": "Power controls cabinet",
+      "x": 301,
+      "y": 973,
+      "width": 75,
+      "depth": 25
+    }
+  ]
+}

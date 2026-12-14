@@ -1,0 +1,16 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "icon": "tabler:book"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:hammer"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:crown"
+    }
+  ]
+}

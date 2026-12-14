@@ -1,0 +1,21 @@
+{
+  "title": "Six parts of a product platform that helps customers finish their work reliably.",
+  "subtext": "Each part of the page and the job it does, from the first screen to the footer, as reviewed by the growth marketing team",
+  "stages": [
+    {
+      "icon": "tabler:bulb",
+      "title": "Customer customer skills",
+      "description": "We learn the goals, the audience, and the constraints, and agree on who signs off on each part of the project."
+    },
+    {
+      "icon": "tabler:settings",
+      "title": "Regional focused product",
+      "description": "Before and after photos, customer signatures, and notes attach to each job so disputes are settled with proof."
+    },
+    {
+      "icon": "tabler:users",
+      "title": "Current metric ownership",
+      "description": "Sponsors evaluate adoption and agree first-quarter measures alongside the success team with the customer team."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Screening conversion rates",
+  "stages": [
+    {
+      "title": "Applications"
+    },
+    {
+      "title": "Initial screening",
+      "rate": "100%"
+    },
+    {
+      "title": "Interview",
+      "rate": "50%"
+    },
+    {
+      "title": "Offer",
+      "rate": "0%"
+    }
+  ]
+}

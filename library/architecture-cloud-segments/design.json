@@ -1,0 +1,17 @@
+{
+  "id": "architecture-cloud-segments",
+  "title": "Architecture · solid cloud slab cut into vertical slices · lit top wall and shaded cut faces · icon badge and title on each slice · rain lines to descriptions beneath",
+  "description": "A puffy cloud drawn as one solid slab of merged round lobes over a flat base, receding up and to the right so its top wall catches the light. The slab is cut into three to six equal vertical slices separated by narrow gaps that reveal each slice's shaded cut face. Each slice carries an icon badge and its title on its front face, and a thin rain line drops from it to a marker and the slice's description beneath.",
+  "usageNote": "Use for three to six peer parts of one hosted or shared whole: the services of a cloud platform, the modules of a SaaS product, the tiers of a hosted architecture, the workstreams of a shared programme, ideas collected in one brainstorm. Slices run left to right in supplied order; their widths are equal and the cloud's outline is schematic, so a slice's height or area carries no value. Not for quantities, processes, hierarchies or rankings.",
+  "categories": [
+    "architecture",
+    "framework"
+  ],
+  "sourceFile": "architecture-cloud-segments.jsx",
+  "publication": {
+    "runId": "20261128T162557311Z-f2aeaa589eb0",
+    "reviewId": "20261128T163211968Z-01837ec90920",
+    "draftSha256": "5cf268386d07968a5cd2d6c4a86dc968f186bd9b2832cf1332e17fa157607d50",
+    "fontId": "inter"
+  }
+}

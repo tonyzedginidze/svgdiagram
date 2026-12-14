@@ -1,0 +1,23 @@
+{
+  "title": "Verantwortungsübergabe",
+  "subtext": "Verantwortungsübergabe",
+  "stages": [
+    {
+      "title": "Verantwortungsübergabe",
+      "label": "Verantwortungsübergabe"
+    },
+    {
+      "title": "Organisationsentwicklung",
+      "label": "Kundenservice-Verantwortung"
+    },
+    {
+      "title": "Interoperability",
+      "label": "Organisationsentwicklung"
+    },
+    {
+      "title": "Internationalization",
+      "label": "Interoperability"
+    }
+  ],
+  "relation": "Qualitativer Lebenszyklus; Phasenbreiten messen keine Dauer."
+}

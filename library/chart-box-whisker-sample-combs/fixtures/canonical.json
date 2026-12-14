@@ -1,0 +1,137 @@
+{
+  "title": "The revised intake has a shorter upper tail",
+  "subtext": "Illustrative handling-time samples · same measurement basis",
+  "beforeLabel": "Previous intake",
+  "afterLabel": "Revised intake",
+  "unit": "minutes",
+  "samples": [
+    {
+      "group": "Previous intake",
+      "value": 6
+    },
+    {
+      "group": "Previous intake",
+      "value": 7
+    },
+    {
+      "group": "Previous intake",
+      "value": 7
+    },
+    {
+      "group": "Previous intake",
+      "value": 8
+    },
+    {
+      "group": "Previous intake",
+      "value": 8
+    },
+    {
+      "group": "Previous intake",
+      "value": 8
+    },
+    {
+      "group": "Previous intake",
+      "value": 9
+    },
+    {
+      "group": "Previous intake",
+      "value": 9
+    },
+    {
+      "group": "Previous intake",
+      "value": 10
+    },
+    {
+      "group": "Previous intake",
+      "value": 10
+    },
+    {
+      "group": "Previous intake",
+      "value": 11
+    },
+    {
+      "group": "Previous intake",
+      "value": 12
+    },
+    {
+      "group": "Previous intake",
+      "value": 13
+    },
+    {
+      "group": "Previous intake",
+      "value": 15
+    },
+    {
+      "group": "Previous intake",
+      "value": 29
+    },
+    {
+      "group": "Previous intake",
+      "value": 35
+    },
+    {
+      "group": "Revised intake",
+      "value": 5
+    },
+    {
+      "group": "Revised intake",
+      "value": 6
+    },
+    {
+      "group": "Revised intake",
+      "value": 6
+    },
+    {
+      "group": "Revised intake",
+      "value": 6
+    },
+    {
+      "group": "Revised intake",
+      "value": 7
+    },
+    {
+      "group": "Revised intake",
+      "value": 7
+    },
+    {
+      "group": "Revised intake",
+      "value": 8
+    },
+    {
+      "group": "Revised intake",
+      "value": 8
+    },
+    {
+      "group": "Revised intake",
+      "value": 8
+    },
+    {
+      "group": "Revised intake",
+      "value": 9
+    },
+    {
+      "group": "Revised intake",
+      "value": 9
+    },
+    {
+      "group": "Revised intake",
+      "value": 10
+    },
+    {
+      "group": "Revised intake",
+      "value": 10
+    },
+    {
+      "group": "Revised intake",
+      "value": 11
+    },
+    {
+      "group": "Revised intake",
+      "value": 13
+    },
+    {
+      "group": "Revised intake",
+      "value": 18
+    }
+  ]
+}

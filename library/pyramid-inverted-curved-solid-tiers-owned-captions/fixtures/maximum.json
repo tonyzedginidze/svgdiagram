@@ -1,0 +1,22 @@
+{
+  "title": "A complete view of the activities and relationships that guide our next decision",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "levels": [
+    {
+      "title": "Organisational direction",
+      "description": "Read the agreed organisational direction clearly"
+    },
+    {
+      "title": "Departmental action plan",
+      "description": "Decide which departmental priorities need action"
+    },
+    {
+      "title": "Individual work routines",
+      "description": "Use daily routines to turn these plans into work"
+    },
+    {
+      "title": "Personal task priorities",
+      "description": "Names the individual task to carry out next week"
+    }
+  ]
+}

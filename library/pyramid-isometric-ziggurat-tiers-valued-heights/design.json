@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-isometric-ziggurat-tiers-valued-heights",
+  "title": "Pyramid · stepped square ziggurat seen corner-on · solid tiers as tall as their values · ledge leaders to alternating side notes",
+  "description": "Four to eight solid square tiers stacked from the base up in true isometric, seen corner-on so two lit faces show, each tier set back from the one below so a ledge runs along both faces. Every tier is exactly as tall as its supplied value on one shared scale, while the footprints narrow evenly. Each level's title, value and description stand beside the pyramid, alternating left and right, on a leader from a marker on its own ledge, with a note stating the height scale.",
+  "usageNote": "Use for a hierarchy whose levels also carry an amount: spend or effort per maturity level, weights in a hierarchy of needs, headcount per layer of a capability stack, budget per layer of a strategy. Taller tiers mean larger values; the narrowing footprint shows order only. Not for unordered categories, parts that must add to a whole read as areas, or levels without a value.",
+  "categories": [
+    "pyramid",
+    "chart"
+  ],
+  "sourceFile": "pyramid-isometric-ziggurat-tiers-valued-heights.jsx",
+  "publication": {
+    "runId": "20261210T203555910Z-7ada02ca91fc",
+    "reviewId": "20261210T204041991Z-07876e70669e",
+    "draftSha256": "2aba2aec60f709eab60a8b1359800cc776406a4aa7ef74df9c92253aa541a0c2",
+    "fontId": "inter"
+  }
+}

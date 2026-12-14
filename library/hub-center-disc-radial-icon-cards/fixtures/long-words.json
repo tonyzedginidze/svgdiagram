@@ -1,0 +1,25 @@
+{
+  "title": "Terminology across research disciplines",
+  "subtext": "Whole technical words remain readable",
+  "hub": {
+    "title": "Interdisciplinarity",
+    "icon": "tabler:star"
+  },
+  "satellites": [
+    {
+      "title": "Electroencephalography",
+      "description": "Electroencephalographically measured responses",
+      "icon": "tabler:message"
+    },
+    {
+      "title": "Immunohistochemistry",
+      "description": "Pseudopseudohypoparathyroidism",
+      "icon": "tabler:palette"
+    },
+    {
+      "title": "Neuropsychopharmacology",
+      "description": "Hippopotomonstrosesquippedaliophobia",
+      "icon": "tabler:heart"
+    }
+  ]
+}

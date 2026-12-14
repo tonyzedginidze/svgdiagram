@@ -1,0 +1,50 @@
+{
+  "title": "Dégagement de la porte de l’atelier à Zürich",
+  "subtext": "Exemple fictif · même axe, mêmes murs et mêmes objets",
+  "unit": "centimètre",
+  "roomWidth": 194,
+  "roomDepth": 172,
+  "swingLength": 100,
+  "beforeLabel": "Disposition à Łódź",
+  "afterLabel": "Atelier réaménagé",
+  "obstacles": [
+    {
+      "id": "établi",
+      "label": "Établi d’essai",
+      "width": 50,
+      "depth": 45
+    },
+    {
+      "id": "châssis",
+      "label": "Châssis en acier",
+      "width": 42,
+      "depth": 26
+    }
+  ],
+  "placements": [
+    {
+      "obstacleId": "établi",
+      "layout": "Disposition à Łódź",
+      "x": 60,
+      "y": 80
+    },
+    {
+      "obstacleId": "châssis",
+      "layout": "Disposition à Łódź",
+      "x": 140,
+      "y": 21
+    },
+    {
+      "obstacleId": "établi",
+      "layout": "Atelier réaménagé",
+      "x": 86,
+      "y": 82
+    },
+    {
+      "obstacleId": "châssis",
+      "layout": "Atelier réaménagé",
+      "x": 140,
+      "y": 21
+    }
+  ]
+}

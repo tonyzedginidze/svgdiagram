@@ -1,0 +1,36 @@
+{
+  "title": "Duration of parallel workstreams and their slack before the overall launch date",
+  "subtext": "Each pole represents one workstream’s duration, and the tallest pole fixes the end date for the coordinated launch.",
+  "tasks": [
+    {
+      "label": "Global pricing rules",
+      "duration": 1000000
+    },
+    {
+      "label": "Local data migration",
+      "duration": 885000
+    },
+    {
+      "label": "EU invoice templates",
+      "duration": 770000
+    },
+    {
+      "label": "Core tax integration",
+      "duration": 655000
+    },
+    {
+      "label": "New support training",
+      "duration": 540000
+    },
+    {
+      "label": "Core payment gateway",
+      "duration": 425000
+    },
+    {
+      "label": "Ledger verification.",
+      "duration": 310000
+    }
+  ],
+  "unit": "engineering days",
+  "slackLabel": "Enterprise slack"
+}

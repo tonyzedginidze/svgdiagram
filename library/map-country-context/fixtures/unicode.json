@@ -1,0 +1,10 @@
+{
+  "title": "Projet de suivi du Río Paraguay",
+  "subtext": "Exemple fictif près de Bahía Negra",
+  "nodes": [
+    {
+      "id": "PRY",
+      "description": "Données hydrologiques près du Río Paraguay"
+    }
+  ]
+}

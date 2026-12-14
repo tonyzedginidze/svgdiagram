@@ -1,0 +1,74 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "boundary": {
+    "id": "İzmir venue",
+    "width": 10,
+    "height": 8
+  },
+  "groups": [
+    {
+      "id": "Málaga reception",
+      "label": "Genève Reception",
+      "x": 0,
+      "y": 0,
+      "width": 4,
+      "height": 8
+    },
+    {
+      "id": "Örebro meeting",
+      "label": "Zürich Meeting",
+      "x": 4,
+      "y": 0,
+      "width": 6,
+      "height": 3.5
+    },
+    {
+      "id": "Łódź workshop",
+      "label": "İzmir Workshop",
+      "x": 4,
+      "y": 3.5,
+      "width": 6,
+      "height": 4.5
+    }
+  ],
+  "edges": [
+    {
+      "id": "Málaga entry",
+      "kind": "entrance",
+      "label": "Genève Entrance",
+      "from": "İzmir venue",
+      "to": "Málaga reception",
+      "endpoints": [
+        1.1,
+        8,
+        2.6,
+        8
+      ]
+    },
+    {
+      "id": "Örebro meeting-door",
+      "kind": "opening",
+      "from": "Málaga reception",
+      "to": "Örebro meeting",
+      "endpoints": [
+        4,
+        1,
+        4,
+        2.3
+      ]
+    },
+    {
+      "id": "Zürich workshop-door",
+      "kind": "opening",
+      "from": "Málaga reception",
+      "to": "Łódź workshop",
+      "endpoints": [
+        4,
+        5.1,
+        4,
+        6.6
+      ]
+    }
+  ]
+}

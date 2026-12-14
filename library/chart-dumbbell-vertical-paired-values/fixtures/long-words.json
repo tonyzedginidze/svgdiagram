@@ -1,0 +1,50 @@
+{
+  "title": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "subtext": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "changes": [
+    {
+      "aspect": "A Verantwortungsbewusstsein",
+      "before": 10,
+      "after": 10
+    },
+    {
+      "aspect": "B Verantwortungsbewusstsein",
+      "before": 27,
+      "after": 27
+    },
+    {
+      "aspect": "C Verantwortungsbewusstsein",
+      "before": 44,
+      "after": 44
+    },
+    {
+      "aspect": "D Verantwortungsbewusstsein",
+      "before": 61,
+      "after": 61
+    },
+    {
+      "aspect": "E Verantwortungsbewusstsein",
+      "before": 78,
+      "after": 78
+    },
+    {
+      "aspect": "F Verantwortungsbewusstsein",
+      "before": 25,
+      "after": 25
+    },
+    {
+      "aspect": "G Verantwortungsbewusstsein",
+      "before": 42,
+      "after": 42
+    },
+    {
+      "aspect": "H Verantwortungsbewusstsein",
+      "before": 59,
+      "after": 59
+    }
+  ],
+  "beforeLabel": "Zusammenarbeit",
+  "afterLabel": "Datenerfassung",
+  "prefix": "EUR",
+  "suffix": "milliseconds"
+}

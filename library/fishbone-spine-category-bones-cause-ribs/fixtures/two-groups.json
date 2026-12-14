@@ -1,0 +1,21 @@
+{
+  "title": "Possible causes of slow page loads",
+  "subtext": "Illustrative hypotheses to investigate",
+  "effect": {
+    "label": "Slow page loads"
+  },
+  "groups": [
+    {
+      "name": "Code",
+      "causes": [
+        "Blocking scripts"
+      ]
+    },
+    {
+      "name": "Content",
+      "causes": [
+        "Heavy images"
+      ]
+    }
+  ]
+}

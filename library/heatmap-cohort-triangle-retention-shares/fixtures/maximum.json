@@ -1,0 +1,172 @@
+{
+  "title": "Share of each quarterly hiring class still employed in each quarter after hiring",
+  "subtext": "Illustrative share of twelve quarterly hiring classes still on staff over three years, counted by quarters after joining",
+  "periods": [
+    "Quarter 01",
+    "Quarter 02",
+    "Quarter 03",
+    "Quarter 04",
+    "Quarter 05",
+    "Quarter 06",
+    "Quarter 07",
+    "Quarter 08",
+    "Quarter 09",
+    "Quarter 10",
+    "Quarter 11",
+    "Quarter 12"
+  ],
+  "countLabel": "Starting members",
+  "averageLabel": "Weighted average for every class",
+  "cohorts": [
+    {
+      "name": "Winter 2023 trainee hiring class",
+      "count": 184,
+      "values": [
+        171,
+        165,
+        159,
+        154,
+        148,
+        143,
+        138,
+        133,
+        129,
+        124,
+        120,
+        116
+      ]
+    },
+    {
+      "name": "Spring 2023 trainee hiring class",
+      "count": 205,
+      "values": [
+        190,
+        183,
+        176,
+        170,
+        163,
+        157,
+        151,
+        146,
+        140,
+        135,
+        130
+      ]
+    },
+    {
+      "name": "Summer 2023 trainee hiring class",
+      "count": 231,
+      "values": [
+        213,
+        205,
+        197,
+        189,
+        182,
+        175,
+        168,
+        161,
+        155,
+        149
+      ]
+    },
+    {
+      "name": "Autumn 2023 trainee hiring class",
+      "count": 198,
+      "values": [
+        182,
+        174,
+        167,
+        160,
+        154,
+        147,
+        141,
+        136,
+        130
+      ]
+    },
+    {
+      "name": "Winter 2024 trainee hiring class",
+      "count": 242,
+      "values": [
+        221,
+        212,
+        203,
+        194,
+        186,
+        178,
+        170,
+        163
+      ]
+    },
+    {
+      "name": "Spring 2024 trainee hiring class",
+      "count": 267,
+      "values": [
+        243,
+        232,
+        222,
+        212,
+        202,
+        193,
+        184
+      ]
+    },
+    {
+      "name": "Summer 2024 trainee hiring class",
+      "count": 251,
+      "values": [
+        227,
+        217,
+        207,
+        197,
+        188,
+        179
+      ]
+    },
+    {
+      "name": "Autumn 2024 trainee hiring class",
+      "count": 236,
+      "values": [
+        213,
+        202,
+        193,
+        183,
+        174
+      ]
+    },
+    {
+      "name": "Winter 2025 trainee hiring class",
+      "count": 288,
+      "values": [
+        259,
+        245,
+        233,
+        221
+      ]
+    },
+    {
+      "name": "Spring 2025 trainee hiring class",
+      "count": 274,
+      "values": [
+        245,
+        232,
+        220
+      ]
+    },
+    {
+      "name": "Summer 2025 trainee hiring class",
+      "count": 301,
+      "values": [
+        268,
+        253
+      ]
+    },
+    {
+      "name": "Autumn 2025 trainee hiring class",
+      "count": 296,
+      "values": [
+        262
+      ]
+    }
+  ]
+}

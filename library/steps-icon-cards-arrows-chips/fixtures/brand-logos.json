@@ -1,0 +1,30 @@
+{
+  "title": "Lead to paying customer",
+  "steps": [
+    {
+      "title": "Capture the lead",
+      "description": "A demo request lands in the CRM with its source.",
+      "icon": "thesvg-color:hubspot",
+      "chip": "Under 1 hour"
+    },
+    {
+      "title": "Book the demo",
+      "description": "The rep sends a scheduling link and a short agenda.",
+      "icon": "tabler:calendar-event",
+      "chip": "1 day"
+    },
+    {
+      "title": "Send the contract",
+      "description": "The quote goes out for e-signature with the terms.",
+      "icon": "tabler:file-certificate",
+      "chip": "3 days"
+    },
+    {
+      "title": "Collect payment",
+      "description": "The first invoice is paid by card or bank transfer.",
+      "icon": "thesvg-color:stripe",
+      "chip": "Same day"
+    }
+  ],
+  "chipKind": "duration"
+}

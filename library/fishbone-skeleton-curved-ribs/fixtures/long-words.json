@@ -1,0 +1,22 @@
+{
+  "title": "Illustrative example",
+  "effect": {
+    "label": "Interdepartmental communication delays",
+    "description": "Reclassification and synchronization are under review"
+  },
+  "groups": [
+    {
+      "name": "Telecommunications",
+      "causes": [
+        "Misconfigured telecommunications",
+        "Understaffed authorization queue"
+      ]
+    },
+    {
+      "name": "Interdepartmental links",
+      "causes": [
+        "Cross-departmental miscommunication"
+      ]
+    }
+  ]
+}

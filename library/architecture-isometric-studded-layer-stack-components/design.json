@@ -1,0 +1,17 @@
+{
+  "id": "architecture-isometric-studded-layer-stack-components",
+  "title": "Architecture · isometric studded slab stack · one stud per component · numbered side labels with component lists",
+  "description": "Three to six equally thick isometric slabs stack touching from the foundation up, each set back to leave a lit front ledge on the slab below. Every ledge carries one short solid stud per named component of that layer, on one shared pitch so counts compare at a glance, and a leader runs from each slab's front face to a numbered label beside the stack that names the layer and lists its components.",
+  "usageNote": "Use for a layered system where each level holds a handful of named parts and the reader should see how many each layer has: a technology stack from infrastructure to experience, an operating model from foundations to outcomes, a data platform from sources to insight. Slab size and spacing are schematic and show order only; the studs count components, never importance, effort or links between parts. Not for dependencies between individual components, more than eight components in a layer or long descriptions.",
+  "categories": [
+    "architecture",
+    "layers"
+  ],
+  "sourceFile": "architecture-isometric-studded-layer-stack-components.jsx",
+  "publication": {
+    "runId": "20261210T202323267Z-4eb3b642157a",
+    "reviewId": "20261210T202547605Z-a5727255044a",
+    "draftSha256": "27d7fda7c4e97b6ce8fa600125eec7318bf652b0105d3c081d95d246923acd03",
+    "fontId": "inter"
+  }
+}

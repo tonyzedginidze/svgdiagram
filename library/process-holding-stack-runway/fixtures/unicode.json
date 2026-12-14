@@ -1,0 +1,30 @@
+{
+  "title": "Five projects holding for architecture review à Liège",
+  "subtext": "Illustrative queue · the lowest level lands next à São Paulo",
+  "name": "Nîmes",
+  "description": "2 review slots per week à Göteborg",
+  "inService": "Évaluation générale",
+  "durationLabel": "Weeks holding à Kraków",
+  "entries": [
+    {
+      "label": "Checkout API v3 à Wrocław",
+      "value": 11
+    },
+    {
+      "label": "Search reindex à São Paulo",
+      "value": 8
+    },
+    {
+      "label": "Córdoba",
+      "value": 6
+    },
+    {
+      "label": "Montréal",
+      "value": 3
+    },
+    {
+      "label": "Zürich",
+      "value": 1
+    }
+  ]
+}

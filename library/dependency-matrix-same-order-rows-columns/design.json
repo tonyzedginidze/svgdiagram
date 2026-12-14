@@ -1,0 +1,17 @@
+{
+  "id": "dependency-matrix-same-order-rows-columns",
+  "title": "Dependency matrix · same-order rows and columns · directed marks",
+  "description": "A square matrix of supplied directed dependencies with an explicit row-depends-on-column key.",
+  "usageNote": "Use for dense binary dependencies including cycles and reciprocal edges. Unlike the published dependency graph, every crossing has a stable cell. Does not infer transitive closure, independence or dependency weights.",
+  "categories": [
+    "table",
+    "architecture"
+  ],
+  "sourceFile": "dependency-matrix-same-order-rows-columns.jsx",
+  "publication": {
+    "runId": "20261011T072405333Z-e8b3c1825753",
+    "reviewId": "20261011T073054489Z-f5cfba5e3328",
+    "draftSha256": "bd9bc5c9db09a5f186dbdded008aecb5033d21a0994bd513deb1fb88ebc10003",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "framework-origami-boat-facets",
+  "title": "Framework · folded paper boat in projected view · four lit facets, one per part · pond with ripples and strip reflection · numbered leaders on both sides",
+  "description": "A paper boat built from its real fold geometry and seen from slightly above: a creased sail rising from inside the hull, the near hull wall folded into a bow flap, a stern flap and a base meeting at mid-ship, and the far wall's inside showing over the gunwale, every facet shaded by one light. It floats on an elliptical pond whose surface cuts the hull, with ripple rings and a reflection of the hull broken into thinning strips. Exactly four parts each own one facet carrying its icon badge; a leader runs from it to a numbered entry with title and description, two on each side.",
+  "usageNote": "Use for the four parts of something being launched: what a product launch needs, the pillars of a new venture, the elements of a change program, what a new team sets sail with. The sail holds what drives it and the hull's base what everything rests on; the flaps hold the two parts between. Facet sizes come from the fold, are schematic and imply no weight. Not for quantities, processes, rankings, or anything but exactly four parts.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-origami-boat-facets.jsx",
+  "publication": {
+    "runId": "20261128T162158827Z-c74e746c5d9d",
+    "reviewId": "20261128T163425482Z-ba370a43942f",
+    "draftSha256": "5a7fa73f31aaeb1b8c1be19fbd8c78942c658aa3540802bce8d1645938b8750b",
+    "fontId": "inter"
+  }
+}

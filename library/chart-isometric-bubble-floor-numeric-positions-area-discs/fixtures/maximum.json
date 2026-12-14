@@ -1,0 +1,35 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "xAxis": {
+    "label": "Local support operations",
+    "unit": "hours worked"
+  },
+  "yAxis": {
+    "label": "Local support management",
+    "unit": "hours worked"
+  },
+  "valueLabel": "Local operations support",
+  "prefix": "USD",
+  "suffix": "per campaign",
+  "nodes": [
+    {
+      "label": "Local support office",
+      "x": 22,
+      "y": 3,
+      "value": 30
+    },
+    {
+      "label": "Local support review",
+      "x": 42,
+      "y": 6,
+      "value": 80
+    },
+    {
+      "label": "Local services group",
+      "x": 65,
+      "y": 8,
+      "value": 50
+    }
+  ]
+}

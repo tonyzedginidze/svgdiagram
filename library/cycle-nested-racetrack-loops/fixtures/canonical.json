@@ -1,0 +1,11 @@
+{
+  "title": "Operating cadence",
+  "subtext": "Four planning loops of widening scope around one set of goals",
+  "center": "Company goals",
+  "loops": [
+    { "title": "Daily stand-up", "description": "Clear blockers before they slow the sprint" },
+    { "title": "Weekly team review", "description": "Re-plan the sprint against fresh metrics" },
+    { "title": "Monthly business review", "description": "Check KPIs against budget and adjust spend" },
+    { "title": "Quarterly planning", "description": "Reset OKRs and move headcount to priorities" }
+  ]
+}

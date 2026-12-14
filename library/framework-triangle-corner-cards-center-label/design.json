@@ -1,0 +1,16 @@
+{
+  "id": "framework-triangle-corner-cards-center-label",
+  "title": "Framework · triangle · corner icon cards · center label",
+  "description": "Three measured icon cards surround the corners of an open triangle, with a named shared subject inside. Quiet edges connect all three corners without arrows or ranking.",
+  "usageNote": "Use for three interdependent principles, project constraints, or dimensions around a shared subject, such as people-process-technology or desirability-feasibility-viability. Exactly three concepts. Not a layered hierarchy, chronological process, measured tradeoff, ternary plot, or quantitative composition.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-triangle-corner-cards-center-label.jsx",
+  "publication": {
+    "runId": "20261010T234133278Z-ebb7d753a3b7",
+    "reviewId": "20261011T073116765Z-fca89e6d8664",
+    "draftSha256": "12dda841cdbbce29e8ddb09d73ae785326a24d3973ffecd6e285a255e308b007",
+    "fontId": "inter"
+  }
+}

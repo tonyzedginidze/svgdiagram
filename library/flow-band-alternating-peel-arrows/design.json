@@ -1,0 +1,17 @@
+{
+  "id": "flow-band-alternating-peel-arrows",
+  "title": "Flow · conserved-width band shedding streams in order · lanes cut and folded out up or down with colored undersides and shaded creases · width-scaled arrows with thickness · values at the tips · remainder head",
+  "description": "A neutral strip runs left to right, as tall as the supplied total, with the source's name and total on its face. Four to eight streams leave it in order: each is a lane cut from the band's top or bottom edge along a quiet seam, folded out over a 45-degree crease so its colored underside shows, and carried on as an arrow exactly as wide as its value; the crease darkens where the strip turns and casts a contact shadow on the lane it left. The band's edges step inward by each width that leaves, so the band's width is always what is still in the flow, and the remainder runs on to its own head. Band and arrows are strips with thickness: lit tops along upward edges, shaded sides along rightward ones. Upward arrows take a ramp of the positive tone, downward ones run from the warning to the negative tone; each arrow's value and label sit at its tip, led by a key naming each side's class.",
+  "usageNote": "Use for one quantity splitting, in order, into two supplied classes of outflow with a possible remainder: a trial cohort converting or churning, a budget split into investments and running costs, revenue into costs and profit, energy into useful output and losses, a hiring funnel into offers and rejections. Widths are to scale on one total; every stream must be at least 5% of it and together they must not exceed it. Not for flows that merge, loop or pass through several stages, for unordered categories without a whole, or for signed changes to a running total (use a waterfall).",
+  "categories": [
+    "chart",
+    "process"
+  ],
+  "sourceFile": "flow-band-alternating-peel-arrows.jsx",
+  "publication": {
+    "runId": "20261205T164716131Z-7822a5fe7975",
+    "reviewId": "20261205T173241021Z-7a2801a1cdd4",
+    "draftSha256": "9056ae3a737a28fba77458a579a3475c14249511c7193997a1a1df6726fb9720",
+    "fontId": "inter"
+  }
+}

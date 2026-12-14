@@ -1,0 +1,37 @@
+{
+  "title": "Zürich",
+  "layers": [
+    {
+      "label": "Łódź",
+      "components": [
+        "İzmir",
+        "Málaga",
+        "Genève"
+      ]
+    },
+    {
+      "label": "Montréal",
+      "components": [
+        "Düsseldorf",
+        "Évora",
+        "Århus"
+      ]
+    },
+    {
+      "label": "Tromsø",
+      "components": [
+        "São Paulo",
+        "Besançon",
+        "Zürich 12"
+      ]
+    },
+    {
+      "label": "Łódź 13",
+      "components": [
+        "İzmir 14",
+        "Málaga 15",
+        "Genève 16"
+      ]
+    }
+  ]
+}

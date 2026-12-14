@@ -1,0 +1,17 @@
+{
+  "id": "comparison-winners-podium",
+  "title": "Comparison · winners podium of touching solid blocks · heights to scale from the values · first place center, second left, third right · rank medallion on each front face · value, name and description above",
+  "description": "Three to five touching blocks with real thickness stand on a shared neutral stage as a podium: first place in the middle, second to its left, third to its right and further places outward. Each block's height is its value to scale from zero at the stage top, which carries the scale note, its front face carries a medallion with its derived rank, and its value, name and description stand above its top.",
+  "usageNote": "Use for three to five ranked entries measured in one unit: top sellers by revenue, regions by growth, vendors by evaluation score, teams by votes, products by adoption. Heights are the values to scale from zero, and ranks follow the values, with ties sharing a rank. Not for unranked options, values in different units, negative values, or an entry under 30% of the leader's value.",
+  "categories": [
+    "comparison",
+    "chart"
+  ],
+  "sourceFile": "comparison-winners-podium.jsx",
+  "publication": {
+    "runId": "20261128T162557311Z-f0b2b39087e9",
+    "reviewId": "20261128T163526991Z-e10030eb4a22",
+    "draftSha256": "7e299ca539adb604b5efd655a4cf4c411ace5ee8551cce6b67c35248f6c09bc9",
+    "fontId": "inter"
+  }
+}

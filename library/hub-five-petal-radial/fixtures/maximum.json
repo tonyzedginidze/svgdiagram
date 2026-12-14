@@ -1,0 +1,32 @@
+{
+  "title": "Five parts of a product platform that helps customers finish their work reliably",
+  "subtext": "What each route means for our budget, speed, and product quality during the twelve months before the public launch date.",
+  "center": "Network sales enablement",
+  "segments": [
+    {
+      "title": "Core customer operations",
+      "description": "Self-healing rollbacks and failover playbooks restore traffic safely",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Customer onboarding work",
+      "description": "Add SSO, audit logs and dedicated support to win enterprise accounts",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "Quarterly billing system",
+      "description": "Map current invoicing flows and the pain points of finance and sales",
+      "icon": "tabler:receipt"
+    },
+    {
+      "title": "Regional support program",
+      "description": "Team training, SOP rewrites, and support for legacy exception paths.",
+      "icon": "tabler:lifebuoy"
+    },
+    {
+      "title": "Product readiness review",
+      "description": "Files and mailboxes are backed up nightly and restore tested monthly",
+      "icon": "tabler:lock"
+    }
+  ]
+}

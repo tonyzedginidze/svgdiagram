@@ -1,0 +1,14 @@
+{
+  "title": "Data and Platform have used most of their annual budgets",
+  "subtext": "Illustrative team budgets, spend to the end of Q3",
+  "prefix": "$",
+  "suffix": "k",
+  "valueLabel": "Spent",
+  "remainingLabel": "Left",
+  "hourglasses": [
+    { "label": "Platform", "capacity": 480, "value": 360, "description": "Cloud migration pulled forward" },
+    { "label": "Mobile app", "capacity": 320, "value": 128, "description": "Redesign starts in Q4" },
+    { "label": "Data", "capacity": 260, "value": 221, "description": "Warehouse renewal paid upfront" },
+    { "label": "Growth", "capacity": 400, "value": 180, "description": "Campaigns paced to plan" }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Cross-functional/operations/A",
+  "subtext": "Cross-functional/operations/B",
+  "unknownLabel": "Not-recorded/unspecified",
+  "footnote": "Counterintelligence: one glyph is one unit; positions do not identify people.",
+  "metrics": [
+    {
+      "title": "Internationalization/E",
+      "description": "Cross-functional/operations/F",
+      "numerator": 30,
+      "denominator": 30
+    },
+    {
+      "title": "Internationalization/G",
+      "description": "Cross-functional/operations/F",
+      "numerator": 30,
+      "denominator": 30
+    },
+    {
+      "title": "Internationalization/H",
+      "description": "Cross-functional/operations/F",
+      "numerator": 30,
+      "denominator": 30
+    },
+    {
+      "title": "Internationalization/I",
+      "description": "Cross-functional/operations/F",
+      "numerator": 30,
+      "denominator": 30
+    }
+  ]
+}

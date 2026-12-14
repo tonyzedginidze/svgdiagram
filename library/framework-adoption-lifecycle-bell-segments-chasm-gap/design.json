@@ -1,0 +1,17 @@
+{
+  "id": "framework-adoption-lifecycle-bell-segments-chasm-gap",
+  "title": "Adoption lifecycle · normal bell in five adopter segments · chasm gap · caption cards",
+  "description": "Rogers' adoption curve drawn as a true normal bell split at its standard deviations into five filled adopter segments with their fixed population shares, an optional gap between early adopters and the early majority with a chasm note, an optional marker for where the subject stands, and a measured caption card under each segment.",
+  "usageNote": "Use to place a product, technology, internal tool, policy, practice or service on the diffusion of innovations curve: go-to-market planning for a B2B product, rollout of a new internal platform, adoption of a public-health practice, or spread of a teaching method. Describes what each adopter group needs and where the subject stands now. Shares are Rogers' fixed model values, not measured data. Not for supplied measured distributions, funnels, sequential stages or other bell-shaped data.",
+  "categories": [
+    "framework",
+    "chart"
+  ],
+  "sourceFile": "framework-adoption-lifecycle-bell-segments-chasm-gap.jsx",
+  "publication": {
+    "runId": "20261014T133805325Z-fa26cf5a0e7d",
+    "reviewId": "20261014T135250276Z-cfdb8c601010",
+    "draftSha256": "a60c28cc5c44be51463822096095b59533ff648bc448c648a01fe694798f1850",
+    "fontId": "inter"
+  }
+}

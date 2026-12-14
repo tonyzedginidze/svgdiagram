@@ -1,0 +1,195 @@
+{
+  "title": "Cross-functional/operations/A",
+  "subtext": "Cross-functional/operations/B",
+  "rowAxis": "Internationalization/C",
+  "columnAxis": "Internationalization/D",
+  "footnote": "Counterintelligence: omitted contribution and correlation marks remain unspecified.",
+  "rows": [
+    {
+      "id": "Internationalization/F",
+      "name": "Internationalization/G"
+    },
+    {
+      "id": "Internationalization/H",
+      "name": "Internationalization/I"
+    },
+    {
+      "id": "Internationalization/J",
+      "name": "Internationalization/K"
+    },
+    {
+      "id": "Internationalization/L",
+      "name": "Internationalization/M"
+    }
+  ],
+  "columns": [
+    {
+      "id": "Internationalization/N",
+      "name": "Internationalization/O"
+    },
+    {
+      "id": "Internationalization/P",
+      "name": "Internationalization/Q"
+    },
+    {
+      "id": "Internationalization/R",
+      "name": "Internationalization/S"
+    },
+    {
+      "id": "Internationalization/T",
+      "name": "Internationalization/U"
+    },
+    {
+      "id": "Internationalization/V",
+      "name": "Internationalization/W"
+    }
+  ],
+  "cells": [
+    {
+      "row": "Internationalization/F",
+      "column": "Internationalization/N"
+    },
+    {
+      "row": "Internationalization/F",
+      "column": "Internationalization/P"
+    },
+    {
+      "row": "Internationalization/F",
+      "column": "Internationalization/R"
+    },
+    {
+      "row": "Internationalization/F",
+      "column": "Internationalization/T"
+    },
+    {
+      "row": "Internationalization/F",
+      "column": "Internationalization/V"
+    },
+    {
+      "row": "Internationalization/H",
+      "column": "Internationalization/N"
+    },
+    {
+      "row": "Internationalization/H",
+      "column": "Internationalization/P"
+    },
+    {
+      "row": "Internationalization/H",
+      "column": "Internationalization/R"
+    },
+    {
+      "row": "Internationalization/H",
+      "column": "Internationalization/T"
+    },
+    {
+      "row": "Internationalization/H",
+      "column": "Internationalization/V"
+    },
+    {
+      "row": "Internationalization/J",
+      "column": "Internationalization/N"
+    },
+    {
+      "row": "Internationalization/J",
+      "column": "Internationalization/P"
+    },
+    {
+      "row": "Internationalization/J",
+      "column": "Internationalization/R"
+    },
+    {
+      "row": "Internationalization/J",
+      "column": "Internationalization/T"
+    },
+    {
+      "row": "Internationalization/J",
+      "column": "Internationalization/V"
+    },
+    {
+      "row": "Internationalization/L",
+      "column": "Internationalization/N"
+    },
+    {
+      "row": "Internationalization/L",
+      "column": "Internationalization/P"
+    },
+    {
+      "row": "Internationalization/L",
+      "column": "Internationalization/R"
+    },
+    {
+      "row": "Internationalization/L",
+      "column": "Internationalization/T"
+    },
+    {
+      "row": "Internationalization/L",
+      "column": "Internationalization/V"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Internationalization/N",
+      "to": "Internationalization/P",
+      "kind": "reinforce"
+    },
+    {
+      "from": "Internationalization/N",
+      "to": "Internationalization/R",
+      "kind": "tension"
+    },
+    {
+      "from": "Internationalization/N",
+      "to": "Internationalization/T",
+      "kind": "reinforce"
+    },
+    {
+      "from": "Internationalization/N",
+      "to": "Internationalization/V",
+      "kind": "tension"
+    },
+    {
+      "from": "Internationalization/P",
+      "to": "Internationalization/R",
+      "kind": "reinforce"
+    },
+    {
+      "from": "Internationalization/P",
+      "to": "Internationalization/T",
+      "kind": "tension"
+    },
+    {
+      "from": "Internationalization/P",
+      "to": "Internationalization/V",
+      "kind": "reinforce"
+    },
+    {
+      "from": "Internationalization/R",
+      "to": "Internationalization/T",
+      "kind": "reinforce"
+    },
+    {
+      "from": "Internationalization/R",
+      "to": "Internationalization/V",
+      "kind": "tension"
+    },
+    {
+      "from": "Internationalization/T",
+      "to": "Internationalization/V",
+      "kind": "reinforce"
+    }
+  ],
+  "codes": [
+    {
+      "code": "A",
+      "label": "Internationalization/X"
+    },
+    {
+      "code": "B",
+      "label": "Internationalization/Y"
+    },
+    {
+      "code": "C",
+      "label": "Internationalization/Z"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Déploiement fictif à Zürich",
+  "doneLabel": "Terminé",
+  "pendingLabel": "À venir",
+  "steps": [
+    {
+      "label": "Équipe Zürich",
+      "checked": true
+    },
+    {
+      "label": "Équipe Łódź",
+      "checked": true
+    },
+    {
+      "label": "Équipe İzmir",
+      "checked": false
+    },
+    {
+      "label": "Équipe Málaga",
+      "checked": false
+    }
+  ]
+}

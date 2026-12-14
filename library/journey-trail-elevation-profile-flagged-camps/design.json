@@ -1,0 +1,18 @@
+{
+  "id": "journey-trail-elevation-profile-flagged-camps",
+  "title": "Journey · trail elevation profile · stage widths to scale · flagged camps at exact heights · summit · current position",
+  "description": "A journey of ordered stages drawn as a hiking-map elevation profile: each stage's width is its duration, the terrain's height at every stage boundary is an exact value on a labelled scale, and tonal elevation bands step at the scale's ticks. A trail follows the ridge, solid as far as the current position and dashed beyond it; a flagged camp at each boundary carries its name and value, and the highest camp flies the summit flag.",
+  "usageNote": "Suits one measure that rises and eases across the stages of a journey: effort across a product launch, difficulty along a learning curve, friction along a customer journey, risk across project phases, cumulative cost across a build. Needs 4 to 7 stages with a duration each in one unit, one non-negative value at the start and at the end of every stage, and optionally the stage in progress. Not for several measures, values known only per stage rather than at its boundaries, or negative values.",
+  "categories": [
+    "journey",
+    "roadmap",
+    "chart"
+  ],
+  "sourceFile": "journey-trail-elevation-profile-flagged-camps.jsx",
+  "publication": {
+    "runId": "20261114T192617892Z-3f9bde86bbd7",
+    "reviewId": "20261114T193506326Z-96a68201086f",
+    "draftSha256": "58fdd2fbc869c72f60f9a7284f76dab9eaf33b448d8b3204c92f82663f9dc15f",
+    "fontId": "inter"
+  }
+}

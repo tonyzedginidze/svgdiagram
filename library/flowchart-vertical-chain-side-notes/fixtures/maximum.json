@@ -1,0 +1,78 @@
+{
+  "title": "Moving the customer database to the new Postgres cluster without losing any data",
+  "subtext": "The eight-step cutover the platform team at Lumen Retail follows, with the tips and warnings learned from their last run",
+  "steps": [
+    {
+      "title": "Export the old customer database tonight",
+      "description": "Take one clean snapshot of the 41 tables with pg_dump in directory mode and parallel jobs.",
+      "icon": "tabler:database-export",
+      "note": {
+        "text": "Schedule the export for a quiet hour, since the parallel jobs slow the primary noticeably.",
+        "tone": "warning"
+      }
+    },
+    {
+      "title": "Map every old field to the new schema v2",
+      "description": "Record each renamed column, merged table, and changed type in one shared mapping document.",
+      "icon": "tabler:arrows-exchange",
+      "note": {
+        "text": "Keep the mapping in the repository so that code review catches mistakes before any import.",
+        "tone": "tip"
+      }
+    },
+    {
+      "title": "Load the rows into a staging Postgres db",
+      "description": "Restore the dump into a staging database that mirrors the production settings and plugins.",
+      "icon": "thesvg-color:postgresql",
+      "note": {
+        "text": "Staging must run the same major Postgres version, or some extensions will fail to restore.",
+        "tone": "warning"
+      }
+    },
+    {
+      "title": "Run the row count and checksum validator",
+      "description": "Compare the row counts and per-table checksums between the source and the staging replica.",
+      "icon": "tabler:checklist",
+      "note": {
+        "text": "A checksum mismatch usually means a time zone or collation difference between the servers.",
+        "tone": "info"
+      }
+    },
+    {
+      "title": "Freeze all writes on the legacy platform",
+      "description": "Put the old app into maintenance mode so no new orders or edits arrive during the cutover.",
+      "icon": "tabler:lock",
+      "note": {
+        "text": "Announce the freeze window to support three full days early, with its exact start and end.",
+        "tone": "tip"
+      }
+    },
+    {
+      "title": "Replay the last delta into production db",
+      "description": "Apply the changes captured since the snapshot, then confirm that the replication lag is 0.",
+      "icon": "tabler:refresh",
+      "note": {
+        "text": "If replication lag keeps growing, stop and extend the freeze before continuing the cutover",
+        "tone": "warning"
+      }
+    },
+    {
+      "title": "Point the application to the new cluster",
+      "description": "Update the connection strings in the secrets store, then restart both web and worker pods.",
+      "icon": "tabler:switch-horizontal",
+      "note": {
+        "text": "Restart the pods one at a time so the health checks can spot a bad connection string soon.",
+        "tone": "tip"
+      }
+    },
+    {
+      "title": "Keep the old database readable for weeks",
+      "description": "Leave the legacy database online without writes as a fallback until the team signs it off.",
+      "icon": "tabler:archive",
+      "note": {
+        "text": "Four weeks of read-only access covers a full billing cycle for audits and support lookups.",
+        "tone": "info"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "architecture-trust-zones-ordered-panels-guard-labels-logo-nodes",
+  "title": "Architecture · trust zones ordered left to right · guard labels on crossings · logo node cards",
+  "description": "Component cards in zones ordered from least to most trusted, the panels deepening in tint along that order, with directed links between components and each crossing from one zone to the next labeled with the control that guards it.",
+  "usageNote": "Use for security reviews, threat-model data-flow diagrams at the zone level, and network segmentation: two to five zones from least to most trusted (such as internet, DMZ, internal network, restricted data) with two to fourteen components and the control on each crossing (WAF, mTLS, API key, VPN, firewall rule). Not for cloud account or VPC containment (use the grouped panels or nested containers designs), data pipelines, process flows, org charts, or comparisons.",
+  "categories": [
+    "architecture"
+  ],
+  "sourceFile": "architecture-trust-zones-ordered-panels-guard-labels-logo-nodes.jsx",
+  "publication": {
+    "runId": "20261010T190622728Z-8e5bda46ac04",
+    "reviewId": "20261010T192932679Z-b257362bf841",
+    "draftSha256": "3be9459ff25c1496e0a81b0e48570cb44ec96497615c75cfb37f62626bcc5b84",
+    "fontId": "inter"
+  }
+}

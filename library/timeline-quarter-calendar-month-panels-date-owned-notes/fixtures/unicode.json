@@ -1,0 +1,51 @@
+{
+  "months": [
+    {
+      "start": "2027-01-01",
+      "title": "Janvier à Zürich"
+    },
+    {
+      "start": "2027-02-01",
+      "title": "Février à Łódź"
+    },
+    {
+      "start": "2027-03-01",
+      "title": "Mars à İzmir"
+    }
+  ],
+  "weekdays": [
+    "Lun",
+    "Mar",
+    "Mer",
+    "Jeu",
+    "Ven",
+    "Sam",
+    "Dim"
+  ],
+  "events": [
+    {
+      "date": "2027-01-12",
+      "title": "Révision de l’équipe"
+    },
+    {
+      "date": "2027-01-28",
+      "title": "Révision de l’équipe"
+    },
+    {
+      "date": "2027-02-12",
+      "title": "Révision de l’équipe"
+    },
+    {
+      "date": "2027-02-25",
+      "title": "Révision de l’équipe"
+    },
+    {
+      "date": "2027-03-12",
+      "title": "Révision de l’équipe"
+    },
+    {
+      "date": "2027-03-26",
+      "title": "Révision de l’équipe"
+    }
+  ]
+}

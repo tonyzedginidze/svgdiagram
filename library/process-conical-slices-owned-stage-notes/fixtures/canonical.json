@@ -1,0 +1,21 @@
+{
+  "title": "Focus an idea into a testable offer",
+  "stages": [
+    {
+      "label": "Explore needs",
+      "description": "Understand the customer situation"
+    },
+    {
+      "label": "Frame the offer",
+      "description": "Choose a clear problem and promise"
+    },
+    {
+      "label": "Test the concept",
+      "description": "Check the proposal with real customers"
+    },
+    {
+      "label": "Refine the pilot",
+      "description": "Keep the changes supported by evidence"
+    }
+  ]
+}

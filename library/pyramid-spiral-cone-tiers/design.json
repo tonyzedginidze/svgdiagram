@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-spiral-cone-tiers",
+  "title": "Pyramid · upright cone of twisted tiers · lit ledges on tilted joints · numbered faces · alternating side labels",
+  "description": "An upright cone of revolution cut into three to five tiers by tilted joint planes whose tilt turns a little further around the axis at every joint, so the bands wind upward like a twisted spiral to a sharp pointed apex. Each tier is a solid with a round lit side and a lit ledge where the narrower tier above stands on it, and carries its number on its front face. Labels with a title and description sit upright on alternating sides, each joined by a leader from its tier's flank.",
+  "usageNote": "Use for three to five levels that narrow from a broad base to one point, read bottom to top: strategy cascading from mission to quarterly priorities, a focus funnel from all ideas to the one bet, priority levels, a skills progression to mastery. Supply the base first. Tier sizes and the twist are schematic, never amounts, effort or importance. Not for quantities, cycles, unordered categories or more than five levels.",
+  "categories": [
+    "pyramid",
+    "process"
+  ],
+  "sourceFile": "pyramid-spiral-cone-tiers.jsx",
+  "publication": {
+    "runId": "20261128T211518629Z-948d831417ca",
+    "reviewId": "20261128T212222478Z-c3146ff9eefc",
+    "draftSha256": "434c93f2bdb1db5dc795efbd800a81dbb3fc384444bb1ac6e051e4553b99672b",
+    "fontId": "inter"
+  }
+}

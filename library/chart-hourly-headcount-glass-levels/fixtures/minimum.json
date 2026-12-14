@@ -1,0 +1,35 @@
+{
+  "unit": "A",
+  "periods": [
+    {
+      "label": "B",
+      "count": 0,
+      "required": 1
+    },
+    {
+      "label": "C",
+      "count": 0,
+      "required": 1
+    },
+    {
+      "label": "D",
+      "count": 0,
+      "required": 1
+    },
+    {
+      "label": "E",
+      "count": 0,
+      "required": 1
+    },
+    {
+      "label": "F",
+      "count": 0,
+      "required": 1
+    },
+    {
+      "label": "G",
+      "count": 0,
+      "required": 1
+    }
+  ]
+}

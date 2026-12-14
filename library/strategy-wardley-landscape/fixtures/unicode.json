@@ -1,0 +1,41 @@
+{
+  "title": "Exemple fictif à Łódź",
+  "subtext": "Les valeurs sont données à titre d’exemple.",
+  "need": "Réserver à Zürich",
+  "nodes": [
+    {
+      "label": "Réserver à Zürich",
+      "x": 50,
+      "y": 80
+    },
+    {
+      "label": "Équipe de Łódź",
+      "x": 12,
+      "y": 56
+    },
+    {
+      "label": "Vérification à Genève",
+      "x": 62,
+      "y": 47
+    },
+    {
+      "label": "Retour de São Paulo",
+      "x": 90,
+      "y": 17
+    }
+  ],
+  "edges": [
+    {
+      "from": "Réserver à Zürich",
+      "to": "Équipe de Łódź"
+    },
+    {
+      "from": "Réserver à Zürich",
+      "to": "Vérification à Genève"
+    },
+    {
+      "from": "Vérification à Genève",
+      "to": "Retour de São Paulo"
+    }
+  ]
+}

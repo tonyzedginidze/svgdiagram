@@ -1,0 +1,17 @@
+{
+  "id": "stats-solar-array-rows-capacity",
+  "title": "Stats · rows of tilted solar panels on stands · one panel per unit of installed capacity · offline panels grayed and crossed · derived share online at each row's end",
+  "description": "Rows of tilted solar panels on posts and rails seen in projection, one row per resource, set back one behind another. Each row holds one panel per unitValue of its supplied capacity, left-aligned so row length is capacity on one shared scale; panels counted from the left are online in dark glass with their cell grid, the rest grayed with a cross. A tag at each row's end gives the derived share online and the supplied online and installed amounts; a key names both states, one panel's amount and the share's heading.",
+  "usageNote": "Use to show how much installed capacity is actually running: generating sites online against nameplate, production lines running, servers in service against racked, vans on the road against the fleet, staffed seats against those available. Needs three to six rows, each with a supplied capacity and amount online in one unit, both whole multiples of one panel's amount and at most sixteen panels. Not for demand above capacity, trends over time, or which specific units are down.",
+  "categories": [
+    "stats",
+    "chart"
+  ],
+  "sourceFile": "stats-solar-array-rows-capacity.jsx",
+  "publication": {
+    "runId": "20261210T204036032Z-a2be9a39e247",
+    "reviewId": "20261210T204440052Z-93f13ced19ec",
+    "draftSha256": "c64b6245a3f81461cb44e628b8ae6811350fc394ae2c1046c0f19ffaeed1ff32",
+    "fontId": "inter"
+  }
+}

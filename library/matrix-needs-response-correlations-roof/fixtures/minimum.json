@@ -1,0 +1,50 @@
+{
+  "rowAxis": "A",
+  "columnAxis": "B",
+  "footnote": "A",
+  "rows": [
+    {
+      "id": "C",
+      "name": "E"
+    },
+    {
+      "id": "D",
+      "name": "F"
+    }
+  ],
+  "columns": [
+    {
+      "id": "G",
+      "name": "J"
+    },
+    {
+      "id": "H",
+      "name": "K"
+    },
+    {
+      "id": "I",
+      "name": "L"
+    }
+  ],
+  "cells": [
+    {
+      "row": "C",
+      "column": "G"
+    }
+  ],
+  "edges": [],
+  "codes": [
+    {
+      "code": "A",
+      "label": "A"
+    },
+    {
+      "code": "B",
+      "label": "B"
+    },
+    {
+      "code": "C",
+      "label": "C"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Innovation portfolio for next year à Zürich",
+  "subtext": "A $10M budget placed across three horizons à Łódź",
+  "prefix": "€",
+  "suffix": "millón",
+  "unitValue": 0.25,
+  "levelLabel": "Risk à Genève",
+  "levelNames": [
+    "Low à Liège",
+    "Medium à Malmö",
+    "High à Bogotá"
+  ],
+  "groups": [
+    {
+      "name": "Core à Kraków"
+    },
+    {
+      "name": "Adjacent à São Paulo"
+    },
+    {
+      "name": "Équipe à Tromsø"
+    }
+  ],
+  "allocations": [
+    {
+      "label": "Équipe à Montréal",
+      "group": "Core à Kraków",
+      "level": "Low à Liège",
+      "value": 3
+    },
+    {
+      "label": "Équipe à Düsseldorf",
+      "group": "Core à Kraków",
+      "level": "Low à Liège",
+      "value": 2.5
+    },
+    {
+      "label": "Équipe à Évora",
+      "group": "Core à Kraków",
+      "level": "Medium à Malmö",
+      "value": 1.5
+    },
+    {
+      "label": "Équipe à Zürich",
+      "group": "Adjacent à São Paulo",
+      "level": "Medium à Malmö",
+      "value": 1.25
+    },
+    {
+      "label": "Équipe à Québec",
+      "group": "Adjacent à São Paulo",
+      "level": "High à Bogotá",
+      "value": 0.75
+    },
+    {
+      "label": "Équipe à Malmö",
+      "group": "Équipe à Tromsø",
+      "level": "High à Bogotá",
+      "value": 0.75
+    },
+    {
+      "label": "Équipe à São Paulo",
+      "group": "Équipe à Tromsø",
+      "level": "High à Bogotá",
+      "value": 0.25
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Example sensor cart configuration",
+  "subtext": "Illustrative components for a research measurement cart",
+  "subject": {
+    "name": "Mobile measurement cart",
+    "description": "An example instrument platform with grouped component specifications."
+  },
+  "rows": [
+    {
+      "group": "Sensors",
+      "label": "Temperature probes",
+      "value": "4 digital probes"
+    },
+    {
+      "group": "Sensors",
+      "label": "Position receiver",
+      "value": "GNSS module"
+    },
+    {
+      "group": "Compute",
+      "label": "Processor",
+      "value": "Four-core ARM64"
+    },
+    {
+      "group": "Compute",
+      "label": "Memory",
+      "value": "8 GB"
+    },
+    {
+      "group": "Storage",
+      "label": "Internal drive",
+      "value": "128 GB SSD"
+    },
+    {
+      "group": "Power",
+      "label": "Supply",
+      "value": "24 V DC"
+    }
+  ]
+}

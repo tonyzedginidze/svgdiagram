@@ -1,0 +1,17 @@
+{
+  "id": "concept-map-feedback-annulus",
+  "title": "Concept map · closed proposition loop",
+  "description": "Each concept occupies a sector in a directed loop. The phrase at each exit connects it to the next sector.",
+  "usageNote": "Use for a single closed chain of four concepts, with one incoming and one outgoing link per concept.",
+  "categories": [
+    "mind-map",
+    "framework"
+  ],
+  "sourceFile": "concept-map-feedback-annulus.jsx",
+  "publication": {
+    "runId": "20261127T182808275Z-22917f68920f",
+    "reviewId": "20261127T200957742Z-3a9ed9c65238",
+    "draftSha256": "5872df6381296b239665e9b8c6501c8a65b6b8711fa1d449f2c092dddce451ef",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "cycle-quarter-panels-stage-output-inner-loop",
+  "title": "Cycle · quarter panels · stage-output pairs · inner loop",
+  "description": "Four chamfered stage fields surround a measured clockwise inner loop and a shared center question; each field keeps its output beside the activity that produces it.",
+  "usageNote": "For four-step recurring loops where each step produces one named output: service improvement, editorial planning, quarterly operating reviews, product discovery or a study-practice-test-reflect learning cycle. Four supplied stages occupy four structural quarter fields clockwise from top left. Equal fields show sequence and recurrence, never duration, importance, verified learning or guaranteed results. Not for loops with a different number of stages, independent card lists or observed performance data.",
+  "categories": [
+    "cycle",
+    "framework"
+  ],
+  "sourceFile": "cycle-quarter-panels-stage-output-inner-loop.jsx",
+  "wet": "high",
+  "publication": {
+    "runId": "20261014T072210333Z-eb4c9a320b27",
+    "reviewId": "20261014T081219074Z-1e3f652c0b46",
+    "draftSha256": "8000377b9c1658d0deb2e7d253f17270da32f79057633543a15ca10c78326daf",
+    "fontId": "inter"
+  }
+}

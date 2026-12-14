@@ -1,0 +1,16 @@
+{
+  "id": "chart-isometric-waterfall-floating-blocks",
+  "title": "Waterfall · isometric floating blocks · running-total ledges · names on the floor face",
+  "description": "An opening total stands as a solid block on a shared floor, each signed change floats as a block exactly at the running total, rising for an increase and hanging for a decrease, thin ledges carry each level to the next block, and the closing total stands on the floor; heights share one exact scale.",
+  "usageNote": "For a bridge from an opening to a closing total through two to six ordered signed changes, such as cash, revenue, headcount or budget, when a solid presentation look suits the slide. Every running total must stay at zero or above. Block colors distinguish totals, increases and decreases only; they do not mark changes as good or bad. Not for negative balances, more than six changes, long step names or precise reading against gridlines.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-isometric-waterfall-floating-blocks.jsx",
+  "publication": {
+    "runId": "20261015T200113159Z-00e473f512a2",
+    "reviewId": "20261015T213547351Z-ba238c3320b6",
+    "draftSha256": "9d90f6ae13d42e5b2dc57c1fbea7fc4e9fbd33b553c0ec80231a8a89b55300f1",
+    "fontId": "inter"
+  }
+}

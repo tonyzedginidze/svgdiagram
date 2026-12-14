@@ -1,0 +1,24 @@
+{
+  "title": "Full-case ordering adds twelve surplus units",
+  "subtext": "Illustrative supply order · the final carton is open for each item",
+  "products": [
+    {
+      "label": "Pump heads",
+      "quantity": 21,
+      "packRows": 2,
+      "packColumns": 4
+    },
+    {
+      "label": "Filter caps",
+      "quantity": 32,
+      "packRows": 3,
+      "packColumns": 4
+    },
+    {
+      "label": "Seal kits",
+      "quantity": 15,
+      "packRows": 2,
+      "packColumns": 5
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "title": "Newer signup cohorts hold on to more users à Zürich",
+  "subtext": "Illustrative weekly-active users by signup month à Łódź",
+  "periods": [
+    "İzmir",
+    "Québec",
+    "Genève",
+    "Liège",
+    "Malmö",
+    "Bogotá",
+    "Kraków"
+  ],
+  "countLabel": "São Paulo",
+  "focus": "Genève",
+  "cohorts": [
+    {
+      "name": "Montréal",
+      "count": 1240,
+      "values": [
+        1240,
+        744,
+        595,
+        521,
+        471,
+        446,
+        434
+      ]
+    },
+    {
+      "name": "València",
+      "count": 1385,
+      "values": [
+        1385,
+        859,
+        706,
+        623,
+        568,
+        540
+      ]
+    },
+    {
+      "name": "Équipe à Córdoba",
+      "count": 1512,
+      "values": [
+        1512,
+        968,
+        801,
+        711,
+        650
+      ]
+    },
+    {
+      "name": "Düsseldorf",
+      "count": 1468,
+      "values": [
+        1468,
+        969,
+        822,
+        734
+      ]
+    },
+    {
+      "name": "Équipe à München",
+      "count": 1630,
+      "values": [
+        1630,
+        1108,
+        945
+      ]
+    },
+    {
+      "name": "Équipe à Zamość",
+      "count": 1702,
+      "values": [
+        1702,
+        1191
+      ]
+    },
+    {
+      "name": "Jul 2026 à Évora",
+      "count": 1815,
+      "values": [
+        1815
+      ]
+    }
+  ]
+}

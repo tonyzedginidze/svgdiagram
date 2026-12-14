@@ -1,0 +1,37 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "durationUnit": "Datenzugriff",
+  "maximum": 90,
+  "target": 14,
+  "targetLabel": "Softwarebereitstellung",
+  "belowLabel": "Abrechnungsüberprüfung",
+  "aboveLabel": "Rückverfolgbarkeit",
+  "totalLabel": "Prozessoptimierung",
+  "stages": [
+    {
+      "label": "Arbeitsablaufplanung",
+      "duration": 14
+    },
+    {
+      "label": "Bestandskundenbetreuung",
+      "duration": 13
+    },
+    {
+      "label": "Verantwortungsübergabe",
+      "duration": 17
+    },
+    {
+      "label": "Beschaffungsorganisation",
+      "duration": 14
+    },
+    {
+      "label": "Qualitätssicherung",
+      "duration": 16
+    },
+    {
+      "label": "Softwarebereitstellung",
+      "duration": 12
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "value": 100,
+  "beforeLabel": "Service planning",
+  "afterLabel": "Service services",
+  "prefix": "USD",
+  "suffix": "New outreach",
+  "changes": [
+    {
+      "label": "Service programs",
+      "value": 15
+    },
+    {
+      "label": "Service research",
+      "value": -10
+    },
+    {
+      "label": "Service response",
+      "value": 15
+    },
+    {
+      "label": "Service capacity",
+      "value": -10
+    },
+    {
+      "label": "Account planning",
+      "value": 15
+    },
+    {
+      "label": "Account services",
+      "value": -10
+    }
+  ]
+}

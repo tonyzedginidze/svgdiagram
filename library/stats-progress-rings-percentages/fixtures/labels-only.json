@@ -1,0 +1,17 @@
+{
+  "title": "Test coverage",
+  "metrics": [
+    {
+      "value": 92,
+      "title": "API"
+    },
+    {
+      "value": 71.4,
+      "title": "Web app"
+    },
+    {
+      "value": 3,
+      "title": "Mobile"
+    }
+  ]
+}

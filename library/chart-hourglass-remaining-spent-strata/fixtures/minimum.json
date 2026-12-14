@@ -1,0 +1,16 @@
+{
+  "capacityLabel": "A",
+  "capacity": 3,
+  "valueLabel": "B",
+  "remainingLabel": "C",
+  "segments": [
+    {
+      "label": "D",
+      "value": 1
+    },
+    {
+      "label": "E",
+      "value": 1
+    }
+  ]
+}

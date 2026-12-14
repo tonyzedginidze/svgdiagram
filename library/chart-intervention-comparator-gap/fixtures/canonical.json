@@ -1,0 +1,46 @@
+{
+  "title": "Checkout completion pulls ahead after the form rollout",
+  "subtext": "Illustrative monitoring · the old form remains the comparator",
+  "targetLabel": "New form cohort",
+  "comparisonLabel": "Old form cohort",
+  "unit": "%",
+  "eventLabel": "Form rollout",
+  "eventDate": "2026-03-01",
+  "observations": [
+    {
+      "date": "2026-02-09",
+      "value": 59,
+      "comparisonValue": 63
+    },
+    {
+      "date": "2026-02-16",
+      "value": 61,
+      "comparisonValue": 64
+    },
+    {
+      "date": "2026-02-23",
+      "value": 59,
+      "comparisonValue": 64
+    },
+    {
+      "date": "2026-03-02",
+      "value": 66,
+      "comparisonValue": 66
+    },
+    {
+      "date": "2026-03-09",
+      "value": 68,
+      "comparisonValue": 67
+    },
+    {
+      "date": "2026-03-16",
+      "value": 73,
+      "comparisonValue": 69
+    },
+    {
+      "date": "2026-03-23",
+      "value": 74,
+      "comparisonValue": 70
+    }
+  ]
+}

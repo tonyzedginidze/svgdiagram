@@ -1,0 +1,16 @@
+{
+  "segments": [
+    {
+      "label": "First small part",
+      "count": 1
+    },
+    {
+      "label": "Second small part",
+      "count": 1
+    },
+    {
+      "label": "Remainder",
+      "count": 98
+    }
+  ]
+}

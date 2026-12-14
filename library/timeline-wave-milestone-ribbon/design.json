@@ -1,0 +1,17 @@
+{
+  "id": "timeline-wave-milestone-ribbon",
+  "title": "Timeline · extruded wave ribbon · alternating icon-medallion milestones",
+  "description": "Three to seven chronologically ordered milestones anchored to the alternating crests and troughs of a sculpted 3D-extruded sinusoidal ribbon with a swept directional arrowhead, vertical stems, circular icon badges, and dated callouts.",
+  "usageNote": "Use for a company history, product roadmap, programme rollout, or multi-year strategy with three to seven milestones shown in chronological order along a compact single-slide wave. Horizontal spacing is schematic and shows milestone sequence rather than proportional elapsed time. Not for exact day-scale intervals, overlapping spans, or branching schedules.",
+  "categories": [
+    "timeline",
+    "roadmap"
+  ],
+  "sourceFile": "timeline-wave-milestone-ribbon.jsx",
+  "publication": {
+    "runId": "20261129T195512044Z-d046a4bac656",
+    "reviewId": "20261129T200355362Z-e374c794a852",
+    "draftSha256": "d9f236ed861f688016b43ab7f43423d09c117ceac4e706f83e38935797079f87",
+    "fontId": "inter"
+  }
+}

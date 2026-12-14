@@ -1,0 +1,155 @@
+{
+  "title": "Cloud platform services grouped into six families with machine instance families",
+  "subtext": "A list of compute, storage, networking, databases, security and monitoring, with virtual machine options shown in detail",
+  "nodes": [
+    {
+      "id": "platform-service-node-00",
+      "label": "Cloud platform service portfolio"
+    },
+    {
+      "id": "platform-service-node-01",
+      "parent": "platform-service-node-00",
+      "label": "Virtual compute service families"
+    },
+    {
+      "id": "platform-service-node-02",
+      "parent": "platform-service-node-00",
+      "label": "Persistent storage service types"
+    },
+    {
+      "id": "platform-service-node-03",
+      "parent": "platform-service-node-00",
+      "label": "Virtual networking service types"
+    },
+    {
+      "id": "platform-service-node-04",
+      "parent": "platform-service-node-00",
+      "label": "Managed database service options"
+    },
+    {
+      "id": "platform-service-node-05",
+      "parent": "platform-service-node-00",
+      "label": "Platform security service groups"
+    },
+    {
+      "id": "platform-service-node-06",
+      "parent": "platform-service-node-00",
+      "label": "Operational monitoring solutions"
+    },
+    {
+      "id": "platform-service-node-07",
+      "parent": "platform-service-node-01",
+      "label": "Virtual machine instance options"
+    },
+    {
+      "id": "platform-service-node-08",
+      "parent": "platform-service-node-01",
+      "label": "Cloud container compute runtimes"
+    },
+    {
+      "id": "platform-service-node-09",
+      "parent": "platform-service-node-01",
+      "label": "Serverless function worker pools"
+    },
+    {
+      "id": "platform-service-node-10",
+      "parent": "platform-service-node-01",
+      "label": "Batch processing execution pools"
+    },
+    {
+      "id": "platform-service-node-11",
+      "parent": "platform-service-node-01",
+      "label": "Dedicated host reservation pools"
+    },
+    {
+      "id": "platform-service-node-12",
+      "parent": "platform-service-node-01",
+      "label": "Edge computing application pools"
+    },
+    {
+      "id": "platform-service-node-13",
+      "parent": "platform-service-node-01",
+      "label": "Accelerated GPU compute clusters"
+    },
+    {
+      "id": "platform-service-node-14",
+      "parent": "platform-service-node-01",
+      "label": "Cloud application hosting groups"
+    },
+    {
+      "id": "platform-service-node-15",
+      "parent": "platform-service-node-07",
+      "label": "General purpose virtual machines"
+    },
+    {
+      "id": "platform-service-node-16",
+      "parent": "platform-service-node-07",
+      "label": "Memory enhanced virtual machines"
+    },
+    {
+      "id": "platform-service-node-17",
+      "parent": "platform-service-node-07",
+      "label": "Compute focused virtual machines"
+    },
+    {
+      "id": "platform-service-node-18",
+      "parent": "platform-service-node-07",
+      "label": "Storage focused virtual machines"
+    },
+    {
+      "id": "platform-service-node-19",
+      "parent": "platform-service-node-07",
+      "label": "GPU accelerated virtual machines"
+    },
+    {
+      "id": "platform-service-node-20",
+      "parent": "platform-service-node-07",
+      "label": "Arm native virtual machine pools"
+    },
+    {
+      "id": "platform-service-node-21",
+      "parent": "platform-service-node-07",
+      "label": "Spot market virtual server pools"
+    },
+    {
+      "id": "platform-service-node-22",
+      "parent": "platform-service-node-07",
+      "label": "Confidential computing instances"
+    },
+    {
+      "id": "platform-service-node-23",
+      "parent": "platform-service-node-02",
+      "label": "Distributed object storage pools"
+    },
+    {
+      "id": "platform-service-node-24",
+      "parent": "platform-service-node-02",
+      "label": "Persistent block storage volumes"
+    },
+    {
+      "id": "platform-service-node-25",
+      "parent": "platform-service-node-03",
+      "label": "Private virtual network segments"
+    },
+    {
+      "id": "platform-service-node-26",
+      "parent": "platform-service-node-03",
+      "label": "Regional network traffic routing"
+    },
+    {
+      "id": "platform-service-node-27",
+      "parent": "platform-service-node-04",
+      "label": "Hosted relational database pools"
+    },
+    {
+      "id": "platform-service-node-28",
+      "parent": "platform-service-node-05",
+      "label": "Application secret storage tools"
+    },
+    {
+      "id": "platform-service-node-29",
+      "parent": "platform-service-node-06",
+      "label": "Platform metric collection tools"
+    }
+  ]
+}

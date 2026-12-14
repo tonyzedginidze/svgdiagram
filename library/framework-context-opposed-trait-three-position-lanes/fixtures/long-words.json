@@ -1,0 +1,35 @@
+{
+  "title": "Kommunikationsrichtlinien for a cross-functional engineering guild",
+  "subtext": "Illustrative proposed positions",
+  "subjectLabel": "Gildenvereinbarung",
+  "subject": {
+    "title": "Softwarearchitekturgemeinschaft",
+    "description": "Interdisziplinäre engineering-practitioners across product-lines"
+  },
+  "rows": [
+    {
+      "label": "Dokumentationsstil",
+      "left": {
+        "title": "Entscheidungsprotokolle",
+        "description": "Architecture-records in docs/adr/README.md"
+      },
+      "right": {
+        "title": "Ad-hoc-Absprachen",
+        "description": "Short conversation-based handover-notes"
+      },
+      "kind": "left"
+    },
+    {
+      "label": "Verantwortlichkeit",
+      "left": {
+        "title": "Gemeinschaftseigentum",
+        "description": "Shared code-ownership across repositories"
+      },
+      "right": {
+        "title": "Komponentenverantwortung",
+        "description": "Named maintainers per service-boundary"
+      },
+      "kind": "balanced"
+    }
+  ]
+}

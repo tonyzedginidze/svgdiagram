@@ -1,0 +1,70 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "nodes": [
+    {
+      "label": "Verkaufsgesprächsdokumentation",
+      "description": "Datenschnittstellendokumentation"
+    },
+    {
+      "label": "Wiederherstellungsstrategie",
+      "description": "Verkaufsgesprächsdokumentation"
+    },
+    {
+      "label": "Arbeitsablaufdokumentation",
+      "description": "Wiederherstellungsstrategie/Fachprüfung"
+    },
+    {
+      "label": "Vertragsfreigabeverfahren",
+      "description": "Arbeitsablaufdokumentation/Fachprüfung"
+    },
+    {
+      "label": "Lieferantenqualifizierung",
+      "description": "Vertragsfreigabeverfahren/Fachprüfung"
+    },
+    {
+      "label": "Projektplanungsgrundlage",
+      "description": "Lieferantenqualifizierung/Fachprüfung"
+    },
+    {
+      "label": "Auftragsbearbeitungszeit",
+      "description": "Projektplanungsgrundlage/Fachprüfung"
+    },
+    {
+      "label": "Geschäftsleitungssitzung",
+      "description": "Auftragsbearbeitungszeit/Fachprüfung"
+    },
+    {
+      "label": "Anwendungsbereitstellung",
+      "description": "Geschäftsleitungssitzung/Fachprüfung"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Wiederherstellungsstrategie",
+      "to": "Anwendungsbereitstellung"
+    },
+    {
+      "from": "Auftragsbearbeitungszeit",
+      "to": "Verkaufsgesprächsdokumentation"
+    },
+    {
+      "from": "Projektplanungsgrundlage",
+      "to": "Lieferantenqualifizierung"
+    },
+    {
+      "from": "Arbeitsablaufdokumentation",
+      "to": "Anwendungsbereitstellung"
+    }
+  ],
+  "conclusion": {
+    "label": "Datenschnittstellendokumentation/Fachprüfung",
+    "members": [
+      "Verkaufsgesprächsdokumentation",
+      "Wiederherstellungsstrategie",
+      "Vertragsfreigabeverfahren",
+      "Lieferantenqualifizierung",
+      "Arbeitsablaufdokumentation"
+    ]
+  }
+}

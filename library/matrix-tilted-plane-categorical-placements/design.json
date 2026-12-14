@@ -1,0 +1,16 @@
+{
+  "id": "matrix-tilted-plane-categorical-placements",
+  "title": "Matrix · tilted plane · categorical placements",
+  "description": "Upright labeled placements occupy exact categorical intersections on a compact tilted board.",
+  "usageNote": "Portfolio ownership; Channel planning; Service coverage. Exact category membership only, not numeric positions, scores or bubble areas.",
+  "categories": [
+    "matrix"
+  ],
+  "sourceFile": "matrix-tilted-plane-categorical-placements.jsx",
+  "publication": {
+    "runId": "20261015T204514094Z-dc83d78d3aca",
+    "reviewId": "20261015T214218762Z-2fcc081f27fd",
+    "draftSha256": "c390cbaf46309639fc44e06fed4be8976e286e79b5e6609d729f39aa060d409d",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "anatomy-linked-context-window-expanded-detail",
+  "title": "Anatomy · linked context window · expanded detail field",
+  "description": "An exact selected section in a compact overview opens into an attached enlarged detail field; measured edges retain the visible source of the expansion.",
+  "usageNote": "Contract section review, onboarding guide explanation and product brief review. Supplied section details, not a before/after transformation or inferred missing content.",
+  "categories": [
+    "anatomy"
+  ],
+  "sourceFile": "anatomy-linked-context-window-expanded-detail.jsx",
+  "publication": {
+    "runId": "20261015T195415239Z-5d335a302e95",
+    "reviewId": "20261015T213519948Z-7a85a8215ef0",
+    "draftSha256": "a718b9741ed7ea75647895817a2bdf409a4ba3dfbceb4debce6d995a8aaa2570",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Clearing the hurdles to a European launch · Zürich",
+  "subtext": "Launch risks in the order we meet them, scored by severity · Łódź",
+  "hurdles": [
+    {
+      "title": "Data residency · Zürich",
+      "description": "Zürich",
+      "value": 6
+    },
+    {
+      "title": "CE certification · Łódź",
+      "description": "Łódź",
+      "value": 9
+    },
+    {
+      "title": "Local payments · İzmir",
+      "description": "İzmir",
+      "value": 4
+    },
+    {
+      "title": "Québec",
+      "description": "Québec",
+      "value": 7
+    },
+    {
+      "title": "Pricing in euros · Malmö",
+      "description": "Malmö",
+      "value": 3
+    }
+  ],
+  "scoreMax": 10,
+  "valueLabel": "Severity · Malmö",
+  "goal": "Liège"
+}

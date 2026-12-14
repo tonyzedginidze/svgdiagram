@@ -1,0 +1,77 @@
+{
+  "title": "Zürich and Łódź: How our support operating model fits together",
+  "subtext": "Teams in İzmir and Malmö review the plan with partners in Bogotá and Québec",
+  "groups": [
+    {
+      "name": "Zürich Process"
+    },
+    {
+      "name": "Łódź People"
+    },
+    {
+      "name": "İzmir Technology"
+    }
+  ],
+  "components": [
+    {
+      "group": "Zürich Process",
+      "title": "Zürich Intake and triage",
+      "description": "Zürich teams review zürich ıntake and triage every Friday."
+    },
+    {
+      "group": "Zürich Process",
+      "title": "Łódź Escalation paths",
+      "description": "Łódź teams review łódź escalation paths every Friday."
+    },
+    {
+      "group": "Zürich Process",
+      "title": "İzmir Quality reviews",
+      "description": "İzmir teams review izmir quality reviews every Friday."
+    },
+    {
+      "group": "Zürich Process",
+      "title": "České Budějovice Knowledge",
+      "description": "České Budějovice teams review weekly."
+    },
+    {
+      "group": "Łódź People",
+      "title": "Malmö Tiered support roles",
+      "description": "Malmö teams review malmö tiered support roles every Friday."
+    },
+    {
+      "group": "Łódź People",
+      "title": "Québec Onboarding program",
+      "description": "Québec teams review québec onboarding program every Friday."
+    },
+    {
+      "group": "Łódź People",
+      "title": "Bogotá Coaching",
+      "description": "Bogotá teams review bogotá coaching every Friday."
+    },
+    {
+      "group": "Łódź People",
+      "title": "Tromsø Capacity planning",
+      "description": "Tromsø teams review tromsø capacity planning every Friday."
+    },
+    {
+      "group": "İzmir Technology",
+      "title": "A Coruña Ticketing",
+      "description": "A Coruña teams review a coruña ticketing every Friday."
+    },
+    {
+      "group": "İzmir Technology",
+      "title": "Pécs Self-service portal",
+      "description": "Pécs teams review pécs self-service portal every Friday."
+    },
+    {
+      "group": "İzmir Technology",
+      "title": "Düsseldorf Routing",
+      "description": "Düsseldorf teams review düsseldorf routing every Friday."
+    },
+    {
+      "group": "İzmir Technology",
+      "title": "Reykjavík Support",
+      "description": "Reykjavík teams review reykjavík support every Friday."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "The commercial and technical teams preparing a product for general availability.",
+  "subtext": "Teams coordinate the launch by aligning commercial, customer, tech and support work on a single readiness review on time",
+  "satellites": [
+    {
+      "title": "Run paid enterprise pilots",
+      "description": "Train account teams to run paid pilots and develop larger contracts as part of the pilot",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Self-service trial rollout",
+      "description": "Improve the first-session checklist in the self-service product on the selected accounts",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Reseller partner screening",
+      "description": "Screen regional resellers for vertical fit and support coverage on the selected accounts",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Account success operations",
+      "description": "Run account reviews and flag renewal risks before the due date at the next launch review",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Usage-based pricing design",
+      "description": "Model new usage tiers against existing customer bills and margin for the current quarter",
+      "icon": "tabler:file-dollar"
+    },
+    {
+      "title": "Product telemetry coverage",
+      "description": "Track activation events and publish a consistent usage baseline on the selected accounts",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Support escalation routing",
+      "description": "Give support teams a routing guide and owners for live incidents for the current quarter",
+      "icon": "tabler:clock"
+    },
+    {
+      "title": "Customer data verification",
+      "description": "Verify backfills against current records before switching over at the next launch review",
+      "icon": "tabler:database"
+    }
+  ]
+}

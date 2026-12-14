@@ -1,0 +1,29 @@
+{
+  "title": "Illustrative example",
+  "categories": [
+    "Preproduction",
+    "Electromechanical",
+    "Telecommunications",
+    "Commercialization"
+  ],
+  "series": [
+    {
+      "name": "Telecommunications equipment",
+      "values": [
+        0,
+        3,
+        5,
+        0
+      ]
+    },
+    {
+      "name": "Electromechanical assemblies",
+      "values": [
+        2,
+        0,
+        4,
+        2
+      ]
+    }
+  ]
+}

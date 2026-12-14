@@ -1,0 +1,102 @@
+{
+  "title": "What drives operating profit",
+  "subtext": "Illustrative FY2026 figures for a fictional home goods retailer",
+  "nodes": [
+    {
+      "id": "profit",
+      "label": "Internationalization",
+      "value": "$4.2M",
+      "change": "+$0.6M",
+      "tone": "positive",
+      "operator": "minus"
+    },
+    {
+      "id": "revenue",
+      "parent": "profit",
+      "label": "Interoperability",
+      "value": "$38.0M",
+      "change": "+5%",
+      "tone": "positive",
+      "operator": "times"
+    },
+    {
+      "id": "traffic",
+      "parent": "revenue",
+      "label": "Commercialization",
+      "value": "6.1M",
+      "change": "+2%",
+      "tone": "positive",
+      "operator": "plus"
+    },
+    {
+      "id": "stores",
+      "parent": "traffic",
+      "label": "Responsibilities",
+      "value": "4.3M",
+      "change": "-1%",
+      "tone": "negative",
+      "operator": "none"
+    },
+    {
+      "id": "online",
+      "parent": "traffic",
+      "label": "Internationalization",
+      "value": "1.8M",
+      "change": "+9%",
+      "tone": "positive",
+      "operator": "none"
+    },
+    {
+      "id": "conversion",
+      "parent": "revenue",
+      "label": "Interoperability",
+      "value": "24.5%",
+      "change": "+0.4 pts",
+      "tone": "positive",
+      "operator": "none"
+    },
+    {
+      "id": "basket",
+      "parent": "revenue",
+      "label": "Commercialization",
+      "value": "$25.40",
+      "operator": "none"
+    },
+    {
+      "id": "costs",
+      "parent": "profit",
+      "label": "Responsibilities",
+      "value": "$33.8M",
+      "change": "+4%",
+      "tone": "negative",
+      "operator": "plus"
+    },
+    {
+      "id": "goods",
+      "parent": "costs",
+      "label": "Internationalization",
+      "value": "$22.1M",
+      "change": "+3%",
+      "tone": "negative",
+      "operator": "none"
+    },
+    {
+      "id": "labor",
+      "parent": "costs",
+      "label": "Interoperability",
+      "value": "$7.4M",
+      "change": "+6%",
+      "tone": "negative",
+      "operator": "none"
+    },
+    {
+      "id": "occupancy",
+      "parent": "costs",
+      "label": "Commercialization",
+      "value": "$4.3M",
+      "change": "0%",
+      "tone": "neutral",
+      "operator": "none"
+    }
+  ]
+}

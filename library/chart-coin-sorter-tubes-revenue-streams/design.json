@@ -1,0 +1,17 @@
+{
+  "id": "chart-coin-sorter-tubes-revenue-streams",
+  "title": "Chart · coin sorter with one clear tube per part · stacked coins, one per stated unit · cut top coin for a remainder · counter strip on a shared scale · name, amount and share on the base",
+  "description": "A coin sorter seen from the front and slightly above: a base holding three to six clear tubes, one per part of a total. Each tube holds a stack of coins, one per stated unit of the part's amount, and a remainder becomes a top coin cut to that fraction of its disc, so stack height is the amount to one shared scale. A counter strip beside the tubes marks every coin and labels every fifth in amount, and the base's front names each part under its tube with its amount and derived share, beside the unit and the derived total.",
+  "usageNote": "Use to show how one amount of money divides into a few named parts on one unit: revenue by stream, spending by department, funding by source, savings by account, donations by campaign. It takes three to six parts; a unit must make the largest part 5 to 24 coins and leave any remainder at least a tenth of a coin. Not for negative amounts, more than six parts, amounts with no common unit, or trends over time.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-coin-sorter-tubes-revenue-streams.jsx",
+  "publication": {
+    "runId": "20261210T202427068Z-26ba7abbb7f6",
+    "reviewId": "20261210T202729032Z-e97f392ec79c",
+    "draftSha256": "735f413fe5c9073aa6b4ae175a5caba49e5519d00f00123d39852afefbb667d6",
+    "fontId": "inter"
+  }
+}

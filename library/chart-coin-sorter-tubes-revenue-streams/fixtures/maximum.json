@@ -1,0 +1,33 @@
+{
+  "title": "Revenue by stream, fiscal 2026 · with results measured against the approved goal",
+  "subtext": "Annual revenue of a software company · from the latest weekly report based on the numbers in the latest operating report",
+  "prefix": "USD",
+  "suffix": "millions",
+  "unitValue": 1000000000,
+  "parts": [
+    {
+      "label": "Key subscriptions review",
+      "value": 24000000000
+    },
+    {
+      "label": "Key professional release",
+      "value": 21250000000
+    },
+    {
+      "label": "Current marketplace fees",
+      "value": 18250000000
+    },
+    {
+      "label": "Key hardware measurement",
+      "value": 15250000000
+    },
+    {
+      "label": "Key licensing projection",
+      "value": 12250000000
+    },
+    {
+      "label": "Key subscriptions region",
+      "value": 9250000000
+    }
+  ]
+}

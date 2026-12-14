@@ -1,0 +1,17 @@
+{
+  "id": "framework-context-opposed-trait-three-position-lanes",
+  "title": "Framework · context panel · opposed trait three-position lanes",
+  "description": "One shared context panel anchors measured opposed-trait lanes; each exact left, balanced or right categorical choice selects one of three visible positions between its own descriptor pair.",
+  "usageNote": "For two to four supplied trait pairs with explicitly chosen qualitative positions for one subject: a brand personality, a team's working style, a product's design principles, a leadership stance or a service's character. Each row owns both descriptors and its choice. Positions are ordinal categories, never inferred assessments, numeric scores, ratings or an aggregate performance profile. Not for comparing several subjects on the same traits or for measured survey results.",
+  "categories": [
+    "framework",
+    "matrix"
+  ],
+  "sourceFile": "framework-context-opposed-trait-three-position-lanes.jsx",
+  "publication": {
+    "runId": "20261014T070057314Z-b91e67db7f10",
+    "reviewId": "20261014T081236407Z-14cd6d160513",
+    "draftSha256": "148feebd9131bbaa64cf9cfe129e7dcdfe81a417001a6b1cb657d08a19a80b0d",
+    "fontId": "inter"
+  }
+}

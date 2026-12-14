@@ -1,0 +1,17 @@
+{
+  "title": "Prepare a focused team meeting",
+  "doLabel": "Before the meeting",
+  "dontLabel": "Avoid",
+  "dos": [
+    "Share a clear decision or question.",
+    "Invite the people needed for that decision."
+  ],
+  "donts": [
+    "Invite everyone by default.",
+    "Use the meeting to read status reports aloud.",
+    "Hide the decision in a long slide deck.",
+    "Add unrelated topics without warning.",
+    "Finish without recording the next step.",
+    "Assign work to someone who is absent."
+  ]
+}

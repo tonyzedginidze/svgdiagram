@@ -1,0 +1,36 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "parts": [
+    {
+      "title": "Document the service gap",
+      "description": "Name the community served and use survey responses to show how many households face the service gap.",
+      "icon": "tabler:alert-circle"
+    },
+    {
+      "title": "Define measurable impact",
+      "description": "Commit to outcomes the project can measure by its closing date and explain how the staff will do so.",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Define the study methods",
+      "description": "Explain who will deliver each workstream and how they will recruit while keeping each owner informed",
+      "icon": "tabler:flask"
+    },
+    {
+      "title": "Justify the grant budget",
+      "description": "Connect the cost of staff and equipment to the work they fund so reviewers can validate each amount.",
+      "icon": "tabler:coin"
+    },
+    {
+      "title": "Plan progress evaluation",
+      "description": "State who records the baseline and how the funder sees progress before the next review with the team",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Confirm partner capacity",
+      "description": "Attach letters explaining the resources each partner has committed while keeping each owner informed",
+      "icon": "tabler:alert-circle"
+    }
+  ]
+}

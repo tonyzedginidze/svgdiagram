@@ -1,0 +1,125 @@
+{
+  "title": "Global payments platform organization after the 2026 merger and team restructure",
+  "subtext": "Every vice president with their direct reports, as agreed by the leadership team for the first half of fiscal year 2027.",
+  "nodes": [
+    {
+      "id": "person-01-reporting-node",
+      "name": "Maximiliano Okonkwo-Hartmann",
+      "role": "Chief Executive and Board Co-Founder"
+    },
+    {
+      "id": "person-02-reporting-node",
+      "parent": "person-01-reporting-node",
+      "name": "Alexandria Whitfield-Brennan",
+      "role": "Vice President of Global Engineering"
+    },
+    {
+      "id": "person-03-reporting-node",
+      "parent": "person-01-reporting-node",
+      "name": "Anastasia Kowalczyk-Martinez",
+      "role": "Senior Engineer, Checkout Experience"
+    },
+    {
+      "id": "person-04-reporting-node",
+      "parent": "person-01-reporting-node",
+      "name": "Gabriella Monteiro-Lindqvist",
+      "role": "Senior Engineer, Mobile Payments SDK"
+    },
+    {
+      "id": "person-05-reporting-node",
+      "parent": "person-01-reporting-node",
+      "name": "Konstantin Albrecht-Kowalski",
+      "role": "Senior Engineer, Merchant Onboarding"
+    },
+    {
+      "id": "person-06-reporting-node",
+      "parent": "person-01-reporting-node",
+      "name": "Bartholomew Oyelaran-Fischer",
+      "role": "Site Reliability Engineer, Databases"
+    },
+    {
+      "id": "person-07-reporting-node",
+      "parent": "person-01-reporting-node",
+      "name": "Maximiliano Okonkwo-Hartmann",
+      "role": "Senior Backend Engineer, Ledger APIs"
+    },
+    {
+      "id": "person-08-reporting-node",
+      "parent": "person-02-reporting-node",
+      "name": "Alexandria Whitfield-Brennan",
+      "role": "Vice President of Product and Design"
+    },
+    {
+      "id": "person-09-reporting-node",
+      "parent": "person-02-reporting-node",
+      "name": "Anastasia Kowalczyk-Martinez",
+      "role": "Senior Product Designer, Mobile Apps"
+    },
+    {
+      "id": "person-10-reporting-node",
+      "parent": "person-02-reporting-node",
+      "name": "Gabriella Monteiro-Lindqvist",
+      "role": "Vice President of Sales and Partners"
+    },
+    {
+      "id": "person-11-reporting-node",
+      "parent": "person-02-reporting-node",
+      "name": "Konstantin Albrecht-Kowalski",
+      "role": "Senior Account Executive, Enterprise"
+    },
+    {
+      "id": "person-12-reporting-node",
+      "parent": "person-02-reporting-node",
+      "name": "Bartholomew Oyelaran-Fischer",
+      "role": "Vice President of People and Culture"
+    },
+    {
+      "id": "person-13-reporting-node",
+      "parent": "person-02-reporting-node",
+      "name": "Maximiliano Okonkwo-Hartmann",
+      "role": "Senior Recruiter, Engineering Hiring"
+    },
+    {
+      "id": "person-14-reporting-node",
+      "parent": "person-08-reporting-node",
+      "name": "Alexandria Whitfield-Brennan",
+      "role": "Vice President of Finance, Legal, IT"
+    },
+    {
+      "id": "person-15-reporting-node",
+      "parent": "person-08-reporting-node",
+      "name": "Anastasia Kowalczyk-Martinez",
+      "role": "Senior Financial Analyst, FP&A Group"
+    },
+    {
+      "id": "person-16-reporting-node",
+      "parent": "person-08-reporting-node",
+      "name": "Gabriella Monteiro-Lindqvist",
+      "role": "Chief Executive and Board Co-Founder"
+    },
+    {
+      "id": "person-17-reporting-node",
+      "parent": "person-08-reporting-node",
+      "name": "Konstantin Albrecht-Kowalski",
+      "role": "Vice President of Global Engineering"
+    },
+    {
+      "id": "person-18-reporting-node",
+      "parent": "person-08-reporting-node",
+      "name": "Bartholomew Oyelaran-Fischer",
+      "role": "Senior Engineer, Checkout Experience"
+    },
+    {
+      "id": "person-19-reporting-node",
+      "parent": "person-08-reporting-node",
+      "name": "Maximiliano Okonkwo-Hartmann",
+      "role": "Senior Engineer, Mobile Payments SDK"
+    },
+    {
+      "id": "person-20-reporting-node",
+      "parent": "person-03-reporting-node",
+      "name": "Alexandria Whitfield-Brennan",
+      "role": "Senior Engineer, Merchant Onboarding"
+    }
+  ]
+}

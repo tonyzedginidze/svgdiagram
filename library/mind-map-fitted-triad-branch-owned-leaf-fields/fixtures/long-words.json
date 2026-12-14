@@ -1,0 +1,26 @@
+{
+  "topic": "Mitarbeiterentwicklung",
+  "branches": [
+    {
+      "title": "Wissensmanagement",
+      "points": [
+        "Teilnahmevoraussetzungen",
+        "Unterrichtsmaterialien"
+      ]
+    },
+    {
+      "title": "Veranstaltungsplanung",
+      "points": [
+        "Weiterbildungsangebote",
+        "Prüfungsvorbereitungen"
+      ]
+    },
+    {
+      "title": "Fortbildungsangebote",
+      "points": [
+        "Gruppenbesprechungen",
+        "Projektentwicklung"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Priya's Johari window, first year as engineering manager",
+  "subtext": "Adjective exercise with six direct reports, repeated after 360 feedback",
+  "traits": [
+    { "label": "Calm under pressure", "quadrant": "open", "before": "open" },
+    { "label": "Clear about priorities", "quadrant": "open", "before": "open" },
+    { "label": "Protects focus time", "quadrant": "open", "before": "hidden" },
+    { "label": "Interrupts in debates", "quadrant": "open", "before": "blind" },
+    { "label": "Slow to delegate", "quadrant": "open", "before": "blind" },
+    { "label": "Generous with credit", "quadrant": "open", "before": "open" },
+    { "label": "Overcommits the team", "quadrant": "blind", "before": "blind" },
+    { "label": "Hard to read in 1:1s", "quadrant": "blind", "before": "blind" },
+    { "label": "Short replies when busy", "quadrant": "blind", "before": "blind" },
+    { "label": "Doubts own estimates", "quadrant": "hidden", "before": "hidden" },
+    { "label": "Wants to coach more", "quadrant": "hidden", "before": "hidden" },
+    { "label": "Natural presenter", "quadrant": "unknown", "before": "unknown" },
+    { "label": "Patient with ambiguity", "quadrant": "unknown", "before": "unknown" },
+    { "label": "Mediates conflict well", "quadrant": "unknown", "before": "unknown" }
+  ],
+  "beforeLabel": "Mullions at Q1 self-review",
+  "afterLabel": "Q3, after 360 feedback"
+}

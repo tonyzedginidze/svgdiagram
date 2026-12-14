@@ -1,0 +1,41 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Illustrative four-step plan for a consumer hardware team",
+  "steps": [
+    {
+      "title": "Review goals with the team",
+      "description": "List the evidence required before the team commits additional resources.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Review goals before launch",
+      "description": "Share the result of the trial with the teams responsible for later work.",
+      "icon": "tabler:tool"
+    },
+    {
+      "title": "Review risks with the team",
+      "description": "Review international expansion with the partner teams and regional leads",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Review risks before launch",
+      "description": "Record international expansion with the partner teams and regional leads",
+      "icon": "tabler:building-factory-2"
+    },
+    {
+      "title": "Review team capacity today",
+      "description": "Document quarterly projections with the partner teams and regional leads",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Track next steps by region",
+      "description": "Report international expansion with the partner teams and regional leads",
+      "icon": "tabler:tool"
+    }
+  ],
+  "outcome": {
+    "title": "Track delivery dates today",
+    "description": "Assess international expansion with the partner teams and regional leads",
+    "icon": "tabler:trending-up"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Décisions à Zürich, à Łódź et à İzmir",
+  "subtext": "Synthèse préparée à Montréal, révisée à Genève et complétée à Québec",
+  "levels": [
+    {
+      "title": "Marché général",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "value": 920
+    },
+    {
+      "title": "Dépenses ciblées",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "value": 510
+    },
+    {
+      "title": "Sociétés à Łódź",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "value": 360
+    },
+    {
+      "title": "Réseau à Québec",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "value": 120
+    },
+    {
+      "title": "Objectif à Zürich",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "value": 45
+    }
+  ],
+  "prefix": "€",
+  "suffix": "millón"
+}

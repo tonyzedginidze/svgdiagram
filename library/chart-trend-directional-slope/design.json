@@ -1,0 +1,16 @@
+{
+  "id": "chart-trend-directional-slope",
+  "title": "Trend · measured directional slope",
+  "description": "Show one supplied measure over 3–10 equally spaced ordered observations. Entries contain distinct labels up to 24 characters and finite signed values, with exact value labels. Preserve order; straight segments connect observations without predicting future values.",
+  "usageNote": "Show one supplied measure over 3–10 equally spaced ordered observations. Entries contain distinct labels up to 24 characters and finite signed values, with exact value labels. Preserve order; straight segments connect observations without predicting future values.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-trend-directional-slope.jsx",
+  "publication": {
+    "runId": "20261011T091327905Z-feb70af9f7f1",
+    "reviewId": "20261011T172551070Z-c7a2f0b18063",
+    "draftSha256": "0d9fd4576795161baba0ce10e836eef46e51f6b1de29128c2b9b5ba731c3c2ba",
+    "fontId": "inter"
+  }
+}

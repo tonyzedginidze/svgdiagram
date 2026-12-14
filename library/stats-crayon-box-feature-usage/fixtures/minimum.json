@@ -1,0 +1,28 @@
+{
+  "features": [
+    {
+      "label": "A",
+      "adoptionPercent": 0
+    },
+    {
+      "label": "B",
+      "adoptionPercent": 0
+    },
+    {
+      "label": "C",
+      "adoptionPercent": 0
+    },
+    {
+      "label": "D",
+      "adoptionPercent": 0
+    },
+    {
+      "label": "E",
+      "adoptionPercent": 0
+    },
+    {
+      "label": "F",
+      "adoptionPercent": 0
+    }
+  ]
+}

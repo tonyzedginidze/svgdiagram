@@ -1,0 +1,17 @@
+{
+  "id": "framework-framed-isometric-cube",
+  "title": "Framework · open-frame 3D isometric cube · recessed coffer faces · linked pillar cards",
+  "description": "A three-face architectural isometric cube separated by crisp Y-miter gaps, where each face is rendered as a 3D extruded open frame with recessed inner bevel walls, tinted inner deck, and isometric-projected step numeral (01–03), paired with three linked outer pillar cards.",
+  "usageNote": "Use for three-pillar strategic frameworks, architectural triads, operating models, or balanced three-dimensional concepts where three equal planes form one unified whole. Works across cloud security triads, iron triangles, people-process-technology models, and three-horizon strategies. Not for linear multi-step workflows beyond three items, branching decisions, or quantitative comparisons.",
+  "categories": [
+    "framework",
+    "layers"
+  ],
+  "sourceFile": "framework-framed-isometric-cube.jsx",
+  "publication": {
+    "runId": "20261201T195056413Z-0cf2550f9af2",
+    "reviewId": "20261201T195313775Z-27499fd6988a",
+    "draftSha256": "bef63efe4dc628adda2b7e35e440c74fa6f14479f3a73b6a1700f3d633e3ac75",
+    "fontId": "inter"
+  }
+}

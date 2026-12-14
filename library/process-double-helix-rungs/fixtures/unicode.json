@@ -1,0 +1,28 @@
+{
+  "title": "Exemple fictif de livraison entre dépôts",
+  "subtext": "Les étapes sont proposées à titre d’exemple.",
+  "leftLabel": "Équipe de Łódź",
+  "rightLabel": "Dépôt de Zürich",
+  "steps": [
+    {
+      "title": "Dépôt à Łódź",
+      "description": "Préparer les colis reçus à Łódź avant l’ouverture du dépôt.",
+      "icon": "tabler:map-pin"
+    },
+    {
+      "title": "Tri à Genève",
+      "description": "Vérifier les étiquettes des commandes réservées à la tournée de Genève.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Départ de Zürich",
+      "description": "Prévenir l’équipe de Zürich dès que le camion quitte le quai.",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "Livraison à İzmir",
+      "description": "Enregistrer la réception à İzmir et rapprocher les quantités déclarées.",
+      "icon": "tabler:checklist"
+    }
+  ]
+}

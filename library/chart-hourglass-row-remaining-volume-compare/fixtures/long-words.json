@@ -1,0 +1,34 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "prefix": "$",
+  "suffix": "k",
+  "valueLabel": "Zusammenarbeit",
+  "remainingLabel": "Verfügbarkeit",
+  "hourglasses": [
+    {
+      "label": "Jahresabschlussprüfung",
+      "capacity": 480,
+      "value": 360,
+      "description": "Infrastrukturverwaltungsrichtlinien"
+    },
+    {
+      "label": "Instandhaltungsplanung",
+      "capacity": 320,
+      "value": 128,
+      "description": "Anwendungsbereitstellungsverfahren"
+    },
+    {
+      "label": "Lieferkettenmanagement",
+      "capacity": 260,
+      "value": 221,
+      "description": "Anforderungsspezifikationsprüfung"
+    },
+    {
+      "label": "Entscheidungsgrundlage",
+      "capacity": 400,
+      "value": 180,
+      "description": "Unternehmensanwendungsintegration"
+    }
+  ]
+}

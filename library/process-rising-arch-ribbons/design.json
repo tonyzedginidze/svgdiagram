@@ -1,0 +1,17 @@
+{
+  "id": "process-rising-arch-ribbons",
+  "title": "Process · rising 3D ribbon arches · icon fronts · numbered undersides · alternating captions",
+  "description": "Three to five continuous ascending 3D ribbon arches climbing diagonally from bottom-left to top-right, with icons on the lit rising faces, bold step numbers on the shaded descending undersides, and alternating below/above captions.",
+  "usageNote": "Use for an ascending three-to-five stage growth path, maturity journey, or sequential workflow where each stage elevates directly into the next. Not for branching flows, cycles, or quantitative charts.",
+  "categories": [
+    "process",
+    "roadmap"
+  ],
+  "sourceFile": "process-rising-arch-ribbons.jsx",
+  "publication": {
+    "runId": "20261129T194740441Z-8caca28c0806",
+    "reviewId": "20261129T200353263Z-fb5b7f910399",
+    "draftSha256": "43069605a27b67250094b616973ced92b5ffa4a801094f7e05989cd289e41a6e",
+    "fontId": "inter"
+  }
+}

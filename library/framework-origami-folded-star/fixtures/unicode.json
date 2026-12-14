@@ -1,0 +1,56 @@
+{
+  "title": "Zürich and Łódź: What drives renewals with enterprise buyers",
+  "subtext": "Teams in İzmir and Malmö review the plan with partners in Bogotá and Québec",
+  "center": "Zürich Enterprise renewal",
+  "valueLabel": "Zürich",
+  "satellites": [
+    {
+      "title": "Zürich Executive sponsor",
+      "description": "Zürich teams review zürich executive sponsor every Friday.",
+      "icon": "tabler:user-star",
+      "value": 5
+    },
+    {
+      "title": "Łódź Product adoption",
+      "description": "Łódź teams review łódź product adoption every Friday.",
+      "icon": "tabler:chart-line",
+      "value": 5
+    },
+    {
+      "title": "İzmir Support quality",
+      "description": "İzmir teams review izmir support quality every Friday.",
+      "icon": "tabler:headset",
+      "value": 4
+    },
+    {
+      "title": "České Budějovice",
+      "description": "České Budějovice teams review české budějovice every Friday.",
+      "icon": "tabler:plug-connected",
+      "value": 3
+    },
+    {
+      "title": "Malmö Pricing fit",
+      "description": "Malmö teams review malmö pricing fit every Friday.",
+      "icon": "tabler:coin",
+      "value": 4
+    },
+    {
+      "title": "Québec Onboarding",
+      "description": "Québec teams review québec onboarding every Friday.",
+      "icon": "tabler:rocket",
+      "value": 2
+    },
+    {
+      "title": "Bogotá Roadmap trust",
+      "description": "Bogotá teams review bogotá roadmap trust every Friday.",
+      "icon": "tabler:map",
+      "value": 3
+    },
+    {
+      "title": "Tromsø Community",
+      "description": "Tromsø teams review tromsø community every Friday.",
+      "icon": "tabler:users",
+      "value": 1
+    }
+  ]
+}

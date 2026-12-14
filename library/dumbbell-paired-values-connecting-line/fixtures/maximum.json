@@ -1,0 +1,60 @@
+{
+  "title": "Revenue per branch by region, fiscal 2024 against fiscal 2025 across ten regions",
+  "subtext": "Net revenue in thousands per branch, before tax, converted at average annual exchange rates, audited figures, both years",
+  "prefix": "EUR",
+  "suffix": "k per branch",
+  "beforeLabel": "Fiscal year 2024",
+  "afterLabel": "Fiscal year 2025",
+  "changes": [
+    {
+      "aspect": "Northern enterprise accounts",
+      "before": 1240.5,
+      "after": 1385.25
+    },
+    {
+      "aspect": "Southern enterprise accounts",
+      "before": 1315.25,
+      "after": 1290.75
+    },
+    {
+      "aspect": "Alpine retail partner stores",
+      "before": 880,
+      "after": 1020.5
+    },
+    {
+      "aspect": "Coastal hospitality accounts",
+      "before": 1510.75,
+      "after": 1604
+    },
+    {
+      "aspect": "Island distribution partners",
+      "before": 640,
+      "after": 912.25
+    },
+    {
+      "aspect": "Central public sector orders",
+      "before": 2105.5,
+      "after": 2240
+    },
+    {
+      "aspect": "Eastern manufacturing orders",
+      "before": 1760.25,
+      "after": 1692.5
+    },
+    {
+      "aspect": "Western healthcare contracts",
+      "before": 985,
+      "after": 1150.75
+    },
+    {
+      "aspect": "Pacific education institutes",
+      "before": 720.5,
+      "after": 801
+    },
+    {
+      "aspect": "Atlantic logistics contracts",
+      "before": 1432,
+      "after": 1598.5
+    }
+  ]
+}

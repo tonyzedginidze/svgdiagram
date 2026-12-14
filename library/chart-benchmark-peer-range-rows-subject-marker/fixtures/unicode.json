@@ -1,0 +1,12 @@
+{
+  "title": "Filiale Zürich im Vergleich mit dem Händlernetz",
+  "subtext": "Fiktive Kennzahlen für Łódź, İzmir, Göteborg und Zürich, Geschäftsjahr 2026",
+  "subjectLabel": "Filiale Zürich",
+  "peerLabel": "Händlernetz Ost (Łódź, İzmir, Göteborg)",
+  "metrics": [
+    {"label": "Umsatz je qm Verkaufsfläche", "start": 3100, "median": 5200, "end": 8900, "value": 6450, "better": "higher", "prefix": "CHF"},
+    {"label": "Kundenzufriedenheit (Ø)", "start": 6.8, "median": 7.9, "end": 9.1, "value": 8.4, "better": "higher", "suffix": "Punkte"},
+    {"label": "Wartezeit an der Kasse", "start": 1.5, "median": 3.2, "end": 7.5, "value": 8.25, "better": "lower", "suffix": "Min."},
+    {"label": "Retourenquote für Größen", "start": 4.2, "median": 9.5, "end": 18, "value": 6.1, "better": "lower", "suffix": "%"}
+  ]
+}

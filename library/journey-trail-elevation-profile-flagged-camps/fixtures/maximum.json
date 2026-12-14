@@ -1,0 +1,53 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Cash invested in development",
+  "start": 0,
+  "unit": "workdays",
+  "stages": [
+    {
+      "name": "Initial assessment",
+      "duration": 2,
+      "label": "Investment case prepared",
+      "value": 30
+    },
+    {
+      "name": "Supplier selection",
+      "duration": 4,
+      "label": "Supplier proposals filed",
+      "value": 70
+    },
+    {
+      "name": "Contracting review",
+      "duration": 3,
+      "label": "Legal terms were settled",
+      "value": 85
+    },
+    {
+      "name": "Pilot construction",
+      "duration": 8,
+      "label": "Pilot equipment purchase",
+      "value": 230
+    },
+    {
+      "name": "Capacity expansion",
+      "duration": 12,
+      "label": "Additional facilities in",
+      "value": 540
+    },
+    {
+      "name": "Launch preparation",
+      "duration": 16,
+      "label": "Initial stock was bought",
+      "value": 620
+    },
+    {
+      "name": "Full release phase",
+      "duration": 10,
+      "label": "Release to all customers",
+      "value": 810
+    }
+  ],
+  "position": "Pilot construction",
+  "prefix": "EUR",
+  "suffix": "in thousands"
+}

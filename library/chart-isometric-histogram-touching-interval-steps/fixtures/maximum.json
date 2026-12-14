@@ -1,0 +1,34 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "label": "Local communications development",
+  "suffix": "per campaign",
+  "bins": [
+    {
+      "start": 0,
+      "end": 2,
+      "count": 9007199254740991
+    },
+    {
+      "start": 2,
+      "end": 4,
+      "count": 9007199254740991
+    },
+    {
+      "start": 4,
+      "end": 6,
+      "count": 9007199254740991
+    },
+    {
+      "start": 6,
+      "end": 8,
+      "count": 9007199254740991
+    },
+    {
+      "start": 8,
+      "end": 10,
+      "count": 9007199254740991
+    }
+  ],
+  "prefix": "USD"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "long-words",
+  "parameters": {
+    "title": "Dokumentationsgrundlagen",
+    "points": [
+      {
+        "title": "Wiederherstellungsbestätigung",
+        "description": "Die bereitgestellten Erklärungen bleiben bei ihren ursprünglichen Einträgen."
+      },
+      {
+        "title": "Benutzerberechtigungsverwaltung"
+      },
+      {
+        "title": "Kundenkommunikationsvorbereitung",
+        "description": "Zusammengehörige Informationen behalten ihre vollständige Bedeutung."
+      }
+    ]
+  }
+}

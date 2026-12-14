@@ -1,0 +1,17 @@
+{
+  "id": "venn-intersecting-lightbulbs",
+  "title": "Venn · two tilted overlapping glass lightbulbs with screw bases and filaments · shared intersection lens and side point callouts",
+  "description": "Two symmetrically tilted illustrated glass lightbulbs with stepped metallic Edison screw bases, glass stem mounts, and coiled tungsten filaments leaning toward each other to form a central intersection lens crowned by radial light-burst ticks. Each bulb holds its side title inside its upper-outer glass lobe and anchors via a shoulder marker and leader to one to three supporting points in its flanking column, while the highlighted intersection lens carries the shared outcome title with a centered callout below for its description.",
+  "usageNote": "Use to synthesize two complementary forces, ideas, capabilities, or perspectives into one shared outcome—such as customer discovery and technical leverage producing a defensible product moat, editorial craft and distribution building durable audience reach, or clinical evidence and workflow fit driving adoption. Areas are schematic and do not encode quantities. Not for proportional set counts, three-set overlaps, timelines, rankings, or sequential processes.",
+  "categories": [
+    "venn",
+    "comparison"
+  ],
+  "sourceFile": "venn-intersecting-lightbulbs.jsx",
+  "publication": {
+    "runId": "20261128T162149664Z-5f44ae3fdecb",
+    "reviewId": "20261128T163410118Z-777b1e557a26",
+    "draftSha256": "ee909cf4a0412bd481da7588add2282fd4c80b0ef23dea8fe51ef18a994f9c05",
+    "fontId": "inter"
+  }
+}

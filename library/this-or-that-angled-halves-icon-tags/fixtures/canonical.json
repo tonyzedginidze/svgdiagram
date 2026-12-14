@@ -1,0 +1,22 @@
+{
+  "title": "Cats or dogs?",
+  "subtext": "Which pet fits a busy city apartment.",
+  "left": {
+    "name": "Cats",
+    "icon": "tabler:cat",
+    "tags": [
+      "Independent",
+      "Low upkeep",
+      "Apartment-friendly"
+    ]
+  },
+  "right": {
+    "name": "Dogs",
+    "icon": "tabler:dog",
+    "tags": [
+      "Loyal",
+      "Active",
+      "Needs daily walks"
+    ]
+  }
+}

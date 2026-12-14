@@ -1,0 +1,11 @@
+{
+  "title": "From founding to European expansion",
+  "subtext": "Company milestones, 2021 to 2025",
+  "milestones": [
+    { "date": "2021", "title": "Company founded", "description": "Three founders incorporate and close a seed round to build the first prototype." },
+    { "date": "2022", "title": "First product launch", "description": "Inventory forecasting app goes live with 40 pilot retailers." },
+    { "date": "Q2 2023", "title": "Series A funding", "description": "New capital doubles the engineering team and opens a sales office." },
+    { "date": "2024", "title": "Enterprise platform", "description": "Single sign-on, audit logs and an open API win the first chain stores." },
+    { "date": "2025", "title": "European expansion", "description": "Offices open in Berlin and Madrid with support in four languages." }
+  ]
+}

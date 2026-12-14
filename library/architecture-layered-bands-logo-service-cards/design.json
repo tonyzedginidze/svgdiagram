@@ -1,0 +1,18 @@
+{
+  "id": "architecture-layered-bands-logo-service-cards",
+  "title": "Architecture · stacked layer bands · named rail · logo service cards · arrows between layers",
+  "description": "Two to five named layer bands hold measured logo or icon service cards. Individual directed curves join neighboring layers at spread ports without sharing line segments.",
+  "usageNote": "Use for a system of two to sixteen components arranged in two to five layers, such as a web app's stack or a SaaS platform from clients through edge and services to data, with calls between neighboring layers. Not for left-to-right data pipelines, components grouped into networks or regions, process flows, org charts, or comparisons.",
+  "categories": [
+    "architecture",
+    "layers"
+  ],
+  "sourceFile": "architecture-layered-bands-logo-service-cards.jsx",
+  "wet": "high",
+  "publication": {
+    "runId": "20261005T185958468Z-a72b1c66cfcc",
+    "reviewId": "20261005T191225345Z-51ee61f18408",
+    "draftSha256": "5dcecc8b370d098dee5c7e8b0191bd03a57853fee970b8ddfa1e554cafad52d2",
+    "fontId": "inter"
+  }
+}

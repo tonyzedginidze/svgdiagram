@@ -1,0 +1,35 @@
+{
+  "xAxis": {
+    "label": "Effort",
+    "levelNames": [
+      "Low",
+      "Mid",
+      "High"
+    ]
+  },
+  "yAxis": {
+    "label": "Impact",
+    "levelNames": [
+      "Low",
+      "Mid",
+      "High"
+    ]
+  },
+  "entries": [
+    {
+      "name": "Chatbot",
+      "column": "Low",
+      "row": "High"
+    },
+    {
+      "name": "Rebrand",
+      "column": "High",
+      "row": "Mid"
+    },
+    {
+      "name": "Audit",
+      "column": "Mid",
+      "row": "Low"
+    }
+  ]
+}

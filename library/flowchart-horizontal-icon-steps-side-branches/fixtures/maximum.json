@@ -1,0 +1,114 @@
+{
+  "title": "A travel expense claim from submission to payout, with manager and policy checks",
+  "subtext": "How the finance team at Northwind Logistics reviews a travel claim before the money reaches the employee's next paycheck",
+  "nodes": [
+    {
+      "id": "employee-submits-claim-1",
+      "label": "An employee submits a trip claim",
+      "kind": "start",
+      "icon": "tabler:receipt"
+    },
+    {
+      "id": "match-receipts-to-charge",
+      "label": "Match each receipt to its charge",
+      "kind": "process",
+      "icon": "tabler:credit-card"
+    },
+    {
+      "id": "claim-total-above-cap-q1",
+      "label": "Is the total above the $500 cap?",
+      "kind": "decision"
+    },
+    {
+      "id": "run-automated-expense-ck",
+      "label": "Run the automated expense checks",
+      "kind": "process",
+      "icon": "tabler:robot"
+    },
+    {
+      "id": "every-line-within-policy",
+      "label": "Is every line within the policy?",
+      "kind": "decision"
+    },
+    {
+      "id": "finance-approves-the-clm",
+      "label": "Finance approves the claim today",
+      "kind": "process",
+      "icon": "tabler:building-bank"
+    },
+    {
+      "id": "paid-in-next-payroll-run",
+      "label": "Paid out in the next payroll run",
+      "kind": "end",
+      "icon": "tabler:cash"
+    },
+    {
+      "id": "line-manager-reviews-clm",
+      "label": "The line manager reviews a claim",
+      "kind": "process",
+      "icon": "tabler:user-check"
+    },
+    {
+      "id": "director-signs-off-claim",
+      "label": "Director signs off on this claim",
+      "kind": "process",
+      "icon": "tabler:signature"
+    },
+    {
+      "id": "employee-fixes-flag-line",
+      "label": "Employee fixes the flagged lines",
+      "kind": "process",
+      "icon": "tabler:edit"
+    }
+  ],
+  "edges": [
+    {
+      "from": "employee-submits-claim-1",
+      "to": "match-receipts-to-charge"
+    },
+    {
+      "from": "match-receipts-to-charge",
+      "to": "claim-total-above-cap-q1"
+    },
+    {
+      "from": "claim-total-above-cap-q1",
+      "to": "run-automated-expense-ck",
+      "label": "$500 or less"
+    },
+    {
+      "from": "claim-total-above-cap-q1",
+      "to": "line-manager-reviews-clm",
+      "label": "Over the cap"
+    },
+    {
+      "from": "line-manager-reviews-clm",
+      "to": "director-signs-off-claim"
+    },
+    {
+      "from": "director-signs-off-claim",
+      "to": "finance-approves-the-clm"
+    },
+    {
+      "from": "run-automated-expense-ck",
+      "to": "every-line-within-policy"
+    },
+    {
+      "from": "every-line-within-policy",
+      "to": "finance-approves-the-clm",
+      "label": "Meets policy"
+    },
+    {
+      "from": "every-line-within-policy",
+      "to": "employee-fixes-flag-line",
+      "label": "Needs fixing"
+    },
+    {
+      "from": "employee-fixes-flag-line",
+      "to": "finance-approves-the-clm"
+    },
+    {
+      "from": "finance-approves-the-clm",
+      "to": "paid-in-next-payroll-run"
+    }
+  ]
+}

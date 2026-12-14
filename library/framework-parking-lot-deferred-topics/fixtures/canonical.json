@@ -1,0 +1,21 @@
+{
+  "title": "Parking lot from the Q3 planning offsite",
+  "subtext": "Topics we agreed to revisit, by how long they have waited",
+  "durationLabel": "Weeks parked",
+  "groups": [
+    { "name": "Product ideas", "capacity": 5 },
+    { "name": "Process changes", "capacity": 4 },
+    { "name": "Tooling requests", "capacity": 4 }
+  ],
+  "entries": [
+    { "label": "Offline mode for the field app", "group": "Product ideas", "duration": 9 },
+    { "label": "Usage-based pricing tier", "group": "Product ideas", "duration": 6 },
+    { "label": "Partner referral portal", "group": "Product ideas", "duration": 2 },
+    { "label": "In-app onboarding checklist", "group": "Product ideas", "duration": 1 },
+    { "label": "Quarterly instead of monthly OKRs", "group": "Process changes", "duration": 7 },
+    { "label": "No-meeting Wednesdays", "group": "Process changes", "duration": 3 },
+    { "label": "Single tracker for all teams", "group": "Tooling requests", "duration": 5 },
+    { "label": "Self-serve analytics dashboards", "group": "Tooling requests", "duration": 4 },
+    { "label": "Shared design token library", "group": "Tooling requests", "duration": 1 }
+  ]
+}

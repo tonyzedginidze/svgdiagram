@@ -1,0 +1,186 @@
+{
+  "title": "Order platform across four regions",
+  "subtext": "Replication and failover from Frankfurt",
+  "lanes": [
+    {
+      "name": "Primary region Frankfurt",
+      "description": "Active, serving all requests"
+    },
+    {
+      "name": "Secondary region Ireland",
+      "description": "Warm replica, read-only load"
+    },
+    {
+      "name": "Standby region Stockholm",
+      "description": "Hot standby, scripted switch"
+    },
+    {
+      "name": "Disaster recovery region",
+      "description": "Cold copy, rebuilt on demand"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "frankfurt-storefront-web",
+      "label": "Customer storefront site",
+      "description": "Server-rendered storefront",
+      "icon": "thesvg-color:cloudflare",
+      "lane": "Primary region Frankfurt",
+      "row": 0
+    },
+    {
+      "id": "dub-web",
+      "label": "Customer storefront site",
+      "description": "Server-rendered storefront",
+      "icon": "thesvg-color:cloudflare",
+      "lane": "Secondary region Ireland",
+      "row": 0
+    },
+    {
+      "id": "sto-web",
+      "label": "Customer storefront site",
+      "description": "Server-rendered storefront",
+      "icon": "thesvg-color:cloudflare",
+      "lane": "Standby region Stockholm",
+      "row": 0
+    },
+    {
+      "id": "fra-api",
+      "label": "Order management service",
+      "description": "Autoscaled container fleet",
+      "icon": "thesvg-color:docker",
+      "lane": "Primary region Frankfurt",
+      "row": 1
+    },
+    {
+      "id": "dub-api",
+      "label": "Order management service",
+      "description": "Autoscaled container fleet",
+      "icon": "thesvg-color:docker",
+      "lane": "Secondary region Ireland",
+      "row": 1
+    },
+    {
+      "id": "sto-api",
+      "label": "Order management service",
+      "description": "Warm pool of containers",
+      "icon": "thesvg-color:docker",
+      "lane": "Standby region Stockholm",
+      "row": 1
+    },
+    {
+      "id": "dr-api",
+      "label": "Order management service",
+      "description": "Rebuilt from images",
+      "icon": "thesvg-color:docker",
+      "lane": "Disaster recovery region",
+      "row": 1
+    },
+    {
+      "id": "fra-db",
+      "label": "Order PostgreSQL cluster",
+      "description": "Primary with read replicas",
+      "icon": "thesvg-color:postgresql",
+      "lane": "Primary region Frankfurt",
+      "row": 2
+    },
+    {
+      "id": "dub-db",
+      "label": "Order PostgreSQL cluster",
+      "description": "Streaming replica, read only",
+      "icon": "thesvg-color:postgresql",
+      "lane": "Secondary region Ireland",
+      "row": 2
+    },
+    {
+      "id": "sto-db",
+      "label": "Order PostgreSQL cluster",
+      "description": "Delayed replica, read only",
+      "icon": "thesvg-color:postgresql",
+      "lane": "Standby region Stockholm",
+      "row": 2
+    },
+    {
+      "id": "dr-db",
+      "label": "Order PostgreSQL cluster",
+      "description": "Restored from the snapshot",
+      "icon": "thesvg-color:postgresql",
+      "lane": "Disaster recovery region",
+      "row": 2
+    },
+    {
+      "id": "fra-backup",
+      "label": "Backup archive",
+      "description": "Encrypted nightly snapshots",
+      "icon": "tabler:archive",
+      "lane": "Primary region Frankfurt",
+      "row": 3
+    }
+  ],
+  "edges": [
+    {
+      "from": "frankfurt-storefront-web",
+      "to": "dub-web",
+      "label": "Warm the cache"
+    },
+    {
+      "from": "dub-web",
+      "to": "sto-web",
+      "label": "Warm the cache"
+    },
+    {
+      "from": "fra-api",
+      "to": "dub-api",
+      "label": "Replicate images"
+    },
+    {
+      "from": "dub-api",
+      "to": "sto-api",
+      "label": "Replicate images"
+    },
+    {
+      "from": "sto-api",
+      "to": "dr-api",
+      "label": "Replicate images"
+    },
+    {
+      "from": "fra-db",
+      "to": "dub-db",
+      "label": "Replicate, async"
+    },
+    {
+      "from": "dub-db",
+      "to": "sto-db",
+      "label": "Replicate, async"
+    },
+    {
+      "from": "sto-db",
+      "to": "dr-db",
+      "label": "Replicate, async"
+    },
+    {
+      "from": "frankfurt-storefront-web",
+      "to": "fra-api"
+    },
+    {
+      "from": "fra-api",
+      "to": "fra-db"
+    },
+    {
+      "from": "fra-db",
+      "to": "fra-backup"
+    },
+    {
+      "from": "dub-web",
+      "to": "dub-api"
+    },
+    {
+      "from": "dub-api",
+      "to": "dub-db"
+    },
+    {
+      "from": "sto-web",
+      "to": "sto-api"
+    }
+  ]
+}

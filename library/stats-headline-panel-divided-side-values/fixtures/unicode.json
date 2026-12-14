@@ -1,0 +1,19 @@
+{
+  "title": "Métriques à Montréal",
+  "subtext": "Résultats à Zürich et Łódź",
+  "headline": {
+    "label": "Revenus à Zürich",
+    "value": "€12,345 à prévoir",
+    "description": "Résultats après février à Québec"
+  },
+  "stats": [
+    {
+      "label": "Clients à Łódź",
+      "value": "1,234 abonnés"
+    },
+    {
+      "label": "Réponses à İzmir",
+      "value": "98,2% évalués"
+    }
+  ]
+}

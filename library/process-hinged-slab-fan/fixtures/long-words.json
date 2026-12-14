@@ -1,0 +1,26 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "steps": [
+    {
+      "title": "Betriebsplanung",
+      "description": "Betriebsplanung/Betriebsplanung"
+    },
+    {
+      "title": "Qualitätskontrolle",
+      "description": "Qualitätskontrolle/Qualitätskontrolle"
+    },
+    {
+      "title": "Anwendungsanalyse",
+      "description": "Anwendungsanalyse/Anwendungsanalyse"
+    },
+    {
+      "title": "Kundenbetreuung",
+      "description": "Kundenbetreuung/Kundenbetreuung"
+    },
+    {
+      "title": "Zugriffsplanung",
+      "description": "Zugriffsplanung/Zugriffsplanung"
+    }
+  ]
+}

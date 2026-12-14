@@ -1,0 +1,46 @@
+{
+  "title": "From customer feedback to product decisions",
+  "subtext": "An illustrative workflow for reviewing feedback from several sources",
+  "inputsLabel": "Feedback sources",
+  "processLabel": "Review",
+  "outputsLabel": "Review outputs",
+  "inputs": [
+    {
+      "title": "Support requests",
+      "description": "Customer questions and reported problems",
+      "icon": "tabler:lifebuoy"
+    },
+    {
+      "title": "App reviews",
+      "description": "Comments from the application store",
+      "icon": "tabler:star"
+    },
+    {
+      "title": "Interview notes",
+      "description": "Observations from customer conversations",
+      "icon": "tabler:notes"
+    }
+  ],
+  "process": {
+    "title": "Review and group feedback",
+    "description": "Read the supplied feedback, group related themes and record issues that need follow-up.",
+    "icon": "tabler:messages"
+  },
+  "outputs": [
+    {
+      "title": "Theme summary",
+      "description": "Recurring themes with supporting examples",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Issue list",
+      "description": "Reported problems for investigation",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Research questions",
+      "description": "Open questions for future interviews",
+      "icon": "tabler:search"
+    }
+  ]
+}

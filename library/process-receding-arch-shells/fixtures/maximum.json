@@ -1,0 +1,42 @@
+{
+  "title": "An illustrative vendor rollout and the checks that each delivery team completes.",
+  "subtext": "An example based on a phased nationwide rollout, with separate workstreams for account migration and customer enablement",
+  "goal": "Every account can use the portal",
+  "stages": [
+    {
+      "title": "Buyer workflow discovery",
+      "description": "Interview buyers and record the tasks they need the platform to support."
+    },
+    {
+      "title": "Supplier reference check",
+      "description": "Review supplier references, privacy requirements and terms for the pilot"
+    },
+    {
+      "title": "Commercial terms revised",
+      "description": "Agree on migration costs, renewal terms and the level of annual support."
+    },
+    {
+      "title": "Integration verification",
+      "description": "Check identity, billing and reporting using representative user records."
+    },
+    {
+      "title": "Run a regional migration",
+      "description": "Move volunteer customers and measure the downtime seen during the pilot."
+    },
+    {
+      "title": "Open registration to all",
+      "description": "Brief the support desk and open signup to every customer in each region."
+    }
+  ],
+  "timing": {
+    "unit": "working days",
+    "durations": [
+      4,
+      5,
+      8,
+      6,
+      3,
+      2
+    ]
+  }
+}

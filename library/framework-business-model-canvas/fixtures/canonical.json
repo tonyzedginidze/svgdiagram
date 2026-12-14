@@ -1,0 +1,83 @@
+{
+  "title": "B2B SaaS analytics platform model",
+  "subtext": "Illustrative Osterwalder Business Model Canvas · nine structural building blocks",
+  "blocks": [
+    {
+      "block": "key-partners",
+      "points": [
+        "Cloud data warehouse providers",
+        "Systems integrators and BI consultancies",
+        "CRM and billing connector ecosystems",
+        "SOC 2 audit and security partners"
+      ]
+    },
+    {
+      "block": "key-activities",
+      "points": [
+        "Connector reliability and schema sync",
+        "Query engine performance tuning",
+        "Enterprise onboarding and enablement"
+      ]
+    },
+    {
+      "block": "key-resources",
+      "points": [
+        "Semantic metrics modeling engine",
+        "Prebuilt warehouse integration library",
+        "Data engineering and solutions team"
+      ]
+    },
+    {
+      "block": "value-propositions",
+      "points": [
+        "Self-serve executive dashboards in hours",
+        "Single governed metric definitions",
+        "Zero-copy queries on live warehouse data",
+        "Automated anomaly alerts in Slack"
+      ]
+    },
+    {
+      "block": "customer-relationships",
+      "points": [
+        "Dedicated technical account managers",
+        "Guided self-serve workspace onboarding",
+        "Customer advisory council"
+      ]
+    },
+    {
+      "block": "channels",
+      "points": [
+        "Product-led free workspace trial",
+        "Direct mid-market sales team",
+        "Cloud marketplace listings"
+      ]
+    },
+    {
+      "block": "customer-segments",
+      "points": [
+        "Mid-market SaaS finance and RevOps teams",
+        "Growth-stage product analytics leads",
+        "Multi-brand e-commerce operators",
+        "Data-lean operations leaders"
+      ]
+    },
+    {
+      "block": "cost-structure",
+      "points": [
+        "Engineering and product payroll",
+        "Multi-region cloud compute and storage",
+        "Enterprise sales and partner commissions",
+        "Compliance, security, and support ops"
+      ]
+    },
+    {
+      "block": "revenue-streams",
+      "points": [
+        "Annual tiered seat subscriptions",
+        "Usage-based scheduled query packs",
+        "Enterprise SSO and audit add-on",
+        "Fixed-scope migration packages"
+      ]
+    }
+  ]
+}

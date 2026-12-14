@@ -1,0 +1,22 @@
+{
+  "title": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "subtext": "Ersatzteilbeschaffungsverfahren und Netzbetreiber/Betriebsführung",
+  "unit": "Notstromversorgungsanlagen",
+  "bars": [
+    {
+      "label": "Datenverarbeitung",
+      "description": "Lieferkettenplanung und Vorratsdatenauswertung",
+      "count": 7
+    },
+    {
+      "label": "Qualitätssicherung",
+      "description": "Qualitätssicherung / Stichprobenkontrolle",
+      "count": 9
+    },
+    {
+      "label": "Lieferkettenplanung",
+      "description": "Versorgungssicherheit und Ersatzteilbeschaffung",
+      "count": 10
+    }
+  ]
+}

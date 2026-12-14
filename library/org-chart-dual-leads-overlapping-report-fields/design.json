@@ -1,0 +1,16 @@
+{
+  "id": "org-chart-dual-leads-overlapping-report-fields",
+  "title": "Org chart · dual leads · overlapping report fields",
+  "description": "Two leader cards attach to overlapping report enclosures. Exclusive reports occupy the outer fields, and each person reporting to both leaders appears once in the stronger central overlap.",
+  "usageNote": "A matrix product team, professional partnership or jointly managed project with supplied direct-report relationships to two leaders. Unlike a strict org tree, it preserves dual reporting without duplicating a person. The overlap means reports directly to both; it does not infer authority from project participation, accountability or shared responsibility.",
+  "categories": [
+    "org-chart"
+  ],
+  "sourceFile": "org-chart-dual-leads-overlapping-report-fields.jsx",
+  "publication": {
+    "runId": "20261101T115136095Z-00880d2241b4",
+    "reviewId": "20261101T115716181Z-b8576b1ad086",
+    "draftSha256": "1958ea580f0c4e8e7836e8f7c24459cfc14b8f155a441401b8fd6d2f07e4a62c",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "prefix": "É",
+  "suffix": "Auswertung",
+  "wholeLabel": "Beschaffungsorganisation",
+  "total": 1200,
+  "remainingLabel": "Prozessoptimierung",
+  "totalLabel": "Marktanalyse",
+  "segments": [
+    {
+      "label": "Marktanalyse",
+      "value": 60
+    },
+    {
+      "label": "Rechnungsdaten",
+      "value": 95
+    },
+    {
+      "label": "Lastverteilung",
+      "value": 140
+    },
+    {
+      "label": "Lieferzeit",
+      "value": 150
+    }
+  ]
+}

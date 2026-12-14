@@ -1,0 +1,33 @@
+{
+  "title": "Cross-functional/operations/A",
+  "subtext": "Cross-functional/operations/B",
+  "beforeLabel": "Internationalization/C",
+  "afterLabel": "Internationalization/D",
+  "relation": "Counterintelligence: exact counterparts; crossings do not merge records.",
+  "rows": [
+    {
+      "label": "K1A",
+      "before": "Cross-functional/operations/F",
+      "after": "Cross-functional/operations/G",
+      "column": 3
+    },
+    {
+      "label": "K2A",
+      "before": "Cross-functional/operations/F",
+      "after": "Cross-functional/operations/G",
+      "column": 2
+    },
+    {
+      "label": "K3A",
+      "before": "Cross-functional/operations/F",
+      "after": "Cross-functional/operations/G",
+      "column": 1
+    },
+    {
+      "label": "K4A",
+      "before": "Cross-functional/operations/F",
+      "after": "Cross-functional/operations/G",
+      "column": 0
+    }
+  ]
+}

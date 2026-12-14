@@ -1,0 +1,75 @@
+{
+  "title": "How regional teams plan customer service across a growing international business",
+  "subtext": "Illustrative planning data shows how teams coordinate delivery, review performance, and share services across the region",
+  "categories": [
+    "2026-01-01",
+    "2026-02-01",
+    "2026-03-01",
+    "2026-04-01",
+    "2026-05-01",
+    "2026-06-01",
+    "2026-07-01",
+    "2026-08-01",
+    "2026-09-01",
+    "2026-10-01",
+    "2026-11-01",
+    "2026-12-01",
+    "2027-01-01",
+    "2027-02-01",
+    "2027-03-01",
+    "2027-04-01"
+  ],
+  "values": [
+    100,
+    135,
+    170,
+    145,
+    180,
+    215,
+    190,
+    225,
+    260,
+    235,
+    270,
+    305,
+    280,
+    315,
+    350,
+    325
+  ],
+  "valueLabel": "Regional customer operations",
+  "events": [
+    {
+      "position": "2026-01-01",
+      "label": "Regional customer operations",
+      "description": "Teams carefully review global sales development."
+    },
+    {
+      "position": "2026-04-01",
+      "label": "Global operations management",
+      "description": "Teams carefully review global research planning."
+    },
+    {
+      "position": "2026-07-01",
+      "label": "Global onboarding operations",
+      "description": "Teams carefully review global research services."
+    },
+    {
+      "position": "2026-10-01",
+      "label": "Global onboarding management",
+      "description": "Teams carefully review global research programs."
+    },
+    {
+      "position": "2027-01-01",
+      "label": "Global infrastructure groups",
+      "description": "Teams carefully review global research networks."
+    },
+    {
+      "position": "2027-04-01",
+      "label": "Global infrastructure office",
+      "description": "Teams carefully review regional market research."
+    }
+  ],
+  "prefix": "EUR",
+  "suffix": "quadrillions"
+}

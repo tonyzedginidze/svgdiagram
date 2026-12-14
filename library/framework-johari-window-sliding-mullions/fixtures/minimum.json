@@ -1,0 +1,20 @@
+{
+  "traits": [
+    {
+      "label": "A",
+      "quadrant": "open"
+    },
+    {
+      "label": "B",
+      "quadrant": "blind"
+    },
+    {
+      "label": "C",
+      "quadrant": "unknown"
+    },
+    {
+      "label": "D",
+      "quadrant": "hidden"
+    }
+  ]
+}

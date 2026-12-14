@@ -1,0 +1,41 @@
+{
+  "start": "2024-02-19",
+  "end": "2024-03-03",
+  "weekdays": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "months": [
+    {
+      "id": "2024-02",
+      "name": "February"
+    },
+    {
+      "id": "2024-03",
+      "name": "March"
+    }
+  ],
+  "entries": [
+    {
+      "date": "2024-02-19",
+      "value": 0
+    },
+    {
+      "date": "2024-02-29",
+      "value": null
+    },
+    {
+      "date": "2024-03-01",
+      "value": 10
+    }
+  ],
+  "countLabel": "Orders",
+  "unknownLabel": "Unknown",
+  "footnote": "? means unknown; 0 means known zero; blank slots are outside the range.",
+  "subtext": "Illustrative boundary observations; preserve the supplied values."
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "valueLabel": "Zürich",
+  "dropLabel": "Łódź",
+  "stages": [
+    {
+      "label": "Zürich",
+      "value": 24800
+    },
+    {
+      "label": "Łódź",
+      "value": 11900
+    },
+    {
+      "label": "İzmir",
+      "value": 6420
+    },
+    {
+      "label": "Malmö",
+      "value": 2310
+    },
+    {
+      "label": "Genève",
+      "value": 1780
+    }
+  ]
+}

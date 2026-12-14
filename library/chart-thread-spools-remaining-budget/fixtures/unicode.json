@@ -1,0 +1,35 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "prefix": "Mét",
+  "suffix": "Dépôt",
+  "valueLabel": "Dépôt",
+  "capacityLabel": "Débit",
+  "spools": [
+    {
+      "label": "Équipe de Zürich",
+      "capacity": 420,
+      "value": 230
+    },
+    {
+      "label": "Dépôt à Łódź",
+      "capacity": 360,
+      "value": 38
+    },
+    {
+      "label": "Relève à İzmir",
+      "capacity": 180,
+      "value": 112
+    },
+    {
+      "label": "Entrepôt à Malmö",
+      "capacity": 300,
+      "value": 96
+    },
+    {
+      "label": "Agence à Québec",
+      "capacity": 120,
+      "value": 74
+    }
+  ]
+}

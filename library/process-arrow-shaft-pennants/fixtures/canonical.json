@@ -1,0 +1,12 @@
+{
+  "title": "Spring product launch campaign",
+  "subtext": "Five steps from audience research to the first thousand paid accounts",
+  "goal": "1,000 paid accounts in 90 days",
+  "steps": [
+    { "title": "Audience research", "description": "Interview 30 trial users and size the three segments most likely to pay" },
+    { "title": "Positioning", "description": "Agree the core message, pricing page and proof points with sales" },
+    { "title": "Launch content", "description": "Publish the demo video, landing page and two customer case studies" },
+    { "title": "Paid channels", "description": "Run search and LinkedIn ads against the two best-converting segments" },
+    { "title": "Conversion push", "description": "Email trial users with onboarding help and a time-limited annual offer" }
+  ]
+}

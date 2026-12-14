@@ -1,0 +1,78 @@
+{
+  "title": "What goes into one workstation kit?",
+  "subtext": "Illustrative bill of materials · direct purchase cost per finished unit",
+  "unit": "USD",
+  "groups": [
+    {
+      "label": "Frame",
+      "quantity": 1
+    },
+    {
+      "label": "Top",
+      "quantity": 1
+    },
+    {
+      "label": "Cable tray",
+      "quantity": 1
+    }
+  ],
+  "components": [
+    {
+      "label": "Steel rail",
+      "price": 18
+    },
+    {
+      "label": "Bracket",
+      "price": 4
+    },
+    {
+      "label": "Desk panel",
+      "price": 65
+    },
+    {
+      "label": "Fastener set",
+      "price": 2
+    },
+    {
+      "label": "Tray insert",
+      "price": 12
+    }
+  ],
+  "allocations": [
+    {
+      "from": "Frame",
+      "to": "Steel rail",
+      "quantity": 2
+    },
+    {
+      "from": "Frame",
+      "to": "Bracket",
+      "quantity": 4
+    },
+    {
+      "from": "Frame",
+      "to": "Fastener set",
+      "quantity": 2
+    },
+    {
+      "from": "Top",
+      "to": "Desk panel",
+      "quantity": 1
+    },
+    {
+      "from": "Top",
+      "to": "Fastener set",
+      "quantity": 2
+    },
+    {
+      "from": "Cable tray",
+      "to": "Tray insert",
+      "quantity": 1
+    },
+    {
+      "from": "Cable tray",
+      "to": "Bracket",
+      "quantity": 2
+    }
+  ]
+}

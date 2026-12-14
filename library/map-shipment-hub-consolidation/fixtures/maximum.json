@@ -1,0 +1,51 @@
+{
+  "title": "A single hub consolidates shipments from four distant origins",
+  "subtext": "Illustrative freight model using supplied long-haul distance assumptions, not computed travel routes",
+  "unit": "crate loads",
+  "distanceUnit": "nautical mi",
+  "origins": [
+    {
+      "label": "North boundary depot",
+      "latitude": 50,
+      "longitude": -110,
+      "count": 10000,
+      "directDistance": 10000,
+      "hubDistance": 10000
+    },
+    {
+      "label": "West regional origin",
+      "latitude": 32,
+      "longitude": -125,
+      "count": 3801,
+      "directDistance": 1045.390100022,
+      "hubDistance": 731.23
+    },
+    {
+      "label": "Eastern cargo origin",
+      "latitude": 48,
+      "longitude": -66,
+      "count": 2900,
+      "directDistance": 1723.42,
+      "hubDistance": 2740
+    },
+    {
+      "label": "South boundary depot",
+      "latitude": 24,
+      "longitude": -120,
+      "count": 7000,
+      "directDistance": 5520.1,
+      "hubDistance": 4631.9
+    }
+  ],
+  "hub": {
+    "label": "Central shipment hub",
+    "latitude": 39.1,
+    "longitude": -94.58
+  },
+  "deliverySite": {
+    "label": "East receiving depot",
+    "latitude": 38.64,
+    "longitude": -76.2
+  },
+  "onwardDistance": 10000
+}

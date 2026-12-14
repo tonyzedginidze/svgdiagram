@@ -1,0 +1,17 @@
+{
+  "title": "How much diversification changes portfolio risk",
+  "subtext": "Illustrative two-asset opportunity set · annual return and volatility",
+  "assets": [
+    {
+      "label": "Credit",
+      "expectedReturn": 4.5,
+      "volatility": 9
+    },
+    {
+      "label": "Equity",
+      "expectedReturn": 10,
+      "volatility": 18
+    }
+  ],
+  "correlation": -0.05
+}

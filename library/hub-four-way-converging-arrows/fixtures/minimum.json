@@ -1,0 +1,28 @@
+{
+  "hub": {
+    "title": "A",
+    "description": "A"
+  },
+  "inputs": [
+    {
+      "icon": "tabler:chart-bar",
+      "title": "A",
+      "description": "A"
+    },
+    {
+      "icon": "tabler:bulb",
+      "title": "B",
+      "description": "B"
+    },
+    {
+      "icon": "tabler:users",
+      "title": "C",
+      "description": "C"
+    },
+    {
+      "icon": "tabler:leaf",
+      "title": "D",
+      "description": "D"
+    }
+  ]
+}

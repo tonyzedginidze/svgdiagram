@@ -1,0 +1,19 @@
+{
+  "stages": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "E",
+      "description": "F",
+      "icon": "tabler:puzzle"
+    }
+  ]
+}

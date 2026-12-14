@@ -1,0 +1,17 @@
+{
+  "id": "stats-breaker-panel-tripped-circuits",
+  "title": "Stats · open breaker panel · one switch per circuit, on or tripped · load bar to scale of rating · directory card on the swung-open door",
+  "description": "An open steel electrical panel seen in projection, its door swung wide. Inside, one breaker per circuit in two numbered columns, each switch thrown to on or sitting tripped from its supplied state, beside a recessed load bar drawn to scale of its supplied load as a percentage of rating with a tick at 100%. The door's directory card lists each numbered circuit with its exact load and marks the tripped ones.",
+  "usageNote": "Use to show which parts of a system gave way under load and how close the rest are: services that failed during a traffic peak, teams overloaded past capacity, budget lines frozen after overspending, suppliers that stopped delivering. Needs four to ten named circuits, each with a supplied load as a percentage of its own capacity and whether it tripped. Not for amounts without a capacity, trends over time, or more than ten items.",
+  "categories": [
+    "stats",
+    "chart"
+  ],
+  "sourceFile": "stats-breaker-panel-tripped-circuits.jsx",
+  "publication": {
+    "runId": "20261210T203844013Z-2061ab9cdf66",
+    "reviewId": "20261210T204157026Z-cd0d80261bf9",
+    "draftSha256": "6583f6478d0c3cbcbceedb9516ec12944783d5799168886aa2487fcb0407c28b",
+    "fontId": "inter"
+  }
+}

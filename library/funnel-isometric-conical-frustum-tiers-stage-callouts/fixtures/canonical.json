@@ -1,0 +1,9 @@
+{
+  "title": "From discovery to commitment",
+  "subtext": "Illustrative sales pipeline",
+  "stages": [
+    { "title": "Discover", "value": "4,200 leads", "description": "Reach teams with a clear business need" },
+    { "title": "Evaluate", "value": "1,200 prospects", "description": "Connect the solution to their workflow" },
+    { "title": "Commit", "value": "300 customers", "description": "Agree the scope and begin delivery" }
+  ]
+}

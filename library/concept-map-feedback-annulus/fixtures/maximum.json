@@ -1,0 +1,44 @@
+{
+  "title": "An illustrative maintenance feedback loop from inspection to bearing replacement",
+  "subtext": "Each phrase connects one concept to the next clockwise, including the return from bearing repair to planned maintenance.",
+  "nodes": [
+    {
+      "id": "concept-map-node-key-001",
+      "label": "Documented maintenance"
+    },
+    {
+      "id": "concept-map-node-key-002",
+      "label": "Bearing condition data"
+    },
+    {
+      "id": "concept-map-node-key-003",
+      "label": "Incipient bearing wear"
+    },
+    {
+      "id": "concept-map-node-key-004",
+      "label": "Planned bearing repair"
+    }
+  ],
+  "edges": [
+    {
+      "from": "concept-map-node-key-001",
+      "to": "concept-map-node-key-002",
+      "label": "can help establish"
+    },
+    {
+      "from": "concept-map-node-key-002",
+      "to": "concept-map-node-key-003",
+      "label": "can help to reveal"
+    },
+    {
+      "from": "concept-map-node-key-003",
+      "to": "concept-map-node-key-004",
+      "label": "signals a need for"
+    },
+    {
+      "from": "concept-map-node-key-004",
+      "to": "concept-map-node-key-001",
+      "label": "is scheduled under"
+    }
+  ]
+}

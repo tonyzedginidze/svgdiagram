@@ -1,0 +1,31 @@
+{
+  "title": "Unternehmenssoftwarebeschaffungsplanung",
+  "subtext": "Plattformbereitstellung/Entscheidungsgrundlage",
+  "center": "Plattformentscheidung",
+  "left": {
+    "icon": "tabler:tools",
+    "callouts": [
+      {
+        "title": "Unternehmensberatung",
+        "description": "Kapazitätsüberwachung/Wirkungsgradüberwachung"
+      },
+      {
+        "title": "Versorgungsnetz",
+        "description": "Datenqualitätsbericht/Wirkungsgradüberwachung"
+      }
+    ]
+  },
+  "right": {
+    "icon": "tabler:cloud",
+    "callouts": [
+      {
+        "title": "Auftragsverfolgung",
+        "description": "Datenqualitätsbericht/Wirkungsgradüberwachung"
+      },
+      {
+        "title": "Vertragsverhandlungen",
+        "description": "Kapazitätsüberwachung/Wirkungsgradüberwachung"
+      }
+    ]
+  }
+}

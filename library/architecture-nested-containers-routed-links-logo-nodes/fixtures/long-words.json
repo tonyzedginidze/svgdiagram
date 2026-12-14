@@ -1,0 +1,54 @@
+{
+  "groups": [
+    {
+      "id": "infrastructure",
+      "name": "Infrastructure-as-code",
+      "description": "Terraform/OpenTofu stacks"
+    },
+    {
+      "id": "kubernetes-cluster",
+      "name": "Kubernetes-cluster",
+      "description": "Multi-tenant/shared",
+      "parent": "infrastructure"
+    },
+    {
+      "id": "observability",
+      "name": "Observability/telemetry",
+      "description": "Prometheus-compatible"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "api-gateway-service",
+      "label": "Authentifizierungsdienst",
+      "description": "Donaudampfschifffahrt",
+      "icon": "tabler:key",
+      "group": "kubernetes-cluster"
+    },
+    {
+      "id": "event-driven-ingest",
+      "label": "Hochverfügbarkeitsdienst",
+      "description": "Cross-region/failover",
+      "icon": "tabler:server",
+      "group": "kubernetes-cluster"
+    },
+    {
+      "id": "opentelemetry-collector",
+      "label": "OpenTelemetry/collector",
+      "description": "Prometheus/Grafana-ready",
+      "icon": "tabler:activity",
+      "group": "observability"
+    }
+  ],
+  "edges": [
+    {
+      "from": "api-gateway-service",
+      "to": "opentelemetry-collector",
+      "label": "OTLP/gRPC-stream"
+    },
+    {
+      "from": "event-driven-ingest",
+      "to": "opentelemetry-collector"
+    }
+  ]
+}

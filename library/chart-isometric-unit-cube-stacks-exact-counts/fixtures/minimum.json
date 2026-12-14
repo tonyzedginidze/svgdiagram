@@ -1,0 +1,13 @@
+{
+  "unit": "A",
+  "bars": [
+    {
+      "label": "A",
+      "value": 0
+    },
+    {
+      "label": "B",
+      "value": 0
+    }
+  ]
+}

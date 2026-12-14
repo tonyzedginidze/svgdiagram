@@ -1,0 +1,62 @@
+{
+  "title": "Illustrative scalar quadrant measurements among eight regional service locations",
+  "subtext": "Fictional observations retain supplied positions and divider values; quadrant membership derives from the given dividers",
+  "xAxis": {
+    "label": "Average service duration",
+    "unit": "milliseconds"
+  },
+  "yAxis": {
+    "label": "Weekly handled enquiries",
+    "unit": "enquiries/wk"
+  },
+  "xSplit": 8,
+  "ySplit": 5,
+  "quadrants": [
+    "Customer service support",
+    "Product development team",
+    "Administration functions",
+    "Data protection controls"
+  ],
+  "nodes": [
+    {
+      "label": "District 01 service desk",
+      "x": 1,
+      "y": 9
+    },
+    {
+      "label": "District 02 service desk",
+      "x": 3,
+      "y": 4
+    },
+    {
+      "label": "District 03 service desk",
+      "x": 5,
+      "y": 6
+    },
+    {
+      "label": "District 04 service desk",
+      "x": 7,
+      "y": 1
+    },
+    {
+      "label": "District 05 service desk",
+      "x": 11,
+      "y": 8
+    },
+    {
+      "label": "District 06 service desk",
+      "x": 13,
+      "y": 3
+    },
+    {
+      "label": "District 07 service desk",
+      "x": 15,
+      "y": 5
+    },
+    {
+      "label": "District 08 service desk",
+      "x": 9,
+      "y": 7
+    }
+  ]
+}

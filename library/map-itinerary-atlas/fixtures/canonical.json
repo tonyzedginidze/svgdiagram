@@ -1,0 +1,26 @@
+{
+  "title": "An Atlantic research voyage",
+  "subtext": "Great-circle connections show the sequence of stops.",
+  "nodes": [
+    {
+      "label": "Lisbon",
+      "latitude": 38.72,
+      "longitude": -9.14
+    },
+    {
+      "label": "Praia",
+      "latitude": 14.92,
+      "longitude": -23.51
+    },
+    {
+      "label": "Recife",
+      "latitude": -8.05,
+      "longitude": -34.88
+    },
+    {
+      "label": "Montevideo",
+      "latitude": -34.9,
+      "longitude": -56.16
+    }
+  ]
+}

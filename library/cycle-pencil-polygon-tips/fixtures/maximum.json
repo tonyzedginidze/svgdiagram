@@ -1,0 +1,31 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "stages": [
+    {
+      "title": "Pitch tomorrow's story",
+      "description": "Name the reader, the angle and sources the editor can contact throughout the current cycle"
+    },
+    {
+      "title": "Research primary facts",
+      "description": "Check the interview notes against the data and verify each claim before drafting the story"
+    },
+    {
+      "title": "Draft the main article",
+      "description": "Write an outline ahead of drafting the opening, the supporting sections and the conclusion"
+    },
+    {
+      "title": "Edit the opening first",
+      "description": "Move each example to the paragraph whose argument it supports throughout the current cycle"
+    },
+    {
+      "title": "Verify technical facts",
+      "description": "Attribute each claim to a real source and record any fact that still requires verification"
+    },
+    {
+      "title": "Measure reader replies",
+      "description": "Use reader replies and completion rates to shape the story ideas at the next pitch meeting"
+    }
+  ],
+  "center": "A repeatable editorial cycle"
+}

@@ -1,0 +1,121 @@
+{
+  "title": "A fictional matrix shows the direct recorded parents in one extended family tree",
+  "subtext": "Each row names one child. Read across it to find the recorded parent or pair of parents in this illustrated family tree.",
+  "people": [
+    {
+      "id": "family-record-person-001",
+      "name": "Alexandra Catherine Hamilton",
+      "birthYear": 1815,
+      "deathYear": 1886,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-002",
+      "name": "Catherine Elizabeth Anderson",
+      "birthYear": 1816,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-003",
+      "name": "Theodore Alexander Nicholson",
+      "birthYear": 1842,
+      "deathYear": 1913,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-004",
+      "name": "Margaret Christine Henderson",
+      "birthYear": 1843,
+      "deathYear": 1914,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-005",
+      "name": "Elizabeth Victoria Robertson",
+      "birthYear": 1840,
+      "deathYear": 1911,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-006",
+      "name": "Benjamin Christopher Johnson",
+      "birthYear": 1841,
+      "deathYear": 1912,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-007",
+      "name": "Katherine Elizabeth Phillips",
+      "birthYear": 1842,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-008",
+      "name": "Christopher Jonathan Edwards",
+      "birthYear": 1843,
+      "deathYear": 1914,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-009",
+      "name": "Caroline Elizabeth Patterson",
+      "birthYear": 1865,
+      "deathYear": 1936,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-010",
+      "name": "Frederick Alexander Richards",
+      "birthYear": 1841,
+      "deathYear": 1912,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-011",
+      "name": "Charlotte Katherine Morrison",
+      "birthYear": 1867,
+      "deathYear": 1938,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "family-record-person-012",
+      "name": "Josephine Margaret Henderson",
+      "birthYear": 1868,
+      "vitalStatus": "deceased"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "family-record-person-001",
+        "family-record-person-002"
+      ],
+      "children": [
+        "family-record-person-003",
+        "family-record-person-004",
+        "family-record-person-005",
+        "family-record-person-006",
+        "family-record-person-007"
+      ]
+    },
+    {
+      "parents": [
+        "family-record-person-003",
+        "family-record-person-008"
+      ],
+      "children": [
+        "family-record-person-009"
+      ]
+    },
+    {
+      "parents": [
+        "family-record-person-004",
+        "family-record-person-010"
+      ],
+      "children": [
+        "family-record-person-011",
+        "family-record-person-012"
+      ]
+    }
+  ]
+}

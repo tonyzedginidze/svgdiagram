@@ -1,0 +1,16 @@
+{
+  "id": "hub-starburst-cones",
+  "title": "Hub · starburst of tapered 3D cones · circular icon caps · flanking callout columns",
+  "description": "Four to eight tapered 3D cones radiate evenly from a single central vanishing apex clockwise from twelve o'clock, each shaded with cylindrical lighting and capped by a flat circular disc holding its two-digit index and icon badge, flanked on the left and right by balanced callout columns with accent-colored headings and descriptions.",
+  "usageNote": "Use for four to eight peer components, pillars, capabilities, or stages radiating from one central theme: product launch readiness pillars, platform capabilities, operating model dimensions, or customer touchpoints. Equal cone lengths are schematic and imply no size or value. Not for quantitative shares, hierarchies, or branching flows.",
+  "categories": [
+    "hub-and-spoke"
+  ],
+  "sourceFile": "hub-starburst-cones.jsx",
+  "publication": {
+    "runId": "20261128T205927434Z-f41733f02104",
+    "reviewId": "20261128T212217785Z-9140938fe028",
+    "draftSha256": "b075ed177487c1cef09e6b458c42d444a71973f0f667a3c4ed9008fcb0271a9c",
+    "fontId": "inter"
+  }
+}

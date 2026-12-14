@@ -1,0 +1,39 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "valueLabel": "Regional supplier preferences · 1 is highest",
+  "periods": [
+    "Quarter 01 of 2027",
+    "Quarter 02 of 2027",
+    "Quarter 03 of 2027"
+  ],
+  "series": [
+    {
+      "id": "Local support operations",
+      "name": "Local support management",
+      "values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "Local operations support",
+      "name": "Local operations network",
+      "values": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Local services programme",
+      "name": "Local delivery programme",
+      "values": [
+        3,
+        3,
+        2
+      ]
+    }
+  ]
+}

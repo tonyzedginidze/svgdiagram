@@ -1,0 +1,31 @@
+{
+  "title": "Kundenservice in Zürich, Łódź und İzmir",
+  "subtext": "Service client régional · équipe Support 2026",
+  "hub": {
+    "title": "Équipe clientèle",
+    "description": "Réponses coordonnées pour les clients de Zürich, Łódź et İzmir.",
+    "icon": "tabler:headset"
+  },
+  "satellites": [
+    {
+      "title": "Telefon Zürich",
+      "description": "Frau Müller leitet die Hotline auf Deutsch.",
+      "icon": "tabler:phone"
+    },
+    {
+      "title": "Czat w Łodzi",
+      "description": "Paweł Wójcik beantwortet Chats rund um die Uhr.",
+      "icon": "tabler:message"
+    },
+    {
+      "title": "E-posta İzmir",
+      "description": "Çağla Öztürk bearbeitet E-Mails auf Türkçe.",
+      "icon": "tabler:mail"
+    },
+    {
+      "title": "Réseaux à Genève",
+      "description": "Réponses sur les réseaux sociaux en français.",
+      "icon": "tabler:share"
+    }
+  ]
+}

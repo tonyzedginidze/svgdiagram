@@ -1,0 +1,16 @@
+{
+  "id": "map-itinerary-atlas",
+  "title": "Map · one globe per journey leg",
+  "description": "Trace an ordered itinerary, with a globe centered on each successive great-circle leg.",
+  "usageNote": "Use for a requested itinerary or sampling route across two to four stops with distinct consecutive positions.",
+  "categories": [
+    "map"
+  ],
+  "sourceFile": "map-itinerary-atlas.jsx",
+  "publication": {
+    "runId": "20261127T222314204Z-e48c9c3e15da",
+    "reviewId": "20261127T224928017Z-6ec355d69a17",
+    "draftSha256": "ee0f315bb031c8ccb2f799b0255832e39bf0c67b3055219569b8e64926ef26e4",
+    "fontId": "inter"
+  }
+}

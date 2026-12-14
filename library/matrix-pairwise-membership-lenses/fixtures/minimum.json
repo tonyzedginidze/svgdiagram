@@ -1,0 +1,28 @@
+{
+  "sets": [
+    {
+      "name": "A",
+      "members": [
+        "a"
+      ]
+    },
+    {
+      "name": "B",
+      "members": [
+        "b"
+      ]
+    },
+    {
+      "name": "C",
+      "members": [
+        "c"
+      ]
+    },
+    {
+      "name": "D",
+      "members": [
+        "d"
+      ]
+    }
+  ]
+}

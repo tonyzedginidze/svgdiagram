@@ -1,0 +1,137 @@
+{
+  "title": "The slowest deliveries improved most under the revised route",
+  "subtext": "Illustrative samples · same delivery-time measurement basis",
+  "beforeLabel": "Original route",
+  "afterLabel": "Revised route",
+  "unit": "hours",
+  "samples": [
+    {
+      "group": "Original route",
+      "value": 7
+    },
+    {
+      "group": "Original route",
+      "value": 8
+    },
+    {
+      "group": "Original route",
+      "value": 8
+    },
+    {
+      "group": "Original route",
+      "value": 9
+    },
+    {
+      "group": "Original route",
+      "value": 9
+    },
+    {
+      "group": "Original route",
+      "value": 10
+    },
+    {
+      "group": "Original route",
+      "value": 10
+    },
+    {
+      "group": "Original route",
+      "value": 11
+    },
+    {
+      "group": "Original route",
+      "value": 12
+    },
+    {
+      "group": "Original route",
+      "value": 14
+    },
+    {
+      "group": "Original route",
+      "value": 15
+    },
+    {
+      "group": "Original route",
+      "value": 17
+    },
+    {
+      "group": "Original route",
+      "value": 21
+    },
+    {
+      "group": "Original route",
+      "value": 22
+    },
+    {
+      "group": "Original route",
+      "value": 25
+    },
+    {
+      "group": "Original route",
+      "value": 29
+    },
+    {
+      "group": "Revised route",
+      "value": 6
+    },
+    {
+      "group": "Revised route",
+      "value": 7
+    },
+    {
+      "group": "Revised route",
+      "value": 8
+    },
+    {
+      "group": "Revised route",
+      "value": 8
+    },
+    {
+      "group": "Revised route",
+      "value": 8
+    },
+    {
+      "group": "Revised route",
+      "value": 9
+    },
+    {
+      "group": "Revised route",
+      "value": 9
+    },
+    {
+      "group": "Revised route",
+      "value": 10
+    },
+    {
+      "group": "Revised route",
+      "value": 10
+    },
+    {
+      "group": "Revised route",
+      "value": 11
+    },
+    {
+      "group": "Revised route",
+      "value": 12
+    },
+    {
+      "group": "Revised route",
+      "value": 13
+    },
+    {
+      "group": "Revised route",
+      "value": 14
+    },
+    {
+      "group": "Revised route",
+      "value": 15
+    },
+    {
+      "group": "Revised route",
+      "value": 17
+    },
+    {
+      "group": "Revised route",
+      "value": 20
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "unit": "Fallzahlen",
+  "valueLabel": "Wiederherstellungsstrategie",
+  "zone": {
+    "label": "Geschäftsleitungssitzung",
+    "start": 5,
+    "end": 8
+  },
+  "layers": [
+    {
+      "label": "Projektplanungsgrundlage",
+      "count": 1
+    },
+    {
+      "label": "Auftragsbearbeitungszeit",
+      "count": 5
+    },
+    {
+      "label": "Geschäftsleitungssitzung",
+      "count": 12
+    },
+    {
+      "label": "Anwendungsbereitstellung",
+      "count": 22
+    },
+    {
+      "label": "Rückmeldungsverarbeitung",
+      "count": 132
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "What tripped during the Black Friday peak",
+  "subtext": "Peak load on each production service as a share of its provisioned capacity, 29 November",
+  "valueLabel": "Peak load",
+  "flagLabel": "Tripped",
+  "breakers": [
+    { "label": "Checkout API", "loadPercent": 92, "flagged": false },
+    { "label": "Payments gateway", "loadPercent": 131, "flagged": true },
+    { "label": "Product search", "loadPercent": 118, "flagged": true },
+    { "label": "Inventory sync", "loadPercent": 64, "flagged": false },
+    { "label": "Order emails", "loadPercent": 47, "flagged": false },
+    { "label": "Recommendations", "loadPercent": 104, "flagged": true },
+    { "label": "Image CDN", "loadPercent": 78, "flagged": false },
+    { "label": "Analytics events", "loadPercent": 85, "flagged": false }
+  ]
+}

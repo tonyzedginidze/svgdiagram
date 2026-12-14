@@ -1,0 +1,75 @@
+{
+  "title": "Coworking plans at the Alfama hub in Lisbon, from single visits to entire floors",
+  "subtext": "Prices exclude VAT; every membership includes the rooftop terrace, printing credits, and a free trial day before joining",
+  "plans": [
+    {
+      "name": "Day Pass for drop-in use",
+      "audience": "For visitors needing a desk in town now and then",
+      "icon": "tabler:ticket",
+      "price": "From €190.00",
+      "period": "per ten-visit bundle",
+      "features": [
+        "Any open desk until 7 pm",
+        "Barista coffee and fruit",
+        "Fast fibre Wi-Fi network",
+        "Day lockers plus showers"
+      ]
+    },
+    {
+      "name": "Flex Desk for developers",
+      "audience": "For freelancers who come in a few days each week",
+      "icon": "tabler:device-laptop",
+      "price": "From €290.00",
+      "period": "per member per month",
+      "features": [
+        "Ten days a month on site",
+        "Meeting rooms, two hours",
+        "Access to all the events",
+        "Mail handling and pickup"
+      ]
+    },
+    {
+      "name": "Fixed Desk for residents",
+      "audience": "For regulars who want the same desk each morning",
+      "icon": "tabler:armchair",
+      "price": "From €390.00",
+      "period": "per desk, each month",
+      "features": [
+        "Your own desk and locker",
+        "Keycard access, 24 hours",
+        "Eight meeting room hours",
+        "A legal business address"
+      ]
+    },
+    {
+      "name": "Private Office for teams",
+      "audience": "For small groups that need a door they can close",
+      "icon": "tabler:door",
+      "price": "From €990.00",
+      "period": "per office per month",
+      "features": [
+        "Lockable office for four",
+        "Branded door and signage",
+        "Twenty hours of meetings",
+        "Private phone booth time"
+      ]
+    },
+    {
+      "name": "Full Floor for companies",
+      "audience": "For companies moving a whole office of people in",
+      "icon": "tabler:building",
+      "price": "From €12,500",
+      "period": "per floor, per month",
+      "features": [
+        "Room for fifty employees",
+        "Fit-out to your own plan",
+        "Own kitchen and a lounge",
+        "A named facility manager"
+      ]
+    }
+  ],
+  "highlight": {
+    "plan": 4,
+    "label": "Most booked plan"
+  }
+}

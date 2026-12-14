@@ -1,0 +1,126 @@
+{
+  "title": "Map the work with the team. Review the requirements before choosing a direction.",
+  "subtext": "Review the shared context before choosing a direction. Document the practical requirements using the available evidence.",
+  "flagLabel": "Proposed selection pathway",
+  "footnote": "Corridor height follows available choices in a stage, not probability, effort or duration.",
+  "stages": [
+    {
+      "id": "review-the-customer-work",
+      "name": "Review the constraints"
+    },
+    {
+      "id": "review-the-service-needs",
+      "name": "Review the assumptions"
+    },
+    {
+      "id": "review-the-service-plans",
+      "name": "Review the shared work"
+    },
+    {
+      "id": "review-the-proposed-work",
+      "name": "Review the local needs"
+    },
+    {
+      "id": "review-the-local-context",
+      "name": "Review the local plans"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "review-the-customer-work",
+      "stage": "review-the-customer-work",
+      "label": "Review the shared evidence",
+      "flagged": true
+    },
+    {
+      "id": "review-the-service-needs",
+      "stage": "review-the-customer-work",
+      "label": "Review the shared feedback",
+      "flagged": false
+    },
+    {
+      "id": "review-the-service-plans",
+      "stage": "review-the-customer-work",
+      "label": "Review the shared learning",
+      "flagged": false
+    },
+    {
+      "id": "review-the-proposed-work",
+      "stage": "review-the-customer-work",
+      "label": "Review the shared outcomes",
+      "flagged": false
+    },
+    {
+      "id": "review-the-local-context",
+      "stage": "review-the-service-needs",
+      "label": "Review the shared evidence",
+      "flagged": false
+    },
+    {
+      "id": "review-the-local-options",
+      "stage": "review-the-service-needs",
+      "label": "Review the shared feedback",
+      "flagged": true
+    },
+    {
+      "id": "review-the-local-choices",
+      "stage": "review-the-service-needs",
+      "label": "Review the shared learning",
+      "flagged": false
+    },
+    {
+      "id": "review-the-local-process",
+      "stage": "review-the-service-needs",
+      "label": "Review the shared outcomes",
+      "flagged": false
+    },
+    {
+      "id": "review-the-current-needs",
+      "stage": "review-the-service-plans",
+      "label": "Review the shared evidence",
+      "flagged": false
+    },
+    {
+      "id": "review-the-current-plans",
+      "stage": "review-the-service-plans",
+      "label": "Review the shared feedback",
+      "flagged": false
+    },
+    {
+      "id": "review-the-delivery-work",
+      "stage": "review-the-service-plans",
+      "label": "Review the shared learning",
+      "flagged": true
+    },
+    {
+      "id": "review-the-team-evidence",
+      "stage": "review-the-service-plans",
+      "label": "Review the shared outcomes",
+      "flagged": false
+    },
+    {
+      "id": "review-the-team-feedback",
+      "stage": "review-the-proposed-work",
+      "label": "Review the shared evidence",
+      "flagged": true
+    },
+    {
+      "id": "review-the-team-learning",
+      "stage": "review-the-proposed-work",
+      "label": "Review the shared feedback",
+      "flagged": false
+    },
+    {
+      "id": "review-the-team-outcomes",
+      "stage": "review-the-proposed-work",
+      "label": "Review the shared learning",
+      "flagged": false
+    },
+    {
+      "id": "review-the-team-material",
+      "stage": "review-the-local-context",
+      "label": "Review the shared evidence",
+      "flagged": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "spectrum-pole-labels-positioned-markers",
+  "title": "Spectrum · ordered level names along one labeled axis · item cards stacked above their level marker",
+  "description": "Three to seven ordered levels along one named axis with its low and high ends labeled, a marker for each level, and three to twelve item cards stacked above the level each one sits at.",
+  "usageNote": "Use to place items on an ordered scale between two poles, such as practices on a maturity scale, options from conservative to aggressive, or tasks from low to high effort. The levels are ordered names, not numbers. Not for items on two axes (use a matrix), dated events (use a timeline), values to scale (use a chart), or sorting items into unordered groups.",
+  "categories": [
+    "matrix",
+    "chart"
+  ],
+  "sourceFile": "spectrum-pole-labels-positioned-markers.jsx",
+  "publication": {
+    "runId": "20261011T003327213Z-f3ade24d9b43",
+    "reviewId": "20261011T073214874Z-c24b844cb3bd",
+    "draftSha256": "bd31b7baf7148cb88844867b0123a98eb1982e1e8a1c6699df795864d8b9cf39",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Illustrative planning scenario showing a complete supported set of relationships",
+  "subtext": "Fictional planning data exercises every supported field and count to verify labels, geometry and relationships at limits",
+  "stages": [
+    {
+      "label": "Community infrastructure",
+      "description": "Customer team reviews the proposal with regional partners."
+    },
+    {
+      "label": "Community communications",
+      "description": "Customer team reviews the proposal before the next review."
+    },
+    {
+      "label": "Community implementation",
+      "description": "Customer team reviews new services with regional partners."
+    },
+    {
+      "label": "Community transformation",
+      "description": "Customer team reviews new services before the next review."
+    },
+    {
+      "label": "Community administration",
+      "description": "Customer team reviews the strategy with regional partners."
+    },
+    {
+      "label": "Technical infrastructure",
+      "description": "Customer team reviews the strategy before the next review."
+    },
+    {
+      "label": "Technical communications",
+      "description": "Customer team reviews the workflow with regional partners."
+    },
+    {
+      "label": "Technical implementation",
+      "description": "Customer team reviews the workflow before the next review."
+    },
+    {
+      "label": "Technical transformation",
+      "description": "Customer team updates the proposal with regional partners."
+    },
+    {
+      "label": "Technical administration",
+      "description": "Customer team updates the proposal before the next review."
+    },
+    {
+      "label": "Strategic infrastructure",
+      "description": "Customer team updates new services with regional partners."
+    },
+    {
+      "label": "Strategic communications",
+      "description": "Customer team updates new services before the next review."
+    }
+  ],
+  "center": "Community infrastructure",
+  "phases": [
+    {
+      "label": "Product infrastructure"
+    },
+    {
+      "label": "Product communications"
+    }
+  ]
+}

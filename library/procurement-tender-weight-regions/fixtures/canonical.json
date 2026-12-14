@@ -1,0 +1,76 @@
+{
+  "title": "Would a different weighting change the winning bid?",
+  "subtext": "Illustrative vendor selection · each corner puts 100% on one criterion",
+  "criteria": [
+    {
+      "label": "Cost",
+      "weight": 35
+    },
+    {
+      "label": "Capability",
+      "weight": 40
+    },
+    {
+      "label": "Support",
+      "weight": 25
+    }
+  ],
+  "candidates": [
+    {
+      "label": "Meridian"
+    },
+    {
+      "label": "Northgate"
+    },
+    {
+      "label": "Sable"
+    }
+  ],
+  "ratings": [
+    {
+      "from": "Meridian",
+      "to": "Cost",
+      "value": 94
+    },
+    {
+      "from": "Meridian",
+      "to": "Capability",
+      "value": 58
+    },
+    {
+      "from": "Meridian",
+      "to": "Support",
+      "value": 63
+    },
+    {
+      "from": "Northgate",
+      "to": "Cost",
+      "value": 74
+    },
+    {
+      "from": "Northgate",
+      "to": "Capability",
+      "value": 91
+    },
+    {
+      "from": "Northgate",
+      "to": "Support",
+      "value": 72
+    },
+    {
+      "from": "Sable",
+      "to": "Cost",
+      "value": 61
+    },
+    {
+      "from": "Sable",
+      "to": "Capability",
+      "value": 72
+    },
+    {
+      "from": "Sable",
+      "to": "Support",
+      "value": 96
+    }
+  ]
+}

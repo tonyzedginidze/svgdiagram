@@ -1,0 +1,23 @@
+{
+  "title": "Prüfung von Anfragen",
+  "valueLabel": "Geprüft",
+  "remainingLabel": "Offen",
+  "rows": [
+    {
+      "label": "Genehmigungsverfahren",
+      "value": 0,
+      "denominator": 19
+    },
+    {
+      "label": "Qualitätsmanagement",
+      "value": 5,
+      "denominator": 16
+    },
+    {
+      "label": "Telekommunikationsnetz",
+      "value": 9,
+      "denominator": 9
+    }
+  ],
+  "unit": "Anfragen"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Connecting every data source at once would take two years",
+  "subtext": "Proposed phasing against the integration team's quarterly throughput",
+  "wholeLabel": "All data sources",
+  "total": 1200,
+  "capacityLabel": "Connected per quarter",
+  "capacity": 150,
+  "periodLabel": "Quarters at this pace",
+  "unit": "data sources",
+  "parts": [
+    { "label": "Finance core", "value": 150 },
+    { "label": "Customer and sales", "value": 300 },
+    { "label": "Operations", "value": 450 }
+  ]
+}

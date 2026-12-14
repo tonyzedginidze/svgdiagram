@@ -1,0 +1,39 @@
+{
+  "title": "Aufbau des Wartungsvertrags",
+  "subjectLabel": "Dienstleistungsangebot",
+  "subject": {
+    "title": "Instandhaltungsrahmenvertrag",
+    "description": "Gebäudetechnik/Haustechnik für Mehrfamilienhäuser"
+  },
+  "nodes": [
+    {
+      "name": "Leistungsumfang",
+      "title": "Wartungsintervalle",
+      "description": "Halbjährliche Sicherheitsüberprüfungen",
+      "icon": "tabler:checklist",
+      "points": [
+        "Brandschutzklappenprüfung",
+        "Heizungsanlagenwartung"
+      ]
+    },
+    {
+      "name": "Durchführung",
+      "title": "Bereitschaftsdienst",
+      "description": "Rufbereitschaft/Notdienst rund um die Uhr",
+      "icon": "tabler:phone-call",
+      "points": [
+        "Störungsannahme-Hotline"
+      ]
+    },
+    {
+      "name": "Absicherung",
+      "title": "Qualitätsdokumentation",
+      "description": "Prüfprotokolle und Gewährleistungsnachweise",
+      "icon": "tabler:file-certificate",
+      "points": [
+        "Prüfbescheinigungen",
+        "Mängelverfolgung"
+      ]
+    }
+  ]
+}

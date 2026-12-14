@@ -1,0 +1,17 @@
+{
+  "id": "plan-two-support-load-reactions",
+  "title": "Load platform · dimensioned supports · static reactions",
+  "description": "Applied loads sit at supplied positions on one platform. Their resultant and the two idealized support reactions reconcile against the same geometry.",
+  "usageNote": "Use for an illustrative two-support model of a shelf, fixture, or loading platform with explicitly supplied vertical loads and positions. Mechanical dimensions use one position unit and all loads share one force unit.",
+  "categories": [
+    "architecture",
+    "comparison"
+  ],
+  "sourceFile": "plan-two-support-load-reactions.jsx",
+  "publication": {
+    "runId": "20261127T224849288Z-8eb342731e2c",
+    "reviewId": "20261127T231824868Z-910c80fe6d50",
+    "draftSha256": "ebfe8f378405a5ae42adba259d252ee8ff3afde1f192ee29e4ec4ea5ae2d372a",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Illustrative service planning cycle plan for a fictional weekly delivery network",
+  "subtext": "The fictional regional team records service planning cycle results across the region before updating the operating plan.",
+  "hub": {
+    "label": "Research procedure",
+    "icon": "tabler:award"
+  },
+  "stages": [
+    {
+      "label": "Weekly research plan",
+      "description": "Plan readiness checks with the team before confirming the next rollout date.",
+      "icon": "tabler:flag"
+    },
+    {
+      "label": "Planning measurement",
+      "description": "Define staff coverage with the team before confirming the next rollout date.",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "label": "Priorities reporting",
+      "description": "Deliver the operating plan with the team before updating the operating plan.",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Local delivery audit",
+      "description": "Measure regional delivery requirements with the team before the next review.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Local outcomes board",
+      "description": "Review readiness checks with local staff before updating the operating plan.",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Annual feedback plan",
+      "description": "Assess the current plan with local staff before updating the operating plan.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Daily learning audit",
+      "description": "Revise handoff risks with the pilot team before updating the operating plan.",
+      "icon": "tabler:users-group"
+    }
+  ]
+}

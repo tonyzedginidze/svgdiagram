@@ -1,0 +1,28 @@
+{
+  "note": {
+    "title": "A",
+    "description": "B"
+  },
+  "stages": [
+    {
+      "label": "A",
+      "value": 240,
+      "icon": "tabler:seedling"
+    },
+    {
+      "label": "B",
+      "value": 264,
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "C",
+      "value": 288,
+      "icon": "tabler:database"
+    },
+    {
+      "label": "D",
+      "value": 312,
+      "icon": "tabler:target-arrow"
+    }
+  ]
+}

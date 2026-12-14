@@ -1,0 +1,26 @@
+{
+  "title": "Two weeks to shoot the campaign",
+  "subtext": "Each strip shows seven consecutive project days.",
+  "tasks": [
+    {
+      "label": "Scout locations",
+      "start": 1,
+      "end": 3
+    },
+    {
+      "label": "Build the set",
+      "start": 3,
+      "end": 8
+    },
+    {
+      "label": "Principal shoot",
+      "start": 7,
+      "end": 11
+    },
+    {
+      "label": "Edit selects",
+      "start": 10,
+      "end": 14
+    }
+  ]
+}

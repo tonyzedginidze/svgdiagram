@@ -1,0 +1,58 @@
+{
+  "title": "Investment milestones for the European market launch in the Netherlands in April",
+  "subtext": "Sample figures from the modeling exercise. The estimates are presented here for discussion at the next planning meeting.",
+  "startLabel": "US-only today implementation",
+  "endLabel": "EU live in the EU operations",
+  "timeUnit": "Project week",
+  "deadline": 120,
+  "valueLabel": "Confidence workforce",
+  "prefix": "USD",
+  "suffix": "per contract",
+  "doneLabel": "Reached review",
+  "pendingLabel": "Ahead approval",
+  "flagLabel": "Weak footing records",
+  "milestones": [
+    {
+      "label": "EU entity registered owner",
+      "time": 17,
+      "value": 95,
+      "checked": true,
+      "flagged": false
+    },
+    {
+      "label": "Payments partner signed QA",
+      "time": 34,
+      "value": 85,
+      "checked": true,
+      "flagged": false
+    },
+    {
+      "label": "GDPR audit passed approval",
+      "time": 51,
+      "value": 40,
+      "checked": false,
+      "flagged": false
+    },
+    {
+      "label": "Pilot customers live owner",
+      "time": 68,
+      "value": 70,
+      "checked": false,
+      "flagged": true
+    },
+    {
+      "label": "Local support team records",
+      "time": 85,
+      "value": 60,
+      "checked": false,
+      "flagged": false
+    },
+    {
+      "label": "Support EU entity approval",
+      "time": 102,
+      "value": 95,
+      "checked": false,
+      "flagged": false
+    }
+  ]
+}

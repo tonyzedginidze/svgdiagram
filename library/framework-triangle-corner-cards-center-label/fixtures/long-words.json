@@ -1,0 +1,20 @@
+{
+  "center": "Organizational interoperability",
+  "poles": [
+    {
+      "title": "Verantwortungsbewusstsein",
+      "description": "Cross-functional responsibilities",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Prozessstandardisierung",
+      "description": "Entscheidungsfindungsprozesse",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Informationstechnologie",
+      "description": "Systemübergreifende Zusammenarbeit",
+      "icon": "tabler:device-desktop"
+    }
+  ]
+}

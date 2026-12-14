@@ -1,0 +1,42 @@
+{
+  "title": "Launch of the new billing platform à Liège",
+  "subtext": "Team confidence at each stage, rated 0 to 10 in the weekly pulse survey à São Paulo",
+  "stages": [
+    {
+      "title": "Kickoff à Montréal",
+      "description": "Québec",
+      "value": 6
+    },
+    {
+      "title": "Beta success à Zürich",
+      "description": "Liège",
+      "value": 9
+    },
+    {
+      "title": "Tax engine outage à Łódź",
+      "description": "Rollout paused for two weeks while VAT rounding is fixed à Malmö",
+      "value": 2
+    },
+    {
+      "title": "Recovery à İzmir",
+      "description": "Genève",
+      "value": 5
+    },
+    {
+      "title": "Second rollout à Québec",
+      "description": "Half of all accounts move over with no failed payments à Nîmes",
+      "value": 8
+    },
+    {
+      "title": "Planned shutdown à Liège",
+      "description": "Kraków",
+      "value": 6
+    }
+  ],
+  "scoreMax": 10,
+  "valueLabel": "Team confidence à Besançon",
+  "currentMarker": {
+    "currentStage": "Second rollout à Québec",
+    "currentLabel": "We are here à Göteborg"
+  }
+}

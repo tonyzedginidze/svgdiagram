@@ -1,0 +1,23 @@
+{
+  "title": "An illustrative inspection plan traces an incoming shipment through four stages.",
+  "subtext": "The loaded tray shows the complete starting cohort, then each subsequent tray shows only units passing the current gate.",
+  "startCount": 24,
+  "stages": [
+    {
+      "label": "Temperature precheck",
+      "rejectedCount": 24
+    },
+    {
+      "label": "Dimensional sampling",
+      "rejectedCount": 0
+    },
+    {
+      "label": "Mechanical load test",
+      "rejectedCount": 0
+    },
+    {
+      "label": "Final dispatch check",
+      "rejectedCount": 0
+    }
+  ]
+}

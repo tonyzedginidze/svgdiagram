@@ -1,0 +1,31 @@
+{
+  "title": "Beispielkonfiguration einer Messstation",
+  "subtext": "Erfassung und Übertragung von Umweltmessungen",
+  "subject": {
+    "name": "Umweltüberwachungsstation",
+    "description": "Beispielhafte Ausstattung zur Messwerterfassung und Datenübertragung.",
+    "icon": "tabler:antenna"
+  },
+  "rows": [
+    {
+      "group": "Messwerterfassung",
+      "label": "Temperaturmessbereich",
+      "value": "−10 bis +40 °C"
+    },
+    {
+      "group": "Messwerterfassung",
+      "label": "Niederschlagsmessverfahren",
+      "value": "Kippwaagen-Niederschlagsmesser"
+    },
+    {
+      "group": "Datenübertragung",
+      "label": "Übertragungsprotokoll",
+      "value": "Nachrichtenübertragung über MQTT"
+    },
+    {
+      "group": "Datenübertragung",
+      "label": "Stromversorgungsanschluss",
+      "value": "Witterungsbeständiger Gleichstromanschluss"
+    }
+  ]
+}

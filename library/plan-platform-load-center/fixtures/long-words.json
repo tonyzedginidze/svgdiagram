@@ -1,0 +1,37 @@
+{
+  "title": "Electromechanical equipment loading",
+  "subtext": "Illustrative loading plan for the telecommunications/testing platform",
+  "platformLength": 280,
+  "platformDepth": 184,
+  "positionUnit": "centimeter",
+  "unit": "kilogramme",
+  "appliedLoads": [
+    {
+      "label": "Telecommunications hub",
+      "x": 19,
+      "y": 16,
+      "width": 61,
+      "depth": 52,
+      "height": 74,
+      "loadAmount": 66
+    },
+    {
+      "label": "Electromechanical unit",
+      "x": 134,
+      "y": 22,
+      "width": 107,
+      "depth": 65,
+      "height": 127,
+      "loadAmount": 158.775
+    },
+    {
+      "label": "Counterbalance rack",
+      "x": 73,
+      "y": 109,
+      "width": 117,
+      "depth": 51,
+      "height": 28,
+      "loadAmount": 81.27
+    }
+  ]
+}

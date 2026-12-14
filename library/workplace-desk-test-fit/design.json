@@ -1,0 +1,17 @@
+{
+  "id": "workplace-desk-test-fit",
+  "title": "Workplace planning · desk allocation and test fit",
+  "description": "Place paired desk banks on a scaled floor plate. Each workstation and chair represents one usable desk, with assigned and spare seats reconciled by team.",
+  "usageNote": "Supply room dimensions in meters and non-overlapping rectangular desk-bank footprints. Coordinates locate the top-left of the full bank including chairs. A bay contains two facing desks; each bay is 1.4 m wide and the full bank depth is 2.4 m. Orientation is horizontal or vertical. This is a furniture allocation study.",
+  "categories": [
+    "map",
+    "framework"
+  ],
+  "sourceFile": "workplace-desk-test-fit.jsx",
+  "publication": {
+    "runId": "20261127T230952968Z-b39bb8dbf78b",
+    "reviewId": "20261127T232027919Z-082779b4ea51",
+    "draftSha256": "a431a48f3ce85b3d8ceb1e3da62a2bebf3e01223491625a8ea31029d85cf8fd8",
+    "fontId": "inter"
+  }
+}

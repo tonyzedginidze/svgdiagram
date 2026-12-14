@@ -1,0 +1,41 @@
+{
+  "majorityLabel": "A",
+  "categories": [
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "series": [
+    {
+      "id": "A",
+      "name": "G",
+      "values": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "B",
+      "name": "I",
+      "values": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "C",
+      "name": "K",
+      "values": [
+        0,
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Crossing the chasm for our analytics platform",
+  "subtext": "Where we stand and what each segment needs next",
+  "segments": [
+    {
+      "description": "Cross-functional-responsibilities"
+    },
+    {
+      "description": "Cross-functional-responsibilities"
+    },
+    {
+      "description": "Cross-functional-responsibilities"
+    },
+    {
+      "description": "Cross-functional-responsibilities"
+    },
+    {
+      "description": "Cross-functional-responsibilities"
+    }
+  ],
+  "chasm": "Interoperability",
+  "highlight": {
+    "segment": 0,
+    "label": "Internationalization"
+  }
+}

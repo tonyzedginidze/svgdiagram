@@ -1,0 +1,83 @@
+{
+  "title": "Illustrative met and unspecified targets",
+  "subtext": "Assessed levels and agreed 2027 targets by domain",
+  "levelLabel": "Maturity",
+  "levels": [
+    {
+      "name": "Initial"
+    },
+    {
+      "name": "Developing"
+    },
+    {
+      "name": "Defined"
+    },
+    {
+      "name": "Managed"
+    },
+    {
+      "name": "Optimized"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Customer"
+    },
+    {
+      "name": "Operations"
+    },
+    {
+      "name": "Data and platform"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Digital self-service",
+      "group": "Customer",
+      "currentLevel": "Developing",
+      "targetLevel": "Developing"
+    },
+    {
+      "name": "Customer insight",
+      "group": "Customer",
+      "currentLevel": "Defined"
+    },
+    {
+      "name": "Contact center",
+      "group": "Customer",
+      "currentLevel": "Initial",
+      "targetLevel": "Defined"
+    },
+    {
+      "name": "Process automation",
+      "group": "Operations",
+      "currentLevel": "Defined",
+      "targetLevel": "Optimized"
+    },
+    {
+      "name": "Workforce tools",
+      "group": "Operations",
+      "currentLevel": "Managed"
+    },
+    {
+      "name": "Data governance",
+      "group": "Data and platform",
+      "currentLevel": "Developing",
+      "targetLevel": "Managed"
+    },
+    {
+      "name": "Cloud platform",
+      "group": "Data and platform",
+      "currentLevel": "Managed",
+      "targetLevel": "Optimized"
+    },
+    {
+      "name": "Cyber security",
+      "group": "Data and platform",
+      "currentLevel": "Defined",
+      "targetLevel": "Managed"
+    }
+  ],
+  "currentLabel": "Current level",
+  "targetLabel": "2027 target"
+}

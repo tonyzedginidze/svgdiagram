@@ -1,0 +1,16 @@
+{
+  "id": "comparison-balance-scale",
+  "title": "Comparison · balance scale · beam tilt derived from the two values · icon discs in hanging pans · side labels with values",
+  "description": "A balance scale on a stepped plinth: a beam pivots on its column and tilts toward the heavier option by an angle derived from the two values, two pans hang level from its ends with each option's icon disc resting in them, and each side carries the option's name, value and description.",
+  "usageNote": "Use when two options of one decision have measured weights in one unit: weighted vendor scores, cost against benefit, votes for two proposals, risk against reward. The tilt shows the difference as a share of the heavier side, not a gauge of its own. Not for more than two options, unmeasured pros and cons, or values in different units.",
+  "categories": [
+    "comparison"
+  ],
+  "sourceFile": "comparison-balance-scale.jsx",
+  "publication": {
+    "runId": "20261128T162125983Z-f60f9114fbc4",
+    "reviewId": "20261128T163455137Z-9498c837c872",
+    "draftSha256": "047888af4163b6758855061ad1db17650af448c75f01fe1ad463c453d2cb44eb",
+    "fontId": "inter"
+  }
+}

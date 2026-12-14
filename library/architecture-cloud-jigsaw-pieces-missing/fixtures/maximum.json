@@ -1,0 +1,44 @@
+{
+  "title": "Cloud landing zone: one piece still · after the regional teams reviewed the data",
+  "subtext": "Illustrative readiness review before the first migration wave · covering the first phase of the rollout during the pilot",
+  "placedLabel": "Key in place release",
+  "missingLabel": "Key missing estimate",
+  "components": [
+    {
+      "title": "Main identity and access",
+      "description": "Key single sign-on, roles and least-privilege policies for every account",
+      "icon": "tabler:lock",
+      "placed": true
+    },
+    {
+      "title": "Current network backbone",
+      "description": "Scheduled hub-and-spoke VPCs, private links and a shared egress firewall",
+      "icon": "tabler:network",
+      "placed": true
+    },
+    {
+      "title": "Key cost controls review",
+      "description": "International budgets, tagging rules and alerts per team and environment",
+      "icon": "tabler:receipt",
+      "placed": true
+    },
+    {
+      "title": "Local container platform",
+      "description": "Managed Kubernetes clusters with a golden deployment path implementation",
+      "icon": "tabler:server",
+      "placed": true
+    },
+    {
+      "title": "Shared disaster recovery",
+      "description": "Cross-region backups and a tested with results tracked each working day.",
+      "icon": "tabler:refresh-alert",
+      "placed": false
+    },
+    {
+      "title": "Late identity and access",
+      "description": "New single sign-on, roles and least-privilege policies for every account",
+      "icon": "tabler:shield",
+      "placed": false
+    }
+  ]
+}

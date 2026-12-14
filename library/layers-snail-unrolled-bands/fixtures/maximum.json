@@ -1,0 +1,41 @@
+{
+  "title": "The billing rollout rings from internal engineers to every new customer account.",
+  "subtext": "Each consecutive ring gives new billing engine to a wider group while keeping all earlier test groups enrolled each week",
+  "levels": [
+    {
+      "title": "Current engineering team",
+      "description": "Engineers verify the billing logic each week",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Finance operations staff",
+      "description": "Finance tests invoice accuracy in production",
+      "icon": "tabler:file-dollar"
+    },
+    {
+      "title": "Recurring support agents",
+      "description": "Agents trial the support workflow each month",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Opt-in pilot subscribers",
+      "description": "Opt-in accounts share feedback once per week",
+      "icon": "tabler:flask"
+    },
+    {
+      "title": "EU first regional cohort",
+      "description": "Enable the first regional cohort each month.",
+      "icon": "tabler:map-pin"
+    },
+    {
+      "title": "All existing plan owners",
+      "description": "Switch accounts on all current plans on time",
+      "icon": "tabler:building"
+    },
+    {
+      "title": "Open access to all users",
+      "description": "Enable billing for all new accounts each day",
+      "icon": "tabler:world"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "What drives renewals with enterprise buyers for our regional teams for the pilot",
+  "subtext": "Team leads review with enterprise buyers with the service team. Sponsors see the same status information at each review.",
+  "center": "Quarterly enterprise renewal",
+  "valueLabel": "Renewal priority",
+  "satellites": [
+    {
+      "title": "Annual executive sponsor",
+      "description": "A named champion who reviews delivered value with us every quarter before launch",
+      "icon": "tabler:user-star",
+      "value": 5
+    },
+    {
+      "title": "Central product adoption",
+      "description": "Weekly active use across at least three core workflows during the weekly review.",
+      "icon": "tabler:chart-line",
+      "value": 5
+    },
+    {
+      "title": "Regional support quality",
+      "description": "Regional managers coordinate regional support quality at the end of the quarter.",
+      "icon": "tabler:headset",
+      "value": 5
+    },
+    {
+      "title": "Operational integrations",
+      "description": "Regional managers coordinate operational integrations at the end of the quarter.",
+      "icon": "tabler:plug-connected",
+      "value": 5
+    },
+    {
+      "title": "Pricing fit coordination",
+      "description": "Seat count and tier match how the team actually works at the end of the quarter.",
+      "icon": "tabler:coin",
+      "value": 5
+    },
+    {
+      "title": "Regional onboarding team",
+      "description": "Regional managers coordinate regional onboarding team at the end of the quarter.",
+      "icon": "tabler:rocket",
+      "value": 5
+    },
+    {
+      "title": "Cross-team roadmap trust",
+      "description": "Requested features delivered on the dates we shared for the next planning cycle.",
+      "icon": "tabler:map",
+      "value": 5
+    },
+    {
+      "title": "Regional community model",
+      "description": "Admins active in the user forum and at annual events for the next planning cycle",
+      "icon": "tabler:users",
+      "value": 5
+    }
+  ]
+}

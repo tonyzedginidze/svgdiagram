@@ -1,0 +1,31 @@
+{
+  "title": "Support tickets opened last week · Zürich",
+  "subtext": "Illustrative help desk queue, by category · Łódź",
+  "unit": "tickets",
+  "segments": [
+    {
+      "label": "Billing · Zürich",
+      "value": 21
+    },
+    {
+      "label": "Login and access · Łódź",
+      "value": 16
+    },
+    {
+      "label": "Bug reports · İzmir",
+      "value": 13
+    },
+    {
+      "label": "Québec",
+      "value": 9
+    },
+    {
+      "label": "How-to questions · Malmö",
+      "value": 7
+    }
+  ],
+  "newest": {
+    "group": "Bug reports · İzmir",
+    "label": "CSV export drops accented characters · Malmö"
+  }
+}

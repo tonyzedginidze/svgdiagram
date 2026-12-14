@@ -1,0 +1,19 @@
+{
+  "title": "Workforce by age band, 2021 and 2026",
+  "subtext": "Illustrative headcount for a 1,800-person logistics company",
+  "leftLabel": "Men",
+  "rightLabel": "Women",
+  "beforeLabel": "2021",
+  "afterLabel": "2026",
+  "unit": "employees",
+  "levels": [
+    { "label": "55+", "left": { "before": 64, "after": 98 }, "right": { "before": 41, "after": 72 } },
+    { "label": "50–54", "left": { "before": 88, "after": 112 }, "right": { "before": 63, "after": 84 } },
+    { "label": "45–49", "left": { "before": 116, "after": 128 }, "right": { "before": 92, "after": 101 } },
+    { "label": "40–44", "left": { "before": 142, "after": 139 }, "right": { "before": 118, "after": 126 } },
+    { "label": "35–39", "left": { "before": 168, "after": 151 }, "right": { "before": 146, "after": 139 } },
+    { "label": "30–34", "left": { "before": 181, "after": 164 }, "right": { "before": 162, "after": 148 } },
+    { "label": "25–29", "left": { "before": 159, "after": 127 }, "right": { "before": 141, "after": 118 } },
+    { "label": "Under 25", "left": { "before": 94, "after": 61 }, "right": { "before": 86, "after": 57 } }
+  ]
+}

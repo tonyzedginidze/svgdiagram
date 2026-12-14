@@ -1,0 +1,24 @@
+{
+  "title": "Quarterly review of communication paths by team size for the next planning cycle",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "countLabel": "Members in each team",
+  "edgeLabel": "Two-way links per group!",
+  "groups": [
+    {
+      "name": "Founding team schedule",
+      "count": 3
+    },
+    {
+      "name": "Product team inventory",
+      "count": 6
+    },
+    {
+      "name": "Engineering team group",
+      "count": 9
+    },
+    {
+      "name": "Leadership team review",
+      "count": 12
+    }
+  ]
+}

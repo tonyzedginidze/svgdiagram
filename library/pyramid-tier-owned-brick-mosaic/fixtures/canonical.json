@@ -1,0 +1,49 @@
+{
+  "title": "Give the service strategy a clear foundation",
+  "levels": [
+    {
+      "id": "purpose",
+      "name": "Shared purpose"
+    },
+    {
+      "id": "approach",
+      "name": "Main approaches"
+    },
+    {
+      "id": "support",
+      "name": "Shared capabilities"
+    }
+  ],
+  "entries": [
+    {
+      "group": "purpose",
+      "label": "A dependable service",
+      "description": "Make useful help easier to reach."
+    },
+    {
+      "group": "approach",
+      "label": "Clear customer value",
+      "description": "Solve a specific, meaningful need."
+    },
+    {
+      "group": "approach",
+      "label": "Reliable daily work",
+      "description": "Make delivery repeatable and visible."
+    },
+    {
+      "group": "support",
+      "label": "People",
+      "description": "Skills, ownership and useful support."
+    },
+    {
+      "group": "support",
+      "label": "Process",
+      "description": "Clear steps and workable handoffs."
+    },
+    {
+      "group": "support",
+      "label": "Tools",
+      "description": "Practical information and equipment."
+    }
+  ]
+}

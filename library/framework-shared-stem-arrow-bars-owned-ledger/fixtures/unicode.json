@@ -1,0 +1,23 @@
+{
+  "title": "Łódź Shared development",
+  "subtext": "Łódź Shared improvement",
+  "center": "Łódź Practical planning",
+  "branches": [
+    {
+      "label": "Łódź Practical delivery",
+      "description": "Łódź Practical practice"
+    },
+    {
+      "label": "Łódź Practical learning",
+      "description": "Łódź Practical guidance"
+    },
+    {
+      "label": "Łódź Practical feedback",
+      "description": "Łódź Practical research"
+    },
+    {
+      "label": "Łódź Practical capacity",
+      "description": "Łódź Customer knowledge"
+    }
+  ]
+}

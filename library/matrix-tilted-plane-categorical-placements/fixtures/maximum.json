@@ -1,0 +1,54 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "rowAxis": "Enterprise participation",
+  "columnAxis": "Operational coordination",
+  "rows": [
+    {
+      "name": "Service operations"
+    },
+    {
+      "name": "Account operations"
+    }
+  ],
+  "columns": [
+    {
+      "name": "Channel operations"
+    },
+    {
+      "name": "Delivery readiness"
+    }
+  ],
+  "entries": [
+    {
+      "row": 0,
+      "column": 0,
+      "label": "North account communications"
+    },
+    {
+      "row": 0,
+      "column": 0,
+      "label": "North account implementation"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "label": "North channel communications"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "label": "North channel implementation"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "label": "North delivery participation"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "label": "North quarterly coordination"
+    }
+  ]
+}

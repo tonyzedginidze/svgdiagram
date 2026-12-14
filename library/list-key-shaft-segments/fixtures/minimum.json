@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:message-check"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:presentation"
+    }
+  ],
+  "goal": "A"
+}

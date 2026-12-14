@@ -1,0 +1,39 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "valueLabel": "Anwendungsanalyse",
+  "prefix": "$",
+  "suffix": "M",
+  "milestones": [
+    {
+      "date": "Q1 2026",
+      "title": "Betriebsplanung",
+      "description": "Betriebsplanung/Betriebsplanung",
+      "value": 2.4
+    },
+    {
+      "date": "Q3 2026",
+      "title": "Qualitätskontrolle",
+      "description": "Qualitätskontrolle/Qualitätskontrolle",
+      "value": 4.8
+    },
+    {
+      "date": "Q1 2027",
+      "title": "Anwendungsanalyse",
+      "description": "Anwendungsanalyse/Anwendungsanalyse",
+      "value": 8.5
+    },
+    {
+      "date": "Q3 2027",
+      "title": "Kundenbetreuung",
+      "description": "Kundenbetreuung/Kundenbetreuung",
+      "value": 12.6
+    },
+    {
+      "date": "Q1 2028",
+      "title": "Zugriffsplanung",
+      "description": "Zugriffsplanung/Zugriffsplanung",
+      "value": 17.2
+    }
+  ]
+}

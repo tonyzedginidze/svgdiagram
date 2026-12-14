@@ -1,0 +1,17 @@
+{
+  "id": "roadmap-release-readiness-decks",
+  "title": "Release readiness · linked gates · workstream deck checks",
+  "description": "Each ordered gate is completed from three workstream plates. A missing or blocked check leaves a precise gap, and the continuous release rail ends at the first uncleared gate.",
+  "usageNote": "Use for staged handover, readiness reviews, or phased rollout where exactly three workstreams independently report on every ordered gate.",
+  "categories": [
+    "roadmap",
+    "framework"
+  ],
+  "sourceFile": "roadmap-release-readiness-decks.jsx",
+  "publication": {
+    "runId": "20261127T231201586Z-7c609ad24e3e",
+    "reviewId": "20261127T233026313Z-093d8bb771f6",
+    "draftSha256": "159977b868aa52e5cbdbe177933d28a88c6875a9e7e0085ee451b52e7367542d",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "inputs": [
+    {
+      "label": "A"
+    },
+    {
+      "label": "B"
+    }
+  ],
+  "stages": [
+    {
+      "title": "A",
+      "description": "B"
+    },
+    {
+      "title": "B",
+      "description": "C"
+    },
+    {
+      "title": "C",
+      "description": "D"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "title": "An illustrative deadline model shows the schedule slack for seven key activities",
+  "subtext": "The latest start depends on the same network and deadline. Fold length shows time slack on the shared elapsed-time axis.",
+  "timeUnit": "work hours",
+  "deadline": 10000,
+  "nodes": [
+    {
+      "id": "launch-event-01"
+    },
+    {
+      "id": "launch-event-02"
+    },
+    {
+      "id": "launch-event-03"
+    },
+    {
+      "id": "launch-event-04"
+    },
+    {
+      "id": "launch-event-05"
+    },
+    {
+      "id": "launch-event-06"
+    }
+  ],
+  "edges": [
+    {
+      "id": "launch-edges-01",
+      "label": "Verify the scope limits",
+      "from": "launch-event-01",
+      "to": "launch-event-02",
+      "duration": 1000
+    },
+    {
+      "id": "launch-edges-02",
+      "label": "Review delivery options",
+      "from": "launch-event-01",
+      "to": "launch-event-03",
+      "duration": 935
+    },
+    {
+      "id": "launch-edges-03",
+      "label": "Confirm supplier access",
+      "from": "launch-event-02",
+      "to": "launch-event-04",
+      "duration": 975
+    },
+    {
+      "id": "launch-edges-04",
+      "label": "Secure testing approval",
+      "from": "launch-event-03",
+      "to": "launch-event-04",
+      "duration": 965
+    },
+    {
+      "id": "launch-edges-05",
+      "label": "Assign release coverage",
+      "from": "launch-event-04",
+      "to": "launch-event-05",
+      "duration": 99
+    },
+    {
+      "id": "launch-edges-06",
+      "label": "Publish handover record",
+      "from": "launch-event-05",
+      "to": "launch-event-06",
+      "duration": 518
+    },
+    {
+      "id": "launch-edges-07",
+      "label": "Close installation work",
+      "from": "launch-event-04",
+      "to": "launch-event-06",
+      "duration": 230
+    }
+  ]
+}

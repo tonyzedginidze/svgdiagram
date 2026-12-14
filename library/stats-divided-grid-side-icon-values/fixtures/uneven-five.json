@@ -1,0 +1,30 @@
+{
+  "title": "Supplied operations snapshot",
+  "stats": [
+    {
+      "icon": "tabler:chart-bar",
+      "value": "0",
+      "label": "Open incidents"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "value": "-3.2%",
+      "label": "Quarterly change"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "value": "$3.2M",
+      "label": "Revenue"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "value": "24/7",
+      "label": "Support hours"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "value": "38 ms",
+      "label": "Median response time"
+    }
+  ]
+}

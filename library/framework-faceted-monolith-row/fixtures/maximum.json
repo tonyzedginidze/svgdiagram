@@ -1,0 +1,32 @@
+{
+  "title": "Illustrative service operating model plan for a fictional local delivery network",
+  "subtext": "The fictional monthly team records service operating model results across the region before updating the operating plan.",
+  "unit": "thousand credits",
+  "pillars": [
+    {
+      "title": "Weekly access assessment",
+      "description": "Review customer feedback with the team before committing to the revised launch plan.",
+      "value": 240
+    },
+    {
+      "title": "Weekly service checklist",
+      "description": "Improve service priorities with the team before handing ownership to the local team.",
+      "value": 264
+    },
+    {
+      "title": "Weekly support reporting",
+      "description": "Support the service checklist with the team before confirming the next rollout date.",
+      "value": 288
+    },
+    {
+      "title": "Weekly delivery proposal",
+      "description": "Plan customer feedback with team leads before committing to the revised launch plan.",
+      "value": 312
+    },
+    {
+      "title": "Weekly training forecast",
+      "description": "Monitor the latest service feedback from all sites with the team before each launch.",
+      "value": 336
+    }
+  ]
+}

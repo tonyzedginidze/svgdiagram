@@ -1,0 +1,43 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "roof": {
+    "title": "Wiederherstellungsstrategie/Fachprüfung"
+  },
+  "pillars": [
+    {
+      "title": "Projektplanungsgrundlage"
+    },
+    {
+      "title": "Auftragsbearbeitungszeit"
+    },
+    {
+      "title": "Geschäftsleitungssitzung"
+    },
+    {
+      "title": "Anwendungsbereitstellung"
+    },
+    {
+      "title": "Rückmeldungsverarbeitung"
+    }
+  ],
+  "focus": "Auftragsbearbeitungszeit",
+  "components": [
+    {
+      "title": "Vertragsfreigabeverfahren",
+      "description": "Verkaufsgesprächsdokumentation/Fachprüfung"
+    },
+    {
+      "title": "Lieferantenqualifizierung",
+      "description": "Wiederherstellungsstrategie/Fachprüfung"
+    },
+    {
+      "title": "Projektplanungsgrundlage",
+      "description": "Arbeitsablaufdokumentation/Fachprüfung"
+    },
+    {
+      "title": "Auftragsbearbeitungszeit",
+      "description": "Vertragsfreigabeverfahren/Fachprüfung"
+    }
+  ]
+}

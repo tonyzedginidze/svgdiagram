@@ -1,0 +1,46 @@
+{
+  "title": "What the managed database service takes off your team's plate from the first day",
+  "subtext": "Eight parts of the managed service that platform, data, and application teams no longer run on their own after migrating",
+  "cards": [
+    {
+      "title": "Automated backups, point-in-time restore",
+      "description": "Snapshots run continuously, so you can restore any cluster to a chosen second in the retention window after a bad deploy or mistaken delete.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Read replicas in every region with users",
+      "description": "Add replicas near your users with one setting, then send read traffic to them, keeping the primary free for writes during the busiest hours.",
+      "icon": "tabler:world"
+    },
+    {
+      "title": "A connection pooler in front of clusters",
+      "description": "A pooler in front of every cluster stops thousands of short-lived connections from serverless functions from exhausting the database limits.",
+      "icon": "tabler:plug-connected"
+    },
+    {
+      "title": "Version upgrades with no downtime at all",
+      "description": "Major and minor versions are applied with a rolling switchover, so applications keep running while the cluster moves on to each new release.",
+      "icon": "tabler:refresh"
+    },
+    {
+      "title": "Encryption at rest and TLS on every link",
+      "description": "Data is encrypted on disk with keys you can rotate and each connection uses TLS, so audits find the same controls in staging and production.",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "Query insights that surface slow queries",
+      "description": "Slow and frequent queries are ranked by total time, with the query plan and a suggested index, so developers fix the ones that matter first.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Private networking inside your own cloud",
+      "description": "Clusters get private endpoints in your own network, so traffic between your applications and the database never crosses the public internet.",
+      "icon": "tabler:cloud-lock"
+    },
+    {
+      "title": "Support engineers who know your platform",
+      "description": "A named team reviews your architecture, joins incident calls in minutes, and helps you plan capacity before launches and the seasonal peaks.",
+      "icon": "tabler:headset"
+    }
+  ]
+}

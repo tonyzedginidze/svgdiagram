@@ -1,0 +1,43 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "suffix": "pts",
+  "total": 120,
+  "openingLabel": "Vergleichsrechnung",
+  "doneLabel": "Zugriffsverwaltung",
+  "introducedLabel": "Transaktionsstatus",
+  "remainingLabel": "Qualitätssicherung",
+  "projectionLabel": "Abrechnungsmodell",
+  "periods": [
+    {
+      "label": "Grenzwert",
+      "completed": 16,
+      "added": 6
+    },
+    {
+      "label": "Kapazität",
+      "completed": 19,
+      "added": 0
+    },
+    {
+      "label": "Messpunkt",
+      "completed": 21,
+      "added": 10
+    },
+    {
+      "label": "Sollwert",
+      "completed": 18,
+      "added": 8
+    },
+    {
+      "label": "Abstand",
+      "completed": 22,
+      "added": 0
+    },
+    {
+      "label": "Stütze",
+      "completed": 20,
+      "added": 4
+    }
+  ]
+}

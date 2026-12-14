@@ -1,0 +1,193 @@
+{
+  "title": "Grocery categories clustered by shared baskets à Zürich",
+  "subtext": "Illustrative Ward clustering of ten categories by basket co-occurrence à Łódź",
+  "valueLabel": "Basket dissimilarity à İzmir",
+  "columns": [
+    "Équipe à Québec",
+    "Équipe à Genève",
+    "Margin (%) à Liège"
+  ],
+  "nodes": [
+    {
+      "name": "Coffee à Malmö",
+      "values": [
+        18.4,
+        71,
+        38
+      ]
+    },
+    {
+      "name": "Tea à Bogotá",
+      "values": [
+        14.2,
+        64,
+        41
+      ]
+    },
+    {
+      "name": "Pastries à Kraków",
+      "values": [
+        22.9,
+        48,
+        52
+      ]
+    },
+    {
+      "name": "Milk à São Paulo",
+      "values": [
+        31.5,
+        83,
+        19
+      ]
+    },
+    {
+      "name": "Cereal à Tromsø",
+      "values": [
+        34.8,
+        69,
+        27
+      ]
+    },
+    {
+      "name": "Yogurt à Montréal",
+      "values": [
+        29.1,
+        74,
+        31
+      ]
+    },
+    {
+      "name": "Wine à València",
+      "values": [
+        58.6,
+        37,
+        34
+      ]
+    },
+    {
+      "name": "Cheese à Córdoba",
+      "values": [
+        46.3,
+        42,
+        36
+      ]
+    },
+    {
+      "name": "Craft beer à Düsseldorf",
+      "values": [
+        52.7,
+        45,
+        29
+      ]
+    },
+    {
+      "name": "Snacks à München",
+      "values": [
+        39.4,
+        51,
+        44
+      ]
+    }
+  ],
+  "merges": [
+    {
+      "id": "Ü0",
+      "members": [
+        "Coffee à Malmö",
+        "Tea à Bogotá"
+      ],
+      "value": 0.8
+    },
+    {
+      "id": "Ü1",
+      "members": [
+        "Milk à São Paulo",
+        "Cereal à Tromsø"
+      ],
+      "value": 0.6
+    },
+    {
+      "id": "Ü2",
+      "members": [
+        "Wine à València",
+        "Cheese à Córdoba"
+      ],
+      "value": 0.9
+    },
+    {
+      "id": "Ü3",
+      "members": [
+        "Craft beer à Düsseldorf",
+        "Snacks à München"
+      ],
+      "value": 1.1
+    },
+    {
+      "id": "Ü4",
+      "members": [
+        "Ü1",
+        "Yogurt à Montréal"
+      ],
+      "value": 1.3
+    },
+    {
+      "id": "Ü5",
+      "members": [
+        "Ü0",
+        "Pastries à Kraków"
+      ],
+      "value": 1.6
+    },
+    {
+      "id": "Ü6",
+      "members": [
+        "Ü2",
+        "Ü3"
+      ],
+      "value": 2.1
+    },
+    {
+      "id": "Ü7",
+      "members": [
+        "Ü5",
+        "Ü4"
+      ],
+      "value": 3.4
+    },
+    {
+      "id": "Ü8",
+      "members": [
+        "Ü7",
+        "Ü6"
+      ],
+      "value": 5.2
+    }
+  ],
+  "groups": [
+    {
+      "name": "Morning ritual à Québec",
+      "members": [
+        "Coffee à Malmö",
+        "Tea à Bogotá",
+        "Pastries à Kraków"
+      ]
+    },
+    {
+      "name": "Pantry staples à Bogotá",
+      "members": [
+        "Milk à São Paulo",
+        "Cereal à Tromsø",
+        "Yogurt à Montréal"
+      ]
+    },
+    {
+      "name": "Équipe à Montréal",
+      "members": [
+        "Wine à València",
+        "Cheese à Córdoba",
+        "Craft beer à Düsseldorf",
+        "Snacks à München"
+      ]
+    }
+  ]
+}

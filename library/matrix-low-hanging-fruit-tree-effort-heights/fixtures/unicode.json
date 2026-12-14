@@ -1,0 +1,54 @@
+{
+  "title": "Whïch grówth ïdëás tó pïck fïrst",
+  "subtext": "Illüstrátïvë ëstïmátës fróm thë plánnïng wórkshóp",
+  "yAxis": {
+    "label": "Effórt",
+    "unit": "wëëks"
+  },
+  "valueLabel": "Addëd mónthly rëvënüë",
+  "unit": "k EUR",
+  "entries": [
+    {
+      "label": "Fïx chëckóüt ërrórs",
+      "y": 1,
+      "value": 18
+    },
+    {
+      "label": "Annüál plán dïscóünt",
+      "y": 2,
+      "value": 26
+    },
+    {
+      "label": "Onbóárdïng ëmáïls",
+      "y": 3.5,
+      "value": 12
+    },
+    {
+      "label": "Nëw prïcïng págë",
+      "y": 5,
+      "value": 22
+    },
+    {
+      "label": "Rëfërrál prógrám",
+      "y": 8,
+      "value": 30
+    },
+    {
+      "label": "Entërprïsë sïgn-ón",
+      "y": 11,
+      "value": 36
+    },
+    {
+      "label": "Móbïlë ápp",
+      "y": 15,
+      "value": 44
+    },
+    {
+      "label": "Pártnër márkëtplácë",
+      "y": 18,
+      "value": 52
+    }
+  ],
+  "capacity": 6,
+  "capacityLabel": "Wïthïn rëách thïs qüártër"
+}

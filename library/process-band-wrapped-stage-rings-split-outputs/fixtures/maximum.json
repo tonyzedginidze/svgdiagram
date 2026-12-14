@@ -1,0 +1,51 @@
+{
+  "title": "How inbound leads move through qualification and into five routing outcomes",
+  "subtext": "The three teams work through the same lead volume before separating it by outcome. The five groups account for every",
+  "sourceLabel": "New inbound sales leads",
+  "total": 100,
+  "unit": "inbound",
+  "stages": [
+    {
+      "title": "Record enrichment",
+      "description": "Internal firmographics and contact data appended"
+    },
+    {
+      "title": "Fit and intent scoring",
+      "description": "Internal fit and intent scored against the ideal"
+    },
+    {
+      "title": "Discovery",
+      "description": "Internal discovery call confirms need and budget"
+    },
+    {
+      "title": "Segment assignment",
+      "description": "Assigned by territory and segment before rollout"
+    },
+    {
+      "title": "Routing quality check",
+      "description": "Internal firmographics and contact data appended"
+    }
+  ],
+  "outputs": [
+    {
+      "label": "Accepted by new sales",
+      "value": 25
+    },
+    {
+      "label": "Long-term nurture list",
+      "value": 22
+    },
+    {
+      "label": "Disqualified prospects",
+      "value": 20
+    },
+    {
+      "label": "Routed to renewal team",
+      "value": 18
+    },
+    {
+      "label": "Matched with a partner",
+      "value": 15
+    }
+  ]
+}

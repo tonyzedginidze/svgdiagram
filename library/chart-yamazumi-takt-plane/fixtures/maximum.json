@@ -1,0 +1,197 @@
+{
+  "title": "Assembly work per station against the target cycle time in North America in 2026",
+  "subtext": "Illustrative figures for the quarterly review. The values are provided here for discussion at the next planning meeting.",
+  "target": 60,
+  "targetLabel": "Takt time review",
+  "suffix": "sec/op",
+  "stages": [
+    "Frame prep workforce",
+    "EU wiring operations",
+    "Motor fit operations",
+    "EU panels operations",
+    "Final test workforce",
+    "Final quality review"
+  ],
+  "tasks": [
+    {
+      "stage": "Frame prep workforce",
+      "label": "Operational load frame",
+      "kind": "required",
+      "duration": 10
+    },
+    {
+      "stage": "Frame prep workforce",
+      "label": "Drill mounts workforce",
+      "kind": "value",
+      "duration": 22
+    },
+    {
+      "stage": "Frame prep workforce",
+      "label": "Deburr holes workforce",
+      "kind": "value",
+      "duration": 9
+    },
+    {
+      "stage": "Frame prep workforce",
+      "label": "Wait for crane records",
+      "kind": "waste",
+      "duration": 7
+    },
+    {
+      "stage": "Frame prep workforce",
+      "label": "Fetch harness approval",
+      "kind": "waste",
+      "duration": 11
+    },
+    {
+      "stage": "EU wiring operations",
+      "label": "Route harness approval",
+      "kind": "value",
+      "duration": 26
+    },
+    {
+      "stage": "EU wiring operations",
+      "label": "Continuity test review",
+      "kind": "required",
+      "duration": 9
+    },
+    {
+      "stage": "EU wiring operations",
+      "label": "Crimp terminals review",
+      "kind": "value",
+      "duration": 18
+    },
+    {
+      "stage": "EU wiring operations",
+      "label": "Operational seat motor",
+      "kind": "value",
+      "duration": 24
+    },
+    {
+      "stage": "EU wiring operations",
+      "label": "Torque bolts workforce",
+      "kind": "value",
+      "duration": 16
+    },
+    {
+      "stage": "Motor fit operations",
+      "label": "Rework alignment owner",
+      "kind": "waste",
+      "duration": 14
+    },
+    {
+      "stage": "Motor fit operations",
+      "label": "Inspect mount approval",
+      "kind": "required",
+      "duration": 13
+    },
+    {
+      "stage": "Motor fit operations",
+      "label": "Fit side panels review",
+      "kind": "value",
+      "duration": 21
+    },
+    {
+      "stage": "Motor fit operations",
+      "label": "Fasten clips workforce",
+      "kind": "value",
+      "duration": 12
+    },
+    {
+      "stage": "Motor fit operations",
+      "label": "EU peel film workforce",
+      "kind": "required",
+      "duration": 7
+    },
+    {
+      "stage": "EU panels operations",
+      "label": "Calibrate drive review",
+      "kind": "value",
+      "duration": 15
+    },
+    {
+      "stage": "EU panels operations",
+      "label": "Power-on test approval",
+      "kind": "required",
+      "duration": 18
+    },
+    {
+      "stage": "EU panels operations",
+      "label": "Wait for tester review",
+      "kind": "waste",
+      "duration": 10
+    },
+    {
+      "stage": "EU panels operations",
+      "label": "Operational label unit",
+      "kind": "required",
+      "duration": 6
+    },
+    {
+      "stage": "EU panels operations",
+      "label": "Renewal Load frame log",
+      "kind": "required",
+      "duration": 10
+    },
+    {
+      "stage": "Final test workforce",
+      "label": "Delivery Drill records",
+      "kind": "value",
+      "duration": 22
+    },
+    {
+      "stage": "Final test workforce",
+      "label": "Review Deburr holes QA",
+      "kind": "value",
+      "duration": 9
+    },
+    {
+      "stage": "Final test workforce",
+      "label": "Planning Wait for desk",
+      "kind": "waste",
+      "duration": 7
+    },
+    {
+      "stage": "Final test workforce",
+      "label": "Support Fetch approval",
+      "kind": "waste",
+      "duration": 11
+    },
+    {
+      "stage": "Final test workforce",
+      "label": "Validation Route owner",
+      "kind": "value",
+      "duration": 26
+    },
+    {
+      "stage": "Final quality review",
+      "label": "EU reporting workforce",
+      "kind": "required",
+      "duration": 9
+    },
+    {
+      "stage": "Final quality review",
+      "label": "Backlog Crimp approval",
+      "kind": "value",
+      "duration": 18
+    },
+    {
+      "stage": "Final quality review",
+      "label": "Funding Seat motor log",
+      "kind": "value",
+      "duration": 24
+    },
+    {
+      "stage": "Final quality review",
+      "label": "Launch Torque bolts QA",
+      "kind": "value",
+      "duration": 16
+    },
+    {
+      "stage": "Final quality review",
+      "label": "Operations Rework desk",
+      "kind": "waste",
+      "duration": 14
+    }
+  ]
+}

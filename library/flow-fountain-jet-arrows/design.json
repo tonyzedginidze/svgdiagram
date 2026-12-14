@@ -1,0 +1,17 @@
+{
+  "id": "flow-fountain-jet-arrows",
+  "title": "Flow · fountain jet of four diverging curved arrows · shared origin plinth · flanking badged callouts",
+  "description": "Four sculpted curved ribbon arrows rising together from a shared vertical trunk anchored on an origin plinth and arching symmetrically outward left and right across two tiers. Lower jets cross cleanly in front of taller inner jets with clipped curved overlap shadows, directional arc sheen, specular rim highlights, and arrowhead numerals, flanked by four color-matched icon-badged callout blocks.",
+  "usageNote": "Use to show one shared source, platform, or initiative diverging simultaneously into four distinct streams, outputs, or strategic directions—such as a core data platform feeding four products, a central campaign driving four channels, or a shared foundation enabling four outcomes. Not for sequential step-by-step timelines, branching decisions, or quantitative charts.",
+  "categories": [
+    "hub-and-spoke",
+    "process"
+  ],
+  "sourceFile": "flow-fountain-jet-arrows.jsx",
+  "publication": {
+    "runId": "20261205T164814872Z-483254fc899d",
+    "reviewId": "20261205T173244651Z-7748b97fc279",
+    "draftSha256": "832a6da8e04e1f773c6fad23d48024825fd63618699017332a7a00497934b658",
+    "fontId": "inter"
+  }
+}

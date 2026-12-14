@@ -1,0 +1,50 @@
+{
+  "title": "Zürich, Łódź und İzmir",
+  "subtext": "Zürich, Łódź und İzmir",
+  "changes": [
+    {
+      "aspect": "A Zürich, Łódź und İzmir",
+      "before": 10,
+      "after": 10
+    },
+    {
+      "aspect": "B Zürich, Łódź und İzmir",
+      "before": 27,
+      "after": 27
+    },
+    {
+      "aspect": "C Zürich, Łódź und İzmir",
+      "before": 44,
+      "after": 44
+    },
+    {
+      "aspect": "D Zürich, Łódź und İzmir",
+      "before": 61,
+      "after": 61
+    },
+    {
+      "aspect": "E Zürich, Łódź und İzmir",
+      "before": 78,
+      "after": 78
+    },
+    {
+      "aspect": "F Zürich, Łódź und İzmir",
+      "before": 25,
+      "after": 25
+    },
+    {
+      "aspect": "G Zürich, Łódź und İzmir",
+      "before": 42,
+      "after": 42
+    },
+    {
+      "aspect": "H Zürich, Łódź und İzmir",
+      "before": 59,
+      "after": 59
+    }
+  ],
+  "beforeLabel": "Früher",
+  "afterLabel": "Après",
+  "prefix": "à",
+  "suffix": "mètres"
+}

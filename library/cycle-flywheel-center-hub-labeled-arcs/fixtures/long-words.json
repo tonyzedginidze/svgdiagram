@@ -1,0 +1,22 @@
+{
+  "title": "Internationalisierungsbedarf im Entwicklungskreislauf",
+  "subtext": "Softwareentwicklungsprozessdokumentation und Benutzerfreundlichkeit",
+  "hub": {
+    "title": "Internationalisierung",
+    "icon": "tabler:world"
+  },
+  "drivers": [
+    {
+      "title": "Internationalisierungsbedarf",
+      "description": "Internationalisierungsanforderungen verbessern die Entwicklungsplanung"
+    },
+    {
+      "title": "Softwareentwicklungsprozess",
+      "description": "https://example.com/software/benutzerfreundlichkeit/entwicklungsprozess"
+    },
+    {
+      "title": "Benutzerfreundlichkeit",
+      "description": "Benutzerfreundlichkeit bringt neue Nutzer und Internationalisierungsbedarf"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Illustrative example",
+  "roof": {
+    "title": "A migration that keeps the help desk operational"
+  },
+  "hub": {
+    "title": "Cutover timing"
+  },
+  "left": {
+    "foundation": {
+      "title": "Inventory of tools",
+      "description": "List the systems that teams still use daily."
+    },
+    "components": [
+      {
+        "title": "Application assessment"
+      },
+      {
+        "title": "Backups and validation"
+      },
+      {
+        "title": "Recovery documentation"
+      }
+    ]
+  },
+  "right": {
+    "foundation": {
+      "title": "Trained responders",
+      "description": "Equip all teams to handle the first incident"
+    },
+    "components": [
+      {
+        "title": "First responder roster"
+      },
+      {
+        "title": "Escalation assignments"
+      },
+      {
+        "title": "Shared exercise agenda"
+      }
+    ]
+  }
+}

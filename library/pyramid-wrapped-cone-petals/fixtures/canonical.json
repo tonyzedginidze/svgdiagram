@@ -1,0 +1,31 @@
+{
+  "title": "Enterprise AI readiness pyramid (illustrative)",
+  "subtext": "Five wrapping layers from foundational data governance up to autonomous business impact",
+  "levels": [
+    {
+      "label": "Strategic Impact",
+      "description": "Align executive outcomes, revenue attribution, and durable competitive advantage.",
+      "icon": "tabler:trophy"
+    },
+    {
+      "label": "Workflow Automation",
+      "description": "Embed assisted decisions and agent handoffs directly into daily team operations.",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Model Orchestration",
+      "description": "Route prompts, evaluations, and fallback policies across specialized model tiers.",
+      "icon": "tabler:network"
+    },
+    {
+      "label": "Knowledge Access",
+      "description": "Index verified documents, semantic permissions, and live operational context.",
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Data Foundation",
+      "description": "Establish clean pipelines, lineage auditing, and privacy controls at the base.",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

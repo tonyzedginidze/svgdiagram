@@ -1,0 +1,50 @@
+{
+  "title": "Illustrative regional service network plan for a fictional team delivery network",
+  "subtext": "The fictional weekly team records regional service network results across the region before updating the operating plan.",
+  "hub": {
+    "label": "Weekly access plan",
+    "icon": "tabler:shield-check"
+  },
+  "satellites": [
+    {
+      "title": "Weekly access assessment",
+      "description": "Review site readiness with the team before confirming the next rollout date.",
+      "icon": "tabler:api"
+    },
+    {
+      "title": "Weekly service checklist",
+      "description": "Improve the service checklist with the team before approving the next phase.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Weekly support reporting",
+      "description": "Support the operating plan with the team before updating the operating plan.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Weekly delivery proposal",
+      "description": "Plan existing handoff records with the team before approving the next phase.",
+      "icon": "tabler:git-branch"
+    },
+    {
+      "title": "Weekly training forecast",
+      "description": "Monitor readiness checks with team leads before updating the operating plan.",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "Weekly security baseline",
+      "description": "Assess the current plan with local staff before updating the operating plan.",
+      "icon": "tabler:coin"
+    },
+    {
+      "title": "Weekly recovery approval",
+      "description": "Revise handoff risks with the pilot team before updating the operating plan.",
+      "icon": "tabler:cloud-check"
+    },
+    {
+      "title": "Weekly planning workshop",
+      "description": "Maintain site readiness with local staff before updating the operating plan.",
+      "icon": "tabler:terminal-2"
+    }
+  ]
+}

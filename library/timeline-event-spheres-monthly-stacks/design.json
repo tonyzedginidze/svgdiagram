@@ -1,0 +1,17 @@
+{
+  "id": "timeline-event-spheres-monthly-stacks",
+  "title": "Timeline · lit spheres resting on a projected month track · sphere area by value · grouped colors · labels on leaders · stacked monthly columns on the same time axis",
+  "description": "Three to twelve dated events as glossy spheres resting on a projected track built of month tiles, each at its exact date along the track with a dashed date rule running back from the front edge to its contact shadow. A sphere's area is proportional to the event's value and its color is its group; a sphere that would touch a neighbour rests in a second lane further back. Labels with the event name and value sit above on vertical leaders that never cross. Under the track, on the same time axis, one projected column per month stacks that month's derived total by group on a floor plate, with the total above it; month names sit on the track's front face.",
+  "usageNote": "Suits a log of dated events whose sizes differ widely, where both the single large events and the months they add up to matter: incidents by customers affected, deals or funding rounds by amount, launches by sign-ups, campaigns by leads. Needs two to twelve consecutive months, positive values in one unit, each large enough relative to the largest to remain visible. Not for continuous series, negative values, many events crowded into a few days, or exact comparison of close values.",
+  "categories": [
+    "timeline",
+    "chart"
+  ],
+  "sourceFile": "timeline-event-spheres-monthly-stacks.jsx",
+  "publication": {
+    "runId": "20261212T101128992Z-c75402923671",
+    "reviewId": "20261212T101318614Z-03e7de9126c2",
+    "draftSha256": "8f1c102567bb16ac571e93a152958e5eef6c7d89ee6a2653f2635ff9b8f0ec07",
+    "fontId": "inter"
+  }
+}

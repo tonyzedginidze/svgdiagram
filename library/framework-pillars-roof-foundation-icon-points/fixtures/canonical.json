@@ -1,0 +1,49 @@
+{
+  "title": "Engineering strategy",
+  "subtext": "Parallel capabilities support one shared customer promise",
+  "roof": {
+    "title": "Dependable software for busy teams",
+    "description": "Help customers complete their work with confidence."
+  },
+  "pillars": [
+    {
+      "title": "Reliability",
+      "icon": "tabler:shield-check",
+      "points": [
+        "Service ownership",
+        "Open incident reviews",
+        "Resilient architecture"
+      ]
+    },
+    {
+      "title": "Developer experience",
+      "icon": "tabler:rocket",
+      "points": [
+        "Preview environments",
+        "Shared build tools",
+        "Clear documentation"
+      ]
+    },
+    {
+      "title": "Security",
+      "icon": "tabler:lock",
+      "points": [
+        "Least privilege",
+        "Protected secrets",
+        "Access reviews"
+      ]
+    },
+    {
+      "title": "Sustainability",
+      "icon": "tabler:leaf",
+      "points": [
+        "Right-sized infrastructure",
+        "Remove idle resources",
+        "Explain operating costs"
+      ]
+    }
+  ],
+  "foundation": {
+    "title": "Ownership, learning and a shared platform"
+  }
+}

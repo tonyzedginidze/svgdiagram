@@ -1,0 +1,17 @@
+{
+  "id": "matrix-risk-likelihood-impact-graded-cells-keyed-risks",
+  "title": "Risk matrix · likelihood by impact · cells graded by supplied rating · keyed entries with residual moves · register",
+  "description": "A grid of three to five ordered likelihood rows by three to five ordered impact columns, each cell washed in the tone of its supplied rating from least to most severe. Keyed short-code markers sit in their assessed cells; an optional dashed arrow, straight or bowed around other markers, moves an entry to its expected cell after treatment. A register beside the grid lists every entry with its assessed rating and, when it moves, its residual rating, and a legend keys the ratings and marker kinds.",
+  "usageNote": "Use to show where a set of risks, hazards or issues sits on a likelihood and impact scale and where treatment is expected to move them: programme and project risk registers, operational, security, compliance, supplier, health and safety or financial risk reviews. Ratings are supplied per cell, not computed from position. Not for numeric scatter data, for priority sorting of tasks (use a priority matrix), or for continuous heat values.",
+  "categories": [
+    "matrix"
+  ],
+  "sourceFile": "matrix-risk-likelihood-impact-graded-cells-keyed-risks.jsx",
+  "wet": "high",
+  "publication": {
+    "runId": "20261014T111230503Z-ce1a5c9b19ea",
+    "reviewId": "20261014T111343201Z-496171270e4b",
+    "draftSha256": "503b08e9e50d6cc01090a392a08325d338e338608d9079d6fb68bc363ed36046",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "description": "A",
+      "value": 0
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "value": 1
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "value": 0
+    },
+    {
+      "title": "D",
+      "description": "D",
+      "value": 1
+    }
+  ],
+  "scoreMax": 1,
+  "valueLabel": "A",
+  "currentMarker": {
+    "currentStage": "A",
+    "currentLabel": "A"
+  }
+}

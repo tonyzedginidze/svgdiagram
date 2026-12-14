@@ -1,0 +1,56 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "stages": [
+    {
+      "label": "Kundenbestandsverwaltung",
+      "value": 480
+    },
+    {
+      "label": "Deckungsbeitragsrechnung",
+      "rateLabel": "Zusammenarbeit"
+    },
+    {
+      "label": "Längsschnittuntersuchung",
+      "rateLabel": "Verfügbarkeit"
+    },
+    {
+      "label": "Nutzungsdatenauswertung",
+      "rateLabel": "Zeitverlauf"
+    }
+  ],
+  "losses": [
+    {
+      "label": "Vergleichsrechnung",
+      "stage": "Deckungsbeitragsrechnung",
+      "value": 47
+    },
+    {
+      "label": "Zugriffsverwaltung",
+      "stage": "Deckungsbeitragsrechnung",
+      "value": 25
+    },
+    {
+      "label": "Transaktionsstatus",
+      "stage": "Längsschnittuntersuchung",
+      "value": 34
+    },
+    {
+      "label": "Qualitätssicherung",
+      "stage": "Längsschnittuntersuchung",
+      "value": 22
+    },
+    {
+      "label": "Abrechnungsmodell",
+      "stage": "Nutzungsdatenauswertung",
+      "value": 19
+    },
+    {
+      "label": "Planungsübersicht",
+      "stage": "Nutzungsdatenauswertung",
+      "value": 11
+    }
+  ],
+  "overallLabel": "Grenzwert",
+  "suffix": "min"
+}

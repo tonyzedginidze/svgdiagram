@@ -1,0 +1,28 @@
+{
+  "title": "How annual recurring revenue differed among five commercial products in one year",
+  "subtext": "Illustrative fiscal year figures for the established products in a single portfolio, expressed in millions of US dollars",
+  "prefix": "USD",
+  "suffix": "million/year",
+  "bars": [
+    {
+      "label": "Payments reporting",
+      "value": 2
+    },
+    {
+      "label": "Customer profiling",
+      "value": 6.5
+    },
+    {
+      "label": "Analytics platform",
+      "value": 0
+    },
+    {
+      "label": "Message monitoring",
+      "value": 9.9
+    },
+    {
+      "label": "Product onboarding",
+      "value": 3.4
+    }
+  ]
+}

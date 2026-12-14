@@ -1,0 +1,10 @@
+{
+  "title": "How the product team learns every sprint",
+  "center": "Continuous discovery",
+  "stages": [
+    { "title": "Interview customers", "description": "Five calls a week surface the jobs and pains behind requests." },
+    { "title": "Frame bets", "description": "Each insight becomes a testable bet with a clear success signal." },
+    { "title": "Ship increments", "description": "Small releases put every bet in front of real users within days." },
+    { "title": "Measure outcomes", "description": "Usage and retention show which bets moved the target metric." }
+  ]
+}

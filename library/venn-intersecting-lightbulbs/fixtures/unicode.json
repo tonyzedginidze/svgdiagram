@@ -1,0 +1,24 @@
+{
+  "title": "Décisions à Zürich, à Łódź et à İzmir",
+  "subtext": "Synthèse préparée à Montréal, révisée à Genève et complétée à Québec",
+  "left": {
+    "title": "Découverte à Zürich",
+    "points": [
+      "Observer les collègues à Łódź",
+      "Écouter les témoins à Genève",
+      "Mesurer la durée à Liège"
+    ]
+  },
+  "right": {
+    "title": "Ingénierie à İzmir",
+    "points": [
+      "Connecter les données à Montréal",
+      "Vérifier les résultats à Malmö",
+      "Déployer à Québec"
+    ]
+  },
+  "overlap": {
+    "title": "Réponse accélérée",
+    "description": "Des dossiers traités plus vite grâce à l’accès aux données à Zürich."
+  }
+}

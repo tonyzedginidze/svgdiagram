@@ -1,0 +1,73 @@
+{
+  "title": "Support ticket states",
+  "states": [
+    {
+      "id": "start",
+      "kind": "start"
+    },
+    {
+      "id": "open",
+      "kind": "state",
+      "name": "Open",
+      "description": "Waiting for an agent"
+    },
+    {
+      "id": "progress",
+      "kind": "state",
+      "name": "In progress",
+      "description": "An agent is working"
+    },
+    {
+      "id": "waiting",
+      "kind": "state",
+      "name": "Waiting on customer",
+      "description": "Needs more details"
+    },
+    {
+      "id": "resolved",
+      "kind": "state",
+      "name": "Resolved",
+      "description": "Fix confirmed"
+    },
+    {
+      "id": "end",
+      "kind": "end"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "start",
+      "to": "open"
+    },
+    {
+      "from": "open",
+      "to": "progress",
+      "label": "agent assigned"
+    },
+    {
+      "from": "progress",
+      "to": "waiting",
+      "label": "info requested"
+    },
+    {
+      "from": "waiting",
+      "to": "progress",
+      "label": "customer replied"
+    },
+    {
+      "from": "progress",
+      "to": "resolved",
+      "label": "fix shipped"
+    },
+    {
+      "from": "resolved",
+      "to": "open",
+      "label": "issue returned"
+    },
+    {
+      "from": "resolved",
+      "to": "end",
+      "label": "auto closed"
+    }
+  ]
+}

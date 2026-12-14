@@ -1,0 +1,37 @@
+{
+  "title": "Two-week sprint cycle",
+  "subtext": "How the product team plans, builds, and learns every sprint",
+  "center": "Sprint",
+  "stages": [
+    {
+      "title": "Sprint planning",
+      "description": "The team picks the top backlog items it can finish in two weeks.",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Daily standups",
+      "description": "Fifteen minutes each morning to share progress and blockers.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Build and review",
+      "description": "Small pull requests, each reviewed by a teammate before merging.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Sprint review",
+      "description": "The team demos finished work to stakeholders and gathers feedback.",
+      "icon": "tabler:presentation"
+    },
+    {
+      "title": "Retrospective",
+      "description": "What went well, what did not, and one change for the next sprint.",
+      "icon": "tabler:message-circle"
+    },
+    {
+      "title": "Backlog refinement",
+      "description": "Stories are clarified and sized so the next planning goes quickly.",
+      "icon": "tabler:adjustments"
+    }
+  ]
+}

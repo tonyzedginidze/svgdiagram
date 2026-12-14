@@ -1,0 +1,26 @@
+{
+  "title": "Illustrative service review: review service choices with local delivery partners",
+  "subtext": "Illustrative service review: review customer needs before launch. Supplied roles stay distinct throughout our discussion",
+  "groups": [
+    {
+      "title": "Accessible communication",
+      "description": "Review working relationships while preserving the supplied roles"
+    },
+    {
+      "title": "Accessible relationships",
+      "description": "Review access requirements before choosing a practical next step"
+    },
+    {
+      "title": "Accessible participation",
+      "description": "Review proposed approaches before choosing a practical next step"
+    },
+    {
+      "title": "Consistent communication",
+      "description": "Clarify community feedback before choosing a practical next step"
+    }
+  ],
+  "subject": {
+    "title": "Review working relationships",
+    "description": "Clarify handoff expectations while preserving the supplied roles"
+  }
+}

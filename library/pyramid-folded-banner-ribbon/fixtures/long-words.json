@@ -1,0 +1,30 @@
+{
+  "title": "Plattformmigration und Produktverantwortung",
+  "subtext": "Ein Beispiel für Schnittstellenkompatibilität und organisationsübergreifende Verantwortlichkeiten",
+  "levels": [
+    {
+      "title": "Informationsgrundlage",
+      "description": "Prüfen Sie Quellen und Aufbewahrungsanforderungen."
+    },
+    {
+      "title": "Plattformbereitstellung",
+      "description": "Verteilen Sie Verantwortung für Sicherheitsdienste."
+    },
+    {
+      "title": "Schnittstellenverträge",
+      "description": "Pflegen Sie Schnittstellenkompatibilität im Produkt."
+    },
+    {
+      "title": "Anwendungsentwicklung",
+      "description": "Testen Sie Barrierefreiheitsanforderungen im Alltag."
+    },
+    {
+      "title": "Produktverantwortung",
+      "description": "Halten Sie die Produktverantwortlichkeiten sichtbar."
+    },
+    {
+      "title": "Kundenzufriedenheit",
+      "description": "Erheben Sie Kundenzufriedenheitswerte nach dem Start."
+    }
+  ]
+}

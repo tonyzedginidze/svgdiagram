@@ -1,0 +1,25 @@
+{
+  "title": "Hiring pipeline",
+  "stages": [
+    {
+      "title": "Applied",
+      "description": "Résumé received"
+    },
+    {
+      "title": "Screened",
+      "description": "Recruiter call"
+    },
+    {
+      "title": "Interviewed",
+      "description": "Panel of three"
+    },
+    {
+      "title": "Offered",
+      "description": "Written offer"
+    },
+    {
+      "title": "Hired",
+      "description": "Signed and started"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Long terminology in biological research",
+  "subtext": "Measured words retain their spelling without clipping",
+  "topic": "Internationalization",
+  "branches": [
+    {
+      "label": "Electroencephalography",
+      "icon": "tabler:brain",
+      "points": [
+        "Electroencephalographically"
+      ]
+    },
+    {
+      "label": "Immunohistochemistry",
+      "icon": "tabler:bulb",
+      "points": [
+        "Pseudopseudohypoparathyroidism"
+      ]
+    },
+    {
+      "label": "Neuropsychopharmacology",
+      "icon": "tabler:world",
+      "points": [
+        "Antidisestablishmentarianism"
+      ]
+    }
+  ]
+}

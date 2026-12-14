@@ -1,0 +1,67 @@
+{
+  "title": "Too many balls in the air à Zürich",
+  "subtext": "Illustrative sprint snapshot: work in progress per team against its WIP limit à Łódź",
+  "unit": "work item à İzmir",
+  "sizeUnit": "points à Québec",
+  "groups": [
+    {
+      "name": "Platform à Genève",
+      "capacity": 5,
+      "active": [
+        5,
+        3,
+        8,
+        2,
+        3,
+        5,
+        1
+      ],
+      "dropped": [
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Mobile à Liège",
+      "capacity": 6,
+      "active": [
+        3,
+        2,
+        5,
+        3
+      ],
+      "dropped": []
+    },
+    {
+      "name": "Payments à Malmö",
+      "capacity": 4,
+      "active": [
+        8,
+        5,
+        3,
+        5,
+        2,
+        3
+      ],
+      "dropped": [
+        5,
+        8,
+        3
+      ]
+    },
+    {
+      "name": "Data à Bogotá",
+      "capacity": 5,
+      "active": [
+        2,
+        3,
+        5,
+        3,
+        2
+      ],
+      "dropped": [
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Office occupancy for a telecommunications/spectrophotometer campus",
+  "subtext": "Illustrative rent roll · rentable area is expressed in square meters",
+  "floors": [
+    {
+      "label": "Parking level",
+      "area": 525.5
+    },
+    {
+      "label": "Research roof",
+      "area": 741.0625
+    },
+    {
+      "label": "Annex offices",
+      "area": 910.12345
+    }
+  ],
+  "leases": [
+    {
+      "label": "Telecommunications hub",
+      "floor": "Research roof",
+      "area": 540.03125,
+      "expiryYear": 2031
+    },
+    {
+      "label": "Electromechanical unit",
+      "floor": "Annex offices",
+      "area": 720.0625,
+      "expiryYear": 2035
+    }
+  ]
+}

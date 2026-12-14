@@ -1,0 +1,82 @@
+{
+  "title": "Coordinated database migration across application services and platform operator",
+  "subtext": "A compatible schema rollout leaves application reads and operations checks aligned from discovery through final cleanup.",
+  "tracks": [
+    "Product engineering team",
+    "Platform operations team"
+  ],
+  "steps": [
+    {
+      "left": {
+        "title": "Inventory code paths using the old field",
+        "description": "Checks database consumers and dependencies before changing the shared schema for releases.",
+        "icon": "tabler:code"
+      },
+      "right": {
+        "title": "Inventory tables and dependent replicas.",
+        "description": "Lists indexes, replicas, and scheduled jobs that depend on the field before the migration.",
+        "icon": "tabler:database"
+      }
+    },
+    {
+      "left": {
+        "title": "Add compatible reads for the new fields.",
+        "description": "Adds a reader that accepts both field versions while old deployments still serve requests.",
+        "icon": "tabler:git-branch"
+      },
+      "right": {
+        "title": "Create the nullable replacement columns.",
+        "description": "Adds the new field without changing existing reads, then checks replica health and errors.",
+        "icon": "tabler:server"
+      }
+    },
+    {
+      "left": {
+        "title": "Write both fields during the transition.",
+        "description": "Writes the old and next representations together, recording differences for investigation.",
+        "icon": "tabler:code"
+      },
+      "right": {
+        "title": "Backfill records with resumable workers.",
+        "description": "Copies existing values into a new column, using resumable jobs that report failed batches.",
+        "icon": "tabler:refresh"
+      }
+    },
+    {
+      "left": {
+        "title": "Compare old and new reads in production.",
+        "description": "Checks field values on sampled requests and reports mismatches before changing read paths.",
+        "icon": "tabler:test-pipe"
+      },
+      "right": {
+        "title": "Verify checksums and replication health.",
+        "description": "Compares migrated records with their source values and reviews load on the primary server.",
+        "icon": "tabler:chart-line"
+      }
+    },
+    {
+      "left": {
+        "title": "Switch all active reads to the new field",
+        "description": "Changes the feature flag after both teams confirm parity, while retaining a rollback path.",
+        "icon": "tabler:flag"
+      },
+      "right": {
+        "title": "Monitor all errors during schema cutover",
+        "description": "Watches replica lag, query latency, and failures while the application changes read paths.",
+        "icon": "tabler:shield-check"
+      }
+    },
+    {
+      "left": {
+        "title": "Remove all writes to the retired column.",
+        "description": "Deletes the compatibility code after past releases retire and checks remaining references.",
+        "icon": "tabler:trash"
+      },
+      "right": {
+        "title": "Archive the retired schema and runbooks.",
+        "description": "Removes unused indexes and columns after sign-off, and updates all the operations runbooks",
+        "icon": "tabler:archive"
+      }
+    }
+  ]
+}

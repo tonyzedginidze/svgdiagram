@@ -1,0 +1,86 @@
+{
+  "title": "Where a shift's 480 minutes go on Line 3",
+  "subtext": "Overall equipment effectiveness, average 8-hour shift, illustrative week",
+  "stages": [
+    {
+      "label": "Local planned production",
+      "value": 480
+    },
+    {
+      "label": "Key run time measurement",
+      "rateLabel": "Availability"
+    },
+    {
+      "label": "Key net run time release",
+      "rateLabel": "Performance"
+    },
+    {
+      "label": "Current fully productive",
+      "rateLabel": "Shared quality"
+    }
+  ],
+  "losses": [
+    {
+      "label": "Current breakdowns",
+      "stage": "Key run time measurement",
+      "value": 20
+    },
+    {
+      "label": "Shared changeovers",
+      "stage": "Key run time measurement",
+      "value": 19
+    },
+    {
+      "label": "Shared slow cycles",
+      "stage": "Key run time measurement",
+      "value": 18
+    },
+    {
+      "label": "Shared small stops",
+      "stage": "Key run time measurement",
+      "value": 17
+    },
+    {
+      "label": "Key scrap estimate",
+      "stage": "Key net run time release",
+      "value": 16
+    },
+    {
+      "label": "Key rework release",
+      "stage": "Key net run time release",
+      "value": 15
+    },
+    {
+      "label": "Central breakdowns",
+      "stage": "Key net run time release",
+      "value": 14
+    },
+    {
+      "label": "Annual changeovers",
+      "stage": "Key net run time release",
+      "value": 13
+    },
+    {
+      "label": "Annual slow cycles",
+      "stage": "Current fully productive",
+      "value": 12
+    },
+    {
+      "label": "Annual small stops",
+      "stage": "Current fully productive",
+      "value": 11
+    },
+    {
+      "label": "Key scrap forecast",
+      "stage": "Current fully productive",
+      "value": 10
+    },
+    {
+      "label": "Key rework program",
+      "stage": "Current fully productive",
+      "value": 9
+    }
+  ],
+  "overallLabel": "Key oEE East",
+  "suffix": "units"
+}

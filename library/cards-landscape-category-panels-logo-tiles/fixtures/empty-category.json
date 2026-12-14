@@ -1,0 +1,166 @@
+{
+  "title": "Generative AI application landscape",
+  "subtext": "Selected companies by primary category",
+  "groups": [
+    {
+      "name": "Foundation models",
+      "icon": "tabler:brain"
+    },
+    {
+      "name": "Coding assistants",
+      "icon": "tabler:code"
+    },
+    {
+      "name": "Writing and language",
+      "icon": "tabler:writing"
+    },
+    {
+      "name": "Image, video and voice",
+      "icon": "tabler:photo"
+    },
+    {
+      "name": "Search and answers",
+      "icon": "tabler:search"
+    },
+    {
+      "name": "Agents and automation",
+      "icon": "tabler:robot"
+    },
+    {
+      "name": "Sales and support",
+      "icon": "tabler:headset"
+    }
+  ],
+  "entries": [
+    {
+      "name": "OpenAI",
+      "group": "Foundation models",
+      "icon": "thesvg-color:openai-light"
+    },
+    {
+      "name": "Anthropic",
+      "group": "Foundation models",
+      "icon": "thesvg-color:anthropic-light"
+    },
+    {
+      "name": "Google Gemini",
+      "group": "Foundation models",
+      "icon": "thesvg-color:gemini"
+    },
+    {
+      "name": "Mistral AI",
+      "group": "Foundation models",
+      "icon": "thesvg-color:mistral"
+    },
+    {
+      "name": "Meta Llama",
+      "group": "Foundation models",
+      "icon": "thesvg-color:meta"
+    },
+    {
+      "name": "DeepSeek",
+      "group": "Foundation models",
+      "icon": "thesvg-color:deepseek"
+    },
+    {
+      "name": "GitHub Copilot",
+      "group": "Coding assistants",
+      "icon": "thesvg-color:github-copilot-light"
+    },
+    {
+      "name": "Cursor",
+      "group": "Coding assistants",
+      "icon": "thesvg-color:cursor-light"
+    },
+    {
+      "name": "Windsurf",
+      "group": "Coding assistants",
+      "icon": "thesvg-color:windsurf-light"
+    },
+    {
+      "name": "Replit",
+      "group": "Coding assistants",
+      "icon": "thesvg-color:replit"
+    },
+    {
+      "name": "Notion AI",
+      "group": "Writing and language",
+      "icon": "thesvg-color:notion"
+    },
+    {
+      "name": "Grammarly",
+      "group": "Writing and language",
+      "icon": "thesvg-color:grammarly"
+    },
+    {
+      "name": "DeepL",
+      "group": "Writing and language",
+      "icon": "thesvg-color:deepl"
+    },
+    {
+      "name": "Midjourney",
+      "group": "Image, video and voice",
+      "icon": "thesvg-color:midjourney-light"
+    },
+    {
+      "name": "Runway",
+      "group": "Image, video and voice",
+      "icon": "thesvg-color:runway"
+    },
+    {
+      "name": "Stability AI",
+      "group": "Image, video and voice",
+      "icon": "thesvg-color:stability-ai"
+    },
+    {
+      "name": "Adobe Firefly",
+      "group": "Image, video and voice",
+      "icon": "thesvg-color:adobe"
+    },
+    {
+      "name": "Canva",
+      "group": "Image, video and voice",
+      "icon": "thesvg-color:canva"
+    },
+    {
+      "name": "ElevenLabs",
+      "group": "Image, video and voice",
+      "icon": "thesvg-color:elevenlabs"
+    },
+    {
+      "name": "Perplexity",
+      "group": "Search and answers",
+      "icon": "thesvg-color:perplexity"
+    },
+    {
+      "name": "Grok",
+      "group": "Search and answers",
+      "icon": "thesvg-color:grok-light"
+    },
+    {
+      "name": "Zapier",
+      "group": "Agents and automation",
+      "icon": "thesvg-color:zapier"
+    },
+    {
+      "name": "n8n",
+      "group": "Agents and automation",
+      "icon": "thesvg-color:n8n"
+    },
+    {
+      "name": "Make",
+      "group": "Agents and automation",
+      "icon": "thesvg-color:make"
+    },
+    {
+      "name": "LangChain",
+      "group": "Agents and automation",
+      "icon": "thesvg-color:langchain-light"
+    },
+    {
+      "name": "LlamaIndex",
+      "group": "Agents and automation",
+      "icon": "thesvg-color:llamaindex"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Zürich 1",
+  "subtext": "Łódź 1",
+  "value": 100,
+  "beforeLabel": "İzmir 1",
+  "afterLabel": "Málaga 1",
+  "prefix": "€",
+  "suffix": "Bogotá 1",
+  "changes": [
+    {
+      "label": "São Paulo 2",
+      "value": 15
+    },
+    {
+      "label": "Zürich 2",
+      "value": -10
+    },
+    {
+      "label": "Łódź 2",
+      "value": 15
+    },
+    {
+      "label": "İzmir 2",
+      "value": -10
+    },
+    {
+      "label": "Málaga 2",
+      "value": 15
+    },
+    {
+      "label": "Bogotá 2",
+      "value": -10
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "cycle-interlaced-s-arcs",
+  "title": "Cycle · interlaced concave arcs in a braided ring · over-under weave with cast-shadow creases · bay numerals and flanking icon rows",
+  "description": "Four to eight outward-facing concave C-shaped arcs interlock around a central open ring like a braided scalloped flower. Every arc crosses over its clockwise neighbor and under its counter-clockwise neighbor in a true cyclic weave with subtle cast-shadow creases at each crossing, holding its bold step numeral inside the scalloped bay. Flanking left and right columns align color-matched icon badges, step pills, titles and descriptions directly across from their bays.",
+  "usageNote": "Use for four to eight recurring stages of a closed cycle where each stage leads into the next and the final stage feeds back into the first: a product growth loop, a continuous improvement cycle, an annual planning rhythm, a customer lifecycle or a research loop. Equal arcs show sequence and recurrence only, never duration, weight or volume. Not for one-way linear steps, branching workflows, fewer than four stages or quantitative comparisons.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-interlaced-s-arcs.jsx",
+  "publication": {
+    "runId": "20261128T211337711Z-feafeae9dd36",
+    "reviewId": "20261128T212210933Z-f519788c7733",
+    "draftSha256": "e3299c31e9efb1d10e823042c042e1ceb1c0200d6c8164249f1f31157a8101f4",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hub-spiral-hexagon-arms",
+  "title": "Hub & spoke · six spiral hexagon arms · dark hex core · split detail cards",
+  "description": "A dark central rounded-hexagon hub surrounded by six pinwheeling spiral arms of progressively shrinking, tint-fading rounded hexagons—each arm anchored by a primary icon hexagon and linked by non-crossing leaders to three left and three right detail cards.",
+  "usageNote": "Suits six peer channels, capabilities, modalities, or ecosystem spokes radiating outward with compounding reach from one central hub: logistics and fulfillment networks, omnichannel distribution, platform integrations, capability ecosystems, and multi-channel acquisition hubs. Not for sequential timelines, hierarchies, or quantitative charts.",
+  "categories": [
+    "hub-and-spoke",
+    "framework"
+  ],
+  "sourceFile": "hub-spiral-hexagon-arms.jsx",
+  "publication": {
+    "runId": "20261201T203942217Z-d0941dc90506",
+    "reviewId": "20261201T204547271Z-0f03a3e2511a",
+    "draftSha256": "789628b34ee9ad4b1cc214af281b0b231f3c336265bb6480f8346fdf295f6e75",
+    "fontId": "inter"
+  }
+}

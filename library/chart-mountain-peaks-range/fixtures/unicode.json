@@ -1,0 +1,22 @@
+{
+  "title": "Relevés d’activité à Zürich, Łódź et İzmir",
+  "subtext": "Données fictives, vérifiées à Québec et à Göteborg.",
+  "unit": "Mégawatts",
+  "bars": [
+    {
+      "label": "Zürich",
+      "value": 83.5,
+      "description": "Vérifié après l’essai d’étanchéité"
+    },
+    {
+      "label": "Łódź",
+      "value": 72.125,
+      "description": "Préparé pour le débouché côtier"
+    },
+    {
+      "label": "İzmir",
+      "value": 99.75,
+      "description": "Réservé aux équipes de proximité"
+    }
+  ]
+}

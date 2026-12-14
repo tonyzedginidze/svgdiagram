@@ -1,0 +1,27 @@
+{
+  "periods": [
+    "A",
+    "B",
+    "C"
+  ],
+  "groups": [
+    {
+      "name": "D"
+    },
+    {
+      "name": "E"
+    }
+  ],
+  "initiatives": [
+    {
+      "title": "F",
+      "group": "D",
+      "period": "A"
+    },
+    {
+      "title": "G",
+      "group": "E",
+      "period": "C"
+    }
+  ]
+}

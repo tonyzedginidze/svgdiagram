@@ -1,0 +1,19 @@
+{
+  "steps": [
+    {
+      "label": "A",
+      "description": "1",
+      "icon": "tabler:search"
+    },
+    {
+      "label": "B",
+      "description": "2",
+      "icon": "tabler:layers-subtract"
+    },
+    {
+      "label": "C",
+      "description": "3",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

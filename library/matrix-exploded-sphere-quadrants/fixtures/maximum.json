@@ -1,0 +1,30 @@
+{
+  "title": "Illustrative service investment areas plan for a fictional team delivery network",
+  "subtext": "The fictional weekly team records service investment areas results across the region before updating the operating plan.",
+  "quadrants": [
+    {
+      "label": "Support guidance",
+      "title": "Weekly platform briefing",
+      "description": "Improve the service procedures agreed with local staff with the team before each launch.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Platform records",
+      "title": "Weekly training handover",
+      "description": "Support service priorities with team leads before committing to the revised launch plan.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Training roadmap",
+      "title": "Weekly network readiness",
+      "description": "Plan regional delivery requirements with local staff before updating the operating plan.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Network proposal",
+      "title": "Weekly delivery forecast",
+      "description": "Monitor the service procedures agreed with local staff with team leads before the trial.",
+      "icon": "tabler:puzzle"
+    }
+  ]
+}

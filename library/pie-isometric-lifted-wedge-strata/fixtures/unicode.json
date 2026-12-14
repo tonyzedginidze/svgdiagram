@@ -1,0 +1,30 @@
+{
+  "title": "Relevés d’activité à Zürich, Łódź et İzmir",
+  "subtext": "Données fictives, vérifiées à Québec et à Göteborg.",
+  "suffix": "mètres",
+  "segments": [
+    {
+      "label": "Zürich",
+      "value": 43
+    },
+    {
+      "label": "Łódź",
+      "value": 29
+    },
+    {
+      "label": "İzmir",
+      "value": 28
+    }
+  ],
+  "breakdownOf": "Zürich",
+  "breakdown": [
+    {
+      "label": "Zürich Altstetten",
+      "value": 19
+    },
+    {
+      "label": "Zürich Höngg",
+      "value": 24
+    }
+  ]
+}

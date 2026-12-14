@@ -1,0 +1,70 @@
+{
+  "title": "Verantwortungsübergabe",
+  "subtext": "Verantwortungsübergabe",
+  "dimensions": [
+    {
+      "id": "Verantwortungsübergabe",
+      "name": "Organisationsentwicklung"
+    },
+    {
+      "id": "Interoperability",
+      "name": "Internationalization"
+    },
+    {
+      "id": "Counterrevolutionaries",
+      "name": "Cross-functional"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Knowledge-sharing",
+      "group": "Verantwortungsübergabe",
+      "title": "Cross-functional"
+    },
+    {
+      "id": "Schlüsselübergabe",
+      "group": "Verantwortungsübergabe",
+      "title": "Customer-support"
+    },
+    {
+      "id": "Wiederverwendung",
+      "group": "Interoperability",
+      "title": "Knowledge-sharing"
+    },
+    {
+      "id": "Zusammenarbeit",
+      "group": "Interoperability",
+      "title": "Schlüsselübergabe"
+    },
+    {
+      "id": "Responsibility",
+      "group": "Counterrevolutionaries",
+      "title": "Wiederverwendung"
+    },
+    {
+      "id": "Communication",
+      "group": "Counterrevolutionaries",
+      "title": "Zusammenarbeit"
+    }
+  ],
+  "combinations": [
+    {
+      "id": "A",
+      "name": "A",
+      "values": [
+        "Knowledge-sharing",
+        "Wiederverwendung",
+        "Responsibility"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Internationalization",
+      "values": [
+        "Schlüsselübergabe",
+        "Zusammenarbeit",
+        "Communication"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Zuständigkeitsprüfung",
+  "subtext": "Zuständigkeitsprüfung mit dem örtlichen Team abstimmen.",
+  "hub": {
+    "label": "Lieferantenauswahl",
+    "icon": "tabler:shield-check"
+  },
+  "satellites": [
+    {
+      "title": "Zuständigkeitsprüfung",
+      "description": "Berechtigungsverwaltung mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:api"
+    },
+    {
+      "title": "Berechtigungsverwaltung",
+      "description": "Qualitätssicherungsplan mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Qualitätssicherungsplan",
+      "description": "Anforderungsmanagement mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Anforderungsmanagement",
+      "description": "Bestandskundenbetreuung mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:git-branch"
+    },
+    {
+      "title": "Bestandskundenbetreuung",
+      "description": "Vertragsverlängerung mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "Vertragsverlängerung",
+      "description": "Transportorganisation mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:coin"
+    },
+    {
+      "title": "Transportorganisation",
+      "description": "Lieferantenauswahl mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:cloud-check"
+    },
+    {
+      "title": "Lieferantenauswahl",
+      "description": "Kapazitätsplanung mit dem örtlichen Team abstimmen.",
+      "icon": "tabler:terminal-2"
+    }
+  ]
+}

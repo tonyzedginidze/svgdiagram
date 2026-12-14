@@ -1,0 +1,82 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Rückverfolgbarkeitsanforderungen",
+  "xAxis": {
+    "label": "Lieferantenkommunikation",
+    "levelNames": [
+      "Vertragsverwaltung",
+      "Produktentwicklung",
+      "Zielgruppenanalyse"
+    ]
+  },
+  "yAxis": {
+    "label": "Lieferantenkommunikation",
+    "levelNames": [
+      "Vertragsverwaltung",
+      "Produktentwicklung",
+      "Zielgruppenanalyse"
+    ]
+  },
+  "levelNames": [
+    "Vertragsverwaltung",
+    "Produktentwicklung",
+    "Zielgruppenanalyse",
+    "Auftragsabwicklung"
+  ],
+  "cells": [
+    {
+      "row": "Vertragsverwaltung",
+      "column": "Vertragsverwaltung",
+      "level": "Vertragsverwaltung",
+      "description": "Rückverfolgbarkeitsanforderungen/Anwenderdokumentation"
+    },
+    {
+      "row": "Vertragsverwaltung",
+      "column": "Produktentwicklung",
+      "level": "Produktentwicklung",
+      "description": "Kundenbindungswahrscheinlichkeit/Kostenstellenrechnung"
+    },
+    {
+      "row": "Vertragsverwaltung",
+      "column": "Zielgruppenanalyse",
+      "level": "Zielgruppenanalyse",
+      "description": "Telekommunikationsinfrastruktur/Anwenderdokumentation"
+    },
+    {
+      "row": "Produktentwicklung",
+      "column": "Vertragsverwaltung",
+      "level": "Produktentwicklung",
+      "description": "Geschäftsprozessmodellierung/Geschäftsanforderungen"
+    },
+    {
+      "row": "Produktentwicklung",
+      "column": "Produktentwicklung",
+      "level": "Zielgruppenanalyse",
+      "description": "Schnittstellenkoordination/Schnittstellenkoordination"
+    },
+    {
+      "row": "Produktentwicklung",
+      "column": "Zielgruppenanalyse",
+      "level": "Zielgruppenanalyse",
+      "description": "Verfügbarkeitsüberwachung/Schnittstellenkoordination"
+    },
+    {
+      "row": "Zielgruppenanalyse",
+      "column": "Vertragsverwaltung",
+      "level": "Zielgruppenanalyse",
+      "description": "Lieferantenkommunikation/Verfügbarkeitsüberwachung"
+    },
+    {
+      "row": "Zielgruppenanalyse",
+      "column": "Produktentwicklung",
+      "level": "Zielgruppenanalyse",
+      "description": "Unternehmensentwicklung/Lieferantenkommunikation"
+    },
+    {
+      "row": "Zielgruppenanalyse",
+      "column": "Zielgruppenanalyse",
+      "level": "Auftragsabwicklung",
+      "description": "Geschäftsanforderungen/Telekommunikationsinfrastruktur"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Internationalization-ready infrastructure-as-code for platform-engineering",
+  "subtext": "Observability-first/GitOps-native tooling for multi-region Kubernetes-orchestrated deployments",
+  "cards": [
+    {
+      "title": "Rechtsschutzversicherungsgesellschaft",
+      "description": "Datenschutzfolgenabschätzung and internationalization support locale-aware formatting in packages/internationalization-utilities.",
+      "icon": "tabler:world"
+    },
+    {
+      "title": "Infrastructure-as-code-provisioning",
+      "description": "Terraform-compatible/Pulumi-compatible declarative-configuration pipelines with drift-detection.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Observability-first-instrumentation",
+      "description": "OpenTelemetry-instrumented distributed-tracing across microservice-boundaries and message-queues.",
+      "icon": "tabler:eye"
+    }
+  ]
+}

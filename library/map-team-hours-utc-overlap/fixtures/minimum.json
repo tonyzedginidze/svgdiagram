@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "label": "A",
+      "latitude": -85,
+      "longitude": -180,
+      "offsetMinutes": -720,
+      "startMinute": 1439,
+      "endMinute": 0
+    },
+    {
+      "label": "B",
+      "latitude": 0,
+      "longitude": 180,
+      "offsetMinutes": 840,
+      "startMinute": 0,
+      "endMinute": 1440
+    }
+  ]
+}

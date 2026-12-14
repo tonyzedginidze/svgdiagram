@@ -1,0 +1,27 @@
+{
+  "title": "Response time ranking",
+  "subtext": "Lower median response time is better; supplied ranks include ties and gaps.",
+  "suffix": "ms",
+  "entries": [
+    {
+      "rank": 1,
+      "label": "Edge gateway",
+      "value": 12
+    },
+    {
+      "rank": 1,
+      "label": "Local cache",
+      "value": 12
+    },
+    {
+      "rank": 3,
+      "label": "Primary service",
+      "value": 38
+    },
+    {
+      "rank": 7,
+      "label": "Remote service",
+      "value": 81
+    }
+  ]
+}

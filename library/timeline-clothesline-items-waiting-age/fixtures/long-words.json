@@ -1,0 +1,43 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "durationLabel": "Anwendungsanalyse",
+  "targetLabel": "Kundenbetreuung",
+  "target": 14,
+  "entries": [
+    {
+      "label": "Betriebsplanung",
+      "owner": "Betriebsplanung",
+      "days": 3
+    },
+    {
+      "label": "Qualitätskontrolle",
+      "owner": "Qualitätskontrolle",
+      "days": 6
+    },
+    {
+      "label": "Anwendungsanalyse",
+      "owner": "Anwendungsanalyse",
+      "days": 9
+    },
+    {
+      "label": "Kundenbetreuung",
+      "owner": "Kundenbetreuung",
+      "days": 13
+    },
+    {
+      "label": "Zugriffsplanung",
+      "owner": "Zugriffsplanung",
+      "days": 17
+    },
+    {
+      "label": "Datenverarbeitung",
+      "owner": "Datenverarbeitung",
+      "days": 22
+    },
+    {
+      "label": "Arbeitsverteilung",
+      "owner": "Arbeitsverteilung",
+      "days": 28
+    }
+  ]
+}

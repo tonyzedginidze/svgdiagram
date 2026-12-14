@@ -1,0 +1,11 @@
+{
+  "title": "Security program maturity by function",
+  "subtext": "Share of planned controls in place after the Q3 2026 review",
+  "valueLabel": "Planned controls in place",
+  "pillars": [
+    { "title": "Identify", "description": "Asset inventory and risk register cover every production system", "icon": "tabler:radar", "value": 82 },
+    { "title": "Protect", "description": "Hardware keys, disk encryption and least-privilege roles for all staff", "icon": "tabler:lock", "value": 68 },
+    { "title": "Detect", "description": "Central logging live; endpoint alerts still rolling out to laptops", "icon": "tabler:eye", "value": 45 },
+    { "title": "Respond", "description": "Incident runbooks drafted, first tabletop exercise booked for November", "icon": "tabler:urgent", "value": 30 }
+  ]
+}

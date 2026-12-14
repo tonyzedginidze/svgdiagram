@@ -1,0 +1,12 @@
+{
+  "title": "Orders are piling up at packing",
+  "subtext": "Illustrative open orders by fulfilment stage, Monday 9:00",
+  "unit": "orders",
+  "stages": [
+    { "name": "Received", "count": 5 },
+    { "name": "Picking", "count": 8 },
+    { "name": "Packing", "count": 16 },
+    { "name": "Labelled", "count": 3 },
+    { "name": "Dispatch", "count": 2 }
+  ]
+}

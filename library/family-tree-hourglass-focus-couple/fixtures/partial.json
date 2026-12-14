@@ -1,0 +1,59 @@
+{
+  "title": "Illustrative family with missing ancestry",
+  "people": [
+    {
+      "id": "a",
+      "name": "A",
+      "vitalStatus": "living"
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "c",
+      "name": "C"
+    },
+    {
+      "id": "d",
+      "name": "D"
+    },
+    {
+      "id": "e",
+      "name": "E"
+    },
+    {
+      "id": "f",
+      "name": "F"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a",
+        "b"
+      ],
+      "children": [
+        "c",
+        "d"
+      ]
+    },
+    {
+      "parents": [
+        "e"
+      ],
+      "children": [
+        "a"
+      ]
+    },
+    {
+      "parents": [
+        "c"
+      ],
+      "children": [
+        "f"
+      ]
+    }
+  ]
+}

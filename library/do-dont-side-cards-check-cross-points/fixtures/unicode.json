@@ -1,0 +1,16 @@
+{
+  "title": "Rédiger des consignes claires · équipe Zürich",
+  "subtext": "Révision éditoriale · Łódź et İzmir",
+  "doLabel": "À privilégier",
+  "dontLabel": "À éviter",
+  "dos": [
+    "Décrire une étape précise et vérifiable.",
+    "Nommer le rôle chargé de la prochaine action.",
+    "Employer les mêmes termes dans chaque équipe."
+  ],
+  "donts": [
+    "Mélanger plusieurs décisions dans une phrase.",
+    "Oublier les contraintes déjà établies.",
+    "Remplacer une réponse claire par du jargon."
+  ]
+}

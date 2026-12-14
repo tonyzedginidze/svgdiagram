@@ -1,0 +1,29 @@
+{
+  "title": "Selected smartwatch features",
+  "subtext": "What each part does",
+  "subject": {
+    "title": "Smartwatch",
+    "icon": "tabler:device-watch",
+    "description": "A wrist-worn device for time, activity and notifications."
+  },
+  "callouts": [
+    {
+      "title": "Display",
+      "description": "Presents the time, app information and notifications."
+    },
+    {
+      "title": "Touch controls"
+    },
+    {
+      "title": "Physical buttons",
+      "description": "Provide tactile shortcuts to supported functions."
+    },
+    {
+      "title": "Motion sensors"
+    },
+    {
+      "title": "Rechargeable battery",
+      "description": "Supplies power to the device between charges."
+    }
+  ]
+}

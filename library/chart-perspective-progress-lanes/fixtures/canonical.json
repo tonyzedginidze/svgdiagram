@@ -1,0 +1,43 @@
+{
+  "title": "Q4 launch readiness by workstream",
+  "subtext": "Illustrative completion across six parallel tracks converging on general availability",
+  "goal": "General availability",
+  "tracks": [
+    {
+      "name": "Research",
+      "description": "Buyer interviews, pricing tests, and launch positioning.",
+      "icon": "tabler:search",
+      "progress": 82
+    },
+    {
+      "name": "Design",
+      "description": "Final UI specs, empty states, and accessibility audit.",
+      "icon": "tabler:bulb",
+      "progress": 64
+    },
+    {
+      "name": "Engineering",
+      "description": "Core APIs, billing hooks, and load-test sign-off.",
+      "icon": "tabler:tool",
+      "progress": 48
+    },
+    {
+      "name": "Operations",
+      "description": "Runbooks, on-call alerts, and support macros.",
+      "icon": "tabler:settings",
+      "progress": 74
+    },
+    {
+      "name": "Analytics",
+      "description": "Funnel events, cohort dashboards, and KPI alerts.",
+      "icon": "tabler:chart-bar",
+      "progress": 56
+    },
+    {
+      "name": "Enablement",
+      "description": "Field decks, demo scripts, and partner certification.",
+      "icon": "tabler:trophy",
+      "progress": 91
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Exemple d’ordonnancement à Łódź",
+  "subtext": "Travaux et durées fictifs.",
+  "timeUnit": "durée h",
+  "jobs": [
+    {
+      "name": "Étiquettes de Zürich",
+      "duration": 2.1
+    },
+    {
+      "name": "Affiches à São Paulo",
+      "duration": 0.8
+    },
+    {
+      "name": "Dépliants à Montréal",
+      "duration": 0.8
+    }
+  ]
+}

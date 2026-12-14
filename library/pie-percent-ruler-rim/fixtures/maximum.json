@@ -1,0 +1,40 @@
+{
+  "title": "Illustrative net receipts from eight services in a regional technology portfolio",
+  "subtext": "An illustrative receipt ledger puts each revenue stream on a common ruler to show its contribution to contract receipts.",
+  "prefix": "USD",
+  "suffix": "net receipts",
+  "segments": [
+    {
+      "label": "Government security services",
+      "value": 160
+    },
+    {
+      "label": "Enterprise security upgrades",
+      "value": 90
+    },
+    {
+      "label": "Managed application services",
+      "value": 135
+    },
+    {
+      "label": "Regional field support teams",
+      "value": 75
+    },
+    {
+      "label": "Technical planning contracts",
+      "value": 29
+    },
+    {
+      "label": "Partner enablement workshops",
+      "value": 18
+    },
+    {
+      "label": "Remote infrastructure audits",
+      "value": 2
+    },
+    {
+      "label": "Staging and migration grants",
+      "value": 1
+    }
+  ]
+}

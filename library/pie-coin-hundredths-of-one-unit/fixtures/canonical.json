@@ -1,0 +1,14 @@
+{
+  "title": "Where each subscription dollar goes",
+  "subtext": "Illustrative 2026 cost structure · cents of every dollar of revenue",
+  "center": "$1",
+  "unit": "cents",
+  "segments": [
+    { "label": "Engineering", "value": 34 },
+    { "label": "Sales and marketing", "value": 22 },
+    { "label": "Customer support", "value": 18 },
+    { "label": "Hosting", "value": 11 },
+    { "label": "Administration", "value": 8 },
+    { "label": "Operating profit", "value": 7 }
+  ]
+}

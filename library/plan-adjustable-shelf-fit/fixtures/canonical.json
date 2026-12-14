@@ -1,0 +1,19 @@
+{
+  "title": "Moving the shelf up clears the tall bin",
+  "subtext": "Illustrative cabinet interiors · the same two bins in both positions",
+  "unit": "mm",
+  "height": 640,
+  "thickness": 18,
+  "before": 266,
+  "after": 330,
+  "products": [
+    {
+      "name": "Tall tote",
+      "height": 302
+    },
+    {
+      "name": "Parts crate",
+      "height": 244
+    }
+  ]
+}

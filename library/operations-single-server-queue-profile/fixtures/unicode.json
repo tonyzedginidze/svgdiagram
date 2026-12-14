@@ -1,0 +1,32 @@
+{
+  "title": "File d’attente de l’atelier de Zürich",
+  "subtext": "Exemple fictif · le serveur est libre à chaque arrivée",
+  "unit": "journées",
+  "jobs": [
+    {
+      "label": "Réglage à Łódź",
+      "arrival": 0,
+      "duration": 4
+    },
+    {
+      "label": "Étalon Zürich",
+      "arrival": 9,
+      "duration": 7
+    },
+    {
+      "label": "Essai à İzmir",
+      "arrival": 17,
+      "duration": 9
+    },
+    {
+      "label": "Châssis vérifié",
+      "arrival": 27,
+      "duration": 10
+    },
+    {
+      "label": "Boîte contrôlée",
+      "arrival": 38,
+      "duration": 2
+    }
+  ]
+}

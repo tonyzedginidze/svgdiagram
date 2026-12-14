@@ -1,0 +1,35 @@
+{
+  "title": "Customer trust architecture (illustrative)",
+  "subtext": "Five interlocking operational pillars anchoring long-term enterprise trust",
+  "hub": {
+    "label": "Customer Trust",
+    "description": "Five interlocking pillars"
+  },
+  "satellites": [
+    {
+      "label": "Data Privacy",
+      "description": "Minimize retention, encrypt records at rest, and honor consent choices.",
+      "icon": "tabler:lock"
+    },
+    {
+      "label": "Platform Uptime",
+      "description": "Maintain multi-region failover with transparent live status updates.",
+      "icon": "tabler:activity"
+    },
+    {
+      "label": "Security Audits",
+      "description": "Publish third-party penetration tests and continuous SOC 2 controls.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Clear Pricing",
+      "description": "Tie billing directly to predictable usage tiers with zero hidden fees.",
+      "icon": "tabler:receipt"
+    },
+    {
+      "label": "Human Support",
+      "description": "Provide direct engineering escalation when critical workflows stall.",
+      "icon": "tabler:headset"
+    }
+  ]
+}

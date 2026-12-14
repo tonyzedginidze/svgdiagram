@@ -1,0 +1,9 @@
+{
+  "title": "From direction to daily work",
+  "subtext": "An illustrative strategy hierarchy",
+  "levels": [
+    { "title": "Direction", "description": "Decide what matters most" },
+    { "title": "Priorities", "description": "Focus shared commitments" },
+    { "title": "Daily work", "description": "Turn commitments into action" }
+  ]
+}

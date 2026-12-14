@@ -1,0 +1,240 @@
+{
+  "title": "A fictional family tree joins two lines around one couple and their descendants.",
+  "subtext": "The illustrative family history shows this central couple, their ancestors, children and the next generation below them.",
+  "people": [
+    {
+      "id": "individual-0000000000001",
+      "name": "Alexandra Catherine Hamilton",
+      "start": 1960,
+      "end": 2005,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000002",
+      "name": "Catherine Elizabeth Anderson",
+      "start": 1960,
+      "end": 2006,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000003",
+      "name": "Theodore Alexander Nicholson",
+      "start": 1930,
+      "end": 2000,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000004",
+      "name": "Margaret Christine Henderson",
+      "start": 1930,
+      "end": 2000,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000005",
+      "name": "Elizabeth Victoria Robertson",
+      "start": 1930,
+      "end": 2000,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000006",
+      "name": "Benjamin Christopher Johnson",
+      "start": 1930,
+      "end": 2000,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000007",
+      "name": "Katherine Elizabeth Phillips",
+      "start": 1900,
+      "end": 1970,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000008",
+      "name": "Christopher Jonathan Edwards",
+      "start": 1900,
+      "end": 1970,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000009",
+      "name": "Caroline Elizabeth Patterson",
+      "start": 1900,
+      "end": 1970,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000010",
+      "name": "Frederick Alexander Richards",
+      "start": 1900,
+      "end": 1970,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000011",
+      "name": "Charlotte Katherine Morrison",
+      "start": 1900,
+      "end": 1970,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000012",
+      "name": "Josephine Margaret Henderson",
+      "start": 1900,
+      "end": 1970,
+      "vitalStatus": "deceased"
+    },
+    {
+      "id": "individual-0000000000013",
+      "name": "Jonathan Christopher Bennett",
+      "start": 1990,
+      "vitalStatus": "living"
+    },
+    {
+      "id": "individual-0000000000014",
+      "name": "Eleanor Alexandra Richardson",
+      "start": 1990,
+      "vitalStatus": "living"
+    },
+    {
+      "id": "individual-0000000000015",
+      "name": "Nathaniel Alexander Morrison",
+      "start": 1990,
+      "vitalStatus": "living"
+    },
+    {
+      "id": "individual-0000000000016",
+      "name": "Marguerite Christina Barrett",
+      "start": 1990,
+      "vitalStatus": "living"
+    },
+    {
+      "id": "individual-0000000000017",
+      "name": "Isabella Catherine Nicholson",
+      "start": 1990,
+      "vitalStatus": "living"
+    },
+    {
+      "id": "individual-0000000000018",
+      "name": "Victoria Elizabeth Carpenter",
+      "start": 1990,
+      "vitalStatus": "living"
+    },
+    {
+      "id": "individual-0000000000019",
+      "name": "Benjamin Frederick Stevenson",
+      "start": 1990,
+      "vitalStatus": "living"
+    },
+    {
+      "id": "individual-0000000000020",
+      "name": "Alexander Christopher Morgan",
+      "start": 1990,
+      "vitalStatus": "living"
+    },
+    {
+      "id": "individual-0000000000021",
+      "name": "Alexandra Elizabeth Peterson",
+      "start": 1990,
+      "vitalStatus": "living"
+    },
+    {
+      "id": "individual-0000000000022",
+      "name": "Theodore Christopher Bennett",
+      "start": 2020,
+      "vitalStatus": "living"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "individual-0000000000001",
+        "individual-0000000000002"
+      ],
+      "children": [
+        "individual-0000000000013",
+        "individual-0000000000014",
+        "individual-0000000000015",
+        "individual-0000000000016",
+        "individual-0000000000017"
+      ]
+    },
+    {
+      "parents": [
+        "individual-0000000000003",
+        "individual-0000000000004"
+      ],
+      "children": [
+        "individual-0000000000001"
+      ]
+    },
+    {
+      "parents": [
+        "individual-0000000000005",
+        "individual-0000000000006"
+      ],
+      "children": [
+        "individual-0000000000002"
+      ]
+    },
+    {
+      "parents": [
+        "individual-0000000000007",
+        "individual-0000000000008"
+      ],
+      "children": [
+        "individual-0000000000003"
+      ]
+    },
+    {
+      "parents": [
+        "individual-0000000000009",
+        "individual-0000000000010"
+      ],
+      "children": [
+        "individual-0000000000004"
+      ]
+    },
+    {
+      "parents": [
+        "individual-0000000000011",
+        "individual-0000000000012"
+      ],
+      "children": [
+        "individual-0000000000005"
+      ]
+    },
+    {
+      "parents": [
+        "individual-0000000000013",
+        "individual-0000000000018"
+      ],
+      "children": [
+        "individual-0000000000022"
+      ]
+    },
+    {
+      "parents": [
+        "individual-0000000000014",
+        "individual-0000000000019"
+      ],
+      "children": []
+    },
+    {
+      "parents": [
+        "individual-0000000000015",
+        "individual-0000000000020"
+      ],
+      "children": []
+    },
+    {
+      "parents": [
+        "individual-0000000000016",
+        "individual-0000000000021"
+      ],
+      "children": []
+    }
+  ]
+}

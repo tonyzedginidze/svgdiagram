@@ -1,0 +1,13 @@
+{
+  "unit": "tickets",
+  "segments": [
+    {
+      "label": "A",
+      "value": 15
+    },
+    {
+      "label": "B",
+      "value": 5
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Zugangsberechtigungsüberprüfung und Umsetzungsverantwortung",
+  "subtext": "Arbeitsablaufdokumentation · Verantwortungsübergabe · Qualitätskontrollverfahren",
+  "quadrants": [
+    {
+      "title": "Einführungsvorbereitung",
+      "description": "Einführungsvorbereitung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Kundendienstbereitschaft",
+      "description": "Kundendienstbereitschaft und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:lifebuoy"
+    },
+    {
+      "title": "Abonnementbedingungen",
+      "description": "Abonnementbedingungen und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Gemeinschaftsförderung",
+      "description": "Gemeinschaftsförderung und Qualitätskontrollverfahren bei der Umsetzung",
+      "icon": "tabler:users"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "System variance baseline",
+  "subtext": "Deviation from target metrics across nodes",
+  "bars": [
+    {
+      "label": "Node Alpha",
+      "value": 0
+    },
+    {
+      "label": "Node Beta",
+      "value": 0
+    },
+    {
+      "label": "Node Gamma",
+      "value": 0
+    },
+    {
+      "label": "Node Delta",
+      "value": 0
+    }
+  ]
+}

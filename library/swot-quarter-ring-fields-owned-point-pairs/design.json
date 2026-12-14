@@ -1,0 +1,17 @@
+{
+  "id": "swot-quarter-ring-fields-owned-point-pairs",
+  "title": "SWOT · quarter-ring fields · owned point pairs",
+  "description": "Four broad annular quadrants hold their own SWOT headings and points around one shared focus. Real gaps separate the classifications without a ring arrow or implied sequence.",
+  "usageNote": "A product launch, a community programme or personal development. This is a qualitative SWOT: strengths and weaknesses are internal, opportunities and threats external. Area and angle are schematic.",
+  "categories": [
+    "swot",
+    "framework"
+  ],
+  "sourceFile": "swot-quarter-ring-fields-owned-point-pairs.jsx",
+  "publication": {
+    "runId": "20261101T123226818Z-10eabe0fa4c1",
+    "reviewId": "20261101T123700472Z-2cfd3d7dcdaa",
+    "draftSha256": "e29142828117c022c6ba4d02891a35f86eebc7068e33e667864d706337df775b",
+    "fontId": "inter"
+  }
+}

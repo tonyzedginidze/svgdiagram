@@ -1,0 +1,33 @@
+{
+  "center": "A",
+  "groups": [
+    {
+      "name": "B"
+    },
+    {
+      "name": "C"
+    }
+  ],
+  "entries": [
+    {
+      "group": "B",
+      "label": "E",
+      "description": "F"
+    },
+    {
+      "group": "B",
+      "label": "H",
+      "description": "I"
+    },
+    {
+      "group": "C",
+      "label": "K",
+      "description": "L"
+    },
+    {
+      "group": "C",
+      "label": "N",
+      "description": "O"
+    }
+  ]
+}

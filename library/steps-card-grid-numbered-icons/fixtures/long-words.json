@@ -1,0 +1,21 @@
+{
+  "title": "Internationalization-localization-pipeline",
+  "subtext": "packages/authentication-authorization-middleware",
+  "steps": [
+    {
+      "title": "Internationalization/localization",
+      "description": "Cross-platform-authentication-and-authorization",
+      "icon": "tabler:flag"
+    },
+    {
+      "title": "Workspace/authorization",
+      "description": "https://example.com/very/long/path/without/any/spaces/at/all/and/more",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Multilingual-publishing",
+      "description": "Content-distribution-and-synchronization",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Whát mövés thé éxpáñsíöñ çásé möst",
+  "subtext": "Íllüstrátívé ñét préséñt válüé séñsítívíty, öñé íñpüt çháñgéd át á tímé",
+  "valueLabel": "Ñét préséñt válüé",
+  "baseLabel": "Básé çásé",
+  "base": 4.2,
+  "prefix": "$",
+  "suffix": "M",
+  "sensitivities": [
+    {
+      "label": "Dísçöüñt ráté",
+      "lowInput": "7%",
+      "lowValue": 4.9,
+      "highInput": "11%",
+      "highValue": 3.6
+    },
+    {
+      "label": "Üñít príçé",
+      "lowInput": "-10%",
+      "lowValue": 2.6,
+      "highInput": "+10%",
+      "highValue": 5.8
+    },
+    {
+      "label": "Láböür çöst",
+      "lowInput": "-8%",
+      "lowValue": 4.5,
+      "highInput": "+8%",
+      "highValue": 3.9
+    },
+    {
+      "label": "Sálés völümé",
+      "lowInput": "-15%",
+      "lowValue": 3,
+      "highInput": "+15%",
+      "highValue": 5.3
+    },
+    {
+      "label": "Láüñçh tímíñg",
+      "lowInput": "Öñ sçhédülé",
+      "lowValue": 4.6,
+      "highInput": "6 months late",
+      "highValue": 3.5
+    },
+    {
+      "label": "Ráw mátéríál çöst",
+      "lowInput": "-12%",
+      "lowValue": 5,
+      "highInput": "+12%",
+      "highValue": 3.3
+    }
+  ]
+}

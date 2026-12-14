@@ -1,0 +1,27 @@
+{
+  "title": "How a running shoe reaches its $120 shelf price à Liège",
+  "subtext": "Illustrative price build-up per pair, in US dollars à São Paulo",
+  "stages": [
+    {
+      "name": "Materials à Wrocław",
+      "value": 22
+    },
+    {
+      "name": "Assembly à São Paulo",
+      "value": 14
+    },
+    {
+      "name": "Córdoba",
+      "value": 9
+    },
+    {
+      "name": "Montréal",
+      "value": 25
+    },
+    {
+      "name": "Retail margin à Zürich",
+      "value": 50
+    }
+  ],
+  "prefix": "€"
+}

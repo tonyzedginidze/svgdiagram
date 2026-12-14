@@ -1,0 +1,26 @@
+{
+  "title": "Platform authentication and authorization",
+  "subtext": "Deployment paths and internationalization components",
+  "hub": {
+    "title": "Authentifizierungsinfrastruktur",
+    "description": "Datenschutzfolgenabschätzung und Berechtigungsverwaltung",
+    "icon": "tabler:shield-lock"
+  },
+  "satellites": [
+    {
+      "title": "Softwareentwicklungswerkzeuge",
+      "description": "https://example.com/platform/authentication/authorization/middleware",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Internationalisierungsplattform",
+      "description": "Internationalization/localization-management-infrastructure",
+      "icon": "tabler:world"
+    },
+    {
+      "title": "Datenschutzmanagementbeauftragte",
+      "description": "Datenschutzfolgenabschätzungsverantwortlichkeit",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

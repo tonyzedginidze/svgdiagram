@@ -1,0 +1,22 @@
+{
+  "title": "The platform team is burning its quarter from both ends à Zürich",
+  "subtext": "Illustrative Q4 engineering hours, as of the end of week 5 à Łódź",
+  "capacityLabel": "Q4 team hours à İzmir",
+  "capacity": 2400,
+  "suffix": "millón",
+  "left": {
+    "label": "Équipe à Genève",
+    "value": 540,
+    "demandRate": 90
+  },
+  "right": {
+    "label": "Cloud migration à Liège",
+    "value": 600,
+    "demandRate": 150
+  },
+  "timeUnit": "week",
+  "start": "2026-11-02",
+  "valueLabel": "Spent à Bogotá",
+  "remainingLabel": "Left à Kraków",
+  "depletionLabel": "São Paulo"
+}

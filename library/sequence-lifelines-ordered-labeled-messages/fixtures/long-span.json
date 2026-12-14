@@ -1,0 +1,47 @@
+{
+  "title": "Support escalation",
+  "participants": [
+    {
+      "id": "customer",
+      "label": "Customer",
+      "icon": "tabler:user"
+    },
+    {
+      "id": "agent",
+      "label": "Support agent",
+      "icon": "tabler:headset"
+    },
+    {
+      "id": "engineer",
+      "label": "On-call engineer",
+      "icon": "tabler:code"
+    },
+    {
+      "id": "manager",
+      "label": "Duty manager",
+      "icon": "tabler:briefcase"
+    }
+  ],
+  "messages": [
+    {
+      "from": "customer",
+      "to": "agent",
+      "label": "Reports login failures"
+    },
+    {
+      "from": "agent",
+      "to": "engineer",
+      "label": "Escalates with logs"
+    },
+    {
+      "from": "engineer",
+      "to": "manager",
+      "label": "Requests a status page"
+    },
+    {
+      "from": "manager",
+      "to": "customer",
+      "label": "Publishes incident notice"
+    }
+  ]
+}

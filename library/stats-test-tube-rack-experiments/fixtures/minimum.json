@@ -1,0 +1,34 @@
+{
+  "valueLabel": "E",
+  "targetLabel": "F",
+  "tubes": [
+    {
+      "label": "A",
+      "value": 0,
+      "target": 1,
+      "status": "A",
+      "concluded": false
+    },
+    {
+      "label": "B",
+      "value": 0,
+      "target": 1,
+      "status": "B",
+      "concluded": false
+    },
+    {
+      "label": "C",
+      "value": 0,
+      "target": 1,
+      "status": "C",
+      "concluded": false
+    },
+    {
+      "label": "D",
+      "value": 0,
+      "target": 1,
+      "status": "D",
+      "concluded": false
+    }
+  ]
+}

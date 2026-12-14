@@ -1,0 +1,105 @@
+{
+  "title": "Zürich",
+  "groups": [
+    {
+      "name": "Łódź"
+    },
+    {
+      "name": "İzmir"
+    },
+    {
+      "name": "Málaga"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cdn",
+      "label": "Genève",
+      "description": "Montréal",
+      "icon": "thesvg-color:cloudflare",
+      "group": "Łódź"
+    },
+    {
+      "id": "gateway",
+      "label": "Düsseldorf",
+      "description": "Évora",
+      "icon": "tabler:shield-lock",
+      "group": "Łódź"
+    },
+    {
+      "id": "web",
+      "label": "Århus",
+      "description": "Tromsø",
+      "icon": "thesvg-color:nextdotjs",
+      "group": "İzmir"
+    },
+    {
+      "id": "orders",
+      "label": "São Paulo",
+      "description": "Besançon",
+      "icon": "tabler:shopping-cart",
+      "group": "İzmir"
+    },
+    {
+      "id": "search",
+      "label": "Zürich 12",
+      "description": "Łódź 13",
+      "icon": "tabler:search",
+      "group": "İzmir"
+    },
+    {
+      "id": "postgres",
+      "label": "İzmir 14",
+      "description": "Málaga 15",
+      "icon": "thesvg-color:postgresql",
+      "group": "Málaga",
+      "kind": "store"
+    },
+    {
+      "id": "redis",
+      "label": "Genève 16",
+      "description": "Montréal 17",
+      "icon": "thesvg-color:redis",
+      "group": "Málaga",
+      "kind": "store"
+    },
+    {
+      "id": "elastic",
+      "label": "Düsseldorf 18",
+      "description": "Évora 19",
+      "icon": "thesvg-color:elasticsearch",
+      "group": "Málaga",
+      "kind": "store"
+    }
+  ],
+  "edges": [
+    {
+      "from": "cdn",
+      "to": "web"
+    },
+    {
+      "from": "gateway",
+      "to": "orders"
+    },
+    {
+      "from": "gateway",
+      "to": "search"
+    },
+    {
+      "from": "web",
+      "to": "redis"
+    },
+    {
+      "from": "orders",
+      "to": "postgres"
+    },
+    {
+      "from": "orders",
+      "to": "redis"
+    },
+    {
+      "from": "search",
+      "to": "elastic"
+    }
+  ]
+}

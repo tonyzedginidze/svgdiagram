@@ -1,0 +1,34 @@
+{
+  "title": "A readiness review for digital transformation for the national team this quarter",
+  "subtext": "The steering group reviewed four dimensions and assigned each a score on a five-point scale for the next planning cycle.",
+  "pillars": [
+    {
+      "title": "Annual people and skills",
+      "description": "Data literacy training reached 70% of managers; product roles hiring across regions.",
+      "icon": "tabler:users",
+      "value": 5
+    },
+    {
+      "title": "Regional data foundation",
+      "description": "Customer and order data unified; finance data still in legacy silos during the pilot",
+      "icon": "tabler:database",
+      "value": 5
+    },
+    {
+      "title": "Core technology platform",
+      "description": "Cloud migration 85% complete with automated deployment pipelines before the handoff.",
+      "icon": "tabler:server",
+      "value": 5
+    },
+    {
+      "title": "Regional operating model",
+      "description": "Funding still project-based; two pilot teams run as product teams before the handoff",
+      "icon": "tabler:route",
+      "value": 5
+    }
+  ],
+  "axis": {
+    "label": "Maturity score assessed by program leads",
+    "maximum": 5
+  }
+}

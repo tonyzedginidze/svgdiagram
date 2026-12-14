@@ -1,0 +1,52 @@
+{
+  "title": "Zürich",
+  "subtext": "Zürich",
+  "tracks": [
+    {
+      "id": "Zürich",
+      "title": "Zürich"
+    },
+    {
+      "id": "Łódź",
+      "title": "Łódź"
+    }
+  ],
+  "steps": [
+    {
+      "group": "Zürich",
+      "title": "Zürich"
+    },
+    {
+      "group": "Zürich",
+      "title": "Łódź"
+    },
+    {
+      "group": "Zürich",
+      "title": "İzmir"
+    },
+    {
+      "group": "Zürich",
+      "title": "Málaga"
+    },
+    {
+      "group": "Łódź",
+      "title": "Genève"
+    },
+    {
+      "group": "Łódź",
+      "title": "Tromsø"
+    },
+    {
+      "group": "Łódź",
+      "title": "Brno"
+    },
+    {
+      "group": "Łódź",
+      "title": "Évora"
+    }
+  ],
+  "subject": {
+    "title": "Zürich",
+    "description": "Zürich"
+  }
+}

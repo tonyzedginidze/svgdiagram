@@ -1,0 +1,58 @@
+{
+  "title": "Plan festiwalu w Łodzi",
+  "subtext": "Przykładowy plan · podane zależności",
+  "groups": [
+    {
+      "id": "przygotuj",
+      "name": "Przygotowanie"
+    },
+    {
+      "id": "zaproś",
+      "name": "Zaproszenia"
+    },
+    {
+      "id": "otwórz",
+      "name": "Otwarcie"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "Ł1",
+      "group": "przygotuj",
+      "title": "Wybór sceny w Łódź",
+      "owner": "Zespół produkcji"
+    },
+    {
+      "id": "Z1",
+      "group": "zaproś",
+      "title": "Zaproszenie artystów z Zürich",
+      "owner": "Koordynatorka programu"
+    },
+    {
+      "id": "Z2",
+      "group": "zaproś",
+      "title": "Sprzedaż biletów",
+      "owner": "Dział sprzedaży"
+    },
+    {
+      "id": "O1",
+      "group": "otwórz",
+      "title": "Próba generalna i otwarcie",
+      "owner": "Reżyser festiwalu"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Ł1",
+      "to": "Z1"
+    },
+    {
+      "from": "Z1",
+      "to": "O1"
+    },
+    {
+      "from": "Z2",
+      "to": "O1"
+    }
+  ]
+}

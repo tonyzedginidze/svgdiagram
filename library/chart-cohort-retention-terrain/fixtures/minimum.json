@@ -1,0 +1,35 @@
+{
+  "periods": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "countLabel": "E",
+  "cohorts": [
+    {
+      "name": "F",
+      "count": 1,
+      "values": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "G",
+      "count": 1,
+      "values": [
+        0
+      ]
+    },
+    {
+      "name": "H",
+      "count": 1,
+      "values": [
+        0
+      ]
+    }
+  ]
+}

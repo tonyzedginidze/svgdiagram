@@ -1,0 +1,17 @@
+{
+  "id": "chart-waffle-small-multiples-grid",
+  "title": "Waffle small multiples · 10×10 beveled unit-tile panels · 50% midline ticks · aligned captions",
+  "description": "Three or four side-by-side 100-cell waffle panels, each displaying an exact integer percentage (0–100) as beveled unit tiles filled bottom-to-top, left-to-right inside a recessed 10×10 tray with 50% midline reference ticks, a bold percentage header, an exact out-of-100 pill, and an aligned title and description below.",
+  "usageNote": "Suits comparing 3–4 independent integer percentage metrics out of 100 side by side: workflow self-service rates, survey agreement across questions, regional adoption shares, compliance pass rates, or capacity utilization. Each panel encodes an exact integer 0–100 (1 cell = 1%) with explicit unit key and reading-order note. Not for fractional percentages, values outside 0–100, or parts of a single shared whole.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-waffle-small-multiples-grid.jsx",
+  "publication": {
+    "runId": "20261129T195155649Z-6e335beb4ca3",
+    "reviewId": "20261129T200342720Z-9ae568144bf5",
+    "draftSha256": "76c880a6cb139d745530025fa36799ea83ed8d4a6dca2f11c502a1162bc5bbd2",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Illustrative example of our activities and relationship supporting key decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "center": "Shared direct-report roles",
+  "people": [
+    {
+      "id": "record-00000000000000001",
+      "role": "International customer research lead",
+      "icon": "tabler:code",
+      "name": "Christopher Alexander Nelson"
+    },
+    {
+      "id": "record-00000000000000002",
+      "role": "International customer research lead",
+      "icon": "tabler:briefcase",
+      "name": "Christopher Alexander Martin"
+    }
+  ],
+  "members": [
+    {
+      "name": "Christopher Alexander Wilson",
+      "role": "International customer research lead",
+      "icon": "tabler:user",
+      "parents": [
+        "record-00000000000000001"
+      ]
+    },
+    {
+      "name": "Christopher Alexander Parker",
+      "role": "International customer research lead",
+      "icon": "tabler:user",
+      "parents": [
+        "record-00000000000000001"
+      ]
+    },
+    {
+      "name": "Christopher Alexander Taylor",
+      "role": "International customer research lead",
+      "icon": "tabler:user",
+      "parents": [
+        "record-00000000000000001",
+        "record-00000000000000002"
+      ]
+    },
+    {
+      "name": "Christopher Alexander Jordan",
+      "role": "International customer research lead",
+      "icon": "tabler:user",
+      "parents": [
+        "record-00000000000000001",
+        "record-00000000000000002"
+      ]
+    },
+    {
+      "name": "Christopher Alexander Foster",
+      "role": "International customer research lead",
+      "icon": "tabler:user",
+      "parents": [
+        "record-00000000000000002"
+      ]
+    },
+    {
+      "name": "Christopher Alexander Cooper",
+      "role": "International customer research lead",
+      "icon": "tabler:user",
+      "parents": [
+        "record-00000000000000002"
+      ]
+    }
+  ]
+}

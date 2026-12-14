@@ -1,0 +1,19 @@
+{
+  "roles": [
+    {
+      "label": "A"
+    },
+    {
+      "label": "B"
+    }
+  ],
+  "candidates": [
+    {
+      "label": "X"
+    },
+    {
+      "label": "Y"
+    }
+  ],
+  "assessments": []
+}

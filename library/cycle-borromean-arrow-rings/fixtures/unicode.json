@@ -1,0 +1,25 @@
+{
+  "title": "Acquisition, rétention et engagement",
+  "subtext": "Boucles inspirées des équipes de Genève et de Montréal",
+  "hub": {
+    "title": "Croissance pérenne",
+    "icon": "tabler:target"
+  },
+  "drivers": [
+    {
+      "title": "Étudier à Zürich",
+      "description": "L’équipe de Zürich présente le résultat à l’étape suivante.",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Évaluer à Łódź",
+      "description": "L’équipe de Łódź présente le résultat à l’étape suivante.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Préparer à İzmir",
+      "description": "L’équipe de İzmir présente le résultat à l’étape suivante.",
+      "icon": "tabler:settings"
+    }
+  ]
+}

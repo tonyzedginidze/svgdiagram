@@ -1,0 +1,51 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "periods": [
+    "Mont",
+    "Dien",
+    "Mitt",
+    "Donn",
+    "Frei",
+    "Sams",
+    "Sonn"
+  ],
+  "slots": [
+    {
+      "label": "Vor",
+      "values": [
+        "done",
+        "done",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming"
+      ]
+    },
+    {
+      "label": "Nach",
+      "values": [
+        "done",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming"
+      ]
+    },
+    {
+      "label": "Test",
+      "values": [
+        "done",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming"
+      ]
+    }
+  ]
+}

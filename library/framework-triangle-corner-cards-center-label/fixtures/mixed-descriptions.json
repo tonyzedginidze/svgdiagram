@@ -1,0 +1,19 @@
+{
+  "center": "Product fit",
+  "poles": [
+    {
+      "title": "Desirability",
+      "description": "A real customer need.",
+      "icon": "tabler:heart"
+    },
+    {
+      "title": "Feasibility",
+      "icon": "tabler:tool"
+    },
+    {
+      "title": "Viability",
+      "description": "A sustainable business model.",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

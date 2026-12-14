@@ -1,0 +1,23 @@
+{
+  "title": "Sortie de stock à Zürich",
+  "subtext": "Exemple fictif · deux réceptions le même jour, ordre de saisie conservé",
+  "unit": "pièces",
+  "issuedCount": 98,
+  "lots": [
+    {
+      "label": "Réception Łódź",
+      "date": "2026-03-17",
+      "receiptQuantity": 62
+    },
+    {
+      "label": "Atelier İzmir",
+      "date": "2026-03-17",
+      "receiptQuantity": 49
+    },
+    {
+      "label": "Lot d’étalonnage",
+      "date": "2026-03-19",
+      "receiptQuantity": 118
+    }
+  ]
+}

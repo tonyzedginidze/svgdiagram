@@ -1,0 +1,17 @@
+{
+  "unit": "$",
+  "classes": [
+    {
+      "label": "F",
+      "price": 0
+    }
+  ],
+  "rows": [
+    {
+      "label": "A",
+      "group": "F",
+      "sideSeats": 0,
+      "centerSeats": 1
+    }
+  ]
+}

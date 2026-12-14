@@ -1,0 +1,24 @@
+{
+  "bars": [
+    {
+      "label": "A",
+      "value": 14,
+      "icon": "tabler:search"
+    },
+    {
+      "label": "B",
+      "value": 28,
+      "icon": "tabler:clock"
+    },
+    {
+      "label": "C",
+      "value": 44,
+      "icon": "tabler:database"
+    },
+    {
+      "label": "D",
+      "value": 58,
+      "icon": "tabler:target"
+    }
+  ]
+}

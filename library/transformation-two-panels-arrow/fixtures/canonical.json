@@ -1,0 +1,22 @@
+{
+  "title": "Proposed invoice approval workflow",
+  "subtext": "Illustrative proposal; a shared queue changes routing but still needs human approval",
+  "before": {
+    "title": "Current process",
+    "icon": "tabler:mail",
+    "points": [
+      "Invoices arrive in separate inboxes",
+      "Staff copy invoice details into the ledger",
+      "Approvals are requested by email"
+    ]
+  },
+  "after": {
+    "title": "Proposed process",
+    "icon": "tabler:list-check",
+    "points": [
+      "Invoices enter a shared review queue",
+      "Matched details are sent to the ledger",
+      "An approver still reviews exceptions"
+    ]
+  }
+}

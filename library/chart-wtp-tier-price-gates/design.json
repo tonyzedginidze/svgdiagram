@@ -1,0 +1,17 @@
+{
+  "id": "chart-wtp-tier-price-gates",
+  "title": "Pricing chart · projected willingness-to-pay histogram · tier price gates standing at exact boundaries · captured bins tinted per tier · derived count × price revenue ledger",
+  "description": "Five to ten contiguous equal-width price intervals form a row of touching projected columns, each as tall as its supplied count on one shared scale. Two to four tiers stand as translucent glass gates framed by posts and a lintel at their exact prices on the price axis, each topped by a sign with its name and price. Columns from one gate up to the next are tinted in that tier's shade of one accent; columns below the lowest price stay neutral. Square brackets under the axis span each tier's captured interval with the derived customer count and count × price revenue, and the uncaptured span with its count and caption.",
+  "usageNote": "Use for good-better-best pricing against a surveyed or modeled willingness-to-pay distribution: SaaS plan tiers, membership levels, ticket classes, service packages or product editions. Every tier price must sit exactly on a bin boundary, and each customer is assumed to buy the highest tier at or below their willingness to pay. Not for unequal bins, prices between boundaries, demand curves, price-over-time charts or plan feature comparisons.",
+  "categories": [
+    "chart",
+    "pricing"
+  ],
+  "sourceFile": "chart-wtp-tier-price-gates.jsx",
+  "publication": {
+    "runId": "20261212T100602699Z-a4cf79eca078",
+    "reviewId": "20261212T100846636Z-267dc5dd77ae",
+    "draftSha256": "98b59f40679fb17be5749b9c7863b357273a0a32c23a4f69c4b56695baaf992f",
+    "fontId": "inter"
+  }
+}

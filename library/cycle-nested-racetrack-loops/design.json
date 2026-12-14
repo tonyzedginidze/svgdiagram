@@ -1,0 +1,16 @@
+{
+  "id": "cycle-nested-racetrack-loops",
+  "title": "Cycle · nested concentric racetrack loops · plate bands with lit walls · arrowheads stopping on one opening line · numbered start tabs · side notes · core label",
+  "description": "Two to five racetrack bands of one constant width share one spine, each the exact offset of the one inside it with concentric semicircle turns. Every loop starts at a numbered tab on the far left, runs right along its own bottom lane, turns round the right end, runs back along the top and down its left turn, ending in an arrowhead square to the band; all heads stop on one opening line just above the tabs, which run out through the opening. The bands are thin plates with lit walls, ramped in one hue from the deep inner loop to the pale outer one. Each loop's one-line note sits beside its tab and the shared core is named inside the innermost loop.",
+  "usageNote": "Use for two to five feedback loops of widening scope around one shared purpose: operating cadences from daily stand-ups to quarterly planning, learning loops from code review to strategy, customer feedback rings, escalation and control loops. Loop lengths and spacing are schematic and show nesting only, never duration or frequency. Not for one-way processes, independent categories, dated timelines or quantities.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-nested-racetrack-loops.jsx",
+  "publication": {
+    "runId": "20261205T171109122Z-7aea15e0ba89",
+    "reviewId": "20261205T173141972Z-924de0312a31",
+    "draftSha256": "7ba69b9438bf65120c741f5b6bce38cf7017420c83fa07b25e1a0ccb2ad9900e",
+    "fontId": "inter"
+  }
+}

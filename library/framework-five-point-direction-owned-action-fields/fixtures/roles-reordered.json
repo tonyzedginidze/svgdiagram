@@ -1,0 +1,31 @@
+{
+  "title": "Make the next release easier to deliver",
+  "center": "Next release",
+  "groups": [
+    {
+      "id": "stop",
+      "name": "Stop",
+      "description": "Add urgent scope without naming what moves out."
+    },
+    {
+      "id": "keep",
+      "name": "Keep",
+      "description": "Protect the shared hour for resolving blockers."
+    },
+    {
+      "id": "start",
+      "name": "Start",
+      "description": "Name a backup owner for every critical handoff."
+    },
+    {
+      "id": "more",
+      "name": "More of",
+      "description": "Review a working slice with customers each week."
+    },
+    {
+      "id": "less",
+      "name": "Less of",
+      "description": "Reduce status meetings with no decision to make."
+    }
+  ]
+}

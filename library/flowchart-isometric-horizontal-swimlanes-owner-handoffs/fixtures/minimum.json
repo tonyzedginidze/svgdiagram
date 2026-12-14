@@ -1,0 +1,22 @@
+{
+  "lanes": [
+    {
+      "id": "A",
+      "name": "B"
+    },
+    {
+      "id": "C",
+      "name": "D"
+    }
+  ],
+  "steps": [
+    {
+      "lane": "A",
+      "title": "G"
+    },
+    {
+      "lane": "C",
+      "title": "H"
+    }
+  ]
+}

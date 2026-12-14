@@ -1,0 +1,31 @@
+{
+  "title": "Five-tier incident response safeguards",
+  "subtext": "Escalation tiers from executive alert down to automated guardrails",
+  "layers": [
+    {
+      "title": "Executive escalation",
+      "description": "Notify leadership and activate customer updates during critical outages",
+      "icon": "tabler:bell-ringing"
+    },
+    {
+      "title": "Traffic isolation",
+      "description": "Drain unhealthy regions and shift live requests to backup capacity",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "Incident triage",
+      "description": "Assign on-call commander, open war room, and pause active deployments",
+      "icon": "tabler:alert-triangle"
+    },
+    {
+      "title": "Automated rollback",
+      "description": "Revert recent release builds and feature flags when error budgets spike",
+      "icon": "tabler:refresh"
+    },
+    {
+      "title": "Synthetic probes",
+      "description": "Run continuous health checks on checkout, auth, and core API endpoints",
+      "icon": "tabler:activity"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cycle-ferris-wheel-rotation-schedule",
+  "title": "Cycle · Ferris wheel of solid gondolas in rotation order · current turn at the boarding deck · shift length on the turning arrow · availability by gondola color",
+  "description": "Six to twelve solid gondolas hang evenly from the rim of a Ferris wheel with real depth: a steel rim and inner ring on spokes, a hub on an A-frame, and a boarding deck on a base. Each gondola carries one member's name. The supplied current member's gondola stands at the deck, the following members come up to it clockwise, a turning arrow inside the wheel spans one gondola step labelled with the supplied shift length, and away members' gondolas are neutral against the accent of available ones.",
+  "usageNote": "Use for a repeating rotation of six to twelve people or teams taking turns: on-call duty, support shifts, meeting facilitation, code review duty, chore or host rotations. Equal spacing shows turn order only; one gondola step is one supplied shift. Not for uneven schedules, dated calendars, quantities or non-repeating sequences.",
+  "categories": [
+    "cycle",
+    "timeline"
+  ],
+  "sourceFile": "cycle-ferris-wheel-rotation-schedule.jsx",
+  "publication": {
+    "runId": "20261210T203915611Z-0dcf6515e1dc",
+    "reviewId": "20261210T204351238Z-8bc485137d47",
+    "draftSha256": "5bd0c254e947a520e5fda20c2fc1270799452bb5fd4e98b69f9e89d3aa49870c",
+    "fontId": "inter"
+  }
+}

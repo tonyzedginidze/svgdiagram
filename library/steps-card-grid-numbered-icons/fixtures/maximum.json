@@ -1,0 +1,51 @@
+{
+  "title": "How our studio delivers a website redesign, from the first call to ongoing care.",
+  "subtext": "Nine steps that every client project follows, with a named owner on our side and a clear sign-off at the end of each one",
+  "steps": [
+    {
+      "title": "Discovery call with the stakeholders",
+      "description": "We learn the goals, the audience, and the constraints, and agree on who signs off on each part of the project.",
+      "icon": "tabler:messages"
+    },
+    {
+      "title": "Audit of the existing site and usage",
+      "description": "We review analytics, search rankings, and accessibility to find what works today and what holds the site back.",
+      "icon": "tabler:report-search"
+    },
+    {
+      "title": "Content plans and the site structure",
+      "description": "We map every page to a user need, merge duplicates, and draft a sitemap with navigation that readers can scan.",
+      "icon": "tabler:sitemap"
+    },
+    {
+      "title": "Wireframes for the main page layouts",
+      "description": "Low-detail layouts of the home, product, and contact pages let everyone agree on structure before any visuals.",
+      "icon": "tabler:layout"
+    },
+    {
+      "title": "Visual design plus the design system",
+      "description": "We design the core screens and a component library, with type, color, and spacing rules for the whole website.",
+      "icon": "tabler:palette"
+    },
+    {
+      "title": "Build on the content management tool",
+      "description": "Developers build reusable components in the CMS, so the client's team can add and edit pages without our help.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Testing on real devices and browsers",
+      "description": "We test every template on phones, tablets, and desktops, then fix the layout, speed, and accessibility issues.",
+      "icon": "tabler:devices"
+    },
+    {
+      "title": "Launch with redirects and monitoring",
+      "description": "We move the domain, map old URLs to new ones so search rankings hold, and watch the errors closely for a week.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Care plans with monthly improvements",
+      "description": "After launch we keep the site up to date, report on its results each month, and suggest the next improvements.",
+      "icon": "tabler:heart-handshake"
+    }
+  ]
+}

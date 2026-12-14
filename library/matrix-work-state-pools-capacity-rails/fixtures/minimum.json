@@ -1,0 +1,37 @@
+{
+  "capacityLabel": "A",
+  "groups": [
+    {
+      "id": "A",
+      "name": "D",
+      "capacity": 1
+    },
+    {
+      "id": "B",
+      "name": "E",
+      "capacity": 1
+    },
+    {
+      "id": "C",
+      "name": "F",
+      "capacity": 1
+    }
+  ],
+  "cards": [
+    {
+      "group": "A",
+      "title": "G",
+      "description": "A"
+    },
+    {
+      "group": "A",
+      "title": "H",
+      "description": "A"
+    },
+    {
+      "group": "A",
+      "title": "I",
+      "description": "A"
+    }
+  ]
+}

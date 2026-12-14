@@ -1,0 +1,29 @@
+{
+  "title": "Illustrative service desk measurements",
+  "subtext": "Example observations; position shows duration and weekly volume",
+  "xAxis": {
+    "label": "Average service duration",
+    "unit": "minutes"
+  },
+  "yAxis": {
+    "label": "Weekly enquiry volume",
+    "unit": "enquiries"
+  },
+  "nodes": [
+    {
+      "label": "Desk A",
+      "x": 7,
+      "y": 680
+    },
+    {
+      "label": "Desk B",
+      "x": 7,
+      "y": 680
+    },
+    {
+      "label": "Desk C",
+      "x": 14,
+      "y": 320
+    }
+  ]
+}

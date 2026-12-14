@@ -1,0 +1,26 @@
+{
+  "title": "Four sampling stops connect polar and Pacific field sites",
+  "subtext": "Illustrative itinerary with great-circle links between supplied coordinates on both sides of the date line",
+  "nodes": [
+    {
+      "label": "Northern ocean station A",
+      "latitude": 90,
+      "longitude": 180
+    },
+    {
+      "label": "Pacific reef observatory",
+      "latitude": 15.8,
+      "longitude": 175.3
+    },
+    {
+      "label": "Deep ocean receiver east",
+      "latitude": -24.7,
+      "longitude": -176.1
+    },
+    {
+      "label": "Southern ocean station A",
+      "latitude": -58.75,
+      "longitude": 152.3
+    }
+  ]
+}

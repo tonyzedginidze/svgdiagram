@@ -1,0 +1,49 @@
+{
+  "categories": [
+    "A",
+    "B"
+  ],
+  "unit": "n",
+  "series": [
+    {
+      "name": "1",
+      "kind": "lowest",
+      "values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "2",
+      "kind": "lower",
+      "values": [
+        1,
+        0
+      ]
+    },
+    {
+      "name": "3",
+      "kind": "neutral",
+      "values": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "4",
+      "kind": "higher",
+      "values": [
+        1,
+        0
+      ]
+    },
+    {
+      "name": "5",
+      "kind": "highest",
+      "values": [
+        0,
+        1
+      ]
+    }
+  ]
+}

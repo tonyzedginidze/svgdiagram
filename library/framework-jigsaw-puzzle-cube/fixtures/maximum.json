@@ -1,0 +1,77 @@
+{
+  "title": "How our support operating model fits together for the national team this quarter",
+  "subtext": "The support team coordinates its processes, people and tools using shared operating standards at the end of the quarter.",
+  "groups": [
+    {
+      "name": "Regional process program"
+    },
+    {
+      "name": "Regional people function"
+    },
+    {
+      "name": "Regional technology team"
+    }
+  ],
+  "components": [
+    {
+      "group": "Regional process program",
+      "title": "Regional intake and triage",
+      "description": "Each request is tagged by urgency and product within ten minutes"
+    },
+    {
+      "group": "Regional process program",
+      "title": "Quarterly escalation paths",
+      "description": "Team leads review quarterly escalation paths before the handoff."
+    },
+    {
+      "group": "Regional process program",
+      "title": "Cross-team quality reviews",
+      "description": "Team leads review cross-team quality reviews before the handoff."
+    },
+    {
+      "group": "Regional process program",
+      "title": "Quarterly knowledge upkeep",
+      "description": "Articles updated whenever a fix or policy changes before launch."
+    },
+    {
+      "group": "Regional people function",
+      "title": "Daily tiered support roles",
+      "description": "Team leads review daily tiered support roles before the handoff."
+    },
+    {
+      "group": "Regional people function",
+      "title": "Central onboarding program",
+      "description": "Four weeks of shadowing before agents take live queues at launch"
+    },
+    {
+      "group": "Regional people function",
+      "title": "Core coaching and feedback",
+      "description": "Team leads review calls and set goals every two weeks at launch."
+    },
+    {
+      "group": "Regional people function",
+      "title": "Regional capacity planning",
+      "description": "Shifts sized from forecast volume by hour and channel at launch."
+    },
+    {
+      "group": "Regional technology team",
+      "title": "Central ticketing platform",
+      "description": "One queue for email, chat and phone with full history at launch."
+    },
+    {
+      "group": "Regional technology team",
+      "title": "Annual self-service portal",
+      "description": "Searchable help center that deflects routine questions at launch"
+    },
+    {
+      "group": "Regional technology team",
+      "title": "Central routing automation",
+      "description": "Rules send each ticket to the right skill group during the pilot"
+    },
+    {
+      "group": "Regional technology team",
+      "title": "Regional support analytics",
+      "description": "Team leads review regional support analytics before the handoff."
+    }
+  ]
+}

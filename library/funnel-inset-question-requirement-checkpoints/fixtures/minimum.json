@@ -1,0 +1,35 @@
+{
+  "title": "Screen ideas",
+  "subtext": "Proposed gates",
+  "stages": [
+    {
+      "id": "a",
+      "title": "Idea",
+      "description": "Capture it"
+    },
+    {
+      "id": "b",
+      "title": "Test",
+      "description": "Try it once"
+    },
+    {
+      "id": "c",
+      "title": "Build",
+      "description": "Make it"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b",
+      "label": "Worth testing?",
+      "description": "A clear user need"
+    },
+    {
+      "from": "b",
+      "to": "c",
+      "label": "Worth building?",
+      "description": "One passing test"
+    }
+  ]
+}

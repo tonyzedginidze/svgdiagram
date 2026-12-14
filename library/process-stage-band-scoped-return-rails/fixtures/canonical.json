@@ -1,0 +1,38 @@
+{
+  "title": "Show exactly where review can send work back",
+  "subtext": "Illustrative editorial flow \u00b7 return reasons are proposed working rules",
+  "stages": [
+    {
+      "id": "brief",
+      "title": "Agree the brief",
+      "description": "Name the reader and useful outcome."
+    },
+    {
+      "id": "draft",
+      "title": "Develop the draft",
+      "description": "Build the argument and examples."
+    },
+    {
+      "id": "review",
+      "title": "Review the evidence",
+      "description": "Check claims and supporting material."
+    },
+    {
+      "id": "approve",
+      "title": "Approve the edition",
+      "description": "Confirm the ready-to-release version."
+    }
+  ],
+  "edges": [
+    {
+      "from": "review",
+      "to": "draft",
+      "label": "Supporting evidence needs revision"
+    },
+    {
+      "from": "approve",
+      "to": "brief",
+      "label": "The intended reader outcome has changed"
+    }
+  ]
+}

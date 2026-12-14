@@ -1,0 +1,39 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "valueLabel": "İzmir Preference rank · 1 is highest",
+  "periods": [
+    "Janvier 2027",
+    "Février 2027",
+    "Mars 2027"
+  ],
+  "series": [
+    {
+      "id": "İzmir northline",
+      "name": "Málaga Northline",
+      "values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "Genève fieldworks",
+      "name": "Örebro Fieldworks",
+      "values": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "Zürich harbor",
+      "name": "Łódź Harbor Supply",
+      "values": [
+        3,
+        3,
+        2
+      ]
+    }
+  ]
+}

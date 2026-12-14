@@ -1,0 +1,34 @@
+{
+  "stages": [
+    {
+      "title": "Écouter",
+      "description": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "title": "Étudier",
+      "description": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "title": "Préparer",
+      "description": "Échanges à Zürich, Łódź et İzmir"
+    }
+  ],
+  "outputs": [
+    {
+      "title": "Évaluation",
+      "description": "Réviser les échanges à São Paulo"
+    },
+    {
+      "title": "Diffusion",
+      "description": "Réviser les échanges à São Paulo"
+    },
+    {
+      "title": "Développement",
+      "description": "Réviser les échanges à São Paulo"
+    },
+    {
+      "title": "Révision",
+      "description": "Réviser les échanges à São Paulo"
+    }
+  ]
+}

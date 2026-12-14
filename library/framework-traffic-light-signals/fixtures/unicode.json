@@ -1,0 +1,18 @@
+{
+  "title": "Déploiement contrôlé du service à Montréal et à Łódź",
+  "subtext": "L’équipe vérifie l’accès, le délai de reprise et l’assistance à Zürich, à İzmir et à Montréal.",
+  "levels": [
+    {
+      "title": "Arrêt à Zürich",
+      "description": "Bloquer le déploiement si l’accès à Zürich échoue."
+    },
+    {
+      "title": "Révision à Łódź",
+      "description": "Réviser la durée de conservation des données à Łódź."
+    },
+    {
+      "title": "Accord à İzmir",
+      "description": "Ouvrir l’accès quand la vérification à İzmir réussit."
+    }
+  ]
+}

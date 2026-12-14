@@ -1,0 +1,16 @@
+{
+  "id": "cycle-interlinked-rounded-squares",
+  "title": "Cycle · interlinked rounded-square chain ring · central core hub and flanking stage callouts",
+  "description": "Six to eight thick rounded-square frames rotate tangentially around a central core hub, interlocking like chain links where each frame passes over its clockwise neighbor on the inner crossing and under it on the outer crossing with clipped cast-shadow creases. Each open square window carries an upright icon badge and bold two-digit stage numeral, flanked left and right by aligned color-matched callout columns.",
+  "usageNote": "Use for a six- to eight-stage continuous cycle anchored around one shared core: a customer lifecycle, a continuous product engineering loop, an annual planning cadence, a quality assurance cycle or an operational readiness rhythm. Equal chain links show cyclic sequence and interdependence only, never duration, weight or volume. Not for fewer than six or more than eight stages, one-way linear timelines, branching flows or quantitative comparisons.",
+  "categories": [
+    "cycle"
+  ],
+  "sourceFile": "cycle-interlinked-rounded-squares.jsx",
+  "publication": {
+    "runId": "20261128T211359879Z-96502c37a647",
+    "reviewId": "20261128T212210987Z-f7eade45c931",
+    "draftSha256": "15ec3023a37ae289978c8dc6a1c7124202d8c9defa9b769a987ba93695b9b8e9",
+    "fontId": "inter"
+  }
+}

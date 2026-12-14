@@ -1,0 +1,17 @@
+{
+  "id": "operating-model-customer-lifecycle",
+  "title": "Operating model · customer lifecycle over shared capabilities",
+  "description": "Customer-facing workstreams sit on shared operating capabilities. Each workstream names an accountable owner and the outcome the customer receives.",
+  "usageNote": "Supply three or four lifecycle stages in customer order and two to four shared capabilities. The base supports every stage. Each capability includes its remit.",
+  "categories": [
+    "framework",
+    "architecture"
+  ],
+  "sourceFile": "operating-model-customer-lifecycle.jsx",
+  "publication": {
+    "runId": "20261127T223015797Z-b90294f9d18c",
+    "reviewId": "20261127T225338764Z-aac1552389bf",
+    "draftSha256": "25f0996229ee87430606fbc9007ac648d7d71bee8fc09e3f689702bc2487007f",
+    "fontId": "inter"
+  }
+}

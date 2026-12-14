@@ -1,0 +1,44 @@
+{
+  "title": "Elëctrïc cárs sóld ácróss wëstërn Eürópë",
+  "subtext": "Illüstrátïvë yëárly sálës, ïn thóüsánds",
+  "valueLabel": "Elëctrïc cárs sóld",
+  "unit": "thóüsánds",
+  "nodes": [
+    {
+      "id": "DEU",
+      "value": 524
+    },
+    {
+      "id": "GBR",
+      "value": 315
+    },
+    {
+      "id": "FRA",
+      "value": 298
+    },
+    {
+      "id": "NLD",
+      "value": 114
+    },
+    {
+      "id": "BEL",
+      "value": 93
+    },
+    {
+      "id": "ITA",
+      "value": 66
+    },
+    {
+      "id": "ESP",
+      "value": 57
+    },
+    {
+      "id": "CHE",
+      "value": 53
+    },
+    {
+      "id": "AUT",
+      "value": 48
+    }
+  ]
+}

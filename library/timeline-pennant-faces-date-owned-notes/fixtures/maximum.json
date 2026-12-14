@@ -1,0 +1,36 @@
+{
+  "title": "Review customer service across all teams during rollout, using the supplied plan",
+  "subtext": "Illustrative planning example: preserve each supplied role, relationship and amount without implying a completed outcome",
+  "entries": [
+    {
+      "date": "September 1 2026",
+      "label": "Customer service renewal",
+      "description": "Review regional operations in every region"
+    },
+    {
+      "date": "September 2 2026",
+      "label": "Customer support renewal",
+      "description": "Review team capacity with shared standards"
+    },
+    {
+      "date": "September 3 2026",
+      "label": "Customer account renewal",
+      "description": "Improve customer service with clear owners"
+    },
+    {
+      "date": "September 4 2026",
+      "label": "Customer delivery review",
+      "description": "Improve customer service for new customers"
+    },
+    {
+      "date": "September 5 2026",
+      "label": "Customer process renewal",
+      "description": "Improve product delivery with clear owners"
+    },
+    {
+      "date": "September 6 2026",
+      "label": "Customer channel renewal",
+      "description": "Improve product delivery for new customers"
+    }
+  ]
+}

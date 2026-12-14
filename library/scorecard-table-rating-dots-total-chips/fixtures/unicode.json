@@ -1,0 +1,44 @@
+{
+  "title": "Standortbewertung für Zürich, Łódź und İzmir",
+  "subtext": "Bewertung durch das Team · équipe Opérations",
+  "scoreMax": 5,
+  "criteria": [
+    "Kosten",
+    "Fachkräfte",
+    "Anbindung",
+    "Qualité de vie"
+  ],
+  "candidates": [
+    {
+      "name": "Zürich",
+      "description": "Schweiz · Büro in Oerlikon",
+      "scores": [
+        1,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "name": "Łódź",
+      "description": "Polska · biuro w centrum",
+      "scores": [
+        5,
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "İzmir",
+      "description": "Türkiye · Alsancak ofisi",
+      "scores": [
+        5,
+        3,
+        3,
+        4
+      ]
+    }
+  ],
+  "candidateLabel": "Standort"
+}

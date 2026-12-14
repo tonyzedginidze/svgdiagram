@@ -1,0 +1,36 @@
+{
+  "title": "How a support ticket moves from the first message to a confirmed, closed request",
+  "subtext": "Six steps that every support agent follows for all incoming requests, from the first reply to the survey after it closes",
+  "steps": [
+    {
+      "title": "Customer opens a ticket by email",
+      "description": "Incoming email creates a new support ticket linking the account, order, and reported issue",
+      "icon": "tabler:mail"
+    },
+    {
+      "title": "Automatic triage and the routing",
+      "description": "Routing rules tag the product and language, then assign the ticket to a local support team",
+      "icon": "tabler:filter"
+    },
+    {
+      "title": "First reply from a support agent",
+      "description": "The agent confirms the issue, requests missing details, and explains when to expect a note",
+      "icon": "tabler:message-circle"
+    },
+    {
+      "title": "Investigation with the engineers",
+      "description": "An engineer reproduces the fault, records a cause, and links the support ticket to the fix",
+      "icon": "tabler:bug"
+    },
+    {
+      "title": "Resolution shared with customers",
+      "description": "The agent gives the fix or workaround and confirms that it resolves the customer's problem",
+      "icon": "tabler:circle-check"
+    },
+    {
+      "title": "Satisfaction survey at the close",
+      "description": "A simple survey follows closure; negative feedback returns the ticket to the support queue",
+      "icon": "tabler:star"
+    }
+  ]
+}

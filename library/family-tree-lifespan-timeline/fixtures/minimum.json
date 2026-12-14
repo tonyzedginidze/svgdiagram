@@ -1,0 +1,32 @@
+{
+  "people": [
+    {
+      "id": "a",
+      "name": "A",
+      "start": 1900,
+      "end": 1950
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "start": 1901,
+      "end": 1951
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "start": 1930
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a",
+        "b"
+      ],
+      "children": [
+        "c"
+      ]
+    }
+  ]
+}

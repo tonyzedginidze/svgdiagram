@@ -1,0 +1,19 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "icon": "tabler:circle",
+      "action": "D"
+    },
+    {
+      "title": "B",
+      "icon": "tabler:circle",
+      "action": "E"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:circle",
+      "action": "F"
+    }
+  ]
+}

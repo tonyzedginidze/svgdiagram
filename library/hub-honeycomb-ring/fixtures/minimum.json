@@ -1,0 +1,38 @@
+{
+  "hub": {
+    "label": "Z",
+    "icon": "tabler:database"
+  },
+  "satellites": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:fingerprint"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:bolt"
+    },
+    {
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "E",
+      "description": "E",
+      "icon": "tabler:send"
+    },
+    {
+      "title": "F",
+      "description": "F",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

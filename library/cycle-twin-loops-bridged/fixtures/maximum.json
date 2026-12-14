@@ -1,0 +1,60 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Discovery and delivery run as two loops that feed each other",
+  "loops": [
+    {
+      "name": "Leistungsfähigkeit",
+      "icon": "tabler:bulb"
+    },
+    {
+      "name": "Produktentwicklung",
+      "icon": "tabler:rocket"
+    }
+  ],
+  "stages": [
+    {
+      "loop": "Leistungsfähigkeit",
+      "label": "Review results by region"
+    },
+    {
+      "loop": "Leistungsfähigkeit",
+      "label": "Review partner readiness"
+    },
+    {
+      "loop": "Leistungsfähigkeit",
+      "label": "Review decision criteria"
+    },
+    {
+      "loop": "Leistungsfähigkeit",
+      "label": "Track outcomes by region"
+    },
+    {
+      "loop": "Produktentwicklung",
+      "label": "Track the plan by region"
+    },
+    {
+      "loop": "Produktentwicklung",
+      "label": "Track milestone evidence"
+    },
+    {
+      "loop": "Produktentwicklung",
+      "label": "Track service experience"
+    },
+    {
+      "loop": "Produktentwicklung",
+      "label": "Record results by region"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Leistungsfähigkeit",
+      "to": "Produktentwicklung",
+      "label": "Review results with the team"
+    },
+    {
+      "from": "Produktentwicklung",
+      "to": "Leistungsfähigkeit",
+      "label": "Review results before launch"
+    }
+  ]
+}

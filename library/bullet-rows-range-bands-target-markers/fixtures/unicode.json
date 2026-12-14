@@ -1,0 +1,26 @@
+{
+  "title": "Objectifs illustratifs",
+  "axis": {
+    "label": "Demandes traitées",
+    "unit": "par semaine"
+  },
+  "bands": [
+    {
+      "label": "Capacité prévue",
+      "end": 100
+    }
+  ],
+  "bars": [
+    {
+      "label": "Zürich",
+      "value": 82,
+      "target": 90
+    },
+    {
+      "label": "Łódź",
+      "value": 96,
+      "target": 90
+    }
+  ],
+  "subtext": "Données fictives; conserver les libellés, valeurs et règles fournis"
+}

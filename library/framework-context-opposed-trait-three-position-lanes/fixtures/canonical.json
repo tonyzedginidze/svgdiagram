@@ -1,0 +1,47 @@
+{
+  "title": "Give the service brand a clear personality",
+  "subtext": "Illustrative brand direction; supplied qualitative choices",
+  "subjectLabel": "Brand context",
+  "subject": {
+    "title": "Northline service",
+    "description": "A practical partner for small business teams"
+  },
+  "rows": [
+    {
+      "label": "Tone",
+      "left": {
+        "title": "Conversational",
+        "description": "Speak plainly"
+      },
+      "right": {
+        "title": "Formal",
+        "description": "Keep language measured"
+      },
+      "kind": "left"
+    },
+    {
+      "label": "Guidance",
+      "left": {
+        "title": "Self-directed",
+        "description": "Let clients explore"
+      },
+      "right": {
+        "title": "Guided",
+        "description": "Offer clear next steps"
+      },
+      "kind": "right"
+    },
+    {
+      "label": "Pace",
+      "left": {
+        "title": "Steady",
+        "description": "Move with care"
+      },
+      "right": {
+        "title": "Energetic",
+        "description": "Bring purposeful energy"
+      },
+      "kind": "balanced"
+    }
+  ]
+}

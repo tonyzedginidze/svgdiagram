@@ -1,0 +1,20 @@
+{
+  "title": "Émission d’actions de l’atelier à Łódź",
+  "subtext": "Exemple fictif · les anciens actionnaires conservent leurs titres",
+  "holders": [
+    {
+      "name": "Équipe fondatrice",
+      "shares": 1000
+    },
+    {
+      "name": "Caisse de Łódź",
+      "shares": 250
+    },
+    {
+      "name": "Atelier à İzmir",
+      "shares": 87
+    }
+  ],
+  "newHolder": "Investisseur Zürich",
+  "issuedShares": 630
+}

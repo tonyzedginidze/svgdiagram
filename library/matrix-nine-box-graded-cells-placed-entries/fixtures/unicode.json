@@ -1,0 +1,126 @@
+{
+  "title": "Segmentation des comptes clés",
+  "subtext": "Exemple fictif, données inventées",
+  "xAxis": {
+    "label": "Rentabilité du compte",
+    "levelNames": [
+      "Réduite",
+      "Modérée",
+      "Élevée"
+    ]
+  },
+  "yAxis": {
+    "label": "Potentiel de croissance",
+    "levelNames": [
+      "Limité",
+      "Modéré",
+      "Élevé"
+    ]
+  },
+  "levelLabel": "Stratégie de compte",
+  "levelNames": [
+    "Réduire l'effort",
+    "Préserver",
+    "Développer"
+  ],
+  "cells": [
+    {
+      "column": "Réduite",
+      "row": "Limité",
+      "name": "À désengager",
+      "level": "Réduire l'effort"
+    },
+    {
+      "column": "Modérée",
+      "row": "Limité",
+      "name": "À rentabiliser",
+      "level": "Réduire l'effort"
+    },
+    {
+      "column": "Élevée",
+      "row": "Limité",
+      "name": "Vache à lait",
+      "level": "Préserver"
+    },
+    {
+      "column": "Réduite",
+      "row": "Modéré",
+      "name": "À requalifier",
+      "level": "Réduire l'effort"
+    },
+    {
+      "column": "Modérée",
+      "row": "Modéré",
+      "name": "Cœur de portefeuille",
+      "level": "Préserver"
+    },
+    {
+      "column": "Élevée",
+      "row": "Modéré",
+      "name": "Pilier sûr",
+      "level": "Développer"
+    },
+    {
+      "column": "Réduite",
+      "row": "Élevé",
+      "name": "Pari à étudier",
+      "level": "Préserver"
+    },
+    {
+      "column": "Modérée",
+      "row": "Élevé",
+      "name": "Relais de croissance",
+      "level": "Développer"
+    },
+    {
+      "column": "Élevée",
+      "row": "Élevé",
+      "name": "Compte stratégique",
+      "level": "Développer"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Brauerei Zürich AG",
+      "description": "Bière artisanale, Suisse",
+      "icon": "tabler:beer",
+      "column": "Élevée",
+      "row": "Élevé"
+    },
+    {
+      "name": "Łódź Tekstylia",
+      "description": "Textile technique, Pologne",
+      "icon": "tabler:shirt",
+      "column": "Modérée",
+      "row": "Élevé"
+    },
+    {
+      "name": "İzmir Gıda Ticaret",
+      "description": "Agroalimentaire, Türkiye",
+      "icon": "tabler:salad",
+      "column": "Élevée",
+      "row": "Modéré"
+    },
+    {
+      "name": "Ålesund Fiskeri",
+      "description": "Pêche et marée, Norvège",
+      "icon": "tabler:fish",
+      "column": "Modérée",
+      "row": "Modéré"
+    },
+    {
+      "name": "Česká Strojírna",
+      "description": "Machines-outils, Tchéquie",
+      "icon": "tabler:settings",
+      "column": "Réduite",
+      "row": "Élevé"
+    },
+    {
+      "name": "Søndergaard Møbler",
+      "description": "Mobilier de bureau, Danemark",
+      "icon": "tabler:armchair",
+      "column": "Réduite",
+      "row": "Limité"
+    }
+  ]
+}

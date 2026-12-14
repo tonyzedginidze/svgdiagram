@@ -1,0 +1,14 @@
+{
+  "title": "The delivery loop never stops",
+  "subtext": "Eight stages every change passes through, from idea to feedback",
+  "stages": [
+    { "title": "Plan", "description": "Turn customer feedback and goals into a ranked backlog for the next sprint", "icon": "tabler:map" },
+    { "title": "Code", "description": "Build small changes on short-lived branches with peer review", "icon": "tabler:code" },
+    { "title": "Build", "description": "Compile, package and scan every commit in the pipeline", "icon": "tabler:package" },
+    { "title": "Test", "description": "Run unit, integration and end-to-end suites before merging", "icon": "tabler:checklist" },
+    { "title": "Release", "description": "Version the build, write release notes and approve the change", "icon": "tabler:tag" },
+    { "title": "Deploy", "description": "Roll out behind feature flags with automatic rollback", "icon": "tabler:rocket" },
+    { "title": "Operate", "description": "Scale capacity, patch hosts and handle incidents on call", "icon": "tabler:server" },
+    { "title": "Monitor", "description": "Watch errors, latency and usage, and feed what you learn into planning", "icon": "tabler:chart-line" }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "prefix": "€",
+  "suffix": "m",
+  "categories": [
+    "Janvier 2027",
+    "Février 2027",
+    "Mars 2027",
+    "Avril 2027"
+  ],
+  "series": [
+    {
+      "name": "Zürich Subscriptions",
+      "values": [
+        40,
+        48,
+        56,
+        64
+      ]
+    },
+    {
+      "name": "Łódź Services",
+      "values": [
+        20,
+        24,
+        28,
+        34
+      ]
+    },
+    {
+      "name": "İzmir Usage",
+      "values": [
+        12,
+        18,
+        24,
+        30
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Continuous delivery and learning loop",
+  "subtext": "Illustrative four-stage infinity cycle · continuous figure-8 handoffs",
+  "hub": {
+    "icon": "tabler:refresh"
+  },
+  "stages": [
+    {
+      "icon": "tabler:bulb",
+      "title": "Plan & Frame",
+      "description": "Prioritize customer friction and define measurable release hypotheses."
+    },
+    {
+      "icon": "tabler:settings",
+      "title": "Build & Ship",
+      "description": "Deliver small, reviewable increments through automated CI pipelines."
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "title": "Observe Live",
+      "description": "Track adoption telemetry, latency, and error budgets in production."
+    },
+    {
+      "icon": "tabler:target",
+      "title": "Calibrate Next",
+      "description": "Feed real usage outcomes straight back into the next planning cycle."
+    }
+  ]
+}

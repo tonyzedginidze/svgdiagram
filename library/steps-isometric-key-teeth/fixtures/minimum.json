@@ -1,0 +1,20 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "description": "1",
+      "icon": "tabler:map-pin"
+    },
+    {
+      "title": "B",
+      "description": "2",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "C",
+      "description": "3",
+      "icon": "tabler:route"
+    }
+  ],
+  "goal": "G"
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Customer lifecycle for the self-serve plan, from the first visit to each renewal",
+  "subtext": "How a self-serve customer finds the product, starts a trial, pays, grows into a team account, renews, and refers a peer.",
+  "center": "Lifecycle of self-serve accounts",
+  "stages": [
+    {
+      "title": "Awareness through search and ads",
+      "description": "Buyers find the product through paid search, review sites, and friend referrals.",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "title": "Consideration of plans and price",
+      "description": "Visitors compare plans, read case studies, and then book a demo with sales reps.",
+      "icon": "tabler:scale"
+    },
+    {
+      "title": "Free trial with a sample project",
+      "description": "A fourteen-day trial with a setup checklist, a guided tour, and sample projects.",
+      "icon": "tabler:flask"
+    },
+    {
+      "title": "Purchase at the website checkout",
+      "description": "Checkout by card or invoice, billed monthly or annually, with sales tax handled.",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "title": "Onboarding with success managers",
+      "description": "A success manager sets up the first workspace and imports all the existing data.",
+      "icon": "tabler:user-check"
+    },
+    {
+      "title": "Adoption by the rest of the team",
+      "description": "Weekly active use of the core features by at least half of invited team members.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Renewal after a quarterly review",
+      "description": "Usage and value reviews with the sponsors begin sixty days before the term ends.",
+      "icon": "tabler:refresh"
+    },
+    {
+      "title": "Advocacy through written reviews",
+      "description": "Happy customers refer their peers, speak at meetups, and write an online review.",
+      "icon": "tabler:heart"
+    }
+  ]
+}

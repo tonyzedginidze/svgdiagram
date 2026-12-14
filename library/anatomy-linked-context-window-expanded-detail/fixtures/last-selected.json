@@ -1,0 +1,36 @@
+{
+  "title": "Show the delivery detail without losing the contract context",
+  "subtext": "Illustrative contract overview · the selected section owns every detail",
+  "itemLabel": "Contract overview",
+  "selectedLabel": "Inside this section",
+  "sections": [
+    {
+      "id": "purpose",
+      "title": "Purpose"
+    },
+    {
+      "id": "scope",
+      "title": "Scope"
+    },
+    {
+      "id": "delivery",
+      "title": "Delivery"
+    },
+    {
+      "id": "review",
+      "title": "Review"
+    }
+  ],
+  "selectedId": "review",
+  "entries": [
+    {
+      "title": "Review owner",
+      "description": "The role that coordinates the contract review"
+    },
+    {
+      "title": "Review basis",
+      "description": "The evidence used to assess supplied work"
+    }
+  ],
+  "relation": "The last overview section owns the expanded detail."
+}

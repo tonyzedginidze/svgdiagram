@@ -1,0 +1,17 @@
+{
+  "id": "chart-inventory-sawtooth-solid",
+  "title": "Inventory sawtooth · extruded on-hand solid on an exact period axis · translucent safety-stock slab · reorder datum · order-to-receipt brackets · stockout floor",
+  "description": "On-hand stock derived from an opening balance, per-period demand and supplied order receipts, drawn as one projected solid whose front face is the exact sawtooth profile, with lit top strips per period and a shaded end face, standing on a floor plinth. Safety stock is a translucent slab through the solid; the reorder point is a dashed datum wrapping the end face. Orders are marked on the profile and bracketed from order to receipt under the period axis, receipts are labelled at each jump, and stockout spans are shaded on the floor with the derived unmet demand.",
+  "usageNote": "Use for a stock that is drawn down by demand and replenished by discrete deliveries over equal periods: retail or warehouse SKUs, spare parts, raw materials, blood or vaccine supplies, cash floats refilled by transfers. Demand is consumed evenly within each period, receipts arrive at the start of their period, and demand that finds no stock is unmet and not carried forward. Not for a policy model without actual data, for several items at once, or for backordered demand.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-inventory-sawtooth-solid.jsx",
+  "publication": {
+    "runId": "20261212T100431098Z-0ee742aad04f",
+    "reviewId": "20261212T100549013Z-e88b186b04e0",
+    "draftSha256": "8fb2ea7afc388cf37a7e725a5c609834357391004073a2ea09154cf221028a11",
+    "fontId": "inter"
+  }
+}

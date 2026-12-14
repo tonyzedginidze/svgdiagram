@@ -1,0 +1,200 @@
+{
+  "title": "Active customers by state",
+  "subtext": "Illustrative figures, in thousands",
+  "valueLabel": "Active customers",
+  "unit": "thousands",
+  "nodes": [
+    {
+      "id": "CA",
+      "value": 352
+    },
+    {
+      "id": "TX",
+      "value": 268
+    },
+    {
+      "id": "FL",
+      "value": 201
+    },
+    {
+      "id": "NY",
+      "value": 176
+    },
+    {
+      "id": "PA",
+      "value": 115
+    },
+    {
+      "id": "IL",
+      "value": 112
+    },
+    {
+      "id": "OH",
+      "value": 104
+    },
+    {
+      "id": "GA",
+      "value": 98
+    },
+    {
+      "id": "NC",
+      "value": 96
+    },
+    {
+      "id": "MI",
+      "value": 89
+    },
+    {
+      "id": "NJ",
+      "value": 83
+    },
+    {
+      "id": "VA",
+      "value": 77
+    },
+    {
+      "id": "WA",
+      "value": 70
+    },
+    {
+      "id": "AZ",
+      "value": 66
+    },
+    {
+      "id": "MA",
+      "value": 63
+    },
+    {
+      "id": "TN",
+      "value": 62
+    },
+    {
+      "id": "IN",
+      "value": 61
+    },
+    {
+      "id": "MO",
+      "value": 55
+    },
+    {
+      "id": "MD",
+      "value": 54
+    },
+    {
+      "id": "WI",
+      "value": 53
+    },
+    {
+      "id": "CO",
+      "value": 52
+    },
+    {
+      "id": "MN",
+      "value": 51
+    },
+    {
+      "id": "SC",
+      "value": 47
+    },
+    {
+      "id": "AL",
+      "value": 45
+    },
+    {
+      "id": "LA",
+      "value": 41
+    },
+    {
+      "id": "KY",
+      "value": 40
+    },
+    {
+      "id": "OR",
+      "value": 38
+    },
+    {
+      "id": "OK",
+      "value": 36
+    },
+    {
+      "id": "CT",
+      "value": 32
+    },
+    {
+      "id": "UT",
+      "value": 30
+    },
+    {
+      "id": "IA",
+      "value": 28
+    },
+    {
+      "id": "NV",
+      "value": 27
+    },
+    {
+      "id": "AR",
+      "value": 26
+    },
+    {
+      "id": "MS",
+      "value": 25
+    },
+    {
+      "id": "KS",
+      "value": 24
+    },
+    {
+      "id": "NM",
+      "value": 19
+    },
+    {
+      "id": "NE",
+      "value": 17
+    },
+    {
+      "id": "ID",
+      "value": 16
+    },
+    {
+      "id": "WV",
+      "value": 15
+    },
+    {
+      "id": "HI",
+      "value": 13
+    },
+    {
+      "id": "NH",
+      "value": 12
+    },
+    {
+      "id": "ME",
+      "value": 11
+    },
+    {
+      "id": "MT",
+      "value": 10
+    },
+    {
+      "id": "RI",
+      "value": 9
+    },
+    {
+      "id": "DE",
+      "value": 8
+    },
+    {
+      "id": "AK",
+      "value": 6
+    },
+    {
+      "id": "DC",
+      "value": 6
+    },
+    {
+      "id": "VT",
+      "value": 5
+    }
+  ]
+}

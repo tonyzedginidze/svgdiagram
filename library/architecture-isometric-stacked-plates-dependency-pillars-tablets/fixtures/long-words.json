@@ -1,0 +1,113 @@
+{
+  "title": "Reorganization/1",
+  "layers": [
+    {
+      "label": "Interoperability/2"
+    },
+    {
+      "label": "Decentralization/3"
+    },
+    {
+      "label": "Cross-functional/4"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "Product/portfolio/5",
+      "label": "Cross-functional/6",
+      "description": "Self-service/support/7",
+      "icon": "thesvg-color:nextdotjs",
+      "layer": "Interoperability/2"
+    },
+    {
+      "id": "Cross-functional/8",
+      "label": "Reorganization/9",
+      "description": "Interoperability/10",
+      "icon": "tabler:device-mobile",
+      "layer": "Interoperability/2"
+    },
+    {
+      "id": "Decentralization/11",
+      "label": "Reorganization/12",
+      "description": "Product/portfolio/13",
+      "icon": "tabler:building-store",
+      "layer": "Interoperability/2"
+    },
+    {
+      "id": "Customer/operations/14",
+      "label": "Reorganization/15",
+      "description": "Cross-functional/16",
+      "icon": "tabler:tags",
+      "layer": "Decentralization/3"
+    },
+    {
+      "id": "Reorganization/17",
+      "label": "Reorganization/18",
+      "description": "Decentralization/19",
+      "icon": "tabler:shopping-cart",
+      "layer": "Decentralization/3"
+    },
+    {
+      "id": "Commercialization/20",
+      "label": "Reorganization/21",
+      "description": "Customer/operations/22",
+      "icon": "tabler:user-circle",
+      "layer": "Decentralization/3"
+    },
+    {
+      "id": "Self-service/support/23",
+      "label": "Reorganization/24",
+      "description": "Reorganization/25",
+      "icon": "thesvg-color:elasticsearch",
+      "layer": "Cross-functional/4"
+    },
+    {
+      "id": "Interoperability/26",
+      "label": "Reorganization/27",
+      "description": "Commercialization/28",
+      "icon": "thesvg-color:postgresql",
+      "layer": "Cross-functional/4"
+    },
+    {
+      "id": "Product/portfolio/29",
+      "label": "Reorganization/30",
+      "description": "Cross-functional/31",
+      "icon": "thesvg-color:redis",
+      "layer": "Cross-functional/4"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Product/portfolio/5",
+      "to": "Customer/operations/14"
+    },
+    {
+      "from": "Product/portfolio/5",
+      "to": "Reorganization/17"
+    },
+    {
+      "from": "Cross-functional/8",
+      "to": "Reorganization/17"
+    },
+    {
+      "from": "Cross-functional/8",
+      "to": "Commercialization/20"
+    },
+    {
+      "from": "Decentralization/11",
+      "to": "Commercialization/20"
+    },
+    {
+      "from": "Customer/operations/14",
+      "to": "Self-service/support/23"
+    },
+    {
+      "from": "Reorganization/17",
+      "to": "Interoperability/26"
+    },
+    {
+      "from": "Commercialization/20",
+      "to": "Product/portfolio/29"
+    }
+  ]
+}

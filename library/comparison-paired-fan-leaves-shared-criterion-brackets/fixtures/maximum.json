@@ -1,0 +1,33 @@
+{
+  "title": "Complete view of the activities and relationships that guide our next decisions.",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "beforeLabel": "Live teaching groups",
+  "afterLabel": "Independent learning",
+  "changes": [
+    {
+      "aspect": "Study time schedules",
+      "before": "Weekly guided discussion",
+      "after": "Choose your own schedule"
+    },
+    {
+      "aspect": "Feedback opportunity",
+      "before": "Weekly guided discussion",
+      "after": "Written worked solutions"
+    },
+    {
+      "aspect": "Independent progress",
+      "before": "Follow the teaching plan",
+      "after": "Individual learning pace"
+    },
+    {
+      "aspect": "Study group planning",
+      "before": "Study with assigned team",
+      "after": "Choose your study groups"
+    },
+    {
+      "aspect": "Lesson format choice",
+      "before": "Weekly guided discussion",
+      "after": "Independent lesson plans"
+    }
+  ]
+}

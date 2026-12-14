@@ -1,0 +1,35 @@
+{
+  "title": "Where the FY2027 budget goes",
+  "subtext": "Illustrative annual budget by department and team",
+  "prefix": "$",
+  "suffix": "M",
+  "groups": [
+    { "name": "Engineering" },
+    { "name": "Sales" },
+    { "name": "Marketing" },
+    { "name": "Operations" },
+    { "name": "G&A" }
+  ],
+  "parts": [
+    { "label": "Platform", "group": "Engineering", "value": 9.6 },
+    { "label": "Product apps", "group": "Engineering", "value": 7.8 },
+    { "label": "Data", "group": "Engineering", "value": 4.2 },
+    { "label": "Security", "group": "Engineering", "value": 2.1 },
+    { "label": "Quality", "group": "Engineering", "value": 1.2 },
+    { "label": "Developer tools", "group": "Engineering", "value": 0.7 },
+    { "label": "Enterprise", "group": "Sales", "value": 6.4 },
+    { "label": "Mid-market", "group": "Sales", "value": 3.8 },
+    { "label": "Sales operations", "group": "Sales", "value": 1.4 },
+    { "label": "Partnerships", "group": "Sales", "value": 0.9 },
+    { "label": "Demand generation", "group": "Marketing", "value": 3.6 },
+    { "label": "Brand", "group": "Marketing", "value": 1.9 },
+    { "label": "Events", "group": "Marketing", "value": 1.3 },
+    { "label": "Content", "group": "Marketing", "value": 0.6 },
+    { "label": "Support", "group": "Operations", "value": 4.4 },
+    { "label": "IT", "group": "Operations", "value": 2.2 },
+    { "label": "Facilities", "group": "Operations", "value": 1.5 },
+    { "label": "Finance", "group": "G&A", "value": 2 },
+    { "label": "People", "group": "G&A", "value": 1.6 },
+    { "label": "Legal", "group": "G&A", "value": 1.1 }
+  ]
+}

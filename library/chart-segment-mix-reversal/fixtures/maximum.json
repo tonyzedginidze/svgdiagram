@@ -1,0 +1,30 @@
+{
+  "title": "The overall rates stay close even though traffic mixes differ by flow and source",
+  "subtext": "Illustrative observations for three channels. Both checkout flows use the same definition of conversion in each segment.",
+  "leftLabel": "Express checkout flow",
+  "rightLabel": "Standard payment flow",
+  "outcomeLabel": "Completed checkout",
+  "segments": [
+    {
+      "label": "Paid search visits",
+      "leftSampleCount": 1000000,
+      "rightSampleCount": 800000,
+      "leftSuccessCount": 1000000,
+      "rightSuccessCount": 799999
+    },
+    {
+      "label": "Organic site users",
+      "leftSampleCount": 900000,
+      "rightSampleCount": 1000000,
+      "leftSuccessCount": 900000,
+      "rightSuccessCount": 1000000
+    },
+    {
+      "label": "Partner web visits",
+      "leftSampleCount": 1,
+      "rightSampleCount": 1,
+      "leftSuccessCount": 1,
+      "rightSuccessCount": 0
+    }
+  ]
+}

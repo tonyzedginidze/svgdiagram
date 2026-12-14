@@ -1,0 +1,19 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:users-group"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "E",
+      "description": "F",
+      "icon": "tabler:clock"
+    }
+  ]
+}

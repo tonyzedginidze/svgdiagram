@@ -1,0 +1,16 @@
+{
+  "id": "fishbone-skeleton-curved-ribs",
+  "title": "Fishbone · fish skeleton · effect in the head · categories on curved tapering ribs · causes on barbs",
+  "description": "A fish skeleton whose head holds the effect: a spine of vertebrae tapering from the head to a rayed tail fin, with two to six categories named at the tips of curved, tapering ribs that sweep back above and below it, and zero to four causes listed beside each rib, each joined to it by a fine barb.",
+  "usageNote": "Use to organize supplied or explicitly brainstormed possible causes of one problem or outcome, such as late releases, a recurring defect or customer churn, with two to six categories and zero to four causes per category. Empty categories remain open; supplied causes may belong to multiple categories. Rib length and position are schematic: no cause is ranked or proven by them. Not for multi-level chains of subcauses, hierarchies, taxonomies, processes, timelines, or comparisons.",
+  "categories": [
+    "tree"
+  ],
+  "sourceFile": "fishbone-skeleton-curved-ribs.jsx",
+  "publication": {
+    "runId": "20261114T192523050Z-a37839eeafdc",
+    "reviewId": "20261114T193450781Z-1dbfe0f373da",
+    "draftSha256": "6a6361f531a56f9d132b43f32d3b6d80e62a5d9abdc7af16c3291f3baa7bb622",
+    "fontId": "inter"
+  }
+}

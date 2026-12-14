@@ -1,0 +1,28 @@
+{
+  "title": "Famille fictive à Zürich",
+  "people": [
+    {
+      "id": "a",
+      "name": "Zoë Łuczak"
+    },
+    {
+      "id": "b",
+      "name": "Émile Müller"
+    },
+    {
+      "id": "c",
+      "name": "İpek Özdemir"
+    }
+  ],
+  "unions": [
+    {
+      "parents": [
+        "a",
+        "b"
+      ],
+      "children": [
+        "c"
+      ]
+    }
+  ]
+}

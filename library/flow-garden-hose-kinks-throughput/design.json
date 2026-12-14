@@ -1,0 +1,17 @@
+{
+  "id": "flow-garden-hose-kinks-throughput",
+  "title": "Kinks in the hose · tap on a wall feeding one winding garden hose · each kink squeezed to the water that gets through · water width to scale along the hose · spray fan area to scale of the remaining flow · dashed full-flow spray",
+  "description": "A tap on a wall feeds a clear garden hose that winds across a lawn to a spray nozzle. Two to six named kinks sit at the hose's bends in the supplied order; at each one the hose is squeezed to exactly the water width that gets through, and the water inside the hose stays at that width until the next kink, all on one width scale of the full flow. The nozzle's spray fan has an area to scale of the share that reaches it, derived as the product of what each kink lets through, inside a dashed outline of the full-flow spray. Each kink is labelled above or below its bend with its loss and the flow that carries on.",
+  "usageNote": "Suits showing how several blockers each cut a share of what reaches them, so throughput compounds down: deals slowed by approvals and reviews, delivery held up at handoffs, records dropped by data checks, candidates lost at hiring steps. Needs two to six blockers in order, each with a whole-number percentage of the arriving flow it stops, with at least 10% of the full flow reaching the end. Not for absolute counts per stage, losses measured against the starting total, branching flows or change over time: use a funnel, a waterfall or a line chart.",
+  "categories": [
+    "process",
+    "chart"
+  ],
+  "sourceFile": "flow-garden-hose-kinks-throughput.jsx",
+  "publication": {
+    "runId": "20261210T204044251Z-ff741a95dc9b",
+    "reviewId": "20261210T204409769Z-97ab62e927e0",
+    "draftSha256": "dc552942f33002a632ada2370ac7d906cb0555effa9664849883bafe7e1810b6",
+    "fontId": "inter"
+  }
+}

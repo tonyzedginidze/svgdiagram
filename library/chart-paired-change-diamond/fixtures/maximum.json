@@ -1,0 +1,59 @@
+{
+  "title": "The ten matched branches show varied changes from baseline to follow-up readings",
+  "subtext": "Illustrative paired readings taken on one shared basis. Every branch retains both measurements and its calculated shift.",
+  "beforeLabel": "Baseline readings",
+  "afterLabel": "Follow-up results",
+  "unit": "microseconds",
+  "pairs": [
+    {
+      "label": "Northern dispatch hub",
+      "before": -1000000,
+      "after": 1000000
+    },
+    {
+      "label": "Harborside intake bay",
+      "before": 1000000,
+      "after": -1000000
+    },
+    {
+      "label": "Central assembly line",
+      "before": -1000000,
+      "after": -1000000
+    },
+    {
+      "label": "Lakeside support desk",
+      "before": 380000,
+      "after": 500000
+    },
+    {
+      "label": "Southern service yard",
+      "before": -610000,
+      "after": -250000
+    },
+    {
+      "label": "Eastern stock control",
+      "before": 250000,
+      "after": 250000
+    },
+    {
+      "label": "Metro dispatch center",
+      "before": -80000,
+      "after": -152000
+    },
+    {
+      "label": "Airport transfer dock",
+      "before": 800000,
+      "after": 460000
+    },
+    {
+      "label": "Main inventory branch",
+      "before": -210000,
+      "after": 328000
+    },
+    {
+      "label": "Old town tooling site",
+      "before": -250000,
+      "after": -610000
+    }
+  ]
+}

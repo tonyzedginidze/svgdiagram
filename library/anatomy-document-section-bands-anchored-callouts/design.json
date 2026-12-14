@@ -1,0 +1,16 @@
+{
+  "id": "anatomy-document-section-bands-anchored-callouts",
+  "title": "Anatomy · document section bands · anchored purpose callouts",
+  "description": "An ordered document silhouette contains measured section bands and optional supplied example content, with leaders anchored to each section and adjacent explanations of its purpose.",
+  "usageNote": "Use to explain a brief, proposal, policy or report with 3–5 ordered sections. Each section has its own purpose and may independently include supplied examples. Shows actual section membership; sizes are schematic. Not physical anatomy, arbitrary objects, quantitative page lengths or a process sequence.",
+  "categories": [
+    "anatomy"
+  ],
+  "sourceFile": "anatomy-document-section-bands-anchored-callouts.jsx",
+  "publication": {
+    "runId": "20261011T163524691Z-fad10206f069",
+    "reviewId": "20261011T172510769Z-aaa045d17433",
+    "draftSha256": "867de3dfb21f7454b153da85016685113d20b525db736683b4a8bd9325ad369c",
+    "fontId": "inter"
+  }
+}

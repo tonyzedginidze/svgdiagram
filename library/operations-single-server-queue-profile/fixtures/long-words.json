@@ -1,0 +1,32 @@
+{
+  "title": "Service queue for electromechanical/telecommunications inspection",
+  "subtext": "Illustrative one-server schedule · waits begin at the supplied arrivals",
+  "unit": "work minutes",
+  "jobs": [
+    {
+      "label": "Telecommunications",
+      "arrival": 0,
+      "duration": 10
+    },
+    {
+      "label": "Electromechanical",
+      "arrival": 3,
+      "duration": 8
+    },
+    {
+      "label": "Reinspection job",
+      "arrival": 5,
+      "duration": 5
+    },
+    {
+      "label": "Counterbalancing",
+      "arrival": 12,
+      "duration": 5
+    },
+    {
+      "label": "Calibration check",
+      "arrival": 36,
+      "duration": 9
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "title": "Product roadmap 2026",
+  "subtext": "By team, per quarter",
+  "periods": [
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026"
+  ],
+  "laneLabel": "Team",
+  "lanes": [
+    {
+      "name": "Mobile",
+      "icon": "tabler:device-mobile"
+    },
+    {
+      "name": "Platform",
+      "icon": "tabler:server"
+    },
+    {
+      "name": "Growth",
+      "icon": "tabler:chart-line"
+    }
+  ],
+  "initiatives": [
+    {
+      "lane": "Mobile",
+      "title": "Offline mode",
+      "start": "Q1 2026",
+      "end": "Q2 2026"
+    },
+    {
+      "lane": "Mobile",
+      "title": "Widgets for iOS",
+      "start": "Q3 2026",
+      "end": "Q3 2026"
+    },
+    {
+      "lane": "Mobile",
+      "title": "Tablet layout",
+      "start": "Q4 2026",
+      "end": "Q4 2026"
+    },
+    {
+      "lane": "Platform",
+      "title": "Postgres 17 upgrade",
+      "start": "Q1 2026",
+      "end": "Q1 2026"
+    },
+    {
+      "lane": "Platform",
+      "title": "Public API v2",
+      "start": "Q2 2026",
+      "end": "Q4 2026"
+    },
+    {
+      "lane": "Platform",
+      "title": "SSO for enterprise",
+      "start": "Q2 2026",
+      "end": "Q3 2026"
+    },
+    {
+      "lane": "Growth",
+      "title": "New onboarding",
+      "start": "Q1 2026",
+      "end": "Q2 2026"
+    },
+    {
+      "lane": "Growth",
+      "title": "Referral program",
+      "start": "Q3 2026",
+      "end": "Q4 2026"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Illustrative example",
+  "roof": {
+    "title": "Une équipe prête à déménager"
+  },
+  "hub": {
+    "title": "Créneau fixé"
+  },
+  "left": {
+    "foundation": {
+      "title": "Équipement",
+      "description": "Étiquettes à préparer à Łódź"
+    },
+    "components": [
+      {
+        "title": "Réservations"
+      },
+      {
+        "title": "Inventaire vérifié"
+      }
+    ]
+  },
+  "right": {
+    "foundation": {
+      "title": "Équipe",
+      "description": "Répondants formés à Zürich"
+    },
+    "components": [
+      {
+        "title": "Sécurité"
+      },
+      {
+        "title": "Accès confirmé"
+      }
+    ]
+  }
+}

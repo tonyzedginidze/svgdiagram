@@ -1,0 +1,80 @@
+{
+  "title": "Who holds the knowledge in the checkout platform à Zürich",
+  "subtext": "Share of merged changes per module, last six months à Łódź",
+  "majorityLabel": "Équipe à İzmir",
+  "categories": [
+    "Payments API à Québec",
+    "Checkout UI à Genève",
+    "Fraud rules à Liège",
+    "Search index à Malmö",
+    "Notifications à Bogotá"
+  ],
+  "series": [
+    {
+      "id": "DEA",
+      "name": "Ana Ruiz à São Paulo",
+      "values": [
+        148,
+        0,
+        41,
+        0,
+        52
+      ]
+    },
+    {
+      "id": "DEB",
+      "name": "Ben Okafor à Montréal",
+      "values": [
+        46,
+        88,
+        0,
+        31,
+        30
+      ]
+    },
+    {
+      "id": "DEC",
+      "name": "Chen Wei à Córdoba",
+      "values": [
+        27,
+        0,
+        162,
+        25,
+        0
+      ]
+    },
+    {
+      "id": "DED",
+      "name": "Dana Park à München",
+      "values": [
+        19,
+        79,
+        0,
+        46,
+        86
+      ]
+    },
+    {
+      "id": "DEE",
+      "name": "Eli Novak à Évora",
+      "values": [
+        0,
+        52,
+        0,
+        50,
+        41
+      ]
+    },
+    {
+      "id": "DEF",
+      "name": "Femi Adeyemi à Jönköping",
+      "values": [
+        0,
+        38,
+        26,
+        48,
+        0
+      ]
+    }
+  ]
+}

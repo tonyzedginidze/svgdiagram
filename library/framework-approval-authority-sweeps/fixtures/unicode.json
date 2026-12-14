@@ -1,0 +1,20 @@
+{
+  "title": "Exemple d’autorisations d’achat",
+  "subtext": "Montants fictifs donnés à titre d’exemple.",
+  "unit": "coût €",
+  "maximum": 1400,
+  "roles": [
+    {
+      "name": "Équipe de Zürich",
+      "maximum": 80
+    },
+    {
+      "name": "Référente de Łódź",
+      "maximum": 400
+    },
+    {
+      "name": "Direction de Genève",
+      "maximum": 1250
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "How a web request is defended",
+  "subtext": "Six security layers, from the network edge down to the stored data",
+  "layers": [
+    { "title": "Edge protection", "description": "DDoS filtering and a web application firewall stop hostile traffic before it lands" },
+    { "title": "Identity", "description": "Single sign-on and multi-factor checks confirm who is asking" },
+    { "title": "Access policy", "description": "Role-based rules decide which services and records each user may reach" },
+    { "title": "Application", "description": "Input validation, dependency scanning and secure defaults close common flaws" },
+    { "title": "Monitoring", "description": "Logs and alerts flag unusual behaviour and open an incident within minutes" },
+    { "title": "Data", "description": "Encryption at rest, key rotation and tested backups protect what is stored" }
+  ]
+}

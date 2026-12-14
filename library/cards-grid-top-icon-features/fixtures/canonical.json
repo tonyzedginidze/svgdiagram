@@ -1,0 +1,12 @@
+{
+  "title": "Why teams choose Relay",
+  "subtext": "Everything a distributed team needs to plan, ship, and stay in sync",
+  "cards": [
+    { "title": "Real-time sync", "description": "Edits appear for everyone instantly, even on slow connections.", "icon": "tabler:bolt" },
+    { "title": "Enterprise security", "description": "SSO, audit logs, and encryption at rest on every plan.", "icon": "tabler:shield-check" },
+    { "title": "Built-in analytics", "description": "See cycle time and throughput without exporting data.", "icon": "tabler:chart-line" },
+    { "title": "Guest access", "description": "Invite clients and contractors to a single project.", "icon": "tabler:users" },
+    { "title": "Integrations", "description": "Connect GitHub, Slack, and Figma in a few clicks.", "icon": "tabler:plug-connected" },
+    { "title": "Offline mode", "description": "Keep working on a plane and sync when you land.", "icon": "tabler:wifi-off" }
+  ]
+}

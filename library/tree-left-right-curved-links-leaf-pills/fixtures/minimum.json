@@ -1,0 +1,23 @@
+{
+  "nodes": [
+    {
+      "id": "r",
+      "label": "A"
+    },
+    {
+      "id": "a",
+      "parent": "r",
+      "label": "B"
+    },
+    {
+      "id": "b",
+      "parent": "r",
+      "label": "C"
+    },
+    {
+      "id": "c",
+      "parent": "a",
+      "label": "D"
+    }
+  ]
+}

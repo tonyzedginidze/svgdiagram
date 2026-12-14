@@ -1,0 +1,59 @@
+{
+  "title": "Engineering capability scores compared with the platform team’s agreed targets",
+  "subtext": "Each wedge records the current capability score, with a marker showing the outcome the team aims to reach next quarter.",
+  "scoreMax": 10,
+  "segments": [
+    {
+      "label": "Enterprise testing",
+      "value": 0,
+      "target": 9
+    },
+    {
+      "label": "Central deployment",
+      "value": 1,
+      "target": 8
+    },
+    {
+      "label": "Central monitoring",
+      "value": 2,
+      "target": 7
+    },
+    {
+      "label": "Quarterly security",
+      "value": 3,
+      "target": 6
+    },
+    {
+      "label": "Core documentation",
+      "value": 4,
+      "target": 5
+    },
+    {
+      "label": "Enterprise on-call",
+      "value": 5,
+      "target": 4
+    },
+    {
+      "label": "Global code review",
+      "value": 6,
+      "target": 3
+    },
+    {
+      "label": "Central onboarding",
+      "value": 7,
+      "target": 2
+    },
+    {
+      "label": "Incident response.",
+      "value": 8,
+      "target": 1
+    },
+    {
+      "label": "Access management.",
+      "value": 9,
+      "target": 10
+    }
+  ],
+  "currentLabel": "Local self-rated",
+  "targetLabel": "Quarterly target"
+}

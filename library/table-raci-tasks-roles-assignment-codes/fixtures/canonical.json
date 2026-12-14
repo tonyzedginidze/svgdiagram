@@ -1,0 +1,23 @@
+{
+  "title": "Launch responsibilities for Lumen 2.0",
+  "subtext": "Fictional product launch plan",
+  "itemLabel": "Deliverable",
+  "roles": [
+    { "name": "Product manager", "icon": "tabler:compass" },
+    { "name": "Engineering lead", "icon": "tabler:code" },
+    { "name": "Design", "icon": "tabler:palette" },
+    { "name": "Marketing", "icon": "tabler:speakerphone" },
+    { "name": "Sales", "icon": "tabler:briefcase" },
+    { "name": "Support", "icon": "tabler:headset" }
+  ],
+  "tasks": [
+    { "title": "Launch scope and success metrics", "group": "Plan", "assignments": ["RA", "C", "C", "C", "I", "I"] },
+    { "title": "Pricing and packaging", "group": "Plan", "assignments": ["A", "I", "-", "R", "C", "I"] },
+    { "title": "Release readiness review", "group": "Build", "assignments": ["C", "RA", "C", "-", "-", "C"] },
+    { "title": "In-product onboarding flow", "group": "Build", "assignments": ["A", "R", "R", "C", "-", "C"] },
+    { "title": "Help center articles", "group": "Build", "assignments": ["C", "C", "-", "I", "-", "RA"] },
+    { "title": "Launch announcement and press", "group": "Launch", "assignments": ["C", "-", "R", "RA", "I", "I"] },
+    { "title": "Sales enablement deck", "group": "Launch", "assignments": ["C", "-", "C", "R", "A", "I"] },
+    { "title": "Customer webinar", "group": "Launch", "assignments": ["R", "C", "-", "A", "R", "C"] }
+  ]
+}

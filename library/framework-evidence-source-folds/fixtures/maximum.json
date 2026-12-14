@@ -1,0 +1,68 @@
+{
+  "title": "How published reports can trace back to three supplied original source artifacts",
+  "subtext": "Read the links from each original artifact toward its final reports. Each link gives a single reuse logged in the audit.",
+  "evidenceRecords": [
+    {
+      "id": "source-record-0001",
+      "label": "Regional transport test log"
+    },
+    {
+      "id": "source-record-0002",
+      "label": "Annual passenger count file"
+    },
+    {
+      "id": "source-record-0003",
+      "label": "Municipal interview records"
+    },
+    {
+      "id": "source-record-0004",
+      "label": "Regional transit report log",
+      "parent": "source-record-0001"
+    },
+    {
+      "id": "source-record-0005",
+      "label": "District enrolment overview",
+      "parent": "source-record-0002"
+    },
+    {
+      "id": "source-record-0006",
+      "label": "Internal research data memo",
+      "parent": "source-record-0003"
+    },
+    {
+      "id": "source-record-0007",
+      "label": "Community programme summary",
+      "parent": "source-record-0004"
+    },
+    {
+      "id": "source-record-0008",
+      "label": "Partner oversight committee",
+      "parent": "source-record-0004"
+    },
+    {
+      "id": "source-record-0009",
+      "label": "Passenger compliance digest",
+      "parent": "source-record-0004"
+    },
+    {
+      "id": "source-record-0010",
+      "label": "Network performance booklet",
+      "parent": "source-record-0005"
+    },
+    {
+      "id": "source-record-0011",
+      "label": "Transit utilisation summary",
+      "parent": "source-record-0005"
+    },
+    {
+      "id": "source-record-0012",
+      "label": "Terminal accessibility data",
+      "parent": "source-record-0006"
+    },
+    {
+      "id": "source-record-0013",
+      "label": "Transit infrastructure memo",
+      "parent": "source-record-0006"
+    }
+  ]
+}

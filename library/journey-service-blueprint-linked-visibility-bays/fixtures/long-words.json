@@ -1,0 +1,37 @@
+{
+  "label": "Sichtbarkeitsgrenze",
+  "lanes": [
+    {
+      "id": "action",
+      "title": "Patientenanforderungen"
+    },
+    {
+      "id": "frontstage",
+      "title": "Behandlungsinformation"
+    },
+    {
+      "id": "backstage",
+      "title": "Terminvorbereitungen"
+    }
+  ],
+  "stages": [
+    {
+      "title": "Terminvereinbarung",
+      "action": "Behandlungsvorbereitung",
+      "frontstage": "Patientenkommunikation",
+      "backstage": "Ressourcenkoordination"
+    },
+    {
+      "title": "Empfangsplanung",
+      "action": "Behandlungsvorbereitung",
+      "frontstage": "Patientenkommunikation",
+      "backstage": "Ressourcenkoordination"
+    },
+    {
+      "title": "Nachsorgeplanung",
+      "action": "Behandlungsvorbereitung",
+      "frontstage": "Patientenkommunikation",
+      "backstage": "Ressourcenkoordination"
+    }
+  ]
+}

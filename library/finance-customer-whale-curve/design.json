@@ -1,0 +1,17 @@
+{
+  "id": "finance-customer-whale-curve",
+  "title": "Customer profitability · whale curve and ranked accounts",
+  "description": "Read cumulative customer profit and the earnings given back by loss-making accounts. The account ledger and curve use the same profitability rank.",
+  "usageNote": "Supply signed customer profits for one reporting period on a common currency basis. Use this view when overall profit is positive and some customers lose money.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "finance-customer-whale-curve.jsx",
+  "publication": {
+    "runId": "20261127T211041961Z-1d83468d8f7e",
+    "reviewId": "20261127T211423684Z-0b2dbcfcf08a",
+    "draftSha256": "e2f7b467491fbb37cf358aea3bcad38b86c32ea908d3d6ad98dbeedfd40a54c7",
+    "fontId": "inter"
+  }
+}

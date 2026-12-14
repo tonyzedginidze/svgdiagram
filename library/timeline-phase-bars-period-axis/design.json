@@ -1,0 +1,17 @@
+{
+  "id": "timeline-phase-bars-period-axis",
+  "title": "Timeline · phase bars · shared period axis · labels on the left · overlaps allowed",
+  "description": "A measured Gantt grid with phase titles and optional descriptions, equal-width period columns, and accent bars spanning each phase’s inclusive start and end periods exactly. Overlapping phases remain on separate rows.",
+  "usageNote": "Use for two to eight scheduled phases across two to twelve supplied consecutive periods, such as a launch plan by month, a construction schedule by week, or a hiring plan by quarter. This shows period membership, not partial-period timing or exact elapsed-day durations. Not for undated process steps.",
+  "categories": [
+    "timeline",
+    "roadmap"
+  ],
+  "sourceFile": "timeline-phase-bars-period-axis.jsx",
+  "publication": {
+    "runId": "20261005T155819789Z-ad4de33f707b",
+    "reviewId": "20261005T185148910Z-206281ac7fae",
+    "draftSha256": "47dfeb1057656bfee62b0dec7a2f9471161eb9df582ef1701082d6564a4b2d8c",
+    "fontId": "inter"
+  }
+}

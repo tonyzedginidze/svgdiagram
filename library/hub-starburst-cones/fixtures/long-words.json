@@ -1,0 +1,46 @@
+{
+  "title": "Vertriebsunterstützung und Datenmigrationsprüfung",
+  "subtext": "Entscheidungsgrundlagen für die Ressourcenallokation und Qualitätsüberprüfung",
+  "satellites": [
+    {
+      "title": "Vertriebsunterstützung",
+      "description": "Datenqualitätsüberprüfung für Vertriebsunterstützung",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Selbstbedienungsportal",
+      "description": "Einführungsdokumentation für Selbstbedienungsportal",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Vertriebspartnerschaft",
+      "description": "Kundenkommunikationsplan für Vertriebspartnerschaft",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Kundenerfolgsmessung",
+      "description": "Geschäftsprozessanalyse für Kundenerfolgsmessung",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Nutzungsabrechnung",
+      "description": "Produktivsystemüberwachung für Nutzungsabrechnung",
+      "icon": "tabler:file-dollar"
+    },
+    {
+      "title": "Nutzungsdatenanalyse",
+      "description": "Anforderungsdokumentation für Nutzungsdatenanalyse",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Eskalationsmanagement",
+      "description": "Berechtigungsmanagement für Eskalationsmanagement",
+      "icon": "tabler:clock"
+    },
+    {
+      "title": "Datenmigrationsprüfung",
+      "description": "Systemintegrationsprüfung für Datenmigrationsprüfung",
+      "icon": "tabler:database"
+    }
+  ]
+}

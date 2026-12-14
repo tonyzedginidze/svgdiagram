@@ -1,0 +1,33 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "tools": [
+    {
+      "label": "Équipe de Zürich",
+      "adoptionPercent": 92
+    },
+    {
+      "label": "Dépôt à Łódź",
+      "adoptionPercent": 61
+    },
+    {
+      "label": "Relève à İzmir",
+      "adoptionPercent": 34
+    },
+    {
+      "label": "Entrepôt à Malmö",
+      "adoptionPercent": 0
+    },
+    {
+      "label": "Agence à Québec",
+      "adoptionPercent": 47
+    },
+    {
+      "label": "Clôture à Genève",
+      "adoptionPercent": 18
+    },
+    {
+      "label": "Soutien à Liège"
+    }
+  ]
+}

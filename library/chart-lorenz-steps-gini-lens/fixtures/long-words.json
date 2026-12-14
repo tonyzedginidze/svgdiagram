@@ -1,0 +1,38 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "countLabel": "Vermögensaufstellung",
+  "valueLabel": "Vermögensaufstellung",
+  "groups": [
+    {
+      "label": "Kundenbestandsverwaltung",
+      "count": 150,
+      "value": 6800000
+    },
+    {
+      "label": "Deckungsbeitragsrechnung",
+      "count": 350,
+      "value": 3400000
+    },
+    {
+      "label": "Längsschnittuntersuchung",
+      "count": 700,
+      "value": 3100000
+    },
+    {
+      "label": "Nutzungsdatenauswertung",
+      "count": 1400,
+      "value": 2600000
+    },
+    {
+      "label": "Jahresabschlussprüfung",
+      "count": 2600,
+      "value": 1900000
+    },
+    {
+      "label": "Instandhaltungsplanung",
+      "count": 4800,
+      "value": 1200000
+    }
+  ]
+}

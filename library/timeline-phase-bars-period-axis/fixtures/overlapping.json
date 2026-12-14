@@ -1,0 +1,40 @@
+{
+  "title": "Office move",
+  "periods": [
+    "Wk 1",
+    "Wk 2",
+    "Wk 3",
+    "Wk 4",
+    "Wk 5",
+    "Wk 6",
+    "Wk 7",
+    "Wk 8"
+  ],
+  "phases": [
+    {
+      "title": "Lease and permits",
+      "start": "Wk 1",
+      "end": "Wk 3"
+    },
+    {
+      "title": "Fit-out",
+      "start": "Wk 2",
+      "end": "Wk 6"
+    },
+    {
+      "title": "IT and network",
+      "start": "Wk 4",
+      "end": "Wk 7"
+    },
+    {
+      "title": "Furniture",
+      "start": "Wk 5",
+      "end": "Wk 7"
+    },
+    {
+      "title": "Move weekend",
+      "start": "Wk 8",
+      "end": "Wk 8"
+    }
+  ]
+}

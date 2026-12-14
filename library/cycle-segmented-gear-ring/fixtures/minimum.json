@@ -1,0 +1,29 @@
+{
+  "center": "A",
+  "stages": [
+    {
+      "title": "B",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "C",
+      "icon": "tabler:plant-2"
+    },
+    {
+      "title": "D",
+      "icon": "tabler:egg"
+    },
+    {
+      "title": "E",
+      "icon": "tabler:truck-delivery"
+    },
+    {
+      "title": "F",
+      "icon": "tabler:discount-2"
+    },
+    {
+      "title": "G",
+      "icon": "tabler:packages"
+    }
+  ]
+}

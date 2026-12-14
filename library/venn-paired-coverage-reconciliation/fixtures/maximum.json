@@ -1,0 +1,28 @@
+{
+  "title": "Both coverage snapshots have the same counts in every exclusive membership group",
+  "subtext": "Illustrative coverage snapshots of the same fixed cohort. Each of the four mutually exclusive groups has the same count.",
+  "sets": [
+    {
+      "label": "Dedicated help desk"
+    },
+    {
+      "label": "Self-service portal"
+    }
+  ],
+  "periods": [
+    {
+      "label": "January coverage view",
+      "firstOnly": 1000000,
+      "both": 1000000,
+      "secondOnly": 1000000,
+      "neither": 1000000
+    },
+    {
+      "label": "October coverage view",
+      "firstOnly": 1000000,
+      "both": 1000000,
+      "secondOnly": 1000000,
+      "neither": 1000000
+    }
+  ]
+}

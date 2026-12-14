@@ -1,0 +1,36 @@
+{
+  "title": "Illustrative international coordination",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "lanes": [
+    {
+      "id": "sales",
+      "name": "Kundenservice"
+    },
+    {
+      "id": "finance",
+      "name": "Koordination"
+    },
+    {
+      "id": "operations",
+      "name": "Planung"
+    }
+  ],
+  "steps": [
+    {
+      "lane": "sales",
+      "title": "Dienstleistungsqualität"
+    },
+    {
+      "lane": "finance",
+      "title": "Qualitätssicherung"
+    },
+    {
+      "lane": "operations",
+      "title": "Zusammenarbeit"
+    },
+    {
+      "lane": "sales",
+      "title": "Local coordination support"
+    }
+  ]
+}

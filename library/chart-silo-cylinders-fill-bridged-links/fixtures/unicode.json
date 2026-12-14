@@ -1,0 +1,54 @@
+{
+  "title": "Révision de l’activité à Zürich et à Łódź",
+  "subtext": "Données vérifiées auprès des équipes à İzmir, Malmö et Québec",
+  "valueLabel": "Relève à İzmir",
+  "maximum": 100,
+  "suffix": "Débit",
+  "edgeLabel": "Clôture à Genève",
+  "nodes": [
+    {
+      "name": "Équipe de Zürich",
+      "value": 78,
+      "description": "Équipe de Zürich"
+    },
+    {
+      "name": "Dépôt à Łódź",
+      "value": 64,
+      "description": "Dépôt à Łódź"
+    },
+    {
+      "name": "Relève à İzmir",
+      "value": 52,
+      "description": "Relève à İzmir"
+    },
+    {
+      "name": "Entrepôt à Malmö",
+      "value": 21,
+      "description": "Entrepôt à Malmö"
+    },
+    {
+      "name": "Agence à Québec",
+      "value": 45,
+      "description": "Agence à Québec"
+    },
+    {
+      "name": "Clôture à Genève",
+      "value": 33,
+      "description": "Clôture à Genève"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Équipe de Zürich",
+      "to": "Dépôt à Łódź"
+    },
+    {
+      "from": "Dépôt à Łódź",
+      "to": "Relève à İzmir"
+    },
+    {
+      "from": "Relève à İzmir",
+      "to": "Entrepôt à Malmö"
+    }
+  ]
+}

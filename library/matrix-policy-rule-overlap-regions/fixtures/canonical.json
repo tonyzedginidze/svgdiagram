@@ -1,0 +1,37 @@
+{
+  "title": "Two regions match more than one approval rule",
+  "subtext": "Illustrative routing audit · each rule is evaluated independently",
+  "xAxis": {
+    "label": "Order amount (USD)",
+    "minimum": 0,
+    "maximum": 10000
+  },
+  "yAxis": {
+    "label": "Lead time (days)",
+    "minimum": 0,
+    "maximum": 20
+  },
+  "ruleRegions": [
+    {
+      "label": "Express approval",
+      "xLower": 0,
+      "xUpper": 4500,
+      "yLower": 0,
+      "yUpper": 8
+    },
+    {
+      "label": "Standard routing",
+      "xLower": 2500,
+      "xUpper": 8500,
+      "yLower": 5,
+      "yUpper": 14
+    },
+    {
+      "label": "Escalated review",
+      "xLower": 7000,
+      "xUpper": 10000,
+      "yLower": 10,
+      "yUpper": 20
+    }
+  ]
+}

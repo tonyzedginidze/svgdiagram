@@ -1,0 +1,23 @@
+{
+  "title": "Donaudampfschifffahrtsgesellschaft",
+  "left": {
+    "name": "Interoperability"
+  },
+  "right": {
+    "name": "Infrastructure"
+  },
+  "levels": [
+    {
+      "label": "Infrastructure",
+      "description": "Infrastructure"
+    },
+    {
+      "label": "Multidisciplinary",
+      "description": "Multidisciplinary"
+    },
+    {
+      "label": "Cross-functional-review",
+      "description": "Cross-functional-review"
+    }
+  ]
+}

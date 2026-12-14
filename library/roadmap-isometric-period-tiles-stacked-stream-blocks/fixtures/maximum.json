@@ -1,0 +1,87 @@
+{
+  "title": "An illustrative view of how customer services connect across the operating model",
+  "subtext": "Illustrative example: supplied relationships and categories stay visible without implying future results or commitments.",
+  "periods": [
+    "First period",
+    "Second phase",
+    "Third period",
+    "Final period",
+    "Next release"
+  ],
+  "groups": [
+    {
+      "name": "Digital coordination"
+    },
+    {
+      "name": "Digital distribution"
+    },
+    {
+      "name": "Enterprise readiness"
+    },
+    {
+      "name": "Service coordination"
+    }
+  ],
+  "initiatives": [
+    {
+      "title": "Strategic communications",
+      "group": "Digital coordination",
+      "period": "First period"
+    },
+    {
+      "title": "Strategic transformation",
+      "group": "Digital distribution",
+      "period": "First period"
+    },
+    {
+      "title": "Operational coordination",
+      "group": "Enterprise readiness",
+      "period": "First period"
+    },
+    {
+      "title": "Operational distribution",
+      "group": "Service coordination",
+      "period": "First period"
+    },
+    {
+      "title": "Customer customer skills",
+      "group": "Digital coordination",
+      "period": "First period"
+    },
+    {
+      "title": "Customer customer growth",
+      "group": "Digital distribution",
+      "period": "Second phase"
+    },
+    {
+      "title": "Customer customer review",
+      "group": "Enterprise readiness",
+      "period": "Second phase"
+    },
+    {
+      "title": "Customer customer design",
+      "group": "Service coordination",
+      "period": "Second phase"
+    },
+    {
+      "title": "Customer service success",
+      "group": "Digital coordination",
+      "period": "Second phase"
+    },
+    {
+      "title": "Customer service control",
+      "group": "Digital distribution",
+      "period": "Third period"
+    },
+    {
+      "title": "Customer service support",
+      "group": "Enterprise readiness",
+      "period": "Third period"
+    },
+    {
+      "title": "Customer business skills",
+      "group": "Service coordination",
+      "period": "Third period"
+    }
+  ]
+}

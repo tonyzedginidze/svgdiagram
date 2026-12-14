@@ -1,0 +1,17 @@
+{
+  "id": "marketing-page-click-density",
+  "title": "Conversion review · click density and page regions",
+  "description": "Map weighted click observations onto a declared page layout. The concentration contours reveal local clusters while exact regional totals retain clicks outside defined elements.",
+  "usageNote": "Supply disjoint named page regions and click positions in 0–100 viewport coordinates, measured from the upper left of a 3:2 viewport. Counts are observed clicks, not users or eye tracking.",
+  "categories": [
+    "map",
+    "stats"
+  ],
+  "sourceFile": "marketing-page-click-density.jsx",
+  "publication": {
+    "runId": "20261127T222527606Z-345208ab4613",
+    "reviewId": "20261127T225133049Z-73e7d96b038a",
+    "draftSha256": "d8922e5dd340b97a7ad0d7f3049dc8db1ae1396d98588b65295a9b9e2734c2e0",
+    "fontId": "inter"
+  }
+}

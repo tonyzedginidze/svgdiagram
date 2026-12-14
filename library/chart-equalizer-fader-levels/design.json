@@ -1,0 +1,16 @@
+{
+  "id": "chart-equalizer-fader-levels",
+  "title": "Chart · fader bank on a projected console · recessed slot tracks · ridged fader caps at exact levels · shared tick scale · optional previous-level markers",
+  "description": "A mixing-desk fader bank drawn in oblique projection: one console faceplate on a plinth holds three to seven recessed slot tracks sharing one zero-based tick scale with major and minor ticks. A lit, ridged fader cap stands off the faceplate in each slot with its crest exactly at the supplied value, the slot floor lit from zero to that level, the value above and the label below each track. Optional previous values add a pointer beside each track, an arrow to the new level and the signed change.",
+  "usageNote": "Use for three to seven independent nonnegative levels on one common scale that are being dialed up or down: budget per channel, investment per product theme, staffing per team, capacity per region, or priority settings against last period. Not for part-to-whole shares, negative values, time series, or categories measured in different units.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-equalizer-fader-levels.jsx",
+  "publication": {
+    "runId": "20261205T163426017Z-d07d22658373",
+    "reviewId": "20261205T172959278Z-7214263a93c0",
+    "draftSha256": "02d98875934f6a12869dea0bf980284e3ef9d907d5007acebd2f364f6a06d09e",
+    "fontId": "inter"
+  }
+}

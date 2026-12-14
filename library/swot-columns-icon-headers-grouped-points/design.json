@@ -1,0 +1,16 @@
+{
+  "id": "swot-columns-icon-headers-grouped-points",
+  "title": "SWOT · four columns · icon headers · internal/external brackets · bullet points",
+  "description": "Four equal-height SWOT columns with icon headers and neutral point lists, grouped by measured internal and external brackets. Shared header and point alignment make the structural grouping explicit.",
+  "usageNote": "Use for a SWOT analysis of one company, product, team or plan when the internal/external split matters and a wide layout fits. Other four-category frameworks belong in a general matrix.",
+  "categories": [
+    "swot"
+  ],
+  "sourceFile": "swot-columns-icon-headers-grouped-points.jsx",
+  "publication": {
+    "runId": "20261005T154434073Z-626e7455c779",
+    "reviewId": "20261005T184547558Z-b5b10bdf0430",
+    "draftSha256": "edfc0e2480731cfa53b52b08d28c16b498e94f9196bb7f818b5558cd5c0d5929",
+    "fontId": "inter"
+  }
+}

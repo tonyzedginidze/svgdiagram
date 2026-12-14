@@ -1,0 +1,181 @@
+{
+  "title": "Generative AI application landscape",
+  "subtext": "Selected companies by primary category",
+  "groups": [
+    {
+      "name": "Internationalization",
+      "icon": "tabler:brain"
+    },
+    {
+      "name": "Interoperability",
+      "icon": "tabler:code"
+    },
+    {
+      "name": "Commercialization",
+      "icon": "tabler:writing"
+    },
+    {
+      "name": "Responsibilities",
+      "icon": "tabler:photo"
+    },
+    {
+      "name": "Infrastructure",
+      "icon": "tabler:search"
+    },
+    {
+      "name": "Implementation",
+      "icon": "tabler:robot"
+    },
+    {
+      "name": "Reorganization",
+      "icon": "tabler:headset"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Interoperability",
+      "group": "Internationalization",
+      "icon": "thesvg-color:openai-light"
+    },
+    {
+      "name": "Commercialization",
+      "group": "Internationalization",
+      "icon": "thesvg-color:anthropic-light"
+    },
+    {
+      "name": "Infrastructure",
+      "group": "Internationalization",
+      "icon": "thesvg-color:gemini"
+    },
+    {
+      "name": "Implementation",
+      "group": "Internationalization",
+      "icon": "thesvg-color:mistral"
+    },
+    {
+      "name": "Interoperability 2",
+      "group": "Internationalization",
+      "icon": "thesvg-color:meta"
+    },
+    {
+      "name": "Commercialization 2",
+      "group": "Internationalization",
+      "icon": "thesvg-color:deepseek"
+    },
+    {
+      "name": "Infrastructure 2",
+      "group": "Interoperability",
+      "icon": "thesvg-color:github-copilot-light"
+    },
+    {
+      "name": "Implementation 2",
+      "group": "Interoperability",
+      "icon": "thesvg-color:cursor-light"
+    },
+    {
+      "name": "Interoperability 3",
+      "group": "Interoperability",
+      "icon": "thesvg-color:windsurf-light"
+    },
+    {
+      "name": "Commercialization 3",
+      "group": "Interoperability",
+      "icon": "thesvg-color:replit"
+    },
+    {
+      "name": "Infrastructure 3",
+      "group": "Commercialization",
+      "icon": "thesvg-color:notion"
+    },
+    {
+      "name": "Implementation 3",
+      "group": "Commercialization",
+      "icon": "thesvg-color:grammarly"
+    },
+    {
+      "name": "Interoperability 4",
+      "group": "Commercialization",
+      "icon": "thesvg-color:deepl"
+    },
+    {
+      "name": "Commercialization 4",
+      "group": "Responsibilities",
+      "icon": "thesvg-color:midjourney-light"
+    },
+    {
+      "name": "Infrastructure 4",
+      "group": "Responsibilities",
+      "icon": "thesvg-color:runway"
+    },
+    {
+      "name": "Implementation 4",
+      "group": "Responsibilities",
+      "icon": "thesvg-color:stability-ai"
+    },
+    {
+      "name": "Interoperability 5",
+      "group": "Responsibilities",
+      "icon": "thesvg-color:adobe"
+    },
+    {
+      "name": "Commercialization 5",
+      "group": "Responsibilities",
+      "icon": "thesvg-color:canva"
+    },
+    {
+      "name": "Infrastructure 5",
+      "group": "Responsibilities",
+      "icon": "thesvg-color:elevenlabs"
+    },
+    {
+      "name": "Implementation 5",
+      "group": "Infrastructure",
+      "icon": "thesvg-color:perplexity"
+    },
+    {
+      "name": "Interoperability 6",
+      "group": "Infrastructure",
+      "icon": "thesvg-color:grok-light"
+    },
+    {
+      "name": "Commercialization 6",
+      "group": "Implementation",
+      "icon": "thesvg-color:zapier"
+    },
+    {
+      "name": "Infrastructure 6",
+      "group": "Implementation",
+      "icon": "thesvg-color:n8n"
+    },
+    {
+      "name": "Implementation 6",
+      "group": "Implementation",
+      "icon": "thesvg-color:make"
+    },
+    {
+      "name": "Interoperability 7",
+      "group": "Implementation",
+      "icon": "thesvg-color:langchain-light"
+    },
+    {
+      "name": "Commercialization 7",
+      "group": "Implementation",
+      "icon": "thesvg-color:llamaindex"
+    },
+    {
+      "name": "Infrastructure 7",
+      "group": "Reorganization",
+      "icon": "thesvg-color:salesforce"
+    },
+    {
+      "name": "Implementation 7",
+      "group": "Reorganization",
+      "icon": "thesvg-color:gong"
+    },
+    {
+      "name": "Interoperability 8",
+      "group": "Reorganization",
+      "icon": "thesvg-color:intercom"
+    }
+  ]
+}

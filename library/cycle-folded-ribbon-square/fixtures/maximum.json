@@ -1,0 +1,26 @@
+{
+  "title": "Diverse investment routes across four programs share one funding pool this cycle",
+  "subtext": "The steering group reviewed four dimensions and assigned each a score on a five-point scale for the next planning cycle.",
+  "stages": [
+    {
+      "title": "Checkout redesign plan",
+      "description": "We design the core screens and a component library, with type, color, and spacing rules for the whole website.",
+      "icon": "tabler:clipboard-check"
+    },
+    {
+      "title": "Launch partner channel",
+      "description": "We learn the goals, the audience, and the constraints, and agree on who signs off on each part of the project.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "From pilot to platform",
+      "description": "Staff sign in with the identity provider they already use, and access ends the moment someone leaves the team.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Why teams choose Relay",
+      "description": "Recruiters verify core domain experience, location eligibility and role alignment for the next planning cycle.",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

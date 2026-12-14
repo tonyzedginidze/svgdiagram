@@ -1,0 +1,134 @@
+{
+  "title": "Laptop requests handed between the employee, IT service desk, finance and vendor",
+  "subtext": "How Brightwater Health handles a hardware request, from the first support ticket to the signed delivery note at the desk",
+  "lanes": [
+    {
+      "name": "Employee (requester)",
+      "icon": "tabler:user"
+    },
+    {
+      "name": "IT service desk team",
+      "icon": "tabler:headset"
+    },
+    {
+      "name": "Finance and approval",
+      "icon": "tabler:building-bank"
+    },
+    {
+      "name": "Procurement partners",
+      "icon": "tabler:truck"
+    }
+  ],
+  "steps": [
+    {
+      "id": "employee-requests-laptop",
+      "label": "Employee requests a newer laptop",
+      "kind": "start",
+      "lane": "Employee (requester)"
+    },
+    {
+      "id": "service-desk-log-request",
+      "label": "Service desk records the request",
+      "kind": "process",
+      "lane": "IT service desk team"
+    },
+    {
+      "id": "check-spare-laptop-stock",
+      "label": "Is a spare laptop in stock here?",
+      "kind": "decision",
+      "lane": "IT service desk team"
+    },
+    {
+      "id": "finance-reviews-supplier",
+      "label": "Finance reviews the vendor quote",
+      "kind": "process",
+      "lane": "Finance and approval"
+    },
+    {
+      "id": "check-quote-budget-limit",
+      "label": "Is this quote within the budget?",
+      "kind": "decision",
+      "lane": "Finance and approval"
+    },
+    {
+      "id": "approve-additional-spend",
+      "label": "The manager approves extra spend",
+      "kind": "process",
+      "lane": "Finance and approval"
+    },
+    {
+      "id": "purchase-new-laptop-unit",
+      "label": "Order the laptop from the vendor",
+      "kind": "process",
+      "lane": "Procurement partners"
+    },
+    {
+      "id": "install-laptop-base-apps",
+      "label": "Image the laptop with base tools",
+      "kind": "process",
+      "lane": "IT service desk team"
+    },
+    {
+      "id": "deliver-laptop-to-worker",
+      "label": "Deliver the laptop to their desk",
+      "kind": "process",
+      "lane": "IT service desk team"
+    },
+    {
+      "id": "employee-signs-paperwork",
+      "label": "Employee signs for their new kit",
+      "kind": "end",
+      "lane": "Employee (requester)"
+    }
+  ],
+  "edges": [
+    {
+      "from": "employee-requests-laptop",
+      "to": "service-desk-log-request"
+    },
+    {
+      "from": "service-desk-log-request",
+      "to": "check-spare-laptop-stock"
+    },
+    {
+      "from": "check-spare-laptop-stock",
+      "to": "finance-reviews-supplier",
+      "label": "Out of stock"
+    },
+    {
+      "from": "check-spare-laptop-stock",
+      "to": "install-laptop-base-apps",
+      "label": "Stock exists"
+    },
+    {
+      "from": "finance-reviews-supplier",
+      "to": "check-quote-budget-limit"
+    },
+    {
+      "from": "check-quote-budget-limit",
+      "to": "approve-additional-spend",
+      "label": "Over the cap"
+    },
+    {
+      "from": "check-quote-budget-limit",
+      "to": "purchase-new-laptop-unit",
+      "label": "Within limit"
+    },
+    {
+      "from": "approve-additional-spend",
+      "to": "purchase-new-laptop-unit"
+    },
+    {
+      "from": "purchase-new-laptop-unit",
+      "to": "install-laptop-base-apps"
+    },
+    {
+      "from": "install-laptop-base-apps",
+      "to": "deliver-laptop-to-worker"
+    },
+    {
+      "from": "deliver-laptop-to-worker",
+      "to": "employee-signs-paperwork"
+    }
+  ]
+}

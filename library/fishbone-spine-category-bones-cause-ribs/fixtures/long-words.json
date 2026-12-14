@@ -1,0 +1,31 @@
+{
+  "title": "Mögliche Ursachen verzögerter Freigaben",
+  "subtext": "Beispielhypothesen für die Untersuchung von Verwaltungsabläufen",
+  "effect": {
+    "label": "Verzögerte Dokumentenfreigaben",
+    "description": "Mögliche Engpässe im Dokumentenfreigabeverfahren"
+  },
+  "groups": [
+    {
+      "name": "Kommunikationsstrukturen",
+      "causes": [
+        "Unklare Vertretungszuständigkeiten",
+        "Fehlende Übergabedokumentation"
+      ]
+    },
+    {
+      "name": "Dokumentenverwaltung",
+      "causes": [
+        "Lange Dokumentensuchzeiten",
+        "Fehlende Bearbeitungsinformationen"
+      ]
+    },
+    {
+      "name": "Qualitätssicherung",
+      "causes": [
+        "Unklare Freigabeverantwortlichkeiten",
+        "Fehlende Vollständigkeitsprüfungen"
+      ]
+    }
+  ]
+}

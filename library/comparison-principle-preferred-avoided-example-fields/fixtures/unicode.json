@@ -1,0 +1,42 @@
+{
+  "title": "Sprachleitfaden für das Museum in Łódź",
+  "subtext": "Illustrative Hinweise mit fiktiven Beispielen für Ausstellungstexte",
+  "subject": {
+    "title": "Ausstellungstexte",
+    "description": "Schilder für Gäste aus Zürich und İzmir"
+  },
+  "doLabel": "Bevorzugt",
+  "dontLabel": "Vermeiden",
+  "rows": [
+    {
+      "id": "klar",
+      "label": "Klare Sätze",
+      "left": {
+        "text": "Dvořák schrieb dieses Stück in Spillville."
+      },
+      "right": {
+        "text": "Das hier präsentierte Œuvre-Fragment ist überaus bedeutsam."
+      }
+    },
+    {
+      "id": "gruss",
+      "label": "Höfliche Ansprache",
+      "left": {
+        "text": "Bitte berühren Sie die Exponate nicht.\nDanke!"
+      },
+      "right": {
+        "text": "Finger weg!!!"
+      }
+    },
+    {
+      "id": "zeit",
+      "label": "Konkrete Öffnungszeiten",
+      "left": {
+        "text": "Geöffnet täglich außer montags."
+      },
+      "right": {
+        "text": "Öffnungszeiten variieren gelegentlich."
+      }
+    }
+  ]
+}

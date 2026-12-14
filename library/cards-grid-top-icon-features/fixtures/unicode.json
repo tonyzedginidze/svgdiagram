@@ -1,0 +1,11 @@
+{
+  "title": "Warum Teams Café Zürich wählen – Qualität von Łódź bis São Paulo",
+  "subtext": "Röstung, Frische und Service – für Büros in Ærøskøbing und İzmir",
+  "cards": [
+    { "title": "Frische Röstung", "description": "Jede Woche geröstet bei Dvořák & Søn in Brno, kleine Chargen à 12 kg.", "icon": "tabler:coffee" },
+    { "title": "Fairer Handel", "description": "Direkt von Kooperativen in Äthiopien und Perú – ohne Zwischenhändler.", "icon": "tabler:heart-handshake" },
+    { "title": "Lieferung überall", "description": "Von Kraków bis Göteborg in zwei Werktagen, klimaneutral verschickt.", "icon": "tabler:truck-delivery" },
+    { "title": "Qualität · Jakość", "description": "Geprüft nach DIN-Norm in Łódź; Säure, Süße und Körper im Gleichgewicht.", "icon": "tabler:award" },
+    { "title": "Barista-Schulung", "description": "Kurse für Espresso, Crème und Latte Art – auf Deutsch, Français oder Español.", "icon": "tabler:school" }
+  ]
+}

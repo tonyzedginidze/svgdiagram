@@ -1,0 +1,31 @@
+{
+  "title": "The full obligation matures over six periods with no principal beyond the chart.",
+  "subtext": "Illustrative debt maturity schedule. Each cap shares the same value scale as the unpaid principal shown beneath its cap.",
+  "unit": "Czech crowns",
+  "periods": [
+    {
+      "label": "First half, 2027",
+      "maturity": 1000000000
+    },
+    {
+      "label": "Second half 2027",
+      "maturity": 600000000
+    },
+    {
+      "label": "First half, 2028",
+      "maturity": 0
+    },
+    {
+      "label": "Second half 2028",
+      "maturity": 740000000
+    },
+    {
+      "label": "First half, 2029",
+      "maturity": 200000000
+    },
+    {
+      "label": "Second half 2029",
+      "maturity": 450000000
+    }
+  ]
+}

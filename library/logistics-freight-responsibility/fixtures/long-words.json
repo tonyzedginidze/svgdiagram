@@ -1,0 +1,27 @@
+{
+  "title": "Gefahrenübergang in der Transportkette",
+  "subtext": "Fiktives Lieferabkommen mit getrennten Zahlungsverpflichtungen",
+  "legs": [
+    {
+      "from": "Schienengüterterminal",
+      "to": "Zollabfertigungsstelle",
+      "kind": "rail",
+      "payer": "Versanddienstleister",
+      "riskHolder": "Versanddienstleister"
+    },
+    {
+      "from": "Zollabfertigungsstelle",
+      "to": "Containerumschlagplatz",
+      "kind": "road",
+      "payer": "Versanddienstleister",
+      "riskHolder": "Empfangsgenossenschaft"
+    },
+    {
+      "from": "Containerumschlagplatz",
+      "to": "Seehafenlager",
+      "kind": "sea",
+      "payer": "Empfangsgenossenschaft",
+      "riskHolder": "Empfangsgenossenschaft"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "title": "Priya's Johari window, first year as engineering manager à Liège",
+  "subtext": "Adjective exercise with six direct reports, repeated after 360 feedback à São Paulo",
+  "traits": [
+    {
+      "label": "São Paulo",
+      "quadrant": "open",
+      "before": "open"
+    },
+    {
+      "label": "Córdoba",
+      "quadrant": "open",
+      "before": "open"
+    },
+    {
+      "label": "Montréal",
+      "quadrant": "open",
+      "before": "hidden"
+    },
+    {
+      "label": "Zürich",
+      "quadrant": "open",
+      "before": "blind"
+    },
+    {
+      "label": "Slow to delegate à Łódź",
+      "quadrant": "open",
+      "before": "blind"
+    },
+    {
+      "label": "Generous with credit à İzmir",
+      "quadrant": "open",
+      "before": "open"
+    },
+    {
+      "label": "Québec",
+      "quadrant": "blind",
+      "before": "blind"
+    },
+    {
+      "label": "Hard to read in 1:1s à Liège",
+      "quadrant": "blind",
+      "before": "blind"
+    },
+    {
+      "label": "Malmö",
+      "quadrant": "blind",
+      "before": "blind"
+    },
+    {
+      "label": "Genève",
+      "quadrant": "hidden",
+      "before": "hidden"
+    },
+    {
+      "label": "Wants to coach more à Nîmes",
+      "quadrant": "hidden",
+      "before": "hidden"
+    },
+    {
+      "label": "Natural presenter à Kraków",
+      "quadrant": "unknown",
+      "before": "unknown"
+    },
+    {
+      "label": "Tromsø",
+      "quadrant": "unknown",
+      "before": "unknown"
+    },
+    {
+      "label": "Málaga",
+      "quadrant": "unknown",
+      "before": "unknown"
+    }
+  ],
+  "beforeLabel": "Montréal",
+  "afterLabel": "Q3, after 360 feedback à Wrocław"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "capacityLabel": "Kundenbestandsverwaltung",
+  "capacity": 2400,
+  "suffix": "h",
+  "left": {
+    "label": "Deckungsbeitragsrechnung",
+    "value": 540,
+    "demandRate": 90
+  },
+  "right": {
+    "label": "Längsschnittuntersuchung",
+    "value": 600,
+    "demandRate": 150
+  },
+  "timeUnit": "week",
+  "start": "2026-11-02",
+  "valueLabel": "Kontenabstimmung",
+  "remainingLabel": "Vorhersagemodell",
+  "depletionLabel": "Vertriebsgebiet"
+}

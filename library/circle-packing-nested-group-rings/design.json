@@ -1,0 +1,16 @@
+{
+  "id": "circle-packing-nested-group-rings",
+  "title": "Circle packing · groups as pale rings packed into one cluster · area-exact member circles on one scale · in-circle names and amounts · area key",
+  "description": "A two-level whole drawn as circles packed inside circles: each group is a pale ring holding its parts as touching circles whose areas are exactly proportional to their amounts on one scale across the whole diagram, shaded by rank in the group's color. The rings are packed into one compact cluster, each named outside with its derived total and share. Circles large enough carry their name and amount; smaller ones are numbered into a side key, beside nested reference circles that key area to amount.",
+  "usageNote": "Use to compare parts across groups as well as within them: a budget by department and team, revenue by region and product, headcount by function and squad, emissions by sector and source, or a portfolio by asset class and holding. Suits 3 to 30 positive amounts in one unit across 2 to 6 groups. Not for precise ranking (use bars), amounts that do not add up to one whole, negative or zero values, changes over time, or deeper hierarchies; a treemap uses space more fully when every part needs a long label.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "circle-packing-nested-group-rings.jsx",
+  "publication": {
+    "runId": "20261114T191914913Z-bc1a366d8d85",
+    "reviewId": "20261114T193440109Z-d2417fe254d9",
+    "draftSha256": "c555c160a3219dc0c6453d6c36a448343d6c1ab9a08288e7629a6f057976d5c8",
+    "fontId": "inter"
+  }
+}

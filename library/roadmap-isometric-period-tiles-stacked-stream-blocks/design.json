@@ -1,0 +1,16 @@
+{
+  "id": "roadmap-isometric-period-tiles-stacked-stream-blocks",
+  "title": "Roadmap · isometric period tiles in one corner-on row · stacked equal initiative blocks · stream colors · titles beside each block",
+  "description": "Three to five square floor tiles, one per period, touch corner to corner in one row on a shared plinth with the period names on its front face; each period's initiatives stand on its tile as equal projected blocks stacked in one column in supplied order, colored by their stream, with each title upright beside its block and a key of streams under the plinth.",
+  "usageNote": "Use to show how much work each period of a plan carries and which streams it comes from: a product roadmap by quarter and team, a Now / Next / Later plan by theme, a marketing calendar by half-year and channel or an operations plan by phase and site. Every initiative counts as one equal block; height shows the number of initiatives, not effort, budget or duration. Not for work that spans several periods, exact dates, dependencies between initiatives, more than five periods or more than five initiatives in one period.",
+  "categories": [
+    "roadmap"
+  ],
+  "sourceFile": "roadmap-isometric-period-tiles-stacked-stream-blocks.jsx",
+  "publication": {
+    "runId": "20261016T212435324Z-cf4dce1ef055",
+    "reviewId": "20261016T220254950Z-b61a8dbd8b6f",
+    "draftSha256": "410572496ffcbe029207ab83221082675b20c6e58adef80e500cdaea08bc601a",
+    "fontId": "inter"
+  }
+}

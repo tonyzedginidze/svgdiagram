@@ -1,0 +1,37 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "sections": [
+    {
+      "label": "Projektplanungsgrundlage",
+      "plannedCount": 14,
+      "actualCount": 12
+    },
+    {
+      "label": "Auftragsbearbeitungszeit",
+      "plannedCount": 10,
+      "actualCount": 9
+    },
+    {
+      "label": "Geschäftsleitungssitzung",
+      "plannedCount": 12,
+      "actualCount": 8
+    },
+    {
+      "label": "Anwendungsbereitstellung",
+      "plannedCount": 11,
+      "actualCount": 11
+    },
+    {
+      "label": "Rückmeldungsverarbeitung",
+      "plannedCount": 9,
+      "actualCount": 5
+    },
+    {
+      "label": "Bestandskundenbetreuung",
+      "plannedCount": 8,
+      "actualCount": 6
+    }
+  ],
+  "valueLabel": "Geschäftsleitungssitzung"
+}

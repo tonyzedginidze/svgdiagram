@@ -1,0 +1,38 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "staves": [
+    {
+      "label": "Kundenbestandsverwaltung",
+      "description": "Projektfortschrittsüberprüfung/Kapazitätsbedarfsberechnung",
+      "value": 8
+    },
+    {
+      "label": "Deckungsbeitragsrechnung",
+      "description": "Zugangsberechtigungsverwaltung/Datenschnittstellenprüfung",
+      "value": 7
+    },
+    {
+      "label": "Längsschnittuntersuchung",
+      "description": "Kapazitätsbedarfsberechnung/Produktentwicklungsplanung",
+      "value": 3
+    },
+    {
+      "label": "Nutzungsdatenauswertung",
+      "description": "Datenschnittstellenprüfung/Wiederherstellungsprüfung",
+      "value": 9
+    },
+    {
+      "label": "Jahresabschlussprüfung",
+      "description": "Produktentwicklungsplanung/Verantwortungsübertragung",
+      "value": 6
+    },
+    {
+      "label": "Instandhaltungsplanung",
+      "description": "Wiederherstellungsprüfung/Betriebskapazitätsplanung",
+      "value": 8
+    }
+  ],
+  "scoreMax": 10,
+  "valueLabel": "Kundenbestandsverwaltung"
+}

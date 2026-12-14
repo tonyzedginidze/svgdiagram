@@ -1,0 +1,44 @@
+{
+  "title": "Release commitments that fit the available engineering days and those deferred",
+  "subtext": "The work is packed in priority order, with later commitments deferred once the available engineering days are used up.",
+  "commitments": [
+    {
+      "label": "Local SSO for enterprise",
+      "value": 6
+    },
+    {
+      "label": "Core usage-based billing",
+      "value": 6
+    },
+    {
+      "label": "Central audit log export",
+      "value": 6
+    },
+    {
+      "label": "Core mobile offline mode",
+      "value": 6
+    },
+    {
+      "label": "Global custom dashboards",
+      "value": 6
+    },
+    {
+      "label": "Global slack integration",
+      "value": 6
+    },
+    {
+      "label": "Application status panel",
+      "value": 6
+    },
+    {
+      "label": "International tax rules.",
+      "value": 6
+    }
+  ],
+  "capacity": 36,
+  "unit": "working days",
+  "capacityLabel": "Independent capacity",
+  "remainingLabel": "Enterprise room left",
+  "missedLabel": "Enterprise won't fit",
+  "excessLabel": "Global over capacity"
+}

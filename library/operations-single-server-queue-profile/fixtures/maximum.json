@@ -1,0 +1,52 @@
+{
+  "title": "Eight jobs join the waiting line as the server begins work on the first arrival.",
+  "subtext": "Illustrative queue with nine jobs arriving together. The initial server is idle, and ties follow the supplied job order.",
+  "unit": "work minutes",
+  "jobs": [
+    {
+      "label": "Quality review job",
+      "arrival": 1000,
+      "duration": 300
+    },
+    {
+      "label": "Inspection batch A",
+      "arrival": 1000,
+      "duration": 300
+    },
+    {
+      "label": "Inspection batch B",
+      "arrival": 1000,
+      "duration": 300
+    },
+    {
+      "label": "Adjustment request",
+      "arrival": 1000,
+      "duration": 300
+    },
+    {
+      "label": "Shipment order 001",
+      "arrival": 1000,
+      "duration": 300
+    },
+    {
+      "label": "Shipment order 002",
+      "arrival": 1000,
+      "duration": 300
+    },
+    {
+      "label": "Shipment order 003",
+      "arrival": 1000,
+      "duration": 300
+    },
+    {
+      "label": "Shipment order 004",
+      "arrival": 1000,
+      "duration": 300
+    },
+    {
+      "label": "Shipment order 005",
+      "arrival": 1000,
+      "duration": 300
+    }
+  ]
+}

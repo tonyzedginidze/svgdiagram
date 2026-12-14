@@ -1,0 +1,30 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "name": "Verkaufsgesprächsdokumentation",
+  "description": "Datenschnittstellendokumentation",
+  "inService": "Wiederherstellungsstrategie",
+  "durationLabel": "Geschäftsleitungssitzung",
+  "entries": [
+    {
+      "label": "Vertragsfreigabeverfahren",
+      "value": 11
+    },
+    {
+      "label": "Lieferantenqualifizierung",
+      "value": 8
+    },
+    {
+      "label": "Projektplanungsgrundlage",
+      "value": 6
+    },
+    {
+      "label": "Auftragsbearbeitungszeit",
+      "value": 3
+    },
+    {
+      "label": "Geschäftsleitungssitzung",
+      "value": 1
+    }
+  ]
+}

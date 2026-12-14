@@ -1,0 +1,25 @@
+{
+  "title": "Umsätze in Zürich und Łódź",
+  "subtext": "İzmir und São Paulo",
+  "prefix": "€",
+  "suffix": "année",
+  "totalLabel": "Jährliche Erlöse",
+  "segments": [
+    {
+      "label": "Zürich",
+      "value": 12.5
+    },
+    {
+      "label": "Łódź",
+      "value": 3.75
+    },
+    {
+      "label": "İzmir",
+      "value": 8.125
+    },
+    {
+      "label": "São Paulo",
+      "value": 0.125
+    }
+  ]
+}

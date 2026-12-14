@@ -1,0 +1,14 @@
+{
+  "center": "1",
+  "unit": "¢",
+  "segments": [
+    {
+      "label": "A",
+      "value": 99.9
+    },
+    {
+      "label": "B",
+      "value": 0.1
+    }
+  ]
+}

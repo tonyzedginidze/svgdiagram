@@ -1,0 +1,17 @@
+{
+  "id": "option-cards-row-icon-points",
+  "title": "Option cards · row · icons and taglines · checked strengths · best-for pills",
+  "description": "Two to four equal cards in one row, with icon badges, names and taglines, checked strengths below a shared divider line, and optional best-for pills aligned along the bottom.",
+  "usageNote": "Use for choosing between approaches, tools, plans, or vendors with independent strengths and optional audience guidance. Not for corresponding feature rows, ratings, processes, or timelines.",
+  "categories": [
+    "comparison",
+    "cards"
+  ],
+  "sourceFile": "option-cards-row-icon-points.jsx",
+  "publication": {
+    "runId": "20261005T170629429Z-2f5bc177aee6",
+    "reviewId": "20261005T184425181Z-0df5489d8bfe",
+    "draftSha256": "dfc16923bd819ad6e248f3dd734bb0a699a6f2a58fa557dfa58568b3208a56b2",
+    "fontId": "inter"
+  }
+}

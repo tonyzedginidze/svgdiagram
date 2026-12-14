@@ -1,0 +1,36 @@
+{
+  "title": "Continuous product improvement loop",
+  "subtext": "Illustrative five-stage operating cycle · equal schematic spacing",
+  "hub": {
+    "icon": "tabler:refresh",
+    "title": "Product loop",
+    "description": "Five repeating stages"
+  },
+  "stages": [
+    {
+      "icon": "tabler:compass",
+      "title": "Discover",
+      "description": "Gather customer interviews, support patterns, and usage signals to spot high-value friction."
+    },
+    {
+      "icon": "tabler:puzzle",
+      "title": "Define",
+      "description": "Frame the core problem, set measurable success criteria, and align scope before building."
+    },
+    {
+      "icon": "tabler:hammer",
+      "title": "Build",
+      "description": "Ship a focused increment with telemetry wired in so real usage can be observed directly."
+    },
+    {
+      "icon": "tabler:checklist",
+      "title": "Validate",
+      "description": "Compare observed adoption and qualitative feedback against the target outcome."
+    },
+    {
+      "icon": "tabler:trending-up",
+      "title": "Refine",
+      "description": "Roll out proven gains, retire weak paths, and feed new questions back into discovery."
+    }
+  ]
+}

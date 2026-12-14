@@ -1,0 +1,19 @@
+{
+  "stages": [
+    {
+      "label": "A",
+      "description": "B",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "B",
+      "description": "C",
+      "icon": "tabler:users-group"
+    },
+    {
+      "label": "C",
+      "description": "D",
+      "icon": "tabler:activity"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "pyramid-nested-relief-triangles",
+  "title": "Pyramid · nested concentric relief triangles · stepped elevation · alternating callouts",
+  "description": "Four to six concentric rounded triangles stacked forward like stepped paper-cut relief layers from a deep-toned foundation base to a bright front apex, each casting layered elevation shadows onto the tier behind it, with centerline icons, sloped-edge anchor markers, horizontal leaders, and alternating white-rimmed numbered medallions flanking left and right.",
+  "usageNote": "Suits hierarchical maturity models, capability stacks, progressive value ladders, and 4–6 tier frameworks ordered from foundation base to peak apex, such as customer maturity, platform capability tiers, Maslow-style hierarchies, or operational excellence levels. Not for proportional area charts, funnels, or branching trees.",
+  "categories": [
+    "pyramid",
+    "layers",
+    "framework"
+  ],
+  "sourceFile": "pyramid-nested-relief-triangles.jsx",
+  "publication": {
+    "runId": "20261205T170504354Z-49cb51e6d9d7",
+    "reviewId": "20261205T173409353Z-18f2ad2c3949",
+    "draftSha256": "841a9c73acd2b05b58a4a85447cc2820d7cf57794b36526c08181370cd482c9f",
+    "fontId": "inter"
+  }
+}

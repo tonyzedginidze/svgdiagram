@@ -1,0 +1,28 @@
+{
+  "title": "Un réseau de Londres à Delhi",
+  "subtext": "Exemple illustratif · équipes à Londres, Nairobi et Delhi",
+  "nodes": [
+    {
+      "id": "1159151577",
+      "description": "Siège à Londres"
+    },
+    {
+      "id": "1159151597",
+      "description": "Équipe à Nairobi"
+    },
+    {
+      "id": "1159151541",
+      "description": "Équipe à Delhi"
+    }
+  ],
+  "edges": [
+    {
+      "from": "1159151577",
+      "to": "1159151597"
+    },
+    {
+      "from": "1159151577",
+      "to": "1159151541"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Student routes from entry track to outcome",
+  "subtext": "Illustrative closed cohort counts · adjacent aggregates only",
+  "kind": "complete-adjacent-counts",
+  "unit": "students (n)",
+  "stages": [
+    {
+      "id": "entry-tracks",
+      "name": "Entry track (2024)"
+    },
+    {
+      "id": "course-route",
+      "name": "Course in year two"
+    },
+    {
+      "id": "final-result",
+      "name": "Outcome after year"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "foundation-y",
+      "stage": "entry-tracks",
+      "name": "Foundation pathway"
+    },
+    {
+      "id": "direct-entry",
+      "stage": "entry-tracks",
+      "name": "Direct entry route"
+    },
+    {
+      "id": "single-route",
+      "stage": "course-route",
+      "name": "Single-subject BSc"
+    },
+    {
+      "id": "joint-honour",
+      "stage": "course-route",
+      "name": "Joint honours path"
+    },
+    {
+      "id": "graduated-ok",
+      "stage": "final-result",
+      "name": "Graduated in 3 yrs"
+    },
+    {
+      "id": "extended-std",
+      "stage": "final-result",
+      "name": "Extended to 4+ yrs"
+    }
+  ],
+  "edges": [
+    {
+      "from": "foundation-y",
+      "to": "single-route",
+      "value": 1240
+    },
+    {
+      "from": "foundation-y",
+      "to": "joint-honour",
+      "value": 860
+    },
+    {
+      "from": "direct-entry",
+      "to": "single-route",
+      "value": 1735
+    },
+    {
+      "from": "direct-entry",
+      "to": "joint-honour",
+      "value": 415
+    },
+    {
+      "from": "single-route",
+      "to": "graduated-ok",
+      "value": 2120
+    },
+    {
+      "from": "single-route",
+      "to": "extended-std",
+      "value": 855
+    },
+    {
+      "from": "joint-honour",
+      "to": "graduated-ok",
+      "value": 690
+    },
+    {
+      "from": "joint-honour",
+      "to": "extended-std",
+      "value": 585
+    }
+  ]
+}

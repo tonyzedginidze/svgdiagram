@@ -1,0 +1,19 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:clipboard-check"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Data analyst learning path",
+  "subtext": "Each level assumes the one below it",
+  "steps": [
+    { "title": "Spreadsheet basics", "description": "Clean, sort and pivot raw exports without breaking formulas" },
+    { "title": "SQL foundations", "description": "Join, filter and aggregate tables in the company warehouse" },
+    { "title": "Statistics for analysts", "description": "Read distributions, confidence intervals and A/B test results correctly" },
+    { "title": "Dashboard storytelling", "description": "Build self-serve dashboards and present findings to leadership" },
+    { "title": "Python for analysis", "description": "Automate recurring reports and explore data with notebooks" }
+  ],
+  "goal": "Certified data analyst"
+}

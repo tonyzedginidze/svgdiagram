@@ -1,0 +1,29 @@
+{
+  "title": "Inbound inquiry losses from campaign response through a signed sales order",
+  "subtext": "Each dot represents one batch of inquiries. The bin collects losses at the point where contacts left the sales funnel.",
+  "unit": "sales inquiries",
+  "lostLabel": "Lost before signing",
+  "markValue": 1000000000,
+  "stages": [
+    {
+      "title": "Contacts from",
+      "value": 60000000000
+    },
+    {
+      "title": "Qualified inquiries",
+      "value": 42000000000
+    },
+    {
+      "title": "Confirmed prospects",
+      "value": 30000000000
+    },
+    {
+      "title": "Sales opportunities",
+      "value": 17000000000
+    },
+    {
+      "title": "Signed customer orders",
+      "value": 1000000000
+    }
+  ]
+}

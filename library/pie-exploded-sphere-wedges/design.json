@@ -1,0 +1,16 @@
+{
+  "id": "pie-exploded-sphere-wedges",
+  "title": "Pie chart · solid sphere cut into share-angle wedges · wedges pulled apart showing cut faces · side callouts",
+  "description": "A pie drawn as a solid sphere cut through its vertical axis into three to six wedges, each wedge's angle exactly its share of the whole. The wedges are pulled out from the axis so their flat cut faces show, shaded under one light over a floor shadow, and a callout with a leader names each wedge with its value and share.",
+  "usageNote": "Use for three to six parts of one whole, each between 5% and 50%: budget by department, revenue by region, time by activity, market share by competitor. Wedge angles are exact shares; the projection foreshortens them, so read the values in the callouts. Not for many small parts, parts under 5%, one part over half the whole, changes over time or values that do not add up to one whole.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "pie-exploded-sphere-wedges.jsx",
+  "publication": {
+    "runId": "20261128T162153526Z-f4c9915e128f",
+    "reviewId": "20261128T163418109Z-d17ef30b6779",
+    "draftSha256": "a18c9cb51bfdfe1107af5c2694c373f334aeefa83df0c4ddfddbe3166dc86dbf",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-tent-long-pole-slack",
+  "title": "Chart · long pole in the tent · parallel workstreams as poles under a ridge · the longest holds it up · slack as the gap above each other pole",
+  "description": "A ridge tent cut open along its near side. Each parallel workstream is a pole standing under the ridge, its height to scale of its duration; the longest pole holds the ridge up, so the tent is as tall as the longest workstream, and the gap between every other pole and the ridge is its slack.",
+  "usageNote": "Use to show which workstream sets the finish date of parallel work and how much slack the others have: release tracks, migration workstreams, launch preparations, audit streams. Needs three to seven workstreams that run in parallel from the same start, each with a supplied duration in one unit. Not for chained tasks with dependencies or for dates.",
+  "categories": [
+    "chart",
+    "timeline"
+  ],
+  "sourceFile": "chart-tent-long-pole-slack.jsx",
+  "publication": {
+    "runId": "20261210T202907595Z-8b4152ff0f6d",
+    "reviewId": "20261210T203156921Z-4ca9b0a9da68",
+    "draftSha256": "2c97dc30244c0fb3ba67a94994560f54857b7f2d9ab82cf0110bd312b8f6c91b",
+    "fontId": "inter"
+  }
+}

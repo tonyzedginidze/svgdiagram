@@ -1,0 +1,17 @@
+{
+  "id": "process-serpentine-arch-pins",
+  "title": "Process · serpentine donut arches · filleted icon pins · alternating staggered cards",
+  "description": "Three to five alternating upper and lower semicircular donut arches linked seamlessly into a continuous sinusoidal serpentine ribbon, each paired with a quiet neutral counter-arch, a sculpted semicircular icon cap sprouting a filleted vertical pin stem to its title card, and a concise description card opposite the pin.",
+  "usageNote": "Use for three to five sequential workflow stages, product lifecycles, or phased delivery steps where alternating upper and lower arches create a rhythmic sinusoidal flow with crisp separation between stage headings and supporting descriptions. Works across product release lifecycles, customer journeys, research pipelines, and project phases. Not for branching workflows, hierarchical trees, or quantitative comparisons.",
+  "categories": [
+    "process",
+    "timeline"
+  ],
+  "sourceFile": "process-serpentine-arch-pins.jsx",
+  "publication": {
+    "runId": "20261201T214620123Z-cedae347dfd2",
+    "reviewId": "20261201T214854636Z-2a76f226d772",
+    "draftSha256": "2289622aa7666eea765f6d0eecb0d8e09276d485f5b35b07c607df30aef6bf56",
+    "fontId": "inter"
+  }
+}

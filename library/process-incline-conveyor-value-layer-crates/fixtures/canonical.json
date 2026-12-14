@@ -1,0 +1,12 @@
+{
+  "title": "How a running shoe reaches its $120 shelf price",
+  "subtext": "Illustrative price build-up per pair, in US dollars",
+  "prefix": "$",
+  "stages": [
+    { "name": "Materials", "value": 22 },
+    { "name": "Assembly", "value": 14 },
+    { "name": "Freight and duty", "value": 9 },
+    { "name": "Brand and marketing", "value": 25 },
+    { "name": "Retail margin", "value": 50 }
+  ]
+}

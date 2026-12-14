@@ -1,0 +1,16 @@
+{
+  "id": "plan-sheet-live-area",
+  "title": "Print layout · bleed, trim and safe area",
+  "description": "Three measured boundaries on one sheet distinguish artwork extent, trimmed size and the safe area for text.",
+  "usageNote": "Supply final trim width and height, the uniform bleed beyond the trim, and the uniform inset from trim to safe area. Use a single unit.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "plan-sheet-live-area.jsx",
+  "publication": {
+    "runId": "20261127T230644652Z-46b691bc013c",
+    "reviewId": "20261127T232214314Z-2b64b3e7bcf9",
+    "draftSha256": "427229c3dc360e4e3aa0e026ab8a45db47568c647b87d7f3c6333e7f62dd0453",
+    "fontId": "inter"
+  }
+}

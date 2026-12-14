@@ -1,0 +1,57 @@
+{
+  "title": "Umzugsplanung der Stadtbibliothek",
+  "groups": [
+    {
+      "id": "vorbereiten",
+      "name": "Bestandsaufnahme"
+    },
+    {
+      "id": "umziehen",
+      "name": "Umzugsdurchführung"
+    },
+    {
+      "id": "eroeffnen",
+      "name": "Wiedereröffnung"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "V1",
+      "group": "vorbereiten",
+      "title": "Medienbestandsinventarisierung",
+      "owner": "Bibliotheksverwaltung"
+    },
+    {
+      "id": "U1",
+      "group": "umziehen",
+      "title": "Regalsystemdemontage/-montage",
+      "owner": "Haustechnikabteilung"
+    },
+    {
+      "id": "U2",
+      "group": "umziehen",
+      "title": "Ausleihdatenbankmigration",
+      "owner": "Informationstechnik"
+    },
+    {
+      "id": "E1",
+      "group": "eroeffnen",
+      "title": "Eröffnungsveranstaltungsplanung",
+      "owner": "Öffentlichkeitsarbeit"
+    }
+  ],
+  "edges": [
+    {
+      "from": "V1",
+      "to": "U1"
+    },
+    {
+      "from": "V1",
+      "to": "U2"
+    },
+    {
+      "from": "U1",
+      "to": "E1"
+    }
+  ]
+}

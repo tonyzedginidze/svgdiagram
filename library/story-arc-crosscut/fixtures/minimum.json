@@ -1,0 +1,24 @@
+{
+  "stages": [
+    {
+      "label": "A",
+      "description": "A",
+      "group": "X"
+    },
+    {
+      "label": "B",
+      "description": "B",
+      "group": "X"
+    },
+    {
+      "label": "C",
+      "description": "C",
+      "group": "Y"
+    },
+    {
+      "label": "D",
+      "description": "D",
+      "group": "X"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "stages": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:chart-line"
+    }
+  ]
+}

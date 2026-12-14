@@ -1,0 +1,17 @@
+{
+  "id": "chart-inbox-trays",
+  "title": "Workload · counted sheets in stacked inbox trays",
+  "description": "Each tray holds one visible sheet per waiting item, on the same pitch in every tray.",
+  "usageNote": "Use for three to five queues of production proofs, approval requests, or other waiting items. Each queue can show zero to twelve items.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-inbox-trays.jsx",
+  "publication": {
+    "runId": "20261127T203716593Z-e2d669c82427",
+    "reviewId": "20261127T204147465Z-e296bfbf1bbf",
+    "draftSha256": "34cd813a91b685b7489444807da842c11268fe1d65322cc4f3971262d53a1417",
+    "fontId": "inter"
+  }
+}

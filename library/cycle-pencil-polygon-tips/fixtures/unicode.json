@@ -1,0 +1,31 @@
+{
+  "title": "Décisions à Zürich, à Łódź et à İzmir",
+  "subtext": "Synthèse préparée à Montréal, révisée à Genève et complétée à Québec",
+  "stages": [
+    {
+      "title": "Proposer à Nîmes",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir"
+    },
+    {
+      "title": "Vérifier les données",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir"
+    },
+    {
+      "title": "Rédiger l’ébauche",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir"
+    },
+    {
+      "title": "Éditer à Łódź",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir"
+    },
+    {
+      "title": "Citer les témoins",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir"
+    },
+    {
+      "title": "Évaluer l’intérêt",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir"
+    }
+  ],
+  "center": "Rédaction à Montréal"
+}

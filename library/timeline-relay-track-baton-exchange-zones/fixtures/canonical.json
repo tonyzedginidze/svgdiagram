@@ -1,0 +1,11 @@
+{
+  "title": "Handing the new app from research to support",
+  "subtext": "Each team's leg is drawn to scale in days",
+  "phases": [
+    { "owner": "Insights team", "label": "Discovery research", "start": "2026-01-05", "end": "2026-02-13" },
+    { "owner": "Studio North", "label": "Product design", "start": "2026-02-02", "end": "2026-03-27" },
+    { "owner": "Platform squad", "label": "Build", "start": "2026-03-27", "end": "2026-06-05" },
+    { "owner": "Release crew", "label": "Beta and launch", "start": "2026-06-12", "end": "2026-07-10" },
+    { "owner": "Customer care", "label": "Support takeover", "start": "2026-07-01", "end": "2026-08-14" }
+  ]
+}

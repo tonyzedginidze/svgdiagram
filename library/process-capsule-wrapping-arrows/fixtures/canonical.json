@@ -1,0 +1,11 @@
+{
+  "title": "Content production pipeline",
+  "subtext": "Each stage hands its work to the next team",
+  "steps": [
+    { "label": "Brief", "description": "Goal, audience and key message agreed", "icon": "tabler:clipboard-text" },
+    { "label": "Draft", "description": "Writer turns the brief into a first version", "icon": "tabler:pencil" },
+    { "label": "Review", "description": "Editor checks facts, tone and structure", "icon": "tabler:checklist" },
+    { "label": "Design", "description": "Layout, visuals and captions are added", "icon": "tabler:palette" },
+    { "label": "Publish", "description": "Scheduled on the site and shared with readers", "icon": "tabler:send" }
+  ]
+}

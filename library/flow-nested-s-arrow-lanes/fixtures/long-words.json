@@ -1,0 +1,37 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "hub": {
+    "icon": "tabler:building-store"
+  },
+  "left": {
+    "name": "Platform-modernization",
+    "lanes": [
+      {
+        "label": "Platform-modernization",
+        "description": "Platform-modernization",
+        "icon": "tabler:search"
+      },
+      {
+        "label": "Sicherheitsüberprüfung",
+        "description": "Sicherheitsüberprüfung",
+        "icon": "tabler:truck-delivery"
+      }
+    ]
+  },
+  "right": {
+    "name": "Sicherheitsüberprüfung",
+    "lanes": [
+      {
+        "label": "Arbeitsplatzgestaltung",
+        "description": "Arbeitsplatzgestaltung",
+        "icon": "tabler:package"
+      },
+      {
+        "label": "Service-level/targets",
+        "description": "Service-level/targets",
+        "icon": "tabler:cash"
+      }
+    ]
+  }
+}

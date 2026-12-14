@@ -1,0 +1,21 @@
+{
+  "title": "Where submitted manuscripts go",
+  "subtext": "Illustrative cohort · each manuscript leaves the trunk once",
+  "unit": "manuscripts",
+  "count": 100,
+  "remainingLabel": "Published",
+  "stages": [
+    {
+      "label": "Outside scope",
+      "count": 25
+    },
+    {
+      "label": "Declined in review",
+      "count": 30
+    },
+    {
+      "label": "Withdrawn",
+      "count": 10
+    }
+  ]
+}

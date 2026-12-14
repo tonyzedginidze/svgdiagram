@@ -1,0 +1,30 @@
+{
+  "title": "Kundenbeziehungsmanagement and Dienstleistungskoordination",
+  "subtext": "The Unternehmensarchitektur review also tracks quality-assurance/customer-relationship-management work",
+  "stages": [
+    {
+      "title": "Kundenbeziehungsmanagement",
+      "description": "Dienstleistungskoordination-Review is checked before the next regional planning cycle."
+    },
+    {
+      "title": "Qualitätssicherungsplanung",
+      "description": "Dienstleistungskoordination-Review is checked before the next regional planning cycle."
+    },
+    {
+      "title": "Vertriebsgebietsverwaltung",
+      "description": "Dienstleistungskoordination-Review is checked before the next regional planning cycle."
+    },
+    {
+      "title": "Produktentwicklungsplanung",
+      "description": "Dienstleistungskoordination-Review is checked before the next regional planning cycle."
+    },
+    {
+      "title": "Datensicherheitsrichtlinie",
+      "description": "Dienstleistungskoordination-Review is checked before the next regional planning cycle."
+    },
+    {
+      "title": "Auftragsabwicklungsplanung",
+      "description": "Dienstleistungskoordination-Review is checked before the next regional planning cycle."
+    }
+  ]
+}

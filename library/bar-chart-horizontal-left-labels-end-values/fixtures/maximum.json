@@ -1,0 +1,48 @@
+{
+  "title": "Average price a seat per month for each product line, billed yearly, in FY 2026.",
+  "subtext": "List prices from the 2026 price book for yearly contracts, before any discounts, taxes, or the partner referral credits.",
+  "prefix": "US$",
+  "suffix": "a seat/month",
+  "bars": [
+    {
+      "label": "Enterprise analytics and reports",
+      "value": 84.5
+    },
+    {
+      "label": "Customer data platform for sales",
+      "value": 62
+    },
+    {
+      "label": "Security audit, compliance suite",
+      "value": 48.75
+    },
+    {
+      "label": "Workflow automation for IT teams",
+      "value": 36
+    },
+    {
+      "label": "Design collaboration for studios",
+      "value": 24.5
+    },
+    {
+      "label": "Help desk with live chat support",
+      "value": 19
+    },
+    {
+      "label": "Project planning for large teams",
+      "value": 14.25
+    },
+    {
+      "label": "Video meetings and transcription",
+      "value": 12
+    },
+    {
+      "label": "Password manager for small teams",
+      "value": 6.5
+    },
+    {
+      "label": "Survey and feedback form builder",
+      "value": 4
+    }
+  ]
+}

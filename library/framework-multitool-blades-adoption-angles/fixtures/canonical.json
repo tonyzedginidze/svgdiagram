@@ -1,0 +1,13 @@
+{
+  "title": "Which parts of the data platform customers actually use",
+  "subtext": "Share of active accounts using each capability, Q3 survey of 420 accounts",
+  "tools": [
+    { "label": "Dashboards", "adoptionPercent": 92 },
+    { "label": "Scheduled reports", "adoptionPercent": 61 },
+    { "label": "SQL editor", "adoptionPercent": 34 },
+    { "label": "Data catalog", "adoptionPercent": 0 },
+    { "label": "Alerts", "adoptionPercent": 47 },
+    { "label": "Embedded analytics", "adoptionPercent": 18 },
+    { "label": "AI forecasting" }
+  ]
+}

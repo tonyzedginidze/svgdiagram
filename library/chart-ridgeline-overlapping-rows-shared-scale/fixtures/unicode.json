@@ -1,0 +1,69 @@
+{
+  "title": "Illustrative example",
+  "categories": [
+    "Févr.",
+    "Mars",
+    "Avril",
+    "Mai",
+    "Août",
+    "Déc."
+  ],
+  "series": [
+    {
+      "name": "Zürich",
+      "values": [
+        9,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Évry",
+      "values": [
+        9,
+        14,
+        9,
+        6,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "Łódź",
+      "values": [
+        2,
+        8,
+        14,
+        16,
+        18,
+        16
+      ]
+    },
+    {
+      "name": "İzmir",
+      "values": [
+        4,
+        9,
+        14,
+        25,
+        30,
+        26
+      ]
+    },
+    {
+      "name": "Île-de-France",
+      "values": [
+        2,
+        4,
+        8,
+        16,
+        26,
+        22
+      ]
+    }
+  ],
+  "suffix": "à crédit"
+}

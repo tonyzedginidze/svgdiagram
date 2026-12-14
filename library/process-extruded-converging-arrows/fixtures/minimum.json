@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:hourglass"
+    }
+  ]
+}

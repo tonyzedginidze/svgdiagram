@@ -1,0 +1,18 @@
+{
+  "id": "pyramid-interlocking-hexagon-puzzle",
+  "title": "Pyramid · 1-2-3 interlocking hexagon puzzle · uniform jigsaw gutters · numbered flanking callouts",
+  "description": "Six rounded pointy-top hexagons arranged in a 1-2-3 triangular pyramid where every shared horizontal and diagonal seam interlocks through concentric circular-bulb jigsaw tabs and sockets separated by a uniform gutter, with centered icons and numerals inside each tile and six leader-linked flanking callout blocks.",
+  "usageNote": "Suits six-part hierarchical systems where every layer interlocks with its neighbors—one apex outcome supported by two mid-tier enablers and three foundational pillars—such as AI readiness, product strategy stacks, operational excellence, or security architectures. Not for variable-count lists, linear timelines, or proportional charts.",
+  "categories": [
+    "pyramid",
+    "framework",
+    "layers"
+  ],
+  "sourceFile": "pyramid-interlocking-hexagon-puzzle.jsx",
+  "publication": {
+    "runId": "20261205T170434521Z-90412247104e",
+    "reviewId": "20261205T173407320Z-3d71c6cac019",
+    "draftSha256": "0d7e989c40160320bb08ebbe8b772b90ee2efce314e520aa423558eec48d9941",
+    "fontId": "inter"
+  }
+}

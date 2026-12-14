@@ -1,0 +1,47 @@
+{
+  "title": "Cloud infrastructure spend by service (illustrative)",
+  "subtext": "Monthly production platform spend scaled by exact petal area from smallest to largest",
+  "prefix": "$",
+  "suffix": "K",
+  "hub": {
+    "icon": "tabler:cloud"
+  },
+  "segments": [
+    {
+      "title": "Observability",
+      "description": "Metrics ingestion, distributed tracing, and log retention.",
+      "icon": "tabler:activity",
+      "value": 18
+    },
+    {
+      "title": "Security & KMS",
+      "description": "Key management, WAF rules, and automated secret rotation.",
+      "icon": "tabler:shield-lock",
+      "value": 28
+    },
+    {
+      "title": "Edge & CDN",
+      "description": "Global asset caching, DNS routing, and regional egress.",
+      "icon": "tabler:world",
+      "value": 44
+    },
+    {
+      "title": "Storage & Backups",
+      "description": "Object storage tiers, snapshots, and cross-region replication.",
+      "icon": "tabler:database",
+      "value": 68
+    },
+    {
+      "title": "Data Warehouse",
+      "description": "Analytical query compute and scheduled ETL pipelines.",
+      "icon": "tabler:chart-bar",
+      "value": 96
+    },
+    {
+      "title": "Core Compute",
+      "description": "Production Kubernetes clusters and autoscaling worker pools.",
+      "icon": "tabler:server",
+      "value": 142
+    }
+  ]
+}

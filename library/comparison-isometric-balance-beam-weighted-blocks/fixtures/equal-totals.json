@@ -1,0 +1,29 @@
+{
+  "left": {
+    "name": "Build",
+    "traits": [
+      {
+        "label": "Roadmap control",
+        "value": 2
+      },
+      {
+        "label": "Data ownership",
+        "value": 3
+      }
+    ]
+  },
+  "right": {
+    "name": "Buy",
+    "traits": [
+      {
+        "label": "Fast start",
+        "value": 4
+      },
+      {
+        "label": "Vendor support",
+        "value": 1
+      }
+    ]
+  },
+  "subtext": "Illustrative boundary observations; preserve the supplied values."
+}

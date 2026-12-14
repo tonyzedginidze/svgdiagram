@@ -1,0 +1,39 @@
+{
+  "title": "Which accounts give back the profit?",
+  "subtext": "Illustrative customer contribution after cost to serve · USD thousands",
+  "unit": "$k",
+  "rows": [
+    {
+      "label": "Elm Group",
+      "value": 48
+    },
+    {
+      "label": "Northline",
+      "value": 35
+    },
+    {
+      "label": "Cobalt",
+      "value": 23
+    },
+    {
+      "label": "Sora",
+      "value": 13
+    },
+    {
+      "label": "Aster",
+      "value": 6
+    },
+    {
+      "label": "Beech",
+      "value": -5
+    },
+    {
+      "label": "Marlow",
+      "value": -8
+    },
+    {
+      "label": "Vale",
+      "value": -12
+    }
+  ]
+}

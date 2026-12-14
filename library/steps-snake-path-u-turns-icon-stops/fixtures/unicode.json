@@ -1,0 +1,31 @@
+{
+  "title": "Umzug nach Zürich, Łódź oder İzmir",
+  "subtext": "Étapes du déménagement · été 2026",
+  "steps": [
+    {
+      "title": "Wohnung in Zürich",
+      "description": "Besichtigung mit Frau Müller, Vertrag bis Ende März.",
+      "icon": "tabler:home"
+    },
+    {
+      "title": "Przeprowadzka",
+      "description": "Umzugsfirma aus Łódź, Kartons über Kraków geliefert.",
+      "icon": "tabler:truck"
+    },
+    {
+      "title": "Anmeldung",
+      "description": "Ausweis und Formular beim Kreisbüro in Zürich-Süd.",
+      "icon": "tabler:id"
+    },
+    {
+      "title": "Arrivée à İzmir",
+      "description": "Clés remises, café avec les voisins de l'Égée.",
+      "icon": "tabler:key"
+    },
+    {
+      "title": "Einweihung",
+      "description": "Fête avec les amis de Genève, Gdańsk et Zürich.",
+      "icon": "tabler:confetti"
+    }
+  ]
+}

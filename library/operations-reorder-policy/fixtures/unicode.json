@@ -1,0 +1,9 @@
+{
+  "title": "Réassort de l’atelier à Łódź",
+  "subtext": "Exemple fictif · consommation constante et délai d’approvisionnement donné",
+  "unit": "pièces",
+  "demandRate": 17.05,
+  "quantity": 176,
+  "leadTime": 3.5,
+  "safetyStock": 33
+}

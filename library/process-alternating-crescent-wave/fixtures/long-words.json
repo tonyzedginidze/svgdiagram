@@ -1,0 +1,31 @@
+{
+  "title": "Beispiel für einen Vertragsverlängerungsprozess",
+  "subtext": "Ein fiktiver Test der Kundenbetreuung",
+  "steps": [
+    {
+      "label": "Kundenbedarfsanalyse",
+      "description": "Die Kundenanforderungen und den Vertragsverlängerungszeitpunkt ermitteln.",
+      "icon": "tabler:users"
+    },
+    {
+      "label": "Vertragsprüfung",
+      "description": "Die Vertragsverlängerungsbedingungen mit der Rechtsabteilung abstimmen.",
+      "icon": "tabler:file-search"
+    },
+    {
+      "label": "Verlängerungsfreigabe",
+      "description": "Entscheidungsdokumentation an die antragsverantwortliche Person weitergeben.",
+      "icon": "tabler:check"
+    },
+    {
+      "label": "Abschlusskommunikation",
+      "description": "Das Kundenbetreuungsteam über die Zuständigkeitsänderungen informieren.",
+      "icon": "tabler:message"
+    },
+    {
+      "label": "Bestandskundenbetreuung",
+      "description": "Verantwortlichkeiten im Kundenkommunikations-/Supportplan dokumentieren.",
+      "icon": "tabler:heart-handshake"
+    }
+  ]
+}

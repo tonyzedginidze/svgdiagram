@@ -1,0 +1,7 @@
+{
+  "title": "Collection occurs later than supplier payment under these modeled timing inputs.",
+  "subtext": "Illustrative operating cycle with a common period and average inventory, receivable and payable durations in whole days.",
+  "inventoryDays": 3000,
+  "receivableDays": 3000,
+  "payableDays": 3000
+}

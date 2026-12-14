@@ -1,0 +1,85 @@
+{
+  "title": "Cloud service models",
+  "subtext": "Common services grouped by how much of the stack the provider runs",
+  "nodes": [
+    {
+      "id": "root",
+      "label": "Cloud services"
+    },
+    {
+      "id": "iaas",
+      "parent": "root",
+      "label": "Infrastructure"
+    },
+    {
+      "id": "vm",
+      "parent": "iaas",
+      "label": "Virtual machines"
+    },
+    {
+      "id": "block",
+      "parent": "iaas",
+      "label": "Block storage"
+    },
+    {
+      "id": "vpc",
+      "parent": "iaas",
+      "label": "Virtual networks"
+    },
+    {
+      "id": "paas",
+      "parent": "root",
+      "label": "Platform"
+    },
+    {
+      "id": "app",
+      "parent": "paas",
+      "label": "App hosting"
+    },
+    {
+      "id": "db",
+      "parent": "paas",
+      "label": "Managed databases"
+    },
+    {
+      "id": "queue",
+      "parent": "paas",
+      "label": "Message queues"
+    },
+    {
+      "id": "serverless",
+      "parent": "root",
+      "label": "Serverless"
+    },
+    {
+      "id": "fn",
+      "parent": "serverless",
+      "label": "Functions"
+    },
+    {
+      "id": "edge",
+      "parent": "serverless",
+      "label": "Edge workers"
+    },
+    {
+      "id": "saas",
+      "parent": "root",
+      "label": "Software"
+    },
+    {
+      "id": "email",
+      "parent": "saas",
+      "label": "Email and docs"
+    },
+    {
+      "id": "crm",
+      "parent": "saas",
+      "label": "CRM"
+    },
+    {
+      "id": "analytics",
+      "parent": "saas",
+      "label": "Analytics"
+    }
+  ]
+}

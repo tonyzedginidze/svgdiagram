@@ -1,0 +1,11 @@
+{
+  "title": "How our product platform is built",
+  "subtext": "Each tier rests on the one below",
+  "levels": [
+    { "title": "Data foundation", "description": "Governed customer and usage data in one warehouse" },
+    { "title": "Core services", "description": "Identity, billing and search shared by every team" },
+    { "title": "Platform APIs", "description": "Documented APIs and SDKs that partners build on" },
+    { "title": "Product features", "description": "Teams ship weekly on shared, tested components" },
+    { "title": "Customer experience", "description": "One fast, consistent app across web and mobile" }
+  ]
+}

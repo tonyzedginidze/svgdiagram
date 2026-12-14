@@ -1,0 +1,33 @@
+{
+  "title": "Self-serve trial conversion, October plan with the team responsible for delivery",
+  "subtext": "Illustrative SaaS funnel · drop-outs collected at each step readiness before presenting the result to the steering group",
+  "unit": "visitors",
+  "lostLabel": "Regional dropped out",
+  "markValue": 1000000000,
+  "stages": [
+    {
+      "title": "Pricing page visits Q1",
+      "value": 24000000000
+    },
+    {
+      "title": "Revised trial sign-ups",
+      "value": 19000000000
+    },
+    {
+      "title": "Activated workspace Q1",
+      "value": 15000000000
+    },
+    {
+      "title": "Invited a teammate run",
+      "value": 12000000000
+    },
+    {
+      "title": "Core paid subscription",
+      "value": 6000000000
+    },
+    {
+      "title": "Pricing implementation",
+      "value": 1000000000
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "categories": [
+    "İzmir North America",
+    "Málaga Europe",
+    "Genève Asia Pacific"
+  ],
+  "series": [
+    {
+      "name": "Örebro New subscriptions",
+      "values": [
+        55,
+        35,
+        25
+      ]
+    },
+    {
+      "name": "Zürich Renewals",
+      "values": [
+        30,
+        45,
+        50
+      ]
+    },
+    {
+      "name": "Łódź Services",
+      "values": [
+        15,
+        20,
+        25
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "roadmap-rolling-ribbon-curl-crests",
+  "title": "Roadmap · one solid ribbon rolling forward in curled crests · crest height on one value scale · level arrowhead at the last milestone · dated labels above each crest",
+  "description": "One continuous solid ribbon with real width and thickness rolls forward over a floor in waves, its lit outer face rising into each crest and its darker inner face showing where the crest curls over and tucks under. Each crest is a milestone whose top stands as high as its supplied value on one shared scale from the floor; the last milestone levels out into an arrowhead. Above each crest a leader rises to the milestone's date, title, value and description, with a note naming the scale.",
+  "usageNote": "Use for three to six milestones in order, each with one value on the same scale: a product roadmap with revenue targets, a growth plan with customer counts, campaign phases with reach, a hiring plan with headcount. Even spacing shows order only, never time. Not for unvalued lists, mixed units, negative values, branching plans or many milestones.",
+  "categories": [
+    "roadmap",
+    "chart"
+  ],
+  "sourceFile": "roadmap-rolling-ribbon-curl-crests.jsx",
+  "publication": {
+    "runId": "20261210T203739649Z-f8dc75319d94",
+    "reviewId": "20261210T204138922Z-bfe604e7afc7",
+    "draftSha256": "1b3b03f38e2162bc0698f80a84a808556b4e7bf9278928ff256dd05033c575f0",
+    "fontId": "inter"
+  }
+}

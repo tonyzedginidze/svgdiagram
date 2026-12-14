@@ -1,0 +1,37 @@
+{
+  "title": "Illustrative skills pathway for staff improving nationwide delivery data quality",
+  "subtext": "Each fictional stage builds on the previous one until the team can publish a weekly report and audit every source entry.",
+  "goal": "Sign off the new delivery reporting plan",
+  "steps": [
+    {
+      "title": "Read the monthly reports",
+      "description": "Read the dispatch log and identify which open orders are missing a planned date.",
+      "icon": "tabler:clipboard-list"
+    },
+    {
+      "title": "Map the order exceptions",
+      "description": "Trace canceled orders to the point where a dispatcher rejects the submitted job.",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "Clean the invoice ledger",
+      "description": "Standardize order dates and preserve the original value next to each correction.",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Reconcile the open items",
+      "description": "Check every unpaid invoice against the open orders for the same delivery window.",
+      "icon": "tabler:file-invoice"
+    },
+    {
+      "title": "Write the finance report",
+      "description": "Write a query comparing planned and actual dispatch dates by warehouse and week.",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Publish the review chart",
+      "description": "Publish a chart of dispatch delays with links to the records behind each figure.",
+      "icon": "tabler:chart-bar"
+    }
+  ]
+}

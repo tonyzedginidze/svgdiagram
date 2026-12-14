@@ -1,0 +1,41 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Six stages from first question to measured result",
+  "steps": [
+    {
+      "title": "Review results by region",
+      "description": "List the evidence required before the team commits additional resources.",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "Review partner readiness",
+      "description": "Share the result of the trial with the teams responsible for later work.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Review decision criteria",
+      "description": "Review international expansion with the partner teams and regional leads",
+      "icon": "tabler:pencil"
+    },
+    {
+      "title": "Track outcomes by region",
+      "description": "Record international expansion with the partner teams and regional leads",
+      "icon": "tabler:code"
+    },
+    {
+      "title": "Track the plan by region",
+      "description": "Document quarterly projections with the partner teams and regional leads",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Track milestone evidence",
+      "description": "Report international expansion with the partner teams and regional leads",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Track service experience",
+      "description": "Assess international expansion with the partner teams and regional leads",
+      "icon": "tabler:search"
+    }
+  ]
+}

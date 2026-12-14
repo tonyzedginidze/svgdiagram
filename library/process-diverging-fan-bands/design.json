@@ -1,0 +1,17 @@
+{
+  "id": "process-diverging-fan-bands",
+  "title": "Process · diverging radial fan bands · two-tone flare · aligned output tracks",
+  "description": "Four to six parallel input stripes bundled on the left that flare into a two-tone concentric radial fan sector (shaded inner transition arc + lit outer icon wedges) and transition seamlessly along the curved outer arc into aligned full-width horizontal output tracks carrying titles and descriptions.",
+  "usageNote": "Use for a four-to-six way fan-out, dispersion, routing, or capability breakdown where one unified input stream splits cleanly into parallel operational tracks. Not for converging flows, cycles, or quantitative charts.",
+  "categories": [
+    "process",
+    "framework"
+  ],
+  "sourceFile": "process-diverging-fan-bands.jsx",
+  "publication": {
+    "runId": "20261201T210710590Z-b56e550d558d",
+    "reviewId": "20261201T211612232Z-c7fb2db55a19",
+    "draftSha256": "044d49912c3646be7aefee947375d2e3e958b2f2d9861898d0ad51d97ff31e9a",
+    "fontId": "inter"
+  }
+}

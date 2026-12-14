@@ -1,0 +1,42 @@
+{
+  "title": "Support à Zürich",
+  "subtext": "Le scénario fictif prévoit une phase de contrôle à Zürich.",
+  "note": {
+    "title": "Support à Zürich",
+    "description": "Le scénario fictif prévoit une phase de contrôle à Łódź."
+  },
+  "stages": [
+    {
+      "label": "Support à Zürich",
+      "value": 240,
+      "icon": "tabler:seedling"
+    },
+    {
+      "label": "Platform à Łódź",
+      "value": 264,
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Training à İzmir",
+      "value": 288,
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Network à Malmö",
+      "value": 312,
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "label": "Delivery à Gdańsk",
+      "value": 336,
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Service à Québec",
+      "value": 360,
+      "icon": "tabler:users"
+    }
+  ],
+  "prefix": "Crédit",
+  "suffix": "à Łódź"
+}

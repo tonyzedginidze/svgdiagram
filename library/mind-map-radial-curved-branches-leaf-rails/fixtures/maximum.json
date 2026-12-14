@@ -1,0 +1,61 @@
+{
+  "title": "Review research questions, participants, methods, evidence, ethics and decisions",
+  "subtext": "Illustrative planning map: branches group research topics, while radial positions imply neither sequence nor importance.",
+  "topic": "Customer research programme for redesign",
+  "branches": [
+    {
+      "label": "Research questions and needs",
+      "icon": "tabler:help",
+      "points": [
+        "Study unmet needs during onboarding.",
+        "Explore barriers to using a feature.",
+        "Compare expectations across segments"
+      ]
+    },
+    {
+      "label": "Participants and recruitment",
+      "icon": "tabler:users",
+      "points": [
+        "Include customers new to the product",
+        "Reach people using assistive devices",
+        "Invite experienced product customers"
+      ]
+    },
+    {
+      "label": "Methods for research insight",
+      "icon": "tabler:search",
+      "points": [
+        "Observe real tasks in their context.",
+        "Interview people about recent tasks.",
+        "Review anonymized support enquiries."
+      ]
+    },
+    {
+      "label": "Evidence and interpretations",
+      "icon": "tabler:clipboard",
+      "points": [
+        "Keep all quotations in their context",
+        "Separate observation from inference.",
+        "Compare themes across user segments."
+      ]
+    },
+    {
+      "label": "Privacy and informed consent",
+      "icon": "tabler:shield-check",
+      "points": [
+        "Request consent before each session.",
+        "Remove identifying details in notes.",
+        "Define access and retention policies"
+      ]
+    },
+    {
+      "label": "Decisions and future studies",
+      "icon": "tabler:target",
+      "points": [
+        "Connect themes to new design choices",
+        "Prioritize follow-up research topics",
+        "Record open questions for follow-up."
+      ]
+    }
+  ]
+}

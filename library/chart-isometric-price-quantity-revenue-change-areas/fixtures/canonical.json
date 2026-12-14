@@ -1,0 +1,16 @@
+{
+  "title": "Why ticket revenue increased",
+  "subtext": "Illustrative ticket-sales comparison",
+  "before": { "quantity": 100, "unitPrice": 20 },
+  "after": { "quantity": 150, "unitPrice": 30 },
+  "xAxis": { "label": "Tickets sold" },
+  "yAxis": { "label": "Price per ticket" },
+  "prefix": "$",
+  "callouts": [
+    { "id": "original", "label": "Original revenue" },
+    { "id": "quantity", "label": "More tickets" },
+    { "id": "price", "label": "Higher price" },
+    { "id": "joint", "label": "Both changes" },
+    { "id": "total", "label": "New revenue" }
+  ]
+}

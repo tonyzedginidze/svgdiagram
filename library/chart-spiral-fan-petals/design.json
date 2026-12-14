@@ -1,0 +1,17 @@
+{
+  "id": "chart-spiral-fan-petals",
+  "title": "Spiral fan chart · area-proportional curved teardrop petals · ringed hub · balanced side callouts",
+  "description": "Five to eight curved teardrop petals radiating in a clockwise Nautilus-style spiral around a ringed central hub icon, where every petal is uniformly scaled by sqrt(value / maxValue) so petal area encodes exact numeric magnitude. Each petal carries a directional gradient, specular edge highlight, and contrast-checked icon inside its outer lobe, paired with balanced left and right detail cards carrying value pills and non-crossing leaders.",
+  "usageNote": "Suits ranked breakdowns, budget allocations, spend mixes, or share comparisons of 5–8 quantitative categories where readers want to see relative magnitude at a glance in an expressive radial spiral: cloud spend by service, revenue mix by segment, budget allocation, or channel volume. Petal areas are strictly proportional to supplied values. Not for negative values, time-series trends, or unordered qualitative lists.",
+  "categories": [
+    "chart",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "chart-spiral-fan-petals.jsx",
+  "publication": {
+    "runId": "20261201T191148399Z-4cadd43cce2f",
+    "reviewId": "20261201T191256453Z-9fbe78d5b00d",
+    "draftSha256": "83b7194d0738aa86c28752600508b76baf324aa360272a98609886a909e84a34",
+    "fontId": "inter"
+  }
+}

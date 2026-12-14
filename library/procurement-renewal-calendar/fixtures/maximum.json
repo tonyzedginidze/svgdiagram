@@ -1,0 +1,42 @@
+{
+  "title": "Seven fictional agreements share an annual dial for notice and renewal deadlines",
+  "subtext": "Every track shows one supplied agreement in listed order. Read the exact notice and renewal dates from its matching row.",
+  "year": "2028",
+  "contracts": [
+    {
+      "label": "Field maintenance support",
+      "start": "2028-02-29",
+      "end": "2028-04-13"
+    },
+    {
+      "label": "Regional dispatch service",
+      "start": "2028-01-01",
+      "end": "2028-03-15"
+    },
+    {
+      "label": "Facilities equipment hire",
+      "start": "2028-03-08",
+      "end": "2028-07-10"
+    },
+    {
+      "label": "Delivery handling service",
+      "start": "2028-04-05",
+      "end": "2028-08-19"
+    },
+    {
+      "label": "Technical equipment cover",
+      "start": "2028-05-14",
+      "end": "2028-09-11"
+    },
+    {
+      "label": "Workshop booking services",
+      "start": "2028-06-28",
+      "end": "2028-10-14"
+    },
+    {
+      "label": "Office operations support",
+      "start": "2028-08-31",
+      "end": "2028-12-31"
+    }
+  ]
+}

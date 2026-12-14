@@ -1,0 +1,25 @@
+{
+  "title": "Umsätze in Zürich und Łódź",
+  "subtext": "İzmir und São Paulo",
+  "beforeLabel": "Zürich",
+  "afterLabel": "Łódź",
+  "prefix": "€",
+  "suffix": "année",
+  "changes": [
+    {
+      "aspect": "İzmir",
+      "before": 12.125,
+      "after": 20.375
+    },
+    {
+      "aspect": "München",
+      "before": 13.125,
+      "after": 19.375
+    },
+    {
+      "aspect": "São Paulo",
+      "before": 14.125,
+      "after": 18.375
+    }
+  ]
+}

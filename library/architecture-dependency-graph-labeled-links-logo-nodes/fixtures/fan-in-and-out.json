@@ -1,0 +1,84 @@
+{
+  "title": "Marketplace gateway and database",
+  "nodes": [
+    {
+      "id": "web",
+      "label": "Web storefront",
+      "icon": "tabler:world"
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile app",
+      "icon": "tabler:device-mobile"
+    },
+    {
+      "id": "gateway",
+      "label": "API gateway",
+      "description": "Routes every request",
+      "icon": "tabler:api"
+    },
+    {
+      "id": "catalog",
+      "label": "Catalog service",
+      "icon": "tabler:books"
+    },
+    {
+      "id": "cart",
+      "label": "Cart service",
+      "icon": "tabler:shopping-cart"
+    },
+    {
+      "id": "search",
+      "label": "Search service",
+      "icon": "tabler:search"
+    },
+    {
+      "id": "db",
+      "label": "Shared database",
+      "description": "Primary store",
+      "icon": "thesvg-color:postgresql"
+    }
+  ],
+  "edges": [
+    {
+      "from": "web",
+      "to": "gateway",
+      "label": "REST"
+    },
+    {
+      "from": "mobile",
+      "to": "gateway",
+      "label": "REST"
+    },
+    {
+      "from": "gateway",
+      "to": "catalog",
+      "label": "gRPC"
+    },
+    {
+      "from": "gateway",
+      "to": "cart",
+      "label": "gRPC"
+    },
+    {
+      "from": "gateway",
+      "to": "search",
+      "label": "gRPC"
+    },
+    {
+      "from": "catalog",
+      "to": "db",
+      "label": "SQL"
+    },
+    {
+      "from": "cart",
+      "to": "db",
+      "label": "SQL"
+    },
+    {
+      "from": "search",
+      "to": "db",
+      "label": "SQL"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "roadmap-gantt-shared-axis-load-histogram",
+  "title": "Roadmap · Gantt bars with per-period amounts · shared period axis · stacked load histogram · capacity line",
+  "description": "Task bars on equal-width period columns carry an exact amount in every covered period; directly below, on the same columns, each period's load stacks those amounts against a supplied capacity line, and periods above capacity are banded from header to caption.",
+  "usageNote": "For effort or hours planned per period across overlapping work: a team's weekly person-days across a campaign launch, a crew's daily hours on a site fit-out, an agency's monthly billable days by client project, or support shift hours across a migration. Each amount applies to its whole period and loads add across active tasks. Not for exact-date durations, dependencies, multiple resources with separate capacities, or schedules without supplied amounts.",
+  "categories": [
+    "roadmap",
+    "chart"
+  ],
+  "sourceFile": "roadmap-gantt-shared-axis-load-histogram.jsx",
+  "publication": {
+    "runId": "20261015T210602032Z-555ab925f3ad",
+    "reviewId": "20261015T214519768Z-e7b64744f904",
+    "draftSha256": "70b3bdea71b3261bf181e46c9841a8419535faff17ab4582e061bd288ba0ea5c",
+    "fontId": "inter"
+  }
+}

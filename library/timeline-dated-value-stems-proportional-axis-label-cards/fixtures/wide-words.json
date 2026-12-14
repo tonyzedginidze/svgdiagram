@@ -1,0 +1,70 @@
+{
+  "title": "Rechtsschutzversicherungsgesellschaften",
+  "subtext": "Rechtsschutzversicherungsgesellschaften",
+  "valueLabel": "Geschäftsprozessoptimierung",
+  "events": [
+    {
+      "label": "Infrastructure-as-code",
+      "date": "1987-01-01",
+      "value": 0,
+      "description": "Geschäftsprozessoptimierung"
+    },
+    {
+      "label": "Global research planning",
+      "date": "1991-01-01",
+      "value": 10,
+      "description": "Geschäftsprozessoptimierung"
+    },
+    {
+      "label": "Global research services",
+      "date": "1995-01-01",
+      "value": 20,
+      "description": "Geschäftsprozessoptimierung"
+    },
+    {
+      "label": "Global research programs",
+      "date": "1999-01-01",
+      "value": 30,
+      "description": "Geschäftsprozessoptimierung"
+    },
+    {
+      "label": "Global research networks",
+      "date": "2003-01-01",
+      "value": 40,
+      "description": "Geschäftsprozessoptimierung"
+    },
+    {
+      "label": "Regional market research",
+      "date": "2007-01-01",
+      "value": 50,
+      "description": "Geschäftsprozessoptimierung"
+    },
+    {
+      "label": "Global research strategy",
+      "date": "2011-01-01",
+      "value": 60,
+      "description": "Geschäftsprozessoptimierung"
+    },
+    {
+      "label": "Global customer planning",
+      "date": "2015-01-01",
+      "value": 70,
+      "description": "Geschäftsprozessoptimierung"
+    },
+    {
+      "label": "Global customer services",
+      "date": "2019-01-01",
+      "value": 80,
+      "description": "Geschäftsprozessoptimierung"
+    },
+    {
+      "label": "Global customer programs",
+      "date": "2023-01-01",
+      "value": 90,
+      "description": "Geschäftsprozessoptimierung"
+    }
+  ],
+  "prefix": "EUR",
+  "suffix": "quadrillions",
+  "totalLabel": "Infrastrukturplanung"
+}

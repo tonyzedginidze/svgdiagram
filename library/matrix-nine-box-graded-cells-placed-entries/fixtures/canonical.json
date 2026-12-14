@@ -1,0 +1,156 @@
+{
+  "title": "Leadership team talent review",
+  "subtext": "Fictional example of a mid-year calibration",
+  "xAxis": {
+    "label": "Performance",
+    "levelNames": [
+      "Low",
+      "Moderate",
+      "High"
+    ]
+  },
+  "yAxis": {
+    "label": "Potential",
+    "levelNames": [
+      "Low",
+      "Moderate",
+      "High"
+    ]
+  },
+  "levelLabel": "Talent action",
+  "levelNames": [
+    "Develop",
+    "Retain",
+    "Grow"
+  ],
+  "cells": [
+    {
+      "column": "Low",
+      "row": "High",
+      "name": "Rough diamond",
+      "level": "Retain"
+    },
+    {
+      "column": "Moderate",
+      "row": "High",
+      "name": "Future star",
+      "level": "Grow"
+    },
+    {
+      "column": "High",
+      "row": "High",
+      "name": "Star",
+      "level": "Grow"
+    },
+    {
+      "column": "Low",
+      "row": "Moderate",
+      "name": "Inconsistent player",
+      "level": "Develop"
+    },
+    {
+      "column": "Moderate",
+      "row": "Moderate",
+      "name": "Core player",
+      "level": "Retain"
+    },
+    {
+      "column": "High",
+      "row": "Moderate",
+      "name": "High performer",
+      "level": "Grow"
+    },
+    {
+      "column": "Low",
+      "row": "Low",
+      "name": "Talent risk",
+      "level": "Develop"
+    },
+    {
+      "column": "Moderate",
+      "row": "Low",
+      "name": "Effective",
+      "level": "Develop"
+    },
+    {
+      "column": "High",
+      "row": "Low",
+      "name": "Trusted professional",
+      "level": "Retain"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Priya Shah",
+      "description": "VP Product",
+      "column": "High",
+      "row": "High"
+    },
+    {
+      "name": "Marcus Lee",
+      "description": "Head of Sales EMEA",
+      "column": "High",
+      "row": "High"
+    },
+    {
+      "name": "Elena Novak",
+      "description": "Engineering Director",
+      "column": "Moderate",
+      "row": "High"
+    },
+    {
+      "name": "Tom Okafor",
+      "description": "Head of Partnerships",
+      "column": "Low",
+      "row": "High"
+    },
+    {
+      "name": "Sara Lindqvist",
+      "description": "Finance Director",
+      "column": "High",
+      "row": "Moderate"
+    },
+    {
+      "name": "Diego Ramos",
+      "description": "Head of Customer Success",
+      "column": "High",
+      "row": "Moderate"
+    },
+    {
+      "name": "Hannah Weiss",
+      "description": "Marketing Director",
+      "column": "Moderate",
+      "row": "Moderate"
+    },
+    {
+      "name": "Kenji Watanabe",
+      "description": "Head of Data",
+      "column": "Moderate",
+      "row": "Moderate"
+    },
+    {
+      "name": "Amira Haddad",
+      "description": "People Director",
+      "column": "Moderate",
+      "row": "Moderate"
+    },
+    {
+      "name": "Paul Becker",
+      "description": "Head of IT Operations",
+      "column": "High",
+      "row": "Low"
+    },
+    {
+      "name": "Grace Mensah",
+      "description": "Procurement Lead",
+      "column": "Moderate",
+      "row": "Low"
+    },
+    {
+      "name": "Owen Hughes",
+      "description": "Regional Sales Lead",
+      "column": "Low",
+      "row": "Moderate"
+    }
+  ]
+}

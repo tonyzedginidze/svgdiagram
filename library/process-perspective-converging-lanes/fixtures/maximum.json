@@ -1,0 +1,50 @@
+{
+  "title": "Illustrative regional rollout assessment for a fictional weekly delivery network",
+  "subtext": "The fictional weekly team records regional rollout results across the region before handing ownership to the local team.",
+  "inputs": [
+    {
+      "title": "Weekly scope measurement",
+      "description": "Define site readiness with the team before confirming the next rollout date.",
+      "icon": "tabler:world-search",
+      "value": 240
+    },
+    {
+      "title": "Weekly design benchmarks",
+      "description": "Plan the current plan with the team before confirming the next rollout date.",
+      "icon": "tabler:users-group",
+      "value": 264
+    },
+    {
+      "title": "Weekly prepare reporting",
+      "description": "Test the service checklist with the team before updating the operating plan.",
+      "icon": "tabler:bolt",
+      "value": 288
+    },
+    {
+      "title": "Monthly pilot benchmarks",
+      "description": "Measure regional delivery requirements with the team before the next review.",
+      "icon": "tabler:target-arrow",
+      "value": 312
+    },
+    {
+      "title": "Weekly validate forecast",
+      "description": "Launch readiness checks with local staff before updating the operating plan.",
+      "icon": "tabler:shield-check",
+      "value": 336
+    }
+  ],
+  "process": {
+    "title": "Scope rollout coordination",
+    "description": "Define the latest service feedback from all sites with local staff before committing to the revised launch plan."
+  },
+  "outcome": {
+    "title": "Scope rollout coordination",
+    "description": "Define the latest service feedback from all sites with local staff before committing to the revised launch plan."
+  },
+  "note": {
+    "title": "Scope rollout coordination",
+    "description": "Define the latest service feedback from all sites with local staff before committing to the revised launch plan."
+  },
+  "prefix": "Budget US$",
+  "suffix": "each year."
+}

@@ -1,0 +1,110 @@
+{
+  "title": "Kundenbetreuungsstrategie",
+  "subtext": "Kundenbetreuungsstrategie",
+  "leader": {
+    "role": "Kundenbetreuungsstrategie",
+    "name": "Schwarzenberger-Lichtenstein"
+  },
+  "departments": [
+    {
+      "name": "Global sales development"
+    },
+    {
+      "name": "Global research planning"
+    },
+    {
+      "name": "Global research services"
+    },
+    {
+      "name": "Global research programs"
+    },
+    {
+      "name": "Global research networks"
+    },
+    {
+      "name": "Regional market research"
+    }
+  ],
+  "members": [
+    {
+      "department": "Global sales development",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    },
+    {
+      "department": "Global sales development",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    },
+    {
+      "department": "Global sales development",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    },
+    {
+      "department": "Global sales development",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    },
+    {
+      "department": "Global sales development",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    },
+    {
+      "department": "Global sales development",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    },
+    {
+      "department": "Global research planning",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    },
+    {
+      "department": "Global research planning",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    },
+    {
+      "department": "Global research services",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    },
+    {
+      "department": "Global research services",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    },
+    {
+      "department": "Global research programs",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    },
+    {
+      "department": "Global research programs",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    },
+    {
+      "department": "Global research networks",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    },
+    {
+      "department": "Global research networks",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    },
+    {
+      "department": "Regional market research",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    },
+    {
+      "department": "Regional market research",
+      "role": "Kundenbetreuungsstrategie",
+      "name": "Schwarzenberger-Lichtenstein"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "How practice sustains learning",
+  "subtext": "Follow the four propositions clockwise.",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Practice"
+    },
+    {
+      "id": "n2",
+      "label": "Fluency"
+    },
+    {
+      "id": "n3",
+      "label": "Confidence"
+    },
+    {
+      "id": "n4",
+      "label": "Experimentation"
+    }
+  ],
+  "edges": [
+    {
+      "from": "n1",
+      "to": "n2",
+      "label": "builds"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "label": "supports"
+    },
+    {
+      "from": "n3",
+      "to": "n4",
+      "label": "encourages"
+    },
+    {
+      "from": "n4",
+      "to": "n1",
+      "label": "renews"
+    }
+  ]
+}

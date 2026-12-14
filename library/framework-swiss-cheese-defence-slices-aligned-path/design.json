@@ -1,0 +1,17 @@
+{
+  "id": "framework-swiss-cheese-defence-slices-aligned-path",
+  "title": "Swiss cheese model · upright defence slices in a row · holes for weaknesses · one hazard arrow through the aligned holes · weakness notes under each slice",
+  "description": "The Swiss cheese model of how failures get through: three to five layers of defence drawn as upright slices of cheese standing one behind the other, each with holes. One arrow starts at the named hazard, passes through the hole that lines up in every slice, and ends at the named loss. Each slice is named below with the weakness that let the hazard through that layer.",
+  "usageNote": "Suits explaining how an incident or failure got past several safeguards, or could: a security breach, a patient-safety or workplace incident, a production outage, a fraud or quality escape. Needs a hazard, a resulting loss and three to five layers of defence, each with the weakness in it. Not for a single cause, a ranked list of risks or a likelihood and impact assessment: use a fishbone, a risk matrix or a bow-tie. Hole sizes and positions are schematic.",
+  "categories": [
+    "framework",
+    "process"
+  ],
+  "sourceFile": "framework-swiss-cheese-defence-slices-aligned-path.jsx",
+  "publication": {
+    "runId": "20261118T174714531Z-7e7acbc81bb1",
+    "reviewId": "20261118T195300439Z-40a85a03e0de",
+    "draftSha256": "e44d1198f5f8fbe0a9af7720aaeb735e05a3a87f87f4c55386e32ccffe80f0e1",
+    "fontId": "inter"
+  }
+}

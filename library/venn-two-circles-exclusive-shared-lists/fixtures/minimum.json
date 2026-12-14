@@ -1,0 +1,21 @@
+{
+  "sets": [
+    {
+      "name": "A",
+      "elements": [
+        "C"
+      ]
+    },
+    {
+      "name": "B",
+      "elements": [
+        "D"
+      ]
+    }
+  ],
+  "overlap": {
+    "elements": [
+      "E"
+    ]
+  }
+}

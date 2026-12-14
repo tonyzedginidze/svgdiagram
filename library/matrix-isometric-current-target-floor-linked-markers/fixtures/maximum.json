@@ -1,0 +1,54 @@
+{
+  "title": "Illustrative example of our activities and relationship supporting key decisions",
+  "subtext": "Use this illustrative example to review every stage, compare the available choices and agree on the next practical steps",
+  "xAxis": {
+    "label": "Service delivery quality",
+    "unit": "rating score"
+  },
+  "yAxis": {
+    "label": "Customer outcome quality",
+    "unit": "rating score"
+  },
+  "xSplit": 50,
+  "ySplit": 50,
+  "quadrants": [
+    "Identify suitable topics",
+    "Gather relevant evidence",
+    "Compare feasible options",
+    "Review incoming requests"
+  ],
+  "currentLabel": "Current position",
+  "targetLabel": "Planned position",
+  "nodes": [
+    {
+      "id": "A",
+      "label": "Shared service design team",
+      "x": 25,
+      "y": 72,
+      "destination": {
+        "x": 70,
+        "y": 80
+      }
+    },
+    {
+      "id": "B",
+      "label": "Shared service design team",
+      "x": 24,
+      "y": 24,
+      "destination": {
+        "x": 64,
+        "y": 38
+      }
+    },
+    {
+      "id": "C",
+      "label": "Shared service design team",
+      "x": 85,
+      "y": 20,
+      "destination": {
+        "x": 82,
+        "y": 64
+      }
+    }
+  ]
+}

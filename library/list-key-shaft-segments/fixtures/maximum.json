@@ -1,0 +1,37 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Independent review of the operating assumptions and the accountabilities assigned across the teams delivering the plan",
+  "entries": [
+    {
+      "title": "Clarify the pilot audience",
+      "description": "Name the people who have the problem and describe what they do today to complete the task.",
+      "icon": "tabler:target"
+    },
+    {
+      "title": "Gather measurable evidence",
+      "description": "Get permission to publish the pilot results and confirm with the client what can be named.",
+      "icon": "tabler:message-check"
+    },
+    {
+      "title": "Train pre-sales evaluators",
+      "description": "Train sales on the pricing model and arrange a live demonstration for the evaluation team.",
+      "icon": "tabler:presentation"
+    },
+    {
+      "title": "Audit account setup effort",
+      "description": "Measure the time a new user takes to finish their first workflow for the accounts in scope",
+      "icon": "tabler:route"
+    },
+    {
+      "title": "Define the launch outcomes",
+      "description": "Agree on activation and conversion targets before the new trial teams register for access.",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Staff the first-week queue",
+      "description": "Assign named owners to product questions with a named owner for issues that need follow-up",
+      "icon": "tabler:target"
+    }
+  ],
+  "goal": "A launch that helps trial teams throughout the current cycle"
+}

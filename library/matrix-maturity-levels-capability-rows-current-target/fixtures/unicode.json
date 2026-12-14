@@ -1,0 +1,65 @@
+{
+  "title": "Data and analytics maturity",
+  "subtext": "Assessed capability levels and agreed 2027 targets",
+  "levels": [
+    {
+      "name": "Début",
+      "description": "Équipe Zürich et données partagées"
+    },
+    {
+      "name": "Évolution",
+      "description": "Équipe Zürich et données partagées"
+    },
+    {
+      "name": "Défini",
+      "description": "Équipe Zürich et données partagées"
+    },
+    {
+      "name": "Mesuré",
+      "description": "Équipe Zürich et données partagées"
+    },
+    {
+      "name": "Optimisé",
+      "description": "Équipe Zürich et données partagées"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Équipe Łódź 1",
+      "icon": "tabler:shield-check",
+      "currentLevel": "Évolution",
+      "targetLevel": "Mesuré"
+    },
+    {
+      "name": "Équipe Łódź 2",
+      "icon": "tabler:circle-check",
+      "currentLevel": "Défini",
+      "targetLevel": "Mesuré"
+    },
+    {
+      "name": "Équipe Łódź 3",
+      "icon": "tabler:chart-bar",
+      "currentLevel": "Mesuré",
+      "targetLevel": "Optimisé"
+    },
+    {
+      "name": "Équipe Łódź 4",
+      "icon": "tabler:database",
+      "currentLevel": "Défini",
+      "targetLevel": "Défini"
+    },
+    {
+      "name": "Équipe Łódź 5",
+      "icon": "tabler:brain",
+      "currentLevel": "Début",
+      "targetLevel": "Défini"
+    },
+    {
+      "name": "Équipe Łódź 6",
+      "icon": "tabler:school",
+      "currentLevel": "Évolution"
+    }
+  ],
+  "currentLabel": "État actuel",
+  "targetLabel": "Cible prévue"
+}

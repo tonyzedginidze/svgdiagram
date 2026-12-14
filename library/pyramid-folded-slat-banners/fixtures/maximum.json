@@ -1,0 +1,40 @@
+{
+  "title": "Illustrative service maturity assessment for a fictional weekly delivery network",
+  "subtext": "The fictional weekly team records service maturity results across the region before handing ownership to the local team.",
+  "note": {
+    "title": "Weekly foundation review",
+    "description": "Review the latest service feedback from all sites with local staff before committing to the revised launch plan."
+  },
+  "levels": [
+    {
+      "title": "Weekly foundation guidance",
+      "description": "Review staff coverage with the team before approving the next phase.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Weekly delivery benchmarks",
+      "description": "Improve support responsibilities with team leads before each launch.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Weekly monitoring handover",
+      "description": "Support the latest service feedback from all sites with local staff.",
+      "icon": "tabler:layers-linked"
+    },
+    {
+      "title": "Weekly recovery monitoring",
+      "description": "Plan staff coverage with team leads before approving the next phase.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Weekly governance forecast",
+      "description": "Monitor the current plan with the pilot team before the next review.",
+      "icon": "tabler:arrows-split"
+    },
+    {
+      "title": "Monthly improvement report",
+      "description": "Assess the current service records with team leads before the trial.",
+      "icon": "tabler:database"
+    }
+  ]
+}

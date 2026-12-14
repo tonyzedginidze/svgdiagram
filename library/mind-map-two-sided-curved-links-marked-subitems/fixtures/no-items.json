@@ -1,0 +1,15 @@
+{
+  "topic": "Tea",
+  "branches": [
+    {
+      "label": "Green",
+      "icon": "tabler:leaf",
+      "points": []
+    },
+    {
+      "label": "Black",
+      "icon": "tabler:cup",
+      "points": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "aboveLabel": "A",
+  "belowLabel": "B",
+  "cards": [
+    {
+      "layer": "above",
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:coin"
+    },
+    {
+      "layer": "above",
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:layout-dashboard"
+    },
+    {
+      "layer": "below",
+      "title": "C",
+      "description": "C",
+      "icon": "tabler:database"
+    },
+    {
+      "layer": "below",
+      "title": "D",
+      "description": "D",
+      "icon": "tabler:shield-lock"
+    }
+  ]
+}

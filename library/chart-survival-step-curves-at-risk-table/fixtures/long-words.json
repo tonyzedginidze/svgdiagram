@@ -1,0 +1,462 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "timeUnit": "Kontenabstimmung",
+  "valueLabel": "Vertrags-Verlängerung",
+  "countLabel": "Vorhersagemodell",
+  "atRiskTimes": [
+    0,
+    6,
+    12,
+    18,
+    24
+  ],
+  "groups": [
+    {
+      "name": "Vermögensaufstellung",
+      "count": 640
+    },
+    {
+      "name": "Kostenträgerrechnung",
+      "count": 420
+    },
+    {
+      "name": "Prozessdokumentation",
+      "count": 180
+    }
+  ],
+  "observations": [
+    {
+      "group": "Vermögensaufstellung",
+      "time": 1,
+      "eventCount": 47,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 2,
+      "eventCount": 43,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 3,
+      "eventCount": 39,
+      "censored": 14
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 4,
+      "eventCount": 35,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 5,
+      "eventCount": 32,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 6,
+      "eventCount": 29,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 7,
+      "eventCount": 27,
+      "censored": 12
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 8,
+      "eventCount": 24,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 9,
+      "eventCount": 22,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 10,
+      "eventCount": 20,
+      "censored": 11
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 11,
+      "eventCount": 18,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 12,
+      "eventCount": 16,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 13,
+      "eventCount": 15,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 14,
+      "eventCount": 14,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 15,
+      "eventCount": 13,
+      "censored": 9
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 16,
+      "eventCount": 11,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 17,
+      "eventCount": 10,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 18,
+      "eventCount": 10,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 19,
+      "eventCount": 9,
+      "censored": 8
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 20,
+      "eventCount": 8,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 21,
+      "eventCount": 7,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 22,
+      "eventCount": 7,
+      "censored": 6
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 23,
+      "eventCount": 6,
+      "censored": 0
+    },
+    {
+      "group": "Vermögensaufstellung",
+      "time": 24,
+      "eventCount": 5,
+      "censored": 113
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 1,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 2,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 3,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 4,
+      "eventCount": 2,
+      "censored": 10
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 5,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 6,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 7,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 8,
+      "eventCount": 2,
+      "censored": 9
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 9,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 10,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 11,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 12,
+      "eventCount": 110,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 13,
+      "eventCount": 1,
+      "censored": 8
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 14,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 15,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 16,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 17,
+      "eventCount": 1,
+      "censored": 7
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 18,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 19,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 20,
+      "eventCount": 1,
+      "censored": 6
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 21,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 22,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 23,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Kostenträgerrechnung",
+      "time": 24,
+      "eventCount": 64,
+      "censored": 173
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 1,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 2,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 3,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 4,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 5,
+      "eventCount": 2,
+      "censored": 6
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 6,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 7,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 8,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 9,
+      "eventCount": 2,
+      "censored": 5
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 10,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 11,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 12,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 13,
+      "eventCount": 2,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 14,
+      "eventCount": 2,
+      "censored": 5
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 15,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 16,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 17,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 18,
+      "eventCount": 1,
+      "censored": 4
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 19,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 20,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 21,
+      "eventCount": 1,
+      "censored": 4
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 22,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 23,
+      "eventCount": 1,
+      "censored": 0
+    },
+    {
+      "group": "Prozessdokumentation",
+      "time": 24,
+      "eventCount": 1,
+      "censored": 118
+    }
+  ]
+}

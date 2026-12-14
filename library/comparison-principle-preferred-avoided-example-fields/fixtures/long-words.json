@@ -1,0 +1,42 @@
+{
+  "title": "Naming conventions for infrastructure-as-code repositories",
+  "subtext": "Illustrative engineering guidance; fictional examples",
+  "subject": {
+    "title": "Infrastructure-repositories",
+    "description": "Terraform-modules/environment-configuration"
+  },
+  "doLabel": "Preferred-naming",
+  "dontLabel": "Discouraged-naming",
+  "rows": [
+    {
+      "id": "modules",
+      "label": "Descriptive-module-names",
+      "left": {
+        "text": "modules/network-perimeter-firewall-rules"
+      },
+      "right": {
+        "text": "modules/stuff2-final-FINAL-v3"
+      }
+    },
+    {
+      "id": "paths",
+      "label": "Hierarchical-paths",
+      "left": {
+        "text": "environments/production/eu-central-1/database"
+      },
+      "right": {
+        "text": "prod_db_eu_new_new/really_final_config_dir"
+      }
+    },
+    {
+      "id": "compounds",
+      "label": "Unverständliche-Abkürzungen",
+      "left": {
+        "text": "Datenbankverbindungskonfiguration"
+      },
+      "right": {
+        "text": "dbvbkfg"
+      }
+    }
+  ]
+}

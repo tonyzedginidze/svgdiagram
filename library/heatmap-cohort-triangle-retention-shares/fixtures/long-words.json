@@ -1,0 +1,66 @@
+{
+  "title": "Mitarbeiterbindung nach Einstellungsjahrgang",
+  "subtext": "Beispielhafter Anteil der Neueinstellungen, die nach jedem Halbjahr noch im Unternehmen beschäftigt sind",
+  "periods": [
+    "Halbjahr 1",
+    "Halbjahr 2",
+    "Halbjahr 3",
+    "Halbjahr 4",
+    "Halbjahr 5",
+    "Halbjahr 6"
+  ],
+  "countLabel": "Ausgangsbestände",
+  "averageLabel": "Gewichteter Durchschnitt",
+  "cohorts": [
+    {
+      "name": "Vertriebspartner-Kohorte",
+      "count": 412,
+      "values": [
+        375,
+        352,
+        331,
+        311,
+        293,
+        275
+      ]
+    },
+    {
+      "name": "Auszubildendenjahrgang",
+      "count": 356,
+      "values": [
+        338,
+        325,
+        312,
+        299,
+        287
+      ]
+    },
+    {
+      "name": "Sommerpraktikumsgruppe",
+      "count": 128,
+      "values": [
+        92,
+        78,
+        67,
+        57
+      ]
+    },
+    {
+      "name": "Fachkräfte/Quereinstieg",
+      "count": 289,
+      "values": [
+        254,
+        237,
+        220
+      ]
+    },
+    {
+      "name": "Werkstudierendengruppe",
+      "count": 174,
+      "values": [
+        141,
+        127
+      ]
+    }
+  ]
+}

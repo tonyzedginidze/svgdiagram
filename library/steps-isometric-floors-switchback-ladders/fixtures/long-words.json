@@ -1,0 +1,37 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "levels": [
+    {
+      "label": "Betriebsplanung",
+      "description": "Betriebsplanung/Betriebsplanung",
+      "value": 40
+    },
+    {
+      "label": "Qualitätskontrolle",
+      "description": "Qualitätskontrolle/Qualitätskontrolle",
+      "value": 70
+    },
+    {
+      "label": "Anwendungsanalyse",
+      "description": "Anwendungsanalyse/Anwendungsanalyse",
+      "value": 110
+    },
+    {
+      "label": "Kundenbetreuung",
+      "description": "Kundenbetreuung/Kundenbetreuung",
+      "value": 90
+    },
+    {
+      "label": "Zugriffsplanung",
+      "description": "Zugriffsplanung/Zugriffsplanung",
+      "value": 140
+    }
+  ],
+  "unit": "hours",
+  "valueLabel": "Zugriffsplanung/Zugriffsplanung",
+  "currentMarker": {
+    "currentLevel": "Qualitätskontrolle",
+    "currentLabel": "Datenverarbeitung"
+  }
+}

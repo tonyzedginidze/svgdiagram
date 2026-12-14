@@ -1,0 +1,31 @@
+{
+  "title": "How four commercial capabilities work together to support adoption and retention",
+  "subtext": "Illustrative four-set model showing pairwise overlap highlights and the capabilities they share across all four domains.",
+  "sets": [
+    {
+      "icon": "tabler:calendar",
+      "name": "Product infrastructure",
+      "description": "Review service costs before confirming the next set of decisions with regional delivery managers"
+    },
+    {
+      "icon": "tabler:messages",
+      "name": "Channel communications",
+      "description": "Open with a customer’s explanation of the blockage and examine how it delayed the task that day."
+    },
+    {
+      "icon": "tabler:tool",
+      "name": "Product communications",
+      "description": "Show a short example next to the older process the product replaces throughout the current cycle"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "name": "Trial four-day working",
+      "description": "Execute product workflows and persist consistent state across regional services for the customer"
+    }
+  ],
+  "ab": "Process implementation",
+  "bc": "Implementation network",
+  "cd": "Investment performance",
+  "ad": "Rollout implementation",
+  "center": "Fulfillment enterprise"
+}

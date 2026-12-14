@@ -1,0 +1,28 @@
+{
+  "loops": [
+    "A",
+    "B"
+  ],
+  "stages": [
+    {
+      "loop": "first",
+      "title": "A",
+      "icon": "tabler:tools"
+    },
+    {
+      "loop": "first",
+      "title": "B",
+      "icon": "tabler:rocket"
+    },
+    {
+      "loop": "second",
+      "title": "C",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "loop": "second",
+      "title": "D",
+      "icon": "tabler:bulb"
+    }
+  ]
+}

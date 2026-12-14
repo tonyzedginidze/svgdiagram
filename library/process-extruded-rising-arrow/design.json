@@ -1,0 +1,16 @@
+{
+  "id": "process-extruded-rising-arrow",
+  "title": "Process · extruded ribbon dipping into a smile and climbing into an arrowhead · one numbered piece per step · icons above · labels below",
+  "description": "One thick ribbon of real material in projected depth: its lit face sweeps back from a smooth front edge that dips into a curve and climbs steeply into an extruded arrowhead, with a front lip showing its thickness. The ribbon is cut into one piece per step, numbered on its face and shaded on a one-hue ramp from faint to deep, each cut showing its end where it faces the viewer. Each step's icon badge sits above its piece and its title and description below.",
+  "usageNote": "Use for three to seven ordered steps that build toward an outcome: customer onboarding journeys, product launch plans, hiring pipelines, transformation programmes, sales cycles. Equal pieces and the dip and climb show order only, never duration, effort or growth figures. Not for cycles, branching processes, dated timelines or quantitative trends.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-extruded-rising-arrow.jsx",
+  "publication": {
+    "runId": "20261205T170039667Z-f992b5695d99",
+    "reviewId": "20261205T173350528Z-2c8d3ba80a06",
+    "draftSha256": "fda5011d3d137147477bbafda303899ae330b5c362bcb32d97ea4d2203f5fefb",
+    "fontId": "inter"
+  }
+}

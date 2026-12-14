@@ -1,0 +1,17 @@
+{
+  "id": "framework-cynefin-curved-domains-confusion-center-cliff-fold",
+  "title": "Cynefin · four curved domains · central Confusion zone · Clear-to-Chaotic cliff fold · placed situations",
+  "description": "Snowden's four Cynefin domains share one field at their fixed positions, Complex and Chaotic on the unordered left, Complicated and Clear on the ordered right, divided by curved seams that meet under an irregular central Confusion zone. Each domain carries its practice line and the supplied situations placed in it; the boundary between Clear and Chaotic is drawn as a distinct cliff with a fold at its foot.",
+  "usageNote": "For sorting supplied situations, incidents, decisions or kinds of work by how cause and effect relate, so a team agrees how to respond: incident triage, strategy choices, portfolio or project work types, leadership coaching. Domains, positions and practices follow Snowden and Boone (HBR 2007) with the Cynefin Company's current names (Clear for Simple or Obvious, Confusion for Disorder). It does not rank situations, score complexity, or choose a response.",
+  "categories": [
+    "framework",
+    "matrix"
+  ],
+  "sourceFile": "framework-cynefin-curved-domains-confusion-center-cliff-fold.jsx",
+  "publication": {
+    "runId": "20261017T143331283Z-cb3fe6f6d746",
+    "reviewId": "20261017T160028265Z-8140a821212f",
+    "draftSha256": "2f11d13b565571faf507333170842c0f3cac7137407cd788c6f03d8a37352fba",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chart-ascending-folded-ribbon",
+  "title": "Ascending folded ribbon chart · origami peak heights · value badges · executive summary card",
+  "description": "A continuous accordion-folded paper ribbon climbing left-to-right across 4–6 supplied milestone peaks. Each peak's height from the baseline is strictly proportional to its supplied numeric value, drawn with a lit front-rising leg, a deeply shaded back-falling leg, clipped apex crease shadows, and specular fold highlights. Circular icon badges and value pills float above each crest, aligned labels sit along the baseline, and an executive summary card anchors the upper-left negative space.",
+  "usageNote": "Suits multi-period growth trajectories, milestone expansion charts, or ascending KPI progressions of 4–6 numeric checkpoints: annual revenue growth, customer adoption waves, capacity expansion, or multi-year ARR milestones. Peak heights from the baseline are strictly proportional to supplied values. Not for declining trends, negative values, or unordered categories.",
+  "categories": [
+    "chart",
+    "process"
+  ],
+  "sourceFile": "chart-ascending-folded-ribbon.jsx",
+  "publication": {
+    "runId": "20261201T185709497Z-9185ac7ab596",
+    "reviewId": "20261201T190223803Z-b2f6c08f7c50",
+    "draftSha256": "34fb88b9fc0f1a65a4387eee53d12974450cc55d0ebf549e762014138f0912dc",
+    "fontId": "inter"
+  }
+}

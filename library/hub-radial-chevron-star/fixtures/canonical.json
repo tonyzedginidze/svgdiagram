@@ -1,0 +1,49 @@
+{
+  "title": "Operational excellence pillars (illustrative)",
+  "subtext": "Eight converging disciplines driving reliable, high-velocity product execution",
+  "hub": {
+    "icon": "tabler:compass"
+  },
+  "satellites": [
+    {
+      "title": "Customer Focus",
+      "description": "Anchor every roadmap bet in verified customer outcomes.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Cycle Speed",
+      "description": "Shorten feedback loops from idea to production telemetry.",
+      "icon": "tabler:clock-hour-4"
+    },
+    {
+      "title": "Signal Quality",
+      "description": "Instrument core flows with real-time SLO and error budgets.",
+      "icon": "tabler:activity"
+    },
+    {
+      "title": "Automation",
+      "description": "Eliminate manual toil across builds, tests, and rollouts.",
+      "icon": "tabler:settings"
+    },
+    {
+      "title": "Unit Economics",
+      "description": "Track gross margin and infrastructure cost per customer.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Reliability",
+      "description": "Design graceful degradation and automated regional failover.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "title": "Governance",
+      "description": "Enforce least-privilege access and continuous audit trails.",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "title": "Team Alignment",
+      "description": "Share clear quarterly goals across product and engineering.",
+      "icon": "tabler:users-group"
+    }
+  ]
+}

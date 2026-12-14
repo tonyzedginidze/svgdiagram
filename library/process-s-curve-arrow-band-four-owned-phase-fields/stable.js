@@ -1,0 +1,11 @@
+import React from "react";
+import { STABLE_RESPONSE_PROPERTIES, DESIGN_STYLE_OPTIONS, requireKnownFields, requireList, requiredText, presentationText, presentationInstruction } from "svgdiagram/kit";
+import { SCurveBody, layoutSCurve } from "./process-s-curve-arrow-band-four-owned-phase-fields.jsx";
+export const id="process-s-curve-arrow-band-four-owned-phase-fields";
+const text=maxLength=>({type:'string',minLength:1,maxLength}),stageFields={title:text(22),description:text(36)};
+export const responseSchema={type:'object',additionalProperties:false,properties:{...STABLE_RESPONSE_PROPERTIES,stages:{type:'array',minItems:4,maxItems:4,items:{type:'object',additionalProperties:false,properties:stageFields,required:Object.keys(stageFields)}}},required:['stages']};
+export const systemInstruction="Show four ordered phases inside one open S-curve arrow band. Useful for onboarding, editorial production or product delivery. Supply exactly four stages with titles up to 22 and descriptions up to 36 characters. Preserve source order: left to right through the upper curve, then left to right through the lower curve. The finish does not return to the start. No branching, overlap, repeated cycles, dates, durations or proportional quantities are encoded. Do not invent stages. "+presentationInstruction("that names the four-stage sequence");
+export function validate(value){requireKnownFields(value,'parameters',responseSchema.properties);return{...presentationText(value),stages:requireList(value.stages,'stages',{min:4,max:4}).map((stage,i)=>{const field=`stages[${i}]`;requireKnownFields(stage,field,stageFields);return{title:requiredText(stage.title,`${field}.title`,{max:22}),description:requiredText(stage.description,`${field}.description`,{max:36})};})};}
+export const options = { typography: DESIGN_STYLE_OPTIONS.typography, finish: DESIGN_STYLE_OPTIONS.finish };
+export function render(parameters, { measureText, options }){const layout=layoutSCurve(parameters, measureText, options);return{body:React.createElement(SCurveBody,{layout}),width:layout.width,height:layout.height,text:presentationText(parameters)};}
+export default{id,responseSchema,systemInstruction,options, validate,render};

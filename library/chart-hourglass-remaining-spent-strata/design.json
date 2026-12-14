@@ -1,0 +1,16 @@
+{
+  "id": "chart-hourglass-remaining-spent-strata",
+  "title": "Hourglass · remaining sand above · spent amounts as strata below · areas to scale · side callouts",
+  "description": "One supplied capacity drawn as the sand of an hourglass. The sand still in the upper bulb is the derived remaining amount, and the sand in the lower bulb is what has been used, stacked as one stratum per supplied part. Every sand area is proportional to its amount on one scale, solved against the curved glass. A callout names the remaining amount beside the upper bulb, and one callout per stratum gives its amount and share beside the lower bulb, under the derived used total.",
+  "usageNote": "Suits one finite allowance that is being used up, where both what is left and what the used part went to matter: a budget spent by category, sprint hours by workstream, a data or credit quota by team, leave days by type. Needs a capacity and two to five used parts in one unit that do not exceed it. Not for progress toward a target that can be exceeded, several allowances compared side by side, or change over time: use a bullet chart, fill-level cylinders or a burn-down line. Each layer and any positive remaining amount must be large enough to draw visibly.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-hourglass-remaining-spent-strata.jsx",
+  "publication": {
+    "runId": "20261118T180052305Z-c7f630c0af0b",
+    "reviewId": "20261118T195225597Z-dd6dd8b0669a",
+    "draftSha256": "8f14ab0eb5c2b0013d77c6bb3ab98a043f169f3bf56d9854a4bf20f1f8b5c25c",
+    "fontId": "inter"
+  }
+}

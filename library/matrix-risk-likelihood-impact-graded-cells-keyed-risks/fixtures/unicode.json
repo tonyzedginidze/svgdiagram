@@ -1,0 +1,145 @@
+{
+  "title": "Ryzyka otwarcia biur w Łodzi, Zürichu i İzmirze",
+  "subtext": "Przykładowa ocena · położenie po działaniach naprawczych",
+  "yAxis": {
+    "label": "Prawdopodobieństwo",
+    "levelNames": [
+      "Rzadko",
+      "Możliwe",
+      "Częste",
+      "Prawie pewne"
+    ]
+  },
+  "xAxis": {
+    "label": "Skutek dla klientów",
+    "levelNames": [
+      "Niewielki",
+      "Średni",
+      "Poważny",
+      "Krytyczny"
+    ]
+  },
+  "levelNames": [
+    "Niskie",
+    "Średnie",
+    "Wysokie"
+  ],
+  "cells": [
+    {
+      "row": "Rzadko",
+      "column": "Niewielki",
+      "level": "Niskie"
+    },
+    {
+      "row": "Rzadko",
+      "column": "Średni",
+      "level": "Niskie"
+    },
+    {
+      "row": "Rzadko",
+      "column": "Poważny",
+      "level": "Średnie"
+    },
+    {
+      "row": "Rzadko",
+      "column": "Krytyczny",
+      "level": "Wysokie"
+    },
+    {
+      "row": "Możliwe",
+      "column": "Niewielki",
+      "level": "Niskie"
+    },
+    {
+      "row": "Możliwe",
+      "column": "Średni",
+      "level": "Niskie"
+    },
+    {
+      "row": "Możliwe",
+      "column": "Poważny",
+      "level": "Średnie"
+    },
+    {
+      "row": "Możliwe",
+      "column": "Krytyczny",
+      "level": "Wysokie"
+    },
+    {
+      "row": "Częste",
+      "column": "Niewielki",
+      "level": "Niskie"
+    },
+    {
+      "row": "Częste",
+      "column": "Średni",
+      "level": "Niskie"
+    },
+    {
+      "row": "Częste",
+      "column": "Poważny",
+      "level": "Wysokie"
+    },
+    {
+      "row": "Częste",
+      "column": "Krytyczny",
+      "level": "Wysokie"
+    },
+    {
+      "row": "Prawie pewne",
+      "column": "Niewielki",
+      "level": "Średnie"
+    },
+    {
+      "row": "Prawie pewne",
+      "column": "Średni",
+      "level": "Średnie"
+    },
+    {
+      "row": "Prawie pewne",
+      "column": "Poważny",
+      "level": "Wysokie"
+    },
+    {
+      "row": "Prawie pewne",
+      "column": "Krytyczny",
+      "level": "Wysokie"
+    }
+  ],
+  "entries": [
+    {
+      "id": "R1",
+      "label": "Opóźniony odbiór lokalu w Łodzi",
+      "row": "Częste",
+      "column": "Poważny",
+      "residual": {
+        "row": "Możliwe",
+        "column": "Średni"
+      }
+    },
+    {
+      "id": "R2",
+      "label": "Zürich: nowe przepisy o ochronie danych",
+      "row": "Możliwe",
+      "column": "Krytyczny"
+    },
+    {
+      "id": "R3",
+      "label": "Kurs liry wpływa na budżet w İzmirze",
+      "row": "Prawie pewne",
+      "column": "Średni",
+      "residual": {
+        "row": "Częste",
+        "column": "Niewielki"
+      }
+    },
+    {
+      "id": "R4",
+      "label": "Brak tłumaczeń umów na język turecki",
+      "row": "Rzadko",
+      "column": "Poważny"
+    }
+  ],
+  "currentLabel": "Obecnie",
+  "targetLabel": "Po działaniach"
+}

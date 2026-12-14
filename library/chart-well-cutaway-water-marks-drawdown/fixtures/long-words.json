@@ -1,0 +1,36 @@
+{
+  "title": "Unternehmensplanung/Marktentwicklungsstrategie",
+  "subtext": "Verantwortungsübergabe und Produktionsbereitstellungsdokumentation",
+  "observations": [
+    {
+      "label": "Marktanalyse",
+      "value": 9.4
+    },
+    {
+      "label": "Lieferzeit",
+      "value": 8.6
+    },
+    {
+      "label": "Datenzugriff",
+      "value": 8.1
+    },
+    {
+      "label": "Auswertung",
+      "value": 7
+    },
+    {
+      "label": "Kundenkonto",
+      "value": 6.2
+    },
+    {
+      "label": "Warenlager",
+      "value": 5.1
+    }
+  ],
+  "minimum": 2,
+  "minimumLabel": "Beschaffungsorganisation",
+  "valueLabel": "Geschäftsprozessevaluierung",
+  "timeUnit": "Testsystem",
+  "prefix": "Öl",
+  "suffix": "Auftrag"
+}

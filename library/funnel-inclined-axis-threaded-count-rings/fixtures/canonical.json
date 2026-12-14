@@ -1,0 +1,11 @@
+{
+  "title": "Enterprise sales pipeline",
+  "subtext": "Opportunities by stage, second half of the year",
+  "stages": [
+    { "title": "Discovery calls", "count": 860 },
+    { "title": "Product demos", "count": 612 },
+    { "title": "Proposals sent", "count": 418 },
+    { "title": "Negotiation", "count": 291 },
+    { "title": "Closed won", "count": 188 }
+  ]
+}

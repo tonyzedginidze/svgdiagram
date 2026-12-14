@@ -1,0 +1,58 @@
+{
+  "title": "All winning bids clear at the common marginal price in the modeled auction book.",
+  "subtext": "Illustrative uniform-price auction with distinct prices. Higher bids fill first and the marginal bid sets a fixed price.",
+  "unit": "US dollars",
+  "quantity": 100000000,
+  "bids": [
+    {
+      "label": "Albion Credit Office",
+      "price": 111.77,
+      "quantity": 25000000
+    },
+    {
+      "label": "Bright Capital Group",
+      "price": 111.01,
+      "quantity": 20000000
+    },
+    {
+      "label": "Copperline Bond Desk",
+      "price": 109.64,
+      "quantity": 35000000
+    },
+    {
+      "label": "Dorset Treasury Desk",
+      "price": 107.8,
+      "quantity": 80000000
+    },
+    {
+      "label": "Eastbank Credit Fund",
+      "price": 106,
+      "quantity": 24000000
+    },
+    {
+      "label": "Fieldwork Bond Group",
+      "price": 105.95,
+      "quantity": 23000000
+    },
+    {
+      "label": "Glenwood Income Fund",
+      "price": 105.07,
+      "quantity": 52000000
+    },
+    {
+      "label": "Horizon Capital Desk",
+      "price": 104.4,
+      "quantity": 45000000
+    },
+    {
+      "label": "Inglewood Equity LLC",
+      "price": 103,
+      "quantity": 51000000
+    },
+    {
+      "label": "Juniper Credit Group",
+      "price": 101.01,
+      "quantity": 40000000
+    }
+  ]
+}

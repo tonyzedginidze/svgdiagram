@@ -1,0 +1,26 @@
+{
+  "title": "Enterprise security architecture pillars (illustrative)",
+  "subtext": "Five symmetric defense domains anchored around a central zero-trust core",
+  "pillars": [
+    {
+      "title": "Identity",
+      "description": "Enforce phishing-resistant MFA and short-lived session tokens."
+    },
+    {
+      "title": "Endpoints",
+      "description": "Verify device posture and disk encryption before access."
+    },
+    {
+      "title": "Zero-Trust Core",
+      "description": "Authorize every service call continuously by least-privilege policy."
+    },
+    {
+      "title": "Data Protection",
+      "description": "Classify sensitive fields with envelope encryption and audit logs."
+    },
+    {
+      "title": "Resilience",
+      "description": "Automate regional failover drills and immutable backup recovery."
+    }
+  ]
+}

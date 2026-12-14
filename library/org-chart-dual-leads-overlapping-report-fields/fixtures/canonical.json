@@ -1,0 +1,14 @@
+{
+  "title": "Make dual reporting visible",
+  "subtext": "Illustrative reporting structure · each person appears once",
+  "center": "Reports to both",
+  "people": [
+    { "id": "engineering", "role": "Engineering lead", "icon": "tabler:code" },
+    { "id": "product", "role": "Product lead", "icon": "tabler:briefcase" }
+  ],
+  "members": [
+    { "role": "Platform engineer", "icon": "tabler:server", "parents": ["engineering"] },
+    { "role": "Full-stack engineer", "icon": "tabler:code", "parents": ["engineering", "product"] },
+    { "role": "Product designer", "icon": "tabler:palette", "parents": ["product"] }
+  ]
+}

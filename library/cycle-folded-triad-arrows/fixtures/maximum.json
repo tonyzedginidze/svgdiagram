@@ -1,0 +1,21 @@
+{
+  "title": "Illustrative service planning cycle plan for a fictional weekly delivery network",
+  "subtext": "The fictional regional team records service planning cycle results across the region before updating the operating plan.",
+  "stages": [
+    {
+      "label": "Weekly research assessment",
+      "description": "Plan service priorities with team leads before the group confirms responsibilities for the regional rollout.",
+      "icon": "tabler:radar"
+    },
+    {
+      "label": "Weekly planning benchmarks",
+      "description": "Define the operating plan with the team before the group confirms responsibilities for the regional rollout.",
+      "icon": "tabler:code"
+    },
+    {
+      "label": "Weekly priorities handover",
+      "description": "Deliver service records with team leads before the group confirms responsibilities for the regional rollout.",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

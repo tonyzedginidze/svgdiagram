@@ -1,0 +1,21 @@
+{
+  "title": "Rückverfolgbarkeitsanforderungen/Geschäftsprozessmodellierung",
+  "subtext": "Rückverfolgbarkeitsanforderungen/Rückverfolgbarkeitsanforderungen",
+  "bars": [
+    {
+      "label": "Lieferantenkommunikation",
+      "description": "Rückverfolgbarkeitsanforderungen/Kundenbindungswahrscheinlichkeit",
+      "progressPercent": 20
+    },
+    {
+      "label": "Unternehmensentwicklung",
+      "description": "Kundenbindungswahrscheinlichkeit/Telekommunikationsinfrastruktur",
+      "progressPercent": 50
+    },
+    {
+      "label": "Geschäftsanforderungen",
+      "description": "Telekommunikationsinfrastruktur/Geschäftsprozessmodellierung",
+      "progressPercent": 80
+    }
+  ]
+}

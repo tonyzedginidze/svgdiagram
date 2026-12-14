@@ -1,0 +1,32 @@
+{
+  "title": "Stakeholders around the project",
+  "hub": {
+    "title": "Website relaunch",
+    "icon": "tabler:world"
+  },
+  "satellites": [
+    {
+      "title": "Sponsor",
+      "icon": "tabler:crown",
+      "ring": 0
+    },
+    {
+      "title": "Marketing",
+      "icon": "tabler:speakerphone",
+      "ring": 0
+    },
+    {
+      "title": "Design",
+      "icon": "tabler:palette",
+      "ring": 0
+    },
+    {
+      "title": "Engineering",
+      "icon": "tabler:code",
+      "ring": 0
+    }
+  ],
+  "rings": [
+    "Stakeholders"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "steps-isometric-brick-staircase",
+  "title": "Steps · isometric toy bricks stacked into a rising staircase · studs on exposed tops · number and title on each brick face · descriptions beneath",
+  "description": "Three to five toy bricks with real thickness, each resting on the right half of the one before so they climb as a staircase, with round studs on every exposed top. Each brick carries its number and title on its lit front face, and its description sits beneath its overhanging half.",
+  "usageNote": "Use for three to five steps where each builds on the one before: capability or maturity growth, building a product or team, learning paths, platform foundations. Equal bricks show order and dependence only, never size, effort or time. Not for cycles, unrelated categories, quantities or long titles.",
+  "categories": [
+    "process",
+    "pyramid"
+  ],
+  "sourceFile": "steps-isometric-brick-staircase.jsx",
+  "publication": {
+    "runId": "20261128T161419032Z-953ac8e01d23",
+    "reviewId": "20261128T163412953Z-d2434371fd91",
+    "draftSha256": "dde5a5247f87f9ebd9517df977ba9bd8329022be0d976c0ae74f1095b2945aad",
+    "fontId": "inter"
+  }
+}

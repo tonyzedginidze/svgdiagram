@@ -1,0 +1,23 @@
+{
+  "label": "x",
+  "tiers": [
+    {
+      "name": "A",
+      "price": "x",
+      "title": "A",
+      "description": "x"
+    },
+    {
+      "name": "B",
+      "price": "x",
+      "title": "B",
+      "description": "x"
+    },
+    {
+      "name": "C",
+      "price": "x",
+      "title": "C",
+      "description": "x"
+    }
+  ]
+}

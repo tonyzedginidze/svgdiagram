@@ -1,0 +1,55 @@
+{
+  "title": "Operational review of stock coverage by warehouse in the latest reporting period",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "xAxis": {
+    "label": "Stock coverage inventory",
+    "unit": "Working days"
+  },
+  "valueLabel": "Sales revenue operations",
+  "prefix": "USD",
+  "suffix": "mill. units.",
+  "zone": {
+    "label": "Healthy stock review",
+    "start": 30,
+    "end": 60
+  },
+  "belowLabel": "Stockout risk review",
+  "aboveLabel": "Excess stock results",
+  "options": [
+    {
+      "name": "Rotterdam schedule",
+      "x": 15,
+      "value": 100
+    },
+    {
+      "name": "Atlanta operations",
+      "x": 30,
+      "value": 200
+    },
+    {
+      "name": "Dallas development",
+      "x": 45,
+      "value": 300
+    },
+    {
+      "name": "Leeds improvements",
+      "x": 60,
+      "value": 400
+    },
+    {
+      "name": "Chicago operations",
+      "x": 75,
+      "value": 500
+    },
+    {
+      "name": "Singapore schedule",
+      "x": 90,
+      "value": 600
+    },
+    {
+      "name": "Denver development",
+      "x": 105,
+      "value": 700
+    }
+  ]
+}

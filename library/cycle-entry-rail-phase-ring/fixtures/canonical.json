@@ -1,0 +1,32 @@
+{
+  "title": "Set up once, improve the service every cycle",
+  "center": "Ongoing service",
+  "steps": [
+    {
+      "title": "Agree the scope",
+      "description": "Name the service, owner and boundaries."
+    },
+    {
+      "title": "Prepare the team",
+      "description": "Put the basic tools and support in place."
+    }
+  ],
+  "stages": [
+    {
+      "title": "Listen",
+      "description": "Capture needs and service friction."
+    },
+    {
+      "title": "Prioritize",
+      "description": "Choose the most useful change to try."
+    },
+    {
+      "title": "Deliver",
+      "description": "Put the agreed improvement into use."
+    },
+    {
+      "title": "Learn",
+      "description": "Review the result with the people served."
+    }
+  ]
+}

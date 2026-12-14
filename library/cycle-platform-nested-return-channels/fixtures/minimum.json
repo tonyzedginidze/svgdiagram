@@ -1,0 +1,29 @@
+{
+  "inlet": {
+    "label": "I",
+    "value": 1,
+    "description": "C"
+  },
+  "loops": [
+    {
+      "label": "A",
+      "value": 1,
+      "description": "A"
+    },
+    {
+      "label": "B",
+      "value": 1,
+      "description": "B"
+    },
+    {
+      "label": "C",
+      "value": 1,
+      "description": "C"
+    }
+  ],
+  "outlet": {
+    "label": "O",
+    "value": 1,
+    "description": "E"
+  }
+}

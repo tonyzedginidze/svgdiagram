@@ -1,0 +1,49 @@
+{
+  "title": "One reported feeling in the journey",
+  "stages": [
+    {
+      "title": "Discover",
+      "icon": "tabler:eye",
+      "touchpoints": [
+        "Instagram ad",
+        "Word of mouth"
+      ]
+    },
+    {
+      "title": "Research",
+      "icon": "tabler:search",
+      "touchpoints": [
+        "Product pages",
+        "Customer reviews",
+        "Size guide"
+      ]
+    },
+    {
+      "title": "Purchase",
+      "icon": "tabler:shopping-cart",
+      "touchpoints": [
+        "Checkout",
+        "Delivery options"
+      ],
+      "feeling": "negative",
+      "feelingLabel": "Anxious"
+    },
+    {
+      "title": "Delivery",
+      "icon": "tabler:truck",
+      "touchpoints": [
+        "Tracking emails",
+        "Delivery call",
+        "Assembly"
+      ]
+    },
+    {
+      "title": "Enjoy",
+      "icon": "tabler:armchair",
+      "touchpoints": [
+        "Care guide",
+        "Review request"
+      ]
+    }
+  ]
+}

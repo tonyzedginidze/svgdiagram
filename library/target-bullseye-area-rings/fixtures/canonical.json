@@ -1,0 +1,12 @@
+{
+  "title": "Where our first-year revenue comes from",
+  "subtext": "Illustrative market sizing for a scheduling product, annual spend",
+  "prefix": "$",
+  "suffix": "B",
+  "levels": [
+    { "title": "Total market", "description": "All spending on staff scheduling software worldwide", "value": 18.4 },
+    { "title": "Serviceable market", "description": "Mid-size retail and hospitality in our launch regions", "value": 6.2 },
+    { "title": "Reachable segment", "description": "Teams already using a compatible payroll system", "value": 2.1 },
+    { "title": "First-year target", "description": "Accounts the sales team can win in twelve months", "value": 0.9 }
+  ]
+}

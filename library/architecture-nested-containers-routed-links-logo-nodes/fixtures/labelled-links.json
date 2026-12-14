@@ -1,0 +1,85 @@
+{
+  "title": "Checkout on Google Cloud",
+  "groups": [
+    {
+      "id": "project",
+      "name": "Google Cloud project",
+      "description": "acme-prod"
+    },
+    {
+      "id": "vpc",
+      "name": "Checkout VPC",
+      "description": "europe-west1",
+      "parent": "project"
+    },
+    {
+      "id": "gke",
+      "name": "GKE cluster",
+      "description": "Autopilot",
+      "parent": "vpc"
+    },
+    {
+      "id": "partners",
+      "name": "Payment partners"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "lb",
+      "label": "Load balancer",
+      "description": "Global HTTPS",
+      "icon": "tabler:arrows-split",
+      "group": "vpc"
+    },
+    {
+      "id": "api",
+      "label": "Checkout API",
+      "description": "Six replicas",
+      "icon": "thesvg-color:nodedotjs",
+      "group": "gke"
+    },
+    {
+      "id": "pricing",
+      "label": "Pricing engine",
+      "description": "Promo rules",
+      "icon": "thesvg-color:go-light",
+      "group": "gke"
+    },
+    {
+      "id": "sql",
+      "label": "Cloud SQL",
+      "description": "Orders database",
+      "icon": "thesvg-color:postgresql",
+      "group": "project"
+    },
+    {
+      "id": "psp",
+      "label": "Payment provider",
+      "description": "Card processing",
+      "icon": "tabler:credit-card",
+      "group": "partners"
+    }
+  ],
+  "edges": [
+    {
+      "from": "lb",
+      "to": "api",
+      "label": "HTTPS"
+    },
+    {
+      "from": "api",
+      "to": "pricing",
+      "label": "gRPC"
+    },
+    {
+      "from": "api",
+      "to": "sql",
+      "label": "SQL"
+    },
+    {
+      "from": "api",
+      "to": "psp",
+      "label": "HTTPS"
+    }
+  ]
+}

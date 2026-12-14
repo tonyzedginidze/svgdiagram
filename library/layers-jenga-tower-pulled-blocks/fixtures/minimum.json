@@ -1,0 +1,62 @@
+{
+  "layers": [
+    {
+      "label": "A"
+    },
+    {
+      "label": "B"
+    },
+    {
+      "label": "C"
+    }
+  ],
+  "blocks": [
+    {
+      "label": "A",
+      "layer": "A",
+      "kind": "kept"
+    },
+    {
+      "label": "B",
+      "layer": "A",
+      "kind": "kept"
+    },
+    {
+      "label": "C",
+      "layer": "A",
+      "kind": "kept"
+    },
+    {
+      "label": "D",
+      "layer": "B",
+      "kind": "kept"
+    },
+    {
+      "label": "E",
+      "layer": "B",
+      "kind": "kept"
+    },
+    {
+      "label": "F",
+      "layer": "B",
+      "kind": "kept"
+    },
+    {
+      "label": "G",
+      "layer": "C",
+      "kind": "kept"
+    },
+    {
+      "label": "H",
+      "layer": "C",
+      "kind": "kept"
+    },
+    {
+      "label": "I",
+      "layer": "C",
+      "kind": "kept"
+    }
+  ],
+  "removedLabel": "A",
+  "atRiskLabel": "A"
+}

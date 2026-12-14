@@ -1,0 +1,20 @@
+{
+  "title": "Proposition pour les équipes de Zürich et Łódź",
+  "subtext": "Exemple fictif; la responsabilité des validations reste locale",
+  "before": {
+    "title": "Procédure actuelle",
+    "icon": "tabler:mail",
+    "points": [
+      "Les équipes de Zürich et Łódź échangent des pièces par courriel",
+      "Chaque équipe conserve ses propres références"
+    ]
+  },
+  "after": {
+    "title": "Procédure proposée",
+    "icon": "tabler:folders",
+    "points": [
+      "Un dossier partagé réunirait les pièces et leurs références",
+      "Chaque équipe garderait la validation de ses demandes"
+    ]
+  }
+}

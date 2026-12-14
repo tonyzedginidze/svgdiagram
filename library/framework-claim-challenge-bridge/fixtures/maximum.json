@@ -1,0 +1,39 @@
+{
+  "title": "Illustrative project review of a proposal for one shared technical requests desk",
+  "subtext": "The bridge links each claim reason to supplied evidence and pairs every challenge with the response given in the review.",
+  "claim": "Pilot one shared intake desk for all service requests at the main office",
+  "reasons": [
+    {
+      "id": "service-coverage-a",
+      "label": "Expand daily intake desk access",
+      "evidence": "The day-shift audit found multiple queues closed after four pm."
+    },
+    {
+      "id": "request-routing-qb",
+      "label": "Reduce request transfers safely",
+      "evidence": "The full review log lists tickets sent to three separate teams."
+    },
+    {
+      "id": "records-quality-qc",
+      "label": "Improve completeness of records",
+      "evidence": "In the audit, standard intake forms retained more contact data."
+    }
+  ],
+  "challenges": [
+    {
+      "from": "service-coverage-a",
+      "label": "Additional hours could shift demand from a quiet week.",
+      "response": "Keep the new pilot constrained to the two busiest weekdays."
+    },
+    {
+      "from": "request-routing-qb",
+      "label": "A central desk may miss the context of technical work.",
+      "response": "Keep specialist owners on routed tickets as named contacts."
+    },
+    {
+      "from": "records-quality-qc",
+      "label": "A revised form might increase the time to file a case.",
+      "response": "Run a small usability trial with the alternate forms first."
+    }
+  ]
+}

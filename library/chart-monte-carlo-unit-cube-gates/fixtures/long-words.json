@@ -1,0 +1,51 @@
+{
+  "title": "Infrastrukturverwaltungsrichtlinien/Anforderungsspezifikationsprüfung",
+  "subtext": "Anwendungsbereitstellungsverfahren/Unternehmensanwendungsintegration",
+  "unit": "Vermögensaufstellung",
+  "markValue": 250,
+  "label": "Projekt-Zeitplan/Abgabetermin",
+  "periods": [
+    {
+      "date": "10-April",
+      "count": 250
+    },
+    {
+      "date": "11-April",
+      "count": 750
+    },
+    {
+      "date": "12-April",
+      "count": 1500
+    },
+    {
+      "date": "13-April",
+      "count": 2000
+    },
+    {
+      "date": "14-April",
+      "count": 1750
+    },
+    {
+      "date": "15-April",
+      "count": 1500
+    },
+    {
+      "date": "16-April",
+      "count": 1000
+    },
+    {
+      "date": "17-April",
+      "count": 750
+    },
+    {
+      "date": "18-April",
+      "count": 250
+    },
+    {
+      "date": "19-April",
+      "count": 250
+    }
+  ],
+  "targetDate": "15-April",
+  "targetLabel": "Kontenabstimmung"
+}

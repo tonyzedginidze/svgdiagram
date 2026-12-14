@@ -1,0 +1,39 @@
+{
+  "title": "Three reasons support a shared intake desk",
+  "subtext": "Illustrative proposal review · every challenge addresses a named reason",
+  "claim": "Pilot one shared intake desk for service requests",
+  "reasons": [
+    {
+      "id": "duplicate",
+      "label": "Reduce duplicate requests",
+      "evidence": "62 duplicate tickets appeared in the pilot log."
+    },
+    {
+      "id": "handoff",
+      "label": "Clarify ownership",
+      "evidence": "A quarter of sampled tickets changed teams twice."
+    },
+    {
+      "id": "cover",
+      "label": "Extend desk coverage",
+      "evidence": "Three small queues had no backup after 16:00."
+    }
+  ],
+  "challenges": [
+    {
+      "from": "duplicate",
+      "label": "One queue could hide request context.",
+      "response": "Retain the topic and requesting team on each ticket."
+    },
+    {
+      "from": "handoff",
+      "label": "Specialty requests still need an expert.",
+      "response": "Route them to named topic owners."
+    },
+    {
+      "from": "cover",
+      "label": "Peak windows could overload one desk.",
+      "response": "Keep the staffed overflow rotation."
+    }
+  ]
+}

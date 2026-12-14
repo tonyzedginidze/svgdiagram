@@ -1,0 +1,23 @@
+{
+  "title": "Exemple illustratif · Zürich, Łódź et İzmir",
+  "subtext": "Fictional boundary example; supplied relationships and measurements remain exact",
+  "beforeLabel": "İzmir Central team",
+  "afterLabel": "Málaga Local teams",
+  "levels": [
+    {
+      "label": "Genève Strategy",
+      "before": "Örebro Set direction",
+      "after": "Zürich Shape priorities"
+    },
+    {
+      "label": "Łódź Coordination",
+      "before": "İzmir Define standards",
+      "after": "Málaga Adapt routines"
+    },
+    {
+      "label": "Genève Execution",
+      "before": "Örebro Enable teams",
+      "after": "Zürich Deliver locally"
+    }
+  ]
+}

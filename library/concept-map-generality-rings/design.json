@@ -1,0 +1,17 @@
+{
+  "id": "concept-map-generality-rings",
+  "title": "Concept map · central concept · tinted generality rings · labeled spokes · dashed cross-link curves",
+  "description": "The most general concept sits in the core and the others stand on concentric tinted rings, one ring per step away from it, so distance from the centre is how specific a concept is. Straight arrows carry each concept's linking phrase along the shortest way out, and every other relationship is a dashed accent curve between the rings, bowed clear of the concepts it passes.",
+  "usageNote": "Use for four to ten concepts that unfold from one most-general concept over up to three rings, with a few relationships cutting across: a subject overview for teaching (an ecosystem, a legal system), the parts of a strategy, or how a product's capabilities depend on each other. Not for several equally general starting concepts (use the tiered concept map), a mind map without linking words, quantities, or ordered steps.",
+  "categories": [
+    "mind-map",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "concept-map-generality-rings.jsx",
+  "publication": {
+    "runId": "20261123T173655029Z-f4f95e5fb0fd",
+    "reviewId": "20261123T175511243Z-83776666b504",
+    "draftSha256": "feb45f9e0984e4560cb4538f08fa9731832520171b9428e5cb33e98cd8b0059c",
+    "fontId": "inter"
+  }
+}

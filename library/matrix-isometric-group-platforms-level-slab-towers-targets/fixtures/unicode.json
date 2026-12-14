@@ -1,0 +1,84 @@
+{
+  "title": "Łódź 1",
+  "subtext": "İzmir 2",
+  "levelLabel": "Málaga 3",
+  "levels": [
+    {
+      "name": "São Paulo 4"
+    },
+    {
+      "name": "Bogotá 5"
+    },
+    {
+      "name": "Zürich 6"
+    },
+    {
+      "name": "Łódź 7"
+    },
+    {
+      "name": "İzmir 8"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Málaga 9"
+    },
+    {
+      "name": "São Paulo 10"
+    },
+    {
+      "name": "Bogotá 11"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Zürich 12",
+      "group": "Málaga 9",
+      "currentLevel": "Bogotá 5",
+      "targetLevel": "Łódź 7"
+    },
+    {
+      "name": "Łódź 13",
+      "group": "Málaga 9",
+      "currentLevel": "Zürich 6",
+      "targetLevel": "Łódź 7"
+    },
+    {
+      "name": "İzmir 14",
+      "group": "Málaga 9",
+      "currentLevel": "São Paulo 4",
+      "targetLevel": "Zürich 6"
+    },
+    {
+      "name": "Málaga 15",
+      "group": "São Paulo 10",
+      "currentLevel": "Zürich 6",
+      "targetLevel": "İzmir 8"
+    },
+    {
+      "name": "São Paulo 16",
+      "group": "São Paulo 10",
+      "currentLevel": "Łódź 7"
+    },
+    {
+      "name": "Bogotá 17",
+      "group": "Bogotá 11",
+      "currentLevel": "Bogotá 5",
+      "targetLevel": "Łódź 7"
+    },
+    {
+      "name": "Zürich 18",
+      "group": "Bogotá 11",
+      "currentLevel": "Łódź 7",
+      "targetLevel": "İzmir 8"
+    },
+    {
+      "name": "Łódź 19",
+      "group": "Bogotá 11",
+      "currentLevel": "Zürich 6",
+      "targetLevel": "Łódź 7"
+    }
+  ],
+  "currentLabel": "İzmir 20",
+  "targetLabel": "Málaga 21"
+}

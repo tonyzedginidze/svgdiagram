@@ -1,0 +1,19 @@
+{
+  "title": "Orders by month at a garden shop",
+  "subtext": "Fictional 2025 online orders",
+  "valueLabel": "Orders placed",
+  "segments": [
+    { "label": "Jan", "value": 620 },
+    { "label": "Feb", "value": 740 },
+    { "label": "Mar", "value": 1480 },
+    { "label": "Apr", "value": 2350 },
+    { "label": "May", "value": 2810 },
+    { "label": "Jun", "value": 2140 },
+    { "label": "Jul", "value": 1560 },
+    { "label": "Aug", "value": 1190 },
+    { "label": "Sep", "value": 1320 },
+    { "label": "Oct", "value": 980 },
+    { "label": "Nov", "value": 1130 },
+    { "label": "Dec", "value": 1670 }
+  ]
+}

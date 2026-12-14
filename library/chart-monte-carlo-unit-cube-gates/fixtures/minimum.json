@@ -1,0 +1,27 @@
+{
+  "unit": "A",
+  "markValue": 1,
+  "label": "B",
+  "periods": [
+    {
+      "date": "3",
+      "count": 0
+    },
+    {
+      "date": "4",
+      "count": 0
+    },
+    {
+      "date": "5",
+      "count": 1
+    },
+    {
+      "date": "6",
+      "count": 0
+    },
+    {
+      "date": "7",
+      "count": 0
+    }
+  ]
+}

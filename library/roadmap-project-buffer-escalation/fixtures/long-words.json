@@ -1,0 +1,40 @@
+{
+  "title": "Illustrative project records",
+  "subtext": "The labels and timing are fictional.",
+  "unit": "hours",
+  "buffer": 10,
+  "thresholds": [
+    {
+      "label": "Abweichungsprüfung",
+      "startPercent": 30,
+      "endPercent": 40
+    },
+    {
+      "label": "Eskalationsfreigabe",
+      "startPercent": 40,
+      "endPercent": 80
+    }
+  ],
+  "checkpoints": [
+    {
+      "label": "Anforderungsprüfung",
+      "progressPercent": 0,
+      "bufferUsed": 0
+    },
+    {
+      "label": "Kapazitätsplanung",
+      "progressPercent": 25,
+      "bufferUsed": 4
+    },
+    {
+      "label": "Ressourcenplanung",
+      "progressPercent": 50,
+      "bufferUsed": 6
+    },
+    {
+      "label": "Übergabedokumente",
+      "progressPercent": 100,
+      "bufferUsed": 8
+    }
+  ]
+}

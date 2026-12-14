@@ -1,0 +1,35 @@
+{
+  "title": "Zürich and Łódź: The work behind our customer retention target",
+  "hub": {
+    "title": "Zürich Customer retention",
+    "icon": "tabler:heart-handshake"
+  },
+  "satellites": [
+    {
+      "title": "Zürich Fast onboarding",
+      "description": "Zürich teams review zürich fast onboarding every Friday.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "title": "Łódź Responsive support",
+      "description": "Łódź teams review łódź responsive support every Friday.",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "İzmir Product quality",
+      "description": "İzmir teams review izmir product quality every Friday.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "České Budějovice Usage",
+      "description": "České Budějovice teams review české budějovice usage every Friday.",
+      "icon": "tabler:chart-line"
+    },
+    {
+      "title": "Malmö Community",
+      "description": "Malmö teams review malmö community every Friday.",
+      "icon": "tabler:users-group"
+    }
+  ],
+  "subtext": "Teams in İzmir and Malmö review the plan with partners in Bogotá and Québec"
+}

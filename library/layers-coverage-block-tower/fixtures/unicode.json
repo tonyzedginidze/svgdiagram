@@ -1,0 +1,48 @@
+{
+  "title": "Déploiement contrôlé du service à Montréal et à Łódź",
+  "subtext": "L’équipe vérifie l’accès, le délai de reprise et l’assistance à Zürich, à İzmir et à Montréal.",
+  "layers": [
+    {
+      "label": "Accès à Łódź",
+      "holders": [
+        "Anaïs Noël"
+      ]
+    },
+    {
+      "label": "Confidentialité",
+      "holders": [
+        "Zoë Renée",
+        "Márta Nagy"
+      ]
+    },
+    {
+      "label": "Reprise à Zürich",
+      "holders": [
+        "Márta Nagy",
+        "Łukasz Lato",
+        "Şirin Öz"
+      ]
+    },
+    {
+      "label": "Vigilance à İzmir",
+      "holders": [
+        "Łukasz Lato"
+      ]
+    },
+    {
+      "label": "Équipe d’assistance",
+      "holders": [
+        "Şirin Öz",
+        "Émile Noël"
+      ]
+    },
+    {
+      "label": "Migration à Malmö",
+      "holders": [
+        "Émile Noël",
+        "Anaïs Noël",
+        "Zoë Renée"
+      ]
+    }
+  ]
+}

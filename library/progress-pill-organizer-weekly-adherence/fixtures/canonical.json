@@ -1,0 +1,10 @@
+{
+  "title": "Blood pressure medication, week 12",
+  "subtext": "Doses taken so far this week, Monday to Sunday",
+  "periods": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+  "slots": [
+    { "label": "Morning", "values": ["done", "done", "done", "done", "done", "upcoming", "upcoming"] },
+    { "label": "Midday", "values": ["done", "missed", "done", "done", "missed", "upcoming", "upcoming"] },
+    { "label": "Evening", "values": ["done", "done", "missed", "done", "upcoming", "upcoming", "upcoming"] }
+  ]
+}

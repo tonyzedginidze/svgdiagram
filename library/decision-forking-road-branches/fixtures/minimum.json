@@ -1,0 +1,14 @@
+{
+  "options": [
+    {
+      "title": "A",
+      "description": "A",
+      "icon": "tabler:world"
+    },
+    {
+      "title": "B",
+      "description": "B",
+      "icon": "tabler:building-skyscraper"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "unit": "Beschäftigte",
+  "markValue": 5,
+  "trackedLabel": "Pilotbetrieb",
+  "otherLabel": "QA",
+  "levels": [
+    {
+      "label": "Projektplanungsgrundlage",
+      "trackedCount": 55,
+      "otherCount": 45
+    },
+    {
+      "label": "Auftragsbearbeitungszeit",
+      "trackedCount": 45,
+      "otherCount": 50
+    },
+    {
+      "label": "Geschäftsleitungssitzung",
+      "trackedCount": 30,
+      "otherCount": 45
+    },
+    {
+      "label": "Anwendungsbereitstellung",
+      "trackedCount": 10,
+      "otherCount": 30
+    },
+    {
+      "label": "Rückmeldungsverarbeitung",
+      "trackedCount": 5,
+      "otherCount": 15
+    },
+    {
+      "label": "Bestandskundenbetreuung",
+      "trackedCount": 5,
+      "otherCount": 20
+    }
+  ]
+}

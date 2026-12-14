@@ -1,0 +1,26 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Four repeating stages connecting customer signals, solution framing, delivery, and adoption",
+  "stages": [
+    {
+      "title": "Platform-modernization",
+      "description": "Record the decisions and evidence needed to make the next review productive with the customer research team.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Sicherheitsüberprüfung",
+      "description": "Ask delivery teams to share recent examples and explain what made them work with the customer research team.",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Arbeitsplatzgestaltung",
+      "description": "Show which activities contributed to the result and which still need review with the customer research team.",
+      "icon": "tabler:puzzle"
+    },
+    {
+      "title": "Review goals by region",
+      "description": "Record the decisions and evidence needed to make the next review productive with the customer research team.",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

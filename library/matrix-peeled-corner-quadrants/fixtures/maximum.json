@@ -1,0 +1,26 @@
+{
+  "title": "Illustrative service investment areas plan for a fictional team delivery network",
+  "subtext": "The fictional weekly team records service investment areas results across the region before updating the operating plan.",
+  "quadrants": [
+    {
+      "label": "Weekly support measurement",
+      "description": "Review existing handoff records with the team to identify adjustments for the next regional service rollout.",
+      "icon": "tabler:rocket"
+    },
+    {
+      "label": "Weekly platform benchmarks",
+      "description": "Improve the latest service feedback from all sites with the team before handing ownership to the local team.",
+      "icon": "tabler:bolt"
+    },
+    {
+      "label": "Weekly training priorities",
+      "description": "Support service records with team leads before the group confirms responsibilities for the regional rollout.",
+      "icon": "tabler:heart-handshake"
+    },
+    {
+      "label": "Monthly network benchmarks",
+      "description": "Plan support responsibilities with team leads to identify adjustments for the next regional service rollout.",
+      "icon": "tabler:chart-arrows-vertical"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "timeline-vertical-date-column-text-entries",
+  "title": "Timeline · vertical left rail · date column · marker per entry · text entries",
+  "description": "A vertical rail on the left with a marker per entry; each entry's date sits right-aligned in a column before the rail, and its bold title and muted description read to the right of it, within one shared panel.",
+  "usageNote": "Use for three to eight dated or undated events in time order that carry some text, such as a changelog, a company history, an incident log, a project schedule, or a career path. Not for comparisons, hierarchies, cycles that repeat, or items with no order in time.",
+  "categories": [
+    "timeline"
+  ],
+  "sourceFile": "timeline-vertical-date-column-text-entries.jsx",
+  "publication": {
+    "runId": "20261005T160102278Z-ad22f35fd5c8",
+    "reviewId": "20261005T184612508Z-faf02db017be",
+    "draftSha256": "3515a1115335b2e0fd98aa160b8adffb1ce5702429af1732cb04f9fe4c3f231f",
+    "fontId": "inter"
+  }
+}

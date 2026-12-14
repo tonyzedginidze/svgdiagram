@@ -1,0 +1,17 @@
+{
+  "id": "chart-round-person-unit-field",
+  "title": "Chart · round field of one hundred person figures · filled from the bottom like a level · headline share beside · part key with notes",
+  "description": "Exactly one hundred standing person figures packed in centered rows that fill a disc. Consecutive highlighted parts fill whole figures from the bottom row upward, left to right, in one-hue tones over a tinted level; the final part stays neutral at the top. A derived headline share with its label sits left of the disc, and a key with exact shares, optional notes and a one-figure unit glyph sits right.",
+  "usageNote": "Use for one population expressed as whole people out of one hundred: customers who renewed, employees who completed training, respondents who agree, patients who recovered, voters who turned out. The highlighted parts add up to the headline share and the neutral part is the rest. Not for fractional percentages rounded to a hundred, non-person units such as money or time, overlapping categories, or more than three highlighted parts.",
+  "categories": [
+    "chart",
+    "stats"
+  ],
+  "sourceFile": "chart-round-person-unit-field.jsx",
+  "publication": {
+    "runId": "20261128T205130495Z-a2ad07ee64a1",
+    "reviewId": "20261128T212058389Z-c5eb7ec33ca9",
+    "draftSha256": "a875bd69b34de3c07a77d31b9a1097c4b982b9601cb296e9a7dc278fee4b8988",
+    "fontId": "inter"
+  }
+}

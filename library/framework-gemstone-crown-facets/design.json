@@ -1,0 +1,16 @@
+{
+  "id": "framework-gemstone-crown-facets",
+  "title": "Framework · faceted brilliant-cut gemstone in projected view · one crown facet and sector per quality · numbered leaders on both sides · optional table heading",
+  "description": "A brilliant-cut gemstone seen from slightly above, built as a true faceted solid: a table on top, star, crown and upper-girdle facets, a thin girdle band, and pavilion facets converging to the culet, every facet shaded by one light. Three to six qualities each own one front crown facet and the sector of the stone below it; a marker on that facet leads to a numbered entry with title and description, half the entries on each side. An optional heading sits on the table.",
+  "usageNote": "Use for three to six peer qualities that together make one valuable whole: a value proposition, what makes a product premium, core values, the hallmarks of a great service, the qualities of an ideal hire. Order runs left to right across the stone; facets are cut equal, so size and position imply no weight or rank. Not for processes, hierarchies, quantities, comparisons or more than six items.",
+  "categories": [
+    "framework"
+  ],
+  "sourceFile": "framework-gemstone-crown-facets.jsx",
+  "publication": {
+    "runId": "20261128T160657554Z-13a7b8864909",
+    "reviewId": "20261128T163427002Z-28cf63b9d690",
+    "draftSha256": "41417d5d65981abf08a13bb16838e9b893d9452bad1e016b991362d0b540eee8",
+    "fontId": "inter"
+  }
+}

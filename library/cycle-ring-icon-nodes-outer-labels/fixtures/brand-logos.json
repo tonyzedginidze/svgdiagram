@@ -1,0 +1,25 @@
+{
+  "title": "Design-to-code loop",
+  "stages": [
+    {
+      "title": "Design in Figma",
+      "description": "Flows and specs reviewed with the product trio.",
+      "icon": "thesvg-color:figma"
+    },
+    {
+      "title": "Plan in Linear",
+      "description": "Scope split into issues for one cycle.",
+      "icon": "thesvg-color:linear"
+    },
+    {
+      "title": "Build on GitHub",
+      "description": "Pull requests reviewed and merged behind a flag.",
+      "icon": "thesvg-color:github-light"
+    },
+    {
+      "title": "Discuss in Slack",
+      "description": "Feedback from customers shapes the next design.",
+      "icon": "thesvg-color:slack"
+    }
+  ]
+}

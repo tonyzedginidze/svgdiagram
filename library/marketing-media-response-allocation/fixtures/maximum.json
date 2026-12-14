@@ -1,0 +1,38 @@
+{
+  "title": "Reallocating fixed spend changes the modeled response across five media channels",
+  "subtext": "Illustrative fit for five independent channels. The model moves only the supplied budget and displays rounded proposals.",
+  "unit": "USD budget",
+  "outcomeLabel": "Estimated trial orders",
+  "channels": [
+    {
+      "label": "Paid search programs",
+      "spend": 10000000,
+      "ceiling": 900000000,
+      "responseScale": 10000000
+    },
+    {
+      "label": "Direct partner sales",
+      "spend": 10000000,
+      "ceiling": 1000000000,
+      "responseScale": 0.01
+    },
+    {
+      "label": "Audience retargeting",
+      "spend": 10000000,
+      "ceiling": 15000000,
+      "responseScale": 1000
+    },
+    {
+      "label": "Organic trial offers",
+      "spend": 10000000,
+      "ceiling": 750000000,
+      "responseScale": 950000
+    },
+    {
+      "label": "Featured offer media",
+      "spend": 10000000,
+      "ceiling": 30000000,
+      "responseScale": 5000000
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "unit": "$",
+  "outcomeLabel": "x",
+  "channels": [
+    {
+      "label": "A",
+      "spend": 0.01,
+      "ceiling": 0.01,
+      "responseScale": 0.01
+    },
+    {
+      "label": "B",
+      "spend": 0,
+      "ceiling": 0.01,
+      "responseScale": 0.01
+    }
+  ]
+}

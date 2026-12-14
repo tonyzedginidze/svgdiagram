@@ -1,0 +1,34 @@
+{
+  "title": "Keeping every key account spinning à Liège",
+  "subtext": "Days since each account last had our attention à São Paulo",
+  "plates": [
+    {
+      "name": "Málaga",
+      "value": 2,
+      "description": "Montréal"
+    },
+    {
+      "name": "Besançon",
+      "value": 7,
+      "description": "Waiting on their IT team for single sign-on details à Zürich"
+    },
+    {
+      "name": "Göteborg",
+      "value": 14,
+      "description": "Our champion changed roles; new sponsor not yet met à Łódź"
+    },
+    {
+      "name": "Düsseldorf",
+      "value": 22,
+      "description": "Twelve tickets open, two escalated to their director à İzmir"
+    },
+    {
+      "name": "Umbrella pilot à Wrocław",
+      "value": 28,
+      "description": "Québec"
+    }
+  ],
+  "maximum": 30,
+  "unit": "journées",
+  "valueLabel": "Besançon"
+}

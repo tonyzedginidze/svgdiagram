@@ -1,0 +1,17 @@
+{
+  "id": "funnel-stacked-right-callouts",
+  "title": "Funnel · stacked tapered bands · right icon callouts · optional values",
+  "description": "Stacked curved tapered bands with optional supplied values, each connected to a right-hand icon callout. A visible schematic label makes clear that the taper does not encode quantities.",
+  "usageNote": "Use for three to six narrowing stages such as acquisition, sales qualification, hiring, or filtering, with optional supplied count, percentage or amount labels in one consistent measure. The taper is schematic rather than proportional to values. Not for exact quantitative area comparisons, cycles or branching processes.",
+  "categories": [
+    "funnel"
+  ],
+  "sourceFile": "funnel-stacked-right-callouts.jsx",
+  "wet": "high",
+  "publication": {
+    "runId": "20261005T135511983Z-cda2962be014",
+    "reviewId": "20261005T183550755Z-2b409af90249",
+    "draftSha256": "eb07f9559d83e5e34eb293dbdeb91d68f32710ae38829775d9381153dfddf73c",
+    "fontId": "inter"
+  }
+}

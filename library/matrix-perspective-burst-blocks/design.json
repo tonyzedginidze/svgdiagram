@@ -1,0 +1,17 @@
+{
+  "id": "matrix-perspective-burst-blocks",
+  "title": "Perspective burst matrix · 1-point 3D extruded frustum blocks · central chevron hub · corner detail cards",
+  "description": "Four 1-point perspective 3D square frustum blocks bursting diagonally outward from a central four-quadrant rounded-chevron base plate. Each block renders receding depth-shaded inner side walls converging mathematically toward the central vanishing point and a lit rounded front face carrying a centered icon. When numeric values are supplied, front face areas scale proportionally to value and projection distance follows exact pinhole perspective. Four aligned corner detail cards link to each block.",
+  "usageNote": "Suits four-quadrant allocation models, strategic investment portfolios, balanced scorecards, or four-pillar matrices where each quadrant has a distinct weight or equal role: R&D budget allocation, portfolio priorities, growth levers, or capability investments. When numeric values are supplied, front face areas are proportional to value; otherwise all four blocks are equal schematic shapes. Not for linear processes or hierarchies.",
+  "categories": [
+    "matrix",
+    "framework"
+  ],
+  "sourceFile": "matrix-perspective-burst-blocks.jsx",
+  "publication": {
+    "runId": "20261201T205753127Z-e102f5b73cea",
+    "reviewId": "20261201T210322883Z-7a741138d7ca",
+    "draftSha256": "7e3a7eb38fc693e5fc86f5e37185988ec753c2d7d050aeac099fe05c3cecf5e3",
+    "fontId": "inter"
+  }
+}

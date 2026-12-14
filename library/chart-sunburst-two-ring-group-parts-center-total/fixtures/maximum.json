@@ -1,0 +1,147 @@
+{
+  "groups": [
+    {
+      "name": "Customer service renewal"
+    },
+    {
+      "name": "Customer support renewal"
+    },
+    {
+      "name": "Customer account renewal"
+    },
+    {
+      "name": "Customer delivery review"
+    },
+    {
+      "name": "Customer process renewal"
+    },
+    {
+      "name": "Customer channel renewal"
+    }
+  ],
+  "segments": [
+    {
+      "label": "Regional support renewal",
+      "group": "Customer service renewal",
+      "value": 100
+    },
+    {
+      "label": "Regional account renewal",
+      "group": "Customer service renewal",
+      "value": 101
+    },
+    {
+      "label": "Regional delivery review",
+      "group": "Customer service renewal",
+      "value": 102
+    },
+    {
+      "label": "Regional process renewal",
+      "group": "Customer service renewal",
+      "value": 103
+    },
+    {
+      "label": "Regional channel renewal",
+      "group": "Customer support renewal",
+      "value": 104
+    },
+    {
+      "label": "Regional capacity review",
+      "group": "Customer support renewal",
+      "value": 105
+    },
+    {
+      "label": "Regional research review",
+      "group": "Customer support renewal",
+      "value": 106
+    },
+    {
+      "label": "Regional planning review",
+      "group": "Customer support renewal",
+      "value": 107
+    },
+    {
+      "label": "Platform service renewal",
+      "group": "Customer account renewal",
+      "value": 108
+    },
+    {
+      "label": "Platform support renewal",
+      "group": "Customer account renewal",
+      "value": 109
+    },
+    {
+      "label": "Platform account renewal",
+      "group": "Customer account renewal",
+      "value": 110
+    },
+    {
+      "label": "Platform delivery review",
+      "group": "Customer account renewal",
+      "value": 111
+    },
+    {
+      "label": "Platform process renewal",
+      "group": "Customer delivery review",
+      "value": 112
+    },
+    {
+      "label": "Platform channel renewal",
+      "group": "Customer delivery review",
+      "value": 113
+    },
+    {
+      "label": "Platform capacity review",
+      "group": "Customer delivery review",
+      "value": 114
+    },
+    {
+      "label": "Platform research review",
+      "group": "Customer delivery review",
+      "value": 115
+    },
+    {
+      "label": "Platform planning review",
+      "group": "Customer process renewal",
+      "value": 116
+    },
+    {
+      "label": "Internal service renewal",
+      "group": "Customer process renewal",
+      "value": 117
+    },
+    {
+      "label": "Internal support renewal",
+      "group": "Customer process renewal",
+      "value": 118
+    },
+    {
+      "label": "Internal account renewal",
+      "group": "Customer process renewal",
+      "value": 119
+    },
+    {
+      "label": "Internal delivery review",
+      "group": "Customer channel renewal",
+      "value": 120
+    },
+    {
+      "label": "Internal process renewal",
+      "group": "Customer channel renewal",
+      "value": 121
+    },
+    {
+      "label": "Internal channel renewal",
+      "group": "Customer channel renewal",
+      "value": 122
+    },
+    {
+      "label": "Internal capacity review",
+      "group": "Customer channel renewal",
+      "value": 123
+    }
+  ],
+  "prefix": "USD",
+  "suffix": "million sold",
+  "totalLabel": "Customer service"
+}

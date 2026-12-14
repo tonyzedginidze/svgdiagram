@@ -1,0 +1,16 @@
+{
+  "id": "pyramid-tapered-levels-right-callouts",
+  "title": "Pyramid · tapered hierarchy levels · labels on the bands · right explanation cards",
+  "description": "Three to six schematic levels ordered from the foundation to the apex, with measured band labels and edge-cleared leaders to side explanation cards.",
+  "usageNote": "Use for a supplied base-to-apex level hierarchy with a specific explanation for each level. Preserve the supplied order. Taper and areas are schematic and do not imply quantities, importance or maturity. Not for unordered lists, chronological steps or conversion funnels.",
+  "categories": [
+    "pyramid"
+  ],
+  "sourceFile": "pyramid-tapered-levels-right-callouts.jsx",
+  "publication": {
+    "runId": "20261005T171645074Z-d7a9cdb11524",
+    "reviewId": "20261005T184447558Z-9cb5e7481dd0",
+    "draftSha256": "befeaae02b3504fd59fc2815bd93ad601523ef1e116c23c1661d4dca59d1b776",
+    "fontId": "inter"
+  }
+}

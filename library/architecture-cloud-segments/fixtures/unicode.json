@@ -1,0 +1,36 @@
+{
+  "title": "Décisions à Zürich, à Łódź et à İzmir",
+  "subtext": "Synthèse préparée à Montréal, révisée à Genève et complétée à Québec",
+  "parts": [
+    {
+      "title": "Accès à Zürich",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "Répliques à Łódź",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "Stockage à İzmir",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Coûts à Québec",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Soutien à Malmö",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:headset"
+    },
+    {
+      "title": "Relève à Liège",
+      "description": "Équipe basée à Zürich, coordination à Łódź et validation à İzmir",
+      "icon": "tabler:lock"
+    }
+  ]
+}

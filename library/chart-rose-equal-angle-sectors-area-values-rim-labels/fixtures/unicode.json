@@ -1,0 +1,55 @@
+{
+  "title": "Rööm ñíghts by möñth át á çöástál hötél",
+  "subtext": "Fíçtíöñál 2025 böökíñgs",
+  "valueLabel": "Rööm ñíghts böökéd",
+  "segments": [
+    {
+      "label": "Jáñ",
+      "value": 410
+    },
+    {
+      "label": "Féb",
+      "value": 380
+    },
+    {
+      "label": "Már",
+      "value": 520
+    },
+    {
+      "label": "Ápr",
+      "value": 760
+    },
+    {
+      "label": "Máy",
+      "value": 1040
+    },
+    {
+      "label": "Jüñ",
+      "value": 1380
+    },
+    {
+      "label": "Jül",
+      "value": 1720
+    },
+    {
+      "label": "Áüg",
+      "value": 1810
+    },
+    {
+      "label": "Sép",
+      "value": 1240
+    },
+    {
+      "label": "Öçt",
+      "value": 830
+    },
+    {
+      "label": "Ñöv",
+      "value": 470
+    },
+    {
+      "label": "Déç",
+      "value": 560
+    }
+  ]
+}

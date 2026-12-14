@@ -1,0 +1,28 @@
+{
+  "inputsLabel": "I",
+  "outputsLabel": "O",
+  "inputs": [
+    {
+      "title": "C",
+      "description": "C"
+    },
+    {
+      "title": "P",
+      "description": "P"
+    }
+  ],
+  "process": {
+    "title": "C",
+    "description": "C"
+  },
+  "outputs": [
+    {
+      "title": "S",
+      "description": "S"
+    },
+    {
+      "title": "C",
+      "description": "C"
+    }
+  ]
+}

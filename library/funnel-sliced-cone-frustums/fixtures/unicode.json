@@ -1,0 +1,31 @@
+{
+  "title": "Zürich",
+  "subtext": "Review work in Zürich.",
+  "stages": [
+    {
+      "title": "Zürich",
+      "count": 2400,
+      "description": "Review work in Zürich."
+    },
+    {
+      "title": "Łódź",
+      "count": 960,
+      "description": "Review work in Łódź."
+    },
+    {
+      "title": "İzmir",
+      "count": 312,
+      "description": "Review work in İzmir."
+    },
+    {
+      "title": "Malmö",
+      "count": 48,
+      "description": "Review work in Malmö."
+    },
+    {
+      "title": "Genève",
+      "count": 36,
+      "description": "Review work in Genève."
+    }
+  ]
+}

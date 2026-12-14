@@ -1,0 +1,17 @@
+{
+  "id": "layers-burger-stack",
+  "title": "Layers · solid burger stack seen from slightly above · domed seeded top bun · ruffled lettuce, tomato slices, draped cheese, textured patty · bottom bun · alternating icon-badge labels on leaders",
+  "description": "Three to six stacked ingredient layers of a burger drawn as projected solids under one light: a domed top bun with sesame seeds, a ruffled lettuce leaf, tomato slices poking out at the edge, a cheese slice whose front corner drapes over the patty, a textured patty and a bottom bun. Each layer leads out to an icon badge with its title and description, alternating left and right; fewer items drop middle layers.",
+  "usageNote": "Use for the layers that together make one whole: the parts of an offer or product bundle, the ingredients of a successful launch, a technology stack from infrastructure up to the customer-facing layer, the components of a service package. Buns hold the top and bottom items; layer thickness and ingredient shapes are schematic and carry no value. Not for quantities, rankings, processes over time or cycles.",
+  "categories": [
+    "layers",
+    "list"
+  ],
+  "sourceFile": "layers-burger-stack.jsx",
+  "publication": {
+    "runId": "20261128T162407622Z-de27f1c30d83",
+    "reviewId": "20261128T163422863Z-356a8d1de6cc",
+    "draftSha256": "da439f237efa7e1b3e745cfea2cde4fd005313729ae767cc553a3de44dcbdaee",
+    "fontId": "inter"
+  }
+}

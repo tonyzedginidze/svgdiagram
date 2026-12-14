@@ -1,0 +1,24 @@
+{
+  "steps": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:search"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:tool"
+    },
+    {
+      "title": "E",
+      "description": "F",
+      "icon": "tabler:users"
+    }
+  ],
+  "outcome": {
+    "title": "G",
+    "description": "H",
+    "icon": "tabler:trending-up"
+  }
+}

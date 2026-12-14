@@ -1,0 +1,17 @@
+{
+  "id": "chart-window-slot-parcel-lanes",
+  "title": "Chart · front-on oblique route lanes on one exact clock axis · glass slot per promised window · one solid taped parcel per arrival at its exact time · early, in-window and late tones · derived in-window share per lane",
+  "description": "Three to six projected lane plates, one per route, stacked down the page on one shared hour-gridded clock axis. On each plate a translucent glass box spans the route's promised window exactly, and one small solid parcel with tape stands at each supplied arrival time, tinted early, in window or late against that window; close arrivals step to a back or front row without leaving their time. Beside each lane its name and window, and to its right the derived share and counts of arrivals in the window, with a network total under the axis and a key.",
+  "usageNote": "Use for timed arrivals against a promised window on one same-day clock: parcel or grocery deliveries per route, field-service visits against booked slots, inbound trucks against dock appointments, patient arrivals against clinic slots, shuttle arrivals against scheduled bands. Not for dates across several days, windows that cross midnight, more than eight arrivals per lane, more than three arrivals within sixteen minutes on one lane, or spans longer than twelve hours.",
+  "categories": [
+    "chart",
+    "timeline"
+  ],
+  "sourceFile": "chart-window-slot-parcel-lanes.jsx",
+  "publication": {
+    "runId": "20261212T100537348Z-d143a48126a5",
+    "reviewId": "20261212T100836762Z-c40d8563c4a5",
+    "draftSha256": "65e02c02c66913980bb858557badcac4e9ce8a9aea9727e1225882f615b0046f",
+    "fontId": "inter"
+  }
+}

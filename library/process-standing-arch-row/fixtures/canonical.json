@@ -1,0 +1,11 @@
+{
+  "title": "Product launch plan",
+  "subtext": "Five stages from first research to a steady post-launch rhythm",
+  "steps": [
+    { "title": "Discovery", "description": "Interview target customers and size the problem worth solving" },
+    { "title": "Definition", "description": "Agree scope, pricing and the success metrics for launch day" },
+    { "title": "Build", "description": "Ship the core features behind flags and run an internal beta" },
+    { "title": "Launch", "description": "Open sign-ups, brief sales and support, publish the announcement" },
+    { "title": "Growth", "description": "Review adoption weekly and feed findings into the next release" }
+  ]
+}

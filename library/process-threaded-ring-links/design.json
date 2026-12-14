@@ -1,0 +1,16 @@
+{
+  "id": "process-threaded-ring-links",
+  "title": "Process · threaded interlocking rings · icon badges · step captions",
+  "description": "A horizontal chain of 3–6 thick dimensional rings where each ring extends into a smooth tangent-filleted neck that threads over the next ring's left arc and tucks behind its inner right wall, with circular icon badges above and numbered step captions below.",
+  "usageNote": "Suits sequential processes of 3–6 tightly coupled stages where each phase hands off directly into the next, such as customer onboarding, product development lifecycles, supply-chain handoffs, hiring pipelines, or incident response flows. Not for branching workflows, parallel lanes, or quantitative metrics.",
+  "categories": [
+    "process"
+  ],
+  "sourceFile": "process-threaded-ring-links.jsx",
+  "publication": {
+    "runId": "20261201T215015169Z-d45a12173c8a",
+    "reviewId": "20261201T215713695Z-78d598a1c1d6",
+    "draftSha256": "d9c937567af6fe2680030cb96e2479f7b8995d809f6a4bf05f32e06b60922732",
+    "fontId": "inter"
+  }
+}

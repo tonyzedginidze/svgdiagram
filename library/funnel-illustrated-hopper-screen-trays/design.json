@@ -1,0 +1,16 @@
+{
+  "id": "funnel-illustrated-hopper-screen-trays",
+  "title": "Funnel · Illustrated · screening hopper",
+  "description": "An illustrated screening hopper holds three narrowing stage trays; the fourth stage is the collected outcome below the outlet.",
+  "usageNote": "Four qualitative stages for workshop enrolment, recruitment or sales. Geometry shows order, not quantities.",
+  "categories": [
+    "funnel"
+  ],
+  "sourceFile": "funnel-illustrated-hopper-screen-trays.jsx",
+  "publication": {
+    "runId": "20261101T104647408Z-c3bacb2b6135",
+    "reviewId": "20261101T105250716Z-942d2c79a13c",
+    "draftSha256": "7b45a42ea4fdccda131b9be3c869f875153a0cb46a159acbb522290936b90b32",
+    "fontId": "inter"
+  }
+}

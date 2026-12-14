@@ -1,0 +1,407 @@
+{
+  "title": "Seventy-five contracts reveal age patterns across six current opportunity stages",
+  "subtext": "Illustrative ages for 75 open cases across six stages. Each threshold applies to the elapsed open time in its own stage.",
+  "stages": [
+    {
+      "label": "Initial opportunity",
+      "target": 500
+    },
+    {
+      "label": "Customer evaluation",
+      "target": 1200
+    },
+    {
+      "label": "Commercial proposal",
+      "target": 1800
+    },
+    {
+      "label": "Pricing negotiation",
+      "target": 2700
+    },
+    {
+      "label": "Contract validation",
+      "target": 4200
+    },
+    {
+      "label": "Operational handoff",
+      "target": 10000
+    }
+  ],
+  "rows": [
+    {
+      "label": "Industrial contract PX-01",
+      "stage": "Initial opportunity",
+      "days": 30
+    },
+    {
+      "label": "Industrial contract PX-02",
+      "stage": "Initial opportunity",
+      "days": 31
+    },
+    {
+      "label": "Industrial contract PX-03",
+      "stage": "Initial opportunity",
+      "days": 54
+    },
+    {
+      "label": "Industrial contract PX-04",
+      "stage": "Initial opportunity",
+      "days": 80
+    },
+    {
+      "label": "Industrial contract PX-05",
+      "stage": "Initial opportunity",
+      "days": 128
+    },
+    {
+      "label": "Industrial contract PX-06",
+      "stage": "Initial opportunity",
+      "days": 140
+    },
+    {
+      "label": "Industrial contract PX-07",
+      "stage": "Initial opportunity",
+      "days": 180
+    },
+    {
+      "label": "Industrial contract PX-08",
+      "stage": "Initial opportunity",
+      "days": 200
+    },
+    {
+      "label": "Industrial contract PX-09",
+      "stage": "Initial opportunity",
+      "days": 242
+    },
+    {
+      "label": "Industrial contract PX-10",
+      "stage": "Initial opportunity",
+      "days": 257
+    },
+    {
+      "label": "Industrial contract PX-11",
+      "stage": "Initial opportunity",
+      "days": 340
+    },
+    {
+      "label": "Industrial contract PX-12",
+      "stage": "Initial opportunity",
+      "days": 440
+    },
+    {
+      "label": "Industrial contract PX-13",
+      "stage": "Initial opportunity",
+      "days": 500
+    },
+    {
+      "label": "Industrial contract PX-14",
+      "stage": "Initial opportunity",
+      "days": 520
+    },
+    {
+      "label": "Industrial contract PX-15",
+      "stage": "Initial opportunity",
+      "days": 680
+    },
+    {
+      "label": "Industrial contract PX-16",
+      "stage": "Initial opportunity",
+      "days": 720
+    },
+    {
+      "label": "Industrial contract PX-17",
+      "stage": "Initial opportunity",
+      "days": 720
+    },
+    {
+      "label": "Industrial contract PX-18",
+      "stage": "Initial opportunity",
+      "days": 1030
+    },
+    {
+      "label": "Industrial contract PX-19",
+      "stage": "Customer evaluation",
+      "days": 310
+    },
+    {
+      "label": "Industrial contract PX-20",
+      "stage": "Customer evaluation",
+      "days": 420
+    },
+    {
+      "label": "Industrial contract PX-21",
+      "stage": "Customer evaluation",
+      "days": 420
+    },
+    {
+      "label": "Industrial contract PX-22",
+      "stage": "Customer evaluation",
+      "days": 580
+    },
+    {
+      "label": "Industrial contract PX-23",
+      "stage": "Customer evaluation",
+      "days": 620
+    },
+    {
+      "label": "Industrial contract PX-24",
+      "stage": "Customer evaluation",
+      "days": 750
+    },
+    {
+      "label": "Industrial contract PX-25",
+      "stage": "Customer evaluation",
+      "days": 920
+    },
+    {
+      "label": "Industrial contract PX-26",
+      "stage": "Customer evaluation",
+      "days": 1050
+    },
+    {
+      "label": "Industrial contract PX-27",
+      "stage": "Customer evaluation",
+      "days": 1200
+    },
+    {
+      "label": "Industrial contract PX-28",
+      "stage": "Customer evaluation",
+      "days": 1360
+    },
+    {
+      "label": "Industrial contract PX-29",
+      "stage": "Customer evaluation",
+      "days": 1480
+    },
+    {
+      "label": "Industrial contract PX-30",
+      "stage": "Customer evaluation",
+      "days": 1930
+    },
+    {
+      "label": "Industrial contract PX-31",
+      "stage": "Customer evaluation",
+      "days": 2300
+    },
+    {
+      "label": "Industrial contract PX-32",
+      "stage": "Customer evaluation",
+      "days": 2300
+    },
+    {
+      "label": "Industrial contract PX-33",
+      "stage": "Commercial proposal",
+      "days": 950
+    },
+    {
+      "label": "Industrial contract PX-34",
+      "stage": "Commercial proposal",
+      "days": 1080
+    },
+    {
+      "label": "Industrial contract PX-35",
+      "stage": "Commercial proposal",
+      "days": 1200
+    },
+    {
+      "label": "Industrial contract PX-36",
+      "stage": "Commercial proposal",
+      "days": 1300
+    },
+    {
+      "label": "Industrial contract PX-37",
+      "stage": "Commercial proposal",
+      "days": 1390
+    },
+    {
+      "label": "Industrial contract PX-38",
+      "stage": "Commercial proposal",
+      "days": 1400
+    },
+    {
+      "label": "Industrial contract PX-39",
+      "stage": "Commercial proposal",
+      "days": 1600
+    },
+    {
+      "label": "Industrial contract PX-40",
+      "stage": "Commercial proposal",
+      "days": 1800
+    },
+    {
+      "label": "Industrial contract PX-41",
+      "stage": "Commercial proposal",
+      "days": 2200
+    },
+    {
+      "label": "Industrial contract PX-42",
+      "stage": "Commercial proposal",
+      "days": 2400
+    },
+    {
+      "label": "Industrial contract PX-43",
+      "stage": "Commercial proposal",
+      "days": 2900
+    },
+    {
+      "label": "Industrial contract PX-44",
+      "stage": "Commercial proposal",
+      "days": 3100
+    },
+    {
+      "label": "Industrial contract PX-45",
+      "stage": "Pricing negotiation",
+      "days": 1240
+    },
+    {
+      "label": "Industrial contract PX-46",
+      "stage": "Pricing negotiation",
+      "days": 1830
+    },
+    {
+      "label": "Industrial contract PX-47",
+      "stage": "Pricing negotiation",
+      "days": 1990
+    },
+    {
+      "label": "Industrial contract PX-48",
+      "stage": "Pricing negotiation",
+      "days": 2150
+    },
+    {
+      "label": "Industrial contract PX-49",
+      "stage": "Pricing negotiation",
+      "days": 2580
+    },
+    {
+      "label": "Industrial contract PX-50",
+      "stage": "Pricing negotiation",
+      "days": 2700
+    },
+    {
+      "label": "Industrial contract PX-51",
+      "stage": "Pricing negotiation",
+      "days": 2800
+    },
+    {
+      "label": "Industrial contract PX-52",
+      "stage": "Pricing negotiation",
+      "days": 3100
+    },
+    {
+      "label": "Industrial contract PX-53",
+      "stage": "Pricing negotiation",
+      "days": 3500
+    },
+    {
+      "label": "Industrial contract PX-54",
+      "stage": "Pricing negotiation",
+      "days": 3600
+    },
+    {
+      "label": "Industrial contract PX-55",
+      "stage": "Pricing negotiation",
+      "days": 3700
+    },
+    {
+      "label": "Industrial contract PX-56",
+      "stage": "Contract validation",
+      "days": 50
+    },
+    {
+      "label": "Industrial contract PX-57",
+      "stage": "Contract validation",
+      "days": 1290
+    },
+    {
+      "label": "Industrial contract PX-58",
+      "stage": "Contract validation",
+      "days": 1900
+    },
+    {
+      "label": "Industrial contract PX-59",
+      "stage": "Contract validation",
+      "days": 2300
+    },
+    {
+      "label": "Industrial contract PX-60",
+      "stage": "Contract validation",
+      "days": 2600
+    },
+    {
+      "label": "Industrial contract PX-61",
+      "stage": "Contract validation",
+      "days": 3900
+    },
+    {
+      "label": "Industrial contract PX-62",
+      "stage": "Contract validation",
+      "days": 4200
+    },
+    {
+      "label": "Industrial contract PX-63",
+      "stage": "Contract validation",
+      "days": 5400
+    },
+    {
+      "label": "Industrial contract PX-64",
+      "stage": "Contract validation",
+      "days": 6500
+    },
+    {
+      "label": "Industrial contract PX-65",
+      "stage": "Contract validation",
+      "days": 10000
+    },
+    {
+      "label": "Industrial contract PX-66",
+      "stage": "Operational handoff",
+      "days": 1000
+    },
+    {
+      "label": "Industrial contract PX-67",
+      "stage": "Operational handoff",
+      "days": 2000
+    },
+    {
+      "label": "Industrial contract PX-68",
+      "stage": "Operational handoff",
+      "days": 3000
+    },
+    {
+      "label": "Industrial contract PX-69",
+      "stage": "Operational handoff",
+      "days": 4200
+    },
+    {
+      "label": "Industrial contract PX-70",
+      "stage": "Operational handoff",
+      "days": 5120
+    },
+    {
+      "label": "Industrial contract PX-71",
+      "stage": "Operational handoff",
+      "days": 6450
+    },
+    {
+      "label": "Industrial contract PX-72",
+      "stage": "Operational handoff",
+      "days": 7700
+    },
+    {
+      "label": "Industrial contract PX-73",
+      "stage": "Operational handoff",
+      "days": 9000
+    },
+    {
+      "label": "Industrial contract PX-74",
+      "stage": "Operational handoff",
+      "days": 10000
+    },
+    {
+      "label": "Industrial contract PX-75",
+      "stage": "Operational handoff",
+      "days": 10000
+    }
+  ]
+}

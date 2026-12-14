@@ -1,0 +1,30 @@
+{
+  "title": "Grundstücksverkehrsgenehmigungszuständigkeitsübertragungsverordnung",
+  "subtext": "Ersatzteilbeschaffungsverfahren und Netzbetreiber/Betriebsführung",
+  "suffix": "Stück/Monat",
+  "segments": [
+    {
+      "label": "Lebensmittelüberwachung",
+      "value": 29.125
+    },
+    {
+      "label": "Gesundheitsberichterstattung",
+      "value": 33.375
+    },
+    {
+      "label": "Niederspannungsversorgung",
+      "value": 37.5
+    }
+  ],
+  "breakdownOf": "Lebensmittelüberwachung",
+  "breakdown": [
+    {
+      "label": "Bodenverbesserungsmaßnahmen",
+      "value": 12.125
+    },
+    {
+      "label": "Schadstoffemissionskontrolle",
+      "value": 17
+    }
+  ]
+}

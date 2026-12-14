@@ -1,0 +1,12 @@
+{
+  "title": "Twenty-six weeks from the old warehouse system to the new one",
+  "subtext": "Illustrative migration plan, durations in weeks",
+  "unit": "weeks",
+  "phases": [
+    { "name": "Discovery", "duration": 3 },
+    { "name": "Data cleanup", "duration": 6 },
+    { "name": "Build and integrate", "duration": 9 },
+    { "name": "Pilot site", "duration": 4 },
+    { "name": "Rollout", "duration": 4 }
+  ]
+}

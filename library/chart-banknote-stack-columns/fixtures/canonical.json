@@ -1,0 +1,13 @@
+{
+  "title": "Where next year's growth budget goes",
+  "subtext": "Proposed allocation by initiative, in millions of dollars",
+  "prefix": "$",
+  "suffix": "M",
+  "bars": [
+    { "label": "Field sales", "description": "Twelve account executives for the mid-market segment", "value": 14 },
+    { "label": "Partner channel", "description": "Reseller margins and co-marketing funds", "value": 6.5 },
+    { "label": "Product-led growth", "description": "Free tier, onboarding and in-app upgrades", "value": 21 },
+    { "label": "Brand campaigns", "description": "Two flagship launches and event presence", "value": 9 },
+    { "label": "Customer success", "description": "Renewal desk and expansion playbooks", "value": 3.5 }
+  ]
+}

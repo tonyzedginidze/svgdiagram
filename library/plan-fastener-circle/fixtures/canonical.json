@@ -1,0 +1,10 @@
+{
+  "title": "Six-hole pattern for a camera mount",
+  "subtext": "Front view · dimensions in millimeters",
+  "unit": "mm",
+  "radius": 55,
+  "pitchRadius": 38,
+  "holeRadius": 4,
+  "count": 6,
+  "rotation": 30
+}

@@ -1,0 +1,40 @@
+{
+  "objectives": [
+    {
+      "title": "Grow"
+    },
+    {
+      "title": "Retain"
+    }
+  ],
+  "keyResults": [
+    {
+      "group": "Grow",
+      "label": "Leads",
+      "start": 0,
+      "value": 3,
+      "target": 10
+    },
+    {
+      "group": "Grow",
+      "label": "Deals",
+      "start": 2,
+      "value": 4,
+      "target": 6
+    },
+    {
+      "group": "Retain",
+      "label": "Churn",
+      "start": 5,
+      "value": 4,
+      "target": 3
+    },
+    {
+      "group": "Retain",
+      "label": "NPS",
+      "start": 30,
+      "value": 30,
+      "target": 40
+    }
+  ]
+}

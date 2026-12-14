@@ -1,0 +1,22 @@
+{
+  "title": "Supplied zero changes",
+  "cards": [
+    {
+      "label": "Accounts",
+      "value": "2,100",
+      "icon": "tabler:chart-bar",
+      "delta": 0,
+      "direction": "unchanged",
+      "description": "Same account count as the previous month"
+    },
+    {
+      "label": "Error rate",
+      "value": "0.1%",
+      "icon": "tabler:chart-bar",
+      "delta": 0,
+      "direction": "unchanged",
+      "deltaUnit": "points",
+      "tone": "neutral"
+    }
+  ]
+}

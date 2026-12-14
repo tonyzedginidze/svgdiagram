@@ -1,0 +1,17 @@
+{
+  "id": "pyramid-isometric-unit-cube-severity-ratio",
+  "title": "Pyramid · isometric unit cubes · one floating layer per level · cube count to scale · ratio to top",
+  "description": "A stepped isometric pyramid whose levels float slightly apart, each a single layer of identical unit cubes: the level holds exactly its count divided by the cube value, laid out as a near-square grid that fills from the front, so footprints grow with frequency toward the base. Leaders run from each level to a row with its ratio to the top level, its name, count and a short description; a key gives the cube value.",
+  "usageNote": "Use to show a severity or frequency ratio with real counts, rarest and most severe on top: safety incidents from lost-time injuries down to unsafe acts, software defects from outages to cosmetic bugs, support tickets from escalations to how-to questions, security alerts from breaches to blocked probes. Cube counts are to scale; the square-ish grid shape is schematic. Not for counts that shrink toward the base, unrelated categories, more than five levels, or levels that would need more than 100 cubes.",
+  "categories": [
+    "pyramid",
+    "chart"
+  ],
+  "sourceFile": "pyramid-isometric-unit-cube-severity-ratio.jsx",
+  "publication": {
+    "runId": "20261210T203515635Z-720e54dddfea",
+    "reviewId": "20261210T203821848Z-486401ad32cf",
+    "draftSha256": "268b12cb0d6cd007e2dbd462573c6b4bcdc68e93637ba84867b3e8375aef8d02",
+    "fontId": "inter"
+  }
+}

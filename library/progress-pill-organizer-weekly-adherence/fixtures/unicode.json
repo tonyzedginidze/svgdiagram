@@ -1,0 +1,51 @@
+{
+  "title": "Blood pressure medication, week 12 · Zürich",
+  "subtext": "Doses taken so far this week, Monday to Sunday · Łódź",
+  "periods": [
+    "Lún",
+    "Már",
+    "Mié",
+    "Jué",
+    "Vié",
+    "Sáb",
+    "Dom."
+  ],
+  "slots": [
+    {
+      "label": "Zürich",
+      "values": [
+        "done",
+        "done",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming"
+      ]
+    },
+    {
+      "label": "Midday · Łódź",
+      "values": [
+        "done",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming"
+      ]
+    },
+    {
+      "label": "İzmir",
+      "values": [
+        "done",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming",
+        "upcoming"
+      ]
+    }
+  ]
+}

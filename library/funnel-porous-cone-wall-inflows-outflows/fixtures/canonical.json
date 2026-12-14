@@ -1,0 +1,21 @@
+{
+  "title": "Open innovation pipeline",
+  "subtext": "R&D projects by stage, illustrative 2026 portfolio",
+  "unit": "projects",
+  "stages": [
+    { "title": "Idea pool", "count": 120 },
+    { "title": "Concept", "count": 94 },
+    { "title": "Prototype", "count": 76 },
+    { "title": "Market pilot", "count": 60 }
+  ],
+  "inflows": [
+    { "stage": "Idea pool", "label": "University research", "count": 18 },
+    { "stage": "Concept", "label": "Startup partners", "count": 12 },
+    { "stage": "Prototype", "label": "Acquired technology", "count": 6 }
+  ],
+  "outflows": [
+    { "stage": "Idea pool", "label": "Dropped at screening", "count": 44 },
+    { "stage": "Concept", "label": "Licensed out", "count": 30 },
+    { "stage": "Prototype", "label": "Spun off", "count": 22 }
+  ]
+}

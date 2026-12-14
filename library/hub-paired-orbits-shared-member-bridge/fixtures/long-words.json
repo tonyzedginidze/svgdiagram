@@ -1,0 +1,44 @@
+{
+  "groups": [
+    {
+      "id": "customer",
+      "name": "Unternehmensentwicklung",
+      "description": "Weiterbildungsorganisation"
+    },
+    {
+      "id": "delivery",
+      "name": "Mitarbeiterentwicklung",
+      "description": "Weiterbildungsorganisation"
+    }
+  ],
+  "subject": {
+    "title": "Dienstleistungsentwicklung",
+    "description": "Veranstaltungskoordination"
+  },
+  "nodes": [
+    {
+      "group": "customer",
+      "title": "Wissensmanagement"
+    },
+    {
+      "group": "customer",
+      "title": "Veranstaltungsplanung"
+    },
+    {
+      "group": "customer",
+      "title": "Fortbildungsangebote"
+    },
+    {
+      "group": "delivery",
+      "title": "Unterrichtsmaterial"
+    },
+    {
+      "group": "delivery",
+      "title": "Prüfungsvorbereitung"
+    },
+    {
+      "group": "delivery",
+      "title": "Projektentwicklung"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "a",
+      "label": "Sun"
+    },
+    {
+      "id": "b",
+      "label": "Heat"
+    },
+    {
+      "id": "c",
+      "label": "Light"
+    },
+    {
+      "id": "d",
+      "label": "Crops"
+    }
+  ],
+  "edges": [
+    {
+      "from": "a",
+      "to": "b",
+      "label": "gives"
+    },
+    {
+      "from": "a",
+      "to": "c",
+      "label": "gives"
+    },
+    {
+      "from": "b",
+      "to": "d",
+      "label": "warms"
+    },
+    {
+      "from": "c",
+      "to": "d",
+      "label": "sustains"
+    }
+  ]
+}

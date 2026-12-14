@@ -1,0 +1,16 @@
+{
+  "capacityLabel": "A",
+  "unit": "B",
+  "parts": [
+    {
+      "label": "C",
+      "plannedCount": 1,
+      "actualCount": 0
+    },
+    {
+      "label": "D",
+      "plannedCount": 23,
+      "actualCount": 1
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "unit": "A",
+  "stages": [
+    {
+      "title": "A",
+      "count": 4
+    },
+    {
+      "title": "B",
+      "count": 4
+    },
+    {
+      "title": "C",
+      "count": 4
+    }
+  ],
+  "inflows": [
+    {
+      "stage": "A",
+      "label": "A",
+      "count": 1
+    }
+  ],
+  "outflows": [
+    {
+      "stage": "A",
+      "label": "A",
+      "count": 1
+    }
+  ]
+}

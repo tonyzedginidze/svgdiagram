@@ -1,0 +1,16 @@
+{
+  "id": "numbered-list-large-numerals-titled-points",
+  "title": "Numbered list · large numerals · titled points",
+  "description": "Three to eight source-ordered titled points with large readable ordinals, independently optional explanations and measured divided rows.",
+  "usageNote": "Use for an ordered set of reasons, principles, tips or takeaways. Ordinals identify reading position; they do not express rank or process dependencies. Use a process or ranked-list design when those relationships are supplied.",
+  "categories": [
+    "list"
+  ],
+  "sourceFile": "numbered-list-large-numerals-titled-points.jsx",
+  "publication": {
+    "runId": "20261005T143735430Z-184eb6bd2cf1",
+    "reviewId": "20261005T184425167Z-9d1307825814",
+    "draftSha256": "bbbfdc420a1d4af54b22d4c306e2ebda397f590f0406eb1e58ad44984894d06b",
+    "fontId": "inter"
+  }
+}

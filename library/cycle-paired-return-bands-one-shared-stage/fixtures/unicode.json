@@ -1,0 +1,38 @@
+{
+  "title": "Give both improvement loops one shared review",
+  "subtext": "Illustrative routines · each loop returns to the same review stage",
+  "center": "Évaluation à Zürich",
+  "description": "Réviser les idées à Łódź et İzmir",
+  "loops": [
+    {
+      "label": "Delivery loop",
+      "id": "delivery"
+    },
+    {
+      "label": "Discovery loop",
+      "id": "discovery"
+    }
+  ],
+  "stages": [
+    {
+      "loop": "delivery",
+      "title": "Écouter",
+      "description": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "loop": "delivery",
+      "title": "Étudier",
+      "description": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "loop": "discovery",
+      "title": "Préparer",
+      "description": "Échanges à Zürich, Łódź et İzmir"
+    },
+    {
+      "loop": "discovery",
+      "title": "Développer",
+      "description": "Échanges à Zürich, Łódź et İzmir"
+    }
+  ]
+}

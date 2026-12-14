@@ -1,0 +1,25 @@
+{
+  "title": "How an incident unfolds",
+  "entries": [
+    {
+      "title": "Alert fires",
+      "description": "Checkout error rate crosses the paging threshold and on-call is paged."
+    },
+    {
+      "title": "Triage",
+      "description": "On-call confirms customer impact and opens the incident channel."
+    },
+    {
+      "title": "Mitigation",
+      "description": "Traffic moves to the healthy region while the bad deploy is rolled back."
+    },
+    {
+      "title": "Recovery check",
+      "description": "Error rate and latency stay normal for an hour before the all-clear."
+    },
+    {
+      "title": "Postmortem",
+      "description": "Timeline, root cause, and follow-ups shared with the team within two days."
+    }
+  ]
+}

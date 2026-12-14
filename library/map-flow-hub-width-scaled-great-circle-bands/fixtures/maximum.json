@@ -1,0 +1,61 @@
+{
+  "title": "Illustrative planning scenario showing a complete supported set of relationships",
+  "subtext": "Fictional planning data exercises every supported field and count to verify labels, geometry and relationships at limits",
+  "valueLabel": "Customer operations strategy",
+  "unit": "Customer support",
+  "nodes": [
+    {
+      "label": "Community infrastructure",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "value": 1000000000
+    },
+    {
+      "label": "Community communications",
+      "latitude": -23.96,
+      "longitude": -46.33,
+      "value": 10000000
+    },
+    {
+      "label": "Community implementation",
+      "latitude": -29.86,
+      "longitude": 31.02,
+      "value": 20000000
+    },
+    {
+      "label": "Community transformation",
+      "latitude": 25.27,
+      "longitude": 55.29,
+      "value": 30000000
+    },
+    {
+      "label": "Community administration",
+      "latitude": 1.35,
+      "longitude": 103.82,
+      "value": 40000000
+    },
+    {
+      "label": "Technical infrastructure",
+      "latitude": 31.23,
+      "longitude": 121.47,
+      "value": 50000000
+    },
+    {
+      "label": "Technical communications",
+      "latitude": -33.87,
+      "longitude": 151.21,
+      "value": 60000000
+    },
+    {
+      "label": "Technical implementation",
+      "latitude": 19.08,
+      "longitude": 72.88,
+      "value": 70000000
+    }
+  ],
+  "hub": {
+    "label": "Customer support program",
+    "latitude": 51.92,
+    "longitude": 4.48
+  }
+}

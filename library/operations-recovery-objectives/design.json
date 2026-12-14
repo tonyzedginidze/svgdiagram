@@ -1,0 +1,17 @@
+{
+  "id": "operations-recovery-objectives",
+  "title": "Business continuity · recovery point and restoration targets",
+  "description": "Read a disruption against backup checkpoints and staged service restoration. The two dimensions measure actual data loss exposure and recovery time against separately supplied objectives.",
+  "usageNote": "Give all times in hours relative to the incident at zero. Backups are recoverable checkpoints at or before zero. Restoration steps occur at positive times, with service increasing to 100%. RPO and RTO are targets in hours.",
+  "categories": [
+    "timeline",
+    "process"
+  ],
+  "sourceFile": "operations-recovery-objectives.jsx",
+  "publication": {
+    "runId": "20261127T225036083Z-00173ea5834d",
+    "reviewId": "20261127T231907376Z-85e8d739f72a",
+    "draftSha256": "2b492d7e5cb0666528f9b61542b7f0d848b5ba15b18549aac97f80caed01c9df",
+    "fontId": "inter"
+  }
+}

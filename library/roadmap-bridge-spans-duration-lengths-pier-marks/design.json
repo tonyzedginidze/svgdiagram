@@ -1,0 +1,17 @@
+{
+  "id": "roadmap-bridge-spans-duration-lengths-pier-marks",
+  "title": "Roadmap · arched bridge · one span per phase · span length by duration · elapsed marks at the piers · tiered names above the deck",
+  "description": "Three to six phases in order as the arched spans of one bridge seen from the side. Each span is as long as its phase's supplied duration on one scale, measured between pier centers, so a long phase is a wide arch and a short one a narrow arch. Each phase is named over its span with its duration, and the derived elapsed time is marked under every pier from the first bank to the last.",
+  "usageNote": "Suits a plan of consecutive phases whose relative lengths matter and that leads from one state to another: a migration, a product build, a construction or onboarding program, a fundraising or hiring plan. Needs three to six phases with a positive duration each in one unit, none far shorter than the rest. Not for overlapping or parallel work, calendar dates, or many milestones: use a Gantt chart, a dated timeline or a roadmap with lanes.",
+  "categories": [
+    "roadmap",
+    "timeline"
+  ],
+  "sourceFile": "roadmap-bridge-spans-duration-lengths-pier-marks.jsx",
+  "publication": {
+    "runId": "20261118T175112094Z-161d6453a351",
+    "reviewId": "20261118T195316553Z-9a79da3bde9d",
+    "draftSha256": "dd3f93854d5ee60ee93384bfc0b32a86e346b616d7225d62a890dbb6a616e777",
+    "fontId": "inter"
+  }
+}

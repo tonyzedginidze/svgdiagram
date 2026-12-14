@@ -1,0 +1,31 @@
+{
+  "title": "Active accounts through the platform migration à Liège",
+  "subtext": "Accounts at each stage, January to June à São Paulo",
+  "suffix": "comptes",
+  "stages": [
+    {
+      "name": "Legacy platform à Wrocław",
+      "value": 42000
+    },
+    {
+      "name": "São Paulo",
+      "value": 30500
+    },
+    {
+      "name": "Data moved à Córdoba",
+      "value": 18200
+    },
+    {
+      "name": "First login à Montréal",
+      "value": 15600
+    },
+    {
+      "name": "Zürich",
+      "value": 21400
+    },
+    {
+      "name": "Łódź",
+      "value": 33900
+    }
+  ]
+}

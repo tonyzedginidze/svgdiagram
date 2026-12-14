@@ -1,0 +1,40 @@
+{
+  "title": "Gross margin is being squeezed · with results measured against the approved goal",
+  "subtext": "Quarterly gross margin of the hardware line, 2025 to 2026 · with the new baseline in place before the start of the pilot",
+  "periods": [
+    {
+      "label": "Main q1 2025",
+      "value": 100
+    },
+    {
+      "label": "Main q2 2025",
+      "value": 95
+    },
+    {
+      "label": "Main q3 2025",
+      "value": 90
+    },
+    {
+      "label": "Main q4 2025",
+      "value": 85
+    },
+    {
+      "label": "Main q1 2026",
+      "value": 80
+    },
+    {
+      "label": "Main q2 2026",
+      "value": 75
+    },
+    {
+      "label": "Late q1 2025",
+      "value": 70
+    },
+    {
+      "label": "Late q2 2025",
+      "value": 65
+    }
+  ],
+  "leftLabel": "Key retail price cuts review",
+  "rightLabel": "Local rising component costs"
+}

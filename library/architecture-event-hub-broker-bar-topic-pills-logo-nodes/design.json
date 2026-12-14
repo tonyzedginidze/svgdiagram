@@ -1,0 +1,17 @@
+{
+  "id": "architecture-event-hub-broker-bar-topic-pills-logo-nodes",
+  "title": "Architecture · event hub · producers and consumers · topic pills · logo node cards",
+  "description": "Producer cards on the left publish through straight arrows into a tall central broker bar, and consumer cards on the right read from it, each link optionally carrying a topic pill.",
+  "usageNote": "Use for event flows through one broker, bus, or topic hub with one to five producers and one to five consumers, such as Kafka topics, Google Pub/Sub, SNS fanning out to SQS queues, EventBridge rules, or a webhook gateway delivering to several handlers; built for fan-in and fan-out. Not for staged data pipelines (use the pipeline design), services calling each other, hosting groups, or flows through several brokers.",
+  "categories": [
+    "architecture",
+    "hub-and-spoke"
+  ],
+  "sourceFile": "architecture-event-hub-broker-bar-topic-pills-logo-nodes.jsx",
+  "publication": {
+    "runId": "20261010T185405636Z-78d07d6ab133",
+    "reviewId": "20261010T192930299Z-e393925f2f46",
+    "draftSha256": "f1201d03d9a55e1e9c48695270edad067de89a3dd26c44d32eebf7b075b7e19b",
+    "fontId": "inter"
+  }
+}

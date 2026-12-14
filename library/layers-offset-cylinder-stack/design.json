@@ -1,0 +1,17 @@
+{
+  "id": "layers-offset-cylinder-stack",
+  "title": "Layers · offset 3D cylinder stack · alternating icon cans · proportional heights",
+  "description": "Three to six stacked 3D cylindrical discs offset left and right in an alternating column, each with a double-rimmed metallic top lid carrying its step index, a shaded curved wall with an icon badge, a cast shadow onto the lid below, and a paired alternating callout card.",
+  "usageNote": "Use for three to six ordered system layers, cost or latency breakdowns, maturity tiers, or sequential operational stages where alternating left-right visual rhythm and optional proportional layer heights highlight both stack order and relative weight. Works across cloud architecture layers, budget allocations, supply-chain cost stacks, and phased delivery stages. Not for branching workflows, hierarchical trees, or datasets with extreme value ratios where one layer is too thin to hold its wall mark.",
+  "categories": [
+    "layers",
+    "process"
+  ],
+  "sourceFile": "layers-offset-cylinder-stack.jsx",
+  "publication": {
+    "runId": "20261201T205008605Z-f77ce5214b96",
+    "reviewId": "20261201T205241598Z-6a0384c4560d",
+    "draftSha256": "555e981d7ff905e746a3b9585084763f0806fab92a9c2b6f171a22c7c134f46a",
+    "fontId": "inter"
+  }
+}

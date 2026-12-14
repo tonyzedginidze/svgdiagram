@@ -1,0 +1,37 @@
+{
+  "title": "Quarterly review of project duration against plan in the latest reporting period",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "holes": [
+    {
+      "name": "Billing migration operations",
+      "plannedCount": 12,
+      "actualCount": 24
+    },
+    {
+      "name": "Mobile checkout improvements",
+      "plannedCount": 12,
+      "actualCount": 24
+    },
+    {
+      "name": "Identity management schedule",
+      "plannedCount": 12,
+      "actualCount": 24
+    },
+    {
+      "name": "Search relevance development",
+      "plannedCount": 12,
+      "actualCount": 24
+    },
+    {
+      "name": "Annual audit logging results",
+      "plannedCount": 12,
+      "actualCount": 24
+    },
+    {
+      "name": "Test automation improvements",
+      "plannedCount": 12,
+      "actualCount": 24
+    }
+  ],
+  "unit": "Two-week sprints"
+}

@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "id": "CAN",
+      "description": "A"
+    },
+    {
+      "id": "USA",
+      "description": "B"
+    },
+    {
+      "id": "MEX",
+      "description": "C"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "blocks": [
+    {
+      "title": "A",
+      "description": "B",
+      "icon": "tabler:flag"
+    },
+    {
+      "title": "B",
+      "description": "C",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "C",
+      "description": "D",
+      "icon": "tabler:users"
+    }
+  ]
+}

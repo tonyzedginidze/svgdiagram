@@ -1,0 +1,29 @@
+{
+  "title": "Erfasste Messwerte der Servicestellen",
+  "xAxis": {
+    "label": "Bearbeitungszeit",
+    "unit": "Minuten"
+  },
+  "yAxis": {
+    "label": "Kundenanfragen",
+    "unit": "pro Woche"
+  },
+  "nodes": [
+    {
+      "label": "Qualitätssicherung",
+      "x": 3,
+      "y": 240
+    },
+    {
+      "label": "Dokumentenverwaltung",
+      "x": 8,
+      "y": 480
+    },
+    {
+      "label": "Berechtigungsprüfung",
+      "x": 12,
+      "y": 360
+    }
+  ],
+  "subtext": "Illustrative Beispieldaten zur Dokumentenverwaltung und Berechtigungsprüfung"
+}

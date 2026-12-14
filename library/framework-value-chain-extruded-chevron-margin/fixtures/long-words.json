@@ -1,0 +1,45 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "primaryActivities": [
+    {
+      "title": "Arbeitsablaufdokumentation",
+      "sharePercent": 9
+    },
+    {
+      "title": "Vertragsfreigabeverfahren",
+      "sharePercent": 27
+    },
+    {
+      "title": "Lieferantenqualifizierung",
+      "sharePercent": 7
+    },
+    {
+      "title": "Projektplanungsgrundlage",
+      "sharePercent": 12
+    },
+    {
+      "title": "Auftragsbearbeitungszeit",
+      "sharePercent": 5
+    }
+  ],
+  "supportActivities": [
+    {
+      "title": "Personalentwicklungsplanung",
+      "sharePercent": 8
+    },
+    {
+      "title": "Ersatzteilbedarfsermittlung",
+      "sharePercent": 6
+    },
+    {
+      "title": "Unternehmensführung",
+      "sharePercent": 7
+    },
+    {
+      "title": "Datensicherheitsprüfung",
+      "sharePercent": 4
+    }
+  ],
+  "marginPercent": 15
+}

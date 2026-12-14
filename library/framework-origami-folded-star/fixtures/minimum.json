@@ -1,0 +1,36 @@
+{
+  "center": "E",
+  "valueLabel": "I",
+  "satellites": [
+    {
+      "title": "E",
+      "description": "E",
+      "icon": "tabler:user-star",
+      "value": 1
+    },
+    {
+      "title": "P",
+      "description": "P",
+      "icon": "tabler:chart-line",
+      "value": 1
+    },
+    {
+      "title": "S",
+      "description": "S",
+      "icon": "tabler:headset",
+      "value": 1
+    },
+    {
+      "title": "I",
+      "description": "I",
+      "icon": "tabler:plug-connected",
+      "value": 1
+    },
+    {
+      "title": "R",
+      "description": "R",
+      "icon": "tabler:coin",
+      "value": 1
+    }
+  ]
+}

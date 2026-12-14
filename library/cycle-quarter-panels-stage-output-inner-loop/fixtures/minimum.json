@@ -1,0 +1,49 @@
+{
+  "title": null,
+  "subtext": null,
+  "center": "Why?",
+  "stages": [
+    {
+      "id": "a",
+      "title": "Plan",
+      "description": "Set goal",
+      "icon": "tabler:target"
+    },
+    {
+      "id": "b",
+      "title": "Do",
+      "description": "Act",
+      "icon": "tabler:player-play"
+    },
+    {
+      "id": "c",
+      "title": "Check",
+      "description": "Measure",
+      "icon": "tabler:ruler"
+    },
+    {
+      "id": "d",
+      "title": "Act",
+      "description": "Adjust",
+      "icon": "tabler:adjustments"
+    }
+  ],
+  "outputs": [
+    {
+      "stage": "a",
+      "title": "Goal"
+    },
+    {
+      "stage": "b",
+      "title": "Work"
+    },
+    {
+      "stage": "c",
+      "title": "Data"
+    },
+    {
+      "stage": "d",
+      "title": "Fix"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Łódź Shared development",
+  "subtext": "Łódź Shared improvement",
+  "center": "Łódź Practical planning",
+  "left": {
+    "name": "Łódź Practical delivery",
+    "segments": [
+      {
+        "label": "Łódź Shared experience"
+      },
+      {
+        "label": "Łódź Shared operations"
+      },
+      {
+        "label": "Łódź Practical support"
+      }
+    ]
+  },
+  "right": {
+    "name": "Łódź Practical practice",
+    "segments": [
+      {
+        "label": "Łódź Practical choices"
+      },
+      {
+        "label": "Łódź Customer planning"
+      },
+      {
+        "label": "Łódź Customer delivery"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Local support and regional teams coordinate public services with clear ownership",
+  "subtext": "Local support and independent teams manage delivery with clear ownership so each office can plan its next service review",
+  "beforeLabel": "Local support operations",
+  "afterLabel": "Local support management",
+  "levels": [
+    {
+      "label": "Local support services",
+      "before": "Local communications development",
+      "after": "Global coordination partnerships"
+    },
+    {
+      "label": "Local support planning",
+      "before": "Global communications operations",
+      "after": "Global communications management"
+    },
+    {
+      "label": "Local operations group",
+      "before": "Global partnerships coordination",
+      "after": "Global distribution partnerships"
+    },
+    {
+      "label": "Local services support",
+      "before": "Global distribution coordination",
+      "after": "Regional operations partnerships"
+    }
+  ]
+}

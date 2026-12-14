@@ -1,0 +1,38 @@
+{
+  "title": "Répartition révisée pour les équipes",
+  "subtext": "Plan fictif avec changements confirmés par État",
+  "beforeLabel": "Équipe actuelle",
+  "afterLabel": "Équipe proposée",
+  "groups": [
+    {
+      "id": "west",
+      "label": "Réseau de Łódź"
+    },
+    {
+      "id": "east",
+      "label": "Équipe d’İzmir"
+    }
+  ],
+  "regions": [
+    {
+      "stateCode": "CO",
+      "before": "west",
+      "after": "west"
+    },
+    {
+      "stateCode": "IA",
+      "before": "west",
+      "after": "east"
+    },
+    {
+      "stateCode": "MO",
+      "before": "east",
+      "after": "west"
+    },
+    {
+      "stateCode": "IL",
+      "before": "east",
+      "after": "east"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Responses to the new service plan",
+  "subtext": "Illustrative single-choice survey",
+  "segments": [
+    { "label": "Agree", "count": 52 },
+    { "label": "Neutral", "count": 33 },
+    { "label": "Disagree", "count": 15 }
+  ]
+}

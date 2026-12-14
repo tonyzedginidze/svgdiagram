@@ -1,0 +1,17 @@
+{
+  "id": "chart-value-curves-factor-axis-ordinal-offers",
+  "title": "Value curves · factors along a categorical axis · ordered levels · direct offering labels",
+  "description": "Two to four offerings drawn as value curves across three to ten ordered factors, each point at one of three to five equally spaced ordered levels. Coincident points sit side by side at their level, curve ends carry direct offering labels, marker kinds and line dashes tell offerings apart without color, and one optional highlighted offering stands out in the accent while the others stay quiet.",
+  "usageNote": "Suits strategy canvases and offer positioning: a new product against incumbents, service tiers against competitors, a proposed operating model against today's, vendors on buying criteria, or locations on visitor experience. Levels are ordinal judgments, not measurements; for numeric values use a line or bar chart, and for more than four offerings or a single offering use a scorecard or attribute bars.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-value-curves-factor-axis-ordinal-offers.jsx",
+  "publication": {
+    "runId": "20261014T113928608Z-4f7e390d3f42",
+    "reviewId": "20261014T114051050Z-5706a2b946aa",
+    "draftSha256": "8e97b66becd05c9d4234bd05d04dcf7a10659d4390c6d8953d9b19018f4c2fcb",
+    "fontId": "inter"
+  }
+}

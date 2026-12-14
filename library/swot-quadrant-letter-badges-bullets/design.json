@@ -1,0 +1,16 @@
+{
+  "id": "swot-quadrant-letter-badges-bullets",
+  "title": "SWOT quadrants with letter badges and points",
+  "description": "Four measured SWOT cards with initials derived from displayed labels and bullet points, keeping internal factors above external factors.",
+  "usageNote": "Use for a classic SWOT analysis of one company, product, team, or plan with two to six points per part. Not for comparisons of two options, pros and cons lists, 2×2 matrices with other axes, or processes.",
+  "categories": [
+    "swot"
+  ],
+  "sourceFile": "swot-quadrant-letter-badges-bullets.jsx",
+  "publication": {
+    "runId": "20261005T154722229Z-118646961f1a",
+    "reviewId": "20261005T183633832Z-ffcd23d9cbf0",
+    "draftSha256": "8c52aaae3a37fbae9db48f55289ffbd71af11a0ad8437e9055f25de849a8b5c8",
+    "fontId": "inter"
+  }
+}

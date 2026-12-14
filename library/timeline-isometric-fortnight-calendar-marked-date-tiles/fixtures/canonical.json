@@ -1,0 +1,11 @@
+{
+  "title": "Launch fortnight",
+  "subtext": "Illustrative schedule · two Monday-first weeks",
+  "start": "2027-03-01",
+  "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+  "events": [
+    { "date": "2027-03-02", "title": "Content lock" },
+    { "date": "2027-03-05", "title": "Partner briefing" },
+    { "date": "2027-03-11", "title": "Launch day" }
+  ]
+}

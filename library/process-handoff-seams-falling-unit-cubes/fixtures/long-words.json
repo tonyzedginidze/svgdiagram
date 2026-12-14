@@ -1,0 +1,35 @@
+{
+  "title": "Verkaufsgesprächsdokumentation/Fachprüfung",
+  "subtext": "Datenschnittstellendokumentation/Fachprüfung",
+  "unit": "Interessenten",
+  "markValue": 10,
+  "total": 420,
+  "stages": [
+    {
+      "title": "Haushaltsmittelplanung"
+    },
+    {
+      "title": "Voreinstellungsauswahl"
+    },
+    {
+      "title": "Einführungsbegleitung"
+    },
+    {
+      "title": "Kundennachweisführung"
+    }
+  ],
+  "handoffs": [
+    {
+      "label": "Auftragsbearbeitungszeit",
+      "value": 90
+    },
+    {
+      "label": "Geschäftsleitungssitzung",
+      "value": 110
+    },
+    {
+      "label": "Anwendungsbereitstellung",
+      "value": 40
+    }
+  ]
+}

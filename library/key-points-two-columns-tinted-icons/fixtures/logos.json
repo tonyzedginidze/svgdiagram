@@ -1,0 +1,21 @@
+{
+  "title": "Tools named in the supplied workspace overview",
+  "points": [
+    {
+      "title": "GitHub",
+      "icon": "thesvg-color:github-light"
+    },
+    {
+      "title": "Stripe",
+      "icon": "thesvg-color:stripe"
+    },
+    {
+      "title": "Notion",
+      "icon": "thesvg-color:notion"
+    },
+    {
+      "title": "Slack",
+      "icon": "thesvg-color:slack"
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "title": "Team load against capacity, launch quarter · as recorded before the next release",
+  "subtext": "Illustrative figures from the planning team. The example uses simulated data and does not describe any real organization",
+  "rows": [
+    "Design inventory",
+    "Web improvements",
+    "Mobile inventory",
+    "Platform results",
+    "Quality schedule",
+    "Operations group"
+  ],
+  "columns": [
+    "Week #01",
+    "Week #02",
+    "Week #03",
+    "Week #04",
+    "Week #05",
+    "Week #06",
+    "Week #07",
+    "Week #08",
+    "Week #09",
+    "Week #10",
+    "Week #11",
+    "Week #12"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "value": 202,
+      "capacity": 320
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "value": 233,
+      "capacity": 320
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "value": 264,
+      "capacity": 320
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "value": 295,
+      "capacity": 320
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "value": 326,
+      "capacity": 320
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "value": 357,
+      "capacity": 320
+    },
+    {
+      "row": 0,
+      "column": 6,
+      "value": 388,
+      "capacity": 320
+    },
+    {
+      "row": 0,
+      "column": 7,
+      "value": 419,
+      "capacity": 320
+    },
+    {
+      "row": 0,
+      "column": 8,
+      "value": 450,
+      "capacity": 320
+    },
+    {
+      "row": 0,
+      "column": 9,
+      "value": 481,
+      "capacity": 320
+    },
+    {
+      "row": 0,
+      "column": 10,
+      "value": 12,
+      "capacity": 320
+    },
+    {
+      "row": 0,
+      "column": 11,
+      "value": 43,
+      "capacity": 320
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "value": 303,
+      "capacity": 320
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "value": 334,
+      "capacity": 320
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "value": 365,
+      "capacity": 320
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "value": 396,
+      "capacity": 320
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "value": 427,
+      "capacity": 320
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "value": 458,
+      "capacity": 320
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "value": 489,
+      "capacity": 320
+    },
+    {
+      "row": 1,
+      "column": 7,
+      "value": 20,
+      "capacity": 320
+    },
+    {
+      "row": 1,
+      "column": 8,
+      "value": 51,
+      "capacity": 320
+    },
+    {
+      "row": 1,
+      "column": 9,
+      "value": 82,
+      "capacity": 320
+    },
+    {
+      "row": 1,
+      "column": 10,
+      "value": 113,
+      "capacity": 320
+    },
+    {
+      "row": 1,
+      "column": 11,
+      "value": 144,
+      "capacity": 320
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "value": 404,
+      "capacity": 320
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "value": 435,
+      "capacity": 320
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "value": 466,
+      "capacity": 320
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "value": 497,
+      "capacity": 320
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "value": 28,
+      "capacity": 320
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "value": 59,
+      "capacity": 320
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "value": 90,
+      "capacity": 320
+    },
+    {
+      "row": 2,
+      "column": 7,
+      "value": 121,
+      "capacity": 320
+    },
+    {
+      "row": 2,
+      "column": 8,
+      "value": 152,
+      "capacity": 320
+    },
+    {
+      "row": 2,
+      "column": 9,
+      "value": 183,
+      "capacity": 320
+    },
+    {
+      "row": 2,
+      "column": 10,
+      "value": 214,
+      "capacity": 320
+    },
+    {
+      "row": 2,
+      "column": 11,
+      "value": 245,
+      "capacity": 320
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "value": 5,
+      "capacity": 320
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "value": 36,
+      "capacity": 320
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "value": 67,
+      "capacity": 320
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "value": 98,
+      "capacity": 320
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "value": 129,
+      "capacity": 320
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "value": 160,
+      "capacity": 320
+    },
+    {
+      "row": 3,
+      "column": 6,
+      "value": 191,
+      "capacity": 320
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "value": 222,
+      "capacity": 320
+    },
+    {
+      "row": 3,
+      "column": 8,
+      "value": 253,
+      "capacity": 320
+    },
+    {
+      "row": 3,
+      "column": 9,
+      "value": 284,
+      "capacity": 320
+    },
+    {
+      "row": 3,
+      "column": 10,
+      "value": 315,
+      "capacity": 320
+    },
+    {
+      "row": 3,
+      "column": 11,
+      "value": 346,
+      "capacity": 320
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "value": 106,
+      "capacity": 320
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "value": 137,
+      "capacity": 320
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "value": 168,
+      "capacity": 320
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "value": 199,
+      "capacity": 320
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "value": 230,
+      "capacity": 320
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "value": 261,
+      "capacity": 320
+    },
+    {
+      "row": 4,
+      "column": 6,
+      "value": 292,
+      "capacity": 320
+    },
+    {
+      "row": 4,
+      "column": 7,
+      "value": 323,
+      "capacity": 320
+    },
+    {
+      "row": 4,
+      "column": 8,
+      "value": 354,
+      "capacity": 320
+    },
+    {
+      "row": 4,
+      "column": 9,
+      "value": 385,
+      "capacity": 320
+    },
+    {
+      "row": 4,
+      "column": 10,
+      "value": 416,
+      "capacity": 320
+    },
+    {
+      "row": 4,
+      "column": 11,
+      "value": 447,
+      "capacity": 320
+    },
+    {
+      "row": 5,
+      "column": 0,
+      "value": 207,
+      "capacity": 320
+    },
+    {
+      "row": 5,
+      "column": 1,
+      "value": 238,
+      "capacity": 320
+    },
+    {
+      "row": 5,
+      "column": 2,
+      "value": 269,
+      "capacity": 320
+    },
+    {
+      "row": 5,
+      "column": 3,
+      "value": 300,
+      "capacity": 320
+    },
+    {
+      "row": 5,
+      "column": 4,
+      "value": 331,
+      "capacity": 320
+    },
+    {
+      "row": 5,
+      "column": 5,
+      "value": 362,
+      "capacity": 320
+    },
+    {
+      "row": 5,
+      "column": 6,
+      "value": 393,
+      "capacity": 320
+    },
+    {
+      "row": 5,
+      "column": 7,
+      "value": 424,
+      "capacity": 320
+    },
+    {
+      "row": 5,
+      "column": 8,
+      "value": 455,
+      "capacity": 320
+    },
+    {
+      "row": 5,
+      "column": 9,
+      "value": 486,
+      "capacity": 320
+    },
+    {
+      "row": 5,
+      "column": 10,
+      "value": 17,
+      "capacity": 320
+    },
+    {
+      "row": 5,
+      "column": 11,
+      "value": 48,
+      "capacity": 320
+    }
+  ],
+  "unit": "Person-hours",
+  "valueLabel": "Hours booked out",
+  "capacityLabel": "Hours per period",
+  "excessLabel": "Overbooked hours",
+  "totalLabel": "Total team hours"
+}

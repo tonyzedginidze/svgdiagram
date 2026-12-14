@@ -1,0 +1,19 @@
+{
+  "blocks": [
+    {
+      "icon": "tabler:bulb",
+      "title": "A",
+      "description": "A"
+    },
+    {
+      "icon": "tabler:settings",
+      "title": "B",
+      "description": "B"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "title": "C",
+      "description": "C"
+    }
+  ]
+}

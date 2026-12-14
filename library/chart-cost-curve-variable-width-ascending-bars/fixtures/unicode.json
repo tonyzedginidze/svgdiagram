@@ -1,0 +1,50 @@
+{
+  "title": "Courbe d’offre des carrières de granulats",
+  "subtext": "Capacités et coûts fictifs à Zürich, Łódź, İzmir et Göteborg",
+  "xAxis": {
+    "label": "Capacité cumulée",
+    "unit": "Mt/année"
+  },
+  "yAxis": {
+    "label": "Coût unitaire",
+    "unit": "€/t"
+  },
+  "bars": [
+    {
+      "label": "Zürich-Örlikon",
+      "width": 14,
+      "value": 18.5
+    },
+    {
+      "label": "Łódź Południe",
+      "width": 22,
+      "value": 12.25
+    },
+    {
+      "label": "İzmir Bornova",
+      "width": 9,
+      "value": 24
+    },
+    {
+      "label": "Göteborg Hisingen",
+      "width": 17,
+      "value": 15.75
+    },
+    {
+      "label": "Kraków Nowa Huta",
+      "width": 11,
+      "value": 29.5
+    },
+    {
+      "label": "Málaga Cártama",
+      "width": 8,
+      "value": 33
+    }
+  ],
+  "referenceLine": {
+    "value": 26,
+    "label": "Prix de marché",
+    "belowLabel": "Rentable à ce prix",
+    "aboveLabel": "Déficitaire à ce prix"
+  }
+}

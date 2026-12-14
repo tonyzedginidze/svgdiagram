@@ -1,0 +1,50 @@
+{
+  "title": "Échanges entre Zürich, Łódź et İzmir",
+  "subtext": "Transferts hypothétiques sur un stock commun",
+  "unit": "caisses",
+  "nodes": [
+    {
+      "id": "zurich",
+      "label": "Dépôt de Zürich"
+    },
+    {
+      "id": "lodz",
+      "label": "Entrepôt de Łódź"
+    },
+    {
+      "id": "izmir",
+      "label": "Réserve d’İzmir"
+    },
+    {
+      "id": "skovde",
+      "label": "Hangar de Skövde"
+    }
+  ],
+  "edges": [
+    {
+      "from": "zurich",
+      "to": "lodz",
+      "count": 25
+    },
+    {
+      "from": "lodz",
+      "to": "zurich",
+      "count": 24
+    },
+    {
+      "from": "izmir",
+      "to": "zurich",
+      "count": 21
+    },
+    {
+      "from": "izmir",
+      "to": "skovde",
+      "count": 32
+    },
+    {
+      "from": "lodz",
+      "to": "skovde",
+      "count": 16
+    }
+  ]
+}

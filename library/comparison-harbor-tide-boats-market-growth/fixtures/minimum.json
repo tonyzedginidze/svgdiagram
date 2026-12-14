@@ -1,0 +1,21 @@
+{
+  "valueLabel": "A",
+  "referenceLine": {
+    "label": "B",
+    "value": -100
+  },
+  "boats": [
+    {
+      "label": "A",
+      "value": -100
+    },
+    {
+      "label": "B",
+      "value": -100
+    },
+    {
+      "label": "C",
+      "value": -100
+    }
+  ]
+}

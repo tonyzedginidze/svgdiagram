@@ -1,0 +1,17 @@
+{
+  "id": "venn-four-circle-rosette",
+  "title": "Venn · four-circle rosette · translucent overlaps · quadrant callout cards",
+  "description": "Four symmetrically overlapping translucent circles form a rosette with single-hue overlap deepening, labeled adjacent pair intersections, a central all-four core, and four leader-linked callout cards.",
+  "usageNote": "Showing four overlapping domains or criteria where adjacent pairs and the central all-four intersection carry distinct combined outcomes (such as Market Timing, Channel Fit, Technical Edge, and Business Model). Schematic equal circle areas; does not show opposite-pair-only intersections or proportional set sizes.",
+  "categories": [
+    "venn",
+    "framework"
+  ],
+  "sourceFile": "venn-four-circle-rosette.jsx",
+  "publication": {
+    "runId": "20261129T200128425Z-fde7f7a8d144",
+    "reviewId": "20261129T200355624Z-a507070c8d4f",
+    "draftSha256": "62549aa853adfba7d4b7c90c19b5a952ea9f76c560664e1c30006caefbf52de4",
+    "fontId": "inter"
+  }
+}

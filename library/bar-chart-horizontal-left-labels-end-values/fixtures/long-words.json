@@ -1,0 +1,18 @@
+{
+  "title": "Processing time for supplied access-control stages",
+  "suffix": "seconds",
+  "bars": [
+    {
+      "label": "Authentication",
+      "value": 1.234567e-05
+    },
+    {
+      "label": "Authorization",
+      "value": 8.76543e-06
+    },
+    {
+      "label": "Internationalization",
+      "value": 2.456789e-05
+    }
+  ]
+}

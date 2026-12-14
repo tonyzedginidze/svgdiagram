@@ -1,0 +1,30 @@
+{
+  "title": "Illustrative example",
+  "valueLabel": "Telecommunications load",
+  "categories": [
+    "Q1/Q2",
+    "Q2/Q3",
+    "Q3/Q4",
+    "Q4/Q1"
+  ],
+  "series": [
+    {
+      "label": "2026A",
+      "values": [
+        1,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "label": "2027B",
+      "values": [
+        4,
+        2,
+        3,
+        1
+      ]
+    }
+  ]
+}

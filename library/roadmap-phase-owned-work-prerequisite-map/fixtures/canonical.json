@@ -1,0 +1,23 @@
+{
+  "title": "Show what each event work package needs",
+  "subtext": "Illustrative event plan · supplied prerequisites",
+  "groups": [
+    { "id": "define", "name": "Define the event" },
+    { "id": "prepare", "name": "Prepare essentials" },
+    { "id": "activate", "name": "Activate the plan" }
+  ],
+  "nodes": [
+    { "id": "A", "group": "define", "title": "Agree event brief", "owner": "Event lead" },
+    { "id": "B", "group": "prepare", "title": "Prepare booking page", "owner": "Communications" },
+    { "id": "C", "group": "prepare", "title": "Confirm venue plan", "owner": "Venue coordinator" },
+    { "id": "D", "group": "activate", "title": "Send invitations", "owner": "Communications" },
+    { "id": "E", "group": "activate", "title": "Brief event hosts", "owner": "Event coordinator" }
+  ],
+  "edges": [
+    { "from": "C", "to": "E" },
+    { "from": "A", "to": "B" },
+    { "from": "C", "to": "D" },
+    { "from": "A", "to": "C" },
+    { "from": "B", "to": "D" }
+  ]
+}

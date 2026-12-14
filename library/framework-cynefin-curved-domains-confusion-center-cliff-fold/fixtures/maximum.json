@@ -1,0 +1,60 @@
+{
+  "title": "How regional teams plan customer service across a growing international business",
+  "subtext": "Illustrative planning data shows how teams coordinate delivery, review performance, and share services across the region",
+  "entries": [
+    {
+      "kind": "complex",
+      "points": [
+        "Enterprise infrastructure transformation",
+        "International development transformation",
+        "International infrastructure development",
+        "Collaborative development transformation"
+      ],
+      "label": "Complex conditions",
+      "description": "Probe, then sense and respond."
+    },
+    {
+      "kind": "complicated",
+      "points": [
+        "Collaborative infrastructure development",
+        "Decentralized development transformation",
+        "Decentralized infrastructure development",
+        "Multinational development transformation"
+      ],
+      "label": "Complicated domain",
+      "description": "Sense, evaluate, then respond."
+    },
+    {
+      "kind": "chaotic",
+      "points": [
+        "Multinational infrastructure development",
+        "Transatlantic development transformation",
+        "Transatlantic infrastructure development",
+        "Enterprise infrastructure transformation"
+      ],
+      "label": "Chaotic conditions",
+      "description": "Act first, sense, then respond"
+    },
+    {
+      "kind": "clear",
+      "points": [
+        "International development transformation",
+        "International infrastructure development",
+        "Collaborative development transformation",
+        "Collaborative infrastructure development"
+      ],
+      "label": "Clear environments",
+      "description": "Sense, categorize and respond."
+    },
+    {
+      "kind": "confusion",
+      "points": [
+        "Decentralized development transformation",
+        "Decentralized infrastructure development"
+      ],
+      "label": "Unclear conditions"
+    }
+  ],
+  "cliffLabel": "Collapse into chaotic work",
+  "unknownLabel": "Classification not given"
+}

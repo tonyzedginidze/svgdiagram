@@ -1,0 +1,9 @@
+{
+  "unit": "m",
+  "cabinetDepth": 1,
+  "drawerDepth": 1,
+  "drawerWidth": 1,
+  "drawerHeight": 1,
+  "drawerTravel": 1,
+  "aisleClearance": 0
+}

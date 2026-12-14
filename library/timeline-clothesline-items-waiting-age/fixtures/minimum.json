@@ -1,0 +1,27 @@
+{
+  "durationLabel": "C",
+  "targetLabel": "D",
+  "target": 0,
+  "entries": [
+    {
+      "label": "A",
+      "owner": "A",
+      "days": 0
+    },
+    {
+      "label": "B",
+      "owner": "B",
+      "days": 1
+    },
+    {
+      "label": "C",
+      "owner": "C",
+      "days": 2
+    },
+    {
+      "label": "D",
+      "owner": "D",
+      "days": 3
+    }
+  ]
+}

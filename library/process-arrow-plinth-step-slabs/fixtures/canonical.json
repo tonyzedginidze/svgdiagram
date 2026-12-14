@@ -1,0 +1,46 @@
+{
+  "title": "Kotter's 8-step change model",
+  "subtext": "Eight sequential steps across three phases of organizational change",
+  "steps": [
+    {
+      "title": "Create a sense of urgency",
+      "icon": "tabler:flame",
+      "group": "Create climate"
+    },
+    {
+      "title": "Build a guiding coalition",
+      "icon": "tabler:users-group",
+      "group": "Create climate"
+    },
+    {
+      "title": "Form a strategic vision",
+      "icon": "tabler:eye",
+      "group": "Create climate"
+    },
+    {
+      "title": "Enlist a volunteer army",
+      "icon": "tabler:speakerphone",
+      "group": "Engage & enable"
+    },
+    {
+      "title": "Enable action by removing barriers",
+      "icon": "tabler:lock-open",
+      "group": "Engage & enable"
+    },
+    {
+      "title": "Generate short-term wins",
+      "icon": "tabler:trophy",
+      "group": "Engage & enable"
+    },
+    {
+      "title": "Sustain acceleration",
+      "icon": "tabler:chevrons-right",
+      "group": "Implement & sustain"
+    },
+    {
+      "title": "Institute change",
+      "icon": "tabler:dna",
+      "group": "Implement & sustain"
+    }
+  ]
+}

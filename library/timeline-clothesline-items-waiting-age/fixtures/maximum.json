@@ -1,0 +1,49 @@
+{
+  "title": "Left hanging: launch requests waiting on other teams guide and verify the result",
+  "subtext": "Current / Łódź",
+  "durationLabel": "Revised days waiting",
+  "targetLabel": "Regional chase after",
+  "target": 3650,
+  "entries": [
+    {
+      "label": "Regional security review",
+      "owner": "Production infosec",
+      "days": 0
+    },
+    {
+      "label": "Scheduled legal sign-off",
+      "owner": "Legal requirements",
+      "days": 530
+    },
+    {
+      "label": "Revised pricing approval",
+      "owner": "Production finance",
+      "days": 1050
+    },
+    {
+      "label": "Regional partner sandbox",
+      "owner": "Local partner team",
+      "days": 1560
+    },
+    {
+      "label": "Local checkout design QA",
+      "owner": "Design / Malmö",
+      "days": 2090
+    },
+    {
+      "label": "Regional cRM data export",
+      "owner": "RevOps / Liège",
+      "days": 2610
+    },
+    {
+      "label": "Local launch copy review",
+      "owner": "Regional marketing",
+      "days": 3120
+    },
+    {
+      "label": "Security review baseline",
+      "owner": "Infosec assessment",
+      "days": 3650
+    }
+  ]
+}

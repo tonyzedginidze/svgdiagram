@@ -1,0 +1,41 @@
+{
+  "categories": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L"
+  ],
+  "values": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "valueLabel": "C",
+  "events": [
+    {
+      "position": "C",
+      "label": "A"
+    },
+    {
+      "position": "J",
+      "label": "B"
+    }
+  ]
+}

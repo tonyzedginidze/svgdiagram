@@ -1,0 +1,26 @@
+{
+  "title": "Four pillars of go-to-market alignment",
+  "subtext": "Interlocking functions that turn product value into durable revenue",
+  "quadrants": [
+    {
+      "title": "Product positioning",
+      "description": "Clear category framing aligns sales narratives with buyer priorities",
+      "icon": "tabler:compass"
+    },
+    {
+      "title": "Demand generation",
+      "description": "Targeted campaigns build qualified pipeline across core segments",
+      "icon": "tabler:speakerphone"
+    },
+    {
+      "title": "Sales execution",
+      "description": "Consistent discovery and proof points shorten enterprise deal cycles",
+      "icon": "tabler:briefcase"
+    },
+    {
+      "title": "Customer expansion",
+      "description": "Structured onboarding and renewal plays grow net revenue retention",
+      "icon": "tabler:trending-up"
+    }
+  ]
+}

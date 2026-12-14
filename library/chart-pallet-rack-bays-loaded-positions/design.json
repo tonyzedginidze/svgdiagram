@@ -1,0 +1,17 @@
+{
+  "id": "chart-pallet-rack-bays-loaded-positions",
+  "title": "Chart · projected pallet racking with one bay per resource · two positions per beam level so bay height is capacity · one loaded pallet of cartons per occupied position · dashed free positions · derived share per bay and run total",
+  "description": "A projected run of warehouse pallet racking on a floor slab: upright frames with front and back posts, base plates and zigzag bracing, shared between neighbouring bays, and pairs of beams per level. Three to five bays stand left to right, each with two pallet positions per level, so its height is its supplied capacity. Occupied positions fill from the bottom left with a wooden pallet on three runners carrying taped cartons; free positions are dashed outlines of the same envelope. A card under each bay gives its name, derived share in use and count, and a key totals occupied and free positions across the run.",
+  "usageNote": "Use for whole-unit occupancy against each resource's own capacity: pallet positions in use per warehouse zone or client, storage slots taken per site, capacity slots booked per team, locker or server slots in use per room. Taller bays hold more and filled positions count exactly. Capacities are even, two to ten positions per bay. Not for amounts that are not whole units, occupancy above capacity, more than five resources, or trends over time.",
+  "categories": [
+    "chart",
+    "comparison"
+  ],
+  "sourceFile": "chart-pallet-rack-bays-loaded-positions.jsx",
+  "publication": {
+    "runId": "20261212T101154495Z-4857fc07b5fc",
+    "reviewId": "20261212T101410480Z-ad2e5eed7594",
+    "draftSha256": "7a192145ba23a48347509363779dfaf29edfc1903a2890d0d3ed641d6b4a6977",
+    "fontId": "inter"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {
+      "block": "shared-values",
+      "description": "A"
+    },
+    {
+      "block": "strategy",
+      "description": "B"
+    },
+    {
+      "block": "structure",
+      "description": "C"
+    },
+    {
+      "block": "systems",
+      "description": "D"
+    },
+    {
+      "block": "style",
+      "description": "E"
+    },
+    {
+      "block": "staff",
+      "description": "F"
+    },
+    {
+      "block": "skills",
+      "description": "G"
+    }
+  ],
+  "hardLabel": "H",
+  "softLabel": "S"
+}

@@ -1,0 +1,86 @@
+{
+  "title": "City business hotel guest needs classified with the Kano model, spring review",
+  "subtext": "Illustrative classification for a fictional city business hotel, drawn from recurring guest feedback themes",
+  "features": [
+    {
+      "label": "Spotless room at arrival",
+      "kind": "must-be"
+    },
+    {
+      "label": "Reliable hot water daily",
+      "kind": "must-be"
+    },
+    {
+      "label": "Accurate final room bill",
+      "kind": "must-be"
+    },
+    {
+      "label": "Stable Wi-Fi in the room",
+      "kind": "must-be"
+    },
+    {
+      "label": "Desk check-in wait times",
+      "kind": "performance"
+    },
+    {
+      "label": "Breakfast buffet variety",
+      "kind": "performance"
+    },
+    {
+      "label": "Mattress and bed comfort",
+      "kind": "performance"
+    },
+    {
+      "label": "Room soundproofing level",
+      "kind": "performance"
+    },
+    {
+      "label": "Handwritten welcome card",
+      "kind": "attractive"
+    },
+    {
+      "label": "Free late checkout offer",
+      "kind": "attractive"
+    },
+    {
+      "label": "Local snacks in the room",
+      "kind": "attractive"
+    },
+    {
+      "label": "City tips from concierge",
+      "kind": "attractive"
+    }
+  ],
+  "xAxis": {
+    "label": "Degree of implementation",
+    "low": "Absent from the stay",
+    "high": "Delivered completely"
+  },
+  "yAxis": {
+    "label": "Guest satisfaction level",
+    "low": "Clearly dissatisfied",
+    "high": "Delighted and raving"
+  },
+  "kinds": [
+    {
+      "kind": "must-be",
+      "name": "Must-be requirements",
+      "description": "Expected by guests; absence dissatisfies"
+    },
+    {
+      "kind": "performance",
+      "name": "Performance features",
+      "description": "Satisfaction rises with each improvement"
+    },
+    {
+      "kind": "attractive",
+      "name": "Attractive surprises",
+      "description": "Unexpected; its presence delights guests"
+    },
+    {
+      "kind": "indifferent",
+      "name": "Indifferent features",
+      "description": "Little effect on satisfaction either way"
+    }
+  ]
+}

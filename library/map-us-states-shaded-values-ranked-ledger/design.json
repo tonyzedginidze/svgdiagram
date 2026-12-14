@@ -1,0 +1,17 @@
+{
+  "id": "map-us-states-shaded-values-ranked-ledger",
+  "title": "Choropleth map · United States · states shaded by value · state codes · top-five ledger · color key",
+  "description": "The fifty states and the District of Columbia in the Albers USA projection, each supplied state shaded on one sequential ramp from the lowest to the highest value and marked with its postal code where the state has room. States without a supplied value keep a neutral fill named in the key, a color scale gives the ramp's two ends, and a ledger beside the map lists the five highest states with their values.",
+  "usageNote": "Use for one amount per US state across three to fifty-one states: customers, stores, sales, rates or survey results by state. States the request gives no value for stay visibly unvalued. Not for cities or exact points (use a point map), other countries, two measures at once, or categories rather than amounts.",
+  "categories": [
+    "map",
+    "chart"
+  ],
+  "sourceFile": "map-us-states-shaded-values-ranked-ledger.jsx",
+  "publication": {
+    "runId": "20261123T174620457Z-824827e5e049",
+    "reviewId": "20261123T175644344Z-a19595535f8b",
+    "draftSha256": "de142793d061baa2598b645bcd931006d9b8a05000da9269578d94f1f409b29c",
+    "fontId": "inter"
+  }
+}

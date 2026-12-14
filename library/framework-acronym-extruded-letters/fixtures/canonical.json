@@ -1,0 +1,12 @@
+{
+  "title": "PESTLE analysis for a European e-bike launch",
+  "subtext": "External forces shaping the 2027 market entry",
+  "letters": [
+    { "title": "Political", "description": "City subsidies for e-bikes and new rules on cycle lanes in Paris and Berlin" },
+    { "title": "Economic", "description": "Rising battery cell costs and buyers trading cars for cheaper commuting" },
+    { "title": "Social", "description": "Commuters return to offices three days a week and want to arrive fresh" },
+    { "title": "Technological", "description": "Lighter mid-drive motors and theft tracking built into every frame" },
+    { "title": "Legal", "description": "EN 15194 certification and the 25 km/h assist limit for pedelecs" },
+    { "title": "Environmental", "description": "Battery recycling duties under the EU Battery Regulation from 2027" }
+  ]
+}

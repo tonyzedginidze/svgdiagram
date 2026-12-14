@@ -1,0 +1,17 @@
+{
+  "id": "family-tree-lifespan-timeline",
+  "title": "Family tree · lifespan bars on a shared year scale · indented family rows · birth drop lines",
+  "description": "A descendant family tree on one year scale: one row per person in family order, generations indented, and a bar from birth to death or to the last confirmed year alive. A birth with no known later year is a point. Partners are joined in the gutter, and a line drops from a documented parent interval at each child’s birth year. Supplied living or deceased status is shown independently of any unknown year.",
+  "usageNote": "Use when birth years and documented lifespan intervals matter, such as family histories, biographies and genealogy reports. Each child’s birth must fall within at least one recorded parent interval. Not for families without birth years, ancestors of one person, remarriages, or project schedules.",
+  "categories": [
+    "tree",
+    "timeline"
+  ],
+  "sourceFile": "family-tree-lifespan-timeline.jsx",
+  "publication": {
+    "runId": "20261118T182141754Z-f402f4328479",
+    "reviewId": "20261118T195250433Z-8333bdd934a6",
+    "draftSha256": "563159aeff5575d2a54b9b0a040407462c118ac93bb7d7b73484d3a37a196731",
+    "fontId": "inter"
+  }
+}

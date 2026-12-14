@@ -1,0 +1,16 @@
+{
+  "groups": [
+    {
+      "label": "A",
+      "shipped": 1,
+      "missed": 0
+    },
+    {
+      "label": "B",
+      "shipped": 0,
+      "missed": 1
+    }
+  ],
+  "shippedLabel": "B",
+  "missedLabel": "C"
+}

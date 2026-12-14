@@ -1,0 +1,16 @@
+{
+  "products": [
+    {
+      "label": "A",
+      "quantity": 1,
+      "packRows": 2,
+      "packColumns": 2
+    },
+    {
+      "label": "B",
+      "quantity": 1,
+      "packRows": 2,
+      "packColumns": 2
+    }
+  ]
+}

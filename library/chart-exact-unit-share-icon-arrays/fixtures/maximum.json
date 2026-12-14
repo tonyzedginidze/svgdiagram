@@ -1,0 +1,32 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "unknownLabel": "Observation is unavailable",
+  "footnote": "One icon is one supplied unit; positions never identify individual people or membership.",
+  "metrics": [
+    {
+      "title": "Strategic communications",
+      "description": "Each team preserves the supplied plan with care.",
+      "numerator": 30,
+      "denominator": 30
+    },
+    {
+      "title": "International operations",
+      "description": "Each team preserves the supplied plan with care.",
+      "numerator": 30,
+      "denominator": 30
+    },
+    {
+      "title": "Cross-regional readiness",
+      "description": "Each team preserves the supplied plan with care.",
+      "numerator": 30,
+      "denominator": 30
+    },
+    {
+      "title": "Cross-regional assurance",
+      "description": "Each team preserves the supplied plan with care.",
+      "numerator": 30,
+      "denominator": 30
+    }
+  ]
+}

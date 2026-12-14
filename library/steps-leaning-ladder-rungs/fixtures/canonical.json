@@ -1,0 +1,12 @@
+{
+  "title": "Engineering career ladder",
+  "subtext": "Five levels from associate to principal engineer",
+  "levels": [
+    { "label": "Associate engineer", "description": "Ships well-scoped tasks with guidance while learning the codebase." },
+    { "label": "Engineer", "description": "Owns features end to end and gives careful, useful code reviews." },
+    { "label": "Senior engineer", "description": "Leads team projects and mentors others through design decisions." },
+    { "label": "Staff engineer", "description": "Sets technical direction across teams and unblocks hard problems." },
+    { "label": "Principal engineer", "description": "Shapes company-wide architecture and grows future tech leaders." }
+  ],
+  "currentMarker": { "currentLevel": "Senior engineer", "currentLabel": "You are here" }
+}

@@ -1,0 +1,55 @@
+{
+  "title": "See where the proposed initiatives fit",
+  "subtext": "Illustrative initiative review with explicitly supplied set memberships",
+  "itemLabel": "Proposed initiatives",
+  "sets": [
+    {
+      "id": "pull",
+      "name": "Customer pull"
+    },
+    {
+      "id": "delivery",
+      "name": "Delivery fit"
+    },
+    {
+      "id": "business",
+      "name": "Business fit"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "A",
+      "title": "Guided first project",
+      "description": "A defined entry service for new clients",
+      "sets": [
+        "business",
+        "pull",
+        "delivery"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Partner introductions",
+      "description": "Connect buyers through trusted advisors",
+      "sets": [
+        "pull",
+        "business"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Service playbook",
+      "description": "A repeatable proposed delivery approach",
+      "sets": [
+        "delivery",
+        "business"
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Broad directory listing",
+      "description": "A general visibility proposal",
+      "sets": []
+    }
+  ]
+}

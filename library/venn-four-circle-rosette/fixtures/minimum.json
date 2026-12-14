@@ -1,0 +1,29 @@
+{
+  "sets": [
+    {
+      "icon": "tabler:calendar",
+      "name": "A",
+      "description": "A"
+    },
+    {
+      "icon": "tabler:messages",
+      "name": "B",
+      "description": "B"
+    },
+    {
+      "icon": "tabler:tool",
+      "name": "C",
+      "description": "C"
+    },
+    {
+      "icon": "tabler:chart-bar",
+      "name": "D",
+      "description": "D"
+    }
+  ],
+  "ab": "A",
+  "bc": "A",
+  "cd": "A",
+  "ad": "A",
+  "center": "A"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Where subscription revenue concentrates à Zürich",
+  "subtext": "Illustrative SaaS company, annual recurring revenue by plan tier à Łódź",
+  "countLabel": "customers à İzmir",
+  "valueLabel": "revenue à Québec",
+  "groups": [
+    {
+      "label": "Enterprise à Genève",
+      "count": 150,
+      "value": 6800000
+    },
+    {
+      "label": "Premium à Liège",
+      "count": 350,
+      "value": 3400000
+    },
+    {
+      "label": "Business à Malmö",
+      "count": 700,
+      "value": 3100000
+    },
+    {
+      "label": "Growth à Bogotá",
+      "count": 1400,
+      "value": 2600000
+    },
+    {
+      "label": "Basic à Kraków",
+      "count": 2600,
+      "value": 1900000
+    },
+    {
+      "label": "Starter à São Paulo",
+      "count": 4800,
+      "value": 1200000
+    }
+  ]
+}

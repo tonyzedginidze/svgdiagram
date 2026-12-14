@@ -1,0 +1,19 @@
+{
+  "entries": [
+    {
+      "name": "A",
+      "description": "A",
+      "value": 1
+    },
+    {
+      "name": "B",
+      "description": "B",
+      "value": 1
+    },
+    {
+      "name": "C",
+      "description": "C",
+      "value": 1
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Abnahmeprüfung für Kunststoffverpackungen",
+  "subtext": "Hypothetical settings for a Wareneingangsstichprobenprüfung under independent trials",
+  "sampleSize": 60,
+  "acceptanceNumber": 3,
+  "defectPercentages": [
+    0.1234567890123456,
+    2.2500000000000004,
+    6.750000000000007,
+    18.125000000000004
+  ]
+}

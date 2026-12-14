@@ -1,0 +1,52 @@
+{
+  "title": "Changes in the cash reserve through the year and the required minimum balance",
+  "subtext": "The surface and water marks show a declining balance over time, with the covenant threshold set at the labelled depth.",
+  "observations": [
+    {
+      "label": "Regional jan",
+      "value": 1000000000000
+    },
+    {
+      "label": "Regional feb",
+      "value": 900000000000
+    },
+    {
+      "label": "Regional mar",
+      "value": 800000000000
+    },
+    {
+      "label": "Regional apr",
+      "value": 700000000000
+    },
+    {
+      "label": "Regional may",
+      "value": 600000000000
+    },
+    {
+      "label": "Regional jun",
+      "value": 500000000000
+    },
+    {
+      "label": "31 July 2026",
+      "value": 400000000000
+    },
+    {
+      "label": "31 Aug. 2026",
+      "value": 300000000000
+    },
+    {
+      "label": "30 Sept 2026",
+      "value": 200000000000
+    },
+    {
+      "label": "31 Oct. 2026",
+      "value": 100000000000
+    }
+  ],
+  "minimum": 200000000000,
+  "minimumLabel": "Independent covenant minimum",
+  "valueLabel": "Local cash balance portfolio",
+  "timeUnit": "whole months",
+  "prefix": "US$",
+  "suffix": "millions"
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Identify where clear ownership would help teams complete the work on time today.",
+  "subtext": "Six sequential phases from initial discovery through multi-team scale",
+  "steps": [
+    {
+      "label": "Platform-modernization",
+      "description": "List the evidence required before the team commits additional resources today.",
+      "icon": "tabler:compass"
+    },
+    {
+      "label": "Sicherheitsüberprüfung",
+      "description": "Share the result of the trial with the teams responsible for later work today.",
+      "icon": "tabler:route"
+    },
+    {
+      "label": "Arbeitsplatzgestaltung",
+      "description": "List the evidence required before the team commits additional resources today.",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Review goals by region",
+      "description": "Share the result of the trial with the teams responsible for later work today.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "label": "Review risks by region",
+      "description": "List the evidence required before the team commits additional resources today.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Review operating costs",
+      "description": "Share the result of the trial with the teams responsible for later work today.",
+      "icon": "tabler:rocket"
+    }
+  ]
+}

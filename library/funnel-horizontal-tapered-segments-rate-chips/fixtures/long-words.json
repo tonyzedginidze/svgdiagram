@@ -1,0 +1,23 @@
+{
+  "title": "Datenschutzprüfung für Bewerbungen",
+  "subtext": "Vom Bewerbungsportal zur Zugriffsberechtigungsverwaltung",
+  "stages": [
+    {
+      "title": "Datenschutzfolgenabschätzung",
+      "description": "Softwareentwicklungsprozessdokumentation",
+      "value": "96,000 users"
+    },
+    {
+      "title": "Zugriffsberechtigungsprüfung",
+      "description": "https://example.com/datenschutz/berechtigungen",
+      "value": "48,000 users",
+      "rate": "50.00%"
+    },
+    {
+      "title": "Rechtsschutzversicherung",
+      "description": "Datenschutzverantwortlichkeiten und Informationsschutz",
+      "value": "24,000 users",
+      "rate": "50.00%"
+    }
+  ]
+}

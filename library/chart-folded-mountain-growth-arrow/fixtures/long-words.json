@@ -1,0 +1,38 @@
+{
+  "title": "Platform-modernization",
+  "subtext": "Platform-modernization",
+  "unit": "$M",
+  "target": 96,
+  "targetLabel": "Platform-modernization",
+  "note": {
+    "title": "Platform-modernization",
+    "description": "Platform-modernization"
+  },
+  "bars": [
+    {
+      "label": "Under-representation",
+      "value": 14,
+      "icon": "tabler:search"
+    },
+    {
+      "label": "Internationalization",
+      "value": 28,
+      "icon": "tabler:clock"
+    },
+    {
+      "label": "Produktanforderungen",
+      "value": 44,
+      "icon": "tabler:database"
+    },
+    {
+      "label": "Nutzerfreundlichkeit",
+      "value": 58,
+      "icon": "tabler:target"
+    },
+    {
+      "label": "Product-development",
+      "value": 72,
+      "icon": "tabler:settings"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "title": "Illustrative defined dependency matrix for eight regional document service teams",
+  "subtext": "Fictional data dependencies preserve node order and direction; no transitive links or unknown dependencies are inferred.",
+  "nodes": [
+    "District 01 service desk",
+    "District 02 service desk",
+    "District 03 service desk",
+    "District 04 service desk",
+    "District 05 service desk",
+    "District 06 service desk",
+    "District 07 service desk",
+    "District 08 service desk"
+  ],
+  "edges": [
+    {
+      "from": "District 01 service desk",
+      "to": "District 02 service desk"
+    },
+    {
+      "from": "District 01 service desk",
+      "to": "District 03 service desk"
+    },
+    {
+      "from": "District 01 service desk",
+      "to": "District 04 service desk"
+    },
+    {
+      "from": "District 02 service desk",
+      "to": "District 03 service desk"
+    },
+    {
+      "from": "District 02 service desk",
+      "to": "District 04 service desk"
+    },
+    {
+      "from": "District 02 service desk",
+      "to": "District 05 service desk"
+    },
+    {
+      "from": "District 03 service desk",
+      "to": "District 04 service desk"
+    },
+    {
+      "from": "District 03 service desk",
+      "to": "District 05 service desk"
+    },
+    {
+      "from": "District 03 service desk",
+      "to": "District 06 service desk"
+    },
+    {
+      "from": "District 04 service desk",
+      "to": "District 05 service desk"
+    },
+    {
+      "from": "District 04 service desk",
+      "to": "District 06 service desk"
+    },
+    {
+      "from": "District 04 service desk",
+      "to": "District 07 service desk"
+    },
+    {
+      "from": "District 05 service desk",
+      "to": "District 06 service desk"
+    },
+    {
+      "from": "District 05 service desk",
+      "to": "District 07 service desk"
+    },
+    {
+      "from": "District 05 service desk",
+      "to": "District 08 service desk"
+    },
+    {
+      "from": "District 06 service desk",
+      "to": "District 07 service desk"
+    },
+    {
+      "from": "District 06 service desk",
+      "to": "District 08 service desk"
+    },
+    {
+      "from": "District 06 service desk",
+      "to": "District 01 service desk"
+    },
+    {
+      "from": "District 07 service desk",
+      "to": "District 08 service desk"
+    },
+    {
+      "from": "District 07 service desk",
+      "to": "District 01 service desk"
+    },
+    {
+      "from": "District 07 service desk",
+      "to": "District 02 service desk"
+    },
+    {
+      "from": "District 08 service desk",
+      "to": "District 01 service desk"
+    },
+    {
+      "from": "District 08 service desk",
+      "to": "District 02 service desk"
+    },
+    {
+      "from": "District 08 service desk",
+      "to": "District 03 service desk"
+    }
+  ]
+}

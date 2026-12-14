@@ -1,0 +1,17 @@
+{
+  "id": "map-site-plan-variance-discs",
+  "title": "Site plan variance · proportional discs · signed variance ledger",
+  "description": "Every site has a planned outline and an actual disc on one area scale. A matched ledger shows the exact quantities and signed gap for every site.",
+  "usageNote": "Use for comparable site-level orders, capacity, customers or shipment counts at one to six supplied U.S. coordinates.",
+  "categories": [
+    "map",
+    "comparison"
+  ],
+  "sourceFile": "map-site-plan-variance-discs.jsx",
+  "publication": {
+    "runId": "20261127T223329464Z-fc14be91c6f3",
+    "reviewId": "20261127T225420562Z-c9728ca96572",
+    "draftSha256": "d1a4b31b5a38b119a0e9e732ff9a0248e6599e723e34b70a31850b7b095442db",
+    "fontId": "inter"
+  }
+}

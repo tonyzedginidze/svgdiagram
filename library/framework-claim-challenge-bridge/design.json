@@ -1,0 +1,17 @@
+{
+  "id": "framework-claim-challenge-bridge",
+  "title": "Argument review · evidence piers · attached challenges and replies",
+  "description": "A shared claim spans its supporting reasons. Each challenge branches off the reason it addresses and stays paired with its supplied response.",
+  "usageNote": "Use for a proposal, decision review or design critique with two or three supplied reasons, linked evidence, and targeted objections.",
+  "categories": [
+    "framework",
+    "comparison"
+  ],
+  "sourceFile": "framework-claim-challenge-bridge.jsx",
+  "publication": {
+    "runId": "20261127T214153985Z-b5e4b63f40b7",
+    "reviewId": "20261127T221013419Z-3c8710feee28",
+    "draftSha256": "49de5f8981e774d1d1d56c8b4ace2e947ddbd3f2aba3d7b2304e97eb48fc7e2a",
+    "fontId": "inter"
+  }
+}

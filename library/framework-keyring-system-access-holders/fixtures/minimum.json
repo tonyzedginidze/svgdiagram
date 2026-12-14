@@ -1,0 +1,20 @@
+{
+  "systems": [
+    {
+      "label": "A",
+      "value": 1
+    },
+    {
+      "label": "B",
+      "value": 1
+    },
+    {
+      "label": "C",
+      "value": 1
+    },
+    {
+      "label": "D",
+      "value": 1
+    }
+  ]
+}

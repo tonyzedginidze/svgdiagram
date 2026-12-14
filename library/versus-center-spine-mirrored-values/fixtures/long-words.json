@@ -1,0 +1,37 @@
+{
+  "title": "Kubernetes-orchestrated-microservices versus serverless-function-architectures",
+  "subtext": "Infrastructure-as-code/GitOps-managed deployment-pipelines for platform-engineering",
+  "sides": [
+    {
+      "name": "Datenschutzbeauftragter",
+      "icon": "tabler:hierarchy-3"
+    },
+    {
+      "name": "Serverless-functions",
+      "icon": "tabler:bolt"
+    }
+  ],
+  "attributes": [
+    {
+      "name": "Rechtsschutzversicherung",
+      "values": [
+        "Rechtsschutzversicherungsgesellschaft",
+        "Per-invocation-concurrency/instantaneous"
+      ]
+    },
+    {
+      "name": "Cold-start-latency",
+      "values": [
+        "Always-warm-containers",
+        "Provisioned-concurrency-required"
+      ]
+    },
+    {
+      "name": "Observability-tooling",
+      "values": [
+        "Prometheus/Grafana/OpenTelemetry",
+        "Vendor-specific-tracing/log-aggregation"
+      ]
+    }
+  ]
+}

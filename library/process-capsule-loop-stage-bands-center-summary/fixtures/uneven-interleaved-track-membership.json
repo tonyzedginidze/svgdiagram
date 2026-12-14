@@ -1,0 +1,42 @@
+{
+  "tracks": [
+    {
+      "id": "prepare",
+      "title": "Prepare"
+    },
+    {
+      "id": "learn",
+      "title": "Learn"
+    }
+  ],
+  "steps": [
+    {
+      "group": "prepare",
+      "title": "Choose outcomes"
+    },
+    {
+      "group": "learn",
+      "title": "Gather feedback"
+    },
+    {
+      "group": "learn",
+      "title": "Improve material"
+    },
+    {
+      "group": "prepare",
+      "title": "Build activities"
+    },
+    {
+      "group": "learn",
+      "title": "Review evidence"
+    },
+    {
+      "group": "learn",
+      "title": "Clarify the next revision"
+    }
+  ],
+  "subject": {
+    "title": "A more useful next cohort",
+    "description": "Use observed feedback to guide the next revision"
+  }
+}

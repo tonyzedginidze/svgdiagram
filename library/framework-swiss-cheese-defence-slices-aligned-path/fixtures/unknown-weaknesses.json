@@ -1,0 +1,18 @@
+{
+  "title": "Hypothetical path through safeguards",
+  "threat": "Phishing email",
+  "loss": "Data exposure",
+  "layers": [
+    {
+      "name": "Mail filtering",
+      "description": "Sender not recognized"
+    },
+    {
+      "name": "User training"
+    },
+    {
+      "name": "Access controls",
+      "description": "Broad shared access"
+    }
+  ]
+}

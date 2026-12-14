@@ -1,0 +1,70 @@
+{
+  "title": "How regional teams plan customer service across a growing international business",
+  "subtext": "Illustrative planning data shows how teams coordinate delivery, review performance, and share services across the region",
+  "valueLabel": "Regional customer operations",
+  "events": [
+    {
+      "label": "Global sales development",
+      "date": "1987-01-01",
+      "value": 0,
+      "description": "Teams carefully review regional."
+    },
+    {
+      "label": "Global research planning",
+      "date": "1991-01-01",
+      "value": 10,
+      "description": "Teams carefully review national."
+    },
+    {
+      "label": "Global research services",
+      "date": "1995-01-01",
+      "value": 20,
+      "description": "Teams carefully review customer."
+    },
+    {
+      "label": "Global research programs",
+      "date": "1999-01-01",
+      "value": 30,
+      "description": "Teams carefully review european."
+    },
+    {
+      "label": "Global research networks",
+      "date": "2003-01-01",
+      "value": 40,
+      "description": "Teams carefully review internal."
+    },
+    {
+      "label": "Regional market research",
+      "date": "2007-01-01",
+      "value": 50,
+      "description": "Teams carefully review research."
+    },
+    {
+      "label": "Global research strategy",
+      "date": "2011-01-01",
+      "value": 60,
+      "description": "Teams carefully review supplier."
+    },
+    {
+      "label": "Global customer planning",
+      "date": "2015-01-01",
+      "value": 70,
+      "description": "Teams carefully review platform."
+    },
+    {
+      "label": "Global customer services",
+      "date": "2019-01-01",
+      "value": 80,
+      "description": "Teams carefully review delivery."
+    },
+    {
+      "label": "Global customer programs",
+      "date": "2023-01-01",
+      "value": 90,
+      "description": "Teams carefully review security."
+    }
+  ],
+  "prefix": "EUR",
+  "suffix": "quadrillions",
+  "totalLabel": "Global sales offices"
+}

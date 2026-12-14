@@ -1,0 +1,18 @@
+{
+  "title": "Plan fictif pour Zürich",
+  "unit": "semaines",
+  "phases": [
+    {
+      "name": "Évaluation",
+      "duration": 2
+    },
+    {
+      "name": "Préparation",
+      "duration": 4
+    },
+    {
+      "name": "Déploiement",
+      "duration": 3
+    }
+  ]
+}

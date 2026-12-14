@@ -1,0 +1,87 @@
+{
+  "title": "Web app on AWS",
+  "groups": [
+    {
+      "id": "account",
+      "name": "AWS account",
+      "description": "Production"
+    },
+    {
+      "id": "vpc",
+      "name": "Production VPC",
+      "description": "10.0.0.0/16, eu-west-1",
+      "parent": "account"
+    },
+    {
+      "id": "public",
+      "name": "Public subnet",
+      "description": "10.0.1.0/24",
+      "parent": "vpc"
+    },
+    {
+      "id": "private",
+      "name": "Private subnet",
+      "description": "10.0.2.0/24",
+      "parent": "vpc"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "alb",
+      "label": "Load balancer",
+      "description": "Application LB",
+      "icon": "tabler:arrows-split",
+      "group": "public"
+    },
+    {
+      "id": "api",
+      "label": "API service",
+      "description": "ECS Fargate",
+      "icon": "thesvg-color:docker",
+      "group": "private"
+    },
+    {
+      "id": "worker",
+      "label": "Workers",
+      "description": "Background jobs",
+      "icon": "tabler:server-cog",
+      "group": "private"
+    },
+    {
+      "id": "rds",
+      "label": "RDS Postgres",
+      "description": "Multi-AZ primary",
+      "icon": "thesvg-color:postgresql",
+      "group": "vpc"
+    },
+    {
+      "id": "s3",
+      "label": "Object storage",
+      "description": "Uploads bucket",
+      "icon": "thesvg-color:aws",
+      "group": "account"
+    }
+  ],
+  "edges": [
+    {
+      "from": "alb",
+      "to": "api"
+    },
+    {
+      "from": "api",
+      "to": "worker"
+    },
+    {
+      "from": "api",
+      "to": "rds"
+    },
+    {
+      "from": "worker",
+      "to": "rds"
+    },
+    {
+      "from": "api",
+      "to": "s3"
+    }
+  ]
+}

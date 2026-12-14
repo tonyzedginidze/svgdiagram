@@ -1,0 +1,42 @@
+{
+  "title": "Illustrative strategy canvas placing a proposed managed cloud offer among rivals",
+  "subtext": "Illustrative contribution mix with six segments. Revenue and contribution use one reporting period and accounting basis.",
+  "levels": [
+    {
+      "label": "Renewal regional",
+      "title": "Open a North American office",
+      "description": "Frame the customer problem, define success metrics, and align stakeholders on scope.",
+      "icon": "tabler:target-arrow"
+    },
+    {
+      "label": "Channel strategy",
+      "title": "Learning strategy and review",
+      "description": "Run the change on one pilot line and record execution steps and operational metrics.",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "label": "Assurance impact",
+      "title": "Shaping strategy across orgs",
+      "description": "Validate workflows with user interviews, competitive teardown, and early prototypes.",
+      "icon": "tabler:bulb"
+    },
+    {
+      "label": "Sales operations",
+      "title": "Reusable platform operations",
+      "description": "Publish stable APIs and reusable interface patterns for teams and delivery partners.",
+      "icon": "tabler:settings"
+    },
+    {
+      "label": "Quality european",
+      "title": "Enterprise seller enablement",
+      "description": "The local team checks the latest results and reports each major change with the team",
+      "icon": "tabler:users-group"
+    },
+    {
+      "label": "Finance approval",
+      "title": "Supplier risk and compliance",
+      "description": "Release features following usability tests, security checks and accessibility review",
+      "icon": "tabler:shield-check"
+    }
+  ]
+}

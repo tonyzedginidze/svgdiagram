@@ -1,0 +1,21 @@
+{
+  "title": "Shopify app ecosystem flywheel",
+  "hub": {
+    "title": "Shopify",
+    "icon": "thesvg-color:shopify"
+  },
+  "drivers": [
+    {
+      "title": "More merchants",
+      "description": "Each new store is a potential customer for app developers."
+    },
+    {
+      "title": "More apps",
+      "description": "Developers build apps for new niches in the App Store."
+    },
+    {
+      "title": "Better stores",
+      "description": "Apps let merchants sell in more ways, so more of them join."
+    }
+  ]
+}

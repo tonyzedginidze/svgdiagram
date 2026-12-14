@@ -1,0 +1,38 @@
+{
+  "title": "The team checks the regional service requirements for the next quarterly review.",
+  "subtext": "Illustrative example: The customer team coordinates the supplied customer observations without changing supplied values.",
+  "beforeLabel": "Enterprise participation",
+  "afterLabel": "Operational coordination",
+  "changes": [
+    {
+      "aspect": "Account communications",
+      "before": "The team tracks the supplied plan during planning.",
+      "after": "The team tracks every supplied response each week."
+    },
+    {
+      "aspect": "Channel implementation",
+      "before": "The team tracks the supplied plan during planning.",
+      "after": "The team tracks every supplied response each week."
+    },
+    {
+      "aspect": "Delivery participation",
+      "before": "The team tracks the supplied plan during planning.",
+      "after": "The team tracks every supplied response each week."
+    },
+    {
+      "aspect": "Quarterly coordination",
+      "before": "The team tracks the supplied plan during planning.",
+      "after": "The team tracks every supplied response each week."
+    },
+    {
+      "aspect": "Partner communications",
+      "before": "The team tracks the supplied plan during planning.",
+      "after": "The team tracks every supplied response each week."
+    },
+    {
+      "aspect": "Partner implementation",
+      "before": "The team tracks the supplied plan during planning.",
+      "after": "The team tracks every supplied response each week."
+    }
+  ]
+}

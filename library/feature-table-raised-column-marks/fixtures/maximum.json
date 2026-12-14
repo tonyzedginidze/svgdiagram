@@ -1,0 +1,366 @@
+{
+  "title": "Plans for teams of every size, from the first two founders to global enterprises",
+  "subtext": "Prices per seat in US dollars before tax, with yearly billing; every plan includes the same editor, search, and history.",
+  "columns": [
+    {
+      "name": "Starter for the founders",
+      "description": "Free forever, up to 100 accounts"
+    },
+    {
+      "name": "Professional for studios",
+      "description": "$12 per seat with yearly billing"
+    },
+    {
+      "name": "Business for small teams",
+      "description": "$24 per seat with yearly billing"
+    },
+    {
+      "name": "Enterprise with contract",
+      "description": "Custom pricing with a sales team"
+    }
+  ],
+  "highlight": {
+    "column": 1,
+    "label": "Best for studios"
+  },
+  "rows": [
+    {
+      "group": "Workspace and team users",
+      "feature": "Members in every workspace, including the guests"
+    },
+    {
+      "group": "Workspace and team users",
+      "feature": "Storage for files and all shared version history"
+    },
+    {
+      "group": "Workspace and team users",
+      "feature": "Guest accounts for clients with view-only access"
+    },
+    {
+      "group": "Security and access logs",
+      "feature": "Single sign-on via SAML and SCIM user management"
+    },
+    {
+      "group": "Security and access logs",
+      "feature": "Audit log of every change, exported as CSV files"
+    },
+    {
+      "group": "Security and access logs",
+      "feature": "Data hosting for supported international regions"
+    },
+    {
+      "group": "Automation and every API",
+      "feature": "API requests per minute for each workspace token"
+    },
+    {
+      "group": "Automation and every API",
+      "feature": "Workflow automations running on a fixed schedule"
+    },
+    {
+      "group": "Automation and every API",
+      "feature": "Webhooks delivered with retries and a signed key"
+    },
+    {
+      "group": "Support and our services",
+      "feature": "Response times for tickets during business hours"
+    },
+    {
+      "group": "Support and our services",
+      "feature": "Dedicated success manager with quarterly reviews"
+    },
+    {
+      "group": "Support and our services",
+      "feature": "Uptime commitment in the service level agreement"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "kind": "text",
+      "text": "Up to 100 team seats"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "kind": "text",
+      "text": "Up to 250 team seats"
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "kind": "text",
+      "text": "Up to 500 team seats"
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "kind": "text",
+      "text": "Up to 900 team seats"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "kind": "text",
+      "text": "Up to 100 GB storage"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "kind": "text",
+      "text": "Up to 250 GB storage"
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "kind": "text",
+      "text": "Up to 500 GB storage"
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "kind": "text",
+      "text": "Up to 900 GB storage"
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "kind": "text",
+      "text": "Up to 10 guest seats"
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "kind": "text",
+      "text": "Up to 25 guest seats"
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "kind": "text",
+      "text": "Up to 50 guest seats"
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "kind": "text",
+      "text": "Up to 99 guest seats"
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "kind": "text",
+      "text": "SSO access supported"
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "kind": "text",
+      "text": "SAML login supported"
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "kind": "text",
+      "text": "SCIM roles supported"
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "kind": "text",
+      "text": "SCIM groups included"
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "kind": "text",
+      "text": "Logs kept for 7 days"
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "kind": "text",
+      "text": "Logs kept six months"
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "kind": "text",
+      "text": "Logs kept for 9 days"
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "kind": "text",
+      "text": "Logs kept for a year"
+    },
+    {
+      "row": 5,
+      "column": 0,
+      "kind": "text",
+      "text": "Stored in US regions"
+    },
+    {
+      "row": 5,
+      "column": 1,
+      "kind": "text",
+      "text": "Stored in EU regions"
+    },
+    {
+      "row": 5,
+      "column": 2,
+      "kind": "text",
+      "text": "Stored in UK regions"
+    },
+    {
+      "row": 5,
+      "column": 3,
+      "kind": "text",
+      "text": "Stored in AU regions"
+    },
+    {
+      "row": 6,
+      "column": 0,
+      "kind": "text",
+      "text": "Up to 1000 calls/min"
+    },
+    {
+      "row": 6,
+      "column": 1,
+      "kind": "text",
+      "text": "Up to 2500 calls/min"
+    },
+    {
+      "row": 6,
+      "column": 2,
+      "kind": "text",
+      "text": "Up to 5000 calls/min"
+    },
+    {
+      "row": 6,
+      "column": 3,
+      "kind": "text",
+      "text": "Up to 9000 calls/min"
+    },
+    {
+      "row": 7,
+      "column": 0,
+      "kind": "text",
+      "text": "Up to 100 runs daily"
+    },
+    {
+      "row": 7,
+      "column": 1,
+      "kind": "text",
+      "text": "Up to 500 runs daily"
+    },
+    {
+      "row": 7,
+      "column": 2,
+      "kind": "text",
+      "text": "Up to 900 runs daily"
+    },
+    {
+      "row": 7,
+      "column": 3,
+      "kind": "text",
+      "text": "Up to 999 runs daily"
+    },
+    {
+      "row": 8,
+      "column": 0,
+      "kind": "text",
+      "text": "Retries for 24 hours"
+    },
+    {
+      "row": 8,
+      "column": 1,
+      "kind": "text",
+      "text": "Retries for 48 hours"
+    },
+    {
+      "row": 8,
+      "column": 2,
+      "kind": "text",
+      "text": "Retries for 72 hours"
+    },
+    {
+      "row": 8,
+      "column": 3,
+      "kind": "text",
+      "text": "Retries for 96 hours"
+    },
+    {
+      "row": 9,
+      "column": 0,
+      "kind": "text",
+      "text": "Within 8 working hrs"
+    },
+    {
+      "row": 9,
+      "column": 1,
+      "kind": "text",
+      "text": "Within 6 working hrs"
+    },
+    {
+      "row": 9,
+      "column": 2,
+      "kind": "text",
+      "text": "Within 1 working day"
+    },
+    {
+      "row": 9,
+      "column": 3,
+      "kind": "text",
+      "text": "Within 4 working hrs"
+    },
+    {
+      "row": 10,
+      "column": 0,
+      "kind": "text",
+      "text": "Community forum only"
+    },
+    {
+      "row": 10,
+      "column": 1,
+      "kind": "text",
+      "text": "Shared support staff"
+    },
+    {
+      "row": 10,
+      "column": 2,
+      "kind": "text",
+      "text": "Named account owners"
+    },
+    {
+      "row": 10,
+      "column": 3,
+      "kind": "text",
+      "text": "Dedicated team leads"
+    },
+    {
+      "row": 11,
+      "column": 0,
+      "kind": "text",
+      "text": "No uptime commitment"
+    },
+    {
+      "row": 11,
+      "column": 1,
+      "kind": "text",
+      "text": "99.00% uptime target"
+    },
+    {
+      "row": 11,
+      "column": 2,
+      "kind": "text",
+      "text": "99.50% uptime target"
+    },
+    {
+      "row": 11,
+      "column": 3,
+      "kind": "text",
+      "text": "99.90% uptime target"
+    }
+  ]
+}

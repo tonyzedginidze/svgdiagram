@@ -1,0 +1,16 @@
+{
+  "id": "chart-hairpin-arc-bars",
+  "title": "Chart · concentric 180° hairpin arc conduits · shared zero-baseline horizontal bars · optional breakdown panel",
+  "description": "A quantitative horizontal bar chart whose four to six categories route around concentric 180° semicircular U-turn conduits from an aligned bottom label stack up to a shared vertical zero-baseline, extending rightward as exact-scale flat-ended bars with numeric value labels and a top scale axis, optionally paired with a structured breakdown panel.",
+  "usageNote": "Use to compare four to six nonnegative amounts or percentages across categories—such as feature adoption rates, channel conversion shares, departmental completion metrics, or regional volumes—especially when pairing exact quantitative comparison with brief per-category context. Hairpin arcs on the left are routing conduits; bar lengths are measured strictly rightward from the vertical zero-baseline. Not for negative values, time-series trends, or part-to-whole totals.",
+  "categories": [
+    "chart"
+  ],
+  "sourceFile": "chart-hairpin-arc-bars.jsx",
+  "publication": {
+    "runId": "20261205T163543935Z-14ab4e5d0e95",
+    "reviewId": "20261205T173050107Z-98e4617c1f49",
+    "draftSha256": "b9996cf8e2bcf0955717c88f17085cde6ef4c20fd8ea35fe54dd0600dca5822b",
+    "fontId": "inter"
+  }
+}

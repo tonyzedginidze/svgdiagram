@@ -1,0 +1,12 @@
+{
+  "title": "How one phishing email became a data breach",
+  "subtext": "Illustrative incident review using the Swiss cheese model",
+  "threat": "Phishing email",
+  "loss": "Customer data exposed",
+  "layers": [
+    { "name": "Email filtering", "description": "New sender domain was not yet on any blocklist" },
+    { "name": "Staff training", "description": "Last awareness session was fourteen months ago" },
+    { "name": "Login protection", "description": "Legacy app was exempt from two-step sign-in" },
+    { "name": "Access limits", "description": "Shared account could read every customer record" }
+  ]
+}

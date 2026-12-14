@@ -1,0 +1,17 @@
+{
+  "id": "sankey-isometric-solid-ribbons-source-destination-values",
+  "title": "Sankey · upright solid ribbons · direct flow values · endpoint totals",
+  "description": "Four possible noncrossing upright ribbon routes split two source openings into three destination openings. Vertical front-plane thickness shows each supplied amount; shallow constant extrusion adds material, and direct labels retain route amounts and derived endpoint totals.",
+  "usageNote": "Use for two ordered sources allocating one common quantity to three ordered uses, with source one feeding use one or two and source two feeding use two or three. Suits programme funding, campaign expenditure or staffing-hour allocation. Totals add only supplied transfers; omitted pairs assert no observed zero. Explicit zero transfers have no solid thickness and retain a dashed trace and direct zero. At least one supplied transfer must be positive. This is a two-column allocation, not a multi-stage conservation model or arbitrary crossing network. Extrusion depth and horizontal length encode no quantity.",
+  "categories": [
+    "chart",
+    "architecture"
+  ],
+  "sourceFile": "sankey-isometric-solid-ribbons-source-destination-values.jsx",
+  "publication": {
+    "runId": "20261017T231449118Z-02563a85c743",
+    "reviewId": "20261017T235739685Z-978a2da482e7",
+    "draftSha256": "3339e347463fc9ae8b9b39c967b754771d6608ea8a098b276a11962560189cd4",
+    "fontId": "inter"
+  }
+}

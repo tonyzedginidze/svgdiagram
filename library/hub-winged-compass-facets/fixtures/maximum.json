@@ -1,0 +1,71 @@
+{
+  "title": "Operating choices and commitments reviewed before the annual planning discussion",
+  "subtext": "Hypothetical open support requests at a single point in time, shown across six stages of this customer service workflow.",
+  "hub": {
+    "title": "Core terminology and context",
+    "description": "Loyal customer shares outcomes and refers peers.",
+    "icon": "tabler:compass"
+  },
+  "satellites": [
+    {
+      "title": "Mission and operating values",
+      "description": "Buyer interviews, pricing tests, and launch positioning.",
+      "icon": "tabler:flag"
+    },
+    {
+      "title": "Growth portfolio by ambition",
+      "description": "Use cases that orchestrate the domain for one user task.",
+      "icon": "tabler:list-check"
+    },
+    {
+      "title": "Daily customer data platform",
+      "description": "One governed copy replaces scattered personal disk files",
+      "icon": "tabler:database"
+    },
+    {
+      "title": "Kotter's 8-step change model",
+      "description": "Close threat-model findings and sign off audit controls.",
+      "icon": "tabler:shield-check"
+    },
+    {
+      "title": "Cloud infrastructure and ops",
+      "description": "Usage and cost dashboards refreshed hourly for each team",
+      "icon": "tabler:server"
+    },
+    {
+      "title": "Privacy and trusted services",
+      "description": "Backfill schemas and test zero-downtime tenant upgrades.",
+      "icon": "tabler:lock"
+    },
+    {
+      "title": "Partners' integration access",
+      "description": "Write the new method into work instructions and training",
+      "icon": "tabler:plug"
+    },
+    {
+      "title": "Make the reading order clear",
+      "description": "Visitors who saved products in a basket for later review",
+      "icon": "tabler:users"
+    },
+    {
+      "title": "Enterprise seller enablement",
+      "description": "Two-hour evening classes with demonstration and practice",
+      "icon": "tabler:school"
+    },
+    {
+      "title": "What drives operating profit",
+      "description": "Let approved partners sell and implement the new product",
+      "icon": "tabler:bulb"
+    },
+    {
+      "title": "Self-service trial expansion",
+      "description": "Validate investment commitments with regional leadership",
+      "icon": "tabler:chart-bar"
+    },
+    {
+      "title": "Tutor feedback, open studios",
+      "description": "Personal feedback and an optional open studio on Sundays",
+      "icon": "tabler:refresh"
+    }
+  ]
+}

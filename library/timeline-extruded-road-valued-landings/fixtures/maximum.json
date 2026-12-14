@@ -1,0 +1,51 @@
+{
+  "title": "Retail turnaround: the cash J-curve guide with the team responsible for delivery",
+  "subtext": "Operating cash flow by fiscal year; FY2026 is the plan implementation before presenting the result to the steering group",
+  "milestones": [
+    {
+      "date": "January 2020",
+      "title": "Steady core requirements",
+      "description": "Regional forty stores profitable, but sales flat for three years",
+      "value": -4.5
+    },
+    {
+      "date": "Feb. 2021",
+      "title": "Organization-wide refits",
+      "description": "International refit 18 stores and move stock to one regional hub",
+      "value": -6.3
+    },
+    {
+      "date": "March 2022",
+      "title": "Production restructuring",
+      "description": "International close 9 loss-making stores and pay the lease exits",
+      "value": 8.1
+    },
+    {
+      "date": "April 2023",
+      "title": "International new format",
+      "description": "Smaller click-and-collect stores open in 6 cities implementation",
+      "value": 9.9
+    },
+    {
+      "date": "May 2024",
+      "title": "Regional online scale-up",
+      "description": "Regional online reaches 30% of sales; the hub cuts delivery cost",
+      "value": 11.700000000000001
+    },
+    {
+      "date": "June 2025",
+      "title": "Regional planned plateau",
+      "description": "International plan: steady cash funds the next round of openings",
+      "value": 13.5
+    },
+    {
+      "date": "August 2026",
+      "title": "Organization-wide steady",
+      "description": "Forty stores profitable, but sales flat for three years baseline",
+      "value": 15.3
+    }
+  ],
+  "valueLabel": "Operating cash flow requirements",
+  "prefix": "$",
+  "suffix": "M"
+}

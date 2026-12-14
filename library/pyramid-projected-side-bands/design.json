@@ -1,0 +1,16 @@
+{
+  "id": "pyramid-projected-side-bands",
+  "title": "Pyramid · projected side fan · slanted crease ridge · stepped rounded ribbon banners · numbered tiers · right icons",
+  "description": "A 3D projected side-view pyramid whose three to six stacked layers fan out from a shared bottom-left vanishing apex along a single slanted crease ridge, then fold horizontally rightward into stepped ribbon banners with semicircular right end-caps. Each bright lit fan wedge carries a bold two-digit tier numeral aligned along the crease, while its darker shaded horizontal banner holds the tier title, optional concise description, and a right-end icon.",
+  "usageNote": "Use for three to six ordered tiers, layers, or progressive stages read top to bottom: defense-in-depth security layers, a strategic planning cascade, a customer value ladder, or a product capability stack. Fan wedge areas and horizontal steps are schematic, never quantities or proportions. Not for numeric data, cycles, branching trees, or more than six layers.",
+  "categories": [
+    "pyramid"
+  ],
+  "sourceFile": "pyramid-projected-side-bands.jsx",
+  "publication": {
+    "runId": "20261128T210517724Z-0f4e91c6938a",
+    "reviewId": "20261128T212222500Z-7a96debd5fe4",
+    "draftSha256": "3f8a59ad9cacfb4b18726d6b0c47440a15979f7ef2b30a72469152fdd9c44d5c",
+    "fontId": "inter"
+  }
+}

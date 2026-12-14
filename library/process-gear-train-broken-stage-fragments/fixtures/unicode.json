@@ -1,0 +1,28 @@
+{
+  "title": "Why the March 14 checkout outage happened à Liège",
+  "subtext": "Release pipeline stages, with the one that failed à São Paulo",
+  "stages": [
+    {
+      "title": "Code review à Montréal",
+      "description": "Two engineers approved the payment retry change à Québec"
+    },
+    {
+      "title": "Automated tests à Zürich",
+      "description": "Unit and contract suites passed in 14 minutes à Liège"
+    },
+    {
+      "title": "Canary rollout à Łódź",
+      "description": "Change reached 5% of checkout traffic for one hour à Malmö"
+    },
+    {
+      "title": "Alerting à İzmir",
+      "description": "Genève"
+    },
+    {
+      "title": "Rollback à Québec",
+      "description": "One command restores the previous release à Nîmes"
+    }
+  ],
+  "focus": "Alerting à İzmir",
+  "failure": "The alert threshold was set per region, so a 9% global error rate never paged anyone à Göteborg"
+}

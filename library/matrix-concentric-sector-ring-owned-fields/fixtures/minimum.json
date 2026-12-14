@@ -1,0 +1,41 @@
+{
+  "center": "A",
+  "rows": [
+    {
+      "name": "B"
+    },
+    {
+      "name": "C"
+    }
+  ],
+  "columns": [
+    {
+      "name": "D"
+    },
+    {
+      "name": "E"
+    }
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "label": "A"
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "label": "A"
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "label": "A"
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "label": "A"
+    }
+  ]
+}

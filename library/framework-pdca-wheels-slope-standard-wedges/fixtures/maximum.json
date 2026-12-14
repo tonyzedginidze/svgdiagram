@@ -1,0 +1,41 @@
+{
+  "title": "Five rounds of standard work raised first-pass yield on the bracket press",
+  "subtext": "The line started at 60 percent yield. Each round established a new routine before operators attempted the next change.",
+  "valueLabel": "First-pass production yield",
+  "unit": "% output",
+  "minimum": 60,
+  "maximum": 100,
+  "cycles": [
+    {
+      "period": "January to March",
+      "value": 60,
+      "standard": "Post torque settings at the assembly stations"
+    },
+    {
+      "period": "April operations",
+      "value": 71,
+      "standard": "Record the torque check beside each work order"
+    },
+    {
+      "period": "July to",
+      "value": 81,
+      "standard": "Fit bracket jigs to the presses on both lines"
+    },
+    {
+      "period": "October to Dec.",
+      "value": 91,
+      "standard": "Inspect the bracket jig before the first shift"
+    },
+    {
+      "period": "Following March",
+      "value": 100,
+      "standard": "Daily audit checks capture the first-pass yield"
+    }
+  ],
+  "stageNames": [
+    "Plan tasks",
+    "Do the run",
+    "Check work",
+    "Act on it"
+  ]
+}

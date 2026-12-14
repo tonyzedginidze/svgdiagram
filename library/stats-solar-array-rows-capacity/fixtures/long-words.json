@@ -1,0 +1,36 @@
+{
+  "title": "Betriebsplanung/Betriebsplanung",
+  "subtext": "Qualitätskontrolle/Qualitätskontrolle",
+  "unit": "MW",
+  "unitValue": 5,
+  "valueLabel": "Betriebsplanung",
+  "remainingLabel": "Kundenbetreuung",
+  "utilizationLabel": "Arbeitsverteilung",
+  "resources": [
+    {
+      "label": "Betriebsplanung",
+      "capacity": 40,
+      "value": 35
+    },
+    {
+      "label": "Qualitätskontrolle",
+      "capacity": 60,
+      "value": 45
+    },
+    {
+      "label": "Anwendungsanalyse",
+      "capacity": 30,
+      "value": 30
+    },
+    {
+      "label": "Kundenbetreuung",
+      "capacity": 75,
+      "value": 50
+    },
+    {
+      "label": "Zugriffsplanung",
+      "capacity": 50,
+      "value": 40
+    }
+  ]
+}

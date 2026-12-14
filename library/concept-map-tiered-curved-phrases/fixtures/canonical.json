@@ -1,0 +1,27 @@
+{
+  "title": "How a plant makes its own food",
+  "nodes": [
+    { "id": "plants", "label": "Plants" },
+    { "id": "leaves", "label": "Leaves" },
+    { "id": "roots", "label": "Roots" },
+    { "id": "sunlight", "label": "Sunlight" },
+    { "id": "co2", "label": "Carbon dioxide" },
+    { "id": "water", "label": "Water" },
+    { "id": "photosynthesis", "label": "Photosynthesis" },
+    { "id": "sugar", "label": "Sugar" },
+    { "id": "oxygen", "label": "Oxygen" }
+  ],
+  "edges": [
+    { "from": "plants", "to": "leaves", "label": "grow" },
+    { "from": "plants", "to": "roots", "label": "grow" },
+    { "from": "leaves", "to": "sunlight", "label": "capture" },
+    { "from": "leaves", "to": "co2", "label": "take in" },
+    { "from": "roots", "to": "water", "label": "absorb" },
+    { "from": "sunlight", "to": "photosynthesis", "label": "powers" },
+    { "from": "co2", "to": "photosynthesis", "label": "feeds" },
+    { "from": "water", "to": "photosynthesis", "label": "feeds" },
+    { "from": "photosynthesis", "to": "sugar", "label": "makes" },
+    { "from": "photosynthesis", "to": "oxygen", "label": "releases" },
+    { "from": "sugar", "to": "plants", "label": "nourishes" }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "title": "Evidence from support, product and sales points to a difficult first week",
+  "subtext": "The central loop connects six observations about setup. Strings to the outer cards show where the original clues arose.",
+  "nodes": [
+    {
+      "label": "Trials spend 40 minutes setting",
+      "description": "Median time in onboarding analytics"
+    },
+    {
+      "label": "CSV imports fail on larger files",
+      "description": "Support tickets from the third quarter"
+    },
+    {
+      "label": "Admins wait for access approval",
+      "description": "Repeated across administrator interviews"
+    },
+    {
+      "label": "Only a few teammates get invites",
+      "description": "Invitation events in the usage dataset"
+    },
+    {
+      "label": "Trial teams rarely make a report",
+      "description": "Latest product activation cohort study"
+    },
+    {
+      "label": "Few customers mention plan price",
+      "description": "Feedback recorded in the exit survey"
+    },
+    {
+      "label": "Competitor offers tailored setup",
+      "description": "Comparison of competitor signup flows"
+    },
+    {
+      "label": "Mobile signups continue to grow",
+      "description": "Mobile acquisition report for June"
+    },
+    {
+      "label": "Documentation search jumps",
+      "description": "Page events from documentation search"
+    },
+    {
+      "label": "Manual CSV workarounds recur",
+      "description": "Common pattern in data import tickets"
+    },
+    {
+      "label": "Tutorial opens stay low in",
+      "description": "Tracking link for in-app tutorials"
+    },
+    {
+      "label": "Trial teams request a specialist",
+      "description": "Sales team logs from onboarding calls"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Trials spend 40 minutes setting",
+      "to": "Competitor offers tailored setup"
+    },
+    {
+      "from": "CSV imports fail on larger files",
+      "to": "Competitor offers tailored setup"
+    },
+    {
+      "from": "Admins wait for access approval",
+      "to": "Competitor offers tailored setup"
+    },
+    {
+      "from": "Only a few teammates get invites",
+      "to": "Competitor offers tailored setup"
+    },
+    {
+      "from": "Trial teams rarely make a report",
+      "to": "Competitor offers tailored setup"
+    },
+    {
+      "from": "Few customers mention plan price",
+      "to": "Competitor offers tailored setup"
+    },
+    {
+      "from": "Trials spend 40 minutes setting",
+      "to": "Mobile signups continue to grow"
+    },
+    {
+      "from": "CSV imports fail on larger files",
+      "to": "Mobile signups continue to grow"
+    },
+    {
+      "from": "Admins wait for access approval",
+      "to": "Mobile signups continue to grow"
+    },
+    {
+      "from": "Only a few teammates get invites",
+      "to": "Mobile signups continue to grow"
+    },
+    {
+      "from": "Trial teams rarely make a report",
+      "to": "Mobile signups continue to grow"
+    },
+    {
+      "from": "Few customers mention plan price",
+      "to": "Mobile signups continue to grow"
+    }
+  ],
+  "conclusion": {
+    "label": "Setup and import friction delay the first useful trial outcome",
+    "members": [
+      "Trials spend 40 minutes setting",
+      "CSV imports fail on larger files",
+      "Admins wait for access approval",
+      "Only a few teammates get invites",
+      "Trial teams rarely make a report",
+      "Few customers mention plan price"
+    ]
+  }
+}
