@@ -31,7 +31,7 @@
 <p align="center">
   <sub>
     Also available on &nbsp;
-    <a href="https://svgdiagram.ai"><img src="./assets/icons/web.svg" width="13" height="13" alt="" />&nbsp;Web</a> &nbsp;&middot;&nbsp;
+    <a href="https://svgdiagram.ai"><img src="./assets/icons/web.svg" width="13" height="13" alt="" />&nbsp;svgdiagram.ai</a> &nbsp;&middot;&nbsp;
     <a href="https://marketplace.visualstudio.com/items?itemName=boringdystopia.svgdiagram"><img src="./assets/icons/vscode.svg" width="13" height="13" alt="" />&nbsp;VS Code</a> &nbsp;&middot;&nbsp;
     <a href="https://community.obsidian.md/plugins/svgdiagram"><img src="./assets/icons/obsidian.svg" width="13" height="13" alt="" />&nbsp;Obsidian</a> &nbsp;&middot;&nbsp;
     <a href="https://www.figma.com/community/plugin/1690874167414800723"><img src="./assets/icons/figma.svg" width="13" height="13" alt="" />&nbsp;Figma</a> &nbsp;&middot;&nbsp;
@@ -47,6 +47,8 @@
 Coding agents are great at reading your codebase and writing structured JSON, and terrible at laying out raw SVG or making Mermaid diagrams look publication-ready.
 
 `svgdiagram` flips the job: **your agent picks a template and writes the JSON content; deterministic layout code measures every word with real font metrics and renders a crisp, font-embedded SVG locally.**
+
+Prefer a visual browser editor with no install? Browse, edit, and export all 1,073 templates for free with no account at **[svgdiagram.ai](https://svgdiagram.ai)**.
 
 <p align="center">
   <img src="./assets/before-after.png" alt="Mermaid vs svgdiagram local render comparison" width="100%" />
@@ -280,6 +282,8 @@ Want a visual browser editor, custom one-off AI diagrams beyond templates, or ou
 - <a href="https://www.figma.com/community/plugin/1690874167414800723"><img src="./assets/icons/figma.svg" width="15" height="15" alt="" />&nbsp;<strong>Figma</strong></a> - insert editable vector diagrams directly onto your canvas
 - <a href="https://chatgpt.com/plugins/plugin_asdk_app_6acfd788f49081918070f7044438cf0b"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/chatgpt-dark.svg" /><img src="./assets/icons/chatgpt-light.svg" width="15" height="15" alt="" /></picture>&nbsp;<strong>ChatGPT</strong></a> - browse templates and render diagrams inside any chat
 - <a href="https://apps.microsoft.com/detail/9NL4T562L661"><img src="./assets/icons/windows.svg" width="15" height="15" alt="" />&nbsp;<strong>Windows app</strong></a> - desktop studio with offline templates, spreadsheet layouts, and SVG/PNG/PDF export
+- **[Chrome extension](https://chromewebstore.google.com/detail/svg-diagram/fbdcpmiendmdmhnikebjkcncmdlngehh)** - browse templates and save SVGs directly from Chrome
+- **[Edge extension](https://microsoftedge.microsoft.com/addons/detail/svg-diagram/fbhlknblfbhepagamdobmjjjfbhnhmee)** - browse templates and save SVGs directly from Microsoft Edge
 
 ---
 
