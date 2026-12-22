@@ -30,13 +30,13 @@
 
 <p align="center">
   <sub>
-    Also available on
-    <a href="https://svgdiagram.ai">Web</a> &middot;
-    <a href="https://marketplace.visualstudio.com/items?itemName=boringdystopia.svgdiagram">VS Code</a> &middot;
-    <a href="https://community.obsidian.md/plugins/svgdiagram">Obsidian</a> &middot;
-    <a href="https://www.figma.com/community/plugin/1690874167414800723">Figma</a> &middot;
-    <a href="https://chatgpt.com/plugins/plugin_asdk_app_6acfd788f49081918070f7044438cf0b">ChatGPT</a> &middot;
-    <a href="https://apps.microsoft.com/detail/9NL4T562L661">Windows</a>
+    Also available on &nbsp;
+    <a href="https://svgdiagram.ai"><img src="./assets/icons/web.svg" width="13" height="13" alt="" />&nbsp;Web</a> &nbsp;&middot;&nbsp;
+    <a href="https://marketplace.visualstudio.com/items?itemName=boringdystopia.svgdiagram"><img src="./assets/icons/vscode.svg" width="13" height="13" alt="" />&nbsp;VS Code</a> &nbsp;&middot;&nbsp;
+    <a href="https://community.obsidian.md/plugins/svgdiagram"><img src="./assets/icons/obsidian.svg" width="13" height="13" alt="" />&nbsp;Obsidian</a> &nbsp;&middot;&nbsp;
+    <a href="https://www.figma.com/community/plugin/1690874167414800723"><img src="./assets/icons/figma.svg" width="13" height="13" alt="" />&nbsp;Figma</a> &nbsp;&middot;&nbsp;
+    <a href="https://chatgpt.com/plugins/plugin_asdk_app_6acfd788f49081918070f7044438cf0b"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/chatgpt-dark.svg" /><img src="./assets/icons/chatgpt-light.svg" width="13" height="13" alt="" /></picture>&nbsp;ChatGPT</a> &nbsp;&middot;&nbsp;
+    <a href="https://apps.microsoft.com/detail/9NL4T562L661"><img src="./assets/icons/windows.svg" width="13" height="13" alt="" />&nbsp;Windows</a>
   </sub>
 </p>
 
@@ -274,12 +274,12 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) and [docs/vocabulary.md](./docs/vocabul
 
 Want a visual browser editor, custom one-off AI diagrams beyond templates, or outlined-text/PNG exports without local tooling? Browse, hand-edit, and export all 1,073 templates for free with no account at **[svgdiagram.ai](https://svgdiagram.ai)**.
 
-- **[Web editor](https://svgdiagram.ai)** - visual template browser, manual editor, and optional AI generation
-- **[VS Code](https://marketplace.visualstudio.com/items?itemName=boringdystopia.svgdiagram)** - insert and edit SVG diagrams next to your Markdown files
-- **[Obsidian](https://community.obsidian.md/plugins/svgdiagram)** - browse templates and embed SVG diagrams straight into your vault
-- **[Figma](https://www.figma.com/community/plugin/1690874167414800723)** - insert editable vector diagrams directly onto your canvas
-- **[ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6acfd788f49081918070f7044438cf0b)** - browse templates and render diagrams inside any chat
-- **[Windows app](https://apps.microsoft.com/detail/9NL4T562L661)** - desktop studio with offline templates, spreadsheet layouts, and SVG/PNG/PDF export
+- <a href="https://svgdiagram.ai"><img src="./assets/icons/web.svg" width="15" height="15" alt="" />&nbsp;<strong>Web editor</strong></a> - visual template browser, manual editor, and optional AI generation
+- <a href="https://marketplace.visualstudio.com/items?itemName=boringdystopia.svgdiagram"><img src="./assets/icons/vscode.svg" width="15" height="15" alt="" />&nbsp;<strong>VS Code</strong></a> - insert and edit SVG diagrams next to your Markdown files
+- <a href="https://community.obsidian.md/plugins/svgdiagram"><img src="./assets/icons/obsidian.svg" width="15" height="15" alt="" />&nbsp;<strong>Obsidian</strong></a> - browse templates and embed SVG diagrams straight into your vault
+- <a href="https://www.figma.com/community/plugin/1690874167414800723"><img src="./assets/icons/figma.svg" width="15" height="15" alt="" />&nbsp;<strong>Figma</strong></a> - insert editable vector diagrams directly onto your canvas
+- <a href="https://chatgpt.com/plugins/plugin_asdk_app_6acfd788f49081918070f7044438cf0b"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/chatgpt-dark.svg" /><img src="./assets/icons/chatgpt-light.svg" width="15" height="15" alt="" /></picture>&nbsp;<strong>ChatGPT</strong></a> - browse templates and render diagrams inside any chat
+- <a href="https://apps.microsoft.com/detail/9NL4T562L661"><img src="./assets/icons/windows.svg" width="15" height="15" alt="" />&nbsp;<strong>Windows app</strong></a> - desktop studio with offline templates, spreadsheet layouts, and SVG/PNG/PDF export
 
 ---
 
