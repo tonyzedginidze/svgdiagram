@@ -28,6 +28,18 @@
   <a href="#contributing">Contributing</a>
 </p>
 
+<p align="center">
+  <sub>
+    Also available on
+    <a href="https://svgdiagram.ai">Web</a> &middot;
+    <a href="https://marketplace.visualstudio.com/items?itemName=boringdystopia.svgdiagram">VS Code</a> &middot;
+    <a href="https://community.obsidian.md/plugins/svgdiagram">Obsidian</a> &middot;
+    <a href="https://www.figma.com/community/plugin/1690874167414800723">Figma</a> &middot;
+    <a href="https://chatgpt.com/plugins/plugin_asdk_app_6acfd788f49081918070f7044438cf0b">ChatGPT</a> &middot;
+    <a href="https://apps.microsoft.com/detail/9NL4T562L661">Windows</a>
+  </sub>
+</p>
+
 ---
 
 ## Why svgdiagram?
@@ -258,11 +270,16 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) and [docs/vocabulary.md](./docs/vocabul
 
 ---
 
-## Hosted editor & extras
+## Web editor & plugins
 
-Want a visual browser editor, custom one-off AI diagrams beyond templates, outlined-text/PNG export without local tooling, or Figma / Canva / WordPress / Obsidian plugins?
+Want a visual browser editor, custom one-off AI diagrams beyond templates, or outlined-text/PNG exports without local tooling? Browse, hand-edit, and export all 1,073 templates for free with no account at **[svgdiagram.ai](https://svgdiagram.ai)**.
 
-Visit **[svgdiagram.ai](https://svgdiagram.ai)** - browsing, hand-editing, and exporting all 1,073 templates is free with no account.
+- **[Web editor](https://svgdiagram.ai)** - visual template browser, manual editor, and optional AI generation
+- **[VS Code](https://marketplace.visualstudio.com/items?itemName=boringdystopia.svgdiagram)** - insert and edit SVG diagrams next to your Markdown files
+- **[Obsidian](https://community.obsidian.md/plugins/svgdiagram)** - browse templates and embed SVG diagrams straight into your vault
+- **[Figma](https://www.figma.com/community/plugin/1690874167414800723)** - insert editable vector diagrams directly onto your canvas
+- **[ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6acfd788f49081918070f7044438cf0b)** - browse templates and render diagrams inside any chat
+- **[Windows app](https://apps.microsoft.com/detail/9NL4T562L661)** - desktop studio with offline templates, spreadsheet layouts, and SVG/PNG/PDF export
 
 ---
 
