@@ -65,8 +65,8 @@ export function validate(value) {
   return { ...presentationText(value), stages };
 }
 
-export function render({ title, subtext, stages }, { measureText, options: renderOptions }) {
-  const layout = layoutFoldedCornerFunnel(stages, measureText, renderOptions);
+export function render({ title, subtext, stages }, { measureText, options: renderOptions, label }) {
+  const layout = layoutFoldedCornerFunnel(stages, measureText, renderOptions, label);
   return {
     body: React.createElement(FoldedCornerFunnelBody, { layout, options: renderOptions }),
     width: layout.width,

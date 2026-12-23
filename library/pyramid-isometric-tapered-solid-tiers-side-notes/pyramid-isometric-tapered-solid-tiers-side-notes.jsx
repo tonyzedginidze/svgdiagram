@@ -53,7 +53,7 @@ function taperedFaces(project, lowerRadius, upperRadius, bottom, top) {
   };
 }
 
-export function layoutTaperedPyramid({ levels }, measureText, options) {
+export function layoutTaperedPyramid({ levels }, measureText, options, label) {
   const textStyle = styleText(options);
   const blocks = levels.map(level => wrapTitleBlock(level, {
     maxWidth: PYRAMID.noteWidth,
@@ -69,7 +69,7 @@ export function layoutTaperedPyramid({ levels }, measureText, options) {
   const radiusAt = z => PYRAMID.radius + (PYRAMID.cap - PYRAMID.radius) * z / height;
   const noteWidth = evenCeil(Math.max(...blocks.map(block => block.width)));
   const noteX = 2 * (PYRAMID.radius + BASE.overhang) * PROJECTION.unitX + PYRAMID.leaderGap;
-  const note = measurePill("Schematic shape", { measureText });
+  const note = measurePill(label("Schematic shape"), { measureText });
   const floorRadius = PYRAMID.radius + BASE.overhang;
 
   const place = project => {

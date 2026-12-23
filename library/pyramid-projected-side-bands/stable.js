@@ -65,8 +65,8 @@ export function validate(value) {
   return { ...presentationText(value), levels };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutProjectedSideBands(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutProjectedSideBands(parameters, measureText, options, label);
   return {
     body: React.createElement(ProjectedSideBandsBody, { layout, options }),
     width: layout.width,

@@ -1,4 +1,5 @@
-import { unsupportedCharacter } from "../fonts/font-registry.js";
+import { IGNORED_CODE_POINTS, unsupportedCharacter } from "../fonts/font-registry.js";
+import { drawableText } from "../text/drawable-text.js";
 import { resolveIcon } from "../icons/icon-sets.js";
 import { generatedIconId } from "../icons/icon-correction.js";
 
@@ -9,12 +10,20 @@ export function requiredText(value, field, { max, min = 1 }) {
   if (trimmedLength < min) throw new TypeError(`${field} must contain at least ${min} character${min === 1 ? "" : "s"} after trimming whitespace; received ${trimmedLength}`);
   if (value.length > max) throw new TypeError(`${field} has ${value.length} characters including whitespace; maximum is ${max}`);
   // A character the fonts cannot draw would fail at render time; rejecting it here lets generation repair it.
-  const unsupported = unsupportedCharacter(value);
+  assertDrawableText(value, field);
+  return value.trim();
+}
+
+export function assertDrawableText(value, field) {
+  const text = drawableText(value);
+  if (text.trim() && [...text].every(character => !character.trim() || IGNORED_CODE_POINTS.includes(character.codePointAt(0)))) {
+    throw new TypeError(field + " must contain visible text");
+  }
+  const unsupported = unsupportedCharacter(text);
   if (unsupported) {
     const codePoint = unsupported.codePointAt(0).toString(16).toUpperCase().padStart(4, "0");
-    throw new TypeError(`${field} contains "${unsupported}" (U+${codePoint}), which the fonts cannot draw consistently across all bundled families and weights; use supported Latin-script text without emoji or symbols such as ★`);
+    throw new TypeError(`${field} contains "${unsupported}" (U+${codePoint}), which the fonts cannot draw consistently across all bundled families and weights. Use supported Latin, Simplified Chinese or Japanese text. Use icons for symbols`);
   }
-  return value.trim();
 }
 
 export function requiredExactText(value, field, limits) {

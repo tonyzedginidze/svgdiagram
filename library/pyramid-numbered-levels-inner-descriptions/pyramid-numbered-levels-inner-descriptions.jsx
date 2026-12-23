@@ -3,7 +3,7 @@ import { BADGE_SIZES, Badge, Pill, StyleShape, TitleBlock, evenCeil, itemColors,
 
 const PYRAMID = Object.freeze({ slope: 0.42, minHeight: 64, apexTextWidth: 220, baseTextWidth: 300, wordCap: 440, badgeGap: 8, badgeSize: "md" });
 
-export function layoutNumberedPyramid(levels, measureText, options) {
+export function layoutNumberedPyramid(levels, measureText, options, label) {
   const treatment = styleGeometry(options);
   const style = styleText(options);
   const radius = { square: 2, rounded: 10, soft: 20 }[options.cardShape];
@@ -24,7 +24,7 @@ export function layoutNumberedPyramid(levels, measureText, options) {
     const block = blocks[index];
     return { ...row, block, top, bottom: top + levelHeight, center, topHalfWidth: halfWidthAt(top), bottomHalfWidth: halfWidthAt(top + levelHeight), edge: halfWidthAt(center), textLeft: axis - block.width / 2, textTop: center - block.height / 2, badgeLeft: axis - halfWidthAt(center) - PYRAMID.badgeGap - badgeSize, badgeTop: center - badgeSize / 2 };
   });
-  const note = measurePill("Schematic shape", { measureText });
+  const note = measurePill(label("Schematic shape"), { measureText });
   const noteTop = shapeHeight + shadow + treatment.gap;
   return { width: Math.max(axis + baseHalfWidth + shadow, note.width), height: noteTop + note.height, axis, levels: measured, note, noteTop, treatment, shadow, radius, badgeSize, levelHeight, shapeHeight, slope: PYRAMID.slope };
 }

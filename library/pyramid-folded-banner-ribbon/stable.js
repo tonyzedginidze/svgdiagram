@@ -57,8 +57,8 @@ export function validate(value) {
   return { ...presentationText(value), levels };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutFoldedBannerPyramid(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutFoldedBannerPyramid(parameters, measureText, options, label);
   return {
     body: React.createElement(FoldedBannerPyramidBody, { layout, options }),
     width: layout.width,

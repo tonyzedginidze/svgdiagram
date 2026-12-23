@@ -110,7 +110,7 @@ function tierModel(count, measureText) {
 // The contact band where the base meets the floor.
 const baseShadow = () => contactShadow(project, RING.map((angle) => floorPoint(CONE.baseRadius, angle)), 0, SHADOW.spread);
 
-export function layoutSpiralCone({ levels }, measureText, options = {}) {
+export function layoutSpiralCone({ levels }, measureText, options = {}, label) {
   const { padding, textScale } = styleGeometry(options);
   const style = styleText(options);
   const count = levels.length;
@@ -139,7 +139,7 @@ export function layoutSpiralCone({ levels }, measureText, options = {}) {
   }).sort((a, b) => a.index - b.index);
 
   const solidPoints = [...tiers.flatMap((tier) => [...tier.side, ...(tier.lid ?? [])]), ...shadow];
-  const note = measurePill(NOTE.text, { measureText });
+  const note = measurePill(label(NOTE.text), { measureText });
   const noteY = roundCoordinate(Math.max(...solidPoints.map(([, y]) => y)) + NOTE.gap);
   const columnWidth = (side) => Math.max(0, ...labels.filter((label) => label.side === side).map((label) => label.block.width));
   const left = Math.max(columnEdge + columnWidth(-1), -Math.min(...solidPoints.map(([x]) => x)), note.width / 2);

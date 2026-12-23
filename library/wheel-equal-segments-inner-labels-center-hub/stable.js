@@ -26,8 +26,8 @@ export function validate(value) {
   if (new Set(segments.map(segment => segment.label.toLowerCase())).size !== segments.length) throw new TypeError("segments must have distinct labels");
   return { ...presentationText(value), center: requiredText(value.center, "center", { max: LIMITS.center }), segments };
 }
-export function render({ title, subtext, center, segments }, { measureText, options }) {
-  const layout = layoutWheel(segments, center, measureText, options);
+export function render({ title, subtext, center, segments }, { measureText, options, label }) {
+  const layout = layoutWheel(segments, center, measureText, options, label);
   return { body: React.createElement(WheelBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

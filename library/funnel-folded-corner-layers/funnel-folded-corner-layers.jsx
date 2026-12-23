@@ -97,7 +97,7 @@ function foldGeometry({ xTR, xBR, yTop, yBottom, height }) {
   return { underPath, creaseShadowPath, flapPath, flapShadowPath, pMid, pEdge };
 }
 
-export function layoutFoldedCornerFunnel(stages, measureText, options = {}) {
+export function layoutFoldedCornerFunnel(stages, measureText, options = {}, label) {
   const treatment = styleGeometry({
     cardFill: "solid",
     borderWeight: "none",
@@ -199,7 +199,7 @@ export function layoutFoldedCornerFunnel(stages, measureText, options = {}) {
     };
   });
 
-  const note = measurePill("Schematic shape", { measureText });
+  const note = measurePill(label("Schematic shape"), { measureText });
   const funnelBottom = layers.at(-1).yBottom + LAYER.shadowDrop;
   const noteTop = evenCeil(funnelBottom + NOTE.gap);
   const noteX = roundCoordinate(Math.max(0, axis - note.width / 2));

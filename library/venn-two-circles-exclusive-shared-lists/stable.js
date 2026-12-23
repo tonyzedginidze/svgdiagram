@@ -53,8 +53,8 @@ export function validate(value) {
   const label = optionalText(value.overlap.label, "overlap.label", { max: NAME_MAX });
   return { ...presentationText(value), sets, overlap: { ...(label !== undefined && { label }), elements: validElements(value.overlap.elements, "overlap.elements", seen) } };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutVennTwo(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutVennTwo(parameters, measureText, options, label);
   return { body: React.createElement(VennTwoBody, { layout, options }), width: layout.width, height: layout.height, text: { title: parameters.title, subtext: parameters.subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

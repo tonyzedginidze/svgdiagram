@@ -70,7 +70,7 @@ function stackSideCallouts(items, minGap) {
   }));
 }
 
-export function layoutNestedReliefPyramid(parameters, measureText, options = {}) {
+export function layoutNestedReliefPyramid(parameters, measureText, options = {}, label) {
   const { levels } = parameters;
   const count = levels.length;
   const geom = styleGeometry(options);
@@ -118,7 +118,7 @@ export function layoutNestedReliefPyramid(parameters, measureText, options = {})
     };
   });
 
-  const noteBlock = wrapLines("Schematic shape", { style: noteStyle, maxWidth: 200, wordCap: 200, measureText });
+  const noteBlock = wrapLines(label("Schematic shape"), { style: noteStyle, maxWidth: 200, wordCap: 200, measureText });
 
   // Pyramid dimensions (index 0 = largest back foundation, index count - 1 = smallest front apex).
   const totalPyramidHeight = (count - 1) * PYRAMID.apexStep + PYRAMID.apexTriangleHeight + (count - 1) * PYRAMID.bandHeight;

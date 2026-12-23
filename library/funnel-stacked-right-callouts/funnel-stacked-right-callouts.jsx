@@ -10,13 +10,13 @@ const CALLOUT = Object.freeze({ maxWidth: 220, wordCap: 460, leaderGap: 44, inse
 const VALUE = Object.freeze({ maxWidth: 260, wordCap: 400, padding: 18 });
 const rimDepth = (radius) => roundCoordinate(radius * FUNNEL.ellipseRatio);
 
-export function layoutFunnel(stages, measureText, options) {
+export function layoutFunnel(stages, measureText, options, label) {
   const treatment = styleGeometry(options);
   const style = styleText(options);
   const iconSize = BADGE_SIZES[treatment.icon].badgeSize;
   const callouts = stages.map((stage) => wrapTitleBlock(stage, { maxWidth: CALLOUT.maxWidth, wordCap: CALLOUT.wordCap * treatment.textScale, measureText, style }));
   const values = stages.map((stage) => stage.value ? wrapLines(stage.value, { maxWidth: VALUE.maxWidth, wordCap: VALUE.wordCap * treatment.textScale, style: style.title, measureText }) : null);
-  const note = wrapLines("Schematic shape", { maxWidth: VALUE.maxWidth, style: TYPE_SCALE.small, measureText });
+  const note = wrapLines(label("Schematic shape"), { maxWidth: VALUE.maxWidth, style: TYPE_SCALE.small, measureText });
   const bottomRadius = evenCeil(Math.max(FUNNEL.bottomRadius, ...values.map((value) => (value?.width ?? 0) / 2 + VALUE.padding)));
   const topRadius = Math.max(FUNNEL.topRadius + (stages.length - 3) * FUNNEL.extraRadius, bottomRadius + FUNNEL.taper);
   const cardWidth = evenCeil(treatment.padding * 2 + iconSize + treatment.gap + Math.max(...callouts.map((block) => block.width)));

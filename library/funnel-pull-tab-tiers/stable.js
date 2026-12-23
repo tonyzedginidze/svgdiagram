@@ -89,8 +89,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions }) {
-  const layout = layoutPullTabFunnel(parameters, measureText, renderOptions);
+export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions, label }) {
+  const layout = layoutPullTabFunnel(parameters, measureText, renderOptions, label);
   return {
     body: React.createElement(PullTabFunnelBody, { layout, options: renderOptions }),
     width: layout.width,

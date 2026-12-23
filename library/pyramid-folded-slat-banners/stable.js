@@ -105,8 +105,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions }) {
-  const layout = layoutFoldedSlatBanners(parameters, measureText, renderOptions);
+export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions, label }) {
+  const layout = layoutFoldedSlatBanners(parameters, measureText, renderOptions, label);
   return {
     body: React.createElement(FoldedSlatBannersBody, { layout, options: renderOptions }),
     width: layout.width,

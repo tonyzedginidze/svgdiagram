@@ -52,8 +52,8 @@ export function validate(value) {
   return { ...presentationText(value), aboveLabel, belowLabel, layers };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutIcebergBands(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutIcebergBands(parameters, measureText, options, label);
   return { body: React.createElement(IcebergBandsBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

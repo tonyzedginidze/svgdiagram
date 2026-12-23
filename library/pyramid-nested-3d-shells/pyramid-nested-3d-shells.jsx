@@ -71,7 +71,7 @@ function polyPath(points, ox, oy) {
   return `M${points.map(([x, y]) => `${roundCoordinate(ox + x)} ${roundCoordinate(oy + y)}`).join("L")}Z`;
 }
 
-export function layoutNested3DShells(parameters, measureText, options = {}) {
+export function layoutNested3DShells(parameters, measureText, options = {}, label) {
   const { levels, unit } = parameters;
   const count = levels.length;
   const geom = styleGeometry(options);
@@ -235,7 +235,7 @@ export function layoutNested3DShells(parameters, measureText, options = {}) {
   const leftColH = leftItems.length * uniformCardH + (leftItems.length - 1) * rowGap;
   const rightColH = rightItems.length * uniformCardH + (rightItems.length - 1) * rowGap;
 
-  const noteBlock = measureLines([SCHEMATIC_NOTE], { style: TYPE_SCALE.small, measureText });
+  const noteBlock = measureLines([label(SCHEMATIC_NOTE)], { style: TYPE_SCALE.small, measureText });
   const contentH = Math.max(assemblyH, leftColH, rightColH);
 
   const sideGap = CARD.sideGap + geom.spacing * 4;

@@ -1,6 +1,7 @@
 import React from "react";
 import { roundCoordinate } from "../layout/coordinates.js";
 import { wrapEyebrow, wrapLines } from "../text/text-blocks.js";
+import { wrappingWords } from "../text/line-breaks.js";
 import { TextFitError } from "../text/text-fit-error.js";
 import { TYPE_SCALE } from "../text/type-scale.js";
 import { useTheme } from "../themes/theme-context.js";
@@ -42,7 +43,7 @@ const SIDE_FRAME = Object.freeze({
 function measureEnd(text, what, { maxWidth, measureText }) {
   const label = requireText(text, what);
   const { size, weight } = TYPE_SCALE.small;
-  const word = label.split(/\s+/).find((candidate) => measureText(candidate, { size, weight }) > maxWidth);
+  const word = wrappingWords(label).find((candidate) => measureText(candidate, { size, weight }) > maxWidth);
   if (word) throw new TextFitError(`${what} word "${word}" must fit in ${maxWidth}px, ${AXIS.endShare * 100}% of the axis length`);
   return wrapLines(label, { style: TYPE_SCALE.small, maxWidth, measureText });
 }

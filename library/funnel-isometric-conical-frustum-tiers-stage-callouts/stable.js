@@ -42,8 +42,8 @@ export function validate(value) {
   return { ...presentationText(value), stages };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutConicalFunnel(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutConicalFunnel(parameters, measureText, options, label);
   return { body: React.createElement(ConicalFunnelBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

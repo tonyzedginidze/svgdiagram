@@ -1,5 +1,4 @@
-import { readFileSync } from "node:fs";
-import { fileURLToPath } from "node:url";
+import { readPackageJson } from "../library/package-data.js";
 import { geoAlbersUsa, geoArea, geoAzimuthalEqualArea, geoCentroid, geoDistance, geoEqualEarth, geoGraticule10, geoMercator, geoOrthographic, geoPath } from "d3-geo";
 import { feature, mesh } from "topojson-client";
 import { roundCoordinate } from "./coordinates.js";
@@ -59,7 +58,7 @@ function loadRegion(region) {
   if (!Object.hasOwn(REGION_SPECS, region)) return null;
   if (!loadedRegions.has(region)) {
     const spec = REGION_SPECS[region];
-    const atlas = JSON.parse(readFileSync(fileURLToPath(import.meta.resolve(spec.pkg)), "utf8"));
+    const atlas = readPackageJson(spec.pkg);
     loadedRegions.set(region, {
       features: atlasFeatures(atlas, spec.object, spec.codeOf),
       borders: mesh(atlas, atlas.objects[spec.object], spec.borderFilter),

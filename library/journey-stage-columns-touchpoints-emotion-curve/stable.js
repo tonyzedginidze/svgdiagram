@@ -31,8 +31,8 @@ export function validate(value) {
   requireList(value.stages, "stages", { min: 3, max: 6, noun: "stages" });
   return { ...presentationText(value), stages: value.stages.map(validStage) };
 }
-export function render({ title, subtext, stages }, { measureText, options }) {
-  const layout = layoutJourney(stages, measureText, options);
+export function render({ title, subtext, stages }, { measureText, options, label }) {
+  const layout = layoutJourney(stages, measureText, options, label);
   return { body: React.createElement(JourneyBody, { stages, layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

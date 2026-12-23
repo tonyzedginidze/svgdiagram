@@ -39,7 +39,7 @@ function compactLandPath(features) {
   }))).join("");
 }
 
-export function layoutItineraryAtlas({ nodes }, measureText, options) {
+export function layoutItineraryAtlas({ nodes }, measureText, options, label) {
   const style = styleText(options);
   const maxWidth = ATLAS.size - 2 * ATLAS.padding;
   const legs = nodes.slice(1).map((to, index) => {
@@ -54,10 +54,10 @@ export function layoutItineraryAtlas({ nodes }, measureText, options) {
     if (!path) throw new TextFitError(`Leg ${index + 1} has no measurable arc at atlas precision`);
     const separation = Math.hypot(points[0][0] - points[1][0], points[0][1] - points[1][1]);
     const close = separation < PIN_REACH + 2;
-    const title = `${from.label} to ${to.label}`;
+    const title = label("{from} to {to}", { from: from.label, to: to.label });
     const block = wrapTitleBlock({
-      eyebrow: `Leg ${index + 1}`, title,
-      description: close ? "Endpoints are close at this globe scale" : undefined,
+      eyebrow: label("Leg {number}", { number: index + 1 }), title,
+      description: close ? label("Endpoints are close at this globe scale") : undefined,
     }, {
       measureText, style, maxWidth,
       wordCap: Math.ceil(Math.max(maxWidth, measureText(from.label, style.title), measureText(to.label, style.title))),

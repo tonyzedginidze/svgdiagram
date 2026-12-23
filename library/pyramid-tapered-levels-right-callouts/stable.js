@@ -51,8 +51,8 @@ export function validate(value) {
   return { ...presentationText(value), levels: value.levels.map(validLevel) };
 }
 
-export function render({ title, subtext, levels }, { measureText, options }) {
-  const layout = layoutPyramid(levels, measureText, options);
+export function render({ title, subtext, levels }, { measureText, options, label }) {
+  const layout = layoutPyramid(levels, measureText, options, label);
   return {
     body: React.createElement(PyramidBody, { layout, options }),
     width: layout.width,

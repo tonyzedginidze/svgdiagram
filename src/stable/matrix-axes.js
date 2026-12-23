@@ -1,5 +1,6 @@
 import { evenCeil } from "../layout/coordinates.js";
 import { AXIS, measureAxis } from "../primitives/axis.jsx";
+import { wrappingWords } from "../text/line-breaks.js";
 import { TYPE_SCALE } from "../text/type-scale.js";
 import { requireObject, requiredText } from "./parameter-validation.js";
 
@@ -30,7 +31,7 @@ export function measureMatrixAxis(axis, { minLength, measureText }) {
   if (!Number.isFinite(minLength) || minLength <= 0) throw new RangeError("Matrix axis minLength must be positive and finite");
   const nameWidth = Math.ceil(measureText(axis.label.toUpperCase(), TYPE_SCALE.eyebrow));
   const ends = [axis.low, axis.high];
-  const wordWidth = Math.ceil(Math.max(...ends.flatMap(end => end.split(/\s+/).map(word => measureText(word, TYPE_SCALE.small)))));
+  const wordWidth = Math.ceil(Math.max(...ends.flatMap(end => wrappingWords(end).map(word => measureText(word, TYPE_SCALE.small)))));
   const endWidth = Math.ceil(Math.max(...ends.map(end => measureText(end, TYPE_SCALE.small))));
   const shareLength = (nameWidth + 2 * AXIS.nameGap) / (1 - 2 * AXIS.endShare);
   const fullTextLength = nameWidth + 2 * (endWidth + AXIS.nameGap);

@@ -98,7 +98,7 @@ function buildSerpentineRail(tiers, summit) {
   };
 }
 
-export function layoutSerpentinePyramid({ goal, levels }, measureText, options = {}) {
+export function layoutSerpentinePyramid({ goal, levels }, measureText, options = {}, label) {
   const { padding, spacing, textScale } = styleGeometry(options);
   const style = styleText(options);
   const count = levels.length;
@@ -175,7 +175,7 @@ export function layoutSerpentinePyramid({ goal, levels }, measureText, options =
 
   const shadowCy = roundCoordinate(rail.start.y + SHADE.shadowGap);
   const shadowBottom = shadowCy + SHADE.shadowRy;
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: Math.max(widths[0], 220), measureText });
+  const note = wrapLines(label(NOTE.text), { style: TYPE_SCALE.small, maxWidth: Math.max(widths[0], 220), measureText });
   const noteY = roundCoordinate(shadowBottom + NOTE.gap);
 
   const leftColW = Math.max(0, ...tiers.filter((t) => t.openSide < 0).map((t) => t.description.width));

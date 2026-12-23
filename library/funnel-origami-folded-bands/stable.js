@@ -67,8 +67,8 @@ export function validate(value) {
   return { ...presentationText(value), stages, ...Object.fromEntries(HEADINGS.map((field, index) => [field, headings[index]])) };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutOrigamiFunnel(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutOrigamiFunnel(parameters, measureText, options, label);
   return {
     body: React.createElement(OrigamiFunnelBody, { layout, options, icons: parameters.stages.map((stage) => stage.icon) }),
     width: layout.width,

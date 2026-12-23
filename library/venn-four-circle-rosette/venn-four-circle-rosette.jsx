@@ -47,7 +47,7 @@ const CARD = Object.freeze({
   textWidth: 192,
 });
 
-export function layout(parameters, measureText, options = {}) {
+export function layout(parameters, measureText, options = {}, label) {
   const geometry = styleGeometry(options);
   const textStyle = styleText(options);
   const spacing = geometry.spacing ?? 1;
@@ -122,7 +122,7 @@ export function layout(parameters, measureText, options = {}) {
     measureText,
   });
 
-  const note = wrapLines("Schematic areas", {
+  const note = wrapLines(label("Schematic areas"), {
     style: TYPE_SCALE.small,
     maxWidth: 200,
     measureText,

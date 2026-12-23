@@ -1,5 +1,6 @@
 import polygonClipping from "polygon-clipping";
 import { roundCoordinate } from "../layout/coordinates.js";
+import { drawableText } from "../text/drawable-text.js";
 import { resolveFont } from "./font-families.js";
 import { TRACKED_TEXT_OFF_FEATURES, fontRuns, loadLayoutFonts } from "./layout-fonts.js";
 
@@ -70,7 +71,7 @@ export async function createGlyphContours(fontId = "inter") {
   const { cssName } = resolveFont(fontId);
   const fonts = await loadLayoutFonts(fontId);
 
-  return function glyphContours(text, { size, weight, letterSpacing = 0 }) {
+  return function glyphContours(text, { size, weight, letterSpacing = 0 }, language) {
     const subsetFaces = fonts.get(weight);
     if (!subsetFaces) throw new RangeError(`Unsupported ${cssName} font weight: ${weight}`);
     if (typeof text !== "string") throw new TypeError("Text must be a string");
@@ -80,7 +81,7 @@ export async function createGlyphContours(fontId = "inter") {
     const features = letterSpacing === 0 ? undefined : TRACKED_FEATURES;
     const glyphs = [];
     let pen = 0;
-    for (const { face: { font }, text: run } of fontRuns(text, subsetFaces, cssName)) {
+    for (const { face: { font }, text: run } of fontRuns(drawableText(text), subsetFaces, cssName, language)) {
       const scale = size / font.unitsPerEm, layout = font.layout(run, features);
       layout.glyphs.forEach((glyph, index) => {
         const { xAdvance, xOffset } = layout.positions[index];

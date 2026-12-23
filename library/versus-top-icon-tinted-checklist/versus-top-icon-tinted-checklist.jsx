@@ -47,7 +47,7 @@ function cardTreatment(options) {
   return { ...geometry, minTextWidth: 240, maxTextWidth: 320, wordCap: 360 * geometry.textScale, iconGap: geometry.gap, pointGap: 8 + geometry.spacing * 2, gap: geometry.gap + 16 };
 }
 
-export function layoutVersus(sides, measureText, options) {
+export function layoutVersus(sides, measureText, options, label) {
   const CARD = cardTreatment(options);
   const measured = sides.map((side) => measureSide(side, { maxWidth: CARD.maxTextWidth, measureText, CARD }));
   const textWidth = evenCeil(Math.max(CARD.minTextWidth, ...measured.map((side) => side.width)));
@@ -59,7 +59,7 @@ export function layoutVersus(sides, measureText, options) {
     height,
     cardWidth,
     treatment: CARD,
-    vs: measureBadgeLabel(VS.label, { size: VS.size, measureText }),
+    vs: measureBadgeLabel(label(VS.label), { size: VS.size, measureText }),
     sides: measured.map((side, index) => ({ ...side, ...placed[index], x: index * (cardWidth + CARD.gap) })),
   };
 }

@@ -1,6 +1,7 @@
 import { backgroundColors, normalizeBackground } from "./composition-background.jsx";
 import { CompositionError } from "./composition-error.js";
 import { TEXT_PARTS, automaticTone } from "./composition-style.js";
+import { drawableText } from "../../text/drawable-text.js";
 
 const TONE_CHOICES = Object.freeze(["auto", "dark", "light"]);
 export const ALIGN_CHOICES = Object.freeze(["left", "center"]);
@@ -24,7 +25,7 @@ function normalizeText(text = {}) {
     if (!TEXT_PARTS.includes(part)) throw new CompositionError(`Unknown text part: ${part}`);
     if (value === undefined) continue;
     if (typeof value !== "string") throw new CompositionError(`text.${part} must be a string`);
-    if (value.trim()) visible[part] = value.trim();
+    if (value.trim()) visible[part] = drawableText(value.trim());
   }
   return visible;
 }

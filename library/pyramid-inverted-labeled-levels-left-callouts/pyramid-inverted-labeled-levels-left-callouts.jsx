@@ -3,7 +3,7 @@ import { Connector, Pill, StyleShape, TextLines, evenCeil, itemColors, measurePi
 
 const PYRAMID = Object.freeze({ slope: 0.42, minHeight: 64, titleWidth: 220, descriptionWidth: 280, wordCap: 440, leaderLength: 40, leaderGap: 8 });
 
-export function layoutInvertedPyramid(levels, measureText, options) {
+export function layoutInvertedPyramid(levels, measureText, options, label) {
   const treatment = styleGeometry(options);
   const style = styleText(options);
   const radius = { square: 2, rounded: 10, soft: 20 }[options.cardShape];
@@ -24,7 +24,7 @@ export function layoutInvertedPyramid(levels, measureText, options) {
     const label = labels[index], description = descriptions[index];
     return { level, index, label, description, top, bottom: top + levelHeight, center, topHalfWidth: halfWidthAt(top), bottomHalfWidth: halfWidthAt(top + levelHeight), edge: halfWidthAt(center), labelLeft: axis - label.width / 2, labelTop: center - label.height / 2, descriptionLeft: textRight - description.width, descriptionTop: center - description.height / 2, leaderStart: textRight + PYRAMID.leaderGap, leaderEnd: axis - halfWidthAt(center) - PYRAMID.leaderGap };
   });
-  const note = measurePill("Schematic shape", { measureText });
+  const note = measurePill(label("Schematic shape"), { measureText });
   const noteTop = shapeHeight + shadow + treatment.gap;
   return { width: Math.max(axis + topHalfWidth + shadow, note.width), height: noteTop + note.height, axis, textRight, levels: measured, note, noteTop, treatment, shadow, radius, levelHeight, shapeHeight, slope: PYRAMID.slope };
 }

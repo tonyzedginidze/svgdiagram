@@ -108,8 +108,8 @@ export function validate(value) {
   return { ...presentationText(value), center, stages, outcome };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCubeFunnel(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutCubeFunnel(parameters, measureText, options, label);
   return {
     body: React.createElement(CubeFunnelBody, { layout, options }),
     width: layout.width,

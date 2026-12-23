@@ -103,7 +103,7 @@ function wrapWingEntry(entry, textStyle, measureText) {
   return { title, description, width, height };
 }
 
-export function layoutCubeFunnel({ center, stages, outcome }, measureText, options) {
+export function layoutCubeFunnel({ center, stages, outcome }, measureText, options, label) {
   const { padding } = styleGeometry(options);
   const text = styleText(options);
 
@@ -209,7 +209,7 @@ export function layoutCubeFunnel({ center, stages, outcome }, measureText, optio
   const clusterTop = Math.min(...cubePoints.map(([, y]) => y));
   const clusterBottom = Math.max(...cubePoints.map(([, y]) => y), ...shadow.map(([, y]) => y));
 
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: wingWidth * 2, measureText });
+  const note = wrapLines(label(NOTE.text), { style: TYPE_SCALE.small, maxWidth: wingWidth * 2, measureText });
   const noteX = 0;
   const noteY = roundCoordinate(clusterBottom + NOTE.gap);
 

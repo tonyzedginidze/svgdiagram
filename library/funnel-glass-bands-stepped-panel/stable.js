@@ -64,8 +64,8 @@ export function validate(value) {
   return { ...presentationText(value), stages };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutGlassBands(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutGlassBands(parameters, measureText, options, label);
   return {
     body: React.createElement(GlassBandsBody, { layout, options }),
     width: layout.width,

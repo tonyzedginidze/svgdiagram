@@ -66,8 +66,8 @@ export function validate(value) {
   return { ...presentationText(value), stages };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSlicedCone(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutSlicedCone(parameters, measureText, options, label);
   return {
     body: React.createElement(SlicedConeBody, { layout, options }),
     width: layout.width,

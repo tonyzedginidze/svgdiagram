@@ -47,8 +47,8 @@ export function validate(value) {
   }
   return { ...presentationText(value), nodes };
 }
-export function render(parameters, { measureText, options }) {
-  const layout = layoutItineraryAtlas(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutItineraryAtlas(parameters, measureText, options, label);
   return { body: React.createElement(ItineraryAtlasBody, { layout }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

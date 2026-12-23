@@ -4,12 +4,12 @@ import { Connector, Pill, StyleCard, StyleShape, TitleBlock, evenCeil, itemColor
 // One measured pitch holds the label, value and transition chip; taper is illustrative only.
 const SEGMENT = Object.freeze({ minTextWidth: 112, maxTextWidth: 156, wordCap: 300, taper: 76 });
 
-export function layoutHorizontalFunnel(stages, measureText, options) {
+export function layoutHorizontalFunnel(stages, measureText, options, label) {
   const treatment = styleGeometry(options);
   const labels = stages.map((stage) => wrapTitleBlock(stage, { maxWidth: SEGMENT.maxTextWidth, wordCap: SEGMENT.wordCap * treatment.textScale, measureText, style: styleText(options) }));
   const values = stages.map((stage) => stage.value === undefined ? null : measurePill(stage.value, { measureText }));
   const rates = stages.map((stage) => stage.rate === undefined ? null : measurePill(stage.rate, { measureText }));
-  const note = measurePill("Schematic shape", { measureText });
+  const note = measurePill(label("Schematic shape"), { measureText });
   const rateHeader = rates.some(Boolean) ? measurePill("From previous", { measureText }) : null;
   const shadow = cardShadowReach(options);
   const textWidth = evenCeil(Math.max(SEGMENT.minTextWidth, ...labels.map((label) => label.width)));

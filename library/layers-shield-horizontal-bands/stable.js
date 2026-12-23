@@ -47,8 +47,8 @@ export function validate(value) {
   return { ...presentationText(value), layers };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutShieldBands(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutShieldBands(parameters, measureText, options, label);
   return { body: React.createElement(ShieldBandsBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

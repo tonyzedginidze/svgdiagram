@@ -6,7 +6,7 @@ const COLUMN = Object.freeze({ textWidth: 180, wordCap: 420, chipGap: 8 });
 // Curves stay outside the full face/label envelope, including glass carriers.
 const OBSERVATION = Object.freeze({ face: "md", labelGap: 6, clearance: 8 });
 
-export function layoutJourney(stages, measureText, options) {
+export function layoutJourney(stages, measureText, options, label) {
   const treatment = styleGeometry(options);
   const style = styleText(options);
   const iconSize = BADGE_SIZES[treatment.icon].badgeSize;
@@ -17,10 +17,10 @@ export function layoutJourney(stages, measureText, options) {
   const labels = stages.map(stage => stage.feeling === undefined ? undefined : measurePill(stage.feelingLabel, { measureText }));
   const hasFeelings = labels.some(Boolean);
   const hasMissing = hasFeelings && labels.some(label => label === undefined);
-  const ordinal = hasFeelings ? measurePill("Ordinal feelings", { measureText }) : undefined;
-  const missingLabel = hasMissing ? measurePill("Missing observations", { measureText }) : undefined;
-  const missing = hasMissing ? measurePill("Not supplied", { measureText }) : undefined;
-  const scale = hasFeelings ? Object.values(FEELINGS).map(feeling => ({ ...feeling, pill: measurePill(feeling.label, { measureText }) })) : [];
+  const ordinal = hasFeelings ? measurePill(label("Ordinal feelings"), { measureText }) : undefined;
+  const missingLabel = hasMissing ? measurePill(label("Missing observations"), { measureText }) : undefined;
+  const missing = hasMissing ? measurePill(label("Not supplied"), { measureText }) : undefined;
+  const scale = hasFeelings ? Object.values(FEELINGS).map(feeling => ({ ...feeling, pill: measurePill(label(feeling.label), { measureText }) })) : [];
   const gutter = hasFeelings ? evenCeil(Math.max(ordinal.width, missingLabel?.width || 0, ...scale.map(level => level.pill.width)) + treatment.padding * 2 + treatment.gap) : 0;
   const headerWidths = titles.map(title => treatment.centered ? Math.max(iconSize, title.width) : iconSize + treatment.gap + title.width);
   const headerHeights = titles.map(title => treatment.centered ? iconSize + treatment.gap + title.height : Math.max(iconSize, title.height));

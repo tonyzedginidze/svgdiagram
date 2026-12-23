@@ -86,7 +86,7 @@ function seamLine(y, left, right, random) {
   ]);
 }
 
-export function layoutIcebergBands({ aboveLabel, belowLabel, layers }, measureText, options) {
+export function layoutIcebergBands({ aboveLabel, belowLabel, layers }, measureText, options, label) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const badgeSize = BADGE_SIZES[BADGE].badgeSize, half = BERG.halfWidth;
   const blocks = layers.map((layer) => {
@@ -156,7 +156,7 @@ export function layoutIcebergBands({ aboveLabel, belowLabel, layers }, measureTe
     const start = outlineEdge(hull, waterY + ripple.drop, side) + side * ripple.gap;
     return { x1: roundCoordinate(start), x2: roundCoordinate(start + side * ripple.length), y: roundCoordinate(waterY + ripple.drop) };
   }));
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: CALLOUT.text, measureText });
+  const note = wrapLines(label(NOTE.text), { style: TYPE_SCALE.small, maxWidth: CALLOUT.text, measureText });
   const noteY = keelY + NOTE.gap;
   const width = evenCeil(cx + half + CALLOUT.gap + rightWidth + padding);
   const height = evenCeil(Math.max(noteY + note.height, ...labels.map((label) => label.bottom)) + WATER.below + padding);

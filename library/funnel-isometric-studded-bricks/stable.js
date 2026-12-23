@@ -83,8 +83,8 @@ export function validate(value) {
   return { ...presentationText(value), stages };
 }
 
-export function render({ title, subtext, stages }, { measureText, options: renderOptions }) {
-  const layout = layoutIsometricStuddedBricks(stages, measureText, renderOptions);
+export function render({ title, subtext, stages }, { measureText, options: renderOptions, label }) {
+  const layout = layoutIsometricStuddedBricks(stages, measureText, renderOptions, label);
   return {
     body: React.createElement(IsometricStuddedBricksBody, { layout, options: renderOptions }),
     width: layout.width,

@@ -4,7 +4,7 @@ import { Connector, Pill, StyleCard, StyleShape, TextLines, evenCeil, itemColors
 const PYRAMID = Object.freeze({ taper: 96, minTopHalfWidth: 12, labelWidth: 220, wordCap: 420, minHeight: 64 });
 const CALLOUT = Object.freeze({ width: 260, wordCap: 460, leaderGap: 44, edgeGap: 8 });
 
-export function layoutPyramid(levels, measureText, options) {
+export function layoutPyramid(levels, measureText, options, label) {
   const treatment = styleGeometry(options), style = styleText(options);
   const rows = [...levels].reverse();
   const labels = rows.map(level => wrapLines(level.title, { style: style.title, maxWidth: PYRAMID.labelWidth * treatment.textScale, wordCap: PYRAMID.wordCap * treatment.textScale, measureText }));
@@ -21,7 +21,7 @@ export function layoutPyramid(levels, measureText, options) {
   const axis = Math.ceil(halfWidthAt(pyramidHeight));
   const cardX = axis * 2 + shadow + CALLOUT.leaderGap;
   const cardWidth = evenCeil(Math.max(...descriptions.map(block => block.width)) + treatment.padding * 2);
-  const note = measurePill("Schematic shape", { measureText });
+  const note = measurePill(label("Schematic shape"), { measureText });
   const noteTop = pyramidHeight + shadow + treatment.gap;
   return { width: evenCeil(Math.max(cardX + cardWidth + shadow, note.width)), height: evenCeil(noteTop + note.height), axis, topHalfWidth, slope, pyramidHeight, padding, bandHeight, pitch, cardX, cardWidth, shadow, note, noteTop, treatment, levels: rows.map((row, index) => {
     const top = index * pitch, bottom = top + bandHeight;

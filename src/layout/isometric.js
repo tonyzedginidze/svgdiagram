@@ -227,7 +227,8 @@ export function castShadow(project, footprint, z, height) {
 }
 
 // The darker band where a solid meets the floor: its convex footprint grown by spread grid units on every side.
-export function contactShadow(project, footprint, z, spread) {
+export function contactShadow(project, footprint, z, spread = 0) {
+  if (!Number.isFinite(spread) || spread < 0) throw new RangeError("Contact shadow spread must be a non-negative number");
   const grown = footprint.flatMap(([u, v]) => [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([su, sv]) => [u + su * spread, v + sv * spread]));
   return convexHull(grown).map(([u, v]) => project([u, v, z]));
 }

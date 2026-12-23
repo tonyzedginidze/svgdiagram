@@ -47,8 +47,8 @@ export function validate(value) {
   return { ...presentationText(value), pillars };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutOrigamiBoat(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutOrigamiBoat(parameters, measureText, options, label);
   return { body: React.createElement(OrigamiBoatBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

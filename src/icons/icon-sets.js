@@ -1,5 +1,4 @@
-import { existsSync, readFileSync } from "node:fs";
-import { fileURLToPath } from "node:url";
+import { loadPrebuiltIndex, readPackageJson } from "../library/package-data.js";
 import { getIconData, iconToSVG } from "@iconify/utils";
 import { assertSafeBodySvg } from "../svg/svg-safety.js";
 
@@ -12,30 +11,17 @@ const ICON_PACKS = Object.freeze({
   "fluent-emoji-flat": { pkg: "@iconify-json/fluent-emoji-flat", use: "flat, colorful emoji with color omitted, for friendly subjects such as onboarding, education, or consumer topics, not formal ones such as architecture or finance (fluent-emoji-flat:rocket, fluent-emoji-flat:books)" },
 });
 const loadedPacks = new Map();
-let prebuiltIndex;
-
-function readJson(specifier) {
-  return JSON.parse(readFileSync(fileURLToPath(import.meta.resolve(specifier)), "utf8"));
-}
 
 function loadPack(setId) {
   const pack = ICON_PACKS[setId];
   if (!pack) return null;
   if (!loadedPacks.has(setId)) {
     loadedPacks.set(setId, {
-      icons: readJson(`${pack.pkg}/icons.json`),
-      info: readJson(`${pack.pkg}/info.json`),
+      icons: readPackageJson(`${pack.pkg}/icons.json`),
+      info: readPackageJson(`${pack.pkg}/info.json`),
     });
   }
   return loadedPacks.get(setId);
-}
-
-function loadPrebuiltIndex() {
-  if (prebuiltIndex === undefined) {
-    const indexPath = fileURLToPath(new URL("../icons-index.json", import.meta.url));
-    prebuiltIndex = existsSync(indexPath) ? JSON.parse(readFileSync(indexPath, "utf8")) : null;
-  }
-  return prebuiltIndex;
 }
 
 export const ICON_SET_IDS = Object.freeze(Object.keys(ICON_PACKS));

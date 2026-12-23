@@ -13,5 +13,5 @@ export function validate(value) {
   if (new Set(sets.map(set => set.name.toLowerCase())).size !== 3) throw new TypeError("Set names must be distinct");
   return { ...presentationText(value), sets, overlaps: Object.fromEntries(OVERLAP_KEYS.map(key => [key, requiredText(value.overlaps[key], `overlaps.${key}`, { max: 24 })])), center: requiredText(value.center, "center", { max: 18 }) };
 }
-export function render(parameters, { measureText, options }) { const layout = layoutThreeSetVenn(parameters, measureText, options); return { body: React.createElement(ThreeSetVennBody, { layout, options }), width: layout.width, height: layout.height, text: { title: parameters.title, subtext: parameters.subtext } }; }
+export function render(parameters, { measureText, options, label }) { const layout = layoutThreeSetVenn(parameters, measureText, options, label); return { body: React.createElement(ThreeSetVennBody, { layout, options }), width: layout.width, height: layout.height, text: { title: parameters.title, subtext: parameters.subtext } }; }
 export default { id, systemInstruction, responseSchema, options, validate, render };

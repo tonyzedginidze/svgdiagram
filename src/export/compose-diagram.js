@@ -1,7 +1,8 @@
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { resolveFont } from "../fonts/font-families.js";
+import { resolveFont, textLanguage } from "../fonts/font-families.js";
 import { loadFont } from "../fonts/load-font.js";
+import { drawableMarkup } from "../text/drawable-text.js";
 import { Composition } from "./composition/composition.jsx";
 import { computeCompositionLayout } from "./composition/composition-layout.js";
 import { CompositionError } from "./composition/composition-error.js";
@@ -36,7 +37,7 @@ export function renderBodyMarkup(element) {
 
 // Generation produces diagram content: the font it was measured with, a measured body, and its text parts. How it is
 // framed (background, padding, alignment, canvas) is never part of it; composeDiagram decides that at export.
-export function diagramContent({ fontId, markup, width, height, text = {}, textPlacement, renderedText }) {
+export function diagramContent({ fontId, markup, width, height, text = {}, textPlacement, renderedText, language }) {
   resolveFont(fontId);
   if (typeof markup !== "string" || !markup.trim()) throw new TypeError("Diagram body markup must be a non-empty string");
   for (const [name, value] of Object.entries({ width, height })) {
@@ -51,7 +52,7 @@ export function diagramContent({ fontId, markup, width, height, text = {}, textP
   }
   if (textPlacement !== undefined && textPlacement !== "body") throw new TypeError("textPlacement must be body");
   if (renderedText !== undefined) resolveExportText({}, renderedText);
-  return { fontId, body: { markup, width, height }, text: parts, ...(textPlacement === "body" && { textPlacement, renderedText: renderedText ?? parts }) };
+  return { fontId, ...(language && { language }), body: { markup: drawableMarkup(markup), width, height }, text: parts, ...(textPlacement === "body" && { textPlacement, renderedText: renderedText ?? parts }) };
 }
 
 // Export text starts from the content's parts: a string replaces a part, false hides it.
@@ -77,7 +78,8 @@ export async function composeDiagram(content, { text, ...options } = {}) {
   }
   const hiddenText = textPlacement === "body" ? TEXT_PARTS.filter(part => !visibleText[part]) : [];
   const hostText = textPlacement === "body" ? {} : visibleText;
-  const font = await loadFont(fontId);
+  const language = textLanguage(content.language, body.markup + Object.values(visibleText).join(""));
+  const font = await loadFont(fontId, language);
   const layout = computeCompositionLayout({
     bodyWidth: body.width,
     bodyHeight: body.height,
@@ -93,6 +95,7 @@ export async function composeDiagram(content, { text, ...options } = {}) {
     hiddenText,
     description: contentText.subtext,
     bodyMarkup: body.markup,
+    language,
   }));
   // The composition is drawn once without fonts to find every character and weight it draws, then with exactly those.
   const svg = render(await font.cssFor(render("")));

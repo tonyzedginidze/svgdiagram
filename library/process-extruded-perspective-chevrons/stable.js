@@ -73,8 +73,8 @@ export function validate(v) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions }) {
-  const layout = layoutExtrudedPerspectiveChevrons(parameters, measureText, renderOptions);
+export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions, label }) {
+  const layout = layoutExtrudedPerspectiveChevrons(parameters, measureText, renderOptions, label);
   return {
     body: React.createElement(ExtrudedPerspectiveChevronsBody, { layout, options: renderOptions }),
     width: layout.width,

@@ -181,7 +181,7 @@ function bandReach(painted, top, bottom, sign) {
   return sign < 0 ? Math.min(...xs) : Math.max(...xs);
 }
 
-export function layoutJigsawPyramid({ components, placedLabel, missingLabel }, measureText, options) {
+export function layoutJigsawPyramid({ components, placedLabel, missingLabel }, measureText, options, label) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const scene = sceneOf(components);
   const badgeSize = BADGE_SIZES[LABEL.badge].badgeSize;
@@ -226,7 +226,7 @@ export function layoutJigsawPyramid({ components, placedLabel, missingLabel }, m
   const badges = anchors.map((anchor, index) => ({ index, number: texts[index].number, x: roundCoordinate(anchor.x - badgeSize / 2), y: roundCoordinate(anchor.y - badgeSize / 2) }));
 
   const placedCount = components.filter((component) => component.placed).length;
-  const note = wrapLines("Schematic shape", { style: TYPE_SCALE.small, maxWidth: LABEL.keyText, measureText });
+  const note = wrapLines(label("Schematic shape"), { style: TYPE_SCALE.small, maxWidth: LABEL.keyText, measureText });
   const keyItems = [
     measureLegendItem({ label: `${placedLabel} · ${placedCount} of ${components.length}` }, { size: "sm", shape: "square", maxWidth: LABEL.keyText, measureText }),
     measureLegendItem({ label: `${missingLabel} · ${components.length - placedCount}` }, { size: "sm", shape: "line", maxWidth: LABEL.keyText, measureText }),

@@ -54,8 +54,8 @@ export function validate(value) {
   return { ...presentationText(value), levels };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutSpiralCone(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutSpiralCone(parameters, measureText, options, label);
   return { body: React.createElement(SpiralConeBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

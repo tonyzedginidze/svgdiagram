@@ -1,4 +1,5 @@
 import { roundCoordinate } from "../layout/coordinates.js";
+import { wrappingWords } from "./line-breaks.js";
 import { FONT_WEIGHTS, TYPE_SCALE } from "./type-scale.js";
 import { wrapText } from "./wrap-text.js";
 
@@ -43,7 +44,7 @@ export function measureLines(lines, { style, measureText }) {
 // long word whole instead of breaking it.
 export function wordFitWidth(text, style, { maxWidth, wordCap, measureText }) {
   if (wordCap === undefined) return maxWidth;
-  const longest = Math.max(...String(text).split(/\s+/).map((word) => measureText(word, style)));
+  const longest = Math.max(...wrappingWords(String(text)).map((word) => measureText(word, style)));
   return Math.min(wordCap, Math.max(maxWidth, Math.ceil(longest)));
 }
 

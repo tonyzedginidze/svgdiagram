@@ -1,6 +1,13 @@
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { designTitles, withLocalizedTitles } from "./library/localized-titles.js";
+import { diagramLanguage } from "./library/diagram-languages.js";
+import { localizedExample } from "./library/localized-examples.js";
+import { assertDrawableText } from "./stable/parameter-validation.js";
+export { DIAGRAM_LANGUAGES, LANGUAGE_TAGS } from "./library/diagram-languages.js";
+export { localizedCategoryName } from "./library/design-search.js";
+export { LOCALIZED_DESIGNS, localizedExample } from "./library/localized-examples.js";
 import { DESIGN_CATEGORY_IDS } from "./library/design-categories.js";
 import { listDesigns as listCatalogDesigns, loadStableDefinition } from "./library/design-library.js";
 import { rankDesigns } from "./library/design-search.js";
@@ -9,18 +16,18 @@ import { FONT_IDS } from "./fonts/font-families.js";
 import { describeIconSet } from "./icons/icon-sets.js";
 import { searchIcons as findIcons } from "./icons/icon-search.js";
 import { APPEARANCE_IDS } from "./themes/themes.js";
-import { FALLBACK_ICON, repairParameters } from "./stable/parameter-repair.js";
+import { FALLBACK_ICON, repairParameters, textRepairNotice } from "./stable/parameter-repair.js";
 import { renderSourceDiagram } from "./export/source-diagram.js";
 
 export const DEFAULT_LIBRARY_DIRECTORY = fileURLToPath(new URL("./library", import.meta.url));
 export const STYLE_IDS = Object.freeze(["clean", "mono", "color"]);
-export { APPEARANCE_IDS, DESIGN_CATEGORY_IDS, FALLBACK_ICON, FEATURED_DESIGN_IDS, FONT_IDS };
+export { APPEARANCE_IDS, DESIGN_CATEGORY_IDS, FALLBACK_ICON, FEATURED_DESIGN_IDS, FONT_IDS, textRepairNotice };
 
 const LIST_LIMIT = 25;
 const PALETTE_OPTION_TYPES = ["color", "colors"];
 const MAX_REQUEST_LENGTH = 32768;
 
-const summaryOf = ({ id, title, description, usageNote, categories }) => ({ id, title, description, usageNote, categories });
+const summaryOf = ({ id, title, localizedTitle, description, usageNote, categories }) => ({ id, title: localizedTitle ?? title, description, usageNote, categories });
 
 function featuredFirst(designs) {
   const featured = new Set(FEATURED_DESIGN_IDS);
@@ -42,9 +49,9 @@ function formatIconSet(id) {
   return { id, title: metadata.title, use };
 }
 
-export async function listDesigns({ query = "", category, offset = 0, limit = LIST_LIMIT, libraryDirectory = DEFAULT_LIBRARY_DIRECTORY } = {}) {
+export async function listDesigns({ query = "", category, offset = 0, limit = LIST_LIMIT, language, libraryDirectory = DEFAULT_LIBRARY_DIRECTORY } = {}) {
   const all = (await listCatalogDesigns({ libraryDirectory })).filter((design) => design.stableCapable);
-  const ordered = featuredFirst(all);
+  const ordered = withLocalizedTitles(featuredFirst(all), await designTitles(language));
   const inCategory = category
     ? [
         ...ordered.filter((design) => design.categories[0] === category),
@@ -63,7 +70,7 @@ export async function listDesigns({ query = "", category, offset = 0, limit = LI
   };
 }
 
-export async function getDesign(id, { libraryDirectory = DEFAULT_LIBRARY_DIRECTORY } = {}) {
+export async function getDesign(id, { language, libraryDirectory = DEFAULT_LIBRARY_DIRECTORY } = {}) {
   const all = await listCatalogDesigns({ libraryDirectory });
   const record = all.find((entry) => entry.id === id);
   if (!record || !record.stableCapable) {
@@ -72,10 +79,11 @@ export async function getDesign(id, { libraryDirectory = DEFAULT_LIBRARY_DIRECTO
   const definition = await loadStableDefinition(id, { libraryDirectory });
   const canonicalPath = resolve(record.directory, "fixtures", "canonical.json");
   const rawExample = JSON.parse(await readFile(canonicalPath, "utf8"));
-  const example = rawExample.parameters ?? rawExample;
+  const example = localizedExample(id, diagramLanguage(language)) ?? rawExample.parameters ?? rawExample;
   return {
     design: {
       ...summaryOf(record),
+      title: (await designTitles(language))?.[id] ?? record.title,
       options: publicOptions(definition.options),
     },
     parameterSchema: definition.responseSchema,
@@ -108,14 +116,21 @@ export async function renderDiagram(input, { libraryDirectory = DEFAULT_LIBRARY_
       );
     }
   }
-  const { parameters: repairedWithTitle, repairs } = repairParameters({
+  const { parameters: repaired, repairs } = repairParameters({
     ...(input.parameters ?? {}),
     ...(input.title !== undefined && { __title: input.title }),
+    ...(typeof input.caption === "string" && { __caption: input.caption }),
   });
-  const { __title, ...parameters } = repairedWithTitle;
+  const { __title, __caption, ...parameters } = repaired;
   const title = __title ?? parameters.title ?? "";
   const subtext = typeof parameters.subtext === "string" ? parameters.subtext : "";
-  const caption = input.caption === undefined || input.caption === false ? false : String(input.caption);
+  const caption = __caption ?? false;
+  try {
+    if (title) assertDrawableText(title, "title");
+    if (caption) assertDrawableText(caption, "caption");
+  } catch (error) {
+    throw Object.assign(error, { code: "invalid_parameters" });
+  }
   const text = {
     title: title || false,
     subtext: subtext || false,
@@ -125,6 +140,7 @@ export async function renderDiagram(input, { libraryDirectory = DEFAULT_LIBRARY_
     {
       design: design.id,
       font: input.font || "inter",
+      language: diagramLanguage(input.language),
       style: input.style || "clean",
       appearance: input.appearance,
       background: input.background,

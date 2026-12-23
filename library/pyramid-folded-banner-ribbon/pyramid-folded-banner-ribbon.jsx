@@ -38,7 +38,7 @@ function buildBandBounds(count, apexHeight, tierHeight, foldGap) {
   });
 }
 
-export function layoutFoldedBannerPyramid({ levels }, measureText, options = {}) {
+export function layoutFoldedBannerPyramid({ levels }, measureText, options = {}, label) {
   const { padding, spacing, textScale } = styleGeometry(options);
   const style = styleText(options);
   const count = levels.length;
@@ -153,7 +153,7 @@ export function layoutFoldedBannerPyramid({ levels }, measureText, options = {})
     ],
   };
 
-  const note = measurePill(NOTE.text, { measureText });
+  const note = measurePill(label(NOTE.text), { measureText });
   const noteY = roundCoordinate(tiers[0].bottom + NOTE.gap);
   const left = Math.max(
     tiers[0].bottomHalfWidth,

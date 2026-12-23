@@ -54,7 +54,7 @@ function polyPath(points) {
   return `M${points.map(([x, y]) => `${roundCoordinate(x)} ${roundCoordinate(y)}`).join("L")}Z`;
 }
 
-export function layoutFoldedSlatBanners(parameters, measureText, options = {}) {
+export function layoutFoldedSlatBanners(parameters, measureText, options = {}, label) {
   const { note, levels } = parameters;
   const count = levels.length;
   const geom = styleGeometry(options);
@@ -217,7 +217,7 @@ export function layoutFoldedSlatBanners(parameters, measureText, options = {}) {
     };
   });
 
-  const noteBlock = measureLines([SCHEMATIC_NOTE], { style: TYPE_SCALE.small, measureText });
+  const noteBlock = measureLines([label(SCHEMATIC_NOTE)], { style: TYPE_SCALE.small, measureText });
   const pyramidCenterX = roundCoordinate(apexX);
   const schematicNoteTop = evenCeil(baseY + PYRAMID.noteGap);
   const height = evenCeil(schematicNoteTop + noteBlock.height + 6);

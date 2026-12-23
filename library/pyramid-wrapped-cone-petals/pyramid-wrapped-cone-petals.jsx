@@ -226,7 +226,7 @@ function buildWrappedConeGeometry(cx, yTop) {
   };
 }
 
-export function layoutWrappedConePyramid(parameters, measureText, options = {}) {
+export function layoutWrappedConePyramid(parameters, measureText, options = {}, label) {
   const { levels } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -273,7 +273,7 @@ export function layoutWrappedConePyramid(parameters, measureText, options = {}) 
   const coneTotalH = CONE.height + Math.round(CONE.baseDip * 1.05);
   const bodyH = Math.max(coneTotalH, leftColH, rightColH);
 
-  const noteBlock = wrapLines(SCHEMATIC_NOTE, { style: noteStyle, maxWidth: 200, wordCap: 200, measureText });
+  const noteBlock = wrapLines(label(SCHEMATIC_NOTE), { style: noteStyle, maxWidth: 200, wordCap: 200, measureText });
   const yTop = evenCeil(CALLOUT.padY + Math.max(0, (bodyH - coneTotalH) / 2));
   const coneBottomY = yTop + coneTotalH;
   const noteY = evenCeil(Math.max(coneBottomY, CALLOUT.padY + bodyH) + CALLOUT.noteGap);

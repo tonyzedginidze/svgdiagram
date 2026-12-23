@@ -7,7 +7,7 @@ import {
 const PYRAMID = Object.freeze({ taper: 64, labelWidth: 168, wordCap: 380, minHeight: 64 });
 const CALLOUT = Object.freeze({ width: 220, wordCap: 420, minWidth: 96, leaderGap: 40, clearance: 6 });
 
-export function layoutPairedPyramid({ sides, levels }, measureText, options) {
+export function layoutPairedPyramid({ sides, levels }, measureText, options, label) {
   const treatment = styleGeometry(options), style = styleText(options);
   const shadow = cardShadowReach(options);
   const headers = sides.map(side => measurePill(side.name, { measureText }));
@@ -39,7 +39,7 @@ export function layoutPairedPyramid({ sides, levels }, measureText, options) {
       ],
     };
   });
-  const note = measurePill("Schematic shape", { measureText });
+  const note = measurePill(label("Schematic shape"), { measureText });
   const noteTop = shapeTop + shapeHeight + shadow + treatment.gap;
   return {
     width: evenCeil(rightX + cardWidth + shadow), height: evenCeil(noteTop + note.height),

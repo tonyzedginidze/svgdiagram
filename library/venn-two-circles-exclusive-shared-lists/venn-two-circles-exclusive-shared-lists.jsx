@@ -33,19 +33,19 @@ function enclosingRadius({ width, height }, inset) {
   return (b + Math.sqrt(b * b + 3 * c)) / 1.5;
 }
 
-export function layoutVennTwo({ sets, overlap }, measureText, options) {
+export function layoutVennTwo({ sets, overlap }, measureText, options, label) {
   const treatment = styleGeometry(options);
   const regions = [
-    measureRegion({ title: sets[0].name, eyebrow: "Only", elements: sets[0].elements }, measureText, options),
-    measureRegion({ title: overlap.label ?? "Both sets", eyebrow: "Shared", elements: overlap.elements }, measureText, options),
-    measureRegion({ title: sets[1].name, eyebrow: "Only", elements: sets[1].elements }, measureText, options),
+    measureRegion({ title: sets[0].name, eyebrow: label("Only"), elements: sets[0].elements }, measureText, options),
+    measureRegion({ title: overlap.label ?? label("Both sets"), eyebrow: label("Shared"), elements: overlap.elements }, measureText, options),
+    measureRegion({ title: sets[1].name, eyebrow: label("Only"), elements: sets[1].elements }, measureText, options),
   ];
   const inset = REGION.inset + treatment.spacing * 4;
   const radius = evenCeil(Math.max(CIRCLE.minRadius, ...regions.map(region => enclosingRadius(region, inset)), regions[0].width + 2 * inset, regions[2].width + 2 * inset));
   const padding = treatment.padding;
   const cy = padding + radius;
   const centers = [padding + radius, padding + 2 * radius];
-  const note = measurePill("Schematic areas", { measureText });
+  const note = measurePill(label("Schematic areas"), { measureText });
   const width = 3 * radius + 2 * padding;
   const noteY = padding + 2 * radius + treatment.gap;
   return {

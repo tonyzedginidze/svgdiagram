@@ -65,7 +65,7 @@ function polyPath(points) {
   return `M${points.map(([x, y]) => `${roundCoordinate(x)} ${roundCoordinate(y)}`).join("L")}Z`;
 }
 
-export function layoutFacetedPyramid(parameters, measureText, options = {}) {
+export function layoutFacetedPyramid(parameters, measureText, options = {}, label) {
   const { levels } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -190,7 +190,7 @@ export function layoutFacetedPyramid(parameters, measureText, options = {}) {
     };
   });
 
-  const noteBlock = measureLines([SCHEMATIC_NOTE], { style: TYPE_SCALE.small, measureText });
+  const noteBlock = measureLines([label(SCHEMATIC_NOTE)], { style: TYPE_SCALE.small, measureText });
   const lastCardBottom = tiers.at(-1).cardY + tiers.at(-1).cardHeight;
   const noteTop = evenCeil(Math.max(baseY + PYRAMID.shadowGap + PYRAMID.noteGap, lastCardBottom + 10));
   const height = evenCeil(noteTop + noteBlock.height);

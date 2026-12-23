@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { execFileSync, spawn } from "node:child_process";
+import { execFileSync, spawn, spawnSync } from "node:child_process";
 import { mkdtemp, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
@@ -7,6 +7,10 @@ import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 import {
   FEATURED_DESIGN_IDS,
+  LANGUAGE_TAGS,
+  LOCALIZED_DESIGNS,
+  localizedExample,
+  localizedCategoryName,
   getDesign,
   listDesigns,
   renderDiagram,
@@ -39,6 +43,37 @@ describe("svgdiagram SDK", () => {
     for (const spec of Object.values(info.design.options)) {
       assert.ok(!["color", "colors"].includes(spec.type), `color option leaked: ${spec.type}`);
     }
+  });
+
+  test("every language supports its own search terms and a working example in every category", { timeout: 120000 }, async () => {
+    const id = "swot-quadrant-letter-badges-bullets";
+    const original = await getDesign(id);
+    for (const language of LANGUAGE_TAGS.filter(tag => tag !== "en")) {
+      const query = localizedCategoryName("flowchart", language);
+      const ranked = await listDesigns({ query, language });
+      assert.ok(ranked.designs[0].categories.includes("flowchart"), language + " " + query);
+      const detail = await getDesign(id, { language });
+      assert.notEqual(detail.design.title, original.design.title);
+      assert.deepEqual(detail.parameterSchema, original.parameterSchema);
+      for (const design of LOCALIZED_DESIGNS) {
+        const parameters = localizedExample(design, language);
+        assert.ok(parameters?.title, language + " " + design);
+        const rendered = await renderDiagram({ design, parameters, language });
+        assert.ok(rendered.svg.includes('lang="' + language + '"'));
+        assert.ok(Buffer.byteLength(rendered.svg) <= 2000000);
+        assert.deepEqual(rendered.repairs, []);
+        const visible = rendered.svg.replace(/<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ");
+        assert.doesNotMatch(visible, /Schematic (shape|areas)|Equal-width periods|Very negative|Ordinal feelings|LEG 1/);
+        if (language === "zh-Hans" || language === "ja") {
+          assert.doesNotMatch(visible, /\b(VS|Total|ONLY|SHARED|to)\b/);
+        }
+      }
+    }
+    assert.deepEqual((await getDesign(id)).example, original.example);
+    assert.deepEqual((await getDesign(id, { language: "zh-CN" })).example, localizedExample(id, "zh-Hans"));
+    assert.equal((await listDesigns({ query: "不存在的图形类型甲乙丙" })).total, 0);
+    await assert.rejects(getDesign(id, { language: "xx" }), /Unsupported language/);
+    await assert.rejects(renderDiagram({ design: id, parameters: original.example, title: "𰻞𰻞面" }), /title.*U\+30EDE/);
   });
 
   test("searches tabler and thesvg-color icons quickly", () => {
@@ -127,6 +162,28 @@ describe("svgdiagram CLI & stdio MCP", () => {
     }
   });
 
+  test("Chinese CLI JSON pipes directly into render, including punctuation and embedded faces", () => {
+    const design = "swot-quadrant-letter-badges-bullets";
+    const run = (args, input) => execFileSync(process.execPath, [CLI, ...args], { encoding: "utf8", input });
+    const data = run(["design", design, "--language", "zh-Hans", "--example"]);
+    assert.equal(JSON.parse(data).strengths.points[0], "老顾客多");
+    const svg = run(["render", design, "--parameters", "-", "--caption", "Q4（2026）毛利率 12.5%", "--out", "-"], data);
+    assert.ok(svg.startsWith("<svg"));
+    assert.match(svg, /lang="zh-Hans"/);
+    assert.ok(svg.includes("Q4（2026）毛利率 12.5%"));
+    assert.ok(svg.includes("老顾客多"));
+    assert.ok(svg.includes("data:font/woff2;base64,"));
+    const repaired = spawnSync(process.execPath, [CLI, "render", design, "--parameters", "-", "--out", "-"], {
+      encoding: "utf8", input: data.replace("老顾客多", "老顾客多★"),
+    });
+    assert.equal(repaired.status, 0);
+    assert.ok(repaired.stdout.startsWith("<svg"));
+    assert.match(repaired.stderr, /unsupported characters were changed in strengths\.points\[0\]/);
+    const results = JSON.parse(run(["search", "系统架构图", "--language", "zh-Hans", "--json"]));
+    assert.ok(results.designs[0].categories.includes("architecture"));
+    assert.match(results.designs[0].title, /\p{Script=Han}/u);
+  });
+
   test("stdio MCP server handles initialize, tools/list, and all 4 tool calls including outPath", async () => {
     const dir = await mkdtemp(join(tmpdir(), "svgdiagram-mcp-"));
     const outPath = join(dir, "mcp-diagram.svg");
@@ -193,6 +250,17 @@ describe("svgdiagram CLI & stdio MCP", () => {
       assert.equal(rendered.result.structuredContent.path, outPath);
       const savedSvg = await readFile(outPath, "utf8");
       assert.ok(savedSvg.startsWith("<svg"));
+      const localized = await call(7, "tools/call", {
+        name: "get_diagram_design", arguments: { design: "swot-quadrant-letter-badges-bullets", language: "zh-Hans" },
+      });
+      const { design: info, example: translated } = localized.result.structuredContent;
+      assert.equal(translated.strengths.points[0], "老顾客多");
+      const localizedPath = join(dir, "面包店.svg");
+      const localizedRender = await call(8, "tools/call", {
+        name: "render_diagram", arguments: { design: info.id, parameters: translated, language: "zh-Hans", outPath: localizedPath },
+      });
+      assert.equal(localizedRender.result.isError, undefined);
+      assert.ok((await readFile(localizedPath, "utf8")).includes("老顾客多"));
       assert.equal(stderr.trim(), "", `unexpected stderr during MCP session: ${stderr}`);
     } finally {
       child.kill();

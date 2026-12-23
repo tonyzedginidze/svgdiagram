@@ -1,14 +1,14 @@
 import React from 'react';
 import { wrapTitleBlock, TitleBlock, styleText, styleGeometry, cardShadowReach, StyleShape, Surface, Connector, itemColors, useTheme } from 'svgdiagram-ai/kit';
 
-export function layoutIceberg(parameters, measureText, options) {
+export function layoutIceberg(parameters, measureText, options, label) {
   const treatment = styleGeometry(options), { padding, gap, textScale } = treatment;
   const blocks = parameters.layers.map(entry => wrapTitleBlock({ title: entry.label, description: entry.description }, { maxWidth: 222 * textScale, wordCap: 480, measureText, style: styleText(options) }));
   const labelWidth = Math.max(...blocks.map(block => block.width));
   const pitch = Math.max(80 * textScale, ...blocks.map(block => block.height + gap));
   const iceWidth = 220 * textScale, cx = padding + labelWidth + gap * 2 + iceWidth / 2;
   const waterY = padding + pitch + gap, hiddenHeight = (blocks.length - 1) * pitch;
-  const note = wrapTitleBlock({ title: 'Schematic areas' }, { maxWidth: 260, measureText, style: { title: styleText(options).description } });
+  const note = wrapTitleBlock({ title: label('Schematic areas') }, { maxWidth: 260, measureText, style: { title: styleText(options).description } });
   return { note, treatment, blocks, labelWidth, pitch, iceWidth, cx, waterY, hiddenHeight,
     width: (padding + labelWidth + gap * 2) * 2 + iceWidth,
     height: waterY + hiddenHeight + padding + cardShadowReach(options) };
@@ -36,7 +36,7 @@ function IcebergBody({ layout: l }) {
     })}
   </g>;
 }
-export function renderBody(parameters, { measureText, options }) {
-  const layout = layoutIceberg(parameters, measureText, options);
+export function renderBody(parameters, { measureText, options, label }) {
+  const layout = layoutIceberg(parameters, measureText, options, label);
   return { body: <g><IcebergBody layout={layout} /><TitleBlock titleBlock={layout.note} x={layout.width / 2} y={layout.height + layout.treatment.gap} anchor="middle" /></g>, width: layout.width, height: layout.height + layout.treatment.gap + layout.note.height + layout.treatment.padding };
 }

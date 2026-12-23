@@ -74,8 +74,8 @@ export function validate(value) {
   return { ...presentationText(value), stages };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutHollowRingFunnel(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutHollowRingFunnel(parameters, measureText, options, label);
   return {
     body: React.createElement(HollowRingFunnelBody, { layout, options }),
     width: layout.width,

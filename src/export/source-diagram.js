@@ -3,6 +3,7 @@ import { renderStableDesign } from "../stable/stable-renderer.js";
 import { builtInStyle, styleDesignOptions } from "../styles/style-presets.js";
 import { resolveTheme } from "../themes/themes.js";
 import { composeDiagram } from "./compose-diagram.js";
+import { textLanguage } from "../fonts/font-families.js";
 
 // A contributed documentation diagram: one published stable design in a built-in style, on white with no canvas text.
 export async function renderSourceDiagram(config, { parameters, title, description }) {
@@ -13,7 +14,7 @@ export async function renderSourceDiagram(config, { parameters, title, descripti
   const fontId = config.font || "inter";
   const library = { libraryDirectory: config.libraryDirectory };
   const content = await renderStableDesign(config.design, parameters, {
-    ...library, theme, fontId,
+    ...library, theme, fontId, language: textLanguage(config.language, JSON.stringify([parameters, title, description, config.export?.text])),
     options: styleDesignOptions((await loadStableDefinition(config.design, library)).options, settings, config.options || {}),
   });
   const background = config.background ?? (appearance === "dark" ? theme.grounds[0].background : "#ffffff");

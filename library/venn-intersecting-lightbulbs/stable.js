@@ -74,8 +74,8 @@ export function validate(value) {
   return { ...presentationText(value), left, right, overlap };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutLightbulbVenn(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutLightbulbVenn(parameters, measureText, options, label);
   return { body: React.createElement(LightbulbVennBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

@@ -2,17 +2,18 @@
 name: svgdiagram
 description: Draws publication-grade SVG diagrams locally by filling one of 1,073 designed templates with JSON content. Use when the user asks for a diagram, chart, flowchart, timeline, roadmap, process graphic, architecture or system diagram, org chart, tree, mind map, comparison, table, matrix, SWOT, funnel, cycle, pyramid, Venn diagram, customer journey, KPI cards, or infographic for a README, document, or slide. Runs 100% locally with zero network access and no API key.
 license: AGPL-3.0-only (generated SVG outputs are unrestricted)
-compatibility: Requires Node.js 20.6+ or Bun. Works completely offline.
+compatibility: Node.js 22+ or Bun recommended. Works offline after installation.
 ---
 
 # SVG Diagram (Local)
 
 You pick a designed template and write its content as JSON; `svgdiagram` renders a clean, font-embedded SVG locally on disk. Never hand-write raw SVG when a template fits. Everything runs locally with no network access, no account, and no API key. Generated SVG files belong to the user with no attribution or copyleft restrictions.
 
-Use the `svgdiagram` CLI (via `npx -y svgdiagram-ai` if not installed globally):
+Use the project's local `svgdiagram-ai` CLI. Version 0.2.0 adds multilingual examples and CJK text. If needed, install that release in your working directory before running the commands below.
 
 ```bash
-npx -y svgdiagram-ai <command>
+npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.2.0/svgdiagram-ai-0.2.0.tgz
+npx svgdiagram-ai <command>
 ```
 
 ## Workflow
@@ -26,10 +27,10 @@ npx -y svgdiagram-ai <command>
 ## 1. Search
 
 ```bash
-npx -y svgdiagram-ai search team structure
-npx -y svgdiagram-ai search vertical milestones --category timeline
-npx -y svgdiagram-ai search --category architecture
-npx -y svgdiagram-ai search
+npx svgdiagram-ai search team structure
+npx svgdiagram-ai search vertical milestones --category timeline
+npx svgdiagram-ai search --category architecture
+npx svgdiagram-ai search
 ```
 
 Search by the shape of the content, not its topic. A request about "our hiring pipeline" is a `funnel` or `process`, not a search for "hiring".
@@ -55,7 +56,7 @@ Search by the shape of the content, not its topic. A request about "our hiring p
 ## 2. Inspect schema and example
 
 ```bash
-npx -y svgdiagram-ai design architecture-layered-bands-logo-service-cards
+npx svgdiagram-ai design architecture-layered-bands-logo-service-cards
 ```
 
 `design` returns `parameterSchema` (JSON Schema), `guidance` (writing instructions), `design.options` (layout/style options), and `example` (valid working content to model yours on). Pick the layout whose required fields and item limits (`minItems`, `maxItems`) fit the user's content without padding or dropping facts.
@@ -69,13 +70,14 @@ Write one JSON object matching `parameterSchema` and `guidance`:
 - Use only properties defined by the schema, and include every required field.
 - Stay within every `maxLength`, `minItems`, and `maxItems`. Tighten wording rather than overflowing.
 - Use the user's real facts. Do not invent numbers, dates, names, or filler items.
-- Text must be Latin script (accented letters are fine). Write plain words instead of emoji, arrows, or math symbols, and translate or transliterate Greek, Cyrillic, Arabic, CJK, or Vietnamese text.
-- For icon fields, look up exact IDs with `npx -y svgdiagram-ai icons <word>` (one plain word, such as `database` or `github`). Never invent an icon ID. Use a brand logo only for that brand.
+- Preserve the requested language, proper names and punctuation. Labels can mix Latin text, Simplified Chinese and Japanese. Use icons for symbols and emoji. Report unsupported glyphs instead of silently changing the text.
+- Search in Chinese, Japanese, English, German, Spanish, French or Portuguese. Pass the same `--language` tag (`zh-Hans`, `ja`, `de`, `es`, `fr`, `pt-BR` or `en`) to `search`, `design` and `render`. This selects translated examples where available, built-in annotations and regional glyphs. Use `ja` for Japanese written entirely in kanji. Keep JSON keys, graph IDs and enum values unchanged.
+- For icon fields, look up exact IDs with `npx svgdiagram-ai icons <word>` (one plain word, such as `database` or `github`). Never invent an icon ID. Use a brand logo only for that brand.
 
 ## 4. Render to SVG
 
 ```bash
-npx -y svgdiagram-ai render <id> --parameters content.json --out docs/architecture.svg
+npx svgdiagram-ai render <id> --parameters content.json --out docs/architecture.svg
 ```
 
 Save the `.svg` where the user asked, or beside the document that will embed it, using a descriptive kebab-case filename (such as `auth-request-flow.svg`, never `diagram_001.svg`). Pipe JSON via `--parameters -` to avoid temporary files.

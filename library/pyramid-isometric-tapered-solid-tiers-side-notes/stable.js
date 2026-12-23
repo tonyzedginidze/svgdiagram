@@ -80,8 +80,8 @@ export function validate(value) {
   return { ...presentationText(value), levels };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutTaperedPyramid(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutTaperedPyramid(parameters, measureText, options, label);
   return {
     body: React.createElement(TaperedPyramidBody, { layout, options }),
     width: layout.width,

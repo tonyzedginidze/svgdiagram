@@ -75,8 +75,8 @@ export function validate(value) {
   };
 }
 
-export function render(parameters, { measureText, options: renderOptions }) {
-  const measured = layout(parameters, measureText, renderOptions);
+export function render(parameters, { measureText, options: renderOptions, label }) {
+  const measured = layout(parameters, measureText, renderOptions, label);
   return {
     body: React.createElement(Body, { layout: measured, options: renderOptions }),
     width: measured.width,

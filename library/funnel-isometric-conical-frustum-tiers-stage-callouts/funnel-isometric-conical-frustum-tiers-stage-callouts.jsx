@@ -15,7 +15,7 @@ const FIXED = Object.freeze(Object.fromEntries(Object.entries(DESIGN_STYLE_OPTIO
 const ellipseHeight = radius => radius * Math.sqrt(2 / 3);
 const facesPoints = faces => [...faces.top, ...faces.sides.flatMap(side => side.points)];
 
-export function layoutConicalFunnel({ stages }, measureText, options) {
+export function layoutConicalFunnel({ stages }, measureText, options, label) {
   const textStyle = styleText(options);
   const wrap = (text, style, maxWidth) => wrapLines(text, { style, maxWidth, wordCap: Infinity, measureText });
   const measured = stages.map(stage => {
@@ -43,7 +43,7 @@ export function layoutConicalFunnel({ stages }, measureText, options) {
   })));
   const topRadius = baseRadius + stages.length * CONE.radiusStep;
   const calloutX = topRadius * Math.sqrt(2) + LABEL.gap;
-  const note = wrap("Schematic shape", TYPE_SCALE.small, 190);
+  const note = wrap(label("Schematic shape"), TYPE_SCALE.small, 190);
   const circle = evenAngles(48).map(angle => pointOnCircle({ cx: 0, cy: 0, radius: topRadius, angle }));
   const place = offset => {
     const project = isometricProjection({ ...offset, ...UNIT });

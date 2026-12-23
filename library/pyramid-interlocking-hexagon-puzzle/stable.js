@@ -83,8 +83,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions }) {
-  const layout = layoutHexagonPuzzlePyramid(parameters, measureText, renderOptions);
+export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions, label }) {
+  const layout = layoutHexagonPuzzlePyramid(parameters, measureText, renderOptions, label);
   return {
     body: React.createElement(HexagonPuzzlePyramidBody, { layout, options: renderOptions }),
     width: layout.width,

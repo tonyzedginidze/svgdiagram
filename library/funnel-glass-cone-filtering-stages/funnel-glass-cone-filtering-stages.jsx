@@ -182,7 +182,7 @@ function entryArrowPath(cx, yTop, yTip) {
   ].join(" ");
 }
 
-export function layoutGlassConeFunnel({ stages }, measureText, options) {
+export function layoutGlassConeFunnel({ stages }, measureText, options, label) {
   const { padding, gap } = styleGeometry(options);
   const text = styleText(options);
   const blockStyle = { ...TITLE_BLOCK_STYLE, title: text.title, description: TYPE_SCALE.small };
@@ -280,7 +280,7 @@ export function layoutGlassConeFunnel({ stages }, measureText, options) {
   const exitTipY = tiers.at(-1).yTip;
   const shellBottomY = stackBottom + FUNNEL.shellBaseDrop;
   const funnelBottom = Math.max(exitTipY, shellBottomY);
-  const note = wrapLines(NOTE.text, { measureText, style: TYPE_SCALE.small, maxWidth: FUNNEL.shellTopRx * 2 });
+  const note = wrapLines(label(NOTE.text), { measureText, style: TYPE_SCALE.small, maxWidth: FUNNEL.shellTopRx * 2 });
   const noteY = roundCoordinate(funnelBottom + NOTE.gap);
 
   const maxRight = Math.max(cx + FUNNEL.shellTopRx, rightColLeft + rightColWidth);

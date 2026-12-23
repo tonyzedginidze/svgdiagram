@@ -3,6 +3,7 @@ import { PAINT_VARIANTS, accentPaint, textOn } from "../color/palette.js";
 import { evenCeil, roundCoordinate } from "../layout/coordinates.js";
 import { roundedCorner, roundedPolygonPath } from "../layout/polygon.js";
 import { wrapLines } from "../text/text-blocks.js";
+import { wrappingWords } from "../text/line-breaks.js";
 import { TextFitError } from "../text/text-fit-error.js";
 import { TYPE_SCALE } from "../text/type-scale.js";
 import { useTheme } from "../themes/theme-context.js";
@@ -101,7 +102,7 @@ export function measureFlowShape(label, { shape, style = TYPE_SCALE.bodyStrong, 
   requirePositive(wordCap, "FlowShape wordCap");
   if (wordCap < maxWidth) throw new RangeError(`FlowShape wordCap must be at least maxWidth, ${maxWidth}px`);
   const widest = wordCap;
-  const words = label.split(/\s+/).map((word) => ({ word, width: measureText(word, style) }));
+  const words = wrappingWords(label).map((word) => ({ word, width: measureText(word, style) }));
   const longest = words.reduce((best, word) => (word.width > best.width ? word : best));
   if (longest.width > widest) throw new TextFitError(`FlowShape label word "${longest.word}" is ${roundCoordinate(longest.width)}px wide; a node wraps at most ${widest}px`);
   const widths = longest.width > maxWidth ? [longest.width] : FIT.wrapWidths.map((width) => width / FIT.wrapWidths.at(-1) * maxWidth);

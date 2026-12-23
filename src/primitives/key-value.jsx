@@ -1,6 +1,7 @@
 import React from "react";
 import { roundCoordinate } from "../layout/coordinates.js";
 import { centeredBaseline, measureLines, wrapLines } from "../text/text-blocks.js";
+import { wrappingWords } from "../text/line-breaks.js";
 import { TextFitError } from "../text/text-fit-error.js";
 import { TYPE_SCALE } from "../text/type-scale.js";
 import { useTheme } from "../themes/theme-context.js";
@@ -43,7 +44,7 @@ export function measureKeyValue({ label, value }, { width, measureText, leader =
   if (labelWidth < KEY_VALUE.minLabel) {
     throw new TextFitError(`KeyValue value "${value}" leaves its label ${Math.max(0, labelWidth)}px of a ${width}px row; a label needs ${KEY_VALUE.minLabel}px`);
   }
-  const word = label.split(/\s+/).find((candidate) => measureText(candidate, style.label) > labelWidth);
+  const word = wrappingWords(label).find((candidate) => measureText(candidate, style.label) > labelWidth);
   if (word) throw new TextFitError(`KeyValue label word "${word}" must fit in ${labelWidth}px beside the value`);
   const labelBlock = wrapLines(label, { style: style.label, maxWidth: labelWidth, measureText });
   const lineBox = Math.max(style.label.lineSpacing, style.value.lineSpacing);

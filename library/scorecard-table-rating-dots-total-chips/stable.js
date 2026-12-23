@@ -76,8 +76,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, candidateLabel, scoreMax, criteria, candidates }, { measureText, options }) {
-  const layout = layoutScorecard({ candidateLabel, criteria, scoreMax, candidates, totals: options.totals }, measureText, options);
+export function render({ title, subtext, candidateLabel, scoreMax, criteria, candidates }, { measureText, options, label }) {
+  const layout = layoutScorecard({ candidateLabel, criteria, scoreMax, candidates, totals: options.totals }, measureText, options, label);
   return {
     body: React.createElement(ScorecardBody, { candidates, scoreMax, layout, options }),
     width: layout.width,

@@ -31,8 +31,8 @@ export function validate(value) {
   if (new Set(levels.map(level => level.title.toLowerCase())).size !== levels.length) throw new TypeError("Level titles must be distinct");
   return { ...presentationText(value), levels };
 }
-export function render({ title, subtext, levels }, { measureText, options }) {
-  const layout = layoutInvertedPyramid(levels, measureText, options);
+export function render({ title, subtext, levels }, { measureText, options, label }) {
+  const layout = layoutInvertedPyramid(levels, measureText, options, label);
   return { body: React.createElement(InvertedPyramidBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 export default { id, systemInstruction, responseSchema, options, validate, render };

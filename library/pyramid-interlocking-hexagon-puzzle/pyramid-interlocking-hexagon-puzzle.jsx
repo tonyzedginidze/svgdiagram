@@ -154,7 +154,7 @@ function buildPuzzleHexPath(cx, cy, edgeKinds) {
   return parts.join(" ");
 }
 
-export function layoutHexagonPuzzlePyramid(parameters, measureText, options = {}) {
+export function layoutHexagonPuzzlePyramid(parameters, measureText, options = {}, label) {
   const { levels } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -203,7 +203,7 @@ export function layoutHexagonPuzzlePyramid(parameters, measureText, options = {}
     };
   });
 
-  const noteBlock = wrapLines("Schematic shape", { style: noteStyle, maxWidth: 200, wordCap: 200, measureText });
+  const noteBlock = wrapLines(label("Schematic shape"), { style: noteStyle, maxWidth: 200, wordCap: 200, measureText });
 
   // Hexagon lattice geometry.
   const R = HEX.radius;

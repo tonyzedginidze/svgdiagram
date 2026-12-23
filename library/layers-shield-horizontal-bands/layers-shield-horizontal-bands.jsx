@@ -51,7 +51,7 @@ function edgeAt(half, cx, y, side) {
   return cx + side * (x - cx);
 }
 
-export function layoutShieldBands({ layers }, measureText, options) {
+export function layoutShieldBands({ layers }, measureText, options, label) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const blocks = layers.map((layer) => {
     const title = wrapLines(layer.title, { style: style.title, maxWidth: CALLOUT.text, wordCap: CALLOUT.wordCap, measureText });
@@ -91,7 +91,7 @@ export function layoutShieldBands({ layers }, measureText, options) {
   }).sort((first, second) => first.index - second.index);
 
   const shieldBottom = shape.top + shape.height;
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: CALLOUT.text, measureText });
+  const note = wrapLines(label(NOTE.text), { style: TYPE_SCALE.small, maxWidth: CALLOUT.text, measureText });
   const noteY = shieldBottom + SHADOW.drop + NOTE.gap;
   return {
     width: evenCeil(cx + half + CALLOUT.gap + sideWidth(1) + padding),

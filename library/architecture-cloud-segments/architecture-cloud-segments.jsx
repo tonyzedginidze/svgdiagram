@@ -82,7 +82,7 @@ function sliceSolid(profile, x0, x1) {
   };
 }
 
-export function layoutCloud({ parts }, measureText, options) {
+export function layoutCloud({ parts }, measureText, options, label) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const badgeSize = BADGE_SIZES[SEGMENT.badge].badgeSize, markerReach = markerExtent(RAIN.marker);
   const blocks = parts.map((part) => {
@@ -118,7 +118,7 @@ export function layoutCloud({ parts }, measureText, options) {
   const cloudTop = Math.min(...slices.flatMap((slice) => slice.silhouette.map(([, y]) => y)));
   const markerY = RAIN.drop, descriptionTop = markerY + markerReach + RAIN.textGap;
   const descriptionBottom = descriptionTop + Math.max(...blocks.map((block) => block.description.height));
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: RAIN.text, measureText });
+  const note = wrapLines(label(NOTE.text), { style: TYPE_SCALE.small, maxWidth: RAIN.text, measureText });
   const noteTop = descriptionBottom + NOTE.gap;
 
   const ox = padding, oy = roundCoordinate(padding - cloudTop);

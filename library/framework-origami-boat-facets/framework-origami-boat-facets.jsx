@@ -72,7 +72,7 @@ function boatFacets() {
   };
 }
 
-export function layoutOrigamiBoat({ pillars }, measureText, options) {
+export function layoutOrigamiBoat({ pillars }, measureText, options, label) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const tilt = radians(VIEW.tilt), yaw = radians(VIEW.yaw);
   const turn = ([x, y, z]) => [x * Math.cos(yaw) + z * Math.sin(yaw), y, -x * Math.sin(yaw) + z * Math.cos(yaw)];
@@ -113,7 +113,7 @@ export function layoutOrigamiBoat({ pillars }, measureText, options) {
     const number = measureBadgeLabel(String(index + 1).padStart(2, "0"), { size: LEADER.number, measureText });
     return { title, description, number, width: Math.ceil(Math.max(title.width, description.width)), height: title.height + ENTRY.titleGap + description.height };
   });
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: ENTRY.text, measureText });
+  const note = wrapLines(label(NOTE.text), { style: TYPE_SCALE.small, maxWidth: ENTRY.text, measureText });
 
   const waterlineBottom = Math.max(...waterline.map(([, y]) => y));
   const boatPoints = [...facets.flatMap((facet) => [...facet.page, ...(facet.mirror ?? [])]), ...pond];

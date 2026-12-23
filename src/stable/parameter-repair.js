@@ -1,6 +1,8 @@
-import { unsupportedCharacter } from "../fonts/font-registry.js";
+import { IGNORED_CODE_POINTS, unsupportedCharacter } from "../fonts/font-registry.js";
 import { correctIconId } from "../icons/icon-correction.js";
 import { resolveIcon } from "../icons/icon-sets.js";
+import { drawableText } from "../text/drawable-text.js";
+import { graphemes } from "../text/line-breaks.js";
 
 const MAX_VISIT_DEPTH = 16;
 const MAX_ICON_REPAIRS = 20;
@@ -30,15 +32,21 @@ function repairCharacter(character) {
   if (Object.hasOwn(GREEK, character)) return GREEK[character];
   if (SUBSCRIPTS.includes(character)) return String(SUBSCRIPTS.indexOf(character));
   if (SUPERSCRIPTS.includes(character)) return String(SUPERSCRIPTS.indexOf(character));
-  // A letter from an unsupported script stays, so the validator explains the script limit instead of a label vanishing.
-  if (/\p{L}/u.test(character)) return character;
-  // Emoji, dingbats, box drawing and other symbols carry no meaning a label needs.
+  // Preserve text and punctuation so the validator can name missing glyphs instead of silently losing content.
+  if (/[\p{L}\p{M}\p{P}\p{N}]/u.test(character)) return character;
+  // Legacy model output can contain pictographs or box drawing. Surface these repairs to the caller.
   return "";
 }
 
 function repairText(text) {
-  if (!unsupportedCharacter(text)) return text;
-  const repaired = [...text.normalize("NFC")].map(repairCharacter).join("");
+  const displayed = drawableText(text);
+  if (!unsupportedCharacter(displayed)) return text;
+  // When dropping an emoji, drop its variation selector and joiners with it. An empty
+  // result retains the original so the validator reports it instead of drawing a blank.
+  const repaired = graphemes(displayed).map(cluster => {
+    if (!unsupportedCharacter(cluster)) return cluster;
+    return [...cluster].filter(character => !IGNORED_CODE_POINTS.includes(character.codePointAt(0))).map(repairCharacter).join("");
+  }).join("");
   return repaired.replace(/[ \t]{2,}/g, " ").trim() || text;
 }
 
@@ -57,6 +65,15 @@ function repairIcon(icon, state) {
 }
 
 // Returns repaired parameters and the list of changes, so callers can report repairs and icon fallbacks.
+// A warning can name fields without logging the user's content or corrupting piped SVG output.
+export function textRepairNotice(repairs) {
+  const fields = repairs.filter(({ path }) => !/icon$/i.test(path)).map(({ path }) =>
+    /^[\w.\[\]]{1,100}$/.test(path) ? path.replace(/^__(title|caption)$/, "$1") : "parameters");
+  if (!fields.length) return "";
+  const rest = fields.length > 5 ? " and " + (fields.length - 5) + " more" : "";
+  return "Note: unsupported characters were changed in " + fields.slice(0, 5).join(", ") + rest + ". Check the result before sharing it.";
+}
+
 export function repairParameters(parameters) {
   const repairs = [];
   const iconState = { lookups: 0, cache: new Map() };

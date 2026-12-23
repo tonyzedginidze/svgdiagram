@@ -64,8 +64,8 @@ export function validate(value) {
   return { ...presentationText(value), stages };
 }
 
-export function render({ title, subtext, stages }, { measureText, options }) {
-  const layout = layoutHorizontalFunnel(stages, measureText, options);
+export function render({ title, subtext, stages }, { measureText, options, label }) {
+  const layout = layoutHorizontalFunnel(stages, measureText, options, label);
   return {
     body: React.createElement(HorizontalFunnelBody, { layout, options }),
     width: layout.width,

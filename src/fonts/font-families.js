@@ -1,3 +1,5 @@
+import { diagramLanguage } from "../library/diagram-languages.js";
+
 // The bundled font families and the script subsets Fontsource splits each face into, as plain data, so a browser page
 // can name and load the same faces the engine embeds.
 const FONT_FAMILIES = Object.freeze([
@@ -60,4 +62,33 @@ export function fontIdForCssName(cssName) {
 export function resolveFont(id = "inter") {
   const { cssName } = fontFamily(id);
   return { id, cssName };
+}
+
+// A Japanese label can consist entirely of shared Han characters. Use the explicit document
+// language in that case, and infer Japanese from kana when no language was supplied.
+export function textLanguage(language, text) {
+  if (language !== undefined) return diagramLanguage(language);
+  if (/[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(text)) return "ja";
+  if (/\p{Script=Han}/u.test(text)) return "zh-Hans";
+}
+
+export function cjkRegion(language, text) {
+  return textLanguage(language, text) === "ja" ? "jp" : "sc";
+}
+
+// Only use Noto's numbered slices for Han, kana and their punctuation, not incidental symbols or other scripts.
+export const CJK_CHARACTER = /[\p{Script=Han}\u3000-\u303f\u3041-\u30ff\u31f0-\u31ff\uff01-\uff9f\uffe0-\uffe6]/u;
+
+export function cjkFontIndex(manifest, makeSlice) {
+  const index = new Map();
+  for (const [name, ranges] of Object.entries(manifest)) {
+    const number = name.match(/^\[(\d+)\]$/)?.[1];
+    if (!number) continue;
+    const slice = makeSlice(number);
+    for (const range of ranges.split(",")) {
+      const [from, to = from] = range.slice(2).split("-").map(hex => Number.parseInt(hex, 16));
+      for (let point = from; point <= to; point++) index.set(point, slice);
+    }
+  }
+  return index;
 }

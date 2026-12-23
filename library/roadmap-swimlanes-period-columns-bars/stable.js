@@ -98,8 +98,8 @@ export function validate(value) {
   return { ...presentationText(value), periods, laneLabel: requiredText(value.laneLabel, "laneLabel", { max: LIMITS.laneLabel }), lanes, initiatives };
 }
 
-export function render({ title, subtext, periods, laneLabel, lanes, initiatives }, { measureText, options }) {
-  const layout = layoutSwimlanes({ laneLabel, lanes, periods, initiatives }, measureText, options);
+export function render({ title, subtext, periods, laneLabel, lanes, initiatives }, { measureText, options, label }) {
+  const layout = layoutSwimlanes({ laneLabel, lanes, periods, initiatives }, measureText, options, label);
   return {
     body: React.createElement(SwimlanesBody, { lanes, layout, options }),
     width: layout.width,

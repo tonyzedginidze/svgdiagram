@@ -33,12 +33,12 @@ function measureRow(stage, previous, format, text, measureText) {
   return { count, title, chip, width: Math.max(count.width, title.width), height: count.height + ROW.lineGap + title.height };
 }
 
-export function layoutGlassBands({ stages }, measureText, options) {
+export function layoutGlassBands({ stages }, measureText, options, label) {
   const geometry = styleGeometry(options);
   const format = amountFormatter(stages.map((stage) => stage.count));
   const measured = stages.map((stage, index) => measureRow(stage, stages[index - 1], format, styleText(options), measureText));
   const heading = wrapEyebrow("From previous", { maxWidth: 160, measureText });
-  const note = wrapLines("Schematic shape", { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
+  const note = wrapLines(label("Schematic shape"), { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
 
   const band = evenCeil(Math.max(ROW.minHeight, ...measured.map((row) => row.height + ROW.padY * 2)));
   const pitch = band + CONE.gap;

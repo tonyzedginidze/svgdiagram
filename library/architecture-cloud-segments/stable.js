@@ -50,8 +50,8 @@ export function validate(value) {
   return { ...presentationText(value), parts };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutCloud(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutCloud(parameters, measureText, options, label);
   return { body: React.createElement(CloudBody, { layout, options }), width: layout.width, height: layout.height, text: presentationText(parameters) };
 }
 

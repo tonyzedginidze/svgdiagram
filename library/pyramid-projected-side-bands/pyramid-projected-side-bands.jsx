@@ -68,7 +68,7 @@ function readableMutedOn(fills, ink) {
   return ink;
 }
 
-export function layoutProjectedSideBands({ levels }, measureText, options = {}) {
+export function layoutProjectedSideBands({ levels }, measureText, options = {}, label) {
   const { padding, spacing, textScale } = styleGeometry(options);
   const style = styleText(options);
   const count = levels.length;
@@ -196,7 +196,7 @@ export function layoutProjectedSideBands({ levels }, measureText, options = {}) 
     };
   });
 
-  const note = measurePill(NOTE.text, { measureText });
+  const note = measurePill(label(NOTE.text), { measureText });
   const maxRight = Math.max(...tiers.map((tier) => tier.rightEdge), note.width);
   const noteX = roundCoordinate((maxRight - note.width) / 2);
   const noteY = roundCoordinate(stackHeight + NOTE.gap);

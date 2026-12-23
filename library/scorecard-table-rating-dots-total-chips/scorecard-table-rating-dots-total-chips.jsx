@@ -10,14 +10,14 @@ const CANDIDATE = Object.freeze({ minWidth: 120, maxWidth: 220, wordCap: 360 });
 // Criteria share one column width and all candidates share one row pitch.
 const TABLE = Object.freeze({ criterionWidth: 104, wordCap: 280, rowPadding: 12 });
 
-export function layoutScorecard({ candidateLabel, criteria, scoreMax, candidates, totals }, measureText, options) {
+export function layoutScorecard({ candidateLabel, criteria, scoreMax, candidates, totals }, measureText, options, label) {
   const treatment = styleGeometry(options);
   const style = styleText(options);
   const names = candidates.map(({ name, description }) => wrapTitleBlock({ title: name, description }, { maxWidth: CANDIDATE.maxWidth, wordCap: CANDIDATE.wordCap * treatment.textScale, measureText, style }));
   const header = (text, maxWidth) => wrapLines(text, { style: style.title, maxWidth, wordCap: TABLE.wordCap * treatment.textScale, measureText });
   const headers = criteria.map((text) => header(text, TABLE.criterionWidth));
   const candidateHeader = header(candidateLabel, CANDIDATE.maxWidth);
-  const totalHeader = totals ? header("Total", TABLE.criterionWidth) : null;
+  const totalHeader = totals ? header(label("Total"), TABLE.criterionWidth) : null;
   const sums = candidates.map(({ scores }) => scores.reduce((sum, value) => sum + value, 0));
   const chips = totals ? sums.map((value) => measurePill(`${value}/${scoreMax * criteria.length}`, { measureText })) : null;
   const dots = ratingDimensions(scoreMax);

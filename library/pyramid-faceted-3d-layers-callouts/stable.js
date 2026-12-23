@@ -76,8 +76,8 @@ export function validate(v) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions }) {
-  const layout = layoutFacetedPyramid(parameters, measureText, renderOptions);
+export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions, label }) {
+  const layout = layoutFacetedPyramid(parameters, measureText, renderOptions, label);
   return {
     body: React.createElement(FacetedPyramidBody, { layout, options: renderOptions }),
     width: layout.width,

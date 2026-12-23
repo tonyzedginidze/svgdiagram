@@ -7,7 +7,9 @@ import {
   APPEARANCE_IDS,
   DESIGN_CATEGORY_IDS,
   FALLBACK_ICON,
+  textRepairNotice,
   FONT_IDS,
+  LANGUAGE_TAGS,
   STYLE_IDS,
   getDesign,
   listDesigns,
@@ -20,13 +22,16 @@ const MCP_INSTRUCTIONS = [
   "Search by the shape of the content (steps, hierarchy, comparison, timeline, architecture), not only its topic, and choose by each layout's usageNote.",
   "Then call get_diagram_design to get its exact parameterSchema, design options, and example content, and call render_diagram with the user's real facts (do not invent numbers, names, or extra items to fill slots).",
   "Use find_diagram_icons for icon fields; never invent icon IDs.",
-  "Labels must be Latin-script text (accented letters are fine); translate or transliterate Greek, Cyrillic, Arabic, CJK, or Vietnamese text, and stay within schema maxLength.",
+  "Use the same language tag in search, design and render for localized examples, fixed labels and regional glyphs. Preserve Latin, Simplified Chinese and Japanese labels and punctuation, respect maxLength and keep schema keys and IDs unchanged. Search in Chinese, Japanese, English, German, Spanish, French or Portuguese. For Japanese labels without kana, pass language ja.",
   "Use appearance \"dark\" or background \"transparent\" when the diagram targets dark docs or slides.",
   "Pass outPath (a descriptive kebab-case .svg path, such as docs/architecture.svg) to render_diagram whenever saving a file so the SVG is written directly to disk instead of filling context.",
   "If render_diagram returns an error, fix only what the error names and call render_diagram again with the same design (up to two retries). Everything renders 100% locally with no network access or API key.",
 ].join(" ");
 
+const language = z.enum(LANGUAGE_TAGS).optional().describe("Language for examples or regional glyphs. Use ja for Japanese text without kana. Never translates supplied text.");
+
 const renderInputSchema = z.object({
+  language,
   design: z.string().min(1).max(140),
   parameters: z.record(z.string(), z.unknown()),
   outPath: z.string().min(1).max(500).optional().describe("Optional local .svg file path to write directly to disk (recommended to avoid returning large SVG markup in context)."),
@@ -47,7 +52,7 @@ const resultOf = (data, text = JSON.stringify(data)) => ({
 
 export function createLocalMcpServer({ libraryDirectory } = {}) {
   const server = new McpServer(
-    { name: "svgdiagram", version: "0.1.0" },
+    { name: "svgdiagram", version: "0.2.0" },
     { instructions: MCP_INSTRUCTIONS },
   );
   const readOnly = { readOnlyHint: true, destructiveHint: false, openWorldHint: false };
@@ -60,6 +65,7 @@ export function createLocalMcpServer({ libraryDirectory } = {}) {
       description: "Find published layouts for flowcharts, timelines, comparisons, cycles, organizations and other diagrams. Without arguments it returns 25 reliable starting layouts. With a query it searches every published layout and returns the 25 best matches first, with the total match count: describe the shape of the content in a few plain words (\"customer journey\", \"team structure\", \"pros and cons\", \"steps in a process\"), not its topic. A category narrows the search, or lists that category when given alone. Pass offset 25, 50 and so on for further matches. Read each usageNote to choose, and compare two or three candidates.",
       inputSchema: z.object({
         query: z.string().trim().max(80).optional(),
+        language,
         category: z.enum(DESIGN_CATEGORY_IDS).optional(),
         offset: z.number().int().min(0).max(2000).optional(),
       }).strict(),
@@ -75,10 +81,11 @@ export function createLocalMcpServer({ libraryDirectory } = {}) {
       description: "Get the exact content schema, supported options and a complete example of the content for a design from list_diagram_designs. Read this before filling content for render_diagram, and model the content on the example. Use only properties and values this schema supports.",
       inputSchema: z.object({
         design: z.string().min(1).max(140),
+        language,
       }).strict(),
       annotations: readOnly,
     },
-    async ({ design }) => resultOf(await getDesign(design, { libraryDirectory })),
+    async ({ design, language }) => resultOf(await getDesign(design, { libraryDirectory, language })),
   );
 
   server.registerTool(
@@ -110,6 +117,8 @@ export function createLocalMcpServer({ libraryDirectory } = {}) {
         const iconNotice = fallbackIcons.length
           ? ` Note: unknown icon(s) ${fallbackIcons.slice(0, 5).map(({ path, from }) => `${path} (${from})`).join(", ")} were replaced with ${FALLBACK_ICON}; call find_diagram_icons for exact IDs.`
           : "";
+        const notice = textRepairNotice(output.repairs);
+        const warnings = iconNotice + (notice ? " " + notice : "");
         if (outPath) {
           const file = resolve(outPath);
           await mkdir(dirname(file), { recursive: true });
@@ -124,11 +133,11 @@ export function createLocalMcpServer({ libraryDirectory } = {}) {
             bytes,
             repairs: output.repairs,
           };
-          return resultOf(data, `Saved ${file} (${output.width} x ${output.height}, ${bytes} bytes).${iconNotice}`);
+          return resultOf(data, `Saved ${file} (${output.width} x ${output.height}, ${bytes} bytes).${warnings}`);
         }
         return resultOf(
           output,
-          `Rendered ${output.design} at ${output.width} x ${output.height}.${iconNotice}\n\n${output.svg}`,
+          `Rendered ${output.design} at ${output.width} x ${output.height}.${warnings}\n\n${output.svg}`,
         );
       } catch (error) {
         const hint = /^Unknown option\b/.test(error.message)

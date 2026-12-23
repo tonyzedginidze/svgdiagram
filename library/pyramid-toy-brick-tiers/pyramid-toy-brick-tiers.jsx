@@ -77,7 +77,7 @@ function seamPath(project, tier, pitch, course, apex) {
   return segments.map((points) => `M${points.map((point) => project(point).join(" ")).join("L")}`).join("");
 }
 
-export function layoutToyBrickPyramid({ levels }, measureText, options) {
+export function layoutToyBrickPyramid({ levels }, measureText, options, label) {
   const { padding } = styleGeometry(options), text = styleText(options);
   const count = levels.length;
   const badgeSize = BADGE_SIZES[LABEL.badge].badgeSize;
@@ -94,7 +94,7 @@ export function layoutToyBrickPyramid({ levels }, measureText, options) {
   const footprint = [[-base, -base], [base, -base], [base, base], [-base, base]];
   const textWidth = Math.max(...blocks.map((block) => block.width));
   const columnRight = padding + badgeSize + LABEL.badgeGap + textWidth;
-  const note = measurePill(NOTE.text, { measureText });
+  const note = measurePill(label(NOTE.text), { measureText });
   const leftContentRight = Math.max(columnRight, padding + note.width);
   const anchorPoint = (tier) => [-tier.half * pitch, tier.half * pitch, tier.z + (BRICK.courses - 0.5) * course];
 

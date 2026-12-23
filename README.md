@@ -2,6 +2,15 @@
   <img src="./assets/readme-hero.png" alt="svgdiagram - 1,073 SVG diagram templates for AI agents and developers" width="100%" />
 </p>
 
+<p align="center">
+  <a href="./docs/zh-Hans.md">简体中文</a> ·
+  <a href="./docs/de.md">Deutsch</a> ·
+  <a href="./docs/es.md">Español</a> ·
+  <a href="./docs/fr.md">Français</a> ·
+  <a href="./docs/pt-BR.md">Português (Brasil)</a> ·
+  <a href="./docs/ja.md">日本語</a>
+</p>
+
 <h3 align="center">
   1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON.
 </h3>
@@ -60,6 +69,24 @@ Prefer a visual browser editor with no install? Browse, edit, and export all 1,0
 - **Light, dark, and transparent exports** - switch between `clean`, `mono`, and `color` styles, `light` or `dark` appearance, custom hex palettes, and transparent backgrounds in milliseconds.
 
 ---
+
+## Languages and examples
+
+Search the catalog in English, Simplified Chinese, German, Spanish, French, Brazilian Portuguese or Japanese. Each of the six translations includes titles for all 1,073 designs and 30 editable examples covering all 27 categories and all 25 CLI starters. Other examples open with English sample data. Try the [Chinese bakery SWOT](https://svgdiagram.ai/zh-hans/edit/swot-quadrant-letter-badges-bullets) in your browser or render it locally.
+
+```bash
+npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.2.0/svgdiagram-ai-0.2.0.tgz
+npx svgdiagram-ai search "流程图" --language zh-Hans
+npx svgdiagram-ai design swot-quadrant-letter-badges-bullets --language zh-Hans --example > bakery.json
+npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --parameters bakery.json --out bakery.svg
+```
+
+- `--example` prints just the parameters. Leave it off to see the schema, limits, and design options.
+- Use `language` in the SDK or MCP, or `--language` in the CLI. The supported tags are `en`, `zh-Hans`, `de`, `es`, `fr`, `pt-BR` and `ja`. The SDK exposes `DIAGRAM_LANGUAGES`, `LANGUAGE_TAGS` and `LOCALIZED_DESIGNS`.
+- The language selects catalog titles, example content and regional glyphs. Your input stays in its original language. Keep JSON keys, icon IDs and references intact. For Japanese labels written entirely in kanji, specify `ja`. Kana trigger Japanese rendering automatically when the language is omitted.
+- The engine measures and embeds the Noto Sans SC or JP glyphs used by your text. Unsupported letters produce a field name and a Unicode code point. Check `repairs` in the SDK for symbol substitutions and icon corrections.
+
+Thanks to [KakuSVG](https://github.com/lummmmpy/KakuSVG) for the [original CJK font work](https://github.com/tonyzedginidze/svgdiagram/issues/1). Noto Sans SC and Noto Sans JP are distributed under the [SIL Open Font License](./docs/Noto-OFL.txt).
 
 ## Template gallery
 
@@ -130,14 +157,22 @@ Browse every template interactively in your browser at [svgdiagram.ai/templates]
 
 ## Quick start
 
+Use Node.js 22 or later for installation. The runtime also works with Node 20.6+, but one dependency requires Node 22 when npm enforces strict engine checks.
+
+Install the multilingual release in the directory where you run the CLI or import the SDK.
+
+```bash
+npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.2.0/svgdiagram-ai-0.2.0.tgz
+```
+
 ### MCP Setup
 
-Add the local stdio MCP server to **Claude Code**, **Antigravity**, **Codex**, **VS Code**, or any MCP-compatible agent. No account, no API key, and no external requests.
+Add the local stdio MCP server to **Claude Code**, **Antigravity**, **Codex**, **VS Code**, or any MCP-compatible agent. These commands fetch the pinned release on first use. Rendering runs locally without an account or API key.
 
 **Claude Code:**
 
 ```bash
-claude mcp add svgdiagram -- npx -y svgdiagram-ai mcp
+claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.2.0/svgdiagram-ai-0.2.0.tgz svgdiagram-ai mcp
 ```
 
 **Antigravity (`~/.gemini/config/mcp_config.json`):**
@@ -147,7 +182,7 @@ claude mcp add svgdiagram -- npx -y svgdiagram-ai mcp
   "mcpServers": {
     "svgdiagram": {
       "command": "npx",
-      "args": ["-y", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.2.0/svgdiagram-ai-0.2.0.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -158,7 +193,7 @@ claude mcp add svgdiagram -- npx -y svgdiagram-ai mcp
 ```toml
 [mcp_servers.svgdiagram]
 command = "npx"
-args = ["-y", "svgdiagram-ai", "mcp"]
+args = ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.2.0/svgdiagram-ai-0.2.0.tgz", "svgdiagram-ai", "mcp"]
 ```
 
 **VS Code (`.vscode/mcp.json`):**
@@ -169,7 +204,7 @@ args = ["-y", "svgdiagram-ai", "mcp"]
     "svgdiagram": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.2.0/svgdiagram-ai-0.2.0.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -202,7 +237,7 @@ Prefer a CLI skill over MCP? Install the bundled skill directly:
 npx skills add tonyzedginidze/svgdiagram
 ```
 
-Then ask your agent in plain English:
+Then ask your agent in your language.
 - *"Draw the architecture of this repository and save it to `docs/architecture.svg`."*
 - *"Turn these release notes into a dark-mode timeline SVG."*
 - *"Compare our three deployment options in a clean matrix."*
@@ -234,7 +269,7 @@ npx svgdiagram-ai render architecture-layered-bands-logo-service-cards \
 
 ### JavaScript SDK
 
-Use `svgdiagram` directly in docs pipelines (VitePress, Docusaurus, Astro, Next.js) or CI jobs to keep diagrams versioned as JSON in git:
+Use `svgdiagram-ai` directly in docs pipelines (VitePress, Docusaurus, Astro, Next.js) or CI jobs to keep diagrams versioned as JSON in git:
 
 ```js
 import { writeFile } from "node:fs/promises";

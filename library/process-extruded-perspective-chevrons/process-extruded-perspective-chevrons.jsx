@@ -61,7 +61,7 @@ function polyPath(points) {
   return `M${points.map(([x, y]) => `${roundCoordinate(x)} ${roundCoordinate(y)}`).join("L")}Z`;
 }
 
-export function layoutExtrudedPerspectiveChevrons(parameters, measureText, options = {}) {
+export function layoutExtrudedPerspectiveChevrons(parameters, measureText, options = {}, label) {
   const { steps } = parameters;
   const geom = styleGeometry(options);
   const typography = styleText(options);
@@ -125,7 +125,7 @@ export function layoutExtrudedPerspectiveChevrons(parameters, measureText, optio
   const botReach = Math.max(halfChevBot, cardsStackH / 2);
 
   const cy = evenCeil(CHEVRON.topPad + topReach);
-  const noteBlock = measureLines(["Schematic shape"], { style: TYPE_SCALE.small, measureText });
+  const noteBlock = measureLines([label("Schematic shape")], { style: TYPE_SCALE.small, measureText });
   const contentBottom = evenCeil(cy + botReach);
   const noteTop = evenCeil(contentBottom + CHEVRON.noteGap);
   const height = evenCeil(noteTop + noteBlock.height + CHEVRON.bottomPad);

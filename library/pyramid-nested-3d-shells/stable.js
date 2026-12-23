@@ -98,8 +98,8 @@ export function validate(value) {
   };
 }
 
-export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions }) {
-  const layout = layoutNested3DShells(parameters, measureText, renderOptions);
+export function render({ title, subtext, ...parameters }, { measureText, options: renderOptions, label }) {
+  const layout = layoutNested3DShells(parameters, measureText, renderOptions, label);
   return {
     body: React.createElement(Nested3DShellsBody, { layout, options: renderOptions }),
     width: layout.width,

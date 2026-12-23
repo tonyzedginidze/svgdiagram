@@ -59,8 +59,8 @@ export function validate(value) {
   return { ...presentationText(value), sides };
 }
 
-export function render({ title, subtext, sides }, { measureText, options }) {
-  const layout = layoutVersus(sides, measureText, options);
+export function render({ title, subtext, sides }, { measureText, options, label }) {
+  const layout = layoutVersus(sides, measureText, options, label);
   return {
     body: React.createElement(VersusBody, { sides, layout, options }),
     width: layout.width,

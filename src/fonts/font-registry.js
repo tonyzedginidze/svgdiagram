@@ -3,6 +3,8 @@ import { readFileSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { create as createFont } from "fontkit";
+import { cjkSlice, prepareDecoder } from "./cjk-fonts.js";
+export { cjkLayoutFace } from "./cjk-fonts.js";
 import { FONT_WEIGHTS } from "../text/type-scale.js";
 import { FONT_IDS, FONT_SUBSETS, fontFamily, fontSubsetsFor, subsetCovers } from "./font-families.js";
 
@@ -31,11 +33,22 @@ function bundledCoverage() {
 // Stable content must render in every selectable font and weight. A declared subset range is only an eligibility range,
 // not evidence that the installed face contains the glyph; use the faces actually embedded for this character.
 export function unsupportedCharacter(text) {
+  return firstUnsupported(text, true);
+}
+
+export function unsupportedLatinCharacter(text) {
+  return firstUnsupported(text, false);
+}
+
+function firstUnsupported(text, allowCjk) {
   for (const character of text) {
     const codePoint = character.codePointAt(0);
     if (IGNORED_CODE_POINTS.includes(codePoint)) continue;
     if (character === "\n" || character === "\r" || character === "\t") continue;
-    if (!FONT_SUBSETS.some(({ id }) => subsetCovers(id, codePoint))) return character;
+    if (!FONT_SUBSETS.some(({ id }) => subsetCovers(id, codePoint))) {
+      if (allowCjk && cjkSlice(character, "sc")) continue;
+      return character;
+    }
     if (!commonCoverage.has(codePoint)) {
       const subsets = fontSubsetsFor(character);
       commonCoverage.set(codePoint, bundledCoverage().every((face) => [...subsets].some((subset) => face.get(subset).has(codePoint))));
@@ -43,6 +56,12 @@ export function unsupportedCharacter(text) {
     if (!commonCoverage.get(codePoint)) return character;
   }
   return null;
+}
+
+export async function loadLayoutFaces(id, weights) {
+  const faces = await loadFontFaces(id, weights);
+  await prepareDecoder(faces[0].bytes);
+  return faces;
 }
 
 export async function loadFontFaces(id = "inter", weights = Object.values(FONT_WEIGHTS)) {

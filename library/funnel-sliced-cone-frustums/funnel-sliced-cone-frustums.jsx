@@ -64,7 +64,7 @@ function measureLabel(stage, previous, format, text, measureText) {
   };
 }
 
-export function layoutSlicedCone({ stages }, measureText, options) {
+export function layoutSlicedCone({ stages }, measureText, options, label) {
   const geometry = styleGeometry(options);
   const format = amountFormatter(stages.map((stage) => stage.count));
   const labels = stages.map((stage, index) => measureLabel(stage, stages[index - 1], format, styleText(options), measureText));
@@ -81,7 +81,7 @@ export function layoutSlicedCone({ stages }, measureText, options) {
   const silhouette = Math.asin(TILT * CONE.ratio);
   const front = angles(silhouette, Math.PI - silhouette);
   const back = angles(Math.PI, 2 * Math.PI);
-  const note = wrapLines("Schematic shape", { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
+  const note = wrapLines(label("Schematic shape"), { style: TYPE_SCALE.small, maxWidth: NOTE.width, measureText });
 
   const place = (x, y) => {
     const project = isometricProjection({ x, y, ...UNIT });

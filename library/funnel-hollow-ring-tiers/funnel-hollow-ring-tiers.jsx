@@ -130,7 +130,7 @@ function frustumRingGeometry(cx, yTop, yBot, outerTop, outerBot) {
   };
 }
 
-export function layoutHollowRingFunnel({ stages }, measureText, options) {
+export function layoutHollowRingFunnel({ stages }, measureText, options, label) {
   const { padding, gap } = styleGeometry(options);
   const text = styleText(options);
   const blockStyle = { ...TITLE_BLOCK_STYLE, title: text.title, description: TYPE_SCALE.small };
@@ -197,7 +197,7 @@ export function layoutHollowRingFunnel({ stages }, measureText, options) {
     lastRing.yBot + lastRing.outerBot * VIEW.tilt,
     lastRing.shadow.reduce((max, [, y]) => Math.max(max, y), -Infinity),
   );
-  const note = wrapLines(NOTE.text, { measureText, style: TYPE_SCALE.small, maxWidth: RING.topRadius * 2 });
+  const note = wrapLines(label(NOTE.text), { measureText, style: TYPE_SCALE.small, maxWidth: RING.topRadius * 2 });
   const noteY = roundCoordinate(funnelBottom + NOTE.gap);
 
   const maxRight = Math.max(cx + RING.topRadius, ...rings.map((ring) => textX + ring.block.width));

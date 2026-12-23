@@ -291,7 +291,7 @@ function measurePointCard(points, maxWidth, wordCap, rowGap, padX, padY, measure
   };
 }
 
-export function layoutLightbulbVenn({ left, right, overlap }, measureText, options = {}) {
+export function layoutLightbulbVenn({ left, right, overlap }, measureText, options = {}, label) {
   const { padding, spacing, textScale } = styleGeometry(options);
   const style = styleText(options);
   const titleWrapMax = Math.round(98 * Math.max(1, textScale));
@@ -419,7 +419,7 @@ export function layoutLightbulbVenn({ left, right, overlap }, measureText, optio
     },
   };
 
-  const note = wrapLines(CALLOUT.noteText, { style: TYPE_SCALE.small, maxWidth: Math.max(overlapCardWidth, 240), measureText });
+  const note = wrapLines(label(CALLOUT.noteText), { style: TYPE_SCALE.small, maxWidth: Math.max(overlapCardWidth, 240), measureText });
   const noteY = roundCoordinate(overlapCardY + overlapCardHeight + CALLOUT.noteGap);
 
   const halfWidth = Math.max(

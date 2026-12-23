@@ -74,8 +74,8 @@ export function validate(value) {
   return { ...presentationText(value), stages };
 }
 
-export function render(parameters, { measureText, options }) {
-  const layout = layoutGlassConeFunnel(parameters, measureText, options);
+export function render(parameters, { measureText, options, label }) {
+  const layout = layoutGlassConeFunnel(parameters, measureText, options, label);
   return {
     body: React.createElement(GlassConeFunnelBody, { layout, options }),
     width: layout.width,

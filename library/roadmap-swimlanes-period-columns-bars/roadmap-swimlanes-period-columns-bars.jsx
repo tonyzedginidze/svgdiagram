@@ -9,7 +9,7 @@ const COLUMN = Object.freeze({ minWidth: 140, maxHeader: 140 });
 const BAR = Object.freeze({ maxText: 200, wordCap: 460 });
 const CONTEXT = "Equal-width periods; start and end periods are included. Touching or overlapping work uses separate tracks.";
 
-export function layoutSwimlanes({ laneLabel, lanes, periods, initiatives }, measureText, options) {
+export function layoutSwimlanes({ laneLabel, lanes, periods, initiatives }, measureText, options, label) {
   const treatment = styleGeometry(options);
   const text = styleText(options);
   const { padding, gap, textScale } = treatment;
@@ -50,7 +50,7 @@ export function layoutSwimlanes({ laneLabel, lanes, periods, initiatives }, meas
     });
     return { top, height, center: top + height / 2, name: names[laneIndex], bars: placed };
   });
-  const context = wrapLines(CONTEXT, { style: TYPE_SCALE.small, maxWidth: width - padding * 2, measureText });
+  const context = wrapLines(label(CONTEXT), { style: TYPE_SCALE.small, maxWidth: width - padding * 2, measureText });
   return { treatment, width, height: cursor + gap + context.height + padding, gridTop, gridBottom: cursor,
     gridLeft, gridWidth, columnWidth, headerLabel, headerHeight, iconSize, laneWidth, context, contextTop: cursor + gap,
     headers: headers.map((block, index) => ({ block, x: gridLeft + (index + .5) * columnWidth })), lanes: laidLanes };

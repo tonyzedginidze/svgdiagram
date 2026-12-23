@@ -183,7 +183,7 @@ function solidPoints(faces) {
   return pts;
 }
 
-export function layoutIsometricStuddedBricks(stages, measureText, options = {}) {
+export function layoutIsometricStuddedBricks(stages, measureText, options = {}, label) {
   const tierCount = stages.length;
   const textStyle = styleText(options);
   const titleStyle = {
@@ -382,7 +382,7 @@ export function layoutIsometricStuddedBricks(stages, measureText, options = {}) 
   };
 
   // 6. Place schematic shape note at bottom-right under the funnel.
-  const noteLines = wrapLines(SCHEMATIC_NOTE, { style: noteStyle, maxWidth: 180, measureText });
+  const noteLines = wrapLines(label(SCHEMATIC_NOTE), { style: noteStyle, maxWidth: 180, measureText });
   const noteW = evenCeil(noteLines.width + FRAME.notePadX * 2);
   const noteH = evenCeil(noteLines.height + FRAME.notePadY * 2);
 

@@ -5,7 +5,7 @@ export const MEMBERSHIP = Object.freeze({ a: [true, false, false], b: [false, tr
 const CENTERS = [[-0.51, -0.51 / Math.sqrt(3)], [0.51, -0.51 / Math.sqrt(3)], [0, 1.02 / Math.sqrt(3)]];
 const ANCHORS = { a: [-0.9, -0.5], b: [0.9, -0.5], c: [0, 1.1], ab: [0, -0.75], bc: [0.75 * Math.sqrt(3) / 2, 0.375], ac: [-0.75 * Math.sqrt(3) / 2, 0.375], center: [0, 0] };
 const GEOMETRY = Object.freeze({ minRadius: 128, edge: 1.5, opacity: 0.12, textWidth: 150, wordCap: 420 });
-export function layoutThreeSetVenn({ sets, overlaps, center }, measureText, options) {
+export function layoutThreeSetVenn({ sets, overlaps, center }, measureText, options, label) {
   const treatment = styleGeometry(options), style = styleText(options), inset = treatment.gap / 2;
   const placed = {};
   sets.forEach((set, index) => {
@@ -37,7 +37,7 @@ export function layoutThreeSetVenn({ sets, overlaps, center }, measureText, opti
   const margin = treatment.padding;
   const offsetX = radius * 1.51 + margin, offsetY = radius * (1 + 0.51 / Math.sqrt(3)) + margin;
   const shift = ([x, y]) => [x * radius + offsetX, y * radius + offsetY];
-  const note = measurePill("Schematic areas", { measureText });
+  const note = measurePill(label("Schematic areas"), { measureText });
   const circleBottom = radius * (2 + 1.53 / Math.sqrt(3)) + margin;
   return { width: evenCeil(radius * 3.02 + margin * 2), height: evenCeil(circleBottom + treatment.gap + note.height + margin), radius, centers: CENTERS.map(shift), placed: Object.fromEntries(Object.entries(placed).map(([key, box]) => [key, { ...box, anchor: shift(ANCHORS[key]) }])), inset, margin, note, noteY: circleBottom + treatment.gap };
 }

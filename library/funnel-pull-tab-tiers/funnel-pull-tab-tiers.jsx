@@ -179,7 +179,7 @@ function buildPullTabTier({ cx, yTop, yBot, halfTop, halfBot, tabSide, tabEndX, 
   return { d, rimD, eyeletCx, eyeletCy, tabInnerX: roundCoordinate(tabInnerX) };
 }
 
-export function layoutPullTabFunnel(parameters, measureText, options = {}) {
+export function layoutPullTabFunnel(parameters, measureText, options = {}, label) {
   const { stages } = parameters;
   const count = stages.length;
   const geom = styleGeometry(options);
@@ -237,7 +237,7 @@ export function layoutPullTabFunnel(parameters, measureText, options = {}) {
   const yStart = SIDE.padY;
   const yApex = yStart + totalFunnelH;
 
-  const noteBlock = wrapLines(SCHEMATIC_NOTE, { style: noteStyle, maxWidth: 200, wordCap: 200, measureText });
+  const noteBlock = wrapLines(label(SCHEMATIC_NOTE), { style: noteStyle, maxWidth: 200, wordCap: 200, measureText });
   const noteY = evenCeil(yApex + SIDE.noteGap);
   const height = evenCeil(noteY + noteBlock.height + SIDE.padY);
 

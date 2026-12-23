@@ -63,8 +63,8 @@ export function validate(value) {
   return { ...presentationText(value), sides, levels };
 }
 
-export function render({ title, subtext, sides, levels }, { measureText, options }) {
-  const layout = layoutPairedPyramid({ sides, levels }, measureText, options);
+export function render({ title, subtext, sides, levels }, { measureText, options, label }) {
+  const layout = layoutPairedPyramid({ sides, levels }, measureText, options, label);
   return { body: React.createElement(PairedPyramidBody, { layout, options }), width: layout.width, height: layout.height, text: { title, subtext } };
 }
 

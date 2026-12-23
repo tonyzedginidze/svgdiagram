@@ -61,8 +61,8 @@ export function validate(value) {
   return { ...presentationText(value), stages };
 }
 
-export function render({ title, subtext, stages }, { measureText, options }) {
-  const layout = layoutFunnel(stages, measureText, options);
+export function render({ title, subtext, stages }, { measureText, options, label }) {
+  const layout = layoutFunnel(stages, measureText, options, label);
   return {
     body: React.createElement(FunnelBody, { stages, layout, options }),
     width: layout.width,

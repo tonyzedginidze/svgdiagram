@@ -63,7 +63,7 @@ function foldedBand({ start, foot, height, end, floor, shift, depth }) {
   };
 }
 
-export function layoutOrigamiFunnel({ stages, countLabel, rateLabel }, measureText, options) {
+export function layoutOrigamiFunnel({ stages, countLabel, rateLabel }, measureText, options, label) {
   const { padding } = styleGeometry(options);
   const counts = stages.map((stage) => stage.count), format = amountFormatter(counts);
   const texts = stages.map((stage, index) => {
@@ -93,7 +93,7 @@ export function layoutOrigamiFunnel({ stages, countLabel, rateLabel }, measureTe
     const text = wrapLines(row.text, { style: TYPE_SCALE.small, maxWidth: KEY.textWidth, measureText });
     return { ...row, label: text, height: Math.max(row.token.height, text.height) };
   });
-  const note = wrapLines(KEY.note, { style: TYPE_SCALE.small, maxWidth: KEY.textWidth, measureText });
+  const note = wrapLines(label(KEY.note), { style: TYPE_SCALE.small, maxWidth: KEY.textWidth, measureText });
   const keyWidth = KEY.pad * 2 + tokenWidth + KEY.tokenGap + Math.max(note.width, ...keyRows.map((row) => row.label.width));
   const keyHeight = KEY.pad * 2 + keyRows.reduce((sum, row) => sum + row.height + KEY.rowGap, 0) + note.height;
   const foot = Math.max(ENTRY.length, keyWidth + KEY.clearance - KEY.gap / FOLD.rise);

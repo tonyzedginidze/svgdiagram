@@ -133,7 +133,7 @@ function pennantShape(goal, apex, measureText) {
   return { text, textX: roundCoordinate(left + PENNANT.padX), textY: roundCoordinate(poleTop + PENNANT.padY), path: roundedPolygonPath(corners, PENNANT.radius), right, poleTop: roundCoordinate(poleTop) };
 }
 
-export function layoutMountainStrata({ goal, levels }, measureText, options) {
+export function layoutMountainStrata({ goal, levels }, measureText, options, label) {
   const { padding } = styleGeometry(options), style = styleText(options);
   const half = MOUNTAIN.halfWidth, badgeSize = BADGE_SIZES[BADGE].badgeSize, count = levels.length;
   const blocks = levels.map((level) => {
@@ -179,7 +179,7 @@ export function layoutMountainStrata({ goal, levels }, measureText, options) {
   });
   const badges = strata.map((stratum) => ({ x: roundCoordinate((stratum.left + stratum.right) / 2 - badgeSize / 2), y: roundCoordinate(stratum.anchorY - badgeSize / 2) }));
 
-  const note = wrapLines(NOTE.text, { style: TYPE_SCALE.small, maxWidth: CALLOUT.text, measureText });
+  const note = wrapLines(label(NOTE.text), { style: TYPE_SCALE.small, maxWidth: CALLOUT.text, measureText });
   const noteY = baseY + GROUND.height + NOTE.gap;
   const width = evenCeil(textX[1] + sideWidth(1) + padding);
   const height = evenCeil(Math.max(noteY + note.height, ...labels.map((label) => label.bottom)) + padding);

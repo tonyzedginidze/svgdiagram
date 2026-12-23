@@ -11,20 +11,22 @@ const USAGE = `svgdiagram v${VERSION} - 1,073 local SVG diagram templates for AI
 
 Usage: svgdiagram <command> [options]
 
-  search [words...] [--category <id>] [--offset <n>] [--json]
+  search [words...] [--language <tag>] [--category <id>] [--offset <n>] [--json]
                                      Find designs, best match first. No arguments lists 25 starter designs.
-  design <id>                        Print content schema, writing guidance, options and example content as JSON.
+  design <id> [--language <tag>] [--example]
+                                     Print schema, guidance and example. --example prints only renderable JSON.
   icons <word...>                    Search supported icon and brand logo IDs.
   render <id> --parameters <file.json|-> --out <file.svg|->
-         [--title <text>] [--style clean|mono|color] [--appearance light|dark]
+         [--language en|zh-Hans|de|es|fr|pt-BR|ja] [--title <text>] [--style clean|mono|color] [--appearance light|dark]
          [--background transparent|#RRGGBB] [--font inter|source-sans-3|archivo|barlow-condensed]
          [--palette "#6366f1,#10b981"] [--options '{"name":"value"}'] [--caption <text>]
   mcp                                Start the local stdio MCP server (zero network, zero API key).
-  check [id...]                      Validate one or more templates (metadata, vocabulary, schema, fixtures).
+  check [id...]                      Validate templates and fixtures in a source checkout.
 
 Examples:
   svgdiagram search architecture layers
   svgdiagram design architecture-layered-bands-logo-service-cards
+  svgdiagram design swot-quadrant-letter-badges-bullets --language zh-Hans --example > bakery.json
   svgdiagram icons database
   svgdiagram render steps-left-rail-numbered-icon-cards --parameters data.json --out steps.svg
   svgdiagram mcp`;
@@ -57,6 +59,7 @@ async function runSearch({ positionals, values }) {
   if (!Number.isInteger(offset) || offset < 0) throw new UsageError("--offset takes a whole number, such as 25.");
   const found = await listDesigns({
     ...(query && { query }),
+    language: values.language,
     ...(values.category && { category: values.category }),
     offset,
   });
@@ -73,14 +76,15 @@ async function runSearch({ positionals, values }) {
   const scope = query || values.category ? (singular ? "design matches" : "designs match") : (singular ? "starter design" : "starter designs");
   const shown = `${offset + 1} to ${offset + designs.length}`;
   console.log(total > designs.length ? `${total} ${scope}, best first; showing ${shown}.${offset + designs.length < total ? ` See more with --offset ${offset + designs.length}.` : ""}` : `${total} ${scope}.`);
-  for (const { id, categories, usageNote } of designs) {
-    console.log(`\n${id} [${categories.join(", ")}]\n  ${usageNote}`);
+  for (const { id, title, categories, usageNote } of designs) {
+    console.log(`\n${id} [${categories.join(", ")}]\n  ${values.language ? title + "\n  " : ""}${usageNote}`);
   }
 }
 
-async function runDesign({ positionals }) {
+async function runDesign({ positionals, values }) {
   const { getDesign } = await import("../dist/sdk.js");
-  console.log(JSON.stringify(await getDesign(singleId(positionals)), null, 2));
+  const result = await getDesign(singleId(positionals), { language: values.language });
+  console.log(JSON.stringify(values.example ? result.example : result, null, 2));
 }
 
 async function runIcons({ positionals, values }) {
@@ -109,9 +113,10 @@ async function runRender({ positionals, values }) {
     fromStdin ? await readStdin() : await readFile(values.parameters, "utf8"),
     fromStdin ? "Standard input" : values.parameters,
   );
-  const { FALLBACK_ICON, renderDiagram } = await import("../dist/sdk.js");
+  const { FALLBACK_ICON, renderDiagram, textRepairNotice } = await import("../dist/sdk.js");
   const output = await renderDiagram({
     design: id,
+    language: values.language,
     parameters,
     ...(values.title !== undefined && { title: values.title }),
     ...(values.style && { style: values.style }),
@@ -122,6 +127,8 @@ async function runRender({ positionals, values }) {
     ...(values.options && { options: parseJson(values.options, "--options") }),
     ...(values.caption !== undefined && { caption: values.caption }),
   });
+  const notice = textRepairNotice(output.repairs);
+  if (notice) console.error(notice);
   const fallbackIcons = output.repairs.filter((repair) => repair.to === FALLBACK_ICON);
   if (fallbackIcons.length) {
     console.error(`Note: unknown icon(s) ${fallbackIcons.slice(0, 5).map(({ path, from }) => `${path} (${from})`).join(", ")} were replaced with ${FALLBACK_ICON}; run "svgdiagram icons <word>" for exact IDs.`);
@@ -196,7 +203,8 @@ async function runCheck({ positionals }) {
   const sourceLibraryDir = resolve(ROOT_DIR, "library");
   const distLibraryDir = resolve(ROOT_DIR, "dist", "library");
 
-  if (existsSync(sourceLibraryDir) && existsSync(resolve(ROOT_DIR, "scripts", "build.mjs"))) {
+  if (!existsSync(sourceLibraryDir)) throw new UsageError("The check command needs the full fixture set. Run it in a source checkout of https://github.com/tonyzedginidze/svgdiagram.");
+  if (existsSync(resolve(ROOT_DIR, "scripts", "build.mjs"))) {
     const { buildDesign } = await import("../scripts/build.mjs");
     for (const id of positionals) {
       if (existsSync(resolve(sourceLibraryDir, id))) await buildDesign(id);
@@ -263,13 +271,14 @@ async function runCheck({ positionals }) {
 }
 
 const COMMANDS = {
-  search: { run: runSearch, options: { category: { type: "string" }, offset: { type: "string" }, json: { type: "boolean" } } },
-  design: { run: runDesign, options: {} },
+  search: { run: runSearch, options: { language: { type: "string" }, category: { type: "string" }, offset: { type: "string" }, json: { type: "boolean" } } },
+  design: { run: runDesign, options: { language: { type: "string" }, example: { type: "boolean" } } },
   icons: { run: runIcons, options: { json: { type: "boolean" } } },
   render: {
     run: runRender,
     options: {
       parameters: { type: "string" },
+      language: { type: "string" },
       out: { type: "string" },
       title: { type: "string" },
       style: { type: "string" },

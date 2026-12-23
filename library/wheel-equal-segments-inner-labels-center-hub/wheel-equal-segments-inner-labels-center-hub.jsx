@@ -3,11 +3,11 @@ import { Pill, TextLines, accentTint, evenAngles, evenCeil, itemColors, measureP
 
 const WHEEL = Object.freeze({ labelWidth: 112, wordCap: 380, minInner: 44, gapAngle: 3 });
 
-export function layoutWheel(segments, center, measureText, options) {
+export function layoutWheel(segments, center, measureText, options, label) {
   const treatment = styleGeometry(options), style = styleText(options);
   const blocks = segments.map(segment => wrapLines(segment.label, { style: style.title, maxWidth: WHEEL.labelWidth * treatment.textScale, wordCap: WHEEL.wordCap * treatment.textScale, measureText }));
   const centerPill = measurePill(center, { measureText });
-  const note = measurePill("Schematic areas", { measureText });
+  const note = measurePill(label("Schematic areas"), { measureText });
   const inner = evenCeil(Math.max(WHEEL.minInner, Math.hypot(centerPill.width, centerPill.height) / 2 + treatment.gap));
   const halfBox = Math.max(...blocks.map(block => Math.hypot(block.width, block.height) / 2));
   const span = 360 / segments.length;
