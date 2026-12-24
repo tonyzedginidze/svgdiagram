@@ -31,8 +31,10 @@ Verwende für die Installation **Node.js ab Version 22**. Der Renderer läuft au
 
 Installiere die mehrsprachige Version in dem Verzeichnis, in dem du die CLI ausführst oder das SDK importierst. Probiere die deutsche Suche aus und speichere dann die SWOT-Analyse von Brightside als JSON und SVG.
 
+Mit `--allow-remote=root` darf npm für diesen Befehl direkte Abhängigkeiten über URLs laden. Prüfe vorher die URLs in deinem Projekt. Für eine Neuinstallation anhand der Sperrdatei verwende unter npm 12 `npm ci --allow-remote=root`.
+
 ```bash
-npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz
+npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz
 npx svgdiagram-ai search "Flussdiagramm" --language de
 npx svgdiagram-ai design swot-quadrant-letter-badges-bullets --language de --example > brightside.json
 npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language de --parameters brightside.json --out brightside.svg
@@ -45,7 +47,7 @@ npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language de --par
 Für alle 1.073 Vorlagen gibt es in jeder der sieben Sprachen einen Titel, eine Vorschau, ein bearbeitbares Beispiel und einen SVG-Download. Du kannst den Katalog auf Englisch (`en`), Chinesisch in vereinfachter Schrift (`zh-Hans`), Deutsch (`de`), Spanisch (`es`), Französisch (`fr`), brasilianischem Portugiesisch (`pt-BR`) und Japanisch (`ja`) durchsuchen.
 
 - Nutze in der CLI `--language de` und im SDK oder über MCP `language: "de"`. Verwende bei der Suche, beim Abruf der Vorlage und beim Rendern dasselbe Sprachkürzel. Das SDK exportiert `DIAGRAM_LANGUAGES`, `LANGUAGE_TAGS` und `LOCALIZED_DESIGNS`.
-- In `design.options` findest du die deutschen Bezeichnungen unter `label` und `choiceLabels`. Übergib beim Rendern die ursprünglichen Schlüssel und die Werte aus `choices`.
+- Zeige in `design.options` mit `option.label` den Namen der Option und mit `option.choiceLabels?.[value] ?? value` die Bezeichnung des jeweiligen Werts an. Übergib beim Rendern die ursprünglichen Schlüssel und die Werte aus `choices`.
 - Die Sprache bestimmt Katalogtexte, Beispielinhalte, integrierte Beschriftungen, Datums- und Zahlenformate sowie regionale Zeichenformen. Deine Texte bleiben in ihrer ursprünglichen Sprache. Behalte JSON-Schlüssel, Vorlagen- und Icon-IDs sowie Knotenverweise bei.
 - Für japanische Beschriftungen, die ausschließlich aus Kanji bestehen, gib `ja` an. Lässt du die Sprache weg, aktivieren Kana automatisch die japanische Darstellung.
 - Der Renderer misst die benötigten Glyphen aus Noto Sans SC oder Noto Sans JP und bettet sie ein. Bei nicht unterstützten Buchstaben nennt die Fehlermeldung das Feld und den Unicode-Codepunkt. Prüfe im SDK unter `repairs`, welche Symbole ersetzt und welche Icons korrigiert wurden.
@@ -121,12 +123,12 @@ Hier siehst du zwölf der Vorlagen aus `library/`. Klicke auf eine Vorschau, um 
 
 Der lokale MCP-Server kommuniziert über die Standardein- und -ausgabe (`stdio`). Wenn du das Paket bereits installiert hast, starte `npx svgdiagram-ai mcp` im Projektordner oder hinterlege den Befehl in deinem MCP-Client.
 
-Die folgenden Konfigurationen laden beim ersten Start die festgelegte Version 0.3.0 herunter. Anschließend läuft das Rendering lokal, ohne Konto und ohne API-Schlüssel. Wähle die Konfiguration für deinen Client.
+Die folgenden Konfigurationen laden beim ersten Start die festgelegte Version 0.3.1 herunter. Anschließend läuft das Rendering lokal, ohne Konto und ohne API-Schlüssel. Wähle die Konfiguration für deinen Client.
 
 ### Claude Code
 
 ```bash
-claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz svgdiagram-ai mcp
+claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz svgdiagram-ai mcp
 ```
 
 ### Antigravity
@@ -138,7 +140,7 @@ Trage den Server in `~/.gemini/config/mcp_config.json` ein.
   "mcpServers": {
     "svgdiagram": {
       "command": "npx",
-      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -151,7 +153,7 @@ Ergänze `~/.codex/config.toml` um diesen Abschnitt.
 ```toml
 [mcp_servers.svgdiagram]
 command = "npx"
-args = ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
+args = ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
 ```
 
 ### VS Code
@@ -164,7 +166,7 @@ Trage den Server in `.vscode/mcp.json` ein.
     "svgdiagram": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -297,10 +299,10 @@ Führe die folgenden Befehle im Stammverzeichnis des geklonten Repositorys aus. 
 ```bash
 npm install
 npm run build
-npm run check architecture-layered-bands-logo-service-cards
+npm run check -- architecture-layered-bands-logo-service-cards --language de
 ```
 
-Der Test prüft die Vorgaben des Schemas und rendert alle Testdaten in beiden Modi mit allen vier Schriftarten. Die vollständigen Anforderungen findest du in [CONTRIBUTING.md](../CONTRIBUTING.md) und im [Verzeichnis der Feld- und Optionsnamen](./vocabulary.md).
+Der Test prüft die Vorgaben des Schemas und rendert alle Testdaten in beiden Modi mit allen vier Schriftarten. Die vollständigen Anforderungen findest du im [Leitfaden für Beiträge](./de/contributing.md) und im [Verzeichnis der Feld- und Optionsnamen](./de/vocabulary.md).
 
 ## Webeditor und Erweiterungen
 

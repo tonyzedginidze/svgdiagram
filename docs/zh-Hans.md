@@ -16,8 +16,10 @@ Brightside 是一家配送生鲜食材包的初创公司。试着为它做一份
 
 建议用 Node.js 22 或更高版本安装。渲染引擎也支持 Node.js 20.6 及以上版本和 Bun。如果 npm 严格检查运行环境，其中一个依赖项要求 Node.js 22。安装后，搜索和绘图都在本机完成，无需 API 密钥。
 
+`--allow-remote=root` 允许 npm 在执行本次命令时从网址下载项目的直接依赖。请先核对项目中的网址。使用 npm 12 时，运行 `npm ci --allow-remote=root` 即可按锁文件重新安装依赖。
+
 ```bash
-npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz
+npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz
 npx svgdiagram-ai search "流程图" --language zh-Hans
 npx svgdiagram-ai design swot-quadrant-letter-badges-bullets --language zh-Hans --example > brightside.json
 npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language zh-Hans --parameters brightside.json --out brightside.svg
@@ -42,7 +44,7 @@ npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language zh-Hans 
 模板库提供简体中文（`zh-Hans`）、英语（`en`）、德语（`de`）、西班牙语（`es`）、法语（`fr`）、巴西葡萄牙语（`pt-BR`）和日语（`ja`）。每种语言都有完整的模板说明、示例、预览和 SVG 下载。
 
 - 搜索、查看模板和绘图时请使用同一个语言标签。命令行用 `--language`，SDK 和 MCP 用 `language`。SDK 还导出了 `DIAGRAM_LANGUAGES`、`LANGUAGE_TAGS` 和 `LOCALIZED_DESIGNS`。
-- 语言设置决定示例内容、图中内置的标签、日期和数字格式以及汉字字形。你输入的文字会按原文保留。请保留模板 ID、JSON 键名、节点引用和图标 ID。显示选项时可读取 `label` 和 `choiceLabels`，提交时使用 `choices` 中的原始值。
+- 语言设置决定示例内容、图中内置的标签、日期和数字格式以及汉字字形。你输入的文字会按原文保留。请保留模板 ID、JSON 键名、节点引用和图标 ID。在 `design.options` 中，用 `option.label` 显示选项名称，用 `option.choiceLabels?.[value] ?? value` 显示各个可选值。提交时保留原始选项键和 `choices` 中的原始值。
 - 简体中文使用 Noto Sans SC，日语使用 Noto Sans JP。省略语言时，引擎可根据假名识别日语。如果日文标题只含汉字，请明确指定 `ja`。
 - 遇到不支持的字符时，错误消息会标明字段和 Unicode 码位。用 SDK 绘图后，可以查看返回的 `repairs`，了解哪些符号或图标 ID 经过了自动修正。
 
@@ -118,7 +120,7 @@ npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language zh-Hans 
 **Claude Code**
 
 ```bash
-claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz svgdiagram-ai mcp
+claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz svgdiagram-ai mcp
 ```
 
 **Antigravity (`~/.gemini/config/mcp_config.json`)**
@@ -128,7 +130,7 @@ claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/
   "mcpServers": {
     "svgdiagram": {
       "command": "npx",
-      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -139,7 +141,7 @@ claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/
 ```toml
 [mcp_servers.svgdiagram]
 command = "npx"
-args = ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
+args = ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
 ```
 
 **VS Code (`.vscode/mcp.json`)**
@@ -150,7 +152,7 @@ args = ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/d
     "svgdiagram": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -278,10 +280,10 @@ if (repairs.length) console.log("自动修正", repairs);
 ```bash
 npm install
 npm run build
-npm run check -- architecture-layered-bands-logo-service-cards
+npm run check -- architecture-layered-bands-logo-service-cards --language zh-Hans
 ```
 
-完整规范见[贡献指南](../CONTRIBUTING.md)和[字段与选项约定](./vocabulary.md)。
+完整规范见[贡献指南](./zh-Hans/contributing.md)和[字段与选项约定](./zh-Hans/vocabulary.md)。
 
 ## 网页编辑器和插件
 

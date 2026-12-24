@@ -9,10 +9,12 @@ compatibility: Node.js 22+ or Bun recommended. Works offline after installation.
 
 Choose a template and write its content as JSON. The installed `svgdiagram-ai` CLI renders a font-embedded SVG locally on disk. Search, inspection and rendering work offline without an account or API key. This local skill does not upload the diagram or create a web edit link. Never hand-write raw SVG when a template fits. Generated SVG files belong to the user with no attribution or copyleft restrictions.
 
-Use the project's local `svgdiagram-ai` CLI. Version 0.3.0 includes all 1,073 examples in seven languages and supports CJK text. If needed, install that release in your working directory before running the commands below.
+Use the project's local `svgdiagram-ai` CLI. Version 0.3.1 includes all 1,073 examples in seven languages and supports CJK text. If needed, install that release in your working directory before running the commands below.
+
+The `--allow-remote=root` flag lets npm fetch direct URL dependencies for this command. Review the URLs in your project first. On npm 12, use `npm ci --allow-remote=root` for a clean install from the lock file.
 
 ```bash
-npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz
+npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz
 npx svgdiagram-ai <command>
 ```
 

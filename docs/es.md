@@ -27,8 +27,10 @@ Usa **Node.js 22 o posterior** para la instalación. El motor también funciona 
 
 Instala la versión multilingüe en la carpeta donde ejecutarás la CLI o importarás el SDK. El comando `search` busca diagramas de flujo. Los dos últimos comandos guardan el análisis FODA de Brightside en JSON y generan el SVG.
 
+Con `--allow-remote=root`, npm puede descargar las dependencias directas desde sus URL solo para este comando. Revisa antes las URL del proyecto. En npm 12, usa `npm ci --allow-remote=root` para reinstalar las dependencias desde el archivo de bloqueo.
+
 ```bash
-npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz
+npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz
 npx svgdiagram-ai search "diagrama de flujo" --language es
 npx svgdiagram-ai design swot-quadrant-letter-badges-bullets --language es --example > brightside.json
 npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language es --parameters brightside.json --out brightside.svg
@@ -51,7 +53,7 @@ Las 1073 plantillas de las 27 categorías tienen título, vista previa, ejemplo 
 | Japonés | `ja` |
 
 - Usa `--language` en la CLI o `language` en el SDK y en MCP. Mantén el mismo código al buscar, consultar la plantilla y generar el SVG. El SDK expone `DIAGRAM_LANGUAGES`, `LANGUAGE_TAGS` y `LOCALIZED_DESIGNS`.
-- En `design.options`, usa `label` y `choiceLabels` para mostrar las opciones en español. Al generar el diagrama, envía las claves originales y los valores de `choices`.
+- En `design.options`, muestra `option.label` para cada opción y `option.choiceLabels?.[value] ?? value` para cada valor. Al generar el diagrama, envía las claves originales y los valores de `choices`.
 - El idioma determina los textos del catálogo, el contenido de ejemplo, las etiquetas integradas, los formatos de fechas y números y las variantes regionales de los caracteres. El texto que introduzcas se conserva en su idioma. Mantén intactos los identificadores de plantillas e iconos, las claves JSON y las referencias a los nodos.
 - Usa `ja` para las etiquetas japonesas escritas solo con kanji. Si omites el idioma, la presencia de kana activa automáticamente el renderizado en japonés.
 - El motor mide e incrusta los glifos de Noto Sans SC o Noto Sans JP que requiere el texto. Si una letra no es compatible, el error identifica el campo y el punto de código Unicode. Revisa `repairs` en el SDK para detectar sustituciones de símbolos y correcciones de iconos.
@@ -131,12 +133,12 @@ Puedes conectar el servidor MCP local o instalar la habilidad para que el agente
 
 ### Configurar MCP
 
-Si ya instalaste el paquete, ejecuta `npx svgdiagram-ai mcp` en la carpeta del proyecto o configura ese comando como servidor local de tipo `stdio` en tu cliente MCP. También puedes usar una de las configuraciones siguientes. Cada cliente descarga la versión 0.3.0 al iniciar el servidor por primera vez. El renderizado se ejecuta en tu equipo, sin cuenta ni clave de API.
+Si ya instalaste el paquete, ejecuta `npx svgdiagram-ai mcp` en la carpeta del proyecto o configura ese comando como servidor local de tipo `stdio` en tu cliente MCP. También puedes usar una de las configuraciones siguientes. Cada cliente descarga la versión 0.3.1 al iniciar el servidor por primera vez. El renderizado se ejecuta en tu equipo, sin cuenta ni clave de API.
 
 #### Claude Code
 
 ```bash
-claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz svgdiagram-ai mcp
+claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz svgdiagram-ai mcp
 ```
 
 #### Antigravity
@@ -148,7 +150,7 @@ Añade la configuración a `~/.gemini/config/mcp_config.json`.
   "mcpServers": {
     "svgdiagram": {
       "command": "npx",
-      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -161,7 +163,7 @@ Añade este bloque a `~/.codex/config.toml`.
 ```toml
 [mcp_servers.svgdiagram]
 command = "npx"
-args = ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
+args = ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
 ```
 
 #### VS Code
@@ -174,7 +176,7 @@ Configura el servidor en `.vscode/mcp.json`.
     "svgdiagram": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -304,10 +306,10 @@ Desde la raíz de tu copia del repositorio, instala las dependencias, compila el
 ```bash
 npm install
 npm run build
-npm run check architecture-layered-bands-logo-service-cards
+npm run check -- architecture-layered-bands-logo-service-cards --language es
 ```
 
-Consulta la [guía de contribución](../CONTRIBUTING.md) y el [vocabulario de campos y opciones](./vocabulary.md) para conocer los requisitos de las plantillas antes de enviar una solicitud de cambios.
+Consulta la [guía de contribución](./es/contributing.md) y el [vocabulario de campos y opciones](./es/vocabulary.md) para conocer los requisitos de las plantillas antes de enviar una solicitud de cambios.
 
 ## Editor web y plugins
 

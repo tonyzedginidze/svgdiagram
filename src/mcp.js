@@ -53,7 +53,7 @@ const resultOf = (data, text = JSON.stringify(data)) => ({
 
 export function createLocalMcpServer({ libraryDirectory } = {}) {
   const server = new McpServer(
-    { name: "svgdiagram", version: "0.3.0" },
+    { name: "svgdiagram", version: "0.3.1" },
     { instructions: MCP_INSTRUCTIONS },
   );
   const readOnly = { readOnlyHint: true, destructiveHint: false, openWorldHint: false };

@@ -1,11 +1,10 @@
 # Vocabulary
 
-The names stable designs give their content fields and options. A model reads these names in every response schema,
-and code and reviewers read them across a hundred designs, so one concept has one name everywhere. The tables below are
-the vocabulary: `designVocabularyIssues` (`packages/diagram/src/library/design-vocabulary.js`) reads them, and
-`test/designs.test.js` and `bun run lab design check <id>` reject a design that uses a name not listed here, uses a
-listed name with another type, or changes a shared option beyond its label and default. How designs are built is
-[designs.md](designs.md); this doc owns only the names.
+[简体中文](./zh-Hans/vocabulary.md) · [Deutsch](./de/vocabulary.md) · [Español](./es/vocabulary.md) · [Français](./fr/vocabulary.md) · [Português (Brasil)](./pt-BR/vocabulary.md) · [日本語](./ja/vocabulary.md)
+
+Each field or option has a shared name and meaning. The template checker reads the English tables below. It rejects unknown names, incompatible types and changes to shared options beyond the label and default.
+
+See the [contribution guide](../CONTRIBUTING.md) to add a template, test it locally or translate it.
 
 ## Rules
 

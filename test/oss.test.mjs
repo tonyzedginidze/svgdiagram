@@ -22,6 +22,37 @@ import {
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const CLI = resolve(ROOT, "bin", "svgdiagram.js");
 
+test("every supported language has a complete contributor guide and field reference", async () => {
+  const read = path => readFile(join(ROOT, path), "utf8");
+  const definitions = text => text.split("\n").filter(line => line.startsWith("| `")).map(line => {
+    const [, name, type, meaning] = line.split("|").map(cell => cell.trim());
+    assert.ok(name && type && meaning, line);
+    return { name, type, meaning };
+  });
+  const english = await read("docs/vocabulary.md");
+  const contribution = await read("CONTRIBUTING.md");
+  const expected = definitions(english);
+  assert.ok(expected.length > 0);
+  for (const tag of LANGUAGE_TAGS.filter(tag => tag !== "en")) {
+    const guide = await read(`docs/${tag}.md`);
+    const instructions = await read(`docs/${tag}/contributing.md`);
+    const entries = definitions(await read(`docs/${tag}/vocabulary.md`));
+    for (const [source, file] of [[english, "vocabulary.md"], [contribution, "contributing.md"]]) {
+      const link = `/${tag}/${file})`;
+      assert.ok(source.includes(link) && guide.includes(link), link);
+    }
+    assert.ok(instructions.includes("npm run check") && instructions.includes("--language " + tag), tag);
+    assert.equal(entries.length, expected.length, tag);
+    for (const [i, entry] of entries.entries()) {
+      const original = expected[i];
+      const row = `${tag} ${original.name}`;
+      assert.equal(entry.name, original.name, row);
+      assert.equal(entry.type, original.type, row);
+      assert.notEqual(entry.meaning, original.meaning, row);
+    }
+  }
+});
+
 describe("svgdiagram SDK", () => {
   test("lists the full catalog with featured designs on the first page", async () => {
     const starters = await listDesigns();
@@ -98,7 +129,8 @@ describe("svgdiagram SDK", () => {
       }
     });
 
-    test(`renders every published ${language} example offline without repairs`, { timeout: 600_000 }, async () => {
+    // The full pass grows with the catalog. Include time for CJK font subsetting on each render.
+    test(`renders every published ${language} example offline without repairs`, { timeout: LOCALIZED_DESIGNS.length * 1_000 }, async () => {
       for (const design of LOCALIZED_DESIGNS) {
         const parameters = localizedExample(design, language);
         assert.ok(parameters?.title, language + " " + design);
@@ -231,7 +263,8 @@ describe("svgdiagram CLI & stdio MCP", () => {
     assert.match(text, /--offset 50/);
   });
 
-  test("CLI search, design, icons, and render work cleanly under Node", async () => {
+  // Each CLI round trip below launches a fresh process, including font and catalog setup.
+  test("CLI search, design, icons, and render work cleanly under Node", { timeout: 30_000 }, async () => {
     const searchOut = execFileSync(process.execPath, [CLI, "search", "architecture"], { encoding: "utf8" });
     assert.ok(searchOut.includes("architecture-"));
 
@@ -259,7 +292,7 @@ describe("svgdiagram CLI & stdio MCP", () => {
     }
   });
 
-  test("Chinese CLI JSON pipes directly into render, including punctuation and embedded faces", () => {
+  test("Chinese CLI JSON pipes directly into render, including punctuation and embedded faces", { timeout: 30_000 }, () => {
     const design = "swot-quadrant-letter-badges-bullets";
     const run = (args, input) => execFileSync(process.execPath, [CLI, ...args], { encoding: "utf8", input });
     const data = run(["design", design, "--language", "zh-Hans", "--example"]);
@@ -281,7 +314,7 @@ describe("svgdiagram CLI & stdio MCP", () => {
     assert.match(results.designs[0].title, /\p{Script=Han}/u);
   });
 
-  test("stdio MCP server handles initialize, tools/list, and all 4 tool calls including outPath", async () => {
+  test("stdio MCP server handles initialize, tools/list, and all 4 tool calls including outPath", { timeout: 30_000 }, async () => {
     const dir = await mkdtemp(join(tmpdir(), "svgdiagram-mcp-"));
     const outPath = join(dir, "mcp-diagram.svg");
     const child = spawn(process.execPath, [CLI, "mcp"], { stdio: ["pipe", "pipe", "pipe"] });

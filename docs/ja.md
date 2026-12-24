@@ -18,8 +18,10 @@
 
 CLI や SDK を使うプロジェクトのディレクトリで多言語版をインストールします。インストールには Node.js 22 以降を使用してください。実行環境は Node.js 20.6 以降または Bun に対応していますが、npm で実行環境の要件を厳密にチェックする場合、依存パッケージの一つが Node.js 22 以降を必要とします。
 
+`--allow-remote=root` を付けると、このコマンドに限り、npm が URL から直接の依存パッケージを取得できます。先にプロジェクト内の URL を確認してください。npm 12 でロックファイルに従って再インストールするには、`npm ci --allow-remote=root` を実行します。
+
 ```bash
-npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz
+npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz
 npx svgdiagram-ai search "フローチャート" --language ja
 npx svgdiagram-ai design swot-quadrant-letter-badges-bullets --language ja --example > brightside.json
 npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language ja --parameters brightside.json --out brightside.svg
@@ -43,7 +45,7 @@ npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language ja --par
 英語（`en`）、簡体字中国語（`zh-Hans`）、ドイツ語（`de`）、スペイン語（`es`）、フランス語（`fr`）、ポルトガル語（ブラジル、`pt-BR`）、日本語（`ja`）で検索できます。どの言語でも全テンプレートのプレビューと記入例を開き、SVG をダウンロードできます。
 
 - 検索、テンプレートの取得、描画の各段階で同じ言語タグを指定します。CLI では `--language`、SDK と MCP では `language` を使います。SDK からは `DIAGRAM_LANGUAGES`、`LANGUAGE_TAGS`、`LOCALIZED_DESIGNS` も取得できます。
-- `design.options` の表示には翻訳済みの `label` と `choiceLabels` を使います。送信時には元のキーと `choices` にある値を指定します。
+- `design.options` では、項目名に `option.label`、各選択肢に `option.choiceLabels?.[value] ?? value` を表示します。送信時には元のキーと `choices` にある値を指定します。
 - 言語の指定は、カタログの説明や記入例、図に組み込まれたラベル、日付と数値の書式、漢字の字形に反映されます。入力した文章は翻訳されません。テンプレート ID、JSON のキー、ノード間の参照、アイコン ID はそのまま使います。
 - 日本語を漢字だけで書くときは `ja` を指定してください。言語を省略しても、ひらがなやカタカナがあれば日本語と判定されます。描画エンジンは Noto Sans JP または Noto Sans SC で文字幅を測り、使用したグリフを埋め込みます。
 - 描画に対応していない文字があると、エラーに項目名と Unicode コードポイントが表示されます。記号の置き換えやアイコン ID の自動修正は SDK の `repairs` で確認できます。
@@ -122,7 +124,7 @@ npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language ja --par
 **Claude Code**
 
 ```bash
-claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz svgdiagram-ai mcp
+claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz svgdiagram-ai mcp
 ```
 
 **Antigravity (`~/.gemini/config/mcp_config.json`)**
@@ -132,7 +134,7 @@ claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/
   "mcpServers": {
     "svgdiagram": {
       "command": "npx",
-      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -143,7 +145,7 @@ claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/
 ```toml
 [mcp_servers.svgdiagram]
 command = "npx"
-args = ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
+args = ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
 ```
 
 **VS Code (`.vscode/mcp.json`)**
@@ -154,7 +156,7 @@ args = ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/d
     "svgdiagram": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -286,10 +288,10 @@ if (repairs.length) console.log("自動修正", repairs);
 ```bash
 npm install
 npm run build
-npm run check -- architecture-layered-bands-logo-service-cards
+npm run check -- architecture-layered-bands-logo-service-cards --language ja
 ```
 
-テンプレートの仕様やテスト手順は[開発ガイド](../CONTRIBUTING.md)と[共通の項目名とオプション](./vocabulary.md)を参照してください。
+テンプレートの仕様やテスト手順は[開発ガイド](./ja/contributing.md)と[共通の項目名とオプション](./ja/vocabulary.md)を参照してください。
 
 ## Web エディターとプラグイン
 

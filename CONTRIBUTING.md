@@ -1,5 +1,7 @@
 # Contributing to svgdiagram
 
+[简体中文](./docs/zh-Hans/contributing.md) · [Deutsch](./docs/de/contributing.md) · [Español](./docs/es/contributing.md) · [Français](./docs/fr/contributing.md) · [Português (Brasil)](./docs/pt-BR/contributing.md) · [日本語](./docs/ja/contributing.md)
+
 Contributions are welcome, especially new diagram templates, layout improvements, and bug fixes.
 
 ## Development setup
@@ -26,7 +28,7 @@ library/<id>/
   <id>.jsx           # React SVG layout component importing from "svgdiagram-ai/kit"
   stable.js          # responseSchema, validate(), systemInstruction, options, render()
   fixtures/
-    canonical.json   # primary working example shown by `svgdiagram design <id>`
+    canonical.json   # primary working example shown by `node bin/svgdiagram.js design <id>`
     minimum.json     # smallest valid item count
     maximum.json     # largest valid item count (fills every schema field)
     long-words.json  # stress test for long single tokens
@@ -55,6 +57,7 @@ The canonical fixture supplies the English example. For every other language in 
 - Add the tag and display name to `src/library/diagram-languages.js`. Create the catalog files above for every published template, using the same tag for filenames and `--language`.
 - Add category names and search terms in `src/library/search/<tag>.js`. Import and register that vocabulary in `src/library/search/vocabulary.js`.
 - Add `bin/messages/<tag>.json` for the CLI, preserving all placeholders. Link a complete translated guide from the README and list the language in both `SKILL.md` and `skills/svgdiagram/SKILL.md`.
+- Translate `docs/<tag>.md`, `docs/<tag>/contributing.md` and `docs/<tag>/vocabulary.md`. Link them to each other and add the language to the English guides. When you add a field or option, update the English definitions and all translations together. Preserve each name, type and row position so the checker can compare them.
 - Run the build and tests above. Check search, a saved SVG and a piped render with the new tag. Exercise all four fonts on long and short examples. Inspect both the lettering and the bounding box.
 
 ### Validate your template locally
@@ -66,7 +69,7 @@ id=swot-quadrant-letter-badges-bullets
 npm run check -- "$id"
 ```
 
-`svgdiagram check` compiles your `.jsx` template, validates `design.json`, checks field names and options against `docs/vocabulary.md`, and verifies that `validate()` rejects selected invalid variations of `maximum.json`. It renders every fixture in both `light` and `dark` appearances across all four fonts (`inter`, `source-sans-3`, `archivo`, `barlow-condensed`).
+`npm run check` compiles your `.jsx` template, validates `design.json`, checks field names and options against `docs/vocabulary.md`, and verifies that `validate()` rejects selected invalid variations of `maximum.json`. It renders every fixture in both `light` and `dark` appearances across all four fonts (`inter`, `source-sans-3`, `archivo`, `barlow-condensed`).
 
 For `check`, `--language` changes the messages only. Rebuild after adding a template or translating the catalog. To preview a localized example, pass the same tag to `design` and `render`.
 

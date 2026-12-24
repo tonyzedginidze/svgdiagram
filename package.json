@@ -1,6 +1,6 @@
 {
   "name": "svgdiagram-ai",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "1,073 publication-grade SVG diagram templates (svgdiagram.ai). Local CLI, stdio MCP server, Agent Skill, and JS SDK.",
   "license": "AGPL-3.0-only",
   "type": "module",

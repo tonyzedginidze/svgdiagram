@@ -23,7 +23,7 @@
   <a href="https://svgdiagram.ai"><img src="https://img.shields.io/badge/web%20editor-svgdiagram.ai-2563eb?style=flat-square" alt="svgdiagram.ai" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0%20%2B%20Free%20Outputs-16a34a?style=flat-square" alt="AGPL-3.0 with Free Outputs" /></a>
   <img src="https://img.shields.io/badge/templates-1%2C073-0f172a?style=flat-square" alt="1,073 Templates" />
-  <img src="https://img.shields.io/badge/runtime-Node%2020%2B%20%7C%20Bun-334155?style=flat-square" alt="Node 20+ or Bun" />
+  <img src="https://img.shields.io/badge/runtime-Node%2020.6%2B%20%7C%20Bun-334155?style=flat-square" alt="Node 20.6+ or Bun" />
   <img src="https://img.shields.io/badge/MCP-stdio%20ready-0284c7?style=flat-square" alt="MCP Ready" />
 </p>
 
@@ -75,8 +75,10 @@ Prefer a visual browser editor with no install? Browse, edit, and export all 1,0
 
 Search the catalog in English, Simplified Chinese, German, Spanish, French, Brazilian Portuguese or Japanese. All 1,073 designs across 27 categories have editable examples, previews and SVG downloads in every language. Try the [Simplified Chinese SWOT analysis for Brightside](https://svgdiagram.ai/zh-hans/edit/swot-quadrant-letter-badges-bullets), [download every Chinese example as a ZIP](https://svgdiagram.ai/rest/v1/designs/pack.zip?language=zh-Hans) or render one locally.
 
+The `--allow-remote=root` flag lets npm fetch direct URL dependencies for this command. Review the URLs in your project first. On npm 12, use `npm ci --allow-remote=root` for a clean install from the lock file.
+
 ```bash
-npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz
+npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz
 npx svgdiagram-ai search "流程图" --language zh-Hans
 npx svgdiagram-ai design swot-quadrant-letter-badges-bullets --language zh-Hans --example > brightside.json
 npx svgdiagram-ai render swot-quadrant-letter-badges-bullets --language zh-Hans --parameters brightside.json --out brightside.svg
@@ -164,7 +166,7 @@ Use Node.js 22 or later for installation. The runtime also works with Node 20.6+
 Install the multilingual release in the directory where you run the CLI or import the SDK.
 
 ```bash
-npm install https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz
+npm install --allow-remote=root https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz
 ```
 
 ### MCP Setup
@@ -174,7 +176,7 @@ Add the local stdio MCP server to **Claude Code**, **Antigravity**, **Codex**, *
 **Claude Code:**
 
 ```bash
-claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz svgdiagram-ai mcp
+claude mcp add svgdiagram -- npx -y --allow-remote=root --package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz svgdiagram-ai mcp
 ```
 
 **Antigravity (`~/.gemini/config/mcp_config.json`):**
@@ -184,7 +186,7 @@ claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/
   "mcpServers": {
     "svgdiagram": {
       "command": "npx",
-      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
@@ -195,7 +197,7 @@ claude mcp add svgdiagram -- npx -y --package=https://github.com/tonyzedginidze/
 ```toml
 [mcp_servers.svgdiagram]
 command = "npx"
-args = ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
+args = ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
 ```
 
 **VS Code (`.vscode/mcp.json`):**
@@ -206,7 +208,7 @@ args = ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/d
     "svgdiagram": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.0/svgdiagram-ai-0.3.0.tgz", "svgdiagram-ai", "mcp"]
+      "args": ["-y", "--allow-remote=root", "--package=https://github.com/tonyzedginidze/svgdiagram/releases/download/v0.3.1/svgdiagram-ai-0.3.1.tgz", "svgdiagram-ai", "mcp"]
     }
   }
 }
